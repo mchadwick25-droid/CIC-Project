@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/breviculus-collationis-cum-donatistis",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "A short account of the conference with the Donatists",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--breviculus-collationis-cum-donatistis"
+ ],
+ "work_lines": [
+  62770,
+  66500
+ ],
+ "in_brief": "Augustine's digest of the three-day conference at Carthage between Catholic and Donatist bishops, held by the emperor's order. It follows the official record in numbered sections and argues the Catholic side. The held scan is uncorrected and repeats some pages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's own review of his works says that after the conference with the Donatists he wrote up briefly what had been done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66064,
+     "words": "Posteaquam facta est cum Donatistis nostra conlatio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Catholic and Donatist bishops conferred by the emperor's order before the tribune Marcellinus. The record grew so long that it was not easily read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63029,
+     "words": "Cum catholici episcopi et partis Donati iussu imperatoris"
+    },
+    {
+     "line": 63024,
+     "words": "multum prolixa eorun-"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a digest of the conference record, day by day, keyed by numbers so that a reader can find the matching place in the full record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66069,
+     "words": "legat in eisdem gestis ad locum"
+    },
+    {
+     "line": 63038,
+     "words": "ut ad signa numerorura"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Petschenig, the 1910 editor, thinks it likely that the work was written at the very end of 411.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60638,
+     "words": "opusculum eitremo anno 411 scriptum esse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Augustine meant it for any reader who wanted to know without toil what was done, or to look up a place in the full record, whose great length tires a reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66067,
+     "words": "quo quisque commonitus uel sciat sine labore"
+    },
+    {
+     "line": 66070,
+     "words": "quoniam fatigant illa nimia prolixitate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is one party's account. From its first lines Augustine says the Donatists knew their case was bad and worked to stop the conference.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63026,
+     "words": "sed qui causam bonam non se liabere scie-"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "It abridges the official record of the conference. Petschenig's notes point to what survives of that record in Mansi's collection of councils.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63063,
+     "words": "Gestorum collationis quae supersnnt eitant apud Mansi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Petschenig reports that since the first printed edition, Amerbach's, no trace of a manuscript had appeared anywhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60640,
+     "words": "Codicis manu scripti post Amerbachium nec uola"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Petschenig's 1910 Latin text (CSEL 53). Lacking the Amerbach print, he compared the common printed text with Froben's Basel edition of 1569.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60635,
+     "words": "textum uulgatum cum edi-"
+    },
+    {
+     "line": 60481,
+     "words": "SCRIPTORVM CONTRA DONATISTAS PARS III"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The editor's note at Day 3, chapter 16 says the record of the conference survives only to that point; chapters 382 to 587 of the third hearing are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64292,
+     "words": "usgue ad hunc locum extant Gesta"
+    },
+    {
+     "line": 64293,
+     "words": "interciderunt tertiae cognilionis capila 382"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with notes mixed in. Pages repeat out of order: the opening, a block inside Day 3 (from about line 64786), and the last pages (from about line 66077).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 62770,
+     "words": "BREVICVLVS COLLATIONIS CVM DONATISTIS"
+    },
+    {
+     "line": 63019,
+     "words": "BREVICVLVS COLLATIONIS CVM DONATISTIS"
+    },
+    {
+     "line": 64833,
+     "words": "collationis III 9, 16—18"
+    },
+    {
+     "line": 66080,
+     "words": "VIII. Breuiculu"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Hartranft, in his introductory essay in the NPNF volume, warns that the digest is disconnected without the official record and gives a more one-sided idea of the conference than that record does.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10018,
+     "words": "By Rev. Chester D. Hartranft, D.D."
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10468,
+     "words": "thoroughly disconnected without the official account"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10469,
+     "words": "still more one-sided and intolerant idea"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Petschenig places the conference itself at Carthage in 411, over three days and by order of the emperor Honorius. The month is garbled in the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60623,
+     "words": "Anno 411 mense hmio iussu Honorii"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Migne's edition of the conference record prints short numbered headings for the third hearing that run on past chapter 382, into the part whose full text is lost.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "pl11-zeno-optatus-collatio-carthaginiensis_migne.txt",
+     "line": 115657,
+     "words": "Caiholicorum prosecutio"
+    },
+    {
+     "file": "pl11-zeno-optatus-collatio-carthaginiensis_migne.txt",
+     "line": 116254,
+     "words": "Inierloculio , imperiale rescriplum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Augustine wrote it: Petschenig's preface, lines 60620-60645, his review of the work, lines 66057-66075, and the opening, lines 63019-63045"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Catholic bishops offer to share or give up their office",
+   "ref": "Day 1, items V-VII",
+   "lines": [
+    63099,
+    63200
+   ],
+   "anchor": {
+    "line": 63104,
+    "words": "episcopalem honorem quaesituros"
+   },
+   "speaker": "Augustine summarising a Catholic bishops' letter read to the judge",
+   "questions": [
+    "C6.S4",
+    "C6.S3"
+   ],
+   "establishes": "The Catholics pledge to claim no office if the Donatists prove to be the church, to let Donatist bishops keep office if the reverse, and if people will not bear two bishops, both withdraw.",
+   "limit": "A pledge as one side's digest reports it. It shows what was offered at the outset, not what was later carried out."
+  },
+  {
+   "id": "p2",
+   "label": "Why a church holding bad members is still the church",
+   "ref": "Day 3, chapters 16-20",
+   "lines": [
+    64264,
+    64507
+   ],
+   "anchor": {
+    "line": 64268,
+    "words": "malos rn ecclesia nunc sic esse permixtos"
+   },
+   "speaker": "Augustine summarising the Catholic reply, with Donatist objections",
+   "questions": [
+    "C14.S5",
+    "C5.S2a",
+    "C6.S4"
+   ],
+   "establishes": "Catholics argue that good and bad stay mixed until the end, that the bad must be disciplined yet are often tolerated for the peace of unity, and that separation is of heart and life.",
+   "limit": "The Catholic case as told by a Catholic bishop. Donatist answers appear briefly and in Augustine's wording."
+  },
+  {
+   "id": "p3",
+   "label": "The judge, persecution and violence argued over",
+   "ref": "Day 3, chapters 21-23",
+   "lines": [
+    64509,
+    64609
+   ],
+   "anchor": {
+    "line": 64524,
+    "words": "cum eorum cir-"
+   },
+   "speaker": "Augustine reporting both sides before Marcellinus",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Donatists object to a human judge and speak of persecution and of their dead at Bagai; Catholics answer that Donatists first went to Constantine, and accuse their circumcellions and clergy of cruel attacks.",
+   "limit": "Charges and counter-charges as one party summarises them. The accusations of violence are not tested here."
+  },
+  {
+   "id": "p4",
+   "label": "Constantine's letters and the case of Felix are read",
+   "ref": "Day 3, chapters 39-42",
+   "lines": [
+    65857,
+    66013
+   ],
+   "anchor": {
+    "line": 65960,
+    "words": "Hac autem accepta opportunitate catholici reci-"
+   },
+   "speaker": "Augustine narrating the reading of documents by both sides",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "A Donatist petition and imperial letters are read; Augustine argues they show Constantine judged for Caecilian, and a proconsul's report clears Felix, who ordained him.",
+   "limit": "Augustine's reading of the documents, argued for one side. Names and figures in the scan need checking."
+  },
+  {
+   "id": "p5",
+   "label": "The judge gives sentence against the Donatists",
+   "ref": "Day 3, chapter 43",
+   "lines": [
+    66014,
+    66056
+   ],
+   "anchor": {
+    "line": 66044,
+    "words": "in ultimo cognitor"
+   },
+   "speaker": "Augustine reporting the judge Marcellinus",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The judge presses for any later evidence, gets none, has both sides leave, writes his sentence and declares the Donatists refuted by all the documents.",
+   "limit": "Augustine's summary of the verdict, including his own judgement that it was truthful. The judge was the emperor's appointee."
+  }
+ ]
+}

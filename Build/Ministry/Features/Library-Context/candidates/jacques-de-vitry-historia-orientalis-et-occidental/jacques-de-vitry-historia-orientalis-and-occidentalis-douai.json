@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "jacques-de-vitry-historia-orientalis-et-occidental/jacques-de-vitry-historia-orientalis-and-occidentalis-douai",
+ "file": "jacques-de-vitry_historia-orientalis-et-occidentalis-lat_1597.txt",
+ "title": "Jacques de Vitry, Eastern History and Western History (Douai 1597)",
+ "row_ids": [
+  "jacques-de-vitry_historia-orientalis-et-occidentalis-lat_1597--jacques-de-vitry-historia-orientalis-and-occidentalis-douai-1597"
+ ],
+ "work_lines": [
+  13,
+  25166
+ ],
+ "in_brief": "A Latin history in two books by Jacques de Vitry, once bishop of Acre: the Holy Land with its peoples and wars, then the Western church and its religious orders. It is often harshly hostile to Muslims, Eastern Christians and Latins born in the East. The scan of the 1597 printing is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Jacques de Vitry, bishop first of Acre and then of Tusculum and cardinal, as author of two books, one of eastern and one of western history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "PRIMVM  ACCONENSIS"
+    },
+    {
+     "line": 34,
+     "words": "SCOPI>  ET  S.*ECCL."
+    },
+    {
+     "line": 41,
+     "words": "Quorum  prior  ORIENTALIS^"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Life printed in front, compiled by Andreas Hojus, says Jacques preached the crusade against the Albigensians, became bishop of Acre, was later released from that see, and was made cardinal bishop of Tusculum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "Innoeenrio  Belgicis  prouincijs"
+    },
+    {
+     "line": 850,
+     "words": "Vitriacus,  Pontificia:  Legationis  munere"
+    },
+    {
+     "line": 955,
+     "words": "Pont.tranfmarino  Epiicopatu"
+    },
+    {
+     "line": 999,
+     "words": "Tulculana:  vrbis  Epifeopatu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Book I was written after the Lateran council under Innocent III, which it mentions when describing the Maronites.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10033,
+     "words": "generali  concilio  Lateranenfi"
+    },
+    {
+     "line": 10034,
+     "words": "Papalnnocetio  tertio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The chapter on the Friars Minor tells of their founder before Damietta, so it was written after the crusading army had come there.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19429,
+     "words": "quod  qum  ad  exercitum  Chridiadorum"
+    },
+    {
+     "line": 19430,
+     "words": "Pamiatham  in  terra"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a history in two books. Book I treats the Holy Land, its peoples, orders, natural wonders and wars; Book II treats the Western church's sins, renewal, religious orders and sacraments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2002,
+     "words": "Liber  primiiis^"
+    },
+    {
+     "line": 1728,
+     "words": "De  rebus  in  terra fanSa  admirabilibus"
+    },
+    {
+     "line": 1866,
+     "words": "Derenouatione  Occidentalis"
+    },
+    {
+     "line": 1940,
+     "words": "Defiptem  Ecclefo  facramentis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Jacques writes as a Latin Christian who reads the Holy Land's troubles as God's scourging of its inhabitants' sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2031,
+     "words": "tanto  frequentius , pec-*"
+    },
+    {
+     "line": 2032,
+     "words": "catis  habitantium  in  ea  exigentibus , flagellata"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15353,
+     "words": "peccatis  noflris  deuenit , iuflus  vitor  fcelerum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held text is the Douai printing of Balthazar Beller, edited by Franciscus Moschus, whose title page says he brought the work out of darkness. The printing privilege reads 1596, where the scan is damaged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "Omnia  nunc  primiim  ftudio"
+    },
+    {
+     "line": 47,
+     "words": "fitu  in  lucem  edita"
+    },
+    {
+     "line": 1980,
+     "words": "z7.Augutli  1^96"
+    },
+    {
+     "line": 1988,
+     "words": "Ealtazaro  Bellero  Typographo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editor warns that Jacques often takes material from other writers without naming them, and says this should not be called plagiarism, since it was the learned custom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 566,
+     "words": "ejfert  non  Jua,fid  aliunde  suta^"
+    },
+    {
+     "line": 569,
+     "words": "ne  quid  fimidoEH  qtiidam  de  nofiro"
+    },
+    {
+     "line": 572,
+     "words": "protinus  auHorem  tanquam  plagiarium"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The 1597 editor's preface turns the book against Lutherans by comparing Luther with Muhammad. That comparison is the editor's and belongs to his own time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 637,
+     "words": "In  his  (y  alijs  multis  Luter  ani  cum  Mahometanis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Jacques describes Muslims, Eastern Christians and Latins born in the East in harshly hostile terms. These passages show his attitudes and are not neutral descriptions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2487,
+     "words": "perfidum  Mahometum"
+    },
+    {
+     "line": 9251,
+     "words": "tem homines  magna  ex  parte  infideles"
+    },
+    {
+     "line": 9070,
+     "words": "Fili)  autem  cqrum,  qui  Pullani  nominantur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan of this long-s print is badly garbled, and some page text appears twice. Exact wording and names need checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10032,
+     "words": "HiJLatinorum.Vnde  & eorum  Patriarcha"
+    },
+    {
+     "line": 10743,
+     "words": "vLatinonim.  Vnde  & eorum  Patriarcha"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor used an old parchment manuscript. The closing approval by Estius says it was kept at the Oignies monastery, and that Hojus compared and corrected the copy made from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "bus in charta pergamenaM.S"
+    },
+    {
+     "line": 491,
+     "words": "Cuiusquidemliirteopiammthtfecii^"
+    },
+    {
+     "line": 25124,
+     "words": "bros»ex veturto membranaceo exemplari, quod"
+    },
+    {
+     "line": 25128,
+     "words": "Hoio fideliter collatos & emendatos"
+    },
+    {
+     "line": 25133,
+     "words": "Gvltelmvs Estivs"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Hojus reports the view that Jacques wrote the Western history after he had returned from Palestine to Europe. He gives this as an opinion, not a proven fact.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 861,
+     "words": "Occidentalem feri-»"
+    },
+    {
+     "line": 863,
+     "words": "pfifle cenfeatur iam h Palaeftina in Europam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the front matter, lines 13-2000, and the openings of Book I (lines 2000-2100) and Book II (lines 15285-15480)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the front matter, lines 13-2000, and the openings of Book I (lines 2000-2100) and Book II (lines 15285-15480)"
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "whether every chapter of Book I is Jacques's own: the Life and editor's preface, lines 325-1000, and the chapter list, lines 1390-1825"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Muhammad's early life, as a crusade-era bishop told it",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    2499,
+    2671
+   ],
+   "anchor": {
+    "line": 2503,
+    "words": "Vit  aute  Mahometusirmaelira^"
+   },
+   "speaker": "Jacques de Vitry",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Jacques traces Muhammad to Ishmael and tells of his orphaned youth, work as a hired trader and marriage to a rich widow, then of robber bands, raids on merchants and killings of opponents.",
+   "limit": "Hostile polemic by a Latin churchman. It shows what he wrote about Islam, not what Muslims held or what happened."
+  },
+  {
+   "id": "p2",
+   "label": "How the Templars began",
+   "ref": "Book I, ch. 65",
+   "lines": [
+    8209,
+    8346
+   ],
+   "anchor": {
+    "line": 8227,
+    "words": "latronibus  & viris  fanguinum"
+   },
+   "speaker": "Jacques de Vitry",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Knights vowed before the patriarch of Jerusalem to guard pilgrims from robbers, later received a rule and white habit, and fought as soldiers living under monastic obedience.",
+   "limit": "An admiring account written about a century after the beginnings it describes."
+  },
+  {
+   "id": "p3",
+   "label": "The Latins born in the East",
+   "ref": "Book I, ch. 73",
+   "lines": [
+    9049,
+    9189
+   ],
+   "anchor": {
+    "line": 9070,
+    "words": "Fili)  autem  cqrum,  qui  Pullani  nominantur"
+   },
+   "speaker": "Jacques de Vitry",
+   "questions": [],
+   "establishes": "He attacks the descendants of the first crusaders, called Pullani, as soft and quarrelsome, making treaties with Muslims, shutting up their wives and exploiting pilgrims.",
+   "limit": "A moral denunciation by a churchman from France. He himself allows that there may be good people among them."
+  },
+  {
+   "id": "p4",
+   "label": "The Syrian Christians and their languages",
+   "ref": "Book I, ch. 75",
+   "lines": [
+    9221,
+    9345
+   ],
+   "anchor": {
+    "line": 9317,
+    "words": "Suriani  in  (ermone  vulgari^  lingua"
+   },
+   "speaker": "Jacques de Vitry",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He says the Syrians speak and do business in Arabic but keep Greek letters for worship, so their laity do not understand it, and they have Greek bishops.",
+   "limit": "Mixed with open contempt for their character. It is an outsider's view from the Latin hierarchy."
+  },
+  {
+   "id": "p5",
+   "label": "Fulk the preacher against greed and priests' concubines",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    16512,
+    16656
+   ],
+   "anchor": {
+    "line": 16551,
+    "words": "Sacerdotesautemimpu-i"
+   },
+   "speaker": "Jacques de Vitry",
+   "questions": [
+    "C10.S4",
+    "C6.S6",
+    "C6.S8"
+   ],
+   "establishes": "Fulk denounced hoarders when food was dear and shamed priests with concubines. Prostitutes left their trade. A follower who preached poverty grew rich, and Fulk's own standing fell once he collected crusade money.",
+   "limit": "Stories told as examples by an admirer, who says Fulk did not collect money from greed. Effects on crowds are the author's report."
+  },
+  {
+   "id": "p6",
+   "label": "Noble canonesses who could leave and marry",
+   "ref": "Book II, ch. 31",
+   "lines": [
+    19169,
+    19255
+   ],
+   "anchor": {
+    "line": 19181,
+    "words": "dam  funt  mulieres  , quas  Canonicas"
+   },
+   "speaker": "Jacques de Vitry",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "In Hainaut, Brabant and some German lands, he says, noblemen's daughters lived as canonesses, dressed richly and sometimes left to marry. Others he knew joined the Cistercians or lived there humbly and chastely.",
+   "limit": "A churchman's description, largely disapproving; the women do not speak for themselves."
+  },
+  {
+   "id": "p7",
+   "label": "The Friars Minor and the founder before the Sultan",
+   "ref": "Book II, ch. 32",
+   "lines": [
+    19261,
+    19455
+   ],
+   "anchor": {
+    "line": 19418,
+    "words": "Vidimus  primum  huius  ordinis"
+   },
+   "speaker": "Jacques de Vitry",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "He praises the new order's poverty and says he saw its founder, who went to the Sultan near Damietta. Muslims, he reports, listened until the friars attacked Muhammad, then beat and expelled them.",
+   "limit": "Admiring account near the order's beginnings. The founder's name is damaged in the scan."
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "ephraim-prose-refutations-mitchell1912-1921/on-virginity-a-discourse-of-s-ephraim-on-virginity",
+ "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+ "title": "A discourse on virginity (Ephraim)",
+ "row_ids": [
+  "ephraim_prose-refutations_mitchell1912-1921--on-virginity-a-discourse-of-s-ephraim-on-virginity"
+ ],
+ "work_lines": [
+  2217,
+  2332
+ ],
+ "in_brief": "A poetic Syriac exhortation to keep virginity, given by its edition to Ephraim. It speaks to the body and to Virginity, argues from biblical stories, and warns against desire and wine. A monk's copy preserves it whole.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition heads the discourse with Ephraim's name, and Burkitt counts all seven pieces in this part of the manuscript, this one included, as Ephraim's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2218,
+     "words": "A DISCOURSE OF S. EPHRAIM ON VIRGINITY."
+    },
+    {
+     "line": 2592,
+     "words": "they are all by S. Ephraim."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editors report that the monk Aaron copied the whole discourse from the old manuscript before he effaced it, so it survives entire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2352,
+     "words": "The whole of this Discourse was copied out by the monk Aaron"
+    },
+    {
+     "line": 2600,
+     "words": "Aaron copied out the whole of the Discourse on Virginity"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Where Aaron's copy can be checked against the still legible original, the editor's note finds it quite faithful, with few differences, mostly more modern spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2352,
+     "words": "Where the transcript can be checked by the still legible portions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Burkitt says the discourse was later shortened, rearranged and turned into metrical hymns, a form that survives in a manuscript dated 522 and some later ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2602,
+     "words": "afterwards turned into metrical Hymns by a process of curtailment and transposition"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Burkitt describes it as written in a poetical style but not in any regular metre. The numbered paragraphs or stanzas carry an editor's numbering.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2602,
+     "words": "written in a poetical style, but not in any regular metre"
+    },
+    {
+     "line": 2354,
+     "words": "divided up into paragraphs or stanzas, which I have numbered"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an exhortation that speaks directly to the Body, to Virginity, to Youthfulness and to the Eye.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2222,
+     "words": "PUT off, O Body, that Old Man"
+    },
+    {
+     "line": 2234,
+     "words": "How light are thy wings, O Virginity"
+    },
+    {
+     "line": 2316,
+     "words": "O Youthfulness, mistress of (various) courses"
+    },
+    {
+     "line": 2326,
+     "words": "O Eye ! let not the beauty of Youthfulness"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It addresses a hearer who has spoken a vow of virginity and who is told of a Bridegroom whose blood was shed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2286,
+     "words": "the vow of virginity that thy mouth has vowed"
+    },
+    {
+     "line": 2286,
+     "words": "thy own Bridegroom, his holy Blood was shed"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks as an urgent advocate of virginity, pleading with the hearer not to abandon it and warning against desire and wine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2294,
+     "words": "Do not leave off, O Body, from the virginity"
+    },
+    {
+     "line": 2296,
+     "words": "the Devil's friend Desire, that is the adversary of Virginity"
+    },
+    {
+     "line": 2302,
+     "words": "Do not trust in wine, for it is an impostor"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It argues from biblical stories, among them Amnon and Tamar, Shechem, Eve, Jephthah's daughter, Lot and Noah.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2266,
+     "words": "Shechem,13 who met with thee in the field"
+    },
+    {
+     "line": 2272,
+     "words": "Tamar rent her tunic"
+    },
+    {
+     "line": 2280,
+     "words": "the inexperienced found the Serpent"
+    },
+    {
+     "line": 2286,
+     "words": "Jephthah's Daughter wished to die"
+    },
+    {
+     "line": 2298,
+     "words": "Wine that despoiled the old age of Lot"
+    },
+    {
+     "line": 2300,
+     "words": "disgraced Noah the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Burkitt says it has nothing to do with the heresies attacked in the other pieces and finds it hard to see why the collection includes it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2594,
+     "words": "It is not easy to see why this latter piece was included"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The original is Syriac. The English translation's page and line references point to the Syriac text printed in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2350,
+     "words": "relate to the Syriac text printed at the back"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This English translation stands in Volume II (1921) of the Prose Refutations, which A. A. Bevan and F. C. Burkitt completed after C. W. Mitchell's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "(1912); Volume II, \"The Discourse Called"
+    },
+    {
+     "line": 1308,
+     "words": "continuation and completion of that published in 1912"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The translation itself marks a doubtful sense with a question mark and adds explanations in brackets, for example to say what 'it' refers to.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2234,
+     "words": "to the loss of the merchants (?)."
+    },
+    {
+     "line": 2238,
+     "words": "who have put it (? the 'old man') off"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The edition's table puts Ephraim's death in 373, so if he wrote the discourse it is no later than that. The manuscript is sixth-century.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2579,
+     "words": "S. EPHRAIM died"
+    },
+    {
+     "line": 2590,
+     "words": "are the contents of a sixth-century MS. in the British Museum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The discourse says Joseph drove Virginity out of his body. An editor's note says this must refer to the story of Joseph and Asenath, which ends in a real marriage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2296,
+     "words": "Joseph persecuted her from within his body"
+    },
+    {
+     "line": 2392,
+     "words": "The reference must be to the Story of Joseph and Asenath"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a closer date of writing: the discourse (lines 2217-2332), its footnotes (2348-2397), Burkitt's account of the manuscript pieces (2585-2604) and the chronological table (2571-2583)"
+  },
+  {
+   "field": "place",
+   "looked_in": "the discourse (lines 2217-2332), its footnotes (2348-2397) and Burkitt's account of the manuscript pieces (2585-2604)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the discourse (lines 2217-2332), its footnotes (2348-2397) and Burkitt's account of the manuscript pieces (2585-2604)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The body made new in water, and failed disciples",
+   "ref": "stanzas I-VI",
+   "lines": [
+    2222,
+    2232
+   ],
+   "anchor": {
+    "line": 2224,
+    "words": "has made thee, O Body, new in water"
+   },
+   "speaker": "The discourse's own voice, given by the edition to Ephraim",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "The body, made new in water by the Lord, must put off the Old Man. Some who left marriage under pretext of discipleship stumble, are ashamed to return to marriage, and fall.",
+   "limit": "An exhortation, not a description of a baptismal rite. The remark about failed disciples is a warning and gives no numbers or names."
+  },
+  {
+   "id": "p2",
+   "label": "Free will, God's patient judgment and true repentance",
+   "ref": "stanzas XIII-XVI",
+   "lines": [
+    2246,
+    2252
+   ],
+   "anchor": {
+    "line": 2246,
+    "words": "For Freedom is as life and as soul to the desires"
+   },
+   "speaker": "The discourse's own voice, given by the edition to Ephraim",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Freedom gives desires their life, and by its will sins stand or fall. Repentance heals; but for one who repents and sins again, regret is the signature on the bond of debt.",
+   "limit": "One ascetic exhortation's teaching on will and repentance. It is moral exhortation to one hearer, not a rule of church penance."
+  },
+  {
+   "id": "p3",
+   "label": "Violence does not break holiness; the self as temple",
+   "ref": "stanzas LIV-LV",
+   "lines": [
+    2328,
+    2330
+   ],
+   "anchor": {
+    "line": 2328,
+    "words": "a pure Will can cleanse the Body"
+   },
+   "speaker": "The discourse's own voice, given by the edition to Ephraim",
+   "questions": [],
+   "establishes": "Someone forced by a captor remains holy, as Sarah did with Pharaoh, because the will did not consent. Each person is temple, priest and offering.",
+   "limit": "A short closing consolation reasoned from Sarah's case. It speaks of compulsion by a captor and gives no account of how any community treated such people.",
+   "read_with": "stanzas XX-XXIX (lines 2260-2278), which use the wronged Tamar as a warning and mourn her lost virginity"
+  },
+  {
+   "id": "p4",
+   "label": "Keeping the vow of virginity",
+   "ref": "stanzas XXXI-XXXVIII",
+   "lines": [
+    2282,
+    2296
+   ],
+   "anchor": {
+    "line": 2286,
+    "words": "the vow of virginity that thy mouth has vowed"
+   },
+   "speaker": "The discourse's own voice, given by the edition to Ephraim",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The hearer must not break a vow of virginity; Jephthah's daughter is the example. Virginity is a bird that leaves a disturbed nest for ever; when the angels' friendship goes, desire comes in.",
+   "limit": "One exhortation's praise of virginity, spoken to someone under a vow. It is not a rule for all believers. The remark about Joseph needs the editor's note to be understood."
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "innokentii-veniaminov-pisma-kn2-1855-1865-rus-bars/innokentii-pisma-kn-2-1855-1865-1898",
+ "file": "innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898.txt",
+ "title": "Letters of Innokentii (Veniaminov), Book 2, 1855-1865",
+ "row_ids": [
+  "innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898--innokentii-pisma-kn-2-1855-1865-1898"
+ ],
+ "work_lines": [
+  13,
+  23095
+ ],
+ "in_brief": "Russian letters of Innokentii, Archbishop of Kamchatka, from 1855 to 1865, collected by Ivan Barsukov and printed in 1898. They go to officials, hierarchs, clergy and family, and treat the needs of his diocese, mission languages, Yakut translation, Russian settlement on the Amur, Old Believers and his family.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are by Innokentii, who signs as Archbishop of Kamchatka. The title page calls him by his later office, Metropolitan of Moscow and Kolomna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Архепископъ Камчатсвйй",
+     "line": 794
+    },
+    {
+     "words": "МИТРОПОЛИТА МОСКОВСКАГО",
+     "line": 25
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is the second book, collected by Ivan Barsukov and printed by the Synodal press in St Petersburg in 1898, with the censor's permission of October 1897.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Иваномъ Барсуновымъ",
+     "line": 42
+    },
+    {
+     "words": "Октября 28 дня 1897",
+     "line": 68
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letters run from late 1855, written at Yakutsk, to 1865, the last one from Blagoveshchensk asking again for a Yakutsk diocese.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "1855 г. Якутскъ",
+     "line": 798
+    },
+    {
+     "words": "чтобы открыли Якутекую",
+     "line": 23090
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Addressees include acting and serving Over-Procurators of the Holy Synod, Metropolitan Filaret of Moscow, A. N. Muravev, the priest Dimitry Khitrov, and his son and daughter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Оберъ-Прокурора, Александру Ивановичу Карасевскому",
+     "line": 729
+    },
+    {
+     "words": "Митрополиту Московскому Филарету.",
+     "line": 15661
+    },
+    {
+     "words": "Свлщенникъ Хитровъ, см.",
+     "line": 922
+    },
+    {
+     "words": "Андрей Николаевичь!",
+     "line": 3085
+    },
+    {
+     "words": "сынъ Гавр! илъ!",
+     "line": 1220
+    },
+    {
+     "words": "мать Поликсен1я",
+     "line": 2342
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A collection of real letters, official and private. Barsukov's footnotes mark some as taken from drafts or from the Over-Procurator's chancery files.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Списано съ черновозо письма",
+     "line": 18806
+    },
+    {
+     "words": "Дьло ‘Канцелярии  Оберз-Прокурора",
+     "line": 17417
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Much of the writing seeks help for his diocese: clergy, pay, church furnishings, books, and a separate see for Yakutsk.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "штаты на Якутскую область",
+     "line": 724
+    },
+    {
+     "words": "устроеше церквей въ Приамурскомъ",
+     "line": 23009
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a missionary hierarch of the Russian state church, working with officials for Russian settlement on the Amur. Native peoples appear through his eyes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "докончить это великое его предпраяте",
+     "line": 3186
+    },
+    {
+     "words": "новыми нашими соотечественниками",
+     "line": 18800
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters are in Russian, with occasional church terms; they discuss Yakut, Mongolian, Manchu and Buryat as mission languages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "переводить съ русскаго на",
+     "line": 2569
+    },
+    {
+     "words": "манджурсвй и друге",
+     "line": 8165
+    },
+    {
+     "line": 5366,
+     "words": "разговорный языкъ бурятский"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Dimitry Khitrov, a priest of Yakutsk, compiled a Yakut grammar and worked with him on the translation committee; Innokentii recommends him highly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "составителя грамматики якутской",
+     "line": 2628
+    },
+    {
+     "words": "какъ составитель якутской грамматики",
+     "line": 3149
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Family appears often: his son Gavriil, a priest who served on the Amur, his daughter, the nun Poliksenia, and a grandson born there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "который съ 13 поля протоерей",
+     "line": 2410
+    },
+    {
+     "words": "мать Поликсен1я",
+     "line": 2342
+    },
+    {
+     "words": "перваго внука",
+     "line": 2411
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The book mixes Innokentii's letters with Barsukov's own linking notes and footnotes, including quotations from a travel journal. Check which voice a line is in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "дождавшись зимняго пути",
+     "line": 2444
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is machine-read and fair in quality. Letter numbers and many words are misread, and the contents list is badly broken.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "ОГЛАВЛЕНКЕ.\nПИСЬМА,",
+     "line": 75
+    },
+    {
+     "words": "Николаю Димитр!евичу ребе 55",
+     "line": 88
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In 1858 he calls the Old Believer schism an incurable sore and says union under the old rites leads out of Orthodoxy. In 1865 he reports having proposed a dependent vicar bishop for such congregations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5294,
+     "words": "расколь нашъ-—язва"
+    },
+    {
+     "line": 5297,
+     "words": "сказать, ни къ чему не ведеть"
+    },
+    {
+     "line": 23059,
+     "words": "дали единовзрческому арх1ерею независимость"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Barsukov's footnotes name sources for some letters: Prince P. P. Vyazemsky's archive, the Over-Procurator's chancery files, drafts, and an 1889 volume cited as \"Твор. Св. Отц.\"",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2554,
+     "words": "Изъ Арх. кн. П. П. Вяземскаго"
+    },
+    {
+     "line": 17417,
+     "words": "Дьло ‘Канцелярии  Оберз-Прокурора"
+    },
+    {
+     "line": 18806,
+     "words": "Списано съ черновозо письма"
+    },
+    {
+     "line": 3106,
+     "words": "Твор. Св. Отц. Кн. Ш. 1889 г."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "title pages, contents and the passages listed below"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Counsel to his daughter on humility, prayer and anger",
+   "ref": "letter to the nun Poliksenia, 1856",
+   "lines": [
+    2338,
+    2442
+   ],
+   "anchor": {
+    "words": "научить тебя спасаться",
+    "line": 2357
+   },
+   "speaker": "Innokentii, to his daughter",
+   "questions": [
+    "C7.S3",
+    "C4.S1"
+   ],
+   "establishes": "Asked how to be saved, he says he too is learning the alphabet of it, and counsels humility, struggle against sloth in prayer, and checks on anger.",
+   "limit": "Private fatherly advice to one nun, shaped by monastic life; not a general rule for lay people."
+  },
+  {
+   "id": "p2",
+   "label": "Making the Yakut Gospel understandable",
+   "ref": "letter to Serbinovich, January 1857",
+   "lines": [
+    2541,
+    2676
+   ],
+   "anchor": {
+    "words": "переводчики, не исключая",
+    "line": 2573
+   },
+   "speaker": "Innokentii",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Says the first Gospel was revised repeatedly, because translators had kept Russian sentence structure that Yakuts could not follow, and asks about printing, binding and sales.",
+   "limit": "His report on one committee's work; it does not show how Yakut readers received the books."
+  },
+  {
+   "id": "p3",
+   "label": "Why Yakutsk needs its own bishop",
+   "ref": "letter to the acting Over-Procurator, November 1855",
+   "lines": [
+    698,
+    797
+   ],
+   "anchor": {
+    "words": "есть свой отдзльный миръ",
+    "line": 747
+   },
+   "speaker": "Innokentii",
+   "questions": [],
+   "establishes": "Argues Yakuts will not ask for more priests until they hear services in their own language, and that the region needs a diocese after the translations are printed.",
+   "limit": "An official request by the archbishop; the Yakuts' own wishes are not quoted."
+  },
+  {
+   "id": "p4",
+   "label": "Old Believers, edinoverie and forced baptisms",
+   "ref": "letter to Metropolitan Filaret, April 1858",
+   "lines": [
+    5292,
+    5374
+   ],
+   "anchor": {
+    "words": "мноме крещены силою",
+    "line": 5349
+   },
+   "speaker": "Innokentii",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Calls the schism an incurable sore and edinoverie a road out of Orthodoxy. Hopes the second or third generation of Buryat converts will be truly Orthodox, judging by Yakuts, many baptised by force.",
+   "limit": "His impressions from a journey, partly relying on what others told him. The forced baptisms get one clause, with no date or detail."
+  },
+  {
+   "id": "p5",
+   "label": "Missions, medical training, and first services in Yakut",
+   "ref": "letter to A. N. Muravev, Irkutsk, April 1859",
+   "lines": [
+    8062,
+    8255
+   ],
+   "anchor": {
+    "words": "преподавать, между прочимъ, медицину",
+    "line": 8176
+   },
+   "speaker": "Innokentii",
+   "questions": [
+    "C11.S6",
+    "C12.S2"
+   ],
+   "establishes": "Says missionaries need spoken languages and medical skill to win trust among people served by shamans and lamas, and that Yakut churches are to start serving in Yakut instead of Slavonic.",
+   "limit": "Plans and expectations written to a correspondent; it does not report how they turned out."
+  },
+  {
+   "id": "p6",
+   "label": "Meeting the Golds on the Amur",
+   "ref": "letter to Metropolitan Filaret, September 1863",
+   "lines": [
+    18784,
+    18860
+   ],
+   "anchor": {
+    "words": "новыми нашими соотечественниками",
+    "line": 18800
+   },
+   "speaker": "Innokentii",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Reports that the Golds he met listened and agreed to receive a preacher, calls them gentle and, so to speak, without any faith, and says he lacks suitable missionaries.",
+   "limit": "His account after meeting them in two places; the Golds' own words are not quoted."
+  },
+  {
+   "id": "p7",
+   "label": "A state law slows baptisms; Blagoveshchensk grows",
+   "ref": "letter to A. N. Muravev, May 1864",
+   "lines": [
+    20948,
+    21095
+   ],
+   "anchor": {
+    "words": "не могу окрестить туземцевъ",
+    "line": 21023
+   },
+   "speaker": "Innokentii",
+   "questions": [],
+   "establishes": "Complains that under a new law even he cannot baptise natives if a local official judges their knowledge insufficient, and describes the town's churches.",
+   "limit": "One hierarch's reading of a law, given in his own summary.",
+   "read_with": "His fuller complaint about this law to the Over-Procurator, lines 20567-20616"
+  },
+  {
+   "id": "p8",
+   "label": "Priests too far apart to confess: written confession",
+   "ref": "letter to Metropolitan Filaret, September 1863",
+   "lines": [
+    18860,
+    18884
+   ],
+   "anchor": {
+    "words": "исповздываться письменно",
+    "line": 18874
+   },
+   "speaker": "Innokentii",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Says rules on clergy confession cannot work outside Yakutsk town, and that he unofficially let priests who could not travel send confessions in writing to their confessor.",
+   "limit": "His own unofficial exception for clergy; he says he would not otherwise approve it and asks Filaret's judgment."
+  }
+ ]
+}

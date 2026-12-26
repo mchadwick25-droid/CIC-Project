@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Hippolytus, Fragments of Scripture Commentaries",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--exegetical-fragments-of-hippolytus"
+ ],
+ "work_lines": [
+  16855,
+  21085
+ ],
+ "in_brief": "Surviving pieces of Bible commentary printed under Hippolytus's name, from Creation to Luke, with much on Daniel. They read the Old Testament as picturing Christ and the church and calculate the end. Some pieces are doubtful, and many come through later writers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints these as Hippolytus's exegetical works; a note says Eusebius, Jerome and others record that he wrote on the six days of creation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16868,
+     "words": "Fragments from Commentaries on Various"
+    },
+    {
+     "line": 16872,
+     "words": "That Hippolytus wrote on the Hexaëmeron is noticed by"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The edition's note says the Arabic and Latin Pentateuch fragments are now generally agreed to be spurious. Harnack (1904) also rejects the main part, but thinks a few pieces rest on real Hippolytus fragments.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20161,
+     "words": "That these are spurious is now generally"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13654,
+     "words": "sicher nicht von Hippolyt, sondern aus einer viel späteren Zeit"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13692,
+     "words": "wirkliche Hippolytfragmente liegen ihr zugrunde"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Many pieces survive as extracts in later collections and writers, for example a chain of comments on Genesis in Vienna, Theodoret, and Jerome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16891,
+     "words": "These fragments are excerpts from a"
+    },
+    {
+     "line": 17668,
+     "words": "From Theodoret, Dialogue Second"
+    },
+    {
+     "line": 17503,
+     "words": "Quoted in Jerome, Epist. 36"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The introductory notice puts A.D. 170 to 236 beside Hippolytus's name. A note ties his Isaiah work to Emperor Alexander Severus's goodwill towards Christians; Harnack (1904) says that work cannot be dated.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "Introductory Notice to Hippolytus."
+    },
+    {
+     "line": 18429,
+     "words": "Hippolytus wrote on Isaiah with the view of making the most of the"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13941,
+     "words": "Über die Zeit läßt sich nichts ausmachen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Daniel commentary speaks of the Romans as holding the empire now. Harnack (1904) dates it 202 to 204 and says every scholar who has studied it, except Salmon, agrees.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 18642,
+     "words": "by which the Romans who hold"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14030,
+     "words": "d. J. 202, spätestens im J. 203 oder 204 geschrieben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14034,
+     "words": "Alle Forscher mit Ausnahme Salmons"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are commentary extracts and short notes that take a verse or phrase and explain it, with longer continuous passages on Daniel and Susanna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19295,
+     "words": "Scholia on Daniel."
+    },
+    {
+     "line": 19870,
+     "words": "This Joacim, being a stranger in Babylon"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Daniel preface states its aim: to give an accurate account of the times of the exile and to discuss Daniel's visions and life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18478,
+     "words": "As I wish to give an accurate account of the times"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The comment on Susanna closes by urging the \"beloved\" to watch, live purely and imitate her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20091,
+     "words": "things, therefore, we ought to give heed, beloved"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer reads Old Testament stories as figures for Christ and the church; for example, Susanna prefigures the church and her husband Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19896,
+     "words": "Susannah prefigured the Church;"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Notes give Greek wording behind the English in places. Simon de Magistris, quoted by the edition, says Syrians translated the Song commentary from Greek. The doubtful Pentateuch pieces are translated from Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20162,
+     "words": "agreed. The translation is from the Latin version"
+    },
+    {
+     "line": 18318,
+     "words": "translated the Commentary of"
+    },
+    {
+     "line": 18339,
+     "words": "These are the mixed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "On psalms without titles, the writer reports \"a certain Hebrew\" who held that those following a psalm headed \"Of David\" are David's too, and infers the same rule for other named authors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20674,
+     "words": "But the opinion of a certain Hebrew"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Several comments are hostile to Jews, one calling their people rejected and cast down from their former honour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20977,
+     "words": "men—but they are and exist still—yet only as those who have"
+    },
+    {
+     "line": 20072,
+     "words": "always enemies of the Church"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "De Magistris, quoted by the edition, says that so far as he knows no ancient writer records a work by Hippolytus on Jeremiah, though Rufinus mentions one on part of Ezekiel.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18440,
+     "words": "That Hippolytus wrote on Jeremiah is recorded"
+    },
+    {
+     "line": 18443,
+     "words": "Rufinus mentions that Hippolytus wrote"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English, translated by S. D. F. Salmond; bracketed notes added by the American editor are not Hippolytus's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16863,
+     "words": "[Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 18253,
+     "words": "[I omit here the suffix"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The Daniel exposition puts Christ's first coming in the year 5500 from Adam and expects the end when 6,000 years are complete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18656,
+     "words": "year 5500; and He suffered"
+    },
+    {
+     "line": 18694,
+     "words": "From the birth of Christ, then"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Several headings call Hippolytus bishop of Rome. The American editor drops \"Pope of Rome\" from one as a medieval blunder and places him at Portus, which the introduction says Döllinger denied.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18473,
+     "words": "Preface by the most holy Hippolytus, (Bishop) of"
+    },
+    {
+     "line": 18253,
+     "words": "[I omit here the suffix"
+    },
+    {
+     "line": 833,
+     "words": "Hippolytus was, as is generally maintained, Bishop of Portus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "headings, source notes and the Daniel preface, lines 16855-16895 and 18468-18563"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ shown as both man and God",
+   "ref": "On Psalm 2",
+   "lines": [
+    17666,
+    17690
+   ],
+   "anchor": {
+    "line": 17672,
+    "words": "When he came into the world, He was manifested"
+   },
+   "speaker": "Hippolytus, as quoted by Theodoret",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "It lists Gospel events showing Christ's humanity, such as hunger, fear and death, beside those showing his divinity, such as worship and miracles.",
+   "limit": "A short extract preserved in a later writer's dialogue."
+  },
+  {
+   "id": "p2",
+   "label": "Wisdom's table and the daily offering",
+   "ref": "On Proverbs 9:1",
+   "lines": [
+    18249,
+    18306
+   ],
+   "anchor": {
+    "line": 18292,
+    "words": "which day by day are administered and offered sacrificially"
+   },
+   "speaker": "A fragment under Hippolytus's name, reporting what \"he means\"",
+   "questions": [
+    "C7.S2",
+    "C1.S2"
+   ],
+   "establishes": "It reads Wisdom's house as Christ's human nature from the Virgin, and her table as knowledge of the Trinity and as his body and blood, offered daily as a memorial.",
+   "limit": "It reports Hippolytus's meaning in another's words, from a late collection. Harnack (1904) finds additions around a genuine core, so its wording is not safely his. It cannot show how widespread daily offering was."
+  },
+  {
+   "id": "p3",
+   "label": "Six thousand years and Antichrist",
+   "ref": "On Daniel, interpretation of the visions, sections 4-7",
+   "lines": [
+    18649,
+    18725
+   ],
+   "anchor": {
+    "line": 18654,
+    "words": "For the first appearance of"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "He dates Christ's birth to year 5500, holds that 6,000 years must pass before the Sabbath rest, and expects Antichrist before the Lord's return.",
+   "limit": "One writer's calculation from types and numbers. A note reports that Photius condemned this view and that Irenaeus and the Epistle of Barnabas held it."
+  },
+  {
+   "id": "p4",
+   "label": "Susanna as the church at the baptismal water",
+   "ref": "On Susanna, verses 7-18",
+   "lines": [
+    19895,
+    19973
+   ],
+   "anchor": {
+    "line": 19948,
+    "words": "laver is prepared in the garden"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C5.S2",
+    "C7.S1"
+   ],
+   "establishes": "He reads Susanna's bathing as the church taking the washing at Passover, with faith and love, and anointing afterwards with the Holy Spirit.",
+   "limit": "Figurative reading of a story, and hostile to Jews and Gentiles, whom the elders stand for. It suggests baptism at Passover and anointing afterwards, without describing a service."
+  },
+  {
+   "id": "p5",
+   "label": "The church seized at prayer and condemned",
+   "ref": "On Susanna, verses 22-24",
+   "lines": [
+    19995,
+    20047
+   ],
+   "anchor": {
+    "line": 20000,
+    "words": "fulfilled in the present condition of the Church"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "He says \"the two peoples\", Jews and Gentiles, seize Christians at prayer, press them to worship other gods, and have them condemned to death as breaking Caesar's decrees.",
+   "limit": "His application of a story to his own time, with a hostile charge against Jews. It is not an account of a particular event."
+  },
+  {
+   "id": "p6",
+   "label": "Jews scattered but not destroyed",
+   "ref": "On Psalm 59:11",
+   "lines": [
+    20968,
+    20990
+   ],
+   "anchor": {
+    "line": 20970,
+    "words": "For this reason, even up to our day"
+   },
+   "speaker": "A comment under Hippolytus's name",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The writer says Jews survive without king, priest or prophet, rejected from former honour and scattered in servitude, so that seeing the church they may emulate it.",
+   "limit": "A Christian polemical reading. No Jewish voice is heard, and its social claims are the writer's assertion. Authorship is disputed: Harnack (1904) does not count it among the reliably genuine Psalm fragments."
+  },
+  {
+   "id": "p7",
+   "label": "Who wrote the Psalms",
+   "ref": "On the Psalms, the Argument, sections 1-2",
+   "lines": [
+    20634,
+    20689
+   ],
+   "anchor": {
+    "line": 20656,
+    "words": "words written there are not the words of one man"
+   },
+   "speaker": "A writer under Hippolytus's name, with a tradition about Esdras and a Hebrew's opinion",
+   "questions": [
+    "C5.S3c"
+   ],
+   "establishes": "The writer argues that the Psalms come from several writers, reports a tradition that Esdras collected them, and weighs who wrote the untitled ones.",
+   "limit": "One early discussion of titles, reporting traditions rather than proving them. Authorship is disputed: Harnack (1904) accepts only four short Psalm fragments as reliably Hippolytus's, and this is not one of them."
+  },
+  {
+   "id": "p8",
+   "label": "The Word among the dead",
+   "ref": "On Luke 23",
+   "lines": [
+    20141,
+    20152
+   ],
+   "anchor": {
+    "line": 20142,
+    "words": "reason the warders of Hades trembled"
+   },
+   "speaker": "Hippolytus",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "He says the Word, with a human soul, entered Hades while his body lay in the tomb, and remained with the Father and not contained in space.",
+   "limit": "A brief extract of a few lines; its context is lost."
+  }
+ ]
+}

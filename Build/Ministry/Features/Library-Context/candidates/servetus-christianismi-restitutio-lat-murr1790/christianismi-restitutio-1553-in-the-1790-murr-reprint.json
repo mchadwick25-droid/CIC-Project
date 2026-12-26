@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "servetus-christianismi-restitutio-lat-murr1790/christianismi-restitutio-1553-in-the-1790-murr-reprint",
+ "file": "servetus_christianismi-restitutio-lat_murr1790.txt",
+ "title": "The Restoration of Christianity (Servetus, 1553), in the 1790 reprint",
+ "row_ids": [
+  "servetus_christianismi-restitutio-lat_murr1790--christianismi-restitutio"
+ ],
+ "work_lines": [
+  394,
+  34930
+ ],
+ "in_brief": "Servetus's large Latin book of 1553, held in a 1790 reprint. It attacks belief in three invisible things in God, rejects infant baptism and the Papacy, and includes thirty letters to Calvin and an answer to Melanchthon. The scan is uncorrected and opens with hostile matter by others.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "In the first Dialogue the speakers are Michael and Petrus, and Petrus says Servetus is the man he was seeking. The book closes with the initials M. S. V.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9795,
+     "words": "adeft, Seruetus eft, quem ego quaerebam"
+    },
+    {
+     "line": 34912,
+     "words": "M. S. V."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives the year in Roman numerals; the scan has damaged the first letter, but D. LIII is clear. The close of the Apology prints 1553 after the initials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 422,
+     "words": "¥• D. LIII."
+    },
+    {
+     "line": 34912,
+     "words": "M. S. V."
+    },
+    {
+     "line": 34914,
+     "words": "1 5 5 3."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The held file is a 1790 reprint of the 1553 Vienne edition, issued by Christoph Gottlieb von Murr, in uncorrected scan text where long s is usually read as f.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "reprint of the 1553 Vienne edition"
+    },
+    {
+     "line": 2,
+     "words": "reprint issued by Christoph Gottlieb von Murr"
+    },
+    {
+     "line": 8,
+     "words": "most long-s is in fact read by the OCR as f"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Pages before the Latin title page are pasted or added matter, including an English account hostile to Servetus and booksellers' notes. They are not his words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "clares himfelf Prine e of the Anab apti sis"
+    },
+    {
+     "line": 394,
+     "words": "SMI RESTITV*"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The work is in Latin, with some Hebrew and Greek words. The file's maker reports that no public-domain English translation exists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 9,
+     "words": "No public-domain English translation of the Restitutio exists"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a gathering of theological books: on the Trinity with two dialogues, on faith and charity, four books on rebirth and Antichrist, thirty letters to Calvin, signs of Antichrist, and an apology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "Digeffimus autem in quinqtic libros"
+    },
+    {
+     "line": 13770,
+     "words": "LIBRI TRES. PROOEMI VM."
+    },
+    {
+     "line": 16959,
+     "words": "LIBRI Q V A T V O R"
+    },
+    {
+     "line": 27464,
+     "words": "EPISTOLAE TRIGINTA AD"
+    },
+    {
+     "line": 31525,
+     "words": "SIGNA SEXAGINTA REGNI"
+    },
+    {
+     "line": 31893,
+     "words": "Dvplicis falfi me reum incudis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Prefaces address the reader, and prayers within them address Christ. Thirty letters are addressed to John Calvin of Geneva, and a closing apology to Philip Melanchthon and his colleagues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 474,
+     "words": "Deum cognofcere fubftantialiter"
+    },
+    {
+     "line": 27466,
+     "words": "TRIGINTA AD IOAN"
+    },
+    {
+     "line": 31886,
+     "words": "difciplina, ad Philippum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Servetus says he began to treat the subject earlier and is now driven to treat it again because the time is complete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 526,
+     "words": "re aliquando cocpi,et nunc iterum traftarc cogor"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes against what he calls the illusion of three invisible things in God, against infant baptism and against the Papacy, which he identifies as Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "fit inuifibilium trium rerum illufio"
+    },
+    {
+     "line": 27442,
+     "words": "PAedobaptifinum efie dico dcteftandam"
+    },
+    {
+     "line": 31871,
+     "words": "Quisquis vere credit. Papam efle Antichriftum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The apology says Melanchthon had accused Servetus of two falsehoods, among them of citing Irenaeus and other early elders wrongly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31893,
+     "words": "Dvplicis falfi me reum incudis, Philippe,"
+    },
+    {
+     "line": 31897,
+     "words": "Irenaeum infuper ac reliquos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Besides scripture he cites early writers, among them Irenaeus, Tertullian and the Clementine Recognitions, and in the passage on the blood he refers to Galen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31906,
+     "words": "num. Clementem, ac etiam Tertullianum"
+    },
+    {
+     "line": 613,
+     "words": "In recognitionibus"
+    },
+    {
+     "line": 8481,
+     "words": "cum iis, qua? feribit Galenus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The attacks on opponents are a combatant's account. Its reports of what Melanchthon, Calvin or the Papists hold should be checked against their own writings before being repeated.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31974,
+     "words": "infanias, quantum Lutherus et Caluinus"
+    },
+    {
+     "line": 31893,
+     "words": "Dvplicis falfi me reum incudis, Philippe,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The hostile English account before the title says several senates decreed Servetus's burning in 1553. Rilliet's history prints the sentence as given by Geneva's Syndics, after Swiss churches and governments were consulted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "obflinate.  Anno  1553"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 8588,
+     "words": "the  Syndics,  Judges  in  causes  criminal"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 7832,
+     "words": "The  Governments  of  Berne  and  Zurich  did  the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A note in the 1846 English Rilliet says three copies of the first edition are said to exist, and that the 1790 reprint reproduces it page for page, to 734 pages.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2933,
+     "words": "Three  copies  of  the  original  edition  are  said  to  exist"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2936,
+     "words": "There  was  published,  in  1790,  a  reprint"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jesus the man is Christ, Son of God and God",
+   "ref": "Restitutio, De Trinitate, Liber I, opening",
+   "lines": [
+    546,
+    1124
+   ],
+   "anchor": {
+    "line": 553,
+    "words": "Ipfe homo Iefus"
+   },
+   "speaker": "Servetus, in his own voice",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "He begins from the man Jesus and affirms that he is the Christ, the Son of God and God, begotten of God's substance. He charges trinitarians with inventing an invisible second son and dividing God.",
+   "limit": "One anti-Trinitarian author's case, aimed at those he calls sophists. 'Is God' must be read with his own account of the Word, not the creeds' Trinity."
+  },
+  {
+   "id": "p2",
+   "label": "The blood passes through the lungs",
+   "ref": "Restitutio, De Trinitate, Liber V",
+   "lines": [
+    8360,
+    8510
+   ],
+   "anchor": {
+    "line": 8433,
+    "words": "pulmonibus mixtione infpirati aeris cum elaborato"
+   },
+   "speaker": "Servetus, in his own voice",
+   "questions": [],
+   "establishes": "He says blood passes from the heart's right side to its left through the lungs, mixing with breathed air, and not, as commonly believed, through the middle wall, though something may seep through there.",
+   "limit": "An anatomical account set inside theology. He says Galen did not notice this; that is his claim, and these lines do not settle who first found it."
+  },
+  {
+   "id": "p3",
+   "label": "The Papacy as Antichrist and the 1260 years",
+   "ref": "Restitutio, De orbis perditione, Liber I",
+   "lines": [
+    18770,
+    19000
+   ],
+   "anchor": {
+    "line": 18843,
+    "words": "annos mille ducentos fexaginta tegnauerit Papa"
+   },
+   "speaker": "Servetus, in his own voice",
+   "questions": [
+    "C3.S8",
+    "C6.S2"
+   ],
+   "establishes": "He counts 1260 days of prophecy as years from the time of Constantine and Sylvester, holds that the Pope reigned as Antichrist, and that the heavenly battle now begins.",
+   "limit": "His own reading of Daniel and Revelation and of Constantine's age. It is polemic and expectation, not a history of the fourth century."
+  },
+  {
+   "id": "p4",
+   "label": "What happens to unbaptised infants",
+   "ref": "Restitutio, De orbis perditione, Liber I",
+   "lines": [
+    17491,
+    17592
+   ],
+   "anchor": {
+    "line": 17571,
+    "words": "mirabilis, cum ratione maxima. Alieno folo fado"
+   },
+   "speaker": "Servetus, in his own voice",
+   "questions": [
+    "C3.S7",
+    "C4.S2"
+   ],
+   "establishes": "Infants have not sinned as adults have. Their souls are now held in the underworld through Adam's sin, but Christ will raise them without infant baptism.",
+   "limit": "One author's view. The later rising is part of it, so the present detention should not be quoted alone, nor the reverse.",
+   "read_with": "Lines 17042-17100, where he says he cannot damn unbaptised infants to hell fire."
+  },
+  {
+   "id": "p5",
+   "label": "Against infant baptism, answering two arguments for it",
+   "ref": "Restitutio, De regeneratione, end and Conclusio",
+   "lines": [
+    27308,
+    27463
+   ],
+   "anchor": {
+    "line": 27422,
+    "words": "Hoc eft igitur vnice deteftanda"
+   },
+   "speaker": "Servetus, in his own voice",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He answers his opponents' appeals to Christ welcoming children and to birth from water and Spirit, argues that new birth needs heavenly faith, and calls infant baptism an abomination.",
+   "limit": "A combatant's verdict. The opponents' two arguments appear only as he states them in order to refute them."
+  },
+  {
+   "id": "p6",
+   "label": "The Lord's Supper: a true, inward eating",
+   "ref": "Restitutio, De ministeriis ecclesiae, Liber III, De coena Domini",
+   "lines": [
+    23921,
+    24069
+   ],
+   "anchor": {
+    "line": 23928,
+    "words": "manducatio vera corporis Chrifti"
+   },
+   "speaker": "Servetus, in his own voice",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He holds that Christ's body is truly eaten, inwardly and spiritually, shown by the outward bread, and that the bread is the body by Christ's will and appointment.",
+   "limit": "His own doctrine, which he sets against those who call the sharing imaginary. It should not be reduced to 'symbol only' or to Rome's view."
+  },
+  {
+   "id": "p7",
+   "label": "Works of love after faith earn a reward",
+   "ref": "Restitutio, De fide et iustitia and De charitate",
+   "lines": [
+    16429,
+    16548
+   ],
+   "anchor": {
+    "line": 16436,
+    "words": "charitatis opera li beatitudinem in"
+   },
+   "speaker": "Servetus, in his own voice",
+   "questions": [
+    "C4.S1",
+    "C10.S2"
+   ],
+   "establishes": "Faith receives righteousness by grace, yet works of love, including alms to the poor, keep faith alive, help the body of Christ grow and win added reward.",
+   "limit": "His own balance of faith and works. Read the surrounding chapters on justification before setting it beside any church's teaching."
+  },
+  {
+   "id": "p8",
+   "label": "Free will and works against Luther and Calvin",
+   "ref": "Restitutio, Apologia to Melanchthon",
+   "lines": [
+    31955,
+    32056
+   ],
+   "anchor": {
+    "line": 32036,
+    "words": "lix difciplinam iadlas, vt iadtant Lutherus et Caluinus"
+   },
+   "speaker": "Servetus, addressing Melanchthon",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "He charges Luther, Calvin and, less severely on the will, Melanchthon with teaching an enslaved will and useless good works. He says all the ancients condemned this, except the Magi and Manichees.",
+   "limit": "A hostile summary of opponents and a sweeping claim about the ancients. Neither is shown here to be accurate."
+  }
+ ]
+}

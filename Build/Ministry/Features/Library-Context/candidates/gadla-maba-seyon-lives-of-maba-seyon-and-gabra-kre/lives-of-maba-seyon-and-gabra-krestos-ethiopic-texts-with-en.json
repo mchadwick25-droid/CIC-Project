@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "gadla-maba-seyon-lives-of-maba-seyon-and-gabra-kre/lives-of-maba-seyon-and-gabra-krestos-ethiopic-texts-with-en",
+ "file": "gadla-maba-seyon_lives-of-maba-seyon-and-gabra-krestos_budge1898.txt",
+ "title": "The Lives of Maba' Seyon and Gabra Krestos, translated by Budge",
+ "row_ids": [
+  "gadla-maba-seyon_lives-of-maba-seyon-and-gabra-krestos_budge1898--lives-of-maba-seyon-and-gabra-krestos-ethiopic-texts-with-en"
+ ],
+ "work_lines": [
+  24,
+  10501
+ ],
+ "in_brief": "Two saints' lives in Budge's 1898 English translation from Ethiopic. The longer one praises the ascetic Maba' Seyon, his visions and the festival he set up for Christ's death. The other is about Gabra Krestos, said to be an emperor's son. Budge finds the text obscure in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "One volume with two saints' lives, translated from Ethiopic: Takla Maryam, called Maba' Seyon, an ascetic of Shoa in Ethiopia, and Gabra Krestos, said to be an emperor's son.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "The smaller manuscript contains the life of Takla"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Budge translated as literally as he could, but says the text is very obscure in places and he is not sure he always grasped the writer's meaning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 363,
+     "words": "translation has been made as"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Budge edits Maba' Seyon's life from Lady Meux Manuscript No. 1, which he judges seventeenth-century work, and says he can find no other copy of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1790,
+     "words": "is edited from the Lady Meux Manuscript"
+    },
+    {
+     "line": 1807,
+     "words": "that it is the work of the XVIIth century"
+    },
+    {
+     "line": 293,
+     "words": "I can find no other copy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Budge says the Ethiopic life of Maba' Seyon seems to be a translation made in the sixteenth or early seventeenth century from Coptic or Arabic, most probably Arabic.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "translation made in the XVIth century"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Because the life mentions King Zar'a Ya'kob, Budge concludes that Maba' Seyon was probably born in the first quarter of the fifteenth century. This dates the saint, not the writing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3030,
+     "words": "was born probably in the first quarter of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The life of Maba' Seyon calls itself a book for commemorating the Redeemer, to be recited each month in the holy part of the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3161,
+     "words": "WHICH SHALL BE RECITED EACH MONTH"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Budge reports from the manuscript's closing note that one Takla Haymanot paid for the copy, hoping for the saint's blessing on himself and his wife.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1798,
+     "words": "was written at the expense of one Takla Haymanot"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The life is told from among Maba' Seyon's followers: it speaks of men who hated us and denied that they had power to make laws for a festival.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4792,
+     "words": "there were certain men who hated"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Budge says the closing visions are inexplicable to him, but that the life reflects the religious ideas of Christian Ethiopia and it is idle to judge it by Western standards.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3118,
+     "words": "of the work are inexplicable to me"
+    },
+    {
+     "line": 3136,
+     "words": "judge such a work as the Life"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Budge says the life of Gabra Krestos must be older in composition than Maba' Seyon's, and that there is apparently no connexion between the two.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7446,
+     "words": "its composition must date from a period earlier than that"
+    },
+    {
+     "line": 7841,
+     "words": "there is, apparently, no connexion between them"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Budge suggests, from the empress's name Markheza, that the life of Gabra Krestos was first written in a language of southern Europe.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7857,
+     "words": "indicates that the life of the saint Gabra Krestos was originally written"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "For the life of Gabra Krestos Budge adds variants from a British Museum manuscript he calls ancient, Add. 16,198. He says all the manuscripts give essentially the same text, as if copied from one original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7448,
+     "words": "variants from the ancient manuscript"
+    },
+    {
+     "line": 7454,
+     "words": "it seems as if all were copied from one"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The life calls Gabra Krestos's father Emperor Theodosius, whom Budge takes as the ruler who died in 450. It names the empress Markheza; Budge notes that Socrates calls her Athenais, later Eudocia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7851,
+     "words": "There is no doubt that the Theodosius"
+    },
+    {
+     "line": 7859,
+     "words": "that the wife of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The volume prints the Ethiopic texts after the English translation. In the held scan the English is mostly readable, but the Ethiopic lines are garbled and cannot be used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "The Ethiopic texts, printed"
+    },
+    {
+     "line": 8,
+     "words": "the Ethiopic lines"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the names of the writers: preface and introductions, lines 256-420, 1786-1830 and 7442-7470, and the openings of both translations"
+  },
+  {
+   "field": "place",
+   "looked_in": "preface and introduction, lines 256-420 and 1786-1830, and the opening of the translation, lines 3160-3300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Maba' Seyon refuses betrothal and takes up ascetic life",
+   "ref": "History of Takla Maryam, early life",
+   "lines": [
+    3452,
+    3532
+   ],
+   "anchor": {
+    "line": 3458,
+    "words": "he straightway refused"
+   },
+   "speaker": "The life's narrator; Maba' Seyon speaks",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He refuses a betrothal, saying he has dedicated his virginity to Mary and Christ, cites Paul on marriage, and takes up severe disciplines.",
+   "limit": "A saint's life praising one man's vow. It does not show what was asked of ordinary Christians."
+  },
+  {
+   "id": "p2",
+   "label": "Do not bite the Eucharistic bread",
+   "ref": "History of Takla Maryam",
+   "lines": [
+    3774,
+    3828
+   ],
+   "anchor": {
+    "line": 3800,
+    "words": "Bite not the bread"
+   },
+   "speaker": "Maba' Seyon, reporting his vision; opponents are quoted",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "In a vision Mary weeps that people crush her Son's living Body with their teeth; he tells them not to bite it, and some deride him.",
+   "limit": "One holy man's teaching from his own story, openly disputed within it. It does not show the church's general rule."
+  },
+  {
+   "id": "p3",
+   "label": "A festival for the day of Christ's death",
+   "ref": "History of Takla Maryam",
+   "lines": [
+    4615,
+    4833
+   ],
+   "anchor": {
+    "line": 4777,
+    "words": "that no manner of work, either of"
+   },
+   "speaker": "The narrator and Maba' Seyon; opponents are quoted",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He argues that Christ's death deserves a commemoration like his resurrection, with no work or selling and with weeping. Opponents say they have no power to make festival laws.",
+   "limit": "A disputed practice told by his followers, who give only a short form of their opponents' objection."
+  },
+  {
+   "id": "p4",
+   "label": "Half his food for the poor",
+   "ref": "History of Takla Maryam, after the miracles",
+   "lines": [
+    5614,
+    5669
+   ],
+   "anchor": {
+    "line": 5633,
+    "words": "one half thereof shall belong to the poor"
+   },
+   "speaker": "The narrator, quoting Maba' Seyon's vow",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "He vows that half of all he eats belongs to the poor and needy, as tribute to Christ, and gives their portion before eating.",
+   "limit": "An example of one saint's practice, held up in praise; no general rule of tithing or alms follows."
+  },
+  {
+   "id": "p5",
+   "label": "Bringing souls up from Sheol",
+   "ref": "History of Takla Maryam, vision of the Child",
+   "lines": [
+    5899,
+    6008
+   ],
+   "anchor": {
+    "line": 5945,
+    "words": "thou thyself descend into Sheol"
+   },
+   "speaker": "The narrator; Maba' Seyon and the Christ-Child speak",
+   "questions": [
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "He asks mercy for baptised souls cast into Sheol; the Child sends him down, and he carries up as many as cling to him.",
+   "limit": "A visionary story about one saint's merit and intercession. It is not a general teaching that punishment ends."
+  },
+  {
+   "id": "p6",
+   "label": "Gabra Krestos gives away everything and lives among beggars",
+   "ref": "History of Gabra Krestos",
+   "lines": [
+    8763,
+    8858
+   ],
+   "anchor": {
+    "line": 8773,
+    "words": "Now Gabra Krestos had not ceased to give"
+   },
+   "speaker": "The life's narrator",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Far from home, he gives away all he has, lives in rags among the poor in a church porch, and is not recognised by his father's soldiers.",
+   "limit": "A saint's life of renunciation that Budge suggests came from southern Europe. It shows an ideal held up to hearers, not common practice."
+  }
+ ]
+}

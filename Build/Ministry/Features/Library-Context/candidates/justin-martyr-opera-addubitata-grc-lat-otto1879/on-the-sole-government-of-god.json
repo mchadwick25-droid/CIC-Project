@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "work_key": "justin-martyr-opera-addubitata-grc-lat-otto1879/on-the-sole-government-of-god",
+ "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+ "title": "On the Sole Government of God (Otto's Latin translation)",
+ "row_ids": [
+  "justin-martyr_opera-addubitata-grc-lat_otto1879--on-the-sole-government-of-god"
+ ],
+ "work_lines": [
+  12564,
+  15597
+ ],
+ "in_brief": "A short argument that there is one God who judges, built from quotations of Greek poets. Otto denies it to Justin and holds that some of the verses were written by Jews or Christians. McGiffert says it is not the work of this title that Eusebius knew.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work argues for one God using testimony drawn from old Greek poetry rather than ornate speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12745,
+     "words": "demonstratione ex vetere omnino graecae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The author holds that people once knew the one true God, then gave the name to mortals, and calls them back to the unchanging God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12568,
+     "words": "Quun humana natura initio coniunctionem intelli"
+    },
+    {
+     "line": 12734,
+     "words": "nomen soli vero deo congruens ad mortales transtulit"
+    },
+    {
+     "line": 15451,
+     "words": "plectendum autem est verum et immutabile nomen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Otto, the 1879 editor, judges that this and the other doubted works should be denied to Justin, for just reasons and above all differences of style.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Iustino iustis de causis"
+    },
+    {
+     "line": 213,
+     "words": "maximeque ob stili differentiam censeo abiudicandos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Eusebius lists a work by Justin on God's sole rule that argued from Christian scriptures and Greek books. McGiffert says the surviving work of this title is a later writer's.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24283,
+     "words": "On the Sovereignty of God"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24286,
+     "words": "is not to be identified with the extant work upon the same subject"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24288,
+     "words": "which is the production of a later writer"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Some quoted poetry is suspect: of verses given to Aeschylus, Otto has no doubt they are a Christian's.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 12920,
+     "words": "Aeschylo tragico abiudicandos cen"
+    },
+    {
+     "line": 12924,
+     "words": "minis quin sint, non dubito"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "In a passage quoted as Euripides, Otto agrees that only a few lines are really his, the rest being slipped in by some Jew or Christian.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 13716,
+     "words": "Euripidis genuinos esse, ceteros"
+    },
+    {
+     "line": 13717,
+     "words": "Iudaeo aliquo vel Christiano"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Otto lists this work in Paris and Strasbourg manuscripts under Justin's name; the Strasbourg manuscript was destroyed by fire in 1870.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "De monarchia (fol. 241"
+    },
+    {
+     "line": 507,
+     "words": "tractatus De monarchia"
+    },
+    {
+     "line": 545,
+     "words": "isto incendio d. 24. m."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The Ante-Nicene Fathers introduction says the doubted works, this one among them, are early: the latest was probably written no later than the third century.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13902,
+     "words": "They are: 1. An Address to the Greeks"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13906,
+     "words": "treatises, there is but one opinion as to their earliness. The latest of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Otto prints the Greek with his own Latin translation. In this scan the Greek has come out as Latin-letter noise, so only the Latin and the notes can be read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "TRANSLATIONE LATINA ORNAVIT"
+    },
+    {
+     "line": 9,
+     "words": "the OCR holds zero Greek-script characters"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Otto's third edition (Jena, 1879), with his Latin translation and notes. The volume gathers works whose Justinian origin is doubted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "EDITIO TERTIA"
+    },
+    {
+     "line": 207,
+     "words": "In adornanda hae tertia editione operum Iustini"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Otto says the four lines quoted under the name of Pythagoras must be given to some Pythagorean instead.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 13327,
+     "words": "tuor versus, quos scriptor ab"
+    },
+    {
+     "line": 13328,
+     "words": "interitu vindicavit, sunt Pytha"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening chapter and the close of the work (lines 12564-12750, 15285-15597), and Otto's summary (lines 2462-2477)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the opening chapter and Otto's summary (lines 12564-12750, 2462-2477)"
+  },
+  {
+   "field": "place",
+   "looked_in": "Otto's preface and prolegomena (lines 200-2865) and the notes to this work, by searching"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the one God was forgotten",
+   "ref": "ch. 1",
+   "lines": [
+    12564,
+    12889
+   ],
+   "anchor": {
+    "line": 12570,
+    "words": "irrepens invidia prae"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Envy and custom led people to give the one God's name to mortals; the author will prove this from old Greek poetry.",
+   "limit": "The author's theory of how idolatry began, not historical evidence about Greek religion."
+  },
+  {
+   "id": "p2",
+   "label": "Greek poets on one God",
+   "ref": "ch. 2",
+   "lines": [
+    12892,
+    13295
+   ],
+   "anchor": {
+    "line": 12893,
+    "words": "etiam de deo singulari protulit vocem"
+   },
+   "speaker": "The author, quoting Greek poets",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "The author quotes verses under the names of Aeschylus, Sophocles, Philemon, Orpheus and Pythagoras as witnesses to one Creator.",
+   "limit": "Otto judges the Aeschylus verses a Christian's and the Pythagoras lines not his, so the quotations are not safe evidence of what these men believed."
+  },
+  {
+   "id": "p3",
+   "label": "God as judge",
+   "ref": "chs. 3-4",
+   "lines": [
+    13452,
+    14070
+   ],
+   "anchor": {
+    "line": 13861,
+    "words": "Porro non libatione et suffimento maleficorum"
+   },
+   "speaker": "The author, quoting Greek poets",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "God alone judges deeds, and offerings do not buy off wrongdoers; poets and Plato are called as witnesses.",
+   "limit": "The testimonies are selected quotations, some doubtful, serving the author's argument."
+  },
+  {
+   "id": "p4",
+   "label": "Gods who behave badly",
+   "ref": "chs. 5-6",
+   "lines": [
+    14072,
+    15597
+   ],
+   "anchor": {
+    "line": 15447,
+    "words": "probabile habebit suppliciorum effugium"
+   },
+   "speaker": "The author, quoting Greek poets",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "The poets' own words show the gods are not gods; imitating their deeds would excuse crime, so one should turn to the true God.",
+   "limit": "A Christian argument from selected lines of drama and poetry against Greek gods."
+  }
+ ]
+}

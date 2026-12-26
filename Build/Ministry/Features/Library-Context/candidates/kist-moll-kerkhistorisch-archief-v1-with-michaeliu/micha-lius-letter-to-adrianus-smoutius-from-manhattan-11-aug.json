@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "kist-moll-kerkhistorisch-archief-v1-with-michaeliu/micha-lius-letter-to-adrianus-smoutius-from-manhattan-11-aug",
+ "file": "kist-moll_kerkhistorisch-archief-v1-with-michaelius-letter-to-smoutius-nld_1857.txt",
+ "title": "Jonas Michaëlius, letter to Adrianus Smoutius from Manhattan, 11 August 1628",
+ "row_ids": [
+  "kist-moll_kerkhistorisch-archief-v1-with-michaelius-letter-to-smoutius-nld_1857--michaelius-letter-to-smoutius-1628"
+ ],
+ "work_lines": [
+  17980,
+  18630
+ ],
+ "in_brief": "A Dutch letter from Jonas Michaëlius in Manhattan to Adrianus Smoutius in Amsterdam, August 1628. He tells of his wife's death, a new congregation, hardship and the country, and judges the native people harshly. The held scan is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is signed by Jonas Michaëlius, as Smoutius's servant in Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18616,
+     "words": "1628,  in Nieu W-Nederland,  by  m\\j  Uwer  £.  in  Christo"
+    },
+    {
+     "line": 18619,
+     "words": "Jonis Btiohaëliiu."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to Adrianus Smoutius, a minister of the gospel, living on the Herengracht in Amsterdam near the West India house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18623,
+     "words": "Godvruchtigen  lleere  Adriano  Smoutio,"
+    },
+    {
+     "line": 18626,
+     "words": "de  Heeren-gracht,  niet  verde  van  bot"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letter is dated 11 August 1628.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18615,
+     "words": "Wt  het  Eyland  van  Manhatas  desen  11»  Augu?ti  A»."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "It is written from the island of Manhattan in New Netherland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18615,
+     "words": "Wt  het  Eyland  van  Manhatas"
+    },
+    {
+     "line": 18616,
+     "words": "in  Nieu W-Nederland"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Michaëlius says a good opportunity to write has come up, and he uses it as he had promised. He begins with the death of his wife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17988,
+     "words": "volgens  mijne  belofte  te  doen"
+    },
+    {
+     "line": 17989,
+     "words": "van  een  droevige  zake  eeiat"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A personal letter that also reports on the new congregation, the native people and the country, and asks for advice and a reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17989,
+     "words": "ick  mij  in  dese  communicatie"
+    },
+    {
+     "line": 18225,
+     "words": "Wat  aengaet  de  natie  deees  Lands"
+    },
+    {
+     "line": 18582,
+     "words": "mij  een  letteclcea  te  schijven  van  dingen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a minister who welcomes correction and advice from Smoutius and the consistory brethren, whose oversight over the new church he calls the highest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18161,
+     "words": "deren  des  Kerclcenraeds  (wekker  inspectie  over  ons  liier"
+    },
+    {
+     "line": 18163,
+     "words": "correctie,  instructie  ofte  goede  advyson"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letter is in the Dutch of its time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17982,
+     "words": "Eerwaerdige  Hcero,  wellMnuiide  Broeder  in  Giristo,"
+    },
+    {
+     "line": 17986,
+     "words": "die  mij  nu  voorcomt,  om  aan"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Bodel Nijenhuis prints it inside an article in Kerkhistorisch Archief I (1857). He says the original lies before him, four and a half folio pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17942,
+     "words": "k  het  ooispnmkel^ke  hier  voor  ona  ligt,  ia  47i  bladi."
+    },
+    {
+     "line": 17864,
+     "words": "Het  itnk,  det  ik  ter  kennii"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says he obtained it from the papers left by Jacobus Koning, a court registrar, and could not find out how Koning came by it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17950,
+     "words": "iiuigeu  uit  de  ualaten>(-)mp"
+    },
+    {
+     "line": 17958,
+     "words": "Jacobus  Koning.  Hoe  deze  rr"
+    },
+    {
+     "line": 17959,
+     "words": "is  mij  niet  gelukt  uit  te  rinden"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He had promised to write to Rudolphus Petri, Johannes Sylvius and Cloppenburg, who share oversight of the region with Smoutius, and asks him to greet them. The scan damages the words naming the charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18567,
+     "words": "deren  Rudülphutn  Pcrri,  Joaunem  Sylvium"
+    },
+    {
+     "line": 18568,
+     "words": "Cloppenburgium,  die  neifens  Uwe  E.  met  do  bcsorginge"
+    },
+    {
+     "line": 18571,
+     "words": "mijne  vriendelijckL-  t-ndc"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This scan is badly garbled, with footnotes and page marks mixed into the letter. Check figures, names and any quotation against the page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18010,
+     "words": "hier  geselschap  eode  luilp^  lett  gediatwiniiiodaHt"
+    },
+    {
+     "line": 18117,
+     "words": "mymSO  communicanten"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The letter describes the native people in harsh, contemptuous terms and the enslaved Angolan women with scorn. This is the writer's judgement, not a description to repeat as fact.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18229,
+     "words": "vcrduyveldc  mcnschen"
+    },
+    {
+     "line": 18412,
+     "words": "d'Angoolsche  slavinnen  sijn  oock  diefachtige"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor says the continuous story of the writer's life breaks off here. He supposes Michaëlius later went home, perhaps discouraged by his wife's death or poor Company support.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18669,
+     "words": "Hij  schijnt  mij  toe^  n»  eenigen  t^d"
+    },
+    {
+     "line": 18673,
+     "words": "te  zijn  (trruggekeeid"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "A cleaner printing of the same letter, in Dutch and English side by side, is held in the Ecclesiastical Records of New York, volume 1 (1901). It helps where this scan fails.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt",
+     "line": 4932,
+     "words": "Jonas Michaelius, Eirst Minister of Manhattan"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Versteeg's 1904 book prints another letter by Michaëlius from Manhattan, dated 8 August 1628, to Joannes Foreest. It says his only other existing letter is of 11 August, the date of this one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt",
+     "line": 285,
+     "words": "this 8th of August, anno 1628"
+    },
+    {
+     "file": "versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt",
+     "line": 382,
+     "words": "his only other existing letter, written on"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "His wife's death and his hope",
+   "ref": "opening",
+   "lines": [
+    17982,
+    18019
+   ],
+   "anchor": {
+    "line": 17990,
+    "words": "het  heeft  den  Heere  belieft  mij  mijne  goede"
+   },
+   "speaker": "Michaëlius",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Grieving, he says the Lord took his wife a little over seven weeks after they arrived, that none can oppose him, and that all things work for good for those who love God.",
+   "limit": "One widowed minister speaking of his own loss. Footnotes break into the text, and the scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Forming the congregation: elders and the first Supper",
+   "ref": "on the church",
+   "lines": [
+    18079,
+    18135
+   ],
+   "anchor": {
+    "line": 18115,
+    "words": "in  de  eerste  bedieningc  des  H.  Avondmaels"
+   },
+   "speaker": "Michaëlius",
+   "questions": [
+    "C6.S1",
+    "C7.S2"
+   ],
+   "establishes": "A congregation with two elders, one to be replaced next year from a double nomination; the first Lord's Supper, admission by profession, certificate or others' testimony; Supper every four months for now.",
+   "limit": "One new congregation's arrangements, as its minister reports them in its first months. The communicant figure is damaged in this scan; the 1901 English printing reads \"fully fifty\"."
+  },
+  {
+   "id": "p3",
+   "label": "French-speaking members; church and civil offices kept apart",
+   "ref": "on the church council",
+   "lines": [
+    18132,
+    18183
+   ],
+   "anchor": {
+    "line": 18174,
+    "words": "kerckelijcke  dingen  van  de  Iwrirerlijcke"
+   },
+   "speaker": "Michaëlius",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "The Supper is also given in French, with a sermon he reads from writing. He wants church matters and civil matters kept distinct, though everyone else on the small church council also holds civil office.",
+   "limit": "His own arrangements and hopes in one small settlement; not a statement of general Reformed practice."
+  },
+  {
+   "id": "p4",
+   "label": "His view of the native people and their language",
+   "ref": "on the people of the land",
+   "lines": [
+    18225,
+    18345
+   ],
+   "anchor": {
+    "line": 18225,
+    "words": "Wat  aengaet  de  natie  deees  Lands"
+   },
+   "speaker": "Michaëlius",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "He calls them wild and devilish, says they serve only the devil, the spirit they call Menetto, disputes reports that they are teachable, and says their language is very hard to learn.",
+   "limit": "A newcomer's hostile judgement after a few months. It is evidence of his attitude, and no reliable account of the people or their religion."
+  },
+  {
+   "id": "p5",
+   "label": "A plan to school the native children",
+   "ref": "on conversion",
+   "lines": [
+    18347,
+    18405
+   ],
+   "anchor": {
+    "line": 18349,
+    "words": "Maer  sij  moesten  van  joooka  op  Tan  haren  ottdenm"
+   },
+   "speaker": "Michaëlius",
+   "questions": [
+    "C8.S7",
+    "C11.S6"
+   ],
+   "establishes": "He proposes taking young children from parents, with their consent won by gifts and promises, to a godly schoolmaster who teaches Dutch and Christian basics, while they keep their own language.",
+   "limit": "A proposal, not a report that it was done. He himself says parents are unwilling to part with their children."
+  },
+  {
+   "id": "p6",
+   "label": "Household hardship and the enslaved Angolan women",
+   "ref": "on his own household",
+   "lines": [
+    18407,
+    18453
+   ],
+   "anchor": {
+    "line": 18412,
+    "words": "d'Angoolsche  slavinnen  sijn  oock  diefachtige"
+   },
+   "speaker": "Michaëlius",
+   "questions": [
+    "C8.S3",
+    "C12.S1"
+   ],
+   "establishes": "With two small daughters he finds no maidservants; he speaks of the enslaved Angolan women with contempt; promised land has not come and rations are hard and monotonous.",
+   "limit": "One household's complaint. The words about the enslaved women are his prejudice, and this is his side only."
+  },
+  {
+   "id": "p7",
+   "label": "Land to be had from the native people",
+   "ref": "on provisions and land",
+   "lines": [
+    18480,
+    18506
+   ],
+   "anchor": {
+    "line": 18494,
+    "words": "die  men  oock  den  Wilden"
+   },
+   "speaker": "Michaëlius",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He asks for land and more farmers, and says nearby places could be bought from the natives for a trifle or taken without danger, since the Dutch have claims to them.",
+   "limit": "A minister's own opinion in a private letter; it does not show what the Company or the church decided."
+  }
+ ]
+}

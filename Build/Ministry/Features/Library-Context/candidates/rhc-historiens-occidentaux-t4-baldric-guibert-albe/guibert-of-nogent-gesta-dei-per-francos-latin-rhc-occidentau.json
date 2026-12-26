@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "rhc-historiens-occidentaux-t4-baldric-guibert-albe/guibert-of-nogent-gesta-dei-per-francos-latin-rhc-occidentau",
+ "file": "rhc-historiens-occidentaux_t4-baldric-guibert-albert-lat_academie1879.txt",
+ "title": "Guibert of Nogent, The Deeds of God through the Franks (Latin)",
+ "row_ids": [
+  "rhc-historiens-occidentaux_t4-baldric-guibert-albert-lat_academie1879--guibert-of-nogent-gesta-dei-per-francos-latin-rhc"
+ ],
+ "work_lines": [
+  9931,
+  19314
+ ],
+ "in_brief": "An abbot's ornate Latin history of the First Crusade, rewritten from an earlier plain account and checked with participants. It reads the expedition as God's own work. He says the speech he gives Urban is not in the pope's words, and his account of Muhammad rests on talk. He doubts some relics and signs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names the author as Guibert, abbot of the monastery of St Mary of Nogent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9935,
+     "words": "A  VENERABILI  DOMNO  GUIBERTO,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "A covering letter dedicates the work to Lisiard, bishop of Soissons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9942,
+     "words": "EPISTOLA  GUIBERTI  AD  LYSIARDUM"
+    },
+    {
+     "line": 9947,
+     "words": "SUESSIONENSIS  ECCLESI^:  EPISCOPO"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1879 editors say Guibert was born near Beauvais in 1053, became abbot of Nogent in 1104, and probably died soon after 1121.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 993,
+     "words": "Guibert2,  né  près  de  Beauvais"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Guibert says he was correcting an existing history written too plainly. The editors identify it as the anonymous Gesta Francorum, to which he adds his own learning and reports from returned crusaders.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10017,
+     "words": "historia,  sed  verbis  contexta  plus  aequo  simplicibus"
+    },
+    {
+     "line": 1297,
+     "words": "Les  additions  de  Guibert  au  récit  de  l'anonyme"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Book I reports a letter from the emperor Alexius to the count of Flanders. The 1879 editors say that letter is a forger's work.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1388,
+     "words": "Celte  lettre  est  l'œuvre  d'un  faussaire"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He says he often compared the earlier book with eyewitnesses' words and found no difference; his additions came from witnesses or his own knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10081,
+     "words": "contuli  crebrius  cum  ipsorum  qui  facta  viderant  verbo"
+    },
+    {
+     "line": 10083,
+     "words": "aut  per  me  ipsum  agnoverim"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He did not go on the expedition, the 1921 translator says; he himself speaks of learning its course from those who had taken part.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10080,
+     "words": "ab  eis  qui  eidem  interfuerant  viae,  edidici"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 813,
+     "words": "None  of  the  writers  accompanied  the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "He says he turned to the work after Jerusalem's capture, as participants began to return, then put it off. The editors have him working in 1108; the 1921 translator dates it 1108 to 1112.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10063,
+     "words": "Nec  difïiteor  me  post  Iherosolimae  captionem"
+    },
+    {
+     "line": 1120,
+     "words": "il  y  travaillait  en"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 830,
+     "words": "He  composed  his  book  between  1108"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "He wanted a worthy record of what he saw as God's marvels, and chose a title meant to avoid arrogance and honour his nation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10125,
+     "words": "Nomen  autem  indidi  quod  arrogantia  careat"
+    },
+    {
+     "line": 10051,
+     "words": "hanc  nostri  gloriam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The editors describe an embellished history in mannered, involved Latin, mixing verse into the prose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1216,
+     "words": "Mais  il  est  bien  moins  net  que  Baudri"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Latin. Guibert defends an elevated, even difficult style as right for narrating battles, unlike plain church teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1214,
+     "words": "Sa  latinité  est  d'une  correction"
+    },
+    {
+     "line": 1109,
+     "words": "l'histoire  exige  un  style  éloigné"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He says the speech he gives to Urban follows the pope's intentions, though not his words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11118,
+     "words": "His  ergo,  etsi  non  verbis,  tamen  intenFionibus  usus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "On Muhammad he says he had found nothing written about the man's life and habits, and tells what he had heard some better speakers commonly say.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10485,
+     "words": "que  quum  nusquam  scripta  didicerim,  quae  a  quibusdam  disertioribus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editors note he doubts some saints' relics yet accepts other marvels, including the lance found at Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1319,
+     "words": "sur  l'authenticité  des  reliques"
+    },
+    {
+     "line": 1324,
+     "words": "l'authenticité  de  la  sainte  lance"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "Recueil, Western Historians volume IV (Paris, 1879), based on four manuscripts; the editors note earlier editions by Bongars and d'Achery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1401,
+     "words": "Quatre  manuscrits  ont  servi"
+    },
+    {
+     "line": 1416,
+     "words": "Guibert  a  été  édité  par  Bongars"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Guibert dates the Clermont council to 1097. A note in the edition corrects this to November 1095, and the editors suggest the manuscripts may have miscopied the numeral.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1344,
+     "words": "Il  est  singulier  qu'il  ait  placé  le  concile  de  Clermont"
+    },
+    {
+     "line": 11080,
+     "words": "Guibertus.  Concilium  Arvernicum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editors' notice, lines 990-1440; prefaces and letter, lines 9931-10130"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how Guibert wrote",
+   "ref": "Preface",
+   "lines": [
+    10002,
+    10130
+   ],
+   "anchor": {
+    "line": 10081,
+    "words": "contuli  crebrius  cum  ipsorum  qui  facta  viderant  verbo"
+   },
+   "speaker": "Guibert",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Guibert explains that he rewrote a plain earlier history, checked it against participants, and admits that names and reported deeds can be mistaken without intent to deceive.",
+   "limit": "The author's own statement of method; it does not show how thoroughly he checked."
+  },
+  {
+   "id": "p2",
+   "label": "Urban's speech at Clermont",
+   "ref": "Book II, speech of Urban",
+   "lines": [
+    11104,
+    11371
+   ],
+   "anchor": {
+    "line": 11201,
+    "words": "Nunc  vobis  bclla  proponimus"
+   },
+   "speaker": "Pope Urban II, as Guibert composes it",
+   "questions": [
+    "C9.S4",
+    "C3.S8"
+   ],
+   "establishes": "The speech urges fighting to cleanse Jerusalem, contrasts it with sinful private wars, promises martyrdom, argues that Christians must hold the East before Antichrist comes, and describes pilgrims' sufferings. Absolution and the cross follow.",
+   "limit": "Guibert's own composition following what he took the pope's aims to be. Compare Fulcher and Robert."
+  },
+  {
+   "id": "p3",
+   "label": "A hostile popular story of Muhammad",
+   "ref": "Book I",
+   "lines": [
+    10456,
+    10656
+   ],
+   "anchor": {
+    "line": 10485,
+    "words": "que  quum  nusquam  scripta  didicerim"
+   },
+   "speaker": "Guibert",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Guibert tells a mocking tale of Muhammad, relying on common talk and holding that nothing bad said of him can be too much. He does correct those who think Muhammad is held to be God.",
+   "limit": "Polemic from rumour. It shows how a Latin abbot spoke of Islam, and is not evidence of what Muslims believed or did."
+  },
+  {
+   "id": "p4",
+   "label": "Two heads of John the Baptist",
+   "ref": "Book I, on the emperor's letter",
+   "lines": [
+    10750,
+    10841
+   ],
+   "anchor": {
+    "line": 10765,
+    "words": "Quod  si  verum est"
+   },
+   "speaker": "Guibert",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Reacting to a claim that Constantinople holds the Baptist's head, Guibert notes another house claims it and criticises churches competing over saints' bodies.",
+   "limit": "One abbot's critical remark about duplicate relics; he grants that covering saints' bodies in gold and silver began in piety. The editors call the emperor's letter a forgery."
+  },
+  {
+   "id": "p5",
+   "label": "The storming of Jerusalem",
+   "ref": "Book VII, ch. 7-9",
+   "lines": [
+    17053,
+    17190
+   ],
+   "anchor": {
+    "line": 17093,
+    "words": "effusio,  ut  procedentium  prope  talos  irrigui  sanguinis"
+   },
+   "speaker": "Guibert",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "Guibert describes the slaughter to the Temple of Solomon, blood nearly to the ankles, killing without sparing age or looks, some survivors made to clear bodies then killed, and plunder.",
+   "limit": "Written by a non-participant from others' accounts, in rhetorical style."
+  },
+  {
+   "id": "p6",
+   "label": "Fulcher's miracle and fraudulent crosses",
+   "ref": "Book VII, ch. 32-33",
+   "lines": [
+    18619,
+    18735
+   ],
+   "anchor": {
+    "line": 18663,
+    "words": "Memincrit  lector  abbatis  illius"
+   },
+   "speaker": "Guibert",
+   "questions": [
+    "C13.S3",
+    "C16.S2"
+   ],
+   "establishes": "Guibert allows God could mark drowned pilgrims with crosses, but asks whether Fulcher's report is true, since many faked such signs. He tells of a goose people followed, and doubts Fulcher's vision at Antioch.",
+   "limit": "A contemporary's scepticism about particular signs; he accepts other marvels elsewhere."
+  },
+  {
+   "id": "p7",
+   "label": "Guibert defends the Antioch lance",
+   "ref": "Book VII, ch. 34",
+   "lines": [
+    18736,
+    18790
+   ],
+   "anchor": {
+    "line": 18741,
+    "words": "Numquidne*  Fulcherii  presbyterib"
+   },
+   "speaker": "Guibert",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Guibert rejects Fulcher's doubt, arguing that older pilgrims venerated the lance, that witnesses at Antioch outweigh a man then at Edessa, and that the bishop carried it.",
+   "limit": "An argument by a man who was not there. The 1879 editors call Fulcher's doubts very well founded.",
+   "read_with": "Fulcher, Book I, ch. 18; Raymond of Aguilers, ch. XVIII"
+  }
+ ]
+}

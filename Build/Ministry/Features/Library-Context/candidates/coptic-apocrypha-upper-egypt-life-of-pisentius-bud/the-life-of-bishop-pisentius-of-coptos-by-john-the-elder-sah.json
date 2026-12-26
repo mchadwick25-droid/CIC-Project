@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "coptic-apocrypha-upper-egypt-life-of-pisentius-bud/the-life-of-bishop-pisentius-of-coptos-by-john-the-elder-sah",
+ "file": "coptic-apocrypha-upper-egypt-life-of-pisentius_budge1913.txt",
+ "title": "The Life of Bishop Pisentius of Coptos, told by his disciple John",
+ "row_ids": [
+  "coptic-apocrypha-upper-egypt-life-of-pisentius_budge1913--life-of-pisentius"
+ ],
+ "work_lines": [
+  15720,
+  18586
+ ],
+ "in_brief": "A festival address praising Pisentius, bishop of Coptos, presented as told by his disciple John. It narrates his sayings, miracles and death. Budge's 1913 volume gives the Coptic with English. Read his Persian dates and the appendix with care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a saint's life in the form of a festival address. It calls itself an encomium and narrates the bishop's sayings, miracles and death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15729,
+     "words": "NARRATED ON THE DAY OF"
+    },
+    {
+     "line": 18271,
+     "words": "demn me because I have related these few matters in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The work presents John the Presbyter, Pisentius's disciple, as its speaker, and he tells some episodes in the first person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15728,
+     "words": "WHICH JOHN THE"
+    },
+    {
+     "line": 17101,
+     "words": "at that time I John went with him"
+    },
+    {
+     "line": 17615,
+     "words": "Then I John, the disciple of Apa Pisentius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Budge says this Life \"is attributed to\" John. A Memphitic version is attributed to John and Bishop Moses of Keft; each version has facts the other lacks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1529,
+     "words": "The Life of Pisentius, which herein is attributed to John"
+    },
+    {
+     "line": 1532,
+     "words": "Saint which is attributed to John the Presbyter and Moses"
+    },
+    {
+     "line": 1535,
+     "words": "described in both versions, but each version contains a number"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Budge judges that Pisentius was probably born about 550, and says he flourished in the later sixth and early seventh centuries.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1537,
+     "words": "of Pisentius nothing is known. He was probably born about"
+    },
+    {
+     "line": 15737,
+     "words": "He flourished during the second half of the sixth century"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Budge's introduction prints \"Between 514 and 520\" for the Persian invasion of Egypt. His later footnote reports 616 from Theophanes, and a date three or four years later from modern authorities.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1694,
+     "words": "Egypt. Between 514 and 520 the Persians actually invaded"
+    },
+    {
+     "line": 17120,
+     "words": "Theophanes says that this took place in 616"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The address is for the yearly commemoration of Pisentius, on the thirteenth of the month Epep. The speaker opens by calling the subject of the day's festival \"full of joy\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15731,
+     "words": "THE THIRTEENTH DAY OF THE MONTH"
+    },
+    {
+     "line": 15734,
+     "words": "of this festival to-day is full of joy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The speaker addresses hearers gathered for the festival, calling them \"my beloved\" and \"God-loving sons\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16178,
+     "words": "Know ye then, O my beloved"
+    },
+    {
+     "line": 17548,
+     "words": "O ye who are God-loving sons, know that"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is a disciple's praise. It likens Pisentius to Moses and other biblical figures and calls him protector of \"the whole country of orthodox Christians\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16189,
+     "words": "Apa Pisentius, whom God hath made manifest"
+    },
+    {
+     "line": 16191,
+     "words": "of the whole country of orthodox Christians"
+    },
+    {
+     "line": 17497,
+     "words": "thou art like unto Moses, whose face shone with glory"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The Life says Damianus, Patriarch of Alexandria, consecrated Pisentius bishop of Coptos. It also has Pisentius keeping the festival of Severus of Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17587,
+     "words": "holy man Apa Damianus who had consecrated the holy man"
+    },
+    {
+     "line": 18319,
+     "words": "Synaxis, for it was the day of the festival of the Archbishop"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The speaker draws on what he saw, on what he says Pisentius told them, and on stories heard from others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17542,
+     "words": "with our eyes, and those which we have heard with our ears"
+    },
+    {
+     "line": 16452,
+     "words": "to what he confessed to us with his own mouth"
+    },
+    {
+     "line": 16668,
+     "words": "which I heard from certain men"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Budge prints the Coptic text in the dialect of Upper Egypt (Sahidic) with his own English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "mandrite ; all of them are written in the dialect"
+    },
+    {
+     "line": 95,
+     "words": "crypha, a Life of Pisentius, Bishop of Coptos in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Budge's 1913 British Museum volume says its texts are published for the first time. This record covers the English Life; footnotes often report the differing Memphitic version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "of Upper Egypt, and all are published for the first"
+    },
+    {
+     "line": 16940,
+     "words": "The Memphitic version of this Epistle differs"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The Life comes from British Museum manuscript Oriental 7026, whose closing note Budge reads as dating the copy to 1006. The scanned text once reads 7020 instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 405,
+     "words": "LIII. Oriental 7026, Fol. 20 b. The Life of Pisentius."
+    },
+    {
+     "line": 1154,
+     "words": "states that the manuscript was written by Victor the deacon"
+    },
+    {
+     "line": 1162,
+     "words": "A. D. 1006. The following is"
+    },
+    {
+     "line": 15723,
+     "words": "(Brit. Mus. MS. Oriental, No. 7020)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some stories come from the Memphitic version, not this manuscript. Budge weaves several into his introduction and prints three in an appendix after the Life, including the bishop's talk with a mummy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18597,
+     "words": "the Life of Pisentius three incidents are recorded which find"
+    },
+    {
+     "line": 1738,
+     "words": "a story told in the Memphitic version, a certain woman who"
+    },
+    {
+     "line": 1790,
+     "words": "The knowledge of one important event in the life of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The English carries Budge's marks of difficulty, such as \"the text is corrupt here\", and the raw scan mixes footnotes and garbled Coptic into the pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16033,
+     "words": "The text is corrupt here."
+    },
+    {
+     "line": 16075,
+     "words": "Some words have been omitted equivalent to"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The Life puts the bishop's death at sunset on the thirteenth of Epep in \"this fifth year\". Budge adds \"of the Indiction\" in brackets; the passage gives no calendar year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18571,
+     "words": "yielded up his spirit into the hands of God, at the moment"
+    },
+    {
+     "line": 18573,
+     "words": "month of Epep of this fifth year [of the Indiction]"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For the year the address was composed: Budge's introduction on the Life (lines 1525-1905), the opening (15720-15830) and the death narrative (18413-18586)."
+  },
+  {
+   "field": "place",
+   "looked_in": "For where the address was delivered: the opening (lines 15720-15830) and the death and burial narrative (18413-18586)."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A reluctant monk is made bishop",
+   "ref": "Oriental 7026, fol. 40a-42b",
+   "lines": [
+    16712,
+    16885
+   ],
+   "anchor": {
+    "line": 16738,
+    "words": "he who ran in pursuit of the honour"
+   },
+   "speaker": "John the narrator, quoting clergy, Apa Colluthus and Pisentius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Coptos clergy search out the hiding monk; a voice he reports tells him to accept, and he follows them to be bishop.",
+   "limit": "A praising account of one bishop's choosing; flight from office is told to his honour."
+  },
+  {
+   "id": "p2",
+   "label": "Winter alms and a pastoral letter",
+   "ref": "fol. 42b-45b",
+   "lines": [
+    16887,
+    17067
+   ],
+   "anchor": {
+    "line": 16920,
+    "words": "Cease ye to do these great and grievous sins"
+   },
+   "speaker": "John the narrator, quoting Pisentius's letter",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C4.S7"
+   ],
+   "establishes": "Offerings go secretly to God-fearing local men for the poor. A letter urges repentance and warns of \"Barbarians\"; the exhortation that follows says charity delivers from death.",
+   "limit": "Budge is unsure whether that exhortation continues the letter; John presents it all as what Pisentius wrote. We have it only as this Life reports it."
+  },
+  {
+   "id": "p3",
+   "label": "Hiding from the Persians: the filled water pots",
+   "ref": "fol. 46a-49b",
+   "lines": [
+    17095,
+    17250
+   ],
+   "anchor": {
+    "line": 17147,
+    "words": "the very little water | which remained to us came to an end"
+   },
+   "speaker": "John the narrator and Pisentius",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Pisentius hides in the mountain of Djeme with John; when their water is gone, John finds the pots full and credits a miracle.",
+   "limit": "The narrator's own miracle story, told in praise. He calls the Persian coming God's act \"for our sins\"."
+  },
+  {
+   "id": "p4",
+   "label": "A shepherd refused a blessing, and his cheeses returned",
+   "ref": "fol. 57b-61b",
+   "lines": [
+    17595,
+    17735
+   ],
+   "anchor": {
+    "line": 17607,
+    "words": "But the bishop would not give him the blessing"
+   },
+   "speaker": "John the narrator, Pisentius and the shepherd",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Pisentius drives out a shepherd who then tells John he laid hold of a woman and lay with her; the bishop sends back his gift, hoping to save his soul.",
+   "limit": "One story about one man, told to show the bishop's inspired knowledge. The woman is not given a voice here."
+  },
+  {
+   "id": "p5",
+   "label": "A son ordered to marry the woman",
+   "ref": "fol. 63b-65b",
+   "lines": [
+    17820,
+    17896
+   ],
+   "anchor": {
+    "line": 17857,
+    "words": "permit him to partake of the Mysteries until he hath taken"
+   },
+   "speaker": "John the narrator, Pisentius and the father",
+   "questions": [
+    "C8.S4",
+    "C7.S2"
+   ],
+   "establishes": "Pisentius accuses a young man of fornication. Though the father calls him too young, the bishop orders marriage to the woman, citing the Law, and withholds the Mysteries until then.",
+   "limit": "One bishop's ruling in one story. The law quoted speaks of a man taking a maiden by force; the account gives the woman no words."
+  },
+  {
+   "id": "p6",
+   "label": "A possessed youth and water from the altar chamber",
+   "ref": "fol. 66b-69a",
+   "lines": [
+    17950,
+    18042
+   ],
+   "anchor": {
+    "line": 17989,
+    "words": "and thou shalt give him to drink of this water"
+   },
+   "speaker": "John the narrator, Pisentius and the youth's father",
+   "questions": [
+    "C13.S2",
+    "C13.S5"
+   ],
+   "establishes": "The bishop signs the youth with water from the altar chamber and gives the father some. By the father's report the demon left on the way home; the bishop credits God's power, not himself.",
+   "limit": "A miracle story in a praising life; it shows how this account pictured healing water and the bishop's humility."
+  },
+  {
+   "id": "p7",
+   "label": "A jealous husband and his wife",
+   "ref": "fol. 69a-73b",
+   "lines": [
+    18044,
+    18243
+   ],
+   "anchor": {
+    "line": 18211,
+    "words": "But if it be a man child which she shall bring forth"
+   },
+   "speaker": "John the narrator, Pisentius, the husband and his family",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Pisentius declares an accused wife innocent, yet offers a son's birth as proof and says to cast her out if a daughter comes, allowing Numbers' oath.",
+   "limit": "One story, told as a miracle; the ruling rests partly on the child's sex and should not be read as general church law."
+  },
+  {
+   "id": "p8",
+   "label": "Death, burial instructions and the night of mourning",
+   "ref": "fol. 78a-82b",
+   "lines": [
+    18413,
+    18583
+   ],
+   "anchor": {
+    "line": 18577,
+    "words": "we passed the whole night in lamentation for"
+   },
+   "speaker": "John the narrator, Pisentius and Elisha the Presbyter",
+   "questions": [
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "Pisentius asks for burial in monk's dress; after death his body rests in the altar chamber, the Offering is taken over him, and he is buried.",
+   "limit": "An account of one bishop's funeral by his disciple; it is not a rule for all burials."
+  }
+ ]
+}

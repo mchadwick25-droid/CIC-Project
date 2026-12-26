@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "pallu-relation-abregee-des-missions-et-des-voyages/pallu-relation-abr-g-e-des-missions-et-des-voyages-des-vesqu",
+ "file": "pallu_relation-abregee-des-missions-et-des-voyages-des-evesques-francois-fra_1682.txt",
+ "title": "Pallu, Short Report of the Missions and Journeys of the French Bishops",
+ "row_ids": [
+  "pallu_relation-abregee-des-missions-et-des-voyages-des-evesques-francois-fra_1682--pallu-relation-abregee-des-missions"
+ ],
+ "work_lines": [
+  86,
+  2442
+ ],
+ "in_brief": "Bishop François Pallu reports to the French clergy on the first journeys of the French vicars apostolic to Asia. Much of it is a long letter from Bishop Lambert in Siam, with news of persecuted Christians in Cochinchina and Tonkin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The report is François Pallu's, bishop of Heliopolis, one of the French bishops sent as missionaries to Asia. He signs the dedication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "François Pallu, bishop of Heliopolis (title page)"
+    },
+    {
+     "line": 163,
+     "words": "FRANCQXS9 Evefque d’Heliopoiis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Pallu dates his dedication from Paris in April 1668, after his return to Europe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "A Paris ce mois d’Avril 1 668"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The header, reading the page image, gives 1682 on this printing's title page, yet the dedication is dated April 1668. So the printing's date and the text's date differ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "title page: 'M. DC. LXXXII.', read on the page image"
+    },
+    {
+     "line": 168,
+     "words": "d’Avril 1 668"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The dedication addresses the archbishops, bishops and clergy of France, whom Pallu thanks for their support and asks to protect the missions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "A RC H EVE SQJJ'ES"
+    },
+    {
+     "line": 107,
+     "words": "ce qui touche F eflablijfemeut de l' Eçlifeparmy les Infidè"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Friends pressed him to publish an account. Lacking leisure for a full one while preparing to go back, he issued this abridgement of his travels and the state of the missions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "Cependant, pour ne pas manquer entièrement à ce"
+    },
+    {
+     "line": 274,
+     "words": "de publier cet abrégé de mes voyages"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a mission report mixing Pallu's narrative with letters. A long letter from Bishop Lambert of Berytus, sent from Siam in October 1666, makes up most of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1081,
+     "words": "des lettres de M. l'Evêque de"
+    },
+    {
+     "line": 1092,
+     "words": "ru ne pouvoir mieux communiquer au public"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Pallu reads events as God's providence and writes to win workers and helpers: he hopes to move clergy to join and others to support the mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "je me perfuade que cette confideration aura quelque"
+    },
+    {
+     "line": 257,
+     "words": "animées du defir de faire"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Three French vicars apostolic set out: Lambert de la Motte, bishop of Berytus; Cotolendi, bishop of Metellopolis, who died of illness on the coast of the Bay of Bengal; and Pallu himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "M. de la Mothe- Lambert Evelque de Beryte"
+    },
+    {
+     "line": 350,
+     "words": "En 1661. M. Cotolendy . Evefque de Metellopolis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in French. Letters from Christians in Cochinchina appear in it in translation, which the text says was made as exactly as possible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1545,
+     "words": "deux lettres qu’ils ont écrites, qu on a tra uitesavec"
+    },
+    {
+     "line": 6,
+     "words": "Language: fra"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the start of the Tonkin persecution Pallu sends readers to printed accounts by the Jesuits Tissanier and de Marinis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 627,
+     "words": "La derniere Relation des chofes arrivées au Tonquin"
+    },
+    {
+     "line": 630,
+     "words": "Pere Phdippes de Marinis aufli Jefuite"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Watch who is speaking. Much of the book is Lambert's first-person letter, with Pallu breaking in; Pallu marks where Lambert's words end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1303,
+     "words": "Après cet èclairciffement l’on peut voirie refte"
+    },
+    {
+     "line": 2254,
+     "words": "Ce font jufquesicy les propres termes de la derniere"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Pallu had not entered Tonkin, his main mission field: persecution and other obstacles kept him out. What he reports of it came from letters and others.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 723,
+     "words": "4Iut donc ceder à ces obftacles"
+    },
+    {
+     "line": 1164,
+     "words": "Cette lettre eft écrite en Portugais par un Cate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is unaltered machine-read text of an archive.org copy. It reads the long s as f, and some numbers and names are damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: clean French for a print of its age"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Pallu calls the Tonkin decree harsh. Yet a Tonkinese catechist's letter, passed on by Lambert, says the edict was never published and had no effect, so Christians lived as before, though some had cooled.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "L'Arreft  porté  contr-‘eux  eft  rigoureux"
+    },
+    {
+     "line": 1171,
+     "words": "On  ht  un  Edit  contre  la  Reli-"
+    },
+    {
+     "line": 1174,
+     "words": "d’où  vient  que  les  Chrétiens  vivent"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Pallu also writes as a Frenchman under his king. He lists the support of sovereign rulers among the mission's four needs and says the king's trading company can do much to spread the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2291,
+     "words": "nous  avions  befoin  de  l’appuy"
+    },
+    {
+     "line": 2385,
+     "words": "Et  il  faut  avouer  qu’elle  peut  beaucoup"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "For the renewed persecution in Cochinchina Pallu gives the report of Chevreul, sent there from Siam: thirty-seven Christians martyred, and all the missionaries driven out to Siam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1290,
+     "words": "a  rapporté  que  la  perfecu"
+    },
+    {
+     "line": 1294,
+     "words": "fept  qui  ont  efté  martyrifez"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A king's ban on the preachers in Tonkin",
+   "ref": "Relation, Pallu's account of the Tonkin persecution",
+   "lines": [
+    583,
+    661
+   ],
+   "anchor": {
+    "line": 607,
+    "words": "Nous avons chajfè & nous chaffons àpe-rpetuité"
+   },
+   "speaker": "Pallu, quoting part of a royal decree from a letter dated 1664",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "News of a decree banishing the preachers for good, ordering books of prayer and doctrine burned, and charging that the teaching forbids worship of heaven, earth and spirits and parts husbands and wives.",
+   "limit": "A decree excerpt taken from a letter and put into French, not the court's own record. A catechist's letter later in the book (lines 1164-1182) says the edict was never published and had no effect.",
+   "read_with": "lines 1164-1213, the catechist's letter"
+  },
+  {
+   "id": "p2",
+   "label": "Why the French settled in Siam and planned local clergy",
+   "ref": "Relation, resolve to stay at Ayutthaya",
+   "lines": [
+    727,
+    833
+   ],
+   "anchor": {
+    "line": 788,
+    "words": "Je me contenteray feulement d oblerver en cet en"
+   },
+   "speaker": "Pallu",
+   "questions": [],
+   "establishes": "Blocked from Tonkin, the bishops made Siam a base and refuge, and Pallu argues that seminaries to train local people as catechists or priests are essential to spreading the faith.",
+   "limit": "Pallu's reasoning for the mission's plan in the 1660s. It states aims; it does not show how many were trained."
+  },
+  {
+   "id": "p3",
+   "label": "A priest goes among scattered Christians in secret",
+   "ref": "Relation, within Lambert's letter: Hainques in Cochinchina",
+   "lines": [
+    1335,
+    1545
+   ],
+   "anchor": {
+    "line": 1401,
+    "words": "Il prit cinq on fix joues, comme s’il eut vou"
+   },
+   "speaker": "Lambert de la Motte, reporting the priest Hainques's letter",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Hainques entered in disguise, catechised, heard confessions and gave the Eucharist, sometimes by night, hid as a Christian officer's brother-in-law, and baptised forty-one people.",
+   "limit": "Second-hand missionary report meant to encourage supporters. It covers the start of one priest's mission in one country. Pallu breaks in with a comment of his own at lines 1445-1455."
+  },
+  {
+   "id": "p4",
+   "label": "Cochinchinese Christians write of persecution and lapses",
+   "ref": "Relation, two letters from Christians of Cochinchina",
+   "lines": [
+    1545,
+    1794
+   ],
+   "anchor": {
+    "line": 1738,
+    "words": "Nous voulons dire que noftre Roy"
+   },
+   "speaker": "Christians of Cochinchina, collectively, in French translation",
+   "questions": [
+    "C9.S2",
+    "C9.S1",
+    "C4.S4"
+   ],
+   "establishes": "The writers confess sins, ask for a bishop and Confirmation, and say the king expelled the Fathers and killed catechists, and that some weaker members fell away.",
+   "limit": "Addressed to their bishop and passed through translation and two bishops' hands. It is the voice of those who wrote, not of all local Christians."
+  },
+  {
+   "id": "p5",
+   "label": "A bishop's pastoral letter on baptism and penance",
+   "ref": "Relation, Lambert's reply to the Christians of Cochinchina",
+   "lines": [
+    1796,
+    1940
+   ],
+   "anchor": {
+    "line": 1918,
+    "words": "leparera jamais fi nous voulons"
+   },
+   "speaker": "Lambert de la Motte, bishop of Berytus",
+   "questions": [
+    "C4.S4",
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "Lambert reminds them of their baptismal covenant and the indwelling Spirit, and teaches that one who falls into mortal sin can recover through repentance and the sacrament of Penance.",
+   "limit": "One bishop's counsel to a persecuted flock in the 1660s. If he cannot get in, he asks them to send their holiest members for ordination."
+  },
+  {
+   "id": "p6",
+   "label": "Candidates, converts and bought boys at the Siam mission",
+   "ref": "Relation, end of Lambert's news from Siam",
+   "lines": [
+    2080,
+    2128
+   ],
+   "anchor": {
+    "line": 2096,
+    "words": "chetédeux petits garçons de Siam"
+   },
+   "speaker": "Lambert de la Motte",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Lambert says he bought two small boys of Siam and an older one, and received three children for the clergy from parents, under contract to support and raise them like brothers.",
+   "limit": "These lines alone do not show the bought boys' standing afterwards. Do not read them as settling whether the boys were held as slaves."
+  },
+  {
+   "id": "p7",
+   "label": "A rule of simple living for the missionaries",
+   "ref": "Relation, close of Lambert's letter",
+   "lines": [
+    2161,
+    2253
+   ],
+   "anchor": {
+    "line": 2222,
+    "words": "raportoit un jour que nous euffions tenu icy grâ"
+   },
+   "speaker": "Lambert de la Motte, writing to Pallu",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Lambert rejects grand tables, trains of slaves and disapproved ways of funding them, even as a means of impressing non-Christians, and holds to poverty, prayer and penance.",
+   "limit": "A statement of what he intends and fears, aimed partly at practices he says others used; it is not a neutral report of those others."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "athos-monasteries-haupturkunden-fur-die-geschichte/die-haupturkunden-the-athos-documents-of-1498-to-1574",
+ "file": "athos-monasteries_haupturkunden-fur-die-geschichte-der-athoskloster-ger-grc_meyer1894.txt",
+ "title": "Three documents on Mount Athos, 1498 to 1574 (Meyer's Haupturkunden XIII to XV)",
+ "row_ids": [
+  "athos-monasteries_haupturkunden-fur-die-geschichte-der-athoskloster-ger-grc_meyer1894--die-haupturkunden-the-athos-documents-of-1498-to-1574"
+ ],
+ "work_lines": [
+  11755,
+  12221
+ ],
+ "in_brief": "Three Greek texts in Meyer's 1894 collection: a patriarch's letter rebuking the Athos monks, extracts from the monk Pachomios against monks living by their own rule, and a patriarch's decree restoring common life. They show what reformers condemned. The Greek scan needs checking against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The three are a patriarchal letter (1498), pieces of a polemic by the monk Pachomios against idiorrhythmic monastic life, and a decree of Patriarch Jeremias II (1574).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "Urkunde XIII. Der Erlass"
+    },
+    {
+     "line": 204,
+     "words": "Urkunde XIV. Streitschrift des Mönches Pachomios gegen"
+    },
+    {
+     "line": 207,
+     "words": "Urkunde XV. Der Erlass des Patriarchen Jeremias II. (1574)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first is issued in the name of Joakim, archbishop of Constantinople and ecumenical patriarch, to the abbots and monks of the Holy Mountain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11758,
+     "words": "Ἰωαχεὶμ ἑλέῳ ὃςοῦ ἀργιεπίσχοπος Κωνσταντινουπόλεως"
+    },
+    {
+     "line": 11765,
+     "words": "Τιμιώτατοι χαὶ χανὺηγούμενοι τῶν κατὰ τὸ ἅγιον ὄρος"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Meyer dates the first to December 1498: it gives the month and the second indiction, and Joakim reigned 1498 to 1502 and 1504 to 1505.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3714,
+     "words": "Die erste allgemeine Urkunde aus der Türkenzeit ist die"
+    },
+    {
+     "line": 3717,
+     "words": "ist, stammt sie aus dem Jahre 1498."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Joakim's letter says the protos, the mountain's head, put before him an old sealed document of the mountain, and it charges the monks with long breaking its rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11771,
+     "words": "µετριότητι ἐνεχειρίσνη ὑπὸ τοῦ τιµιωτάτου πρώτου γράμμα"
+    },
+    {
+     "line": 11777,
+     "words": "καὶ τῆς ὑμῶν ῥαθυμίας nal ἀμελείας τοσοῦτον καιρὸν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Meyer thinks the old document Joakim relied on was probably the Athos rule of 1394.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3718,
+     "words": "Patriarchen ein Typikon, ein Schriftstück vor"
+    },
+    {
+     "line": 3720,
+     "words": "Typikon von 1394."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The second is by the monk Pachomios. Meyer calls him an Athos monk of the 16th century, of Iviron, and calls these chosen pieces of a longer work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3749,
+     "words": "Pachomios lebte im 16. Jahrhundert."
+    },
+    {
+     "line": 15683,
+     "words": "Urkunde XIV. Diese ausgewählten Stücke einer Schrift"
+    },
+    {
+     "line": 15684,
+     "words": "des iwiritischen Mönchs Pachomios (69) stammen aus dem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Meyer's contents list gives Pachomios's polemic as about 1530. His discussion says only that Pachomios lived in the 16th century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "das idiorrhythmische System (ca. 1530)"
+    },
+    {
+     "line": 3749,
+     "words": "Pachomios lebte im 16. Jahrhundert."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The third is issued by Jeremias II of Constantinople. The signatures of Jeremias, Silvester of Alexandria and Gerasimos of Herakleia are printed; Meyer could read no more than three.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12215,
+     "words": "+ ἱερεμίας ἐλέῳ 9εοῦ ἀρχιεπίσκοπος Χωνσταντινουπόλεως"
+    },
+    {
+     "line": 12218,
+     "words": "+ σίλβεστρος ἐν 9εῷ πάπας καὶ πατριάρχης"
+    },
+    {
+     "line": 12221,
+     "words": "+ ὁ ἠραχλείας γεράσιµος."
+    },
+    {
+     "line": 15705,
+     "words": "den Unterschriften konnte ich nicht mehr als drei lesen."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The decree says Silvester met Jeremias at Thessalonica at Christmas, went to Athos with his leave to settle its disputes, and Athos leaders asked Jeremias to confirm his rulings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12034,
+     "words": "πόλει ὑεσσαλονίκης διατριβούσης"
+    },
+    {
+     "line": 12039,
+     "words": "λήσας, μετὰ ὑελήματος καὶ γνώμης ἡμετέρας ἔλαβεν ἄδειαν"
+    },
+    {
+     "line": 12049,
+     "words": "καὶ ol ἐν ὑεσσαλονίχη τότε εὑρεὺέντες πρωτεύοντες"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Meyer dates Jeremias's decree to September 1574.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3768,
+     "words": "triarchen Jeremias II. vom September 1574 (Urkunde XV)."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The decree is binding on all who live on the Holy Mountain and says it is sent to them there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12202,
+     "words": "στέρχειν καὶ διαφυλάσσειν ἀπαρενσάλευτα, πάντες"
+    },
+    {
+     "line": 12211,
+     "words": "τοῖς ἐν τῷ ἁγιωνύμῳ ὄρει πέµπεται eis δήλωσιν"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The two patriarchal texts speak from church authority correcting monks, and Pachomios argues one side against idiorrhythmics. The pieces are not the defenders' account of themselves.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11806,
+     "words": "τοῦτο ἡ κανολιχὴ ἐχχλησία αὕτη χαὶ μητὴρ πάντων"
+    },
+    {
+     "line": 204,
+     "words": "Urkunde XIV. Streitschrift des Mönches Pachomios gegen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The three documents are in Greek; Meyer's introductions and notes are in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11758,
+     "words": "Ἰωαχεὶμ ἑλέῳ ὃςοῦ ἀργιεπίσχοπος"
+    },
+    {
+     "line": 11917,
+     "words": "Ἰέσσαρές εἶσιν ἐξαίρετοι ἀρεταί"
+    },
+    {
+     "line": 6,
+     "words": "Language: ger, grc"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Meyer copied the first from a Lavra manuscript mostly holding the typikon of Sabbas, the second from an Iviron manuscript, the third from the lead-sealed original at the Lavra.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15676,
+     "words": "Urkunde XIII. Dies Patriarchalausschreiben ist aus"
+    },
+    {
+     "line": 15685,
+     "words": "Cod. 593 von Iwiron"
+    },
+    {
+     "line": 15689,
+     "words": "Urkunde XV. Diese Bleibulle des Patriarchen"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "Meyer's 1894 Leipzig edition. He says he set the punctuation of Jeremias's decree by the sense. The scanned Greek is badly garbled, so check the page before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19482,
+     "words": "Zu Urkunde IX, XII und XV. Ich habe unterlassen zu"
+    },
+    {
+     "line": 19483,
+     "words": "bemerken, dass ich die Interpunktion der Urkunden"
+    },
+    {
+     "line": 8,
+     "words": "the Greek documents are badly garbled"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Meyer reads the decree as showing unprecedented decline. Its prohibitions show what the patriarchs forbade; they do not by themselves show how common each fault was.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3824,
+     "words": "wucherte (216, 35). Ein solcher Verfall war noch nicht"
+    },
+    {
+     "line": 12104,
+     "words": "µηδόλως παῖδας ἀγενείους"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch calls the Athos monks back to their old rules",
+   "ref": "Urkunde XIII",
+   "lines": [
+    11755,
+    11897
+   ],
+   "anchor": {
+    "line": 11881,
+    "words": "καὶ τηρήσει αὐτούς, καὶ ἄγενείους οὐκ εἰσάξει"
+   },
+   "speaker": "Patriarch Joakim",
+   "questions": [],
+   "establishes": "He rebukes long neglect, requires that the protos and the Lavra's abbot be ordained as the old document says, blesses houses that keep the rules and shut out beardless youths, and excommunicates those that persist.",
+   "limit": "A patriarch's admonition and threat. It does not show whether the monks obeyed. The Greek scan is imperfect; check the page before quoting."
+  },
+  {
+   "id": "p2",
+   "label": "Pachomios: monks in one house must own in common",
+   "ref": "Urkunde XIV, p. 213",
+   "lines": [
+    11899,
+    11940
+   ],
+   "anchor": {
+    "line": 11927,
+    "words": "ἐστιν, οὐχ ἑαυτοῦ: ἐπειδὲ οὐχ ἐξουσιάζει"
+   },
+   "speaker": "The monk Pachomios",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "He names four monastic virtues and says idiorrhythmics keep only two; in common houses nothing is privately owned; he likens the idiorrhythmic life to harlotry and adultery.",
+   "limit": "One polemicist's case, in extracts Meyer prints. His comparisons are abuse as well as argument."
+  },
+  {
+   "id": "p3",
+   "label": "Pachomios against embroidered monastic hoods",
+   "ref": "Urkunde XIV, pp. 213-214",
+   "lines": [
+    11941,
+    12027
+   ],
+   "anchor": {
+    "line": 11948,
+    "words": "µεταλήψεως φοροῦντας πκουκούλια ποιχκιλτὰ"
+   },
+   "speaker": "The monk Pachomios",
+   "questions": [],
+   "establishes": "He objects to elders wearing many-coloured silk hoods at communion, says the cross on the hood should be a plain red sign, and charges some with embroidering for gain.",
+   "limit": "A complaint about dress from one monk. It shows the practice he saw and disliked, not how widespread it was."
+  },
+  {
+   "id": "p4",
+   "label": "Silvester's visit and the Great Lavra made common again",
+   "ref": "Urkunde XV, opening",
+   "lines": [
+    12029,
+    12102
+   ],
+   "anchor": {
+    "line": 12054,
+    "words": "μετὰ τῶν ἄλλων ὧν διωρδώσατο, Aal κοινοβιακῶς ζῆν"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [],
+   "establishes": "Jeremias reports that Silvester went to Athos, ordered common life, and restored the Great Lavra, long idiorrhythmic, to a common house, reading out earlier imperial and patriarchal documents.",
+   "limit": "The issuing authority's own account of the reform. Meyer thought Jeremias's intervention worked for a time, but that the attempted return to common life did not last."
+  },
+  {
+   "id": "p5",
+   "label": "Rules for life on the Holy Mountain",
+   "ref": "Urkunde XV, rules",
+   "lines": [
+    12095,
+    12221
+   ],
+   "anchor": {
+    "line": 12116,
+    "words": "ῥαχίον τε παντελῶς μὴ χατασκευάζεσθαι"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [],
+   "establishes": "Orders include common life, no beardless youths, no making or drinking of raki, no sowing of wheat or barley, limits on sales, no nuns received in outside cells or villages, and penalties for breakers.",
+   "limit": "A decree for one monastic territory. Prohibitions, not a description of daily life. One word is lost where Meyer notes a tear; the scan is imperfect."
+  }
+ ]
+}

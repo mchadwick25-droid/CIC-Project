@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "tucker-eighteen-years-in-uganda-and-east-africa-v2/tucker-eighteen-years-in-uganda-and-east-africa-volume-ii",
+ "file": "tucker_eighteen-years-in-uganda-and-east-africa-v2_1908.txt",
+ "title": "Eighteen Years in Uganda and East Africa, volume II (Bishop Alfred Tucker)",
+ "row_ids": [
+  "tucker_eighteen-years-in-uganda-and-east-africa-v2_1908--tucker-eighteen-years-in-uganda-and-east-africa-volume-ii"
+ ],
+ "work_lines": [
+  133,
+  17276
+ ],
+ "in_brief": "Volume II of Bishop Alfred Tucker's 1908 account of eighteen years in Uganda and East Africa. It tells of church growth, his pressing for an end to legal slavery on the coast, the Mboga church and Apolo Kivebulaya, and a dispute over a church constitution. Its judgments are a missionary bishop's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as Alfred R. Tucker, Bishop of Uganda.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "ALFRED R. TUCKER"
+    },
+    {
+     "line": 172,
+     "words": "BISHOP OF UGANDA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page of this volume is dated 1908, published in London by Edward Arnold.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "LONDON EDWARD ARNOLD"
+    },
+    {
+     "line": 186,
+     "words": "Publisher to the kudia Office 1908"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A footnote on the slave question says 'Since this was written' and records an abolition declared on October 1, 1907, so part of the text was drafted earlier.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3804,
+     "words": "Since this was written the abolition of the legal status of slavery"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Tucker writes to a general reader, saying above all he wishes to bring home that the Cross of Christ has not lost its power.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16225,
+     "words": "truth which I desire above all others to bring home"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He presents the book as a retrospect of eighteen years in Uganda and Equatorial Africa, mainly about missionary work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16072,
+     "words": "eighteen years retrospect which is the"
+    },
+    {
+     "line": 16431,
+     "words": "And so my story of eighteen years of busy life in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a first-person narrative of journeys and church work that quotes his diary and journal, ending with a summary and statistics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1054,
+     "words": "following extract from my diary"
+    },
+    {
+     "line": 1527,
+     "words": "journal written at the time"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is a missionary bishop's own account. He argues that a bishop on visitation sees work at its best but is still best placed to judge it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15649,
+     "words": "really so qualified as the bishop"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He describes earlier Baganda life as heathenism and barbarism, and names faults he still sees. These are his judgments, in the language of his time and mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16409,
+     "words": "much to deplore and to sorrow over in their ingrained"
+    },
+    {
+     "line": 16415,
+     "words": "gross heathenism and barbarism which are behind"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For the history of the church at Mboga he transcribes what he says was told him at the time and written down on the spot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6600,
+     "words": "It may be asked, how did Christianity come to this"
+    },
+    {
+     "line": 6604,
+     "words": "told me at the time, and written down upon the spot"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He praises Apolo Kivebulaya and Sedulaka, teachers at Mboga, in words he says he wrote at the time. He reports that Apolo had been imprisoned, put in the chain gang and beaten.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6689,
+     "words": "the same time that I thus wrote of our"
+    },
+    {
+     "line": 6693,
+     "words": "Tt would be impossible for me to speak too highly"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in English. It reports church teaching and books in local languages, especially Luganda and Lunyoro.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16375,
+     "words": "The greater part of our educational work is carried"
+    },
+    {
+     "line": 15731,
+     "words": "in our own Lunyoro language"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is volume II of two, taken from uncorrected scan text. Tables and picture captions are badly garbled, so check figures there against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "VOL. II. LONDON"
+    },
+    {
+     "line": 7,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 3338,
+     "words": "VSVEWOW ‘LYOA ATO"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The identification of bones found at Busega as three named young martyrs rests on a guide's assertion, which Tucker reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15440,
+     "words": "They were the bones, our Mohammedan guide"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The growth figures, such as baptisms and church attendance, are the mission's own numbers as Tucker reports them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15562,
+     "words": "no fewer than 36,000 souls were"
+    },
+    {
+     "line": 16178,
+     "words": "with an average Sunday"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Tucker says he put the case for ending legal slavery on the coast to the Prime Minister, Lord Salisbury, in England, and later told his representative to refuse to surrender fugitive slaves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3661,
+     "words": "on December 7th was"
+    },
+    {
+     "line": 3718,
+     "words": "instructed him by letter to refuse to surrender"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Tucker and most missionaries in conference disagreed over whether Europeans should come under the Church's constitution. He records the dispute from his own side, and says their reluctance had passed by the time of writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9254,
+     "words": "The latter pro"
+    },
+    {
+     "line": 15584,
+     "words": "missionary body was still reluctant to come under"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, lines 130-195, and closing pages, lines 16420-16440 (where he wrote is not fixed there)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new era in the church, 1895",
+   "ref": "Ch. XXVII",
+   "lines": [
+    1926,
+    2073
+   ],
+   "anchor": {
+    "line": 1935,
+    "words": "THAT a new era had dawned upon the Church in"
+   },
+   "speaker": "Tucker",
+   "questions": [],
+   "establishes": "His picture of crowds seeking baptism and confirmation, new stations and many small churches around Mengo, with the movement attributed to the Spirit of God.",
+   "limit": "A bishop's interpretation and his own counts for one period."
+  },
+  {
+   "id": "p2",
+   "label": "The slave question in the coast districts",
+   "ref": "Ch. XXIX",
+   "lines": [
+    3372,
+    3807
+   ],
+   "anchor": {
+    "line": 3648,
+    "words": "We, the undersigned missionaries of the C.M.S."
+   },
+   "speaker": "Tucker, quoting letters, officials and a missionaries' memorial",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Tucker felt bound to return runaway slaves under the Company, then challenged this under British rule. He tells of the missionaries' memorial, his lobbying in England, and what the 1897 decree left undone.",
+   "limit": "Tucker's account of his own campaign. Quoted officials speak for themselves, not for him."
+  },
+  {
+   "id": "p3",
+   "label": "The church at Mboga and Apolo Kivebulaya",
+   "ref": "Ch. XXXII",
+   "lines": [
+    6600,
+    6725
+   ],
+   "anchor": {
+    "line": 6600,
+    "words": "It may be asked, how did Christianity come to this"
+   },
+   "speaker": "Tucker, with a transcribed local account and his own earlier words",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "How the gospel reached Mboga, the ban on reading and beatings under chief Tabalo, later damage by mutineers, Apolo's arrest on a murder charge and release, and Tucker's tribute.",
+   "limit": "An outside witness. The history is what Tucker says he was told; the tribute is his own judgment."
+  },
+  {
+   "id": "p4",
+   "label": "A constitution for the church: who has a say",
+   "ref": "Ch. XXXIII",
+   "lines": [
+    6871,
+    7042
+   ],
+   "anchor": {
+    "line": 6872,
+    "words": "No sooner was I back at Mengo than I found myself"
+   },
+   "speaker": "Tucker",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "His draft made communicants the electors and put missionaries inside the constitution, aiming at a self-governing church. He withdrew it when the missionaries could not agree.",
+   "limit": "Tucker's side of the dispute. He says the African Christians had not yet been formally consulted.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "The working rules that were adopted",
+   "ref": "Ch. XXXVII",
+   "lines": [
+    9244,
+    9286
+   ],
+   "anchor": {
+    "line": 9248,
+    "words": "After a solemn service of Holy Communion, with an"
+   },
+   "speaker": "Tucker",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Most of the conference wanted missionaries outside the constitution, so Tucker withdrew it as a whole. By his count three-fourths was adopted, with councils, communicant electors and recognised women teachers.",
+   "limit": "As Tucker tells it. He gave his sanction only as a temporary measure.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "The martyrs' remains at Busega",
+   "ref": "Ch. XLVI",
+   "lines": [
+    15371,
+    15498
+   ],
+   "anchor": {
+    "line": 15371,
+    "words": "On Monday, May 22, 1905, a remarkable incident"
+   },
+   "speaker": "Tucker",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The visit to the place of martyrdom, the finding of bones, their burial and Tucker's reflection on the young men's faithfulness.",
+   "limit": "Tucker visits about twenty years after the deaths. A visiting bishop trained in medicine judged the bones human and apparently youths'; the names rest on the guide."
+  },
+  {
+   "id": "p7",
+   "label": "Toro asks for the whole Bible in Lunyoro",
+   "ref": "Ch. XLVI",
+   "lines": [
+    15685,
+    15790
+   ],
+   "anchor": {
+    "line": 15717,
+    "words": "In November 1906 the king had called a meeting of"
+   },
+   "speaker": "Tucker, quoting the Banyoro Christians' petition",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "A petition asks for the whole Bible in Lunyoro, since many did not know Luganda and even those who did found many words hard. The mission agreed to translate the Old Testament.",
+   "limit": "The petition is quoted in part, in English."
+  },
+  {
+   "id": "p8",
+   "label": "His summary: a church sustained locally",
+   "ref": "Ch. XLVII",
+   "lines": [
+    16123,
+    16429
+   ],
+   "anchor": {
+    "line": 16159,
+    "words": "it is maintained entirely from native sources"
+   },
+   "speaker": "Tucker",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "His closing claims: African clergy and teachers paid from local sources, churches built by the people, medical work, schooling and reading in the vernacular.",
+   "limit": "A retrospect by the bishop, with mission figures and his own judgments."
+  }
+ ]
+}

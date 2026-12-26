@@ -1,0 +1,318 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-the-holy-and-glorious-apostle-bartholomew",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Martyrdom of the Holy and Glorious Apostle Bartholomew",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--martyrdom-of-the-holy-and-glorious-apostle-bartholomew"
+ ],
+ "work_lines": [
+  53299,
+  53687
+ ],
+ "in_brief": "A story, held here in Greek, of the apostle Bartholomew in India: he binds the demon of a healing idol, converts King Polymius, and is beheaded by order of the king's brother. It is a legend with long teaching speeches. The English follows Tischendorf's Greek text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A legend of the apostle's mission in India and his death: exorcisms, a contest with a healing idol, King Polymius's conversion, beheading by order of the king's brother, and the persecutors' deaths.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53308,
+     "words": "the holy Bartholomew the apostle of"
+    },
+    {
+     "line": 53618,
+     "words": "Then the king, and also the queen, with their two sons"
+    },
+    {
+     "line": 53662,
+     "words": "apostle Bartholomew to be beaten with rods"
+    },
+    {
+     "line": 53671,
+     "words": "And it came to pass on the thirtieth day after the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume's introducer, Riddle, groups it with New Testament apocrypha, which he says never obtained general recognition among Christians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35824,
+     "words": "By Professor M. B. Riddle"
+    },
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    },
+    {
+     "line": 35845,
+     "words": "New Testament.  A few so-called Gospels"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Alexander Walker's translation follows Tischendorf's Greek text, which the introductory notice says was edited from a thirteenth-century Venetian manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 36373,
+     "words": "This Greek text, now for the first time edited"
+    },
+    {
+     "line": 36387,
+     "words": "The Greek text is edited from a Venetian"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The text used here is Greek. The introductory notice sets it beside a closely similar Latin account of Bartholomew under the name of Abdias.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36373,
+     "words": "This Greek text, now for the first time edited"
+    },
+    {
+     "line": 36374,
+     "words": "is very similar to the account of Bartholomew in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The translator's notice says the Greek is probably a translation of Pseudo-Abdias, though its editor, Tischendorf, inclines to derive both from one common source.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36375,
+     "words": "Pseudo-Abdias.  The editor is inclined to believe"
+    },
+    {
+     "line": 36376,
+     "words": "Greek text is a translation of Abdias, which it probably is"
+    },
+    {
+     "line": 36377,
+     "words": "both it and Abdias are derived from the same source"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The narrator writes as an admirer of the apostle and of the church: idols are demons, and the converts are saved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53319,
+     "words": "But the demons retired, not because they wished to cure men"
+    },
+    {
+     "line": 53618,
+     "words": "Then the king, and also the queen, with their two sons"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The story ends with the converted King Polymius made bishop, after the apostle's command, and governing the church for twenty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53680,
+     "words": "commandment of the apostle, all the clergy of the people made King"
+    },
+    {
+     "line": 53682,
+     "words": "And he remained in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The teaching speeches are the story's own, put in the mouths of the apostle and the demons; they show what its teller wanted believed, not the words of the historical Bartholomew.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53409,
+     "words": "Wherefore I wish to teach thee that the Son of"
+    },
+    {
+     "line": 53522,
+     "words": "I am bound in fiery chains, and kept in subjection"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A demon's speech in the story says the Jews crucified Jesus and condemned him to death out of fear. This is a hostile charge to handle with care.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53523,
+     "words": "Lord Jesus Christ, the Son of God, whom the Jews crucified"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "An angel shows the crowd the demon \"like an Ethiopian, black as soot\". The story likens a demon to a dark-skinned people; repeat that image only with care.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53607,
+     "words": "Then he showed them the demon who dwelt in the temple"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the work, lines 53299-53687, and the translator's notice, lines 36372-36388: the manuscript is dated, no date of composition was found"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "the work, lines 53299-53687, and the translator's notice, lines 36372-36388"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the work and the translator's notice, lines 36372-36388"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the work and the translator's notice, lines 36372-36388"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why sickness at the idol's temple: demons who seem to cure",
+   "ref": "Bartholomew's speech to the king, then the trial of the idol",
+   "lines": [
+    53500,
+    53573
+   ],
+   "anchor": {
+    "line": 53532,
+    "words": "Then the apostle answered:  Confess, unclean demon"
+   },
+   "speaker": "The apostle and the demon",
+   "questions": [
+    "C13.S2",
+    "C11.S2",
+    "C13.S1"
+   ],
+   "establishes": "The story explains idol healing as demons causing sickness and then withdrawing, so that worshippers believe in them; the apostle expels the demon and the idols break.",
+   "limit": "A legend's polemic against pagan healing shrines, not evidence of how any temple worked. The demon also blames the Jews for the crucifixion, a hostile charge."
+  },
+  {
+   "id": "p2",
+   "label": "Refusing the king's gold and teaching the virgin birth",
+   "ref": "Conversation with King Polymius",
+   "lines": [
+    53403,
+    53454
+   ],
+   "anchor": {
+    "line": 53406,
+    "words": "Why didst thou seek me yesterday the whole day"
+   },
+   "speaker": "The apostle Bartholomew",
+   "questions": [
+    "C1.S2",
+    "C8.S5"
+   ],
+   "establishes": "The apostle refuses gifts and teaches that the Son was born of a virgin who vowed her virginity to God, the first woman to do so.",
+   "limit": "One legend's teaching on Mary. The vow of virginity goes beyond the Gospel words it also retells."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's temptation undoes Adam's fall",
+   "ref": "The second Adam",
+   "lines": [
+    53455,
+    53500
+   ],
+   "anchor": {
+    "line": 53464,
+    "words": "be conquered by the Son of the Virgin Mary"
+   },
+   "speaker": "The apostle Bartholomew",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The speech sets the virgin earth of Adam beside the virgin Mary, and Christ's fasting beside Adam's eating; the devil is beaten three times.",
+   "limit": "A speech inside a legend. It gives one story's way of telling the fall and redemption, not a settled doctrine."
+  },
+  {
+   "id": "p4",
+   "label": "A prayer naming Father, Son and Spirit",
+   "ref": "Prayer before the temple is cleansed",
+   "lines": [
+    53576,
+    53617
+   ],
+   "anchor": {
+    "line": 53582,
+    "words": "one God, the Father, acknowledged in Son and Holy Spirit"
+   },
+   "speaker": "The apostle Bartholomew, then an angel",
+   "questions": [
+    "C2.S3",
+    "C13.S4"
+   ],
+   "establishes": "The prayer confesses one God as Father, Son and Spirit, then an angel seals the temple and teaches the sign of the cross against evil spirits.",
+   "limit": "The words are the storyteller's, and a date for them was not found in this volume. The passage pictures the demon as an Ethiopian, a hostile image."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism of the kingdom, the apostle's death and the new bishop",
+   "ref": "Ending",
+   "lines": [
+    53618,
+    53687
+   ],
+   "anchor": {
+    "line": 53662,
+    "words": "to be beaten with rods; and after having been thus"
+   },
+   "speaker": "The narrator, with King Astreges and the apostle",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "The king's household and lands believe and are baptised; Bartholomew is beaten and beheaded and laid in the royal tomb. His body is thrown into the sea and reaches Liparis; Polymius becomes bishop.",
+   "limit": "Legendary narrative. The numbers, the miracles and the persecutors' deaths are the storyteller's and are not independently confirmed here."
+  }
+ ]
+}

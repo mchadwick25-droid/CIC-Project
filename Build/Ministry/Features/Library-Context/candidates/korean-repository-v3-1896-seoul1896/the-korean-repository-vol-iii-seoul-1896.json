@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "korean-repository-v3-1896-seoul1896/the-korean-repository-vol-iii-seoul-1896",
+ "file": "korean-repository_v3-1896_seoul1896.txt",
+ "title": "The Korean Repository, volume III (January to December 1896)",
+ "row_ids": [
+  "korean-repository_v3-1896_seoul1896--the-korean-repository-vol-iii-seoul-1896"
+ ],
+ "work_lines": [
+  62,
+  36406
+ ],
+ "in_brief": "A monthly on Korean affairs, printed in Seoul in 1896. It carries politics, history and folklore alongside Protestant mission papers and reports. Church matters argued here include when to baptize converts, how to raise Korean pastors and whether to admit polygamists.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "date",
+   "statement": "The title page gives volume III as January to December 1896.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1915,
+     "words": "VOLUME III. JANUASY - DECEMBER, 1896."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The journal calls itself a monthly magazine of forty pages devoted to Korean affairs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19637,
+     "words": "is a monthly Ma^zine of forty pages devoted to Korean"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A publisher's notice names H. G. Appenzeller and G. H. Jones as editors, with H. B. Hulbert as business manager.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19644,
+     "words": "II. G. Appenzeller,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Contributions are by several hands, including J. S. Gale, W. D. Reynolds, W. M. Baird and Mrs. M. F. Scranton, so each piece speaks for its own writer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14925,
+     "words": "W. D. Beynolds."
+    },
+    {
+     "line": 21109,
+     "words": "W. M. Baihd."
+    },
+    {
+     "line": 1200,
+     "words": "Mrs. M. F. Soranton"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The editors state their aim as a paper entirely devoted to Korean affairs and in no degree partial or partisan. This is their own description.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3177,
+     "words": "aiiu was ^nd is to conduct a paper entirely devoted"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The papers on church matters are by missionaries or about mission work. They give the mission side of events in Korean congregations.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14727,
+     "words": "^ paper on the native luiniBtrv of tbe Korean Cbui-uh"
+    },
+    {
+     "line": 34895,
+     "words": "REPORTS TO THE ANNUAL MEETING OF THR"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The notice offers subscriptions in Korea, Japan and China and in other Postal Union countries. The editors also expect a missionary readership for book notices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16955,
+     "words": "paid in advanoe, otberwise it will !« extra."
+    },
+    {
+     "line": 3207,
+     "words": "f.il ro the missionary"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The editors report a recent large increase in public interest in Korea, in its politics, history and religious and civil life, and say they aim to serve such readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3187,
+     "words": "that there has lately been a great increase in the public"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The volume was printed in Seoul by the Trilingual Press in 1896.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1921,
+     "words": "The Trilinoual. pbess,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The journal is in English. It also prints translations from Korean, such as a set of love songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1601,
+     "words": "LOVE SONGS. (Translatioks from the Korean.)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Whether to admit polygamists was under debate. An editorial says the Methodist mission is united against it, while the Presbyterian Council had failed to decide a year before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26861,
+     "words": "The Methodist Mieslon discussed tliie qaeEtioi]"
+    },
+    {
+     "line": 26867,
+     "words": "to our surprise, failed to reach a d'-cision."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The held file is uncorrected OCR of a scanned copy. Many words, names and figures are damaged, and figures should be checked against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Extracted unaltered: the item's own djvu.txt is reproduced whole"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Samuel Moffett wrote to correct the editorial on polygamists. He says the Presbyterian Church has always refused them; the question before its Council is an applicant who was a polygamist or has concubines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32920,
+     "words": "does and always has taken the position that"
+    },
+    {
+     "line": 32934,
+     "words": "or who has concubines when he applies"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The editors plan translations of the Official Gazette, historical articles, folklore and notices of books on Korea and the Far East.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3194,
+     "words": "of the Official Gazette"
+    },
+    {
+     "line": 3199,
+     "words": "articles on folk lore"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "One church paper presses for baptizing and ordaining converts without long delay. Another urges patience in choosing Korean ministers, and a church that supports and governs itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14496,
+     "words": "was no delay. Any one wlio made a credible"
+    },
+    {
+     "line": 14765,
+     "words": "self- supporting, self- govern ins;"
+    },
+    {
+     "line": 14815,
+     "words": "Wait and watch and pray."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A missionary argues for prompt baptism and ordination",
+   "ref": "S. F. Moore, Early Missionary Methods",
+   "lines": [
+    14287,
+    14538
+   ],
+   "anchor": {
+    "line": 14496,
+    "words": "was no delay. Any one wlio made a credible"
+   },
+   "speaker": "S. F. Moore",
+   "questions": [
+    "C7.S1",
+    "C6.S1"
+   ],
+   "establishes": "Moore reads Acts: converts were baptized without delay and elders ordained on the first journey. He questions slower practice and rules without Scripture authority.",
+   "limit": "One missionary's argument from the New Testament. It shows delay was practised and disputed, not what any mission decided. OCR is badly damaged; the name follows the index."
+  },
+  {
+   "id": "p2",
+   "label": "Raising a Korean ministry",
+   "ref": "W. D. Reynolds, The Native Ministry",
+   "lines": [
+    14721,
+    14925
+   ],
+   "anchor": {
+    "line": 14765,
+    "words": "I self- supporting, self- govern ins;, self- propapa ting native"
+   },
+   "speaker": "W. D. Reynolds",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Reynolds sets out a plan: a self-supporting, self-governing, self-propagating church; caution over foreign pay and schooling abroad; congregations that pay should elect their leader.",
+   "limit": "A plan for the future by one missionary. He says himself that it concerns what is hoped for, not a ministry that already exists."
+  },
+  {
+   "id": "p3",
+   "label": "Rules proposed on polygamy and baptism",
+   "ref": "W. M. Baird, Should Polygamists Be Admitted to the Christian Church?, conclusions",
+   "lines": [
+    26093,
+    26189
+   ],
+   "anchor": {
+    "line": 26103,
+    "words": "1. Polygamy and concpbinage cannot be tolerated in the"
+   },
+   "speaker": "William M. Baird",
+   "questions": [
+    "C7.S1",
+    "C8.S4"
+   ],
+   "establishes": "Baird proposes numbered rules: no polygamy or concubinage in the church, separation before baptism, support for children, and believing wives of polygamists may be baptized.",
+   "limit": "One side of an open debate, put to the Korean Presbyterian Council. These are proposals, not adopted law. He admits that some colleagues differ.",
+   "read_with": "The argument begins at line 20875; see also Moffett's letter at line 32915."
+  },
+  {
+   "id": "p4",
+   "label": "The position of the Presbyterian Church restated",
+   "ref": "Correspondence, letter of Samuel A. Moffett",
+   "lines": [
+    32912,
+    32935
+   ],
+   "anchor": {
+    "line": 32920,
+    "words": "(i) The Presbyterian i hurch does and always has taken the position that"
+   },
+   "speaker": "Samuel A. Moffett",
+   "questions": [
+    "C8.S4",
+    "C7.S1"
+   ],
+   "establishes": "Moffett objects to an editorial. He states that his church does not admit polygamists, and that the open question is what to do with a former polygamist, or a man with concubines, who applies.",
+   "limit": "A correction by one Presbyterian missionary. It reports his church's position as he understands it.",
+   "read_with": "The editorial he answers is at lines 26843-26875."
+  },
+  {
+   "id": "p5",
+   "label": "Ten years of women's mission work",
+   "ref": "Woman's Work in Korea",
+   "lines": [
+    1646,
+    1906
+   ],
+   "anchor": {
+    "line": 1648,
+    "words": "Korean work of the Woman's Foreign Missionary"
+   },
+   "speaker": "Mrs. M. F. Scranton (named in the index)",
+   "questions": [
+    "C8.S1",
+    "C8.S7"
+   ],
+   "establishes": "A woman's account of the Methodist women's mission: its first girls' school, Korean fears about it, meetings for women asked for by Christian men, and women's gifts toward a church building.",
+   "limit": "A missionary woman's view; Korean women are reported, not heard directly. The authorship rests on the index and her own references. The scan jumps after the first women's meetings and breaks off mid-sentence."
+  },
+  {
+   "id": "p6",
+   "label": "How the Bible was being translated",
+   "ref": "W. D. Reynolds, Bible Translation in Korea",
+   "lines": [
+    34227,
+    34549
+   ],
+   "anchor": {
+    "line": 34230,
+    "words": "HIS Btibject lias been treated historically by the Editor of"
+   },
+   "speaker": "W. D. Reynolds",
+   "questions": [
+    "C5.S6",
+    "C5.S3b"
+   ],
+   "establishes": "The method: translation from the Greek behind the Revised Version, Korean helpers using a Chinese Bible, written criticism, majority vote. Four books printed in 1895 and Luke in 1896 were individual translators' versions.",
+   "limit": "An account by a member of the translating board, about work in progress. It describes the translators' plan and output, and shows demand for the books rather than how widely they were read."
+  },
+  {
+   "id": "p7",
+   "label": "Station reports of the northern Presbyterian mission",
+   "ref": "Reports to the Annual Meeting of the Presbyterian Mission North",
+   "lines": [
+    34895,
+    35162
+   ],
+   "anchor": {
+    "line": 34925,
+    "words": "has been given to their instruction in the Scriptures. Some of these boys"
+   },
+   "speaker": "the mission's station reporters",
+   "questions": [
+    "C7.S1",
+    "C11.S2"
+   ],
+   "establishes": "Reports count catechumens and baptisms, describe schools, medicine and home visits, and mention boys confessing Christ at times of ancestral worship, persecution of new converts and church rules on ancestral worship.",
+   "limit": "A mission's own reports to its annual meeting. Counts are OCR text and some digits are damaged. These are the missionaries' descriptions of Korean believers."
+  }
+ ]
+}

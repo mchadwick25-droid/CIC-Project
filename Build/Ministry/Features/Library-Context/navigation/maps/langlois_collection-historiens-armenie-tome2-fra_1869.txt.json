@@ -1,0 +1,18 @@
+{"file":"langlois_collection-historiens-armenie-tome2-fra_1869.txt","sha256":"5dea578d37a7d3337405fc995067d417b74deee57ad60f9ad11f298897963405","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":334213,"covered":0.803,"families":{"book":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":34101,"ok":true},"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4623,"ok":true}},"contents_lines":[[326,651],[362,479],[1014,1096],[1205,1314],[1430,1729],[1781,1947],[3131,3147],[5455,5490],[8585,12559],[8794,11990],[12264,12301],[12607,19504],[19694,19855],[19920,25395],[50924,50930],[50983,51015],[54609,54679],[54928,55030],[54974,55254]]},"sections":[
+["preface",1,"PRÉFACE.",2096,2736,5812,1,"c08f2a88ffe7"],
+["introduction",1,"INTRODUCTION",2740,8577,38677,1,"31534c5a43e5"],
+["book1",1,"LIVRE PREMIER. / TABLE [des CHATITAES] DU LIVRE FEEMIEA.",8581,12254,21212,0,"64ef95949e60"],
+["book2",1,"LIVRE DEUXIEME. / TABLE DES CHAPITIIZS DU LIVEE DEUXIEME.",12258,19912,46991,0,"69391fb3a0aa"],
+["book3",1,"LIVRE TROISIEME. / FIN DE l'hISTOIXK DE NOTEE PATHIE. / CHAPITRE I.",19916,49307,200050,0,"19528d52fd6c"],
+["book3/chapter1",2,"CHAPITRE PREMIER / LES EPOQUES.",26255,26726,3309,0,"0a431e9a5f39"],
+["book3/chapter2",2,"CHAPITRE DEUXIÈME.",26730,28470,12317,0,"e0068c670bd5"],
+["book3/chapter3",2,"CHAPITRE TROISIÈME. / DE L*UNI0N DU SÀIKT CLEaCÉ.",28472,30055,10718,0,"f204ebb04c4c"],
+["book3/chapter4",2,"CHAPITRE QUATRIÈME. / De la défection du prince de Siounie ei de se*",30057,30427,2514,0,"f04979c4e34d"],
+["book3/chapter5",2,"CHAPITRE CINQUIÈME. / Invasion des Orientaux.",30429,31087,4623,0,"2d37cac7edce"],
+["book3/chapter6",2,"CHAPITRE SIXIÈME. / Seconde baUuUe livrée ptu- les Arméniens au roi",31089,31411,2108,0,"e3a963d5a9c9"],
+["book3/chapter7",2,"CHAPITRE SEPTIÈME.",31413,32208,5393,0,"ea1bc278e1cc"],
+["book3/chapter8",2,"CHAPITRE HUITIÈME. / COMME SUPPLiMlHT DES SBFT PRXMIEXS (2).",32210,49307,119246,4,"16171bc71d54"],
+["appendix",1,"APPENDICE.",49311,51278,9803,1,"b11a95f2d60a"],
+["index",1,"INDEX.",51282,54238,8127,1,"62c45e2b9c86"],
+["contents",1,"TABLE DES MATIERES.",54242,55622,1633,1,"e936ef045668"]
+]}

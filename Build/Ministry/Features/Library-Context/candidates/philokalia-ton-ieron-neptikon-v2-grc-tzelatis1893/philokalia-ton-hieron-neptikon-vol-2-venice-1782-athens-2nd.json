@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "philokalia-ton-ieron-neptikon-v2-grc-tzelatis1893/philokalia-ton-hieron-neptikon-vol-2-venice-1782-athens-2nd",
+ "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt",
+ "title": "The Philokalia of the holy neptic fathers, volume two (Athens, 1893)",
+ "row_ids": [
+  "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893--philokalia-ton-hieron-neptikon-vol-2-venice-1782-athens-2nd"
+ ],
+ "work_lines": [
+  22,
+  73362
+ ],
+ "in_brief": "An anthology on watchfulness and prayer, in an Athens printing of 1893. This second volume runs from Peter of Damascus through later writers on stillness and the Jesus Prayer, and ends with pieces in plain Greek. The text is uncorrected scanning.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1893 editor's dedication says Nikodemos contributed much to the book when he published it with Macarius of Corinth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "Ἐξ ὑμῶν Νικόδημος ὁ ἀοίδιμος ὁ εἰς",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 152,
+     "words": "ὅτε ταύτην σὺν τῷ τῆς Κορινθίας",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A life of Nikodemos says Macarius gave him the Philokalia to examine, and that he wrote its preface and the short lives of its authors.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "έλΟών ό Κορίνθου Μακάριος",
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt"
+    },
+    {
+     "line": 1117,
+     "words": "παρέδωκεν αύτώ τήν Φιλοκαλίαν εις θεωρίαν",
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Accounts of the first printing differ. The anthology's preface says John Mavrogordatos gathered the texts and paid; Dapontes says Macarius took the book from Athos and moved two merchants to print it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "Μαυρογορδάτος\" ὁ μηδενὶ τῶν ἁπάντων",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 571,
+     "words": "εἰς ἕν συναγαγὼν, καὶ δαπάνης",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 9634,
+     "words": "Χιό έπαρακίνησε Χύο πραγματευτά;,",
+     "file": "sathas_mesaionike-bibliotheke-v3-grc_1872.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The title page shows volume two, printed at Athens in 1893, prepared by Panagiotes Tzelatis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "ΤΙΑΝΑΓΙΏΤΟΥ ΑΘ. ТЗЕЛАТН"
+    },
+    {
+     "line": 64,
+     "words": "ΤΟΜΟΣ ΔΕΎΤΕΡΟΣ"
+    },
+    {
+     "line": 70,
+     "words": "ΕΚ ТОТ ΤΥΠΟΓΡΑΦΕΙΟΥ ΠΑΡΑΣΚΕΥΑ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The title page announces that chapters of Patriarch Kallistos missing from the Venice edition have been added.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "ἐλλείποντα κεφάλαια τοῦ μακαρίον"
+    },
+    {
+     "line": 56979,
+     "words": "ТА ЕАЛЕ!|ПОКТА КЕФАЛАТА"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The anthology's preface says books on this work, never printed, had all but vanished, and that many neglected guarding the mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 426,
+     "words": "ποτε τύποις ἐκδοθῆναι, μονονουχὶ ἐκλε",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 432,
+     "words": "ἡμετέρων ἀμελῶς διάκεινται",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The anthology's preface invites all Orthodox, lay people and monks together, to the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "συνάμα Λαϊκοΐ τε καὶ Μο",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "An anthology on watchfulness and prayer. This volume runs from Peter of Damascus to pieces in plain Greek. Several authors have a short life by the compilers, and chapters are often numbered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 585,
+     "words": "τῆς νήψεως τα",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 73210,
+     "words": "ТОТ ΔΑΜΑΣΚΗΝΟΥ͂"
+    },
+    {
+     "line": 14094,
+     "words": "εἰς πεντήχοντα ха! ἑκατὸν χεφά"
+    },
+    {
+     "line": 72720,
+     "words": "οἱ Χριστιανοὶ ἔχομεν χρέος πᾶν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The compilers' note on Gregory Palamas takes his side, praising him for defending those who keep sacred stillness and refuting his opponents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38931,
+     "words": "μὲν ἱερέως ἡσυχαζόντων"
+    },
+    {
+     "line": 38933,
+     "words": "ζόντων γενναίως ὑπερμαχεῖ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Greek. A compilers' note says Symeon the New Theologian's pieces at the end were put into simpler Greek for many readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19953,
+     "words": "ἁπλούστερον μεταπεφρασμένα διὰ τὴν τῶν"
+    },
+    {
+     "line": 70509,
+     "words": "ΜΕΤΑΓΛΩΤΤΙΣΘΕΙΣ ΕἸΣ ΚΟΙΝΟΤΕΡΑΝ ΔΙΆΛΕΚΤΟΝ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text is uncorrected scanning: Cyrillic letters often stand for Greek capitals, and words are damaged. Check any quotation against the page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing else altered, no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "A list in the life of Nikodemos says the Philokalia was issued at Venice in 1782. Migne's editor gives the same year. The printing held here is dated 1893.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1240,
+     "words": "ά.  Φιλοκαλία.  *  3'.  Εύεργετινός.  2  γ'.  Περί",
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt"
+    },
+    {
+     "line": 1263,
+     "words": "Έ;£Ϊο'θη τω 1782. «ν",
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt"
+    },
+    {
+     "line": 60961,
+     "words": "Νηπτικῶν. Venetiis 1782",
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt"
+    },
+    {
+     "line": 70,
+     "words": "ΕΚ ТОТ ΤΥΠΟΓΡΑΦΕΙΟΥ ΠΑΡΑΣΚΕΥΑ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Migne's editor says that all copies of the Venice printing were carried away and none could be found in his region. He worked from a copy obtained from Athens.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60961,
+     "words": "Cum post absolutam impressionem libri hujus",
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt"
+    },
+    {
+     "line": 60962,
+     "words": "nullura jam in partibus nostris reperire est",
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The compilers' dates need care. They put Peter of Damascus in 775, yet his text quotes Symeon the Metaphrast, whom they place about 860.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "ἔτι ἑπταχοσιοστῷ"
+    },
+    {
+     "line": 2078,
+     "words": "ὁ Λογοθέτης Συμεὼν ὁ Μεταφραστὴς ἔφη"
+    },
+    {
+     "line": 14079,
+     "words": "ὁ ἐπὶ Βασιλείου τοῦ"
+    },
+    {
+     "line": 14082,
+     "words": "ὀχταχοσιοστὸν ἑξηχοστὸν ἔτος"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The anthology's preface, in volume one, answers the objection that such teaching is dangerous to publish to the many. It appeals to Scripture, the fathers, and people in the world who prayed without ceasing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "ὅλῳ δημοσιεύειν ταῖς τῶν πολλῶν",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 222,
+     "words": "κατὰ κόσμον ὄντες",
+     "file": "philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Where the selection was compiled: title pages, dedication and preface of volume 1, the title page of volume 2, and the life of Nikodemos, lines 1100-1150."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peter of Damascus: why he wrote, and the start of salvation",
+   "ref": "Peter of Damascus, Book 1, preface",
+   "lines": [
+    236,
+    492
+   ],
+   "anchor": {
+    "line": 261,
+    "words": "ἔλεγχον τῆς ἀθλίας μου ψυχῆς τὴν ὑπόμνη"
+   },
+   "speaker": "Peter of Damascus, in the first person",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Peter says he had no book of his own, borrowed from devout people, and wrote as a self-reproof. He finds the start of salvation in giving up one's own will for God's.",
+   "limit": "A monastic writer's own account, printed by the compilers. The columns are interleaved in places, so read slowly."
+  },
+  {
+   "id": "p2",
+   "label": "All Christians, monks and lay, should pray in Jesus' name",
+   "ref": "Symeon of Thessalonica, chapters on the Jesus Prayer",
+   "lines": [
+    68831,
+    69046
+   ],
+   "anchor": {
+    "line": 68985,
+    "words": "πᾶς εὐσεθὴς λεγέτω διαπαντὸς"
+   },
+   "speaker": "Symeon of Thessalonica, as printed",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Every devout person should say the prayer of Jesus' name; monks are bound to it, clergy should care for it, and lay people should use it as they are able.",
+   "limit": "One archbishop's counsel as excerpted here; it shows what was urged, not what lay people did."
+  },
+  {
+   "id": "p3",
+   "label": "An anonymous discourse on the words of the Jesus Prayer",
+   "ref": "Discourse of an anonymous saint, in plain Greek",
+   "lines": [
+    69047,
+    69457
+   ],
+   "anchor": {
+    "line": 69059,
+    "words": "ἈΠεταγλωττισθεὶς εἰς то ἁπλοῦν"
+   },
+   "speaker": "an unnamed writer",
+   "questions": [
+    "C7.S3",
+    "C7.S8"
+   ],
+   "establishes": "The writer traces the prayer's words to the apostles Paul, John and Peter, and reads them as confessing Christ's two natures against heresies.",
+   "limit": "An unsigned devotional reading of Scripture, turned into plain Greek; its account of the prayer's origin is the writer's own."
+  },
+  {
+   "id": "p4",
+   "label": "Symeon the New Theologian: a young man prays amid city duties",
+   "ref": "Sermon on faith, in plain Greek",
+   "lines": [
+    69808,
+    70492
+   ],
+   "anchor": {
+    "line": 69852,
+    "words": "μήτε νηστείας πολλάς"
+   },
+   "speaker": "Symeon, speaking to brothers",
+   "questions": [
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "Symeon says faith and humility saved him without great austerities, and tells of George, a young household steward who kept a small rule and was given a vision of light.",
+   "limit": "A teaching story in a later plain-Greek rendering, as the compilers printed it."
+  },
+  {
+   "id": "p5",
+   "label": "Unceasing prayer is for lay people too",
+   "ref": "Closing piece drawn from the life of Gregory of Thessalonica",
+   "lines": [
+    72701,
+    73175
+   ],
+   "anchor": {
+    "line": 72720,
+    "words": "οἱ Χριστιανοὶ ἔχομεν χρέος πᾶν"
+   },
+   "speaker": "the unnamed adapter, drawing on Patriarch Philotheos' life of Gregory",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The piece argues that all Christians, not only clergy and monks, should pray without ceasing, tells of the angel sent to old Job, and answers the excuse of worldly cares.",
+   "limit": "A popular retelling of hagiography, with a closing request for prayer; not Gregory's own words throughout."
+  }
+ ]
+}

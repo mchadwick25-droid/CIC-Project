@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-sharbil",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of Sharbil, with the Martyrdom of Barsamya (from Edessa)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-sharbil"
+ ],
+ "work_lines": [
+  63429,
+  64772
+ ],
+ "in_brief": "A story preserved in Syriac and set under Trajan, of an Edessan high priest who becomes a Christian, is tortured and killed, and of the bishop Barsamya who taught him. It is written as court records. The volume warns that these Edessan documents are mixed with later material.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is written as trial records of a martyr, mostly exchanges between judge and prisoner. The Martyrdom of Barsamya, printed after it, continues the story in the same form.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 63675,
+     "words": "The judge said:  Because thou hast been"
+    },
+    {
+     "line": 64477,
+     "words": "The judge said:  Art thou Barsamya"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Acts say two notaries, Marinus and Anatolus, wrote them and placed them in the city archives. This is the work's own claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64328,
+     "words": "I wrote these Acts on paper"
+    },
+    {
+     "line": 64329,
+     "words": "the notaries; and we placed them in the archives of the city"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The story dates itself to the fifteenth year of Trajan and the year 416 of the Greek era. A note says there seems to be an error in the date.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 63458,
+     "words": "In the fifteenth year of"
+    },
+    {
+     "line": 63464,
+     "words": "There appears to be some error in the date."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The volume's introduction says these Syriac documents are neither wholly genuine nor authentic in detail, and have been interpolated with later ideas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60785,
+     "words": "of the primitive ages, but neither wholly genuine nor in details"
+    },
+    {
+     "line": 60786,
+     "words": "They have been interpolated and corrupted so as to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Notes call the closing passages about Barsamya much later additions, by someone who did not know the chronology.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64334,
+     "words": "This Barsamya,"
+    },
+    {
+     "line": 64335,
+     "words": "hence to the end is evidently a later addition"
+    },
+    {
+     "line": 64726,
+     "words": "down to the end, is a much later addition"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The Acts are taken from two British Museum manuscripts. Wright's 1872 catalogue puts the first in the fifth or sixth century and gives the second the date 936. The second has extra lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63437,
+     "words": "mss. from which this piece is taken."
+    },
+    {
+     "file": "wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt3-eng-syr_london1872.txt",
+     "line": 7645,
+     "words": "This  volume  is  written  in  a  fine,  regular"
+    },
+    {
+     "file": "wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt3-eng-syr_london1872.txt",
+     "line": 10566,
+     "words": "hand,  and  dated  A.  Gr.  1247,  A.D.  936"
+    },
+    {
+     "line": 64330,
+     "words": "B. has several lines"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "A note says the Greek words in the text seem to show that these Acts were first written in Greek, though the copies printed here are Syriac.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 63450,
+     "words": "and other Greek words seems to show that these Acts were originally"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "B. P. Pratten translated the Syriac documents from Dr. Cureton's selection. Notes marked Tr. are his; others are mostly Cureton's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60770,
+     "words": "[Translated by the Rev. B. P. Pratten,"
+    },
+    {
+     "line": 60964,
+     "words": "by the translator.  The others, where the contrary is not"
+    },
+    {
+     "line": 60852,
+     "words": "These Documents were"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "The story is set in Edessa, at a great festival where Sharbil is chief of the priests of Nebo, Bel and the other gods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63482,
+     "words": "Edessa of the Parthians, there was a great festival"
+    },
+    {
+     "line": 63495,
+     "words": "And Sharbil was chief and ruler of all the priests"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The narrator writes for the Christian side. Sharbil answers each demand and endures each torture, with a cheerful face that shows the joy in his heart.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 64270,
+     "words": "for his countenance, which was cheerful, testified"
+    },
+    {
+     "line": 63966,
+     "words": "This is the true deliverance"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "In its own account the record preserves a trial for the city archives. Why the story as we have it was composed is a separate question.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 64329,
+     "words": "we placed them in the archives of the city, where the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A verse homily on Habib by Jacob of Serug, printed in the same volume, says the sword against Christians \"in our land\" began with Sharbil and ended with Habib.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67061,
+     "words": "With Sharbil it began, with Habib it ended"
+    },
+    {
+     "line": 66371,
+     "words": "Homily on Habib the Martyr, Composed by"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The Martyrdom of Barsamya is taken only from the later of the two manuscripts. A note mentions an Armenian version or extract of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64395,
+     "words": "This is taken"
+    },
+    {
+     "line": 64397,
+     "words": "There is an Armenian version or extract of this"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The volume speaks with two voices. Its opening notice denies that the documents are wholly genuine, while the translator thinks their later portions prove many converts at Edessa early in the second century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60785,
+     "words": "but neither wholly genuine nor in details"
+    },
+    {
+     "line": 60920,
+     "words": "But the evidence furnished by the later portions of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the introductory notices, lines 60777-60965 and 63436-63457, and the opening and ending of both pieces"
+  },
+  {
+   "field": "date",
+   "looked_in": "the introductory notices, lines 60777-60965 and 63436-63457, for when the story was actually composed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bishop Barsamya confronts the high priest",
+   "ref": "opening",
+   "lines": [
+    63504,
+    63605
+   ],
+   "anchor": {
+    "line": 63587,
+    "words": "who turn, and healing for those that are wounded"
+   },
+   "speaker": "Barsamya the bishop and Sharbil, in dialogue",
+   "questions": [
+    "C1.S2",
+    "C1.S8"
+   ],
+   "establishes": "In the story, Barsamya states his faith in Christ as Son of God who took a body, and promises Sharbil there is pardon for him.",
+   "limit": "A speech in a martyr story with later material in it. It is not a record of what a bishop said under Trajan."
+  },
+  {
+   "id": "p2",
+   "label": "Sharbil is received into the church",
+   "ref": "the next night",
+   "lines": [
+    63606,
+    63640
+   ],
+   "anchor": {
+    "line": 63612,
+    "words": "the seal of salvation"
+   },
+   "speaker": "the narrator and Sharbil",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Sharbil asks for prayer, is given the seal while confessing Father, Son and Holy Spirit, and others renounce the gods with him.",
+   "limit": "The plain word baptism is in the later manuscript and the notes; the main text says seal."
+  },
+  {
+   "id": "p3",
+   "label": "Sharbil refuses to sacrifice",
+   "ref": "first hearing",
+   "lines": [
+    63656,
+    63756
+   ],
+   "anchor": {
+    "line": 63700,
+    "words": "Of the King of kings I am"
+   },
+   "speaker": "the judge and Sharbil",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "The judge presses him with his former honour and the emperors' laws; Sharbil answers that he fears the King of kings and will not worship images.",
+   "limit": "Courtroom speeches shaped by the storyteller, giving a Christian view of the pagan cult."
+  },
+  {
+   "id": "p4",
+   "label": "Judgment to come and strength to endure",
+   "ref": "under torture",
+   "lines": [
+    63901,
+    63971
+   ],
+   "anchor": {
+    "line": 63967,
+    "words": "of Christ imparted to me"
+   },
+   "speaker": "the governor and Sharbil",
+   "questions": [
+    "C3.S1",
+    "C9.S2"
+   ],
+   "establishes": "Sharbil speaks of unquenched fire and of another world with a judgment and recompense. He calls his secret power to endure the tortures Christ's true deliverance.",
+   "limit": "A martyr's voice as a story gives it. A note says part of this, including the speech on another world, is lost in the older manuscript and supplied from the later one."
+  },
+  {
+   "id": "p5",
+   "label": "Sharbil's last prayer, death and burial",
+   "ref": "sentence and execution",
+   "lines": [
+    64265,
+    64327
+   ],
+   "anchor": {
+    "line": 64285,
+    "words": "Forgive me, Christ, all the sins"
+   },
+   "speaker": "the narrator, Sharbil and his sister Babai",
+   "questions": [
+    "C9.S2",
+    "C12.S5"
+   ],
+   "establishes": "He asks for time to pray, asks forgiveness and resurrection, is sawn and beheaded, and his sister dies too; Christians take away the bodies.",
+   "limit": "Legendary martyr narrative. Its details of punishment should not be taken as established fact."
+  },
+  {
+   "id": "p6",
+   "label": "Barsamya on a shepherd's duty",
+   "ref": "Martyrdom of Barsamya",
+   "lines": [
+    64477,
+    64516
+   ],
+   "anchor": {
+    "line": 64491,
+    "words": "made a shepherd of men"
+   },
+   "speaker": "Barsamya and the judge",
+   "questions": [
+    "C6.S1",
+    "C9.S2",
+    "C11.S6"
+   ],
+   "establishes": "Barsamya says a shepherd must seek the strayed, that he would have been guilty had he not spoken, and that Christians are ready to die.",
+   "limit": "The story's picture of a bishop, one voice in a narrative printed with later additions."
+  },
+  {
+   "id": "p7",
+   "label": "The emperors' order stops the persecution",
+   "ref": "Martyrdom of Barsamya, the decree",
+   "lines": [
+    64655,
+    64714
+   ],
+   "anchor": {
+    "line": 64675,
+    "words": "Since our Majesty commanded that there should be a persecution"
+   },
+   "speaker": "the narrator, quoting an imperial letter as the story gives it",
+   "questions": [],
+   "establishes": "A letter read in the story orders the persecution to stop because Christians avoid crimes, and Barsamya is released.",
+   "limit": "A note calls this probably the most authentic copy of Trajan's edict; the volume also warns the documents are not wholly genuine. Do not cite it as Trajan's."
+  },
+  {
+   "id": "p8",
+   "label": "A chain of ordinations from Simon Cephas to Barsamya",
+   "ref": "closing addition",
+   "lines": [
+    64725,
+    64751
+   ],
+   "anchor": {
+    "line": 64730,
+    "words": "ordination to the priesthood was received by Barsamya"
+   },
+   "speaker": "the writer of the closing addition",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Someone traced Barsamya's ordination back through Edessa, Antioch and the bishops of Rome to Simon Cephas and the Lord.",
+   "limit": "A note calls it a much later addition by an ignorant hand. It shows that a later writer valued such a chain."
+  }
+ ]
+}

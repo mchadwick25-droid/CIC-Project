@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "ter-minassiantz-armenische-kirche-in-ihren-beziehu/letters-of-the-armenian-church-with-the-syrians-sixth-centur",
+ "file": "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904.txt",
+ "title": "Sixth-century letters between the Armenian church and Syrian Christians (German, Ter-Minassiantz 1904)",
+ "row_ids": [
+  "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904--armenian-synodal-letters-german-ter-minassiantz-1904"
+ ],
+ "work_lines": [
+  36576,
+  37291
+ ],
+ "in_brief": "Four sixth-century church letters in German: Armenian leaders write to fellow believers in Persia, Syrians ask Armenia to ordain Abdisho, the Armenians agree, and Abdisho reports back. They are partisan letters, partly abridged by the translator.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Four church letters in German translation: from an Armenian assembly to Persia, from Syrians to Armenia, the Armenian reply, and Bishop Abdisho's letter. They mix confession of faith, condemnations and requests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36580,
+     "words": "Der  Brief  der  Armenier  nach  Persien  an  die  Orthodoxen"
+    },
+    {
+     "line": 36858,
+     "words": "Der  Brief  der  orthodoxen  Syrer  nach  Armenien."
+    },
+    {
+     "line": 37065,
+     "words": "Antwort  anf  das  Schreiben"
+    },
+    {
+     "line": 37196,
+     "words": "Gruß  nnd  Brief  an  Ter  Nerses,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first speaks for Babken, head of the Armenian bishops, with bishops and princes. The second comes from Syrian clergy and laity, the third from Catholicos Nerses and Bishop Mersapuh, the fourth from Abdisho.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36627,
+     "words": "Gruß  Ton  dem  Oberbaupte  der"
+    },
+    {
+     "line": 36877,
+     "words": "von  dem  Ghorbischof  Samuel"
+    },
+    {
+     "line": 37064,
+     "words": "DesNerses,  Katholikos'  der  Annenier,  nnd  des  Mersapnh."
+    },
+    {
+     "line": 37195,
+     "words": "Des  Abdiso,  Bischofs  der  Syrer,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The first goes to the 'orthodox' in the Persian realm, whom the editor glosses as Monophysites; the second to Nerses and other leaders; the third to those Syrians; the fourth to Nerses, clergy and princes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36603,
+     "words": "des  persischen  Reiches"
+    },
+    {
+     "line": 36582,
+     "words": "(d.  h.  Monophysiten)"
+    },
+    {
+     "line": 36867,
+     "words": "Katholikos  von  Großarmenien,  und  Mersapuh"
+    },
+    {
+     "line": 37103,
+     "words": "Schreiben  eurer  Brüderlichkeit  bekennen"
+    },
+    {
+     "line": 37210,
+     "words": "um  das  ganze  Land  geistlich  zu  erleuchten"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The first letter dates the meeting at Dvin to the eighteenth year of King Kavad. The editor reckons this as 505/506, against an older view placing Babken's synod in 491 at Vagharshapat.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36645,
+     "words": "Im  18.  Jahre  des  Königs  der  Könige  Kabadh"
+    },
+    {
+     "line": 30788,
+     "words": "erst  im  Jahre  505/506  stattgefunden"
+    },
+    {
+     "line": 30735,
+     "words": "habe  im  Jahre  49 1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor places the other three under Catholicos Nerses II, before the second synod of Dvin, which he dates 554. He has Nerses ruling from about 548 to 556, against an older chronology.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31201,
+     "words": "Katholikos  Nerses  IL  (um  die  Mitte  des   6.  Jahrhunderts)"
+    },
+    {
+     "line": 31275,
+     "words": "Die  bisher  übliche  Chronologie  für  Nerses  11."
+    },
+    {
+     "line": 31306,
+     "words": "Jahr  548 '41)  festsetzen."
+    },
+    {
+     "line": 31282,
+     "words": "Sein  24.  Jahr  wäre  554"
+    },
+    {
+     "line": 31289,
+     "words": "nach  seiner  Heimat  zurückgekehrt,  hat  noch  einige"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first letter answers envoys from Persian territory who complained of Nestorian synods and dangers, and reported a Nestorian claim that Armenians shared their faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36705,
+     "words": "erschien  der  Teig  der  Bosheit"
+    },
+    {
+     "line": 36832,
+     "words": "haben.  Und  sie  (die  Nestorianer)  sagen,  daß  die  Griechen  und"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Syrians say they suffer among heretics and ask the Armenians to ordain the priest Abdisho as their shepherd and to declare that the two share one faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36934,
+     "words": "der  Häretiker  sind"
+    },
+    {
+     "line": 37017,
+     "words": "Priester  Abdiso  aus  dem  Kloster  Sareba  vorstellen."
+    },
+    {
+     "line": 37024,
+     "words": "ausdrücklich  bekannt  gebt,  daß  unser  Glaube  mit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These are partisan letters. The Armenian reply to the Syrians condemns Nestorius, the Council of Chalcedon and Leo's Tome, and also Eutyches and Severus of Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37121,
+     "words": "Auch  wir  verdammen  allezeit  die  Leugner"
+    },
+    {
+     "line": 37126,
+     "words": "Severos,  den  Ibas  und  Akak"
+    },
+    {
+     "line": 37128,
+     "words": "Konzil  zu  Chaleedon"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor reads the petitioning Syrians as followers of Julian of Halicarnassus, from their denial of corruption in Christ's body and their condemnation of Severus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31365,
+     "words": "Diese  Äußerungen  machen  es  ganz"
+    },
+    {
+     "line": 36972,
+     "words": "irgendwelche  Verderblichkeit  fand  sich  in  ihm"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor took the letters from the Armenian Book of Letters, printed at Tiflis in 1901, and holds them genuine. That book, he says, also has a second letter and two fragments under Abdisho's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36584,
+     "words": "(Buch  der  Briefe,  S.  41—47)"
+    },
+    {
+     "line": 38767,
+     "words": "Tiflis  1901"
+    },
+    {
+     "line": 30793,
+     "words": "weil  sie  echt  sind"
+    },
+    {
+     "line": 31215,
+     "words": "dann  auch  zwei  Briefe  des  von  dem"
+    },
+    {
+     "line": 31218,
+     "words": "Die  Briefe  sind  echt  und"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Erwand Ter-Minassiantz's 1904 German translation, printed as an appendix to his study of Armenian and Syrian church relations. The letter-spaced emphasis in the second and third letters is his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28404,
+     "words": "Dr.  ERWAND  TER-MINASSIANTZ"
+    },
+    {
+     "line": 28411,
+     "words": "HINRICHS'scHE  BUCHHANDLUNG"
+    },
+    {
+     "line": 36871,
+     "words": "Die  Sperrungen  in  diesem  Briefe  und  im  folgenden  sind  von  mir."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text here is modern German, from an Armenian collection. The editor says the synod confirmed the first letter in Persian and Armenian under its seal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30722,
+     "words": "(Girk' Techtoz),  Tiflis  1001"
+    },
+    {
+     "line": 28566,
+     "words": "auszugsweise  ins  Deutsche  übertragen"
+    },
+    {
+     "line": 30900,
+     "words": "bestätigt  das  Schreiben  in  persischer  und  armenischer  Sprache"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor calls these translations excerpts. Bracketed notes stand in for many names, the Nicene creed, most of the reply's quotation from the Syrians' letter and a sentence he found unintelligible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28566,
+     "words": "auszugsweise  ins  Deutsche  übertragen"
+    },
+    {
+     "line": 36633,
+     "words": "(es  folgen  noch  12  Bischöfe"
+    },
+    {
+     "line": 36787,
+     "words": "(folgt    das    nieänische    Glaubensbekenntnis"
+    },
+    {
+     "line": 37089,
+     "words": "(folgt  ein  Auszug  aus  dem"
+    },
+    {
+     "line": 37101,
+     "words": "ein  unverständlicher  Satz)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor rejects the older view that Babken's synod chiefly and officially condemned Chalcedon; it did so only silently, he holds. He reports that a second letter by Babken, outside these four, condemns it openly.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30713,
+     "words": "das  Dogma  von  Chalcedon  zwar  nicht  ausdrücklich"
+    },
+    {
+     "line": 30743,
+     "words": "Aus  diesen  Stellen  hatte  man  den  Schluß  gezogen"
+    },
+    {
+     "line": 31097,
+     "words": "kommt  auch  eine  Verurteilung  Chalcedons  vor"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor identifies Smaon, a presbyter among the envoys in the first letter, with Simeon of Beth-Arsham, an opponent of Nestorianism known from Syriac sources.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30940,
+     "words": "berüchtigten  monophysitischen  Streittheologen  Simeon  von"
+    },
+    {
+     "line": 36654,
+     "words": "Garmekan,    Smaön"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editor cannot securely place the Syrian petitioners' monasteries. He reports a suggestion of northern Syria and evidence pointing toward Sasun, and calls his identifications provisional.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36892,
+     "words": "Ich  muli  offen  bekennen"
+    },
+    {
+     "line": 36909,
+     "words": "diese  Leute  wären  aus  Sasun"
+    },
+    {
+     "line": 36965,
+     "words": "daß  sie  nur  vorläufige  sind"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the language in which the Syrians' two letters were first written: the editor's discussion of the letters, lines 30780-31480, and the appendix, lines 36576-37291"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date stated inside letters II to IV themselves: appendix, lines 36856-37291"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Envoys from Persia bring their complaint to Dvin",
+   "ref": "Appendix I, first part",
+   "lines": [
+    36578,
+    36753
+   ],
+   "anchor": {
+    "line": 36704,
+    "words": "das  27.  Jahr  der  Herrschaft  des  Peroz"
+   },
+   "speaker": "The Armenian assembly under Babken, retelling the envoys' own account",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Envoys with a written confession and a royal document come to the assembled Armenian bishops, monks and princes, complain of Nestorian synods and pressure, and ask for help.",
+   "limit": "One side's account of a church quarrel, inside an Armenian letter. Names and places are partly corrupt, as the editor notes.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "The Armenians state their faith and reject 'two sons'",
+   "ref": "Appendix I, second part",
+   "lines": [
+    36753,
+    36854
+   ],
+   "anchor": {
+    "line": 36837,
+    "words": "Da  ihr  aber  über  diese  Dinge  von  uns  Bescheid  haben"
+   },
+   "speaker": "Babken and the Armenian assembly",
+   "questions": [
+    "C1.S2",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "They trace their faith to Nicaea through Aristakes, and their high priesthood to him. They report the teaching attributed to Nestorians and anathematise its teachers, saying Greeks, Iberians and Albanians reject it too.",
+   "limit": "The Armenians' statement about themselves and others. The Nestorian teaching is given as their opponents reported it, not in Nestorians' own words.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Syrians under pressure ask for a bishop",
+   "ref": "Appendix II",
+   "lines": [
+    36856,
+    37036
+   ],
+   "anchor": {
+    "line": 36940,
+    "words": "die  (hilfreiche)  Hand  der  Kirche  Christi"
+   },
+   "speaker": "Syrian clergy, monks and laity",
+   "questions": [
+    "C6.S1",
+    "C1.S2"
+   ],
+   "establishes": "They describe bonds, blows and persecution from those they call heretics, confess their faith, name their envoys, and ask that Abdisho, already chosen, be ordained and sent back.",
+   "limit": "A petition that presents its authors' own case. 'Heretics' is their word for opponents; the letter's account of suffering is theirs."
+  },
+  {
+   "id": "p4",
+   "label": "The Armenians answer and ordain Abdisho",
+   "ref": "Appendix III",
+   "lines": [
+    37061,
+    37190
+   ],
+   "anchor": {
+    "line": 37173,
+    "words": "haben  wir  auf  Grund  eures  Zeugnisses  den  von  euch  gewählten"
+   },
+   "speaker": "Catholicos Nerses and Bishop Mersapuh",
+   "questions": [
+    "C6.S1",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "They affirm the Syrians' faith, condemn teachers and Chalcedon, forbid housing or greeting such people, and urge patience. They report ordaining Abdisho with bishops, priests and monks, at the will of nobles, laity and people.",
+   "limit": "One ordination, requested from outside and described by those who performed it. The quotation from the Syrians' letter is cut short in this translation.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Abdisho reports how the Armenian letters were received",
+   "ref": "Appendix IV",
+   "lines": [
+    37193,
+    37288
+   ],
+   "anchor": {
+    "line": 37251,
+    "words": "nun  ist  aber  Befehl  des  Königs  der  Könige,  daß  jeder  seinen"
+   },
+   "speaker": "Abdisho, bishop of the Syrians",
+   "questions": [],
+   "establishes": "He says the letters gladdened his side. Opponents kept quiet, fearing a report to the king, who had ordered that each keep his own faith. Followers of Severus, he warns, mean to seek Armenian approval.",
+   "limit": "A newly ordained bishop reporting to his ordainers. The opponents' reasoning and plans are as he tells them. The editor says the king's order is also known from elsewhere.",
+   "read_with": "p4"
+  }
+ ]
+}

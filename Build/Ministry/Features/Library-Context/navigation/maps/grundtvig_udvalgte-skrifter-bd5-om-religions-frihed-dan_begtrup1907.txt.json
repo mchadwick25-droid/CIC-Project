@@ -1,0 +1,11 @@
+{"file":"grundtvig_udvalgte-skrifter-bd5-om-religions-frihed-dan_begtrup1907.txt","sha256":"18de73d014af9a423aa9a8a59ac4d3f8dc1f3cf061605897a98f4febdc51d740","extractor":"1.0","language":["dan"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":281397,"covered":1.0,"families":{"heading":{"n":9,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":10291,"ok":true}},"contents_lines":[[32050,32059]]},"sections":[
+["kong-harald-og-ansgar",1,"KONG HARALD OG ANSGAR.",31,6260,53414,0,"31d12a67270f"],
+["skribenten-nik-fred-seu-grundtuigs",1,"SKRIBENTEN / NIK. FRED. SEV. GRUNDTVIGS / LITERAIRE TESTAMENTE.",6261,7330,10245,0,"2fe0866f85f3"],
+["af-sondags-bogen",1,"AF SØNDAGS-BOGEN.",7331,9184,18254,0,"3fd556e62ba1"],
+["af-kronike-riim",1,"AF KRØNIKE-RIIM",9185,10784,10291,0,"3d1488b02e30"],
+["christoffer-columbus",1,"CHRISTOFFER COLUMBUS",10785,11113,1572,0,"635deda6558e"],
+["skal-den-lutherske-reformation-uirkelig",1,"SKAL DEN LUTHERSKE / REFORMATION VIRKELIG / FORTSÆTTES.",11114,14436,30409,0,"0cc8cb440ff4"],
+["om-den-clausenske-iniurie-sag",1,"OM DEN CLAUSENSKE / INJURIE-SAG.",14437,14791,3436,0,"981701c71a00"],
+["om-daabs-pagten",1,"OM DAABS-PAGTEN.",14792,15244,4402,0,"015c4ac716ce"],
+["nordens-mythologi",1,"NORDENS MYTHOLOGI",15245,32075,149338,4,"f5a03b3d6631"]
+]}

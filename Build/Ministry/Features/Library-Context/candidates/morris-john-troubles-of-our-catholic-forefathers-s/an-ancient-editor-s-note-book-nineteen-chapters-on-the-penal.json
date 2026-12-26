@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "morris-john-troubles-of-our-catholic-forefathers-s/an-ancient-editor-s-note-book-nineteen-chapters-on-the-penal",
+ "file": "morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt",
+ "title": "An Ancient Editor's Note Book (a Catholic compiler's notes on persecution under Elizabeth I)",
+ "row_ids": [
+  "morris-john_troubles-of-our-catholic-forefathers-ser3_1877--ancient-editors-note-book"
+ ],
+ "work_lines": [
+  523,
+  3220
+ ],
+ "in_brief": "Nineteen chapters of notes on how laws against Catholics worked in Elizabeth's England: searches, fines, prisons, trials, executions, wonders and judgements on persecutors. John Morris printed it in 1877 from a manuscript at Oscott. He calls the compilation rough and gave it its title.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The paper gathers short reports under nineteen chapter headings, from unjust use of the laws through prisons, trials and martyrdoms to relics, devotion and God's judgements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 761,
+     "words": "UNJUST  USE  OF  THE  LAWS."
+    },
+    {
+     "line": 2167,
+     "words": "Anno  Domini  1588,  the  26th  of  August"
+    },
+    {
+     "line": 3112,
+     "words": "god’s  judgments."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title is Morris's own. To him the paper seems a compilation made in preparation for a book like Bridgwater's Concertatio; he calls it an ancient editor's note book.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "“An  Ancient  Editor’s  Note  Book”  is  a"
+    },
+    {
+     "line": 743,
+     "words": "seems  to  be  a compilation  made  in  preparation  for  a book"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Morris dates the last additions early in 1592, because William Patenson, executed on 22 January that year, is called a late execution.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 738,
+     "words": "The  date  of  the  last  additions  to  the"
+    },
+    {
+     "line": 741,
+     "words": "“late  execution.”"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Morris judges the book was evidently meant for publication in Latin, and says he has translated the chapter titles from that language.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 749,
+     "words": "book  was  evidently  intended  for  publication  in  Latin"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The body is printed in English. Morris says the chapter titles were translated from Latin, and Latin phrases occur, including a form of indictment against priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 750,
+     "words": "which  language  the  titles  of  the  chapters  have  been  translated."
+    },
+    {
+     "line": 1972,
+     "words": "The  form  of  the  indictment  against  priests  is  thus."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The compiler writes as a Catholic. The text calls Protestants heretics, calls those who hunt Catholics persecutors, and records executed priests and their helpers as martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2777,
+     "words": "as  the  malice  of  heresy  would"
+    },
+    {
+     "line": 2167,
+     "words": "Anno  Domini  1588,  the  26th  of  August"
+    },
+    {
+     "line": 3135,
+     "words": "One  Sir  Walter  Aston,  of  Staffordshire,  a great"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The compiler records a persecution he calls more extreme than any before: full prisons, pressure to renounce the Pope and confer with ministers, and monthly fines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2785,
+     "words": "Of  our  late  persecution  in  general  it  is  so  extreme"
+    },
+    {
+     "line": 2789,
+     "words": "unless  they  can  get  one  to  renounce  the  Pope"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Morris prints it from a manuscript at St Mary's College, Oscott, volume E of Christopher Grene's collections, which had suffered from fire and more from water.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 756,
+     "words": "From  the  original  manuscript  at  St.  Mary’s  College,  Oscott."
+    },
+    {
+     "line": 661,
+     "words": "The  volume  “ E ” is  the  property  of  St.  Mary’s  College"
+    },
+    {
+     "line": 674,
+     "words": "It  has  narrowly  escaped"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Morris's 1877 printing in the Third Series of The Troubles of Our Catholic Forefathers. He says he kept the paragraph order and chapter headings, without polishing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 745,
+     "words": "been  thought  better  to  give  it  in  its  original  roughness"
+    },
+    {
+     "line": 746,
+     "words": "The  ancient  order  of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Morris omits two paragraphs from the first chapter, saying both are given in the Yorkshire Recusant's Relation. He also marks passages erased or added between lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 840,
+     "words": "Two  paragraphs  are  here  omitted"
+    },
+    {
+     "line": 781,
+     "words": "that  behalf.  Erased"
+    },
+    {
+     "line": 1595,
+     "words": "Old  Sir  Thomas  now^  dead  in  the  Tower."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Dates need checking. Morris calls the 1589 date for the young man executed at Winchester a mistake for 1591, and notes that Challoner gives other days for several York martyrs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2520,
+     "words": "This  date,  which  is  interlined,  is  a mistake."
+    },
+    {
+     "line": 2488,
+     "words": "1589.^  In  Hampshire,  a young  man  of  eighteen  years"
+    },
+    {
+     "line": 2340,
+     "words": "Bishop  Challoner  gives  August  22  as"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Morris states that the statements in his volume rest only on the individual testimonies of the writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "and  that  the  statements  here  made  rest  only  on"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Yorkshire Recusant's Relation, printed next, comes from the same Oscott manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3269,
+     "words": "The  following  narrative  is  taken  from  the  same  manuscript  as"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Morris says the reports are not confined to Yorkshire, though perhaps the larger portion belongs to the North of England.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 736,
+     "words": "The  first,  however,  by  no  means  exclusively  relates"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The compiler gives some stories at second hand, marked 'by report', 'as it is said' or 'It was said'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3114,
+     "words": "One  Browne,  by  report  a married  bishop  of  Ireland"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the compilation was put together: Morris's preface and introduction, lines 82-290 and 526-757, and the opening and closing chapters"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Searches of Catholic houses",
+   "ref": "Chapter V",
+   "lines": [
+    1138,
+    1249
+   ],
+   "anchor": {
+    "line": 1142,
+    "words": "All  houses  are  subject  to  searches  and  Catholics  to"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "House searches, arrested households, a woman's death after rough handling and an old man's after hiding, seized goods, night and feast-day raids, and a farmer's hidden hut for priests.",
+   "limit": "One Catholic compiler's collection of cases, as he gives them; it does not show how often each happened."
+  },
+  {
+   "id": "p2",
+   "label": "Fines, seized goods and divided families",
+   "ref": "Chapters VIII-IX",
+   "lines": [
+    1410,
+    1606
+   ],
+   "anchor": {
+    "line": 1560,
+    "words": "Catholics’  children,  besides  difficulty  of  christening"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C12.S6",
+    "C8.S7"
+   ],
+   "establishes": "Fines for staying away from church and seizure of land and cattle; children taken from parents and barred from Catholic schooling; family members accusing one another.",
+   "limit": "A Catholic account of losses, with named cases. It gives the compiler's view of officials' motives, not theirs."
+  },
+  {
+   "id": "p3",
+   "label": "Prison and flight",
+   "ref": "Chapter XI",
+   "lines": [
+    1821,
+    1966
+   ],
+   "anchor": {
+    "line": 1873,
+    "words": "1588.  William  Brestock,  having  his  house  violently"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "Refusal to attend church answered with irons; William Brestock's arrest and death; some Catholics fled the realm, others hid under false names; many poor prisoners in Hampshire, who pray to be worthy to die.",
+   "limit": "Selected cases and numbers as one side reported them; the prisoners' prayers are the compiler's report."
+  },
+  {
+   "id": "p4",
+   "label": "How the treason and felony laws were applied",
+   "ref": "Chapter XII",
+   "lines": [
+    1968,
+    2078
+   ],
+   "anchor": {
+    "line": 2020,
+    "words": "And  whereas  reconciliation  by  express  word  of  the"
+   },
+   "speaker": "The compiler, quoting an indictment form",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The form of indictment for priests; executions for giving a priest wine or supper; confession to a priest treated as treason; Robert Sutton's case.",
+   "limit": "A hostile reading of how judges applied statutes, not a court record. The indictment form is given in Latin."
+  },
+  {
+   "id": "p5",
+   "label": "Four priests die at Durham, and onlookers react",
+   "ref": "Chapter XIV",
+   "lines": [
+    2329,
+    2356
+   ],
+   "anchor": {
+    "line": 2329,
+    "words": "Anno  Domini  1590,  the  27th  of  May,  Edmund  Duke"
+   },
+   "speaker": "The compiler, reporting words of felons and onlookers",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Four priests are executed; four felons say they will die in the same faith; onlookers praise the priests' constancy and few cry God save the Queen.",
+   "limit": "A Catholic report of what bystanders said, meant to honour the dead; it cannot measure public feeling."
+  },
+  {
+   "id": "p6",
+   "label": "A young man's trial and death at Winchester",
+   "ref": "Chapter XIV",
+   "lines": [
+    2488,
+    2558
+   ],
+   "anchor": {
+    "line": 2488,
+    "words": "1589.^  In  Hampshire,  a young  man  of  eighteen  years"
+   },
+   "speaker": "The compiler, giving words of the youth, judge, ministers and hangman",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "A convert is indicted for treason for calling the Queen a heretic while sick. He says he never spoke the words, to his knowledge or memory, but does not contest the witnesses. He dies steadfast.",
+   "limit": "A martyr account with reported dialogue. Morris corrects the year and age, and says the narrative otherwise agrees with that of Thomas Stanney, who converted him."
+  },
+  {
+   "id": "p7",
+   "label": "Robert Hardesty's temptation and trial",
+   "ref": "Chapter XIV",
+   "lines": [
+    2606,
+    2700
+   ],
+   "anchor": {
+    "line": 2606,
+    "words": "Robert  Hardesty,  a young  man,  apprehended  upon"
+   },
+   "speaker": "The compiler, giving words of Hardesty, the priest Spenser and the jury foreman",
+   "questions": [
+    "C9.S1",
+    "C13.S1"
+   ],
+   "establishes": "A prisoner's violent distress during confession, which he later lays to the enemy's power; his conviction for relieving priests; Spenser's rebuke of the jury.",
+   "limit": "One account of one prisoner, with speeches as the writer gives them. It reads the distress as the devil's work."
+  },
+  {
+   "id": "p8",
+   "label": "Healings and deathbed signs",
+   "ref": "Chapter XVIII",
+   "lines": [
+    2980,
+    3110
+   ],
+   "anchor": {
+    "line": 2984,
+    "words": "A GENTLEWOMAN  very  sick,  so  that  physicians  and  friends"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C13.S3",
+    "C7.S7"
+   ],
+   "establishes": "Stories of recovery after anointing or communion, a house spared by fire after fasting, and a Hampshire gentlewoman's confession, communion and sight restored at Mass.",
+   "limit": "Wonder stories told to show devotion rewarded; they show what the compiler believed and recorded, not verified events."
+  }
+ ]
+}

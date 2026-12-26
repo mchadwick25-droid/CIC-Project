@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "admonition-to-parliament-puritan-manifestoes-frere/a-second-admonition-to-the-parliament-1572",
+ "file": "admonition-to-parliament_puritan-manifestoes_frere-douglas1907.txt",
+ "title": "A Second Admonition to the Parliament (1572)",
+ "row_ids": [
+  "admonition-to-parliament_puritan-manifestoes_frere-douglas1907--a-second-admonition-to-the-parliament-1572"
+ ],
+ "work_lines": [
+  5135,
+  8251
+ ],
+ "in_brief": "A 1572 English appeal to Parliament that sets out how to reform the church: parish pastors, elders, deacons and meetings of ministers. It attacks bishops' rule and the Prayer Book. It calls its writer unknown; its 1907 editors name Thomas Cartwright.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer calls himself a man unknown to speak, and says others, as yet unknown, will be stirred up after him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8039,
+     "words": "even the same God that hath stirred me, a man"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1907 editors name Thomas Cartwright as the author and say he wrote it in October 1572.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "the Second Admonition which was written by"
+    },
+    {
+     "line": 1135,
+     "words": "its author, was learned, pious and"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1907 editors say it was published towards the close of 1572.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 629,
+     "words": "and published towards the close of the year."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer offers it as a second admonition: the earlier treatises said chiefly what to reform, and he means to supply how.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5745,
+     "words": "The other bokes are shorte"
+    },
+    {
+     "line": 5751,
+     "words": "I meane therfore to supplie"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It speaks to Parliament, then prorogued and not dissolved; a preface also addresses the Christian reader, expecting others to read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5165,
+     "words": "as yet not being not dissolved"
+    },
+    {
+     "line": 5582,
+     "words": "continueth proroged, that they may be"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a printed appeal and programme: it appeals to Parliament from all other courts and asks the Queen for a hearing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5738,
+     "words": "doe againe appeale to this highe Courte"
+    },
+    {
+     "line": 8016,
+     "words": "And I humbly beseeche her"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It takes the side of those imprisoned over the first Admonition and attacks the rule of bishops; it is one party's case in a quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5236,
+     "words": "for the authors of the former have bene"
+    },
+    {
+     "line": 8040,
+     "words": "thoughe those poore men which are locked up"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "It defends the earlier Admonition, cites Beza in its support, and says an answer to that book is expected but not yet seen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5279,
+     "words": "maister Beza dare say"
+    },
+    {
+     "line": 5335,
+     "words": "saye there is an answere towards"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editors say Whitgift's official reply to the first Admonition was well advanced by then, and that some pages at its end turned to this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 630,
+     "words": "By this time the official reply"
+    },
+    {
+     "line": 653,
+     "words": "some pages at the close were devoted"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is written in English, here kept in the old spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5600,
+     "words": "It is no new matter to see the faithfull and profitable admonitions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1907 reprint follows a British Museum copy, G. 19929; its editors arranged paragraphs for convenience and made no final comparison with other copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1615,
+     "words": "The Second Admonition"
+    },
+    {
+     "line": 1618,
+     "words": "Other copies seem to belong to the same edition, but no minute"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The 1907 editors judge the work wearisome and unconvincing, lacking method. That is their verdict, and they also speak dismissively of its scriptural argument.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1136,
+     "words": "but he was wearisome and unconvincing."
+    },
+    {
+     "line": 1265,
+     "words": "the argument remains as ingenious and eclectic"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "The 1907 editors say its printers are not fully identified. Printing at a secret press of Cartwright's at Wandsworth is, they say, very likely a true conjecture, without positive evidence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1491,
+     "words": "The printers employed have not been fully identified"
+    },
+    {
+     "line": 1493,
+     "words": "secret press at Wandsworth"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a second admonition: how to reform",
+   "ref": "Main treatise, opening argument",
+   "lines": [
+    5727,
+    5767
+   ],
+   "anchor": {
+    "line": 5745,
+    "words": "The other bokes are shorte"
+   },
+   "speaker": "The writer, to Parliament",
+   "questions": [],
+   "establishes": "The writer's stated aim: the first books said what to reform; this one tries to say how, and calls their substance grounded on God's book.",
+   "limit": "His own account of his purpose and of the earlier books' worth; it is advocacy, not a neutral report."
+  },
+  {
+   "id": "p2",
+   "label": "Paying ministers and recovering church livings",
+   "ref": "Main treatise, the ministry",
+   "lines": [
+    6008,
+    6092
+   ],
+   "anchor": {
+    "line": 6046,
+    "words": "But in the meane while"
+   },
+   "speaker": "The writer, to Parliament",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "His proposal that every parish have a preaching pastor with sufficient maintenance, by restoring old church provision or, if no other way is found, using bishops' and cathedrals' property.",
+   "limit": "A programme he asks Parliament to enact, not a description of how ministers were then paid."
+  },
+  {
+   "id": "p3",
+   "label": "How a parish gets its pastor",
+   "ref": "Main treatise, calling of ministers",
+   "lines": [
+    6092,
+    6168
+   ],
+   "anchor": {
+    "line": 6106,
+    "words": "destitute of a pastor, or of a teacher"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A proposed order: the conference tries a candidate, the parish gets to know him and consents, and the minister sent by the conference and the elders lay on hands.",
+   "limit": "A proposal he says is drawn from scripture; it does not show that any parish followed it."
+  },
+  {
+   "id": "p4",
+   "label": "Conferences, synods and no minister over another",
+   "ref": "Main treatise, councils",
+   "lines": [
+    6772,
+    6860
+   ],
+   "anchor": {
+    "line": 6776,
+    "words": "Thus I say. First, let no one minister meddle"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "His proposed ladder of local conference, provincial and national synod, and wider council, with no minister acting outside his own charge unless a conference or council appoints him.",
+   "limit": "One reformer's scheme, argued from his reading of Acts and the letters; not an account of the Church of England then."
+  },
+  {
+   "id": "p5",
+   "label": "The parish consistory and excommunication",
+   "ref": "Main treatise, government of the church",
+   "lines": [
+    7428,
+    7555
+   ],
+   "anchor": {
+    "line": 7430,
+    "words": "a Consistorie, which were to be had in every congregation"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Ministers and chosen assistants govern each congregation; excommunication needs the whole congregation's assent, and the consistory does not take the magistrate's office.",
+   "limit": "A proposed order, not a practice reported; its limits on the elders are what the writer intends."
+  },
+  {
+   "id": "p6",
+   "label": "Deacons, widows and care of the poor",
+   "ref": "Main treatise, deacons",
+   "lines": [
+    7656,
+    7775
+   ],
+   "anchor": {
+    "line": 7656,
+    "words": "Deacon is an officer of the church for the behoofe"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "His case for deacons chosen to visit and relieve the poor, for widows' service, and for welcoming refugees of the foreign churches driven out by persecution.",
+   "limit": "A plea and a plan, not a record of relief given. His welcome is for strangers who belong to the churches; he prays that others find little favour unless they repent."
+  },
+  {
+   "id": "p7",
+   "label": "Against the Book of Common Prayer",
+   "ref": "Main treatise, the prayer book",
+   "lines": [
+    7134,
+    7215
+   ],
+   "anchor": {
+    "line": 7153,
+    "words": "multiplie up many prayers of one effect"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "His objections that set service and repeated prayers follow popish use and become reading or saying rather than praying.",
+   "limit": "A hostile critic's picture of parish worship in 1572; defenders of the book are not heard here."
+  },
+  {
+   "id": "p8",
+   "label": "God's word above church, law and prince",
+   "ref": "Main treatise, authority",
+   "lines": [
+    5815,
+    5885
+   ],
+   "anchor": {
+    "line": 5868,
+    "words": "geve that which is Cesars"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C5.S1d",
+    "C9.S4"
+   ],
+   "establishes": "He grants the Queen the highest civil place and the sword, but holds that church matters are ruled by God's word, even against law.",
+   "limit": "His own argument under threat of punishment; it is not the Queen's or the bishops' view of her supremacy."
+  }
+ ]
+}

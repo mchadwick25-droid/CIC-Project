@@ -1,0 +1,13 @@
+{"file":"challoner_grounds-of-the-catholick-doctrine_preston1775.txt","sha256":"81371af9f4234ec1545707e548e440504db44b5ce45a48bdc6b8681d374430c8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":19613,"covered":0.949,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":1135,"ok":true}},"contents_lines":[[2579,2612],[2620,2635]]},"sections":[
+["chapter1",1,"CHAP. I. / Of the Church.",201,632,3272,0,"20397f5c6bd7"],
+["chapter2",1,"CHAP. II. / Of Scripture and Tradition.",633,837,1356,0,"4f87f7e6ee0f"],
+["chapter3",1,"CHAP. III. / Of the Sacraments.",840,1128,1942,0,"35d00df4c3df"],
+["chapter4",1,"CHAP. IV. / Of the Real Prefence and Tranfubftantiation. '",1131,1273,1015,0,"768cccee126c"],
+["chapter5",1,"CHAP V. / Of Communion in one Kind,",1275,1434,1075,0,"0c38769c1bf6"],
+["chapter6",1,"CHAP VI. / Of the Mafs.",1436,1559,825,0,"512ff657681e"],
+["chapter7",1,"CHAP. VII. / Of Purgatory.,",1561,1735,1196,0,"e71aae78adeb"],
+["chapter8",1,"CHAP. VIII. / Of the Veneration and Invocation of Saints.",1738,2170,3128,0,"67c6908515c7"],
+["chapter9",1,"CHAP IX. / Of Images,",2173,2315,969,0,"ca3df91a5248"],
+["chapter10",1,"CHAP X.",2318,2382,368,0,"afa5acf1e5dd"],
+["chapter11",1,"CHAP. XI. / Of the Supremacy of St Peter and his Succeffors,",2385,2890,3473,0,"c3b78543c338"]
+]}

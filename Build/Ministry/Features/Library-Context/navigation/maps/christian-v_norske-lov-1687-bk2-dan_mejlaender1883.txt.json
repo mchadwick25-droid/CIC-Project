@@ -1,0 +1,23 @@
+{"file":"christian-v_norske-lov-1687-bk2-dan_mejlaender1883.txt","sha256":"0e3b1dfaee64ede668d937ca7d4bcfdf323761363a142cddda744d8e96282962","extractor":"1.0","language":["dan"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,333]],"evidence":{"words":22277,"covered":0.894,"families":{"chapter":{"n":21,"missing":1,"resets":0,"quality":0.95,"clean":1.0,"median_words":799,"ok":true}},"contents_lines":[[684,715],[829,874],[976,1020],[1039,1075],[1222,1279],[1484,1530],[1580,1619],[1991,2061],[2488,2562],[3063,3101],[3380,3412],[3450,3492],[3520,3544],[3631,3675],[3773,3818],[3834,3915],[3953,3983],[4151,4208],[4244,4269],[4428,4435]]},"sections":[
+["chapter2",1,"2 Capitel.",333,440,397,0,"fa58b24a41d7"],
+["chapter3",1,"3 Capitel. / Hvorledis Præster skal",442,664,841,0,"51c0e43b8f80"],
+["chapter4",1,"4 Capitel. / Om Præsternis Embede",666,956,993,0,"aa09711c9271"],
+["chapter5",1,"5 Capitel. / Om Præsternis Embede",958,1360,1381,0,"d0ae40cfdb4a"],
+["chapter6",1,"6 Capitel. / Om Præsternis Embede",1362,1418,207,0,"8e38c8546c7a"],
+["chapter7",1,"7 Capitel. / Om Præsters Embede med",1420,1538,387,0,"50e710328579"],
+["chapter8",1,"8 Capitel. / Om Præsternis Embede",1540,1675,451,0,"d8c0914ae44e"],
+["chapter9",1,"9 Capitel. / Om Præsternis og deris",1677,2381,2707,0,"43d66fb53675"],
+["chapter10",1,"10 Capitel. / Om Præsters Embede",2383,2463,301,0,"946d0a1d42d5"],
+["chapter11",1,"11 Capitel. / Om Præsters Liv og Levnet,",2465,2749,992,0,"ea08587e1675"],
+["chapter12",1,"12 Capitel. / Om Præsters Boliger",2751,2968,787,0,"d946f1670ac1"],
+["chapter13",1,"13 Capitel. / Om Præste-Enkers og Arvingers",2970,3219,931,0,"a4aa9e50f2b0"],
+["chapter14",1,"14 Capitel. / Om Capellaner, eller Præsternis",3221,3425,684,0,"a291355f4b07"],
+["chapter15",1,"15 Capitel. / Om Dægne og Substituter.",3427,3549,368,0,"16a496f37546"],
+["chapter16",1,"16 Capitel. / Om Provster.",3551,3711,548,0,"4a337a26b77d"],
+["chapter17",1,"17 Capitel. / Om Superintendenterne,",3713,4123,1452,0,"5a7794e5b742"],
+["chapter18",1,"18 Capitel. / Om Skolerne og Gymnasiis.",4125,4395,912,0,"c08c82554912"],
+["chapter19",1,"19 Capitel. / Om Hospitaler og Fattige.",4397,4628,811,0,"bbf48b1d224a"],
+["chapter20",1,"20 Capitel. / Om Bøger og Almanaker.",4630,4760,475,0,"4f00796eaeec"],
+["chapter21",1,"21 Capitel.",4762,5840,3676,0,"0d8cd84f4bfc"],
+["chapter22",1,"22 Capitel. / Om Tiende.",5842,6020,618,0,"bdec785c9db5"]
+]}

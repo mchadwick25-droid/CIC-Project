@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/other-fragments-from-the-lost-writings-of-justin",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Other fragments from Justin's lost writings",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--other-fragments-from-the-lost-writings-of-justin"
+ ],
+ "work_lines": [
+  28864,
+  29199
+ ],
+ "in_brief": "Short pieces gathered under Justin's name from later writers and from manuscripts. Irenaeus quotes two of them. They touch on God, the devil, the fall, the incarnation and moral life. Editors doubt some of them, so each piece must be weighed separately.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a collection of numbered extracts, from single sentences to longer paragraphs, each gathered from a later writer, collection or manuscript.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 28880,
+     "words": "The most admirable Justin rightly"
+    },
+    {
+     "line": 28884,
+     "words": "Tatian’s Address to the Greeks"
+    },
+    {
+     "line": 29135,
+     "words": "From the writings of Anastasius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The sources named include Tatian, Irenaeus, John of Antioch, Methodius as reported by Photius, John of Damascus, Leontius, Anastasius, Antonius Melissa and manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28884,
+     "words": "Tatian’s Address to the Greeks"
+    },
+    {
+     "line": 28939,
+     "words": "From the writings of John of Antioch"
+    },
+    {
+     "line": 28951,
+     "words": "Methodius On the Resurrection, in Photius"
+    },
+    {
+     "line": 29065,
+     "words": "Leontius against Eutychians"
+    },
+    {
+     "line": 29176,
+     "words": "Antonius Melissa"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translators' introduction in this volume places these other fragments among writings that some critics accept as Justin's and others reject.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13900,
+     "words": "The second class consists of those works which are regarded by some critics as Justin’s"
+    },
+    {
+     "line": 13904,
+     "words": "And other Fragments"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Editors doubt single pieces. A footnote here calls it doubtful whether the last fragment's words are Justin's. Otto (1879) doubts the piece from Leontius: its way of arguing does not sound enough like Justin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29185,
+     "words": "It is doubtful if these words are really Justin’s"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 24180,
+     "words": "tum mihi quidem dubium videtur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Irenaeus quotes Justin's book against Marcion, and that saying stands here as the second fragment. Otto takes the quotation as running to the end of the paragraph, not only its first sentence.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 44907,
+     "words": "In his book against Marcion"
+    },
+    {
+     "line": 28894,
+     "words": "against Marcion, that he would not have believed"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 23666,
+     "words": "Non longius autem videtur Iustini locus protendi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Tatian and Irenaeus already cite Justin for some pieces. For pieces known only from other collections or manuscripts, the early citation is missing, so their date rests on weaker evidence.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28884,
+     "words": "Tatian’s Address to the Greeks"
+    },
+    {
+     "line": 28900,
+     "words": "God bestowing both upon us"
+    },
+    {
+     "line": 53355,
+     "words": "Truly has Justin remarked"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The collection gives no single voice: some pieces are later writers' reports of what Justin said, not quotation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28947,
+     "words": "And Justin of Neapolis, a man who was not far separated"
+    },
+    {
+     "line": 29121,
+     "words": "Justin the martyr and philosopher, who, commenting"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "At least some pieces go back to Greek: a note on Irenaeus says the Greek of the saying about Satan is preserved by Eusebius.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53355,
+     "words": "The Greek text is here preserved by Eusebius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is A. Roberts's English translation in the Ante-Nicene Fathers, with the source named after most of the extracts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28871,
+     "words": "Translated by the Rev. A. Roberts, D.D."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The translators' introduction counts these fragments among disputed works that it calls early, the latest of them probably written no later than the third century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13904,
+     "words": "And other Fragments"
+    },
+    {
+     "line": 13906,
+     "words": "but one opinion as to their earliness. The latest of them, in all probability, was not written later"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "The subjects are mixed: God and Marcion, the devil, sacrifices in Leviticus read as signs of Christ, the fall and incarnation, the days of creation, and mastery of the passions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28894,
+     "words": "against Marcion, that he would not have believed"
+    },
+    {
+     "line": 28910,
+     "words": "Satan never ventured to blaspheme God"
+    },
+    {
+     "line": 29009,
+     "words": "By the two birds"
+    },
+    {
+     "line": 29053,
+     "words": "Corruption then becoming inherent in nature"
+    },
+    {
+     "line": 29121,
+     "words": "Justin the martyr and philosopher, who, commenting"
+    },
+    {
+     "line": 29162,
+     "words": "To yield and give way to our passions is the lowest"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Otto says writers such as John of Antioch, who report the saying about the devil, give its sense rather than Justin's exact words.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 23795,
+     "words": "magis sententiam quam ipsa Iustini verba"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 23797,
+     "words": "Ioannes, patriarcha Antiochenus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the fragments and their notes, lines 28864-29199"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the fragments and their notes, lines 28864-29199"
+  },
+  {
+   "field": "place",
+   "looked_in": "the fragments, lines 28864-29199, and the 1885 introductory note, lines 13750-13933"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Against Marcion: no God but the Maker",
+   "ref": "frag. II",
+   "lines": [
+    28891,
+    28901
+   ],
+   "anchor": {
+    "line": 28894,
+    "words": "would not have believed the Lord Himself"
+   },
+   "speaker": "Justin, as quoted by Irenaeus",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Justin is quoted as saying he would not have believed even the Lord, had he announced a God other than the Maker; the lines then confess the Son who came from that God.",
+   "limit": "A quotation inside Irenaeus's book. Eusebius repeats only the first sentence; the Irenaeus translation in this volume, and Otto, give Justin the whole.",
+   "read_with": "Irenaeus, Against Heresies 4.6, in this volume."
+  },
+  {
+   "id": "p2",
+   "label": "The devil before and after Christ's coming",
+   "ref": "frags. III-IV",
+   "lines": [
+    28907,
+    28939
+   ],
+   "anchor": {
+    "line": 28910,
+    "words": "Satan never ventured to blaspheme God"
+   },
+   "speaker": "Justin, as reported by Irenaeus and John of Antioch",
+   "questions": [
+    "C13.S1",
+    "C3.S3"
+   ],
+   "establishes": "Two versions of one idea: the devil learned his sentence of eternal fire from Christ, and then turned to blaspheming and plotting against the faithful.",
+   "limit": "A reported saying in two later forms. It asserts the devil's condemnation to eternal fire and does not take up whether that could end."
+  },
+  {
+   "id": "p3",
+   "label": "Why the Word had to take a body",
+   "ref": "frag. XI",
+   "lines": [
+    29045,
+    29066
+   ],
+   "anchor": {
+    "line": 29053,
+    "words": "Corruption then becoming inherent in nature"
+   },
+   "speaker": "A writer under Justin's name, as cited by Leontius",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "This piece says that after the first man's turn to transgression corruption became inherent in human nature, so the Word took a body to destroy it.",
+   "limit": "Known here as cited in a work against the Eutychians, and doubted by Otto. It speaks of natural corruption and death; it is not a statement about inherited guilt."
+  }
+ ]
+}

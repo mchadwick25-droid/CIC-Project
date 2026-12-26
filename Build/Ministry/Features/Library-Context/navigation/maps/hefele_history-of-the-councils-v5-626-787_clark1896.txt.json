@@ -1,0 +1,14 @@
+{"file":"hefele_history-of-the-councils-v5-626-787_clark1896.txt","sha256":"5d07a050bb12b786deb9fa71e4e6f494f8b52de82fe0f01de4577b0d519ab332","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":197149,"covered":0.784,"families":{"heading":{"n":9,"missing":2,"resets":0,"quality":1.0,"clean":1.0,"median_words":5866,"ok":true}},"contents_lines":[[379,440],[385,448],[386,437],[532,586],[1498,1565],[3435,3535],[5694,5910],[21833,21857],[21889,21969],[21971,22025],[22033,22069],[22075,22236],[22364,22388],[22428,22496],[22552,22582],[22590,22622],[22734,23114],[23162,23258],[23264,23380],[23388,23520]]},"sections":[
+["contents",1,"CONTENTS.",371,1317,6590,1,"8fe233e67aaa"],
+["sec-synod-at-constantinople-and",1,"Sec. 292. Synod at Constantinople, A.D. 626, and Transactions",1319,1664,2983,0,"642da0ac90dc"],
+["sec-the-seeming-iuste-milieu",1,"Sec. 295. The seeming Juste Milieu of Sergius. He writes",1666,1877,1923,0,"0f121cc059d8"],
+["sec-first-letter-of-pope",1,"Sec. 296. First Letter of Pope Honorius in the Monothelite",1880,2534,5866,0,"bf06029f543a"],
+["sec-synod-at-ierusalem-and",1,"Sec. 297. Synod at Jerusalem, A.D. 634, and Synodal Letter",2536,3678,10330,0,"b8db0c4f6807"],
+["sec-death-of-pope-honorius",1,"Sec. 301. Death of Pope Honorius. The Ecthesis is",3680,4738,10036,0,"dd8de2d1db81"],
+["sec-african-and-roman-synods",1,"Sec. 304. African and Roman Synods for the condemnation",4740,6002,10289,0,"4e893de85a1a"],
+["sec-letters-of-pope-martin",1,"Sec. 308. Letters of Pope Martin i.",6005,6123,984,0,"ed81c4b3fe4d"],
+["sec-pope-martin-becomes-martyr",1,"Sec. 309. Pope Martin i. becomes a Martyr for Dyothelitism.",6125,6479,3144,0,"972a2f2016ab"],
+["sec-abbot-maximus-and-his",1,"Sec. 310. Abbot Maximus and his Disciples become Martyrs.",6481,19379,108941,4,"cfdbc1aa91a2"],
+["appendix",1,"APPENDIX.",19382,25912,22819,1,"d44822c73b43"],
+["index",1,"INDEX",25914,28078,10861,1,"7ca9d7dc0bc9"]
+]}

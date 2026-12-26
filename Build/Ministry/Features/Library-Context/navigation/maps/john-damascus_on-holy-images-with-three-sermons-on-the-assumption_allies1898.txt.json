@@ -1,0 +1,11 @@
+{"file":"john-damascus_on-holy-images-with-three-sermons-on-the-assumption_allies1898.txt","sha256":"6c0e8fda6be0fc042b59282305ec7f74eb20bd17c058aeda3b97ad77d80a5ac8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":44732,"covered":0.964,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":8984,"ok":true},"sermon":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":5561,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"PREFACE",156,184,202,1,"116ce2b78729"],
+["contents",1,"CONTENTS",187,206,51,1,"8a9efeb2c06d"],
+["part1",1,"PART I. / APOLOGIA OF ST JOHN DAMASCENE AGAINST / THOSE WHO DECRY HOLY IMAGES.",209,1917,11364,0,"dfb5a124468c"],
+["part2",1,"PART II.",1920,2873,6605,0,"2043d5e2c1b9"],
+["part3",1,"PART III *",2876,6731,25159,0,"0d19bf432695"],
+["part3/sermon1",2,"SERMON I / ON THE ASSUMPTION",4786,5528,5111,0,"9a74d50dfa13"],
+["part3/sermon2",2,"SERMON II / ON THE ASSUMPTION",5531,6412,6012,0,"ad7a79d6a0e0"],
+["part3/sermon3",2,"SERMON III. / ON THE ASSUMPTION (KoifJL9i<ri$).",6415,6731,2170,0,"ce7cebe41da5"],
+["index",1,"INDEX",6734,6910,707,1,"fd5194e77cfb"]
+]}

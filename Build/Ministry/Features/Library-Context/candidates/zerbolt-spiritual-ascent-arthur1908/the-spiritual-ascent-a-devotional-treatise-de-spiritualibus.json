@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "zerbolt-spiritual-ascent-arthur1908/the-spiritual-ascent-a-devotional-treatise-de-spiritualibus",
+ "file": "zerbolt_spiritual-ascent_arthur1908.txt",
+ "title": "The Spiritual Ascent, by Gerard Zerbolt of Zutphen",
+ "row_ids": [
+  "zerbolt_spiritual-ascent_arthur1908--the-spiritual-ascent-a-devotional-treatise-de-spiritualibus"
+ ],
+ "work_lines": [
+  104,
+  8062
+ ],
+ "in_brief": "A guide for people in the Religious Life on climbing back, by God's gift and set exercises, from sin to purity of heart and love. This English translation opens with a short life of Gerard by Thomas a Kempis, who the translator says must have known him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The contents page names Gerard of Zutphen as author of this devotional treatise, with a life of him by Thomas a Kempis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "The Devout Treatise of Gerard of Zutphen"
+    },
+    {
+     "line": 453,
+     "words": "The Life of Gerard Zerbolt of Zutphen by"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "Kempis says Gerard put forth two little books, one entitled \"Blessed is the Man\". This treatise opens with those words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "two little books that he put forth"
+    },
+    {
+     "line": 219,
+     "words": "other is entitled Blessed is the Man"
+    },
+    {
+     "line": 776,
+     "words": "BLESSED is the man whose help is from Thee"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator says there is no doubt that the life is by Thomas a Kempis, who joined the school at Deventer in 1392 and must have known Gerard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "is no doubt about the authenticity of the lives"
+    },
+    {
+     "line": 169,
+     "words": "that k Kempis, who joined the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Kempis says Gerard died in 1398, in the thirty-first year of his age, so the treatise is no later than that.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 426,
+     "words": "and he breathed forth the breath of his life"
+    },
+    {
+     "line": 429,
+     "words": "the Lord 1398, and in the thirty-first year of his"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Kempis says Gerard came to the school of Deventer, joined Florentius and the devout Brothers, and served the house as librarian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 258,
+     "words": "school of Deventer, and finding there the devout"
+    },
+    {
+     "line": 319,
+     "words": "He was librarian and keeper of th"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The treatise addresses those who order themselves to make progress in the Religious Life, speaking to the reader as \"O man\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 772,
+     "words": "Chapter I. Concerning five things needful for"
+    },
+    {
+     "line": 779,
+     "words": "I know, O man, that thou art desirous to go"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a method book: it sets out upward steps and exercises, chosen with counsel and held to steadily, towards purity of heart or charity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1622,
+     "words": "thine heart a means that is convenient to thee"
+    },
+    {
+     "line": 1624,
+     "words": "namely purity of heart or charity"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It teaches that the ascent comes not by the climber's own running but is God's gift, so help must be asked of the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 848,
+     "words": "nor by thy climbing, but is of the gift of the piti"
+    },
+    {
+     "line": 850,
+     "words": "given to thee is this, namely, that thou must ask"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The author supports his teaching by citing earlier writers such as Bernard, Augustine, Gregory and Cassian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7448,
+     "words": "Seventhly, as saith Bernard, this same labour"
+    },
+    {
+     "line": 7371,
+     "words": "opinion of Cassianus is this, that he who is not"
+    },
+    {
+     "line": 3899,
+     "words": "place may serve. And (as saith Augustine) what"
+    },
+    {
+     "line": 7219,
+     "words": "Hear the blessed Gregory as he doth commend"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The English is a translation. The translator's Latin title for a related draft, Homo quidam, suggests the original was Latin.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "The treatise here translated is that mentioned"
+    },
+    {
+     "line": 186,
+     "words": "whilst Homo quidam is as it were the rough draft"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The translator says a second treatise, A Certain Man, may be another version of the same book, and calls it a rough draft.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "the other treatise beginning A Certain"
+    },
+    {
+     "line": 186,
+     "words": "whilst Homo quidam is as it were the rough draft"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The translator's note is signed J. P. Arthur. This scan's title pages, though garbled, show London, Burns and Oates, while the file header names Benziger, New York.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "J. P. ARTHUR"
+    },
+    {
+     "line": 104,
+     "words": "Xonbon: Burns & ^ates"
+    },
+    {
+     "line": 5,
+     "words": "New York: Benziger Brothers"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator says the last chapter, on instructing novices, is a separate tract and not really part of The Spiritual Ascent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "last chapter, which is for the instru"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The endnotes bring in later Catholic concerns: one replaces \"in the Bread and Wine\" with \"Under the appearances of Bread and Wine\"; another points to modern papal statements on frequent Communion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8059,
+     "words": "Bread and Wine\" read,*' Under the appearances of Bread"
+    },
+    {
+     "line": 2881,
+     "words": "Sacrament of the altar in the Bread and Wine"
+    },
+    {
+     "line": 8066,
+     "words": "suggest a reference to the modern pro"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the translator's note (lines 155-192), Kempis's life (lines 196-432), chapter I (lines 772-910) and the end of the treatise (lines 7760-7845)"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's note (lines 155-192), Kempis's life (lines 196-432) and the opening and ending of the treatise; no place of writing was found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A life of Gerard: study, books and counsel",
+   "ref": "Life by Thomas a Kempis, sections 1-8",
+   "lines": [
+    198,
+    432
+   ],
+   "anchor": {
+    "line": 319,
+    "words": "He was librarian and keeper of th"
+   },
+   "speaker": "Thomas a Kempis; sayings of Gerard are quoted",
+   "questions": [],
+   "establishes": "Portrays Gerard as studious and withdrawn, keeper of the Brothers' books, lender of holy copies to clerks, adviser on legal and spiritual matters, dead in 1398.",
+   "limit": "A praising memorial by a member of the same circle, meant as a pattern; its anecdotes and quoted sayings are Kempis's telling."
+  },
+  {
+   "id": "p2",
+   "label": "The upward way is God's gift",
+   "ref": "Chapter I",
+   "lines": [
+    772,
+    910
+   ],
+   "anchor": {
+    "line": 848,
+    "words": "nor by thy climbing, but is of the gift of the piti"
+   },
+   "speaker": "Gerard Zerbolt",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Lays out five things for the climb from the valley of tears: the goal, the starting place, the means, God's help, which is needed in all things, and a promised reward.",
+   "limit": "One author's frame for those in the Religious Life. Later chapters also speak of satisfaction and merit, so read it with them.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Contrition, confession and satisfaction",
+   "ref": "Chapters XII-XIV",
+   "lines": [
+    1814,
+    1972
+   ],
+   "anchor": {
+    "line": 1868,
+    "words": "Chapter XIII. Of Confession, which is the"
+   },
+   "speaker": "Gerard Zerbolt",
+   "questions": [
+    "C7.S5",
+    "C4.S1"
+   ],
+   "establishes": "Teaches three steps against mortal sin: contrition, humble confession to a priest who holds the keys, and satisfaction by fasting, watching and labour, chiefly as the confessor enjoins.",
+   "limit": "A teacher's counsel on how to repent well; it shows the ideal, not how often people confessed or how confessors acted."
+  },
+  {
+   "id": "p4",
+   "label": "Meditating on death, judgement and hell",
+   "ref": "Chapters XIX-XXI",
+   "lines": [
+    2218,
+    2579
+   ],
+   "anchor": {
+    "line": 2218,
+    "words": "Chapter XIX. A general method to be used for"
+   },
+   "speaker": "Gerard Zerbolt",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5",
+    "C13.S1"
+   ],
+   "establishes": "Gives a method: picture one's own dying, devils waiting for the soul, its immediate sentence, the Last Judgement, then hell's endless pains, so that dread loosens desire.",
+   "limit": "Deliberately frightening exercises for self-discipline, one side of the method; hope and love follow in later chapters."
+  },
+  {
+   "id": "p5",
+   "label": "Receiving the sacrament of the Lord's Supper",
+   "ref": "Chapter XXXI",
+   "lines": [
+    3602,
+    3920
+   ],
+   "anchor": {
+    "line": 3631,
+    "words": "He died for us. Wherefore, when we receive this"
+   },
+   "speaker": "Gerard Zerbolt, citing Jerome, Bernard, Augustine and Gregory",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Calls the sacrament Body and Blood and food for the way; asks self-testing and confession first; lets longing and fear alternate in choosing to receive or hold back.",
+   "limit": "One writer's counsel to devout readers. It names different habits of frequency without setting a rule."
+  },
+  {
+   "id": "p6",
+   "label": "Reading, meditation and prayer",
+   "ref": "Chapters XLIII-XLVI",
+   "lines": [
+    4867,
+    5432
+   ],
+   "anchor": {
+    "line": 4938,
+    "words": "Chapter XLIV. The manner in which holy read"
+   },
+   "speaker": "Gerard Zerbolt",
+   "questions": [
+    "C7.S3",
+    "C13.S5",
+    "C3.S5"
+   ],
+   "establishes": "Shows how to read one useful book at set times for purity, not reputation, to meditate on fixed themes, and to pray, including for the dead in purgatory and asking saints' prayers.",
+   "limit": "A prescribed discipline for those making the ascent, not a record of what any house actually did."
+  },
+  {
+   "id": "p7",
+   "label": "Manual work, especially copying books",
+   "ref": "Chapter LXVII",
+   "lines": [
+    7329,
+    7515
+   ],
+   "anchor": {
+    "line": 7461,
+    "words": "to spiritual exercises, as, for instance, the writ"
+   },
+   "speaker": "Gerard Zerbolt",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Urges daily hand work at set times, gives reasons for it, and prefers copying holy books, with prayer or meditation during the work and silence kept.",
+   "limit": "Advice to an ascetic reader; it does not show how a day was divided in practice or that all did this work."
+  },
+  {
+   "id": "p8",
+   "label": "Helping and correcting one's neighbour",
+   "ref": "Chapter LXIX",
+   "lines": [
+    7585,
+    7760
+   ],
+   "anchor": {
+    "line": 7585,
+    "words": "Chapter LXIX. Concerning the second descent"
+   },
+   "speaker": "Gerard Zerbolt, citing Gregory, Bede and Bernard",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Says to leave the ascent to aid the sick and poor and to correct the wandering privately; public preaching should not be taken up lightly, especially by the young.",
+   "limit": "One author's rule for his readers. He says he means private admonition here, not public preaching."
+  }
+ ]
+}

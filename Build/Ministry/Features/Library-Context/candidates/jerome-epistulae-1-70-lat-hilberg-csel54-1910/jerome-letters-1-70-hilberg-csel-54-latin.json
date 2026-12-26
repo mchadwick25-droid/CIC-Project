@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "jerome-epistulae-1-70-lat-hilberg-csel54-1910/jerome-letters-1-70-hilberg-csel-54-latin",
+ "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+ "title": "Jerome's Letters 1 to 70, Latin text edited by Hilberg",
+ "row_ids": [
+  "jerome_epistulae-1-70-lat_hilberg-csel54-1910--epistulae-1-70-latin"
+ ],
+ "work_lines": [
+  160,
+  35524
+ ],
+ "in_brief": "The first seventy letters in Jerome's collection, in Hilberg's critical Latin text of 1910. They include some letters written to Jerome or by others. Among them are appeals for the ascetic life, consolations, advice to clergy, answers on scripture and self-defence. Check each letter's sender before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Not every letter here is Jerome's. Headings present some as from others, among them Damasus, Epiphanius and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5335,
+     "words": "EPISTULA DAMASI AD HIERONYMUM."
+    },
+    {
+     "line": 19875,
+     "words": "EPISTULA EPIPHANIl CYPRII MISSA AD IOHANNEM"
+    },
+    {
+     "line": 24913,
+     "words": "(EPISTULA AUGUSTINI AD HIERONYMUM)."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator Fremantle dates Letter 1, which he calls probably Jerome's earliest surviving writing, to about 370, and Letter 70 to 397.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3472,
+     "words": "earliest extant composition of Jerome (c. 370",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 16464,
+     "words": "The date of the letter is 397",
+     "file": "npnf206_jerome-principal-works.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letters go to particular people or small groups, among them a bishop of Rome, a presbyter, a widow, a consecrated virgin and a Roman orator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3369,
+     "words": "facessat inuidia, Romani culminis recedat ambitio"
+    },
+    {
+     "line": 20692,
+     "words": "AD NEPOTIANUM PRESBYTERUM."
+    },
+    {
+     "line": 23411,
+     "words": "AD FURIAM DE UIDUITATE SERUANDA."
+    },
+    {
+     "line": 7290,
+     "words": "AD EUSTOCHIUM."
+    },
+    {
+     "line": 35093,
+     "words": "AD MAGNUM, OKATOREM URBIS EOMAE."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Occasions differ from letter to letter: for example a friend's departure from the desert, Blesilla's death, a correspondent's scripture question, and an attack on Jerome's translating.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2419,
+     "words": "quo dolore, quo gemitu te abeuntem prosecutus"
+    },
+    {
+     "line": 14825,
+     "words": "AD PAULAM DE MORTE BLESILLAE."
+    },
+    {
+     "line": 24426,
+     "words": "interrogas, quid significet illud in euangelio"
+    },
+    {
+     "line": 25383,
+     "words": "inperitos contionentur me falsarium"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "All stand under letter headings, but they range from short notes to Bible commentary and long works of instruction. Jerome himself calls his advice to the presbyter Nepotian a little book.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21122,
+     "words": "libellum hunc libello illius copulato"
+    },
+    {
+     "line": 2098,
+     "words": "Chartae exiguitas indicium solitudinis est"
+    },
+    {
+     "line": 3923,
+     "words": "antequam de uisione dicamus, pertractandum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Jerome writes as a committed advocate of the monastic life. He presses a friend to leave home for the desert, even if he must step over his own father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2525,
+     "words": "per calcatum perge patrem, siccis oculis ad uexillum crucis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letters are in Latin. Letter 51 is Jerome's Latin version of a letter by Epiphanius, which the translator Fremantle says was written in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10627,
+     "words": "Originally written in Greek, the letter was",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 19875,
+     "words": "EPISTULA EPIPHANIl CYPRII MISSA AD IOHANNEM"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Hilberg's first volume (1910) holds Letters 1-70. He marks with an asterisk biblical quotations that do not agree with the Vulgate, and prints variant readings below each page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "EPISTVLAE I-LXX."
+    },
+    {
+     "line": 103,
+     "words": "utuntur, scire uolo alterum eius uolumen"
+    },
+    {
+     "line": 133,
+     "words": "Asterisco notantur ii loci biblici, qui cum editione"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Hilberg says no valuable manuscript holds all the letters, and even very old copies have passages that are interpolated or badly corrupted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "ne unus quidem omnes epistulas"
+    },
+    {
+     "line": 123,
+     "words": "locos deprehendimus uel interpolatos uel grauiter corruptos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Letter 57 defends Jerome's Latin version of Letter 51, after he was accused of falsifying it. The two are best read together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25337,
+     "words": "Ante hoc ferme biennium miserat Iohanni episcopo"
+    },
+    {
+     "line": 25383,
+     "words": "inperitos contionentur me falsarium"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This scanned copy runs the page apparatus into the text and misreads some letters and Greek words. Check any quotation against the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19897,
+     "words": "Berolinensis lat. 17 s. IX."
+    },
+    {
+     "line": 20155,
+     "words": "libris izspl ap/wv scribuntur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Hilberg's heading gives Letter 46 to Paula and Eustochium, writing to Marcella. Fremantle says Jerome wrote it in their name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16583,
+     "words": "PAULAE ET EUSTOCHIAE AD MARCELLAM."
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 8735,
+     "words": "Jerome writes to Marcella in the name of Paula and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Letters 48 and 49 change places between editions. Hilberg's 49, the defence sent to Pammachius, is 48 in Vallarsi's numbering and in Fremantle's English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17473,
+     "words": "XLVIII (XLIX VALL.)"
+    },
+    {
+     "line": 17629,
+     "words": "XLIX (XLVIII VALL.)"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 9248,
+     "words": "To Pammachius"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Hilberg's preface, lines 77-140, which defers prolegomena to a later volume. Places of writing differ by letter and were not traced for all seventy"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Urging Heliodorus to leave his family",
+   "ref": "Letter 14, chs. 1-3",
+   "lines": [
+    2367,
+    2632
+   ],
+   "anchor": {
+    "line": 2525,
+    "words": "per calcatum perge patrem, siccis oculis"
+   },
+   "speaker": "Jerome, writing to Heliodorus",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "He calls a friend back to the desert: go even over a father lying in the doorway and past a pleading mother; cruelty here is a form of devotion, since Christ outranks parents.",
+   "limit": "Heated persuasion by one ascetic. It shows the cost he asked for, not what families or the friend did."
+  },
+  {
+   "id": "p2",
+   "label": "Asking Rome which side to join",
+   "ref": "Letter 15",
+   "lines": [
+    3298,
+    3583
+   ],
+   "anchor": {
+    "line": 3369,
+    "words": "ouis fiagito. facessat inuidia, Romani culminis recedat ambitio"
+   },
+   "speaker": "Jerome, writing to Damasus of Rome from the Syrian desert",
+   "questions": [
+    "C6.S2",
+    "C2.S3"
+   ],
+   "establishes": "Among rival parties at Antioch he holds communion with Peter's chair, the rock on which the church is built. He confesses one substance and three persons, and asks whether to say three hypostases.",
+   "limit": "One western-baptised monk's appeal in a local schism. It shows his view of Rome, not an agreed view of the whole church."
+  },
+  {
+   "id": "p3",
+   "label": "Praising marriage, ranking virginity higher",
+   "ref": "Letter 22, chs. 19-20",
+   "lines": [
+    8561,
+    8718
+   ],
+   "anchor": {
+    "line": 8665,
+    "words": "Laudo nuptias, laudo coniugium, sed quia mihi uirgines"
+   },
+   "speaker": "Jerome, writing to Eustochium",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He praises marriage because it produces virgins. Virginity is natural and marriage came after sin, he says; virginity is offered freely, not commanded, and so earns more.",
+   "limit": "Advice to one consecrated virgin by a strong partisan of virginity. It is not a statement of what married Christians thought."
+  },
+  {
+   "id": "p4",
+   "label": "The dream: Ciceronian, not Christian",
+   "ref": "Letter 22, ch. 30",
+   "lines": [
+    9619,
+    9722
+   ],
+   "anchor": {
+    "line": 9669,
+    "words": "Ciceronianus es, non Christianus"
+   },
+   "speaker": "Jerome, telling Eustochium his own experience",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He tells how, fevered and near death, he was brought before the Judge, beaten as a Ciceronian, and swore never again to own or read worldly books.",
+   "limit": "His own account, told to warn. He insists it was no idle dream; the text cannot show what happened.",
+   "read_with": "Letter 70, where he defends quoting pagan literature (from line 35103)."
+  },
+  {
+   "id": "p5",
+   "label": "Consoling and rebuking a grieving mother",
+   "ref": "Letter 39, chs. 5-7",
+   "lines": [
+    15353,
+    15559
+   ],
+   "anchor": {
+    "line": 15464,
+    "words": "dolet filiam ieiuniis interfectam"
+   },
+   "speaker": "Jerome, writing to Paula on Blesilla's death",
+   "questions": [
+    "C12.S5",
+    "C14.S2"
+   ],
+   "establishes": "He allows a mother's tears but calls her unmeasured grief unbelief. He reports that people at the funeral blamed the daughter's fasting and the monks.",
+   "limit": "One adviser to one bereaved woman. The crowd's words are as he reports them; Blesilla's speech from heaven is his composition."
+  },
+  {
+   "id": "p6",
+   "label": "Clergy, money and women",
+   "ref": "Letter 52, chs. 5-6",
+   "lines": [
+    21125,
+    21382
+   ],
+   "anchor": {
+    "line": 21321,
+    "words": "solis clericis et monachis hoc lege"
+   },
+   "speaker": "Jerome, advising the presbyter Nepotian",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "A cleric must not seek gain or sit alone with a woman. Of the law barring clergy and monks from legacies, Jerome does not complain; he grieves that they deserved it.",
+   "limit": "A moralist's complaint and rule. It shows abuses he claims to see, not how common they were."
+  },
+  {
+   "id": "p7",
+   "label": "A remarried woman and communion",
+   "ref": "Letter 55, chs. 4-5",
+   "lines": [
+    24721,
+    24890
+   ],
+   "anchor": {
+    "line": 24778,
+    "words": "quamdiu uiuit uir, licet adulter sit, licet sodomita"
+   },
+   "speaker": "Jerome, answering Amandus about a woman's case",
+   "questions": [
+    "C8.S4",
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "A woman left a husband accused of grave vices and says she was forced into another union. Jerome calls her an adulteress: before communion she must do penance and leave the second man.",
+   "limit": "One writer's ruling in reply to one enquiry, not a church canon. He doubts that she was forced, and her side is reported only briefly."
+  },
+  {
+   "id": "p8",
+   "label": "Sense for sense, except in scripture",
+   "ref": "Letter 57, chs. 5-6",
+   "lines": [
+    25516,
+    25715
+   ],
+   "anchor": {
+    "line": 25523,
+    "words": "pretatione Graecorum absque scripturis sanctis"
+   },
+   "speaker": "Jerome, writing to Pammachius in self-defence",
+   "questions": [],
+   "establishes": "He says that in translating Greek he gives sense for sense, not word for word, except in scripture, where even word order is a mystery, and he cites earlier translators.",
+   "limit": "A defence against a charge of falsifying. His stated exception for scripture need not describe all his biblical work."
+  }
+ ]
+}

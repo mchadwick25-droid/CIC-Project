@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "graves-old-landmarkism-what-is-it-1880/old-landmarkism-what-is-it",
+ "file": "graves_old-landmarkism-what-is-it_1880.txt",
+ "title": "Old Landmarkism: What Is It? (J. R. Graves, 1880)",
+ "row_ids": [
+  "graves_old-landmarkism-what-is-it_1880--old-landmarkism-what-is-it"
+ ],
+ "work_lines": [
+  13,
+  10750
+ ],
+ "in_brief": "J. R. Graves's 1880 defence of strict Baptist practice. He argues that Baptist churches are Christ's churches, that Christ's kingdom has continued unbroken, and that Baptists should not recognize other denominations' ministers or baptisms.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names J. R. Graves, editor of The Tennessee Baptist. In the preface he writes that he was the Nashville Second Church's pastor and took charge of that paper in 1846.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "J. R. GRAVES, LL.D."
+    },
+    {
+     "line": 30,
+     "words": "THE TENNESSEE BAPTIST"
+    },
+    {
+     "line": 345,
+     "words": "the 2d Church in Nashville, of which I was pastor"
+    },
+    {
+     "line": 382,
+     "words": "In 1846 I took charge of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page prints Memphis, 1880, and the preface is signed at Memphis in January 1880.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "in the year 1880, by"
+    },
+    {
+     "line": 599,
+     "words": "MEMPHIS, JANUARY, 1880."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Graves dedicates the book to Baptists in America, especially ministers and the press, and says he places before them what Old Landmarkism really is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "EVERY BAPTIST BROTHER AND SISTER"
+    },
+    {
+     "line": 474,
+     "words": "teachings, and to place before the Baptists of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Graves says he published thirty years after starting the reform, to correct opponents' misrepresentations of what he and his side taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "I put forth this publication now, thirty years"
+    },
+    {
+     "line": 472,
+     "words": "manifold misrepresentations of those who oppose"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a controversial treatise. Graves states three aims: to show Baptist churches are Christ's churches, to set out the old landmarks, and to argue against accepting other denominations' ministers, preaching or immersions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 959,
+     "words": "Now the work I have undertaken to accomplish"
+    },
+    {
+     "line": 973,
+     "words": "3. To demonstrate, by invincible argument, that"
+    },
+    {
+     "line": 974,
+     "words": "treating the ministers of other denominations as the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Graves writes as an advocate of strict Baptist practice. He holds that Baptist churches alone have kept the gospel in all ages, and argues against \"Liberal\" Baptists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 964,
+     "words": "churches are the churches of Christ, aud that they"
+    },
+    {
+     "line": 610,
+     "words": "The real questions at issue between the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The preface says opponents gave the name Old Landmarkers as a reproach, after Graves published J. M. Pendleton's 1854 essay under the title An Old Landmark Reset.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 437,
+     "words": "The name of Old Landmarkers came in this"
+    },
+    {
+     "line": 446,
+     "words": "and South, and they, by way of reproach, called"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Graves says his agitation from 1846 led to a meeting at Cotton Grove on June 24, 1851. His queries, on recognizing bodies not organized like the Jerusalem church and their ministers, were unanimously answered no.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 388,
+     "words": "agitation gave rise to the convention, which met at"
+    },
+    {
+     "line": 399,
+     "words": "J. R. Graves offered the following queries"
+    },
+    {
+     "line": 403,
+     "words": "ciples or the Scriptures, recognize those societies"
+    },
+    {
+     "line": 432,
+     "words": "These queries were unanimously answered in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For Baptist continuity Graves leans on other writers' histories, among them Orchard's, and quotes Protestant authors about the Waldensians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5096,
+     "words": "question, made out the succession, century by"
+    },
+    {
+     "line": 5125,
+     "words": "were the original Waldenses, and who, even from the most"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Graves argues Christ's kingdom has stood unbroken, with Novatians, Donatists and Waldensians as Baptist ancestors. He rests this on Christ's promise, calls the historical argument irrefragable in his opinion, and declines to prove every link.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4889,
+     "words": "kingdom has never yet been"
+    },
+    {
+     "line": 4929,
+     "words": "We do not admit that it devolves upon us more"
+    },
+    {
+     "line": 5038,
+     "words": "in our opinion,"
+    },
+    {
+     "line": 6875,
+     "words": "ical ancestors, and not the dominant and corrupt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "Y thoughts were first awakened"
+    },
+    {
+     "line": 20,
+     "words": "WHAT IS IT?"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is a raw scan of the Memphis Baptist Book House printing. The text has many scanning errors, and a publisher's price list follows the appendix.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "BAPTIST BOOK HOUSE:"
+    },
+    {
+     "line": 10762,
+     "words": "THE BAPTIST BOOK ROUSE."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The file's header warns that the archive's catalogue record gives Texarkana, 1928, which does not match the scanned title page of Memphis, 1880.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "(Texarkana, 1928) do not match the scanned title page"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Appendix A corrects a reading of Graves's advice. He says he does not mean preaching on baptism or communion every time, but stressing some distinctive doctrine in each sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9833,
+     "words": "Not a few of our brethren represent me as"
+    },
+    {
+     "line": 9850,
+     "words": "characteristic principle of genuine Christianity"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the baptism question and the name Old Landmarkers arose",
+   "ref": "Preface",
+   "lines": [
+    303,
+    599
+   ],
+   "anchor": {
+    "line": 437,
+    "words": "The name of Old Landmarkers came in this"
+   },
+   "speaker": "J. R. Graves, recalling his own course",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Graves's account: questions about baptisms by unbaptized ministers, the 1851 Cotton Grove queries, the origin of the name, four misreadings he rejects, and his claim that Southern opinion had moved his way by 1880.",
+   "limit": "One leader's recollection, written decades later to defend himself; not an independent history of the dispute."
+  },
+  {
+   "id": "p2",
+   "label": "Continuity of Christ's kingdom, not apostolic succession",
+   "ref": "Chapter X",
+   "lines": [
+    4800,
+    5198
+   ],
+   "anchor": {
+    "line": 4852,
+    "words": "kingdom, instead of succession of churches, for the"
+   },
+   "speaker": "J. R. Graves, quoting other writers in support",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Graves holds Christ's kingdom has never been broken, denies this is apostolic succession, and says no Baptist church need prove each link.",
+   "limit": "A nineteenth-century advocate's argument from scripture and selected authors; the continuity is asserted, not demonstrated here."
+  },
+  {
+   "id": "p3",
+   "label": "What Old Landmarkism is not",
+   "ref": "Chapter XI",
+   "lines": [
+    5239,
+    5423
+   ],
+   "anchor": {
+    "line": 5251,
+    "words": "1. Old Landmarkism ts not the denial of spiritual"
+   },
+   "speaker": "J. R. Graves answering critics",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Graves says refusing church fellowship judges no one's heart or honesty, denies others scriptural church standing, and defends everyone's civil right to teach.",
+   "limit": "His own defence of his position. He still calls most members of some other bodies unregenerate."
+  },
+  {
+   "id": "p4",
+   "label": "Ten points of the Landmark Baptist mission",
+   "ref": "Chapter XI, mission",
+   "lines": [
+    5530,
+    5624
+   ],
+   "anchor": {
+    "line": 5534,
+    "words": "1. As Baptists, we are to stand for the supreme"
+   },
+   "speaker": "J. R. Graves",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "A summary list: New Testament as sole rule, believers' church membership, local church control of ministry and ordinances, and no recognition of other bodies as churches.",
+   "limit": "Graves's programme for Baptists; it does not show how many Baptists accepted every point."
+  },
+  {
+   "id": "p5",
+   "label": "Baptist ancestry claimed through dissenting groups",
+   "ref": "Chapter XIV",
+   "lines": [
+    6687,
+    6942
+   ],
+   "anchor": {
+    "line": 6879,
+    "words": "Now these pure and primitive churches did not"
+   },
+   "speaker": "J. R. Graves, citing historians",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Graves argues that early dissenters and Waldensians were Baptists' ancestors who baptized all who joined them and recognized no other churches.",
+   "limit": "Polemical history built to answer Baptists who favoured affiliation; it is no witness to what those earlier groups themselves taught."
+  },
+  {
+   "id": "p6",
+   "label": "Each church a single, independent congregation",
+   "ref": "Chapter III",
+   "lines": [
+    1327,
+    1625
+   ],
+   "anchor": {
+    "line": 1359,
+    "words": "It was a Local Organization, a Single Congregation."
+   },
+   "speaker": "J. R. Graves, quoting older writers",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Graves rejects universal and national church theories, argues a church is one local, self-governing congregation under Christ alone, and denies the name of Christian church to Catholic and Protestant bodies.",
+   "limit": "A Baptist argument about church government, with brief quotations from others that he selects."
+  },
+  {
+   "id": "p7",
+   "label": "The Supper limited to the local church's members",
+   "ref": "Chapter VII, opening",
+   "lines": [
+    3162,
+    3420
+   ],
+   "anchor": {
+    "line": 3214,
+    "words": "tend the invitation to participate beyond ser own"
+   },
+   "speaker": "J. R. Graves",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Graves calls the Supper a local church ordinance in remembrance of Christ's death, and argues against inviting even members of other Baptist churches.",
+   "limit": "He admits Baptists widely practised otherwise and that few would follow him without prejudice."
+  },
+  {
+   "id": "p8",
+   "label": "Each church chooses and commissions its own officers",
+   "ref": "Chapter IV, second prerogative",
+   "lines": [
+    1769,
+    1844
+   ],
+   "anchor": {
+    "line": 1813,
+    "words": "A church may, if she sees fit, invite as many"
+   },
+   "speaker": "J. R. Graves",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Graves argues each church elects and ordains its own officers. Outside ministers may advise but not decide, and a church may withdraw a member-minister's authority to preach if it judges him unworthy.",
+   "limit": "Graves's reading of Acts and his rule for Baptist churches. It shows what he held, not how congregations generally acted."
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-et-diplomata-graeca-acta-patriarchatus-consta/acta-patriarchatus-constantinopolitani-1315-1402-patriarchal",
+ "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+ "title": "The register of the Patriarchate of Constantinople, volume 1 (from 1315)",
+ "row_ids": [
+  "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860--acta-patriarchatus-constantinopolitani-1315-1402-patriarchal"
+ ],
+ "work_lines": [
+  128,
+  28952
+ ],
+ "in_brief": "Greek decisions, letters and synodal acts of the Patriarchate of Constantinople, edited in 1860 under Latin headings. This first volume runs from 1315 into the 1370s. It is the Patriarchate's own record, with some losses.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is the register of the Patriarchate of Constantinople: synodal decisions, patriarchal letters, exhortations, appointments, professions of faith and renunciations of error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 754,
+     "words": "Synodus patriarchae Joanni XIII. confert reditus"
+    },
+    {
+     "line": 8841,
+     "words": "Joannes XIV, soribit ad, clerum. Conetantinopploos"
+    },
+    {
+     "line": 18811,
+     "words": "Patriarchae exhortatio de matrimoniis"
+    },
+    {
+     "line": 26717,
+     "words": "Hieromonachus Simeon abiurat errores Barlaam"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The documents come from several patriarchs, their synods and other hands, among them emperors and metropolitans. Franz Miklosich and Joseph Müller edited them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "FRANCISCUS MIKLOSICH zr IOSEPHUS"
+    },
+    {
+     "line": 268,
+     "words": "Vindobonae maio mense 1860"
+    },
+    {
+     "line": 12456,
+     "words": "Imperator loannes Cantacuasenus decernit,"
+    },
+    {
+     "line": 12817,
+     "words": "Metropolitae Monembasiae Iacobi Kukunari epistola"
+    },
+    {
+     "line": 28213,
+     "words": "II. Patriarcha Esaias."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Despite the set's title of 1315 to 1402, this first volume's dated documents run from 1315 into the 1370s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "MCCCXV — MCCCCII"
+    },
+    {
+     "line": 751,
+     "words": "III. (6823—1315) julio ind. XIII."
+    },
+    {
+     "line": 27952,
+     "words": "(6880—1372) 22. aprilis ind. X."
+    },
+    {
+     "line": 25862,
+     "words": "(6882— 1374) februario. ind. XII."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Individual documents address particular readers: the clergy of Constantinople, Christians in Nicaea, a metropolitan of Trebizond, or the archbishop of Bulgaria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8841,
+     "words": "Joannes XIV, soribit ad, clerum. Conetantinopploos"
+    },
+    {
+     "line": 9423,
+     "words": "Joannes XIV. monet Nicaenos, ut perseverent in"
+    },
+    {
+     "line": 9514,
+     "words": "Joannes . XIV, monet metropolitam et clerum Trapezuntis, ne"
+    },
+    {
+     "line": 23128,
+     "words": "Patriarcha episcopum Tustinianae primae et. totjua. Bulgariae. vocat ad"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A note records that when Isidore was made patriarch, on a 17 May, the synodal acts and notes on church business began to be entered in this book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12090,
+     "words": "τῆς ὁ αἰκουμενικὸς κατριάρχης, πῦρ Ἰσίδωρος,"
+    },
+    {
+     "line": 12091,
+     "words": "καὶ ἤρξαντο καταστρωννύεσϑαι ἐν τῷ παρόντι"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "A record under Patriarch Callistus says others had torn a synodal tome out of the church's book and destroyed acts in it, and entries were then begun again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16682,
+     "words": "χὸν τόμον By τῷ ἐκχλησιαστικῷῴ κωδιχίῳ χαταγεγραμμένον διέρρηξαν"
+    },
+    {
+     "line": 16683,
+     "words": "χαὶ κατέλυσαν, ἀλλὰ καὶ τὰς ἐν τῷ αὐτῷ χωδιχίῳ"
+    },
+    {
+     "line": 16686,
+     "words": "τιωτάτου ἡμῶν δεσπότου, τοῦ οἰχουμενιχοῦ πατριάρχου, ἤρξαντο"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editors printed from two Vienna manuscripts, which they say Augier Ghislain de Busbecq brought from Constantinople around the middle of the sixteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "Et primum quidem visum est edere acta"
+    },
+    {
+     "line": 208,
+     "words": "duobus libris manu scriptis bibliothecae palatinae"
+    },
+    {
+     "line": 211,
+     "words": "Augerio Gislain de Busbecke Constantinopoli"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the first volume of Miklosich and Müller's collection, published at Vienna by Carl Gerold in 1860 with help from the Imperial Academy of Sciences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "CAROLUS GEROLD"
+    },
+    {
+     "line": 261,
+     "words": "Restat, ut gratias agamus quam maximas"
+    },
+    {
+     "line": 268,
+     "words": "Vindobonae maio mense 1860"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The documents are Greek. The preface, the headings over documents and the chronological contents list are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "PATRIARCHATUS"
+    },
+    {
+     "line": 8841,
+     "words": "Joannes XIV, soribit ad, clerum."
+    },
+    {
+     "line": 8844,
+     "words": "Ἢ μετριότης ἡμῶν"
+    },
+    {
+     "line": 27997,
+     "words": "INDEX CHRONOLOGICUS."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "This is the Patriarchate's own record. A condemned or disciplined party often appears only through the decision made about that party.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9668,
+     "words": "Synodus condemnat dogmata monachi Barlaam.,"
+    },
+    {
+     "line": 18906,
+     "words": "Metropolitae Sidae litterae haereticae."
+    },
+    {
+     "line": 27838,
+     "words": "Hieromonachte quidam et populus Phari"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Latin headings are the editors' summaries, and a heading and the contents list can disagree on a year. Cite the Greek document itself for what was said.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9665,
+     "words": "XCVI. (6849— 1341) iulio ind. IX."
+    },
+    {
+     "line": 28303,
+     "words": "1340, iulio. Synodus condemnat dogmata"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The record has losses. After the tome of 1347 the editors note that the rest is missing because two leaves were cut from the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12072,
+     "words": "Reliqua desunt, folia duo e codice exscissa."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held scan's Greek has many misread letters. Check any exact Greek wording against the printed page before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8848,
+     "words": "ἐσκέιρον δ᾽ τῶν ζιξασίμεν."
+    },
+    {
+     "line": 8861,
+     "words": "ποιμένος, ᾿ἵνά καὶ τοῖς .ἄλλοις"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editors' preface (lines 185-268) and contents list (lines 27997-28952); no single place of issue stated for the whole register in what was read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch warns Constantinople against magic",
+   "ref": "Joannes XIV to the clergy of Constantinople, on incantations (printed pp. 184-187)",
+   "lines": [
+    8841,
+    8968
+   ],
+   "anchor": {
+    "line": 8844,
+    "words": "Ἢ μετριότης ἡμῶν"
+   },
+   "speaker": "Patriarch John XIV Calecas, as headed by the editors",
+   "questions": [
+    "C13.S6",
+    "C13.S1"
+   ],
+   "establishes": "The patriarch says some believers resort to magic users. He recalls the baptismal renunciation, ties captivity by foreigners to sin, and sends churchmen through the neighbourhoods to search them out.",
+   "limit": "One patriarch's letter for one city. It shows what he feared and ordered, not how many practised magic or what the search found. The scan is damaged in places.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "A woman who practised magic takes the monastic habit",
+   "ref": "Exhortation to the people on Amarantina (printed pp. 301-306)",
+   "lines": [
+    14186,
+    14417
+   ],
+   "anchor": {
+    "line": 14193,
+    "words": "ἱξησκημένη ᾿Αμαρᾳντίνα παραινέσει καὶ"
+   },
+   "speaker": "The patriarch, in a public exhortation",
+   "questions": [
+    "C13.S6",
+    "C7.S5"
+   ],
+   "establishes": "The patriarch tells the people that Amarantina had practised magic, confessed before the synod, and took the monastic habit, and that others came to confess. He urges all to leave such people and repent.",
+   "limit": "The Patriarchate's account of her case and confession, told to teach. The patriarch speaks about her; the exhortation is his, not hers."
+  },
+  {
+   "id": "p3",
+   "label": "Marriages of children forbidden",
+   "ref": "Patriarch's exhortation on marriages of the under-age (printed pp. 397-399)",
+   "lines": [
+    18811,
+    18900
+   ],
+   "anchor": {
+    "line": 18862,
+    "words": "6 δὲ τοῦ λόγου τούτου σχοκὸς"
+   },
+   "speaker": "The patriarch",
+   "questions": [
+    "C8.S4",
+    "C8.S7"
+   ],
+   "establishes": "The patriarch says the canons forbid marriages of children below puberty, that such unions bring untimely ruin and death, and that a priest arranging one is deposed and a lay person excommunicated.",
+   "limit": "A prohibition shows the practice was troubling him. It is no measure of how common it was."
+  },
+  {
+   "id": "p4",
+   "label": "Christians who had gone over to the Ishmaelites may return",
+   "ref": "Joannes XIV to those in Nicaea (printed pp. 183-184)",
+   "lines": [
+    8755,
+    8813
+   ],
+   "anchor": {
+    "line": 8777,
+    "words": "δεηϑῶμεν τῆς ᾿αὐτοῦ ἀγαϑότητος. ἐπεὶ οὖν"
+   },
+   "speaker": "Patriarch John XIV, as headed",
+   "questions": [
+    "C11.S4",
+    "C4.S4",
+    "C9.S2"
+   ],
+   "establishes": "The letter offers return to those forced or drawn over under the Ishmaelites. Open repentants who suffer win a martyr's crown; secret Christians who keep God's commands are also promised salvation.",
+   "limit": "A pastoral ruling for Christians of Nicaea under Muslim rule, in one patriarch's name. It does not show how many returned."
+  },
+  {
+   "id": "p5",
+   "label": "A priest who helped hand escaped captives back to the Turks",
+   "ref": "Synodal note on a hieromonk and the people of Pharos (printed pp. 592-593)",
+   "lines": [
+    27838,
+    27889
+   ],
+   "anchor": {
+    "line": 27848,
+    "words": "ὅει χριστιανοί"
+   },
+   "speaker": "The patriarch and synod, recorded as a minute",
+   "questions": [
+    "C9.S2",
+    "C14.S6",
+    "C6.S8"
+   ],
+   "establishes": "Escaped Christian captives took refuge in a church. A hieromonk and townspeople handed them back to the Turks; some later died confessing. The synod deposed him and set murderers' penances on the lay people.",
+   "limit": "A single case. The priest pleaded necessity. The account is the synod's finding, with his admission recorded in it."
+  },
+  {
+   "id": "p6",
+   "label": "A call to an ecumenical council on union with the Latins",
+   "ref": "Patriarch to the archbishop of Justiniana Prima and all Bulgaria (printed pp. 491-493)",
+   "lines": [
+    23128,
+    23223
+   ],
+   "anchor": {
+    "line": 23140,
+    "words": "&póc τὸν χράτιστον καὶ"
+   },
+   "speaker": "The patriarch",
+   "questions": [
+    "C15.S4",
+    "C6.S3"
+   ],
+   "establishes": "After the Count of Savoy brought the Pope's words on union, patriarchs and synod resolved on an ecumenical council. The patriarch summons the archbishop, insisting no syllable of doctrine will be given up.",
+   "limit": "An invitation stating one side's terms and hopes before any council. It is not evidence that the council met."
+  },
+  {
+   "id": "p7",
+   "label": "A patriarch rebukes bishops over an emperor's adultery",
+   "ref": "Joannes XIV to the metropolitan and clergy of Trebizond (printed pp. 199-201)",
+   "lines": [
+    9511,
+    9615
+   ],
+   "anchor": {
+    "line": 9539,
+    "words": "γυναῖχα αὐτοῦ, ὥστε xal ἔλαβεν ἄλλην"
+   },
+   "speaker": "Patriarch John XIV, as headed",
+   "questions": [
+    "C8.S4",
+    "C14.S6"
+   ],
+   "establishes": "The patriarch says Trebizond's ruler has put aside his wife for another woman. He blames the metropolitan and clergy for tolerating it, and says they will lose communion if they do nothing.",
+   "limit": "The patriarch's charge and demand, written from Constantinople. It does not report the reply or the outcome."
+  }
+ ]
+}

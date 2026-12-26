@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/the-shows-de-spectaculis",
+ "file": "anf03_tertullian.xml",
+ "title": "The Shows (De Spectaculis, Tertullian)",
+ "row_ids": [
+  "anf03_tertullian--the-shows-de-spectaculis"
+ ],
+ "work_lines": [
+  6519,
+  7673
+ ],
+ "in_brief": "A treatise telling those preparing for baptism and the baptised to stay away from circus, theatre, contests and arena. It argues that the shows are bound up with idolatry and stir harmful passion, answers Christians who found no scriptural ban, and ends by picturing the last judgement.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Tertullian's work. The two scholars' chronologies it tabulates, Neander's and Kaye's, both list it among his writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6525,
+     "words": "The Shows, or De Spectaculis."
+    },
+    {
+     "line": 1067,
+     "words": "8. De Spectaculis."
+    },
+    {
+     "line": 1146,
+     "words": "29. De Spectaculis."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's editor reports Neander's date of about 197, before the author turned Montanist. Kaye finds expressions in it that savour of Montanism, and his table lists it as probably Montanist.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6527,
+     "words": "of Dr. Neander that this treatise proceeded from our author before his"
+    },
+    {
+     "line": 6536,
+     "words": "dates this treatise"
+    },
+    {
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    },
+    {
+     "line": 1146,
+     "words": "29. De Spectaculis."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The volume's editor reports that Kaye and Allix were convinced it was written at Carthage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6537,
+     "words": "was written at Carthage is the conviction of Kaye and Dr. Allix"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses both those about to come to God in solemn consecration, whom the editor identifies as catechumens, and those who have already confessed the faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6544,
+     "words": "Ye Servants of God, about to draw near to God"
+    },
+    {
+     "line": 6550,
+     "words": "Ye who have testified and confessed"
+    },
+    {
+     "line": 6545,
+     "words": "He speaks of Catechumens"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Pagans press some believers with the argument that enjoying sights and sounds does not offend God, and some Christians hold that scripture does not plainly forbid the shows. The writer answers both.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6558,
+     "words": "some among you are allured by the views of the heathens"
+    },
+    {
+     "line": 6671,
+     "words": "let us rather turn to the unworthy reasonings of our own people"
+    },
+    {
+     "line": 6674,
+     "words": "a doubtful one, because such abstinence is not clearly"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an argued exhortation in thirty chapters: first tracing the shows to idolatry, then setting their character against what God commands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6733,
+     "words": "If any of these shall be found to have had no"
+    },
+    {
+     "line": 7126,
+     "words": "Having done enough, then, as we have said, in"
+    },
+    {
+     "line": 7601,
+     "words": "But what a spectacle is that fast-approaching"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a strict Christian case against attending, argued partly against fellow Christians. Their reasons appear only as he reports them in order to answer them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7305,
+     "words": "I heard lately a novel defence of himself by a certain"
+    },
+    {
+     "line": 6671,
+     "words": "the unworthy reasonings of our own people"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "For the origins of the games the writer says he relies on pagan books, and names Timaeus, Varro, Piso and Suetonius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6747,
+     "words": "our authorities be none other than"
+    },
+    {
+     "line": 6750,
+     "words": "Timæus tells us that immigrants from Asia"
+    },
+    {
+     "line": 6785,
+     "words": "according to the statement Piso has handed down"
+    },
+    {
+     "line": 6790,
+     "words": "information is to be found in the pages of Suetonius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The same author's work The Chaplet says he had also treated the shows, for the sake of Christian play-lovers, in a work in Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7990,
+     "words": "we have, for the sake of our own play-lovers, sufficiently dealt"
+    },
+    {
+     "line": 7991,
+     "words": "that, too, in a work in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is Latin, and a Latin text is held in the 1890 Vienna edition. This volume gives an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6539,
+     "words": "[Translated by the Rev. S."
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 565,
+     "words": "DE  SPECTACVLIS."
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 567,
+     "words": "Qui  status  fidei,  quae  ratio  ueritatis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is by S. Thelwall in Ante-Nicene Fathers volume 3, with the volume editor's bracketed footnotes on dating and interpretation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6539,
+     "words": "[Translated by the Rev. S."
+    },
+    {
+     "line": 6527,
+     "words": "of Dr. Neander that this treatise"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The closing picture of persecutors, philosophers and performers in the fire is fierce rhetoric. The editor notes that Gibbon censured it and Neander praised its faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7622,
+     "words": "persecuted the Christian name, in fires more fierce"
+    },
+    {
+     "line": 7653,
+     "words": "This concluding chapter, which Gibbon delights to censure"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The stories of a woman possessed at the theatre and another who died after hearing a tragedian are told briefly, as known cases, to support the argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7482,
+     "words": "We have the case of"
+    },
+    {
+     "line": 7494,
+     "words": "Another case, too, is well known"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Kaye takes the New Jerusalem of the last chapter as \"decisive proof\" of Montanism. The American editor cannot see this, and calls the work practically orthodox.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7608,
+     "words": "New Jerusalem gives Bp. Kaye"
+    },
+    {
+     "line": 7611,
+     "words": "I cannot see it, here"
+    },
+    {
+     "line": 6533,
+     "words": "must be regarded as practically orthodox"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1890 editors use one damaged ninth-century Paris manuscript, the Agobardinus, Gagny's printing of 1545, which first published the work, and some readings from a lost manuscript of John Clement.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "A = Parisin.  1622  saec.  IX  siue  Agobardinus",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 541,
+     "words": "De  spectaculis  (ABC)",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 295,
+     "words": "est  Tertulliani  editio  ab  Ioanne  Gangneio",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 389,
+     "words": "unus  nominandus  est  codex",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God made the materials; the devil turned them",
+   "ref": "Chapters I-III",
+   "lines": [
+    6543,
+    6710
+   ],
+   "anchor": {
+    "line": 6617,
+    "words": "We must not, then, consider merely"
+   },
+   "speaker": "The writer, quoting arguments in order to answer them",
+   "questions": [
+    "C2.S7",
+    "C5.S2b",
+    "C12.S1"
+   ],
+   "establishes": "Things God made can be turned against him by a corrupter. He grants scripture gives no command in the words circus or theatre, but applies the first psalm's warning to every show.",
+   "limit": "The arguments from creation and from silence belong to those he opposes. The reading of the psalm is his own wide application."
+  },
+  {
+   "id": "p2",
+   "label": "Baptismal renunciation and the idol origins of the games",
+   "ref": "Chapters IV-VII",
+   "lines": [
+    6714,
+    6843
+   ],
+   "anchor": {
+    "line": 6718,
+    "words": "of the Christian faith in the words of its rule"
+   },
+   "speaker": "The writer, to Christians",
+   "questions": [
+    "C7.S1",
+    "C11.S2"
+   ],
+   "establishes": "At the water Christians renounced the devil, his pomp and angels. He argues this covers the shows if they rest on idolatry, and traces their origins, names and processions to gods.",
+   "limit": "One writer's inference from the baptismal words. The history of the games comes from pagan books and serves his argument."
+  },
+  {
+   "id": "p3",
+   "label": "May a Christian enter the places at all?",
+   "ref": "Chapter VIII",
+   "lines": [
+    6849,
+    6898
+   ],
+   "anchor": {
+    "line": 6888,
+    "words": "merely being in the world, however, that we lapse"
+   },
+   "speaker": "The writer, answering an expected question",
+   "questions": [
+    "C11.S2",
+    "C12.S1"
+   ],
+   "establishes": "Circus and temple may be entered for an honest reason unconnected with their rites; streets, baths and houses are not free of idols either. What defiles is joining the worship or going as a spectator.",
+   "limit": "A rule offered by one teacher; it shows the line he drew, not how others behaved."
+  },
+  {
+   "id": "p4",
+   "label": "The passions of the crowd",
+   "ref": "Chapters XV-XVI",
+   "lines": [
+    7125,
+    7195
+   ],
+   "anchor": {
+    "line": 7164,
+    "words": "Since, then, all passionate excitement is forbidden us"
+   },
+   "speaker": "The writer, to Christians",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He describes a circus crowd shouting, betting and cursing, and argues such excitement is at odds with the calm and love of enemies God commands.",
+   "limit": "A hostile description used to persuade. Its details are the writer's picture of the circus."
+  },
+  {
+   "id": "p5",
+   "label": "Athletes, the arena and the condemned",
+   "ref": "Chapters XVIII-XIX",
+   "lines": [
+    7245,
+    7293
+   ],
+   "anchor": {
+    "line": 7276,
+    "words": "guarantee that it is always the guilty who are adjudged"
+   },
+   "speaker": "The writer, on the athletics and the amphitheatre",
+   "questions": [
+    "C9.S4",
+    "C12.S1"
+   ],
+   "establishes": "He rejects wrestling and games that disfigure the body. Punishing the guilty is good, but the innocent should not enjoy it, and guiltless people may be condemned.",
+   "limit": "He says these points about the condemned are meant for pagans. It is not a treatment of whether courts may execute."
+  },
+  {
+   "id": "p6",
+   "label": "Staying away as the mark of a Christian",
+   "ref": "Chapters XXIV-XXVI",
+   "lines": [
+    7425,
+    7501
+   ],
+   "anchor": {
+    "line": 7440,
+    "words": "the rejection of these amusements is the chief sign"
+   },
+   "speaker": "The writer, to Christians",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Outsiders know a convert chiefly by giving up the shows. He describes the clash with worship and tells of a woman possessed at the theatre and then exorcised.",
+   "limit": "A teacher's warning. His claim about how pagans spot converts and his two cases are his own report."
+  },
+  {
+   "id": "p7",
+   "label": "The pleasures that belong to Christians",
+   "ref": "Chapters XXVIII-XXIX",
+   "lines": [
+    7539,
+    7596
+   ],
+   "anchor": {
+    "line": 7573,
+    "words": "What greater pleasure than distaste of pleasure itself"
+   },
+   "speaker": "The writer, to Christians",
+   "questions": [
+    "C12.S1",
+    "C12.S7"
+   ],
+   "establishes": "Christians mourn now and rejoice later. Their joys are peace with God, forgiveness, freedom from fear of death, their own songs, and contests of virtue.",
+   "limit": "An ideal held up to hearers who were tempted otherwise, not a record of how they felt."
+  },
+  {
+   "id": "p8",
+   "label": "The coming spectacle of judgement",
+   "ref": "Chapter XXX",
+   "lines": [
+    7600,
+    7658
+   ],
+   "anchor": {
+    "line": 7612,
+    "words": "that last day of judgment, with its"
+   },
+   "speaker": "The writer, in his own voice",
+   "questions": [
+    "C3.S1",
+    "C3.S8"
+   ],
+   "establishes": "He expects the Lord soon, the saints raised and a new Jerusalem. He pictures himself looking on with joy as rulers, persecutors, philosophers and performers burn, and most of all those who raged against Christ.",
+   "limit": "Deliberately vivid rhetoric closing an argument about spectacles. It is one writer's picture of judgement."
+  }
+ ]
+}

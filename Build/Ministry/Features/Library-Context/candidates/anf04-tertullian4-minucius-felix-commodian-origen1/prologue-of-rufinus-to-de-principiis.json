@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/prologue-of-rufinus-to-de-principiis",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Rufinus's preface to his Latin translation of Origen's On First Principles",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--prologue-of-rufinus-to-de-principiis"
+ ],
+ "work_lines": [
+  22273,
+  22372
+ ],
+ "in_brief": "Rufinus explains why he is putting Origen's On First Principles into Latin and how he handles it. He says heretics had corrupted the books, so he omits or replaces some statements, and he fills out obscure places from Origen's other works. Jerome, whom he praises without naming, took this as aimed at him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is Rufinus's preface; two other volumes of the series also print it, one as his letter to Macarius among Jerome's letters.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22274,
+     "words": "Prologue of Rufinus."
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 18288,
+     "words": "From Rufinus to Macarius."
+    },
+    {
+     "line": 45688,
+     "words": "Preface to the Translations of Origen",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Rufinus addresses Macarius, his \"very faithful brother\", and also charges anyone who copies or reads the books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22306,
+     "words": "your influence, my very faithful brother Macarius"
+    },
+    {
+     "line": 22360,
+     "words": "I adjure and beseech every one, who"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He had held back from many requests to translate, until Macarius's insistence made him give way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22304,
+     "words": "And this consideration, which"
+    },
+    {
+     "line": 22308,
+     "words": "rendered it impossible for my unskilfulness any longer to offer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor of Jerome's letters dates the preface to A.D. 398. The volume of Rufinus's works heads it A.D. 397, but its life of Rufinus says it was published in Rome early in 398.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 18304,
+     "words": "The date is 398"
+    },
+    {
+     "line": 45693,
+     "words": "Addressed to Macarius, at Pinetum",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44222,
+     "words": "published in Rome early in the year 398"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a translator's preface, setting out the rules he follows in putting the books called De Principiis into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22311,
+     "words": "that in my translation I should"
+    },
+    {
+     "line": 22330,
+     "words": "the books which may be entitled De"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Rufinus is turning Greek into Latin for Roman readers, and this preface introduces that Latin version.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22279,
+     "words": "well versed in Greek learning, to translate Origen into Latin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The unnamed \"brother and colleague\" who had translated Origen's homilies, whom Rufinus says he follows, is Jerome, according to the edition's note.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22281,
+     "words": "Among these, when our brother and"
+    },
+    {
+     "line": 22282,
+     "words": "Jerome is the person alluded to."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Jerome wrote to Rufinus that, covertly or rather openly, he was the person aimed at in this preface.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 18443,
+     "words": "The short preface to the books"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 18447,
+     "words": "Covertly or rather openly I am the person aimed at."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Rufinus defends Origen, saying a short tract of his own had shown that Origen's books were corrupted in many places by heretics and ill-wishers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22327,
+     "words": "which we showed, I think, by unmistakeable proofs"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Rufinus says he omitted or replaced Trinity statements he judged corrupt, and clarified obscure places from Origen's other works, adding nothing of his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22338,
+     "words": "If, therefore, we have found anywhere in"
+    },
+    {
+     "line": 22346,
+     "words": "in order that the passage might be clearer, added"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "This volume's introduction, comparing the few surviving Greek fragments, judges that Rufinus altered many of Origen's expressions to bring certain points closer to the orthodox views of his time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21998,
+     "words": "few fragments of the original Greek which have been preserved"
+    },
+    {
+     "line": 21999,
+     "words": "Rufinus was justly chargeable with altering many of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This English version, headed as Frederick Crombie's, stands in Ante-Nicene volume 4. Two other English versions are held, among Jerome's letters and among Rufinus's works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21332,
+     "words": "[Translated by the Rev. Frederick Crombie, D.D.]"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 18293,
+     "words": "To this he prefixed the preface which is here printed"
+    },
+    {
+     "line": 45717,
+     "words": "I am aware that a great many of our brethren",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Two editors read Rufinus's praise of Jerome differently: the editor of Jerome's letters calls it insincere; the editor of Rufinus's works calls it no doubt sincere, but his use of Jerome's example hardly justified.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18299,
+     "words": "This preface with its insincere praise of Jerome",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 45704,
+     "words": "The compliments paid to Jerome were no doubt sincere",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor of Rufinus's works says this preface, with the translation, was the most immediate cause of the violent controversy and final estrangement between Rufinus and Jerome.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 45711,
+     "words": "This Preface with the Translation",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jerome's praise of Origen and why Rufinus takes over",
+   "ref": "opening",
+   "lines": [
+    22277,
+    22308
+   ],
+   "anchor": {
+    "line": 22281,
+    "words": "Among these, when our brother and"
+   },
+   "speaker": "Rufinus",
+   "questions": [],
+   "establishes": "Rufinus recalls Jerome's preface praising Origen and promising translations, and presents his own work as continuing what Jerome began and approved.",
+   "limit": "Rufinus's own framing of Jerome, who objected to it. Editors disagree about whether the praise is sincere."
+  },
+  {
+   "id": "p2",
+   "label": "How the translator changed the text",
+   "ref": "middle",
+   "lines": [
+    22308,
+    22350
+   ],
+   "anchor": {
+    "line": 22338,
+    "words": "If, therefore, we have found anywhere in"
+   },
+   "speaker": "Rufinus",
+   "questions": [
+    "C16.S4",
+    "C16.S2"
+   ],
+   "establishes": "He follows Jerome's example of smoothing hard places: he omits or replaces Trinity statements he thinks corrupted, and fills out obscure passages from Origen's other books.",
+   "limit": "His own account of his method. It cannot by itself show which changes restored Origen and which altered him."
+  },
+  {
+   "id": "p3",
+   "label": "A solemn charge to copyists",
+   "ref": "end",
+   "lines": [
+    22351,
+    22372
+   ],
+   "anchor": {
+    "line": 22360,
+    "words": "I adjure and beseech every one, who"
+   },
+   "speaker": "Rufinus",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "He adjures copyists and readers to add, remove and alter nothing, and to correct their copies against the exemplar.",
+   "limit": "\"Scripture\" in this English means the writing being copied; another held version reads \"what is written\". The charge shows his wish, not how copyists behaved."
+  }
+ ]
+}

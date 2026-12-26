@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "palladius-paradise-v1-syriac-budge1907/the-life-of-saint-anthony-by-athanasius-syriac-recension",
+ "file": "palladius_paradise-v1-syriac_budge1907.txt",
+ "title": "The Life of Saint Anthony, attributed to Athanasius (Syriac version, Budge 1907)",
+ "row_ids": [
+  "palladius_paradise-v1-syriac_budge1907--the-life-of-saint-anthony-by-athanasius-syriac-recension"
+ ],
+ "work_lines": [
+  607,
+  713
+ ],
+ "in_brief": "A Syriac version, in Budge's 1907 English, of the Life of Antony ascribed to Athanasius; older editors report the authorship as disputed. It answers a request for Antony's story and offers him as an example for solitary ascetics. The held copy stops partway through his address to monks, so it should not be taken as the whole Life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Syriac text ascribes this Life to Saint Athanasius, Archbishop of Alexandria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "which was composed by Saint Athanasius, the Archbishop of Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Budge reports many deny its authenticity and allows Athanasius a partial hand; the NPNF editor calls the question disputed but rejects calling the Life spurious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "Many authorities have denied the authenticity of this Life"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 30432,
+     "words": "the question being still in dispute"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 30447,
+     "words": "the external evidence for the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Introducing the Greek Life, the NPNF editor dates it between 356 and 362; he reports that Gwatkin puts it in \"the generation after Athanasius\".",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 30421,
+     "words": "Written between 356"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 30529,
+     "words": "puts it down to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Syriac preface praises its recipients' care for monks \"who are in Egypt\"; the Greek-based English is addressed to monks \"in foreign parts\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "for the monkish brethren who are in Egypt"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 31151,
+     "words": "in foreign parts by our Father among the Saints"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer answers a request to tell how Antony began, how he lived before, how he ended, and whether reports about him are true.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 613,
+     "words": "how it was that he began his discipleship"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work presents itself as a commemorative history sent in writing, offering Antony's acts as a perfect example for solitary ascetics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 613,
+     "words": "by merely writing a commemorative history of the blessed Anthony"
+    },
+    {
+     "line": 613,
+     "words": "form a perfect example for the solitary ascetics"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer says he was with Antony continually and poured water on his hands; he writes what he could learn, without waiting to consult other ascetics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "I had been with Saint Anthony continually"
+    },
+    {
+     "line": 615,
+     "words": "write myself unto your loving persons"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Budge, writing in 1907, says the original was Greek, and that the Greek text then extant differs from the one the Syriac translator used.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "The original was written in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Budge's manuscript, probably of the thirteenth or fourteenth century, was shown to him at Mosul in 1888; he had a copy made.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "written probably in the thirteenth or fourteenth century"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Budge's 1907 popular English edition; he revised his 1904 translation using recently acquired manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "I therefore revised my translation, which had appeared in 1904"
+    },
+    {
+     "line": 51,
+     "words": "British Museum, June 5, 1907"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In this held file the Life stops where Antony's address urges prayer for the gift of telling spirits apart; the next heading opens the Paradise of Palladius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 713,
+     "words": "distinguish between spirits, according to the word of the Book"
+    },
+    {
+     "line": 715,
+     "words": "The Paradise of Palladius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Greek-based English continues the address past that point (section 39 onward) and narrates Antony's later life. The held Syriac's stop is not Antony's ending.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 32186,
+     "words": "I should have liked to speak no"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 33553,
+     "words": "This is the end of Antony"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Budge's Introduction cites Antony's burial order from Volume I, page 73, which the held Life never reaches; so the held copy should not be taken as the whole Syriac Life.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "Before his death he ordered the brethren to bury him"
+    },
+    {
+     "line": 713,
+     "words": "distinguish between spirits, according to the word of the Book"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The file's header calls this Life abridged. By our count, though, its 14,800 or so words cover what the Greek-based English tells in about 10,600 (prologue and sections 1 to 38).",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "against roughly 32,000 in the NPNF Greek"
+    },
+    {
+     "line": 713,
+     "words": "distinguish between spirits, according to the word of the Book"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 31151,
+     "words": "in foreign parts by our Father among the Saints"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 32166,
+     "words": "And it is not fitting to boast"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The long address is Antony speaking to monks. The Greek-based English says so at its start; the Syriac passes into it with no clear announcement.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 31644,
+     "words": "all the monks had assembled to him and asked to hear"
+    },
+    {
+     "line": 677,
+     "words": "O children of our profession"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The NPNF editor warns that the attendant claim is textually uncertain: some Greek and Latin manuscripts have the writer learn from Antony's attendant, not serve as one himself.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 31202,
+     "words": "is uncertain, as some"
+    },
+    {
+     "line": 615,
+     "words": "I poured water upon his hands"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "File header lines 1-31, Budge's Preface and Introduction (lines 43-123) and lines 607-715, for why the Life stops and whether the printed 1907 volume has more."
+  },
+  {
+   "field": "place",
+   "looked_in": "The Life's preface, lines 609-615, and Budge's Introduction, line 123, for where it was written."
+  },
+  {
+   "field": "date",
+   "looked_in": "Budge's Preface and Introduction (lines 43-123) and the Life's heading and preface (lines 607-615), for when the Life was put into Syriac."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the writer says he knows about Antony",
+   "ref": "Life, preface",
+   "lines": [
+    611,
+    615
+   ],
+   "anchor": {
+    "line": 613,
+    "words": "ye shall have no doubt whatsoever"
+   },
+   "speaker": "The writer, named as Athanasius in the heading",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The writer claims personal knowledge and reports from others, admits he could collect only part, and urges readers to question travellers from the Thebaid.",
+   "limit": "This is the author's own assurance of reliability, and claim c16 notes a doubt about the attendant wording. It does not sort which later episodes he saw and which he only heard."
+  },
+  {
+   "id": "p2",
+   "label": "Antony hears the Gospel and gives his property away",
+   "ref": "Life, opening narrative",
+   "lines": [
+    617,
+    621
+   ],
+   "anchor": {
+    "line": 619,
+    "words": "go and sell everything which thou hast"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Hearing the word to the rich man, Antony handed his land to the villagers and sold goods for the poor. After a second reading he gave away his sister's reserve and placed her with nuns.",
+   "limit": "One man's response, told as a model for ascetics. The passage does not lay this on all Christians."
+  },
+  {
+   "id": "p3",
+   "label": "First temptations and the devil as an Indian boy",
+   "ref": "Life, first struggle",
+   "lines": [
+    629,
+    639
+   ],
+   "anchor": {
+    "line": 637,
+    "words": "made over himself the Sign of the Cross"
+   },
+   "speaker": "Narrator, with spoken words from Antony and the Enemy",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Temptation is pictured as the devil's personal attack through property, family, comfort and lust, resisted by prayer, thought of judgement and the Sign of the Cross.",
+   "limit": "A hagiographic account of one ascetic's struggle. The Enemy's speech is the narrator's. Antony's words tie the black form to the devil's nature and the boy's form to his weakness; that is this text's imagery."
+  },
+  {
+   "id": "p4",
+   "label": "Severe fasting, vigil and hard sleeping",
+   "ref": "Life, ascetic practice",
+   "lines": [
+    643,
+    645
+   ],
+   "anchor": {
+    "line": 645,
+    "words": "His food was bread and salt, and his drink was water"
+   },
+   "speaker": "Narrator, quoting sayings of Antony",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Antony is praised for sleepless nights, long fasts, bread, salt and water, sleeping on a mat or the ground, and refusing oil.",
+   "limit": "Describes one celebrated ascetic. His view that wine and meat should be shunned even by ordinary monks is reported as his."
+  },
+  {
+   "id": "p5",
+   "label": "Beaten in the tombs; asking where God was",
+   "ref": "Life, the tombs",
+   "lines": [
+    647,
+    655
+   ],
+   "anchor": {
+    "line": 655,
+    "words": "where wast Thou before these sufferings"
+   },
+   "speaker": "Narrator, with words of Antony, devils and a voice",
+   "questions": [
+    "C13.S2",
+    "C14.S1"
+   ],
+   "establishes": "Devils beat Antony, then fail to frighten him with phantom beasts. He asks where the Lord was before; a voice answers that he was beside him, watching the contest.",
+   "limit": "A story about one athlete of asceticism in combat with devils. It is not a general explanation of suffering."
+  },
+  {
+   "id": "p6",
+   "label": "Life is in our own hands",
+   "ref": "Antony's address",
+   "lines": [
+    675,
+    679
+   ],
+   "anchor": {
+    "line": 679,
+    "words": "Everything, therefore, is given into our own power to do"
+   },
+   "speaker": "Narrator at the opening of line 675, then Antony addressing monks",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "The speech urges daily readiness for death and perseverance, and says the soul, by its created nature, has power to choose good, with the Lord as guide.",
+   "limit": "An exhortation to monks in Antony's mouth, as this Syriac gives it. It is not a treatise on grace and free will.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p7",
+   "label": "Devils were not created evil",
+   "ref": "Antony's address",
+   "lines": [
+    681,
+    687
+   ],
+   "anchor": {
+    "line": 683,
+    "words": "were not created that they might be devils"
+   },
+   "speaker": "Antony, addressing monks",
+   "questions": [
+    "C2.S7",
+    "C13.S1"
+   ],
+   "establishes": "Nothing in God's works is evil: devils were made beautiful and fell by turning from righteousness. They envy people, especially monks, but the Lord has broken the Evil One's power.",
+   "limit": "Teaching about devils within an ascetic exhortation. It does not treat every kind of evil."
+  },
+  {
+   "id": "p8",
+   "label": "Telling the Spirit's visions from the devil's; signs and virtue",
+   "ref": "Antony's address, end of held text",
+   "lines": [
+    707,
+    713
+   ],
+   "anchor": {
+    "line": 707,
+    "words": "they take place under conditions of rest and tranquillity"
+   },
+   "speaker": "Antony, addressing monks",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Visions from the Spirit bring peace, though fear may come first; casting out devils is grace given, and names written in heaven show a pleasing life.",
+   "limit": "Monastic counsel on discernment. The scan is damaged in these lines, with words lost or garbled. The held text stops here, before the address ends in the Greek-based English."
+  }
+ ]
+}

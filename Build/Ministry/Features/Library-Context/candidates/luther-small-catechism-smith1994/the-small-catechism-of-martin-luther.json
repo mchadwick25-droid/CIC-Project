@@ -1,0 +1,538 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-small-catechism-smith1994/the-small-catechism-of-martin-luther",
+ "file": "luther_small-catechism_smith1994.txt",
+ "title": "Luther's Small Catechism",
+ "row_ids": [
+  "luther_small-catechism_smith1994--the-small-catechism-of-martin-luther"
+ ],
+ "work_lines": [
+  37,
+  687
+ ],
+ "in_brief": "Luther's short question-and-answer teaching on the commandments, Creed, Lord's Prayer, baptism, confession and the sacrament, with household prayers. This file is a modern English translation without the preface. A few wordings differ from other held versions, so check them before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The file presents the work as Martin Luther's Small Catechism, in an English translation by Robert E. Smith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "The Small Catechism of Martin Luther"
+    },
+    {
+     "line": 40,
+     "words": "Translation by Robert E. Smith From the German text"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Weimar edition (1910) says the first book edition was finished before 16 May 1529. It calls that first Wittenberg edition lost, known through reprints.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 3873,
+     "words": "da die erſte Buchausgabe des Kl. Katechismus"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 3786,
+     "words": "Nachdrucke der verſchollenen 1. Wittenberger Buchausgabe"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Luther's preface, in another held translation, says the wretched state he found on a recent visitation of congregations moved him to publish it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18436,
+     "words": "The  deplorable  condition  in  which  I  found"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18437,
+     "words": "during  a  recent  visitation  of  the  congregations"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Most of its section headings present the teaching as what a father should give his household.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "The Simple Way a Father Should Present Them to His Household"
+    },
+    {
+     "line": 172,
+     "words": "The Simple Way a Father Should Present it"
+    },
+    {
+     "line": 544,
+     "words": "How a Father Should Teach His Household"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The held preface addresses pastors and preachers, asking them to bring the catechism to their people, especially the young.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18432,
+     "words": "Martin  Luther  to  all  Faithful  and  Godly  Pastors"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18463,
+     "words": "people  who  are  entrusted  to  your  care"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A short teaching book of set questions and answers on the commandments, Creed, Lord's Prayer, baptism, confession and the sacrament, followed by daily prayers, table graces and a chart of duty passages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "I. The Ten Commandments"
+    },
+    {
+     "line": 57,
+     "words": "What does this mean?"
+    },
+    {
+     "line": 171,
+     "words": "II. The Creed"
+    },
+    {
+     "line": 232,
+     "words": "III. The Our Father"
+    },
+    {
+     "line": 362,
+     "words": "IV. The Sacrament of Holy Baptism"
+    },
+    {
+     "line": 416,
+     "words": "V. How You Should Teach the Uneducated to Confess"
+    },
+    {
+     "line": 499,
+     "words": "VI. The Sacrament of the Altar"
+    },
+    {
+     "line": 545,
+     "words": "to Conduct Morning and Evening Devotions"
+    },
+    {
+     "line": 585,
+     "words": "to say Grace and Return Thanks at Meals"
+    },
+    {
+     "line": 617,
+     "words": "A number of passages to use to teach"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Luther's own teaching for ordinary believers. It states what households were to learn, not what they actually believed or did.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "The Small Catechism of Martin Luther"
+    },
+    {
+     "line": 172,
+     "words": "The Simple Way a Father Should Present it"
+    },
+    {
+     "line": 416,
+     "words": "How You Should Teach the Uneducated to Confess"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The translator worked from the German text as printed in the Concordia Triglotta of 1921.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "Translation by Robert E. Smith From the German text"
+    },
+    {
+     "line": 41,
+     "words": "Triglot Concordia: The Symbolical Books"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is a modern translation, made in 1994, revised in 2002 and expanded in 2004, which the translator placed in the public domain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 678,
+     "words": "This text was translated in 1994, revised in 2002"
+    },
+    {
+     "line": 680,
+     "words": "been placed in the public domain by him"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "This file goes from the title matter straight to the Ten Commandments. For Luther's preface, use another held version such as Jacobs's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Fort Wayne, Indiana: Project Wittenberg, 2004"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18430,
+     "words": "PREFACE  OF  DR.  MARTIN  LUTHER"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The answer on how water does great things has no words about faith here. The held Jacobs and 1898 English versions both include faith. Check before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "Water doesn't make these things happen"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 19110,
+     "words": "the  water,  and  our  faith,  which  relies"
+    },
+    {
+     "file": "sverdrup_explanation-of-luthers-small-catechism-based-on-pontoppidan_lund1900.txt",
+     "line": 639,
+     "words": "water,  and  faith  which  trusts  this  Word"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Jacobs and the 1898 English version read 'innocent sufferings' for 'innocent body', and mention hallowing God's name in the third petition, which this file omits. Jacobs's blessing opens 'In the name', not 'May the will'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "His innocent body--His death!"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18871,
+     "words": "his  innocent  sufferings  and  death"
+    },
+    {
+     "file": "sverdrup_explanation-of-luthers-small-catechism-based-on-pontoppidan_lund1900.txt",
+     "line": 381,
+     "words": "His  innocent  sufferings  and  death"
+    },
+    {
+     "line": 290,
+     "words": "It happens when God destroys and interferes"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18986,
+     "words": "would  hinder  us  from"
+    },
+    {
+     "file": "sverdrup_explanation-of-luthers-small-catechism-based-on-pontoppidan_lund1900.txt",
+     "line": 492,
+     "words": "us  hallow  God's  Name  nor  let"
+    },
+    {
+     "line": 552,
+     "words": "May the will of God, the Father"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 19333,
+     "words": "In  the  name  of  the  Father"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In the held preface Luther tells pastors that after finishing this short catechism they should go on to the Large Catechism for fuller explanation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18558,
+     "words": "this  Short  Catechism,  begin  anew  with  the  Large"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In a 1546 letter Luther urges his wife Katherine to read John's Gospel and 'the little catechism', recalling that she had said it told all about her.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_letters-of-martin-luther_currie1908.txt",
+     "line": 26711,
+     "words": "Do  thou  read,  dear  Kathie"
+    },
+    {
+     "file": "luther_letters-of-martin-luther_currie1908.txt",
+     "line": 26716,
+     "words": "and  the  little  catechism  of  which  you  once"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The Weimar editor says Luther's marriage booklet was a standing appendix to this catechism in all Wittenberg editions during his lifetime. He doubts Luther meant the two to belong together inwardly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 3817,
+     "words": "Allerdings iſt das Traubüchlein bei Luthers Lebzeiten"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 3822,
+     "words": "Schwerlich aber darf man eine von Luther beabſichtigte"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "A 1932 editor says a short form of confession was appended to the first Wittenberg edition of 1529. Its wording differs from the confession form printed here.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "luther_works-v6-selected_various1932.txt",
+     "line": 10622,
+     "words": "This short Form of Confession, the Evangelical substitute"
+    },
+    {
+     "line": 442,
+     "words": "You should speak to your confessor this way:"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "For why this translation's wording differs from the other held versions: luther_small-catechism_smith1994.txt whole; its German source (Concordia Triglotta) was not found among file names in cic/texts."
+  },
+  {
+   "field": "place",
+   "looked_in": "where Luther wrote it: luther_small-catechism_smith1994.txt, whole; the Small Catechism preface in the Jacobs Book of Concord, lines 18420-18600."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Ten Commandments and God's threat and promise",
+   "ref": "I. The Ten Commandments",
+   "lines": [
+    50,
+    170
+   ],
+   "anchor": {
+    "line": 165,
+    "words": "God threatens to punish everyone who breaks"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Each commandment is explained as fearing and loving God. The close holds together God's anger at lawbreakers, his promise of grace, and loving and trusting him.",
+   "limit": "Teaching set out for households. It gives short answers, not an argument about God's anger."
+  },
+  {
+   "id": "p2",
+   "label": "The Creed: creation, redemption and being made holy",
+   "ref": "II. The Creed",
+   "lines": [
+    171,
+    231
+   ],
+   "anchor": {
+    "line": 222,
+    "words": "I believe that I cannot come to my Lord"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [
+    "C1.S2",
+    "C1.S3",
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Christ is truly God and truly man and redeems by his blood and death. God's daily care is unearned; no one comes to Christ by their own power, but by the Spirit's call.",
+   "limit": "Confessional summary for learners. Check the redemption wording against another version before quoting it."
+  },
+  {
+   "id": "p3",
+   "label": "The Lord's Prayer explained request by request",
+   "ref": "III. The Our Father",
+   "lines": [
+    232,
+    361
+   ],
+   "anchor": {
+    "line": 242,
+    "words": "Father and we are His real children"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Teaches praying to God with a child's trust, explains each request in turn, and ends with certainty that such prayers are heard.",
+   "limit": "Instruction on one set prayer. It shows what was to be taught, not how people prayed."
+  },
+  {
+   "id": "p4",
+   "label": "What baptism is and gives",
+   "ref": "IV. The Sacrament of Holy Baptism",
+   "lines": [
+    362,
+    415
+   ],
+   "anchor": {
+    "line": 379,
+    "words": "It gives us the forgiveness of sins"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Baptism is water joined to God's word; it gives forgiveness, rescue from death and the devil, and salvation to believers, and means daily repentance.",
+   "limit": "The answer on water's power lacks the faith clause found in two other held versions."
+  },
+  {
+   "id": "p5",
+   "label": "How simple people should confess",
+   "ref": "V. Confession",
+   "lines": [
+    416,
+    498
+   ],
+   "anchor": {
+    "line": 420,
+    "words": "Confession has two parts"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Confession is admitting sin and receiving forgiveness from the confessor as from God. It gives sample words and warns against inventing sins and making confession torture.",
+   "limit": "A model form for the unlearned. It shows the intended practice, not how often people used it."
+  },
+  {
+   "id": "p6",
+   "label": "The sacrament of the altar",
+   "ref": "VI. The Sacrament of the Altar",
+   "lines": [
+    499,
+    542
+   ],
+   "anchor": {
+    "line": 504,
+    "words": "It is the true body and blood"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "It is Christ's true body and blood under bread and wine, for Christians to eat and drink; it gives forgiveness; believing the words 'for you' makes one worthy.",
+   "limit": "Luther's brief teaching for households. It does not argue the point against other views in these lines."
+  },
+  {
+   "id": "p7",
+   "label": "Morning, evening and mealtime prayers at home",
+   "ref": "Appendices I and II",
+   "lines": [
+    543,
+    614
+   ],
+   "anchor": {
+    "line": 549,
+    "words": "As soon as you get out of bed"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "Sets out a household day: sign of the cross, Creed, Lord's Prayer and a short prayer on rising and at bedtime, with prayers before and after meals.",
+   "limit": "A pattern recommended to households. It does not show how widely it was kept. The blessing's opening words differ in Jacobs's version; check before quoting."
+  },
+  {
+   "id": "p8",
+   "label": "The Home Chart of duties",
+   "ref": "Appendix III",
+   "lines": [
+    615,
+    675
+   ],
+   "anchor": {
+    "line": 617,
+    "words": "A number of passages to use to teach"
+   },
+   "speaker": "Luther, as household catechist, in Smith's translation",
+   "questions": [],
+   "establishes": "Lists Bible passages on duties by station: pastors, hearers, rulers, subjects, husbands, wives, parents, children, servants, heads of houses, the young, widows and everyone.",
+   "limit": "Here the chart gives references only, not the passages' words or any comment on them."
+  }
+ ]
+}

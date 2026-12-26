@@ -1,0 +1,18 @@
+{"file":"paleario_benefit-of-christs-death-ita-fra-eng_babington1855.txt","sha256":"ac376568b1461a5b26b8b2f81704f17ac5270c2200394906ca799bed05f487d0","extractor":"1.0","language":["ita","fra","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":94542,"covered":0.731,"families":{"chapter":{"n":14,"missing":0,"resets":2,"quality":0.98,"clean":0.71,"median_words":2302,"ok":true}},"contents_lines":[[12579,12613]]},"sections":[
+["introduction",1,"INTRODUCTION.",1324,4112,15879,1,"f381901d4b34"],
+["chapter1",1,"Cap. I. / Afcrittura fanta dice, che",4116,4266,609,0,"aa44bd5830da"],
+["chapter2",1,"Cap. II.",4268,9021,21833,4,"c5085cb6c079"],
+["chapter1~2",1,"CHAP. I.",9023,9113,636,0,"15f7daacb608"],
+["chapter2~2",1,"CHAP. II.",9115,9220,692,0,"128debf99afb"],
+["chapter3",1,"CHAP. III.",9224,9601,2734,0,"a9eafe24f894"],
+["chapter4",1,"CHAP. IV.",9603,10719,7813,0,"a69f88734292"],
+["chapter5",1,"CHAP. V.",10726,11039,2162,2,"0b0980c7a0d7"],
+["chapter6",1,"CHAP. vr.",11041,12624,9199,0,"fc18ee526484"],
+["chapter1~3",1,"CHAPTER I.",12625,12719,719,0,"f093af44e06d"],
+["chapter2~3",1,"CHAPTER II.",12721,12834,841,0,"cecaabc68e64"],
+["chapter3~2",1,"CHAPTER in.",12836,13236,2904,0,"bf35504fee3a"],
+["chapter4~2",1,"CHAPTER JV.",13238,14274,7764,0,"d8fc6bd25c5a"],
+["chapter5~2",1,"CHAPTER V.",14276,14585,2302,0,"87e2afe88f0b"],
+["chapter6~2",1,"CHAPTER VI.",14587,15798,8903,0,"67f78fcd86bc"],
+["notes",1,"NOTES .",15802,16350,2800,1,"b50905481224"]
+]}

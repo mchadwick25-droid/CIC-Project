@@ -1,0 +1,362 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-aristo-of-pella",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragments of the Dispute between Jason and Papiscus (Aristo of Pella)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-aristo-of-pella"
+ ],
+ "work_lines": [
+  70048,
+  70109
+ ],
+ "in_brief": "Scraps and reports about a lost Greek dialogue in which a Christian and a Jew dispute from the Jewish Scriptures. They come through Jerome, Eusebius, Maximus and Origen. Who wrote it was reported differently, and one passage is only perhaps from it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "transmission",
+   "statement": "The work is lost, both the original and a Latin translation; what is printed here are quotations and reports by later writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70055,
+     "words": "Though his work is lost"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Maximus names Aristo of Pella as author, but also reports that Clement of Alexandria said Luke composed it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 70097,
+     "words": "written by Aristo of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "McGiffert says many Fathers mention the dialogue without connecting it with Aristo, but sees no good reason to doubt Maximus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21374,
+     "words": "Maximus informs us that Aristo was the author"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21383,
+     "words": "There can be found no good"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The American editor gives about 140; McGiffert reasons it was written no later than very soon after the middle of the second century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 70049,
+     "words": "140.] Aristo of Pella"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21378,
+     "words": "must have been written as early as"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Origen describes a dialogue: a Christian disputes with a Jew from the Jewish Scriptures, showing that the prophecies about the Christ apply to Jesus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70103,
+     "words": "…in which book a"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Jerome says the dispute is composed in Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70073,
+     "words": "which is composed in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The American editor says it was designed to help the failing Judaism of its author's country, and seems to have been popular among Christians in Cyprian's time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 70054,
+     "words": "have been a Jew, whose work was designed"
+    },
+    {
+     "line": 70056,
+     "words": "Latin translation of one “Celsus,”"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The translator's notice calls Aristo a Jew; the American editor says this is only supposed, and thinks he was almost persuaded to be a Christian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 69961,
+     "words": "Aristo of Pella, a Jew, was the author of"
+    },
+    {
+     "line": 70053,
+     "words": "is supposed to"
+    },
+    {
+     "line": 70066,
+     "words": "All this considered, one must think Aristo was"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Origen reports that the critic Celsus thought the book fit to excite pity and hatred, and answers that a fair reading finds nothing even laughable.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 48759,
+     "words": "Controversy between one Papiscus and Jason"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 48776,
+     "words": "condemn Celsus out of the book itself"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The headnote uses the name Celsus for what seem to be two men: the Latin translator, whose preface tells of Jason and Papiscus, and the critic whom Origen rebukes for scorning the dialogue.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 70056,
+     "words": "Latin translation of one “Celsus,”"
+    },
+    {
+     "line": 70063,
+     "words": "Celsus, who seems to have"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 48771,
+     "words": "Nevertheless I could wish that every one who heard Celsus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21381,
+     "words": "De Judaica Incredulitate"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The Hadrian passage comes from Eusebius, who credits Aristo without naming this dialogue; McGiffert says it is unknown how much Eusebius took from him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 70086,
+     "words": "Perhaps from the Same Work."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21366,
+     "words": "Whether the whole of the previous account"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21387,
+     "words": "quite possible that it was from this dialogue"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This collection is printed in the Ante-Nicene volume's Remains, translated by Pratten; it includes one passage it marks only \"perhaps\" from the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69915,
+     "words": "[Translated by the Rev. B. P."
+    },
+    {
+     "line": 70086,
+     "words": "Perhaps from the Same Work."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The Latin translator's preface makes Jason a Hebrew Christian and Papiscus an Alexandrian Jew, who comes to believe and asks for the sign, which the American editor takes as baptism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 7042,
+     "words": "sumque lasonis Hebraei Christiani et Papisci Alexandrini"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 7045,
+     "words": "lasonis de spiritus saucti infusione"
+    },
+    {
+     "line": 70062,
+     "words": "Papiscus owns himself convinced"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "McGiffert, unlike the American editor, treats the dialogue as a Jewish Christian work, and suggests that Eusebius left it unnamed because it did not please him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21394,
+     "words": "Doubtless the work did not please him"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21397,
+     "words": "Jewish Christian work"
+    },
+    {
+     "line": 70054,
+     "words": "have been a Jew, whose work was designed"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "lines 69961-69964 and 70049-70109; McGiffert's note, npnf201 lines 21366-21400; Origen, anf04 lines 48751-48782"
+  },
+  {
+   "field": "place",
+   "looked_in": "lines 70049-70109; npnf201 lines 21366-21400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two readings Jerome found in the dispute",
+   "ref": "Jerome's quotations",
+   "lines": [
+    70071,
+    70085
+   ],
+   "anchor": {
+    "line": 70079,
+    "words": "The majority believe, as it is affirmed also"
+   },
+   "speaker": "Jerome, quoting the dispute and rejecting one reading",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Jerome reports the dispute quoting the curse on a hanged man, and reading Genesis as God making heaven and earth in the Son.",
+   "limit": "Two isolated lines through Jerome, who calls the Genesis claim about the Hebrew false; their place in the argument is unknown."
+  },
+  {
+   "id": "p2",
+   "label": "Jews barred from the land around Jerusalem",
+   "ref": "From Eusebius, Church History 4.6",
+   "lines": [
+    70086,
+    70092
+   ],
+   "anchor": {
+    "line": 70087,
+    "words": "had instigated them"
+   },
+   "speaker": "Eusebius, giving an account he credits to Aristo",
+   "questions": [],
+   "establishes": "After the revolt's instigator was punished, Hadrian forbade the whole Jewish nation to enter or even view from afar the region about Jerusalem.",
+   "limit": "Placed only \"perhaps\" in this work; how much of the wording is Aristo's is unknown."
+  },
+  {
+   "id": "p3",
+   "label": "Who wrote the dispute",
+   "ref": "Maximus's note",
+   "lines": [
+    70093,
+    70100
+   ],
+   "anchor": {
+    "line": 70095,
+    "words": "(says Maximus, in Scholia on the work"
+   },
+   "speaker": "Maximus, reporting Clement",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Maximus found \"seven heavens\" in the dispute, names Aristo as its writer, and says Clement ascribed it to Luke.",
+   "limit": "A later writer's note; Clement's own book is not quoted here."
+  },
+  {
+   "id": "p4",
+   "label": "Origen describes the debate",
+   "ref": "Origen, Against Celsus 4.52",
+   "lines": [
+    70101,
+    70109
+   ],
+   "anchor": {
+    "line": 70103,
+    "words": "…in which book a"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2c",
+    "C11.S1"
+   ],
+   "establishes": "A Christian and a Jew argue from the Jewish Scriptures whether the prophecies of the Christ apply to Jesus, and the Jew argues ably.",
+   "limit": "Origen's summary of a book he defends; it gives none of the arguments themselves."
+  }
+ ]
+}

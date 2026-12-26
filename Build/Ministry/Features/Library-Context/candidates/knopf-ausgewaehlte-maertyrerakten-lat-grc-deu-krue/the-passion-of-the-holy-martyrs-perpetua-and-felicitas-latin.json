@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "knopf-ausgewaehlte-maertyrerakten-lat-grc-deu-krue/the-passion-of-the-holy-martyrs-perpetua-and-felicitas-latin",
+ "file": "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+ "title": "The Passion of Perpetua and Felicitas (Latin)",
+ "row_ids": [
+  "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929--the-passion-of-the-holy-martyrs-perpetua-and-felicitas-latin"
+ ],
+ "work_lines": [
+  2909,
+  3545
+ ],
+ "in_brief": "A Latin account of young catechumens condemned to the beasts, at Carthage according to an old chronicle. An editor's prologue and ending frame Perpetua's own prison narrative and visions, and a vision Saturus wrote. Robinson (1891) thought the editor was Tertullian; others disagreed. This scan is damaged where Felicitas gives birth.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The compiler says Perpetua herself told the whole course of her martyrdom from that point, leaving it written by her own hand and in her own understanding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2969,
+     "words": "haec ordinem totum martyrii sui iam hine ipsa narrauit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Saturus's vision is introduced as written by him, and the closing narrative is added by another who says he fulfils Perpetua's charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3244,
+     "words": "Sed et Saturus benedictus hance uisionem suam edidit"
+    },
+    {
+     "line": 3335,
+     "words": "quasi mandatum sanctissimae Perpetuae, immo fidei"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Robinson (1891) argues from style and Montanist tone that the editor was Tertullian, while granting that no tradition connects a name with the work.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 117,
+     "words": "we owe the record of the Martyrs’ sufferings to"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 2866,
+     "words": "a work to a particular author, when there is no tradition"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 3080,
+     "words": "distinctly Montanistic tone of the Martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Perpetua writes that they were to fight in military games held on Geta Caesar's birthday.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3137,
+     "words": "natale tunc Getae Caesaris"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Robinson reports that Prosper's Chronicle dates their deaths to 7 March at Carthage in the time of Severus, and judges the old notices' date correct.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 1595,
+     "words": "Qua tempestate Perpetua et Felicitas pro Christo passae sunt"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 1647,
+     "words": "at all, is given correctly"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue addresses brothers and little children, both those who were present and those who now learn by hearing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2960,
+     "words": "annuntiamus et uobis, fratres et filioli"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The prologue says new examples of faith should be written and read, because the Spirit still gives prophecies and visions as promised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2915,
+     "words": "cur non et noua documenta aeque utrique causae"
+    },
+    {
+     "line": 2949,
+     "words": "Spiritus Sancti ad instrumentum Ecclesiae deputamus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editor holds that newer works of the Spirit should be counted even greater than old ones, as signs of grace in the last times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2941,
+     "words": "cum maiora reputanda sunt nouitiora quaeque"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a composite martyr account of a group of young catechumens: prologue, Perpetua's first-person prison narrative with visions, Saturus's vision, and an editor's narrative of the arena.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2913,
+     "words": "Si uetera fidei exempla"
+    },
+    {
+     "line": 2965,
+     "words": "Apprehensi sunt adolescentes catechumini"
+    },
+    {
+     "line": 3013,
+     "words": "uideo scalam acream mirae magnitudinis"
+    },
+    {
+     "line": 3244,
+     "words": "Sed et Saturus benedictus hance uisionem suam edidit"
+    },
+    {
+     "line": 3391,
+     "words": "Inluxit dies uictoriae illorum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Robinson argues that the Latin is the original and the Greek a translation. Rendel Harris, who found the Greek text, first argued the reverse, but Robinson reports that he changed his mind.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 302,
+     "words": "I shall from the outset speak of the Latin original"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 276,
+     "words": "Greek form has endeavoured to prove that it is the original"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 311,
+     "words": "he has seen reason to change"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Knopf and Krüger (1929) print a Latin text and cite the editions of Robinson, Franchi de' Cavalieri and von Gebhardt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3528,
+     "words": "Text: J. A. Robinson, The Passion of 8. Perpetua"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In Dinocrates's second vision one Latin phrase is marked as corrupt, and the editor's note says the verb is probably wrong.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3144,
+     "words": "trahebat + sine cessatione"
+    },
+    {
+     "line": 3183,
+     "words": "ist wohl falsch"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Knopf scan garbles Felicitas's reply in labour and loses the words on the birth. Robinson's printing has the full reply and says she bore a girl, whom a sister raised.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3328,
+     "words": "patior quod patior"
+    },
+    {
+     "line": 3331,
+     "words": "fam educauit"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 5733,
+     "words": "quam sibi quaedam soror in filiam educauit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Delehaye (1921) thinks Tertullian probably only framed the work with preface and conclusion. He sees Montanist leanings in the preface but no manifesto in the Passion, and names Neumann and Monceaux as against Tertullian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2813,
+     "words": "ne s'est point borné à encadrer la passion rédigée"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2825,
+     "words": "non comme un manifeste du Montanisme, mais comme"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2757,
+     "words": "Contre Tertullien se prononcent K."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Robinson says only one manuscript, from Monte Cassino, keeps the Passion nearly whole. Two others, he adds, leave out the entire preface.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 192,
+     "words": "upon its literary history; and in only one manuscript"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 3086,
+     "words": "West: for both Cod. Salisburg. and Cod. Compend. have omitted"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A shorter set of Latin Acts also survives in many manuscripts. Delehaye says it contradicts this Passion on several points and wrongly sets the events at Thuburbo under Valerian and Gallienus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2848,
+     "words": "nuscrits, une autre forme des actes de Perpétue et"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2891,
+     "words": "Carthage, sous Septime Sévère, mais à Thurburbo"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: new visions deserve writing too",
+   "ref": "Chapter I",
+   "lines": [
+    2910,
+    2963
+   ],
+   "anchor": {
+    "line": 2956,
+    "words": "semper Deus operetur quae repromisit"
+   },
+   "speaker": "The editor",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The editor argues that God still works as promised, so fresh prophecies, visions and martyrdoms should be written down and read to God's glory.",
+   "limit": "One compiler's case for new revelation; it is not a statement by the whole church."
+  },
+  {
+   "id": "p2",
+   "label": "Arrest, her father, baptism and the baby",
+   "ref": "Chapters II-III",
+   "lines": [
+    2965,
+    3006
+   ],
+   "anchor": {
+    "line": 2981,
+    "words": "Sic et ego aliud me dicere non possum"
+   },
+   "speaker": "The editor, then Perpetua in her own words",
+   "questions": [
+    "C8.S1",
+    "C12.S6",
+    "C7.S1"
+   ],
+   "establishes": "Young catechumens, one a well-born married mother of about twenty-two, are held; she is baptised, refuses her father and worries for her nursing child.",
+   "limit": "One woman's experience as she is presented as writing it; the arrest summary is the editor's."
+  },
+  {
+   "id": "p3",
+   "label": "The ladder vision",
+   "ref": "Chapter IV",
+   "lines": [
+    3008,
+    3032
+   ],
+   "anchor": {
+    "line": 3013,
+    "words": "uideo scalam acream mirae magnitudinis"
+   },
+   "speaker": "Perpetua, in the first person",
+   "questions": [
+    "C8.S1",
+    "C3.S6"
+   ],
+   "establishes": "Asked by her brother, she seeks a vision: a narrow ladder with weapons, a dragon below, a garden with a shepherd above; they conclude martyrdom is coming.",
+   "limit": "A personal vision and its reading by two people; it is not a general map of the afterlife."
+  },
+  {
+   "id": "p4",
+   "label": "Trial before the procurator",
+   "ref": "Chapters V-VI",
+   "lines": [
+    3033,
+    3083
+   ],
+   "anchor": {
+    "line": 3074,
+    "words": "Christiana sum. et cum staret pater"
+   },
+   "speaker": "Perpetua, quoting her father and the procurator Hilarianus",
+   "questions": [
+    "C9.S1",
+    "C12.S6",
+    "C8.S1"
+   ],
+   "establishes": "Her father pleads; she refuses to sacrifice for the emperors' safety, confesses she is a Christian, and is condemned with the others to the beasts.",
+   "limit": "The participant's own report of one trial; her father's and the official's words come through her."
+  },
+  {
+   "id": "p5",
+   "label": "Praying for her dead brother Dinocrates",
+   "ref": "Chapters VII-VIII",
+   "lines": [
+    3085,
+    3150
+   ],
+   "anchor": {
+    "line": 3136,
+    "words": "orabam pro eo omnibus diebus"
+   },
+   "speaker": "Perpetua, in the first person",
+   "questions": [
+    "C3.S5",
+    "C13.S7",
+    "C8.S1"
+   ],
+   "establishes": "She sees her dead seven-year-old brother thirsty in a dark place, prays daily for him, then sees him refreshed and concludes he has been moved from punishment.",
+   "limit": "One prisoner's prayer and vision; the passage gives no teaching on who can be helped or how."
+  },
+  {
+   "id": "p6",
+   "label": "Saturus's vision: a quarrel between bishop and presbyter",
+   "ref": "Chapters XI-XIII",
+   "lines": [
+    3244,
+    3310
+   ],
+   "anchor": {
+    "line": 3298,
+    "words": "Optatum episcopum ad dexteram"
+   },
+   "speaker": "Saturus, in the first person",
+   "questions": [
+    "C3.S6",
+    "C6.S8"
+   ],
+   "establishes": "He sees angels, a garden and a throne, then a bishop and a presbyter outside asking the martyrs to make peace; angels tell the bishop to correct his people.",
+   "limit": "A vision by one of the condemned; it shows concern over local quarrels but not their facts."
+  },
+  {
+   "id": "p7",
+   "label": "Felicitas gives birth in prison",
+   "ref": "Chapters XV-XVI",
+   "lines": [
+    3317,
+    3380
+   ],
+   "anchor": {
+    "line": 3326,
+    "words": "quid facies obiecta"
+   },
+   "speaker": "The editor, quoting a guard and Felicitas",
+   "questions": [
+    "C8.S1",
+    "C9.S1"
+   ],
+   "establishes": "Felicitas, eight months pregnant, goes into labour after her companions pray, so that she need not die later; Perpetua shames a tribune into better treatment.",
+   "limit": "Told by the editor, not by Felicitas; this scan loses the end of her reply and the sentence on the birth."
+  },
+  {
+   "id": "p8",
+   "label": "Death in the arena",
+   "ref": "Chapters XVIII-XXI",
+   "lines": [
+    3391,
+    3525
+   ],
+   "anchor": {
+    "line": 3515,
+    "words": "ipsa in iugulum suum transtulit"
+   },
+   "speaker": "The editor, quoting several martyrs",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The martyrs refuse pagan priestly dress, face the beasts, exchange the kiss of peace and are killed by the sword; Perpetua guides the gladiator's hand.",
+   "limit": "A narrative meant to edify, with scripture echoes; the editor interprets what onlookers saw."
+  }
+ ]
+}

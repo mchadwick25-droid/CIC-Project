@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-martii-tomus-3-lat-grc-palme1865/stephen-the-sabaite-acts-of-the-twenty-martyrs-of-mar-saba-a",
+ "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+ "title": "Stephen the Sabaite, Acts of the twenty monks killed at the Laura of Saint Sabas (Latin)",
+ "row_ids": [
+  "acta-sanctorum_martii-tomus-3-lat-grc_palme1865--stephen-the-sabaite-acts-of-the-twenty-martyrs-of-mar-saba"
+ ],
+ "work_lines": [
+  50493,
+  53478
+ ],
+ "in_brief": "Stephen, a monk of Saint Sabas near Jerusalem, tells as an eyewitness how raiders attacked the monastery, in 796 by the editor's reckoning, and how twenty monks died, most by smoke in a cave. He argues they are martyrs. Some leaves are lost.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Acts name their author as Stephen, a monk of Saint Sabas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50496,
+     "words": "Auctore Stephano Monacho Sabaita"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor identifies him with the Stephen who composed liturgical canons, and distinguishes him from Stephen the Wonderworker, another Sabaite monk of that name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50417,
+     "words": "Stephanus Sabaita idem qui acta conscripsit"
+    },
+    {
+     "line": 50429,
+     "words": "Porro Sabaitam hunc Stephanum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Stephen says the pastor Basil ordered this short account, so that the monks' courage would not be forgotten and might stir others to endurance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50535,
+     "words": "Pastor Basilius a nostra"
+    },
+    {
+     "line": 50546,
+     "words": "tur oblivioni, quze multos poterat ad virtutem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "He writes as an eyewitness, one of the monks living in the Laura when the raiders attacked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50540,
+     "words": "propriis ipse conspexi oculis, utpote unus eorum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The prologue speaks of discourses to be read in church and sacred gatherings, and the work later addresses its hearers as brothers and fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50514,
+     "words": "crisque conventibus necesse sit recitari"
+    },
+    {
+     "line": 52839,
+     "words": "Audivistis, Fratres Patresque carissimi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Acts date the troubles to year 6288 of the world, 788 from the Incarnation. The editor reckons this as 796, but his side note has Stephen writing just after Easter 797.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 50556,
+     "words": "A nno, ab orbe condito, sexies millesimo"
+    },
+    {
+     "line": 50619,
+     "words": "septingentesimo octogesimo octavo"
+    },
+    {
+     "line": 50455,
+     "words": "notavimus) annum. nobis pccxcvi signant"
+    },
+    {
+     "line": 50383,
+     "words": "scilicet post Pascha anni 797"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor thinks Stephen wrote soon after the raiders left, when the absent abbot Basil had come back.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50439,
+     "words": "autem. scripsisse opinamur post. barbarorum discessum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A passion account: narrative of the raids and deaths, then an argument that these monks are martyrs, visions, and a closing series of blessings and prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50493,
+     "words": "ACTA MARTYRII"
+    },
+    {
+     "line": 52441,
+     "words": "Quis enim Martyribus dubitet annumerare eos"
+    },
+    {
+     "line": 53313,
+     "words": "Orate etiam pro communi uniceque orthodoxa"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Latin here is printed as taken from a Greek manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50499,
+     "words": "ex MS Graeco Petri Seguiery Cancellarii"
+    },
+    {
+     "line": 50571,
+     "words": "GRAECA PAG. 2"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors copied the Acts in 1662 from a Seguier manuscript they call more than six hundred years old, with leaves missing that they could not supply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50421,
+     "words": "descripsimus anno 1662"
+    },
+    {
+     "line": 50425,
+     "words": "cui codici utinam par. alius repertus fuisset"
+    },
+    {
+     "line": 50422,
+     "words": "ex probatissimo annorum. plusquam sexcentorum codice"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Latin of the Bollandists' Acta Sanctorum, March volume three, in Palmé's 1865 printing, with their commentary and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1865"
+    },
+    {
+     "line": 50245,
+     "words": "DE SS. VIGINTI MONACHIS MARTYRIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The text has gaps: the manuscript lacks a leaf or more in places, and the editor says events of four days between a warning and the killings are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51554,
+     "words": "Deest folium in MS."
+    },
+    {
+     "line": 50489,
+     "words": "Desunt igitur nobis per injuriam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The account speaks of the raiders in hostile terms and links the Ethiopians' dark skin with dark minds. Read this as polemic, not description.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51985,
+     "words": "atri illi adstitere, non minus mente quam corpore"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The Life of Stephen the Wonderworker says his disciple Theoctistus was among the slain fathers and that a father Stephen wrote their history.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118800,
+     "words": "est enim e numero Patrum in maxima",
+     "file": "acta-sanctorum_julii-tomus-3-lat-grc_palme1868.txt"
+    },
+    {
+     "line": 118803,
+     "words": "pater Stephanus, Laurae nostrae decus ingens",
+     "file": "acta-sanctorum_julii-tomus-3-lat-grc_palme1868.txt"
+    },
+    {
+     "line": 50254,
+     "words": "OCTISTO ET ALIIS XIV."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The Acts count twenty dead: eighteen suffocated by smoke in a cave, Sergius beheaded, and one of the elders who later died of a wounded hand after refusing treatment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52215,
+     "words": "commendarunt, numero decem et octo reperti"
+    },
+    {
+     "line": 52344,
+     "words": "adjunxerunt ad ipsos decimum nonum"
+    },
+    {
+     "line": 52752,
+     "words": "vit: sanctisque appositus Martyribus vicenarium"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The Greek service-book summary blames Ethiopians for the killings. The editor corrects it: Ethiopians, or Moors, took part, but under Arab masters who gave the orders.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 50310,
+     "words": "contra ipsos suscitavit"
+    },
+    {
+     "line": 50324,
+     "words": "Fuere quidem"
+    },
+    {
+     "line": 50327,
+     "words": "quorum arbitrio et imperio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Stephen wrote the account: the prologue and epilogue, lines 50495-50550 and 53119-53478, and the editor's commentary, lines 50245-50495"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "War among Arab tribes and fear in Palestine",
+   "ref": "prologue and ch. I, nn. 1-6",
+   "lines": [
+    50495,
+    50708
+   ],
+   "anchor": {
+    "line": 50624,
+    "words": "inter Saracenorum Tribus civile bellum exortum est"
+   },
+   "speaker": "Stephen the monk",
+   "questions": [
+    "C11.S4",
+    "C9.S1"
+   ],
+   "establishes": "After explaining why he writes, Stephen tells how tribal war ruined towns and roads, how villagers fled to cities, and how Jerusalem walled and guarded itself against raiders.",
+   "limit": "One monk's view of a civil war, told in religious and hostile language; its causes and sides are sketched, not studied."
+  },
+  {
+   "id": "p2",
+   "label": "The monks decide not to flee",
+   "ref": "ch. II, nn. 13-18",
+   "lines": [
+    50923,
+    51140
+   ],
+   "anchor": {
+    "line": 50955,
+    "words": "Suscipiamus ergo, inquiebant, de manu"
+   },
+   "speaker": "Stephen the monk, with a speech he gives the monks",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "They refuse to return to the world, call Christ their wall, and stay partly to keep hostile neighbours from destroying the Laura, a place where many find salvation.",
+   "limit": "Speech and motives are shaped by the author, full of scripture. They give the ideal of steadfastness held up afterwards, not a record of each monk's mind."
+  },
+  {
+   "id": "p3",
+   "label": "The first attack on 13 March",
+   "ref": "ch. II, nn. 21-24",
+   "lines": [
+    51178,
+    51268
+   ],
+   "anchor": {
+    "line": 51210,
+    "words": "Nos, o viri, pacifici sumus adversus omnes"
+   },
+   "speaker": "Stephen the monk, with the monks' plea",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The monks say they have harmed no one and have sheltered the attackers' passing people; asked for money, they say they have none; arrows wound about thirty, and Thomas, a physician, treats them.",
+   "limit": "An eyewitness participant's account, with speeches shaped by him. It describes one raid on one monastery."
+  },
+  {
+   "id": "p4",
+   "label": "Sergius and Patricius protect others",
+   "ref": "ch. IV, nn. 35-41",
+   "lines": [
+    51688,
+    51955
+   ],
+   "anchor": {
+    "line": 51901,
+    "words": "ego pro vobis periculum hodie mortemque subeo"
+   },
+   "speaker": "Stephen the monk, with reports from a brother",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Sergius flees so as not to betray hidden church vessels under torture, refuses to turn back and is beheaded. Patricius gives himself up and persuades the raider that no one else is hiding there.",
+   "limit": "Held up as models of courage and love. Sergius's last words come through a brother who had been caught with him."
+  },
+  {
+   "id": "p5",
+   "label": "Smoke in the cave",
+   "ref": "ch. V, nn. 46-51",
+   "lines": [
+    52035,
+    52232
+   ],
+   "anchor": {
+    "line": 52149,
+    "words": "intrusis violente"
+   },
+   "speaker": "Stephen the monk",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The raiders cannot make the monks point out Thomas the physician or give up treasure; they twice drive them into a cave and fill it with smoke, and eighteen die.",
+   "limit": "Vivid account of cruelty by one who was there. The demand for money and leaders is as he reports it."
+  },
+  {
+   "id": "p6",
+   "label": "Why monks who kept love are martyrs",
+   "ref": "ch. VI, nn. 56-69",
+   "lines": [
+    52441,
+    52933
+   ],
+   "anchor": {
+    "line": 52521,
+    "words": "quin interfieimus vos. Mori ergo maluerunt potius"
+   },
+   "speaker": "Stephen the monk, arguing and citing Chrysostom",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He argues that dying to keep any command of Christ, here love for one another, is martyrdom, not only dying for refusing idols; he cites John the Baptist, the Maccabees and Chrysostom.",
+   "limit": "One author's case, made because someone might doubt the title. It shows the argument, not that all churches then agreed."
+  },
+  {
+   "id": "p7",
+   "label": "Visions, rain and sickness after the deaths",
+   "ref": "ch. VII, nn. 70-73",
+   "lines": [
+    52953,
+    53092
+   ],
+   "anchor": {
+    "line": 53023,
+    "words": "imber adeo copiosus decidit eorum intercedentibus"
+   },
+   "speaker": "Stephen, reporting other witnesses",
+   "questions": [
+    "C13.S3",
+    "C13.S7"
+   ],
+   "establishes": "Monks see the dead Cosmas; heavy rain ends a drought and plague strikes the attackers and their inciters, which Stephen credits to God and the martyrs; a priest gains ease in Greek through a dream.",
+   "limit": "Signs told to show the martyrs' standing with God. The links between events are the author's own reading."
+  },
+  {
+   "id": "p8",
+   "label": "Prayers to the martyrs and a convert's death",
+   "ref": "epilogue, nn. 79-83",
+   "lines": [
+    53289,
+    53460
+   ],
+   "anchor": {
+    "line": 53420,
+    "words": "82 Testor Christophorum, suo dignum nomine"
+   },
+   "speaker": "Stephen the monk, addressing the martyrs and Saint Sabas",
+   "questions": [
+    "C13.S5",
+    "C11.S4",
+    "C9.S2"
+   ],
+   "establishes": "He asks the dead to pray for the community and church, and recalls Christophorus, a convert turned monk, beheaded after confessing Christ before the Saracen king.",
+   "limit": "Liturgical praise. Christophorus's story is given only briefly, as one example among the Laura's martyrs."
+  }
+ ]
+}

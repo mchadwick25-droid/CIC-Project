@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-genuine-acts-of-peter-of-alexandria",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "The Genuine Acts of Peter of Alexandria",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-genuine-acts-of-peter-of-alexandria"
+ ],
+ "work_lines": [
+  25834,
+  26587
+ ],
+ "in_brief": "An admirer's story, written after the events, of Bishop Peter of Alexandria: his quarrels with Meletius and Arius, his arrest, death and burial. The edition gives it from a Latin translation. Its editors mark later or doubtful features, and Harnack judged such Acts untrustworthy. It breaks off unfinished.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrative of Bishop Peter of Alexandria's episcopate and death as a martyr. Its narrator presents it as an account of the deeds by which Peter came to his martyr's crown.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25870,
+     "words": "exploits of his by which he is known to have attained"
+    },
+    {
+     "line": 25876,
+     "words": "to have been crowned with the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The narrator writes as a devoted admirer: Peter is a most blessed father, Meletius is most black in mind and name, and Arius is a deceiver.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25861,
+     "words": "our most blessed Father Peter"
+    },
+    {
+     "line": 25909,
+     "words": "in mind and name most black"
+    },
+    {
+     "line": 25940,
+     "words": "For he was even as a snake suffused with deadly"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It looks back on Peter's death: it calls Arius the heresiarch and speaks of wonders at Peter's burial place continuing to this day. It was therefore written after the events.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26225,
+     "words": "that Arius the heresiarch, the divider"
+    },
+    {
+     "line": 26537,
+     "words": "cemetery which had been long ago constructed by him"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The edition gives it as interpreted by Anastasius, librarian of the Roman church, who translated a Passion of Peter from Greek into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25837,
+     "words": "As interpreted by Anastasius Bibliothecarius"
+    },
+    {
+     "line": 25849,
+     "words": "church, translated from the Greek into Latin the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editor calls it conjecture which of the differing Passions of Peter Anastasius translated. He lists three: the Acta Sincera, which Baronius thought most genuine, a shorter Latin version and a Greek one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25850,
+     "words": "But it is a matter of conjecture"
+    },
+    {
+     "line": 25852,
+     "words": "there are three different"
+    },
+    {
+     "line": 25854,
+     "words": "Baronius, are the most genuine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 6. The heading cites Mai's Spicilegium, and the section on Peter is marked as translated by James B. H. Hawkins.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25837,
+     "words": "Apud Maium, Spicilegii"
+    },
+    {
+     "line": 25663,
+     "words": "Translated by the Rev. James B. H."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "A bracketed note says the Latin uses medieval terms as if they existed before Nicaea. Others call the appeal to Mark's patronage an anachronism, and probably wholly apocryphal or built on a mere apostrophe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25919,
+     "words": "uses the Middle-Age terminology"
+    },
+    {
+     "line": 26288,
+     "words": "Another anachronism. No such invocation of saints"
+    },
+    {
+     "line": 26321,
+     "words": "Wholly apocryphal in all probability"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The narrative dates Peter's succession to the 285th year from the incarnation, yet gives him twelve years; the translator's notice dates the martyrdom to 311. On their face these do not fit.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25888,
+     "words": "of two hundred and eighty-five years"
+    },
+    {
+     "line": 26417,
+     "words": "25th day of November, after he had held the pontificate twelve"
+    },
+    {
+     "line": 25770,
+     "words": "in the year of our Lord 311"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The translator's notice reports that Athanasius says Peter deposed Meletius in a common council of bishops.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25815,
+     "words": "this synod, “Peter, who was amongst us as bishop"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The narrator addresses a reader, asking that reader not to treat the people's act of seating Peter's body on his throne as fancy or superstition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26476,
+     "words": "And this, most prudent reader, I would not have"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The narrator says the office of a narrator cannot reach Peter's inner life, so he describes the exploits that led to the pontificate and the martyr's crown.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25866,
+     "words": "Nevertheless, because"
+    },
+    {
+     "line": 25870,
+     "words": "exploits of his by which he is known"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The text as printed breaks off: after turning to how Arius became a priest, it ends with the note that the rest is wanting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26549,
+     "words": "enabled to attain to the dignity of the priesthood"
+    },
+    {
+     "line": 26585,
+     "words": "The Rest is Wanting."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Harnack, in 1904, judged the Acts of Peter untrustworthy almost sentence by sentence, listing several versions, Mai's Latin included. He granted that the writer had some historical reports, but thought he probably twisted those too.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4696,
+     "words": "ausführlicher  bei  Mai"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4698,
+     "words": "Die  Unglaubwürdigkeit"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4702,
+     "words": "einige  historische  Nachrichten  besessen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "introductory notices and editor's heading, lines 25730-25857; the narrative, lines 25858-26587"
+  },
+  {
+   "field": "place",
+   "looked_in": "heading and narrative, lines 25835-26587"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Meletius and Arius break with Peter",
+   "ref": "Genuine Acts, opening",
+   "lines": [
+    25902,
+    25958
+   ],
+   "anchor": {
+    "line": 25908,
+    "words": "ordained fifty-five bishops"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Tells how Meletius ordained his own bishops, how Peter cut off the Meletians by letter, and how he ordained and then expelled Arius.",
+   "limit": "An admirer's later account, hostile to Meletius and Arius; it excuses Peter for ordaining Arius. Not a neutral record of the schism."
+  },
+  {
+   "id": "p2",
+   "label": "Persecution, arrest and the faithful guarding the prison",
+   "ref": "Genuine Acts, middle",
+   "lines": [
+    25975,
+    26030
+   ],
+   "anchor": {
+    "line": 25979,
+    "words": "the worshippers of Christ"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Describes persecution edicts, killings and burned books, then Peter's arrest and the crowd, monks and virgins among them, ringing the prison.",
+   "limit": "A martyr narrative in heightened language; its claim of worldwide persecution and its crowd scenes are the narrator's telling."
+  },
+  {
+   "id": "p3",
+   "label": "Peter refuses Arius and tells of a vision",
+   "ref": "Genuine Acts, plea for Arius",
+   "lines": [
+    26031,
+    26116
+   ],
+   "anchor": {
+    "line": 26081,
+    "words": "asserting this of mine own self"
+   },
+   "speaker": "The narrator, with words he puts in Peter's mouth",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Clergy plead for Arius; Peter refuses, and tells two priests that a radiant boy, whom he called Lord, appeared in a torn tunic and said Arius had torn it.",
+   "limit": "A speech and vision as the story reports them; the narrator already knows Arius as the heresiarch. An editor's note says Arius was then excluded for the Meletian schism, not yet for heresy."
+  },
+  {
+   "id": "p4",
+   "label": "Peter's farewell to his clergy",
+   "ref": "Genuine Acts, farewell discourse",
+   "lines": [
+    26117,
+    26218
+   ],
+   "anchor": {
+    "line": 26122,
+    "words": "Ye know likewise how, in avoiding the rage of my"
+   },
+   "speaker": "Peter as the narrator presents him",
+   "questions": [
+    "C9.S2",
+    "C6.S1"
+   ],
+   "establishes": "The speech recalls years in hiding, letters to the flock and imprisoned confessors, and charges Achillas and Alexander to guard the church as successors.",
+   "limit": "The narrator's version of a farewell. An editor's note says the whole address is borrowed from Paul's words at Miletus. Its warnings of later division may be hindsight."
+  },
+  {
+   "id": "p5",
+   "label": "Peter gives himself up and is beheaded",
+   "ref": "Genuine Acts, the martyrdom",
+   "lines": [
+    26236,
+    26422
+   ],
+   "anchor": {
+    "line": 26248,
+    "words": "prompted by his piety, called to him an elder"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "To spare the crowd, Peter arranges his own removal, prays at Mark's tomb, and is beheaded on 25 November.",
+   "limit": "A martyr legend in form. Bracketed editorial notes reject the appeal to Mark's patronage as anachronistic and probably apocryphal."
+  },
+  {
+   "id": "p6",
+   "label": "The body, the relics and the burial",
+   "ref": "Genuine Acts, after the execution",
+   "lines": [
+    26423,
+    26475
+   ],
+   "anchor": {
+    "line": 26444,
+    "words": "busied in dividing his sacred spoils to keep them as relics"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Tells of crowds dividing relics, a quarrel over where to lay the body, its removal by boat and its seating on the episcopal chair.",
+   "limit": "The narrator's account of veneration; editorial notes doubt some details, including the quarrel, as anachronisms.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p7",
+   "label": "Why the people enthroned the dead bishop",
+   "ref": "Genuine Acts, the chair",
+   "lines": [
+    26476,
+    26545
+   ],
+   "anchor": {
+    "line": 26505,
+    "words": "But the man of God sending for the clergy"
+   },
+   "speaker": "The narrator, with a speech he gives Peter",
+   "questions": [
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Explains that Peter used to sit on the footstool because he saw a radiant power on the chair; tells of his burial and healings at his tomb.",
+   "limit": "A story told to defend the enthroning of the body; the healings are asserted by the narrator."
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-continence",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On Continence (Augustine)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-continence"
+ ],
+ "work_lines": [
+  31038,
+  32352
+ ],
+ "in_brief": "A discourse by Augustine teaching that continence, self-restraint in thought as well as body, is God's gift. Against the Manichees he insists that flesh and spirit are both good, and that their conflict comes from a fault to be healed, not from two opposing natures.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition's introduction says Augustine speaks of this work in his letter 231 to Darius, and that Possidius also mentions it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31048,
+     "words": "Augustin speaks of his work On Continence in"
+    },
+    {
+     "line": 31049,
+     "words": "Ep. 231, Ad Darium Comitem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The introduction rejects Erasmus's ascription of the work to Hugo, which rested on its style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31052,
+     "words": "Erasmus is therefore wrong in ascribing it to Hugo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The introduction offers only a hint of date: the Manichees are attacked here in the manner of Augustine's early works.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31056,
+     "words": "is impugned after the manner of his early works"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The introduction calls it evidently a discourse, and suggests that is probably why the Retractations does not notice it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31054,
+     "words": "It is evidently a discourse, and probably for that"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Near the end Augustine says he has treated true continence against the Manichees, so that restraint of the body is not taken for hostility to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32095,
+     "words": "have treated on behalf of true Continence against the Manichees"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is polemic. Augustine reports Manichaean teaching in order to attack it, calling it madness; these are an opponent's words about them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31874,
+     "words": "do the Manichees attribute our flesh to some"
+    },
+    {
+     "line": 32105,
+     "words": "They who hold contrary to this truth"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Augustine wrote in Latin: the edition heads the work with a Latin title above an English translation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31042,
+     "words": "De Continentia"
+    },
+    {
+     "line": 31044,
+     "words": "Translated by Rev. C. L. Cornish"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held English is C. L. Cornish's translation. The preface says the moral treatises were first translated for the Oxford Library of the Fathers (1847).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31044,
+     "words": "Translated by Rev. C. L. Cornish"
+    },
+    {
+     "line": 512,
+     "words": "first translated for the Oxford Library of the Fathers"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The introduction, abridged from the Benedictine edition, says the work is cited in the Collectanea of Bede or Florus and by Eugypius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31051,
+     "words": "and it is cited in the Collectanea of Bede or Florus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The argument is built on scripture, above all on Paul's words about flesh and spirit and the law in our members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31368,
+     "words": "For the flesh lusteth against the Spirit, and the Spirit against"
+    },
+    {
+     "line": 31268,
+     "words": "see another law in my members, warring against"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Continence here is wider than sexual restraint. It rules desire of soul as well as body, and Augustine counts enmities, strifes and hatreds among the soul's desires.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32185,
+     "words": "limit it to restraining the lusts of the body"
+    },
+    {
+     "line": 32190,
+     "words": "drunkennesses; hard enmities, strifes, emulations"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Augustine sets out to prove that continence is God's gift, citing Wisdom, a saying of Jesus and Paul, and ends by giving God the glory for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31070,
+     "words": "we say and prove that Continence is the gift of God"
+    },
+    {
+     "line": 32336,
+     "words": "let us give the glory unto Him"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Against the idea of two opposed natures, he holds that spirit and flesh are both good. Their conflict comes from a fault that will be healed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31693,
+     "words": "both the Spirit is a good, and the flesh a good"
+    },
+    {
+     "line": 31756,
+     "words": "but the fault, whereby the flesh lusteth against"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Bardenhewer (1924) places the work at about 395.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3188,
+     "words": "etwa aus dem Jahre 395"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Augustine names a work on Continence among books he sent to Darius in Letter 231, which its edition dates to 429.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56519,
+     "words": "429.) To Darius, His Son"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56746,
+     "words": "my works on Faith in Things Unseen, on Patience, on Continence"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction, lines 31047-31057, the opening and the ending of the work"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the introduction, lines 31047-31057, the opening, lines 31063-31082, and the ending, lines 32094-32350"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Continence is God's gift and begins in the heart",
+   "ref": "sections 1-4",
+   "lines": [
+    31063,
+    31213
+   ],
+   "anchor": {
+    "line": 31070,
+    "words": "we say and prove that Continence is the gift of God"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Augustine says continence is God's gift and must guard the inner mouth, because consent in thought is already sin even when no deed follows.",
+   "limit": "One teacher's reading of a psalm verse and the Gospel saying on what defiles. It is moral teaching, not a description of anyone's practice."
+  },
+  {
+   "id": "p2",
+   "label": "Law and grace in the war with desire",
+   "ref": "sections 7-8",
+   "lines": [
+    31274,
+    31341
+   ],
+   "anchor": {
+    "line": 31287,
+    "words": "they live not under Grace, which"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Augustine says the law alone forbids but cannot give strength, while grace gives through the Holy Spirit what the law commands.",
+   "limit": "His reading of Paul, briefly stated and bent to the theme of resisting desire. It is not a full account of grace and human choice."
+  },
+  {
+   "id": "p3",
+   "label": "Daily forgiveness, and excuses that blame fate or God",
+   "ref": "sections 13-14",
+   "lines": [
+    31509,
+    31579
+   ],
+   "anchor": {
+    "line": 31513,
+    "words": "wounds of sins, for the healing of which"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C7.S5",
+    "C13.S1"
+   ],
+   "establishes": "Augustine says even good fighters are wounded and pray daily for forgiveness; blaming stars, the devil or an evil substance is no substitute for true confession.",
+   "limit": "His exhortation and polemic. The confession meant is to God, in daily prayer. He rejects blaming fate, or putting the whole blame on the devil; he himself holds that the devil tempts by suggestion."
+  },
+  {
+   "id": "p4",
+   "label": "Why God permits sin",
+   "ref": "sections 15-16",
+   "lines": [
+    31584,
+    31642
+   ],
+   "anchor": {
+    "line": 31628,
+    "words": "chose rather to make him such"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "Augustine answers that God punishes what he permits, can bring good from evil, and chose to make humans able to sin or not to sin.",
+   "limit": "His short argument; he says more could be said. The view that sins please God is an objection he quotes to answer."
+  },
+  {
+   "id": "p5",
+   "label": "Flesh and spirit are both good; the war is sickness",
+   "ref": "sections 18-19",
+   "lines": [
+    31680,
+    31780
+   ],
+   "anchor": {
+    "line": 31693,
+    "words": "both the Spirit is a good, and the flesh a good"
+   },
+   "speaker": "Augustine, against the Manichees",
+   "questions": [
+    "C11.S7",
+    "C3.S6",
+    "C4.S5"
+   ],
+   "establishes": "Augustine denies two opposing natures: flesh and spirit are both good, baptism remits the fault, and the flesh will be received again in the resurrection.",
+   "limit": "His own position argued against Manichaean dualism as he describes it."
+  },
+  {
+   "id": "p6",
+   "label": "The inner conflict comes from Adam's sin",
+   "ref": "section 21",
+   "lines": [
+    31828,
+    31868
+   ],
+   "anchor": {
+    "line": 31833,
+    "words": "We were not so in Adam"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C2.S7"
+   ],
+   "establishes": "Augustine says the division in human nature is a punishment following the first sin, and that evil is not a substance but a wound.",
+   "limit": "A compact statement of one theologian's view of human nature as a whole. A reader asking about the guilt of infants needs another work."
+  },
+  {
+   "id": "p7",
+   "label": "Husbands, wives, Christ and the church",
+   "ref": "sections 22-23",
+   "lines": [
+    31873,
+    31960
+   ],
+   "anchor": {
+    "line": 31917,
+    "words": "known to us certain three unions"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S2",
+    "C11.S7"
+   ],
+   "establishes": "Augustine, quoting Paul, tells wives to be subject and husbands to love their wives as their own bodies. He compares three unions in which one leads and cares, and the other serves.",
+   "limit": "Used to argue that flesh is good. It is teaching about order, not evidence of how marriages were lived."
+  },
+  {
+   "id": "p8",
+   "label": "Faith without works, and persevering",
+   "ref": "sections 30-31",
+   "lines": [
+    32266,
+    32329
+   ],
+   "anchor": {
+    "line": 32269,
+    "words": "they could be saved on account of their faith alone"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Augustine warns believers that faith alone will not save those living in grave sins, and that saints must keep restraining desire while mortal.",
+   "limit": "His reading of Paul together with James. It addresses moral effort, not a full account of salvation."
+  }
+ ]
+}

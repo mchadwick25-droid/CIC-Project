@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-de-civili-dominio-liber-primus-lat-poole188/wyclif-de-civili-dominio-liber-primus-poole-s-edition-latin",
+ "file": "wyclif_de-civili-dominio-liber-primus-lat_poole1885.txt",
+ "title": "Wyclif, On Civil Lordship, Book 1 (Poole's Latin edition, 1885)",
+ "row_ids": [
+  "wyclif_de-civili-dominio-liber-primus-lat_poole1885--wyclif-de-civili-dominio-liber-primus-poole-s-edition-latin"
+ ],
+ "work_lines": [
+  1896,
+  36406
+ ],
+ "in_brief": "Wyclif argues in scholastic Latin that nobody in mortal sin has a just right to God's gifts, while those in grace have them all. He goes on to human law, government and the church's wealth. Poole edited the book in 1885 from one manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Poole edits the book as Wyclif's: the first of three books On Civil Lordship, which stand third to fifth among the twelve of his Summa in theology.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "THE three books"
+    },
+    {
+     "line": 1,
+     "words": "Summae in theologia tractatus tertius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A scholastic treatise that argues by theses, objections and answers. Poole says its formal method is wearisome and its main argument often interrupted by digressions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1010,
+     "words": "perpetually interrupted"
+    },
+    {
+     "line": 1015,
+     "words": "formal treatment is of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Poole put off discussing authorship and date to a later volume. He notes that almost all conclusions of Wyclif condemned by Gregory XI in 1377 are found in the church-property chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 970,
+     "words": "as well as a full introduction dis"
+    },
+    {
+     "line": 972,
+     "words": "to the authorship and date of the work"
+    },
+    {
+     "line": 1379,
+     "words": "Almost all the conclusions of Wycliffe"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Poole holds that the whole book was plainly written with a view to setting out the state's relation to church property.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1348,
+     "words": "an exposition with a view to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In chapter 37 Wyclif appeals to well-disposed hearers not to misreport him before he sets out how church property may be taken away.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20413,
+     "words": "obsecro ergo benivolos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is Wyclif's own argument. He holds that the law of Christ suffices to rule the church militant without civil or canon law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9854,
+     "words": "per se sufficeret sine lege civili"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book is in Latin. Poole says Wyclif's Latin is poor even by late scholastic standards, and that obscure passages are often best understood by turning them into English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 890,
+     "words": "Latin is base even"
+    },
+    {
+     "line": 897,
+     "words": "often necessary to translate it into English"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Poole knew only one manuscript of this book, at Vienna. He places its handwriting in the early fifteenth century and thinks it probably the work of a Bohemian scribe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "They are believed to exist only in a single"
+    },
+    {
+     "line": 354,
+     "words": "early years of the fifteenth century"
+    },
+    {
+     "line": 411,
+     "words": "manuscript, as the work itself of a Bohemian scribe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Poole's edition of 1885 marks with an obelus passages he thought corrupt and could not mend, and says he had to conjecture far more freely than usual.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 850,
+     "words": "I have been compelled to conjecture"
+    },
+    {
+     "line": 879,
+     "words": "corrupt, but in which I have been unable"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The first part, Poole says, works out an old saying quoted by Augustine: the whole world of riches belongs to the faithful person, not a penny to the unfaithful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1036,
+     "words": "Fidelis hominis totus mundus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Chapter 43 uses Bishop Grosseteste's refusal of a papal appointment, giving his letter with commentary, and goes on to argue that a pope can err.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1469,
+     "words": "Robcrt Grosseteste"
+    },
+    {
+     "line": 30686,
+     "words": "Grosseteste's famous letter to pope Innocent"
+    },
+    {
+     "line": 31066,
+     "words": "papa potest errare"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with damaged letters and Poole's marginal summaries mixed into the Latin. Check each quotation against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The manuscript's date was disputed in 1885. Poole reports that Herzberg-Fraenkel, who transcribed it, thought it might date from the last quarter of the fourteenth century; Poole was not convinced.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "Dr. Herzberg-Fraenkel believes that it may date from the last"
+    },
+    {
+     "line": 1568,
+     "words": "of Vienna, to whose"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Wyclif sets out two starting principles: nobody in mortal sin has a simply just right to God's gift, and everyone finally in grace actually has all God's goods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1914,
+     "words": "nemo ut est in peccato mortali habet"
+    },
+    {
+     "line": 1917,
+     "words": "habet omnia bona Dei"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Poole finds four divisions: lordship and grace, divine and human law, how the state is best governed, and human grants and church property.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1034,
+     "words": "The first division of the book"
+    },
+    {
+     "line": 1203,
+     "words": "The second main division of the book"
+    },
+    {
+     "line": 1274,
+     "words": "The third division of the book"
+    },
+    {
+     "line": 1339,
+     "words": "The fourth and last division of the book"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Poole's preface, lines 190-1600, and the closing lines of the book, 35430-35480"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The two starting principles of lordship",
+   "ref": "Chapter 1",
+   "lines": [
+    1899,
+    2034
+   ],
+   "anchor": {
+    "line": 1914,
+    "words": "nemo ut est in peccato mortali habet"
+   },
+   "speaker": "Wyclif",
+   "questions": [],
+   "establishes": "Wyclif states that nobody in mortal sin has a simply just right to God's gift, while everyone finally in grace has all God's goods, and begins to prove the first.",
+   "limit": "A theoretical thesis about right before God. Poole's note on these lines calls the doctrine ideal and spiritual."
+  },
+  {
+   "id": "p2",
+   "label": "All God's goods should be common",
+   "ref": "Chapter 14",
+   "lines": [
+    8234,
+    8378
+   ],
+   "anchor": {
+    "line": 8252,
+    "words": "omnia bona Dei debent esse communia"
+   },
+   "speaker": "Wyclif, answering an objection",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Everyone should be in grace and so lord of the world, so goods should be held in common, as Christ and his disciples held them. Neglect of common things is a sin, not a refutation.",
+   "limit": "An argument from grace. Poole reads it as a future ideal, not a plan to reorganise the present state."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's law is enough to govern the church",
+   "ref": "Chapter 17",
+   "lines": [
+    9630,
+    9931
+   ],
+   "anchor": {
+    "line": 9854,
+    "words": "per se sufficeret sine lege civili"
+   },
+   "speaker": "Wyclif",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Christ gave one law, the Old and New Testaments. Its law of charity suffices without civil or canon law; adding a needed law would imply Christ's was imperfect.",
+   "limit": "One side of a medieval dispute about canon law. His account of the early church's decline is his own reading."
+  },
+  {
+   "id": "p4",
+   "label": "Obeying tyrants, and when to hold back support",
+   "ref": "Chapter 28",
+   "lines": [
+    14776,
+    15017
+   ],
+   "anchor": {
+    "line": 14776,
+    "words": "Christianus debet poten"
+   },
+   "speaker": "Wyclif, weighing arguments",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Christians should obey tyrants in worldly goods and pay tribute, as Christ did. But if withholding support seemed likely to end a tyranny or its abuse, they should withhold it.",
+   "limit": "A school argument with objections and replies. The exception concerns withholding worldly aid, and rests on what seems likely to succeed."
+  },
+  {
+   "id": "p5",
+   "label": "Is a slave's child born a slave?",
+   "ref": "Chapter 34",
+   "lines": [
+    18116,
+    18448
+   ],
+   "anchor": {
+    "line": 18331,
+    "words": "non sufficit, nec est"
+   },
+   "speaker": "Wyclif, after arguments on both sides",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Birth from a civil slave does not by itself make anyone a slave, or Christ would have been one. A lord who treats a servant uncharitably loses his lordship.",
+   "limit": "Not a rejection of slavery as such: he lets a lord bind a son in some cases, under rules given earlier. The case for hereditary slavery is stated in order to be answered."
+  },
+  {
+   "id": "p6",
+   "label": "Lay lords may take away abused church property",
+   "ref": "Chapter 37",
+   "lines": [
+    20317,
+    20719
+   ],
+   "anchor": {
+    "line": 20317,
+    "words": "Ex istis videtur correlarie plane"
+   },
+   "speaker": "Wyclif",
+   "questions": [
+    "C10.S6",
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "If a church body or person habitually abuses wealth, temporal lords may rightly remove it, whatever human grants confirm it. Whether the church is in that state today he leaves to statesmen.",
+   "limit": "A conditional thesis by a theologian; Poole says almost all the conclusions condemned in 1377 come from this part of the book. It proves no actual removal."
+  },
+  {
+   "id": "p7",
+   "label": "The church as all the predestined",
+   "ref": "Chapter 43",
+   "lines": [
+    28372,
+    28496
+   ],
+   "anchor": {
+    "line": 28388,
+    "words": "universitas predestinatorum, quorum aliqui sunt mortui"
+   },
+   "speaker": "Wyclif, setting out a premise",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The catholic church is the whole body of the predestined, dead, living and yet to be born, the bride of Christ who cannot desert her.",
+   "limit": "His definition, used against narrower claims for the Roman church. The first lines of the range state an opposing argument."
+  },
+  {
+   "id": "p8",
+   "label": "Holy Scripture as the rule, true in every part",
+   "ref": "Chapter 44, end of the book",
+   "lines": [
+    35204,
+    35432
+   ],
+   "anchor": {
+    "line": 35350,
+    "words": "oportet de Scriptura sacra ex fide credere"
+   },
+   "speaker": "Wyclif",
+   "questions": [
+    "C5.S1d",
+    "C5.S2b",
+    "C5.S3a"
+   ],
+   "establishes": "Nobody may act except by Scripture's authority. It expresses God's will and outranks pope and emperor except where their word derives from Christ. All of it is true in its intended sense, figures included.",
+   "limit": "Wyclif's own conviction, argued from authorities. It does not describe how Scripture was read by others."
+  }
+ ]
+}

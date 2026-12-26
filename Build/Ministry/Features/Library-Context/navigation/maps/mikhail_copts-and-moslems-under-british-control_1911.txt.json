@@ -1,0 +1,13 @@
+{"file":"mikhail_copts-and-moslems-under-british-control_1911.txt","sha256":"4ddd0c2a868e266146733b18ed38c0c145cbeda7c0b70fe498bb4bf0226ffdc8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":38029,"covered":0.832,"families":{"heading":{"n":8,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":3973,"ok":true}},"contents_lines":[[390,438],[410,438],[1914,1928]]},"sections":[
+["preface",1,"PREFACE",129,254,859,1,"02395e09f01b"],
+["introduction",1,"INTRODUCTION",257,390,935,1,"c8c9135e2f0e"],
+["contents",1,"CONTENTS",393,1039,4220,1,"0dcc6ed49f0e"],
+["coptic-grieuances-and-the-coptic",1,"COPTIC GRIEVANCES AND THE COPTIC / CONGRESS",1042,1652,3973,0,"5a1ecd756384"],
+["the-british-agent-report",1,"THE BRITISH AGENT'S REPORT",1655,2629,5531,0,"a9d80e5ba7e5"],
+["british-agent",1,"BRITISH AGENT",2630,3445,5704,0,"eeff3ff83964"],
+["the-question-in-parliament",1,"THE QUESTION IN PARLIAMENT",3447,3641,1335,0,"d633e2e2555f"],
+["moslem-opinion",1,"MOSLEM OPINION",3642,4119,3101,0,"3643f0e22530"],
+["the-warning-of-al-watan",1,"THE WARNING OF AL-WATAN",4121,4307,1176,0,"533737838d97"],
+["opinions-of-the-british-press",1,"OPINIONS OF THE BRITISH PRESS",4309,5473,7991,0,"bf566c8b05a7"],
+["the-appointment-of-lord-kitchener",1,"THE APPOINTMENT OF LORD KITCHENER",5475,5943,2835,0,"66766b1febf9"]
+]}

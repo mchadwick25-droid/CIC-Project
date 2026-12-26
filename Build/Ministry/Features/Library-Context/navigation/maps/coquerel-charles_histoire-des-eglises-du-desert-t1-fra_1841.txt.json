@@ -1,0 +1,21 @@
+{"file":"coquerel-charles_histoire-des-eglises-du-desert-t1-fra_1841.txt","sha256":"be50a7c93e32643539117b606c36076d36bb1020f43545c347aaafb0fe82901c","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":174631,"covered":0.945,"families":{"book":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":84146,"ok":true},"chapter":{"n":15,"missing":0,"resets":0,"quality":1.0,"clean":0.8,"median_words":9776,"ok":true}},"contents_lines":[[21143,21296],[21223,21229],[21237,21267],[21246,21296],[23148,23209],[23151,23202],[23211,23231],[23243,23263]]},"sections":[
+["preface",1,"PRÉFACE.",127,313,1389,1,"6309e018cafe"],
+["book1",1,"LIVRE PREMIER.",316,11360,84146,0,"ed91f8b021d2"],
+["book1/chapter1",2,"CHAPITRE I.",319,1769,10874,0,"3a584a137d24"],
+["book1/chapter2",2,"CHAPITRE II.",1772,3806,16406,0,"b351955f1237"],
+["book1/chapter3",2,"CHAPITRE m.",3809,4864,8102,2,"229fd8fbb845"],
+["book1/chapter4",2,"CHAPITRE IV.",4867,6008,8731,0,"e80629f774ff"],
+["book1/chapter5",2,"CHAPITRE V.",6011,7152,8674,2,"6dec271aed31"],
+["book1/chapter6",2,"CHAPITRE VI.",7155,8726,12190,0,"78e12bd43c77"],
+["book1/chapter7",2,"CHAPITRE VII.",8729,9829,7674,0,"47e978de6010"],
+["book1/chapter8",2,"CHAPITRE VIII.",9832,11360,11493,0,"520a6fcc6714"],
+["book2",1,"LIVRE DEUXIEME.",11363,23142,80842,0,"d32898a05b3b"],
+["book2/chapter1",2,"CHAPITRE I.",11366,12788,10710,0,"a39735a7cb27"],
+["book2/chapter2",2,"CHAPITRE II.",12791,13801,7016,0,"2464a9170912"],
+["book2/chapter3",2,"CHAPITRE ITT.",13804,15255,11239,0,"f147da8ff554"],
+["book2/chapter4",2,"CHAPITRE IV.",15258,16496,8843,0,"67b7eec20a2f"],
+["book2/chapter5",2,"CHAPITRE V.",16499,18164,12927,0,"3e856807407c"],
+["book2/chapter6",2,"CHAPITRE VI.",18167,18871,5351,0,"35b16eeb722f"],
+["book2/chapter7",2,"CHAPITRE VII.",18874,23142,24754,0,"0199e95e9db2"],
+["contents",1,"TABLE DES CHAPITRES.",23145,24159,8093,1,"63ed5b65266f"]
+]}

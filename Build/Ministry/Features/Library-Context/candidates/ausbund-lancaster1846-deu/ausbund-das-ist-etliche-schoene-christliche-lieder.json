@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "ausbund-lancaster1846-deu/ausbund-das-ist-etliche-schoene-christliche-lieder",
+ "file": "ausbund_lancaster1846-deu.txt",
+ "title": "Ausbund: the Swiss Brethren hymnbook (Lancaster, 1846 printing)",
+ "row_ids": [
+  "ausbund_lancaster1846-deu--ausbund-das-ist-etliche-schoene-christliche-lieder"
+ ],
+ "work_lines": [
+  53,
+  43796
+ ],
+ "in_brief": "A German Anabaptist hymnbook printed in Pennsylvania in 1846, with songs tied to Swiss Brethren imprisoned at Passau and to martyrs. A preface argues against forced belief. A confession on baptism, a report on Zurich and six songs are added. The scan is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A hymnbook of Christian songs. Its title page says Swiss Brethren and other right-believing Christians composed them here and there, with an appendix of six songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "Don  ben  vgrf)roei$er trübem  unb  Don  andern"
+    },
+    {
+     "line": 76,
+     "words": "9?efcft  einem  2lnt)attc$  von  6  £iet>enu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The title page connects the songs with the prison in the castle at Passau.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "2Bie  fie  in  bem  ©efdngnijs  $u  Q3affau  in  bem  ©djlojj"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The preface says the writers are not of one religion, and each one's poem has been left unreproached.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "©ebid)t  ungefd)mät)t  gelaufen,  ber  Jpojfnung,  e$  werbe"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The heading to hymn 8 says its maker wrote it in prison at Augsburg, died there and was burned in 1528; the name is damaged in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2466,
+     "words": "itin  an&er  fc^oncö  üiefc  bat  ^ane  ^ut  511"
+    },
+    {
+     "line": 2467,
+     "words": "SJugöbura.  im  (Befangnig  gemacht,  darinnen"
+    },
+    {
+     "line": 2468,
+     "words": "er  geflorben,  un&  öarnad;  21  n.  28  verbrannt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The pieces are of different dates: headings name deaths in 1527, 1557 and 1614, and the appended report covers 1635 to 1645.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2363,
+     "words": "abgefd^nitten, oarnad?  verbrannt, 2lnno 27"
+    },
+    {
+     "line": 6802,
+     "words": "2lnno  1557."
+    },
+    {
+     "line": 37025,
+     "words": "Sag,  in  fcem  3aljr  1614.    3n  fcer  3ßei$  :  \"ilommt"
+    },
+    {
+     "line": 40375,
+     "words": "93on  t>cm  1635jlen  btö  in  t>a£"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The title page offers the songs to all Christians of whatever religion; the preface speaks to the well-disposed reader and singer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "Stilen  uttt>  jct>en  Sljnften,"
+    },
+    {
+     "line": 88,
+     "words": "C^n  tiefem  Q3üd)lein  jünbefl  tu,  gunfriger  Sefer  un&"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The preface writes against a time when many subjects had to confess their ruler's belief under threat of sword, prison and fines, among Papists and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "bie  £ad)  le^ber  fiirgenommen  wirb,  wa$  ber  Oberl;err"
+    },
+    {
+     "line": 114,
+     "words": "langen,  befennen,  wirb  aud)  mit  (Straf  be$  <8d)werbt$,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preface holds that magistrates are set to punish evident evil deeds, not wrong belief, which God alone judges; the church's judgment there is the ban.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "feit  ifr  gefegt,  bie  augenfd)einlid)  bofen  2B**fe,  unb  nid)t"
+    },
+    {
+     "line": 218,
+     "words": "baren  wirb.  £>arum  erfennt  bie  Sfirdjc  @l)rijri  ein  an?"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The hymns and appended pieces are in German.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "2Bie  fie  in  bem  ©efdngnijs  $u  Q3affau  in  bem  ©djlojj"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This printing is by Johann Bär at Lancaster, 1846, and calls itself the seventh printing in Pennsylvania.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Sum  fie&entenmal  aufgelegt  in  ^ennfpfoanien,"
+    },
+    {
+     "line": 83,
+     "words": "ökbrutft  bei;  3ot;ann  23 är,  1846."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The volume also holds a confession on baptism signed Thomas von Imbroich, a report on brothers in the Zurich territory, and six spiritual songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40357,
+     "words": "J^om^  t)on  S^b^o^z"
+    },
+    {
+     "line": 40367,
+     "words": "in  bem  Süxtytx  ©ebtet."
+    },
+    {
+     "line": 42123,
+     "words": "©ed)$  fcfyöne ©ctftltctK"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Fraktur scan is badly garbled. A clearer 1856 printing is also held; quote from that, after checking the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "The scan is garbled, so this file stays second"
+    },
+    {
+     "file": "ausbund_etliche-schoene-christliche-lieder-deu_baer1856.txt",
+     "line": 9,
+     "words": "A second, cleaner printing of the hymnal"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The trial songs are commemoration in verse. We infer they show how deaths were remembered, not a record of what was said in court.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3511,
+     "words": "(Ptn  Sftagbetein  Don  ©fiebern  gart,"
+    },
+    {
+     "line": 6809,
+     "words": "tfßollt  tljr  f)ören,  m$  tji  gefeiten"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1856 Lancaster printing also calls itself the seventh in Pennsylvania, so that count does not tell the two printings apart.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Sum  fie&entenmal  aufgelegt  in  ^ennfpfoanien,"
+    },
+    {
+     "file": "ausbund_etliche-schoene-christliche-lieder-deu_baer1856.txt",
+     "line": 77,
+     "words": "Zum firbentenmal aufgelegt in Pennsylvanien."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: faith is God's gift, not the magistrate's to force",
+   "ref": "Vorrede",
+   "lines": [
+    86,
+    235
+   ],
+   "anchor": {
+    "line": 207,
+    "words": "feit  ifr  gefegt,  bie  augenfd)einlid)  bofen  2B**fe,  unb  nid)t"
+   },
+   "speaker": "The unnamed writer of the preface",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Holds that faith cannot be forced, rulers punish civil wrongs and not belief, obeying a lord's order excuses nobody, and Christians are persecuted, not persecutors.",
+   "limit": "The persecuted side's argument at the head of its hymnal; it gives no authority's answer. The scan is garbled."
+  },
+  {
+   "id": "p2",
+   "label": "How to sing and pray truthfully",
+   "ref": "Das 1 Lied",
+   "lines": [
+    238,
+    437
+   ],
+   "anchor": {
+    "line": 243,
+    "words": "(Bicbt  einen  £>ettd)tf  une  Sie  (fi&riflen  im  (Seift"
+   },
+   "speaker": "The hymn's unnamed singer",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "Says singing and prayer please God only from someone who does right and loves the neighbour; mouthing psalms without this is empty noise.",
+   "limit": "Verse exhortation in one hymn; it shows an ideal, not the order of any meeting."
+  },
+  {
+   "id": "p3",
+   "label": "Song on Michael Sattler, burned at Rottenburg in 1527",
+   "ref": "Das 7 Lied",
+   "lines": [
+    2359,
+    2459
+   ],
+   "anchor": {
+    "line": 2364,
+    "words": "verbrannt,  2lnno  27,  fcen  2lften  thay«"
+   },
+   "speaker": "A hymn headed with Sattler's name",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The heading records Sattler torn with tongs, his tongue cut out and burned; the verses call disciples to carry the cross and not fear those who kill only the body.",
+   "limit": "The garbled scan does not settle whether Sattler wrote the song or is remembered by it."
+  },
+  {
+   "id": "p4",
+   "label": "Elisabeth of Leeuwarden questioned, tortured and drowned",
+   "ref": "Das 13 Lied",
+   "lines": [
+    3500,
+    3811
+   ],
+   "anchor": {
+    "line": 3517,
+    "words": "\\n  Sercarben  rooM  in  ber  (Stabt"
+   },
+   "speaker": "A hymn narrating the examination, with her answers as sung",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C7.S5",
+    "C9.S2"
+   ],
+   "establishes": "Her sung answers refuse an oath, call the Supper a testament, defend baptism on confessed faith and deny that a priest forgives sins. She is tortured and drowned.",
+   "limit": "A commemorative ballad set in 1549; the speeches are the singer's telling, not a transcript."
+  },
+  {
+   "id": "p5",
+   "label": "Thomas Drucker on trial at Cologne: infant baptism disputed",
+   "ref": "Das 23 Lied",
+   "lines": [
+    6797,
+    7208
+   ],
+   "anchor": {
+    "line": 7056,
+    "words": "©ie  ©d)rift  fagt  nicfytS  t>om  ^inbertauf,"
+   },
+   "speaker": "A hymn mostly in the prisoner's own voice, imprisoned in 1557; a narrator opens it and tells his death",
+   "questions": [
+    "C7.S1",
+    "C3.S7",
+    "C9.S2"
+   ],
+   "establishes": "Says two learned men disagreed whether unbaptised children are saved, faults their church for unrepentant members, and holds that scripture baptises believers.",
+   "limit": "The prisoner's side as sung by the movement; the opponents are reported only through it."
+  },
+  {
+   "id": "p6",
+   "label": "Confession of believers' baptism, signed Thomas von Imbroich",
+   "ref": "Appended Confessio",
+   "lines": [
+    39494,
+    40357
+   ],
+   "anchor": {
+    "line": 40116,
+    "words": "©aß  aber  etttefoe  bie  ftinber  Derbammen,"
+   },
+   "speaker": "The confessor, addressing his lords",
+   "questions": [
+    "C7.S1",
+    "C3.S7",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "Confesses baptism inward by the Spirit and outward by water for the repentant believer, and argues unbaptised children are saved by Christ's grace and not condemned.",
+   "limit": "One man's defence before authorities, from the Anabaptist side; a separate work bound with the hymnal."
+  },
+  {
+   "id": "p7",
+   "label": "Zurich pressure on the Brethren from 1635",
+   "ref": "Appended report, opening proceedings",
+   "lines": [
+    40361,
+    40766
+   ],
+   "anchor": {
+    "line": 40430,
+    "words": "falben.  9iun  ift  iljnen  aber  allermeist  unb"
+   },
+   "speaker": "Swiss Brethren writing to brothers in the Netherlands",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Reports brothers jailed and pressed to attend the official church, their offer of taxes and obedience where conscience allows, a dispute on baptism, the Supper and the ban, and seizures of property.",
+   "limit": "The sufferers' own account of their government, later than many hymns; the report continues beyond these lines."
+  }
+ ]
+}

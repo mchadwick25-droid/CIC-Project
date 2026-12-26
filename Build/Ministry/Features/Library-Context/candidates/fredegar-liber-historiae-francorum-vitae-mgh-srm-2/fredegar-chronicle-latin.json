@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2/fredegar-chronicle-latin",
+ "file": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+ "title": "The chronicle known as Fredegar's, with its continuations",
+ "row_ids": [
+  "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888--fredegar-lhf"
+ ],
+ "work_lines": [
+  1363,
+  14261
+ ],
+ "in_brief": "A Latin chronicle from the world's beginning into Frankish history, carried on by later continuators. The name Fredegar is not ancient, and Krusch sees several hands. It uses Gregory of Tours and others, and its Latin is difficult. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Krusch says the chronicler's name and condition are wholly unknown. No manuscript gives the name Fredegar, which appears only from the late sixteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "prorsus ignoramus"
+    },
+    {
+     "line": 238,
+     "words": "Fredegarii enim nomen codicibtis mdlis confirmatum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Krusch argues for three successive writers, ending in 613, 642 and about 658. He says earlier writers on the question put the finished work at 663 or 664.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "Sunt itaque tres chronicarum"
+    },
+    {
+     "line": 279,
+     "words": "a. demum 663. vel 664. conditum esse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The fourth book's narrative stops at 642, but some chapters report later events, up to 658. Krusch concludes those chapters were written then or after.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "tdtimus a. 642. ■'' in c. 90. desinit"
+    },
+    {
+     "line": 267,
+     "words": "traditur, id quod a. 658"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Krusch agrees with Valois that the chronicle began at Avenches. He reports that others proposed Geneva or Chalon.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "cum alii Aventicum^, alii Genevam^, alii Cahillonem* statuerint"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a chronicle. A prologue names Jerome, Hydatius, a certain wise man, Isidore and Gregory as sources, then says the writing carries on from where Gregory stopped.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9214,
+     "words": "his quinque chronicis huius libelli"
+    },
+    {
+     "line": 9237,
+     "words": "de eodem incipiens tempore"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The prologue writer says he judged it necessary to seek out the truth more carefully and to set down kings, times and what nations did. Krusch notes the wording comes largely from Jerome's prologue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9218,
+     "words": "necessarium duxi viretatem dih'gencius insequi"
+    },
+    {
+     "line": 544,
+     "words": "ex quo permagna prologi pars hausta est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The prologue writer says he set down what he had learned by reading, by hearing and even by seeing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9234,
+     "words": "legcndo simul et audiendo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Krusch says the third book is almost all excerpted from Gregory of Tours, and that chapter 36 of the fourth draws on Jonas's Life of Columbanus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 537,
+     "words": "liber fere totus ex Historia Francorum Gregorii"
+    },
+    {
+     "line": 545,
+     "words": "Vitam, unde c. 36. Fredegarius excerpsit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Columbanus chapter, which Krusch says is mostly copied word for word from Jonas, casts Queen Brunhild as a second Jezebel. Its judgement on her is not independent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10072,
+     "words": "Hoc caput plerumque ad verbum ex"
+    },
+    {
+     "line": 10083,
+     "words": "secundae'' ut erat Zezebelis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "authorship",
+   "statement": "A closing note, found in one manuscript only, says Count Childebrand, King Pippin's uncle, had this history written, and that his son Count Nibelung then took over that charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13473,
+     "words": "USQUE» NUNC INLUSTER VIR CHILDEBRANDUSi' COMES"
+    },
+    {
+     "line": 13475,
+     "words": "ABHINC AB INLUSTRE"
+    },
+    {
+     "line": 13501,
+     "words": "auctoritas 4a tantum praebet"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Krusch ranks a Paris manuscript in uncial script, of the seventh or eighth century, far above the rest. He says it is still not the author's own copy and has errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 743,
+     "words": "CodexParisinus Lat. nr. 10910"
+    },
+    {
+     "line": 800,
+     "words": "mendis minime careat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is Latin. Krusch calls it quite barbarous, with cases confused, participles used for finite verbs and vowels often swapped.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 634,
+     "words": "Sermone ' vtitur satis harharo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Bruno Krusch's 1888 edition in the Monumenta series. The held file is raw, uncorrected scan text, with notes and manuscript variants mixed into the pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "BRUNO KRUSCH."
+    },
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR (readable)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Krusch says Fredegar often erred in excerpting his sources and was too fond of popular tales, though he still finds him useful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 608,
+     "words": "persaepe errasse"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Krusch divides the continuations into three parts. The first, written in 736, abridges the Liber historiae Francorum in its first ten chapters; the second runs to 751 and the third to 768.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "tres partes distinximus"
+    },
+    {
+     "line": 653,
+     "words": "Lihrum historiae Francorum (B) exscriptum esse"
+    },
+    {
+     "line": 667,
+     "words": "historiae Fredegario adnexae a. 736. scripta est"
+    },
+    {
+     "line": 728,
+     "words": "historiam ad a. 768. perducendam curavit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Krusch faults the three continuators most for taking no account of the church and very little care over dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "id maxime vitio dandum est"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "prologue, lines 9206-9240, and Krusch's preface, lines 234-720"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The writer's prologue on his sources and method",
+   "ref": "Prologue before Book IV",
+   "lines": [
+    9206,
+    9239
+   ],
+   "anchor": {
+    "line": 9214,
+    "words": "his quinque chronicis huius libelli"
+   },
+   "speaker": "A writer of the chronicle, in the first person",
+   "questions": [],
+   "establishes": "He names the chronicles he drew on, says the world is growing old and sharp judgement dull, and describes writing what he read, heard and saw.",
+   "limit": "A writer's own account of his method, in difficult Latin, with much of its wording taken from Jerome's prologue. Krusch thinks several hands shaped it."
+  },
+  {
+   "id": "p2",
+   "label": "Clovis vows in battle and is baptised",
+   "ref": "Book III, ch. 21",
+   "lines": [
+    7478,
+    7496
+   ],
+   "anchor": {
+    "line": 7490,
+    "words": "gratiam cum sex^ milia Francis in pascha^"
+   },
+   "speaker": "The chronicler, reshaping Gregory of Tours",
+   "questions": [
+    "C7.S1",
+    "C6.S9"
+   ],
+   "establishes": "Clovis vows to become a Christian if he wins against the Alamans; after the victory, drawn also by Queen Chrotechild, he is secretly baptised by Remigius at Easter with six thousand Franks.",
+   "limit": "A later retelling of Frankish beginnings, not a witness to them. Gregory gives more than three thousand baptised, and the editor says a letter of Avitus shows the day was Christmas."
+  },
+  {
+   "id": "p3",
+   "label": "Columbanus refuses to bless the king's sons",
+   "ref": "Book IV, ch. 36",
+   "lines": [
+    10027,
+    10296
+   ],
+   "anchor": {
+    "line": 10090,
+    "words": "'Regis sunt filii, tu"
+   },
+   "speaker": "The chronicler, largely copying Jonas",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Columbanus rebukes King Theuderic for concubines, will not bless their sons, clashes with Brunhild over his monastery, is expelled, and later founds Bobbio.",
+   "limit": "A saint's admirer's story, taken into a chronicle. It shows one abbot's stand, not general practice or the queen's own view."
+  },
+  {
+   "id": "p4",
+   "label": "King Guntram praised for alms and a monastery",
+   "ref": "Book IV, ch. 1",
+   "lines": [
+    9287,
+    9299
+   ],
+   "anchor": {
+    "line": 9288,
+    "words": "sacerdus ad'' instar"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Guntram is praised as like a priest among priests: generous to the poor, founder and endower of Saint Marcellus's monastery, who had forty bishops meet in council.",
+   "limit": "Praise of one king by a chronicler; it shows the ideal and the gifts reported, not how churches were generally funded."
+  },
+  {
+   "id": "p5",
+   "label": "Dagobert's justice, then his greed for church goods",
+   "ref": "Book IV, chs. 58-60",
+   "lines": [
+    11085,
+    11232
+   ],
+   "anchor": {
+    "line": 11221,
+    "words": "ates instincto supcr rebus ecclesiarum"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Dagobert first judges rich and poor alike without bribes; later, moved by greed, he wants treasure from the property of churches and magnates, though he also gives alms.",
+   "limit": "One chronicler's moral verdict on one king. It reports what Dagobert wanted; these lines do not list what was taken."
+  },
+  {
+   "id": "p6",
+   "label": "Jews ordered baptised; Saracen armies defeat Heraclius",
+   "ref": "Book IV, chs. 65-66",
+   "lines": [
+    11370,
+    11452
+   ],
+   "anchor": {
+    "line": 11374,
+    "words": "ut omnes ludcos"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C9.S5",
+    "C11.S1",
+    "C11.S4"
+   ],
+   "establishes": "He says Heraclius asked Dagobert to have all Jews in his kingdom baptised and Dagobert did so; he then tells of Saracen victories and Heraclius's end.",
+   "limit": "A distant Frankish report mixed with legend. The editor notes that Valois judged the baptism story a fable and Graetz doubted it. The chronicler says only that the order was carried out."
+  },
+  {
+   "id": "p7",
+   "label": "Charles defeats Abd ar-Rahman's army",
+   "ref": "Continuations, ch. 13",
+   "lines": [
+    12943,
+    12956
+   ],
+   "anchor": {
+    "line": 12947,
+    "words": "entem perfidam\"^ Saracinorum"
+   },
+   "speaker": "A continuator writing in the Carolingian family's interest",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Duke Eudo calls in the Saracens; they burn churches, including Saint Hilary's, and head for Saint Martin's; Charles defeats and kills their king with Christ's help.",
+   "limit": "A partisan Frankish account that calls them a faithless people. It shows that view, not Muslim belief or motives."
+  },
+  {
+   "id": "p8",
+   "label": "Pippin is made king with bishops' consecration",
+   "ref": "Continuations, ch. 33",
+   "lines": [
+    13468,
+    13478
+   ],
+   "anchor": {
+    "line": 13470,
+    "words": "cum consecratione episcoporum"
+   },
+   "speaker": "A continuator under Count Childebrand's direction",
+   "questions": [],
+   "establishes": "After consulting the apostolic see and receiving its authority, Pippin is made king by the Franks' choice, with bishops' consecration and the leading men's submission.",
+   "limit": "Written under a relative of Pippin, so the family's own account of its rise."
+  }
+ ]
+}

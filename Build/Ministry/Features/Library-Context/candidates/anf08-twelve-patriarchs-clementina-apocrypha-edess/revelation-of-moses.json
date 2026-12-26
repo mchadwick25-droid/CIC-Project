@@ -1,0 +1,343 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-moses",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Revelation of Moses (an account of Adam and Eve)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--revelation-of-moses",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--revelation-of-moses-2"
+ ],
+ "work_lines": [
+  54174,
+  54701
+ ],
+ "in_brief": "A story of Adam and Eve after paradise: Adam's sickness, Eve's telling of the deception, and the deaths and burials of both. It claims to have been revealed to Moses. The translator thinks parts of it ancient.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading presents the account as revealed by God to Moses when he received the law, with the archangel Michael instructing him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54180,
+     "words": "Eve, the first-created, revealed by God to His servant Moses"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a narrative about Adam and Eve, with speeches, prayers and visions; much of it is Eve telling her children how they were deceived.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54183,
+     "words": "This is the account of Adam and Eve"
+    },
+    {
+     "line": 54317,
+     "words": "Then Eve says to them: Listen, all my"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator does not fix a date; he says parts at least are ancient, judging it very likely that the Gospel of Nicodemus drew a legend from this source.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36456,
+     "words": "Parts of it"
+    },
+    {
+     "line": 36457,
+     "words": "at least are of an ancient date, as it is very likely from this source"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The Gospel of Nicodemus in this volume also tells of Seth seeking oil for sick Adam, there promising the Son of God will anoint him. Its footnote points here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43442,
+     "words": "after the accomplishing of"
+    },
+    {
+     "line": 43448,
+     "words": "Son of God, being made man; and He shall anoint him with this oil"
+    },
+    {
+     "line": 43451,
+     "words": "For this legend, see"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The translator places it among Old Testament rather than New Testament apocrypha, found no reference in it to any Christian writing, and thought it part of some larger work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36453,
+     "words": "This document belongs to the Apocrypha of the Old"
+    },
+    {
+     "line": 36455,
+     "words": "find in it any reference to any Christian writing"
+    },
+    {
+     "line": 36456,
+     "words": "too, it appears to be a portion of some larger work"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The main text ends with praise to God the Father and his life-giving Spirit. A footnote says one manuscript ends earlier, naming Father, Son and Holy Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54698,
+     "words": "holy, holy Lord, to the glory of God the Father"
+    },
+    {
+     "line": 54586,
+     "words": "here ends thus: the Father, and the Son"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Tischendorf made his text from four manuscripts, held at Venice, Vienna and Milan. The translator dates them from about the eleventh to the thirteenth century; a footnote allows the fourteenth for one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36467,
+     "words": "Tischendorf’s text is made from four"
+    },
+    {
+     "line": 54463,
+     "words": "of the thirteenth or fourteenth"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The English translates a Greek text, which the translator says was then edited for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36443,
+     "words": "Of these, the Greek text of the"
+    },
+    {
+     "line": 36444,
+     "words": "first three is edited for the first time"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Alexander Walker's translation in the Ante-Nicene Fathers volume, from Tischendorf's edition, with footnotes giving some manuscript additions and suggested corrections of the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 54547,
+     "words": "The text has"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Within the story Eve speaks to her assembled children and tells them to watch themselves and not forsake what is good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54519,
+     "words": "Now, then, my children, I have shown you the manner in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Manuscripts differ: in the names of Adam's sons, in how the book ends, and in added sentences, such as one saying Eve was twelve when she was deceived.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54187,
+     "words": "There is great"
+    },
+    {
+     "line": 54458,
+     "words": "ms. B. inserts: And Eve was twelve years old"
+    },
+    {
+     "line": 54694,
+     "words": "D ends here with"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the work, lines 54174-54701, and the translator's notice, lines 36440-36470"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the first real readers: the translator's notice, lines 36440-36470, and Riddle's introduction, lines 35819-35906"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's notice, lines 36440-36470"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Adam falls sick and remembers paradise",
+   "ref": "Adam's sickness",
+   "lines": [
+    54214,
+    54267
+   ],
+   "anchor": {
+    "line": 54241,
+    "words": "He gave us every plant in paradise"
+   },
+   "speaker": "The narrator, with Seth, Adam and Eve speaking",
+   "questions": [],
+   "establishes": "Adam, dying, tells his sons how he and Eve ate, and how God laid seventy strokes on his body; Eve asks to bear half; Adam sends her and Seth for the oil.",
+   "limit": "A story told of Adam and Eve. It is narrative, not a statement of any church's teaching on sickness."
+  },
+  {
+   "id": "p2",
+   "label": "The oil of mercy is refused until the last times",
+   "ref": "Seth and Eve at paradise",
+   "lines": [
+    54268,
+    54316
+   ],
+   "anchor": {
+    "line": 54295,
+    "words": "in this supplication about the tree in which flows the oil to"
+   },
+   "speaker": "The narrator, with Eve, Seth and a wild beast; the archangel Michael to Seth; then Adam to Eve",
+   "questions": [
+    "C3.S6",
+    "C4.S2"
+   ],
+   "establishes": "Michael says the oil will come only at the last times, when the holy people rise and are given new hearts. Adam calls death the wrath now ruling the whole race.",
+   "limit": "One legendary account. In these lines Adam speaks of death holding sway over the race, not of guilt passed on."
+  },
+  {
+   "id": "p3",
+   "label": "Eve tells how she was deceived",
+   "ref": "Eve's account",
+   "lines": [
+    54317,
+    54407
+   ],
+   "anchor": {
+    "line": 54378,
+    "words": "and ascended upon it. And he put upon the fruit which he"
+   },
+   "speaker": "Eve, telling her children; she reports the devil, the serpent and Adam",
+   "questions": [
+    "C2.S7",
+    "C13.S1"
+   ],
+   "establishes": "The devil uses the serpent as his instrument, puts the poison of desire on the fruit, and desire is called the head of all sin.",
+   "limit": "A retelling of Genesis in one apocryphal work, spoken by Eve inside the narrative, including her account of her own part."
+  },
+  {
+   "id": "p4",
+   "label": "Cast out, with a promise of resurrection",
+   "ref": "The judgment and expulsion",
+   "lines": [
+    54465,
+    54521
+   ],
+   "anchor": {
+    "line": 54498,
+    "words": "evil, as being destined to die, I will again raise thee up when the"
+   },
+   "speaker": "Eve reporting God's words and the angels'",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "God refuses the tree of life but promises that if Adam keeps from evil he will be raised and given it, free from death for ever.",
+   "limit": "The promise here is conditional and is spoken to Adam within the story."
+  },
+  {
+   "id": "p5",
+   "label": "Adam is pardoned, washed and taken to the third heaven",
+   "ref": "After Adam's death",
+   "lines": [
+    54537,
+    54607
+   ],
+   "anchor": {
+    "line": 54596,
+    "words": "there came one of"
+   },
+   "speaker": "The narrator, including words Eve speaks in the first person",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Angels, sun and moon pray for Adam; God has compassion; a seraph washes him in the Acherusian lake and Michael takes him to the third heaven until the great day.",
+   "limit": "A visionary scene about the first man. It should not be read as this book's account of what happens to everyone after death."
+  },
+  {
+   "id": "p6",
+   "label": "Burial, promised rising, and a rule for mourning",
+   "ref": "The burials",
+   "lines": [
+    54621,
+    54701
+   ],
+   "anchor": {
+    "line": 54690,
+    "words": "Do not mourn beyond six days"
+   },
+   "speaker": "God, Eve and the archangel Michael within the story",
+   "questions": [
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "God promises to raise Adam with all his seed; Adam, Abel and Eve are buried. Michael tells Seth to bury everyone who dies this way, mourn at most six days and rest on the seventh.",
+   "limit": "A rule given inside a legend. It is not evidence that any community practised it."
+  }
+ ]
+}

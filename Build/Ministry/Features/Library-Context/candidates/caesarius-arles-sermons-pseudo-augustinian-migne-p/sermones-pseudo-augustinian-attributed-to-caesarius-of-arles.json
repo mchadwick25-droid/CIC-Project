@@ -1,0 +1,502 @@
+{
+ "schema_version": 1,
+ "work_key": "caesarius-arles-sermons-pseudo-augustinian-migne-p/sermones-pseudo-augustinian-attributed-to-caesarius-of-arles",
+ "file": "caesarius-arles_sermons-pseudo-augustinian_migne-pl39.txt",
+ "title": "Sermons printed under Augustine's name, some attributed to Caesarius of Arles",
+ "row_ids": [
+  "caesarius-arles_sermons-pseudo-augustinian_migne-pl39--sermones-pseudo-augustinian-attributed-to-caesarius-of-arles"
+ ],
+ "work_lines": [
+  17598,
+  72578
+ ],
+ "in_brief": "Latin sermons once printed under Augustine's name, among which the editors assign some to Caesarius, bishop of Arles. Attribution must be checked sermon by sermon. Those sampled here speak to a congregation about leaving worship early, pressing drink on guests, the harvest and New Year customs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is an appendix of sermons that the Benedictine editors class as falsely ascribed to Augustine, arranged in four groups: Scripture, church seasons, saints and various subjects.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17603,
+     "words": "SERMONES SUPPOSITITIOS"
+    },
+    {
+     "line": 17605,
+     "words": "IN QCATUOR CLASSES SUBJECTO NUNC PRIMUM ORDINE DIGESTOS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume says sermons of Caesarius, bishop of Arles, except those addressed to monks, are inserted among these four groups. They are only part of the collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17613,
+     "words": "classibus inserti sunt Sermones Cassam episcopi Arelatensis, praeter eos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editors assign sermons to Caesarius one at a time, using style, teaching, manuscripts and earlier printed collections of his homilies. These are editorial judgments, not statements in the sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38665,
+     "words": "Caesario Arelatensi stilus et disputandi"
+    },
+    {
+     "line": 68181,
+     "words": "Ipsa est Csesarii humilia inter editas a Baluzio"
+    },
+    {
+     "line": 29796,
+     "words": "Doctrinam el stilum Caesarii"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The notes vary within Sermons 53 to 59. Sermons 53, 57 and 58 rework Augustine, with an opening or ending close to Caesarius in the last two; 55, 56 and 59 are of uncertain authorship.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27311,
+     "words": "Desumptus ex Augustini enarratione in Psalmum 49"
+    },
+    {
+     "line": 27662,
+     "words": "incerti auctoris, nou ineruditi"
+    },
+    {
+     "line": 27838,
+     "words": "incerti auctoris; tametsi"
+    },
+    {
+     "line": 28020,
+     "words": "ex August ni sermone 57"
+    },
+    {
+     "line": 28021,
+     "words": "quod ad Cxsarii stilum prope accedit"
+    },
+    {
+     "line": 28104,
+     "words": "conclusio referre Cxsarii"
+    },
+    {
+     "line": 28201,
+     "words": "primum collocatur, luccrti auclo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The note on Sermon 74 says the Louvain editors marked it doubtful and earlier critics found its style unlike Augustine's. It was first published under the name of Ivo of Chartres.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31046,
+     "words": "Dubii sermonis"
+    },
+    {
+     "line": 31049,
+     "words": "nomine edil\"s est primum a Jureto"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Some sermons travelled under other names. Boniface cited Sermon 278 as Augustine's; one manuscript heads Sermon 130 with Sedatus; a lectionary gives Sermon 262 to Faustinus, which the editors take as Faustus of Riez.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65047,
+     "words": "Nomine Augustini citavit olim Bonifacius"
+    },
+    {
+     "line": 41316,
+     "words": "scopi, de calendis Januariis"
+    },
+    {
+     "line": 61579,
+     "words": "rano prae se ferre saucii Faustinl nomen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Some sermons reuse earlier writers. The editors say Sermon 13 often repeats the ideas, and sometimes the words, of Ambrose's book On Joseph.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20240,
+     "words": "qui bic Ambrosii ex fibro de Joseph"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The editors' note on Sermon 281 quotes the writers of Caesarius's Life on how strongly he objected to people leaving church before Mass ended, and cites church canons on the same point.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65729,
+     "words": "Quam impatienter ferret caosarius de"
+    },
+    {
+     "line": 65742,
+     "words": "Baronius ad annum 506 existimat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are printed in Latin, with the editors' Latin headings and footnotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65703,
+     "words": "Missx fiunt, nullus de ecclesia discedat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The sermons sampled here speak to a gathered congregation as brothers. Their preacher addresses people at harvest time, worshippers who leave early and hosts who press drink on guests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64842,
+     "words": "Christo, fraires ciiarissiitii, jam (irope sunt dies"
+    },
+    {
+     "line": 65779,
+     "words": "Cum enim maxima pars populi"
+    },
+    {
+     "line": 68428,
+     "words": "viviis respuatis: quia ista infelix consuetudo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Some sermons answer a point in the church year or a local habit, such as Advent before Christmas, the January New Year festivities or the approaching harvest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38611,
+     "words": "Appropinquante jam"
+    },
+    {
+     "line": 41075,
+     "words": "Superstitio calendarum januariarum"
+    },
+    {
+     "line": 64842,
+     "words": "jam (irope sunt dies iu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "These are a preacher's appeals and rebukes. They show what he urged and complained of; how far hearers did or believed it is a separate question.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65779,
+     "words": "Cum enim maxima pars populi"
+    },
+    {
+     "line": 68166,
+     "words": "ebriosos arguere. Cum enim"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is J.-P. Migne's reprint of the Benedictine edition of Augustine, volume five, part two. The scanned title page reads 1863; the file's header gives 1865.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "ACCURANTE J.-P.MIGNE"
+    },
+    {
+     "line": 176,
+     "words": "MONACHORUM ORDINIS SANCTI BENEDICTI"
+    },
+    {
+     "line": 11,
+     "words": "Tomus XXXIX, 1865"
+    },
+    {
+     "line": 190,
+     "words": "TOMUS QUINTUS. PARS ALTERA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is a raw machine reading, often garbled, with columns and footnotes run together. Before this appendix the same file prints other sermons, numbered from 341, with doubtful sermons and fragments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "the source is a raw OCR (djvu) text layer"
+    },
+    {
+     "line": 224,
+     "words": "Sermones dubii. 1639"
+    },
+    {
+     "line": 226,
+     "words": "Sermonum Fragmenta. 1719"
+    },
+    {
+     "line": 259,
+     "words": "SERMO CCCXL1"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Counts of Caesarius's share differ. Migne's volume 67 lists more than sixty sermons here as ascribed to him; a commentary in that volume says over a hundred of his homilies are printed here.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+     "line": 99359,
+     "words": "SERMONES plusquam sexaginta S. Czsario ascripti"
+    },
+    {
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+     "line": 80427,
+     "words": "ascripli sunt sermones sequentes Appendicis tomi quinti"
+    },
+    {
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+     "line": 98212,
+     "words": "Ex iis centum et ultra impressa"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "A note in Migne's volume 67 argues that Caesarius died in 542. That gives a latest date only for sermons that are truly his, not for the whole collection.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+     "line": 80413,
+     "words": "probavimus mortuum esse auno 542"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title pages (lines 170-245), appendix heading (lines 17595-17616) and footnotes of the sermons cited here; no date of preaching was established for any sermon"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Joseph read as a figure of Christ",
+   "ref": "Appendix, Sermon 13",
+   "lines": [
+    20166,
+    20374
+   ],
+   "anchor": {
+    "line": 20166,
+    "words": "SERMO XIII (a). De beato Joseph"
+   },
+   "speaker": "The preacher; the editors judge him Caesarius.",
+   "questions": [
+    "C5.S2a",
+    "C5.S2c",
+    "C11.S1"
+   ],
+   "establishes": "The preacher asks hearers to seek the spiritual sense of the Old Testament, reads Joseph's story as Christ's, says the Jews planned Christ's crucifixion as the brothers planned Joseph's death, and turns to moral appeal.",
+   "limit": "One sermon, assigned to Caesarius by editorial judgment and drawing on Ambrose. It speaks harshly of Jews, casting Joseph's envious brothers as their figure."
+  },
+  {
+   "id": "p2",
+   "label": "Preparing body and soul for Christmas",
+   "ref": "Appendix, Sermon 115",
+   "lines": [
+    38605,
+    38793
+   ],
+   "anchor": {
+    "line": 38610,
+    "words": "Laborandum ut Christi corpus digne percipia"
+   },
+   "speaker": "The preacher; the editors ascribe it to Caesarius by style.",
+   "questions": [
+    "C7.S6",
+    "C7.S2"
+   ],
+   "establishes": "Before Christmas the preacher asks for days of restraint, chastity, almsgiving and peace with enemies, so that hearers may receive the Eucharist as healing rather than judgment.",
+   "limit": "Exhortation, not a report of practice. Some manuscripts give it to Augustine. The page breaks and footnotes interrupt the Latin."
+  },
+  {
+   "id": "p3",
+   "label": "New Year masquerades and omens condemned",
+   "ref": "Appendix, Sermon 129",
+   "lines": [
+    41070,
+    41272
+   ],
+   "anchor": {
+    "line": 41070,
+    "words": "SERMO CXX1X (a). De Calendis Januariis"
+   },
+   "speaker": "The preacher; the editors think the style points to Caesarius.",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "The preacher condemns January masquerades as animals or women, New Year gifts, omens and laden overnight tables, and urges fasting; some who join in are baptised.",
+   "limit": "A hostile account of popular custom. He says the masquerade has ended in his own city, and asks hearers to rebuke it elsewhere. One manuscript gives the sermon to Augustine; the editors disagree."
+  },
+  {
+   "id": "p4",
+   "label": "Which sins the purging fire cleanses",
+   "ref": "Appendix, Sermon 104",
+   "lines": [
+    36244,
+    36545
+   ],
+   "anchor": {
+    "line": 36249,
+    "words": "Igne minuta tantum peccata purgantur"
+   },
+   "speaker": "The preacher; the editors note it as Caesarius's eighth homily in an earlier collection.",
+   "questions": [
+    "C3.S5",
+    "C3.S1",
+    "C7.S5",
+    "C4.S7"
+   ],
+   "establishes": "Reading 1 Corinthians 3, the preacher says passing fire cleanses small sins only; capital sins need penance, or eternal fire follows. Alms, forgiveness and visiting the sick redeem small ones.",
+   "limit": "One preacher's teaching, attributed by editors. It is not a church decree, and it argues against hearers who expected the fire to save serious sinners."
+  },
+  {
+   "id": "p5",
+   "label": "Tithes, the poor and a midsummer custom",
+   "ref": "Appendix, Sermon 277",
+   "lines": [
+    64836,
+    65036
+   ],
+   "anchor": {
+    "line": 64842,
+    "words": "Christo, fraires ciiarissiitii, jam (irope sunt dies"
+   },
+   "speaker": "The preacher; the editors think it more like Caesarius than Augustine.",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "At harvest the preacher demands tithes as the due of the needy, urges alms from surplus, and forbids bathing in springs or rivers at Saint John's feast as a pagan survival.",
+   "limit": "Shows a preacher's demand, including threats of loss; it does not show how many paid. Attribution rests on editorial judgment."
+  },
+  {
+   "id": "p6",
+   "label": "Against soothsayers, omens and tree vows",
+   "ref": "Appendix, Sermon 278",
+   "lines": [
+    65037,
+    65295
+   ],
+   "anchor": {
+    "line": 65041,
+    "words": "Contentio auctoris ut a sortilegis populos avocet"
+   },
+   "speaker": "The preacher; the editors think it altogether Caesarius's.",
+   "questions": [
+    "C13.S6",
+    "C11.S2",
+    "C13.S1"
+   ],
+   "establishes": "The preacher forbids soothsayers, charms, bird omens, vows at trees and springs, and feasts at shrines. He admits that charms and predictions sometimes work, and says the devil harms only as God permits.",
+   "limit": "His complaint that some Christians still did these things. Boniface cited it as Augustine's; the editors disagree."
+  },
+  {
+   "id": "p7",
+   "label": "Stay until the Mass is finished",
+   "ref": "Appendix, Sermon 281",
+   "lines": [
+    65694,
+    65909
+   ],
+   "anchor": {
+    "line": 65696,
+    "words": "Admonitio per quam suadetur"
+   },
+   "speaker": "The preacher; the editors give it as Caesarius's twelfth homily in an earlier collection.",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C5.S6b"
+   ],
+   "establishes": "The preacher begs people not to leave after the readings, which they can read or hear at home, but to stay for the consecration, the Lord's Prayer and the blessing.",
+   "limit": "A rebuke that reports many leaving early; the scale is the preacher's own. The home reading remark shows what he assumed possible for some, not literacy rates."
+  },
+  {
+   "id": "p8",
+   "label": "Drunkenness, drinking contests and pressure to drink",
+   "ref": "Appendix, Sermon 294",
+   "lines": [
+    68153,
+    68452
+   ],
+   "anchor": {
+    "line": 68155,
+    "words": "Admonitio ut ebrietatis malum"
+   },
+   "speaker": "The preacher; the editors give it as Caesarius's fifth homily in Baluze's edition.",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "The preacher describes forced drinking and drinking contests at dinners, says even some clergy press others to drink, and advises cutting back little by little over days.",
+   "limit": "A moral attack that may heighten the scene. It shows the habits he set out to correct among his hearers."
+  }
+ ]
+}

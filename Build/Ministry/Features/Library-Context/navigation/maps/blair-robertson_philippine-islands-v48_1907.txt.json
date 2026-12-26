@@ -1,0 +1,14 @@
+{"file":"blair-robertson_philippine-islands-v48_1907.txt","sha256":"f2cbac1e4d4057b2fc0a6bdde89eea3375b9d21675ff63791a4e499650ff8330","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":98495,"covered":0.665,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":1574,"ok":true}},"contents_lines":[[79,163],[7493,7511]]},"sections":[
+["preface",1,"PREFACE",139,1302,10669,1,"479c2476b446"],
+["chapter1",1,"CHAPTER I",1308,1607,3278,0,"1f0a0b48bce4"],
+["chapter2",1,"CHAPTER II",1613,1756,1574,0,"e81c5a94ad74"],
+["chapter3",1,"CHAPTER III / Missions of the provinces of Ilocos and Pangasinan in general",1762,1907,1580,0,"1251f518ad70"],
+["chapter4",1,"CHAPTER IV / The missions of Ilocos, in especial",1913,1926,102,0,"46e88982c73b"],
+["chapter5",1,"CHAPTER V / The mission to the Tingguians",1932,1949,149,0,"4f1e11db1fc2"],
+["chapter6",1,"CHAPTER VI / The mission to the Igolot tribe in especial",1955,2008,572,0,"dfa208304c7d"],
+["chapter7",1,"CHAPTER VII / Missions to the Zambals",2014,2087,804,0,"e3f78be4c2e9"],
+["chapter8",1,"CHAPTER VIII / Missions to the Balugas, [39] or Aetas",2093,2349,2877,0,"9bbbc060cd7f"],
+["chapter9",1,"CHAPTER IX / Missions to the apostates and infidels intermixed",2355,2552,2170,0,"6d7447165f84"],
+["chapter10",1,"CHAPTERS X, XI / Missions to Visayas",2558,7513,52417,4,"c724fb5cbfcd"],
+["notes",1,"NOTES",7522,9723,21807,5,"0fbd3fb6e6c4"]
+]}

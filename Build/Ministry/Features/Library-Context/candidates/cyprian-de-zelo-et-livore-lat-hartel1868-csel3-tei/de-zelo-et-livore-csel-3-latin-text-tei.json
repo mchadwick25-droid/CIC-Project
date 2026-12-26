@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-zelo-et-livore-lat-hartel1868-csel3-tei/de-zelo-et-livore-csel-3-latin-text-tei",
+ "file": "cyprian_de-zelo-et-livore-lat_hartel1868-csel3-tei.txt",
+ "title": "Cyprian, On Jealousy and Envy (Latin text)",
+ "row_ids": [
+  "cyprian_de-zelo-et-livore-lat_hartel1868-csel3-tei--de-zelo-et-livore-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  106,
+  744
+ ],
+ "in_brief": "Cyprian's Latin exhortation against jealousy and envy. It traces the vice to the devil, shows it in scripture, blames it for schism and attacks on bishops, and offers remedies. Its date and occasion are disputed. Check quotations against Hartel's printed page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The held edition prints this Latin treatise as Cyprian's, and Augustine quotes its opening and fourth chapter as Cyprian's writing on jealousy and envy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "<author>Cyprian, Saint</author>"
+    },
+    {
+     "line": 13089,
+     "words": "mus ergo epistulam Cypriani de zelo et liuore",
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a moral exhortation addressed to 'dearest brothers'. It traces jealousy to the devil, lists its harms and urges remedies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "quosdam et modicum crimen uidetur, fratres dilectissimi"
+    },
+    {
+     "line": 204,
+     "words": "Hinc diabolus inter initia statim mundi"
+    },
+    {
+     "line": 633,
+     "words": "His meditationibus conroborandus est animus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The text speaks to fellow Christians, whom it calls dearest brothers. Its warnings take in people resentful of bishops and of others preferred for office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "quod si qui penitus inspiciat, inueniet nihil magis christiano cauendum"
+    },
+    {
+     "line": 300,
+     "words": "dum obtrectatur sacerdotibus, dum episcopis inuidetur"
+    },
+    {
+     "line": 301,
+     "words": "dum quis aut queritur non se potius ordinatum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Its date is disputed. The ANF note gives 256; Monceaux puts it at the end of 256 or start of 257.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48786,
+     "words": "[This is numbered xii. in Oxford trans., and is assigned to",
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+     "line": 14264,
+     "words": "ment de 257, a été écrit le De zelo et livore",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Koch, building on Brunner's 1915 article, argued in 1926 for the second half of 251 or for 252, linking it to the schisms at Carthage and Rome rather than the quarrel over heretics' baptism.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7163,
+     "words": "Von der Schrift De zelo et livore suchte Gottfried",
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
+    },
+    {
+     "line": 7336,
+     "words": "Die Schrift wird also in der zweiten Hälfte",
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Koch says the later date rests only on the order in Pontius's Life, placing it by the treatise on patience. The Cheltenham list of 359 puts it near those on the lapsed and unity.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7171,
+     "words": "wohin sie der Indiculus von Cheltenham aus dem Jahre 359",
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
+    },
+    {
+     "line": 7314,
+     "words": "von de zelo et livore hat nur die",
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Bardenhewer read it as apparently meant to mediate and rebuke amid the dispute over heretics' baptism, a companion to the treatise on patience.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1437,
+     "words": "und  ausgleichend ,  freilich  auch  richtend  und  strafend",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt"
+    },
+    {
+     "line": 1439,
+     "words": "ein  ergänzendes  Seitenstück  zu  De  bono  patientiae",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer takes the bishops' side. He counts heresy, schism, attacks on bishops and resentment at another's appointment among the fruits of envy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "unitas scinditur, ad haereses adque ad schismata prosilitur"
+    },
+    {
+     "line": 303,
+     "words": "superbus, de aemulatione peruersus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Writers weigh the envious rebels differently. Benson thought above all of Novatian, though others may have been in mind; Monceaux saw clear allusions to the schismatics of both Rome and Carthage.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 9806,
+     "words": "It  must  be  of  Novatian  that  he  thinks"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 26325,
+     "words": "still  more  Novatian,  may  have  passed  before  his  mind's  eye"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17714,
+     "words": "des allusions précises aux schismatiques de Rome"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The Life of Cyprian under Pontius's name asks who would have restrained envy's poison if Cyprian had died early. The ANF note and Harnack's 1913 commentary take this to point to this treatise.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40689,
+     "words": "quis liuorem de uenenata inuidiae malignitate",
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt"
+    },
+    {
+     "line": 48792,
+     "words": "blood arising from the envenomed malignity of envy",
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 991,
+     "words": "remedii salutaris inhiberet? = 'DE ZELO ET LIVORE"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The argument is built on scripture: Old Testament cases of envy, sayings of Christ, and letters of Peter, John and Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "sua praemonet et docet dicens: sobrii estote, uigilate"
+    },
+    {
+     "line": 223,
+     "words": "nefanda coeperunt, dum Abel iustum Cain zelat iniustus"
+    },
+    {
+     "line": 442,
+     "words": "in epistula sua dicens: qui fratrem suum odit homicida"
+    },
+    {
+     "line": 500,
+     "words": "Ideo et apostolus Paulus cum pacis et caritatis merita depromeret"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Augustine, writing on baptism against the Donatists, calls it a widely known letter and quotes its account of envy's origin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13126,
+     "words": "epistula populis nota quam uera quam fortia recognoscimus",
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The Latin is Hartel's 1868 Vienna edition (CSEL 3), here in a University of Leipzig machine-corrected transcription under a share-alike licence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed edition: Vienna, Gerold, 1868, CSEL vol. 3"
+    },
+    {
+     "line": 5,
+     "words": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The transcription keeps Hartel's variant readings only as unaligned notes and has slips, such as 'breuibu'. Check quotations against the printed scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned <note> text"
+    },
+    {
+     "line": 271,
+     "words": "existimet malum istud una specie contineri aut breuibu"
+    },
+    {
+     "line": 15159,
+     "words": "quis existimet malum istud una specie contineri aut breuibus",
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The treatise is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin text, lines 106-744; Benson on this treatise, lines 26282-26640"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A small sin that is not small: the devil's hidden attacks",
+   "ref": "ch. 1-3",
+   "lines": [
+    109,
+    202
+   ],
+   "anchor": {
+    "line": 148,
+    "words": "Circuit ille nos singulos"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The devil is pictured as a besieger who tempts through sight, hearing, tongue, hand, money and honours, and by open persecution; envy is among his hidden weapons.",
+   "limit": "One Latin writer's exhortation. It shows how he pictured temptation, not how widely others did."
+  },
+  {
+   "id": "p2",
+   "label": "Where envy began: the devil, Cain, Saul and the Jews",
+   "ref": "ch. 4-5",
+   "lines": [
+    204,
+    265
+   ],
+   "anchor": {
+    "line": 204,
+    "words": "Hinc diabolus inter initia statim mundi"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C13.S1",
+    "C2.S7",
+    "C11.S1"
+   ],
+   "establishes": "The devil fell through envy of humanity made in God's image; envy then drove Cain, Esau, Joseph's brothers and Saul, and is said to have destroyed the Jews who rejected Christ.",
+   "limit": "A moral reading of scripture, including a hostile verdict on the Jews. It explains envy's origin, not every kind of evil."
+  },
+  {
+   "id": "p3",
+   "label": "Envy as the root of schism and attacks on bishops",
+   "ref": "ch. 6",
+   "lines": [
+    267,
+    306
+   ],
+   "anchor": {
+    "line": 299,
+    "words": "unitas scinditur, ad haereses adque ad schismata prosilitur"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Envy is called the root of all evils: greed, ambition, discord, and breaks into heresy and schism when bishops are envied and others' appointments resented.",
+   "limit": "A partisan diagnosis: a bishop explains division by his opponents' envy and pride. He speaks in general terms here, and later scholars differ on whom he meant."
+  },
+  {
+   "id": "p4",
+   "label": "What envy does to the envious",
+   "ref": "ch. 7-9",
+   "lines": [
+    308,
+    395
+   ],
+   "anchor": {
+    "line": 337,
+    "words": "zelus terminum non habet"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [],
+   "establishes": "Envy is a torment with no end: it shows in face and voice, hides its wounds from healing, and the envious cannot escape the enemy inside.",
+   "limit": "Moral and rhetorical description of a vice, in images of torture, wounds and chains. It is not a medical account."
+  },
+  {
+   "id": "p5",
+   "label": "The least is greatest: walking in the light",
+   "ref": "ch. 10-11",
+   "lines": [
+    397,
+    476
+   ],
+   "anchor": {
+    "line": 449,
+    "words": "it enim nescius in gehennam"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [],
+   "establishes": "Christ's answer on who is greatest forbids rivalry; whoever hates a brother walks in darkness and goes unknowing into Gehenna, so the follower must imitate Christ.",
+   "limit": "The warning of Gehenna serves this exhortation. It is not a full teaching on judgment or its length."
+  },
+  {
+   "id": "p6",
+   "label": "A new birth that must show: love of enemies",
+   "ref": "ch. 12-15",
+   "lines": [
+    478,
+    631
+   ],
+   "anchor": {
+    "line": 573,
+    "words": "eo] in gloria. qui ergo in baptismo"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "Those who died and rose in baptism must give up fleshly sins, jealousy included. Without love, faith, almsgiving and even martyrdom do not profit. Loving enemies shows a likeness to God the Father.",
+   "limit": "Speaks to the already baptised about conduct. New birth in baptism is assumed as the ground of the appeal, not argued for."
+  },
+  {
+   "id": "p7",
+   "label": "Remedies: reading, prayer, good works, and thoughts of heaven",
+   "ref": "ch. 16-18",
+   "lines": [
+    633,
+    744
+   ],
+   "anchor": {
+    "line": 641,
+    "words": "habet et pax coronas suas"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C4.S1",
+    "C3.S6"
+   ],
+   "establishes": "Scripture reading, constant prayer and good works arm the heart; peacetime has its own crowns; the once envious should love those they hated. The heavenly kingdom admits only those at one with each other.",
+   "limit": "Counsel from one exhortation, tied to curing envy. It is not a full rule of prayer or teaching on heaven."
+  }
+ ]
+}

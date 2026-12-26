@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "optatus-against-the-donatists/against-the-donatists-de-schismate-donatistarum-books-i-vii",
+ "file": "optatus_against-the-donatists.txt",
+ "title": "Optatus of Milevis, Against the Donatists, Books I-VII",
+ "row_ids": [
+  "optatus_against-the-donatists--against-the-donatists-de-schismate-donatistarum-books-i-vii-2",
+  "optatus_against-the-donatists--against-the-donatists-de-schismate-donatistarum-books-i-vii"
+ ],
+ "work_lines": [
+  22,
+  5466
+ ],
+ "in_brief": "Optatus, a Catholic bishop in Africa, answers the Donatist Parmenian on who began the schism, where the Church is, the use of force and baptism. It is one side's case, and his accuracy has been disputed. Jerome knew six books; Ziwsa held that Optatus added the seventh later, though some critics denied it was his.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is by Optatus, bishop of Milevis, called the African both in this edition's title and in Jerome's list of Christian writers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "THE WORK OF ST. OPTATUS THE AFRICAN"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41473,
+     "words": "bishop of Milevis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Optatus answers a written treatise by Parmenian, who sits, he says, in the chair of Majorinus. Donatists, he says, avoid meeting, so this exchange stands in for a conference.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "has also set them down in writing"
+    },
+    {
+     "line": 71,
+     "words": "let there be a conference, my brother Parmenian"
+    },
+    {
+     "line": 187,
+     "words": "on whose Chair, Parmenian, you sit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The work speaks directly to Parmenian as \"brother\". It opens with the words \"most honoured brethren\" and speaks of \"us all, who are Christians\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "One Faith,1 most honoured brethren"
+    },
+    {
+     "line": 71,
+     "words": "let there be a conference, my brother Parmenian"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a polemical reply arranged by subject: who began the schism, where the Church is, the troops, the sinner's sacrifice, baptism, and Parmenian's mistakes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "in the first place the cities, positions, and names of the Betrayers"
+    },
+    {
+     "line": 125,
+     "words": "I shall have to say which is the Church"
+    },
+    {
+     "line": 131,
+     "words": "Fifthly, I shall treat of Baptism"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Optatus writes for the Catholic side against the Donatists. He calls them brothers, though not good ones, and treats them as schismatics rather than heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "brothers, though not good brothers"
+    },
+    {
+     "line": 171,
+     "words": "who clearly are schismatics"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Optatus writes that sixty years and more have passed since the storm of persecution spread through Africa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "sixty years and more have passed since the storm of persecution"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Jerome puts the work under Valentinian and Valens. Ziwsa suggests publication between 375 and 385. The 1917 notes give a first edition about 370 and a second naming Siricius, pope from 383.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41475,
+     "words": "during the reign"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 309,
+     "words": "intra annos 375"
+    },
+    {
+     "line": 1425,
+     "words": "In the first edition of St. Optatus written about 370 a.d."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Jerome knows six books. Ziwsa reports that weighty critics denied Optatus the seventh; he held that Optatus added it later, to answer newer attacks, without giving it a final polish.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41477,
+     "words": "six books against the calumny"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 359,
+     "words": "grauissimi censores biinc librum ab Optato"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 408,
+     "words": "Optatus sex primura"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 410,
+     "words": "septimum addidit recentibua responsurus"
+    },
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 416,
+     "words": "facile est intellectu libro postremo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Here Book VII's chapters six and seven stand at the end of Book III. Three longer passages are printed apart as \"Pseudo-Optatus\", and the notes call three others probably spurious.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2966,
+     "words": "These two chapters are given both by Ziwsa and Du Pin"
+    },
+    {
+     "line": 4961,
+     "words": "Pseudo-Optatus, Passage A"
+    },
+    {
+     "line": 5463,
+     "words": "For three other probably spurious passages"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Optatus says he appended documents to prove his statements, and points to writings of the deacon Nundinarius, court judgements and letters of Constantine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "for in the Appendix to these books"
+    },
+    {
+     "line": 257,
+     "words": "Our documents are proved to be true"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work was written in Latin; this is an English translation. The notes quote its Latin opening words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "Omnipotenti Deo fides una commendat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English version was printed in London in 1917. The file's header credits O.R. Vassall-Phillips on outside grounds only. This online copy moves and renumbers the footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Print Basis: London: Longmans, Green & Co., 1917"
+    },
+    {
+     "line": 8,
+     "words": "bibliographic grounds; not confirmed from this file's"
+    },
+    {
+     "line": 315,
+     "words": "Footnotes moved to the end and renumbered"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Optatus says Catholics had no part in the severities of the campaign for unity, yet defends the deaths laid to Macarius as vindicating God's commands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1848,
+     "words": "none of these things was done at our instigation"
+    },
+    {
+     "line": 2122,
+     "words": "similar things were done by Moses and Phineas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1917 notes read Optatus as a Catholic apologist, saying he appealed to the Chair of Peter just as Catholics do in the annotator's own day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5261,
+     "words": "He appealed just as Catholics appeal to-day"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1917 notes call this work the great authority and handbook of Augustine in his arguments against the Donatists.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1419,
+     "words": "great authority and handbook of St. Augustine"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Optatus's reliability was disputed. Ziwsa reports that Seeck attacked his trustworthiness and Duchesne tried to defend it; the 1917 notes say he was mistaken about the date of a letter of Constantine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+     "line": 633,
+     "words": "qui et Optati fidei"
+    },
+    {
+     "line": 7126,
+     "words": "he was mistaken as to its date"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where it was written: the opening, lines 25-131, Jerome's notice (npnf203 lines 41468-41480) and Ziwsa's preface, lines 340-600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Lucilla, Caecilian's election and the rival consecration",
+   "ref": "Book I, ch. 16-19",
+   "lines": [
+    197,
+    230
+   ],
+   "anchor": {
+    "line": 199,
+    "words": "a certain mischief-making woman named Lucilla"
+   },
+   "speaker": "Optatus, narrating",
+   "questions": [
+    "C6.S1",
+    "C13.S5"
+   ],
+   "establishes": "Optatus says Lucilla, rebuked for kissing the bone of a supposed martyr, joined others against Caecilian, chosen by the whole people's vote, and that Majorinus was consecrated against him.",
+   "limit": "A hostile Catholic account of the other party's beginning, written decades later. Motives, bribes and insults are as Optatus tells them."
+  },
+  {
+   "id": "p2",
+   "label": "The Donatist appeal to Constantine and the Roman verdict",
+   "ref": "Book I, ch. 22-25",
+   "lines": [
+    255,
+    287
+   ],
+   "anchor": {
+    "line": 261,
+    "words": "What have Christians to do with kings"
+   },
+   "speaker": "Optatus, quoting a Donatist petition, Constantine and Miltiades of Rome",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Optatus quotes the Donatist bishops asking Constantine for judges from Gaul, then reports bishops meeting at Rome who cleared Caecilian, and the emperor's anger at Donatus's appeal.",
+   "limit": "Documents as Optatus quotes and frames them, to turn the Donatists' own petition against them. The 1917 notes question the petition's words about Donatus, and place Constantine's angry reply later, after the Council of Arles."
+  },
+  {
+   "id": "p3",
+   "label": "One Church through the world, and Peter's chair",
+   "ref": "Book II, ch. 1-3",
+   "lines": [
+    765,
+    840
+   ],
+   "anchor": {
+    "line": 831,
+    "words": "upon Peter first"
+   },
+   "speaker": "Optatus, addressing Parmenian",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Optatus argues the Church cannot be confined to part of Africa, says Peter first held the bishop's chair at Rome, and lists its bishops down to Siricius.",
+   "limit": "One African Catholic's argument in a live dispute. The 1917 notes call the list of bishops incomplete and in one place inaccurate, and say Siricius was added in a second edition."
+  },
+  {
+   "id": "p4",
+   "label": "Donatus refuses the emperor's alms",
+   "ref": "Book III, ch. 3",
+   "lines": [
+    1894,
+    1926
+   ],
+   "anchor": {
+    "line": 1904,
+    "words": "What has the Emperor to do with the Church?"
+   },
+   "speaker": "Optatus, quoting and answering Donatus",
+   "questions": [
+    "C6.S7",
+    "C9.S3",
+    "C4.S7"
+   ],
+   "establishes": "Donatus rejects Constans's gifts for the poor; Optatus answers that the Church is in the Roman Empire, rulers are to be prayed for, and almsgiving wipes out sin.",
+   "limit": "Donatus's words reach us through an opponent, who also says the envoys came as almoners, not originally to enforce unity."
+  },
+  {
+   "id": "p5",
+   "label": "Defending the deaths under Macarius",
+   "ref": "Book III, ch. 5-8",
+   "lines": [
+    2036,
+    2160
+   ],
+   "anchor": {
+    "line": 2122,
+    "words": "similar things were done by Moses and Phineas"
+   },
+   "speaker": "Optatus, answering Donatist charges",
+   "questions": [
+    "C9.S5",
+    "C9.S1"
+   ],
+   "establishes": "Optatus defends deaths as punishment for breaking God's commands, denies the dead were martyrs, and contrasts Macarius's measures with the persecution under Diocletian.",
+   "limit": "A defence of force against dissenters by one partisan bishop. He disclaims Catholic responsibility in the same pages."
+  },
+  {
+   "id": "p6",
+   "label": "Why baptism is not to be repeated",
+   "ref": "Book V, ch. 1-4",
+   "lines": [
+    3511,
+    3661
+   ],
+   "anchor": {
+    "line": 3565,
+    "words": "once been washed, has no need of being washed again"
+   },
+   "speaker": "Optatus, addressing Parmenian",
+   "questions": [
+    "C4.S5",
+    "C6.S3"
+   ],
+   "establishes": "Optatus holds that the Trinity and the believer's faith, not the minister, give baptism its effect, so it is done once; the Gospel, like a testament, should settle the dispute.",
+   "limit": "The Catholic side of the rebaptism quarrel. The Donatist view appears only as Optatus states it."
+  },
+  {
+   "id": "p7",
+   "label": "Broken altars, sold chalices and virgins' veils",
+   "ref": "Book VI, ch. 1-4",
+   "lines": [
+    4464,
+    4540
+   ],
+   "anchor": {
+    "line": 4470,
+    "words": "the seat of both the Body and the Blood of Christ"
+   },
+   "speaker": "Optatus, accusing the Donatists",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C8.S1"
+   ],
+   "establishes": "Optatus accuses Donatists of breaking altars and selling chalices. He describes wooden altars covered with linen, the seat of Christ's Body and Blood, and says consecrated virgins wore veils as signs of their profession.",
+   "limit": "Accusations by an opponent; the acts alleged are not proved here. The virgins do not speak for themselves."
+  },
+  {
+   "id": "p8",
+   "label": "Offering reunion, with Peter's denial as the pattern",
+   "ref": "Book VII, ch. 1-3",
+   "lines": [
+    4839,
+    4921
+   ],
+   "anchor": {
+    "line": 4919,
+    "words": "he was not to be separated from the number"
+   },
+   "speaker": "Optatus, addressing Parmenian",
+   "questions": [
+    "C14.S5",
+    "C4.S4",
+    "C9.S2",
+    "C6.S2"
+   ],
+   "establishes": "Optatus says Christians do not bear their fathers' guilt; good and bad stay together until judgement. Peter, who denied Christ, was kept for unity's sake and alone received the keys, to share.",
+   "limit": "From a seventh book whose standing was disputed. The marks in braces show places where manuscripts carry extra passages."
+  }
+ ]
+}

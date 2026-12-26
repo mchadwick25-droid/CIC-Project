@@ -1,0 +1,543 @@
+{
+ "schema_version": 1,
+ "work_key": "fedor-ivanov-diakon-sochineniia-materialy-v6-rus-s/deacon-fyodor-ivanov-s-writings-materialy-vol-vi-1881",
+ "file": "fedor-ivanov-diakon_sochineniia-materialy-v6-rus_subbotin1881.txt",
+ "title": "Writings of Deacon Fyodor Ivanov (Materials for the History of the Schism, volume 6, 1881)",
+ "row_ids": [
+  "fedor-ivanov-diakon_sochineniia-materialy-v6-rus_subbotin1881--deacon-fyodor-ivanov-s-writings-materialy-vol-vi-1881"
+ ],
+ "work_lines": [
+  981,
+  14040
+ ],
+ "in_brief": "Writings of the former deacon Fyodor Ivanov, an early teacher of the schism: a petition, a debate, narratives and letters. They include his account of a doctrinal quarrel with his fellow prisoners Avvakum and Lazar, which later Old Believers denied.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Subbotin presents these as writings of Fyodor Ivanov, former deacon of Moscow's Annunciation Cathedral and an early teacher of the schism. For the treatise on dogmas and the appendix on Nikon he argues Fyodor's authorship.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "Излаваемыя въ настоящей книг сочиненя Федора"
+    },
+    {
+     "line": 117,
+     "words": "нова, бывшато дьяконоль Московекаго Благовфщенекаго"
+    },
+    {
+     "line": 122,
+     "words": "но и по своимъ внутреннимъ достоинствамъ. Дьяконъ Оедоръ"
+    },
+    {
+     "line": 877,
+     "words": "сказано, что сочинене принадлежитъ именно дьякону"
+    },
+    {
+     "line": 925,
+     "words": "чать, что оно принадлежитъ именно дьякону Федору"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Subbotin prints them from a Kazan Academy collection, other Old Believer manuscripts and Synodal Library scrolls, some of the latter in Fyodor's own hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 271,
+     "words": "пользовалиеь не только упомянутымъ выше сборникомъ"
+    },
+    {
+     "line": 275,
+     "words": "щимися въ Синодальной библотекв раскольническими"
+    },
+    {
+     "line": 278,
+     "words": "дора, частю подлинныхъ, собственной его руки, часто въ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The volume holds a statement to the 1666 council, a petition to the tsar, narratives, a debate, letters and a treatise on church dogmas, followed by appendices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14052,
+     "words": "Письмо, поданное собору россЁскихъ архипастырей на допросЪ"
+    },
+    {
+     "line": 14056,
+     "words": "Челобитная царю Алексзю Михайловичу, поданная въ 1666 г. . 21"
+    },
+    {
+     "line": 14058,
+     "words": "Прен1е съ Аеанас1емъ митрополитомъ Иковскимъ.......... 49"
+    },
+    {
+     "line": 14063,
+     "words": "Сказав1е о церковныхъ догмалфхъ и обличен!е на еретиковъ и"
+    },
+    {
+     "line": 14068,
+     "words": "О богоотм$тник$ Никон достовфрно свидфтельство.......... 299"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The petition to Tsar Alexei is headed as presented in 1666. Subbotin identifies it with one Fyodor gave through an archimandrite before he was defrocked.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1749,
+     "words": "въ 1666-мъ году)."
+    },
+    {
+     "line": 425,
+     "words": "которую подалъ дьяконъ 9едоръ чрезъ архимандрита Тоакима"
+    },
+    {
+     "line": 426,
+     "words": "въ церкви предъ разстриженемъ, значить именно въ 1666 г."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Subbotin dates the letter from Pustozersk to Moscow not before 1668 or 1669, and the long letter to Fyodor's son Maksim not before 1678 or 1679.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 561,
+     "words": "‹Житши›. Эначитъ, оно писано въ ПуетозерекЪ, не ране"
+    },
+    {
+     "line": 562,
+     "words": "16683 или 1669 г. Любопытна и другая приписка на"
+    },
+    {
+     "line": 628,
+     "words": "ставляетъ матемялъ великой важности. Оедоръ писалъ его"
+    },
+    {
+     "line": 629,
+     "words": "въ послфдье годы жизни: въ немъ упоминается уже о взяти"
+    },
+    {
+     "line": 633,
+     "words": "(стр. 255). Значитъ, послан!е написано не ранфе 1678 пли"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Subbotin says Old Believers since Denisov's time have denied that Fyodor's disputes with Avvakum and Lazar happened. He holds that the letter to Maksim proves beyond refutation that they did.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "раскольники со временъ Денисовыхъ"
+    },
+    {
+     "line": 719,
+     "words": "и особенно важенъ потому, что представляетъ"
+    },
+    {
+     "line": 723,
+     "words": "отвергаемой Денисовымъ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The long letter is addressed to Fyodor's son Maksim, other relatives and brothers in the faith; the letter on Antichrist to all Orthodox Christians of the Russian people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4369,
+     "words": "7. Послане изъ Пустозерска къ сыну Максиму и"
+    },
+    {
+     "line": 4370,
+     "words": "прочимъ сродникамъ и братямъ по вЪръ ‘)."
+    },
+    {
+     "line": 11081,
+     "words": "мямъ, с1онскимъ чадомъ, всфмъ православнымъ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The letter to Moscow answers a brother named Ioann, who had written about troubles bearing on salvation and sought the fathers' signed confirmation, which Fyodor says was given.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3251,
+     "words": "брату в$рному о Господ$"
+    },
+    {
+     "line": 3263,
+     "words": "Терусалим$. А еже писаль еси, брате, (о нуждахъ"
+    },
+    {
+     "line": 3295,
+     "words": "прошене твое о ХристЪ исполнися."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Fyodor reports that his fellow prisoners Avvakum and Lazar confessed the Trinity on three thrones and Christ as a fourth God on a fourth throne, teaching he rejects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4596,
+     "words": "мат$хъ великихъ сихъ. Они убо, протопопъ"
+    },
+    {
+     "line": 4600,
+     "words": "голетъ Лазарь; а Христа четверта Бога глаголютъ"
+    },
+    {
+     "line": 4628,
+     "words": "мудрованя не премлю, но отметаю и обличаю, и"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Subbotin knew no complete copy of the letter to Maksim. He joined three separately copied parts, and allows that the result may not be the whole letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 636,
+     "words": "Полнаго списка этого сочиненя дьякона"
+    },
+    {
+     "line": 640,
+     "words": "возетановляютъь послане, хотя можеть быть и не"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "At the end of the original letter to Moscow stands a note in Avvakum's name saying he had read it, understood it as true and signed it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3987,
+     "words": "У подлинной епистоли, покрай ея, и рука"
+    },
+    {
+     "line": 3989,
+     "words": "Аввакумъ протопопъ челъ и @е разумфлъ истинно,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Subbotin writes as a critic of the schism: he calls Avvakum's and Lazar's opinions heretical and says Fyodor's historical reports are often slanted and embellished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "чаютея не рдко извфетя, очевидно тенденцюзныя и"
+    },
+    {
+     "line": 168,
+     "words": "крашенныя, или окрашенныя въ особый, прлятный и нужный"
+    },
+    {
+     "line": 228,
+     "words": "ма и Лазаря, главныхъ законоположителей раскола, ихъ"
+    },
+    {
+     "line": 229,
+     "words": "тическихъь мнЪнй, бывшихъ главнымъ предметомъ этихъ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Two earlier writers gave the appendix on Peter and Evdokim's martyrdom to Fyodor. Subbotin judges it cannot be his: improbable, crudely invented and badly told.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "номъ и такъ грубо вымышленномъ, что дъяконъ Оедоръ,"
+    },
+    {
+     "line": 947,
+     "words": "дьяконъ Федоръ былъ его авторомъ. Надобно полагать, что"
+    },
+    {
+     "line": 952,
+     "words": "*) Это и на этомъ именно основани утверждаютъ авторъ книги:"
+    },
+    {
+     "line": 953,
+     "words": "«Описаве нЪкоторыхъ сочиненй» (ч. 1, стр. 29) и авторъ статьи"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The common version of the debate with Metropolitan Afanasy differs from Fyodor's authentic works; Subbotin thinks it his, but reworked by later editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "(стр. 59). Оно служить однимъ изъ признаковъ, что"
+    },
+    {
+     "line": 516,
+     "words": "нен1е дЪИствительно принадлежить дьякону Федору, хотя"
+    },
+    {
+     "line": 520,
+     "words": "значительное несходетво съ остальными, несомнЪнно"
+    },
+    {
+     "line": 524,
+     "words": "прошла чрезъ руки подобныхь Денисову справщиковъ."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The works are in the Russian of their day, with many Church Slavonic forms. Subbotin calls Fyodor's prose sensible and plain, except when he turns to mysterious subjects.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "Свои мысли и наблюдешя онъ излагалъ очень толково и"
+    },
+    {
+     "line": 152,
+     "words": "даже грамотно, проетою и безъиекусственною рЪчью, которой"
+    },
+    {
+     "line": 153,
+     "words": "измфнялъ только вдаваясь въ разсуждешя о таинственныхъ."
+    },
+    {
+     "line": 6,
+     "words": "Language: rus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is uncorrected OCR of old spelling, with manuscript variants and page heads mixed into the text. Check the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2625,
+     "words": "— 46 —"
+    },
+    {
+     "line": 2649,
+     "words": "1) Въ др. хлуд. и преподобный страдалеиь стареи»..."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for the work on knowing the deceit of Antichrist (no. 6): Subbotin's introduction, lines 605-625"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The church's books need no correcting",
+   "ref": "Petition to Tsar Alexei, opening",
+   "lines": [
+    1752,
+    1826
+   ],
+   "anchor": {
+    "line": 1752,
+    "words": "Святопомазанному царю, государю и великому"
+   },
+   "speaker": "Deacon Fyodor Ivanov",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Fyodor begs the tsar for the church and its old books, which need no correction: a church that keeps changing its teaching errs. He then lists disagreements among the new service books.",
+   "limit": "One side's plea in 1666, addressed to the ruler. The examples from the service books are his; they are not checked here."
+  },
+  {
+   "id": "p2",
+   "label": "Tongues cut, speech returned",
+   "ref": "Tale of Avvakum, Lazar and Epifany",
+   "lines": [
+    2590,
+    2760
+   ],
+   "anchor": {
+    "line": 2599,
+    "words": "прославлю, глаголетъ Христосъ. Нын% 00°) сбыеться"
+   },
+   "speaker": "Deacon Fyodor Ivanov",
+   "questions": [
+    "C9.S2",
+    "C13.S3"
+   ],
+   "establishes": "Three men refuse the new rite before Greek and Russian bishops; the tsar orders Lazar's and Epifany's tongues cut out. The account reports that both spoke again, and that the prophet Elijah appeared to Lazar.",
+   "limit": "A partisan martyr account that reports wonders as fact. Old Believers have always ascribed it to Fyodor, the editor says, and he agrees. Other copies word it differently."
+  },
+  {
+   "id": "p3",
+   "label": "Two fingers or three",
+   "ref": "Debate with Metropolitan Afanasy",
+   "lines": [
+    2771,
+    3235
+   ],
+   "anchor": {
+    "line": 2771,
+    "words": "4. Прене съ Аеанасчемъ митрополитомъ"
+   },
+   "speaker": "Fyodor and Metropolitan Afanasy, as this narrative reports them",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "A Greek metropolitan and the imprisoned deacon argue over the sign of the cross. Fyodor appeals to the apostles, the councils and old teachers, and reads three fingers as denying Christ's two natures.",
+   "limit": "The Old Believer side's telling; Subbotin thinks this common version passed through later hands."
+  },
+  {
+   "id": "p4",
+   "label": "Which priests may still be received",
+   "ref": "Letter from Pustozersk to Moscow",
+   "lines": [
+    3313,
+    3424
+   ],
+   "anchor": {
+    "line": 3313,
+    "words": "А еже вопрошаеми о попфхъ, рукоположенныхъ"
+   },
+   "speaker": "Deacon Fyodor Ivanov",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Priests ordained before Nikon who erred from simplicity or fear may serve in necessity, and fully if truly returned. Waverers are to be shunned. Those ordained by Nikon's side are no priests.",
+   "limit": "A ruling from one prison circle, answering a Moscow question. It is not a rule for all Old Believers."
+  },
+  {
+   "id": "p5",
+   "label": "A quarrel over the Trinity among the prisoners",
+   "ref": "Letter to Maksim, first part",
+   "lines": [
+    4594,
+    4689
+   ],
+   "anchor": {
+    "line": 4594,
+    "words": "А распри со мною у нихъ много было зЪфло, и"
+   },
+   "speaker": "Deacon Fyodor Ivanov",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Fyodor sets Avvakum's and Lazar's teaching against his own: one throne, one essence, the Son himself come down from heaven. He also disputes them on the descent into hell and the church's foundation.",
+   "limit": "Fyodor's account of opponents, written to his son and relatives. Their teaching is as he reports it."
+  },
+  {
+   "id": "p6",
+   "label": "Beaten, and his books taken",
+   "ref": "Letter to Maksim, first part",
+   "lines": [
+    5831,
+    5881
+   ],
+   "anchor": {
+    "line": 5836,
+    "words": "Посемъ же нЪФкогда въ полночъ выходилъ азЪ изъ"
+   },
+   "speaker": "Deacon Fyodor Ivanov",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "He says guards beat him after Avvakum reported his night visits to a captain who bore him a grudge, and seized his booklet with the protopope's blessing. His friends, he writes, hate him.",
+   "limit": "One party to a bitter quarrel describing the other. It shows how deep the split ran, not what Avvakum would say."
+  },
+  {
+   "id": "p7",
+   "label": "Arguing with God after Solovki fell",
+   "ref": "Letter to Maksim, first part",
+   "lines": [
+    4416,
+    4528
+   ],
+   "anchor": {
+    "line": 4493,
+    "words": "презрЪлъ мя еси, Господи"
+   },
+   "speaker": "Deacon Fyodor Ivanov",
+   "questions": [
+    "C14.S3",
+    "C9.S2"
+   ],
+   "establishes": "Hearing that the Solovki monastery had been taken, Fyodor reproached Christ and said he would ask nothing more but mercy; then he repented. He later learned of strife inside the monastery.",
+   "limit": "His own memory of visions and grief. The deaths at Solovki are as report reached him in prison."
+  },
+  {
+   "id": "p8",
+   "label": "Nikon is not the Antichrist",
+   "ref": "Letter to all the Orthodox on Antichrist",
+   "lines": [
+    11091,
+    11351
+   ],
+   "anchor": {
+    "line": 11194,
+    "words": "И самого еще антихриста нын% нЪфеть, не видимъ"
+   },
+   "speaker": "Deacon Fyodor Ivanov",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Antichrist is not yet here, though forerunners are; he will come when Roman rule falls, will be a king, not a patriarch, and Nikon is only a forerunner. Do not pry into hidden numbers.",
+   "limit": "Fyodor's answer to other readings then going round among his own side. He repeats their slur about Nikon's mother, saying he does not know it for certain."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"file":"hadrian-i_epistolae-karolini-aevi-3-mgh-epistolae-5-lat_1899.txt","sha256":"97e4d24983db41dc918497296abe9bcda1d30fd0464fb3bca6b1df4354208a77","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["n",6,6,25348]],"evidence":{"words":419786,"covered":0.926,"families":{"bare-roman":{"n":11,"missing":1,"resets":0,"quality":0.86,"clean":0.82,"median_words":26541,"ok":true}},"contents_lines":[[463,1307],[485,7945],[549,558],[567,583],[1100,1118],[1121,1155],[1312,1333],[1336,1357],[1508,1529],[1718,1733],[1736,1757],[1912,1933],[2019,2115],[2262,2271],[2274,2286],[2461,2476],[2486,2510],[2697,2718],[2721,2739],[2908,2929]]},"sections":[
+["n1",1,"\"I",48,1721,11092,0,"0687e21d58aa"],
+["n2",1,"[U",1724,9900,55524,2,"281ee02b6e97"],
+["n3",1,"III. / EINHARTI EPISTOLAE.",9903,13493,23827,0,"98a8a0b16a2f"],
+["n4",1,"IV. / \"'AGOBARDI LUGDUNENSIS / ARCHIEPISCOPI EPISTOLA E.",13496,25345,75369,0,"308156c6d333"],
+["n5",1,"[U",25348,27537,14033,2,"8fe1566c6fb3"],
+["n7",1,"VII. / EPISTOLAE VARIORUM / INDE A MORTE CAROLI MAGNI USQUE / AD DIVISIONEM IMPERII",27540,32957,35558,0,"f0244b42fffa"],
+["n8",1,"\" VIII. / AMULONIS ARCHIEPISCOPI / LUGDUNENSIS EPISTOLA E.",32960,34600,10624,0,"d9e2a7812d51"],
+["n9",1,"IX. / HRABANI (MAURD / ABBATIS FULDENSIS ET ARCHIEPISCOPI / MOGUNTIACENSIS EPISTOLAE.",34603,49873,97202,0,"b851e1d16a28"],
+["n10",1,"X. / ERMENRICI ELWANGENSIS",49876,54202,29255,0,"daffaa16f575"],
+["n11",1,"XI. / EPISTOLAE SELECTAE / SERGII II, LEONIS IV, BENEDICTI III, / PONTIFICUM ROMANORUM.",54205,57179,16920,0,"229358a59a87"],
+["n12",1,"XII. / AD EPISTOLAS VARIORUM / SUPPLEMENTUM.",57182,60148,19189,0,"c983a3fb2bc9"],
+["index",1,"INDEX NOMINUM.",60151,70405,31168,1,"f4d132b5473a"]
+]}

@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "trubar-primus-trubers-briefe-deu-elze1897/theodor-elze-ed-primus-trubers-briefe-mit-den-dazu-geh-rigen",
+ "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+ "title": "Primus Truber's letters and related documents (Elze's edition)",
+ "row_ids": [
+  "trubar_primus-trubers-briefe-deu_elze1897--trubers-briefe"
+ ],
+ "work_lines": [
+  1,
+  28294
+ ],
+ "in_brief": "Letters and reports of the Slovene reformer Primus Truber, mostly in German, with replies and other papers, gathered and annotated by Theodor Elze. They concern Protestant preaching in Carniola and printing books in Slovene.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is Theodor Elze's numbered collection of 61 items: letters and reports of Primus Truber (Primož Trubar), with replies and related papers and an editor's life and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26952,
+     "words": "61. Anhang zn den"
+    },
+    {
+     "line": 295,
+     "words": "An Heinr. Buliinger"
+    },
+    {
+     "line": 26954,
+     "words": "Anhang zn den briefen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Truber's writings stand beside others' papers, among them letters of King Maximilian and Duke Christoph, of the Carniolan estates and of the bishop of Laibach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3238,
+     "words": "König Maximilian an herzog Christoph"
+    },
+    {
+     "line": 6355,
+     "words": "Bischof Petrus toxi Laibach"
+    },
+    {
+     "line": 15019,
+     "words": "ausschnss der krainischen landschaft an kaiser"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Elze's edition was made for the Literary Society in Stuttgart; his preface is signed at Venice in May 1897, when his own fuller life of Truber was still unfinished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "LITTERARISCHEN VEREINS"
+    },
+    {
+     "line": 262,
+     "words": "Da meine biographie Trubers"
+    },
+    {
+     "line": 263,
+     "words": "noch nicht vollendet ist"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Elze says Truber's autograph letters are reproduced exactly, but he partly modernised the varying spelling of pieces written out by many clerks and copyists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "Trubers eigenhändige briefe"
+    },
+    {
+     "line": 239,
+     "words": "die jetzt übliche Orthographie"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Elze says most of the letters are kept in the Carniolan provincial archive, in state archives at Stuttgart, Zurich and Vienna, and in Tübingen University Library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "krainischen landesarchive"
+    },
+    {
+     "line": 248,
+     "words": "Staatsarchive zu Zürich"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Not every item printed under Truber's name is in his hand or wholly his. Elze says the account of his 1561 arrival is his only in its first half, the rest Klombner's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6345,
+     "words": "Gleichzeitige abschrift"
+    },
+    {
+     "line": 6347,
+     "words": "die zweite [vom strich an] von Klombner"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Truber's own numbered pieces run from November 1543 to January 1583; papers annexed to the last reach 1584, and the appendix adds a charter he issued in June 1533.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1322,
+     "words": "Laibach 12 November 1543"
+    },
+    {
+     "line": 25175,
+     "words": "DerendiDgen 8 Januar 1583"
+    },
+    {
+     "line": 26958,
+     "words": "TüflFer 22 Juni 1533"
+    },
+    {
+     "line": 26230,
+     "words": "Datum Graz 14 Juni 1584"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The scan's contents list reads 1588 for the last letter, while the letter itself is dated 1583. Figures and names in this scanned text need checking against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 673,
+     "words": "60. Derendingen 8 Jan. 1588"
+    },
+    {
+     "line": 25175,
+     "words": "DerendiDgen 8 Januar 1583"
+    },
+    {
+     "line": 25278,
+     "words": "am 8 Januarii im etc. 83 jähr"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Much of the correspondence concerns making and printing books in Slovene, which the writers call 'windisch', and Protestant preaching in Carniola and nearby lands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3124,
+     "words": "mir die windishe buecher"
+    },
+    {
+     "line": 1571,
+     "words": "neu tesiament in die"
+    },
+    {
+     "line": 6154,
+     "words": "Also predigt der Trüber"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Addressees vary from letter to letter: Heinrich Bullinger of Zurich, King Maximilian, Duke Christoph of Württemberg, Baron Ungnad and the deputies of Carniola.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1512,
+     "words": "An Heinrich BullingerO."
+    },
+    {
+     "line": 297,
+     "words": "An könig Maximilian"
+    },
+    {
+     "line": 314,
+     "words": "An herzog Christoph von Wirtenberg"
+    },
+    {
+     "line": 321,
+     "words": "An freiherra Hans Ungnad"
+    },
+    {
+     "line": 3109,
+     "words": "Dem wolgebornen herrn herrn Jacoben von Lamberg"
+    },
+    {
+     "line": 25173,
+     "words": "An die verordneten der landschaft in Krain"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The letters are chiefly in German. Elze's contents list marks numbers 5 and 32 as Latin; some German letters pass into Latin, and the 1533 charter is Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "An Heinr. Buliinger [latein.]"
+    },
+    {
+     "line": 445,
+     "words": "An Ant. Dalmata und St. Consul [latein.]"
+    },
+    {
+     "line": 1521,
+     "words": "e. e. sein mein gehorsam"
+    },
+    {
+     "line": 1620,
+     "words": "Cur auteni hec"
+    },
+    {
+     "line": 26960,
+     "words": "No8 Primus Trubar plebanus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Truber writes as an evangelical preacher who holds his books to the Augsburg Confession. Opposing voices, such as the bishop of Laibach's, appear in some items.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3160,
+     "words": "augspurgishen confession gemäß"
+    },
+    {
+     "line": 6355,
+     "words": "Bischof Petrus toxi Laibach"
+    },
+    {
+     "line": 14687,
+     "words": "Ob er glaubt, daß die christliche kirche"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Elze's notes and life take sides: he calls Jakob Andreae, who accused Truber of Zwinglianism, a hyper-orthodox zealot.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1224,
+     "words": "der hyperorthodoxe eiferer Jakob Andrea"
+    },
+    {
+     "line": 1228,
+     "words": "neuerdings des"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In his life of Truber, Elze says Truber left Carniola under the 1564 banishment by Archduke Karl, held a Württemberg parish at Derendingen from about 1566, and died in 1586.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1252,
+     "words": "verbannte zugleich Trübem"
+    },
+    {
+     "line": 1265,
+     "words": "mit derjenigen in Derendingen"
+    },
+    {
+     "line": 1309,
+     "words": "verschied er sanft am 29. Juni"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The bishop put a list of doctrinal questions to Truber on 6 December 1562; Elze notes that no answers to them can be found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14682,
+     "words": "Laibach 6 December 1562"
+    },
+    {
+     "line": 14805,
+     "words": "Von den antworten hierauf ist nichts aufzufinden"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he began translating the New Testament",
+   "ref": "Letter 2, to Bullinger, 1555",
+   "lines": [
+    1510,
+    1666
+   ],
+   "anchor": {
+    "line": 1570,
+    "words": "mit mir gehandelt, damit mich"
+   },
+   "speaker": "Truber, writing to Heinrich Bullinger",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "He says he learned from Bullinger's commentaries, tells of seventeen years' preaching and exile, and says Vergerius urged, and his homeland's church laid on him, translation despite no Greek or Hebrew.",
+   "limit": "His own account to a man he asks to remember him; Elze reads the letter as a request for printing money."
+  },
+  {
+   "id": "p2",
+   "label": "Preaching on the supper between Lutherans and Zwinglians",
+   "ref": "Letter 3, to Bullinger, 1557",
+   "lines": [
+    1726,
+    1795
+   ],
+   "anchor": {
+    "line": 1757,
+    "words": "wie die vorigen"
+   },
+   "speaker": "Truber, writing from Kempten",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Faced with quarrelling parties, he preached that Christ's body and blood are truly given, not bare signs, and that simple Christians need not dispute how.",
+   "limit": "One preacher's account of his own pulpit, written to a Zurich leader while denying a report that he had condemned the Zwinglians."
+  },
+  {
+   "id": "p3",
+   "label": "Asking Carniola to vouch for his Slovene books",
+   "ref": "Letter 7, to the estates, 1560",
+   "lines": [
+    3099,
+    3219
+   ],
+   "anchor": {
+    "line": 3125,
+    "words": "buecher verrer zu truckhen verpotten"
+   },
+   "speaker": "Truber, writing to the governor and deputies of Carniola",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Printing of his Slovene books had been forbidden; he asks for signed testimony that they translate honestly and agree with the Augsburg Confession.",
+   "limit": "A plea from the accused author. Elze says the surviving original is not in his own hand."
+  },
+  {
+   "id": "p4",
+   "label": "His return to Laibach in 1561",
+   "ref": "Number 18, journey account",
+   "lines": [
+    5927,
+    6167
+   ],
+   "anchor": {
+    "line": 6033,
+    "words": "haben ihn mit weinen und freuden empfangen"
+   },
+   "speaker": "A third-person account whose first half Elze assigns to Truber",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Crowds welcomed him; he asked for a church for open preaching and sacraments, and preached Sundays in Slovene on the gospels and catechism, Thursdays in German.",
+   "limit": "A report from Truber's own side. Elze's note says only the first half is his; these lines stop before the second."
+  },
+  {
+   "id": "p5",
+   "label": "Answering complaints on baptism, burial and the mass",
+   "ref": "Number 35, hearing of 20 December 1562",
+   "lines": [
+    14807,
+    14963
+   ],
+   "anchor": {
+    "line": 14857,
+    "words": "wie Johannes der täufer getauft hat"
+   },
+   "speaker": "The complaint articles and Truber's recorded answers",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C7.S7",
+    "C12.S5"
+   ],
+   "establishes": "He says he baptises with plain water and prayer, buries without candles and preaches after, and calls the mass a memorial, not a sacrifice.",
+   "limit": "A contemporary copy of answers given under accusation. Some articles concern his assistants' conduct, which he says he cannot answer for."
+  },
+  {
+   "id": "p6",
+   "label": "What printing the Slovene Bible would cost",
+   "ref": "Letter 60, to Carniola's deputies, 1583",
+   "lines": [
+    25171,
+    25245
+   ],
+   "anchor": {
+    "line": 25229,
+    "words": "Zu dem sol er schön groß papyr"
+   },
+   "speaker": "Truber, writing from Derendingen",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "A Tübingen printer's price, new type and paper; a thousand copies would need about three thousand gulden, a thousand each proposed from Carniola, Styria and Carinthia.",
+   "limit": "A planning estimate in an autograph letter, not a record of what was finally spent."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{"file":"strauss_life-of-jesus-critically-examined-v1_chapman1846.txt","sha256":"5284acee4612dca1b7bc4ece28357f31fc83daac9e8b2fb745a350c9e5192410","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":170367,"covered":0.772,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":74170,"ok":true},"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":0.88,"median_words":17788,"ok":true}},"contents_lines":[[540,723],[542,653],[729,833],[9412,9436],[20188,20192]]},"sections":[
+["preface",1,"PREFACE",396,442,347,1,"98f3ebb2d787"],
+["contents",1,"CONTENTS",445,448,4,1,"736a75d5d082"],
+["introduction",1,"INTRODUCTION.",451,5241,36180,5,"adc18764a9e7"],
+["part1",1,"FIRST PART. / HISTORY OF THE BIRTH AND CHILDHOOD OF / JESUS.",5244,14329,74170,0,"c20c52c5148e"],
+["part1/chapter1",2,"CHAPTER I. / ANNUNCIATION AND BIRTH OF JOHN THE BAPTIST.",5281,6348,8440,0,"a528b578952a"],
+["part1/chapter2",2,"CHAPTER II. / DAVIDICAL DESCENT OF JESUS, ACCORDING TO THE GENEALO- / GICAL TABLES OF MATTHEW AND LUKE.",6351,7179,6861,0,"f10879ff1ed4"],
+["part1/chapter3",2,"CHAPTER III. / ANNOUNCEMENT OF THE CONCEPTION OF JESUS.—ITS SUPER- / NATURAL CHARACTER.—VISIT OF MARY TO ELIZABETH.",7182,9930,22340,0,"4794c756fb47"],
+["part1/chapter4",2,"CHAPTER IV. / BIRTH AND EARLIEST EVENTS OF THE LIFE OF JESUS.",9933,13118,26644,0,"0ab13086d117"],
+["part1/chapter5",2,"CHAPTER V. / THE FIRST VISIT TO THE TEMPLE, AND THE EDUCATION OF / JESUS.",13121,14329,9830,0,"fa08e5b9766f"],
+["part2",1,"SECOND PART. / HISTORY OF THE PUBLIC LIFE OF JESUS.",14332,22122,57426,0,"579cda4d8b49"],
+["part2/chapter1",2,"CHAPTER I. / RELATIONS BETWEEN JESUS AND JOHN THE BAPTIST.",14338,16549,18752,0,"119590475cc7"],
+["part2/chapter2",2,"CHAPTER Il. / BAPTISM AND TEMPTATION OF JESUS.",16552,18707,17788,0,"704f57bf3b05"],
+["part2/chapter3",2,"CHAPTER III. / LOCALITY AND CHRONOLOGY OF THE PUBLIC LIFE OF JESUS.",18710,22122,20877,0,"301d0e69b970"]
+]}

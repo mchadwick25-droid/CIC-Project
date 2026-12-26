@@ -1,0 +1,15 @@
+{"file":"ignatius-loyola_autobiography_oconor1900.txt","sha256":"11158d028c9e0e9f4f7b81be6234bbd33d4119c9bfc207206e6c1e36e7e39e38","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":23146,"covered":0.987,"families":{"heading":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":1458,"ok":true},"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":2416,"ok":true}},"contents_lines":[[290,339],[294,327]]},"sections":[
+["editor-preface",1,"Editor's Preface",137,187,358,0,"a4af43fea6c4"],
+["preface-of-the-writer",1,"Preface of the Writer",189,2128,19405,4,"02695fa002f1"],
+["preface-of-the-writer/chapter1",2,"CHAPTER I / HIS MILITARY LIFE--HE IS WOUNDED AT THE SIEGE OF PAMPELUNA--HIS / CURE--SPIRITUAL READING--THE APPARITION--THE GIFT OF CHASTITY--HIS / LONGING FOR THE JOURNEY TO JERUSALEM AND FOR A HOLIER LIFE",351,492,1466,0,"1a69fc38a7bb"],
+["preface-of-the-writer/chapter2",2,"CHAPTER II / IGNATIUS LEAVES HIS NATIVE LAND--WHAT HE DID AT MONTSERRAT AND AT / MANRESA",497,730,2567,0,"923b281a5c47"],
+["preface-of-the-writer/chapter3",2,"CHAPTER III / SCRUPLES--HEAVENLY FAVORS--JOURNEY TO BARCELONA",735,990,2874,0,"2bcc12e28762"],
+["preface-of-the-writer/chapter4",2,"CHAPTER IV / HIS JOURNEY TO ROME, VENICE, JERUSALEM, AND THE HOLY LAND",995,1143,1683,0,"fc30de10a54e"],
+["preface-of-the-writer/chapter5",2,"CHAPTER V / HIS ARRIVAL IN APULIA, VENICE, FERRARA, AND GENOA--HE IS APPREHENDED / AS A SPY--HE IS DESPISED AS A FOOL--HIS STUDIES AT BARCELONA AND / ALCALA",1148,1376,2158,0,"7457e83ac718"],
+["preface-of-the-writer/chapter6",2,"CHAPTER VI / THE PRISONS AT ALCALA AND SALAMANCA",1381,1665,2416,0,"1a2757970997"],
+["preface-of-the-writer/chapter7",2,"CHAPTER VII / HIS STUDIES IN PARIS, AND OTHER INCIDENTS OF HIS LIFE",1670,1915,2737,0,"936e46b8317e"],
+["preface-of-the-writer/chapter8",2,"CHAPTER VIII / HIS ARRIVAL IN HIS NATIVE LAND AND THE VIRTUES PRACTISED THERE--HIS / JOURNEY INTO SPAIN AND ITALY--THE FAMOUS APPARITION AND HIS LIFE IN / THE SAME PLACE",1920,2128,2262,0,"06568427f639"],
+["st-ignatius-and-his-work",1,"ST. IGNATIUS AND HIS WORK FOR EDUCATION",2131,2304,1458,0,"ce5c3231bd91"],
+["authors",1,"AUTHORS",2307,2337,145,0,"36643535aa9b"],
+["the-educational-plan-of-st",1,"THE EDUCATIONAL PLAN OF ST. IGNATIUS",2340,2552,1478,0,"1e69f84be4ce"]
+]}

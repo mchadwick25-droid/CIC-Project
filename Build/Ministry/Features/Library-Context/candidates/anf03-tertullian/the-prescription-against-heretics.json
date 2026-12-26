@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/the-prescription-against-heretics",
+ "file": "anf03_tertullian.xml",
+ "title": "The Prescription Against Heretics (Tertullian)",
+ "row_ids": [
+  "anf03_tertullian--the-prescription-against-heretics",
+  "anf03_tertullian--the-prescription-against-heretics-2"
+ ],
+ "work_lines": [
+  20025,
+  22296
+ ],
+ "in_brief": "A case against letting heretics argue from Scripture. It holds that Christ gave one faith to the apostles, who passed it to their churches, so later teachings are false and their teachers have no right to the Scriptures. It is a partisan work, harsh about opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Tertullian's. Its title note quotes his later words, in On the Flesh of Christ, saying he had used such prescriptions against all heresies elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20029,
+     "words": "The Prescription Against"
+    },
+    {
+     "line": 20040,
+     "words": "Tertullian himself, in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American editor holds that it was written in orthodoxy, before Tertullian turned Montanist. Neander's table also lists it as pre-Montanist, and Kaye's as probably so.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19938,
+     "words": "the Prescription comes logically first, because, written in"
+    },
+    {
+     "line": 1059,
+     "words": "I. Pre-Montanist."
+    },
+    {
+     "line": 1072,
+     "words": "14. De Præscr. Hæreticorum."
+    },
+    {
+     "line": 1095,
+     "words": "I. Pre-Montanist (probably)."
+    },
+    {
+     "line": 1105,
+     "words": "9. De Præscr. Hæreticorum."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "A note elsewhere in the volume reports Noesselt's view that it appeared after book one of Against Marcion, which the note dates to 207, and before books two to four.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 719,
+     "words": "shows that between the"
+    },
+    {
+     "line": 720,
+     "words": "Book i. and Books ii.–iv. Tertullian issued his"
+    },
+    {
+     "line": 709,
+     "words": "This year is assigned to the year of our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks to fellow believers as brothers, especially as people who may be shaken when others fall into heresy or be drawn into arguing with heretics from Scripture.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20119,
+     "words": "character, to be so built up (in confidence) by certain individuals who"
+    },
+    {
+     "line": 20830,
+     "words": "But with respect to the man for whose sake you"
+    },
+    {
+     "line": 21836,
+     "words": "my brethren, may fairly expect to have"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Heresies abound, the writer says, many are scandalised by this, and weaker people ask why esteemed members of the church have gone over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20054,
+     "words": "that we ought not to be astonished at the heresies"
+    },
+    {
+     "line": 20121,
+     "words": "it to pass, (they ask), that this woman or that man"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a polemical argument using a Roman legal idea: a formal objection meant to rule heretics out before any contest over the meaning of Scripture begins.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20037,
+     "words": "is a legal one,"
+    },
+    {
+     "line": 20759,
+     "words": "doubt.  Accordingly, we oppose to them this step above all others"
+    },
+    {
+     "line": 22137,
+     "words": "In adopting this expression from the Roman Law"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer argues for the churches he holds to be apostolic. His opponents' teaching and lives, including sexual charges, are told by an enemy who wants them rejected.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20957,
+     "words": "falsehood. We hold communion with the apostolic churches because our"
+    },
+    {
+     "line": 21369,
+     "words": "mentioned), who herself afterwards became an enormous prostitute"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "Praising Rome, the writer names its fellowship with churches in Africa, and seems to count himself among them. The \"our\" before \"churches\" is the translator's; the held Latin has only \"African churches\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21676,
+     "words": "from which there comes even into our own hands"
+    },
+    {
+     "line": 21685,
+     "words": "(our) churches in Africa"
+    },
+    {
+     "line": 2209,
+     "words": "Africanis  quoque  ecclesiis",
+     "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "It names Marcion, Valentinus, Apelles and Hermogenes among its targets, and ends by saying separate treatises will answer some of these heresies, God permitting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21331,
+     "words": "Where was Marcion"
+    },
+    {
+     "line": 21391,
+     "words": "however, a certain man"
+    },
+    {
+     "line": 22118,
+     "words": "prepare answers to certain of these heresies in separate"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is Latin. This volume gives Peter Holmes's English translation; a Latin text is held in Oehler's 1853 edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20046,
+     "words": "[Translated by the Rev. Peter Holmes,"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+     "line": 176,
+     "words": "PRAESCRIPTIONE  HAERETICORUM"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+     "line": 179,
+     "words": "Condido  praesentium  temponun"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The American editor replaced many of the translator's brackets with italics or parentheses around added words, and condensed some of the translator's chapter headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19990,
+     "words": "have not retained these blemishes"
+    },
+    {
+     "line": 20008,
+     "words": "Holmes’ headings have sometimes been condensed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The title survives in several forms. The title note says Oehler follows the oldest authorities, including two named manuscripts and Rhenanus's first printed edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20030,
+     "words": "Of the various forms"
+    },
+    {
+     "line": 20035,
+     "words": "authorities, such as the Liber Argobardinus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The notes at the end turn the work against Roman Catholic teaching of the editor's own day. That is the editor's use of it, not the author's argument.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22202,
+     "words": "Nothing less than a new incarnation of Christ and"
+    },
+    {
+     "line": 22204,
+     "words": "This præscription is our Catholic answer to the Vatican"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The refusal to debate Scripture with heretics does not make Scripture unimportant in the argument: it claims the Scriptures belong to the church that holds the apostles' rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20852,
+     "words": "Our appeal, therefore, must not be made to the"
+    },
+    {
+     "line": 20867,
+     "words": "Christian rule and faith shall be, there will likewise be the true"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The title note calls \"prescription\" a legal demurrer or formal objection. The American editor finds \"demurrer\" little help, and explains the title as \"the Rule of Faith asserted against Heresies\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20038,
+     "words": "or formal objection. The genitive"
+    },
+    {
+     "line": 22139,
+     "words": "when it is called a"
+    },
+    {
+     "line": 22146,
+     "words": "the Rule of Faith asserted against"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why heresies exist, and why faithful people fall",
+   "ref": "Chapters I-III",
+   "lines": [
+    20050,
+    20178
+   ],
+   "anchor": {
+    "line": 20137,
+    "words": "But what if a bishop, if a deacon, if a"
+   },
+   "speaker": "The writer, to believers",
+   "questions": [
+    "C6.S8",
+    "C14.S7"
+   ],
+   "establishes": "Heresies were foretold and test faith. The fall even of a bishop, deacon or martyr proves nothing for heresy, since faith judges persons, not persons the faith.",
+   "limit": "A polemical comfort to those still inside. It treats leavers as never firmly approved and does not hear their own reasons."
+  },
+  {
+   "id": "p2",
+   "label": "Athens and Jerusalem",
+   "ref": "Chapter VII",
+   "lines": [
+    20307,
+    20383
+   ],
+   "anchor": {
+    "line": 20371,
+    "words": "has Athens to do with Jerusalem"
+   },
+   "speaker": "The writer, to believers",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Philosophy, he argues, breeds heresy: he traces teachers to Plato, the Stoics and others, and wants no Stoic or Platonic Christianity.",
+   "limit": "One writer's sharp rhetoric against philosophy as he saw his opponents use it. It is not a study of the schools he names."
+  },
+  {
+   "id": "p3",
+   "label": "Seeking, finding, and the rule of faith",
+   "ref": "Chapters VIII-XIV",
+   "lines": [
+    20387,
+    20743
+   ],
+   "anchor": {
+    "line": 20640,
+    "words": "Now, with regard to this rule of faith"
+   },
+   "speaker": "The writer, answering believers and heretics who quote \"Seek, and ye shall find\"",
+   "questions": [
+    "C14.S4",
+    "C6.S3",
+    "C5.S1e"
+   ],
+   "establishes": "Seeking should end in believing. He sets out a rule of faith in God the creator, Christ and resurrection, and allows discussion of obscure points only within it.",
+   "limit": "His summary of the faith in his own words. It shows the limits he set on enquiry, not how every church handled doubt."
+  },
+  {
+   "id": "p4",
+   "label": "No Scripture debate with heretics",
+   "ref": "Chapters XV-XIX",
+   "lines": [
+    20747,
+    20869
+   ],
+   "anchor": {
+    "line": 20852,
+    "words": "Our appeal, therefore, must not be made to the"
+   },
+   "speaker": "The writer, to believers",
+   "questions": [
+    "C6.S4",
+    "C5.S1d",
+    "C6.S5"
+   ],
+   "establishes": "Arguing from texts leaves waverers unsure, so first ask who holds the faith the Scriptures belong to; where that rule is, the true Scriptures and their meaning are.",
+   "limit": "A tactic recommended by one controversialist. It assumes the answer about which churches hold the true rule, which he argues next."
+  },
+  {
+   "id": "p5",
+   "label": "The apostles' churches and the claim of secret teaching",
+   "ref": "Chapters XX-XXVI",
+   "lines": [
+    20873,
+    21226
+   ],
+   "anchor": {
+    "line": 20931,
+    "words": "Since the Lord Jesus Christ sent the apostles to preach"
+   },
+   "speaker": "The writer, quoting opponents' claims to answer them",
+   "questions": [
+    "C6.S4",
+    "C5.S1e",
+    "C6.S2"
+   ],
+   "establishes": "Christ taught the apostles, who founded churches. He denies that they were ignorant or kept a hidden teaching, and defends Peter after Paul's rebuke as a fault of conduct.",
+   "limit": "The views that apostles lacked knowledge or taught secretly are his opponents' as he reports them. The answers are his own."
+  },
+  {
+   "id": "p6",
+   "label": "Succession of bishops from the apostles",
+   "ref": "Chapter XXXII",
+   "lines": [
+    21443,
+    21500
+   ],
+   "anchor": {
+    "line": 21460,
+    "words": "For this is the manner in which the apostolic churches"
+   },
+   "speaker": "The writer, challenging heretics",
+   "questions": [
+    "C6.S4",
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "He asks heretics for bishop lists reaching to apostles, citing Polycarp placed at Smyrna by John and Clement ordained by Peter at Rome. Agreement in doctrine also makes newer churches apostolic.",
+   "limit": "His report of what these churches record. Succession here is tied to sameness of teaching."
+  },
+  {
+   "id": "p7",
+   "label": "Rome among the apostolic churches, and who owns the Scriptures",
+   "ref": "Chapters XXXVI-XXXVII",
+   "lines": [
+    21652,
+    21761
+   ],
+   "anchor": {
+    "line": 21679,
+    "words": "its church, on which apostles poured forth all their doctrine"
+   },
+   "speaker": "The writer, with an imagined challenge to heretics",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He sends enquirers to Corinth, Philippi, Ephesus and others, praises Rome where Peter and Paul died, and has the church call the Scriptures its inherited property.",
+   "limit": "Praise from an African writer of one church among several apostolic ones. The stories of the apostles' deaths are as he tells them."
+  },
+  {
+   "id": "p8",
+   "label": "How he says heretics run their churches",
+   "ref": "Chapter XLI",
+   "lines": [
+    21931,
+    21970
+   ],
+   "anchor": {
+    "line": 21950,
+    "words": "The very women of"
+   },
+   "speaker": "The writer, describing opponents",
+   "questions": [
+    "C8.S2",
+    "C6.S1"
+   ],
+   "establishes": "He complains that catechumens and believers mix, women teach, dispute, exorcise and perhaps baptise, and offices change hands quickly. His complaint implies what he thinks proper order.",
+   "limit": "A hostile sketch of unnamed groups. It is not reliable alone for how any particular community lived."
+  }
+ ]
+}

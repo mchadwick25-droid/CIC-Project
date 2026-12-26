@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-letters-vol4-bonnet1858/letters-of-john-calvin-compiled-from-the-original-manuscript",
+ "file": "calvin_letters-vol4_bonnet1858.txt",
+ "title": "Letters of John Calvin, volume 4 (1559 to 1564, with his will, farewells and an appendix)",
+ "row_ids": [
+  "calvin_letters-vol4_bonnet1858--letters-of-john-calvin-compiled-from-the-original"
+ ],
+ "work_lines": [
+  871,
+  20129
+ ],
+ "in_brief": "Calvin's letters from 1559 to his death in 1564, edited by Jules Bonnet and put into English, with his will and two reported farewells. An appendix adds mostly earlier letters. Two letters printed there to M. du Poet are forgeries, the editor argues.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds dated letters from 1559 on, then Calvin's will, his farewells to Geneva's council and ministers, and an appendix, mostly of earlier letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 876,
+     "words": "Geneva, 29th January, 1559."
+    },
+    {
+     "line": 757,
+     "words": "LAST DISCOURSES OF CALVIN."
+    },
+    {
+     "line": 773,
+     "words": "I. To Francis Daniel. — Preparations for his departure for"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letters are printed as Calvin's, but some speak for more than him: his answer to Knox's questions is one he and his colleagues resolved on together. The headings and footnotes are editorial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3544,
+     "words": "after I had laid them before my colleagues, here is the answer"
+    },
+    {
+     "line": 3545,
+     "words": "which we unanimously resolved to send."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is Jules Bonnet's edition, translated by Marcus Robert Gilchrist and published by the Presbyterian Board of Publication in Philadelphia in 1858.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "DR. JULES BONNET."
+    },
+    {
+     "line": 75,
+     "words": "MARCUS ROBERT GILCHRIST."
+    },
+    {
+     "line": 78,
+     "words": "PHILADELPHIA :"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The title page says the letters are translated from Latin and French. What is read here is nineteenth-century English, not Calvin's own wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "TRANSLATED FROM THE LATIN AND TRENCH LANGUAGES"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The set is a selection. Bonnet's general preface, in volume 1, says an appendix at the end of the work would list letters judged unnecessary to include.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 614,
+     "words": "and with a summary of their contents, a list of those letters which it"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 615,
+     "words": "has been thought unnecessary to include in this edition"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Notes at the foot of letters name the witness printed: an original, a draft or a copy, many in the Library of Geneva, or the printed Latin correspondence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1111,
+     "words": "[Fr. copy. — Library of Geneva. Vol. 107.]"
+    },
+    {
+     "line": 6620,
+     "words": "[Lat. Orig. Minute. — Library of Geneva. Vol. 107.]"
+    },
+    {
+     "line": 3663,
+     "words": "[Calvin's Lat. corresp., Opera, ix. p. 201.]"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The two farewells are not Calvin's writing. A secretary of the Republic took down one; the minister Pinant wrote the other from memory, admitting some change of order and phrasing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16980,
+     "words": "Taken down by the Secretary of the Republic."
+    },
+    {
+     "line": 17143,
+     "words": "written as pronounced as nearly as the memory could preserve"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The letters go to particular people and churches, among them imprisoned believers in Paris, John Knox, French nobles and the Duchess of Ferrara.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 986,
+     "words": "DXXIII.— To THE Prisoners of Paris."
+    },
+    {
+     "line": 3494,
+     "words": "DXLIX.— To John Knox."
+    },
+    {
+     "line": 16224,
+     "words": "DCLXIV. — To THE Duchess oe Ferrara."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Many answer immediate trouble: imprisonment, violence against French Protestants, and disorders committed by Protestants themselves.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 986,
+     "words": "DXXIII.— To THE Prisoners of Paris."
+    },
+    {
+     "line": 8715,
+     "words": "DXCII. — To THE Church of Aix."
+    },
+    {
+     "line": 9569,
+     "words": "Sauve in burning idols and pulling down a cross."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Calvin writes as a committed leader of the Reformed side. To William Cecil he welcomes reports of work to scatter \"the superstitions of popery\" in England and urges him on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 889,
+     "words": "queen, to scatter the superstitions of popery"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Bonnet is an admiring Protestant editor. His preface speaks of \"the glorious Revolution\" of Luther and Calvin and answers their detractors, while saying he omits no evidence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 508,
+     "words": "nought but malediction and insult for the glorious Revolution"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 542,
+     "words": "nor omitted any evidence."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Do not quote the letters to M. du Poet (XVI and XVII) as Calvin's. Bonnet prints them to expose a forger, citing handwriting, style and impossible titles; others, he says, had long quoted them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19927,
+     "words": "the work of an unskilful forger."
+    },
+    {
+     "line": 20056,
+     "words": "these two pieces, the work of an impudent forger"
+    },
+    {
+     "line": 19834,
+     "words": "Such is the history of these letters which, quoted with the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is uncorrected scanning, with wrong characters in names, numbers and dates: a page head in the Amboise letter reads 1661 for 1561. Check figures against the dateline.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8203,
+     "words": "Geneva, 16(7j April, 1561."
+    },
+    {
+     "line": 8275,
+     "words": "1661.] THE ADMIRAL DE COLIGNT."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The main series runs from 29 January 1559 to a farewell to Farel on 2 May 1564. The editor dates some undated letters himself; he puts the first appendix letter, in all probability, in 1534.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 876,
+     "words": "Geneva, 29th January, 1559."
+    },
+    {
+     "line": 16760,
+     "words": "Geneva, 2nd May, 1564."
+    },
+    {
+     "line": 17462,
+     "words": "Without a date. Written according to all probability from Paris, in June or July,"
+    },
+    {
+     "line": 4705,
+     "words": "We get the date of this letter from that of the letter"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Some letters, such as the one to prisoners in Paris, are signed Charles D'Espeville. Bonnet's first volume explains this as a pseudonym Calvin had adopted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1109,
+     "words": "Charles D'Espeville."
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 3193,
+     "words": "Charles d'Espeville. Pseudonyme adopted by Calvin"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "A full check of the dates of single letters: title page, contents and some datelines; the letters the editor dated himself were not all checked."
+  },
+  {
+   "field": "edition",
+   "looked_in": "Volume 4 front matter (lines 48-870), for a translator's or editor's statement on the method of translation."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "To believers imprisoned in Paris",
+   "ref": "Letter DXXIII, 18 February 1559",
+   "lines": [
+    986,
+    1111
+   ],
+   "anchor": {
+    "line": 1047,
+    "words": "You know in"
+   },
+   "speaker": "Calvin, signing as Charles D'Espeville",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Calvin urges long-held prisoners to endure and be ready to give their lives, says faith is not insensibility, and tells them to stay modest and gentle, hoping to win over their persecutors.",
+   "limit": "Calvin's counsel from a distance, not the prisoners' own account. Their fate comes from the editor's footnote: these three were banished; a companion in captivity was burned."
+  },
+  {
+   "id": "p2",
+   "label": "Which children may be baptised",
+   "ref": "Letter DXLIX, to John Knox, 1559",
+   "lines": [
+    3494,
+    3663
+   ],
+   "anchor": {
+    "line": 3546,
+    "words": "whether it be lawful to admit to the"
+   },
+   "speaker": "Calvin, for himself and his colleagues",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Children of excommunicated or idolatrous parents may be baptised because God's promise spans generations, provided sponsors undertake to bring them up in the faith.",
+   "limit": "Advice for a church being rebuilt in Scotland; Calvin says a settled church should be stricter. The letter also treats support for former clergy."
+  },
+  {
+   "id": "p3",
+   "label": "Calvin on the conspiracy of Amboise",
+   "ref": "Letter DLXXXVIII, to Admiral Coligny, 1561",
+   "lines": [
+    8199,
+    8543
+   ],
+   "anchor": {
+    "line": 8246,
+    "words": "was not lawful to resist the tyranny"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Calvin says he opposed the armed plot. He allowed armed help only if the princes of the blood claimed their rights and Parliament joined them, not for one prince of lesser rank.",
+   "limit": "His own defence against a charge of consent, written after the plot failed.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "No armed resistance to a mob",
+   "ref": "Letter DXCII, to the Church of Aix, 1561",
+   "lines": [
+    8715,
+    8798
+   ],
+   "anchor": {
+    "line": 8740,
+    "words": "specious opinion that it is lawful"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C9.S2",
+    "C9.S4"
+   ],
+   "establishes": "Calvin rejects the argument that believers may avenge themselves on a violent crowd, and asks a church under attack to endure without force of arms.",
+   "limit": "Counsel to one church at one moment. Read it beside his qualified answer about princes in the Amboise letter.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Against a minister who burned images",
+   "ref": "Letter DCI, to the Church of Sauve, 1561",
+   "lines": [
+    9555,
+    9646
+   ],
+   "anchor": {
+    "line": 9568,
+    "words": "We speak of the foolish deed which was performed at"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Calvin calls idols things to be banished, but says private people have no warrant to destroy them in public, and asks the church to cut off the unrepentant minister.",
+   "limit": "Calvin's judgement on one incident. The footnote giving the later outcome is the editor's."
+  },
+  {
+   "id": "p6",
+   "label": "May enemies be hated? Is the Duke of Guise damned?",
+   "ref": "Letter DCLXIV, to the Duchess of Ferrara, 1564",
+   "lines": [
+    16224,
+    16489
+   ],
+   "anchor": {
+    "line": 16291,
+    "words": "we should have no regard for ourselves nor our private interests"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C5.S7",
+    "C3.S7"
+   ],
+   "establishes": "Calvin defends David's hatred of God's enemies as disciplined zeal, forbids hatred of persons, admits wishing God would stop Guise, says he restrained men ready to kill him, and calls pronouncing him damned presumptuous.",
+   "limit": "A reply in a family and political quarrel. The Duchess's words appear in the editor's footnote and in Calvin's summary of them."
+  },
+  {
+   "id": "p7",
+   "label": "What illness is for",
+   "ref": "Letter DCLV, to Madame de Coligny, 1563",
+   "lines": [
+    15311,
+    15370
+   ],
+   "anchor": {
+    "line": 15336,
+    "words": "is certain that all diseases ought not only to humble us"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Calvin tells a recovering woman that sickness humbles, turns people to God's mercy, loosens worldly attachments and teaches readiness to die, and that recovery calls for service.",
+   "limit": "Pastoral advice to one person after a dangerous illness, not a full account of why God allows suffering."
+  },
+  {
+   "id": "p8",
+   "label": "Calvin's will: his hope before death",
+   "ref": "Last will, 25 April 1564",
+   "lines": [
+    16788,
+    16975
+   ],
+   "anchor": {
+    "line": 16833,
+    "words": "except in his gratuitous adoption"
+   },
+   "speaker": "Calvin, dictating to a notary",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Calvin thanks God for drawing him from what he calls idolatry, rests all hope of salvation on God's free adoption and Christ's death, and confesses his own shortcomings.",
+   "limit": "A formal testament taken down by a notary; it states his own hope, not a rule for others."
+  }
+ ]
+}

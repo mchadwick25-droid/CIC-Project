@@ -1,0 +1,10 @@
+{"file":"ignatius-loyola_spiritual-exercises_mullan1914.txt","sha256":"ddf141d0b267c6ae2eef498de29133d451ad0660ca6fb9c507919b13ce1066a8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":34207,"covered":0.743,"families":{"exercise":{"n":5,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":332,"ok":true}},"contents_lines":[[427,591]]},"sections":[
+["preface",1,"PREFACE",256,414,893,1,"277255d743e7"],
+["contents",1,"CONTENTS",417,1485,5356,1,"d75af2dd7565"],
+["exercise1",1,"FIRST EXERCISE / IT IS A MEDITATION WITH THE THREE / POWERS ON THE FIRST, THE SECOND / AND THE THIRD SIN",1488,1652,929,0,"8ffbf9539b9c"],
+["exercise2",1,"SECOND EXERCISE / IT IS A MEDITATION ON THE SINS AND CON- / TAINS IN IT AFTER THE PREPARATORY / PRAYER AND TWO PRELUDES, FIVE",1655,1750,457,0,"fc9089cc54c8"],
+["exercise3",1,"THIRD EXERCISE / IT IS A REPETITION OF THE FIRST AND / SECOND EXERCISE, MAKING THREE / COLLOQUIES",1753,1796,208,0,"056a821b73d6"],
+["exercise4",1,"FOURTH EXERCISE / IT IS A SUMMARY OF THIS SAME THIRD",1797,1806,42,0,"54f53e1bc15f"],
+["exercise5",1,"FIFTH EXERCISE / IT IS A MEDITATION ON HELL",1808,6257,23792,4,"c3b9cd0a9a3a"],
+["index",1,"GENERAL INDEX",6260,6900,1599,1,"da580ba2df39"]
+]}

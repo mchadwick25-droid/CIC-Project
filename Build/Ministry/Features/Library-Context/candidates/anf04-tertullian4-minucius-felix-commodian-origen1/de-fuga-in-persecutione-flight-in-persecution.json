@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/de-fuga-in-persecutione-flight-in-persecution",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "On flight in persecution (De Fuga in Persecutione)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--de-fuga-in-persecutione-flight-in-persecution"
+ ],
+ "work_lines": [
+  10981,
+  11873
+ ],
+ "in_brief": "Tertullian's reply to Fabius on whether Christians should run from persecution. He says no: persecution comes by God's will, and believers may neither flee nor pay to escape it. He argues against others who allow this, and speaks as one who receives the Comforter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome lists a work \"On persecution\" among the volumes Tertullian composed directly against the church, after telling how Tertullian lapsed to Montanus's teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40508,
+     "words": "doctrine of Montanus"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40511,
+     "words": "He composed, moreover, directly against the church, volumes: On modesty, On persecution"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It opens to \"my brother Fabius\", who had lately asked whether or not one ought to flee in persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10993,
+     "words": "My brother Fabius, you very lately asked,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says he had first answered on the spot, left the subject half treated, and now sets it out in writing, with persecutions threatening in increasing number.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10997,
+     "words": "took away with me the subject"
+    },
+    {
+     "line": 11000,
+     "words": "As persecutions in increasing number threaten us"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "It speaks of \"you\" who, not accepting the Comforter, have opposed \"us\" on other questions too. The held Latin has a plural \"you\" and \"paracletum\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11004,
+     "words": "by not accepting the Comforter, the guide to all truth"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 45122,
+     "words": "paracletum non recipiendo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "A table in the held Ante-Nicene volume 3 reports that Neander and Kaye both place this work among Tertullian's Montanist writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1075,
+     "words": "II. Montanist."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1093,
+     "words": "38. De Fuga in Persecutione."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "II. Montanist (certainly)."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1138,
+     "words": "23. De Fuga in Persecutione."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The date is disputed. The Ante-Nicene edition's note says circa A.D. 208; Monceaux (1901) argues for 213; Harnack (1904) prefers 211 or 212 and calls 208 unlikely.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10987,
+     "words": "[Written, say, circa a.d. 208.]"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16635,
+     "words": "211  oder  212.    De  fuga."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 15737,
+     "words": "Auch  208  ist  unwahrscheinlich"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 17001,
+     "words": "Donc le traité en question a été composé dans"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an argued reply to Fabius: first whether persecution comes from God or the devil, then whether to flee it, then whether to buy it off.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11006,
+     "words": "We have therefore applied a methodical treatment"
+    },
+    {
+     "line": 11553,
+     "words": "be shunned by us must now be prepared to consider"
+    },
+    {
+     "line": 11557,
+     "words": "distinctly affirming that persecution"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author rejects both flight from persecution and paying money to escape it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11174,
+     "words": "that men should not flee in it"
+    },
+    {
+     "line": 11558,
+     "words": "must in like manner not even be bought off"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "His To His Wife, in this same volume, says that in persecution it is better to flee from town to town than, when seized and racked, to deny. This work rejects flight.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3945,
+     "words": "Why, even in persecutions it is better to take"
+    },
+    {
+     "line": 11174,
+     "words": "that men should not flee in it"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Objections are voiced inside the text, such as \"But, says some one, I flee\", and then answered. Such lines are not the author's own view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11222,
+     "words": "But, says some one, I flee"
+    },
+    {
+     "line": 11264,
+     "words": "Nay, says some one, he fulfilled the command"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Near the end of chapter 9 he gives sayings as the Spirit's own utterance, urging believers toward martyrdom rather than flight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11454,
+     "words": "if you ask counsel of the Spirit"
+    },
+    {
+     "line": 11463,
+     "words": "seek not to die on bridal beds"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English here is the translation of S. Thelwall in the Ante-Nicene series volume whose editorial notice is dated October 1885.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10989,
+     "words": "Translated by the Rev. S. Thelwall."
+    },
+    {
+     "line": 605,
+     "words": "October , 1885."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "A Latin text is also held, in Oehler's 1853 edition, as an optical scan with damaged words and footnotes mixed into the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 45111,
+     "words": "FUGA IN PERSECUTIONE."
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 45114,
+     "words": "proxime, Pabi irater"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The edition's editor says Tertullian's On Patience and To His Wife seem to allow fleeing from city to city, while in this work \"we have the enthusiast\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11828,
+     "words": "Tertullian reflects the views of Catholics"
+    },
+    {
+     "line": 11832,
+     "words": "we have the enthusiast"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work and its editor's notes and elucidations, lines 10981-11873"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Persecution comes from God and sifts the faithful",
+   "ref": "ch. 1",
+   "lines": [
+    10993,
+    11053
+   ],
+   "anchor": {
+    "line": 11026,
+    "words": "approved or rejected, is just the judgment of the Lord"
+   },
+   "speaker": "The author, to Fabius",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The author holds that persecution comes by God's will, tests and sifts believers, and makes the church more serious in fasting, prayer and love.",
+   "limit": "One rigorist writer's argument, made to rule out flight. It states what he holds, not how believers generally felt under threat."
+  },
+  {
+   "id": "p2",
+   "label": "The devil acts in persecution only by God's leave",
+   "ref": "ch. 2",
+   "lines": [
+    11054,
+    11144
+   ],
+   "anchor": {
+    "line": 11078,
+    "words": "agency, but not by the devil"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C13.S1",
+    "C14.S1"
+   ],
+   "establishes": "Persecution comes through the devil's agency but not from his origination; Satan can do nothing against God's servants unless the Lord permits it.",
+   "limit": "A theological argument from scripture cases by one author, about persecution and trial, not a full account of the origin of evil."
+  },
+  {
+   "id": "p3",
+   "label": "Flight as fear of denying, and the example of Rutilius",
+   "ref": "ch. 5",
+   "lines": [
+    11222,
+    11263
+   ],
+   "anchor": {
+    "line": 11253,
+    "words": "Rutilius, a saintly martyr"
+   },
+   "speaker": "The author, answering an imagined objector",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He answers the plea of fleeing to avoid denial, and tells of Rutilius, who fled and paid for safety yet was seized, tortured and burned.",
+   "limit": "The story is told to prove flight useless; the reading of it as punishment is the author's own belief."
+  },
+  {
+   "id": "p4",
+   "label": "Why \"flee from city to city\" no longer applies",
+   "ref": "ch. 6",
+   "lines": [
+    11264,
+    11345
+   ],
+   "anchor": {
+    "line": 11273,
+    "words": "that this belongs specially to the persons of the apostles"
+   },
+   "speaker": "The author, answering opponents",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He argues that Christ's command to flee belonged to the apostles' mission to Israel and ended when they turned to the Gentiles.",
+   "limit": "His side of a live dispute: the objection he quotes shows others read the command as still allowing flight."
+  },
+  {
+   "id": "p5",
+   "label": "Going to martyrdom rather than fleeing it",
+   "ref": "end of ch. 9",
+   "lines": [
+    11444,
+    11466
+   ],
+   "anchor": {
+    "line": 11456,
+    "words": "it incites all almost to go and offer"
+   },
+   "speaker": "The author, quoting sayings he ascribes to the Spirit",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He says the Spirit urges nearly all to offer themselves in martyrdom, and quotes sayings calling believers to die as martyrs rather than in bed.",
+   "limit": "The view of one side in a quarrel about flight; it does not show how many sought death or what other Christians taught."
+  },
+  {
+   "id": "p6",
+   "label": "Clergy who flee and leave the flock",
+   "ref": "ch. 11",
+   "lines": [
+    11507,
+    11549
+   ],
+   "anchor": {
+    "line": 11510,
+    "words": "when persons in authority themselves"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He objects that when deacons, presbyters and bishops flee, no ordinary believer can hope to persuade others to stand firm, and the flock is left without shepherds.",
+   "limit": "A charge made in argument. His argument assumes such flights happen; it is a rebuke, not a record of particular cases."
+  },
+  {
+   "id": "p7",
+   "label": "Paying informers, soldiers and officials",
+   "ref": "ch. 12-13",
+   "lines": [
+    11550,
+    11743
+   ],
+   "anchor": {
+    "line": 11733,
+    "words": "Whole Churches have imposed tribute"
+   },
+   "speaker": "The author, to Fabius",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He refuses payment to escape persecution, rejects using \"render to Caesar\" to justify it, and complains that whole churches have taxed themselves to pay.",
+   "limit": "A complaint by an opponent of the practice. That some paid rests here on his report, given in order to condemn it.",
+   "read_with": "Chapter 14, on meeting without paying."
+  },
+  {
+   "id": "p8",
+   "label": "How to meet without buying safety",
+   "ref": "ch. 14",
+   "lines": [
+    11744,
+    11775
+   ],
+   "anchor": {
+    "line": 11757,
+    "words": "Be content with a church of threes"
+   },
+   "speaker": "The author, answering Fabius's side",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He advises meeting by night, or in groups as small as three, rather than paying soldiers to be left alone.",
+   "limit": "Advice from one writer about threatened assemblies, not a report of what any congregation did."
+  }
+ ]
+}

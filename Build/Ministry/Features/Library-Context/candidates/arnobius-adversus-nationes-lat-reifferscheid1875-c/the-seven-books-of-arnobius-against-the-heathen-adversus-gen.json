@@ -1,0 +1,524 @@
+{
+ "schema_version": 1,
+ "work_key": "arnobius-adversus-nationes-lat-reifferscheid1875-c/the-seven-books-of-arnobius-against-the-heathen-adversus-gen",
+ "file": "arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt",
+ "title": "Arnobius, Against the Nations, in seven books (Latin)",
+ "row_ids": [
+  "arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei--the-seven-books-of-arnobius-against-the-heathen-adversus"
+ ],
+ "work_lines": [
+  104,
+  12366
+ ],
+ "in_brief": "A Latin defence of Christianity by a convert, identified by Jerome as a rhetoric teacher at Sicca in Africa. It answers the charge that Christians brought disasters, then attacks pagan gods, temples and sacrifices. Its editor calls the text very corrupt and thinks its ending holds rough notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome, in his list of writers, says Arnobius taught rhetoric with great success at Sicca in Africa under Diocletian and wrote books Against the nations. He calls Lactantius his disciple.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41023,
+     "words": "successful teacher of rhetoric at Sicca in Africa during the reign of"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41034,
+     "words": "known also as Lactantius, a disciple of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The author writes as a convert. He says he lately worshipped images and oiled stones, and now, led by so great a teacher, knows better.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1130,
+     "words": "uenerabar, o caecitas, nuper simulacra"
+    },
+    {
+     "line": 1138,
+     "words": "nunc doctore tanto in uias ueritatis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Jerome's Chronicle says dreams drove Arnobius toward faith, the bishop withheld it from this former attacker, and he wrote these books as a pledge. The translator doubts this; Reifferscheid finds haste confirmed.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
+     "line": 45068,
+     "words": "qui cum Siccae ad dedamandum iuuenes"
+    },
+    {
+     "file": "jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
+     "line": 45072,
+     "words": "elucubrauit aduersum pristinam"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39101,
+     "words": "was submitted as a proof of his sincerity to the bishop of Sicca, is"
+    },
+    {
+     "file": "arnobius_adversus-nationes-lat_reifferscheid-csel4.txt",
+     "line": 608,
+     "words": "quod satis festinanter"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The book answers the charge that since Christians appeared the world has been ruined, humanity struck by many evils, and the gods driven away.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "Quoniam comperi nonnullos, qui se plurimum sapere suis"
+    },
+    {
+     "line": 112,
+     "words": "postquam esse in mundo Christiana"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The author counts about three hundred years, more or less, since Christians began, and about a thousand and fifty, or not much less, since Rome's founding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "mendaciis? trecenti"
+    },
+    {
+     "line": 4587,
+     "words": "annos ducit quinquaginta et mille"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The translator rejects Jerome's Chronicle date, 326, as a mistake. He places the writing at the end of the third and start of the fourth century, hearing the edict of 303 in Book IV.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39078,
+     "words": "mistake, for Arnobius is put some twenty-three years later"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39188,
+     "words": "assign the composition of these books"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39168,
+     "words": "a striking testimony to the terms of the imperial edict issued in the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He argues directly against pagans, answering their objections, and at one point turns to all who hate the name of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2020,
+     "words": "Hoc in loco tribui si ulla facultas posset, uellem cum his"
+    },
+    {
+     "line": 2021,
+     "words": "omnibus quibus nomen inuisum est Christi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a defence that goes on the attack. After answering charges against Christians, it assails pagan beliefs about the gods, then turns to temples, images and sacrifices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "mediocritate sermonis contraire inuidiae"
+    },
+    {
+     "line": 9278,
+     "words": "Nunc quoniam summatim ostendimus, quam impias de diis"
+    },
+    {
+     "line": 9281,
+     "words": "de simulacris etiam sacrificiisque dicamus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He teaches that human souls are of a middle nature: those who do not know God can perish, and can be freed from destruction by turning to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2542,
+     "words": "interitionis perpetuae frustratione uanescunt. sunt enim"
+    },
+    {
+     "line": 2544,
+     "words": "interire quae possint deum si ignorauerint"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He often grants the pagan gods' existence only for argument or on a condition, 'if only they are real gods'. Read his lines about 'gods' with that framing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4942,
+     "words": "sed ut uultis et creditis atque ut uobis persuasum est"
+    },
+    {
+     "line": 9298,
+     "words": "existimamus nos eos, si modo dii"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The translator says Books IV to VI rest on Clement of Alexandria and Cicero, with whole sentences taken from Clement unchanged and little acknowledgment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39348,
+     "words": "The fourth, fifth, and sixth books are based on these two"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39349,
+     "words": "whole sentences are taken unchanged"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin. Jerome judged Arnobius lengthy, uneven and often confused for want of proper division.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 14115,
+     "words": "Arnobius is lengthy and unequal, and often confused from not making a"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Reifferscheid says the text rests on one Paris manuscript of the early ninth century, which adds Minucius Felix's Octavius as an eighth book. He dates Sabaeus's first edition 1543; the English translator says 1542.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "arnobius_adversus-nationes-lat_reifferscheid-csel4.txt",
+     "line": 249,
+     "words": "in uno antiquo codice leguntur"
+    },
+    {
+     "file": "arnobius_adversus-nationes-lat_reifferscheid-csel4.txt",
+     "line": 253,
+     "words": "mus Minucii Felicis Octauium, qui septem Arnobii libris ut"
+    },
+    {
+     "file": "arnobius_adversus-nationes-lat_reifferscheid-csel4.txt",
+     "line": 321,
+     "words": "Codex igitur Parisinus nono saeculo ineunte litteris"
+    },
+    {
+     "file": "arnobius_adversus-nationes-lat_reifferscheid-csel4.txt",
+     "line": 259,
+     "words": "anno 1543 ex eo primus Arnobium edidit"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39381,
+     "words": "edition was printed at Rome in 1542"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The main file is the Leipzig machine-corrected transcription of Reifferscheid's 1875 Vienna edition, with his critical notes mixed into the file. The scan remains the check.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    },
+    {
+     "line": 8,
+     "words": "footnote apparatus is kept inside <note> elements"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Reifferscheid calls the text extremely corrupt. He judges that after chapters 35 to 37 Book VII's end holds badly arranged rough notes; the translator likewise thinks the work was never revised or finished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "arnobius_adversus-nationes-lat_reifferscheid-csel4.txt",
+     "line": 502,
+     "words": "Mire corruptum"
+    },
+    {
+     "file": "arnobius_adversus-nationes-lat_reifferscheid-csel4.txt",
+     "line": 624,
+     "words": "hic aduersaria Arnobii male conposita"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39181,
+     "words": "apology, it has never been thoroughly revised, and does not seem to"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The translator thinks Arnobius knew nothing of the Old Testament but knew Christ's life well. The American editor replies that he had studied Scripture's facts, citing it little because pagans gave it no weight.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39306,
+     "words": "Old Testament Arnobius was in a state of perfect ignorance"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39312,
+     "words": "He was evidently well acquainted with the life of"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39044,
+     "words": "not freely cite the Scriptures, which had no force with them"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39045,
+     "words": "references to the facts of Scripture show that he had studied them"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement in the work itself of where it was written: Book I opening, lines 110-200, and Reifferscheid's preface, scan lines 243-640"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charge that Christians brought disaster on the world",
+   "ref": "Book I, 1-2",
+   "lines": [
+    110,
+    197
+   ],
+   "anchor": {
+    "line": 112,
+    "words": "postquam esse in mundo Christiana"
+   },
+   "speaker": "Arnobius, first reporting what some pagans say",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Pagans, he reports, blame Christians for the world's troubles. He replies that nature and ordinary life have gone on unchanged since Christianity began.",
+   "limit": "A defender's summary of the accusation and his answer to it; it is not a pagan's own statement."
+  },
+  {
+   "id": "p2",
+   "label": "A prayer to the highest God, with pardon for persecutors",
+   "ref": "Book I, 31",
+   "lines": [
+    885,
+    922
+   ],
+   "anchor": {
+    "line": 909,
+    "words": "muttiendum. da ueniam, rex summe, tuos persequentibus"
+   },
+   "speaker": "Arnobius, praying",
+   "questions": [
+    "C9.S3",
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "He addresses God as first cause, without bodily form, beyond what mortal words can express, and asks pardon for those who persecute God's servants.",
+   "limit": "A prayer composed inside a written argument by one author; it does not show how any congregation prayed."
+  },
+  {
+   "id": "p3",
+   "label": "Fire, and souls that perish",
+   "ref": "Book II, 14",
+   "lines": [
+    2513,
+    2554
+   ],
+   "anchor": {
+    "line": 2549,
+    "words": "haec inquam est hominis mors uera, cum"
+   },
+   "speaker": "Arnobius, answering pagans who laugh at talk of fires",
+   "questions": [
+    "C3.S4",
+    "C3.S2",
+    "C3.S1"
+   ],
+   "establishes": "He appeals to Plato, then says souls ignorant of God are cast into fire, consumed over a very long time and reduced to nothing. Those who turn to God can be freed.",
+   "limit": "One author's teaching, argued partly against Plato; it cannot by itself show what other Christians held."
+  },
+  {
+   "id": "p4",
+   "label": "Those before Christ, and why not all are saved",
+   "ref": "Book II, 63-65",
+   "lines": [
+    4246,
+    4373
+   ],
+   "anchor": {
+    "line": 4319,
+    "words": "nulli deus infert necessitatem"
+   },
+   "speaker": "Arnobius, answering questions pagans put",
+   "questions": [
+    "C4.S3",
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "He says mercy reached earlier souls too, and tells his questioners to leave the how and when alone. Christ calls all equally; God forces no one, and salvation is given through Christ alone.",
+   "limit": "Short answers to objectors. On how earlier souls were rescued he gives no account, saying only that less arrogant hearers could have learned it from Christ."
+  },
+  {
+   "id": "p5",
+   "label": "Why God lets his worshippers be persecuted",
+   "ref": "Book II, 76-77",
+   "lines": [
+    4731,
+    4797
+   ],
+   "anchor": {
+    "line": 4766,
+    "words": "itaque ista quam dicitis persecutionis"
+   },
+   "speaker": "Arnobius, answering a pagan objection",
+   "questions": [
+    "C14.S1",
+    "C9.S1"
+   ],
+   "establishes": "Pagans' gods do not spare them disasters either. Christians, he says, were promised nothing for this life; persecution by flames, exile, tortures and beasts only frees them.",
+   "limit": "A defender's argument about suffering, addressed outward; it does not show how sufferers themselves felt or behaved."
+  },
+  {
+   "id": "p6",
+   "label": "Why burn our writings and break up our meetings?",
+   "ref": "Book IV, 36",
+   "lines": [
+    7405,
+    7445
+   ],
+   "anchor": {
+    "line": 7437,
+    "words": "immaniter conuenticula dirui, in quibus"
+   },
+   "speaker": "Arnobius, protesting to pagans",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C7.S4",
+    "C3.S5"
+   ],
+   "establishes": "Stage mockery of the gods is rewarded, yet Christian writings are burned and meetings destroyed, where peace and pardon are asked for all: officials, armies, kings, friends and enemies, the living and the dead.",
+   "limit": "An advocate's picture of Christian gatherings, written to show their harmlessness. The prayer for the dead is a passing phrase, left unexplained here."
+  },
+  {
+   "id": "p7",
+   "label": "No temples for God",
+   "ref": "Book VI, 1-5",
+   "lines": [
+    9277,
+    9452
+   ],
+   "anchor": {
+    "line": 9332,
+    "words": "sed templa illis"
+   },
+   "speaker": "Arnobius, stating the pagan charge and replying",
+   "questions": [
+    "C7.S4",
+    "C11.S2"
+   ],
+   "establishes": "He accepts that Christians build no temples or altars and offer no sacrifices, and argues that real divinity needs no house and hears prayer from anywhere.",
+   "limit": "His wording about 'them' speaks of gods conditionally, for argument. It states a case, and is no survey of every Christian building."
+  },
+  {
+   "id": "p8",
+   "label": "Witnesses to Christ, and the plain style of Christian writings",
+   "ref": "Book I, 54-59",
+   "lines": [
+    1582,
+    1784
+   ],
+   "anchor": {
+    "line": 1689,
+    "words": "sed ab indoctis hominibus et rudibus"
+   },
+   "speaker": "Arnobius, answering pagan doubts",
+   "questions": [
+    "C5.S3",
+    "C13.S3"
+   ],
+   "establishes": "He argues that eyewitnesses handed the deeds down, rapid spread supports them, and plain style does not make a report false. He grants that demons and men altered some written accounts.",
+   "limit": "An apologist's argument for trusting the accounts; the passage gives reasons, not independent evidence that the events happened."
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "socinus-opera-omnia-polemica-lat-1656/faustus-socinus-opera-omnia-bibliotheca-fratrum-polonorum-16",
+ "file": "socinus_opera-omnia-polemica-lat_1656.txt",
+ "title": "Faustus Socinus, collected works: the volume of controversial writings (Latin, after 1656)",
+ "row_ids": [
+  "socinus_opera-omnia-polemica-lat_1656--socinus-polemical-works"
+ ],
+ "work_lines": [
+  11,
+  122067
+ ],
+ "in_brief": "The volume of Faustus Socinus's Latin controversies, on war, how Christ saves, the Trinity, the first man and the worship of Christ. Opponents' words are printed alongside his answers, so check who is speaking. The scan needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of controversial writings: replies and disputations against Palaeologus (on war), Covet (how Christ saves), Pucci (the first man), Volanus, Wujek (the Son's divinity), Francken (Christ's honour) and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "pro  R A C O V I E N S I E U S."
+    },
+    {
+     "line": 11274,
+     "words": "cum dicimus, bellum"
+    },
+    {
+     "line": 17624,
+     "words": "JESU  CHRISTO  SERVATORE."
+    },
+    {
+     "line": 41112,
+     "words": "DEFENSIONIS  FRANClSCI  PUCCII"
+    },
+    {
+     "line": 57522,
+     "words": "ANDREAS  VOLANUS"
+    },
+    {
+     "line": 79472,
+     "words": "JACOBI  WUIEKI"
+    },
+    {
+     "line": 115154,
+     "words": "inter  F.  S.  & Chriftianum  Francken,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume gives the polemical works of Faustus Socinus of Siena. Several pieces also print the opponent's words, so more than one hand speaks in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Fausti Socini Senensis Opera omnia"
+    },
+    {
+     "line": 115154,
+     "words": "inter  F.  S.  & Chriftianum  Francken,"
+    },
+    {
+     "line": 57522,
+     "words": "ANDREAS  VOLANUS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Headings and prefaces date some pieces: a disputation of 1578, a dedication of June 1588 and a preface of October 1594. The collected volume is later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38401,
+     "words": "cum Francisco Puccio Florentino,"
+    },
+    {
+     "line": 56118,
+     "words": "omnibus , uni  ipfius  gloriae  perpetuo ftudeas.  Dat.  1 4.  Junii  1 588."
+    },
+    {
+     "line": 17601,
+     "words": "Vale.  Calendis  Oclobns.  1594»"
+    },
+    {
+     "line": 38421,
+     "words": "Poft  annum  Domini  1656."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "It is one part of Socinus's collected works, in the series Bibliotheca Fratrum Polonorum, with the imprint 'Irenopoli', after the year 1656.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38421,
+     "words": "Poft  annum  Domini  1656."
+    },
+    {
+     "line": 1,
+     "words": "posterior opera eiusdem polemica (Bibliotheca Fratrum Polonorum)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The text is in Latin. Elias Arciszewski wished the reply to Covet could appear in Polish, but explains why it was issued in Latin first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17331,
+     "words": "recognito  St  ad  impredionem  parato , potedatem  mihi  ejus  publicandi  fecic.  Optarim"
+    },
+    {
+     "line": 17332,
+     "words": "equidem,  ut  liber  hic  Polonicccdi  potuidec , quo  meis  Polonis  inprimis,  hac"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Arciszewski offers the reply to Covet to all devout readers, and urges above all those whose office is to teach others to study it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17293,
+     "words": ". Omnibus  piis  & J alutis  aternx  propaganda  JludioJis."
+    },
+    {
+     "line": 17369,
+     "words": "aut  audoritate  ac  docendi  munere  in  ipfaEcclefiadefiituti.  Hosigitur,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Socinus says the reply to Covet grew from talks at Basel and a supper dispute, after which Covet sent him a written answer to his position.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17441,
+     "words": "(fonte  relUi a , fec  efferam , carpi  cum  aliquot  veteribus  amicis  meis  ferio  agere  de  ratione,"
+    },
+    {
+     "line": 17518,
+     "words": "cas hebdomadae  mifit  ad  me  [criptum  quoddam  fiuum  breviter  atque  accurate  exaratum-,  inquo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Socinus says that reply passed among friends, unprinted for lack of money, until Arciszewski pressed him to revise it for publication. His preface is dated 1594.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17556,
+     "words": "aliorum  opera , hic  meus  labor  communicatus  fuit  ■,  neque  hailettu:  tamen  unquam,"
+    },
+    {
+     "line": 17557,
+     "words": "tus  non Juf peterent , typis  cxcufut ; quamvii  td  multi  expeterent , i mc precibus  contenderent-,"
+    },
+    {
+     "line": 17565,
+     "words": "Qui  non  de /iit  it , donec  me  adeam  recognoscendam  compulit , (fi  ita  parandam , ut  in  lucem"
+    },
+    {
+     "line": 17601,
+     "words": "Vale.  Calendis  Oclobns.  1594»"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The disputation with Pucci on the first man was issued later by others: its dedication, signed by Hieronymus Moscorovius, is dated March 1610.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38572,
+     "words": "difputationem  Faufti  Socini  Senenfis,  viri  quondam  pietate  & eruditione"
+    },
+    {
+     "line": 38640,
+     "words": "no , Kalendis  Martii.  Anno  1 6 1 o."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "This is Socinus's side of each quarrel. In the reply to Covet he expects many to find some views strange and new, though he holds they are not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17571,
+     "words": "rct,  omnino  volui.  Ne , fcihcit  alioqui  viderer  non  audere  quadam  profiteri , qua  mipfo"
+    },
+    {
+     "line": 17572,
+     "words": "nentur, (fi  peregrina prorjus  ac  nova  multis  videri  poterunt -,  cumt  amen  revera  non fint."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Socinus says that while still very young he learned, chiefly through his uncle Lelio Socino, that the common teaching on how Christ saves was badly mistaken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17443,
+     "words": "ante,  idefi , cum  adhuc  adolefcens  ac  pane puer  ejfcm , Lelio  pracipue  Socino  patruo  meo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Socinus issued some replies without his name, and one work as Prosper Dysidaeus. In the Volanus exchange the answers headed 'Anonymus' are his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79594,
+     "words": "nomen  meum  non  prodiderim:!!  tam  veritatis funt  amantes, quam  videri  volunt.  Ad"
+    },
+    {
+     "line": 17571,
+     "words": "rct,  omnino  volui.  Ne , fcihcit  alioqui  viderer  non  audere  quadam  profiteri , qua  mipfo"
+    },
+    {
+     "line": 57497,
+     "words": "* ANONTMUS  AT>  LECTORECM."
+    },
+    {
+     "line": 17560,
+     "words": "typis  mandata  efl"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The preface to the answers on the Trinity is signed, as far as the damaged scan shows, by the man of Siena in the name of his brethren in Poland. It speaks for a group.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 63639,
+     "words": "S.  Sentnjit  nomine  fr  Atrum  fuorum  inToloitU  ,<&  untvtru  ,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan often reads the long s as f and garbles words and margins. Any quotation should be checked against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "long-s is systematically read as f, so quote only after checking the page image"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Socinus says he answered Palaeologus, who had not provoked him, for the Raków congregation, which he thinks gone or much changed, and for Gregorius Paulus, author of its paper, too old and ill to reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "five Racovienfis coctus, quem tu petis"
+    },
+    {
+     "line": 42,
+     "words": "Etfi enim vivit adhuc Grcgorius Paulus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a Christian should not take up arms",
+   "ref": "Reply to Palaeologus, Part III",
+   "lines": [
+    12017,
+    12160
+   ],
+   "anchor": {
+    "line": 12149,
+    "words": "unquam  homo  Chnftianus  in  anguftias  iftas  conjicitur,"
+   },
+   "speaker": "Faustus Socinus, answering Palaeologus, whose words he quotes",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Christians have no earthly land of their own to defend. One should let oneself and others be killed rather than kill, leaving the prevention of evil to God.",
+   "limit": "Socinus's argument in a polemic. Elsewhere in this reply he says he speaks of private persons, not of kings or magistrates.",
+   "read_with": "lines 11255-11310"
+  },
+  {
+   "id": "p2",
+   "label": "Socinus tells how the reply to Covet began",
+   "ref": "On Christ the Saviour, preface",
+   "lines": [
+    17437,
+    17601
+   ],
+   "anchor": {
+    "line": 17443,
+    "words": "ante,  idefi , cum  adhuc  adolefcens  ac  pane puer  ejfcm , Lelio  pracipue  Socino  patruo  meo"
+   },
+   "speaker": "Faustus Socinus, to the Christian reader, 1594",
+   "questions": [],
+   "establishes": "He recounts talks at Basel, the supper argument with the minister Covet, the written exchange, illness, plague and the long delay before printing.",
+   "limit": "His own account, given some seventeen years after the events, to introduce a disputed book."
+  },
+  {
+   "id": "p3",
+   "label": "His statement of how Christ saves",
+   "ref": "On Christ the Saviour, Part I, chapter 1",
+   "lines": [
+    17660,
+    17720
+   ],
+   "anchor": {
+    "line": 17681,
+    "words": "r Ego  vero  cenfeo,  & orthodoxam  lententi  am  ette"
+   },
+   "speaker": "Socinus's written statement, then Covet's challenge and the start of Socinus's answer",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ saves because he announced and confirmed the way to eternal life, showed it by example and rising, and will give it to those who trust him; he did not satisfy divine justice for sins.",
+   "limit": "Socinus's position, which Covet and others rejected. It does not speak for other Christians of his time."
+  },
+  {
+   "id": "p4",
+   "label": "Defending his view of Christ's death and nature",
+   "ref": "Dedication of the reply to Volanus",
+   "lines": [
+    56050,
+    56122
+   ],
+   "anchor": {
+    "line": 56077,
+    "words": "Quia  videlicet , per  Chrifti  fanguinem  ac  mortem  alia  ratione  expiata"
+   },
+   "speaker": "Faustus Socinus, to a patron, June 1588",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "He says some accuse him of excluding Christ's blood and death from the removal of sins, and answers that he holds them effective in another way than commonly taught.",
+   "limit": "A dedication defending himself against report. It states his claim and does not argue it."
+  },
+  {
+   "id": "p5",
+   "label": "Answering theses on the triune God",
+   "ref": "On the Triune and One God, opening",
+   "lines": [
+    63600,
+    63800
+   ],
+   "anchor": {
+    "line": 63644,
+    "words": "DE  TRINO  ET  UNO  DEO,"
+   },
+   "speaker": "Theses from the college at Poznań, each followed by the Polish brethren's animadversions",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "The brethren call it an error that several persons share God's one essence, and hold that Christ, God's Son, was made God by the one highest God, far above others called gods.",
+   "limit": "A side-by-side controversy. The assertions are the opponents' words; only the animadversions give this side's answer."
+  },
+  {
+   "id": "p6",
+   "label": "Was the first man made immortal?",
+   "ref": "Disputation with Pucci, first reply",
+   "lines": [
+    38670,
+    38850
+   ],
+   "anchor": {
+    "line": 38818,
+    "words": "nego  hominem  a Deo  immortalem  fuifle  creatum , non  eft ; quamvis  aliquando  futurum  fit , ut  vel  abfumptum"
+   },
+   "speaker": "Francesco Pucci's argument, then Socinus's reply",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Socinus denies that Adam was created immortal by nature: he was naturally subject to death, yet could have been kept from it for ever by a divine grace not given at creation.",
+   "limit": "Part of a private exchange of 1577 and 1578, printed later. It concerns Adam's first state and does not set out every view on sin."
+  },
+  {
+   "id": "p7",
+   "label": "Should Christ be worshipped?",
+   "ref": "Disputation with Francken, opening",
+   "lines": [
+    115153,
+    115300
+   ],
+   "anchor": {
+    "line": 115154,
+    "words": "inter  F.  S.  & Chriftianum  Francken,"
+   },
+   "speaker": "A dialogue between Christian Francken and Socinus",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Francken argues that worship belongs to the creator alone. Socinus answers that God may share his honour with Christ, whom the scriptures command to be adored.",
+   "limit": "Two speakers in turn, with numbered notes added. Check the speaker's heading before quoting any line."
+  }
+ ]
+}

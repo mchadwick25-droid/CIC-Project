@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "innocent-iii-opera-t3-regesta-xiii-xvi-pl216-lat-m/innocent-iii-registers-pl-216-with-the-summons-vineam-domini",
+ "file": "innocent-iii_opera-t3-regesta-xiii-xvi-pl216-lat_migne1891.txt",
+ "title": "Innocent III, Registers Books XII to XVI (Patrologia Latina 216)",
+ "row_ids": [
+  "innocent-iii_opera-t3-regesta-xiii-xvi-pl216-lat_migne1891--innocent-iii-registers-pl-216-with-the-summons-vineam-domini"
+ ],
+ "work_lines": [
+  189,
+  105744
+ ],
+ "in_brief": "Latin letters from Pope Innocent III's register, Books XII to XVI, in Migne's 1891 printing. It holds the 1213 summons to a general council and a crusade letter of the same year, and also texts written by others. The scan mixes columns, so check quotations against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this as the works of Pope Innocent III, third volume, edited by J.-P. Migne. The volume continues the register of his letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "PATROLOGim   LATINM   TOMUS   CCXVI"
+    },
+    {
+     "line": 176,
+     "words": "Regestorum  continuatio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume 216 of Migne's Latin Patrology, in a Paris printing of 1891 by Garnier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "APUD  GARNIER  FRATRES,   EDITORES  ET  J.-P.   MIGNE  SUGCESSORES"
+    },
+    {
+     "line": 109,
+     "words": "1891 \nDigitized  by  the  Internet  Archive"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The title page says the set's three register volumes reprint Baluze's edition and add books of letters that La Porte du Theil and Bréquigny published from the Vatican Library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "BALUZIAISAM  RECENSIONEM"
+    },
+    {
+     "line": 139,
+     "words": "IN  LUCEM  EMISERUNT  LA  PORTE  DUTHEIL"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a papal register: Books XII to XVI, from the twelfth year of the pontificate (1209) to the sixteenth, followed by a separate register on the Empire and an appendix of decretals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "PONTIFICATUS  ANNO  XII,  CHMSTI  1209"
+    },
+    {
+     "line": 61413,
+     "words": "LIBER  DEGIMUS  SEXTUS."
+    },
+    {
+     "line": 78506,
+     "words": "NEGOTIO  ROMANI  IMPEIIII"
+    },
+    {
+     "line": 92270,
+     "words": "APPENDIX  AD  REGESTA."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "One letter is often copied once and followed by short notes, 'in eumdem modum', naming the other people who received it in the same form.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64738,
+     "words": "In  eumdem  modum  illustri  Constantivopolitano"
+    },
+    {
+     "line": 64751,
+     "words": "In  eumdem  modum  Philiqpo  illustri  regi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The summons Vineam Domini closes at the Lateran in the sixteenth year of the pontificate, on the thirteenth day before the Kalends of May: 19 April 1213.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64698,
+     "words": "Datura  Laterani,xiii  Kal.Maii"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The printed heading of the summons gives the twelfth day before the Kalends of May, but its closing line gives the thirteenth. Check which is right.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64599,
+     "words": "(Laterani,  xii  Kal.  Maii.)"
+    },
+    {
+     "line": 64698,
+     "words": "Datura  Laterani,xiii  Kal.Maii"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The summons calls a general council, after the custom of the Fathers, to root out vice, reform morals, remove heresies, make peace and bring help to the Holy Land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64612,
+     "words": "generale  concilium  juxta  priscara"
+    },
+    {
+     "line": 64617,
+     "words": "elirainandas  haereses"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The summons is addressed to the prelates of the province of Vienne, with copies noted for other provinces, the emperor of Constantinople, kings and military orders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64596,
+     "words": "PER  VIENNENSEM  PROVINCIAM"
+    },
+    {
+     "line": 64755,
+     "words": "In  eumdem  modum  magiUro  el  fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The letters speak from the pope's chair. In the crusade letter Quia maior (1213) he grants pardon of sins by the power of binding and loosing given to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64195,
+     "words": "ligandi  atque  solvendi  contulit  potestate"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "Not every text here is by Innocent. The register also carries others' words, such as a report from two papal judges and a sworn profession by Bernard Primus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65270,
+     "words": "humilesservi  eju"
+    },
+    {
+     "line": 22581,
+     "words": "Ego,  inquit,  Bernardus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The letters are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64601,
+     "words": "Vinearn  Domini  Sabtoth  multiforraes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "An appendix prints an early collection of decretals that Rainerius, a deacon and monk of Pomposa, drew from the first three years of this pope's registers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92276,
+     "words": "Ex  tribus  primis  Regestorum"
+    },
+    {
+     "line": 92276,
+     "words": "Rainerio  diacono  et  monacho"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan mixes the two printed columns: the close of the letter to the sultan stands above that letter's own heading. Check the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65166,
+     "words": "sum  el  humilis  corde"
+    },
+    {
+     "line": 65227,
+     "words": "NOBILI  VIRO  8APHILDIN0  SOLDANO"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In the scan of the summons, the sentence cut off at 'infe-' goes on higher up, above the letter's own heading, then resumes below. Those lines are displaced, not lost.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 64605,
+     "words": "ipsae  jam  viles  proferant"
+    },
+    {
+     "line": 64519,
+     "words": "Illiusergotestimonium"
+    },
+    {
+     "line": 64540,
+     "words": "omnia  desiderabilia  cordis"
+    },
+    {
+     "line": 64608,
+     "words": "diligenti  tractatu,  prout  tanti"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The separate register on the Empire opens after Emperor Henry's death, when the princes had split between Otto and Philip as king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78547,
+     "words": "dam  imperatoris  decessum"
+    },
+    {
+     "line": 78549,
+     "words": "quidam  veroPhilippum"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Vineam Domini: the summons to a general council, 1213",
+   "ref": "Lib. XVI, ep. 30",
+   "lines": [
+    64519,
+    64804
+   ],
+   "anchor": {
+    "line": 64601,
+    "words": "Vinearn  Domini  Sabtoth"
+   },
+   "speaker": "Pope Innocent III to the prelates of the province of Vienne",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The pope names his two chief wishes, recovering the Holy Land and reforming the Church; states the council's aims; sets it for November 1215; and tells bishops and chapters how to attend or send deputies.",
+   "limit": "A summons states what was planned, not what the council did. In the scan, part of its opening stands above the heading (from the words 'Illius ergo testimonium'), mixed with another letter."
+  },
+  {
+   "id": "p2",
+   "label": "Quia maior: the crusade letter and its indulgence",
+   "ref": "Lib. XVI, ep. 28",
+   "lines": [
+    64090,
+    64410
+   ],
+   "anchor": {
+    "line": 64096,
+    "words": "Quiamajornunc  instal  necessitas"
+   },
+   "speaker": "Pope Innocent III to the faithful of the province of Mainz",
+   "questions": [
+    "C4.S7",
+    "C11.S4",
+    "C5.S5",
+    "C10.S5",
+    "C11.S1"
+   ],
+   "establishes": "The pope urges crusade, promises pardon to the contrite and confessed who go or pay, orders crusaders freed from usury, with Jewish lenders compelled, calls Muhammad a false prophet and reads Revelation's number against him.",
+   "limit": "A call to war in the pope's own polemic; its statements about Muslims are his, not a description of their faith. It shows what he ordered about Jewish lenders, not what was done."
+  },
+  {
+   "id": "p3",
+   "label": "To the patriarch and the Sultan of Damascus and Babylon",
+   "ref": "Lib. XVI, epp. 36-37",
+   "lines": [
+    65073,
+    65262
+   ],
+   "anchor": {
+    "line": 65232,
+    "words": "Daniele  propheta  lestante"
+   },
+   "speaker": "Pope Innocent III to the patriarch of Jerusalem, then to the sultan",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "The pope asks the sultan to give back the holy land, sees its loss as God's anger at Christian sin, and proposes exchanging captives and ending mutual attacks.",
+   "limit": "One side of an exchange: it shows what the pope asked, not what came of it. The scan's columns are interleaved, so part of it stands above its heading."
+  },
+  {
+   "id": "p4",
+   "label": "Readmitting the Poor Catholics at Milan",
+   "ref": "Lib. XII, ep. 17",
+   "lines": [
+    1776,
+    1836
+   ],
+   "anchor": {
+    "line": 1824,
+    "words": "Durandus  exstitit  supradictus"
+   },
+   "speaker": "Pope Innocent III to the archbishop and chapter of Milan",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Others linked with Durand of Osca wished to be reconciled if given a meadow for their preaching. The pope says to receive them on Durand's terms, but refuses to make the meadow a condition.",
+   "limit": "One case of reconciliation; the meadow and its school may still be granted afterwards at the Milanese clergy's discretion."
+  },
+  {
+   "id": "p5",
+   "label": "Waldensian converts swear a profession of faith, 1210",
+   "ref": "Lib. XIII, ep. 94",
+   "lines": [
+    22556,
+    22890
+   ],
+   "anchor": {
+    "line": 22581,
+    "words": "Ego,  inquit,  Bernardus"
+   },
+   "speaker": "Bernard Primus and his brothers, quoted within Innocent III's letter to bishops",
+   "questions": [
+    "C6.S5",
+    "C7.S2"
+   ],
+   "establishes": "The group swears to Catholic doctrine, says only an ordained priest can consecrate the Eucharist, renounces its own breaking of bread, and says preachers should seek leave; the pope orders them reconciled.",
+   "limit": "Words sworn to gain readmission; they show what was professed to the pope, not all the group had held."
+  },
+  {
+   "id": "p6",
+   "label": "Papal judges report on Count Raymond of Toulouse",
+   "ref": "Lib. XVI, ep. 39",
+   "lines": [
+    65261,
+    65443
+   ],
+   "anchor": {
+    "line": 65275,
+    "words": "Sane  prius  apud"
+   },
+   "speaker": "Two papal judges, Hugo, bishop 'Regensis', and Thedisius of Genoa",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The judges tell the pope why they would not let the count clear himself of heresy and a legate's death, and quote a council at Lavaur that advised the same.",
+   "limit": "The case against the count as his judges and local prelates put it. Of his side it reports only a letter asking for mercy rather than judgment."
+  }
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "jabavu-black-problem-2e-1921/jabavu-the-black-problem-second-edition-1921",
+ "file": "jabavu_black-problem-2e_1921.txt",
+ "title": "D. D. T. Jabavu, The Black Problem (second edition, Lovedale, 1921)",
+ "row_ids": [
+  "jabavu_black-problem-2e_1921--jabavu-the-black-problem-second-edition-1921"
+ ],
+ "work_lines": [
+  22,
+  7598
+ ],
+ "in_brief": "Papers and addresses by an African professor at Fort Hare on South African race relations, education, farming and social life, printed at Lovedale. Some speak of missions and churches, both gratefully and critically. A few pieces are collective statements of a farmers' association.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "D. D. T. Jabavu, then professor of Bantu languages at the South African Native College, Fort Hare, is the author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "D.  D.  T.  JABAVU,  b.a.  (Lond.),"
+    },
+    {
+     "line": 32,
+     "words": "PROFESSOR  OF  BANTU  LANGUAGES,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Some pieces are addresses of the Native Farmers' Association, included because Jabavu helped frame them. John X. Merriman wrote the foreword.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "conditions.  The  formal  addresses  of  the  Native  Farmers’"
+    },
+    {
+     "line": 114,
+     "words": "JOHN  X.  MERRIMAN."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a compilation of papers and addresses from about seven years, some of them simple talks to teachers and rural hearers, so topics overlap.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "This  work,  being  a compilation  of  papers  and"
+    },
+    {
+     "line": 211,
+     "words": "disquisitions,  were  simple  talks  to  simple  Native"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The foreword is dated December 1920 and the preface to this second edition January 1921. Several papers give dates between 1918 and 1920.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "12th  December,  1920."
+    },
+    {
+     "line": 283,
+     "words": "January , 1921.  D.  D.  T.  J."
+    },
+    {
+     "line": 3210,
+     "words": "Teachers’  Conference,  July,  1918,"
+    },
+    {
+     "line": 363,
+     "words": "Durban,  July,  1920)."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The book addresses both Europeans and his own people. Single papers were given to a Natal missionary conference, teachers, and an African gathering.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "piece  of  propaganda  work  to  uplift  his  people"
+    },
+    {
+     "line": 362,
+     "words": "(A  paper  read  before  the  Natal  Missionary  Conference,"
+    },
+    {
+     "line": 6228,
+     "words": "Amanzimtoti,  Natal,  July,  1920."
+    },
+    {
+     "line": 6684,
+     "words": "Friday,  14th  May,  1920,  to  a Native  audience."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first preface says debate on the Native Affairs Act of 1920 showed ignorance of African opinion, and that his own people also needed friendly criticism and guidance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "In  connection  with  the  progress  through  Parliament"
+    },
+    {
+     "line": 140,
+     "words": "feature  of  these  utterances  has  been  the  ignorance  of"
+    },
+    {
+     "line": 156,
+     "words": "Native  people  themselves,  should  receive  such  friendly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Jabavu writes as an African about his own people's affairs, saying a European, however sympathetic, cannot do this task with the same knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "the  statement  of  a Native’s  opinions  on  Native  matters."
+    },
+    {
+     "line": 182,
+     "words": "a European  may  be,  he  cannot  undertake  such  a task"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Merriman calls Jabavu a follower of Booker T. Washington. Jabavu says he visited Tuskegee in 1913 to study its methods for South Africa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Mr.  Jabavu  is  a follower  and  admirer  of  Booker"
+    },
+    {
+     "line": 1324,
+     "words": "When  the  present  writer  in  June,  1913,  undertook  a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The long Washington section draws on a report on Tuskegee that the Union Minister for Native Affairs asked him for in 1913, printed here in essentials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1331,
+     "words": "he  received  during  September,  1913,  a cablegram  from"
+    },
+    {
+     "line": 1375,
+     "words": "publish  it  in  full,  I propose  to  incorporate  here  only  its"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "the  statement  of  a Native’s  opinions  on  Native  matters."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Lovedale Press second edition. Its preface says the first sold out within three months and the Native Affairs Act section was condensed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "first  edition  of  this  volume  has  been  exhausted"
+    },
+    {
+     "line": 277,
+     "words": "The  section  on  the  Native  Affairs  Act  has  been"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Jabavu ranks other Africans in the language of his day, speaking of 'raw' or 'heathen' people and of being 'civilised'. Read these as his judgments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 718,
+     "words": "modate the rawest blanketed heathen"
+    },
+    {
+     "line": 6365,
+     "words": "to grow out of use amongst civilised and Christianised"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text, with page numbers, broken words and misread characters mixed into the lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Nothing else was removed, normalized or corrected;"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The papers stand in four parts, on political, educational, agricultural and economic, and social problems.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "PART I. POLITICAL PROBLEMS"
+    },
+    {
+     "line": 306,
+     "words": "PART II. EDUCATIONAL"
+    },
+    {
+     "line": 317,
+     "words": "PART III. AGRICULTURAL"
+    },
+    {
+     "line": 334,
+     "words": "PART IV. SOCIAL"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Jabavu writes as a product of mission schools. He honours the early missionaries and the church's work, but criticises some newer ones, a small fraction he says, who keep black people at a distance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3593,
+     "words": "very helpful. Now as we are products of Mission"
+    },
+    {
+     "line": 832,
+     "words": "9. Missions. Missionaries will for ever"
+    },
+    {
+     "line": 852,
+     "words": "hand-shake for a black brother"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Political causes of unrest",
+   "ref": "Part I, 'Native Unrest', point 3",
+   "lines": [
+    497,
+    637
+   ],
+   "anchor": {
+    "line": 515,
+    "words": "ment of  Union  the  Dutch  Reformed  Church  in  her"
+   },
+   "speaker": "Jabavu, to the Natal Missionary Conference",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He sets out taxation without representation, the Union Act's colour bar, an act promoted by the Dutch Reformed Church that he says marks it as anti-Native, the 1913 Land Act and pass laws.",
+   "limit": "His account of African feeling and of events in 1920, argued as one paper; it is not an official record."
+  },
+  {
+   "id": "p2",
+   "label": "Missionaries then and now",
+   "ref": "Part I, 'Native Unrest', point 9",
+   "lines": [
+    832,
+    881
+   ],
+   "anchor": {
+    "line": 852,
+    "words": "hand-shake  for  a black  brother"
+   },
+   "speaker": "Jabavu, to the Natal Missionary Conference",
+   "questions": [
+    "C9.S6",
+    "C14.S5"
+   ],
+   "establishes": "He honours early missionaries, then warns that some newer ones are secular and distant, and says black delegates are set apart even in synods and conferences.",
+   "limit": "He calls the lordly ones a small fraction. The incident of his own lecture visit is one case."
+  },
+  {
+   "id": "p3",
+   "label": "Christians without religion",
+   "ref": "Part IV, 'Social Reform', 1. Religious Laxity",
+   "lines": [
+    6838,
+    6886
+   ],
+   "anchor": {
+    "line": 6871,
+    "words": "without  religion  !  What  a paradoxical  position"
+   },
+   "speaker": "Jabavu, addressing an African audience at King William's Town",
+   "questions": [],
+   "establishes": "He praises the sincere faith of four generations back, laments outward churchgoing in towns, and urges hearers back to the Bible and the church.",
+   "limit": "A moral exhortation from one speech; its picture of earlier generations is his own."
+  },
+  {
+   "id": "p4",
+   "label": "The teacher as child of the church",
+   "ref": "Part II, 'The Native Teacher out of School', 10",
+   "lines": [
+    3580,
+    3632
+   ],
+   "anchor": {
+    "line": 3593,
+    "words": "very  helpful.  Now  as  we  are  products  of  Mission"
+   },
+   "speaker": "Jabavu, to the Natal Native Teachers' Conference, July 1918",
+   "questions": [],
+   "establishes": "He says schools will long stay under missions, answers teachers who reject the church, and lists what it has done against drink, slander and despair.",
+   "limit": "Advice to teachers, defending the church's record as he sees it."
+  },
+  {
+   "id": "p5",
+   "label": "Church divisions",
+   "ref": "Part II, 'Self-Culture for the Native Teacher', Stumbling Blocks",
+   "lines": [
+    3772,
+    3797
+   ],
+   "anchor": {
+    "line": 3776,
+    "words": "sectarianism ,  the  church  divisions  which  have  made"
+   },
+   "speaker": "Jabavu, to the King Teachers' Association, November 1919",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He complains that many believe outsiders to their church cannot reach heaven and that churches in small locations poach members from each other.",
+   "limit": "A rebuke in an address; it reports attitudes without naming churches."
+  },
+  {
+   "id": "p6",
+   "label": "Are school and church 'spoiling' African workers?",
+   "ref": "'Native View on Farm Labour', letter to editors, February 1920",
+   "lines": [
+    5329,
+    5550
+   ],
+   "anchor": {
+    "line": 5355,
+    "words": "and  Church  are  spoiling  them"
+   },
+   "speaker": "The Native Farmers' Association, Eastern Cape",
+   "questions": [],
+   "establishes": "The writers deny that mission schooling spoils workers, contrasting wages with the needs of school people, and say farmers' demands amount to serfdom.",
+   "limit": "A collective public letter in a labour dispute. Jabavu's preface says he helped frame the Association's addresses."
+  },
+  {
+   "id": "p7",
+   "label": "The lobola bridewealth custom",
+   "ref": "Part IV, 'Native Womanhood'",
+   "lines": [
+    6225,
+    6420
+   ],
+   "anchor": {
+    "line": 6365,
+    "words": "to  grow  out  of  use  amongst  civilised  and  Christianised"
+   },
+   "speaker": "Jabavu, to a teachers' winter school",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He lists arguments for and against lobola, says many Christians have discarded it, and expects it to die out among Christian people, while leaving hearers to decide.",
+   "limit": "He says he will not take sides, though his remarks lean against. Women in the previous night's debate favoured keeping it."
+  },
+  {
+   "id": "p8",
+   "label": "Religious training in mission institutions",
+   "ref": "Part II, 'Native Educational Needs', (e)",
+   "lines": [
+    4327,
+    4358
+   ],
+   "anchor": {
+    "line": 4343,
+    "words": "justify  their  claim  to  being"
+   },
+   "speaker": "Jabavu",
+   "questions": [],
+   "establishes": "He says large institutions breed formality and need staff who are sincere Christians with a missionary spirit, whom he would seek from Europe.",
+   "limit": "His proposal and his judgement of mission institutions, from a paper on educational needs; it reports no single school's practice."
+  }
+ ]
+}

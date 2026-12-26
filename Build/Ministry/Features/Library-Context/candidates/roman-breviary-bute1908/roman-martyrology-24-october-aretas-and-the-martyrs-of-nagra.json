@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "work_key": "roman-breviary-bute1908/roman-martyrology-24-october-aretas-and-the-martyrs-of-nagra",
+ "file": "roman-breviary_bute1908.txt",
+ "title": "Roman Martyrology notices for 24 and 27 October: the martyrs of Nagran and King Elesbaan",
+ "row_ids": [
+  "roman-breviary_bute1908--martyrology-oct-24-27-nagran-elesbaan",
+  "roman-breviary_bute1908--martyrology-oct-24-27-nagran-elesbaan--voice"
+ ],
+ "work_lines": [
+  82239,
+  83737
+ ],
+ "in_brief": "Two short Latin-church calendar notices, in Bute's 1908 English Breviary, remember Aretas and his companions killed at Nagran, and King Elesbaan of Ethiopia. They are later liturgical memory, not contemporary reports: Jesuit editors in 1861 credited the Nagran notice to Baronius. The Elesbaan notice does not itself mention Nagran.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A martyrology: short notices of holy people remembered on a given day, introduced as those who on that day were 'born into the better life'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82244,
+     "words": "Upon the same 24th day of October"
+    },
+    {
+     "line": 83692,
+     "words": "Upon the same 27th day of October"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The notices are read here in the Marquess of Bute's English Breviary, volume IV (Autumn), a new edition for use in England, printed in 1908.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "TRANSLATED OUT OF"
+    },
+    {
+     "line": 64,
+     "words": "VOL. IV.— AUTUMN"
+    },
+    {
+     "line": 69,
+     "words": "EDINBURGH AND LONDON MCMVIII"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The title page says the book, martyrology included, was translated out of Latin into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "AND THE MARTYROLOGY"
+    },
+    {
+     "line": 54,
+     "words": "TRANSLATED OUT OF"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The title page names John, Marquess of Bute, as translator. These notices themselves carry no writer's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "JOHN, MARQUESS OF BUTE"
+    },
+    {
+     "line": 82260,
+     "words": "In the city of Nagran, in Yemen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The Breviary states it was reformed by order of the Council of Trent, published by Pius V, and revised by Clement VIII, Urban VIII and Leo XIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "REFORMED BY ORDER OF THE HOLY"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "This printing is dated 1908. It reflects revision through Leo XIII, so its wording cannot be taken as the Latin of 1568 or earlier.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "EDINBURGH AND LONDON MCMVIII"
+    },
+    {
+     "line": 42,
+     "words": "REFORMED BY ORDER OF THE HOLY"
+    },
+    {
+     "line": 18,
+     "words": "This translation reflects the Breviary's later revision through"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Martyrology for the following day is read at Prime, when it is read, and is not binding outside choir.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8017,
+     "words": "said now. Then is read the"
+    },
+    {
+     "line": 8061,
+     "words": "Whether the Martyrology has been read or not"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The 24 October notice names Aretas and 340 companions, martyred at Nagran in Yemen under the Jewish tyrant Dunaan, in the Emperor Justin's time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82260,
+     "words": "In the city of Nagran, in Yemen"
+    },
+    {
+     "line": 82264,
+     "words": "Aretas and his three hundred and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The 27 October notice of King Elesbaan of Ethiopia says he overcame the enemies of Christ in the Emperor Justin's time, sent his crown to Jerusalem and became a monk.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83728,
+     "words": "Likewise in Ethiopia, the holy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Both notices are set in the Emperor Justin's time, but the Elesbaan notice does not name Nagran or Dunaan. The 1861 Acta Sanctorum makes the link: Elesbaan defeated Dhu Nowas.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83728,
+     "words": "Likewise in Ethiopia, the holy"
+    },
+    {
+     "line": 82260,
+     "words": "In the city of Nagran, in Yemen"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 835,
+     "words": "Dhu Nowaso a S. Elesbaa"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Phrases such as 'in the sixth century' stand in square brackets and appear to be added dating, not part of the running notice.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 82261,
+     "words": "[in the sixth century,]"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The notices speak as the Latin Church's prayer book: the dead are holy martyrs or a holy king, and their enemies are enemies of Christ.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 82261,
+     "words": "under the Jewish"
+    },
+    {
+     "line": 83730,
+     "words": "the enemies of Christ in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The book is a Breviary, an office book, here printed for use in England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "FOR USE IN ENGLAND"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A separate entry on 1 October lists an Aretas martyred at Rome with 504 others, with the bracketed year 852. Do not take it for the Nagran notice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73002,
+     "words": "Aretas, [in the year 852,] and five"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1861 Acta Sanctorum says the ancient Latin martyrologies did not know the Nagran martyrs. Molanus first added them, from Surius; Baronius followed, using a Greek calendar abridged by Sirleto.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141117,
+     "words": "Martyres Negranenses ignorarunt non"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141120,
+     "words": "Eos primus e Surio mutuavit"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141124,
+     "words": "Hunc secutus est Baronius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The same editors report a second Roman Martyrology notice of the Nagran persecution, on a day in July, for martyrs burnt under Dunaan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141086,
+     "words": "nuntiatio in Martyrologio Romano"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141088,
+     "words": "meritas commemoratio sanctorum martyrum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title pages, lines 25-90, and the notices with their surroundings, lines 82150-82330 and 83670-83760: no date of composition for the notices is given"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Aretas and the martyrs of Nagran, with a mother and child",
+   "ref": "Martyrology, 24 October (printed under 23 October)",
+   "lines": [
+    82239,
+    82272
+   ],
+   "anchor": {
+    "line": 82267,
+    "words": "After them was burnt a Christian"
+   },
+   "speaker": "The Roman Martyrology, in Bute's translation",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Aretas and 340 companions are honoured as martyrs under Dunaan; then a woman is burnt, and her five-year-old son casts himself into her fire.",
+   "limit": "A brief liturgical memory in a late Latin-church book, not a contemporary report. The 1861 Acta Sanctorum traces its wording to Baronius. Its only dating is a reign and a bracketed century.",
+   "read_with": "c15"
+  },
+  {
+   "id": "p2",
+   "label": "Frumentius and King Elesbaan of Ethiopia",
+   "ref": "Martyrology, 27 October (printed under 26 October)",
+   "lines": [
+    83712,
+    83737
+   ],
+   "anchor": {
+    "line": 83714,
+    "words": "In Ethiopia, holy Frumentius, first"
+   },
+   "speaker": "The Roman Martyrology, in Bute's translation",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Frumentius, first a captive, was ordained bishop by Athanasius and spread the Gospel; King Elesbaan conquered Christ's enemies and became a monk.",
+   "limit": "Two short notices in a Latin-church calendar. They show how the West remembered Ethiopian figures, not how Ethiopians told their own story."
+  }
+ ]
+}

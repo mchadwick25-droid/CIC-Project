@@ -1,0 +1,353 @@
+{
+ "schema_version": 1,
+ "work_key": "synaxaire-arabe-jacobite-po11-toubeh-amshir-fra-ba/le-synaxaire-arabe-jacobite-iii-months-of-toubeh-and-amchir",
+ "file": "synaxaire-arabe-jacobite_po11-toubeh-amshir-fra_basset1915.txt",
+ "title": "The Arabic Jacobite (Coptic) Synaxarium, months of Toubeh and Amshir, with Basset's French translation",
+ "row_ids": [
+  "synaxaire-arabe-jacobite_po11-toubeh-amshir-fra_basset1915--synaxaire-arabe-toubeh-amchir--voice",
+  "synaxaire-arabe-jacobite_po11-toubeh-amshir-fra_basset1915--synaxaire-arabe-toubeh-amchir"
+ ],
+ "work_lines": [
+  38119,
+  54778
+ ],
+ "in_brief": "A Coptic church calendar of daily commemorations for the months of Toubeh and Amshir, in Arabic with René Basset's French translation. It remembers martyrs, patriarchs, monks, councils and feasts from the side that rejects Chalcedon. It is later memory, and its manuscripts differ.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a calendar of commemorations, set out day by day through the Coptic months of Toubeh and Amshir.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38187,
+     "words": "PREMIER JOUR DE TOUBEH"
+    },
+    {
+     "line": 49613,
+     "words": "PREMIER JOUR D’AMCHIR"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A footnote to another work in this volume says the Alexandrian Jacobite synaxary was drawn up by Michel of Malig.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11709,
+     "words": "Le synaxaire redige au commencement"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "That footnote puts Michel's synaxary at the start of the fifteenth century, yet Basset dates a synaxary manuscript to the late fourteenth; they may concern different recensions.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11709,
+     "words": "Le synaxaire redige au commencement"
+    },
+    {
+     "file": "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+     "line": 13585,
+     "words": "de la fin du xiv"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The Arabic text is published with René Basset's French translation and notes; only the French is readable in this scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38123,
+     "words": "TEXTE ARABE PUBLIE, TRADUIT ET ANNOTE"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Introducing the first volume of this edition, Basset says that with only two manuscripts he could not give a critical edition, only a working tool.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+     "line": 13567,
+     "words": "N'ayant eu a ma disposition que deux manuscrits"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Basset's footnotes show that manuscripts and earlier lists differ: some commemorations are missing from one or more of them, and some appear in longer or shorter forms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38173,
+     "words": "Deest haec commemoratio in B"
+    },
+    {
+     "line": 43840,
+     "words": "Cette comm6moration est donnde sous une forme abregee"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Basset suggests the Arabic recensions may stem from one original that was enlarged or cut region by region, with local saints brought in; he does not treat this as proven.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+     "line": 13571,
+     "words": "PeutTctre ce probleme ne sera-t-il jamais resolu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Basset describes the Ethiopian Synaxarium as a translation of this Arabic one, enlarged with lives of saints particular to Abyssinia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+     "line": 13553,
+     "words": "du Synaxaire arabe-jacohite, dont le premier"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks from the side against Chalcedon: Severus of Antioch is a teacher of orthodoxy, and the emperor hostile to him, Justinian, shares the opinion of the people of Chalcedon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52895,
+     "words": "En ce jour, mourut notre pere Severe"
+    },
+    {
+     "line": 52943,
+     "words": "de Chaleedoine (Khalgadounyah)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "A communion homily within the work addresses its hearers as Christian friends, sons of the orthodox church of God; a footnote says several witnesses lack the homily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41430,
+     "words": "Homelie sur l’Eucharistie et la communion"
+    },
+    {
+     "line": 41447,
+     "words": "Cette homelie manque dans A"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "In the notice on Patriarch Benjamin, the dates 630-648 stand in brackets in the French, but the text gives him thirty-nine years as patriarch; the two do not agree.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40726,
+     "words": "arriva la mort du saint pere Benjamin"
+    },
+    {
+     "line": 40875,
+     "words": "apres avoir exere@ le patriarcat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Its notices are a church's later memory of much earlier people, with visions and wonders; they should not be read as contemporary witness to those events.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38187,
+     "words": "PREMIER JOUR DE TOUBEH"
+    },
+    {
+     "line": 52895,
+     "words": "En ce jour, mourut notre pere Severe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "In manuscript A the calendar commemorates John, the seventy-fourth patriarch, dated 1189-1209 in the French. That notice cannot be earlier than the thirteenth century; other notices may be older.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 41496,
+     "words": "il fut le 74"
+    },
+    {
+     "line": 41499,
+     "words": "Cette commemoration manque"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title pages and opening of this work, lines 38100-38200, and Basset's Avertissement in the first volume, lines 13540-13692"
+  },
+  {
+   "field": "place",
+   "looked_in": "title pages and opening of this work, lines 38100-38200, and Basset's Avertissement in the first volume, lines 13540-13692"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fasting and blessed water before Epiphany",
+   "ref": "10 Toubeh",
+   "lines": [
+    41126,
+    41228
+   ],
+   "anchor": {
+    "line": 41126,
+    "words": "les eglises chrötiennes deceiderent"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "It describes the fast before the Epiphany, Coptic custom when the eve falls on a weekend, night prayer over water, and how Melkite practice differs.",
+   "limit": "A later Coptic account of custom, ascribing rules to the apostles and fathers; a footnote says manuscript B lacks it.",
+   "read_with": "The next day's notice, 11 Toubeh, on the Baptism of Christ (from line 41331)."
+  },
+  {
+   "id": "p2",
+   "label": "Who may come to communion",
+   "ref": "11 Toubeh, homily on the Eucharist",
+   "lines": [
+    41430,
+    41492
+   ],
+   "anchor": {
+    "line": 41430,
+    "words": "Homelie sur l’Eucharistie et la communion"
+   },
+   "speaker": "A preacher, unnamed, within the calendar",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "It tells hearers to receive only after turning from sin, warns by Judas's example, and asks humility, compassion and mutual love.",
+   "limit": "One homily carried in this calendar; a footnote says it is absent from manuscript A and several other witnesses."
+  },
+  {
+   "id": "p3",
+   "label": "Patriarch Benjamin, Heraclius and the Arab conquest",
+   "ref": "8 Toubeh",
+   "lines": [
+    40726,
+    40878
+   ],
+   "anchor": {
+    "line": 40780,
+    "words": "songe s’appliquait ἃ la domination des Arabes"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C11.S4",
+    "C9.S5"
+   ],
+   "establishes": "It remembers Benjamin's flight, his brother tortured and drowned under Heraclius, many Jews baptised, and the Arab conquest: Amr burned many churches, then honoured Benjamin and gave the churches back.",
+   "limit": "Later Coptic memory, favourable to Benjamin and hostile to Heraclius; its figures for dates and years need checking against other sources."
+  },
+  {
+   "id": "p4",
+   "label": "Severus of Antioch and the emperor",
+   "ref": "14 Amshir",
+   "lines": [
+    52892,
+    52993
+   ],
+   "anchor": {
+    "line": 52895,
+    "words": "En ce jour, mourut notre pere Severe"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "It tells how Severus resisted Justinian over Chalcedon, was warned by Theodora, fled to Egypt and strengthened believers there.",
+   "limit": "A devotional portrait from Severus's own side, with visions and wonders; not a neutral history of the dispute."
+  },
+  {
+   "id": "p5",
+   "label": "The council of 150 fathers at Constantinople",
+   "ref": "1 Amshir",
+   "lines": [
+    49613,
+    49764
+   ],
+   "anchor": {
+    "line": 49616,
+    "words": "nous celebrons la comm&moration du concile"
+   },
+   "speaker": "The compiler, reporting speeches by the patriarch of Alexandria",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "It remembers the council against Macedonius, Sabellius and Apollinaris, gives Timothy of Alexandria the presidency, and reports the creed's addition on the Spirit.",
+   "limit": "A later Alexandrian telling, missing from manuscript B; the debate speeches are the calendar's presentation, not council minutes."
+  },
+  {
+   "id": "p6",
+   "label": "Hilaria, the emperor's daughter who lived as a monk",
+   "ref": "21 Toubeh",
+   "lines": [
+    43835,
+    44477
+   ],
+   "anchor": {
+    "line": 43835,
+    "words": "mourut Hilaria (Hilärydä), fille de l’empereur"
+   },
+   "speaker": "The compiler, with speeches by Hilaria, Zeno and monks",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "It tells of a woman who took male dress, lived as a monk at Scetis, healed her sister and was recognised by her parents.",
+   "limit": "An edifying story told about her, not her own words. It claims Abba Bamfou wrote it down; a shorter form stands in the footnote from manuscript A."
+  }
+ ]
+}

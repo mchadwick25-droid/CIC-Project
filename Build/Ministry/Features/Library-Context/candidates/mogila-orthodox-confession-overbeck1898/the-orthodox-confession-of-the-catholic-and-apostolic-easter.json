@@ -1,0 +1,470 @@
+{
+ "schema_version": 1,
+ "work_key": "mogila-orthodox-confession-overbeck1898/the-orthodox-confession-of-the-catholic-and-apostolic-easter",
+ "file": "mogila_orthodox-confession_overbeck1898.txt",
+ "title": "The Orthodox Confession of Peter Mogila (English version of 1898)",
+ "row_ids": [
+  "mogila_orthodox-confession_overbeck1898--the-orthodox-confession-of-the-catholic-and-apostolic-4",
+  "mogila_orthodox-confession_overbeck1898--the-orthodox-confession-of-the-catholic-and-apostolic",
+  "mogila_orthodox-confession_overbeck1898--the-orthodox-confession-of-the-catholic-and-apostolic-5",
+  "mogila_orthodox-confession_overbeck1898--the-orthodox-confession-of-the-catholic-and-apostolic-2",
+  "mogila_orthodox-confession_overbeck1898--the-orthodox-confession-of-the-catholic-and-apostolic-3"
+ ],
+ "work_lines": [
+  100,
+  7178
+ ],
+ "in_brief": "A question-and-answer catechism of Orthodox faith, prepared or revised under Peter Mogila of Kyiv, examined in Moldavia and approved by the four patriarchs in 1643. This 1898 English lightly alters an older translation. Critics called the book tainted with Latinism.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1898 editor says Peter Mogila, Metropolitan of Kyiv, prepared or rather revised this catechism in a provincial synod, and that its author is said to have been Isaias Koslovsky.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "or  rather  revised,"
+    },
+    {
+     "line": 160,
+     "words": "Isaias  Trophimovitch  Koslovsky"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Nectarius's prefatory letter says delegates and Meletius Syrigus examined the book in Moldavia, then the four patriarchs confirmed it and renamed it the Orthodox Confession of all the Greeks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "Meletius  Syrigits,  Doctor"
+    },
+    {
+     "line": 323,
+     "words": "orthodox  Confession  of  all  the  Greeks"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates the provincial revision to 1640 and the four patriarchs' approval to 1643; Patriarch Parthenius's approving letter printed here is also dated March 1643.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "in  a  provincial  synod  (1640)"
+    },
+    {
+     "line": 162,
+     "words": "and  in  1643  the  four  Patriarchs"
+    },
+    {
+     "line": 397,
+     "words": "March  in  the  Year  cidiocxliii"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Nectarius says Mogila found his flock in Kyiv confused by new opinions of sectaries and set out to restore the old doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "certain  novel"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Nectarius says its plain style suits the unlearned as well as the learned, and Parthenius's letter orders every Orthodox Christian to read and receive it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "plain  Style,  and  unadorned"
+    },
+    {
+     "line": 392,
+     "words": "attentively,  and  sedulously,  read  and  receive"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a catechism in question and answer form, in three parts: Faith (the Creed), Hope (the Lord's Prayer and Beatitudes) and Charity (the commandments).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "three  Theological  Virtues"
+    },
+    {
+     "line": 521,
+     "words": "In  the  Second,  of  Hope"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor says Mogila aimed to combat Roman and Calvinist errors. He reports Anglican and Protestant divines calling the catechism tainted with Latinism, a charge he rejects.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "to  combat  the  doctrinal  errors"
+    },
+    {
+     "line": 167,
+     "words": "have  denounced  it  as  tainted  with"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English rendering, not Mogila's original. The editor reproduces an old English translation, altering only archaic spelling and a few inexact expressions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "reproduce  after  an  old"
+    },
+    {
+     "line": 151,
+     "words": "ing and  a  few  inexact  expressions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English is attributed to Philip Lodvel. Robertson's 1898 notice says it appeared in 1772; a held 1899 volume says 1762, and a 1762 printing is held.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "attributed  to  Philip  Lodvel"
+    },
+    {
+     "line": 112,
+     "words": "1772.  Thus  having  the  merit"
+    },
+    {
+     "line": 111,
+     "words": "first published in 1762",
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt"
+    },
+    {
+     "line": 47,
+     "words": "PRINTED A. D. Moc LxII",
+     "file": "mogila_orthodox-confession_anon1762.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The text rests authority on Scripture and on unwritten apostolic tradition, as declared by councils and Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 562,
+     "words": "partly  from  ecclesiastical  Tradition"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is uncorrected: question numbers and headings are sometimes misread, and a bookseller's catalogue follows the Confession at the end of the file.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7185,
+     "words": "Catalogue  of   i3ooks"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Patriarch Parthenius and his synod confirmed only the text in their own language. Their letter says they had not read the Latin translation on the facing pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 387,
+     "words": "Eead  the  Latin  Translation  Thereof"
+    },
+    {
+     "line": 388,
+     "words": "we  do  only  confirm  that"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Nectarius says the delegates in Moldavia purged the book of foreign doctrines before the patriarchs approved it. The 1672 Synod of Jerusalem says Meletius Syrigus revised and corrected it where needed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 310,
+     "words": "thoroughly  purged  it  from  all"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 759,
+     "words": "was revised* and corrected, where revision"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 763,
+     "words": "stantinople, Meletius Syrigus, from Crete"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The 1672 Synod of Jerusalem says the Eastern Church had entirely received this Confession and still received it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 764,
+     "words": "And this the Eastern Church hath entirely"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "John Covel, a hostile Cambridge critic, argued in a book of 1722 that Syrigus had remodelled Mogila's book to match the Council of Trent, above all on the Eucharist.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "covel_some-account-of-the-present-greek-church_1722.txt",
+     "line": 25851,
+     "words": "now exactly new Model'd"
+    },
+    {
+     "file": "covel_some-account-of-the-present-greek-church_1722.txt",
+     "line": 25854,
+     "words": "in the Council of Trent"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Nectarius's letter, which tells the book's history, is dated November 1662, about twenty years after the events. It says Panagiota paid to have the book printed in Greek and Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "Day  of  November  cioioclxii"
+    },
+    {
+     "line": 339,
+     "words": "at  his  own  Expense  in  our  and  the  Latin  Languages"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "notice, preface and prefatory letters, lines 100-470"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith and good works, Scripture and tradition",
+   "ref": "Part I, qq. 1-4",
+   "lines": [
+    474,
+    586
+   ],
+   "anchor": {
+    "line": 481,
+    "words": "Right  Faith  and  good  Works"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C4.S1",
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Eternal life requires right faith and good works; a man is not justified by faith only; faith rests on Scripture and tradition.",
+   "limit": "A confessional answer written in an age of controversy, in a later English version."
+  },
+  {
+   "id": "p2",
+   "label": "Original sin, foreknowledge and free will",
+   "ref": "Part I, qq. 24-30",
+   "lines": [
+    1221,
+    1451
+   ],
+   "anchor": {
+    "line": 1243,
+    "words": "we  all  likewise"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C4.S2",
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "All who descend from Adam share his guilt; God foreknows all but predestines only good, and evil properly so called is sin; the will, though damaged, can choose, with grace helping.",
+   "limit": "The catechism's own reasoning, leaning on Basil and John of Damascus. It is one confession's teaching, in a later English version."
+  },
+  {
+   "id": "p3",
+   "label": "The dead, prayers for them, and purgatory",
+   "ref": "Part I, qq. 61-68",
+   "lines": [
+    2231,
+    2523
+   ],
+   "anchor": {
+    "line": 2427,
+    "words": "Fire  of  Purgatory"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Souls are judged at death but await the full outcome. Many sinners are freed from Hades by the Church's prayers, alms and liturgy. Purgatory is denied; the torments of the lost never end.",
+   "limit": "The position this text sets out as Orthodox; it does not show what ordinary people believed."
+  },
+  {
+   "id": "p4",
+   "label": "The Spirit's procession and authorship of Scripture",
+   "ref": "Part I, qq. 69-72",
+   "lines": [
+    2524,
+    2626
+   ],
+   "anchor": {
+    "line": 2571,
+    "words": "Father  Only"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The Spirit proceeds from the Father only, against adding 'and from the Son'; the Spirit wrote Scripture and teaches through orthodox councils.",
+   "limit": "A polemical point against the Western addition; its historical claims are the catechism's own."
+  },
+  {
+   "id": "p5",
+   "label": "The Church, its head and its authority",
+   "ref": "Part I, qq. 82-86",
+   "lines": [
+    2834,
+    2986
+   ],
+   "anchor": {
+    "line": 2944,
+    "words": "only  Head  of  his  Church"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Jerusalem is called mother of churches, though emperors gave precedence to Old and New Rome. The name Catholic comes from no dominant see, Christ alone is head, and general councils may judge patriarchs and popes.",
+   "limit": "An Eastern confession's view of church authority; not a neutral history of the early sees."
+  },
+  {
+   "id": "p6",
+   "label": "The Eucharist",
+   "ref": "Part I, q. 107",
+   "lines": [
+    3456,
+    3571
+   ],
+   "anchor": {
+    "line": 3480,
+    "words": "changed  into  the"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Only a priest may celebrate; the substance of bread and wine is changed into Christ's body and blood; clergy and laity receive both kinds; it is offered for living and dead.",
+   "limit": "Doctrine and rubric as prescribed, not a description of how often people received."
+  },
+  {
+   "id": "p7",
+   "label": "Praying to the saints",
+   "ref": "Part III, q. 52",
+   "lines": [
+    6544,
+    6670
+   ],
+   "anchor": {
+    "line": 6552,
+    "words": "We  pray  unto  the  Saints"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The saints are asked to intercede, not worshipped as gods; the worship due God alone is withheld from them.",
+   "limit": "The catechism's defence of the practice, with its own scriptural arguments."
+  },
+  {
+   "id": "p8",
+   "label": "Images and idols",
+   "ref": "Part III, qq. 54-56",
+   "lines": [
+    6681,
+    6835
+   ],
+   "anchor": {
+    "line": 6747,
+    "words": "An  Idol  is  a  mere  Fiction"
+   },
+   "speaker": "The Confession",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C13.S6"
+   ],
+   "establishes": "Idols, amulets, charms and divination are forbidden. Images are reverenced for the persons they show, with a lesser honour than God's worship, citing the seventh general council.",
+   "limit": "A defence against image-breaking. It allows that someone might worship images wrongly through ignorance, and says to teach him, not to banish images."
+  }
+ ]
+}

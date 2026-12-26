@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "teresa-of-avila-book-of-foundations-lewis1913/teresa-s-paper-on-the-visitation-of-nunneries-the-rule-of-th",
+ "file": "teresa-of-avila_book-of-foundations_lewis1913.txt",
+ "title": "Teresa's paper on visiting nunneries, with the Carmelite Rule and the sisters' Constitutions",
+ "row_ids": [
+  "teresa-of-avila_book-of-foundations_lewis1913--rule-constitutions"
+ ],
+ "work_lines": [
+  20874,
+  23658
+ ],
+ "in_brief": "Three texts printed after the Foundations in a 1913 English edition: Teresa's advice on how to inspect her nuns' houses, the Carmelite Rule adapted for women, and the sisters' Constitutions. The editor discusses their dates and how the texts reached him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Teresa writes the visitation paper in the first person, at another's command and against her own reluctance. A footnote names him as Jerome Gratian, then provincial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20907,
+     "words": "1. First of all, I confess my imperfection"
+    },
+    {
+     "line": 20961,
+     "words": "Fray Jerome Gratian of the Mother of God, provincial"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1913 introduction says the paper appears to date from August or September 1576. A footnote, also preferring 1576, notes it has been placed among letters of March or April 1582.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2789,
+     "words": "appears to have been written in August or September 1576"
+    },
+    {
+     "line": 21949,
+     "words": "has been placed among those of March or April 1582"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The paper is practical advice for a visitor: accounts, enclosure, confessors, admissions, prioresses and keeping the Constitutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20874,
+     "words": "THEVISITATION OF THE NUNNERIES"
+    },
+    {
+     "line": 21316,
+     "words": "20. What the superior has to insist on is the keeping"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "She writes strictly because she fears that time will bring laxity into the monasteries, though she thinks they are far from needing such severity now.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20986,
+     "words": "5. I think that in speaking of such things"
+    },
+    {
+     "line": 20990,
+     "words": "am in that time, as usual, will bring laxity"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The Rule is the one Albert, patriarch of Jerusalem, gave the Carmelite hermits, as explained and mitigated by a cardinal and a bishop for Pope Innocent IV.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22056,
+     "words": "Albert, by the grace of God patriarch of Jerusalem"
+    },
+    {
+     "line": 22021,
+     "words": "Friar Hugh, by the Divine compassion cardinal priest"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Rule as printed is dated 1248 at Lyons; a footnote says this is wrong and the year was 1247.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22399,
+     "words": "Given at Lyons, in the year of our Lord 1248"
+    },
+    {
+     "line": 22414,
+     "words": "IV correspond to 1247 not 1248"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The introduction says the printed Rule adapts the friars' rule to nuns, changing 'friars' to 'nuns', while its preface still addresses Brocard and the friars.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2714,
+     "words": "of Jesus in Alcala de Henares, is an adaptation of the rule"
+    },
+    {
+     "line": 2718,
+     "words": "use of the Carmelite nuns. The preface, however, has"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The Constitutions' heading says the general Rubeo gave them in 1568. The introduction says this is not literally true: Teresa gave her own constitutions to the Alcala house in November 1567.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22426,
+     "words": "BY THE MOST REVEREND FATHER FRAY JUAN BAUTISTA RUBEO"
+    },
+    {
+     "line": 2750,
+     "words": "clearly not true in the letter"
+    },
+    {
+     "line": 2756,
+     "words": "1 November 1567 to that monastery"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The Constitutions come from a copy at a monastery in Alcala; the Spanish editor had not found the original manuscript. The introduction sees no reasonable doubt of their genuineness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2746,
+     "words": "The Constitutions printed in this volume were obtained"
+    },
+    {
+     "line": 2778,
+     "words": "Don Vicente has not been able to find the original"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is David Lewis's English from Spanish. The Rule follows the text in Don Vicente de la Fuente's Spanish edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "TRANSLATED FROM THE SPANISH BY"
+    },
+    {
+     "line": 2707,
+     "words": "The Carmelite Rule is translated and placed in this"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The paper speaks to the man who ordered it, as 'my father', and also to the visitors who will follow him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21916,
+     "words": "I entreat you, my father, in return"
+    },
+    {
+     "line": 21752,
+     "words": "who shall come after him"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Teresa holds that a visitor should be both gentle and strict, but if he fails in one, better to fail in gentleness than in strictness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20970,
+     "words": "just said. If he fails in either"
+    },
+    {
+     "line": 20972,
+     "words": "beyond comparison better he should fail in gentleness"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The paper's remarks on women and on 'melancholy' nuns are blunt: visitors must not be soft with them. Read these as her instruction to a superior.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20945,
+     "words": "with an equal, especially when women are concerned"
+    },
+    {
+     "line": 21200,
+     "words": "be gentle with melancholy nuns, because they will never"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Who adapted the Rule for women is left open. The introduction speaks of an unnamed compiler; a footnote says the changes in wording may have been made by Teresa.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2715,
+     "words": "The compiler of"
+    },
+    {
+     "line": 22085,
+     "words": "changes in the language rendered necessary"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The introduction says the manuscript of the visitation paper is at the Escorial, and that a photographic reproduction was published at Valladolid in 1883.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2786,
+     "words": "The Visitation of the Nunneries, the manuscript of which"
+    },
+    {
+     "line": 2787,
+     "words": "is at the Escorial has been reproduced"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 2700-2800; the visitation paper, lines 20874-21950"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A visitor must remove unfit prioresses",
+   "ref": "Visitation of Nunneries, nos. 5-8",
+   "lines": [
+    20986,
+    21047
+   ],
+   "anchor": {
+    "line": 21026,
+    "words": "8. It is not possible that every one"
+   },
+   "speaker": "Teresa, advising the visitor of her nuns' houses",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "An unfit prioress, however saintly, should be removed within a year; if electors are swayed by passion, the visitor must quash the election and name one from another house for them to elect.",
+   "limit": "Teresa's advice for her own order's nunneries, not a general rule for church leaders."
+  },
+  {
+   "id": "p2",
+   "label": "Money, debts and poverty in the houses",
+   "ref": "Visitation of Nunneries, nos. 9-13",
+   "lines": [
+    21048,
+    21135
+   ],
+   "anchor": {
+    "line": 21063,
+    "words": "allowed among us; for | would much rather see"
+   },
+   "speaker": "Teresa, advising the visitor of her nuns' houses",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Accounts must be checked; endowed houses must live within income, poor ones avoid debt. She would rather see a house broken up than have indebted nuns keep their earnings or lean on relatives.",
+   "limit": "Advice to an inspector; it shows her worries, not the houses' actual finances."
+  },
+  {
+   "id": "p3",
+   "label": "Secrecy, self-deception and how complaints fail",
+   "ref": "Visitation of Nunneries, nos. 47-49",
+   "lines": [
+    21837,
+    21913
+   ],
+   "anchor": {
+    "line": 21873,
+    "words": "48. This has often happened to me"
+   },
+   "speaker": "Teresa, advising the visitor of her nuns' houses",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Nuns are heard only once while prioresses have time to explain; Teresa says accounts from prioresses she trusted proved far from the facts, so many should be asked.",
+   "limit": "Her own experience and judgment about a small enclosed community."
+  },
+  {
+   "id": "p4",
+   "label": "Solitude, shared goods, fasting and work",
+   "ref": "Carmelite Rule, nos. 1-14",
+   "lines": [
+    22054,
+    22345
+   ],
+   "anchor": {
+    "line": 22154,
+    "words": "7. No sister shall have anything of her own"
+   },
+   "speaker": "The Rule's text, addressed by Albert and adapted for nuns",
+   "questions": [
+    "C10.S3",
+    "C7.S3"
+   ],
+   "establishes": "Sisters keep their cells, pray day and night, hold everything in common with each given what she needs, fast long, and work in silence.",
+   "limit": "A written rule of life, adapted from the friars'. It prescribes conduct and does not show how it was kept."
+  },
+  {
+   "id": "p5",
+   "label": "The daily hours of prayer and communion",
+   "ref": "Constitutions, nos. 1-8",
+   "lines": [
+    22455,
+    22620
+   ],
+   "anchor": {
+    "line": 22516,
+    "words": "3. The days of communion are all Sundays"
+   },
+   "speaker": "The sisters' Constitutions",
+   "questions": [
+    "C7.S3",
+    "C7.S2",
+    "C12.S1"
+   ],
+   "establishes": "A timetable of prayer, examination of conscience, sung or said office, spiritual reading and silence; communion on Sundays and named feasts, more often with leave.",
+   "limit": "The order's norm for these enclosed women, not for lay people."
+  },
+  {
+   "id": "p6",
+   "label": "Living on alms and handwork, without property",
+   "ref": "Constitutions, nos. 9-12",
+   "lines": [
+    22621,
+    22714
+   ],
+   "anchor": {
+    "line": 22624,
+    "words": "g. They must always live on alms"
+   },
+   "speaker": "The sisters' Constitutions",
+   "questions": [
+    "C10.S7",
+    "C8.S1"
+   ],
+   "establishes": "No revenues: sisters live on alms, begging only when they must, and earn by spinning, not fine work. They do not haggle, own nothing, and dress and sleep in coarse cloth.",
+   "limit": "A prescribed way of life. It does not show whether alms and work sufficed."
+  },
+  {
+   "id": "p7",
+   "label": "Receiving novices without letting money decide",
+   "ref": "Constitutions, nos. 17-19",
+   "lines": [
+    22786,
+    22850
+   ],
+   "anchor": {
+    "line": 22817,
+    "words": "18. Great care must be taken that interest has no sway"
+   },
+   "speaker": "The sisters' Constitutions",
+   "questions": [
+    "C8.S1",
+    "C10.S7"
+   ],
+   "establishes": "Novices need prayer, health, sense and temperament; a woman God is calling is not refused for having nothing to give, and avarice must not rule admission.",
+   "limit": "A norm for admission; it does not show who in practice was accepted or turned away."
+  },
+  {
+   "id": "p8",
+   "label": "The chapter of faults and its penances",
+   "ref": "Constitutions, nos. 46-56",
+   "lines": [
+    23204,
+    23658
+   ],
+   "anchor": {
+    "line": 23204,
+    "words": "46. The chapter of faults is to be held"
+   },
+   "speaker": "The sisters' Constitutions",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Weekly correction of faults with charity, graded penances up to separation, fasting and the discipline (whipping), and limits forbidding penance without leave.",
+   "limit": "Written penalties; they do not show how often any was applied."
+  }
+ ]
+}

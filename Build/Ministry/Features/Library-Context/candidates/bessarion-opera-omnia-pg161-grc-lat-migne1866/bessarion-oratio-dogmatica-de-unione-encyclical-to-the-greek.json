@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "bessarion-opera-omnia-pg161-grc-lat-migne1866/bessarion-oratio-dogmatica-de-unione-encyclical-to-the-greek",
+ "file": "bessarion_opera-omnia-pg161-grc-lat_migne1866.txt",
+ "title": "Bessarion on union with Rome: doctrinal oration, letter to the Greeks, and answers to Mark of Ephesus and Palamas",
+ "row_ids": [
+  "bessarion_opera-omnia-pg161-grc-lat_migne1866--bessarion-oratio-dogmatica-de-unione-encyclical-to-the"
+ ],
+ "work_lines": [
+  14262,
+  72794
+ ],
+ "in_brief": "Writings by Bessarion, a Greek churchman who accepted union with Rome, in Greek and Latin: a speech to the Eastern synod, a letter urging Greeks to accept the Council of Florence, and point-by-point defences of the Latin teaching. They argue one side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are works of Bessarion, who accepted union with Rome. The oration's heading calls him archbishop of Nicaea; he signs the letter as cardinal and ecumenical patriarch of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67508,
+     "words": "SAPIENTISSIMI ARCHIEPISCOPI MICENI"
+    },
+    {
+     "line": 63042,
+     "words": "menicus patriarcha Constantinopolitanus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Hergenroether says Scholarius left a refutation of Mark of Ephesus's chapters unfinished, and Bessarion completed the task at Patriarch Gregory III's request.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14599,
+     "words": "Eugenici syllogisticis capitibus"
+    },
+    {
+     "line": 14600,
+     "words": "suscepit Gregorii [IT patriarcher"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Hergenroether places the refutation after Bessarion's letter to Alexius Lascaris, and before the death of Patriarch Gregory III. The year figures are damaged in this scan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14616,
+     "words": "Quod ad lempus spectat"
+    },
+    {
+     "line": 14618,
+     "words": "Scripta sunt post epistolam ad Alexium"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The letter is dated from Viterbo in late May. Its Greek text and Bandini's Life give 1463; the Latin column in this scan reads 1465. The day also differs by one between them.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 63104,
+     "words": "ἔτει ἀπὸ Χριστοῦ"
+    },
+    {
+     "line": 63019,
+     "words": "Daja est Viterbii sexto Kalendas Junias"
+    },
+    {
+     "line": 63022,
+     "words": "Domini 1465. Obsignata"
+    },
+    {
+     "line": 3369,
+     "words": "Rx Viterbio, obi tunc feriabatur"
+    },
+    {
+     "line": 3370,
+     "words": "nus, v Ka!. Junias 463"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letter addresses clergy, monks and lay people under the see of Constantinople. The oration addresses the Eastern synod, now that a general council has met, and tells Greeks not to stay divided without cause.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63149,
+     "words": "Dilectis in Christo"
+    },
+    {
+     "line": 63151,
+     "words": "risque ecclesiastieis"
+    },
+    {
+     "line": 67511,
+     "words": "AD SYNODUM ORIENTALEM"
+    },
+    {
+     "line": 67619,
+     "words": "jam celebrato concilio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The notice before the letter says Pius II made Bessarion titular patriarch of Constantinople after Isidore's death, and that he then wrote this letter to the Greeks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57757,
+     "words": "Cardinalis itaque Bessarion a Pio secundo"
+    },
+    {
+     "line": 57758,
+     "words": "gravem, patbeticam et. elegantem ad Grecos"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The set covers a synodal oration, a general letter, and a chapter-by-chapter refutation that prints Mark's arguments and the replies to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67514,
+     "words": "ORATIO DOGMATICA"
+    },
+    {
+     "line": 63234,
+     "words": "SUPERIOREM EPISTOLAM"
+    },
+    {
+     "line": 15073,
+     "words": "RESPONSIO CEORGII. SCHOLARII"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Bessarion writes as a Greek who urges union. Closing the oration, he says he has never stopped saying what seemed true to him, and rejects being divided from the Latins without any reason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72656,
+     "words": "preter omnem"
+    },
+    {
+     "line": 72661,
+     "words": "diem non cessavi dicere"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume prints Greek with Latin. Its notices say Bessarion wrote in Greek and made Latin versions himself; his Latin of the oration is too free to set opposite the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42647,
+     "words": "aliam ipse confutationem adversus Palamam"
+    },
+    {
+     "line": 42648,
+     "words": "ipsemet Latina reddidit"
+    },
+    {
+     "line": 67600,
+     "words": "Bessarione interprete, Verum adeo libera est ejus versio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Two Latin versions of the letter are printed, Bessarion's own and a newer one by Petrus Arcudius. A notice says copyists had filled Bessarion's Latin with errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42650,
+     "words": "Que Latina veráio cum minime nota"
+    },
+    {
+     "line": 42652,
+     "words": "vitio amanuensis multis mendis scatent"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "place",
+   "statement": "Bandini's Life places Bessarion's dogmatic oration at Florence, after the council had moved there from Ferrara because of plague.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 919,
+     "words": "lentia invasit coegitque Eugenium"
+    },
+    {
+     "line": 925,
+     "words": "Nec minor 12 ibi de Spiritu"
+    },
+    {
+     "line": 928,
+     "words": "quidogmaticam inter suas orationem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca volume 161, of 1866 by the volume list it prints. Hergenroether is named as first editor of the refutation of Mark's chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110988,
+     "words": "CLXI (1866). Bessarion"
+    },
+    {
+     "line": 14918,
+     "words": "NUNC PRIMUM EDITA CURANTE J. HERGENROETHER"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The oration rests its case on Church Fathers, naming Eastern ones such as Athanasius and Basil and Western ones such as Ambrose and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68350,
+     "words": "Basilium, Gregorios ambos"
+    },
+    {
+     "line": 68356,
+     "words": "Hilarium, Ambrosium, Augustinum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The defences of the Latin teaching on the Spirit's procession answer Gregory Palamas in support of the arguments of Beccus, an earlier patriarch of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42729,
+     "words": "Quare contra Palamam"
+    },
+    {
+     "line": 42730,
+     "words": "fucosas et apparentes contradictiones"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In the refutation Mark of Ephesus and Scholarius also speak. Check which voice a line belongs to before quoting it as Bessarion's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15063,
+     "words": "REFUTATIO NARCI EPTHESINI"
+    },
+    {
+     "line": 15073,
+     "words": "RESPONSIO CEORGII. SCHOLARII"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan mixes Greek and Latin columns and footnotes and misreads many letters. The volume also holds other works between these. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 63807,
+     "words": "qui conciliorum acta legistis"
+    },
+    {
+     "line": 63810,
+     "words": "DE VERBIS CONSECRATIONIS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a day for the doctrinal oration: its heading, opening and close, lines 67505-67700 and 72500-72670, and Bandini's Life, lines 905-1130"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the churches divided, and why a council changes the case",
+   "ref": "Doctrinal oration, chapter 1",
+   "lines": [
+    67684,
+    68037
+   ],
+   "anchor": {
+    "line": 67854,
+    "words": "a Latinorum consortio abhorrere"
+   },
+   "speaker": "Bessarion, at points reporting the Greek complaint in order to answer it",
+   "questions": [
+    "C6.S3",
+    "C2.S5",
+    "C15.S4"
+   ],
+   "establishes": "He recalls a united church, reports the Greek complaint that Rome added to the creed without common consent, and argues that once a general council has met, Greeks must test the Latin teaching.",
+   "limit": "One side's speech within a debate. Greek objections are stated here and then answered; read the whole before quoting."
+  },
+  {
+   "id": "p2",
+   "label": "Through the Son and from the Son",
+   "ref": "Doctrinal oration, chapter 3",
+   "lines": [
+    68381,
+    68532
+   ],
+   "anchor": {
+    "line": 68388,
+    "words": "Contrarium hoc esse illi"
+   },
+   "speaker": "Bessarion",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He holds that the Eastern Fathers' 'from the Father through the Son' and the Western 'from the Father and the Son' do not contradict each other, and gives Bible examples of seeming contradictions.",
+   "limit": "His own argument for union, which Mark of Ephesus and others contested. The argument continues in later chapters."
+  },
+  {
+   "id": "p3",
+   "label": "Danger to the nation and his own refusal to separate",
+   "ref": "Doctrinal oration, closing",
+   "lines": [
+    72420,
+    72666
+   ],
+   "anchor": {
+    "line": 72656,
+    "words": "preter omnem"
+   },
+   "speaker": "Bessarion, to the Greek fathers",
+   "questions": [
+    "C15.S4"
+   ],
+   "establishes": "He warns that division will strengthen the Turks, urges union as true in faith as well as useful, and says he will not be divided from the Latins without reason.",
+   "limit": "A closing appeal. His forecasts and motives are his own; he leaves the hearers free to decide."
+  },
+  {
+   "id": "p4",
+   "label": "The Greek disaster and what he says caused it",
+   "ref": "Letter to the Greeks, Bessarion's own Latin, opening",
+   "lines": [
+    63146,
+    63352
+   ],
+   "anchor": {
+    "line": 63238,
+    "words": "divina miseratione sanctyque"
+   },
+   "speaker": "Bessarion",
+   "questions": [
+    "C15.S4"
+   ],
+   "establishes": "He mourns lost learning, empire and freedom, suggests division from the Church was the cause rather than worse sins, and urges Greeks to accept Florence and to condemn and drive out the division's recent authors.",
+   "limit": "One man's explanation of a calamity, written to win assent. The columns are interleaved in the scan."
+  },
+  {
+   "id": "p5",
+   "label": "The Church built on Peter",
+   "ref": "Letter to the Greeks, Bessarion's own Latin",
+   "lines": [
+    63448,
+    63601
+   ],
+   "anchor": {
+    "line": 63451,
+    "words": "super confessione Petri edificare"
+   },
+   "speaker": "Bessarion",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He argues that Christ's promised Church must be the Roman one, since the Greek church is shrinking under unbelievers, and that those separated from it cannot be saved.",
+   "limit": "A severe claim by a cardinal who had joined Rome. It is his argument, not a Greek consensus."
+  },
+  {
+   "id": "p6",
+   "label": "Was the creed added to, or explained?",
+   "ref": "Letter to the Greeks, Bessarion's own Latin",
+   "lines": [
+    63702,
+    63736
+   ],
+   "anchor": {
+    "line": 63709,
+    "words": "non additio illa feit"
+   },
+   "speaker": "Bessarion, answering a Greek objection",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He calls the Latin clause an explanation and not an addition, pointing to what the second council added to the creed of Nicaea.",
+   "limit": "A short statement of the Latin side; he refers readers to his oration for the full case."
+  },
+  {
+   "id": "p7",
+   "label": "One head on earth: Peter and his successors",
+   "ref": "Letter to the Greeks, Bessarion's own Latin, closing",
+   "lines": [
+    63736,
+    63896
+   ],
+   "anchor": {
+    "line": 63798,
+    "words": "optimum gubernandi modum"
+   },
+   "speaker": "Bessarion",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He argues from monarchy and from Gospel texts and past popes' acts that the Roman bishop has authority over every church, and asks the Greeks to receive him as their patriarch.",
+   "limit": "His reading of history and scripture, in a scan where two columns run together. The historical cases need checking before use."
+  }
+ ]
+}

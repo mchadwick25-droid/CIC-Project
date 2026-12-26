@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "chronica-minora-liber-genealogus-mommsen1892/liber-genealogus",
+ "file": "chronica-minora-liber-genealogus_mommsen1892.txt",
+ "title": "The Book of Genealogies (Liber Genealogus)",
+ "row_ids": [
+  "chronica-minora-liber-genealogus_mommsen1892--liber-genealogus"
+ ],
+ "work_lines": [
+  22309,
+  25643
+ ],
+ "in_brief": "A Latin book of Bible genealogies, revised more than once, with a closing list of persecutions in some copies. One sentence sets true Christians against false Catholics, and Monceaux reads the African versions as Donatist. Who first wrote it, and where, is disputed. Mommsen's edition prints differing manuscripts together.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Latin compilation of Bible genealogies running to Joseph and Mary. Some copies mix in chronology and close with emperors and persecutions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22312,
+     "words": "Liber genoalogus (nam sic appellatur"
+    },
+    {
+     "line": 22314,
+     "words": "sciiicet genealogiae excerptae ex libris sacrae scripturae"
+    },
+    {
+     "line": 22332,
+     "words": "persecutionum Christianorum, quas in fine"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Mommsen (1892) thinks the genealogies were written in Africa early in the fifth century, after 405 and before 427.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22322,
+     "words": "Genealogiae scriptae videntur esse ineunte saeculo p."
+    },
+    {
+     "line": 22336,
+     "words": "videantur postea adiecta esse, verisimile cst libcllum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Monceaux disagrees with Mommsen: he puts a first form outside Africa in the late fourth century, then a Donatist revision at Carthage around 406.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13528,
+     "words": "Sous sa forme première, la chronique a été composée, vers",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt"
+    },
+    {
+     "line": 13475,
+     "words": "C'est donc -entre 405 et 411, probablement vers",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 13600,
+     "words": "première  recension  africaine,  faite  à  Garthage  vers  406"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Mommsen dates three versions by their own reckonings: the St Gall text to 427, the Florentine to 438, the Lucca text to 455 and 463.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22324,
+     "words": "ex reliquis tribus. quae computationem ad praesentem"
+    },
+    {
+     "line": 22327,
+     "words": "c. 428 tura in computatione quae libellum claudit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Mommsen says the copies name no author, except that the St Gall copy wrongly names Jerome. He thinks Krusch's suggestion of Quintus Julius Hilarianus is perhaps right.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22337,
+     "words": "Auctorem cum reliqui libri nulhim ponant"
+    },
+    {
+     "line": 22338,
+     "words": "Sangallensis vulgari errore Hieronymum, Kruschius cogitavit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Monceaux gives the first form, probably Hilarianus's, to a Catholic of Italy or Gaul, and the African revisions to Donatists. He finds nothing connecting Hilarianus with Africa.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13397,
+     "words": "Dans ce que nous savons d' Hilarianus, rien ne nous le montre",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt"
+    },
+    {
+     "line": 13529,
+     "words": "la fin du quatrième siècle, par un Catholique d'Italie ou de",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt"
+    },
+    {
+     "line": 13434,
+     "words": "Quant à nos quatre recensions africaines, elles dérivent toutes",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The text sets present 'true Christians' against 'false Catholics' when it describes the split between Rehoboam and Jeroboam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25328,
+     "words": "nunc inter veros (uiros (i) Christianos et falsos catholicos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The versions of 427 and 438 call the victims of 405 Christians. The version of 455/463 calls them Donatists, which Monceaux thinks a later Catholic copyist's change.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22334,
+     "words": "notatu dignum, quod ii in recensionibus duabus antiquiori"
+    },
+    {
+     "line": 22335,
+     "words": "Christiani appellantur, in tertia a. 455/463 Donatistae"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 13619,
+     "words": "car jamais les Donalisics ne se"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Monceaux reads the African versions as Donatist work, because they reserve the name of true Christians for that party. A reviewer of 1924 says he proves it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 13498,
+     "words": "schismatiques le titre de « chrétiens » ou do « vrais chrétiens »"
+    },
+    {
+     "file": "revue-des-sciences-religieuses_t4-1924-fra_strasbourg1924.txt",
+     "line": 16020,
+     "words": "M. Monceaux démontre qu'elles sont des recensions africaines et"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is Latin. Mommsen calls it the everyday Latin of its age, with spelling that follows each copyist's own time. He says its Bible version differs from Jerome's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22391,
+     "words": "vulgaris illa est oius saeeuli"
+    },
+    {
+     "line": 22392,
+     "words": "solita suac cuiusque aetatis librariorum"
+    },
+    {
+     "line": 22359,
+     "words": "versioneni adhibuit"
+    },
+    {
+     "line": 22360,
+     "words": "aliain atque ITioronyinianani"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Mommsen says the genealogies come mostly from Scripture, apocrypha included, such as the Zerubbabel tale from 3 Esdras. The Florentine version also cites bishop Victorinus on the number of the beast.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22358,
+     "words": "petivit fore ox sacris scripturis, non oxcoptis"
+    },
+    {
+     "line": 22359,
+     "words": "fabcllas dc Zorobabelo traxit cx libro E.sdrae tertio"
+    },
+    {
+     "line": 25530,
+     "words": "sic enim ait sanctus Victorinus episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Mommsen lists a seventh-century Turin copy, a Lucca copy finished in 796, a ninth-century St Gall copy, two Florentine copies from one lost model, and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22427,
+     "words": "Tauriiiensis tabularii publici saec. VII"
+    },
+    {
+     "line": 22461,
+     "words": "796 (ad finom chronicorum Hieronymi"
+    },
+    {
+     "line": 22570,
+     "words": "apographa duo eiusdem archetypi deperditi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Mommsen (MGH, 1892) did not reconstruct one original. He printed the copies together in one running order, marked by manuscript, rarely emended, and did not collate the Florentine text in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22395,
+     "words": "digna sunt, quao quatenus fiori potost"
+    },
+    {
+     "line": 22397,
+     "words": "commata omnia exhibui continuo ordine"
+    },
+    {
+     "line": 22422,
+     "words": "ab emendando paucis locis exceptis abstinui"
+    },
+    {
+     "line": 22418,
+     "words": "totum contuli, quatenus recedat a Lucensi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scan is badly garbled, with parallel columns run together and manuscript letters often misread. Check wording and witnesses against the printed page before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22671,
+     "words": "I,F I\". Incipiunt genealogiae"
+    },
+    {
+     "line": 25633,
+     "words": "sunt ccntum duo (ciii. uiii G). ipso cousulatu"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Monceaux supposes Donatists at Carthage valued it as a handy manual of sacred history, useful in schools, and as a weapon in controversy.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 13805,
+     "words": "un manuel commode"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 13808,
+     "words": "C'était aussi une arme de guerre"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Which copy is nearest the original is disputed. Mommsen thinks the St Gall text is, and that the Turin scribe abridged. Monceaux takes the short Turin text as the oldest form.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22365,
+     "words": "credidcrim servatam in libro Sangallensi"
+    },
+    {
+     "line": 22370,
+     "words": "hanc in compendium redegisse"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 13427,
+     "words": "représente pour nous la forme la plus ancienne"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Mommsen's introduction, lines 22309-22424, the headings at lines 22671-22710, and Monceaux's chapter, lines 13215-13830."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cain's city and Christians put to death",
+   "ref": "Liber Genealogus, chs. 38-54",
+   "lines": [
+    23006,
+    23088
+   ],
+   "anchor": {
+    "line": 23038,
+    "words": "Christianos vestigia Abel fratris eius"
+   },
+   "speaker": "The compiler.",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Reads Cain as a figure of those who kill Christians: until Christ's coming his line kills those who follow Abel, and his city still sheds Christian blood.",
+   "limit": "One compiler's reading, and copies differ. The sentence charging Jews with killing Christ, and pagans and heretics with killing Christians, is marked for the Lucca copy alone. It is polemic, not a record of events."
+  },
+  {
+   "id": "p2",
+   "label": "True Christians and false Catholics",
+   "ref": "Liber Genealogus, chs. 545-546",
+   "lines": [
+    25313,
+    25328
+   ],
+   "anchor": {
+    "line": 25326,
+    "words": "scisma inter Eoboam fiUum Salomonis"
+   },
+   "speaker": "The compiler.",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Compares the lasting strife between Rehoboam and Jeroboam with the strife now between true Christians and false Catholics.",
+   "limit": "One side's polemic in a single sentence. It shows how this text names the parties, not what Catholics held."
+  },
+  {
+   "id": "p3",
+   "label": "Nero, the Antichrist and the name Gaiseric",
+   "ref": "Liber Genealogus, chs. 614-620",
+   "lines": [
+    25507,
+    25574
+   ],
+   "anchor": {
+    "line": 25542,
+    "words": "Gensericus Gotice, scilicet ut"
+   },
+   "speaker": "The compiler, citing bishop Victorinus and others.",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "Says Nero's persecution will return under Enoch and Elijah. It reckons 616 from Nero's name, then, in the Florentine text, says this does not fit and offers other names, Gaiseric's among them, that make 666.",
+   "limit": "The Gaiseric reckoning is marked for the Florentine text, the version of 438. It is speculative number-reading, offered as Victorinus's or others'. The scan of the letters and sums is poor."
+  },
+  {
+   "id": "p4",
+   "label": "Martyrs under Geta, Decius and Valerian",
+   "ref": "Liber Genealogus, chs. 623-625",
+   "lines": [
+    25590,
+    25621
+   ],
+   "anchor": {
+    "line": 25592,
+    "words": "passi sunt quos scire potuimus Saturus"
+   },
+   "speaker": "The compiler.",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Names martyrs the compiler could learn of, besides very many others: Perpetua and Felicity under Geta, Montanus under Decius, Cyprian and Nemesianus under Valerian.",
+   "limit": "A brief list, written long after the events. Variants are many; it is no full count of the dead."
+  },
+  {
+   "id": "p5",
+   "label": "The burning under Diocletian and the persecution of 405",
+   "ref": "Liber Genealogus, chs. 626-628",
+   "lines": [
+    25622,
+    25643
+   ],
+   "anchor": {
+    "line": 25633,
+    "words": "ipso cousulatu (consolato G) venit"
+   },
+   "speaker": "The compiler.",
+   "questions": [
+    "C9.S5",
+    "C6.S8"
+   ],
+   "establishes": "Charges Marcellinus of Rome, Mensurius of Carthage, two Roman deacons and Caecilian with publicly burning incense and Gospels under compulsion, then records the persecution of 405, decreed at Ravenna.",
+   "limit": "A hostile charge, not proof of what they did. The Lucca copy cannot be read from Caecilian's name to the Gospels, and it calls the victims of 405 Donatists where the others say Christians."
+  },
+  {
+   "id": "p6",
+   "label": "Rome's reign at its end",
+   "ref": "Liber Genealogus, chs. 440-442",
+   "lines": [
+    24608,
+    24621
+   ],
+   "anchor": {
+    "line": 24616,
+    "words": "Et conclusum est in ipso ingressu annorum"
+   },
+   "speaker": "The compiler of the Lucca recension.",
+   "questions": [],
+   "establishes": "Says Rome's empire always stood by God's will, as in Daniel's statue, but its reign closed at the very entry of twelve hundred years. Killings, wars and mourning now increase almost everywhere.",
+   "limit": "Marked for the Lucca copy only, a later version of the mid fifth century. It is one writer's gloomy reading of his times."
+  }
+ ]
+}

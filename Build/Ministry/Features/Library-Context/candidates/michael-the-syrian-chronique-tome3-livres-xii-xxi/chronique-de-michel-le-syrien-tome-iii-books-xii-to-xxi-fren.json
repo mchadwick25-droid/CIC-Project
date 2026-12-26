@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "michael-the-syrian-chronique-tome3-livres-xii-xxi/chronique-de-michel-le-syrien-tome-iii-books-xii-to-xxi-fren",
+ "file": "michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt",
+ "title": "Michael the Syrian's Chronicle, Books XII to XXI (Chabot's French)",
+ "row_ids": [
+  "michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905--michael-the-syrian-chronicle-books-xii-to-xxi-french"
+ ],
+ "work_lines": [
+  81,
+  19896
+ ],
+ "in_brief": "Books XII to XXI of a chronicle by a patriarch of Antioch, in Chabot's French, from the Greek year 1088 to 1506. It builds on earlier writers and ends in the author's own patriarchate. It speaks for the side that rejected Chalcedon. Watch for copied first persons, wrong AD years, interleaved columns, and pages of Books XVIII and XIX supplied from Bar Hebraeus.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Chabot's title page names Michel le Syrien, Jacobite patriarch of Antioch from 1166 to 1199, as author of the chronicle this volume translates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "PATRIARCHE JACOBITE D'ANTIOCHE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This volume continues a chronicle. Book XII opens at the Greek year 1088, which its heading equates with AD 758, and the books run on to Book XXI.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "LE DOUZIÈME LLVRE DE LA CHRONIQUE"
+    },
+    {
+     "line": 18351,
+     "words": "NOUS COMMENÇONS CE VINGT-ET-UNIÈME LIVRE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The narrative reaches the Greek year 1506, late in the author's patriarchate, so Book XXI was still being written then or later.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19879,
+     "words": "En cette année 1506, Léon, prince de Cilicie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The chronicle says Patriarch Denys of Tell Mahré wrote most of the histories compiled in it up to the end of his chronicle, in Book XII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5020,
+     "words": "Dionysius de Tellmahré, et"
+    },
+    {
+     "line": 5373,
+     "words": "des livres duquel nous avons"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "After Denys, the writer says, Syriac gave him only Ignatius of Melitene's short book, so he borrowed from other nations' books. Book XVI adds prefaces by two bishops, John of Kaisoum and Dionysius of Amid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5377,
+     "words": "personne autre que le"
+    },
+    {
+     "line": 5390,
+     "words": "d'emprunter aux livres des (autres) nations"
+    },
+    {
+     "line": 12348,
+     "words": "Puisque ces deux évêques"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer says he carries the account on so that the thread is not broken, to the end of his life, for later writers to build on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5391,
+     "words": "pour que la trame ne soit pas brisée"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks for the Church that rejected Chalcedon, which he calls Orthodox, and calls the Chalcedonian Greeks a wicked, heretical people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10649,
+     "words": "Grecs, peuple méchant et hérétique"
+    },
+    {
+     "line": 10628,
+     "words": "les Orthodoxes, selon leur cruelle habitude"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "In Book XXI the writer narrates in the first person, as patriarch, a thirteen-year revolt against him; he calls God and witnesses to attest its truth. It is his side of the quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18420,
+     "words": "pendant treize ans remua toute pierre"
+    },
+    {
+     "line": 18426,
+     "words": "scrute les cœurs, nous allons écrire"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is J.-B. Chabot's French translation, published in Paris in 1905 as tome III of his edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Éditée pour la première fois et traduite en français"
+    },
+    {
+     "line": 3,
+     "words": "Ernest Leroux"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1905"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The file is French translated from Syriac. Chabot's footnotes discuss Syriac wording and compare an Arabic version and Bar Hebraeus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "Le même verbe, en syriaque"
+    },
+    {
+     "line": 5492,
+     "words": "arabe présente la même lacune"
+    },
+    {
+     "line": 6,
+     "words": "Language: fra"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The manuscript has gaps from Book XVIII ch. 1 to Book XIX ch. 6. Chabot fills them mainly from Bar Hebraeus, whose chronicles he calls usually a summary of this one; footnotes mark where.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14870,
+     "words": "une lacune de dix feuillets"
+    },
+    {
+     "line": 14871,
+     "words": "Chroniques de"
+    },
+    {
+     "line": 15452,
+     "words": "notre texte, après la lacune"
+    },
+    {
+     "line": 16271,
+     "words": "Fin de la lacune"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Chabot notes that the manuscript has no closing statement after Book XXI, and suggests the author may have meant to add another chapter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19902,
+     "words": "ne porte ici aucune clausule"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An 'I' may be a copied writer. Chabot marks one eyewitness remark about locusts as Denys speaking, and a modest 'I' in Book XIII stands inside Ignatius of Melitene's quoted preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "C'est Denys de Tell-Mahrê qui parle ainsi"
+    },
+    {
+     "line": 5476,
+     "words": "Proæmion du livre d'Ignatius de Mélitène"
+    },
+    {
+     "line": 5483,
+     "words": "C'est pourquoi, moi faible"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Do not take the AD years in the book headings as they stand. Chabot gives 777 where Book XII has 758. He also calls the caliphs' chronology hopelessly confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19923,
+     "words": "777 [ms. 758] J.-C."
+    },
+    {
+     "line": 19944,
+     "words": "perturbation inextricable"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "Closing an account of work at the monastery of Mar Bar Sauma, the writer says he wrote to share in the prayers of wise readers who will pray for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15591,
+     "words": "J'ai écrit pour participer aux prières des sages"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Parts of the chronicle run in two columns that this scan interleaves line by line, so a sentence may jump from church affairs to famine or rulers and back.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10625,
+     "words": "En l'année 1436, il y eut une grande"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and file header, lines 1-80; Book XIII preface, lines 5360-5540; end of Book XXI, lines 19860-19900"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The caliph Mahdi forces the Christian Tanukh to become Muslims",
+   "ref": "Book XII, ch. 1",
+   "lines": [
+    88,
+    117
+   ],
+   "anchor": {
+    "line": 102,
+    "words": "En l'an 1090, Mahdî vint à Alep"
+   },
+   "speaker": "the chronicler, compiling earlier writers",
+   "questions": [
+    "C9.S1",
+    "C11.S4"
+   ],
+   "establishes": "Says that in the Greek year 1090 Mahdi, angered that the finely dressed Tanukh riders were Christians, tortured about five thousand men into becoming Muslim; women escaped, and Leith was martyred.",
+   "limit": "One brief report in a Christian compilation made about four centuries later. The number and the motive are as it gives them."
+  },
+  {
+   "id": "p2",
+   "label": "A patriarch's letter on a disputed phrase at the breaking of the bread",
+   "ref": "Book XII, ch. 2",
+   "lines": [
+    282,
+    420
+   ],
+   "anchor": {
+    "line": 291,
+    "words": "Puisque ta sollicitude"
+   },
+   "speaker": "Patriarch Georgius, in a letter to the deacon Gouria of Edessa, quoted by the chronicle",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Argues against 'we break the heavenly bread' in the Trinity's name; names three sacraments, baptism, the sacrifice and ordination; describes signing the cup on fast days; says he imposed no rule.",
+   "limit": "One patriarch's view in a live quarrel within his own church. Notes mark damaged or supplied words."
+  },
+  {
+   "id": "p3",
+   "label": "The emperor Leo, images and the cross",
+   "ref": "Book XII, ch. 15",
+   "lines": [
+    3405,
+    3453
+   ],
+   "anchor": {
+    "line": 3405,
+    "words": "Quand Léon commença à régner"
+   },
+   "speaker": "Patriarch Denys, reporting what an informant from Constantinople told him (chapter opening, line 3376)",
+   "questions": [
+    "C7.S4",
+    "C6.S7"
+   ],
+   "establishes": "Says Leo opposed the patriarch's renewal of 'image worship'; tells of a trick with medals meant to prove images ancient; says Leo exiled the patriarch and killed many leading Romans who venerated images.",
+   "limit": "A second-hand Syriac account of Byzantine events. Chabot says such reports distorted what happened, and that Orientals thought image supporters wanted images adored as God.",
+   "read_with": "The chapter opening (lines 3372-3397)."
+  },
+  {
+   "id": "p4",
+   "label": "Franks and Turks did not persecute over creeds, unlike the Greeks",
+   "ref": "Book XVI, ch. 1",
+   "lines": [
+    10602,
+    10649
+   ],
+   "anchor": {
+    "line": 10633,
+    "words": "Les Francs, c'est-à-dire les Romains"
+   },
+   "speaker": "the chronicler",
+   "questions": [
+    "C9.S5",
+    "C11.S4"
+   ],
+   "establishes": "Says his church's bishops lived unmolested among the Franks, who shared the two-natures teaching but never raised difficulties about faith, and that the Turks did not inquire into Christians' creeds or persecute for them.",
+   "limit": "A comparison made to blame the Greeks. It concerns creeds only, not other treatment. Two scan columns interleave in its opening lines.",
+   "read_with": "Book XVI, the Jerusalem synod where the Franks asked Syrians and Armenians for written oaths about their confession (line 12319)."
+  },
+  {
+   "id": "p5",
+   "label": "Do disasters happen by God's will? The quarrel after Edessa fell",
+   "ref": "Book XVII, ch. 3-4",
+   "lines": [
+    12759,
+    12946
+   ],
+   "anchor": {
+    "line": 12764,
+    "words": "un sujet de discussion s'éleva dans notre Eglise"
+   },
+   "speaker": "the chronicler, reporting John of Mardin and his opponents; a discourse by Dionysius of Amid (Bar Salibi) is quoted alongside",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "John of Mardin denied that God sends scourges; others wrote against him. The chronicler faults both sides, distinguishing God's will, command and permission. Dionysius says calamities come when God withdraws, not always for sins.",
+   "limit": "A debate inside one church after a massacre. The chronicler only sketches his answer and sends readers to Bar Salibi's book. Columns interleave with other news.",
+   "read_with": "The surrounding account of the capture of Edessa (Book XVII, ch. 2, from line 12511)."
+  },
+  {
+   "id": "p6",
+   "label": "The emperor Manuel's overtures and the patriarch's reply",
+   "ref": "Book XIX, ch. 5 (supplied from Bar Hebraeus)",
+   "lines": [
+    16154,
+    16243
+   ],
+   "anchor": {
+    "line": 16155,
+    "words": "controverses au sujet de la foi"
+   },
+   "speaker": "Bar Hebraeus, printed here by Chabot to fill a gap; he quotes Manuel, Theorianus, the Armenian catholicos and Michael",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Shows Manuel seeking union by letter and envoy, the ten changes the Armenian catholicos says were asked, and Michael's answer: union with whoever keeps the Fathers' doctrine and one incarnate nature.",
+   "limit": "Not Michael's own surviving text: Chabot supplies it from Bar Hebraeus (note, line 16164). Told from the Syrian side, including a debate the Syrians are said to win. The catholicos's letter states his own view."
+  },
+  {
+   "id": "p7",
+   "label": "Bar Qonbar and the confession of sins in Egypt",
+   "ref": "Book XX, ch. 8",
+   "lines": [
+    18297,
+    18338
+   ],
+   "anchor": {
+    "line": 18306,
+    "words": "Il se mit à prêcher sur la confession des péchés"
+   },
+   "speaker": "the patriarch, in the first person",
+   "questions": [
+    "C7.S5",
+    "C6.S5"
+   ],
+   "establishes": "Says confession had lapsed in Egypt, as once among his own people; he refuted and excommunicated Bar Qonbar, yet told Alexandria's patriarch not to scorn confession for that error.",
+   "limit": "The opponent's doctrine comes only through his judges. It concerns one dispute in the Egyptian church."
+  },
+  {
+   "id": "p8",
+   "label": "A rival patriarch: Theodorus bar Wahboun",
+   "ref": "Book XXI, ch. 1",
+   "lines": [
+    18423,
+    18698
+   ],
+   "anchor": {
+    "line": 18453,
+    "words": "Ceux qui s'associèrent à cette époque"
+   },
+   "speaker": "Michael the patriarch, in the first person",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Tells how discontented bishops ordained his pupil as patriarch, how rulers were offered gold, how a synod deposed him, and how Michael asked to resign and the bishops refused.",
+   "limit": "A party to the quarrel tells it, in harsh language; Bar Wahboun is not heard. The deaths are read as God's judgment.",
+   "read_with": "Chabot's footnotes, which add Bar Hebraeus on the deposition."
+  }
+ ]
+}

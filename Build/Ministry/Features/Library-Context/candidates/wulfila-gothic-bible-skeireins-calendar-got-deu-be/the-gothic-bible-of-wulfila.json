@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "wulfila-gothic-bible-skeireins-calendar-got-deu-be/the-gothic-bible-of-wulfila",
+ "file": "wulfila_gothic-bible-skeireins-calendar-got-deu_bernhardt1884.txt",
+ "title": "The Gothic Bible of Wulfila (Bernhardt's 1884 text)",
+ "row_ids": [
+  "wulfila_gothic-bible-skeireins-calendar-got-deu_bernhardt1884--gothic-bible"
+ ],
+ "work_lines": [
+  256,
+  10805
+ ],
+ "in_brief": "The surviving fragments of the Gothic Bible as Bernhardt printed them in 1884: gospels, letters of Paul and pieces of Ezra and Nehemiah. Ancient and modern witnesses connect the translation with Wulfila in the fourth century. The held scan is rough, so check the printed page before quoting Gothic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints the Gothic Bible translation in three blocks, Gospels, Epistles and Old Testament, followed by a calendar, the Skeireins, legal deeds, a glossary and a list of names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "Text der bibelübersetzung"
+    },
+    {
+     "line": 244,
+     "words": "Kalender 200"
+    },
+    {
+     "line": 248,
+     "words": "Urkunden 216"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Bernhardt says this reprints the text of his larger 1875 edition, changing his view in only a few places. Notes give readings, manuscript corrections and a few conjectures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "der text meiner grösseren ausgäbe (Halle 1875) wieder"
+    },
+    {
+     "line": 174,
+     "words": "den anmerkungen sind die lesarten, auch die"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Philostorgius, known through Photius, says Urphilas reduced the Goths' language to writing and translated all scripture except the Books of Kings. Bernhardt's title calls the work Wulfila's Gothic Bible.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "philostorgius_ecclesiastical-history_walford1855.txt",
+     "line": 120,
+     "words": "he reduced their language to a written form, and translated into their vulgar tongue all the books of holy Scripture"
+    },
+    {
+     "line": 125,
+     "words": "GOTISCHE BIBEL DES VULFILA"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Streitberg (1908) says the fragments carry no translator's name, but he does not doubt they remain from the translation that tradition says Wulfila undertook.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 603,
+     "words": "Obwohl die Bruchstücke der gotischen Bibel ohne den Namen"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 607,
+     "words": "Wulfila im vierten Jahrhundert unternommen hat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Streitberg, following tradition, places Wulfila's translation in the fourth century. Socrates also makes Ulfilas a bishop of the Goths in the days of Fritigernes and Athanaric.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 606,
+     "words": "die nach der Überlieferung der Westgoten"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 607,
+     "words": "Wulfila im vierten Jahrhundert unternommen hat"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 14458,
+     "words": "translating the Sacred Scriptures into their own language"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 14461,
+     "words": "extended them to those who acknowledged the sway of Athanaric"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The church historian Socrates says Ulfilas invented Gothic letters and translated the scriptures, and so undertook to instruct the barbarians in the divine oracles.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 14449,
+     "words": "bishop at that time, invented the Gothic letters"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 14458,
+     "words": "and translating the Sacred Scriptures into their own language"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The translation was evidently meant for Goths in their own language: Socrates links it to instructing them, and Philostorgius says it was made into their vulgar tongue.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 14458,
+     "words": "and translating the Sacred Scriptures into their own language"
+    },
+    {
+     "file": "philostorgius_ecclesiastical-history_walford1855.txt",
+     "line": 120,
+     "words": "translated into their vulgar tongue all the books of holy Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Bible text is Gothic. Bernhardt's preface and notes are in German, and some notes compare Greek and Latin manuscript readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 390,
+     "words": "sva nu bidjaip jus: Atta imsar"
+    },
+    {
+     "line": 168,
+     "words": "der text meiner grösseren ausgäbe (Halle 1875) wieder"
+    },
+    {
+     "line": 7410,
+     "words": "griechischer und lateinischer handschriften"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Bernhardt prints Matthew mostly, and John from 5:45, from the manuscript CA. Skeireins quotations supply Matthew 3:11, 5:8 and earlier pieces of John; an Ambrosian manuscript supplies parts of Matthew 25 to 27.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "Von den bruchstückm des ML"
+    },
+    {
+     "line": 294,
+     "words": "liandene ist in CA erhalten"
+    },
+    {
+     "line": 1116,
+     "words": "vorhergehenden bruchstücke sind durch cUate iler"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "In Photius's hostile summary, Philostorgius claims Urphilas and his Goths for his own party. He says the Books of Kings were left out because the Goths were already too fond of war.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "philostorgius_ecclesiastical-history_walford1855.txt",
+     "line": 120,
+     "words": "because they are a mere narrative of military exploits"
+    },
+    {
+     "file": "philostorgius_ecclesiastical-history_walford1855.txt",
+     "line": 120,
+     "words": "were followers of his own heretical opinions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The Old Testament section printed here holds only fragments headed Ezra and Nehemiah, taken from an Ambrosian manuscript.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10706,
+     "words": "Die Bruchstücke des Alten Testaments."
+    },
+    {
+     "line": 10734,
+     "words": "Die bruohstücke der bücher Esdras und Nehemias"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Streitberg holds that Wulfila translated from the Greek, and finds that Old Latin translations reshaped the Gothic text, more in Paul's letters than in the Gospels.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1684,
+     "words": "Daß Wulfila die gotische Bibel aus dem Griechischen übersetzt"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 2213,
+     "words": "Aber die gotische Fassung der paulinischen Briefe hat gleich"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Bernhardt says galeiks, \"similar\", was chosen at Philippians 2:6 following Arian teaching. Streitberg reports that Castiglione saw the translator's Arian view there and that Jostes opposed this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16750,
+     "words": "galeiks adj. ähnlieh (dagegen ibna"
+    },
+    {
+     "line": 16752,
+     "words": "nach arianischer lehrmeinung gesetzt"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 26333,
+     "words": "nach Castiglione soll in der"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 26335,
+     "words": "dagegen Jostes PBB. 22,186"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The volume also prints a 551 deed from Ravenna with Gothic signatures by clergy of the Gothic church of St Anastasia, showing Gothic in clerical use then.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11674,
+     "words": "ist im jähre 551 ausgestellt"
+    },
+    {
+     "line": 11677,
+     "words": "geistlichen (universus clerus) der gotischen kirche St Anastasia"
+    },
+    {
+     "line": 11692,
+     "words": "zum teil in gotischer, zum teil in lateinischer spräche"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is raw, uncorrected OCR: rough but usable, in the file's own words. Gothic letters are often garbled, so quotations need checking against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Raw, uncorrected djvu OCR (rough but usable)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The surviving copies are later than the translation. Streitberg dates the great Gospel manuscript, silver and gold letters on purple parchment, to the fifth or sixth century, with 187 of 330 leaves left.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1352,
+     "words": "Geschrieben im 5./6. Jh. mit Silber- und"
+    },
+    {
+     "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+     "line": 1354,
+     "words": "330 Blätter gehabt, von denen 187 noch vorhanden sind"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Bernhardt's preface and contents, lines 150-252; Streitberg lines 600-610"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Lord's Prayer and Jesus on giving, prayer and forgiveness",
+   "ref": "Matthew 6:1-15",
+   "lines": [
+    371,
+    420
+   ],
+   "anchor": {
+    "line": 390,
+    "words": "sva nu bidjaip jus: Atta imsar"
+   },
+   "speaker": "Jesus in Matthew's Gospel, in the Gothic translation",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The Gothic text of Matthew 6:1-15: give alms and pray in secret, the prayer to Our Father with its closing praise of kingdom, power and glory, and forgiving others.",
+   "limit": "A translation of a Gospel, not an account of how Goths prayed. The scan garbles some letters."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's form as God and as a servant",
+   "ref": "Philippians 2:1-8",
+   "lines": [
+    9354,
+    9366
+   ],
+   "anchor": {
+    "line": 9363,
+    "words": "ni vulva rahnida visan sik galeiko"
+   },
+   "speaker": "Paul, in the Gothic translation",
+   "questions": [
+    "C1.S2",
+    "C5.S3b"
+   ],
+   "establishes": "The Gothic says Christ, in the form of God, did not count it robbery to be galeiko (\"similarly\") with God, but emptied himself, took a servant's appearance and became obedient.",
+   "limit": "Whether galeiko shows an Arian translator is disputed: Bernhardt thought so, Jostes argued against it. It is one word in a translation. The text breaks off in verse 8."
+  },
+  {
+   "id": "p3",
+   "label": "Paul's account of the Lord's supper",
+   "ref": "1 Corinthians 11:23-29",
+   "lines": [
+    7445,
+    7462
+   ],
+   "anchor": {
+    "line": 7445,
+    "words": "unte ik andnam at fraujin"
+   },
+   "speaker": "Paul, in the Gothic translation",
+   "questions": [],
+   "establishes": "The Gothic text keeps Paul's account of the bread and cup on the night of betrayal, and his warning against eating or drinking unworthily.",
+   "limit": "This is Paul's letter in translation. It does not by itself show how Goths celebrated the meal or understood it."
+  },
+  {
+   "id": "p4",
+   "label": "What survives of Nehemiah",
+   "ref": "Nehemiah 5:13-18; 6:14-7:3",
+   "lines": [
+    10746,
+    10805
+   ],
+   "anchor": {
+    "line": 10748,
+    "words": "V, 13 . . . jah qap alla"
+   },
+   "speaker": "Nehemiah as narrator, in the Gothic translation",
+   "questions": [],
+   "establishes": "Shows the kind of Old Testament remnant in this edition: scattered verses on Nehemiah's governorship and the finishing of Jerusalem's wall.",
+   "limit": "Fragments with gaps. Their survival does not show which parts of the Old Testament Goths used most."
+  }
+ ]
+}

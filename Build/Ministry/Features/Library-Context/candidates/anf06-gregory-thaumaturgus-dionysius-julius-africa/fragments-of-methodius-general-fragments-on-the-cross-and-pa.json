@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/fragments-of-methodius-general-fragments-on-the-cross-and-pa",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Fragments of Methodius: on Jonah, creation, the cross and other matters",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--fragments-of-methodius-general-fragments-on-the-cross-and"
+ ],
+ "work_lines": [
+  36648,
+  38947
+ ],
+ "in_brief": "Scattered excerpts ascribed to Methodius, gathered from later writers: on Jonah and Job, against Origen's eternal world, against Porphyry, on martyrdom and on the cross. Some are marked uncertain, and editors doubt others. They come in two blocks of the volume, with other works between.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The excerpts are printed as Methodius's. The translator's introduction calls him bishop of Olympus and Patara in Lycia, later moved, according to Jerome, to Tyre.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29758,
+     "words": "of all bishop, simultaneously of Olympus and Patara"
+    },
+    {
+     "line": 29761,
+     "words": "to the episcopal See of Tyre"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator dates Methodius's martyrdom about 312. He rejects others who placed it under Decius and Valerian, because Methodius wrote against Porphyry in Diocletian's reign.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29763,
+     "words": "about the year 312, he suffered martyrdom"
+    },
+    {
+     "line": 29767,
+     "words": "Others affirm that he suffered under Decius"
+    },
+    {
+     "line": 29769,
+     "words": "but also against Porphyry"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The pieces come through later writers and collections, named in the notes: Photius, John Damascene's Parallels, Theodoret, Nicetas's chain of comments on Job, and modern collectors such as Gretser and Allatius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36728,
+     "words": "Bibliotheca , cod. 235"
+    },
+    {
+     "line": 36983,
+     "words": "From the Parallels of St. John Damascene"
+    },
+    {
+     "line": 37010,
+     "words": "From Theodoretus, Dial"
+    },
+    {
+     "line": 38764,
+     "words": "Ex Nicetæ Catena on Job"
+    },
+    {
+     "line": 38585,
+     "words": "Apud. Gretserum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "A note quotes Dupin on fragments said to come from the books against Porphyry. He says Damascene and Nicetas, who cite them, cannot be depended on, because they are not very exact.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38590,
+     "words": "we cannot depend upon the authority"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This is a gathering of different kinds of excerpt: interpretation of Jonah and Job, argument against an eternal world, moral sayings, a line on martyrdom, and passages from a homily on the cross.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36726,
+     "words": "Extracts from the"
+    },
+    {
+     "line": 38580,
+     "words": "Three Fragments from the Homily on the Cross"
+    },
+    {
+     "line": 38759,
+     "words": "Some Other Fragments"
+    },
+    {
+     "line": 36654,
+     "words": "On the History of Jonah"
+    },
+    {
+     "line": 37012,
+     "words": "For martyrdom is so admirable"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The extracts on created things report Origen's views in order to answer them. In them, words introduced as Origen's are the position under attack, not Methodius's own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36768,
+     "words": "Origen says that what he calls the Centaur"
+    },
+    {
+     "line": 36784,
+     "words": "To whom the saint"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The extracts on created things are a selection made by way of summary. The reporting voice, he says and the saint says, is the excerptor's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36729,
+     "words": "This selection is made, by way of"
+    },
+    {
+     "line": 36924,
+     "words": "The saint says that the Book of Job"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The second of the two uncertain fragments refers to what Methodius thinks, so at least that wording is another writer speaking about him. A bracketed comment there is the editor's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38921,
+     "words": "being in an image the consubstantial"
+    },
+    {
+     "line": 38922,
+     "words": "as also Methodius thinks"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The translator describes Methodius as known chiefly as the opponent of Origen, though strongly influenced by Origen's way of reading scripture allegorically.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29771,
+     "words": "Methodius is known chiefly as the antagonist"
+    },
+    {
+     "line": 29772,
+     "words": "although, as has been pointed out"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The first cross excerpt answers those who ask what good the crucifixion was. The second is headed as addressed to those ashamed of the cross of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38594,
+     "words": ", Bishop, to those who"
+    },
+    {
+     "line": 38673,
+     "words": "The Same Methodius to Those Who are"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The excerpts are held in English. The Jonah piece is noted as given by Combefis in Latin and later published in Greek from a Vatican manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36657,
+     "words": "fragment given by Combefis, in Latin"
+    },
+    {
+     "line": 36658,
+     "words": "Published in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Held in the Ante-Nicene Fathers, volume 6. The translator, William R. Clark, says his Methodius translation was made almost entirely from Migne's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29724,
+     "words": "Translated by the Rev. William R"
+    },
+    {
+     "line": 29795,
+     "words": "translation has been made almost"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The translator says the works against Porphyry are lost apart from slight fragments, and that larger fragments of Methodius come from Epiphanius and Photius.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29783,
+     "words": "against Porphyry, with the exception of some slight"
+    },
+    {
+     "line": 29785,
+     "words": "For the larger fragments we are indebted"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume prints these pieces in two separate blocks, with other works under Methodius's name between them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36654,
+     "words": "On the History of Jonah"
+    },
+    {
+     "line": 37072,
+     "words": "Oration Concerning Simeon and Anna"
+    },
+    {
+     "line": 38580,
+     "words": "Three Fragments from the Homily on the Cross"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "An editor's general note has little doubt that a ninth-century Methodius, a monk and missionary, was often copied into his earlier namesake's works. It quotes Dupin's doubt about a passage on God's image.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37027,
+     "words": "there can be little doubt that Methodius the monkish"
+    },
+    {
+     "line": 37038,
+     "words": "I very much question whether the passage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The first cross excerpt says our kings have made standards because of the cross's power. The volume's closing note sets this beside the Labarum, which it traces to Justin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38652,
+     "words": "our kings, perceiving that the figure of the cross"
+    },
+    {
+     "line": 38959,
+     "words": "our author reflects Justin Martyr"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "fragment headings and notes, lines 36648-37056 and 38576-38947, and the introductory notice, lines 29729-29819"
+  },
+  {
+   "field": "date",
+   "looked_in": "dates of the separate fragments: headings and notes, lines 36648-37056 and 38576-38968, and the introductory notice, lines 29729-29819"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jonah as a figure of fall and resurrection",
+   "ref": "On the History of Jonah, I-II",
+   "lines": [
+    36650,
+    36724
+   ],
+   "anchor": {
+    "line": 36693,
+    "words": "nights in the whale"
+   },
+   "speaker": "Methodius, from the book on the resurrection",
+   "questions": [
+    "C3.S6",
+    "C5.S2b"
+   ],
+   "establishes": "Reads Jonah as the first man fallen into death, and his delivery as the promise that our bodies, though dissolved by time, will be raised incorrupt.",
+   "limit": "One figurative reading, from a fragment. It shows how this author argued for bodily resurrection. An editor's note discusses doubts about a related passage on God's image."
+  },
+  {
+   "id": "p2",
+   "label": "Pearls before swine",
+   "ref": "On things created, I",
+   "lines": [
+    36725,
+    36767
+   ],
+   "anchor": {
+    "line": 36761,
+    "words": "we must take the pearls to mean virtues"
+   },
+   "speaker": "The excerptor, reporting Origen's reading and Methodius's answer",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Methodius rejects a reading that would keep deep doctrines from unbelievers, since the apostles converted them, and takes the pearls to mean virtues.",
+   "limit": "A summary by a later excerptor. Origen's view appears here only as his opponent reports it."
+  },
+  {
+   "id": "p3",
+   "label": "Is the world eternal with God",
+   "ref": "On things created, II-III",
+   "lines": [
+    36768,
+    36842
+   ],
+   "anchor": {
+    "line": 36803,
+    "words": "perfect, and Creator, and Almighty, through the world"
+   },
+   "speaker": "Origen's position as reported, then a dialogue in reply",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "The reply argues that God is complete in himself before the world, and that creating later does not mean God changed.",
+   "limit": "Argument in excerpt, with speakers not always marked. The opening argument is the one being refuted."
+  },
+  {
+   "id": "p4",
+   "label": "Repent without delay",
+   "ref": "Against Porphyry, I-III",
+   "lines": [
+    36979,
+    37005
+   ],
+   "anchor": {
+    "line": 36991,
+    "words": "repentance effaces every sin"
+   },
+   "speaker": "Methodius, as cited in John Damascene's Parallels",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Repentance wipes out every sin when it follows the fall without delay, and human good lies in likeness to God.",
+   "limit": "Short sayings without their setting, taken from John Damascene's Parallels. Dupin, quoted in a note further on, calls Damascene not very exact."
+  },
+  {
+   "id": "p5",
+   "label": "Why the cross",
+   "ref": "Homily on the Cross and Passion, I",
+   "lines": [
+    38578,
+    38669
+   ],
+   "anchor": {
+    "line": 38646,
+    "words": "confirmation of the victory"
+   },
+   "speaker": "Methodius, answering those who ask what good the cross was",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ became man and was crucified to overthrow the demons by means of human flesh, so that humanity, freed from debt, could return to God.",
+   "limit": "One excerpt's account of the cross, said to be from a homily. The long bracketed remark in the heading note is editorial and concerns other fragments."
+  },
+  {
+   "id": "p6",
+   "label": "Do not be ashamed of the cross",
+   "ref": "Homily on the Cross and Passion, II",
+   "lines": [
+    38670,
+    38708
+   ],
+   "anchor": {
+    "line": 38694,
+    "words": "For the Word suffered, being in the flesh"
+   },
+   "speaker": "Methodius",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "God's judgment of what is noble differs from human opinion; through Christ's suffering the passions are blunted and death is destroyed, while the Word remains beyond harm.",
+   "limit": "A short excerpt arguing against shame at the cross; it does not identify who felt that shame beyond the heading."
+  },
+  {
+   "id": "p7",
+   "label": "Wisdom as God's gift",
+   "ref": "Other fragments, I, on Job",
+   "lines": [
+    38757,
+    38797
+   ],
+   "anchor": {
+    "line": 38782,
+    "words": "wise men of the Greeks"
+   },
+   "speaker": "Methodius, from a chain of comments on Job",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Skill in the arts and reason are God's gift to just and unjust alike. True piety exceeds human strength, as the Greek sages show; God taught it through visions, angels and prophets.",
+   "limit": "A comment on Job preserved in a later compilation. It speaks of the Greek sages only briefly."
+  },
+  {
+   "id": "p8",
+   "label": "Two uncertain fragments",
+   "ref": "Two fragments, uncertain, I-II",
+   "lines": [
+    38905,
+    38945
+   ],
+   "anchor": {
+    "line": 38914,
+    "words": "beginning of every good action"
+   },
+   "speaker": "Uncertain",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "The first says a good action begins in our will and is completed by God. The second compares Adam, Eve and their son to the Trinity.",
+   "limit": "The edition marks both as uncertain. Do not quote either as securely Methodius's, and the bracketed comments are the editor's."
+  }
+ ]
+}

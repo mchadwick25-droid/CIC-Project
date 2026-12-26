@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-moralia-in-job-books-xxiii-xxix-blis/morals-on-the-book-of-job-moralia-in-job-books-xxiii-xxix",
+ "file": "gregory-great_moralia-in-job-books-xxiii-xxix_bliss1847.txt",
+ "title": "Gregory the Great, Morals on the Book of Job, Books XXIII-XXIX",
+ "row_ids": [
+  "gregory-great_moralia-in-job-books-xxiii-xxix_bliss1847--morals-on-the-book-of-job-moralia-in-job-books-xxiii-xxix"
+ ],
+ "work_lines": [
+  294,
+  18334
+ ],
+ "in_brief": "Books XXIII to XXIX of Gregory the Great's commentary on Job, covering chapters 32 to 38, in an 1847 English translation. He reads Job as a figure of Christ and the Church, and Eliu as an arrogant teacher. The work began with monks in Constantinople and was finished at Rome. The held text is an uncorrected scan that breaks off just before the end.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names St. Gregory the Great, the first Pope of that name, as author of these Morals on Job, translated with notes and indices.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "S. GREGORY THE GREAT,"
+    },
+    {
+     "line": 180,
+     "words": "THE FIRST POPE OF THAT NAME,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This volume is a running commentary, Books XXIII to XXIX, from Job chapter 32 to chapter 38, verse 33.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "The thirty-second chapter, and the thirty 'third"
+    },
+    {
+     "line": 286,
+     "words": "from the twelfth to the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Gregory's covering letter for the whole work describes three ways of reading: historical foundations, a typical or allegorical sense, and moral instruction.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 796,
+     "words": "we  lay  the  historical",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The covering letter says his monastic brothers, urged on by Leander, asked him to expound Job, giving the allegorical senses a moral turn supported by scriptural testimonies.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 654,
+     "words": "remember,  to  oblige  me  by  the  importunity",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The exposition was first addressed to monks who had followed Gregory to Constantinople. The whole work is addressed by covering letter to Leander, a fellow bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 624,
+     "words": "was followed by many of my brethren from",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 386,
+     "words": "To  the  Most  Devout  and  Holy  Brother",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 722,
+     "words": "delivered  the  former  parts  of  the  book",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Bede says Gregory began the work while papal envoy in the royal city, Constantinople, and finished it at Rome after becoming pope. An Oxford footnote likewise puts its completion in his first year as pope.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3319,
+     "words": "legate in the royal city, but finished it at Rome after",
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt"
+    },
+    {
+     "line": 731,
+     "words": "year  of  his  Pontificate",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Gregory says he spoke part of the work to the brothers and dictated part, then arranged and amended it in books, but left the third portion mostly as he had spoken it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 722,
+     "words": "Whereupon,  without  further  delay,  I  delivered",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 726,
+     "words": "portion  I  used  dictation",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 751,
+     "words": "third  portion  of  this  work",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Gregory wrote in Latin. The covering letter says he comments on the new translation of Scripture, but cites the old or the new as proof when a case requires it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "For Eliphaz signifies in Latin"
+    },
+    {
+     "line": 1006,
+     "words": "Now it is the new",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 1008,
+     "words": "take  now  the  new  and  now  the  old",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Gregory reads Job as a figure of Christ and his Church, the three friends as heretics, and Eliu as faithful but arrogant teachers inside the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "was more truly a type of Christ"
+    },
+    {
+     "line": 444,
+     "words": "to us heretics, who under the pretence of advising"
+    },
+    {
+     "line": 494,
+     "words": "a class of teachers, who are faithful"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Oxford Library of the Fathers translation, volume three, first part, 1847. The set's 1844 preface says the translator prefers to conceal his name; this volume's series list names James Bliss.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "THE FIRST PART OF 70L. TIL"
+    },
+    {
+     "line": 204,
+     "words": "RIVINGTON, LONDON. MDGCCXLVII."
+    },
+    {
+     "line": 272,
+     "words": "who prefers concealing his name",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 18793,
+     "words": "GREGORY, S. THE GREAT Maf^na Moralia, Vol. 3 Bev. Jas."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The 1844 preface to the set says many manuscripts survive, the Benedictine edition gives a carefully made text, and the translation was revised with variant readings at hand.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "are  many  Mss.  extant",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 265,
+     "words": "revising  the  translation",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Book XXVII says Britain now sings Alleluia. Bede applies this to Gregory's English converts. A Benedictine note thinks it probably added after publication; the Oxford editor says Gregory may have meant the British Church.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11132,
+     "words": "has joined together in one faith the boundaries"
+    },
+    {
+     "line": 11168,
+     "words": "was probably added after the pabli-"
+    },
+    {
+     "line": 11172,
+     "words": "the BritisA Chnroh, and may hare"
+    },
+    {
+     "line": 3430,
+     "words": "Behold, a tongue of Britain, which only",
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Passages here treat Jews as blind or unbelieving, for instance saying God permits Antichrist to rule their unbelieving hearts. Read these as Gregory's polemic and typology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18274,
+     "words": "because He permits Antichrist to"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The held scan breaks off mid-sentence on Job 38:32 and resumes inside an editor's Note about the procession of the Holy Spirit. The close of Book XXIX and the Note's opening are missing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18331,
+     "words": "star is brought forth for some, but that the evening star rises"
+    },
+    {
+     "line": 18337,
+     "words": "the Spirit is said to be seut"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This held text is uncorrected scan text: words are often garbled, and margin notes and running headings run into Gregory's sentences. Check exact wording against a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "own OCR errors; not independently spot-checked"
+    },
+    {
+     "line": 10378,
+     "words": "Tfte^^melve yeites of the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The 1844 preface to the set says the commentary is not founded on a critical examination of the original biblical text, and that criticism may contradict its reading of a sentence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "as not being founded on a",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    },
+    {
+     "line": 144,
+     "words": "Criticism may contradict the interpretation of a sentence",
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "which parts of Books XXIII-XXIX were first spoken and which dictated: the covering letter to Leander, lines 380-1012 of the Books I-X file, and the opening of Book XXIII, lines 294-650"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to read Job: Christ, Church, heretics, arrogant teachers",
+   "ref": "Book XXIII, preface",
+   "lines": [
+    294,
+    648
+   ],
+   "anchor": {
+    "line": 436,
+    "words": "But what else is signified by his wife"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Gregory reads Job as a figure of Christ and the Church, his wife as carnal people, the friends as heretics, and Eliu as arrogant teachers.",
+   "limit": "Gregory's figurative reading of Job, in a preface he says he repeats whenever he divides the work into volumes. It shows his method, not the sense intended by Job's author."
+  },
+  {
+   "id": "p2",
+   "label": "God's grace goes first, and free will follows",
+   "ref": "Book XXIV, on Job 33:28",
+   "lines": [
+    3588,
+    3627
+   ],
+   "anchor": {
+    "line": 3592,
+    "words": "Because when Divine Grace goes before us in good"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Gregory teaches that grace goes before good works and free will follows it, so Paul rightly credits grace without denying the merit of free will.",
+   "limit": "A brief comment on one verse, reading Paul; it is not a full treatment of grace, predestination or free choice."
+  },
+  {
+   "id": "p3",
+   "label": "Three times of sorrow and joy: conversion, temptation, death",
+   "ref": "Book XXIV, on Job 33:29",
+   "lines": [
+    3630,
+    4087
+   ],
+   "anchor": {
+    "line": 3664,
+    "words": "For in that first occasion of conversion"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Gregory describes converts passing through sorrow and joy in conversion, later temptation, and death, where even the righteous fear judgment before seeing God with joy.",
+   "limit": "Pastoral teaching about the Elect, built on Eliu's words. He warns that converts who take early sweetness for settled perfection may, when tempted, think themselves lost for ever."
+  },
+  {
+   "id": "p4",
+   "label": "Two infants, one baptized and one not",
+   "ref": "Book XXVII, on Job 36:23-24",
+   "lines": [
+    10517,
+    10580
+   ],
+   "anchor": {
+    "line": 10552,
+    "words": "two little ones come"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C3.S7",
+    "C4.S5"
+   ],
+   "establishes": "Gregory holds up an infant dying unbaptized, beside one baptized, as an example of God's hidden judgments, and rejects explaining it by sins foreseen.",
+   "limit": "He presents it as a hidden judgment to be reverenced rather than explained; it is one example about God's works, not a treatise on infants."
+  },
+  {
+   "id": "p5",
+   "label": "Who is judged at the last day, and who is not",
+   "ref": "Book XXVI, on Job 36:6",
+   "lines": [
+    8951,
+    9102
+   ],
+   "anchor": {
+    "line": 8976,
+    "words": "There are in tnith two classes"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Gregory sorts people into four ranks: judged and lost, lost unjudged (unbelievers), judged and reigning, and reigning unjudged (the perfect who went beyond the precepts).",
+   "limit": "Gregory's scheme drawn from scriptural texts; what he says of unbelievers and of the perfect is his teaching, not a report of wider agreement."
+  },
+  {
+   "id": "p6",
+   "label": "Bad rulers, their people, and respect for office",
+   "ref": "Book XXV, on Job 34:30",
+   "lines": [
+    6611,
+    6950
+   ],
+   "anchor": {
+    "line": 6762,
+    "words": "But even if the conduct of rulers is justly blamed"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Gregory says rulers, pastors included, fit their people's deserts; subjects should respect the office, conceal a ruler's sins from others, avoid rash judgment, and not imitate faults.",
+   "limit": "One bishop's teaching. He also says subjects may humbly suggest amendment, and that rulers have God as their own Judge. The section opens by applying the verse to Antichrist."
+  },
+  {
+   "id": "p7",
+   "label": "Why miracles are now less frequent",
+   "ref": "Book XXVII, on Job 37:3",
+   "lines": [
+    11766,
+    11834
+   ],
+   "anchor": {
+    "line": 11779,
+    "words": "For Holy Church required then the assistance of miracles"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C13.S3",
+    "C2.S4"
+   ],
+   "establishes": "Gregory answers those who think grace withdrawn: miracles served the persecuted Church; now deeds matter more, though the Church still displays miracles by many persons when needed.",
+   "limit": "Gregory's explanation. He says miracles are not now frequent, not that they have ended; earlier in the same book he credits preachers' miracles with bringing far nations to faith."
+  },
+  {
+   "id": "p8",
+   "label": "Antichrist is already at work in a peaceful Church",
+   "ref": "Book XXIX, on Job 38:15",
+   "lines": [
+    15941,
+    16121
+   ],
+   "anchor": {
+    "line": 16105,
+    "words": "no one then dread those times of the last persecution"
+   },
+   "speaker": "Gregory, in his own voice as commentator",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Gregory says envy, pride and hunger for power already make people members of Antichrist, and that denying truth to please the powerful, or staying silent, denies Christ even in peacetime.",
+   "limit": "A moral reading of the verse for present conduct; he still speaks of a coming Antichrist and a last persecution."
+  }
+ ]
+}

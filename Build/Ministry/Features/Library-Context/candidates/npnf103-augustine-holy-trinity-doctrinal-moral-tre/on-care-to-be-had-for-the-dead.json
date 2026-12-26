@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-care-to-be-had-for-the-dead",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On care to be had for the dead (Augustine to Paulinus)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-care-to-be-had-for-the-dead"
+ ],
+ "work_lines": [
+  43492,
+  44581
+ ],
+ "in_brief": "Augustine answers Paulinus, a fellow bishop, who asked whether burial beside a saint helps the dead. He holds that prayer, sacrifice and alms can help some of the departed. Burial itself does not, though he thinks burial by the martyrs profits so far as it increases prayer for the dead person. He also discusses dreams of the dead and leaves open how martyrs help the living.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says he wrote this book, On care to be had for the dead, after being asked by letter about burial at a saint's memorial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43512,
+     "words": "having been asked by letter whether it profits any person"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note taken from the Benedictine edition conjectures the date from the order of the Retractations: the book is listed just after the Enchiridion, which was not finished before 421.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43514,
+     "words": "The date may be conjectured from the order of the Retractations"
+    },
+    {
+     "line": 43516,
+     "words": "which was not finished earlier than"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The book addresses Paulinus, whom Augustine calls fellow-bishop. The editor identifies him as bishop of Nola, who took great pains to honour the memory of St Felix.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43530,
+     "words": "venerable fellow-bishop Paulinus, have I been"
+    },
+    {
+     "line": 43520,
+     "words": "Paulinus, to whom it was addressed, was Bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A widow, Flora, had asked Paulinus to bury her son Cynegius in the basilica of Felix. Paulinus then asked Augustine whether such burial profits the dead, giving his own view too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43533,
+     "words": "most religious daughter Flora, asking of me"
+    },
+    {
+     "line": 43540,
+     "words": "basilica of most blessed Felix the Confessor"
+    },
+    {
+     "line": 43544,
+     "words": "forbearing to say what are thine own sentiments"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a written reply to a question, addressed to one person. Augustine ends by asking Paulinus to tell him by a second letter how he receives the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44568,
+     "words": "For this book, then, how thy charity shall receive it"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Augustine argues as a bishop writing to a bishop. On how the martyrs help people he says the matter is too high for him and he dares not define it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43530,
+     "words": "venerable fellow-bishop Paulinus, have I been"
+    },
+    {
+     "line": 44438,
+     "words": "I dare not define; rather would I seek"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Augustine wrote in Latin: the edition gives a Latin title and a translator, and Augustine explains Greek words for memory as another people's tongue.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43497,
+     "words": "De Cura Pro Mortuis"
+    },
+    {
+     "line": 43791,
+     "words": "because in their tongue the memory itself"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held English is H. Browne's translation in volume 3 of the first Nicene and Post-Nicene Fathers series. The preface says the moral treatises were first translated for the Oxford Library (1847).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43499,
+     "words": "Translated by Rev. H. Browne"
+    },
+    {
+     "line": 512,
+     "words": "first translated for the Oxford Library of the Fathers"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Augustine says he transferred his account of why burial matters from another book of his. He names the first book of On the City of God as where he had treated it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43761,
+     "words": "from another book of mine transferred to this"
+    },
+    {
+     "line": 43628,
+     "words": "City of God,” I have methinks enough spoken"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A note taken from the Benedictine edition says that Augustine quotes the first two paragraphs of this treatise in his book On Eight Questions of Dulcitius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43517,
+     "words": "The first two paragraphs of this treatise will be found quoted"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Augustine leaves open whether martyrs are themselves present when people see or feel them, or whether angels act in their person, or both.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44435,
+     "words": "whether perchance both one and the other be the case"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The dream and vision stories are things Augustine was told. He uses them to argue that a dreamer sees a likeness, though he grants that scripture shows some of the dead sent to the living.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44038,
+     "words": "Stories are told of certain appearances or visions"
+    },
+    {
+     "line": 44097,
+     "words": "it should not be their souls, but their likenesses that appear"
+    },
+    {
+     "line": 44354,
+     "words": "Moreover, that some from the dead are sent to"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "His conclusion is that sacrifices of the altar, prayers and alms reach the dead, but help only those whose lives earned that help. Burial itself is no aid to salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44536,
+     "words": "by sacrifices either of the altar, or of"
+    },
+    {
+     "line": 44538,
+     "words": "but to them only by whom"
+    },
+    {
+     "line": 44548,
+     "words": "is no aid of salvation, but an office of humanity"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He thinks burial at the martyrs' memorials profits the dead person so far as it increases the prayer made for them, while also commending them to the martyrs' patronage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44556,
+     "words": "that a person is buried at the memorials of the Martyrs"
+    },
+    {
+     "line": 44558,
+     "words": "the affection of supplication on his behalf is increased"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's opening, ending and Retractations extract, lines 43495-43589 and 44564-44579, and the preface, lines 477-568"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Whom prayers for the dead can help",
+   "ref": "sections 1-2",
+   "lines": [
+    43530,
+    43589
+   ],
+   "anchor": {
+    "line": 43567,
+    "words": "there is a certain kind of life by which is acquired"
+   },
+   "speaker": "Augustine, answering Paulinus",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Augustine teaches that the church's care for the departed helps those whose life earned that help; the very good need none, and the very bad cannot be helped.",
+   "limit": "One bishop's reasoning about an apostolic text on judgement, written to another. It does not say how anyone can tell which group a person is in."
+  },
+  {
+   "id": "p2",
+   "label": "Unburied bodies, resurrection and prayer at the altar",
+   "ref": "sections 3-5",
+   "lines": [
+    43594,
+    43757
+   ],
+   "anchor": {
+    "line": 43602,
+    "words": "the Commendation of the dead hath also its place"
+   },
+   "speaker": "Augustine, partly repeating his own City of God",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "Augustine says the whole church commends the dead at the altar; lack of burial cannot harm Christians or hinder resurrection, yet bodies are not to be despised.",
+   "limit": "Augustine's argument, made partly against pagans who mocked unburied Christians after Rome suffered. His 'whole Church' is his own claim about custom."
+  },
+  {
+   "id": "p3",
+   "label": "What burial near a martyr does and does not do",
+   "ref": "sections 6-7",
+   "lines": [
+    43768,
+    43864
+   ],
+   "anchor": {
+    "line": 43806,
+    "words": "under a general commemoration"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S5",
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Burial at a martyr's memorial helps only by stirring the mourner to prayer; the church prays for all who died in catholic fellowship, even without naming them.",
+   "limit": "Augustine's own judgement on the question. He assumes martyrs act as patrons; it is not a rule laid down for all churches."
+  },
+  {
+   "id": "p4",
+   "label": "Do the dead appear in dreams?",
+   "ref": "sections 12-13",
+   "lines": [
+    44038,
+    44130
+   ],
+   "anchor": {
+    "line": 44049,
+    "words": "follow that we are to account the dead to have sense"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "Augustine thinks angels may cause dreams of the dead while the dead know nothing of it, just as living people appear in dreams unawares.",
+   "limit": "He offers this as what he thinks and says he does not know how such things happen. The stories are reports he heard."
+  },
+  {
+   "id": "p5",
+   "label": "Whether the dead know what the living do",
+   "ref": "section 16",
+   "lines": [
+    44235,
+    44297
+   ],
+   "anchor": {
+    "line": 44246,
+    "words": "there is my own self, whom my pious mother"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "Augustine argues that the dead at rest do not see events among the living, citing his own mother, who does not visit him in his sorrows.",
+   "limit": "Later sections qualify this: the dead may learn things from others who die, from angels or by revelation. Read those with it."
+  },
+  {
+   "id": "p6",
+   "label": "How the martyrs help, left undecided",
+   "ref": "sections 19-21",
+   "lines": [
+    44378,
+    44529
+   ],
+   "anchor": {
+    "line": 44413,
+    "words": "which surpasses the strength of my understanding"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Augustine holds it certain that martyrs help people, by divine power and not their own nature, but will not decide how they do it.",
+   "limit": "It shows one bishop's belief and his stated limit of knowledge; the appearance of Felix at Nola is reported to him by witnesses."
+  },
+  {
+   "id": "p7",
+   "label": "Augustine's summary of what reaches the dead",
+   "ref": "section 22",
+   "lines": [
+    44534,
+    44559
+   ],
+   "anchor": {
+    "line": 44536,
+    "words": "by sacrifices either of the altar, or of prayers, or of alms"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S5",
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "Altar offerings, prayers and alms should be made for all the reborn dead. Burial is no aid to salvation; Augustine thinks burial by the martyrs profits so far as it increases prayer for the dead.",
+   "limit": "The conclusion of one treatise, in Augustine's words. It describes what he commends, not how widely it was done."
+  }
+ ]
+}

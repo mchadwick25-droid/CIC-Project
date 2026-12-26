@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "holy-trinity-wilmington-records-1697-1773-burr1890/the-records-of-holy-trinity-old-swedes-church-wilmington-tr",
+ "file": "holy-trinity-wilmington_records-1697-1773_burr1890.txt",
+ "title": "The records of Holy Trinity (Old Swedes) Church, Wilmington",
+ "row_ids": [
+  "holy-trinity-wilmington_records-1697-1773_burr1890--records-of-holy-trinity-1697-1786"
+ ],
+ "work_lines": [
+  385,
+  46955
+ ],
+ "in_brief": "The church book of a Swedish Lutheran congregation on the Delaware, translated by Horace Burr and printed in 1890. Pastors sent from Sweden write their own narrative from 1697, with parish meetings, letters and registers of baptisms, marriages and burials. The English records from 1773 to 1810 are partly abstracted.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book opens with Pastor Björk's diary and record, which was copied into the church book under his supervision, with some corrections in his hand and the latter part written by him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "Bjork’s  diary  and  record  was  copied  into  this  book"
+    },
+    {
+     "line": 404,
+     "words": "RECORD  OF  MR.  BJORK."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Later ministers continued the book. Its third book begins with the record of Israel Acrelius, in his own handwriting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23106,
+     "words": "Record  of  the  Historian  Rev.  Israel  Acrelius,"
+    },
+    {
+     "line": 23108,
+     "words": "IN  HIS  OWN  HAND-WRITING."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Björk's record begins in 1697 on the pastors' arrival. The title page gives the records from 1697 to 1773, with an abstract of the English records from 1773 to 1810.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "FROM  1697  TO  1773."
+    },
+    {
+     "line": 58,
+     "words": "FROM  1773  TO"
+    },
+    {
+     "line": 407,
+     "words": "July  2d.  i6gy."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The older records are translated from old Swedish. Burr says he made a very literal translation and kept the writers' antiquated style rather than modern book English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "old  Swedish  in  which"
+    },
+    {
+     "line": 54,
+     "words": "Translated  from  the  Original"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "From January 1773 the records were written in English, mostly in Mr. Girelius's handwriting. Around his arrival Acrelius had judged they should be kept in Swedish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "From  January,  1773,  the  records  were  written  in  English,"
+    },
+    {
+     "line": 23457,
+     "words": "I judge  it  to  be  necessary  to  keep  the  records  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is Burr's 1890 volume for the Historical Society of Delaware. He omits most baptismal sponsors and the burials after Acrelius came.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "I have  omitted  the  names  of  the  witnesses  or  sponsors  at"
+    },
+    {
+     "line": 63,
+     "words": "HISTORICAL  SOCIETY  OF  DELAWARE."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a working church book: the pastor's narrative, records of parish meetings, registers of baptisms, marriages and burials, and copied letters and petitions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9879,
+     "words": "Record  of  Marriages  in  Christina  Congregation."
+    },
+    {
+     "line": 9351,
+     "words": "May  30th,  1713. — A meeting  of  the  congregation  of"
+    },
+    {
+     "line": 16780,
+     "words": "The  humble  petition  of  Samuel"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The bound book was given as a church book. Acrelius later writes that he records for successors, hoping for their kind judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "IS  THIS  BOUND  BLANK  BOOK  GIVEN  FOR  A CHURCH"
+    },
+    {
+     "line": 23524,
+     "words": "I presume  on  a like  kind  judgement  by  my  successors."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Björk came with Andreas Rudman and Jonas Aureen. At their first meeting with the lower congregation, the people's 1693 letter to Sweden, asking for two priests and books, was read back to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "After  I,  together  with  my"
+    },
+    {
+     "line": 424,
+     "words": "Their  own  letter  to  Sweden  asking  for  two"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The pastors write as Lutheran ministers commissioned from Sweden, often in the first person about their own quarrels, so judgments on parishioners and rivals are one side's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 463,
+     "words": "commission and authority for our office"
+    },
+    {
+     "line": 9408,
+     "words": "teach and enjoy the Christian Lutheran religion"
+    },
+    {
+     "line": 6016,
+     "words": "that  I should  use  my  own"
+    },
+    {
+     "line": 16836,
+     "words": "I have  presumed  to  petition  your  Honour,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Burr notes no vestry or congregation proceedings from Unander's leaving in 1760 to Girelius's coming in 1767, though baptisms and marriages were recorded, and a leaf is torn out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27287,
+     "words": "no  record  of  the  transactions  of  the  vestry  or  congregation"
+    },
+    {
+     "line": 27292,
+     "words": "A leaf  is  torn  out"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Names of people who were not Swedes are spelled as they sounded to Swedish ears. The scan also misreads some dates, so check names and years carefully.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "been  spelt  as  they  would  sound  to  the  Swedish  ear,"
+    },
+    {
+     "line": 8,
+     "words": "'1817' (12416) are misreadings of 1716 and 1717."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Burr says the Swedish ministers held a sort of pastoral relation to the whole population, and that more than nine-tenths of the baptisms and marriages had no direct connection with Trinity Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "than nine-tenths of the baptisms and marriages had no direct"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Services were held at Crane Hook, by Björk's reckoning since 1667, until the congregation moved into its new church at Christina in 1699.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1759,
+     "words": "service for the last time at Cranehook"
+    },
+    {
+     "line": 1806,
+     "words": "for our first entrance into our new church at Christina"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Björk's order of service and the books from Sweden",
+   "ref": "Björk's record, July 1697",
+   "lines": [
+    505,
+    601
+   ],
+   "anchor": {
+    "line": 507,
+    "words": "my  first  Divine  Service  in  Crane  Hook  Church,"
+   },
+   "speaker": "Pastor Björk",
+   "questions": [
+    "C7.S4",
+    "C5.S6b"
+   ],
+   "establishes": "Björk sets out psalm, Old and New Testament chapters, catechism, creed and High Mass. Households with more readers get more books, and thank offerings are asked. Bibles wait until he knows who will adhere.",
+   "limit": "One new pastor's plan and book distribution for one congregation. It shows what he announced, not how long it was kept."
+  },
+  {
+   "id": "p2",
+   "label": "The new church named, and a pew on conditions",
+   "ref": "Björk's record, shortly before the 1699 consecration",
+   "lines": [
+    1736,
+    1808
+   ],
+   "anchor": {
+    "line": 1789,
+    "words": "if  so,  he  should  have  a pew,  but"
+   },
+   "speaker": "Pastor Björk",
+   "questions": [
+    "C10.S6",
+    "C7.S4"
+   ],
+   "establishes": "Björk names the church Holy Trinity and plans the seating. Hans Pietterson is offered a pew if he pays his arrears and rejoins. He promises, his confession is read, but he stays at home.",
+   "limit": "The pastor's own account of one dispute. Had he refused, he was still free to come and hear, standing."
+  },
+  {
+   "id": "p3",
+   "label": "The congregation adopts church discipline",
+   "ref": "Parish meeting, 30 May 1713",
+   "lines": [
+    9351,
+    9462
+   ],
+   "anchor": {
+    "line": 9382,
+    "words": "than  a strict  attention  to  the  system  of  church"
+   },
+   "speaker": "The record, reporting the pastors Hesselius and Lidenius",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C8.S4",
+    "C8.S7"
+   ],
+   "establishes": "The pastors urge home instruction and Swedish church discipline in religious matters only: early baptism, frequent communion, no marriage before maturity or without consent. The congregation assents.",
+   "limit": "Rules adopted by one parish. The record does not by this show how far they were kept."
+  },
+  {
+   "id": "p4",
+   "label": "Trouble getting adults and children catechised",
+   "ref": "Parish meeting, 9 May 1716",
+   "lines": [
+    11901,
+    11980
+   ],
+   "anchor": {
+    "line": 11917,
+    "words": "induce  the  parishioners  to  learn,  and  to  have  their"
+   },
+   "speaker": "The record, reporting the pastor and Provost Sandal",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Few answer aloud at Sunday examination and many adults refuse it as for children; home visits fail. A schoolmaster's support is discussed and one member pledges board and money.",
+   "limit": "A pastor's complaint and proposals in one scattered parish at one date."
+  },
+  {
+   "id": "p5",
+   "label": "A minister answers charges, including over an enslaved woman",
+   "ref": "Petition and vindication of Samuel Hesselius, 1729",
+   "lines": [
+    16780,
+    16937
+   ],
+   "anchor": {
+    "line": 16917,
+    "words": "negro  woman  be  bought  therewith,  for  the  service  of  the"
+   },
+   "speaker": "Pastor Samuel Hesselius, to Governor Gordon",
+   "questions": [
+    "C8.S3",
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Answering his bishop's complaint, he calls missed duties unavoidable and denies pocketing church money. He says church woodland was sold and a Black woman bought, assigned to serve him while he was minister.",
+   "limit": "An accused man's defence against accusations he calls false. The woman is mentioned as property bought; these lines give nothing in her own voice."
+  },
+  {
+   "id": "p6",
+   "label": "Acrelius finds the parish in a low state",
+   "ref": "Acrelius's record, on his arrival",
+   "lines": [
+    23526,
+    23636
+   ],
+   "anchor": {
+    "line": 23541,
+    "words": "only  two  persons  partook  thereof,  though"
+   },
+   "speaker": "Pastor Israel Acrelius",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C12.S2"
+   ],
+   "establishes": "He reports no Swedish school, few at communion, delayed baptisms and fading Swedish. A meeting is urged to baptise within about eight days and two weeks at most, and receives a schoolmaster.",
+   "limit": "A newly arrived pastor measuring the parish against his own standards and predecessors."
+  },
+  {
+   "id": "p7",
+   "label": "Preaching in English to neighbours",
+   "ref": "Björk's record, 7 August, just before the entries for 1710",
+   "lines": [
+    7090,
+    7126
+   ],
+   "anchor": {
+    "line": 7091,
+    "words": "I gave  notice  that  the  English"
+   },
+   "speaker": "Pastor Björk",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Asked to preach every other Sunday to English neighbours who lacked a minister, Björk asks the Swedes not to take it amiss and keeps Swedish preaching first. He begins the following week.",
+   "limit": "The pastor's account of his own announcement; it shows what he announced and began, not how the congregation felt."
+  }
+ ]
+}

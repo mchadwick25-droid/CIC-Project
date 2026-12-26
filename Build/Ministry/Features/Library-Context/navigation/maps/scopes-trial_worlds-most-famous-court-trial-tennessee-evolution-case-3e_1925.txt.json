@@ -1,0 +1,11 @@
+{"file":"scopes-trial_worlds-most-famous-court-trial-tennessee-evolution-case-3e_1925.txt","sha256":"a87765a4af81b2dc7f59aeb585b1796ccefe0b5d0eab7d58d258116d875bff07","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":217646,"covered":0.995,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":0.99,"clean":0.88,"median_words":29726,"ok":true}},"contents_lines":[[123,182],[9256,9276],[15765,16033]]},"sections":[
+["contents",1,"TABLE OF CONTENTS",126,261,745,1,"c9f6f0f7c6b1"],
+["chapter1",1,"CHAPTER I. / FIRST DAY OF DAYTON EVOLUTION TRIAL— / FRIDAY, JULY 10, 1925.",264,7594,23563,0,"c4b815c628a8"],
+["chapter2",1,"CHAPTER IL. / SECOND DAY’S PROCEEDINGS—MONDAY, / JULY 13, 1925.",7597,13572,29726,0,"fe9d97c66d44"],
+["chapter3",1,"CHAPTER III. / THIRD DAY’S PROCEEDINGS—TUESDAY, / JULY 14, 1925.",13575,14472,3647,0,"198d0cd43b4b"],
+["chapter4",1,"CHAPTER IV. / FOURTH DAY’S PROCEEDINGS—WEDNESDAY, / JULY 15, 1925.",14475,22031,30592,0,"daa7be6c9e63"],
+["chapter5",1,"CHAPTER V. / FIFTH DAY’S PROCEEDINGS—THURSDAY, / JULY 16, 1925.",22034,29836,38360,0,"3602983368ff"],
+["chapter6",1,"CHAPTER VI. / SIXTH DAY’S PROCEEDINGS—FRIDAY, / JULY 17, 1925.",29839,31118,5829,0,"f7be26c650f0"],
+["chapter7",1,"CHAPTER VII. / SEVENTH DAY OF DAYTON EVOLUTION TRIAL—MONDAY, / JULY 20, 1925.",31121,44875,62371,0,"de1d831ba43f"],
+["chapter8",1,"CHAPTER VIII. / EIGHTH DAY OF EVOLUTION TRIAL—TUESDAY,",44878,49539,22399,0,"573a05da3bd1"]
+]}

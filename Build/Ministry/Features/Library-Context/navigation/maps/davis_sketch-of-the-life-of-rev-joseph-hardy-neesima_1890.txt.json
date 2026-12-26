@@ -1,0 +1,11 @@
+{"file":"davis_sketch-of-the-life-of-rev-joseph-hardy-neesima_1890.txt","sha256":"112d4ff3f41198dfc2da293c69893762cfbf3c47bcf5c90818a784af0d2347da","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":37842,"covered":0.984,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":0.86,"median_words":3976,"ok":true}},"contents_lines":[[164,180],[3284,3303],[5574,5680]]},"sections":[
+["preface",1,"PREFACE",104,156,328,1,"71096ce1f40f"],
+["contents",1,"CONTENTS.",159,212,173,1,"25e5c7b4f172"],
+["chapter1",1,"CHAPTER FIRST",215,673,3248,0,"c19cfa98cc89"],
+["chapter2",1,"CHAPTER SECOND.",676,1369,4704,0,"67dcdd1e7742"],
+["chapter3",1,"CHAPTER THIRD",1372,1838,3097,0,"f9d6d5b2247d"],
+["chapter4",1,"CHAPTER FOURTH,",1841,2602,5357,0,"016f7759cb0b"],
+["chapter5",1,"CHAPTER FIFTH.",2605,4156,10577,2,"6363f2994ca0"],
+["chapter6",1,"CHAPTER SIXTH",4159,4558,2921,0,"d084daa677bd"],
+["chapter7",1,"CHAPTER SEVENTH",4561,5724,7315,0,"53ce4ce05135"]
+]}

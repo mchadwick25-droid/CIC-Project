@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/the-fourteen-of-consolation-for-such-as-labor-and-are-heavy",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "The Fourteen of Consolation, for those who labour and are heavy laden",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--the-fourteen-of-consolation-for-such-as-labor-and-are-heavy"
+ ],
+ "work_lines": [
+  3994,
+  6234
+ ],
+ "in_brief": "A book of comfort Luther wrote for Elector Frederick of Saxony in a dangerous illness. Seven pictures of evils and seven of blessings are meant to make his present troubles grow light. In 1535 Luther reissued it without revising views he might by then have changed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Luther dedicates the work to the Elector and signs as Doctor, and again at the end as an Augustinian at Wittenberg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4337,
+     "words": "Martin Luther, Doctor."
+    },
+    {
+     "line": 6020,
+     "words": "Brother Martin Luther,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1915 translator places the writing in August and September 1519, with printing in Latin and German early in 1520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4016,
+     "words": "Its composition falls within the months of August and September"
+    },
+    {
+     "line": 4036,
+     "words": "the hands of the printer.\" On February 8th, 1520, he sends"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It was written for Frederick, Duke of Saxony and Elector. Luther says this spiritual tablet is meant to uplift and strengthen a pious heart, not to adorn a church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4244,
+     "words": "To the Most Illustrious Prince and Lord, Frederick, Duke of"
+    },
+    {
+     "line": 4323,
+     "words": "silver, but of a spiritual sort; nor is it intended to adorn"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Elector had a dangerous illness, and Luther says he took up George Spalatin's suggestion to prepare a spiritual consolation for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4275,
+     "words": "Since, then, most noble Prince, I perceive that your Lordship"
+    },
+    {
+     "line": 4314,
+     "words": "welcomed the suggestion of Doctor George Spalatin"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A devotional book of consolation shaped like an altar tablet of fourteen images, meant to replace the fourteen helper saints, whom he says superstition invented.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4318,
+     "words": "this friendly counsel, I have put together the following fourteen"
+    },
+    {
+     "line": 4320,
+     "words": "them, \"The Fourteen.\" [7] They are to take the place of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The translator says it shows a transition stage in Luther's reforming views, with remains of medieval thought on an evangelical foundation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4150,
+     "words": "Its value is more than merely that of an historical document"
+    },
+    {
+     "line": 4165,
+     "words": "and yet, despite its relics of mediævalism"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "In a 1535 note Luther says passages had been corrupted and lost. He restored their sense as he first held it, and chose not to revise views he might well now revise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4230,
+     "words": "corrupted and mutilated that many passages are missing"
+    },
+    {
+     "line": 4232,
+     "words": "restored the sense of them, as well as I was able"
+    },
+    {
+     "line": 4233,
+     "words": "set down only such views as I held when the work was first"
+    },
+    {
+     "line": 6025,
+     "words": "Written by Luther for the last edition of 1535."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The book still speaks of satisfaction, merit and the faithful gaining by others' merits; the translator marks places Luther later held differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6087,
+     "words": "[22] Luther no longer held this view of \"satisfaction\" in 1535."
+    },
+    {
+     "line": 6180,
+     "words": "[61] One of the passages Luther did not care to correct."
+    },
+    {
+     "line": 5860,
+     "words": "by their abundance my poverty is filled, by their merits my sins"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Luther sent Spalatin a Latin manuscript to be turned freely into German; this English is made from the Latin, checked against the German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4021,
+     "words": "22d, he sends the completed manuscript (in Latin) to Spalatin"
+    },
+    {
+     "line": 4131,
+     "words": "4. Our translation is made from the Latin text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The 1915 translation by A. T. W. Steinhaeuser follows the Weimar Latin text; Luther's Vulgate Bible quotations are given in Authorised Version words unless that would affect the sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4131,
+     "words": "4. Our translation is made from the Latin text"
+    },
+    {
+     "line": 4142,
+     "words": "The many Scripture quotations, all naturally from the Latin"
+    },
+    {
+     "line": 4184,
+     "words": "A. T. W. Steinhaeuser"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The translator says it was private at first, then published on others' urging; the dedication was left out of the first Latin printing by the printer's oversight.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4031,
+     "words": "The work was, therefore, in the strictest sense, a private"
+    },
+    {
+     "line": 4038,
+     "words": "the German edition. The latter contained a dedicatory letter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Its plan rests on a verse from Ecclesiasticus about remembering good in evil days and evil in good days, which Luther quotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4347,
+     "words": "comfort after a twofold fashion, by presenting to our view"
+    },
+    {
+     "line": 4349,
+     "words": "Preacher saith, \"In the day of evil be mindful of the good"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The book has two parts: seven images of evils and seven of blessings. Luther says contemplating the evils will make present troubles light, and the blessings serve the same purpose.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4327,
+     "words": "the images of seven evils, in the contemplation of which your"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Luther visits the sick Elector with a book",
+   "ref": "Prefatory note and dedicatory epistle",
+   "lines": [
+    4224,
+    4337
+   ],
+   "anchor": {
+    "line": 4276,
+    "words": "been smitten with a dangerous malady, and that Christ has thus"
+   },
+   "speaker": "Luther, to Elector Frederick",
+   "questions": [
+    "C13.S5",
+    "C10.S4"
+   ],
+   "establishes": "Christ is present in the sick, so visiting them is commanded; the fourteen images are to replace the fourteen saints whom he says superstition invented.",
+   "limit": "A dedication to a ruler, with praise fitting that; the prefatory note was added in 1535."
+  },
+  {
+   "id": "p2",
+   "label": "The evil within, hidden by God's mercy",
+   "ref": "Part I, first image",
+   "lines": [
+    4374,
+    4478
+   ],
+   "anchor": {
+    "line": 4446,
+    "words": "uncertainty of a trembling conscience, when faith is assailed"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Bodily suffering is lighter than the hidden sin within; God shows only a little of it, and doubt about God's favour outweighs bodily weakness.",
+   "limit": "Devotional reflection for a sick man; it reads suffering as God's fatherly discipline, which is Luther's interpretation."
+  },
+  {
+   "id": "p3",
+   "label": "God's care through the past, against anxiety",
+   "ref": "Part I, third image",
+   "lines": [
+    4599,
+    4685
+   ],
+   "anchor": {
+    "line": 4674,
+    "words": "Why, then, are we so anxious in the matter of a single danger"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C14.S8",
+    "C14.S1"
+   ],
+   "establishes": "Looking back shows God guided and kept a person without their effort, so one may leave present cares to him.",
+   "limit": "Devotional argument from experience, written for a ruler who was dangerously ill; meant to comfort him."
+  },
+  {
+   "id": "p4",
+   "label": "Hell and those lost who might have been saved",
+   "ref": "Part I, fourth image",
+   "lines": [
+    4689,
+    4768
+   ],
+   "anchor": {
+    "line": 4750,
+    "words": "Moreover, we must include here the many infidels, Gentiles, Jews"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C3.S7",
+    "C3.S1"
+   ],
+   "establishes": "Luther says thousands in hell sinned far less than he and his reader. He includes infidels, Gentiles, Jews and infants who, with our advantages, would be in heaven.",
+   "limit": "Used to move gratitude, not to argue who is lost; it is one devotional book's assertion."
+  },
+  {
+   "id": "p5",
+   "label": "The saints' sufferings and why their feasts exist",
+   "ref": "Part I, sixth image",
+   "lines": [
+    4877,
+    5015
+   ],
+   "anchor": {
+    "line": 4894,
+    "words": "From such words and hymns of the Church we learn"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C13.S5",
+    "C14.S1"
+   ],
+   "establishes": "Saints are honoured so that people bear what they bore; to use them to escape suffering is superstition. A sinner's confessed suffering also sanctifies.",
+   "limit": "Keeps the saints' feasts while reshaping their use. The translator notes that Luther might have considerably revised the paragraph on the sinner's suffering."
+  },
+  {
+   "id": "p6",
+   "label": "Christ's passion makes suffering and death holy",
+   "ref": "Part I, seventh image",
+   "lines": [
+    5019,
+    5135
+   ],
+   "anchor": {
+    "line": 5072,
+    "words": "like a godly pastor or faithful physician, He hastens to set"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C14.S1",
+    "C13.S5"
+   ],
+   "establishes": "Christ's touch hallows all suffering and death. Luther urges Christians to embrace these rather than relics, which offer nothing of that victory; for believers, death is dead.",
+   "limit": "A meditative exhortation to love suffering, not an account of what people did. The translator notes that the Elector collected relics."
+  },
+  {
+   "id": "p7",
+   "label": "The communion of saints bears one's burden",
+   "ref": "Part II, sixth image",
+   "lines": [
+    5801,
+    5912
+   ],
+   "anchor": {
+    "line": 5835,
+    "words": "This is the communion of saints, in which we glory"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Christians share goods and evils: others' faith, fasting and prayer help the weak, so no one suffers or dies alone.",
+   "limit": "Devotional comfort for one sick man. The translator notes that Luther uses 'communion of saints' differently in other writings. The held text is damaged at line 5855, where words are missing, and at line 5902."
+  },
+  {
+   "id": "p8",
+   "label": "Christ's righteousness becomes the believer's own",
+   "ref": "Part II, seventh image",
+   "lines": [
+    5914,
+    6004
+   ],
+   "anchor": {
+    "line": 5956,
+    "words": "wagon in which I sit secure. So that a Christian"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Christ risen gives the believer his righteousness and merits, received by faith, so the believer may face God's judgment with confidence.",
+   "limit": "Luther's devotional summary of faith; its strongest sentences about sin should be read with the whole chapter."
+  }
+ ]
+}

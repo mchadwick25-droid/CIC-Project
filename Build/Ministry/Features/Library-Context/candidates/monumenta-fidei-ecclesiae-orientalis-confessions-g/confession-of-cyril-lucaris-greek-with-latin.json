@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+ "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+ "title": "Confession of Cyril Lucaris (Greek with Latin)",
+ "row_ids": [
+  "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850--confession-of-cyril-lucaris-greek-with-latin-3",
+  "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850--confession-of-cyril-lucaris-greek-with-latin",
+  "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850--confession-of-cyril-lucaris-greek-with-latin-2"
+ ],
+ "work_lines": [
+  5636,
+  7838
+ ],
+ "in_brief": "A short confession of faith in the name of Cyril, Patriarch of Constantinople, printed in Greek and Latin, with four questions and answers. It teaches predestination, justification by faith and two sacraments. The Synod of Jerusalem of 1672 denied that it was the Eastern Church's faith, and whether Cyril wrote it was disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a brief confession of faith in numbered chapters, followed by four questions with answers on reading Scripture, its clearness, its books, and images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5712,
+     "words": "vem istam confessio"
+    },
+    {
+     "line": 7279,
+     "words": "Interrogatio prüna."
+    },
+    {
+     "line": 7676,
+     "words": "Interrogatio quarto."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The confession speaks in the name of Cyril, Patriarch of Constantinople, and says it sets out what the Eastern, Greek church believes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5703,
+     "words": "Cyrillus patriarch"
+    },
+    {
+     "line": 5706,
+     "words": "gione ecclesiae Orien"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Kimmel records that Roman critics denied Cyril wrote it, but he holds that the 1633 Greek printing removed all doubts about its author.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2499,
+     "words": "veram quidem clamabant confessionem esse Cyrilli, latine"
+    },
+    {
+     "line": 2507,
+     "words": "est Cyrilli confessio Genevae 1633., ex quo tempore omnes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Kimmel says Cyril published it in 1629 and it appeared in Latin at Geneva that year; Thomas Smith's 1680 book says Geneva, about the end of 1630. The text here is signed January 1631.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2494,
+     "words": "jam in lucem edidit anno 1629., legato Hollandico"
+    },
+    {
+     "line": 2496,
+     "words": "confirmata latine prodiit Genevae 1629"
+    },
+    {
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt",
+     "line": 14091,
+     "words": "was firſt printed at Geneva"
+    },
+    {
+     "line": 7782,
+     "words": "Datum — Constantinopoli"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It says it answers those who ask about the faith and worship of the Greeks, and offers itself as a witness before God and people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5705,
+     "words": "tantibus intelligere :"
+    },
+    {
+     "line": 5713,
+     "words": "sit in testimonium coi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The questions were added, it says, because some Orthodox had asked for the author's view on particular articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7212,
+     "words": "Quapropter quum Orthodoxi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text says it was first written in Latin and then put into Greek word for word. This edition prints Greek and Latin side by side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7193,
+     "words": "anobis Latine primo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Kimmel judges that it plainly carries Calvinist teaching, especially on absolute predestination and on a spiritual, believing reception of the Supper.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2545,
+     "words": "midem confessio absque dubitatione Calviniana redolet"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The 1672 Synod of Jerusalem set out to show that Cyril never held Calvinist views and that these chapters are not the Eastern Church's faith.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3785,
+     "words": "probantur: primum Cyrillum nunquam ad Calvinistarum"
+    },
+    {
+     "line": 37235,
+     "words": "Cyrillum itaque cum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Kimmel says a 1638 Constantinople synod anathematized Cyril, while a later one condemned the articles, except the seventh, but spared him personally. The 1672 synod says two synods anathematized Cyril.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3881,
+     "words": "ciant, decretum prioris in Cyrillum synodi interserunt"
+    },
+    {
+     "line": 3936,
+     "words": "Haec igitur synodus"
+    },
+    {
+     "line": 3937,
+     "words": "lk enim Cyrillum anathema"
+    },
+    {
+     "line": 43661,
+     "words": "sa duplici anathemate syno"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Kimmel's 1850 printing. He says he reproduces the text of a 1645 edition and compares variant readings from French and other books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2528,
+     "words": "1645. 1). Hujus editionis textum ego reddidi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is badly damaged: Greek is garbled, columns run together and some Latin chapter numbers are wrong. The 1645 printing, also held, gives the Latin more legibly. Check wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5699,
+     "words": "In nomine Patris"
+    },
+    {
+     "line": 6522,
+     "words": "Caput XII. Credimus hominem"
+    },
+    {
+     "line": 7019,
+     "words": "Caput XVII. Credimus"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 1691,
+     "words": "Redimus defunctorum animas effe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The 1672 synod says Cyril swore the work was not his and preached the contrary. The Geneva printers of the Greek text say he owned it before the French ambassador.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43640,
+     "words": "lus supervixerit, quinet suum"
+    },
+    {
+     "line": 43643,
+     "words": "adhibito etiam jurejurando, asseruerit"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 166,
+     "words": "Stetit ille immotus"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 169,
+     "words": "rem Gallicum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The confession teaches election without regard to works, justification by faith rather than works, and two sacraments only. Kimmel says its articles on faith, free will and sacraments fit Protestant teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5855,
+     "words": "praedestinasse sine respectu"
+    },
+    {
+     "line": 6524,
+     "words": "Credimus hominem justifi"
+    },
+    {
+     "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+     "line": 1386,
+     "words": "ta effe in Ecclefia que Domi"
+    },
+    {
+     "line": 2549,
+     "words": "Ad. Protesiantium dogmata accommodata"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture above the church",
+   "ref": "Chapter II",
+   "lines": [
+    5752,
+    5805
+   ],
+   "anchor": {
+    "line": 5772,
+    "words": "superiorem Ecclesiae"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Scripture is taught by God and its authority is above the church's, since a human being can err and Scripture cannot.",
+   "limit": "One confession's position, rejected by the 1672 synod. The two-column scan is hard to read."
+  },
+  {
+   "id": "p2",
+   "label": "Predestination",
+   "ref": "Chapter III",
+   "lines": [
+    5808,
+    5918
+   ],
+   "anchor": {
+    "line": 5855,
+    "words": "praedestinasse sine respectu"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Before the world began, God chose the elect for glory without regard to their works, and rejected others. The text refers this to God's will and also to his justice.",
+   "limit": "This confession's teaching; it does not show what Greek believers generally held."
+  },
+  {
+   "id": "p3",
+   "label": "Justification by faith",
+   "ref": "Chapter XIII",
+   "lines": [
+    6482,
+    6602
+   ],
+   "anchor": {
+    "line": 6525,
+    "words": "cari per fidem, non ex"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A person is justified by faith, not works. Faith lays hold of Christ's righteousness. Works must not be neglected and witness to faith, but cannot save by themselves.",
+   "limit": "The position of this text only; the 1672 synod answered that a person is justified by faith and works, not by faith alone. The scan heads the Latin of this chapter XII."
+  },
+  {
+   "id": "p4",
+   "label": "The Lord's Supper",
+   "ref": "Chapter XVII",
+   "lines": [
+    6822,
+    7016
+   ],
+   "anchor": {
+    "line": 6907,
+    "words": "administratione praesentiam"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ's presence is confessed as true and real but received by faith and spiritually; transubstantiation is rejected.",
+   "limit": "A disputed statement from the seventeenth century, not evidence for earlier Eastern teaching."
+  },
+  {
+   "id": "p5",
+   "label": "After death",
+   "ref": "Chapter XVIII",
+   "lines": [
+    6978,
+    7103
+   ],
+   "anchor": {
+    "line": 7022,
+    "words": "Credimus def'tnctorum"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The dead are either in blessedness or condemnation at once; there is no repentance after death, and purgatory is called a fiction.",
+   "limit": "This confession's view. The scan misprints the chapter number as XVII."
+  },
+  {
+   "id": "p6",
+   "label": "Who should read Scripture",
+   "ref": "Questions I and II",
+   "lines": [
+    7232,
+    7465
+   ],
+   "anchor": {
+    "line": 7288,
+    "words": "sacrae Scripturae, si non"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "All faithful Christians must know what is necessary in Scripture, and none may be kept from reading or hearing it. Some places are hard, but the reader enlightened by the Spirit can understand.",
+   "limit": "A rule argued in one confession; it is not evidence of how many could read or owned a Bible. The Latin of the second question is badly broken in this scan."
+  },
+  {
+   "id": "p7",
+   "label": "Which books are Scripture",
+   "ref": "Question III",
+   "lines": [
+    7469,
+    7629
+   ],
+   "anchor": {
+    "line": 7550,
+    "words": "rum esse credimus, quem"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "The text says it follows the number of canonical books set at Laodicea, twenty-two in the Old Testament. Its New Testament lists Gospels, Acts and letters; \"we also add\" Revelation. Apocrypha lack equal authority.",
+   "limit": "The list this text gives in the seventeenth century, not proof of a settled Eastern canon."
+  },
+  {
+   "id": "p8",
+   "label": "Images",
+   "ref": "Question IV",
+   "lines": [
+    7632,
+    7787
+   ],
+   "anchor": {
+    "line": 7697,
+    "words": "bare, imo vero effigies et"
+   },
+   "speaker": "The confession issued under the name of Cyril, Patriarch of Constantinople",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Painting and images of Christ and the saints may be kept, but adoring or worshipping them is rejected.",
+   "limit": "A position in controversy; the 1672 synod answered it by defending veneration of images."
+  }
+ ]
+}

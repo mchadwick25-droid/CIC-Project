@@ -1,0 +1,8 @@
+{"file":"chinese-repository_v19-no3-march-1850-paul-su-apology.txt","sha256":"7b60c97f916e02defbdfe81347ecd7d936c923ef96a372871d2c448c4789c5ea","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":29810,"covered":0.87,"families":{"article":{"n":5,"missing":0,"resets":0,"quality":0.72,"clean":1.0,"median_words":4058,"ok":true}},"contents_lines":[[734,760],[770,785],[798,818],[836,1155],[838,854],[859,885],[888,910],[918,1012],[941,955],[957,988],[1018,1036]]},"sections":[
+["contents",1,"CONTENTS",681,1045,2088,1,"5c1979a81c6f"],
+["article1",1,"Art. I. Notice of the years of famine and distress which have",1048,1308,2275,0,"5dc3982aacf9"],
+["article2",1,"Art. II. Paul Sit's Apology, addressed to the emperor Wdnlih of",1311,2213,5785,0,"6bdab7932a22"],
+["article3",1,"Art. III. Japan: A Translation of the I2th Chapter of the Hdi-kwoh",2216,3335,10498,0,"1d1c3bc36460"],
+["article4",1,"Art. IV. Topography of the province of Hun&n; its area, popula~",3338,3752,2332,0,"f24b18c36a38"],
+["article5",1,"Art. V. Journal of Occurrences : attach on pirates in Mir's hay,",3755,4265,5034,0,"c6e49ba54a1d"]
+]}

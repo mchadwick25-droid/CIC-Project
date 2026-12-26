@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "eckhart-meister-eckhart-und-seine-juenger-gmh-jost/meister-eckhart-und-seine-j-nger-unprinted-texts-of-eckhart",
+ "file": "eckhart_meister-eckhart-und-seine-juenger-gmh_jostes1895.txt",
+ "title": "Meister Eckhart and his disciples: unprinted texts, edited by Jostes",
+ "row_ids": [
+  "eckhart_meister-eckhart-und-seine-juenger-gmh_jostes1895--meister-eckhart-und-seine-juenger-unprinted-texts-of-eckhart"
+ ],
+ "work_lines": [
+  99,
+  8942
+ ],
+ "in_brief": "To supplement Pfeiffer's edition, Jostes printed sermons and sayings by Eckhart and others, chiefly from a Nuremberg nuns' manuscript. He warns that the sermons survive badly and that authorship is often hard to settle. The scan is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of sermons, sermon fragments and sayings, printed from manuscripts and numbered. Appendices add sermons from other manuscripts and a nunnery's book list.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 334,
+     "words": "anlangt, so habe ich dabei lediglich einen praktischen Zweck"
+    },
+    {
+     "line": 349,
+     "words": "Die drei ersten der im Anhang mitgeteilten Predigten"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Several main pieces are labelled in the text as said by Master Eckhart; others name other speakers or none.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1194,
+     "words": "Disen sermo sprach meister Ekkart"
+    },
+    {
+     "line": 1173,
+     "words": "Ditz wort sprach meister Ekkart"
+    },
+    {
+     "line": 1383,
+     "words": "Ditz spricht bruder Johannes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Of the mixed Latin and German sermons sampled in Appendix I, number 3, Jostes reports a colleague's judgement that their author holds outright pantheist views, not Thomist mysticism.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "lateinisch-deutschen Mischpredigten, von denen ich in"
+    },
+    {
+     "line": 418,
+     "words": "sondern durchaus pantheistischen Ansichten"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Jostes says Eckhart's own words are in many cases hard to separate from the mass with certainty. Sayings he groups under one number need not share a sermon or even an author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 310,
+     "words": "So ist es in manchen Fällen schwierig geworden"
+    },
+    {
+     "line": 336,
+     "words": "was an einzelnen Sprüchen usw. zwischen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Of the last sermon, number 82, Jostes says some things point to Eckhart but others clearly against; he thinks it a devoted disciple's own written sermon.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "weist auf Eckhart, aber anderes spricht deutlich gegen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Jostes's main purpose was to help recover better texts by publishing an old and rich Eckhart manuscript he found in Nuremberg City Library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Hierbei mitzuwirken ist der Hauptzweck der folgenden Blätter"
+    },
+    {
+     "line": 211,
+     "words": "Ich fand sie in der Nürnberger Stadtbibliothek"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The manuscript is paper, of the fourteenth century, with 106 leaves. It belonged to the Dominican nuns of St Katharine in Nuremberg, before their 1428 reform.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "Es ist eine Papierhandschrift des 14. Jahrhunderts von 106"
+    },
+    {
+     "line": 218,
+     "words": "Closter zu sant Katherein prediger orden in nurnberg"
+    },
+    {
+     "line": 223,
+     "words": "Nach diesem Katalog war die Hs. bereits vor der Reformation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Jostes holds that Eckhart's sermons survive badly: listeners took them down incompletely and copyists altered and shortened them more than other texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "wiedergegeben ist — das ist bei allen nachgeschriebenen Predigten"
+    },
+    {
+     "line": 185,
+     "words": "der Abschreiber weit mehr als andere Texte verschlimmbessert"
+    },
+    {
+     "line": 290,
+     "words": "sämtlich unzweifelhaft stark gekürzt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Jostes concludes that the German texts alone cannot give a sound, all-round picture of Eckhart's philosophical system.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "Grund geht, desto mehr überzeugt man sich davon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The texts are medieval German, with one appendix sermon mixing Latin and German. Jostes thinks the Nuremberg texts were first composed in a dialect near Low German, and finds many gross errors remaining.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "Behält man vor Augen, dass die Texte ursprünglich"
+    },
+    {
+     "line": 257,
+     "words": "es bleibt noch mehr als zuviel an groben Versehen"
+    },
+    {
+     "line": 397,
+     "words": "lateinisch-deutschen Mischpredigten, von denen ich in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The book supplements Pfeiffer's edition. Pieces Pfeiffer had already printed appear mostly as opening words with a page reference to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "ob Pfeiffer so bald einen Nachfolger erhalten wird"
+    },
+    {
+     "line": 1017,
+     "words": "mensche het i^'cmachet ein abcntezzen usw"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Franz Jostes's edition, with German introduction and notes, printed at Freiburg in Switzerland in 1895 as part four of Collectanea Friburgensia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Freiburg (Switzerland): Commissionsverlag"
+    },
+    {
+     "line": 99,
+     "words": "EINLEITUNG In dem Lichte"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The manuscript was a Dominican nunnery's book, and Jostes speaks of sermons written down by nuns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "Closter zu sant Katherein prediger orden in nurnberg"
+    },
+    {
+     "line": 272,
+     "words": "es dürfte keine von Nonnen nachge"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Jostes dates the Nuremberg manuscript to the fourteenth century; this dates the copy, not the preaching of its pieces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "Es ist eine Papierhandschrift des 14. Jahrhunderts"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Jostes judges Eckhart's sermons to turn on a fairly narrow set of abstract ideas, with little wish to enter practical life. This is one editor's verdict of 1895.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "ist; bei seiner Abneigung, auf das praktische Leben einzugehen"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan of the text pages is damaged: letters are wrong and columns broken. Use it to find passages, and check page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1017,
+     "words": "mensche het i^'cmachet ein abcntezzen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the sermons were preached: Jostes's introduction, lines 99-430, and the opening pieces, lines 1015-1300"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "a general account of the sources the preachers drew on: Jostes's introduction, lines 99-430"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sayings on becoming a truly spiritual person",
+   "ref": "Nr. 8",
+   "lines": [
+    1143,
+    1196
+   ],
+   "anchor": {
+    "line": 1173,
+    "words": "Ditz wort sprach meister Ekkart und sprach"
+   },
+   "speaker": "Sayings, several marked as Master Eckhart's",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "A spiritual person has put down bodily craving and meets creatures in God's form; union with God comes only through the heat of love.",
+   "limit": "Compiled sayings; not all carry Eckhart's name and they may not belong together. Damaged scan."
+  },
+  {
+   "id": "p2",
+   "label": "Grace and God's birth in the soul",
+   "ref": "Nr. 9, on the holy city",
+   "lines": [
+    1197,
+    1298
+   ],
+   "anchor": {
+    "line": 1239,
+    "words": "Dicz spricht meister Ekkart"
+   },
+   "speaker": "A preacher, with sayings marked as Master Eckhart's",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The holy city is applied to the soul, which is to be made new in God's Son; grace works not outwardly but inwardly, in the soul's ground.",
+   "limit": "How far Eckhart's mark covers the whole piece is not settled by these lines. Damaged scan."
+  },
+  {
+   "id": "p3",
+   "label": "Nine reasons to live with the heart in heaven",
+   "ref": "Appendix I, Nr. 1",
+   "lines": [
+    6009,
+    6146
+   ],
+   "anchor": {
+    "line": 6031,
+    "words": "Nun sind IX sachc sunderlich"
+   },
+   "speaker": "An unnamed preacher, whom Jostes finds little touched by mysticism",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The soul should dwell in heaven now: to taste grace, learn prayer, be known by God at the last day, stay pure, grow strong and safe.",
+   "limit": "Not presented as Eckhart's. A simple, popular sermon from a second manuscript."
+  },
+  {
+   "id": "p4",
+   "label": "Christ's table: being food for God and God for the soul",
+   "ref": "Appendix I, Nr. 2",
+   "lines": [
+    6147,
+    6289
+   ],
+   "anchor": {
+    "line": 6210,
+    "words": "Nun haust du wol vernomen, wie der mensch ist gottez spis"
+   },
+   "speaker": "An unnamed preacher addressing the soul",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "On a text from the Song of Songs, the soul is to be taken into Christ and to feed on God, rising through six stages from sweetness to rest.",
+   "limit": "Jostes leaves open whether it is Suso's. It uses eating and drinking as images of union with God; it does not set out to describe a church rite."
+  },
+  {
+   "id": "p5",
+   "label": "Bible volumes in a nunnery library",
+   "ref": "Appendix II, section A",
+   "lines": [
+    6597,
+    6710
+   ],
+   "anchor": {
+    "line": 6601,
+    "words": "nach einem Verzeichnisse des 15. Jahrhunderts"
+   },
+   "speaker": "A fifteenth-century catalogue of St Katharine, Nuremberg",
+   "questions": [
+    "C5.S6",
+    "C8.S1"
+   ],
+   "establishes": "The sisters held many Bible volumes, some given by townspeople or another convent, and several written by one of their own sisters.",
+   "limit": "One well-stocked Dominican nunnery in one city, listed later than Eckhart. It shows ownership, not how much each sister read."
+  },
+  {
+   "id": "p6",
+   "label": "What a nunnery expected of its sisters' learning",
+   "ref": "Introduction",
+   "lines": [
+    634,
+    667
+   ],
+   "anchor": {
+    "line": 650,
+    "words": "so geringes Mass von Intelligenz und Bildung"
+   },
+   "speaker": "Jostes, the modern editor",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Jostes argues the mystical sermons presuppose well-educated convents, and tells of a woman dismissed in the fifteenth century because learning came too hard.",
+   "limit": "A modern scholar's reading. His one example here comes from the convent of Schönensteinbach, about 1429 to 1431, not from Eckhart's own time."
+  }
+ ]
+}

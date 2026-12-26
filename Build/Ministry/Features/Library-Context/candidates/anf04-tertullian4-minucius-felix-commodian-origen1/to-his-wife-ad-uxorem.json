@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/to-his-wife-ad-uxorem",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Tertullian, To His Wife",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--to-his-wife-ad-uxorem"
+ ],
+ "work_lines": [
+  3805,
+  4842
+ ],
+ "in_brief": "Tertullian's two books to his wife. The first urges her not to remarry if he dies first. The second says a believer who does remarry must marry a Christian, and sets a pagan husband's hindrances against the happiness of a shared faith.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The ANF edition gives the work as Tertullian's. Bishop Kaye, quoted in volume 3, takes two treatises addressed to his wife as proof that Tertullian was married.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 641,
+     "words": "certain that he was married, there being among his works two treatises"
+    },
+    {
+     "line": 3814,
+     "words": "Tertullian survived his wife"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note in this edition dates it about 207 and reports an opinion that the books cannot be much earlier than his work On the Pallium.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3814,
+     "words": "circa a.d. 207."
+    },
+    {
+     "line": 3815,
+     "words": "we cannot date these books earlier than about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Neander and Kaye, tabled in volume 3, place both books before Tertullian turned Montanist, Kaye only as probable. Harnack in 1904 agrees and lists them among writings of 198 to 202/3, before this edition's 207.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1063,
+     "words": "4. Ad Uxorem i."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1095,
+     "words": "I. Pre-Montanist (probably)."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 15336,
+     "words": "noch nicht Montanist gewesen ist"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16558,
+     "words": "198— 202 '3. De spect. lat. u. gr."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16575,
+     "words": "Ad uxor. I. II"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to his wife as a fellow servant in the Lord. He says the advice will also help any other woman who belongs to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3825,
+     "words": "I have thought it meet, my"
+    },
+    {
+     "line": 3867,
+     "words": "But whether to you, or to any other woman"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first book sets out what he wants her to do if he dies before her, as a kind of legacy of advice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3827,
+     "words": "to provide for the course which you must"
+    },
+    {
+     "line": 3830,
+     "words": "we are active enough,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He wrote the second book after a certain woman had recently taken her marriage outside the Church by marrying a pagan, as others had before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4401,
+     "words": "Therefore, when in these days a certain woman"
+    },
+    {
+     "line": 4404,
+     "words": "done by others"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a work of moral counsel in two books, argued from scripture, from pagan practice and from pagan rules about slaves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3823,
+     "words": "Design of the Treatise."
+    },
+    {
+     "line": 4341,
+     "words": "Very lately, best beloved fellow-servant in the"
+    },
+    {
+     "line": 4739,
+     "words": "Even among the nations, do not all the strictest lords"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He argues one strict side: marriage is allowed and good, but widowhood is better. He denies that his point is to abolish marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3874,
+     "words": "We do not indeed forbid the union of man and"
+    },
+    {
+     "line": 3919,
+     "words": "premising thus much concerning the liberty granted to the old"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "His ruling that believers who marry pagans commit fornication and should be shut out of the community is his argument, not a record of what was enforced.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4515,
+     "words": "believers contracting marriages with Gentiles are guilty of"
+    },
+    {
+     "line": 4541,
+     "words": "What did that man mean who said that"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The work shows that not everyone agreed: some women had married pagans, and he quotes a man who called such a marriage a very small sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4403,
+     "words": "a Gentile, and when I remembered that this had in days gone by been"
+    },
+    {
+     "line": 4542,
+     "words": "was indeed a sin, but a very small one?"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The closing note on clergy marriage is the American editor's argument against enforced celibacy in his own church debates, not part of Tertullian's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4851,
+     "words": "St. Peter was a married"
+    },
+    {
+     "line": 4876,
+     "words": "The enormous evils of an enforced celibacy need"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The translation rests on a Latin text, whose words the footnotes often give. Jerome, quoted in volume 3, calls Tertullian a Latin writer.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3830,
+     "words": "things worldly Sæcularibus. we are active"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 620,
+     "words": "Tertullian, a presbyter, the first Latin writer after"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the English of S. Thelwall in Ante-Nicene Fathers volume 4, with notes that discuss Latin readings, including those of the editor Oehler.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3819,
+     "words": "[Translated by the Rev. S."
+    },
+    {
+     "line": 4275,
+     "words": "So Oehler reads,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The first book urges her to stay unmarried after his death. The second treats marrying 'in the Lord', that is, to a Christian, as a command for any believer who remarries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3845,
+     "words": "The precept, therefore, which I give you is"
+    },
+    {
+     "line": 4376,
+     "words": "but touching marrying"
+    },
+    {
+     "line": 4458,
+     "words": "he has added,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The second book works by contrast: what a pagan husband would hinder, then the happiness of two believers married to each other.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4574,
+     "words": "having at her side a servant of the devil"
+    },
+    {
+     "line": 4807,
+     "words": "enough fully to tell the happiness of that marriage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A note in this edition says Tertullian outlived his wife, although the books prepare her for his dying first.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3814,
+     "words": "Tertullian survived his wife"
+    },
+    {
+     "line": 3829,
+     "words": "shall be called before you"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work (lines 3805-4842), its closing note (4847-4884) and the volume 3 introduction (lines 600-700)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Marriage is good, but continence is better",
+   "ref": "Book I, chs. 1-3",
+   "lines": [
+    3823,
+    3987
+   ],
+   "anchor": {
+    "line": 3846,
+    "words": "with all the constancy you may, you do, after our departure, renounce"
+   },
+   "speaker": "Tertullian, writing to his wife",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He asks her not to remarry after his death, says no marriage is restored at the resurrection, forbids polygamy, and ranks abstinence above permitted marriage.",
+   "limit": "One husband's counsel and his reading of Paul. He says himself that nowhere is marriage prohibited.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p2",
+   "label": "Reasons for remarrying answered: desire, security, children",
+   "ref": "Book I, chs. 4-5",
+   "lines": [
+    3991,
+    4140
+   ],
+   "anchor": {
+    "line": 4076,
+    "words": "Further reasons for marriage which men allege for"
+   },
+   "speaker": "Tertullian, writing to his wife",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He rejects desire, wealth, status and the wish for children as grounds for a widow to marry again, pointing to widows who chose to stay single.",
+   "limit": "A persuasive case that treats children chiefly as burdens in hard times. It shows his argument, not how Christians generally felt about children."
+  },
+  {
+   "id": "p3",
+   "label": "Widowhood as God's call, and limits on the twice-married",
+   "ref": "Book I, ch. 7",
+   "lines": [
+    4197,
+    4267
+   ],
+   "anchor": {
+    "line": 4249,
+    "words": "the Church and the prescription of the apostle declare, when he suffers"
+   },
+   "speaker": "Tertullian, writing to his wife",
+   "questions": [
+    "C8.S4",
+    "C6.S6"
+   ],
+   "establishes": "He calls a husband's death God's own ending of the marriage, and cites the rules that twice-married men may not preside and that enrolled widows had one husband.",
+   "limit": "He reads the apostle's rules to support his case against second marriage. The passage does not show how strictly any church applied them."
+  },
+  {
+   "id": "p4",
+   "label": "A believer must not marry a pagan",
+   "ref": "Book II, chs. 1-3",
+   "lines": [
+    4338,
+    4564
+   ],
+   "anchor": {
+    "line": 4421,
+    "words": "they think that licence is granted"
+   },
+   "speaker": "Tertullian, writing to his wife",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He limits 1 Corinthians 7:12-14 to marriages made before conversion, insists that 'only in the Lord' means only to a Christian, and calls mixed marriage fornication.",
+   "limit": "One side of a disagreement. He supposes that women who marry pagans, or their advisers, lean on Paul's words, and answers that reading; their own case is not heard here."
+  },
+  {
+   "id": "p5",
+   "label": "What a pagan husband would hinder or notice",
+   "ref": "Book II, chs. 4-6",
+   "lines": [
+    4568,
+    4681
+   ],
+   "anchor": {
+    "line": 4574,
+    "words": "discipline; having at her side a servant of the devil"
+   },
+   "speaker": "Tertullian, writing to his wife",
+   "questions": [
+    "C7.S2",
+    "C7.S3",
+    "C7.S5",
+    "C7.S6",
+    "C10.S4",
+    "C11.S2"
+   ],
+   "establishes": "He says a pagan husband would hinder or suspect fasts, visiting poor brethren and prisoners, Easter night, the Lord's Supper, night prayer and bread before food, and she would face pagan festivals, clubs and taverns.",
+   "limit": "A hostile portrait of the pagan husband, drawn to deter. The practices are mentioned in passing, not explained."
+  },
+  {
+   "id": "p6",
+   "label": "Rich women, and the happiness of a shared faith",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    4733,
+    4842
+   ],
+   "anchor": {
+    "line": 4806,
+    "words": "are we to find (words) enough fully to tell the happiness of that marriage"
+   },
+   "speaker": "Tertullian, writing to his wife",
+   "questions": [
+    "C8.S4",
+    "C7.S7",
+    "C10.S7"
+   ],
+   "establishes": "He blames mixed marriages on weak faith, most among the rich, then pictures two believers praying, fasting, giving alms and singing together, joined by the Church with offering and blessing.",
+   "limit": "An ideal held up to persuade. It does not set out a wedding service."
+  }
+ ]
+}

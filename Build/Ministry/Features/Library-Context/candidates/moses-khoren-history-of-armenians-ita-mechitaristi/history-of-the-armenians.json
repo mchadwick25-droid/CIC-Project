@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "moses-khoren-history-of-armenians-ita-mechitaristi/history-of-the-armenians",
+ "file": "moses-khoren_history-of-armenians-ita_mechitaristi1850.txt",
+ "title": "History of the Armenians, by Moses of Khorene (Italian version of 1850)",
+ "row_ids": [
+  "moses-khoren_history-of-armenians-ita_mechitaristi1850--history-of-the-armenians"
+ ],
+ "work_lines": [
+  724,
+  15609
+ ],
+ "in_brief": "A history of Armenia in three books, told in Moses of Khorene's name and addressed to Isaac Bagratid. It runs from the nation's origins to the fall of the Arsacid kings. The 1850 preface dates it to the fifth century; by 1894 a scholar had argued for the eighth. This held copy is a damaged scan of an Italian translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The history opens in the name of Moses of Khorene (Mosè Corenese), who greets Isaac Bagratid and says he gladly takes up Isaac's request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "ad Isacco Bagratide, salate"
+    },
+    {
+     "line": 779,
+     "words": "volonteroso la compirò"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The writer presents himself as a pupil of Isaac and Mesrop, who sent him and others to Alexandria to study Greek after their revised biblical translation was found wanting in many places.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14701,
+     "words": "Mesropo ci mandarono in Alessandria"
+    },
+    {
+     "line": 14699,
+     "words": "fn trovata I opera in pili"
+    },
+    {
+     "line": 15474,
+     "words": "degli avanzamenti di me discepolo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "An 1894 journal notice says Carrière's study moves the history from the later fifth century to the first half of the eighth (numeral garbled), judging by its sources. A 1901 bibliography says \"Date uncertain\".",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt",
+     "line": 11593,
+     "words": "de Moïse de Khoren se trouve reportée de la"
+    },
+    {
+     "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt",
+     "line": 11595,
+     "words": "non seulement une version arménienne"
+    },
+    {
+     "file": "lynch_armenia-travels-and-studies-v2_1901.txt",
+     "line": 29394,
+     "words": "Date  uncertain"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Near the end the writer calls himself old and infirm. The 1850 preface dates the work about a year the scan garbles (apparently 460); Duchesne in 1886 put it around the mid-fifth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15110,
+     "words": "Perdi io son vecchio ed infermo"
+    },
+    {
+     "line": 162,
+     "words": "La storia scrisse vecchio circa"
+    },
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 30848,
+     "words": "est du milieu du v e siècle environ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says Armenia's rulers, past and present, never had their learned men compose the nation's history; Isaac asked for it, and he undertakes it for Isaac's lasting memory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 771,
+     "words": "non ingiunsero tessere"
+    },
+    {
+     "line": 780,
+     "words": "ad immortale memoria di te"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The work is addressed to the prince Isaac Bagratid; at the start of Book III the writer also hopes readers will often read their country's history with pleasure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "ad Isacco Bagratide, salate"
+    },
+    {
+     "line": 10857,
+     "words": "leggano spesso tc eon diletto la storia"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A national history in three books: origins and genealogy; then from Alexander to King Trdat; then from Trdat to the fall of the Arsacid kings and of Gregory's priestly line.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 726,
+     "words": "GENEALOGIA DELLA GRANDE ARMENIA"
+    },
+    {
+     "line": 4312,
+     "words": "in questo secondo libro ti dirò"
+    },
+    {
+     "line": 10844,
+     "words": "ti dirò certo in un terzo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer says he will begin as historians who follow Christ and the Church do, skipping pagan origin tales, and will take from pagan accounts only what seems certain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 985,
+     "words": "secondo Cristo e la Chiesa"
+    },
+    {
+     "line": 991,
+     "words": "non torremo se non quanto"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The 1850 preface says Moses's Armenian is held to be pure but has several Greek turns, the fruit of his Alexandrian training and his translating from Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "Pura dicono la lingua, ma con"
+    },
+    {
+     "line": 464,
+     "words": "ammaestramento alessandrino"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the revised second edition of an Italian version by the Armenian Mechitarist monks, printed at San Lazzaro, Venice, in 1850, keeping the chapter divisions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "MONACI ARMENI MECHITARISTI"
+    },
+    {
+     "line": 104,
+     "words": "TIFOGHAFIA ARMENA DI SAN LAZZARO"
+    },
+    {
+     "line": 563,
+     "words": "tolta la divisione de' capitoli"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The 1850 preface says a fourth book, on events after the fall of the Arsacids, is lost; a footnote adds that Thomas Artsruni mentions it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "andò perduta col quarto libro"
+    },
+    {
+     "line": 15258,
+     "words": "mentovato da Tommaso Arzerunì"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The writer names sources as he goes, among them Mar Abas Catina, the fifth book of Africanus, Bardaisan of Edessa and Agathangelos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1717,
+     "words": "Mar Abas Gatina"
+    },
+    {
+     "line": 5335,
+     "words": "dal quinto d'Afi՝icano il cronografi"
+    },
+    {
+     "line": 8827,
+     "words": "Questi fatti narra Bardazane d'Edessa"
+    },
+    {
+     "line": 8872,
+     "words": "ha narrati i fatti in iscorcio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The introduction to Faustus in Langlois's French collection states there is no doubt that Moses borrowed widely from the history of Faustus of Byzantium without naming him.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 27368,
+     "words": "ait fait de larges emprunts à"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 27369,
+     "words": "qu'il n’a pas nommé"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The same introduction says Faustus's and Moses's accounts differ noticeably, Armenian critics have used this against Faustus, and it is very hard to say which to trust.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 27327,
+     "words": "offrent des différences sensibles"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 27332,
+     "words": "difficile de dire auquel des deux historiens"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The translators report many objections to the truth of the Abgar events and letters, and side with Moses. The preface lists Christ's letter among things some historians do not attest and others contradict.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6566,
+     "words": "tante obbiezioni fatte da tanti"
+    },
+    {
+     "line": 298,
+     "words": "la lettera di Cristo ad"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This Italian scan has many reading errors, and the translators' footnotes sit inside the page text, so check whether a line is Moses's or a note before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 748,
+     "words": "Testo oscuro, che potrcbbcsi pur tradurre"
+    },
+    {
+     "line": 104,
+     "words": "TIFOGHAFIA ARMENA DI SAN LAZZARO"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the history was written: preface lines 120-180, Book I chapters 1-3 (lines 724-995), Book III chapters 62 and 68"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abgar's letters and the preaching of Thaddeus at Edessa",
+   "ref": "Book II, ch. 30-33",
+   "lines": [
+    6509,
+    6905
+   ],
+   "anchor": {
+    "line": 6580,
+    "words": "Lettera tl'Abgaro a Gesù Cristo"
+   },
+   "speaker": "The historian, quoting letters given in the names of Abgar, Christ and Tiberius",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "How this history tells the faith's beginning: Abgar writes to Jesus, receives a reply written by Thomas at Christ's order, and Thaddeus later heals and baptises him and his city.",
+   "limit": "A later history's account. The translators themselves record many objections to the letters. Not independent evidence for Jesus or the first century.",
+   "read_with": "The Doctrine of Addai, which Duchesne (1886) names as Moses's source for the Abgar legend."
+  },
+  {
+   "id": "p2",
+   "label": "Nune, a woman who preaches in Iberia",
+   "ref": "Book II, ch. 86",
+   "lines": [
+    10064,
+    10201
+   ],
+   "anchor": {
+    "line": 10178,
+    "words": "noi osiam dirla"
+   },
+   "speaker": "The historian",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Moses tells how Nune, a refugee woman, heals, teaches the ruler Mihran, and preaches through Iberia's provinces; he dares to call her an apostle.",
+   "limit": "One Armenian writer's account of a neighbouring people's conversion. He says Gregory directed her next steps. The translators say Agathangelos's history proper does not expressly mention her."
+  },
+  {
+   "id": "p3",
+   "label": "Nicaea seen from Armenia",
+   "ref": "Book II, ch. 89-90",
+   "lines": [
+    10390,
+    10534
+   ],
+   "anchor": {
+    "line": 10397,
+    "words": "Ario d'Alessandria"
+   },
+   "speaker": "The historian",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Arius's teaching as Moses states it; Trdat and Gregory stay away and send Aristakes, who brings back the faith and twenty canons, to which Gregory adds some.",
+   "limit": "A later, hostile summary of Arius, with a miraculous light at a baptism on the road. Gives the Armenian reception as this writer tells it."
+  },
+  {
+   "id": "p4",
+   "label": "Gregory's retreat, death and hidden remains",
+   "ref": "Book II, ch. 91",
+   "lines": [
+    10535,
+    10656
+   ],
+   "anchor": {
+    "line": 10629,
+    "words": "non le prendessero in"
+   },
+   "speaker": "The historian",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Gregory withdraws to a cave and dies unrecognised; Moses says Providence hid his remains until the faith was firm, lest newly Christian barbarous peoples worship them.",
+   "limit": "One writer's explanation of a late discovery of relics. The translators say Armenian legends date the revelation fifty years after the death."
+  },
+  {
+   "id": "p5",
+   "label": "Nerses founds hospices and orders church life",
+   "ref": "Book III, ch. 20",
+   "lines": [
+    11743,
+    11805
+   ],
+   "anchor": {
+    "line": 11771,
+    "words": "ospedali in luoghi appartali"
+   },
+   "speaker": "The historian",
+   "questions": [
+    "C10.S4",
+    "C12.S5"
+   ],
+   "establishes": "Moses credits Nerses with hospices for lepers and the maimed, inns for strangers, care for orphans and the old, monasteries, and with forbidding noble houses to marry kin or mourn to pagan excess.",
+   "limit": "Retrospective praise of an earlier head of the Armenian bishops; it describes what he ordered, not how widely it was done."
+  },
+  {
+   "id": "p6",
+   "label": "Making an Armenian alphabet and first translations",
+   "ref": "Book III, ch. 52-54",
+   "lines": [
+    13788,
+    14038
+   ],
+   "anchor": {
+    "line": 13953,
+    "words": "cominciando saviamente"
+   },
+   "speaker": "The historian",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Earlier letters prove inadequate; Mesrop seeks help abroad, prays, inwardly sees a hand writing, forms the letters, translates from Proverbs on, and opens schools.",
+   "limit": "The account of the writer, who presents himself as Mesrop's pupil. He calls the writing hand neither dream nor vision. The translators' notes compare Koriun and Lazar and report other views."
+  },
+  {
+   "id": "p7",
+   "label": "Ephesus and the revision of the Armenian translation",
+   "ref": "Book III, ch. 60-61",
+   "lines": [
+    14515,
+    14731
+   ],
+   "anchor": {
+    "line": 14679,
+    "words": "dussero i già tradotti"
+   },
+   "speaker": "The historian, speaking in the first person at the end",
+   "questions": [
+    "C5.S3b",
+    "C6.S3"
+   ],
+   "establishes": "Students go to Byzantium; Ephesus condemns Nestorius; letters, canons and authentic copies reach Isaac and Mesrop, who revise the translation and then send students to Alexandria.",
+   "limit": "A partisan summary of Nestorius. Chapter 54 says Isaac had translated from Syriac, Greek being unavailable."
+  },
+  {
+   "id": "p8",
+   "label": "Lament over Armenia's lost king, patriarch and teachers",
+   "ref": "Book III, ch. 68",
+   "lines": [
+    15327,
+    15608
+   ],
+   "anchor": {
+    "line": 15332,
+    "words": "che ti son tolti il re ed il prelato"
+   },
+   "speaker": "The historian, in a formal lament",
+   "questions": [
+    "C14.S3",
+    "C6.S8"
+   ],
+   "establishes": "Moses grieves aloud for the lost monarchy, Isaac and Mesrop, and denounces ignorant, greedy teachers, false monks, proud clergy and corrupt rulers and judges.",
+   "limit": "A rhetorical elegy built on biblical models. The charges follow a call to Jeremiah to foretell ignorant shepherds to come; they are not a measured report of the church."
+  }
+ ]
+}

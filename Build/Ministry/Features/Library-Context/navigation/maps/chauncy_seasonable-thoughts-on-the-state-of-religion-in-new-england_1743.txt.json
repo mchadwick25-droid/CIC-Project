@@ -1,0 +1,9 @@
+{"file":"chauncy_seasonable-thoughts-on-the-state-of-religion-in-new-england_1743.txt","sha256":"02da39ca2e72c0309ba65f1191f90e9f4589ee41c4f1d16b88778ad548159ba5","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":148481,"covered":0.835,"families":{"part":{"n":5,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":10860,"ok":true}},"contents_lines":[[57,98],[205,267],[332,5945],[16017,16068],[19812,19880],[21120,21218],[21157,21179]]},"sections":[
+["preface",1,"PREFACE,",119,2824,13395,1,"6cc483e1bdc5"],
+["introduction",1,"INTRODUCTION,",2827,4311,10826,1,"44ac11d77477"],
+["part1",1,"PART I.",4314,17527,95290,4,"e56d4875b54d"],
+["part2",1,"PART II. Tbt Obligations, &c.",17530,19467,13838,0,"31005e5a5843"],
+["part3",1,"PART III. / Shewing, in many",19470,20525,7882,0,"5fa042bfece9"],
+["part4",1,"PART IV.",20528,20887,2456,0,"74bbbcbcba6e"],
+["part5",1,"PART V. Inter eft of Religion. 4,1 r",20890,21535,4527,0,"794b7e4dfc94"]
+]}

@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "truhelka-testamenat-gosta-radina-hrv-glasnik-zemal/testamenat-gosta-radina-truhelka-glasnik-zemaljskog-muzeja-1",
+ "file": "truhelka_testamenat-gosta-radina-hrv_glasnik-zemaljskog-muzeja1911.txt",
+ "title": "The testament of Gost Radin, 1466, with Truhelka's commentary (1911)",
+ "row_ids": [
+  "truhelka_testamenat-gosta-radina-hrv_glasnik-zemaljskog-muzeja1911--testamenat-gosta-radina-truhelka-glasnik-zemaljskog-muzeja"
+ ],
+ "work_lines": [
+  14,
+  1300
+ ],
+ "in_brief": "The 1466 testament of Gost Radin, a senior man of the Bosnian church, printed by Truhelka in 1911 with a biography and commentary. The Cyrillic text is garbled in this scan; the Croatian commentary reads well and carries the editor's own arguments.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Ćiro Truhelka's article presents Gost Radin's testament with a life of Radin, comment on selected points and facsimile plates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Testamenat gosta Radina."
+    },
+    {
+     "line": 675,
+     "words": "Donoseći na kraju tekst i faksimile ovog"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Truhelka presents the testament as that of Radin, a gost of the Bosnian church he calls Patarene; Truhelka himself wrote the commentary, printed in 1911.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Radin bijaše svećenik patarenske crkve"
+    },
+    {
+     "line": 1018,
+     "words": "Glasnik zemaljskog muzeja u Bosni i Hercegovini, 1911. XXIII. 3."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Truhelka dates the testament to 5 January 1466 and reads it as annulling an earlier testament that Radin had made.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 695,
+     "words": "Testamenat pisan je 5. januara 1466."
+    },
+    {
+     "line": 700,
+     "words": "Ovaj je testamenat anuliran"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Truhelka found it in volume 20 of the Testamenta Notariae in the Dubrovnik archive, on the last four pages, the first page damaged and hard to read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 682,
+     "words": "Testamenat gosta Radina našao sam u 20. svesci"
+    },
+    {
+     "line": 685,
+     "words": "prva je stranica dosta"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "He calls it a notarial copy, with a chancery note of 1467 on its opening, and suspects a copying error from the original in one unclear passage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "jedne marginale bilješke"
+    },
+    {
+     "line": 689,
+     "words": "ima kancelarijska bilješka"
+    },
+    {
+     "line": 728,
+     "words": "koji je pogrješno prepisao s"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The commentary is in Croatian; the testament is printed in Cyrillic script.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1095,
+     "words": "Tekst testainent<a Radina gosta."
+    },
+    {
+     "line": 1101,
+     "words": "ГОСГПЛ рЛДИМЛ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "In this scan the Cyrillic testament is garbled and should be read from page images; the editor's Latin-script quotations from it read much better.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1101,
+     "words": "ГОСГПЛ рЛДИМЛ"
+    },
+    {
+     "line": 877,
+     "words": "govore svetu molitvu božiu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Truhelka argues the church's official name was \"Bosnian church\", says he knows no Bosnian or Dubrovnik document calling its members Bogomils, and prefers \"Patarene\", against Rački's pairing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 809,
+     "words": "Službeni naziv crkve u listinama bosanskim je"
+    },
+    {
+     "line": 804,
+     "words": "Odkada je Rački napisao svoju radnju"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Truhelka builds Radin's life from other Dubrovnik archive records, among them council minutes and instructions to envoys, and from documents Miklošić had published.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "što sam mogao o ličnosti testatora saznati iz ostalih"
+    },
+    {
+     "line": 202,
+     "words": "a priopćenu od Miklošića u njegovim Monumentima"
+    },
+    {
+     "line": 349,
+     "words": "gost u jednom naputku, pisanom 20. novembra 1450"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The article shows Radin serving as envoy and adviser to Bosnian lords, above all Duke Stefan Vukčić, while secretly helping Dubrovnik and accepting its gifts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 577,
+     "words": "Kako se iz svega razabire, gost Radin"
+    },
+    {
+     "line": 328,
+     "words": "U važnijoj misiji došao je starac Radin kao poklisar"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Truhelka's dates conflict: Radin witnesses Duke Stefan's will on 21 May 1466 and moves to Dubrovnik after his death, yet writes there on 5 January 1466. A footnote dates the duke's will 1465.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "dan pred svoju smrt, 21. maja 1466."
+    },
+    {
+     "line": 622,
+     "words": "Tu je već 5. januara 1466. napisao svoju oporuku"
+    },
+    {
+     "line": 664,
+     "words": "U testamentu hercega Stjepana od god. 1465."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "His conclusions about the church's beliefs, marriage, calendar and the family patron-saint feast are his own inferences from one testament and some records.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 861,
+     "words": "Patareni zvali su svoju crkvu apostolskom"
+    },
+    {
+     "line": 774,
+     "words": "do sada se općenito mislilo, da su patareni"
+    },
+    {
+     "line": 1051,
+     "words": "nego pataren skog porijekla"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is an extract, the article only, from the 1911 Glasnik of the Land Museum of Bosnia and Herzegovina, volume 23.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1018,
+     "words": "Glasnik zemaljskog muzeja u Bosni i Hercegovini, 1911. XXIII. 3."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Truhelka says he found the testament in the Dubrovnik archive the year before, unnoticed by earlier scholars, and publishes it as interesting for its content and its maker.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "Megju dokumentima, koje sam prošle godine imao prilike obresti"
+    },
+    {
+     "line": 27,
+     "words": "koji dosada nije pao u oči ni jednome od učenjaka"
+    },
+    {
+     "line": 30,
+     "words": "svome sadržaju nego i po osobi testatora vrlo zanimljiv"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "What rank a gost held is argued: Truhelka equates it with a bishop's, but notes that Rački matched only the djed, the church's head, with a bishop. Truhelka ranks the djed higher.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "časti, koja odgovara biskupskoj u ostalih kršćanskih sljedba"
+    },
+    {
+     "line": 53,
+     "words": "Rački doduše stavlja tek djeda u paralelu sa biskupom"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The word \"Patarene\" shifts in the article: from one Dubrovnik record Truhelka infers it meant only the church's religious (redovnik), not every adherent, yet he later uses it for all its adherents.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "da јс naziv pataren služi"
+    },
+    {
+     "line": 810,
+     "words": "našao sam pristaše ove crkve jedino pod"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the article's opening and analysis, lines 14-60 and 674-720"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why Radin made the testament: Radin's last years and the manuscript description, lines 602-712"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dubrovnik's friend and its promise of refuge",
+   "ref": "career, 1455",
+   "lines": [
+    576,
+    600
+   ],
+   "anchor": {
+    "line": 589,
+    "words": "da ne bude usilovan od nikogar iziti iz vjere"
+   },
+   "speaker": "Truhelka, the 1911 editor",
+   "questions": [],
+   "establishes": "Truhelka reports a 1455 charter from Catholic Dubrovnik giving Radin refuge and a house, and promising he would not be forced from his faith.",
+   "limit": "One charter for one useful and powerful man, quoted through Truhelka; it does not show a general policy toward his church."
+  },
+  {
+   "id": "p2",
+   "label": "Radin's last years and wealth",
+   "ref": "flight, death, estate",
+   "lines": [
+    602,
+    673
+   ],
+   "anchor": {
+    "line": 638,
+    "words": "Ono takozvano „apostolsko siromaštvo"
+   },
+   "speaker": "Truhelka, the 1911 editor",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Truhelka says Radin died rich, leaving 5640 ducats in cash, and calls the church's ideal of apostolic poverty only a phrase.",
+   "limit": "The verdict on poverty is the editor's, drawn from one man's estate; the lines do not show how other members of the church lived. The order of events here conflicts with its own dates."
+  },
+  {
+   "id": "p3",
+   "label": "The manuscript, executors and heirs",
+   "ref": "description of the testament",
+   "lines": [
+    682,
+    772
+   ],
+   "anchor": {
+    "line": 703,
+    "words": "Izvršiteljima svoje oporuke imenovao je"
+   },
+   "speaker": "Truhelka, the 1911 editor",
+   "questions": [],
+   "establishes": "The testament's copy and its state, two nephews and two Dubrovnik nobles as executors, the legacies, and the church members and servants it names.",
+   "limit": "Truhelka's summary, not the testament's own words; he marks some of the family relations as uncertain."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage and a senior churchman's children",
+   "ref": "on marriage",
+   "lines": [
+    773,
+    798
+   ],
+   "anchor": {
+    "line": 776,
+    "words": "četvero djece, dva anonimna sina"
+   },
+   "speaker": "Truhelka, the 1911 editor",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Truhelka infers from Radin's children that this church forbade marriage neither to its senior clergy nor to lay people.",
+   "limit": "An argument from one man's family; these lines do not show when the children were born."
+  },
+  {
+   "id": "p5",
+   "label": "The church's name and the cross",
+   "ref": "on beliefs",
+   "lines": [
+    799,
+    835
+   ],
+   "anchor": {
+    "line": 817,
+    "words": "Uzmemo li originalni tekst Radinova testamenta"
+   },
+   "speaker": "Truhelka, the 1911 editor",
+   "questions": [],
+   "establishes": "A large cross heads the testament, followed by an invocation of Father, Son and Holy Spirit; Truhelka uses this against the view that Bosnian Patarenes despised the cross.",
+   "limit": "The description of the page is the editor's observation; the conclusion about the whole church is his argument."
+  },
+  {
+   "id": "p6",
+   "label": "Alms for Radin's soul, prayer and feast days",
+   "ref": "bequest for the soul",
+   "lines": [
+    836,
+    902
+   ],
+   "anchor": {
+    "line": 877,
+    "words": "govore svetu molitvu božiu"
+   },
+   "speaker": "Truhelka, the 1911 editor",
+   "questions": [
+    "C3.S5",
+    "C7.S3",
+    "C7.S6",
+    "C10.S2"
+   ],
+   "establishes": "Radin provides alms for his soul so that recipients pray kneeling for forgiveness and mercy at the judgment, on named feasts including Sunday, Christmas and Easter.",
+   "limit": "Phrases are quoted in Truhelka's transcription; readings such as Friday observance and vegetarian clergy are his inferences."
+  },
+  {
+   "id": "p7",
+   "label": "Alms to the poor and candles in churches",
+   "ref": "second half of the bequest",
+   "lines": [
+    1068,
+    1093
+   ],
+   "anchor": {
+    "line": 1070,
+    "words": "ni štetnim, hromim, sirotam"
+   },
+   "speaker": "Truhelka, the 1911 editor",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Another 300 ducats go through two Dubrovnik friends to the lame, orphans, widows, old and poor, and candles are to burn for Radin in churches.",
+   "limit": "That the poor and churches meant are Catholic is Truhelka's conclusion, which the quoted words do not state."
+  },
+  {
+   "id": "p8",
+   "label": "The testament's text",
+   "ref": "Tekst testamenta",
+   "lines": [
+    1095,
+    1300
+   ],
+   "anchor": {
+    "line": 1095,
+    "words": "Tekst testainent<a Radina gosta."
+   },
+   "speaker": "Radin's testament",
+   "questions": [],
+   "establishes": "Where the printed testament stands, from the heading to the closing note of writing at Dubrovnik.",
+   "limit": "The scan of this Cyrillic text is garbled; do not quote from it without the page images."
+  }
+ ]
+}

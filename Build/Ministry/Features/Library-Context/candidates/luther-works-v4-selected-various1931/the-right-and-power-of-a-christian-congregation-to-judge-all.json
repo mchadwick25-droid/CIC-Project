@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/the-right-and-power-of-a-christian-congregation-to-judge-all",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "The right of a Christian congregation to judge teaching and to call teachers (1523)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--right-and-power-of-a-christian-congregation"
+ ],
+ "work_lines": [
+  3603,
+  4260
+ ],
+ "in_brief": "A short 1523 treatise arguing from Scripture that Christian hearers, not bishops or councils, judge teaching, and that a congregation may call and dismiss its preachers. Its 1931 editor links it to the town of Leisnig. It is sharply polemical against the church authorities of its day.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1931 introduction names Luther as the author and says he calls himself Ecclesiastes, or preacher, writing from that point of view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3620,
+     "words": "This and the following treatise were written by Luther"
+    },
+    {
+     "line": 3676,
+     "words": "calls himself"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title dates the treatise 1523. The introduction says Luther answered Leisnig's requests, this one among them, in the spring of that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "FROM SCRIPTURE (1523)"
+    },
+    {
+     "line": 3631,
+     "words": "On January 25 of the following year"
+    },
+    {
+     "line": 3637,
+     "words": "respoaided in the course of the following"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The introduction says Leisnig, having dismissed its appointed priest and elected ministers, asked Luther to put its right to call ministers on a scriptural basis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3624,
+     "words": "abbot of Buch, who held the right of patronage"
+    },
+    {
+     "line": 3634,
+     "words": "request him to"
+    },
+    {
+     "line": 3636,
+     "words": "right to call its own ministers upon a scriptural basis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "According to the introduction, it was written with particular reference to the congregation at Leisnig, a small Saxon town.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3621,
+     "words": "particular reference to the congregation at Leisnig"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a two-part treatise from Scripture: Christian hearers may judge all teaching, and a congregation may call and dismiss its teachers. It answers objections put in an opponent's mouth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3726,
+     "words": "ALL TEACHING AND TO CALL, APPOINT, AND"
+    },
+    {
+     "line": 3878,
+     "words": "All teachers should and must"
+    },
+    {
+     "line": 4002,
+     "words": "Now you will say"
+    },
+    {
+     "line": 4070,
+     "words": "St. Paul, however, commanded"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues against bishops, abbots and monasteries, calling their rule opposed to God's Word and them wolves. It is one side of a bitter quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3937,
+     "words": "the authority which our bishops, abbots, monastic houses"
+    },
+    {
+     "line": 4110,
+     "words": "and are wolves, neither preaching"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The argument rests on passages such as John 10, Matthew 7, 1 Thessalonians 5, 1 Corinthians 14 and Acts 6.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3819,
+     "words": "My sheep hear my voice"
+    },
+    {
+     "line": 3851,
+     "words": "says in Matthew vii"
+    },
+    {
+     "line": 4151,
+     "words": "We read also in Acts vi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The introduction ties it to the Leisnig ordinance of a common chest and Luther's preface to it. It says the treatise adds nothing new to his view of the Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3638,
+     "words": "by publishing the Leisnig ordinance"
+    },
+    {
+     "line": 3650,
+     "words": "contains nothing new"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The treatise was evidently written in German: the translation follows Clemen's text, and a note explains the meaning of the German word Gemeine.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3694,
+     "words": "The translation is based on the text of Clemen"
+    },
+    {
+     "line": 3720,
+     "words": "The term G e m e i n e means"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Albert T. W. Steinhaeuser's English translation in the Philadelphia Edition, volume IV (1931), with his introduction, made from Clemen's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3694,
+     "words": "The translation is based on the text of Clemen"
+    },
+    {
+     "line": 3711,
+     "words": "ALBERT T. W. STEINHAEUSER"
+    },
+    {
+     "line": 76,
+     "words": "THE RIGHT AND POWER OF A CHRISTIAN"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "An editorial note warns that for Luther a congregation is the whole community regarded as a religious body, and that the German word often means community.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3718,
+     "words": "In estimating"
+    },
+    {
+     "line": 3720,
+     "words": "The term G e m e i n e means"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The 1931 editor holds that Luther never gave up this ideal of Congregationalism, though circumstances later compelled him to content himself with state rule.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3689,
+     "words": "particular value as a clear expression"
+    },
+    {
+     "line": 3690,
+     "words": "which he never gave up, though later he was"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The introduction says Luther follows a similar line of reasoning in his De instituendis ministris, of autumn 1523.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3706,
+     "words": "A line of reasoning"
+    },
+    {
+     "line": 3708,
+     "words": "instituendis ministris (fall of 1523)"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where it was written: introduction and treatise, lines 3617-4260"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The mark of a congregation, and Scripture over custom",
+   "ref": "Part I, opening",
+   "lines": [
+    3733,
+    3793
+   ],
+   "anchor": {
+    "line": 3739,
+    "words": "certain mark of the Christian"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The sure mark of a Christian congregation is the pure preaching of the Gospel; in judging teachers, no human law or custom counts, only God's Word.",
+   "limit": "Luther's principle, stated against bishops and monasteries, whom he denies to be Christians. It opens the argument and does not report practice."
+  },
+  {
+   "id": "p2",
+   "label": "The sheep, not bishops or councils, judge teaching",
+   "ref": "Part I",
+   "lines": [
+    3795,
+    3944
+   ],
+   "anchor": {
+    "line": 3809,
+    "words": "Christ decrees the very opposite"
+   },
+   "speaker": "Luther, answering the claim that bishops and councils decide",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Luther gives all Christians the right and duty to judge doctrine, citing Christ's and Paul's words, and to withdraw from bishops whose teaching opposes God's Word.",
+   "limit": "One reformer's scriptural case in a live dispute. Claims about what opponents hold are his account of them."
+  },
+  {
+   "id": "p3",
+   "label": "Every Christian may teach; when to wait to be called",
+   "ref": "Part II",
+   "lines": [
+    3949,
+    4068
+   ],
+   "anchor": {
+    "line": 4020,
+    "words": "necessity breaks every law"
+   },
+   "speaker": "Luther, answering an imagined objection",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "All Christians are priests bound to spread God's Word; among believers one should wait to be chosen, unless the teacher errs or need requires.",
+   "limit": "A rule of Luther's argument, hedged by necessity and good order. It does not show how any congregation acted."
+  },
+  {
+   "id": "p4",
+   "label": "Who appoints preachers: bishops or congregation",
+   "ref": "Part II, objection on Titus and Timothy",
+   "lines": [
+    4070,
+    4174
+   ],
+   "anchor": {
+    "line": 4151,
+    "words": "We read also in Acts vi"
+   },
+   "speaker": "Luther, answering the appeal to apostolic appointment",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "Even good bishops, he argues, may not appoint without the congregation's choice except in necessity; if a bishop refuses to confirm, the call still stands.",
+   "limit": "Luther's reading of Acts and the letters to Titus and Timothy; his opponents' reading appears only as he states it."
+  },
+  {
+   "id": "p5",
+   "label": "Preaching is the highest office",
+   "ref": "Conclusion",
+   "lines": [
+    4213,
+    4252
+   ],
+   "anchor": {
+    "line": 4230,
+    "words": "the man to whom has been committed the office"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Whoever holds the office of preaching holds the highest office, may baptize, say mass and care for souls, or leave the lesser tasks to others.",
+   "limit": "Luther's own ranking of ministries, set against bishops he calls make-believe. It states his view of the office, not how churches then divided the work."
+  }
+ ]
+}

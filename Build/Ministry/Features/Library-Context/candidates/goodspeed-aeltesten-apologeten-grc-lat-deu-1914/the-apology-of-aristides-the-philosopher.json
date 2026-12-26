@@ -1,0 +1,521 @@
+{
+ "schema_version": 1,
+ "work_key": "goodspeed-aeltesten-apologeten-grc-lat-deu-1914/the-apology-of-aristides-the-philosopher",
+ "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+ "title": "The Apology of Aristides the Philosopher (Goodspeed's 1914 edition, Latin from the Syriac)",
+ "row_ids": [
+  "goodspeed_aeltesten-apologeten-grc-lat-deu_1914--the-apology-of-aristides-the-philosopher"
+ ],
+ "work_lines": [
+  382,
+  1436
+ ],
+ "in_brief": "Aristides defends Christians before a ruler, sorting mankind into Barbarians, Greeks, Jews and Christians. Which emperor received the work, and when, is disputed. This held copy gives much of the text in Latin from the Syriac; its Greek is unreadable in the scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Goodspeed's introduction names the writer as Aristides, a Christian philosopher of Athens; the printed heading calls him Aristides the Philosopher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "Aristides, ein christlicher Philosoph von Athen"
+    },
+    {
+     "line": 420,
+     "words": "Apologia quam Aristides Philosophus coram Hadriano"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The date is disputed. Goodspeed judges that Antoninus Pius most probably received it, between 138 and 161, perhaps not after 147, though Eusebius, the Armenian and the Syriac heading name Hadrian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "sebius und der Uberschrift der syrischen Version"
+    },
+    {
+     "line": 406,
+     "words": "wie oben gesagt"
+    },
+    {
+     "line": 408,
+     "words": "zwischen 138 und 161 nach Christi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "D. M. Kay, in another held volume, reports that Harris favours early in Antoninus's reign, but himself thinks it perhaps better to accept Eusebius: Hadrian, about 125.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18490,
+     "words": "In regard to the date of Aristides",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18496,
+     "words": "This heading is accepted by Professor Harris",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18505,
+     "words": "perhaps it is better with Billius",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Kay reports that Eusebius places the presentation at Athens during Hadrian's stay; Harris thought it conceivable that Antoninus received it at Smyrna.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18491,
+     "words": "expressly that the Apology was presented to Hadrian while he was in",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18499,
+     "words": "that it may have been presented to the Emperor along with",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The work addresses a ruler as \"O King\". Its first heading names Hadrian; Kay's translation from the Syriac shows a second heading naming Antoninus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "coram Hadriano"
+    },
+    {
+     "line": 19005,
+     "words": "Here follows the defence which Aristides the philosopher",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 19007,
+     "words": "All-powerful Cæsar Titus Hadrianus",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The closing chapter says Greeks turn their own vices into mockery of Christians, who suffer blows from them, and tells those who harass Christians to fall silent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1404,
+     "words": "immunditiae suae in Christianos vertunt"
+    },
+    {
+     "line": 1407,
+     "words": "ab illis verberentur, tolerant"
+    },
+    {
+     "line": 1417,
+     "words": "Nunc linguae obmutescant"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a defence addressed to a ruler. The Syriac form names four peoples, Barbarians, Greeks, Jews and Christians, and proposes to take them in order, beginning with the Barbarians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "Sunt ergo, ut praedixi, gentes quattuor"
+    },
+    {
+     "line": 420,
+     "words": "Apologia quam Aristides Philosophus"
+    },
+    {
+     "line": 551,
+     "words": "faciamus a barbaris et secundum ordinem ad"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks for Christians. He says he is not inventing this or pleading as their advocate, but believed it firmly after reading their writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1373,
+     "words": "a me ipso haec exposuisse aut tamquam causidicum"
+    },
+    {
+     "line": 1374,
+     "words": "in scripturis eorum haec legi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Goodspeed treats Greek as the original: the romance of Barlaam and Joasaph keeps many pieces of the work in that original Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "Bruchstiicke der Schrift im"
+    },
+    {
+     "line": 401,
+     "words": "griechischen Original vor Augen haben"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Goodspeed reports a seventh-century Syriac manuscript found by Rendel Harris at Sinai in 1889, many Greek pieces in Barlaam and Joasaph, and the opening lines in Armenian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "J. Rendel Harris im Jahre"
+    },
+    {
+     "line": 396,
+     "words": "in einer syrischen Handschrift"
+    },
+    {
+     "line": 401,
+     "words": "Ferner sind die"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Goodspeed's 1914 volume gives in Latin the greater part of the work, which he says survives only in Syriac, and inserts Greek fragments. Kay says the romance holds the greater part of the original Greek.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "Teil der Apologie des Aristides"
+    },
+    {
+     "line": 198,
+     "words": "die griechisch erhaltenen Fragmente aber"
+    },
+    {
+     "line": 18463,
+     "words": "The speech of Nachor",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This held file is an uncorrected scan. Where Goodspeed prints Greek, including many Christian commandments, the text is unreadable here; Kay's English from both Greek and Syriac is held in another volume.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the OCR holds zero Greek-script characters"
+    },
+    {
+     "line": 1269,
+     "words": "et depositum non negant"
+    },
+    {
+     "line": 18545,
+     "words": "translations from the Greek and from the Syriac are arranged side by",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Goodspeed calls the textual problem almost insoluble with the material then available, though he thinks the Syriac on the whole reflects the original's train of thought most closely.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "Das Textproblem des Aristides ist ja freilich mit"
+    },
+    {
+     "line": 212,
+     "words": "welcher in der Hauptsache die"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Kay is more hopeful than Goodspeed. The Greek counts three peoples, not four, and shortens the account of Christian customs, but he thinks the actual words can be restored with tolerable certainty.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18473,
+     "words": "proves that very few modifications",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18476,
+     "words": "the description of early Christian",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18484,
+     "words": "restored with tolerable certainty",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The work sends the ruler to a gospel and to the Christians' writings. Kay finds no express quotation from Scripture in it, but various echoes of New Testament expressions.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1218,
+     "words": "quo, si legetis, potestatem"
+    },
+    {
+     "line": 1371,
+     "words": "Capite igitur"
+    },
+    {
+     "line": 18511,
+     "words": "contains no express",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18513,
+     "words": "Various echoes of New Testament",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Kay reports that Eusebius pairs Aristides with the apologist Quadratus, and that Jerome says Justin Martyr later imitated the work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18344,
+     "words": "Aristides also, a man faithfully devoted",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18364,
+     "words": "was afterwards imitated by Justin Martyr",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "for who made the Latin translation: Goodspeed's preface, lines 138-350, and the introduction to Aristides, lines 382-412"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God without beginning, name or need",
+   "ref": "ch. 1",
+   "lines": [
+    420,
+    477
+   ],
+   "anchor": {
+    "line": 442,
+    "words": "Dico tamen deum ingenitum, increatum esse"
+   },
+   "speaker": "Aristides, addressing the king",
+   "questions": [
+    "C2.S1",
+    "C2.S2"
+   ],
+   "establishes": "He says the mover of the world is God: unbegotten, unmade, without beginning, end, name or form, free of anger, and needing nothing.",
+   "limit": "One apologist's argument to a ruler, here in Latin from the Syriac with some phrases from the Armenian. The opening sentences and the chapter's last lines are unreadable Greek in this scan."
+  },
+  {
+   "id": "p2",
+   "label": "Where the Christians come from",
+   "ref": "ch. 2 (Syriac version, printed in the apparatus)",
+   "lines": [
+    505,
+    551
+   ],
+   "anchor": {
+    "line": 543,
+    "words": "Ipse ab Iudaeis crucifixus est"
+   },
+   "speaker": "Aristides, addressing the king",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C1.S4",
+    "C1.S7",
+    "C11.S1"
+   ],
+   "establishes": "It is said, he reports, that God came down and took flesh from a Hebrew virgin. Jesus was crucified by the Jews and, they say, rose. He points the king to a written gospel.",
+   "limit": "A summary for an outsider, not a creed. It is the Syriac account in Latin, in small apparatus print interrupted by chapter 3; the Greek version places this material in chapter 15.",
+   "read_with": "Lines 1211-1262, where Goodspeed prints much of the same Latin again in chapter 15"
+  },
+  {
+   "id": "p3",
+   "label": "Chaste households, and slaves called brothers",
+   "ref": "ch. 15.6-7",
+   "lines": [
+    1276,
+    1311
+   ],
+   "anchor": {
+    "line": 1280,
+    "words": "Servis vero et ancillis aut liberis"
+   },
+   "speaker": "Aristides, describing Christians",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Wives are called chaste and daughters modest. By love, Christians persuade male and female slaves, or children if they have any, to become Christians, then call them brothers without distinction. They love one another.",
+   "limit": "An apologist's ideal portrait. It reports that converted slaves are called brothers; it is no evidence that they were freed. The lines on widows, orphans and strangers are unreadable Greek here."
+  },
+  {
+   "id": "p4",
+   "label": "Burial, prisoners, fasting for the poor, infant death",
+   "ref": "ch. 15.8-12",
+   "lines": [
+    1311,
+    1341
+   ],
+   "anchor": {
+    "line": 1317,
+    "words": "duo aut. tres dies ieiunant"
+   },
+   "speaker": "Aristides, describing Christians",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C12.S5",
+    "C4.S2"
+   ],
+   "establishes": "They bury their poor, help and if possible free those jailed for Christ's name, fast to feed the needy, praise God for a child who dies sinless, and weep for one who dies in sin.",
+   "limit": "Praise, not proof of practice. Goodspeed notes the Greek lacks the burial, prisoner and fasting lines, which Pohlenz thought an ancient addition, and also those on the deaths of the righteous, infants and sinners."
+  },
+  {
+   "id": "p5",
+   "label": "Petitions, hidden giving, and prayer that holds the world",
+   "ref": "ch. 16",
+   "lines": [
+    1335,
+    1382
+   ],
+   "anchor": {
+    "line": 1378,
+    "words": "rum propter precationem mundus consistat"
+   },
+   "speaker": "Aristides, addressing the king",
+   "questions": [
+    "C7.S3",
+    "C10.S2"
+   ],
+   "establishes": "Christians ask God for things fit for him to give and them to receive, hide their good deeds and gifts, and hope for future reward. He is sure the world stands through their prayer.",
+   "limit": "His own conviction and praise of them. The last lines on the other nations are partly unreadable Greek."
+  },
+  {
+   "id": "p6",
+   "label": "Slander, endurance, prayer for persecutors, coming judgment",
+   "ref": "ch. 17",
+   "lines": [
+    1384,
+    1436
+   ],
+   "anchor": {
+    "line": 1404,
+    "words": "immunditiae suae in Christianos vertunt"
+   },
+   "speaker": "Aristides, addressing the king",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C3.S1"
+   ],
+   "establishes": "Greeks, he says, turn their own sexual vices into mockery of Christians, who bear blows and pray for them. A convert confesses ignorance and is forgiven. A terrible judgment through Jesus is coming upon all.",
+   "limit": "A defender's general account of slander and ill-treatment, not a report of a particular event. Goodspeed's notes say Pohlenz thought the closing sentences, including the judgment, an ancient addition, but compare the Greek."
+  },
+  {
+   "id": "p7",
+   "label": "What he grants and faults in the Jews",
+   "ref": "ch. 14",
+   "lines": [
+    1172,
+    1208
+   ],
+   "anchor": {
+    "line": 1181,
+    "words": "gentibus propius veritatem accessisse videntur"
+   },
+   "speaker": "Aristides, addressing the king",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He says the Jews worship one Creator, come nearer the truth than other nations and show mercy, yet in their observances serve angels rather than God.",
+   "limit": "A Christian outsider's judgement on Jews, not their own account. This is the Syriac form; Goodspeed's apparatus shows the Greek witness gives the chapter differently.",
+   "read_with": "Kay's English of the Greek version, chapter 14, in anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 18906-18924, which is much harsher and speaks of the prophets and of Pilate"
+  },
+  {
+   "id": "p8",
+   "label": "Gods who cannot save themselves are no gods",
+   "ref": "ch. 12",
+   "lines": [
+    1009,
+    1069
+   ],
+   "anchor": {
+    "line": 1067,
+    "words": "deos non esse, quibus non sit potestas sui conservandi"
+   },
+   "speaker": "Aristides, addressing the king",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He argues that Isis could not help Osiris, that neither Osiris nor Typhon could help himself, and that Egypt's animal gods are eaten, burned and decay. What cannot save itself is no god.",
+   "limit": "A Christian's polemic against Egyptian religion, not an Egyptian account of it. It is argued from stories and practices he reports. The chapter's opening and some later lines are unreadable Greek in this scan."
+  }
+ ]
+}

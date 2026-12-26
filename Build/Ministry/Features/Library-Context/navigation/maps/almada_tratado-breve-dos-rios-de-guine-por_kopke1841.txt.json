@@ -1,0 +1,23 @@
+{"file":"almada_tratado-breve-dos-rios-de-guine-por_kopke1841.txt","sha256":"e6d673f21bfea6748c0a1866abe9fa7ef1c77b12cd36301f7770ec907c76b2e9","extractor":"1.0","language":["por"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":53890,"covered":0.795,"families":{"chapter":{"n":19,"missing":0,"resets":0,"quality":1.0,"clean":0.79,"median_words":2286,"ok":true}},"contents_lines":[[5231,5317]]},"sections":[
+["preface",1,"PROLOGO.",728,761,257,1,"2120a2600a82"],
+["chapter1",1,"CAPITULO L",764,1202,4407,2,"780a9f8f1217"],
+["chapter2",1,"CAPITULO II. / Dos mais costumes destes JalofoSi",1204,1445,2444,0,"ae37d86a75d0"],
+["chapter3",1,"CAPITULO III.",1448,1560,1033,0,"6de299427bbd"],
+["chapter4",1,"CAPITULO IV.",1562,1906,3381,0,"3825994582e4"],
+["chapter5",1,"CAPITULO V.",1908,2183,2673,0,"f47044c75368"],
+["chapter6",1,"CAPITULO VI. / Que trata do mais que ha neste Rio de Gambia.",2185,2414,2163,0,"dc010359db03"],
+["chapter7",1,"CAPITULO VIL",2416,2533,1136,0,"9c3772b97e36"],
+["chapter8",1,"CAPITULO VIII. / Que trata do Reino do Casamança e do que nelle ha.",2536,2806,2609,0,"ce3a6b4c7ecd"],
+["chapter9",1,"CAPITULO IX. / Que trata do Reino dos Buramos e seus tratos c costumes»",2808,3209,3864,0,"38125f112404"],
+["chapter10",1,"CAPITULO X. / Que trata dos Bijagós e de seus costumes.",3211,3381,1613,0,"92e3b0addf2d"],
+["chapter11",1,"CAPITULO XI.",3383,3723,3337,0,"228f141c96ee"],
+["chapter12",1,"CAPITULO XII. / Que tfata do que ha mais nesta terra dos Beqfares*",3725,3930,1898,0,"61e54fa3ad31"],
+["chapter13",1,"CAPITULO XIII.",3933,4171,2328,0,"b0d251797c10"],
+["chapter14",1,"CAPÍTULO XIV,",4174,4304,1247,0,"e5240e44a209"],
+["chapter15",1,"CAPITULO XV.",4306,4585,2758,0,"273581c08c2d"],
+["chapter16",1,"CAPITULO XVI.",4587,4820,2244,0,"faf4f5d05522"],
+["chapter17",1,"CAPITULO XVIL",4822,4930,999,0,"9532bd562b5a"],
+["chapter18",1,"CAPITULO XVIII.",4933,5157,2119,0,"8c9964f4f0e1"],
+["chapter19",1,"CAPITULO XiX. / Da fresquidão desta Ter?'a,",5159,5225,586,0,"02e0d96593d3"],
+["contents",1,"ÍNDICE",5228,6274,6055,1,"663f5a337820"]
+]}

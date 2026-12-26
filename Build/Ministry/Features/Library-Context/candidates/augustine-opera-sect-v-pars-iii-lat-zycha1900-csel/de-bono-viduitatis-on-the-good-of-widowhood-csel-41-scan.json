@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-bono-viduitatis-on-the-good-of-widowhood-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "On the Good of Widowhood (Augustine's letter to Juliana)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-bono-viduitatis-on-the-good-of-widowhood-csel-41-scan"
+ ],
+ "work_lines": [
+  16243,
+  18061
+ ],
+ "in_brief": "Bishop Augustine writes to Juliana, a widow vowed to continence, at her request. He ranks widowed continence above marriage but condemns no marriage, even later ones. He urges her to persevere and to credit the gift to God's grace.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The salutation names Bishop Augustine as writer, and Juliana, a religious woman, as the person greeted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16245,
+     "words": "Augustinus episcopus, seruua Christi seruorumque Christi"
+    },
+    {
+     "line": 16246,
+     "words": "religiosae famulae dei lulianae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work is written to Juliana, a widow who has vowed continence. Augustine says it is meant also to profit others through her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16250,
+     "words": "de professione sanctae uiduitatis"
+    },
+    {
+     "line": 16284,
+     "words": "sed ut aliis quoque per te prodessent"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Juliana had asked him in person, and then often by letter, to write something for her on holy widowhood, and he had promised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16251,
+     "words": "quoniam et praesentem me rogando"
+    },
+    {
+     "line": 16252,
+     "words": "cum tibi hoc non potuissem negare"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a letter-treatise in two planned parts, first teaching and then encouragement to keep and love the good of widowhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17296,
+     "words": "Proinde quoniam in exordio huius opusculi duo"
+    },
+    {
+     "line": 17298,
+     "words": "xinum, quod ad doctrinam, alterum, quod ad exhoi*tationem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Augustine ranks holy virginity above widowed continence and widowed continence above marriage, while holding that no true marriage is to be condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17264,
+     "words": "quod ad hanc rem, de qua loquimur, adtinet"
+    },
+    {
+     "line": 17266,
+     "words": "tinentiae uiduali et ne aliquas nuptias"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He blames the Cataphrygians, the Novatians and Tertullian for condemning second marriages, and tells Juliana not to be moved by them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16456,
+     "words": "hinc enim maxime Cataphrygarum ac Nouatianorum"
+    },
+    {
+     "line": 16478,
+     "words": "etiam Tertullianus inflauit, dum secundas nuptias"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He refers readers to his own books On the Good of Marriage and On Holy Virginity, and to his work against Faustus the Manichaean.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17268,
+     "words": "multa alia de istis rebus dicta sunt a nobis"
+    },
+    {
+     "line": 17270,
+     "words": "in opere, quod aduersus Faustum Manichaeum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "One section warns against talk that denies the need to pray against temptation. He calls some behind it enemies of Christ's grace, but adds that dear friends are caught in the error without malice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17363,
+     "words": "Haec me admonere conpellunt cauendi"
+    },
+    {
+     "line": 17388,
+     "words": "inimici gratiae Christi, per quos snadetur"
+    },
+    {
+     "line": 17487,
+     "words": "quosdam fratres nostros amicissimos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Bardenhewer (1924) puts it about 414. The older Benedictine note, abridged in an English edition, dates it from Demetrias's consecration in 413.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3219,
+     "words": "um 414   _■  jcl rieben"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35781,
+     "words": "marked by the recent consecration of Demetrias, which was in 413"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The English edition's note says the work is not in Augustine's Retractations, probably because it is a letter, and that Possidius counts it as one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35776,
+     "words": "This work is not mentioned in"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35778,
+     "words": "such it is reckoned by Possidius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held Latin text is Zycha's edition (CSEL 41, 1900). Zycha treats a sixth-century Corbie manuscript as the foundation of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1452,
+     "words": "De codice Corbeiensi 13367 s. VI"
+    },
+    {
+     "line": 1493,
+     "words": "pro fundamento criseos C habendus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin. The held copy is scanned text with the editor's variant notes mixed into the pages, so wording needs checking.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16248,
+     "words": "Ne petitioni tuae et in Christo dilectioni"
+    },
+    {
+     "line": 6,
+     "words": "lat (with Latin apparatus criticus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English edition's note reports an objection: the fourth Council of Carthage judged vowed widows who marry guilty of adultery, while Augustine here treats such marriages as real. It thinks the two can be reconciled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35785,
+     "words": "An objection has been raised"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35791,
+     "words": "are not wholly irreconcileable"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Near the end he mentions a letter on prayer to an aged woman he calls \"your mother\", and points Juliana's daughter, a holy virgin, to his book On Holy Virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18016,
+     "words": "ut matri uestrae iam"
+    },
+    {
+     "line": 18022,
+     "words": "uirgo autem sancta proles uestra"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's salutation, opening and ending (lines 16243-16291, 17995-18053), the praefatio section on this work (lines 1450-1497), the NPNF headnote (npnf103, lines 35764-35800)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Second marriages are lawful but honoured less",
+   "ref": "chs. 4.6-5.6",
+   "lines": [
+    16452,
+    16492
+   ],
+   "anchor": {
+    "line": 16452,
+    "words": "Quapropter hoc primum oportet ut noueris"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Augustine tells Juliana that her vowed widowhood does not condemn second marriages, and that she must not call another woman's good an evil.",
+   "limit": "One bishop's advice to one widow. His account of the Cataphrygians, Novatians and Tertullian is that of an opponent."
+  },
+  {
+   "id": "p2",
+   "label": "Marriages after a broken vow",
+   "ref": "chs. 9.12-11.14",
+   "lines": [
+    16830,
+    16976
+   ],
+   "anchor": {
+    "line": 16878,
+    "words": "Proinde qui dicunt talium nuptias non esse nuptias"
+   },
+   "speaker": "Augustine, answering people who call such marriages adultery",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He judges a vowed woman's lapse into marriage worse than adultery, yet her marriage is a real marriage. Husbands and wives should not be separated as if they were adulterers.",
+   "limit": "Augustine's own judgement against others' opinion. It does not show what discipline any church applied."
+  },
+  {
+   "id": "p3",
+   "label": "Third and fourth marriages",
+   "ref": "ch. 12.15",
+   "lines": [
+    16978,
+    17064
+   ],
+   "anchor": {
+    "line": 16978,
+    "words": "De tertiis et de quartis"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Asked about third, fourth and later marriages, he says he dares not condemn any, since he finds no limit set by the apostle or by the Lord's answer to the Sadducees.",
+   "limit": "Augustine's reading of scripture. He says he is ready to hear a reason for a different view."
+  },
+  {
+   "id": "p4",
+   "label": "Grace, free will and prayer",
+   "ref": "chs. 17.21-18.22",
+   "lines": [
+    17363,
+    17542
+   ],
+   "anchor": {
+    "line": 17388,
+    "words": "inimici gratiae Christi, per quos snadetur"
+   },
+   "speaker": "Augustine, reporting and answering unnamed opponents, some of them his friends",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "He insists that prayer against temptation is needed, that God gives what he commands, and that the will is helped by grace and not destroyed.",
+   "limit": "Opponents' views appear only in Augustine's summary. The lines give his side of the dispute."
+  },
+  {
+   "id": "p5",
+   "label": "Spiritual delights instead of marriage or money",
+   "ref": "ch. 21.26",
+   "lines": [
+    17770,
+    17835
+   ],
+   "anchor": {
+    "line": 17770,
+    "words": "Deliciae igitur spiritales deliciis carnalibus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "He urges widows toward reading, prayer, psalms and good works, warns that love of money can replace desire, and commends alms to the poor with fasting and vigils that do not harm health.",
+   "limit": "Pastoral counsel written to a household with property; it shows what he advised, not what widows did."
+  },
+  {
+   "id": "p6",
+   "label": "If all are continent, how will humanity go on",
+   "ref": "ch. 23.28",
+   "lines": [
+    17956,
+    18011
+   ],
+   "anchor": {
+    "line": 17960,
+    "words": "dicunt: quomodo subsistit"
+   },
+   "speaker": "Augustine, quoting an objection in order to answer it",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Against the objection that the race would die out, he says the world would only end sooner once the number of the saints is filled, and that not all will receive the call to continence.",
+   "limit": "The objection is one he calls the complaint of empty talkers; the answer is Augustine's theology."
+  }
+ ]
+}

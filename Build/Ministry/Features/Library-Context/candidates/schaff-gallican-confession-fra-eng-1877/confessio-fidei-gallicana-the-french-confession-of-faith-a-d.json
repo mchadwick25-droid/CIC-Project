@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "schaff-gallican-confession-fra-eng-1877/confessio-fidei-gallicana-the-french-confession-of-faith-a-d",
+ "file": "schaff_gallican-confession-fra-eng_1877.txt",
+ "title": "The French Confession of Faith, 1559 (French and English)",
+ "row_ids": [
+  "schaff_gallican-confession-fra-eng_1877--confessio-fidei-gallicana-the-french-confession-of-faith-3",
+  "schaff_gallican-confession-fra-eng_1877--confessio-fidei-gallicana-the-french-confession-of-faith",
+  "schaff_gallican-confession-fra-eng_1877--confessio-fidei-gallicana-the-french-confession-of-faith-2"
+ ],
+ "work_lines": [
+  11,
+  2521
+ ],
+ "in_brief": "The French Reformed churches' confession of 1559 in forty articles, with a petition to the King against persecution. Schaff's 1877 edition prints French beside Emily Butler's English. Editors disagree on how far Calvin himself wrote it. It states Reformed teaching on Scripture, salvation, church, sacraments and rulers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Who drafted it is disputed. Schaff says Calvin and his pupil De Chandieu prepared it and a Paris synod revised it; Niemeyer and Kidd credit Chandieu, not Calvin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "This Confession was prepared by Calvin"
+    },
+    {
+     "line": 15,
+     "words": "synod at Paris, 1559"
+    },
+    {
+     "line": 36342,
+     "words": "not  Calvin's  but  the  work  of  his",
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt"
+    },
+    {
+     "line": 2481,
+     "words": "non ipsum Calvinum, sed coniunctissimum eius",
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading dates the confession 1559, and its preface speaks of the Edict of Amboise of March in 'this present year, 1559'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "THE FRENCH CONFESSION OF FAITH. A.D. 1559."
+    },
+    {
+     "line": 81,
+     "words": "at Amboise in the month of March of this"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Schaff says Beza gave it to Charles IX at Poissy in 1561, La Rochelle adopted it, and Henry IV sanctioned it. Niemeyer puts Henry's act at La Rochelle in 1571, as Prince of Navarre.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "delivered by Beza to Charles IX. at Poissy, 1561"
+    },
+    {
+     "line": 16,
+     "words": "and solemnly sanctioned by Henry IV."
+    },
+    {
+     "line": 2410,
+     "words": "etiam Rupellae. anno. 1571. ab Henrico IV. sollemni modo",
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt"
+    },
+    {
+     "line": 2428,
+     "words": "puissans Princes Henry Prince de",
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface is addressed to the King, on behalf of French subjects who wish to live by the purity of the Gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "TIIE FRENCH SUBJECTS WHO WISH TO"
+    },
+    {
+     "line": 71,
+     "words": "To the King."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface pleads against persecution, asking that the confession be judged by God's Word and that believers may gather for the Word and the sacraments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "the rigor of the persecutions that we have"
+    },
+    {
+     "line": 262,
+     "words": "have our Confession of Faith decided by the"
+    },
+    {
+     "line": 277,
+     "words": "permitted to gather together"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a confession of faith in forty numbered articles, mostly phrased as what 'we' believe, hold or confess, preceded by a petition to the King.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "Art. I. We believe and confess"
+    },
+    {
+     "line": 2510,
+     "words": "XL. \"VYe hold, then, that we"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for one Reformed body against Rome, which it says has added new commandments and worship, and rejects Servetus and the Pelagians by name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "Koman Church, forsaking the"
+    },
+    {
+     "line": 1210,
+     "words": "especially the diabolical conceits"
+    },
+    {
+     "line": 949,
+     "words": "as was declared by the Pelagians,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The original is French. Schaff prints the articles in modern spelling and the preface in its original form, beside an English translation made for his work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "The French original, with the old spelling"
+    },
+    {
+     "line": 23,
+     "words": "We give the authoritative test, in modern spelling"
+    },
+    {
+     "line": 25,
+     "words": "The Preface we have supplied in its original form"
+    },
+    {
+     "line": 29,
+     "words": "The English translation was"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Schaff's 1877 volume takes the French from a Toulouse edition of 1864, supplies the preface from Niemeyer's reprint and Calvin's Opera, and gives Emily O. Butler's English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "We give the authoritative test, in modern spelling"
+    },
+    {
+     "line": 25,
+     "words": "The Preface we have supplied in its original form"
+    },
+    {
+     "line": 29,
+     "words": "Miss Emily 0. Butlek, of New York."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Schaff notes a shorter French form with only thirty-five articles. The 1883 editors of Beza's history think it probably keeps the Genevan draft, and the forty-article form the synod's final text.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "The shorter French recension, which has only thirty-five"
+    },
+    {
+     "line": 10676,
+     "words": "celle  en  40  articles  présente  la  rédaction  définitive",
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt"
+    },
+    {
+     "line": 10688,
+     "words": "provenant  de  Genève  et  de  Calvin",
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "It accepts the Apostles', Nicene and Athanasian creeds because they agree with God's Word, and names Hilary, Athanasius, Ambrose and Cyril with approval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 666,
+     "words": "them. And therefore we confess"
+    },
+    {
+     "line": 755,
+     "words": "by the holy doctors, such as"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is a scan in which French and English alternate in blocks with footnotes between, and words are sometimes misread.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the OCR gives the two columns as alternating blocks"
+    },
+    {
+     "line": 9,
+     "words": "French with occasional accent and italic-face misreads"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The preface cites the Edict of Amboise as March 1559, but the 1883 editors of Beza's history date that edict March 1560. The preface may therefore be later than the May 1559 synod.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "at  Amboise  in  the  month  of  March"
+    },
+    {
+     "line": 17138,
+     "words": "L'édit  d'Amboise,  de  mars  i56o",
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt"
+    },
+    {
+     "line": 36566,
+     "words": "26  May  1559",
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "An older English version of the confession stands in Quick's Synodicon of 1692, which is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "An  older  version  is  in  Quick's  Synodicon"
+    },
+    {
+     "line": 1009,
+     "words": "The Confession of Faith, held and professed by the Reformed Churches",
+     "file": "quick_synodicon-in-gallia-reformata_1692.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A petition to the King under persecution",
+   "ref": "Preface, To the King",
+   "lines": [
+    65,
+    386
+   ],
+   "anchor": {
+    "line": 300,
+    "words": "the cries and groans of an infinite number"
+   },
+   "speaker": "French subjects petitioning the King",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "They describe fires, sword and slander, ask to be judged by God's Word and to assemble, promise obedience while reserving conscience to Christ, and pray for the King.",
+   "limit": "The petitioners' own account of their sufferings and loyalty. 'An infinite number' of subjects is petition language, not a count."
+  },
+  {
+   "id": "p2",
+   "label": "Which books are Scripture and what authority they hold",
+   "ref": "Articles III-V",
+   "lines": [
+    475,
+    670
+   ],
+   "anchor": {
+    "line": 588,
+    "words": "canonical, and tlie sure rule of our"
+   },
+   "speaker": "The French Reformed confession, speaking as 'we'",
+   "questions": [
+    "C5.S1a",
+    "C5.S1d"
+   ],
+   "establishes": "It lists the canonical books, known more by the Spirit's witness than church consent. Other church books cannot ground doctrine. Scripture's authority is from God and stands above councils, custom and miracles.",
+   "limit": "A Reformed statement of 1559. The list of books and the ranking of authority are its position, not a neutral history of the canon."
+  },
+  {
+   "id": "p3",
+   "label": "Providence, sin and election",
+   "ref": "Articles VIII-XII",
+   "lines": [
+    829,
+    1120
+   ],
+   "anchor": {
+    "line": 1020,
+    "words": "XI. We believe, also, that this"
+   },
+   "speaker": "The French Reformed confession, speaking as 'we'",
+   "questions": [
+    "C4.S2",
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "God governs all without being author of evil; inherited sin is enough to condemn even the unborn; God chooses some in mercy and leaves others to show justice.",
+   "limit": "One confession's doctrine, stated briefly with Scripture references in the notes. Article XI also says the condemnation is abolished for God's children by free grace."
+  },
+  {
+   "id": "p4",
+   "label": "Justified by faith alone, and kept to the end",
+   "ref": "Articles XVIII-XXII",
+   "lines": [
+    1330,
+    1595
+   ],
+   "anchor": {
+    "line": 1425,
+    "words": "XX. We believe that we are"
+   },
+   "speaker": "The French Reformed confession, speaking as 'we'",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Righteousness rests on forgiveness and is received by faith alone; faith is God's gift to the elect, keeps them to the end and necessarily produces good works.",
+   "limit": "A Protestant confession rejecting other means of justification. It speaks for its own side only."
+  },
+  {
+   "id": "p5",
+   "label": "No prayer through dead saints, and no purgatory",
+   "ref": "Article XXIV",
+   "lines": [
+    1669,
+    1765
+   ],
+   "anchor": {
+    "line": 1687,
+    "words": "Finally, we consider purgatory"
+   },
+   "speaker": "The French Reformed confession, speaking as 'we'",
+   "questions": [
+    "C3.S5",
+    "C13.S5",
+    "C4.S7"
+   ],
+   "establishes": "It calls the intercession of dead saints an abuse and purgatory an illusion, and rejects vows, pilgrimages, confession to a priest and indulgences as ways to earn salvation.",
+   "limit": "A rejection stated from one side. It does not give the defence that Roman Catholics made of these practices."
+  },
+  {
+   "id": "p6",
+   "label": "The true Church and its officers",
+   "ref": "Articles XXVII-XXXI",
+   "lines": [
+    1858,
+    2075
+   ],
+   "anchor": {
+    "line": 1864,
+    "words": "God, that it is the company of the"
+   },
+   "speaker": "The French Reformed confession, speaking as 'we'",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "The Church is the company following God's Word; papal assemblies are condemned, though their baptism is not repeated; pastors are equal and officers should be chosen by election as far as possible.",
+   "limit": "It allows God to raise men in extraordinary ways when the Church was in ruin. The ordering described is the Reformed one."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Articles XXXIV-XXXVIII",
+   "lines": [
+    2156,
+    2429
+   ],
+   "anchor": {
+    "line": 2313,
+    "words": "feeds and nourishes us truly"
+   },
+   "speaker": "The French Reformed confession, speaking as 'we'",
+   "questions": [
+    "C7.S2",
+    "C7.S1"
+   ],
+   "establishes": "Two sacraments: children of believers are baptized; in the Supper Christ truly feeds believers with his body and blood, spiritually and through faith, though he is in heaven.",
+   "limit": "The confession's own position. It rejects those who refuse the signs, so it should not be reduced to 'symbol only'; it also places Christ's body in heaven."
+  },
+  {
+   "id": "p8",
+   "label": "Obeying magistrates, even unbelieving ones",
+   "ref": "Articles XXXIX-XL",
+   "lines": [
+    2431,
+    2521
+   ],
+   "anchor": {
+    "line": 2497,
+    "words": "so he has put the sword into the"
+   },
+   "speaker": "The French Reformed confession, speaking as 'we'",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Magistrates hold the sword from God, also against offences against the first table; believers must obey and pay taxes, even to unbelievers, if God's rule stays intact.",
+   "limit": "A stated duty with a stated limit: God's own rule must stay intact. The confession condemns those who would reject authority or bring in community of goods.",
+   "read_with": "Article XXVI, lines 1788-1856, which tells believers to keep the Church's union even where magistrates and their edicts are against it."
+  }
+ ]
+}

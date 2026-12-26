@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "roberts-bradlaugh-is-the-bible-divine-six-nights-d/is-the-bible-divine-the-six-nights-discussion-between-bradla",
+ "file": "roberts-bradlaugh_is-the-bible-divine-six-nights-discussion_1876.txt",
+ "title": "Is the Bible Divine? The six nights' discussion between Charles Bradlaugh and Robert Roberts (1876)",
+ "row_ids": [
+  "roberts-bradlaugh_is-the-bible-divine-six-nights-discussion_1876--roberts-bradlaugh-debate-six-nights"
+ ],
+ "work_lines": [
+  838,
+  9920
+ ],
+ "in_brief": "A shorthand report of a public debate in Leicester and Birmingham in June 1876. Robert Roberts, a Christadelphian editor, affirms that the Scriptures are the reliable and authentic record of divine revelation; Charles Bradlaugh, an atheist, denies it. Each speaker must be quoted as himself.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book reports a six nights' public discussion on the proposition that the Scriptures are the reliable and authentic record of divine revelation, Roberts affirming and Bradlaugh denying.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "That the SeHfturM are the reUabU"
+    },
+    {
+     "line": 842,
+     "words": "TUESDAY, 13th JUNE, 1876,"
+    },
+    {
+     "line": 805,
+     "words": "The report is from the notes of short-han<!"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The debate was held on 13, 14, 15, 20, 21 and 22 June 1876, in Temperance Halls, with two nights agreed for Leicester and four for Birmingham.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 802,
+     "words": "arrangements were finally made for the holding"
+    },
+    {
+     "line": 759,
+     "words": "two nights in Leicester and four nights in Birmingham"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The speeches and answers are by two opposed men, Charles Bradlaugh of London and Robert Roberts of Birmingham, with a chairman's remarks at each sitting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "MR. CHARLES BRADLAUGH,"
+    },
+    {
+     "line": 173,
+     "words": "MR. ROBERT ROBERTS,"
+    },
+    {
+     "line": 847,
+     "words": "THE CHAIR WAS OCCUPIED BY MR. W. STANYON"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "By the letters in Roberts's preface, he challenged Bradlaugh in February 1876, wanting Birmingham. Bradlaugh insisted he had been challenged in Leicester, and Roberts reluctantly accepted two towns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "I now write for the purpose of putting the proposal"
+    },
+    {
+     "line": 766,
+     "words": "Mr. Roberts accepts your compromise, but with regret"
+    },
+    {
+     "line": 785,
+     "words": "right.  I  did  not  challenge"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The speakers addressed a mixed public audience, which the preface calls large, and the chairmen asked it to restrain its feelings and not interrupt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 805,
+     "words": "The discussion was largely attended throughout."
+    },
+    {
+     "line": 852,
+     "words": "restrain the manifestation of their feelings"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Bradlaugh says in debate that he is an Atheist, assuming a God capable of revelation only for the argument's sake.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1215,
+     "words": "but, as I happen to be an Atheist"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Roberts is identified with the Christadelphians: the title page calls him editor of The Christadelphian, and a letter in the preface reports Bradlaugh knowing him only as a Christadelphian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "Ov BiBMXNOKAV, (Edxtob OF The ChrutadelpMan"
+    },
+    {
+     "line": 446,
+     "words": "saying that he only knew Mr. Roberts as a Christudelphian"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Roberts argues for the whole Bible as authentic and reliable, while denying that it teaches the eternal torment preached by clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2485,
+     "words": "By the Scriptures, I mean that compilation"
+    },
+    {
+     "line": 5667,
+     "words": "The Bible is innocent of any such monstrous doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The debate is in English. Bradlaugh held that the English Authorised Version had been agreed as the text; Roberts said he had understood that version together with its original.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9526,
+     "words": "he meant the ordinary authorised English version"
+    },
+    {
+     "line": 9432,
+     "words": "did not understand him to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The preface, signed by Roberts, says the shorthand report was revised by the speakers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 806,
+     "words": "writers who were engaged for the discussion"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Roberts's review says Bradlaugh did not revise the last three nights and thought them badly reported, though by his own agent's man. This qualifies the preface's statement.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12888,
+     "words": "the report of the last"
+    },
+    {
+     "line": 12890,
+     "words": "reporting of that part of the debate badly done"
+    },
+    {
+     "line": 806,
+     "words": "revised by the speakers."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1876 book was published by F. Pitman in London and by Roberts in Birmingham, with Roberts's review of the discussion added.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "20, PATERNOSTER ROW."
+    },
+    {
+     "line": 201,
+     "words": "ROBERT ROBERTS, ATHENJBUM ROOMS"
+    },
+    {
+     "line": 808,
+     "words": "Towards the close of the discussion Mr. Bradlaugh sold"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The added review is Roberts's alone. He says he offered Bradlaugh room for a written rejoinder, which Bradlaugh did not accept.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12867,
+     "words": "Mr. Roberts has offered Mr, Bradlaugh the"
+    },
+    {
+     "line": 12869,
+     "words": "Mr, Bradlaugh has not accepted the offer"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned text has garbled words, damaged running heads and a scanning stamp on many pages. Check any quotation or figure against the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "Ov BiBMXNOKAV, (Edxtob OF The ChrutadelpMan"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Roberts's preface says Bradlaugh sold his interest in the report to Mr. Hodgkinson, who published it jointly with Roberts. Hodgkinson had earlier carried Roberts's challenge to Bradlaugh's Birmingham meeting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 808,
+     "words": "Towards the close of the discussion Mr. Bradlaugh sold"
+    },
+    {
+     "line": 741,
+     "words": "propose a six nights' discussion in Birmingham"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Roberts sets out his six-night case",
+   "ref": "First night, Leicester, Roberts's opening",
+   "lines": [
+    855,
+    1000
+   ],
+   "anchor": {
+    "line": 857,
+    "words": "a persuasion of the invulnerable strength"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Roberts names what each night will argue: the present state of the world, the resurrection, Paul, the Bible's character, the Jews and Moses, and prophecy.",
+   "limit": "An advocate's plan and claims of confidence, not proof. It is one Christadelphian's way of arguing for the Bible."
+  },
+  {
+   "id": "p2",
+   "label": "Bradlaugh states the tests a revelation must pass",
+   "ref": "First night, Bradlaugh's first reply",
+   "lines": [
+    1142,
+    1300
+   ],
+   "anchor": {
+    "line": 1233,
+    "words": "that book cannot be a divine revelation"
+   },
+   "speaker": "Charles Bradlaugh",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Bradlaugh asks for exact references, calls the Bible a gathering of writings from different ages, and says a revelation may not contradict God's attributes, itself or science.",
+   "limit": "The opponent's case, from an atheist. Never attribute it to Roberts or to Christadelphians.",
+   "read_with": "Roberts's answer at the start of the second night (from line 2482)."
+  },
+  {
+   "id": "p3",
+   "label": "Paul as evidence for the resurrection",
+   "ref": "Third night, Roberts",
+   "lines": [
+    4095,
+    4240
+   ],
+   "anchor": {
+    "line": 4126,
+    "words": "I introduce to your notice Saul of Tarsus"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "Roberts argues from Paul's letters and Acts that Paul persecuted the Christians and was changed not by argument but by what he saw and heard.",
+   "limit": "Assumes the letters are Paul's, which Roberts says Bradlaugh did not disprove. Bradlaugh disputes the evidence elsewhere in the debate."
+  },
+  {
+   "id": "p4",
+   "label": "Hell, war commands and slavery",
+   "ref": "Third night, closing speeches",
+   "lines": [
+    5656,
+    5872
+   ],
+   "anchor": {
+    "line": 5667,
+    "words": "The Bible is innocent of any such monstrous doctrine"
+   },
+   "speaker": "Roberts, then Bradlaugh in reply",
+   "questions": [
+    "C3.S1",
+    "C5.S7a",
+    "C8.S3"
+   ],
+   "establishes": "Roberts denies the Bible teaches eternal torment, defends God's right to command killing and calls biblical slavery domestic servitude. Bradlaugh quotes Mark, Matthew and Exodus 21 against him.",
+   "limit": "Two opposed speakers in heated exchange. Keep each argument with its speaker; neither settles the reading of the texts."
+  },
+  {
+   "id": "p5",
+   "label": "Roberts's chain of early witnesses to the New Testament",
+   "ref": "Fourth night, Birmingham, Roberts",
+   "lines": [
+    5985,
+    6152
+   ],
+   "anchor": {
+    "line": 6000,
+    "words": "There are five witnesses to the particular date"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C1.S5"
+   ],
+   "establishes": "Roberts argues the New Testament existed by 150, citing Tatian, Theophilus, Athenagoras, Irenaeus, Melito and Papias, then goes back through Justin Martyr, Polycarp, Ignatius, Hermas and Clement to Barnabas.",
+   "limit": "His dates and counts are those of an 1876 debater, and Bradlaugh challenged his citations. Check each writer before repeating anything."
+  },
+  {
+   "id": "p6",
+   "label": "Who wrote the books of Moses",
+   "ref": "Fifth night, Roberts",
+   "lines": [
+    7505,
+    7600
+   ],
+   "anchor": {
+    "line": 7530,
+    "words": "is the tradition of the Jews in all generations"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C5.S3c"
+   ],
+   "establishes": "Roberts argues for Moses as author from the unbroken Jewish tradition and from Jesus, whose resurrection he takes to give his testimony authority.",
+   "limit": "An argument resting on tradition and on Jesus's words; it is Roberts's position, contested by Bradlaugh."
+  },
+  {
+   "id": "p7",
+   "label": "Questions on captive women and servants",
+   "ref": "Fifth night, Bradlaugh questions Roberts",
+   "lines": [
+    8090,
+    8232
+   ],
+   "anchor": {
+    "line": 8122,
+    "words": "punishment V — I object to the term"
+   },
+   "speaker": "Bradlaugh asking, Roberts answering",
+   "questions": [
+    "C5.S7a",
+    "C8.S3"
+   ],
+   "establishes": "Questioned on Deuteronomy 21 and servant laws, Roberts calls the law of Moses divine, objects to the word slave with its modern associations, and says killing at God's command is not murder, even today.",
+   "limit": "Short answers drawn by an opponent's cross-examination. Roberts says Bradlaugh did not revise the report of this night."
+  },
+  {
+   "id": "p8",
+   "label": "Roberts on his hope and the coming kingdom",
+   "ref": "Sixth night, Roberts's last speech",
+   "lines": [
+    9715,
+    9805
+   ],
+   "anchor": {
+    "line": 9791,
+    "words": "power God has given him to recall them"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Roberts says Christ will return, abolish human governments, and raise or change his friends into an immortal state, to share a renewed order on earth.",
+   "limit": "One Christadelphian's closing statement of hope, set against Bradlaugh's unbelief."
+  }
+ ]
+}

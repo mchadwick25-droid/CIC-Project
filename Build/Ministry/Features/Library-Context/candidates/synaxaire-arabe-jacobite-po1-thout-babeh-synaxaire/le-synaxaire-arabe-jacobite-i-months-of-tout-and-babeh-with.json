@@ -1,0 +1,362 @@
+{
+ "schema_version": 1,
+ "work_key": "synaxaire-arabe-jacobite-po1-thout-babeh-synaxaire/le-synaxaire-arabe-jacobite-i-months-of-tout-and-babeh-with",
+ "file": "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+ "title": "The Coptic Arabic Synaxarium, part 1: months of Tout and Babeh (Basset's French)",
+ "row_ids": [
+  "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907--synaxaire-arabe-tout-babeh--voice",
+  "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907--synaxaire-arabe-tout-babeh"
+ ],
+ "work_lines": [
+  13500,
+  21199
+ ],
+ "in_brief": "A Coptic church calendar in Arabic, printed with Basset's French, giving notices of saints, patriarchs and councils for the months of Tout and Babeh. It remembers the past from the side that rejected Chalcedon. One notice is dated 1242, and copies differ. Its stories of earlier centuries are memory, not eyewitness report.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A calendar of the Coptic church that gives notices of saints, patriarchs, councils and other events day by day. This part covers the months of Tout and Babeh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13682,
+     "words": "copie de la premiere partie du Synaxaire."
+    },
+    {
+     "line": 21197,
+     "words": "Fin du mois beni de Babeh"
+    },
+    {
+     "line": 15475,
+     "words": "En ce jour, se reunit a Ephese"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The opening speaks as \"we\", announcing that with God's help they begin a copy of the first part of the Synaxarium.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13681,
+     "words": "Nous commengons, avec Taide du Dieu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "One notice, missing from Basset's older manuscript, tells of a darkening of the sun that he dates to 1242. The text that includes it can be no earlier than that year.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18691,
+     "words": "sous le regne"
+    },
+    {
+     "line": 18692,
+     "words": "d'Es-Salih Ayoub"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "It speaks from the side that rejected Chalcedon: it praises Dioscorus of Alexandria for fighting for the orthodox faith and refusing two natures in Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14330,
+     "words": "apres qu'il cut"
+    },
+    {
+     "line": 14339,
+     "words": "la parolc du tome de Leon"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Notices often close by asking the saint's prayer for \"us\", so it seems meant for a church community that keeps these days.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13935,
+     "words": "Quc sa prierc"
+    },
+    {
+     "line": 15562,
+     "words": "En ce jour nous celebrons la translation"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The work is in Arabic. Basset prints it with a French translation, and says its style is very poor, with grammar faults at every line.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13620,
+     "words": "Le style en est des plus mediocres"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Basset used two Paris manuscripts, one of the late fourteenth century and one of the sixteenth, and says this is a working tool, not a critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13567,
+     "words": "N'ayant eu a ma disposition que deux manuscrits"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Basset says Arabic recensions differ, apparently because regions added local saints, and that fixing a definitive text may never be possible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13571,
+     "words": "PeutTctre ce probleme ne sera-t-il jamais resolu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Basset says the Ethiopian Synaxarium is only a translation of this one, enlarged with lives of saints particular to Abyssinia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13552,
+     "words": "a paru utile de faire preceder cette publication"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The notices tell of miracles and speeches of people centuries earlier. They show how the church remembered them, not what an eyewitness saw.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14430,
+     "words": "Dicu fit arrivcr par rintcrmediaire"
+    },
+    {
+     "line": 13929,
+     "words": "qu'elle est dans la province d'Emesc"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The scan is uncorrected: the French is rough and the Arabic is garbled, so names, numbers and accents need checking against the page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13938,
+     "words": "TROISIEME .TOUR DE TOUT"
+    },
+    {
+     "line": 14144,
+     "words": "ciNQUiEME JouR DE TOUT"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The notices are not the same in every copy. Basset's notes say the 1242 darkness is missing from his older manuscript, and Pelagia and Demetrius of Thessalonica from Ludolf's list.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18703,
+     "words": "Manqiie dans 15"
+    },
+    {
+     "line": 18840,
+     "words": "Cette commemoration manque dans Ludolf"
+    },
+    {
+     "line": 20979,
+     "words": "mancjue dans Ludolf"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Basset's preface and the opening and closing of the two months, lines 13576-13700 and 21080-21199"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Basset's preface and the opening of the text, lines 13576-13700"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Against the teaching that the soul dies with the body",
+   "ref": "3 Tout",
+   "lines": [
+    13938,
+    14005
+   ],
+   "anchor": {
+    "line": 13942,
+    "words": "rapparition dans la province"
+   },
+   "speaker": "the compiler, reporting Dionysius of Alexandria",
+   "questions": [
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "The notice says a gathering under Dionysius cursed those who taught this. His treatise is summarised: the soul survives, goes to a fitting place, and rejoins its body at the resurrection.",
+   "limit": "A late calendar's summary of a third-century dispute; the wording is the compiler's, not Dionysius's own."
+  },
+  {
+   "id": "p2",
+   "label": "Dioscorus at Chalcedon",
+   "ref": "7 Tout",
+   "lines": [
+    14326,
+    14437
+   ],
+   "anchor": {
+    "line": 14328,
+    "words": "En ce jour s'endormit dans le Seigneur le Pere"
+   },
+   "speaker": "the compiler; speeches given to Dioscorus",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "How this calendar remembered Chalcedon: an emperor's summons, Dioscorus refusing Leo's Tome, violence against him, bishops yielding from fear, and exile.",
+   "limit": "A partisan memory written long after; the speeches and details are not eyewitness record, and Chalcedon's supporters are not heard."
+  },
+  {
+   "id": "p3",
+   "label": "The council of Ephesus against Nestorius",
+   "ref": "12 Tout",
+   "lines": [
+    15473,
+    15561
+   ],
+   "anchor": {
+    "line": 15475,
+    "words": "En ce jour, se reunit a Ephese"
+   },
+   "speaker": "the compiler",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "The notice says the council deposed Nestorius and affirmed that the Virgin bore God the Word incarnate. The writer adds, as \"we say\", one nature of the Word incarnate.",
+   "limit": "The account follows this church's reading of Ephesus. Its closing remark about later Nestorians is the compiler's view."
+  },
+  {
+   "id": "p4",
+   "label": "Demetrius: the fast, Easter and who may take communion",
+   "ref": "12 Babeh",
+   "lines": [
+    18968,
+    19100
+   ],
+   "anchor": {
+    "line": 18969,
+    "words": "le pere Dcmctrius"
+   },
+   "speaker": "the compiler",
+   "questions": [
+    "C7.S6",
+    "C7.S2",
+    "C6.S6"
+   ],
+   "establishes": "The notice credits patriarch Demetrius with fixing the fast and Easter reckoning, exposing sinners and keeping them from communion, and living with his wife as virgins.",
+   "limit": "Legendary in manner and written many centuries after Demetrius; it shows what the calendar held up, not his practice as recorded at the time."
+  },
+  {
+   "id": "p5",
+   "label": "Pelagia is told not to despair of pardon, and is baptised",
+   "ref": "11 Babeh",
+   "lines": [
+    18830,
+    18871
+   ],
+   "anchor": {
+    "line": 18830,
+    "words": "sainte Pelagie"
+   },
+   "speaker": "the compiler",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "A woman of Antioch given to gaming, dancing and fornication is told not to despair of pardon, is baptised, and spends forty years in a convent near Jerusalem.",
+   "limit": "A saint's legend in brief form, which Basset notes is missing from Ludolf's list; one example held up, not a rule of church discipline."
+  },
+  {
+   "id": "p6",
+   "label": "The council at Antioch against Paul of Samosata",
+   "ref": "19 Babeh",
+   "lines": [
+    19697,
+    19760
+   ],
+   "anchor": {
+    "line": 19698,
+    "words": "contrc Paul {Boulos) de Samosate"
+   },
+   "speaker": "the compiler; Dionysius's letter summarised",
+   "questions": [
+    "C6.S5",
+    "C1.S2"
+   ],
+   "establishes": "The notice gives Paul's teaching that Christ was a mere man, and the answer in Dionysius's letter: the Word and Son, equal in essence, became man.",
+   "limit": "A late summary in later doctrinal wording; it is not the third-century letter or council record itself."
+  },
+  {
+   "id": "p7",
+   "label": "Demetrius of Thessalonica and the oil from his body",
+   "ref": "29 Babeh",
+   "lines": [
+    20974,
+    21078
+   ],
+   "anchor": {
+    "line": 20974,
+    "words": "martyre du pere illustre, saint Demetrius"
+   },
+   "speaker": "the compiler",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "The notice tells of the martyrdom and says scented oil flows from the saint's relics and heals those who take it with faith.",
+   "limit": "A healing claim as the calendar passes it on, citing priests who saw it; not an independent report."
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "schema_version": 1,
+ "work_key": "theodosianus-16-mommsen-meyer1905/theodosiani-libri-xvi-book-16-critical-latin-text",
+ "file": "theodosianus-16_mommsen-meyer1905.txt",
+ "title": "Theodosian Code, Book 16: imperial laws on religion (Mommsen-Meyer Latin text)",
+ "row_ids": [
+  "theodosianus-16_mommsen-meyer1905--theodosiani-libri-xvi-book-16-critical-latin-text",
+  "theodosianus-16_mommsen-meyer1905--theodosiani-libri-xvi-book-16-critical-latin-text-2"
+ ],
+ "work_lines": [
+  83568,
+  91483
+ ],
+ "in_brief": "Book XVI of the Theodosian Code gathers imperial laws on religion, in Latin, dated from the 310s to 435. Its titles cover the catholic faith, clergy, monks, heretics, repeated baptism, Jews and pagans. They show what emperors ordered, and some expect officials to neglect the order. The held copy is uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book gathers laws issued in emperors' names, from Constantine onward. They are official enactments, not one writer's composition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83793,
+     "words": "coNSTAFnNYs  A.  Haereticomm  factione"
+    },
+    {
+     "line": 231,
+     "words": "in  unum  collectis  legum  praeceptionibus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The senate proceedings, which the editors date to 438, present a Code of sixteen books that Theodosius had ordered made from collected laws; Valentinian approved it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "DE  THEODOSIANO  PVBLICANDO"
+    },
+    {
+     "line": 230,
+     "words": "Theodosius  adicere  voluit  dignitatem"
+    },
+    {
+     "line": 233,
+     "words": "Valentinianus  devotione  socii"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The laws in Book XVI carry dates from the 310s to 435. The earliest is headed 313 with a question mark, and the editors query other dates too, such as 376 or 378.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83791,
+     "words": "1  (313[?]  Oci31)."
+    },
+    {
+     "line": 91331,
+     "words": "VI,  10,  25  (435  Nov.  14)."
+    },
+    {
+     "line": 86126,
+     "words": "376  [378?]  Apr.  22"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A law of 429, placed in the Code itself, ordered laws from Constantine onward collected, on the model of the Gregorian and Hermogenian codes. It kept even laws fallen out of use; later ones prevail.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2876,
+     "words": "Ad  similitudinem  Gregoriani"
+    },
+    {
+     "line": 2877,
+     "words": "cunctas  colligi  constitutiones  decemimus"
+    },
+    {
+     "line": 321,
+     "words": "ploeentio  bt  dionysio  conss."
+    },
+    {
+     "line": 2883,
+     "words": "compositione  operis  validiora  esse,  quae  sunt  posteriora"
+    },
+    {
+     "line": 2888,
+     "words": "quae  mandata  silentio  in  desuetudinem  abierunt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "A law of 435 let the compilers cut superfluous words, add necessary ones, change ambiguous ones and correct inconsistent ones. The wording here may therefore differ from the law first issued.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2997,
+     "words": "1, 1,  6  (435  Dec.  20)."
+    },
+    {
+     "line": 3007,
+     "words": "demendi  supervacanea  verba"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The entries are dated imperial laws, some only extracts: one is introduced as taken \"after other things\" from a longer text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91271,
+     "words": "post  alia:  Manichaeos  illosque"
+    },
+    {
+     "line": 83617,
+     "words": "dat.  m  kal."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The laws are addressed to particular recipients: one to the people of Constantinople, others to officials such as the proconsul of Asia or a praetorian prefect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83597,
+     "words": "bdiotvm  ad  popvlvm"
+    },
+    {
+     "line": 83667,
+     "words": "AD  AVXONiYM  pboc(oksvlem)  asiae"
+    },
+    {
+     "line": 87874,
+     "words": "sELBvco  p(baefbcto)  f(baetobi)o"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The laws speak with the emperors' authority. That of 380 calls those who follow its faith catholic Christians, and judges the rest mad and heretical.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83605,
+     "words": "reliquos  vero  dementes  vesanosque"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The laws do not all point one way. One of 386 lets those who hold the decrees of the Council of Ariminum assemble; that of 380 had denied dissenters' meetings the name of churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83731,
+     "words": "Damus  copiam  eolligendi  his"
+    },
+    {
+     "line": 83733,
+     "words": "Ariminensi  concilio"
+    },
+    {
+     "line": 83606,
+     "words": "nec  conciliabula  eorum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The laws are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83598,
+     "words": "Cuncios  populos,  quos  clementiae  nostrae"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the critical edition edited by Th. Mommsen and Paul M. Meyer (Berlin, Weidmann, 1905), volume I part two, text with apparatus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "VOLVMINIS  I  PARS"
+    },
+    {
+     "line": 156,
+     "words": "TH.  MOMMSEN  et  PAVLVS  M.  MEYER"
+    },
+    {
+     "line": 162,
+     "words": "BEROLINI \nAPVD  weidmannos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Some laws also survive in the Breviary of Alaric, a sixth-century Visigothic compilation, with an added explanation (\"interpretatio\"). In 1905 Boyd reported that historians took these glosses to show fifth- and sixth-century custom.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4962,
+     "words": "Breviary  of  Alaric,  a  Visigothic  compilation",
+     "file": "boyd_ecclesiastical-edicts-theodosian-code_1905.txt"
+    },
+    {
+     "line": 83825,
+     "words": "iKTKBPBBTATio.  Lex  haeo  speciali"
+    },
+    {
+     "file": "boyd_ecclesiastical-edicts-theodosian-code_1905.txt",
+     "line": 9047,
+     "words": "legal  historians  now  recognize  that  they  represent"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "Book XVI has eleven titles. They include the catholic faith, clergy, monks, heretics, repeated baptism, apostates, Jews, and pagans with their sacrifices and temples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83573,
+     "words": "DE  FIDE  CATHOLICA"
+    },
+    {
+     "line": 85816,
+     "words": "DE  MONACHIS"
+    },
+    {
+     "line": 86019,
+     "words": "DE  HAERETICIS"
+    },
+    {
+     "line": 88761,
+     "words": "NE  SANCTVM  BAPTISMA  ITERETVR"
+    },
+    {
+     "line": 89219,
+     "words": "DE  APOSTATIS"
+    },
+    {
+     "line": 89524,
+     "words": "DE  IVDAEIS,  CAELICOLIS  ET  SAMARITANIS"
+    },
+    {
+     "line": 90623,
+     "words": "DE  PAGANIS,  SACRIFICnS  ET  TEMPLIS"
+    },
+    {
+     "line": 91362,
+     "words": "XI   [=  BREV.  V]"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held copy is raw, uncorrected scan text: notes and variant readings are mixed into the laws and some figures are misread. Check quotations and dates against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "Raw, uncorrected OCR of a 1905 Latin critical edition"
+    },
+    {
+     "line": 90825,
+     "words": "XVI,  10,  11  (891  lun.  16)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The same volume goes on to print the Sirmondian Constitutions, a separate collection. The editors note that some laws excerpted in Book XVI, such as 16.5.64, stand whole there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91484,
+     "words": "SrRMONDIANAE."
+    },
+    {
+     "line": 88504,
+     "words": "flnscripthne  diversa)  integra"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The laws themselves expect neglect. That of 392 against sacrifice fines judges who, once warned, put off punishment, and fines their staffs as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90900,
+     "words": "moniti  si  vindictam  dissimulatione  distulerint"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "senate proceedings at lines 214-235 and the 429 and 435 laws in Book I, for where Book XVI itself was compiled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The emperors define the catholic faith",
+   "ref": "16.1.2 (380) and 16.1.3 (381)",
+   "lines": [
+    83595,
+    83684
+   ],
+   "anchor": {
+    "line": 83598,
+    "words": "Cuncios  populos,  quos  clementiae  nostrae"
+   },
+   "speaker": "Gratian, Valentinian and Theodosius (380); the same three Augusti (381)",
+   "questions": [
+    "C6.S7",
+    "C6.S5",
+    "C6.S2"
+   ],
+   "establishes": "In 380 the emperors require of the peoples they rule the faith held by Damasus of Rome and Peter of Alexandria. In 381 they hand churches to bishops in communion with named eastern bishops.",
+   "limit": "Imperial law stating what the emperors command. It does not show how far people obeyed or what churches themselves taught about authority.",
+   "read_with": "16.1.4 (386), just after, allows another group to assemble."
+  },
+  {
+   "id": "p2",
+   "label": "Limits on who may join the clergy",
+   "ref": "16.2.6 (326)",
+   "lines": [
+    83962,
+    83983
+   ],
+   "anchor": {
+    "line": 83982,
+    "words": "Opulentos  enim  saeculi  subire  necessitates"
+   },
+   "speaker": "Constantine, to the praetorian prefect Ablavius (the heading says only \"the same Augustus\")",
+   "questions": [
+    "C9.S3",
+    "C10.S4"
+   ],
+   "establishes": "Exemption from civic duties is limited. A new cleric may only replace a dead one, and may not come from a town-council family or have ample means; the churches' wealth should support the poor.",
+   "limit": "One law of 326 about public burdens. It states a rule and its reason, not how clergy were in fact chosen or how the poor were in fact helped."
+  },
+  {
+   "id": "p3",
+   "label": "Heretical clergy expelled and their books burned",
+   "ref": "16.5.34 (398)",
+   "lines": [
+    87236,
+    87253
+   ],
+   "anchor": {
+    "line": 87247,
+    "words": "Codices  sane  eorum  scelerum"
+   },
+   "speaker": "The emperors (\"the same Augusti\"), to Eutychianus, praetorian prefect",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Eunomian clergy and Montanists are expelled from towns. Those holding rural meetings are deported, those caught back in a town face the extreme penalty, their books are burned, and hiding the books is capital.",
+   "limit": "A law aimed at two named groups. It states what was ordered, not how often it was carried out."
+  },
+  {
+   "id": "p4",
+   "label": "Fines and penalties on Donatists",
+   "ref": "16.5.52 (412)",
+   "lines": [
+    87872,
+    87941
+   ],
+   "anchor": {
+    "line": 87882,
+    "words": "circumcelliones  argenti  pondo  decem"
+   },
+   "speaker": "The emperors, to the praetorian prefect Seleucus",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Donatists who do not return are fined by rank, circumcellions in silver. Clergy are exiled from Africa; church property passes to the catholics. Slaves are to be reclaimed by masters' admonition, tenants by frequent beatings.",
+   "limit": "Imperial coercion from the legislator's side. It shows penalties ordered, not penalties carried out.",
+   "read_with": "16.6.4 and 16.6.5 (405) on repeating baptism."
+  },
+  {
+   "id": "p5",
+   "label": "Rebaptism outlawed",
+   "ref": "16.6.4 (405)",
+   "lines": [
+    88882,
+    88981
+   ],
+   "anchor": {
+    "line": 88886,
+    "words": "ne  haeresis  vocaretur,  appellationem  scbismatis"
+   },
+   "speaker": "The emperors, to the praetorian prefect Hadrian",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The law says the Donatists, by repeating baptism, have turned a schism into heresy, and orders confiscation and other penalties for rebaptizers.",
+   "limit": "The charge, and the claim that a second pardon was the lure, are the emperors' account of their opponents. It is not Donatist testimony.",
+   "read_with": "16.6.5, an extract from a law of the same date to the same prefect."
+  },
+  {
+   "id": "p6",
+   "label": "Jews not to be attacked",
+   "ref": "16.8.21 (412, or 418 with a query)",
+   "lines": [
+    90096,
+    90107
+   ],
+   "anchor": {
+    "line": 90098,
+    "words": "Nullus  tamquam  ludaeus"
+   },
+   "speaker": "The emperors, to Philippus, praetorian prefect for Illyricum",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "No innocent Jew is to be trampled down for being a Jew. Synagogues and homes are not to be burned indiscriminately. Wrongdoers are left to the courts; Jews are warned against insolence toward Christian worship.",
+   "limit": "A single protective law with a warning attached. That it was needed suggests attacks, but it does not record particular events."
+  },
+  {
+   "id": "p7",
+   "label": "Sacrifice and household rites forbidden",
+   "ref": "16.10.12 (392)",
+   "lines": [
+    90849,
+    90902
+   ],
+   "anchor": {
+    "line": 90852,
+    "words": "Nullus  omnino  ex  quolibet  genere"
+   },
+   "speaker": "Theodosius, Arcadius and Honorius, to the prefect Rufinus",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "No one of any rank may sacrifice, honour household gods or burn incense to images. Consulting entrails is treated like treason, property used for incense rites is confiscated, and slack judges are fined.",
+   "limit": "Law against pagan practice as ordered by the emperors. It does not say how widely it was obeyed or enforced."
+  },
+  {
+   "id": "p8",
+   "label": "Do not attack peaceful Jews and pagans",
+   "ref": "16.10.24 (423)",
+   "lines": [
+    91269,
+    91321
+   ],
+   "anchor": {
+    "line": 91282,
+    "words": "ut  ludaeis  ac  paganis  in  quiete"
+   },
+   "speaker": "The emperors, to the praetorian prefect Asclepiodotus",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "Manichaeans, Pepyzites and those who keep Easter on a different day face confiscation and exile. Christians are forbidden to attack Jews and pagans who live quietly, and must repay plunder three and four times over.",
+   "limit": "An extract (\"after other things\"). It protects only the quiet and law-abiding. The scan runs variant wording from Justinian's code into the lines on repayment."
+  }
+ ]
+}

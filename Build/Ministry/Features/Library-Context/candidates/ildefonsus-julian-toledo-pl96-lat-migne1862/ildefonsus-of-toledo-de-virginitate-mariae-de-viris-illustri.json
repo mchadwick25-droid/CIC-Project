@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "ildefonsus-julian-toledo-pl96-lat-migne1862/ildefonsus-of-toledo-de-virginitate-mariae-de-viris-illustri",
+ "file": "ildefonsus-julian-toledo-pl96-lat_migne1862.txt",
+ "title": "Ildefonsus of Toledo: On Mary's Perpetual Virginity and On Illustrious Men",
+ "row_ids": [
+  "ildefonsus-julian-toledo-pl96-lat_migne1862--ildefonsus-julian"
+ ],
+ "work_lines": [
+  4605,
+  17182
+ ],
+ "in_brief": "Two Latin works by Ildefonsus, bishop of Toledo: a defence of Mary's lasting virginity against Jovinian, Helvidius and a Jew, and short notices of fourteen churchmen.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Julian of Toledo's notice of Ildefonsus lists his books, among them a book on Mary's virginity against three unbelievers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3663,
+     "words": "Ex sanclo JuUano in appendtce ad librum de Vi^is illustribus"
+    },
+    {
+     "line": 3676,
+     "words": "libellum de Virginitate sanclye"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Beyond the books Julian lists, the editor prints On Illustrious Men as Ildefonsus's genuine supplement to the work of that name that Isidore of Seville had begun.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4374,
+     "words": "quai sancius Julianus coramemorat"
+    },
+    {
+     "line": 4375,
+     "words": "damus tanquam genuinum Hildefonsi opus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Julian writes that Ildefonsus left his parents for the monastery of Agali, became its head, and was called to be bishop in King Reccesvinth's ninth year, holding the see just over nine years.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3698,
+     "words": "danarnm affectibus, Agalicnse monastcrium petiit"
+    },
+    {
+     "line": 3712,
+     "words": "nono gloriosi Reccesvinthi principisanno"
+    },
+    {
+     "line": 3714,
+     "words": "vem annis et duobus fere meiisibus clarus habitusl"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Ildefonsus writes the preface to On Illustrious Men as bishop of Toledo, successor of the second Eugenius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16553,
+     "words": "sorque sanctae mcmoriai aiterius Eugcnii factus in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says Jerome, Gennadius and Isidore recorded notable churchmen, that neglect had since set in, and that Ildefonsus wrote so these memories would not be lost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16540,
+     "words": "|)OSleris comniendavit. Hunc seciitus Geiuiadius"
+    },
+    {
+     "line": 16546,
+     "words": "curia cunctos invasit, ita ut quaedam vctusta"
+    },
+    {
+     "line": 16561,
+     "words": "riae gloriosce sedis; ne incurrerem ex silentio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "On Illustrious Men is a set of short notices of fourteen men, opening with Pope Gregory and including several bishops of Toledo, Isidore and Braulio.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16623,
+     "words": "]. Grcgorius papa Romanus."
+    },
+    {
+     "line": 16646,
+     "words": "XIV. Eugenius aller episcopus Tolctanus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The book on Mary's virginity argues against Jovinian, Helvidius and a Jew. The editor says it piles up synonyms and was also called the book of synonyms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4514,
+     "words": "iempore virgincm pennansisse ; leriio denique"
+    },
+    {
+     "line": 4528,
+     "words": "Diclus etiam a nonnullis hic libcr Synonymorum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The book opens with prayer and addresses in turn Mary, Jovinian, Helvidius and a Jew.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4846,
+     "words": "0 Domina mea, * dominatrix mea, dominans mibi"
+    },
+    {
+     "line": 5031,
+     "words": "Auditu percipe, Joviniane, corde sapilo fatue"
+    },
+    {
+     "line": 5158,
+     "words": "Audi ergo etlu, Helvidi, ad me allende"
+    },
+    {
+     "line": 5427,
+     "words": "Quid dicis, '^ Judaee? quid proponis?"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The editor reports disagreement: some think Ildefonsus wrote from devotion, naming old heretics; others, the editor among them, that opponents in the Spain of his day provoked him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4456,
+     "words": "ilaque concliidunt, ex ardeulissirao crga Deiparam"
+    },
+    {
+     "line": 4465,
+     "words": "Alii contra censent Hildefonsum non gratis ad hoc"
+    },
+    {
+     "line": 4489,
+     "words": "Ergo arbilramur fuisse tunc homines impios et ia"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Both works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4846,
+     "words": "0 Domina mea, * dominatrix mea, dominans mibi"
+    },
+    {
+     "line": 16649,
+     "words": "i> Gregorius popa Romana; sedis et aposlolicoc"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Latina 96 (1862). The note on On Illustrious Men says it follows Lorenzana's edition. The file is raw two-column scan text with footnotes mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16518,
+     "words": "\" In Edilione Antonii Lorenza, quam sequimtfr"
+    },
+    {
+     "line": 15,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "For the book on Mary the editor used three manuscripts: one from Toledo's Trinitarians written in 1067, one from Toledo cathedral, and a fourteenth-century copy from a much older book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4580,
+     "words": "Codices vero quibus wsi sumus hi sunt. Priraus"
+    },
+    {
+     "line": 4583,
+     "words": "lario asservalur, anno 10G7 conscriptus a Salomone"
+    },
+    {
+     "line": 4592,
+     "words": "Amelii, s;ecuIo xiv, cx vetu:slissimo Codice"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor says that of Julian's list much is missing: several books were not found at all, and only two letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4362,
+     "words": "mulla a nobis dcsideraniur, ciim tamcn omnia"
+    },
+    {
+     "line": 4367,
+     "words": "ginm reperimus. Epistoiarum non amplius duas, quas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor, following Mabillon, denies Ildefonsus the appended work on Mary's childbearing and judges it Radbert's. Do not quote the appendix as Ildefonsus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17223,
+     "words": "Non ergo Iliidefonsus, se;l Kalberlus"
+    },
+    {
+     "line": 17197,
+     "words": "quare ipsa sanclo doclori abjudicaiida putavcniiL"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "On Illustrious Men honours Ildefonsus's own see: he calls Toledo's see glorious and says he did not want the memory of its great men lost in silence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16554,
+     "words": "sede illa gloriosa Toletana"
+    },
+    {
+     "line": 16561,
+     "words": "riae gloriosce sedis; ne incurrerem ex silentio"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Other works printed under Ildefonsus's name stand between these two in the file: a book on baptism, one on the desert journey after it, and letters exchanged with Quiricus of Barcelona.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9339,
+     "words": "ANNOTATIONUM DE C06NITI0NB BAPTISMI"
+    },
+    {
+     "line": 14498,
+     "words": "LIBER DE If INERE DESERTI"
+    },
+    {
+     "line": 16240,
+     "words": "EMSCOPI BARCmONENSIS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the date of the book on Mary's virginity: editor's preface to it, lines 4350-4600, and Julian's notice, lines 3661-3729"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Julian's notice: monk, abbot, bishop and writer",
+   "ref": "Notice of Ildefonsus, from Julian",
+   "lines": [
+    3661,
+    3729
+   ],
+   "anchor": {
+    "line": 3698,
+    "words": "danarnm affectibus, Agalicnse monastcrium petiit"
+   },
+   "speaker": "Julian of Toledo, praising Ildefonsus",
+   "questions": [],
+   "establishes": "Julian's outline of Ildefonsus's life: flight to the monastery despite his father, abbacy, bishopric, list of writings, death and burial.",
+   "limit": "A successor's eulogy, warm in praise. The two print columns are interleaved, so read with care."
+  },
+  {
+   "id": "p2",
+   "label": "Preface: signs vindicating or punishing at Toledo",
+   "ref": "On Illustrious Men, preface",
+   "lines": [
+    16566,
+    16607
+   ],
+   "anchor": {
+    "line": 16567,
+    "words": "Uiissefieri ccrniturexemplo temporis novi"
+   },
+   "speaker": "Ildefonsus",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Ildefonsus relates stories of the see: a bishop carrying live coals unharmed to clear his name, and harm befalling men who opposed or insulted bishops.",
+   "limit": "He gives the coal story as something narrated. It serves the honour of Toledo's bishops."
+  },
+  {
+   "id": "p3",
+   "label": "Donatus brings monks and books from Africa",
+   "ref": "On Illustrious Men, ch. 4",
+   "lines": [
+    16756,
+    16801
+   ],
+   "anchor": {
+    "line": 16790,
+    "words": "copiosisque lihrorum Codicihus"
+   },
+   "speaker": "Ildefonsus",
+   "questions": [],
+   "establishes": "Donatus, a monk from Africa, fearing barbarian violence, sailed to Spain with about seventy monks and many books. Minicea, a religious woman, funded his monastery. He reportedly first brought monastic rule there.",
+   "limit": "Hedged as report. The columns are interleaved with the chapters on Asturius and Montanus, and a column break splits the number of monks."
+  },
+  {
+   "id": "p4",
+   "label": "Helladius: court official, monk, bishop, almsgiver",
+   "ref": "On Illustrious Men, ch. 7",
+   "lines": [
+    16866,
+    16977
+   ],
+   "anchor": {
+    "line": 16930,
+    "words": "Ilelladius post Aurasium scdis ejus adcplus"
+   },
+   "speaker": "Ildefonsus",
+   "questions": [
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "Helladius, a high royal official, carried straw with the monks, became their abbot, was forced as an old man to be bishop, and gave alms freely.",
+   "limit": "A memorial portrait by a monk of the same house. The chapter's end (lines 16866-16877) stands above its start in the scan."
+  },
+  {
+   "id": "p5",
+   "label": "Mary stayed a virgin in childbirth, against Jovinian",
+   "ref": "On the Virginity, ch. 1",
+   "lines": [
+    4839,
+    5151
+   ],
+   "anchor": {
+    "line": 5031,
+    "words": "Auditu percipe, Joviniane, corde sapilo fatue"
+   },
+   "speaker": "Ildefonsus, praying to Mary and then rebuking Jovinian",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Ildefonsus opens by asking Mary for the spirit to speak of her, then insists that the birth did not end her virginity, which God both could and did preserve.",
+   "limit": "Heated argument against Jovinian by name, in Ildefonsus's own voice. Notes and variant readings interrupt the text."
+  },
+  {
+   "id": "p6",
+   "label": "Address to a Jew about Mary and the prophets",
+   "ref": "On the Virginity, ch. 3",
+   "lines": [
+    5419,
+    5724
+   ],
+   "anchor": {
+    "line": 5428,
+    "words": "quid objicis? quid \" objectas? Ecce virgo nostra ex"
+   },
+   "speaker": "Ildefonsus, addressing a Jewish opponent",
+   "questions": [
+    "C11.S1",
+    "C5.S2c"
+   ],
+   "establishes": "Ildefonsus grants that Mary is of Jewish stock but claims her for Christian faith, charges the Jew with unbelief and error, and argues from the prophets.",
+   "limit": "Hostile polemic in Ildefonsus's voice. It shows how he argued and spoke about Jews, not what any Jew said."
+  },
+  {
+   "id": "p7",
+   "label": "Closing prayer: servant of Mary to serve her Son",
+   "ref": "On the Virginity, ch. 12",
+   "lines": [
+    8891,
+    9206
+   ],
+   "anchor": {
+    "line": 9058,
+    "words": "Sic namqiie rcfcilur ad Dominum, quod"
+   },
+   "speaker": "Ildefonsus, praying",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Ildefonsus asks Mary to obtain forgiveness for him, and seeks to be her servant, saying that service given to the mother passes to her Son.",
+   "limit": "One Toledo bishop's devotional prayer. It does not show what ordinary worshippers prayed. Scan columns and footnotes interrupt."
+  }
+ ]
+}

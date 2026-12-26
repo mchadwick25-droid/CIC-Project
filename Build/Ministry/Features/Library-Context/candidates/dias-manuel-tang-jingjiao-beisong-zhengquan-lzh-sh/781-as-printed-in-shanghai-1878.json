@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "dias-manuel-tang-jingjiao-beisong-zhengquan-lzh-sh/781-as-printed-in-shanghai-1878",
+ "file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
+ "title": "The stele of 781 on the Luminous Teaching in China, Chinese text as printed by Manuel Dias",
+ "row_ids": [
+  "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--stele-text-781"
+ ],
+ "work_lines": [
+  19,
+  30
+ ],
+ "in_brief": "The Chinese inscription of 781 in which a Christian community in Tang China tells its faith and its history under the emperors. This copy comes from a Jesuit book of 1641, re-cut in 1878. It gives the Chinese only; Legge's translation also shows Syriac on the stone.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading says the text was composed by Jingjing, a monk of the Daqin monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "大秦寺僧景淨述 粤若。常"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Legge prints a Syriac line under that heading naming Adam, presbyter, chorepiscopus and \"Papas of China\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 367,
+     "words": "Adam, Presbyter and Chorepiscopos, and Papas",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The closing line says Lü Xiuyan, an official, wrote out the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "朝議郎前行台州司士叅軍呂秀巖書"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The inscription says it was set up in the second year of Jianzhong of the Tang, first month, seventh day; Legge gives this as 781.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "大唐建中二年歲在作噩太簇月七日"
+    },
+    {
+     "line": 3444,
+     "words": "Erected in the second year of the period Chien-chung",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The dating line names the monk Ningshu as head of the teaching, in charge of the Luminous communities of the East.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "時法主僧寕恕知東方之景衆也"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work is headed as a eulogy on a stele, with a preface: a long prose account followed by verses of praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "景教流行中國碑頌〈并序〉"
+    },
+    {
+     "line": 24,
+     "words": "願刻洪碑。以揚休烈。詞曰"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "After praising a benefactor, the monk Yisi, the text voices the wish to carve a great stele to make such splendid deeds known.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "白衣景士。今見其人。願刻洪碑"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks for the community of the Luminous Teaching and praises the Tang emperors for favouring it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "明明景教。言歸我唐。翻經建寺"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For the land of Daqin it appeals to records of the Western Regions and to histories of the Han and Wei.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "案西域圖記。及漢魏史筞。大秦國"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Legge says the stone is written mostly in Chinese characters, with another script among them; this transcription has Chinese only.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3668,
+     "words": "written mostly in Chinese characters, but having",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    },
+    {
+     "line": 28,
+     "words": "大唐建中二年歲在作噩太簇月七日"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This text is the one printed in Manuel Dias's commentary, prefaced 1641, as re-cut at Shanghai in 1878 and transcribed on Chinese Wikisource.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "大明崇禎辛巳孟春之望陽瑪諾題"
+    },
+    {
+     "line": 3,
+     "words": "光緒四年歲次戊寅重鐫 上海慈母堂藏板"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Dias's preface says the stone was dug up in Tianqi 3 (1623) under a ruined wall, and that Zhang Gengyu sent Li Zhizao a rubbing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "大明天啟三年。關中官命啟土"
+    },
+    {
+     "line": 15,
+     "words": "岐陽張公賡虞搨得一紙。讀竟踴躍"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Legge dates the finding to 1625; Dias says 1623, which Havret does not rule out, while dating the stone's setting up in a monastery to early 1625.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3663,
+     "words": "dates only from 1625",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    },
+    {
+     "line": 4306,
+     "words": "mcnt de l'annde 1625",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    },
+    {
+     "line": 4308,
+     "words": "la date de 1623 t'ournie par lc P. Em. Diaz",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The book around this text reads it by the Jesuit mission's teaching: the 1625 essay printed after it judges it the same teaching Ricci brought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "其卽利氏西泰所傳聖教乎。余讀之良然"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Legge reports in 1888 that La Croze, Voltaire, Julien, Renan and others doubted the stone or called it a Jesuit forgery. He himself defends it as genuine, as Wylie and Pauthier had.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3776,
+     "words": "La Croze, Voltaire, Spizelius",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    },
+    {
+     "line": 3780,
+     "words": "Stanislas Julien of Paris",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    },
+    {
+     "line": 3801,
+     "words": "which seemed to put its genuineness",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Legge holds that the Christians who set up the stone belonged to the Nestorian Church. He reports that Du Halde found it hard to tell whether they were Catholics or Nestorians.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3965,
+     "words": "the Christians of whom the Inscription speaks belonged to the Nestorian Church",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    },
+    {
+     "line": 3957,
+     "words": "whether those of whom it speaks were Catholics or Nestorians",
+     "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the inscription, lines 19-30, for whom it was meant to be read by"
+  },
+  {
+   "field": "place",
+   "looked_in": "the inscription, lines 19-30, for where the stele was set up in 781"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God as three in one, creation and the fall",
+   "ref": "Opening of the preface",
+   "lines": [
+    19,
+    23
+   ],
+   "anchor": {
+    "line": 23,
+    "words": "其唯我三一妙身。无元眞主阿羅訶歟"
+   },
+   "speaker": "Jingjing, the composer, for the community",
+   "questions": [
+    "C2.S3",
+    "C2.S7"
+   ],
+   "establishes": "Tells of the eternal Triune Lord, the making of the first man, and Satan's deception, after which many false ways arose.",
+   "limit": "Dense, allusive literary Chinese; any English rendering rests heavily on the translator's choices."
+  },
+  {
+   "id": "p2",
+   "label": "The Messiah, Christian practice and the history in China",
+   "ref": "Body of the preface, from the Messiah to the benefactor Yisi",
+   "lines": [
+    24,
+    24
+   ],
+   "anchor": {
+    "line": 24,
+    "words": "室女誕聖于大秦。景宿告祥"
+   },
+   "speaker": "Jingjing, the composer, for the community",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C5.S1",
+    "C7.S1",
+    "C7.S3",
+    "C8.S3",
+    "C10.S4",
+    "C6.S7"
+   ],
+   "establishes": "Virgin birth, Persians at the star, twenty-seven books, water baptism, cross, set hours, no slaves; then imperial favour from 635, attacks by Buddhist and other opponents, and Yisi's charity.",
+   "limit": "The community's own public account, praising itself and its patrons; it shows its ideals more than its ordinary life."
+  },
+  {
+   "id": "p3",
+   "label": "Verses of praise for the faith and the emperors",
+   "ref": "Closing verses and colophon",
+   "lines": [
+    26,
+    30
+   ],
+   "anchor": {
+    "line": 26,
+    "words": "赫赫文皇。道冠前王。乘時撥亂"
+   },
+   "speaker": "Jingjing, the composer; then the date and the calligrapher",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Praises the true Lord, then emperors from Taizong on as patrons of the Luminous Teaching, and dates the stele.",
+   "limit": "Courtly praise on a public monument; it is not evidence of what each emperor believed."
+  }
+ ]
+}

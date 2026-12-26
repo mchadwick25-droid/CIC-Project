@@ -1,0 +1,13 @@
+{"file":"rocha-pitta-sebastiao-da_historia-da-america-portugueza-por_lisboa1730.txt","sha256":"1c404c3e496818fde09c206477f7094005d51ab66020902af86847ae909cf56e","extractor":"1.0","language":["por"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":197015,"covered":0.905,"families":{"book":{"n":10,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":19294,"ok":true}},"contents_lines":[[13359,13399],[30087,30412]]},"sections":[
+["book1",1,"LIVRO PRIMEIRO.",967,3702,17181,0,"736d37988fb3"],
+["book2",1,"LIVRO SEGUNDO. / SUMMARIO-",3705,6910,20573,0,"24a4cbb921b7"],
+["book3",1,"LIVRO TERCEIRO. / S U M M A R I O-",6912,9774,16542,0,"819b0d195254"],
+["book4",1,"LÍVRO QUARTO. / SUMMARIO.",9776,13335,19559,0,"e6f732158863"],
+["book5",1,"LIVRO QUINTO. / SUMMARIO-",13337,16774,19681,0,"db6e749c7f94"],
+["book6",1,"LIVRO SEXTO. 'Bfí '",16777,19704,16940,0,"99d591a5d397"],
+["book7",1,"LIVRO SÉTIMO.",19707,21707,11167,0,"8f9be235520e"],
+["book8",1,"LIVRO OITAVO. / SUMMARIO-",21709,25107,19294,0,"902d4c0e7d78"],
+["book9",1,"LIVRO NONO. / SUMMARIO. .",25109,28387,19466,0,"46540ab9cef5"],
+["book10",1,"Livro decimo: / J\"N",28389,31622,17953,0,"508a3a5a92d0"],
+["index",1,"INDEX",31625,34418,13629,1,"640056b2a1bb"]
+]}

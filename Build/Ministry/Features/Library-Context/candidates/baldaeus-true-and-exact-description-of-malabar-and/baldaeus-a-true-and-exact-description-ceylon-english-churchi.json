@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "baldaeus-true-and-exact-description-of-malabar-and/baldaeus-a-true-and-exact-description-ceylon-english-churchi",
+ "file": "baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt",
+ "title": "Baldaeus on Ceylon and the churches of Jaffna (English of 1703)",
+ "row_ids": [
+  "baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703--baldaeus-description-of-ceylon-english-1703"
+ ],
+ "work_lines": [
+  21284,
+  47930
+ ],
+ "in_brief": "The Ceylon part of a Reformed minister's book, in a shortened English translation of 1703. Baldaeus describes the island, its wars and peoples, and the churches and schools of Jaffna, where he served. He writes as a participant, hostile to what he calls pagan superstitions. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Philip Baldaeus, minister of the word of God in Ceylon, as author. The translator is not named there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 717,
+     "words": "Batpeus, Mainifter of the Word of"
+    },
+    {
+     "line": 721,
+     "words": "Tranflated from the High-Dutch printed at Am/fterdam"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This English version was printed in London for Awnsham and John Churchill in 1703. A Dutch edition held separately is dated 1672.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 672,
+     "words": "Printed for A vifham and John Churchill"
+    },
+    {
+     "line": 3,
+     "words": "Publisher: London: printed for Awnsham and John Churchill"
+    },
+    {
+     "file": "baldaeus_naauwkeurige-beschryvinge-van-malabar-en-choromandel-en-ceylon-nld_1672.txt",
+     "line": 4,
+     "words": "Publication Date: 1672"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The text is an English translation. Its title page says it was made from the 'High-Dutch' printed at Amsterdam; the scan gives that year as 1572, against 1672 in the held Dutch edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 721,
+     "words": "Tranflated from the High-Dutch printed at Am/fterdam, 1572"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1672",
+     "file": "baldaeus_naauwkeurige-beschryvinge-van-malabar-en-choromandel-en-ceylon-nld_1672.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "A preface to the reader says many of the author's digressions, apparently showing his skill in scripture criticism, were left out. This English is therefore shortened.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 872,
+     "words": "tt was judged requifite to omit"
+    },
+    {
+     "line": 874,
+     "words": "the Authar’s Criticifm in the Holy"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "That preface commends the author as a minister in Malabar, Coromandel and for several years Jaffna, and an eyewitness who took part in sieges. This is promotion by the book's presenters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 841,
+     "words": "Author thereof livd not only in the Station of a Minifter"
+    },
+    {
+     "line": 849,
+     "words": "the Faith of one who had been an Eye-witne"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The English preface addresses a general reader, contrasting this work with recent East India voyage books that it calls full of fables and errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 825,
+     "words": "Voyages that have been publifhed"
+    },
+    {
+     "line": 831,
+     "words": "many fabulous Relations that are inferted frequently"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The English presenters say the treatise came into their hands and they judged it worth publishing because other recent East India accounts were defective.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 836,
+     "words": "enfuing Treatife coming to our hands"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The Ceylon part is a description in chapters that mixes geography, history and war narrative with peoples, customs, natural history and a church-by-church account of Jaffna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21303,
+     "words": "Situation, Extent and Difcovery of Ceylon"
+    },
+    {
+     "line": 43522,
+     "words": "Sea-fight befire Goa"
+    },
+    {
+     "line": 44538,
+     "words": "refpective Churches, belong"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It includes a Portuguese account of the siege of Colombo from the besieged side, which the heading says Mattheus van den Brock gave the author, translated from the Portuguese.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37157,
+     "words": "An Account of the Siege of Columbo taken from their own Journals"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Baldaeus writes as an actor in the mission: he says he first introduced and taught the Reformed religion at Telipole in August 1658, as in the other churches of Jaffnapatnam and Manaar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43937,
+     "words": "In Auguft 1658, the Reform’d"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He reports that he and a colleague, John a Breyl, sent General Maetsuycker an account in 1663 of 15,012 children under instruction in Jaffnapatnam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45197,
+     "words": "In the year 1663. I and my Collegue"
+    },
+    {
+     "line": 45200,
+     "words": "Indies for our Company, viz. That in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "His totals of Christians and baptisms come from church registers and his own visits; the scanned digits are easily damaged, so check figures against a page image or the Dutch.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45151,
+     "words": "Regifters (call’d here Patolas)"
+    },
+    {
+     "line": 45137,
+     "words": "in my Vifitation 1665"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "He prints a letter from General Maetsuycker at Batavia, dated September 1662, praising the Jaffna churches and saying that reading and writing are not so absolutely necessary for instruction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45445,
+     "words": "in his Letter fent to me from Batavia"
+    },
+    {
+     "line": 45466,
+     "words": "Reading and Writing are"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text: long s reads as f, side notes break into the prose and many words and figures are garbled.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "readable English with the long s read as f"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "It is the part of the third volume of Churchill's Collection of Voyages that holds Baldaeus; the held file's header gives this from the title page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "part of Churchill's third volume that holds Baldaeus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He is hostile to the island's non-Christian worship. He calls it 'Pagan Superstitions' and says Governor Pavilioen of Jaffna did all he could, at his request, to help stop its progress.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44468,
+     "words": "in ftopping the Progrefs of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Baldaeus wrote the Dutch text: English title page and preface, lines 660-870, and the Ceylon chapters cited, lines 21284-21460 and 43500-46170"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "whether 'High-Dutch' means the held Dutch edition or a German one: English title page and preface, lines 660-876, and the header of the held Dutch file"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A question about Christ's baptism at Telipole",
+   "ref": "Ceylon, ch. XLV",
+   "lines": [
+    43937,
+    44004
+   ],
+   "anchor": {
+    "line": 43973,
+    "words": "A certain Indian named"
+   },
+   "speaker": "Baldaeus, with a question from Michael Fonseca",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "At Telipole he counts communicants, pupils and hearers. Asked how Christ could be baptised in his own name, he answers that Christ was baptised as divine and human, one in essence with Father and Spirit.",
+   "limit": "One minister's answer to one question, with his own figures for attendance. That the questioner was satisfied is Baldaeus's own report."
+  },
+  {
+   "id": "p2",
+   "label": "The plot of 1658 and its punishment",
+   "ref": "Ceylon, ch. XLV",
+   "lines": [
+    43646,
+    43834
+   ],
+   "anchor": {
+    "line": 43818,
+    "words": "A certain Jefuit nam"
+   },
+   "speaker": "Baldaeus",
+   "questions": [],
+   "establishes": "A plot to kill the officers while he preached was found out. Its three heads died on a wheel or cross; others were hanged. A Jesuit who knew but had not consented was beheaded.",
+   "limit": "An account from the side the plot threatened, which calls the plotters traitors. He calls the Jesuit unfortunate, and preached a thanksgiving sermon for the deliverance."
+  },
+  {
+   "id": "p3",
+   "label": "Calico printers, pagan rites and mixed unions",
+   "ref": "Ceylon, ch. XLV",
+   "lines": [
+    44406,
+    44491
+   ],
+   "anchor": {
+    "line": 44431,
+    "words": "is very mifchievous to the Chriftians"
+   },
+   "speaker": "Baldaeus",
+   "questions": [
+    "C9.S5",
+    "C8.S4"
+   ],
+   "establishes": "He complains of calico printers brought from Coromandel, says the governor helped him check pagan practices, fears unions between Christians and pagans, and asks whether punishing these with death agrees with God's word.",
+   "limit": "A Reformed minister's policy view. The neighbours he describes are reported through his hostility to their religion."
+  },
+  {
+   "id": "p4",
+   "label": "Sunday worship and teaching in the Malabar language",
+   "ref": "Ceylon, ch. XLVI",
+   "lines": [
+    45197,
+    45532
+   ],
+   "anchor": {
+    "line": 45207,
+    "words": "In the Churches of Fafuapatnam the"
+   },
+   "speaker": "Baldaeus, then General Maetsuycker's letter",
+   "questions": [
+    "C7.S4",
+    "C5.S6a",
+    "C5.S6b"
+   ],
+   "establishes": "Commandments, Lord's Prayer and creed hung written in the Malabar language; a schoolmaster read sermons when no minister came; he lists Matthew, catechisms, prayers and psalms translated.",
+   "limit": "His own report of the practice, with two or three ministers for all these churches. It does not show how much hearers understood."
+  },
+  {
+   "id": "p5",
+   "label": "A dispute over souls passing between bodies",
+   "ref": "Ceylon, ch. XLVII",
+   "lines": [
+    45789,
+    45892
+   ],
+   "anchor": {
+    "line": 45829,
+    "words": "objeCed that it was impoffible for a Child"
+   },
+   "speaker": "Baldaeus and unnamed Indian companions",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "His companions argue that a child born blind or lame must carry a soul that sinned before; he answers from John 9 and Scripture that the soul returns to God.",
+   "limit": "The other side is given only as he recalls it, and his reply is his own argument."
+  },
+  {
+   "id": "p6",
+   "label": "Early betrothal and parents' consent",
+   "ref": "Ceylon, ch. XLVIII",
+   "lines": [
+    46037,
+    46152
+   ],
+   "anchor": {
+    "line": 46078,
+    "words": "Children of eight or nine"
+   },
+   "speaker": "Baldaeus",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He says he always opposed children of eight or nine pledging marriage before him, fearing later regret, and praises the custom that children scarcely ever marry without their parents' consent.",
+   "limit": "His account of one place's custom and his own practice; he also reports that daughters were often married at ten or eleven."
+  }
+ ]
+}

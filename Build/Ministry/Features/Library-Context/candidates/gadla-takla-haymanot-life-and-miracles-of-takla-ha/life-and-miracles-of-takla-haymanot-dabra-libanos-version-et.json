@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "gadla-takla-haymanot-life-and-miracles-of-takla-ha/life-and-miracles-of-takla-haymanot-dabra-libanos-version-et",
+ "file": "gadla-takla-haymanot_life-and-miracles-of-takla-haymanot_budge1906.txt",
+ "title": "The Life and Miracles of Takla Haymanot (Dabra Libanos version)",
+ "row_ids": [
+  "gadla-takla-haymanot_life-and-miracles-of-takla-haymanot_budge1906--life-and-miracles-of-takla-haymanot-dabra-libanos-version-et"
+ ],
+ "work_lines": [
+  3060,
+  17405
+ ],
+ "in_brief": "An Ethiopian saint's life, with miracles, told by his devoted followers and translated by Budge. It runs from Takla Haymanot's ancestry to the wonders told at his grave. His dates are disputed: Budge put him in the seventh century here, but later reported deaths between 1282 and 1311. Read it as his community's memory of him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book's last chapter says Gabra Maskal wrote it at the command of Abba Peter, who then sat on Takla Haymanot's throne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17372,
+     "words": "By  the  command  of  our  father  Peter,  who  sitteth  on"
+    },
+    {
+     "line": 17369,
+     "words": "HOW  GABRA  MASKAL  WROTE  THIS  BOOK"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Budge says many of the miracle accounts were compiled by Peter, third holder of Takla Haymanot's seat, and that the other compilers are unknown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3036,
+     "words": "of  these  Miracles  were  compiled  by  Peter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Budge reports that Gabra Maskal's work was lost sight of, and that one Abba Kama later sought to revive the saint's honour. Budge infers that Kama had no written authority to work from.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3018,
+     "words": "For  some  reason,  however,  this  work  was  lost  sight  of"
+    },
+    {
+     "line": 3030,
+     "words": "that  he  had  no  written  authority  on  which  to  base  his  own  work"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Budge edited and translated the Life from British Museum MS Oriental 723; he calls the translation fairly literal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "Haymanot  given  in  this  volume  are  reproduced  from  the  British  Museum"
+    },
+    {
+     "line": 236,
+     "words": "the  translation  is  fairly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The English translates an Ethiopic text, which the edition prints at the end of the volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "The  Ethiopic  texts  will  be"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "In this volume Budge puts the saint's birth in the first half of the seventh century, because the Life names Patriarch Benjamin at his ordination. He says the Life gives no birth year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2972,
+     "words": "this  book  no  data  are  given  which  will  enable  us"
+    },
+    {
+     "line": 2975,
+     "words": "event  took  place  when  Abba  Ben"
+    },
+    {
+     "line": 2980,
+     "words": "it  is  quite  clear  that  Takla  HAymAnot  was  born  in  the  first  half"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The volume's preface has the saint die 'about A.D. 370' in this scan, which cannot fit the introduction's seventh-century birth. Do not rely on the printed figure.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "Takla  Haymanot  died  of  the  plague  about  A.D.  370"
+    },
+    {
+     "line": 2980,
+     "words": "it  is  quite  clear  that  Takla  HAymAnot  was  born  in  the  first  half"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The work calls itself the book of the contendings of Takla Haymanot. It is a saint's life with visions, miracles and struggles with magicians, from his ancestry to wonders at his grave.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3078,
+     "words": "THE  BOOK  OF  THE  CONTENDINGS  OF  TAKLA"
+    },
+    {
+     "line": 3112,
+     "words": "THE GENEALOGY OF TAKLA HAYMANOT"
+    },
+    {
+     "line": 8265,
+     "words": "HOW TAKLA HAYMANOT CAUSED THE EARTH TO OPEN HER MOUTH"
+    },
+    {
+     "line": 17311,
+     "words": "CONCERNING THE WONDERS WHICH WERE WROUGHT AT THE"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The scribe's preface says the history is to be read on the twenty-fourth day of the month Nuhasse. The close blesses the one who reads it aloud and the one who listens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3093,
+     "words": "of  the  Trinity,  which  shall  be  read  on  the  twenty-fourth"
+    },
+    {
+     "line": 17390,
+     "words": "and on him that readeth it aloud"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The book speaks as his devoted followers: it calls him 'our father', asks for his prayers and promises blessing to those who honour him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3090,
+     "words": "of our father, the holy and blessed man, Takla"
+    },
+    {
+     "line": 17383,
+     "words": "and  is  one  with  Takla  HAymAnot"
+    },
+    {
+     "line": 16125,
+     "words": "unto  thee  that  I  will  shew  mercy  upon  him  that  keepeth  thy  commemo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The closing chapters tell of a soldier in the reign of Newaya Krestos, whom Budge later dated 1344 to 1372. In its present form the Life is therefore no earlier than that reign.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17315,
+     "words": "Now whilst a certain soldier of the king in the king"
+    },
+    {
+     "line": 17316,
+     "words": "dom of Newaya Krestos, that is to say Sayfa"
+    },
+    {
+     "file": "budge_history-of-ethiopia-nubia-and-abyssinia-v1_1928.txt",
+     "line": 16793,
+     "words": "reigned 28 years, 1344-1372"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Budge's preface judges, in the terms of his day, that in many cases the converts' Christianity in the story was 'only skin deep'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "worked,  their  Christianity  was  only  skin  deep  in  many  cases"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Budge says the Waldebba version, published by Conti Rossini, appears to be older than this longer Dabra Libanos one. He announces an English translation of it in his edition.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3041,
+     "words": "nothing  need  be  said  here  except  that  it  appears  to  be  older"
+    },
+    {
+     "line": 148,
+     "words": "in  two  Versions,  viz.,  the  Version  of  WaldebbA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The closing chapter says the book was written so that the holy man may be with his community always and protect them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17375,
+     "words": "written,  in  order  that  [the  holy  man]  may  be  with  us  always"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Chapter XXXV says Yakuno Amlak regained the kingdom through the saint's prayer, 330 years after its loss, yet sets the loss during the saint's preaching. An earlier genealogy puts the saint after the return.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3548,
+     "words": "others who were not of the people of Israel"
+    },
+    {
+     "line": 3550,
+     "words": "in the time of YakunA AmlAk"
+    },
+    {
+     "line": 6744,
+     "words": "of  the  preaching  of  our  father,  the  holy  man  Takla  Haymanot,  and"
+    },
+    {
+     "line": 6746,
+     "words": "Israel  was  rent  out  of  the  hands  of  Delna'ad,  for  a  period  of  three"
+    },
+    {
+     "line": 6748,
+     "words": "God brought back the kingdom from the tribe of"
+    },
+    {
+     "line": 3551,
+     "words": "these  years  [lived]  our  father  Saint"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "In his 1928 history Budge reports the saint's death as given variously as 1282, 1284 and 1311, and Yekuno Amlak's restoration in 1270. This goes against his own earlier seventh-century date.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "budge_history-of-ethiopia-nubia-and-abyssinia-v1_1928.txt",
+     "line": 16218,
+     "words": "and the year of his death"
+    },
+    {
+     "file": "budge_history-of-ethiopia-nubia-and-abyssinia-v1_1928.txt",
+     "line": 16219,
+     "words": "is given as 1282, 1284 and 1311"
+    },
+    {
+     "file": "budge_history-of-ethiopia-nubia-and-abyssinia-v1_1928.txt",
+     "line": 15786,
+     "words": "’Amlak in 1270"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a stated date of composition: preface lines 140-260, introduction lines 1901-3055 and the closing chapters, lines 17200-17400"
+  },
+  {
+   "field": "edition",
+   "looked_in": "the held file to its end at line 17405, after Chapter CXVI, for the Waldebban translation that the contents and introduction announce"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Ark, the law and Christian faith came to Ethiopia",
+   "ref": "Chapters III-V",
+   "lines": [
+    3202,
+    3393
+   ],
+   "anchor": {
+    "line": 3209,
+    "words": "away  to  the  country  of  Ethiopia,  in  order  that  he  might  rule  over  all"
+   },
+   "speaker": "The writer of the Life, narrating",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The Life tells that Solomon sent his son with the priest Azarias and the Ark to Ethiopia, that a eunuch brought faith in Christ, and that Abba Salama, made bishop by Athanasius, later brought baptism.",
+   "limit": "A community's account of its own beginnings, written into a saint's genealogy; it is tradition, not independent evidence."
+  },
+  {
+   "id": "p2",
+   "label": "The saint's parents give away goods and free their slaves",
+   "ref": "Chapter X",
+   "lines": [
+    3742,
+    3834
+   ],
+   "anchor": {
+    "line": 3756,
+    "words": "have  need  give  thou  unto  them,  and  set  thou  free  our  menservants  and"
+   },
+   "speaker": "The writer of the Life, narrating",
+   "questions": [
+    "C8.S3",
+    "C10.S2"
+   ],
+   "establishes": "His mother urges giving to church and poor and freeing servants so God may free them from sin; the freed stay on.",
+   "limit": "An exemplary story about one holy couple before the saint's birth; it shows no general rule about slaves."
+  },
+  {
+   "id": "p3",
+   "label": "The young man refuses the bride his parents chose",
+   "ref": "Chapter XXVIII",
+   "lines": [
+    6009,
+    6098
+   ],
+   "anchor": {
+    "line": 6085,
+    "words": "words  he  refused  to  do  what  his  father  wished."
+   },
+   "speaker": "The writer of the Life, narrating",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He prefers virginity to his father's appeal to 'be fruitful'; the bride dies days later, and the Life says he rejoiced.",
+   "limit": "Told wholly in praise of the saint's virginity; it is not a teaching on marriage for all. He is still called Feshha Seyon here."
+  },
+  {
+   "id": "p4",
+   "label": "Mass baptisms and the Eucharist at Katata",
+   "ref": "Chapters XXXVIII-XXXIX",
+   "lines": [
+    7237,
+    7493
+   ],
+   "anchor": {
+    "line": 7405,
+    "words": "even  until  the  ninth  hour,  and  then  he  consecrated  the  Offering,  and"
+   },
+   "speaker": "The writer of the Life, narrating",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "After dead men are raised, crowds profess belief and are baptized in the triune name, the second day at a river. Teaching on creation and Christ follows, then the Offering.",
+   "limit": "A miracle narrative with very large numbers; it shows how the writer pictured conversion, not a recorded rite."
+  },
+  {
+   "id": "p5",
+   "label": "Labour, prostrations and fasting in the monastery",
+   "ref": "Chapter LXIX",
+   "lines": [
+    11417,
+    11549
+   ],
+   "anchor": {
+    "line": 11519,
+    "words": "his  prostrations  were  nineteen  hundred  and  fifty  a  day,  but  some  days"
+   },
+   "speaker": "The writer of the Life, narrating",
+   "questions": [
+    "C8.S5",
+    "C7.S5"
+   ],
+   "establishes": "The saint does heavy work, recites Psalms with prostrations and fasts for days, keeping this up seven years.",
+   "limit": "An ideal of one saint's ascetic effort, told to be admired; it does not show ordinary monks' routine."
+  },
+  {
+   "id": "p6",
+   "label": "Shrines pulled down and a magician driven out in Gerarya",
+   "ref": "Chapter XCII",
+   "lines": [
+    14197,
+    14349
+   ],
+   "anchor": {
+    "line": 14306,
+    "words": "arrived  there,  our  father  the  holy  man  Takla  Haymanot  pulled  down"
+   },
+   "speaker": "The writer of the Life, narrating",
+   "questions": [
+    "C9.S5",
+    "C13.S6"
+   ],
+   "establishes": "With the governor, the saint pulls down altars, builds churches in their place and takes over a magician's cave.",
+   "limit": "Told from the saint's side only, as a triumph; it is not a record by those whose shrines were destroyed."
+  },
+  {
+   "id": "p7",
+   "label": "Monks and nuns together, tears and long prayer",
+   "ref": "Chapter CIII",
+   "lines": [
+    15748,
+    15800
+   ],
+   "anchor": {
+    "line": 15756,
+    "words": "the  habit  of  sleeping  together  in  the  same  bed,  and  they  had  no  knowledge"
+   },
+   "speaker": "The writer of the Life, narrating",
+   "questions": [
+    "C7.S3",
+    "C8.S5"
+   ],
+   "establishes": "The Life praises men and women sharing beds without sin, and says the saint beat those who did not weep at prayer.",
+   "limit": "A marvel told to praise the saint; it is not evidence that such a practice was approved elsewhere."
+  },
+  {
+   "id": "p8",
+   "label": "Christ's promises to those who honour the saint",
+   "ref": "Chapter CVI",
+   "lines": [
+    16109,
+    16176
+   ],
+   "anchor": {
+    "line": 16125,
+    "words": "unto  thee  that  I  will  shew  mercy  upon  him  that  keepeth  thy  commemo"
+   },
+   "speaker": "Christ, as the Life reports him in a vision",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Christ is made to promise mercy to those who keep the saint's memory, feed the hungry in his name or visit his tomb.",
+   "limit": "Words the Life puts in Christ's mouth; they show the community's devotion and hopes."
+  }
+ ]
+}

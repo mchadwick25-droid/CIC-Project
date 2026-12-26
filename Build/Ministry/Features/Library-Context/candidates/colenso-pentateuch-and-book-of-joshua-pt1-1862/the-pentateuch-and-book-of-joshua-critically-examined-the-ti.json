@@ -1,0 +1,472 @@
+{
+ "schema_version": 1,
+ "work_key": "colenso-pentateuch-and-book-of-joshua-pt1-1862/the-pentateuch-and-book-of-joshua-critically-examined-the-ti",
+ "file": "colenso_pentateuch-and-book-of-joshua-pt1_1862.txt",
+ "title": "Colenso, The Pentateuch and Book of Joshua Critically Examined, Part I (1862)",
+ "row_ids": [
+  "colenso_pentateuch-and-book-of-joshua-pt1_1862--the-pentateuch-and-book-of-joshua-critically-examined-the"
+ ],
+ "work_lines": [
+  114,
+  9344
+ ],
+ "in_brief": "Bishop Colenso of Natal argues in 1862 that main parts of the exodus story are not historically true, and that Moses did not write the Pentateuch as a whole. A question from a translation helper in Natal helped drive the enquiry. He tests numbers and details, and still affirms faith in God.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names John William Colenso, Bishop of Natal. The preface is signed J. W. Natal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "JOHN WiLLIAM COLENSO, D.D."
+    },
+    {
+     "line": 1383,
+     "words": "J. W. NATAL."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1862, and the preface is dated London, 4 October 1862. It quotes a letter written, but not sent, in early 1861.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1384,
+     "words": "Lonnon: Oct. 4, 1862."
+    },
+    {
+     "line": 110,
+     "words": "LONGMAN, GREEN, LONGMAN, ROBERTS"
+    },
+    {
+     "line": 439,
+     "words": "part of 1861. I had not then gone so deeply"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Colenso says that while translating the Flood story into Zulu, a helper's question whether it was all true drove him to search more deeply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "While translating the story of the Flood"
+    },
+    {
+     "line": 241,
+     "words": "But I was thus driven"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He writes for doubting and troubled readers and for all who want the truth, setting out arguments on both sides. He appeals especially to the laity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 979,
+     "words": "who not only doubt, but disbelieve"
+    },
+    {
+     "line": 1035,
+     "words": "For such, persons especially"
+    },
+    {
+     "line": 1343,
+     "words": "attention of the Laity"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a critical examination of the Pentateuch, and of Joshua, as historical narrative, testing its numbers and details against one another. Part I has a long preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1542,
+     "words": "THE PENTATEUCH EXAMINED AS AN"
+    },
+    {
+     "line": 1933,
+     "words": "contain a series of manifest contradictions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "A serving bishop, he concludes that Moses did not write the Pentateuch as a whole and that its narrative is not historically true, though it conveys revelation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1789,
+     "words": "cannot possibly have been written by Moses"
+    },
+    {
+     "line": 1794,
+     "words": "cannot be regarded as historically true"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "He says miracles are not his difficulty. His reason is what he calls self-contradictions in the narrative itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1878,
+     "words": "not that I find insuperable difficulties"
+    },
+    {
+     "line": 1881,
+     "words": "self-contradictions of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He says most of his points had already been raised by continental writers. He studied Kurtz and Ewald, and later de Wette, Bleek, Kuenen and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "most of the points here considered have been already brought"
+    },
+    {
+     "line": 498,
+     "words": "two German works"
+    },
+    {
+     "line": 525,
+     "words": "excellent posthumous work"
+    },
+    {
+     "line": 531,
+     "words": "results with those"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He quotes defenders of the ordinary view, such as Hengstenberg, Kurtz and Hävernick, at length so that readers can weigh their answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 542,
+     "words": "I have quoted repetiedly from"
+    },
+    {
+     "line": 546,
+     "words": "may have before him all that"
+    },
+    {
+     "line": 1531,
+     "words": "N.B. The quotations from Kurtz"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Part I leaves the when, by whom and in what circumstances of the Pentateuch's writing to later study, and says certainty may not be possible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2080,
+     "words": "It may not be easy, nor even possible, to determine"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The arithmetic rests on reading the narrative as plain statements of fact. Read the results as Colenso's case, made against defenders whose replies appear as he selects and answers them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1920,
+     "words": "when treated as relating simple matters of fact"
+    },
+    {
+     "line": 1054,
+     "words": "exposing the fallacy of very many of the arguments"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is written in English, with some Hebrew and Greek words and quotations from English and continental writers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "THE circumstances ander which this beok has been written"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan of the 1862 London edition by Longman. It has many misread letters, so check words and figures against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 110,
+     "words": "LONGMAN, GREEN, LONGMAN, ROBERTS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He says belief in the living God would stand even if the whole Bible were removed, and that the Pentateuch still contains the true Word of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1961,
+     "words": "Our belief in the"
+    },
+    {
+     "line": 2013,
+     "words": "contain the true Word of God"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "He does not call the exodus pure invention. He thinks the story probably rests on some real historical foundation, and avoids the word \"fictitious\" because it suggests deliberate deceit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1936,
+     "words": "though based, probably, on some real historical founda"
+    },
+    {
+     "line": 581,
+     "words": "rather than ‘fictitious,’ since the word ‘fiction’"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He says he knows of no breach of church law in publishing, and will bear the consequences if that proves wrong. He rejects the view that clergy who doubt such points must resign.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1246,
+     "words": "of any breach of the Law of the"
+    },
+    {
+     "line": 1265,
+     "words": "bear the consequences of my act"
+    },
+    {
+     "line": 1285,
+     "words": "end, or, at least, to resign our sacred office"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 114-1383, and title pages, lines 60-112; the preface is dated from London, but where the body of the book was written was not settled from the passages read"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "front matter, lines 1-112"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A translation helper's question about the Flood",
+   "ref": "Preface, pp. vii-ix",
+   "lines": [
+    146,
+    262
+   ],
+   "anchor": {
+    "line": 193,
+    "words": "While translating the story of the Flood"
+   },
+   "speaker": "Colenso, quoting his own unsent letter",
+   "questions": [
+    "C5.S3d"
+   ],
+   "establishes": "Colenso says the question, and what he knew of geology, left him unable to teach a universal Flood as historical fact.",
+   "limit": "His own account, written for a colleague, of one helper's question and his response. The helper is heard only as Colenso reports him."
+  },
+  {
+   "id": "p2",
+   "label": "Did Jesus' words settle that Moses wrote these books?",
+   "ref": "Preface, pp. xxix-xxxii",
+   "lines": [
+    1120,
+    1222
+   ],
+   "anchor": {
+    "line": 1167,
+    "words": "Lord did but accommodate"
+   },
+   "speaker": "Colenso",
+   "questions": [
+    "C5.S3c"
+   ],
+   "establishes": "He answers that Jesus spoke in the current language of his day and, having become truly human, need not have had special knowledge of authorship.",
+   "limit": "One bishop's answer to an objection from John and Luke. The objectors' case appears only as he states it."
+  },
+  {
+   "id": "p3",
+   "label": "A schooling that forbade doubt",
+   "ref": "Introductory Remarks, sections 4-7",
+   "lines": [
+    1650,
+    1794
+   ],
+   "anchor": {
+    "line": 1699,
+    "words": "Such was the creed of the School"
+   },
+   "speaker": "Colenso, quoting writers he disputes",
+   "questions": [
+    "C14.S4",
+    "C5.S3a"
+   ],
+   "establishes": "He describes being taught to stamp out honest doubts about contradictions, and says translating forced him to face them.",
+   "limit": "A personal retrospect. The strong statement of verbal inspiration is Burgon's, and the fallback view he quotes is Harold Browne's."
+  },
+  {
+   "id": "p4",
+   "label": "The law on beating a servant",
+   "ref": "Introductory Remarks, sections 8-10",
+   "lines": [
+    1796,
+    1895
+   ],
+   "anchor": {
+    "line": 1847,
+    "words": "I shall never forget the revulsion"
+   },
+   "speaker": "Colenso",
+   "questions": [
+    "C5.S7a",
+    "C8.S3"
+   ],
+   "establishes": "A Christian helper translating Exodus 21 into Zulu revolted at God calling a servant mere money and letting a fatal beating go unpunished if death was delayed. Colenso says he shared the feeling.",
+   "limit": "One translation scene told by Colenso. It concerns a biblical law and his reading of it, not the practice of any church."
+  },
+  {
+   "id": "p5",
+   "label": "What faith rests on if the history fails",
+   "ref": "Introductory Remarks, sections 12-14",
+   "lines": [
+    1933,
+    2042
+   ],
+   "anchor": {
+    "line": 1981,
+    "words": "not to build up our faith upon a Book"
+   },
+   "speaker": "Colenso",
+   "questions": [
+    "C5.S1d",
+    "C5.S3a"
+   ],
+   "establishes": "He says belief in God does not depend on the Pentateuch's history, and that the book still contains the word of God.",
+   "limit": "His own assurance to troubled readers, stated before the argument is made. It does not show how others received it."
+  },
+  {
+   "id": "p6",
+   "label": "The whole congregation at the tabernacle door",
+   "ref": "Chapter IV",
+   "lines": [
+    2889,
+    3060
+   ],
+   "anchor": {
+    "line": 3037,
+    "words": "have covered an area of 201,180 square yards"
+   },
+   "speaker": "Colenso",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "A sample of his method: he calculates that the adult men counted in Numbers could not have fitted where the text summons the congregation.",
+   "limit": "His calculation from his chosen cubit and spacing, on a literal reading. Scanned figures need checking."
+  },
+  {
+   "id": "p7",
+   "label": "The war on Midian",
+   "ref": "Chapter XXII, section 172",
+   "lines": [
+    8261,
+    8295
+   ],
+   "anchor": {
+    "line": 8274,
+    "words": "butchered in cold blood"
+   },
+   "speaker": "Colenso",
+   "questions": [
+    "C5.S7a"
+   ],
+   "establishes": "He calls the killing ordered in Numbers 31 a massacre, says we must be thankful no longer to be obliged to believe it, and asks how the Bible can be quoted as condemning slavery.",
+   "limit": "His moral and historical judgment on the narrative. The totals of those killed are partly his own estimate."
+  },
+  {
+   "id": "p8",
+   "label": "Science, criticism and the Bible's inspiration",
+   "ref": "Concluding Remarks, sections 181-185",
+   "lines": [
+    8575,
+    8736
+   ],
+   "anchor": {
+    "line": 8608,
+    "words": "it was heresy to say that the sun stood still"
+   },
+   "speaker": "Colenso",
+   "questions": [
+    "C5.S3d",
+    "C5.S3a"
+   ],
+   "establishes": "He sets his results beside accepted findings on astronomy and geology, and says to seek God's Spirit in what speaks to reason and conscience.",
+   "limit": "His forecast and advice in 1862, not evidence of what was then generally accepted."
+  }
+ ]
+}

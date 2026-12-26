@@ -1,0 +1,11 @@
+{"file":"theophylact-simocatta_historiae-with-genesius-grc-lat_bekker1834.txt","sha256":"551394758fa8f74564528b5fd264b30caaa6b8425b2dc3aaee9abfed258b0f2c","extractor":"1.0","language":["grc","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":211823,"covered":0.94,"families":{"book":{"n":8,"missing":0,"resets":0,"quality":0.95,"clean":0.62,"median_words":16459,"ok":true}},"contents_lines":[[993,1037],[1977,2039],[2527,2604],[2871,2919],[3190,3262],[3404,3465],[3514,3585],[4044,4107],[5115,5177]]},"sections":[
+["book1",1,"LIBER 1. / PONTANI ARGUMENTUM.",1879,3825,14168,0,"3173a7936d21"],
+["book2",1,"LIBER IL",3826,6071,16459,0,"1c322aa3d01e"],
+["book3",1,"LIBER III. / PONTANI ARGUMENTUM.",6072,8523,17544,0,"d190835ee8d5"],
+["book4",1,"LIBER IV. / PONTANI ARGUMENTUM.",8524,10914,17696,0,"8eb6ad644cca"],
+["book5",1,"LIBER Y.",10915,12877,14130,2,"f465b8102dc3"],
+["book6",1,"LIBER VI. / PONTANI ARGUMENTUM.",12878,14446,10970,0,"168d1982f111"],
+["book7",1,"LIBER VIL",14447,16743,16908,0,"640723613527"],
+["book8",1,"LIBER VIII.",16744,32120,91193,0,"08f22f288283"],
+["errata",1,"CORRIGE N D A.",32123,32144,31,1,"2d1ee8b36f1f"]
+]}

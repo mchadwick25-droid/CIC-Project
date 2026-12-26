@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "philipos-syrian-christians-of-malabar-howard1869/the-syrian-christians-of-malabar-otherwise-called-the-christ",
+ "file": "philipos_syrian-christians-of-malabar_howard1869.txt",
+ "title": "The Syrian Christians of Malabar, called the Christians of S. Thomas (Philipos, 1869)",
+ "row_ids": [
+  "philipos_syrian-christians-of-malabar_howard1869--answers-on-the-belief-and-history-of-the-syrian-christians"
+ ],
+ "work_lines": [
+  45,
+  3110
+ ],
+ "in_brief": "A priest of Cottayam answers numbered questions on what his Syrian Christians believe, how they worship and order their church, and their history. He writes as a follower of the Patriarch of Antioch. It was published in England in 1869 with an Anglican editor's preface and notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title and header give the author as Edavalikel Philipos, a chorepiscopus and priest of the Great Church at Cottayam; the Rev. G. B. Howard edited the English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "REV. EDAVALIKEL PHILIPOS,"
+    },
+    {
+     "line": 2,
+     "words": "The Rev. Edavalikel Philipos, Chorepiscopus, Cathanar of the Great Church"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The editor reports that the author wrote the treatise first in Malayalam and afterwards translated it into English himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 473,
+     "words": "It was written, he tells me, first in Malayalim"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It was printed in 1869, with a July 1869 postscript. Howard says it had been sent to him more than two years earlier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "JAMES PARKER AND CO. 1869."
+    },
+    {
+     "line": 92,
+     "words": "to me more than two years ago for publication"
+    },
+    {
+     "line": 545,
+     "words": "P.S. July 23, 1869."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Howard believes the author hoped that Howard's 1864 book had stirred some interest in England in his suffering countrymen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "a hope indulged by its Author that some interest"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The book was published in England, and the editor commends it to readers interested in Eastern churches, mission work and the reunion of Christendom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "Those who take an interest in the affairs"
+    },
+    {
+     "line": 115,
+     "words": "advancement of the Visible Reunion of Christendom"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short treatise in numbered questions and answers on belief, worship, church order and history, often with Bible references under an answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 602,
+     "words": "Q. 1. WHAT is the belief of the Syrians with regard to God ?"
+    },
+    {
+     "line": 1423,
+     "words": "Q. 26. Do they confess their sins before the Priests ?"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for the Syrians under the Patriarch of Antioch, whom the editor calls Jacobites, and argues against Rome, Chalcedon and a rival claimant at home.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "made from the stand-point of an Eastern Jacobite"
+    },
+    {
+     "line": 1001,
+     "words": "A. Pope Leo adopted certain of the heresies of Arius"
+    },
+    {
+     "line": 2218,
+     "words": "He is a native of Malabar, who, when a Deacon"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Curved brackets mark the editor's corrections and square brackets the author's additions. Howard also silently corrected some spellings, about twenty-five or thirty words by his count.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "is any correction of my own it is always indicated by curved"
+    },
+    {
+     "line": 480,
+     "words": "by the Author. This remark, however, does not apply"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Howard, an Anglican writing in 1869, says the treatise ends his hope that they were not knowingly Jacobite, and calls their view heresy, though he still hopes for agreement one day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "their Liturgies and other services which tended in that"
+    },
+    {
+     "line": 147,
+     "words": "knowing their tenets as we now do, we could co-operate with"
+    },
+    {
+     "line": 445,
+     "words": "so far from that of the Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The account of the Portuguese and Menezes was written some two and a half centuries after the events. It shows how one priest of the community told them, not eyewitness testimony.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2115,
+     "words": "When the Syrian Church was in this state"
+    },
+    {
+     "line": 2118,
+     "words": "sis (Alexius de Menezes), residing at Goa"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "For Menezes' conduct the author points readers to a book on the archbishop's visit to the churches, which he says was printed in Portuguese in 1606.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2132,
+     "words": "thoughtfully reads that book containing his visit news"
+    },
+    {
+     "line": 2134,
+     "words": "1606, in the office of Deogoo Gomis Low Tire"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Some dates disagree with received ones: the text puts Chalcedon in 472, and Howard notes that 451 is usual.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1017,
+     "words": "at Chalcedon, consisting of 636 Bishops"
+    },
+    {
+     "line": 1046,
+     "words": "date usually received is A.D. 451"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The author writes to Howard in 1869 that he has also compiled a history of the Malabar Syrian church from Thomas to his own day, which he cannot afford to print.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "with much labour and abundant research, a Book concerning the History"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The charges of deceit and forgery against Bishop Athanasius Matthew come from his opponents, the author among them. The text itself prints a Travancore government proclamation telling the Syrians to obey him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2218,
+     "words": "He is a native of Malabar, who, when a Deacon"
+    },
+    {
+     "line": 2287,
+     "words": "A. The Government, without minding the aforesaid letter"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The text dates the Syrian colony's landing under a Perumal king to 345. Howard's note reports a writer who placed that dynasty in the ninth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2108,
+     "words": "A.D. 345, when the king received them gladly"
+    },
+    {
+     "line": 2139,
+     "words": "The dynasty of the Perumals is thought by a writer"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The appendix gives, in English and with parts summarised, letters from a metropolitan and from the Patriarch of Antioch. Howard received the originals as support for the author's statements about Athanasius Matthew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2669,
+     "words": "NOTE. The two letters that follow were sent to me"
+    },
+    {
+     "line": 2670,
+     "words": "original form) in confirmation of the Author's statements"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God, Christ and the union of his two natures",
+   "ref": "Q. 1-4",
+   "lines": [
+    602,
+    667
+   ],
+   "anchor": {
+    "line": 654,
+    "words": "like oil and water, but like wine and water they are"
+   },
+   "speaker": "Philipos, answering for the Syrians",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "The Syrians confess the Trinity and hold that Christ's divinity and humanity are joined like wine and water and become one, fully God and fully man, neither destroying the other.",
+   "limit": "One priest's statement. Howard's preface prints his 1868 letter, where a literal rendering of the Syriac says 'mingled' but the author's English says 'without mixture'."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Syrians say Rome broke away",
+   "ref": "Q. 12-15",
+   "lines": [
+    989,
+    1263
+   ],
+   "anchor": {
+    "line": 1001,
+    "words": "A. Pope Leo adopted certain of the heresies of Arius"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C6.S2",
+    "C2.S5"
+   ],
+   "establishes": "He says Pope Leo mixed true faith with error, forced bishops to sign at Chalcedon, and that the Pope altered the Creed and, it is said, words in the Bible.",
+   "limit": "Jacobite polemic about events fourteen centuries earlier; its dates and charges are the author's, and the editor's footnotes dispute or qualify points. In the scan the table comparing the creeds has lost its columns.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "The bread and wine, the saints and prayer for the dead",
+   "ref": "Q. 18-23",
+   "lines": [
+    1310,
+    1391
+   ],
+   "anchor": {
+    "line": 1367,
+    "words": "A. They pray to the Saints to pray to God on their behalf"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C7.S2",
+    "C7.S7",
+    "C13.S5",
+    "C3.S5"
+   ],
+   "establishes": "The Syrians call the offering a sacrifice and the bread and wine Christ's real body and blood, honour Mary and the saints below God, ask their prayers, and pray for the dead.",
+   "limit": "Brief catechism answers describing the church's practice as of the 1860s, with proof texts listed but not argued."
+  },
+  {
+   "id": "p4",
+   "label": "Who may marry: deacons, priests and bishops",
+   "ref": "Q. 29-31",
+   "lines": [
+    1462,
+    1500
+   ],
+   "anchor": {
+    "line": 1465,
+    "words": "got married, and whose wife is still alive, may become a Priest"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "A married man may become a priest, but an unmarried deacon ordained priest may not then marry; bishops keep celibacy, and patriarchs only if celibate for life.",
+   "limit": "Church rules as one priest states them in the nineteenth century, not evidence of how often they were kept."
+  },
+  {
+   "id": "p5",
+   "label": "Salvation outside the patriarch, purgatory, images, the Pope",
+   "ref": "Q. 47-50",
+   "lines": [
+    1641,
+    1674
+   ],
+   "anchor": {
+    "line": 1645,
+    "words": "A. They do not think as the Papists do, but believe that"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C3.S7",
+    "C3.S5",
+    "C6.S2"
+   ],
+   "establishes": "Unlike the Papists, he says, they believe God will save the baptised who believe rightly in the Trinity and keep the commandments. They reject purgatory and image-worship, and view the Pope as Protestants do.",
+   "limit": "Very short answers set against Roman Catholic teaching, in a tract translated for English readers; they state positions without arguing them."
+  },
+  {
+   "id": "p6",
+   "label": "Where souls wait until the judgment",
+   "ref": "Q. 60-63",
+   "lines": [
+    1894,
+    1939
+   ],
+   "anchor": {
+    "line": 1897,
+    "words": "A. It is supposed that they stay in Paradise."
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "Saints' souls are supposed to wait in Paradise and the wicked in sorrow, fire and darkness, with heaven and hell given after judgment; saints also judge sinners.",
+   "limit": "Two of the answers say only 'it is supposed', so the author states those with some reserve; the place of the wicked is stated flatly."
+  },
+  {
+   "id": "p7",
+   "label": "Which books are received as canonical",
+   "ref": "Q. 64-65, with the editor's note",
+   "lines": [
+    1940,
+    2048
+   ],
+   "anchor": {
+    "line": 1940,
+    "words": "Books do [they (the Syrians) receive (as)"
+   },
+   "speaker": "Philipos, with Howard's footnote",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "The answer lists an Old Testament including books such as Tobit, Judith and Maccabees, and a New Testament with Revelation, the Canons and the Liturgy.",
+   "limit": "One priest's list. Howard says it does not exactly match the Vulgate, asks its source, and thinks it looks compiled from the Church of England's Sixth Article; he is unsure about the Peshitta."
+  },
+  {
+   "id": "p8",
+   "label": "Thomas, Antioch, Menezes and the break with Rome",
+   "ref": "Q. 69-71",
+   "lines": [
+    2068,
+    2191
+   ],
+   "anchor": {
+    "line": 2125,
+    "words": "to embrace Popery, besides burning all the Syriac Bibles"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C6.S9",
+    "C9.S5"
+   ],
+   "establishes": "The community's account: founded by Thomas, renewed from Antioch, forced into Rome's obedience by Menezes, with Bibles burned and married priests separated, then partly freed by a bishop from Antioch.",
+   "limit": "A later memory from one side of a divided community; its dates and details need checking against records from the time, and Howard's notes question one of them."
+  }
+ ]
+}

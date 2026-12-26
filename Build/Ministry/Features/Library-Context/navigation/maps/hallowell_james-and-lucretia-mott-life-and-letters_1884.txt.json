@@ -1,0 +1,23 @@
+{"file":"hallowell_james-and-lucretia-mott-life-and-letters_1884.txt","sha256":"938d714e9f51367da47f6e39eb35879114433b02dc22b5c6aad743a45a6bb140","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":190742,"covered":0.808,"families":{"chapter":{"n":19,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":7814,"ok":true}},"contents_lines":[[65,87]]},"sections":[
+["chapter1",1,"CHAPTER I.",84,721,4532,0,"cd71c974e453"],
+["chapter2",1,"CHAPTER II.",723,1636,6604,0,"a7612f18c982"],
+["chapter3",1,"CHAPTER III.",1639,2480,5919,0,"2a6f602454d5"],
+["chapter4",1,"CHAPTER IV.",2483,3724,9174,0,"8549c7f738f5"],
+["chapter5",1,"CHAPTER V.",3727,4778,7563,0,"0719a9535f09"],
+["chapter6",1,"CHAPTER VI.",4781,6373,12005,0,"e3f2dd765ef7"],
+["chapter7",1,"CHAPTER VII. / DIARY.",6376,8163,13936,0,"66beeab43ff9"],
+["chapter8",1,"CHAPTER VIII.",8166,8866,5504,0,"b9b37f709cdf"],
+["chapter9",1,"CHAPTER IX.",8869,9835,7247,0,"1f39873c4fde"],
+["chapter10",1,"CHAPTER X.",9838,11113,9818,0,"2822eb514ef5"],
+["chapter11",1,"CHAPTER XI.",11116,12049,6562,0,"11cc73ec5bc0"],
+["chapter12",1,"CHAPTER XII.",12052,13208,9045,0,"528d6b328344"],
+["chapter13",1,"CHAPTER XIII.",13211,14469,9770,0,"a772e7e4bd5e"],
+["chapter14",1,"CHAPTER XIV.",14472,16183,12248,0,"538022f50b70"],
+["chapter15",1,"CHAPTER XV.",16186,17779,11701,0,"89fe11438b42"],
+["chapter16",1,"CHAPTER .XVI.",17782,18883,8065,0,"24131ade3914"],
+["chapter17",1,"CHAPTER XVII.",18886,19034,985,0,"9980acc28954"],
+["chapter18",1,"CHAPTER XVIII.",19037,19791,5627,0,"b9585a4e1fb7"],
+["chapter19",1,"CHAPTER XIX.",19794,20866,7753,0,"7fff1acd51d6"],
+["appendix",1,"APPENDIX.",20869,24839,31682,1,"644f2f435ab7"],
+["index",1,"INDEX",24842,26450,4829,1,"3cedeb1836ba"]
+]}

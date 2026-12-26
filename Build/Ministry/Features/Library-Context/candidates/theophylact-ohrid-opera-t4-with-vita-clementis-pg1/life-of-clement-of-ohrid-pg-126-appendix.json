@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "theophylact-ohrid-opera-t4-with-vita-clementis-pg1/life-of-clement-of-ohrid-pg-126-appendix",
+ "file": "theophylact-ohrid_opera-t4-with-vita-clementis-pg126-grc-lat_migne1864.txt",
+ "title": "Life of Clement of Ohrid, archbishop of the Bulgarians (printed with Theophylact's works)",
+ "row_ids": [
+  "theophylact-ohrid_opera-t4-with-vita-clementis-pg126-grc-lat_migne1864--life-of-clement-of-ohrid-pg-126-appendix"
+ ],
+ "work_lines": [
+  96722,
+  100541
+ ],
+ "in_brief": "A Greek Life of Clement, a pupil of Cyril and Methodius who taught in Bulgaria. It is printed under Theophylact's name, but that authorship is disputed. It takes the side of Methodius's disciples against their Frankish opponents and reports miracles.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a saint's Life: its title announces an account of the life, conduct and struggle of Clement, archbishop of the Bulgarians, and of wonders he worked. It closes with a prayer to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96786,
+     "words": "RERUMQUE MIRABILITER AB EO GESTARUM COMPENDIOSA NARRATIO"
+    },
+    {
+     "line": 100487,
+     "words": "O sacrum divinumque caput super quo"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title as printed names Theophylact, archbishop of all Bulgaria and formerly a teacher of rhetoric at Constantinople, as author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96788,
+     "words": "Sanctissimus illustrissimusque archiepiseopus prime Justiniane"
+    },
+    {
+     "line": 96790,
+     "words": "qui Constantinopoli magister rhetorum fuit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Migne's Monitum reports that Miklosich rejects Theophylact's authorship: the writer lived alongside Clement (died 916) and calls himself Bulgarian, while Theophylact died in 1107. It leaves judgement to the reader.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 96733,
+     "words": "tum prodierat, nos interpretationem Latinam adjecimus"
+    },
+    {
+     "line": 96739,
+     "words": "« Sit, Theophylactum anno 1107 diem obiisse supremum"
+    },
+    {
+     "line": 96736,
+     "words": "putat. Sanctum Theophylactum, inquit"
+    },
+    {
+     "line": 96748,
+     "words": "est.» Sed judicium penes Lectorem sit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The author writes as one of Clement's close disciples: he says Clement made him and others more familiar with him than the rest, and that they were always with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99248,
+     "words": "plicabat. Nos autem humiles et iudignos"
+    },
+    {
+     "line": 99250,
+     "words": "semper eramus cum ipso, omnibus assistentes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The account is strongly partisan for Methodius's disciples. It calls their Frankish opponents heretics and attacks their teaching that the Spirit proceeds from the Son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97455,
+     "words": "ruplela a Francis inyeela animas multi kede"
+    },
+    {
+     "line": 97815,
+     "words": "VII. Non tulit autem audacissima hæreticorum"
+    },
+    {
+     "line": 97569,
+     "words": "ut plures atiraheret discipulos, illud et gens"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The long arguments about the Spirit are speeches the author gives to Methodius's party, speaking through Gorazd and Clement. They present one side of the quarrel, in the author's telling.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 97863,
+     "words": "mentem dixerunt : Quod Methodius quidem adhuc"
+    },
+    {
+     "line": 98281,
+     "words": "doxorum multitudo, Gorasdv et Clemente advo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The Monitum reports Miklosich's argument that the Life was written while Bulgaria was being ravaged by 'Scythians', whom he takes to be Hungarians of the tenth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 96742,
+     "words": "Scriptam esse hanc Vitam tempore"
+    },
+    {
+     "line": 96746,
+     "words": "loqui videtur de Hongaris"
+    },
+    {
+     "line": 100532,
+     "words": "non est auxiliator, cum Seythicus gladius Bulga"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The prologue says the author records a little about recent Bulgarian fathers to show that God still raises holy people in the present, against those who think their own times cannot match the old.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96839,
+     "words": "celebrata wagniſicentia. Plerique enim existimant"
+    },
+    {
+     "line": 96855,
+     "words": "sicut quoque Bulgarorum regionem ultimis hisce"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The opening addresses all who fear God as children and calls them to listen. Chapter XXII says Clement handed down church writings 'to us Bulgarians', which suggests a Bulgarian Christian audience.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 96830,
+     "words": "I. Venite, filii, audite me, adeste"
+    },
+    {
+     "line": 99594,
+     "words": "hzc Clemens nobis Bulgaris tra didit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Until this edition only the Greek text had been printed; the Latin translation beside it was added for Migne. The original language is therefore taken to be Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96732,
+     "words": "Hue usque tamen Greece tan"
+    },
+    {
+     "line": 96733,
+     "words": "tum prodierat, nos interpretationem Latinam adjecimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "According to the Monitum, Leo Allatius printed a fragment from a Vatican manuscript; the whole text appeared at Moschopolis in 1741 and was reprinted at Vienna in 1802 and 1847, the last with Miklosich's preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96729,
+     "words": "mentis Bulgarorum archiepiscopi, anno 916 defuncti"
+    },
+    {
+     "line": 96731,
+     "words": "1741, „, recusa deinde Vindobone 1802"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the appendix to volume 126 of Migne's Greek Patrology (Paris, 1864), held as uncorrected scan text in two columns. The Latin is mostly readable; the Greek is often badly garbled.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns; the Latin is readable, the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The author presents Clement as a leading pupil of Cyril and Methodius who later taught in Bulgaria under Prince Boris-Michael, and was made a bishop under his son, King Symeon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96961,
+     "words": "eorum doctrina ſonte biberunt, quorum precipui"
+    },
+    {
+     "line": 99412,
+     "words": "magnum Methodium, quem æmulari studens"
+    },
+    {
+     "line": 98965,
+     "words": "Deoque propinquos, suum esse putavit ad ducem"
+    },
+    {
+     "line": 99307,
+     "words": "ſrater ejus Simeon, qui primus rex Bulgarorum est"
+    },
+    {
+     "line": 99372,
+     "words": "primus constituitur episcopus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Monitum, lines 96722-96749, and the Life's prologue and ending, lines 96830-96880 and 100269-100541"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyril and Methodius make letters and translate the Scriptures",
+   "ref": "Chapter II",
+   "lines": [
+    96894,
+    96966
+   ],
+   "anchor": {
+    "line": 96909,
+    "words": "Cum vero Slovenorum sive Bulgarorum gens libro"
+   },
+   "speaker": "The author of the Life",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "The author says the Slavs or Bulgarians could not understand Greek books, so Cyril and Methodius prayed, devised letters and turned the Scriptures into their language.",
+   "limit": "A later admirer's account, framed as answered prayer; it is not Cyril's or Methodius's own report, and the scan has errors."
+  },
+  {
+   "id": "p2",
+   "label": "Debate over the Spirit's procession from the Son",
+   "ref": "Chapters VII-VIII",
+   "lines": [
+    97815,
+    98094
+   ],
+   "anchor": {
+    "line": 97991,
+    "words": "prium et semper ab ipso ad dignos mitti"
+   },
+   "speaker": "The author, with speeches he gives to the party of Gorazd and Clement",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Shows how one side argued that the Spirit proceeds from the Father and is sent through the Son, using a king, his son and his treasury as a picture.",
+   "limit": "A hostile, one-sided report of the Frankish position; the speech is the author's presentation, not a transcript."
+  },
+  {
+   "id": "p3",
+   "label": "Methodius's disciples chained, beaten and driven out",
+   "ref": "Chapters XII-XIV",
+   "lines": [
+    98420,
+    98736
+   ],
+   "anchor": {
+    "line": 98429,
+    "words": "ſerreis vinctos, in carceribus condidecunt"
+   },
+   "speaker": "The author of the Life",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Tells how Methodius's clergy were chained and jailed, then beaten, handed to soldiers and driven out, and how the freed confessors longed to reach Bulgaria.",
+   "limit": "The victims' side only, with earthquakes and falling chains as divine signs. The author says the ruler favoured the Franks but did not know of the worst treatment."
+  },
+  {
+   "id": "p4",
+   "label": "Clement teaching children and training clergy",
+   "ref": "Chapter XVIII",
+   "lines": [
+    99128,
+    99276
+   ],
+   "anchor": {
+    "line": 99253,
+    "words": "sed aut pueros docebat, et quidem diverse"
+   },
+   "speaker": "A writer who says he was with Clement",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Describes Clement teaching letters and the meaning of Scripture, teaching writing, copying books, and ordaining readers, deacons and priests from his pupils.",
+   "limit": "An admiring disciple's portrait of one teacher; its figure of 3,500 chosen pupils is the author's and cannot be checked here."
+  },
+  {
+   "id": "p5",
+   "label": "Simple sermons in Bulgarian for those without Greek",
+   "ref": "Chapter XXII",
+   "lines": [
+    99546,
+    99594
+   ],
+   "anchor": {
+    "line": 99551,
+    "words": "prosecutus. Sciens enim hujus populi pingue in"
+   },
+   "speaker": "The author of the Life",
+   "questions": [
+    "C5.S6a",
+    "C7.S4"
+   ],
+   "establishes": "Says Clement wrote plain festival sermons in Bulgarian because many Bulgarian priests found Greek hard, so that simple hearers could learn the mysteries of the feasts and saints.",
+   "limit": "The author speaks harshly of the people's dullness; this is his judgement, and it describes one bishop's preaching."
+  },
+  {
+   "id": "p6",
+   "label": "Clement's burial and a healing at his tomb",
+   "ref": "Chapters XXVII-XXVIII",
+   "lines": [
+    100269,
+    100486
+   ],
+   "anchor": {
+    "line": 100290,
+    "words": "pulvis ejus etiamnum beneficia præstat omnem"
+   },
+   "speaker": "The author of the Life",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Shows the belief that Clement's remains still healed: a crippled man from Achrida says he crawled to the tomb, saw an old man and was cured.",
+   "limit": "A miracle report told to praise the saint; it shows what the author and his community believed, not independent proof."
+  }
+ ]
+}

@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/the-dialogue-against-the-luciferians",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's Dialogue against the Luciferians",
+ "row_ids": [
+  "npnf206_jerome-principal-works--the-dialogue-against-the-luciferians",
+  "npnf206_jerome-principal-works--the-dialogue-against-the-luciferians-2"
+ ],
+ "work_lines": [
+  31403,
+  32892
+ ],
+ "in_brief": "A written debate, dated by the 1892 editor to about 379, between a follower of Lucifer of Cagliari and a churchman. It asks whether bishops who returned from Arianism may stay bishops, and retells the Council of Ariminum.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dialogue is Jerome's: he lists a controversy of a Luciferian and Orthodoxus among his own works, and the 1892 edition gives it as his.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41791,
+     "words": "Controversy of",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 31405,
+     "words": "The Dialogue Against the Luciferians."
+    },
+    {
+     "line": 31416,
+     "words": "with Lucifer’s narrower views, as he shows plainly in this"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 editor dates it to about 379, soon after Jerome left the desert of Chalcis. The Latin edition's editor agrees, but reports that some scholars put it after Jerome's Chronicle of 380.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31412,
+     "words": "This Dialogue was written about 379, seven years after"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 11966,
+     "words": "De anno quo opus istud elucubrarit non satis convenit inter eruditos"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 11970,
+     "words": "Dialogum hunc post eam temporis notationem differri volunt"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 11977,
+     "words": "Facile igitur ipso anno 379"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a dialogue set as a public debate between Helladius, a follower of Lucifer, and Orthodoxus, a churchman, with reporters taking down their words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31542,
+     "words": "previously made by the audience for a meeting in a quiet porch at"
+    },
+    {
+     "line": 31546,
+     "words": "2. When all were seated, Helladius the Luciferian said,"
+    },
+    {
+     "line": 31550,
+     "words": "I answer with another question, Are all"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The quarrel was whether bishops who had come over from Arianism could be received as bishops, when laymen baptised by them were accepted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31470,
+     "words": "Lucifer, in the earnestness of his anti-Arian opinion, refused to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Orthodoxus argues the case Jerome favours. The Luciferian yields about midway, at section 14, and then mostly asks questions as a learner.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 32179,
+     "words": "I drop my hands in token of submission. You are"
+    },
+    {
+     "line": 31416,
+     "words": "with Lucifer’s narrower views, as he shows plainly in this"
+    },
+    {
+     "line": 32275,
+     "words": "But will you be so good as to fully explain to me"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The editor says Jerome was ordained by Paulinus, whom Lucifer had consecrated, yet did not share Lucifer's narrower views.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31414,
+     "words": "his hermit life in the desert of Chalcis. Though he received ordination"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Its account of the Council of Ariminum says it draws on that synod's acts and appeals to living witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32395,
+     "words": "will find the account in the acts of the Synod of Ariminum, the source"
+    },
+    {
+     "line": 32383,
+     "words": "Synod are still alive, and the Arians themselves"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Speeches under the Luciferian's name are Jerome's composition, put there to be answered. Do not quote them as Jerome's own view or as a Luciferian document.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31583,
+     "words": "it is clear that your church which welcomes"
+    },
+    {
+     "line": 31546,
+     "words": "2. When all were seated, Helladius the Luciferian said,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the English of the Nicene and Post-Nicene Fathers: W. H. Fremantle's revision of a first draft by G. Lewis and W. G. Martley, preface dated 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A footnote dates the Alexandrian synod that admitted penitents to 328; the debate and introduction place it after the exiles returned, so the note looks wrong.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 32524,
+     "words": "a.d. 328, when Athanasius"
+    },
+    {
+     "line": 32524,
+     "words": "it was determined, in a synod"
+    },
+    {
+     "line": 31433,
+     "words": "On the death of Constantius in 361, Julian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor says a passage about Christ's opponent and 'the serpent of Spain' has a doubtful allusion, probably to a Spanish province where Lucifer's views prevailed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32216,
+     "words": "The allusion is"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The dialogue was written in Latin: the notes explain Latin words behind the English, such as sacerdotium for the office of bishop.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31980,
+     "words": "often used by Jerome in a special sense"
+    },
+    {
+     "line": 32295,
+     "words": "Principium, the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "How far the Luciferians were a separate body is unsettled. The editor doubts that they formed an organisation, but notes that Ambrose and Augustine speak of Lucifer as fallen into schism.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31456,
+     "words": "It hardly appears to have been formed into a separate"
+    },
+    {
+     "line": 31458,
+     "words": "both Ambrose and"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Late in the debate the target becomes Hilary, a deacon who rejected even those baptised by Arians. Lucifer himself is criticised for separating, but called saintly and a good shepherd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32556,
+     "words": "What are we to say about"
+    },
+    {
+     "line": 32533,
+     "words": "of that saintly man Lucifer"
+    },
+    {
+     "line": 32536,
+     "words": "separated off a few"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The editor says Jerome's remark on Jewish heretics, in a list of early heresies, reproduces Pseudo-Tertullian almost exactly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32689,
+     "words": "reproduces almost exactly the remark of Pseudo-Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Orthodoxus says Nicaea took back Arius, Eusebius of Nicomedia and Theognis. Socrates says it condemned Arius and that all three were exiled. Hefele (1873) says Jerome is wrong that Arius recanted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32487,
+     "words": "also, the presbyter, the original source of all the trouble"
+    },
+    {
+     "line": 32504,
+     "words": "we find that those who we saw just now were welcomed"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 2962,
+     "words": "Upon this the Synod anathematized Arius, and all"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 2965,
+     "words": "Arius himself into exile, together with Eusebius and Theognis"
+    },
+    {
+     "file": "hefele_conciliengeschichte-bd1-deu_2e-aufl1873.txt",
+     "line": 18565,
+     "words": "Irrig behauptet Hieronymus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the dialogue and the editor's introduction, lines 31403-32892"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening debate: clergy and laity share one Christ",
+   "ref": "§§2–4",
+   "lines": [
+    31546,
+    31695
+   ],
+   "anchor": {
+    "line": 31615,
+    "words": "Don’t you know that the clergy and laity have"
+   },
+   "speaker": "Orthodoxus and Helladius the Luciferian",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Orthodoxus argues that whoever receives a penitent layman from the Arians should receive a penitent bishop too, and so bring back his people.",
+   "limit": "One side of a written debate; the Luciferian lines state the objection only as the author frames it."
+  },
+  {
+   "id": "p2",
+   "label": "Laying on of hands, deacons and lay baptism, unwritten customs",
+   "ref": "§§8–9",
+   "lines": [
+    31917,
+    32016
+   ],
+   "anchor": {
+    "line": 31921,
+    "words": "the laying on of hands after"
+   },
+   "speaker": "Helladius the Luciferian, then Orthodoxus",
+   "questions": [
+    "C7.S1",
+    "C7.S4",
+    "C7.S8",
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "The Luciferian lists customs kept by tradition, such as triple immersion. Orthodoxus says presbyters and deacons baptise only with the bishop's licence, though laymen may in necessity.",
+   "limit": "The list of customs is the opponent's speech, though Orthodoxus accepts the laying on of hands as church practice. The account of bishops is Orthodoxus's argument."
+  },
+  {
+   "id": "p3",
+   "label": "How rare real faith is, even in prayer",
+   "ref": "§15",
+   "lines": [
+    32222,
+    32269
+   ],
+   "anchor": {
+    "line": 32256,
+    "words": "as it is, frequently in my prayers I am either"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Confesses that in prayer the mind wanders to arcades, interest and base thoughts, and that few act without love of praise.",
+   "limit": "A speaker's illustration in a debate about faith; the 'I' is the dialogue's Orthodoxus."
+  },
+  {
+   "id": "p4",
+   "label": "How the bishops were led to accept the creed of Ariminum",
+   "ref": "§§17–19",
+   "lines": [
+    32280,
+    32465
+   ],
+   "anchor": {
+    "line": 32412,
+    "words": "was abolished: the Nicene Faith stood condemned by acclamation. The"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C2.S5",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Tells how a creed that sounded orthodox was accepted, how Valens's condemnations reassured bishops, and how they later claimed they were deceived.",
+   "limit": "A defender's account written after the events, naming the acts of the synod; it argues for leniency to those bishops."
+  },
+  {
+   "id": "p5",
+   "label": "Arians taken back at Nicaea and after the exiles returned",
+   "ref": "§§19–20",
+   "lines": [
+    32449,
+    32548
+   ],
+   "anchor": {
+    "line": 32524,
+    "words": "it was determined, in a synod"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C6.S5",
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Says Nicaea received eight Arian bishops, and a later synod at Alexandria admitted penitents, except the heresy's authors, holding that those received had not been heretics.",
+   "limit": "One side's precedent, and disputed (see c16). The editor's introduction says Alexandria pardoned actual Arians who recanted but gave them no church office.",
+   "read_with": "c16; the editor's introduction, lines 31444-31451; Socrates, Church History I.8 (npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2947-2968); Hefele's note (hefele_conciliengeschichte-bd1-deu_2e-aufl1873.txt, lines 18565-18568)"
+  },
+  {
+   "id": "p6",
+   "label": "The Church as Noah's ark, with clean and unclean together",
+   "ref": "§22",
+   "lines": [
+    32586,
+    32652
+   ],
+   "anchor": {
+    "line": 32586,
+    "words": "Noah’s ark was a type of the Church, as the"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C6.S4",
+    "C14.S5"
+   ],
+   "establishes": "Holds that the Church contains sinners and righteous, like the ark's animals or wheat and weeds, and that no one may judge before the last day.",
+   "limit": "An allegory serving an argument against separation; it is this author's reading of these images."
+  },
+  {
+   "id": "p7",
+   "label": "Cyprian and Stephen on rebaptising heretics",
+   "ref": "§§23–25",
+   "lines": [
+    32654,
+    32802
+   ],
+   "anchor": {
+    "line": 32654,
+    "words": "Cyprian of blessed memory tried to avoid broken"
+   },
+   "speaker": "Orthodoxus, quoting Cyprian",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Says Cyprian's synod against Stephen failed and its bishops returned to the old custom, then quotes Cyprian leaving each bishop free to decide for himself.",
+   "limit": "Told by a speaker who rejects rebaptism, to show Cyprian kept communion. Von Soden (1909) calls the report that these bishops reversed their decision wholly unbelievable. The editor says Arles later decided against Cyprian.",
+   "read_with": "Von Soden (vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt, lines 1628-1633)"
+  },
+  {
+   "id": "p8",
+   "label": "Remain in the Church founded by the Apostles",
+   "ref": "§28",
+   "lines": [
+    32857,
+    32882
+   ],
+   "anchor": {
+    "line": 32861,
+    "words": "will tell you my opinion briefly and without reserve. We ought to"
+   },
+   "speaker": "Orthodoxus",
+   "questions": [
+    "C6.S4",
+    "C5.S2"
+   ],
+   "establishes": "Says to stay in the apostolic Church, that groups who take their name from any other than Christ are not his Church, and that Scripture's sense is its meaning, not the letter.",
+   "limit": "The closing judgment of one side in a debate over who is the Church."
+  }
+ ]
+}

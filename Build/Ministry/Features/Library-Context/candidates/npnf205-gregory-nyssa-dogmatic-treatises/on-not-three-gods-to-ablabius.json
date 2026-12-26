@@ -1,0 +1,358 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/on-not-three-gods-to-ablabius",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "On \"Not Three Gods\", to Ablabius (Gregory of Nyssa)",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--on-not-three-gods-to-ablabius"
+ ],
+ "work_lines": [
+  29315,
+  29841
+ ],
+ "in_brief": "Gregory of Nyssa answers Ablabius, who asks why Christians may call Father, Son and Holy Spirit each God yet refuse to say three Gods. He argues that God acts in one undivided way, that the divine nature cannot be counted, and that the Persons differ by cause.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this among Gregory of Nyssa's treatises. Its editor presents it as Gregory's reply, a letter or short dissertation addressed to Ablabius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2184,
+     "words": "letter, or short dissertation, addressed to Ablabius"
+    },
+    {
+     "line": 29315,
+     "words": "On \"Not Three Gods.\""
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 volume's table of dates, based on Heyns and Rupp, puts this work in 375.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "375. On the Faith. On \"Not three Gods.\""
+    },
+    {
+     "line": 387,
+     "words": "(Based on Heyns and Rupp.)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The work is addressed to Ablabius, whom Gregory calls a noble soldier of Christ. Gregory counts himself among the fathers and old men, and speaks of the toil of sons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29331,
+     "words": "Ablabius, noble soldier of Christ, if we should ever"
+    },
+    {
+     "line": 29323,
+     "words": "that we fathers may be gladdened"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ablabius had put the question: Peter, James and John share one human nature and are called three men, so why not say three Gods?",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29334,
+     "words": "in truth, the question you propound to us"
+    },
+    {
+     "line": 29342,
+     "words": "Peter, James, and"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a reasoned answer to one doctrinal question. Gregory states the opponents' case at length on purpose before replying to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29534,
+     "words": "the reasoning on behalf of the adversaries"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Gregory defends the Godhead of the Son and Spirit while refusing talk of three Gods. He says he will keep the fathers' tradition even if his reasoning fails.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29339,
+     "words": "Godhead of the Son and the Holy Spirit, which is impious"
+    },
+    {
+     "line": 29358,
+     "words": "we must keep for ever, firm and unmoved, the tradition which we"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The editor's notes discuss Greek readings behind the English, which indicates that the work translated here was written in Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29792,
+     "words": "Reading tous me dieremenous, as Sifanus seems to have read."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The volume names William Moore and Henry Austin Wilson as translators. Its editor's preface, signed by Henry Wace, is dated November 1892.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "William Moore, M.A.,"
+    },
+    {
+     "line": 107,
+     "words": "Henry Austin Wilson, M.A.,"
+    },
+    {
+     "line": 86,
+     "words": "Kings College, London, 6th November, 1892."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editor says Gregory's answer departs from Basil's position, unless a related treatise is Basil's, in which case Gregory was defending his master's view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2180,
+     "words": "marks his departure from S. Basil's position"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor says another treatise of Gregory, on common notions, treats the same question more philosophically.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2186,
+     "words": "in his treatise peri koinon ennoion"
+    },
+    {
+     "line": 2221,
+     "words": "somewhat less philosophical dress"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Gregory derives the Greek word for God from a word for beholding. The editor calls this etymology discredited, but says the argument's position does not depend on it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29480,
+     "words": "is so called from"
+    },
+    {
+     "line": 2227,
+     "words": "etymology now discredited, but this does not affect the position he"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor reports that some critics have thought Gregory's doctrine open to a charge of tritheism. The editor judges him acquitted of any personal bias towards it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2245,
+     "words": "open to the charge of tritheism"
+    },
+    {
+     "line": 2255,
+     "words": "fairly acquit him of any personal bias towards"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "His answer: every divine work runs from Father through Son to Spirit as one act, the divine nature is not counted, and the Persons differ by cause, not nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29560,
+     "words": "has its origin from the Father, and proceeds through the Son"
+    },
+    {
+     "line": 29731,
+     "words": "it does not admit in its"
+    },
+    {
+     "line": 29741,
+     "words": "the difference in respect of cause"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The volume's notes choose between Greek texts. They often follow Oehler against the Paris edition, and once a reading they think the translator Sifanus had.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29792,
+     "words": "Reading tous me dieremenous, as Sifanus seems to have read"
+    },
+    {
+     "line": 29796,
+     "words": "Reading with Oehler metabibazein"
+    },
+    {
+     "line": 29802,
+     "words": "Reading with Oehler sunetheias for the ousias of the Paris Edit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 29315-29784, and the date table, lines 366-450"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The problem: one Godhead, yet not three Gods",
+   "ref": "opening",
+   "lines": [
+    29317,
+    29385
+   ],
+   "anchor": {
+    "line": 29338,
+    "words": "to say \"there are three Gods,\" which is unlawful"
+   },
+   "speaker": "Gregory, restating Ablabius's question",
+   "questions": [
+    "C2.S3",
+    "C6.S4"
+   ],
+   "establishes": "Gregory puts the dilemma and says that, whether or not reasoning solves it, the received faith must be held.",
+   "limit": "The argument 'three men, so three Gods' is the opposing case as Ablabius reported it, not Gregory's view."
+  },
+  {
+   "id": "p2",
+   "label": "Saying 'many men' is loose speech",
+   "ref": "early part",
+   "lines": [
+    29386,
+    29436
+   ],
+   "anchor": {
+    "line": 29388,
+    "words": "a customary abuse of"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Gregory argues that nature is one and only persons are numbered, so calling several people 'many men' is an inexact habit, harmless there but dangerous about God.",
+   "limit": "A philosophical argument resting on Gregory's view of a shared nature, which the editor says must be kept in mind when judging it."
+  },
+  {
+   "id": "p3",
+   "label": "God's nature cannot be named",
+   "ref": "middle",
+   "lines": [
+    29437,
+    29509
+   ],
+   "anchor": {
+    "line": 29444,
+    "words": "nature is unnameable and unspeakable"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Words for God, even scriptural ones, tell something about the divine nature, such as what it does not suffer, without declaring what it is.",
+   "limit": "Gregory's account of religious language, argued in answer to the claim that 'Godhead' names the nature."
+  },
+  {
+   "id": "p4",
+   "label": "Every divine act comes from Father, through Son, in Spirit",
+   "ref": "middle",
+   "lines": [
+    29538,
+    29611
+   ],
+   "anchor": {
+    "line": 29560,
+    "words": "has its origin from the Father, and proceeds through the Son"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Unlike human workers, the three Persons do not act separately; one life is given, so there are not three givers of life or three Gods.",
+   "limit": "One theologian's argument. The preceding pages give the opposing case Gregory means to answer."
+  },
+  {
+   "id": "p5",
+   "label": "How the Persons differ: cause and caused",
+   "ref": "end",
+   "lines": [
+    29738,
+    29784
+   ],
+   "anchor": {
+    "line": 29741,
+    "words": "the difference in respect of cause"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Gregory answers the charge of blurring the Persons: they differ by cause, the Son directly from the Father and the Spirit through the Son's mediation.",
+   "limit": "'Cause' here marks manner of existence, not a difference of nature, as Gregory says. It is his answer to an objector."
+  }
+ ]
+}

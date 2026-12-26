@@ -1,0 +1,16 @@
+{"file":"alishan_leon-le-magnifique-et-table-chronologique-de-sissouan-fra_alishan1888.txt","sha256":"1ee993d84cb372e9ddd78d9493f4d5f9977f5e3abb74871d27c58d4f89c1e963","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":133841,"covered":0.655,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.98,"clean":0.89,"median_words":9251,"ok":true}},"contents_lines":[[478,541],[4276,4906],[5607,5617],[7768,7772],[9072,9130],[9497,10042],[9988,10001],[11890,12742],[12934,13029],[13744,14492],[14553,14559],[14839,15038],[19290,19398],[19449,19521],[19806,19991]]},"sections":[
+["preface",1,"PRÉFACE",289,465,1328,1,"44071c980062"],
+["contents",1,"TABLE DES MATIÈRES",469,2985,20342,1,"ca47dba70d5c"],
+["chapter1",1,"CHAPITRK I.",2990,4256,8362,0,"c058663ced7e"],
+["chapter2",1,"CHAPITRE II.",4260,5245,7702,0,"361a3a781938"],
+["chapter3",1,"CHAPITRE III.",5249,6538,10141,0,"1a1e1ea21d3f"],
+["chapter4",1,"CHAPITRE IV.",6542,8377,12139,0,"eb24806fde4f"],
+["chapter5",1,"CHAPITRE V.",8381,10112,12748,0,"7a6330901220"],
+["chapter6",1,"CHAPITRE VI.",10116,11864,14660,0,"6aa06283411d"],
+["chapter7",1,"CHAPITRE VIL",11868,12840,7859,0,"c1a8332da5a5"],
+["chapter8",1,"CHAPITRE VIII.",12844,13718,6864,0,"256d42d6de20"],
+["chapter9",1,"CHAPITRE IX.",13722,14604,7129,0,"ea91b0e4d0a1"],
+["appendix",1,"APPENDICES",14608,17867,19405,1,"88d44f95105a"],
+["index",1,"TABLE DES NOMS",17871,19256,3420,1,"80f90a316562"],
+["errata",1,"ERRÂTÂ",19260,20143,429,1,"a7d608b65f6d"]
+]}

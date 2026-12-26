@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "assemblies-of-god-minutes-of-the-general-council-s/minutes-of-the-general-council-of-the-assemblies-of-god",
+ "file": "assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt",
+ "title": "Minutes of the General Council of the Assemblies of God, St. Louis, October 1916",
+ "row_ids": [
+  "assemblies-of-god_minutes-of-the-general-council-st-louis_1916--minutes-of-the-general-council-of-the-assemblies-of-god"
+ ],
+ "work_lines": [
+  13,
+  1596
+ ],
+ "in_brief": "The minutes of the Assemblies of God council at St. Louis in October 1916. They give its services, resolutions and Statement of Fundamental Truths, a ministers' basis of unity with a long section on the Godhead. The held text is a rough machine reading.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are a church council's minutes: opening services, business sessions, resolutions, a Statement of Fundamental Truths, the council roll and a list of certified ministers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "PROCEEDINGS OF ST. LOUIS COUNCIL"
+    },
+    {
+     "line": 356,
+     "words": "A TATEMENT OF FUNDAMENTAL TRUTHS APPROVED BY"
+    },
+    {
+     "line": 820,
+     "words": "LIST OF MINISTERS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The council met from 1 to 7 October 1916; the Statement's heading dates its approval 2 to 7 October 1916.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "PROCEEDINGS OF ST. LOUIS COUNCIL, OCT. 1-7, 1916"
+    },
+    {
+     "line": 358,
+     "words": "OCTOBER 2-7, 1916."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The ministers' list at the end says it is complete only to April 1917, so that part of the pamphlet at least was printed no earlier.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1591,
+     "words": "This is the complete list on ly to"
+    },
+    {
+     "line": 1592,
+     "words": "April ],1917. As new names are being added"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The Executive Presbytery edited the minutes. The Statement was revised by the council's resolutions committee and approved by the Executive Presbytery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "as edited by the Executive Presbytery"
+    },
+    {
+     "line": 350,
+     "words": "Comm ittec on Resolutions and approved"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The chairman, J. W. Welch, said the council met in the name of Christ and also as a Missouri corporation in continuous existence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "Tn this address he said that this Council is called"
+    },
+    {
+     "line": 112,
+     "words": "recognizing the fact that we are a corporate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Statement says it is no creed for the Church and no basis of fellowship among Christians, only a basis of unity for the ministry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "Statement of Fundame:Jtal Truth"
+    },
+    {
+     "line": 361,
+     "words": "unity for th e ministry alone"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The minutes speak as a Pentecostal body from inside: they report the opening communion with singing in the Spirit, weeping and laughing as God's work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "comlllunion, the fire of God fell upon them"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The reprinted 1914 Hot Springs resolution says the General Council's purpose is neither to legislate for assemblies nor to take away their local rights.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "purpose is n eithe r to legislate laws"
+    },
+    {
+     "line": 42,
+     "words": "nor deprive them of their Scriptural and local rights"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The roll says a few who attended withdrew from the Council's fellowship at its close, and their names are left off.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "of a few who attended th e Council"
+    },
+    {
+     "line": 652,
+     "words": "who w ithd r ew from the Co uncil F ellowshi p"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Women appear in the pamphlet: the council roll names some under \"Advisory Members\", and the 1917 ministers' list has women as, for example, acting pastor and assistant pastor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "List of Advisory"
+    },
+    {
+     "line": 833,
+     "words": "And erson , Mrs. Ma ud"
+    },
+    {
+     "line": 841,
+     "words": "Arthur, Mary A., Galena, Kansas, Assistant Pastor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "The General Council opened"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The minutes say this copy was printed by the Gospel Publishing House in St. Louis. The held pamphlet opens with the 1914 Hot Springs preamble and resolution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 804,
+     "words": "This copy of the Minutes of the General Council"
+    },
+    {
+     "line": 13,
+     "words": "PREAMBLE AND RESOLuTION OF"
+    },
+    {
+     "line": 15,
+     "words": "HOT SPRINGS, ARK., April 2-12, 1914"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is the host's uncorrected machine reading, with broken and wrong letters. Check any wording, name or number against the page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Nothing was stripped or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scanned day headings give Friday as 5 October and Saturday as 6 October, although Thursday is also headed 5 October. Do not rely on them for those days.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "Thursday Morning, October 5th."
+    },
+    {
+     "line": 318,
+     "words": "Friday Morning, October 5th, 1916"
+    },
+    {
+     "line": 335,
+     "words": "Saturday Morning', October 6th"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Statement says its human wording is not inspired and it does not claim to hold all Bible truth; but the truth it sets out is held essential to a full Gospel ministry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "The human phraseo logy e mployed"
+    },
+    {
+     "line": 364,
+     "words": "the Bible, only that it covers our present n eed s"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The Statement's item on the Godhead has ten lettered paragraphs. It defends the words Trinity and Persons, and says that denying an eternal Father and Son denies the distinction in God's being.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 455,
+     "words": "The terms \"Tr inity\" and \"Persons,\""
+    },
+    {
+     "line": 514,
+     "words": "fore, to deny that the Father is a r eal and eternal Father"
+    },
+    {
+     "line": 515,
+     "words": "is a real and eternal Son, is a clenial of the distinction and relationship in"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The 1914 preamble: what the Council is and is not",
+   "ref": "Hot Springs resolution, 1914",
+   "lines": [
+    13,
+    55
+   ],
+   "anchor": {
+    "line": 37,
+    "words": "THEREFORE, BE IT RESOLVED. FIRST"
+   },
+   "speaker": "The Hot Springs council, as reprinted",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Scripture as the all-sufficient rule, refusal to form a sect, a council that does not legislate over local assemblies, and the name Assemblies of God.",
+   "limit": "A statement of intent from 1914, reprinted with the 1916 minutes."
+  },
+  {
+   "id": "p2",
+   "label": "The opening service and the chairman's address",
+   "ref": "Sunday 1 and Monday 2 October",
+   "lines": [
+    85,
+    130
+   ],
+   "anchor": {
+    "line": 93,
+    "words": "comlllunion, the fire of God fell upon them"
+   },
+   "speaker": "The minutes",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "A sermon on the bread and cup, a communion that broke into singing in the Spirit, and the chairman's account of the council's standing.",
+   "limit": "The minutes' own account of one service and one address, told as God's work; not a rule for worship."
+  },
+  {
+   "id": "p3",
+   "label": "Tithes and the baptismal words",
+   "ref": "Resolutions of 5 October",
+   "lines": [
+    255,
+    288
+   ],
+   "anchor": {
+    "line": 283,
+    "words": "we hereby di sapprove o f contend ing"
+   },
+   "speaker": "The General Council",
+   "questions": [
+    "C10.S2",
+    "C7.S1"
+   ],
+   "establishes": "Ministers are to teach tithing for the ministry; contending for Acts 2:38 against Matthew 28:19, or the reverse, is disapproved, and Jesus' words are recommended.",
+   "limit": "Resolutions of this council; the scripture references are partly garbled in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "Salvation, Spirit baptism and tongues",
+   "ref": "Statement, items 1 to 7",
+   "lines": [
+    356,
+    425
+   ],
+   "anchor": {
+    "line": 415,
+    "words": "is indicated by the initial sign of speaking in tongues"
+   },
+   "speaker": "The General Council",
+   "questions": [
+    "C5.S1d",
+    "C4.S1",
+    "C2.S4"
+   ],
+   "establishes": "The Bible as infallible rule; salvation by repentance and faith; Spirit baptism with speaking in tongues as its first sign; holiness to be pursued.",
+   "limit": "A ministers' basis of unity, explicitly not a creed for the Church."
+  },
+  {
+   "id": "p5",
+   "label": "Church, supper, water baptism and healing",
+   "ref": "Statement, items 8 to 12",
+   "lines": [
+    426,
+    449
+   ],
+   "anchor": {
+    "line": 449,
+    "words": "Deliverance from sickness is provided for in the atonement"
+   },
+   "speaker": "The General Council",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C2.S6"
+   ],
+   "establishes": "The supper as symbol, memorial and prophecy; baptism by burial for those who have repented and believed; healing provided in the atonement.",
+   "limit": "Brief doctrinal summaries with proof texts, not an account of practice."
+  },
+  {
+   "id": "p6",
+   "label": "The long statement on the Godhead",
+   "ref": "Statement, item 13",
+   "lines": [
+    450,
+    544
+   ],
+   "anchor": {
+    "line": 455,
+    "words": "The terms \"Tr inity\" and \"Persons,\""
+   },
+   "speaker": "The General Council",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Defends the words Trinity and Persons, eternal Father and Son, the Son's deity and humanity, and honour to the Son equal to the Father's.",
+   "limit": "A doctrinal ruling by one council; read the passage in full, since the scan is rough."
+  },
+  {
+   "id": "p7",
+   "label": "The last things",
+   "ref": "Statement, items 14 to 17",
+   "lines": [
+    546,
+    571
+   ],
+   "anchor": {
+    "line": 547,
+    "words": "The Resurrection of those who have fallen asleep"
+   },
+   "speaker": "The General Council",
+   "questions": [
+    "C3.S8",
+    "C3.S1",
+    "C3.S2",
+    "C3.S6"
+   ],
+   "establishes": "Resurrection and rapture, a premillennial coming, everlasting punishment in the lake of fire, and new heavens and earth.",
+   "limit": "Short statements of belief; the heading lines are badly scanned."
+  },
+  {
+   "id": "p8",
+   "label": "How the Statement binds ministers",
+   "ref": "Unity in the ministry, and correction of the Statement",
+   "lines": [
+    573,
+    602
+   ],
+   "anchor": {
+    "line": 586,
+    "words": "agret'. and to refu . e to tho. e"
+   },
+   "speaker": "The General Council",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Applicants are asked if they accept the Statement; credentials are refused to those who seriously disagree, and minor disagreements are left to the committee. The Executive Presbytery gives the text its final approval.",
+   "limit": "These lines govern ministers' credentials. They do not show how the rules were applied.",
+   "read_with": "p4"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"file":"erasmus_epistles-v1_nichols1901.txt","sha256":"157575c81487dc8468edae85ab56654d610ce04d7aee5fe9b90d6ed9b1e97eb3","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":248027,"covered":0.646,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":9154,"ok":true}},"contents_lines":[[349,490],[354,464],[473,489],[578,643],[758,936],[5560,5799],[31128,31133],[32589,32668],[33141,33241],[35661,35764],[35810,35892]]},"sections":[
+["preface",1,"PREFACE",64,333,2032,1,"4b39fd5e7786"],
+["contents",1,"CONTENTS",336,490,499,1,"eb57b65da16d"],
+["introduction",1,"INTRODUCTION",493,9157,57745,5,"0f3862cd3b64"],
+["chapter1",1,"CHAPTER I.",9160,9814,5781,0,"e7a46de3b5eb"],
+["chapter2",1,"CHAPTER II.",9817,11192,12010,0,"dd1ec85ad3c5"],
+["chapter3",1,"CHAPTER III.",11195,11835,5708,0,"2aa4b5d0c262"],
+["chapter4",1,"CHAPTER IV.",11838,12987,10440,0,"fe3eb1e2c1df"],
+["chapter5",1,"CHAPTER V.",12990,13827,7291,0,"3fd522323f55"],
+["chapter6",1,"CHAPTER VI.",13830,14835,8576,0,"f32daa99b584"],
+["chapter7",1,"CHAPTER VII.",14838,15905,9144,0,"0858912c78fa"],
+["chapter8",1,"CHAPTER VIII.",15908,17082,10257,0,"5316812e79ab"],
+["chapter9",1,"CHAPTER IX.",17085,18528,12996,0,"3d6d97439575"],
+["chapter10",1,"CHAPTER X.",18531,19570,9164,0,"e29004414e96"],
+["chapter11",1,"CHAPTER XI.",19573,20857,11027,0,"433bda324eb1"],
+["chapter12",1,"CHAPTER XII.",20860,22202,11265,0,"09b8e7316b40"],
+["chapter13",1,"CHAPTER XIII.",22205,23132,8179,0,"1d63a4bedc32"],
+["chapter14",1,"CHAPTER XIV.",23135,23702,5097,0,"426851dc2c97"],
+["chapter15",1,"CHAPTER XV.",23705,24690,8398,0,"322e74e83595"],
+["chapter16",1,"CHAPTER XVI.",24693,25823,9714,0,"979c88042bb8"],
+["chapter17",1,"CHAPTER XVII.",25826,27526,15055,0,"369e3c7d92b5"],
+["index",1,"INDEX.",27529,35905,27584,1,"f26df2eaef0d"]
+]}

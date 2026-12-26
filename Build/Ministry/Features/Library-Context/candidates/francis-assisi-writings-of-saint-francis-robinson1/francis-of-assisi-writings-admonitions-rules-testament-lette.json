@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "francis-assisi-writings-of-saint-francis-robinson1/francis-of-assisi-writings-admonitions-rules-testament-lette",
+ "file": "francis-assisi_writings-of-saint-francis_robinson1906.txt",
+ "title": "Writings of Francis of Assisi: Admonitions, Rules, Testament, letters, praises and Canticle (Robinson, 1906)",
+ "row_ids": [
+  "francis-assisi_writings-of-saint-francis_robinson1906--writings"
+ ],
+ "work_lines": [
+  1531,
+  10003
+ ],
+ "in_brief": "Francis's short writings in Paschal Robinson's English of 1906: counsels, two Rules, a Testament, letters, prayers and the Canticle of the Sun. For the Latin pieces Robinson follows the 1904 critical text. He says when many were written is pure conjecture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Robinson, following the 1904 Quaracchi edition, counts as authentic the Admonitions, two Rules, Testament, six letters, prayers, praises, the Office of the Passion and other short pieces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1262,
+     "words": "The authentic works of St. Francis left to us"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Robinson says Francis may have had help polishing some longer later pieces, but that they are still plainly his own work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "than that of St. Francis, idiota et simplex"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Robinson warns that criticism has not said the last word: some pieces now ascribed to Francis may yet be withdrawn, and others restored to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1356,
+     "words": "criticism has by no means said the last word"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Robinson says when many of the pieces were written remains pure conjecture, so he left out his table of probable dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1420,
+     "words": "had made for the purpose of indicating the prob"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Robinson says the Testament was published a few days before Francis died, and that Gregory IX quoted it in a bull of 1230.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5266,
+     "words": "Gregory IX cites it textually in his bull Quo elongati"
+    },
+    {
+     "line": 5268,
+     "words": "the Saint's Testament was published a few days only"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Robinson says no copy of the letter to the rulers had been found beyond Wadding's text of 1623. The 1904 editors thought it genuine because its style and ideas fit Francis's writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7453,
+     "words": "bodies corresponded so admirably with the writings"
+    },
+    {
+     "line": 7456,
+     "words": "No copy of the letter other than that transcribed by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Many medieval manuscript collections carry the writings. Critics disagree on the age of Assisi manuscript 338; Robinson says it dates at least from the early fourteenth century and holds eleven of the works translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 838,
+     "words": "it dates at least from the beginning of the four"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Robinson translates Latin works, and adds the Canticle of the Sun, which is in an Umbrian dialect of Italian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1399,
+     "words": "My first object, then, is to give a literal"
+    },
+    {
+     "line": 661,
+     "words": "an example of the simple, spontaneous Umbrian"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Paschal Robinson's English of 1906, with his introduction and notes. He based the Latin pieces on the critical Quaracchi edition of 1904 and gives Scripture in the Douay version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1401,
+     "words": "text of the authentic writings of St. Francis as"
+    },
+    {
+     "line": 604,
+     "words": "ing Douay Version"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The collection mixes spiritual counsels, rules for the brothers, a testament, letters, prayers, praises and a liturgical office.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1535,
+     "words": "Words of Admonition of our Holy Father St."
+    },
+    {
+     "line": 3012,
+     "words": "FIRST RULE OF THE FRIARS MINOR"
+    },
+    {
+     "line": 5871,
+     "words": "SIX LETTERS OF ST. FRANCIS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Different pieces speak to different readers: the brothers, all Christians, a certain minister, rulers of peoples, Brother Leo and Clare's sisters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6174,
+     "words": "LETTER TO ALL THE FAITHFUL"
+    },
+    {
+     "line": 7462,
+     "words": "To all podestds, and consuls, judges"
+    },
+    {
+     "line": 5177,
+     "words": "Since, by divine inspiration, you have made"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "In the letter to all the faithful Francis says bodily weakness keeps him from visiting each one, so he sends them Christ's words by letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6205,
+     "words": "my body, I cannot visit each one personally"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The Testament speaks in Francis's first person as founder, binding the brothers to keep the Rule and his words simply, without glosses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5368,
+     "words": "The Lord gave to me, Brother Francis, thus"
+    },
+    {
+     "line": 5620,
+     "words": "not to put glosses on the Rule or on"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Introductions, footnotes and manuscript variants are Robinson's, not Francis's, and an appendix treats lost, doubtful and spurious writings. Keep these apart from the translated works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10020,
+     "words": "SOME LOST, DOUBTFUL, AND SPURIOUS WRITINGS"
+    },
+    {
+     "line": 1409,
+     "words": "I have often deviated"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Robinson says the First Rule's original form is lost; this text is that rule enlarged by years of changes and additions. He rejects Müller and Sabatier's view that it is a separate rule of 1221.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2735,
+     "words": "Innocent III approved, not indeed in its original form"
+    },
+    {
+     "line": 2730,
+     "words": "To these two Rules Prof. Karl"
+    },
+    {
+     "line": 691,
+     "words": "of legislation suffered during the fourteen years"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Robinson says the Canticle appears to date from late 1225. He reports a tradition that Francis later added two strophes, one during a feud in Assisi and one as death approached.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8505,
+     "words": "toward the close of the year 1225"
+    },
+    {
+     "line": 8531,
+     "words": "two strophes"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "general introduction, lines 289-1500, and the headings of the works; places are given only for single pieces"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Seeing the Son in the Sacrament",
+   "ref": "Admonitions 1",
+   "lines": [
+    1696,
+    1824
+   ],
+   "anchor": {
+    "line": 1737,
+    "words": "Holy Ghost. Wherefore, all those who saw the"
+   },
+   "speaker": "Francis, as Robinson's collection attributes it",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The admonition says those who saw Jesus had to believe his divinity by the Spirit, and likewise bread and wine on the altar as truly his body and blood.",
+   "limit": "A counsel in a collection whose compiler Robinson says is unknown; he holds its authenticity admitted by all."
+  },
+  {
+   "id": "p2",
+   "label": "Obedience and its limit",
+   "ref": "Admonitions 3",
+   "lines": [
+    1842,
+    1910
+   ],
+   "anchor": {
+    "line": 1877,
+    "words": "If, however, a superior command anything to"
+   },
+   "speaker": "Francis",
+   "questions": [],
+   "establishes": "A brother should give up his own preference to a superior, may disobey a command against his soul, yet must not leave him.",
+   "limit": "Written for those under religious vows, not for all Christians."
+  },
+  {
+   "id": "p3",
+   "label": "Who crucified the Lord",
+   "ref": "Admonitions 5",
+   "lines": [
+    1928,
+    1972
+   ],
+   "anchor": {
+    "line": 1938,
+    "words": "And even the demons did not crucify Him, but"
+   },
+   "speaker": "Francis",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Francis tells his hearer that he crucified Christ together with the demons, and still does by delighting in sins. So no one may glory in knowledge or beauty, only in weakness and the cross.",
+   "limit": "A moral exhortation about the hearer's own sin, not a historical account of the crucifixion."
+  },
+  {
+   "id": "p4",
+   "label": "Work, money and begging",
+   "ref": "First Rule, chs. 7-9",
+   "lines": [
+    3389,
+    3617
+   ],
+   "anchor": {
+    "line": 3472,
+    "words": "8. — That the Brothers must not receive Money."
+   },
+   "speaker": "the First Rule",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "The brothers work at honest trades, take necessities but never money save for the sick brothers' clear need, and beg without shame, also for lepers.",
+   "limit": "A rule for one brotherhood, in a form changed over years; it states what was required, not how it was kept.",
+   "read_with": "Robinson's introduction to the Rules, lines 2893-2960, where he answers Sabatier's claim that the second Rule was the opposite of this one."
+  },
+  {
+   "id": "p5",
+   "label": "Going among Saracens",
+   "ref": "First Rule, ch. 16",
+   "lines": [
+    3815,
+    3905
+   ],
+   "anchor": {
+    "line": 3815,
+    "words": "16. — Of those who go among the Saracens and"
+   },
+   "speaker": "the First Rule",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "Brothers may go with leave, either living humbly without disputes while confessing themselves Christians, or, when it pleases God, preaching baptism.",
+   "limit": "A rule's instruction about missions; it reports no actual encounter."
+  },
+  {
+   "id": "p6",
+   "label": "Testament",
+   "ref": "Testament",
+   "lines": [
+    5366,
+    5662
+   ],
+   "anchor": {
+    "line": 5368,
+    "words": "The Lord gave to me, Brother Francis, thus"
+   },
+   "speaker": "Francis",
+   "questions": [
+    "C10.S4",
+    "C6.S8",
+    "C10.S7",
+    "C6.S5"
+   ],
+   "establishes": "Francis recalls serving lepers, trusting priests even if persecuted by them, and early poverty. He requires work, forbids seeking papal letters or glossing the Rule, and has non-Catholic or office-changing brothers held.",
+   "limit": "His own late recollection and command. It calls itself a reminder and exhortation, not another Rule; his memory of the first brothers is not an outside account."
+  },
+  {
+   "id": "p7",
+   "label": "Letter to all the faithful",
+   "ref": "Letters, I",
+   "lines": [
+    6174,
+    6675
+   ],
+   "anchor": {
+    "line": 6174,
+    "words": "LETTER TO ALL THE FAITHFUL"
+   },
+   "speaker": "Francis",
+   "questions": [
+    "C4.S1",
+    "C7.S2",
+    "C3.S2",
+    "C4.S7",
+    "C1.S3"
+   ],
+   "establishes": "Christ offered himself on the cross for our sins. Francis urges confession, Communion, love, mercy, humility, and alms, which wash souls from sins, and pictures a rich man's bitter death and endless torment.",
+   "limit": "A preacher's exhortation in writing; the death scene is an illustration, not a report."
+  },
+  {
+   "id": "p8",
+   "label": "Canticle of the Sun",
+   "ref": "The Canticle of the Sun",
+   "lines": [
+    8587,
+    8680
+   ],
+   "anchor": {
+    "line": 8592,
+    "words": "Most high, omnipotent, good Lord,"
+   },
+   "speaker": "Francis",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God is praised with and for sun, moon, wind, water, fire and earth, for those who forgive and endure, and for bodily death, with a warning to those who die in mortal sin.",
+   "limit": "A praise poem, rendered from Italian without rhyme; Robinson reports a tradition that Brother Pacifico helped embellish it."
+  }
+ ]
+}

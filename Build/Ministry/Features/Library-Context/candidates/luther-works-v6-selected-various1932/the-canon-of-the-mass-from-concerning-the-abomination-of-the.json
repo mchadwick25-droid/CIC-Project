@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/the-canon-of-the-mass-from-concerning-the-abomination-of-the",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "The Canon of the Mass, as quoted in Luther's Abomination of Low Mass",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--canon-of-the-mass"
+ ],
+ "work_lines": [
+  5901,
+  7035
+ ],
+ "in_brief": "The Roman Canon of the Mass, which Luther put into German in a 1525 pamphlet attacking it. Here his German is put into English, and the editor prints a 1474 Latin missal text beside it. The prayers are the old Mass's words, not Luther's teaching. This volume leaves out the rest of his pamphlet, but one hostile remark of his stands among the directions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is the Canon of the Mass, the consecration prayer the editor calls invariable, with its directions. The text runs on through the priest's communion to a prayer after the blessing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6051,
+     "words": "As Luther translated it into German and quoted it"
+    },
+    {
+     "line": 6972,
+     "words": "The invariable part of the Liturgy of the Mass"
+    },
+    {
+     "line": 6892,
+     "words": "When the Mass is completed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The prayers are the Roman Canon that Luther had used. Luther put them into German and quoted them in order to attack them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5991,
+     "words": "it is the Canon of the Mass Book of his day"
+    },
+    {
+     "line": 5992,
+     "words": "This he translated into German"
+    },
+    {
+     "line": 6055,
+     "words": "VOM GREUEL DER STILLMESSE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The pamphlet carries the date 1525. Strodach says exactly when it arose cannot be settled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6055,
+     "words": "VOM GREUEL DER STILLMESSE (1525)"
+    },
+    {
+     "line": 5974,
+     "words": "just when cannot be definitely established"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Strodach links it to Wittenberg collegiate clergy who resisted abolishing the Mass, and says it is generally supposed to rework Luther's sermon of November 27, 1524.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5970,
+     "words": "A situation had arisen at Wittenberg"
+    },
+    {
+     "line": 5975,
+     "words": "supposed to be a rewriting of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The Canon's words are not Luther's teaching. In one direction before a prayer naming the saints, he calls it impious, unfit and in no way reconcilable with the Mass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6151,
+     "words": "troduces the impious, unfit"
+    },
+    {
+     "line": 7003,
+     "words": "*Luther*s remark!"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Strodach says Luther commented on each part of the Canon, and that his comments are not always in good spirit, good taste or fair.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5982,
+     "words": "comments made by Luther"
+    },
+    {
+     "line": 5986,
+     "words": "in good spirit or good taste or fair"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The Canon's original is Latin. The English here is made from Luther's German, without reference to the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6010,
+     "words": "it has been made without reference to the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Only the Canon is translated, not the rest of the pamphlet with Luther's comments. Strodach gives the Weimar edition, volume 18, for the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6031,
+     "words": "the Canon alone has been"
+    },
+    {
+     "line": 6034,
+     "words": "For Text see Weimar 18:22"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editor prints the Latin of the 1474 Milan missal beside it, and says Luther's own mass book did not differ from it in any particular.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6023,
+     "words": "The Canon missae of the first printed Missal"
+    },
+    {
+     "line": 6027,
+     "words": "depart from this of Milan in any particular"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Strodach calls Luther's German an honest rendering, not bent by his feelings, so the pamphlet preserves the text Luther knew.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5993,
+     "words": "respect is an honest one"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor places the pamphlet between the Formula of 1523 and the German Mass, and says it shows Luther changing: he would earlier have written far more gently.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5947,
+     "words": "appeared in the course of"
+    },
+    {
+     "line": 5949,
+     "words": "It is no gentle or kindly document"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In this scan blocks of English and Latin follow one another by turns, and the Latin in particular has many misread letters.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6107,
+     "words": "Tc igitur clementissinie pater"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "\"Low Mass\" in the title can mislead. The editor says Luther here means the Canon itself, the part said almost inaudibly or in secret, not a simple said Mass.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6975,
+     "words": "Used in the title of the pamphlet where Luther means"
+    },
+    {
+     "line": 6980,
+     "words": "the emphasis is on secret"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Luther's quotation is not complete. The editor notes that he omits the Agnus Dei, which follows the mixing of bread and cup in the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6652,
+     "words": "Luther omits Agnus dei"
+    },
+    {
+     "line": 6704,
+     "words": "Sequitur. Agnus dei"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's introduction and notes to the Canon, lines 5925-6048, and the translation, lines 6049-7035"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Offering, the living, and the saints' intercession",
+   "ref": "opening of the Canon",
+   "lines": [
+    6049,
+    6177
+   ],
+   "anchor": {
+    "line": 6155,
+    "words": "Those with whom we have"
+   },
+   "speaker": "the Roman Canon, in Luther's German put into English; the hostile direction at lines 6150-6153 is Luther's",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The Canon offers gifts as a sacrifice for the church, pope and the living, and asks protection through the merit and intercession of Mary, apostles, martyrs and all saints.",
+   "limit": "The Roman prayer as Luther quotes it to reject it, not his own belief. The editor says Luther translated the directions exactly except one, where the words calling the prayer impious are his."
+  },
+  {
+   "id": "p2",
+   "label": "The words over bread and cup",
+   "ref": "consecration",
+   "lines": [
+    6178,
+    6367
+   ],
+   "anchor": {
+    "line": 6259,
+    "words": "Who the next day before His"
+   },
+   "speaker": "the Roman Canon, in Luther's German put into English",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest asks that the offering become Christ's body and blood, recites the institution, and offers it as a pure offering.",
+   "limit": "The wording of the Mass prayer Luther knew, quoted by an opponent of it; it is no account of how lay people received."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer for the departed and for sinners",
+   "ref": "remembrance of the departed",
+   "lines": [
+    6407,
+    6551
+   ],
+   "anchor": {
+    "line": 6411,
+    "words": "have departed from us with the"
+   },
+   "speaker": "the Roman Canon, in Luther's German put into English",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The Canon asks rest, light and peace for the faithful dead, and a share with apostles and martyrs for the sinners who pray, not by merit but by forgiveness.",
+   "limit": "The rite's words, quoted by Luther to attack them, not their effect or popular belief. The scan is damaged at line 6497, losing some saints' names; Latin interrupts the prayer at lines 6433-6488."
+  }
+ ]
+}

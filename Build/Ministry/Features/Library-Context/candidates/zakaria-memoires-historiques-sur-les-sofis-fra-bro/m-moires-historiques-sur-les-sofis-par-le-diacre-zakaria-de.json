@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "zakaria-memoires-historiques-sur-les-sofis-fra-bro/m-moires-historiques-sur-les-sofis-par-le-diacre-zakaria-de",
+ "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+ "title": "Deacon Zakaria of Kanaker's history of the Safavid kings and Armenian life under them (French translation, 1876)",
+ "row_ids": [
+  "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876--memoires-historiques-sur-les-sofis-2",
+  "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876--memoires-historiques-sur-les-sofis"
+ ],
+ "work_lines": [
+  473,
+  8504
+ ],
+ "in_brief": "A deacon of the monastery of Hovhannavank tells of the Persian kings, then of events in the Ararat country and the governors of Erivan. Brosset's date for its completion is 1699. It mixes hearsay, things seen and marvels. We read it in Brosset's French.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The closing note names the writer as Zakéos, serving at the monastery. Brosset explains this as a short form of Zakaria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8473,
+     "words": "Par les efforts de moi Zakéos"
+    },
+    {
+     "line": 8500,
+     "words": "Abrégé de Zakaria"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Brosset says Zakaria came from Kanaker near Erivan, entered Hovhannavank about 1639 aged thirteen, stayed a deacon and died in 1699.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "Entré, vers 1639, âgé de 13 a."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Zakaria says he ends his account on 30 May in Armenian year 1148, during a hailstorm. Brosset converts this to 1699.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8263,
+     "words": "Ce jour d'hui, comme je termine ma narration"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The history was finished at the monastery of Hovhannavank, near the large village of Carbi, at the foot of Mount Aragadz.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8467,
+     "words": "Cette Histoire !) a été terminée, au pays d'Ararat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Zakaria says he wrote at the request of studious people and by his own full will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8474,
+     "words": "à la prière de gens studieux et de ma ploine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The closing note addresses baptised descendants of the race of Askanaz, meaning the Armenians. It asks them to accept his weak work and make up for its faults.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8483,
+     "words": "je vous supplie de ne point dédaigner"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a history in chapters: Persian kings first, then events around Ararat from Shah Safi to Shah Husayn, and the governors of Erivan from Amir-Gouna on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2226,
+     "words": "Parlons maintenant des événements et rencontres du pays d'Ararat"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Zakaria says the first part reports what he heard, true or false. From the second he promises what he saw or heard many times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3577,
+     "words": "je vous ai appris, vrai ou faux, ce que j'ai entendu dire"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He names informants, including the catholicos Jacob, and points readers to the historian Arakel. For the earliest kings he says he draws on Agathangelos and Moses of Khoren.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2497,
+     "words": "de la bouche du catholicos Iacob"
+    },
+    {
+     "line": 4381,
+     "words": "La vie et les actes du catholicos Philippos ont été racontés en entier"
+    },
+    {
+     "line": 487,
+     "words": "je puiserai dans leurs compositions"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This file gives Zakaria in Brosset's French, in his collection of translated Armenian historians. It is not Zakaria's Armenian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 349,
+     "words": "D'HISTORIENS ARMEÉNIENS."
+    },
+    {
+     "line": 9,
+     "words": "French rendering of Armenian originals"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Brosset's translation was printed at St. Petersburg in 1876. He changed the published title, Histoire, to Mémoires on the Sofis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8498,
+     "words": "c'est moi qui ai modifié ce titre"
+    },
+    {
+     "line": 288,
+     "words": "St.-Pétershourg, 1876"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Brosset judges that Zakaria lacks critical sense but was learned, curious, fond of anecdotes and exact about what he witnessed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "Cet auteur manque, il est vrai, de critique"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Marvels such as candles lighting by themselves are told as events. Check whether Zakaria saw them or had them from others.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4431,
+     "words": "elles s'allumèrent entre ses doigts"
+    },
+    {
+     "line": 4466,
+     "words": "ce que m'a raconté le vartabied Iohannès"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The digital text is uncorrected machine reading with errors in names, so quotations need checking against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Check every quotation against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Brosset's notes correct some of Zakaria's dates and facts. One says he abridges a story until it becomes inexact; another corrects the starting date in the preface to Part II.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6693,
+     "words": "L'auteur arménien abrége trop son récit"
+    },
+    {
+     "line": 3589,
+     "words": "cette date est juste; mais s'il est question"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Armenian text had already been published as a History when Brosset wrote. His notes mention a printed reading and quote its editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8498,
+     "words": "a été publié sous le nom d'Histoire"
+    },
+    {
+     "line": 500,
+     "words": "Imprimé: d'Ectaniph"
+    },
+    {
+     "line": 4502,
+     "words": "dit l’èditeur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the manuscripts behind the printed Armenian text: Brosset's preliminary notice, lines 385-450, and the closing chapter with its notes, lines 8449-8500; Brosset refers readers to his earlier studies"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Zakaria's closing note on how and why he wrote",
+   "ref": "Ch. LXVIII",
+   "lines": [
+    8449,
+    8500
+   ],
+   "anchor": {
+    "line": 8467,
+    "words": "Cette Histoire !) a été terminée"
+   },
+   "speaker": "Zakaria",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Zakaria dates and places his work, calls himself only the recorder of reports that reached him, true or false, and asks readers' indulgence.",
+   "limit": "One writer's own closing statement, in Brosset's French. The humble phrases are part of how such a note speaks."
+  },
+  {
+   "id": "p2",
+   "label": "Hearsay before, witnessed things after",
+   "ref": "Part II, preface",
+   "lines": [
+    3569,
+    3595
+   ],
+   "anchor": {
+    "line": 3577,
+    "words": "je vous ai appris, vrai ou faux"
+   },
+   "speaker": "Zakaria",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The author separates the earlier reported history from what follows, which he says he saw or heard often from prominent people.",
+   "limit": "A statement of intent. Later chapters still include stories he had from others."
+  },
+  {
+   "id": "p3",
+   "label": "Preaching of Mosès and a troubled marriage",
+   "ref": "Ch. XXX",
+   "lines": [
+    2492,
+    2543
+   ],
+   "anchor": {
+    "line": 2511,
+    "words": "dans le cours de son sermon"
+   },
+   "speaker": "Zakaria, from what the catholicos Jacob told him",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "A sermon calling a wife's leaving fornication moves a woman to repent; later, on Mosès's advice as catholicos, the couple part amicably into monastic life.",
+   "limit": "One story about one couple, told in praise of Mosès. It is not a rule of church law."
+  },
+  {
+   "id": "p4",
+   "label": "The priest Galoust is put to death",
+   "ref": "Part II, ch. XX",
+   "lines": [
+    4469,
+    4570
+   ],
+   "anchor": {
+    "line": 4469,
+    "words": "Ch. XX. Martyre du prêtre Galoust"
+   },
+   "speaker": "Zakaria, reporting the priest's and the khan's words",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C11.S4"
+   ],
+   "establishes": "Galoust baptises a poor couple's child and gives them grain. They turn Muslim and accuse him. He refuses the khan's demand to convert, insults the Muslims' leader and is stoned.",
+   "limit": "A martyr account from the Christian side, with dialogue in Zakaria's telling. It is dated to Lent of Armenian year 1088, for which Brosset prints 1638."
+  },
+  {
+   "id": "p5",
+   "label": "Thamam resists a forced marriage and is killed",
+   "ref": "Part II, ch. LXII",
+   "lines": [
+    7878,
+    7980
+   ],
+   "anchor": {
+    "line": 7881,
+    "words": "Cette vierge, nommée Thamam"
+   },
+   "speaker": "Zakaria, citing the priest Mertitch",
+   "questions": [
+    "C9.S1",
+    "C8.S4"
+   ],
+   "establishes": "A headman promises his daughter to a Muslim prince's son to escape a debt. She flees, takes communion and is strangled on the prince's order; her father later reclaims the body.",
+   "limit": "One case, told as martyrdom. Zakaria says he heard it and had the authentic account from the priest."
+  },
+  {
+   "id": "p6",
+   "label": "A printing press at Julfa and its printer's death",
+   "ref": "Part II, ch. XXXVII",
+   "lines": [
+    5658,
+    5760
+   ],
+   "anchor": {
+    "line": 5678,
+    "words": "et y apprit l'art du typographe"
+   },
+   "speaker": "Zakaria",
+   "questions": [],
+   "establishes": "Iohannès learns printing at Livorno, opens a press at Julfa with Khatchatour, and is later shot in his monastery at Old Julfa after ransoming a debtor's daughter.",
+   "limit": "Calling the death a martyrdom is Zakaria's own judgment. Brosset's footnote, not the text, dates one of the press's books to about 1650."
+  },
+  {
+   "id": "p7",
+   "label": "Catholicos Jacob before the shah",
+   "ref": "Part II, ch. XXXV",
+   "lines": [
+    5523,
+    5622
+   ],
+   "anchor": {
+    "line": 5562,
+    "words": "investiture du catholicat"
+   },
+   "speaker": "Zakaria",
+   "questions": [
+    "C6.S1",
+    "C11.S4"
+   ],
+   "establishes": "Jacob is chosen after Philippos, seeks the shah's investiture, is questioned about Christ and wins back a tithe for Etchmiadzin.",
+   "limit": "A favourable account by a deacon of the same church, who calls Jacob 'our venerable father'. The court conversation is his telling."
+  },
+  {
+   "id": "p8",
+   "label": "Catholicos Eghiazar and the loosening of old rules",
+   "ref": "Part II, ch. LII",
+   "lines": [
+    7099,
+    7192
+   ],
+   "anchor": {
+    "line": 7102,
+    "words": "Quand le grand pontife Iacob mourut"
+   },
+   "speaker": "Zakaria",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "After a letter from Constantinople, an Etchmiadzin assembly chooses Eghiazar. He builds much and faces down the see's creditors. Zakaria says old rules weakened under him and his successor, and superiors did as they pleased.",
+   "limit": "One deacon's view of leadership in his own lifetime, mixing praise and complaint."
+  }
+ ]
+}

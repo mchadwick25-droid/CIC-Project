@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "philoxenus-of-mabbug-discourses-budge1894/the-discourses-of-philoxenus",
+ "file": "philoxenus-of-mabbug_discourses_budge1894.txt",
+ "title": "The Discourses of Philoxenus on Christian life and character",
+ "row_ids": [
+  "philoxenus-of-mabbug_discourses_budge1894--the-discourses-of-philoxenus"
+ ],
+ "work_lines": [
+  10804,
+  34381
+ ],
+ "in_brief": "Thirteen discourses by Philoxenus, bishop of Mabbug, on how a disciple grows, from faith and simplicity to poverty and the fight against bodily desires. Budge's 1894 English translation also prints, in its introduction, separate short texts by Philoxenus against the Council of Chalcedon and Nestorian teaching.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Mar Philoxenus, bishop of Mabbug, as the one who delivered these discourses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10804,
+     "words": "THE DISCOURSES UPON DISCIPLINE OF LIFE AND"
+    },
+    {
+     "line": 10806,
+     "words": "PHILOXENUS, BISHOP OF MABBOGH, IN WHICH IS SET FORTH THE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Budge, the 1894 editor, thinks it pretty certain they were written some years after 485 and before the fifth century ended, while saying nothing is known of the period itself.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2807,
+     "words": "Of the period in the life of Philoxenus when the"
+    },
+    {
+     "line": 2819,
+     "words": "is pretty certain that they were written some years"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "They are thirteen teaching discourses: a prologue, then faith, simplicity, fear of God, poverty, gluttony, abstinence and fornication, meant to lead from first discipleship towards spiritual love and perfection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "ON FAITH AND SIMPLICITY"
+    },
+    {
+     "line": 383,
+     "words": "ON POVERTY 214"
+    },
+    {
+     "line": 10806,
+     "words": "IN WHICH IS SET FORTH THE"
+    },
+    {
+     "line": 10808,
+     "words": "AND IN WHAT LAWS AND MANNER"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The first discourse is a prologue to the whole volume. In it the author says he composed this introduction to encourage the reader toward what follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10813,
+     "words": "NOW THE FIRST DISCOURSE IS BY THE"
+    },
+    {
+     "line": 11064,
+     "words": "composed this introduction to be an encouragement to the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The prologue addresses disciples who are to learn from masters. Budge judges that Philoxenus addressed himself chiefly to ascetics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2871,
+     "words": "xenus addressed himself chiefly to ascetics"
+    },
+    {
+     "line": 11375,
+     "words": "[instruction] from our spiritual masters. Now no man"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author holds that people living in the world can be justified, but that perfection needs giving up all possessions and leaving the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19252,
+     "words": "He might teach perfection. For I do not say also that"
+    },
+    {
+     "line": 19253,
+     "words": "those who are in the world cannot be justified, but"
+    },
+    {
+     "line": 19218,
+     "words": "HIMSELF DESTITUTE OF ALL HUMAN POSSESSIONS"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The discourses were written in Syriac. This volume is an English translation of the Syriac text, which Budge published separately as Volume I.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "The present volume contains an English translation"
+    },
+    {
+     "line": 99,
+     "words": "of the complete Syriac text of the Discourses of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Budge's 1894 translation aims to be as literal as possible and marks added words with brackets. The held file is raw scan text, so misreads may remain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "The translation has been made as literal as possible,"
+    },
+    {
+     "line": 19,
+     "words": "word, spelling, or punctuation has been altered. OCR misreads may remain"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Budge reports nineteen British Museum manuscripts holding the discourses or extracts, dating from the sixth to the thirteenth century; his printed text comes from eight of them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "Among the Nitrian collection of Syriac MSS. in"
+    },
+    {
+     "line": 115,
+     "words": "from eight of these the published text has"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Budge finds that Philoxenus used the Peshitta Syriac Bible, often quoting from memory and loosely, so a quotation here may differ from other versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "used by him was the Peshitta, which he quoted loosely,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Budge thinks it very probable that Philoxenus meant these discourses to supplement the homilies of Aphrahat, though he says Philoxenus nowhere states or hints it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2827,
+     "words": "Philoxenus, but it seems very probable that he intended"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The volume's introduction also prints separate pieces: short doctrinal texts by Philoxenus against Chalcedon and Nestorian teaching, and a homily on faith by Aphrahat, whose words must not be quoted as Philoxenus's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 974,
+     "words": "and in the second he anathematizes the Council of"
+    },
+    {
+     "line": 4567,
+     "words": "AGAINST EVERY NESTORIAN"
+    },
+    {
+     "line": 2873,
+     "words": "the manner in which each of these distinguished Syrian"
+    },
+    {
+     "line": 9616,
+     "words": "APHRAATES ON FAITH."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Budge lists corrections to his printed translation separately, at the end of the introduction. The held text of the discourses does not include them: at printed page 527 a stray \"not only\" still stands.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10799,
+     "words": "delete the words, \"not only\""
+    },
+    {
+     "line": 31583,
+     "words": "but we must not only have shame before God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The seventh discourse describes the Jewish people of the exodus in harsh terms, as fearing like slaves and as a stupid nation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18195,
+     "words": "but the Jews, like slaves, were afraid of the rod of"
+    },
+    {
+     "line": 18206,
+     "words": "and in order that that stupid nation,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Budge reports that Philoxenus fought for nearly forty years against teaching two natures in Christ. The discourses come from a leading voice on one side of that dispute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "most energetic and eloquent opponents of those who"
+    },
+    {
+     "line": 199,
+     "words": "period of nearly forty years he waged unflinching war"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Budge warns that those who wrote Philoxenus's life were mostly his enemies. He rejects their report that Philoxenus was unbaptized, and says no final judgement of his character can yet be made.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 562,
+     "words": "The report that Philoxenus was unbaptized is thus"
+    },
+    {
+     "line": 779,
+     "words": "the hatred of him as a man and"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Budge's preface and introduction on the life and the discourses (lines 98-230, 396-960, 2806-2880) and the prologue (lines 10804-11650)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith like a child's, and belief in the Three",
+   "ref": "Discourse 2, On Faith",
+   "lines": [
+    11740,
+    11907
+   ],
+   "anchor": {
+    "line": 11741,
+    "words": "should possess the mind of a child"
+   },
+   "speaker": "Philoxenus",
+   "questions": [
+    "C2.S3",
+    "C14.S4",
+    "C4.S5"
+   ],
+   "establishes": "The disciple should receive God's words as a child does, born again in baptism; he confesses one Nature in Three Persons without searching out how the Three are.",
+   "limit": "One teacher's counsel to disciples; it tells them not to probe, and does not answer the one-and-three objection by argument."
+  },
+  {
+   "id": "p2",
+   "label": "Faith sees bread as body; entreating the saints",
+   "ref": "Discourse 3, On Faith",
+   "lines": [
+    12736,
+    12897
+   ],
+   "anchor": {
+    "line": 12741,
+    "words": "Without faith baptism is water [only]"
+   },
+   "speaker": "Philoxenus",
+   "questions": [
+    "C7.S2",
+    "C13.S5",
+    "C4.S5"
+   ],
+   "establishes": "Without faith, he says, baptism is only water and the Mysteries bread and wine; with it one eats the Body, and speaks to dead saints at their bones, asking their help.",
+   "limit": "One bishop's teaching on how faith perceives, not a report of how widely this was done. He adds that the dead body is no mediator by nature; faith looks to Christ's power in the saints."
+  },
+  {
+   "id": "p3",
+   "label": "Church service, altar, baptism and burial seen by faith",
+   "ref": "Discourse 3, On Faith",
+   "lines": [
+    13055,
+    13208
+   ],
+   "anchor": {
+    "line": 13191,
+    "words": "we bury our dead after the manner of"
+   },
+   "speaker": "Philoxenus",
+   "questions": [
+    "C7.S2",
+    "C12.S5",
+    "C7.S4"
+   ],
+   "establishes": "To the bodily eye, church service, buildings, bread and wine look common; faith sees more, and the altar makes them Body and Blood. Burial looks like pagan and Jewish burial but is done in hope.",
+   "limit": "A preacher's contrast. His statement that those who err are sent to destruction is his own judgement."
+  },
+  {
+   "id": "p4",
+   "label": "Fear as slaves and fear as friends",
+   "ref": "Discourse 7, On the Fear of God",
+   "lines": [
+    18171,
+    18345
+   ],
+   "anchor": {
+    "line": 18190,
+    "words": "There is the fear of God which the holy Prophets"
+   },
+   "speaker": "Philoxenus",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He ranks kinds of fear: the Prophets feared to grieve God as friends, the Jewish people feared the rod as slaves. Christians are called to adoption, yet fear still suits every beginning disciple.",
+   "limit": "A polemical reading of Israel's story from a Christian teacher; it is not evidence of how Jews of his day believed or lived."
+  },
+  {
+   "id": "p5",
+   "label": "The rich may be righteous, the perfect own nothing",
+   "ref": "Discourse 8, On Poverty",
+   "lines": [
+    19227,
+    19627
+   ],
+   "anchor": {
+    "line": 19252,
+    "words": "For I do not say also that"
+   },
+   "speaker": "Philoxenus, quoting Gospel sayings and expanding them",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Those in the world can be justified if they rule their wealth and give it to the hungry, naked and captive; those seeking perfection are to own nothing.",
+   "limit": "An ascetic teacher's two-level reading, not a report of what Christians did with money. Many speeches given to Jesus here, such as \"Be ye masters of your riches\", are Philoxenus's own expansions."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism as a womb, and a second birth from the world",
+   "ref": "Discourse 9, On Poverty",
+   "lines": [
+    20648,
+    20793
+   ],
+   "anchor": {
+    "line": 20759,
+    "words": "fore baptism fashioneth even like the womb"
+   },
+   "speaker": "Philoxenus",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Baptism forms a child of God who grows in the world as in a womb, and must be born again out of the world to reach full spiritual stature.",
+   "limit": "His scheme for those going further into the ascetic life; the second birth he means here is leaving the world, not a second water rite."
+  },
+  {
+   "id": "p7",
+   "label": "Marriage left standing, yet spiritual birth preferred",
+   "ref": "Discourse 13, On Fornication",
+   "lines": [
+    31967,
+    32100
+   ],
+   "anchor": {
+    "line": 32015,
+    "words": "Now spiritual begetting was revealed in the world"
+   },
+   "speaker": "Philoxenus, addressing a disciple",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He says God's perfect will is that all become spiritual; that marriage and desire remain is no sign God is pleased by lust; disciples should move the body's heat to the soul.",
+   "limit": "Counsel to a disciple, for whom he rules out having children. Elsewhere (Discourse 12, line 29577) he calls desire good when joined with marriage in the world."
+  },
+  {
+   "id": "p8",
+   "label": "A short confession of the Trinity and the incarnation",
+   "ref": "Introduction, 'The Creed of Philoxenus', first document",
+   "lines": [
+    976,
+    1063
+   ],
+   "anchor": {
+    "line": 978,
+    "words": "I believe in a Trinity, a Trinity which can neither"
+   },
+   "speaker": "Philoxenus, in Budge's translation",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "One of the Trinity became man of the Virgin without change of nature or added person, and as one God suffered and died.",
+   "limit": "A confession from one side of the dispute over Christ's natures, printed in the introduction, not in the discourses."
+  }
+ ]
+}

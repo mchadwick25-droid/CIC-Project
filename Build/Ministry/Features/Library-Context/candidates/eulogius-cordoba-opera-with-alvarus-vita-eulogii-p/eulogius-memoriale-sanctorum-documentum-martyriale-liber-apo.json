@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "eulogius-cordoba-opera-with-alvarus-vita-eulogii-p/eulogius-memoriale-sanctorum-documentum-martyriale-liber-apo",
+ "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+ "title": "Eulogius of Cordoba's writings on the Cordoban martyrs, with Alvarus's Life of him",
+ "row_ids": [
+  "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852--eulogius-memoriale-sanctorum-documentum-martyriale-liber"
+ ],
+ "work_lines": [
+  56504,
+  69897
+ ],
+ "in_brief": "Latin writings by the Cordoban priest Eulogius defending Christians executed for denouncing Muhammad, against other Christians who would not call them martyrs. His friend Alvarus tells his life and death. These are partisan witnesses, printed in Migne from an earlier Spanish edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Lorenzana gives as Eulogius's works the three-book Memorial, the Documentum martyriale, the Apologeticus and some letters, with Alvarus's Life. He calls Eulogius a priest of Cordoba, already chosen as Toledo's next bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56562,
+     "words": "Sunt autem omnia Eulogii opera"
+    },
+    {
+     "line": 56568,
+     "words": "Memoriale Martyrum iribus libris dislinclum"
+    },
+    {
+     "line": 56518,
+     "words": "tana cathedra successor jam designatus, presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Alvarus's work is a life of his friend from early youth. He says he reports what he shared with Eulogius and knew himself, not other people's uncertain reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56788,
+     "words": "mecum gesla et per me cognita"
+    },
+    {
+     "line": 56779,
+     "words": "a primz2vo adolescenue"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Lorenzana reports that Pellicer, the marquis of Mondejar and Mayans doubted that the letter to Bishop Wiliesindus of Pamplona was genuine. He holds that Florez has proved it so.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 56647,
+     "words": "episcopum Pampilonensem, de cujus legitimitate nullo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Eulogius tells Alvarus that the death of the monk Isaac stirred the whole city, and that opinion soon turned against those who followed; so he began the Memorial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59176,
+     "words": "martyrio beati Isaac turbaremur"
+    },
+    {
+     "line": 59200,
+     "words": "nisus Sum buic insistere"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Eulogius says he first wrote the Memorial only for the monasteries from which the first monks went out, then dedicated it to all the churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59482,
+     "words": "illis tantummodo (2) ascysteriis"
+    },
+    {
+     "line": 59490,
+     "words": "universis illud Ecclesiis supra"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Eulogius writes to defend Christians executed after openly denouncing Muhammad, against fellow Christians, priests among them, who refused to count them as martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60612,
+     "words": "Sunt autem plerique fidelium"
+    },
+    {
+     "line": 60808,
+     "words": "21. Ajunt przterea non debere esse martyres"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Eulogius wrote the Documentum martyriale in prison to prepare two imprisoned virgins, Flora and Maria, for death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66078,
+     "words": "EULOGIUS SERVUS CHRISTI (1) VIRGINIBUS SACRIS"
+    },
+    {
+     "line": 56988,
+     "words": "illud Documentum Martyriale uno libro"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The edition's footnotes date the Memorial's first book after mid-June 851, the Documentum to late October 851, and the Apologeticus to 857.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59743,
+     "words": "Scriptus auno 851, post medium Junii"
+    },
+    {
+     "line": 66091,
+     "words": "cirea finem octobris anni 851"
+    },
+    {
+     "line": 68614,
+     "words": "Scriptus anno $57"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The heading of Alvarus's Life puts Eulogius's death on 11 March 859, under King Mahomad. Morales says he worked out the year himself, and that the manuscript heading wrongly named King Abderrahman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56731,
+     "words": "anno Incarnationis Domini 859"
+    },
+    {
+     "line": 56704,
+     "words": "supputdndi ( cujus nobis"
+    },
+    {
+     "line": 56707,
+     "words": "etiam regis in litulo mendose"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works are printed in Latin. The editor finds a roughness in Eulogius's style, which he puts down to the times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56530,
+     "words": "Fac enim unam eloquii"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Migne's text follows Lorenzana, who says he compared Morales's edition with Schott's Frankfurt one and had no other manuscripts to help.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56508,
+     "words": "Juxta editionem Francisci de Lorenzana"
+    },
+    {
+     "line": 56588,
+     "words": "nullis aliis codicibus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Morales reports two copies of Alvarus's Life: one at the end of Eulogius's works in a very old Oviedo manuscript, the other lent to him by Michael Ruiz Azagra.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56671,
+     "words": "Aujus divi Eulogii Vite duo habuimus"
+    },
+    {
+     "line": 56674,
+     "words": "in vetustissimo Ovetensi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Lorenzana moved the account of Flora and Maria out of the Memorial, Book II, and printed it separately after the Documentum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56636,
+     "words": "ana sede, ut ita dicamus, evulsum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "In Book I Eulogius quotes at length an attack on Muslim teaching about paradise from a work by the abbot Speraindeo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60119,
+     "words": "Speraindeo Abbas, cum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Apologeticus copies an unsigned, hostile and abusive life of Muhammad that Eulogius found at the monastery of Leyre. It is polemic, not sound information about Muhammad or Islam.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 69149,
+     "words": "riolam absque auctoris nomine reperi"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held copy is uncorrected two-column scanning, with garbled words and numbers and the editors' notes mixed in; check names and dates against a clean text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56731,
+     "words": "Qui passus eff ara DCCcxcvnl"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A convert shelters with Eulogius, and both are executed",
+   "ref": "Alvarus, Life of Eulogius, chs. IV-V",
+   "lines": [
+    57424,
+    57741
+   ],
+   "anchor": {
+    "line": 57424,
+    "words": "Hoc tempore puella nomine Leocritia"
+   },
+   "speaker": "Alvarus narrating, with speeches by Eulogius and a royal counsellor",
+   "questions": [
+    "C7.S1",
+    "C9.S1",
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "Leocritia, secretly baptised, is beaten by her parents and hidden by Eulogius. Arrested, he defends instructing her, refuses to recant and is beheaded; she is executed four days later.",
+   "limit": "A friend's admiring life of a martyr, with set speeches and wonders after death. It tells one household's case."
+  },
+  {
+   "id": "p2",
+   "label": "Why no miracles attend these martyrs",
+   "ref": "Memorial of the Saints, Book I, secs. 13-17",
+   "lines": [
+    60408,
+    60611
+   ],
+   "anchor": {
+    "line": 60409,
+    "words": "verum non esse videbatur martyrium"
+   },
+   "speaker": "Eulogius, answering Christian critics",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Critics doubted these martyrdoms because no miracle followed. Eulogius answers, citing Gregory, that signs will be withdrawn near the world's end, served an earlier age, and matter less than faith.",
+   "limit": "One side of a dispute among Cordoba's Christians. It shows that the absence of miracles was held against the dead."
+  },
+  {
+   "id": "p3",
+   "label": "'No one molested them': what Christians bore",
+   "ref": "Memorial of the Saints, Book I, sec. 21",
+   "lines": [
+    60808,
+    60969
+   ],
+   "anchor": {
+    "line": 60819,
+    "words": "tes es8e molestiam diruptiones basilicarum"
+   },
+   "speaker": "Eulogius, after reporting the critics' objection",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Against the claim that the martyrs came forward unprovoked, he lists destroyed churches, insults to priests, a heavy monthly tribute, street mockery and stones, and curses at the ringing that called Christians to prayer.",
+   "limit": "A partisan's account built to justify the martyrs. It does not measure how often these things happened or where beyond Cordoba."
+  },
+  {
+   "id": "p4",
+   "label": "A council of bishops forbids seeking martyrdom",
+   "ref": "Memorial of the Saints, Book II, ch. 15",
+   "lines": [
+    64090,
+    64142
+   ],
+   "anchor": {
+    "line": 64126,
+    "words": "inhibitum esse martyrium, nee"
+   },
+   "speaker": "Eulogius, who writes of the decree as 'we'",
+   "questions": [
+    "C6.S3",
+    "C9.S2"
+   ],
+   "establishes": "Many Christians turned against the martyrs. Bishops gathered by the king forbade anyone more to come forward, in veiled wording that did not attack the dead and praised future martyrs; Eulogius calls the pretence blameworthy.",
+   "limit": "Eulogius's reading of the decree, which he sums up rather than copies here. A royal tax official had attacked him before the council, so he is not a neutral witness."
+  },
+  {
+   "id": "p5",
+   "label": "Christians who buy the right to tax Christians",
+   "ref": "Memorial of the Saints, Book III, ch. 5",
+   "lines": [
+    64529,
+    64642
+   ],
+   "anchor": {
+    "line": 64576,
+    "words": "importabili census onere"
+   },
+   "speaker": "Eulogius",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "He says the king pressed the churches, and that some who were called Christians bought from him the collection of the tax and crushed their fellow believers with it.",
+   "limit": "A hostile portrait of the ruler and the collectors in heated language. It is one priest's complaint, not a tax record."
+  },
+  {
+   "id": "p6",
+   "label": "Flora, child of a mixed home, is denounced by her brother",
+   "ref": "Eulogius, On the Life and Passion of Flora and Maria, secs. 3-8",
+   "lines": [
+    67185,
+    67498
+   ],
+   "anchor": {
+    "line": 67379,
+    "words": "latenus novisse teslatur"
+   },
+   "speaker": "Eulogius narrating, quoting Flora's mother and Flora",
+   "questions": [
+    "C8.S4",
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "Flora had a Christian mother and a non-Christian father. Leaving hiding when her flight brought trouble on Christians, she was taken by her brother to a judge, beaten, and later escaped.",
+   "limit": "A memorial written to honour her, partly from her mother's report. Flora's speeches reach us through Eulogius."
+  },
+  {
+   "id": "p7",
+   "label": "Counsel to two women awaiting death",
+   "ref": "Documentum martyriale, address to Flora and Maria, secs. 1-6",
+   "lines": [
+    66078,
+    66277
+   ],
+   "anchor": {
+    "line": 66205,
+    "words": "Comminatur certe hostis publica"
+   },
+   "speaker": "Eulogius, writing to Flora and Maria",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He urges them to stay firm, addresses the threat that they will be sold into prostitution, and argues, citing Jerome and Augustine, that violence done to the body does not stain a chaste mind.",
+   "limit": "One priest's exhortation urging two prisoners toward death. It is not their own voice."
+  },
+  {
+   "id": "p8",
+   "label": "The answer to 'they worship God too'",
+   "ref": "Apologeticus, secs. 12-17",
+   "lines": [
+    69017,
+    69285
+   ],
+   "anchor": {
+    "line": 69017,
+    "words": "Dicynt enim quod ab hominibus Deum"
+   },
+   "speaker": "Eulogius; sec. 16 is an anonymous text he copies",
+   "questions": [
+    "C11.S4",
+    "C2.S2"
+   ],
+   "establishes": "Some Christians said these dead were unlike the old martyrs, being killed by people who worship God. Eulogius denies that this worship is true and backs this with a hostile life of Muhammad.",
+   "limit": "Fierce polemic with abusive legend. It shows how one Christian argued, and what some others conceded, not what Muslims believed."
+  }
+ ]
+}

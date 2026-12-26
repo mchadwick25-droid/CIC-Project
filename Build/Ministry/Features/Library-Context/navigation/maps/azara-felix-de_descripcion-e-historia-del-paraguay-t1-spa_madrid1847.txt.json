@@ -1,0 +1,19 @@
+{"file":"azara-felix-de_descripcion-e-historia-del-paraguay-t1-spa_madrid1847.txt","sha256":"ccc41134225329102f9efd5e013502c5fc473ab4686a0ae53b1131c8dbc8d00a","extractor":"1.0","language":["spa"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":82921,"covered":0.949,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":0.71,"median_words":3038,"ok":true}},"contents_lines":[[9459,9555],[10578,10584],[10586,10596],[12025,12071],[12824,12843],[12942,12971],[13180,13198],[13250,13268],[14895,14949],[14970,14988],[16829,16865],[16831,16866]]},"sections":[
+["chapter1",1,"CAPÍTULO I. / Hel cSIisaa y de Bos vientos.",648,842,1441,0,"579d95dcb7a8"],
+["chapter2",1,"CAPITULO II. / Disposición y calidad del terreno.",845,1176,2402,0,"c544a6118f6a"],
+["chapter3",1,"CAPITULO III. / He las sales y minerales.",1179,1387,1500,0,"620b34c6d0c1"],
+["chapter4",1,"CAPITULO IV.",1390,2076,4868,0,"1081ee72e135"],
+["chapter5",1,"CAPITULO Y. / De los vegetales silvestres.",2079,2891,5786,2,"617879728402"],
+["chapter6",1,"CAPITULO YI. / He los vegetales de cal ti yo.",2894,3176,1953,0,"14db5a8802fa"],
+["chapter7",1,"CAPITULO VIL",3179,4284,7711,2,"b7cf56bdf6ab"],
+["chapter8",1,"CAPITULO VIII. / De los sapos, culebras y vívoras.",4287,4637,2523,0,"6970f77350a5"],
+["chapter9",1,"CAPITULO IX. / De los ciiadrúg&edos y pájaros.",4640,5001,2680,0,"709f17bf333b"],
+["chapter10",1,"CAPITULO X. / De los indios silvestres.",5004,8510,24159,0,"f199def136da"],
+["chapter11",1,"CAPITULO XI.",8513,8680,1106,0,"21f078935cb5"],
+["chapter12",1,"CAPITULO XII.",8683,9838,4057,0,"536c9ad9b980"],
+["chapter13",1,"CAPITULO XIII.",9841,11226,5572,0,"088eb46ccfc2"],
+["chapter14",1,"CAPITULO XIY. / De los Pardos.",11229,11441,1463,0,"ba029f0e1c2d"],
+["chapter15",1,"CAPITULO XV. / He 9o» españoles.",11444,12729,4330,0,"cc4a726423ea"],
+["chapter16",1,"CAPITULO XIY. / Si ’ ' • ‘ A ‘ •; ' V \\ •;w * 7 * ■",12732,14572,3397,2,"e2cda6ba4ef5"],
+["chapter17",1,"CAPITULO XVII.",14575,16880,3746,0,"1d5e05f67e61"]
+]}

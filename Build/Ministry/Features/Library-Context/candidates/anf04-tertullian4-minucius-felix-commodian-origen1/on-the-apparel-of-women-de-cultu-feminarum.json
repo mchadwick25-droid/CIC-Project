@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/on-the-apparel-of-women-de-cultu-feminarum",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "On the Apparel of Women (two books)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--on-the-apparel-of-women-de-cultu-feminarum"
+ ],
+ "work_lines": [
+  1477,
+  2651
+ ],
+ "in_brief": "Tertullian urges Christian women to give up showy dress, jewels and cosmetics. He argues from Eve's sin, from the fallen angels of the book of Enoch, and from modesty. He speaks of the time as one of martyrdom. Scholars disagree whether he wrote before or after joining Montanism.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1885 American edition prints both books as Tertullian's, in S. Thelwall's translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1485,
+     "words": "On the Apparel of Women"
+    },
+    {
+     "line": 1488,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note in the 1885 edition dates the work to about 202, pointing to the scholar Kaye.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1485,
+     "words": "Written about a.d. 202. See Kaye"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "A held survey shows Neander placing both books before Tertullian joined Montanism, while Kaye lists them as probably written after.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1059,
+     "words": "I. Pre-Montanist."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1073,
+     "words": "De Cult. Fem. i."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1074,
+     "words": "De Cult. Fem. ii."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1151,
+     "words": "31. De Cultu Feminarum i."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1152,
+     "words": "32. De Cultu Feminarum ii."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The author addresses Christian women as dearly loved sisters and as handmaids of the living God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1497,
+     "words": "best beloved sisters"
+    },
+    {
+     "line": 1887,
+     "words": "Handmaids of the living God"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says most women behave as if modesty meant only bodily chastity, and go about looking like the women of the nations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1904,
+     "words": "women (which very thing I trust God"
+    },
+    {
+     "line": 1912,
+     "words": "arrangement of dress and ornament"
+    },
+    {
+     "line": 1914,
+     "words": "wearing in their gait the self-same appearance as the women of the nations"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is moral instruction in two books on dress and ornament, argued from Scripture, nature and the Christian's calling, with direct appeals to the reader.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1890,
+     "words": "emboldens me to address to you a discourse"
+    },
+    {
+     "line": 1669,
+     "words": "Female habit carries with it a twofold idea"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one man's counsel to women. He calls himself their fellow-servant and argues that each woman shares Eve's guilt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1887,
+     "words": "my fellow-servants"
+    },
+    {
+     "line": 1509,
+     "words": "not know that you are (each) an Eve"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He traces ornament to fallen angels on the authority of the book of Enoch, which he knows some do not receive as Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1618,
+     "words": "I am aware that the Scripture of Enoch"
+    },
+    {
+     "line": 1620,
+     "words": "not received by some"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He applies Paul's words in First Corinthians, that the time is short and buyers should live as not possessing, to riches and finery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2336,
+     "words": "in accordance with the apostle, who warns us"
+    },
+    {
+     "line": 2344,
+     "words": "The time is wound"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He refers to an earlier work of his own about the public shows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1818,
+     "words": "we have already published a volume of their own"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The book addressed to women also has a chapter saying men too must give up their own tricks of appearance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2263,
+     "words": "Of course, now, I, a man"
+    },
+    {
+     "line": 2269,
+     "words": "in men, for the sake of women"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The 1885 editor calls Enoch apocryphal and says only Tertullian among the Fathers respects it as Scripture. The held Epistle of Barnabas also cites Enoch with 'it is written', though its Latin reads 'Daniel'.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2649,
+     "words": "Although the book is referred to frequently in the Patrologia"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 12085,
+     "words": "it is written, as Enoch"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 12086,
+     "words": "The Latin reads, “Daniel” instead of “Enoch;”"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The notes discuss manuscript readings of Latin words, showing that the English here is translated from Latin.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1517,
+     "words": "is the reading of the mss"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is by S. Thelwall in volume 4 of the Ante-Nicene Fathers, with notes and prefaces arranged by A. Cleveland Coxe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "Chronologically arranged, with brief notes and prefaces"
+    },
+    {
+     "line": 1488,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The first book has reached us unevenly. The Agobard manuscript lacks its first four chapters and the start of the fifth; other copies and older editions title it 'On Women's Dress'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 228,
+     "words": "libri  de  cultu  feminarum  prioris  capita quattuor  prima  cum  initio  quinti"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 64427,
+     "words": "huius  libri  praeferunt  DE  HABITV  MVLIEBRI"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Near its end the second book says Christians always, and now more than ever, pass their times in iron, not gold, and that robes of martyrdom are being prepared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2588,
+     "words": "But Christians always, and now more than ever"
+    },
+    {
+     "line": 2589,
+     "words": "the stoles of martyrdom are (now) preparing"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "both books with notes and elucidation, lines 1477-2651"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Every woman an Eve",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    1492,
+    1536
+   ],
+   "anchor": {
+    "line": 1509,
+    "words": "not know that you are (each) an Eve"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He argues that women should dress in penitence because Eve brought in sin and death, and calls each woman the devil's gateway.",
+   "limit": "One author's argument, in a treatise on dress. It does not show what women thought, or what all Christians taught.",
+   "read_with": "Book I, ch. 2, lines 1603-1611, where he says women are promised the same angelic nature and dignity as men"
+  },
+  {
+   "id": "p2",
+   "label": "Fallen angels, ornament, and whether Enoch is Scripture",
+   "ref": "Book I, chs. 2-3",
+   "lines": [
+    1540,
+    1657
+   ],
+   "anchor": {
+    "line": 1618,
+    "words": "I am aware that the Scripture of Enoch"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "He says fallen angels taught the arts of ornament, and that women are promised the same angelic nature as men. He then defends the book of Enoch against those who do not receive it.",
+   "limit": "His own case for a disputed book. It shows there was disagreement, not how widespread either view was."
+  },
+  {
+   "id": "p3",
+   "label": "Modesty, one's neighbour, and pleasing a husband",
+   "ref": "Book II, chs. 2-4",
+   "lines": [
+    1944,
+    2111
+   ],
+   "anchor": {
+    "line": 2090,
+    "words": "As if I were speaking to Gentiles"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "Christian women should not invite desire, should not glory in beauty, and need not adorn themselves to keep a husband, whether believer or not.",
+   "limit": "A strict writer's counsel. The reaction of husbands he describes is his argument, not observed fact."
+  },
+  {
+   "id": "p4",
+   "label": "Men and their own grooming",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    2261,
+    2291
+   ],
+   "anchor": {
+    "line": 2269,
+    "words": "in men, for the sake of women"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He lists ways men trim, dye and smooth themselves to please, and says these too are to be rejected.",
+   "limit": "A short chapter. It shows what he disapproved in men, not what Christian men generally did."
+  },
+  {
+   "id": "p5",
+   "label": "When a Christian woman goes out",
+   "ref": "Book II, ch. 11",
+   "lines": [
+    2444,
+    2488
+   ],
+   "anchor": {
+    "line": 2458,
+    "words": "Either some brother who is sick is visited"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S1",
+    "C11.S2"
+   ],
+   "establishes": "He says Christian women do not go to temples, shows or pagan holy days. Their reasons to go out are visiting the sick, the sacrifice, the word of God, and duties to non-Christian friends.",
+   "limit": "It states what he thinks should be. It also answers women who argue for keeping their old style."
+  },
+  {
+   "id": "p6",
+   "label": "Plain dress and readiness for martyrdom",
+   "ref": "Book II, ch. 13",
+   "lines": [
+    2536,
+    2601
+   ],
+   "anchor": {
+    "line": 2589,
+    "words": "the stoles of martyrdom are (now) preparing"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S1",
+    "C8.S2"
+   ],
+   "establishes": "He argues that women used to luxury may not endure chains or the sword, and calls them to practise hardship now. He also tells them to submit to their husbands and stay at home.",
+   "limit": "An exhortation that expects persecution. It gives no account of particular events or numbers."
+  },
+  {
+   "id": "p7",
+   "label": "Make-up, dyed hair and false hair",
+   "ref": "Book II, chs. 5-7",
+   "lines": [
+    2115,
+    2257
+   ],
+   "anchor": {
+    "line": 2126,
+    "words": "stain their cheeks with rouge"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He does not ask for squalor, but for a limit. He condemns skin preparations, rouge, eye make-up and dyed hair as tampering with God's work, and rebukes the wearing of false hair.",
+   "limit": "One strict writer's rebuke. It suggests that some women he had in view did these things, not how many."
+  }
+ ]
+}

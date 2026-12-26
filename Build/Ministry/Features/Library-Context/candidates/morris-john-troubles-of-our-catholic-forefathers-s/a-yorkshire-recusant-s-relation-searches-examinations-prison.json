@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "morris-john-troubles-of-our-catholic-forefathers-s/a-yorkshire-recusant-s-relation-searches-examinations-prison",
+ "file": "morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt",
+ "title": "A Yorkshire Recusant's Relation (1586)",
+ "row_ids": [
+  "morris-john_troubles-of-our-catholic-forefathers-ser3_1877--yorkshire-recusants-relation"
+ ],
+ "work_lines": [
+  3262,
+  5010
+ ],
+ "in_brief": "An unnamed Catholic in the north of England reports, to a reader elsewhere, how Catholics were searched, questioned, pressed to attend church, jailed, tried and executed under the Earl of Huntingdon. Morris printed it in 1877 with omissions. It is fiercely partisan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The print heads the work as by a Yorkshire recusant, without a personal name. He writes as one of the Catholics who suffer these things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3266,
+     "words": "A YORKSHIRE RECUSANT’S RELATION."
+    },
+    {
+     "line": 3486,
+     "words": "you whether our miseries be not most extreme"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Morris reports that Father Grene dated it to 1586 from internal evidence. A footnote places it before Christmas 1586, after the latest death it mentions, on 1 December.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3274,
+     "words": "written in 1586, as Father Grene has concluded"
+    },
+    {
+     "line": 4174,
+     "words": "This passage fixes the date of this narration"
+    },
+    {
+     "line": 4569,
+     "words": "which was this last"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to someone in other parts who had wished to know the writer's and his fellows' calamities, and it asks that reader to pray for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3390,
+     "words": "in no worthy estimation, as you know, in your parts"
+    },
+    {
+     "line": 5003,
+     "words": "as you were desirous to know our calamities"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says he has shown part of their miseries and the persecutors' malice as far as shortness of time and other business allowed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4881,
+     "words": "Thus have I shown you part of our miseries"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A topical report in seven chapters: the persecutor, searches, examinations, forced church-going, prisons, arraignments and executions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3383,
+     "words": "THE PERSECUTOR."
+    },
+    {
+     "line": 3725,
+     "words": "SPIRITUAL MURDER."
+    },
+    {
+     "line": 4731,
+     "words": "After unjust malice hath condemned us"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is fiercely partisan. The writer calls the Earl of Huntingdon, President in the North, a tyrant and monster, and Protestant teaching heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3392,
+     "words": "most bloody and heretical tyrant"
+    },
+    {
+     "line": 3400,
+     "words": "monster is god, king, bishop, president"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Charges about motives and plots are the writer's own, some openly by inference or report, such as that the Earl was behind poisonings of prisoners at Hull.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3879,
+     "words": "plainly appeareth that this tyrant’s hands were defiled"
+    },
+    {
+     "line": 3892,
+     "words": "for it is probably thought that both he"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Morris warns that the volume has harsh language, and names the Yorkshire Recusant as one writer not sparing in strong words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "The “Yorkshire Recusant” and good Mr. John"
+    },
+    {
+     "line": 127,
+     "words": "Mush are not sparing in strong words"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Morris printed it from Grene's volume E at Oscott. He left out many opening pages, saying they add no light, and marks other omissions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3270,
+     "words": "the preceding, Father Grene’s volume “ E,”"
+    },
+    {
+     "line": 3272,
+     "words": "pages at the beginning of the paper are omitted"
+    },
+    {
+     "line": 3454,
+     "words": "In a long passage of similar rhetoric here omitted"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Morris says volume E belongs to St Mary's College, Oscott, how it came there is unknown, and it was damaged by fire and water while out for binding.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 661,
+     "words": "The volume “ E ” is the property of St. Mary’s College,"
+    },
+    {
+     "line": 677,
+     "words": "and the manuscript suffered slightly from scorching"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The writer says a friend of theirs has written fully about Margaret Clitherow. Morris's note says that life was written by her director, John Mush.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4285,
+     "words": "long in this matter, to show their malice"
+    },
+    {
+     "line": 4306,
+     "words": "The life of Margaret Clitherow was written by her director"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "The writer speaks from within the northern presidency, of troubles 'here', and describes prisons at York and Hull.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3385,
+     "words": "chiefest deviser and contriver of our troubles here"
+    },
+    {
+     "line": 3815,
+     "words": "to compound with the gaolers both at York and Hull"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "It is in English of the period; the print adds some words in square brackets, such as a gloss of 'ethnic' as heathen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3683,
+     "words": "bend themselves to this ancient, ethnic"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Morris uses this Relation to settle that the priest Alexander Crow died on 30 November 1586, against several other writers who give 1587.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4620,
+     "words": "That this is the correct date our Yorkshire recusant clearly shows"
+    },
+    {
+     "line": 4621,
+     "words": "Yepez, Wilson, Molanus, Raissius, and Champney say 1587"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the writer's name and whether he was lay or clergy: Morris's preface (lines 100-200), the headnote (lines 3266-3280) and the whole Relation (lines 3383-5010)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How houses were searched",
+   "ref": "Chapter II",
+   "lines": [
+    3501,
+    3610
+   ],
+   "anchor": {
+    "line": 3555,
+    "words": "Before they search a man’s house"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "How one Catholic describes raids: armed entry, seizure of goods, pressure on servants and children to betray, and searches of sickbeds.",
+   "limit": "A victim-side account, general and heated; the writer says the rude questioning of travellers led to few arrests."
+  },
+  {
+   "id": "p2",
+   "label": "Examinations and the question about a papal invasion",
+   "ref": "Chapter III",
+   "lines": [
+    3619,
+    3720
+   ],
+   "anchor": {
+    "line": 3640,
+    "words": "Of late, it is a usual question with them"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The questioning Catholics faced, above all whose side they would take if the Pope invaded, and why he thought no answer safe.",
+   "limit": "His view of the questioners' intentions. It does not give their side or the statutes' text."
+  },
+  {
+   "id": "p3",
+   "label": "Forced attendance at the Protestant church",
+   "ref": "Chapter IV",
+   "lines": [
+    3725,
+    3767
+   ],
+   "anchor": {
+    "line": 3734,
+    "words": "with him to his heretical church"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The writer holds that going to the Protestant church against conscience is the sin of schism, which the President compels and then boasts of.",
+   "limit": "One recusant's judgement of those who conformed; it does not report how they saw it themselves."
+  },
+  {
+   "id": "p4",
+   "label": "Fees, rents and food in the York and Hull prisons",
+   "ref": "Chapter V",
+   "lines": [
+    3772,
+    3884
+   ],
+   "anchor": {
+    "line": 3802,
+    "words": "and entry every Catholic yeoman payeth"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Entry fees by rank, weekly diet and chamber rents, crowding and sickness, and alleged abuses by keepers.",
+   "limit": "Sums and abuses as one Catholic reports them; the poisoning charges rest on his account. Scan and print should be checked for figures."
+  },
+  {
+   "id": "p5",
+   "label": "Trials of Bowes and Margaret Clitherow",
+   "ref": "Chapter VI",
+   "lines": [
+    4171,
+    4334
+   ],
+   "anchor": {
+    "line": 4192,
+    "words": "they murdered a secular gentleman called Mr. Bowes"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "A man executed on the word of one former Catholic, and Clitherow condemned to pressing after a child's testimony and her refusal of trial.",
+   "limit": "The writer's account of the law and evidence, hostile to the judges; for Clitherow he refers to a friend's fuller life."
+  },
+  {
+   "id": "p6",
+   "label": "Executions, and what became of the bodies",
+   "ref": "Chapter VII",
+   "lines": [
+    4727,
+    4880
+   ],
+   "anchor": {
+    "line": 4846,
+    "words": "Moreover, they use singular diligence"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S1",
+    "C13.S5"
+   ],
+   "establishes": "Secret timing of executions, how the writer says bystanders were moved, ministers at the gallows, denial of churchyard burial, and Catholics seeking relics.",
+   "limit": "A partisan account meant to show the martyrs' constancy; claims such as a body's staying uncorrupted are his."
+  },
+  {
+   "id": "p7",
+   "label": "Charity to prisoners and praying for enemies",
+   "ref": "Chapter V",
+   "lines": [
+    3944,
+    4004
+   ],
+   "anchor": {
+    "line": 3966,
+    "words": "divinity Christ’s precept of charity, whereby we are"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "A Puritan archdeacon's argument that praying for the Pope makes a traitor, the writer's reply from Christ's command, and interference with food for prisoners.",
+   "limit": "The exchange is reported by the writer about a friend; the archdeacon's words come through an opponent."
+  },
+  {
+   "id": "p8",
+   "label": "Loyalty, and prayer for the persecutors",
+   "ref": "Chapter VI",
+   "lines": [
+    4669,
+    4718
+   ],
+   "anchor": {
+    "line": 4701,
+    "words": "posed towards these ungracious heretics that with all our"
+   },
+   "speaker": "The unnamed Yorkshire recusant",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The writer's claim that Catholics are no traitors, that they suffer for faith, and that they pray for their persecutors' conversion, not their harm.",
+   "limit": "A statement of how he wished Catholics to be seen; it speaks for his own circle and does not prove every Catholic's loyalty."
+  }
+ ]
+}

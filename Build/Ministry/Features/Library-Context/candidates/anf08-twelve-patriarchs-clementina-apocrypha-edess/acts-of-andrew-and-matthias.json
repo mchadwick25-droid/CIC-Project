@@ -1,0 +1,356 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-andrew-and-matthias",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of Andrew and Matthias (in the city of the man-eaters)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-andrew-and-matthias"
+ ],
+ "work_lines": [
+  50193,
+  50975
+ ],
+ "in_brief": "A Christian adventure story about the apostles. Matthias is jailed in a city of man-eaters. Andrew is carried there by Jesus, disguised as a ship's pilot, frees the prisoners, is tortured, floods the city, and founds a church. The translator reports doubt over whether the hero is Matthias or Matthew.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a narrative of apostles on mission, full of visions and miracles, among them a speaking stone sphinx. It opens with the apostles casting lots to share out the countries.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50202,
+     "words": "About that time all the apostles"
+    },
+    {
+     "line": 50205,
+     "words": "By lot, then, it fell to Matthias to set"
+    },
+    {
+     "line": 50452,
+     "words": "And immediately at that very time the sphinx"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator reports that the editor Thilo assigned these Acts to Leucius, and their use to Gnostics, Manichaeans and other heretics. This is Thilo's view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36308,
+     "words": "Thilo assigns the authorship of these Acts also to"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator reports that the oldest manuscript used by Thilo and Tischendorf is an uncial of about the eighth century. That dates a copy, not the writing of the story.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36328,
+     "words": "The oldest is an"
+    },
+    {
+     "line": 36326,
+     "words": "Thilo, and Tischendorf after him, made use chiefly"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Thilo and Tischendorf used chiefly three manuscripts. The translator says only one of them, of the fifteenth century, contains the whole book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36327,
+     "words": "only one of which, of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The hero's name is unsure. The oldest manuscript has Matthias and the others Matthew. Pseudo-Abdias and the Latin writers say Matthew, and Tischendorf prints Matthias.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36317,
+     "words": "There is considerable doubt as to whether it is"
+    },
+    {
+     "line": 50196,
+     "words": "has Matthias; the four or five others"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The translator says the manuscripts also disagree on the town's name, such as Sinope or Myrna, though they generally call it a town of Ethiopia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36322,
+     "words": "is also some discrepancy as to the name of the town"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The translator speaks of Greek texts of this story, and the volume's translations were made from Tischendorf's critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36320,
+     "words": "Greek texts hesitate between the two"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Alexander Walker's English translation in the Ante-Nicene Fathers aims to be as literal as possible. Footnotes here record some differing manuscript readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 35932,
+     "words": "has been to give a rendering of the original as literal as possible"
+    },
+    {
+     "line": 50245,
+     "words": "Then Matthias therefore"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "An unnamed narrator tells the story from the side of the apostles. The Lord protects them, and the devil and demons work against them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50232,
+     "words": "Be of good courage, our Matthias"
+    },
+    {
+     "line": 50734,
+     "words": "And Andrew saw the devil, how he was talking to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The story draws on gospel material. Andrew quotes the charge to carry no money or bread on the journey, and recalls Jesus calming a storm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50311,
+     "words": "go to preach, do not carry money in the journey"
+    },
+    {
+     "line": 50368,
+     "words": "great fear, the Lord stood up and rebuked the winds"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The translator notes that Pseudo-Abdias seems to have taken his account from the same source, and that the Acts of Peter and Andrew are printed as an appendix to this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36310,
+     "words": "Pseudo-Abdias seems to have derived his account"
+    },
+    {
+     "line": 36331,
+     "words": "The Acts of Peter and Andrew, from the Bodleian"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Within the story, the chief priests and the Jews are shown as refusing to believe even when stones convict them, and as calling the miracle magic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50478,
+     "words": "And we said to the chief priests, Now it is fitting that"
+    },
+    {
+     "line": 50480,
+     "words": "And the Jews answered and said, By magic these stones speak"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The translator says Epiphanius the monk, writing in the tenth century, gives extracts from this history, and that the plot of an Old English poem agrees with it in great part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36311,
+     "words": "Epiphanius the monk"
+    },
+    {
+     "line": 36315,
+     "words": "the argument of which in great part coincides with that"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume's introduction says, of the New Testament apocrypha as a whole, that none ever won general recognition among Christians or a place in the New Testament.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the translator's notice, lines 36307-36333, the introductory notice, lines 35820-35920, and the work's opening and ending"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36307-36333, and the work's opening and ending"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's notice, lines 36307-36333, for where the story was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Matthias in the prison of the man-eaters",
+   "ref": "opening",
+   "lines": [
+    50202,
+    50256
+   ],
+   "anchor": {
+    "line": 50228,
+    "words": "While Matthias was thus praying in the prison"
+   },
+   "speaker": "the narrator, with Matthias and the Lord",
+   "questions": [],
+   "establishes": "The apostles cast lots for countries. Matthias is blinded and drugged, prays, receives sight, and is told to wait for Andrew.",
+   "limit": "A story told by an unnamed narrator. It is not evidence for what the historical Matthias did."
+  },
+  {
+   "id": "p2",
+   "label": "Andrew tells of Jesus' miracles and the speaking sphinx",
+   "ref": "Andrew's talk in the boat",
+   "lines": [
+    50388,
+    50514
+   ],
+   "anchor": {
+    "line": 50393,
+    "words": "Truly, brother, He showed us that He was God"
+   },
+   "speaker": "Andrew, a character, answering Jesus disguised as a pilot; the sphinx and the chief priests speak within his tale",
+   "questions": [
+    "C1.S2",
+    "C11.S1",
+    "C13.S3"
+   ],
+   "establishes": "Andrew says Jesus showed he was God by public and secret miracles, including a stone sphinx that rebukes the chief priests.",
+   "limit": "A character's speech inside a legend. The picture of Jews and chief priests is the story's own, hostile portrayal."
+  },
+  {
+   "id": "p3",
+   "label": "The devil and the demons against Andrew",
+   "ref": "Andrew in the city",
+   "lines": [
+    50720,
+    50823
+   ],
+   "anchor": {
+    "line": 50792,
+    "words": "blessed one had cast out of the countries round about"
+   },
+   "speaker": "the narrator, with the devil, demons and Andrew",
+   "questions": [
+    "C13.S1",
+    "C13.S2"
+   ],
+   "establishes": "The devil appears as an old man and stirs up the city. Demons come to kill Andrew but flee at the seal on his forehead.",
+   "limit": "Story imagery from one narrative. It shows how this tale pictures the devil, not what any church formally taught."
+  },
+  {
+   "id": "p4",
+   "label": "Andrew's torment and complaint, and the Lord's answer",
+   "ref": "Andrew's three days",
+   "lines": [
+    50757,
+    50855
+   ],
+   "anchor": {
+    "line": 50828,
+    "words": "be not displeased with me"
+   },
+   "speaker": "the narrator, with Andrew and Jesus",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "Dragged through the streets for three days, Andrew asks where the Lord's words are now. His fallen flesh and hair are shown to him as fruit trees, and later he is healed.",
+   "limit": "A scene from a legend, in which the Lord had foretold the suffering. The quick rescue belongs to the story's plot."
+  },
+  {
+   "id": "p5",
+   "label": "The flood, the city's repentance and the new church",
+   "ref": "ending",
+   "lines": [
+    50855,
+    50971
+   ],
+   "anchor": {
+    "line": 50928,
+    "words": "he drew a plan of a church"
+   },
+   "speaker": "the narrator, with Andrew and Jesus",
+   "questions": [],
+   "establishes": "Water from a statue drowns many. The city repents, the dead are raised, people are baptised, and the Lord sends Andrew back to strengthen them.",
+   "limit": "The conversion follows a destructive miracle in a legend. It does not show how any real mission went."
+  }
+ ]
+}

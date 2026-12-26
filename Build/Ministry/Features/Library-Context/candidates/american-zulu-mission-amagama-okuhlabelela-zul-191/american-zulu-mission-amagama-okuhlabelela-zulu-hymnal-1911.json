@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "american-zulu-mission-amagama-okuhlabelela-zul-191/american-zulu-mission-amagama-okuhlabelela-zulu-hymnal-1911",
+ "file": "american-zulu-mission_amagama-okuhlabelela-zul_1911.txt",
+ "title": "Zulu Hymnal (Amagama Okuhlabelela), American Zulu Mission, 1911",
+ "row_ids": [
+  "american-zulu-mission_amagama-okuhlabelela-zul_1911--american-zulu-mission-amagama-okuhlabelela-zulu-hymnal-1911"
+ ],
+ "work_lines": [
+  116,
+  29177
+ ],
+ "in_brief": "A Zulu hymnal with music and responsive readings, prepared by the American Zulu Mission of Natal and published in Boston in 1911. Its English preface says many hymns adapt English ones and that other missionaries and natives helped enlarge it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface says the American Zulu Mission of Natal prepared the hymnal, and revised and enlarged it with the aid of other missionaries and \"the natives\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "THE Amagama Okuhlabelela, or Zulu Hymnal, is prepared by the American Zulu"
+    },
+    {
+     "line": 203,
+     "words": "was subjected to a thorough sifting and revision, and with the generous aid of other"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The copyright notice is dated 1911, with publication given as March of that year. The American Board published it in Boston for the mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "Copyright 1911,in the United States of America"
+    },
+    {
+     "line": 175,
+     "words": "Published March ro, 1911."
+    },
+    {
+     "line": 141,
+     "words": "THE AMERICAN BOARD OF COMMISSIONERS FOR FOREIGN"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The preface calls this the second edition with music and the eighth of the words, revised and much enlarged. The first music edition came out in 1887.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "Mission, of Natal, South Africa. It now issues the second edition of music and"
+    },
+    {
+     "line": 193,
+     "words": "enlarged. The first edition with music"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The preface reports more than 60,000 copies of the earlier three styles issued, and names other mission bodies in South Africa that use the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "until more than 60,000 copies of the three styles were issued and circulated."
+    },
+    {
+     "line": 234,
+     "words": "Among the mission bodies, in South Africa, using the Amagama Okuhlabelela"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Many hymns represent English originals, but the preface says most are an adaptation of the thought rather than a proper translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "the hymns in the Hymnal represent English originals"
+    },
+    {
+     "line": 210,
+     "words": "rather an adaptation of the thought of the English hymn than a proper translation"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Hymns came from workers of other missions and churches, independent missionaries and natives, and an Isixosa collection supplied many early on. Many were altered to suit singing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "Much valuable material has been contributed"
+    },
+    {
+     "line": 220,
+     "words": "aries and natives. The Isixosa collection early furnished a large number of hymns."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The preface says original authors' names are kept in the index. The first-line index prints names or sources beside many hymns, among them J. C. Bryant, Bishop Callaway's hymns, Ngazana Lutuli and Posselt J. Gumede.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "fit them better for effective service and adapt them to musical accent, but the names"
+    },
+    {
+     "line": 25016,
+     "words": "IZIOALO ZAMAGAMA, NABAOAMBI BAWO"
+    },
+    {
+     "line": 25020,
+     "words": "Bishop Callaway’s Hy's"
+    },
+    {
+     "line": 25184,
+     "words": "Ngazana Lutuli"
+    },
+    {
+     "line": 25302,
+     "words": "Posselt J. Gumede"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a hymnal, held here in the tonic sol-fa edition. Responsive readings are added to the music editions to make them more helpful as a manual of worship.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Tonic Sol-fa"
+    },
+    {
+     "line": 213,
+     "words": "Responsive Readings have been appended to the Staff and Tonic Sol-fa editions"
+    },
+    {
+     "line": 214,
+     "words": "in order to make them more helpful as a manual of worship."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The preface is in English; the hymns and the responsive readings are in Zulu.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "THE Amagama Okuhlabelela, or Zulu Hymnal"
+    },
+    {
+     "line": 25476,
+     "words": "Lezi zifundo ezilandelayo zi amazwi aketiweyo encwadini yeNkosi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The preface says the book is prepared solely for mission work among \"the natives of South Africa\". Catchy choruses were added to reach \"the thoughtless and untaught among barrack and ricksha boys\" in the city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 273,
+     "words": "expressly and solely in the interests of foreign mission work among the natives of"
+    },
+    {
+     "line": 207,
+     "words": "and untaught among barrack and ricksha boys"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The preface speaks for the mission. It calls earlier singing a \"disagreeable screaming of unrestrained voices\" and credits the music edition with toning it down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "The new musical feature promoted great improvement in the service of song."
+    },
+    {
+     "line": 197,
+     "words": "previous disagreeable screaming of unrestrained voices gradually toned down"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "After two decades of use the book was sifted, revised and enlarged with new hymns and tunes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "The original plan having justified itself by two decades of acceptable use"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is noisy, above all in the sol-fa notation, so check Zulu wording against the page images. This record's renderings from Zulu are its writer's own and need a Zulu reader's check.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The music notation is noisy in the OCR."
+    },
+    {
+     "line": 23983,
+     "words": "Si bu - te - ne ku le nda wo"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "For who wrote or translated each Zulu text: preface, lines 187-282, and index of first lines, lines 25016-25462."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The mission's account of the book",
+   "ref": "Preface",
+   "lines": [
+    187,
+    282
+   ],
+   "anchor": {
+    "line": 203,
+    "words": "was subjected to a thorough sifting and revision"
+   },
+   "speaker": "The preface writer, for the American Zulu Mission",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "How the hymnal was made, how its hymns relate to English ones, who else used it and how the mission wanted the singing to sound.",
+   "limit": "A missionary account in English. It reports Zulu singers from outside and does not give their own words about the book."
+  },
+  {
+   "id": "p2",
+   "label": "A sample order of worship with responsive readings",
+   "ref": "Tsifundo Zenkonzo (readings for worship), opening",
+   "lines": [
+    25462,
+    25503
+   ],
+   "anchor": {
+    "line": 25487,
+    "words": "Umtandazo wokuncenga iN kosi ukuba i be kona"
+   },
+   "speaker": "The book's compilers",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "A sample service: opening prayer ending with the Lord's Prayer, responsive Bible reading, Scripture, prayer, offering and notices, sermon, prayer and blessing, with singing between. Leader and people read in turn.",
+   "limit": "The book calls it only an example, and seems to let it be followed as people like; it does not show what any congregation did. The rendering from Zulu is the record writer's and unchecked."
+  },
+  {
+   "id": "p3",
+   "label": "Commandments, Beatitudes and Lord's Prayer for all to say",
+   "ref": "Readings for worship",
+   "lines": [
+    25502,
+    25580
+   ],
+   "anchor": {
+    "line": 25548,
+    "words": "Ba busisiwe aba mpofu emoyeni"
+   },
+   "speaker": "Scripture texts in Zulu, as the compilers set them",
+   "questions": [],
+   "establishes": "The hymnal prints the Ten Commandments (Exodus 20), the Beatitudes (Matthew 5) and the Lord's Prayer, set for the whole congregation to read together.",
+   "limit": "A printed provision for worship in this mission's Zulu. The scan has errors, so wording needs checking against the page."
+  },
+  {
+   "id": "p4",
+   "label": "Wedding hymns",
+   "ref": "Section IMITSHADO, hymns 323 and 324",
+   "lines": [
+    23937,
+    24058
+   ],
+   "anchor": {
+    "line": 23976,
+    "words": "Kwa menywa uJesu nabafundi bake ukuza emtimbeni. JOHN 2:2."
+   },
+   "speaker": "Hymn texts; the index gives D. Rood for 323 and a Janet, surname damaged in the scan, for 324",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Two hymns for a wedding. They ask God to bless the couple, and say they should love each other and stay together; one is headed with John 2:2, Jesus invited to a marriage.",
+   "limit": "Hymn words in a mission hymnal. They do not show how weddings were held. The music lines are badly scanned, and the reading of the Zulu is the record writer's and unchecked."
+  },
+  {
+   "id": "p5",
+   "label": "A hymn under the heading of self-control",
+   "ref": "Section UKUZITIBA, hymn 325",
+   "lines": [
+    24066,
+    24155
+   ],
+   "anchor": {
+    "line": 24130,
+    "words": "Izingozi zi vamile"
+   },
+   "speaker": "Hymn text; the index gives Laura B. Bridgman for its first line",
+   "questions": [],
+   "establishes": "A hymn headed with 1 Corinthians 9:25 on dangers caused by utshwala, which this record takes to mean beer or drink, and on grief for people bound by it.",
+   "limit": "One hymn. The reading of the Zulu is the record writer's and unchecked; it is not evidence of members' practice."
+  }
+ ]
+}

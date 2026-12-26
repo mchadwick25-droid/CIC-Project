@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "theodore-studite-epistolae-et-fragmenta-in-nova-pa/theodore-the-studite-letters-mai-and-cozza-nova-patrum-bibli",
+ "file": "theodore-studite_epistolae-et-fragmenta-in-nova-patrum-bibliotheca-t8-lat_cozza1871.txt",
+ "title": "Theodore the Studite, newly published letters (Mai and Cozza, 1871)",
+ "row_ids": [
+  "theodore-studite_epistolae-et-fragmenta-in-nova-patrum-bibliotheca-t8-lat_cozza1871--theodore-the-studite-letters-mai-and-cozza-nova-patrum"
+ ],
+ "work_lines": [
+  1057,
+  28422
+ ],
+ "in_brief": "Letters of Theodore the Studite, a defender of holy images, to monks, clergy and laypeople amid exile and persecution. They give counsel, encouragement and argument. Read the editors' Latin; the Greek is garbled in this scan. The edition has its own stake in papal authority.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume presents these as letters and fragments of Saint Theodore the Studite.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "S. THEODORI STUDITAE"
+    },
+    {
+     "line": 1059,
+     "words": "S. THEODORI STUDITAE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The preface says Mai took 282 unpublished letters from two Coislin manuscripts, where they stood beside letters Sirmond had already printed. This volume is therefore not Theodore's whole correspondence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 337,
+     "words": "Hae notae erant praecipue ex Montfaucon"
+    },
+    {
+     "line": 338,
+     "words": "serratae  una  cum  aliis"
+    },
+    {
+     "line": 349,
+     "words": "his codicibus epistolas 282 ineditas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The preface infers from numbering in the letters that their order was later disturbed and that some are still missing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "coniicere possumus ordinem Epistolarum fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Giuseppe Cozza completed Angelo Mai's unfinished eighth volume of the Nova Patrum Bibliotheca, printed at Rome in 1871, adding fragments to fill gaps in Sirmond's older edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "A IOSEPHO COZZA MONACHO"
+    },
+    {
+     "line": 239,
+     "words": "Quominus vero Maiana haec"
+    },
+    {
+     "line": 363,
+     "words": "in  Epistolis  apud  Sirmond"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Latin versions stand beside Greek text in this print; the scan leaves the Greek unreadable, so only the editors' Latin can be used here.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1112,
+     "words": "d. ’lacwp a/iAJ&T"
+    },
+    {
+     "line": 349,
+     "words": "his codicibus epistolas 282 ineditas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Many letters are written amid exile, imprisonment and persecution over holy images; one says the emperor kindled a flame against them that burned through the whole church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1083,
+     "words": "cum iam tertio exilium carceremque"
+    },
+    {
+     "line": 19702,
+     "words": "Succendit itaque adversus sacras"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The preface puts Theodore in the eighth century. A footnote ties one complaint of persecution to the adulterous marriage of the Emperor Constantine, son of Irene.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "saeculo  VIII"
+    },
+    {
+     "line": 3326,
+     "words": "Loquitur de adulterino coniti"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Recipients include monks, abbots, bishops, nuns and laypeople, among them a wax seller, a spice seller and a patrician.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3228,
+     "words": "Venditori cerae."
+    },
+    {
+     "line": 3257,
+     "words": "Leoni aromatum venditori."
+    },
+    {
+     "line": 7369,
+     "words": "Feminis canonicis."
+    },
+    {
+     "line": 1070,
+     "words": "fratri  ct  archiepiscopo"
+    },
+    {
+     "line": 20736,
+     "words": "Lcontio  patricio"
+    },
+    {
+     "line": 22876,
+     "words": "Mariae  moniali"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The collection is personal and pastoral letters of consolation, counsel and argument, with some longer doctrinal letters to communities.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1260,
+     "words": "Serundo nunc scribo, post sanctitatis"
+    },
+    {
+     "line": 25876,
+     "words": "Tempore hoc quo Christus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer is a committed defender of images, who calls their opponents heretics and likens them to Jews and pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26371,
+     "words": "abolent, errorem esse perniciemque"
+    },
+    {
+     "line": 26595,
+     "words": "Concluditur ergo iconomachos vere"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A letter to Basil, a Roman archimandrite, seeks help through the intercession of the first see.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19328,
+     "words": "192. Basilio Romae archimandrilae"
+    },
+    {
+     "line": 19412,
+     "words": "per primae sedis intercessionem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Two letters are addressed to a Theophanes, an abbot praised for confessing his faith under arrest and sickness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14914,
+     "words": "Theophani praeposito."
+    },
+    {
+     "line": 20697,
+     "words": "Theophani praeposito et confessori"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "A long letter to brothers held in several prisons (Letter 279) supports images from Moses' cherubim and serpent and by quoting Basil, Gregory of Nyssa and Chrysostom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26123,
+     "words": "Theodorus  dilectis  fratribus"
+    },
+    {
+     "line": 26550,
+     "words": "magnum Basilium"
+    },
+    {
+     "line": 26554,
+     "words": "Grcgorium nyssenum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The preface presents these letters as proof of the pope's supreme authority against opponents of the Vatican Council, an editorial aim.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "saeculo VIII, et strenuus fidei athleta"
+    },
+    {
+     "line": 205,
+     "words": "Vaticano Concilio dogmate firmatam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan mixes garbled Greek with Latin and damages headings and words, so quotations need checking against the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1112,
+     "words": "d. ’lacwp a/iAJ&T"
+    },
+    {
+     "line": 8880,
+     "words": "S. THEODORI STIMTAI"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the letters were written: preface, lines 186-383, and the letters cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "No sword in church law, even against Paulicians",
+   "ref": "Letter 23, to Leo, a spice seller",
+   "lines": [
+    3257,
+    3312
+   ],
+   "anchor": {
+    "line": 3287,
+    "words": "enim gladium et ensem ac lora"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Theodore says God's church does not vindicate its right by blows, exile or prison, and its law imposes no sword on anyone, naming the Paulicians.",
+   "limit": "One persecuted abbot's principle in a letter; it does not show what church or emperor actually did to Paulicians."
+  },
+  {
+   "id": "p2",
+   "label": "Even disciples must speak; abbots who signed",
+   "ref": "Letter 278, to monks",
+   "lines": [
+    25874,
+    26121
+   ],
+   "anchor": {
+    "line": 25877,
+    "words": "non modo si qnis gradu et scientia"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "He says even a disciple must speak the truth boldly, and calls the abbots' silence and signed pledge a betrayal of the truth.",
+   "limit": "Theodore's judgement on fellow abbots, whose excuses are given only in his words; the letter states his side of a split."
+  },
+  {
+   "id": "p3",
+   "label": "Why abolishing Christ's image denies Christ",
+   "ref": "Letter 279, to brothers in various prisons",
+   "lines": [
+    26340,
+    26625
+   ],
+   "anchor": {
+    "line": 26371,
+    "words": "abolent, errorem esse perniciemque"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C7.S4",
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "He argues that an image bears its original's name, so whoever rejects Christ's image rejects Christ, and suffering for it is true martyrdom.",
+   "limit": "A partisan argument with harsh words about Jews and pagans; his opponents' position is given only as he puts it."
+  },
+  {
+   "id": "p4",
+   "label": "Asking Rome's help through an archimandrite",
+   "ref": "Letter 192, to Basil",
+   "lines": [
+    19328,
+    19465
+   ],
+   "anchor": {
+    "line": 19412,
+    "words": "per primae sedis intercessionem"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Theodore says his side wished for help, by the authority of the one \"who rules your world\", through the first see's intercession and God-given power. He adds that \"your apex\" presides over the one church.",
+   "limit": "A plea from a persecuted party seeking support; it shows how he addressed Rome, not how all eastern Christians saw it."
+  },
+  {
+   "id": "p5",
+   "label": "Parents offering children to monastic life",
+   "ref": "Letter 293, to the presbyter Elias",
+   "lines": [
+    28085,
+    28165
+   ],
+   "anchor": {
+    "line": 28138,
+    "words": "per vim et non sponte a patre"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He says very young children must accept their parents' decision, but he has never heard of grown sons being made monks by force, and thinks it unlikely that parents can impose it.",
+   "limit": "One abbot's view on a case; the letter's opening is broken off here."
+  },
+  {
+   "id": "p6",
+   "label": "Encouraging a repentant monk",
+   "ref": "Letter 82, to Letoius",
+   "lines": [
+    8925,
+    8990
+   ],
+   "anchor": {
+    "line": 8954,
+    "words": "tale peccatum incurrerimus"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "He tells a repentant spiritual son that even mortal sin can be healed by repentance, but only before death, and urges him to stay with the steward.",
+   "limit": "Pastoral advice inside a monastery; it does not set out the church's general discipline of penance."
+  },
+  {
+   "id": "p7",
+   "label": "Praise for a sick confessor under guard",
+   "ref": "Letter 205, to Theophanes",
+   "lines": [
+    20697,
+    20735
+   ],
+   "anchor": {
+    "line": 20704,
+    "words": "Virum senem , gravi morbo laborantem"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Theodore describes an old, gravely ill man driven from his monastery and kept under guard who still resisted and confessed, and calls him a martyr.",
+   "limit": "Praise between allies; the account of treatment is second-hand encouragement, not an independent record."
+  },
+  {
+   "id": "p8",
+   "label": "A noblewoman who sheltered monks",
+   "ref": "Letter 234 (the scan reads 231), to a spatharia",
+   "lines": [
+    22849,
+    22875
+   ],
+   "anchor": {
+    "line": 22854,
+    "words": "feminarum nobilissima et religiosissima"
+   },
+   "speaker": "Theodore the Studite, in the editors' Latin",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "A woman is praised for long giving shelter and food to many in need, and for hosting guests during the trouble over heresy; monks, he says, praise her hospitality.",
+   "limit": "Theodore relies on what guests reported; this is his praise of her, not her own account."
+  }
+ ]
+}

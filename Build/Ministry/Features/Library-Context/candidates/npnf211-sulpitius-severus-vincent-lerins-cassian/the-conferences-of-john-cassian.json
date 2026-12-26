@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/the-conferences-of-john-cassian",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "The Conferences of John Cassian",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--the-conferences-of-john-cassian"
+ ],
+ "work_lines": [
+  25863,
+  48458
+ ],
+ "in_brief": "Cassian's Latin account, written in Gaul, of talks with monastic elders of the Egyptian desert. Its editor says one cannot be sure how far the speeches are theirs or his. Conference XIII, on grace, was attacked by Prosper of Aquitaine. This translation leaves out two of the twenty-four.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Cassian writes these as his own composition. He says they pass on the teaching of elders he saw, learned from and lived with.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25892,
+     "words": "these ten Conferences of the grandest of the fathers"
+    },
+    {
+     "line": 25946,
+     "words": "Who has deemed us worthy both to see them and to learn from them"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The work is a series of conferences in three parts, presented as discourses by named abbots, drawn out by questions, with Cassian and his companion Germanus as hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25994,
+     "words": "When I was in the desert"
+    },
+    {
+     "line": 25985,
+     "words": "First Conference of Abbot Moses"
+    },
+    {
+     "line": 25996,
+     "words": "in company with the holy father Germanus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Each part is dedicated to named readers: first Leontius and Helladius; second Honoratus and Eucherius; third Jovinianus, Minervius, Theodore and a Leontius whom Gibson takes to be a different man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25897,
+     "words": "Conferences I have thought good to dedicate to you"
+    },
+    {
+     "line": 36721,
+     "words": "holy brothers Honoratus and Eucherius"
+    },
+    {
+     "line": 42296,
+     "words": "you, O holy brothers, Jovinianus, Minervius, Leontius, and"
+    },
+    {
+     "line": 15557,
+     "words": "Leontius must, therefore, be a different person"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Preface one says the late Bishop Castor had asked for the first ten. The second set, says its preface, is to strengthen one dedicatee's teaching and spare the other a risky journey to Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25891,
+     "words": "the aforesaid Bishop has left us and departed to Christ"
+    },
+    {
+     "line": 36729,
+     "words": "that is frozen as it were"
+    },
+    {
+     "line": 36737,
+     "words": "the necessity for so risky a journey"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor Gibson places the whole work between 426 and 428, reasoning from the deaths of Castor and Honoratus and from the title given to Honoratus in the second preface.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15568,
+     "words": "Thus the whole work was completed between the"
+    },
+    {
+     "line": 15545,
+     "words": "completed shortly after the death of Castor in 426"
+    },
+    {
+     "line": 15550,
+     "words": "volume must have been published not later than that year"
+    },
+    {
+     "line": 15565,
+     "words": "still living; and, therefore, its publication cannot be later than 428"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Cassian writes from memory: he prays for perfect recollection of what the elders taught. He presents them as models and warns readers not to judge their teaching by their own limits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25947,
+     "words": "grant us a perfect"
+    },
+    {
+     "line": 25954,
+     "words": "that if there chances to be anything herein which by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Gibson says it is impossible to determine with certainty how far the conferences give what the Egyptian fathers actually said, or how far they are Cassian's own ideal compositions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15404,
+     "words": "the Conferences were not written till many"
+    },
+    {
+     "line": 15406,
+     "words": "they really represent the discourses actually spoken"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Cassian wrote in Latin. He says he wishes to set the Egyptian fathers before his readers speaking in the Latin tongue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25950,
+     "words": "setting before you the men themselves"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Edgar Gibson's English translation in the Nicene and Post-Nicene Fathers. Gibson says he used Petschenig's Latin text throughout the Conferences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14924,
+     "words": "Rev. Edgar C. S. Gibson, M.A."
+    },
+    {
+     "line": 16335,
+     "words": "translation it has been used throughout the Conferences"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Two conferences are missing here. Number XII, on chastity, is marked as not translated, and XXII, on nocturnal illusions, as omitted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37468,
+     "words": "XII. The Second Conference of Abbot"
+    },
+    {
+     "line": 37472,
+     "words": "Not translated."
+    },
+    {
+     "line": 46045,
+     "words": "This Conference is omitted."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Gibson thinks Conference XIII was meant to answer the Augustinians, who in Cassian's eyes denied the need of human effort. This is his inference: he says Cassian never joined the controversy directly.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15687,
+     "words": "that the thirteenth Conference, containing the teaching of Abbot"
+    },
+    {
+     "line": 15685,
+     "words": "directly enter into the controversy himself"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Cassian presents the work as the promised sequel to his twelve books of Institutes, moving from monks' outward life to the inner life and unceasing prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17358,
+     "words": "treatment of which we will however reserve for the Conferences of the"
+    },
+    {
+     "line": 25924,
+     "words": "Let us therefore pass from what is"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Gibson reports that in many manuscripts copyists altered the text for the sake of orthodoxy, that the three parts often circulated separately, and that none of the oldest manuscripts has the complete work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15991,
+     "words": "text has suffered considerably from the changes made by copyists"
+    },
+    {
+     "line": 16067,
+     "words": "very numerous. But none of the oldest"
+    },
+    {
+     "line": 16072,
+     "words": "Conferences, and their three divisions"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gibson reports that Prosper of Aquitaine attacked Conference XIII in a treatise, allowing the first of twelve propositions he drew from it and calling all the others erroneous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15775,
+     "words": "Contra Collatorem,"
+    },
+    {
+     "line": 15784,
+     "words": "extracts twelve propositions"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "Gibson says Cassian wrote the Conferences at Marseilles. The second preface speaks of the dedicatee's wish to leave this province, frozen with the cold of Gaul.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15510,
+     "words": "At Marseilles, then, Cassian settled"
+    },
+    {
+     "line": 36729,
+     "words": "that is frozen as it were"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Gibson notes that Benedict's Rule names the Conferences among the books to be read aloud to monks after supper, while Cassiodorus recommended Cassian but warned readers to be careful wherever he touches on free will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16052,
+     "words": "should read the Conferences"
+    },
+    {
+     "line": 16060,
+     "words": "he reminds his readers"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The monk's end and his immediate goal",
+   "ref": "Conference I, ch. 4-5",
+   "lines": [
+    26078,
+    26178
+   ],
+   "anchor": {
+    "line": 26110,
+    "words": "is the kingdom of God or the kingdom of heaven"
+   },
+   "speaker": "Abbot Moses, as Cassian reports him",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Moses says the monk's final end is the kingdom of God and his immediate goal is purity of heart, by which every practice is to be judged.",
+   "limit": "Teaching for monks seeking perfection, set in an Egyptian dialogue written up by Cassian."
+  },
+  {
+   "id": "p2",
+   "label": "Picturing God in human form",
+   "ref": "Conference X, ch. 2-5",
+   "lines": [
+    35906,
+    36125
+   ],
+   "anchor": {
+    "line": 36047,
+    "words": "bewildered in mind during his prayer"
+   },
+   "speaker": "Cassian as narrator; then Abbot Isaac",
+   "questions": [
+    "C2.S8",
+    "C5.S2b"
+   ],
+   "establishes": "A bishop's Easter letter against picturing God in human shape angers many Egyptian monks. An old monk gives up the idea and grieves; Isaac says pure prayer holds no image of God.",
+   "limit": "Cassian's account, from one side of the quarrel. It concerns images in the mind during prayer and how Genesis 1:26 is read."
+  },
+  {
+   "id": "p3",
+   "label": "One verse to pray without ceasing",
+   "ref": "Conference X, ch. 10",
+   "lines": [
+    36319,
+    36495
+   ],
+   "anchor": {
+    "line": 36343,
+    "words": "O God, make speed to save me"
+   },
+   "speaker": "Abbot Isaac",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Isaac gives a single psalm verse to repeat in every condition, temptation and task, waking and sleeping, to keep God always in mind.",
+   "limit": "A discipline offered to monks, which Isaac says is passed on only to a few who are keen."
+  },
+  {
+   "id": "p4",
+   "label": "Grace and free will",
+   "ref": "Conference XIII, ch. 18",
+   "lines": [
+    38566,
+    38624
+   ],
+   "anchor": {
+    "line": 38591,
+    "words": "when we do not always resist or remain persistently"
+   },
+   "speaker": "Abbot Chaeremon",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Chaeremon says the main share in salvation belongs to grace, which draws even some who resist; yet God does not take away free will, and how both hold cannot be fully grasped.",
+   "limit": "From a disputed conference: Prosper attacked it and the editor calls its teaching Semi-Pelagian. Read the whole conference before summing it up.",
+   "read_with": "Conference XIII, ch. 7-12"
+  },
+  {
+   "id": "p5",
+   "label": "Four senses of Scripture",
+   "ref": "Conference XIV, ch. 8",
+   "lines": [
+    38876,
+    38992
+   ],
+   "anchor": {
+    "line": 38943,
+    "words": "four previously mentioned figures coalesce"
+   },
+   "speaker": "Abbot Nesteros",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Nesteros divides knowledge of Scripture into history and spiritual sense, the latter threefold, and shows Jerusalem taken in four ways at once.",
+   "limit": "One teacher's scheme of reading, within a conference about monks seeking spiritual knowledge."
+  },
+  {
+   "id": "p6",
+   "label": "Where community monasticism began",
+   "ref": "Conference XVIII, ch. 5",
+   "lines": [
+    42482,
+    42540
+   ],
+   "anchor": {
+    "line": 42488,
+    "words": "Cœnobites took its rise in the days of the preaching"
+   },
+   "speaker": "Abbot Piamun",
+   "questions": [
+    "C10.S3",
+    "C7.S8"
+   ],
+   "establishes": "Piamun traces monks living in common to the Jerusalem believers who held all things in common, kept up by the fervent after the wider church relaxed.",
+   "limit": "An elder's account of his own order's origin. It shows how monks understood themselves, not an independently checked history."
+  },
+  {
+   "id": "p7",
+   "label": "A husband leaves his wife for the monastery",
+   "ref": "Conference XXI, ch. 8-10",
+   "lines": [
+    44791,
+    44949
+   ],
+   "anchor": {
+    "line": 44906,
+    "words": "safer for me to be divorced from a human"
+   },
+   "speaker": "Cassian as narrator, reporting Theonas",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Theonas urges his wife to join him in chastity; when she refuses, he leaves. Cassian says he neither condemns marriage nor encourages divorce, but advises readers to be slow to blame Theonas.",
+   "limit": "One story, told in the man's favour: Cassian argues that signs and the elders' esteem confirmed the act. The wife's words reach us only through it."
+  }
+ ]
+}

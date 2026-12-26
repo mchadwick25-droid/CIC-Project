@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "lausanne-movement-cape-town-commitment-2011/the-cape-town-commitment-2011",
+ "file": "lausanne-movement_cape-town-commitment_2011.txt",
+ "title": "The Cape Town Commitment: A Confession of Faith and a Call to Action",
+ "row_ids": [
+  "lausanne-movement_cape-town-commitment_2011--the-cape-town-commitment-2011"
+ ],
+ "work_lines": [
+  12,
+  988
+ ],
+ "in_brief": "A statement of The Lausanne Movement arising from its Third Congress in Cape Town in October 2010. Its first part confesses evangelical biblical convictions; its second calls the Church to action. An endnote reports minor changes made in October 2011.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The statement presents itself as the fruit of the Third Lausanne Congress, which brought together 4,200 evangelical leaders from 198 countries, with many more taking part around the world and online.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "brought together 4,200 evangelical leaders from 198 countries"
+    },
+    {
+     "line": 20,
+     "words": "is the fruit of this endeavour"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Part I was first discussed by 18 invited theologians and leaders in Minneapolis in December 2009; a smaller group led by Christopher J H Wright was asked to prepare the final document.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "It was first discussed in Minneapolis in December 2009"
+    },
+    {
+     "line": 22,
+     "words": "A smaller group, led by Dr Christopher J H Wright"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Part II grew from regional consultations begun more than three years before the Congress; six key issues emerged, and listening continued through the Congress as Wright and the Statement Working Group recorded contributions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "An extensive listening process began more than three years before the Congress"
+    },
+    {
+     "line": 24,
+     "words": "This listening process continued on through the Congress"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Congress met in Cape Town from 16 to 25 October 2010. The document carries a 2011 copyright notice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "Cape Town, 16-25 October 2010"
+    },
+    {
+     "line": 14,
+     "words": "© 2011 The Lausanne Movement"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Congress aimed to bring a fresh challenge to the global Church to bear witness to Jesus Christ; the statement is meant as a roadmap for The Lausanne Movement over the following ten years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "To bring a fresh challenge to the global Church to bear witness"
+    },
+    {
+     "line": 26,
+     "words": "will act as a roadmap for The Lausanne Movement over the next ten years"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The writers hope churches, mission agencies, seminaries, Christians in the workplace and campus student fellowships will embrace it, and trust it may be helpful to churches of all traditions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "will, we hope, draw churches, mission agencies, seminaries"
+    },
+    {
+     "line": 34,
+     "words": "may be helpful to churches of all traditions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is in two parts: a Confession of Faith setting out biblical convictions and a Call to Action. The writers say they wished to link belief with practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "It is in two parts."
+    },
+    {
+     "line": 28,
+     "words": "We wished to go further and to link belief with praxis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks from the evangelical tradition in The Lausanne Movement, while recognizing followers of Jesus in other traditions; the foreword says the World Evangelical Alliance's leaders fully agree with both parts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "we speak and write from the evangelical tradition"
+    },
+    {
+     "line": 32,
+     "words": "The leaders of the WEA are in full agreement"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "It builds on The Lausanne Covenant (1974) and The Manila Manifesto (1989); the writers remain committed to both and confess they have not been faithful to commitments made in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "building on both The Lausanne Covenant and The Manila Manifesto"
+    },
+    {
+     "line": 54,
+     "words": "We confess that we have not been faithful to commitments made in those documents"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It separates primary truths, on which there must be unity, from secondary issues where sincere Christians disagree about what the Bible teaches or requires.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "primary truths on which we must have unity, from secondary issues"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The last endnote says minor changes were made in October 2011 to two sections of Part II: IIA.6, on science and technologies, and IIC.5, on scattered peoples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 988,
+     "words": "In October 2011, minor changes were made"
+    },
+    {
+     "line": 342,
+     "words": "6. Truth, science and emerging technologies"
+    },
+    {
+     "line": 508,
+     "words": "5. Love reaches out to scattered peoples"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The notice allows reproduction without permission but says the text should remain unchanged and The Lausanne Movement should be acknowledged, so quote it word for word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "The text should remain unchanged and an acknowledgement to The Lausanne Movement"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file was taken by script from The Lausanne Movement's own web page, with footnote numbers in brackets and the endnotes numbered as on that page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Text taken from the page's own content block by script"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The held text is in English. The notice speaks of publishing rights 'in English or in translation'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "For publishing rights in English or in translation"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Bible: authority, story and obedience",
+   "ref": "Part I, section 6",
+   "lines": [
+    175,
+    189
+   ],
+   "anchor": {
+    "line": 177,
+    "words": "We receive the whole Bible as the Word of God"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C5.S1d",
+    "C5.S3a"
+   ],
+   "establishes": "Confesses the whole Bible as God's inspired, final written word, supremely authoritative, true and trustworthy in all it affirms; tells it as one story centred on cross and resurrection.",
+   "limit": "A confessional statement of 2010-2011 evangelical leaders; it asserts these points here and does not argue them against critics at length."
+  },
+  {
+   "id": "p2",
+   "label": "The gospel: judgment, atonement, assurance and obedience",
+   "ref": "Part I, section 8",
+   "lines": [
+    219,
+    229
+   ],
+   "anchor": {
+    "line": 225,
+    "words": "The gospel announces as good news the historical events"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C1.S3",
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "States that on the cross God took in our place the judgment sin deserves, that believers are justified by faith and have full assurance, and that saving faith shows itself in obedience.",
+   "limit": "The movement's own evangelical confession. The line on eternal destruction is a scripture quotation and does not spell out what that destruction is like."
+  },
+  {
+   "id": "p3",
+   "label": "Lament over Christian complicity in ethnic violence",
+   "ref": "Part II, section IIB.2",
+   "lines": [
+    378,
+    390
+   ],
+   "anchor": {
+    "line": 384,
+    "words": "We acknowledge with grief and shame the complicity of Christians"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Acknowledges with grief Christians' complicity in ethnic violence and oppression, names examples including black slavery, the holocaust and apartheid, and calls for repentance.",
+   "limit": "A brief list in a call to action, not a historical account of any of the cases."
+  },
+  {
+   "id": "p4",
+   "label": "People of other faiths: neighbours, witness without coercion",
+   "ref": "Part II, section IIC.1",
+   "lines": [
+    466,
+    482
+   ],
+   "anchor": {
+    "line": 472,
+    "words": "but not to engage in unworthy proselytizing"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C11.S6",
+    "C11.S8"
+   ],
+   "establishes": "Affirms evangelism that leaves hearers free, rejects coercive or deceptive witness, repents of failed friendship, and keeps dialogue joined to confidence in Christ's uniqueness.",
+   "limit": "Sets out how these evangelicals mean to act; it is not evidence of how they have in fact behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Marriage, sexuality and homosexual practice",
+   "ref": "Part II, section IIE.2",
+   "lines": [
+    636,
+    662
+   ],
+   "anchor": {
+    "line": 638,
+    "words": "marriage is constituted by the committed, faithful relationship between one man and one woman"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C8.S6",
+    "C15.S1"
+   ],
+   "establishes": "Holds marriage to be between one man and one woman and sex outside it to be against God's will; commits to understanding those drawn into homosexual practice and condemns abuse of homosexual people.",
+   "limit": "The movement's position, written in its own terms. The people whose sexuality it discusses do not speak for themselves here."
+  },
+  {
+   "id": "p6",
+   "label": "Prosperity teaching",
+   "ref": "Part II, section IIE.5",
+   "lines": [
+    680,
+    690
+   ],
+   "anchor": {
+    "line": 682,
+    "words": "We define prosperity gospel as the teaching"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Defines the prosperity gospel, affirms God's miraculous power, denies that wealth always shows blessing or that poverty and illness always show a curse, and calls it in sum a false gospel.",
+   "limit": "Rejects what it calls the excesses of prosperity teaching; opponents' teaching is described in the document's own words."
+  },
+  {
+   "id": "p7",
+   "label": "Men and women in partnership",
+   "ref": "Part II, section IIF.3",
+   "lines": [
+    714,
+    732
+   ],
+   "anchor": {
+    "line": 722,
+    "words": "there are different views sincerely held by those who seek to be faithful"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C15.S6",
+    "C8.S2"
+   ],
+   "establishes": "Affirms that gifts of the Spirit go to women and men, records two sincere views on women teaching and leading, asks both to accept each other, and urges wider doors for women.",
+   "limit": "It does not decide between the two views on women teaching or having authority over men."
+  },
+  {
+   "id": "p8",
+   "label": "Love for God's creation",
+   "ref": "Part I, section 7(a)",
+   "lines": [
+    193,
+    199
+   ],
+   "anchor": {
+    "line": 197,
+    "words": "Creation care is thus a gospel issue within the Lordship of Christ"
+   },
+   "speaker": "The Cape Town Commitment, speaking as 'we' for The Lausanne Movement",
+   "questions": [
+    "C15.S2"
+   ],
+   "establishes": "Treats care for the earth as part of the gospel under Christ's lordship and calls for repentance for destruction, waste and consumerism.",
+   "limit": "A theological statement; climate change itself is taken up later, in Part II section IIB.6, not in these lines.",
+   "read_with": "Part II, section IIB.6 (lines 452-464), on climate change"
+  }
+ ]
+}

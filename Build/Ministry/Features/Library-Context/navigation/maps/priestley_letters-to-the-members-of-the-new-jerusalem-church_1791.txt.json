@@ -1,0 +1,12 @@
+{"file":"priestley_letters-to-the-members-of-the-new-jerusalem-church_1791.txt","sha256":"28b130f7c2c8eec8176ce3c70b3c3c3f884c2c2a97aa959c9333aed1c90b4037","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":22439,"covered":0.761,"families":{"letter":{"n":8,"missing":0,"resets":0,"quality":0.99,"clean":0.75,"median_words":1985,"ok":true}},"contents_lines":[[806,842],[856,879]]},"sections":[
+["contents",1,"CONTENTS.",848,931,225,1,"9e80628e7691"],
+["letter1",1,"LETTER I. / Concerning the tenets of the New Jerufakm Church.",935,1199,1694,0,"40c34d7bd0db"],
+["letter2",1,"LETTER n. / Of the Injpration of Mr. Swedenborg.",1203,1670,2827,2,"f5dcfa25dba3"],
+["letter3",1,"LETTER III.",1674,2211,3630,0,"07a63ead016b"],
+["letter4",1,"LETTER IV.",2215,2564,2044,0,"f36b6139e263"],
+["letter5",1,"LETTER V. / Oftbejecond Coming of CbriJ, and a future Judgment.",2568,2761,1377,0,"696af462240d"],
+["letter6",1,"LETTER VI. / Of Mr. Swedenhorg's Ideas concerning God, Diving",2765,3119,1985,0,"93ad100cc5f0"],
+["letter7",1,"LETTER Vn. / Ofibe Spiritual fForld^ and of the Interfritation of",3123,3448,1955,0,"c4bdb2ba7408"],
+["letter8",1,"LETTER VIII.",3452,3720,1567,0,"53dd723672c5"],
+["appendix",1,"APPENDIX,",3724,3962,1637,1,"9c2be8ec1f27"]
+]}

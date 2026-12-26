@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "gennadius-scholarius-opera-omnia-pg160-grc-lat-mig/gregory-mammas-apology-against-the-confession-of-mark-of-eph",
+ "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+ "title": "Gregory Mammas, Apology against the confession of Mark of Ephesus",
+ "row_ids": [
+  "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866--gregory-mammas-apology-against-the-confession-of-mark-of"
+ ],
+ "work_lines": [
+  641,
+  7951
+ ],
+ "in_brief": "Gregory, patriarch of Constantinople, answers Mark of Ephesus's confession of faith section by section, defending the union made at Florence. It is in Greek with the editor's Latin. Mark's words are quoted inside it, so check who is speaking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Gregory, patriarch and confessor of Constantinople, as author. The editor calls him Gregory surnamed Mamma, also called Melissenus and Strategopulus by some.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "BEATI GREGORII"
+    },
+    {
+     "line": 413,
+     "words": "Gregorius, cognomento Mamma, Melissenus quoque"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The editor reports that Gregory attended the Council of Florence, acting with another bishop for the patriarch of Alexandria, sincerely signed its decrees and held to them for life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 415,
+     "words": "Florentine synodo, ubi uga cum Antonio Herácleénsi metropolita Alexandrini"
+    },
+    {
+     "line": 416,
+     "words": "ejusque decretis sincera mente subscripsit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Gregory's preface says Mark, bishop of Ephesus, wrote down a confession of faith for people near and far. It had lately reached Gregory, who sets out to examine it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 668,
+     "words": "Ephesiorum urbis antistes dominus"
+    },
+    {
+     "line": 683,
+     "words": "eum illa nuper ad"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a point-by-point refutation. The editor says Gregory set Mark's confession, cut into sections, before his answers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "Marci Epliesii Confessio supra commemorata, quami refutationi sua"
+    },
+    {
+     "line": 738,
+     "words": "disseclam praemissam voluit Gregorius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "In a later book to the emperor of Trebizond, Gregory says he wrote replies to Mark while Mark was still alive.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16348,
+     "words": "ad reverenylum illum Ephesium, cum adhue"
+    },
+    {
+     "line": 16349,
+     "words": "inter vivos essei"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The editor concludes the Apology came before Mark's death. The scan prints that year, and others in his account, with a 15 where the fifteenth century is meant, so read its figures warily.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 725,
+     "words": "anno 1547 obiisse traditur"
+    },
+    {
+     "line": 418,
+     "words": "1543 vita functo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The Apology is in Greek. The Latin beside it was made by the editor, who also added some notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "auctoris collato versionem Latinam adornavimus"
+    },
+    {
+     "line": 647,
+     "words": "ἈΠΟΛΟΓΊΑ. ΕΙΣ THN"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This printing calls itself the first edition of the Apology, prepared by J. Hergenroether, professor of theology at Wurzburg, and printed in Migne's volume 160.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 661,
+     "words": "NUNC PRIMUM EDITA CURANTE J. HERGENROETHER"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor copied the Greek from a Munich manuscript, number 27, and compared it with a Venice manuscript, Marcianus 589. He reports the work survives in many manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 748,
+     "words": "Multis quoque in co.licibus manuscriptis exstat"
+    },
+    {
+     "line": 751,
+     "words": "Monacensi 27, quo el in aliis"
+    },
+    {
+     "line": 752,
+     "words": "cuim Marciano 589"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor warns that Gregory's books have sometimes been ascribed to George Scholarius, whom he says must be kept quite distinct from Gregory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "qui interdum Georgio Bcholario, ab eo penitus distinguendo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor names two other works by Gregory on the same quarrel: a book to the emperor of Trebizond and a reply to Mark's letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 435,
+     "words": "tria potissimum nobis nota sunt"
+    },
+    {
+     "line": 710,
+     "words": "Ajnlogia. «dve"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor takes Gregory's side warmly, praising him and writing of the schismatics' mad fury. His life of Gregory is a partisan witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 423,
+     "words": "in dies crescebat vesanus"
+    },
+    {
+     "line": 424,
+     "words": "schismaticorum furor"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Mark speaks within this work under headings for the Ephesian, and Gregory answers under headings for the reply. The scan is rough and interleaves Greek, Latin and footnotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1262,
+     "words": "Exinde et Spiritus quidem Filii dicitur"
+    },
+    {
+     "line": 1313,
+     "words": "ΕΦΕΣΟΥ͂. Ἑντεῦθεν χαὶ"
+    },
+    {
+     "line": 1268,
+     "words": "RESP. (Il). Convenit igitur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The preface speaks of all into whose hands Mark's confession comes, saying they should test it against the Fathers. Gregory's answer appears meant for those same readers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 675,
+     "words": "cessarium est jis, quibus ea ad manus venit, scrutari"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The editor says Gregory was patriarch only five years, amid growing hostility to the union. He then went to Rome, either driven out or resigning by choice, and died there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "Hinc quinquennio tantum Gregorius"
+    },
+    {
+     "line": 426,
+     "words": "Romam confugit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's notice and the preface, lines 376-870, and the end of the Apology, lines 7840-7951"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory sets out why and how he will answer Mark",
+   "ref": "Preface",
+   "lines": [
+    665,
+    933
+   ],
+   "anchor": {
+    "line": 668,
+    "words": "Ephesiorum urbis antistes dominus"
+   },
+   "speaker": "Gregory, quoting phrases from Mark's confession",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Gregory says he would accept Mark's confession if it followed the Fathers. He objects to its lines that the Son contributes nothing to the Spirit's procession and that \"through the Son\" means \"with the Son\".",
+   "limit": "An opponent's summary made in order to refute. The phrases are Mark's as Gregory reports them; the Latin is the editor's."
+  },
+  {
+   "id": "p2",
+   "label": "Whether \"through the Son\" can mean \"with the Son\"",
+   "ref": "First section and reply",
+   "lines": [
+    1260,
+    1722
+   ],
+   "anchor": {
+    "line": 1276,
+    "words": "omnino et Filius per Spiritum esse"
+   },
+   "speaker": "Mark (quoted), then Gregory",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Gregory argues that if \"through the Son\" meant \"with the Son\", the Son could also be said to be through the Spirit, which a line of Gregory of Nyssa that Mark himself cites rules out.",
+   "limit": "A technical Trinitarian argument from one side. It rests on chosen patristic quotations; the scan's Latin and Greek need checking against the page."
+  },
+  {
+   "id": "p3",
+   "label": "Is adding to the creed forbidden?",
+   "ref": "Chapters XVI-XVII and replies",
+   "lines": [
+    6941,
+    7085
+   ],
+   "anchor": {
+    "line": 7082,
+    "words": "explicationem et explanationem, non complementum"
+   },
+   "speaker": "Mark (quoted), then Gregory",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Mark refuses communion with those who add to the creed. Gregory answers that no new creed was written, and that he accepts the addition as explanation, not as filling a gap.",
+   "limit": "Both sides argue from councils and a letter of Pope John; the editor's note rejects that letter as spurious."
+  },
+  {
+   "id": "p4",
+   "label": "Can later councils explain the faith further?",
+   "ref": "Chapter XIX and reply",
+   "lines": [
+    7321,
+    7618
+   ],
+   "anchor": {
+    "line": 7414,
+    "words": "explicatio et explanatio prohibetsr"
+   },
+   "speaker": "Mark (quoted), then Gregory, who cites Maximus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Gregory argues from Maximus that not every explanation added to a definition makes a new one, and asks: what if the Latins likewise added Filioque against those who made the Son unequal?",
+   "limit": "Gregory's case, partly put as a question. Mark also quotes words under Ignatius's name that the editor traces to a spurious longer version, though with Ignatius's sense.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Mark rejects the union; Gregory defends it",
+   "ref": "Chapter XX and closing reply",
+   "lines": [
+    7621,
+    7951
+   ],
+   "anchor": {
+    "line": 7789,
+    "words": "azyma pertinet, Eusebius"
+   },
+   "speaker": "Mark (quoted), then Gregory",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Mark refuses a union he calls a pretended peace. Gregory denies it is feigned, defends unleavened bread and Rome's primacy briefly, and pleads for peace while the faith is being squeezed by the godless.",
+   "limit": "The closing words of a controversy. Gregory only names his authorities on primacy and unleavened bread here and refers to separate treatments."
+  }
+ ]
+}

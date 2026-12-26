@@ -1,0 +1,321 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-narrative-of-zosimus",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Narrative of Zosimus on the life of the Blessed",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-narrative-of-zosimus",
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-narrative-of-zosimus-2"
+ ],
+ "work_lines": [
+  15262,
+  15602
+ ],
+ "in_brief": "A tale of a hermit who is carried to a land of holy people descended from Rechab. Its date is unsure, and in its present form it speaks as a Christian text. Read it as a story of an ideal life and a good death, not as history.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A story of a hermit, Zosimus, who is carried across a river to a land of the Blessed Ones, learns their way of life, and returns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15267,
+     "words": "About that time there was in the desert a"
+    },
+    {
+     "line": 15430,
+     "words": "Hear, ye sons of men, hear the way of life of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The story is told largely in Zosimus' own voice and closed by another hermit who calls himself Cryseos, a name the edition marks as corrupt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15281,
+     "words": "And I, Zosimus, issuing from my cave with God"
+    },
+    {
+     "line": 15590,
+     "words": "XXII.  And I, Cryseos,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says two passages in Commodian, about 250, suggest the work was known then, but doubts that its present form is that old.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15222,
+     "words": "From two passages in the poems of Commodian"
+    },
+    {
+     "line": 15225,
+     "words": "doubtful whether, in its"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor names two Greek manuscripts, one twelfth-century in Paris and one later in Oxford that stops at chapter eight, and versions in four other languages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15216,
+     "words": "for it are two manuscripts"
+    },
+    {
+     "line": 15220,
+     "words": "versions of the work in Slavonic, Syriac, Ethiopic, and Arabic"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The editor says a list of about 850, the canon of Nicephorus, places it among apocryphal books to be rejected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15224,
+     "words": "canon of Nicephoras"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The Blessed are presented as descendants of Rechab from Jeremiah's time, which the editor links with early writing on the Lost Tribes.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 15244,
+     "words": "Blessed Ones is noteworthy, as connecting the story with early"
+    },
+    {
+     "line": 15384,
+     "words": "And our father Rechab"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "In its present form the story speaks as a Christian text, naming the Lord's resurrection feast, the eucharist and the son of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15468,
+     "words": "feast of the resurrection of the Lord is performed"
+    },
+    {
+     "line": 15511,
+     "words": "fulfilling the eucharist of the Lord"
+    },
+    {
+     "line": 15502,
+     "words": "the son of God himself, together with the angels, receives"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It holds up a life without wine, bread from fire, tools or houses, with marriage only until two children are born.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15436,
+     "words": "is no vine, nor ploughed field, nor works of wood or iron"
+    },
+    {
+     "line": 15439,
+     "words": "Neither do any of us take to themselves wives"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Read it as a story, not a report of a real community. A river and a cloud speak, trees lift Zosimus across, and the editor praises its powers of imagination.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15238,
+     "words": "matter of the book is very interesting, and shows considerable powers"
+    },
+    {
+     "line": 15294,
+     "words": "some one cried as if from the water"
+    },
+    {
+     "line": 15307,
+     "words": "bending down set me on the ground"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor thinks it may have influenced later accounts of an earthly Paradise, but calls this very uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15256,
+     "words": "story of Zosimus forms an important addition"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The volume prints W. A. Craigie's English translation with an introduction. The Greek text was first printed in the Cambridge Texts and Studies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13079,
+     "words": "W. A. Craigie, M.A., B.A."
+    },
+    {
+     "line": 15213,
+     "words": "The Greek text of this work is"
+    },
+    {
+     "line": 15214,
+     "words": "printed for the first time in the same part of"
+    },
+    {
+     "line": 366,
+     "words": "now given first saw the light in the Cambridge Texts and"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The edition says the text is corrupt at places, including one word it restores by conjecture and the closing narrator's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15541,
+     "words": "Text corrupt;"
+    },
+    {
+     "line": 15590,
+     "words": "The name is"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Inside the story, Zosimus passes on the way of life to the fathers in the desert. The closing narrator gives it to those willing to learn and blesses all who heard Zosimus' memorial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15581,
+     "words": "communicated the way of life of the blessed to the fathers in the"
+    },
+    {
+     "line": 15592,
+     "words": "spread it abroad and gave it to all"
+    },
+    {
+     "line": 15600,
+     "words": "to all that have heard the memorial of the holy Zosimus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Introduction, lines 15210-15259, and narrative, lines 15262-15602"
+  },
+  {
+   "field": "language",
+   "looked_in": "Introduction, lines 15210-15259: it names a Greek text and versions but states no original language"
+  },
+  {
+   "field": "place",
+   "looked_in": "Introduction, lines 15210-15259, and narrative, lines 15262-15602"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Blessed live apart: Rechab's children",
+   "ref": "Chapters VII-IX",
+   "lines": [
+    15377,
+    15429
+   ],
+   "anchor": {
+    "line": 15384,
+    "words": "And our father Rechab, the son of"
+   },
+   "speaker": "The Blessed Ones, writing on tablets for Zosimus",
+   "questions": [],
+   "establishes": "They say Rechab's family gave up clothing, wine and baked bread and prayed for Jerusalem, refused a later king's order to return to ordinary life, were imprisoned, and were led out by an angel.",
+   "limit": "A story's own account of its people. It builds on Jeremiah's Rechabites and is not evidence about them."
+  },
+  {
+   "id": "p2",
+   "label": "The way of life of the Blessed",
+   "ref": "Chapters X-XII",
+   "lines": [
+    15430,
+    15470
+   ],
+   "anchor": {
+    "line": 15439,
+    "words": "Neither do any of us take to themselves wives"
+   },
+   "speaker": "The Blessed Ones",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Pictures constant prayer, simple food, two children and then chastity, one child left for marriage and one for virginity.",
+   "limit": "An ideal in an imaginative tale. It shows what the story admires, not how any known group lived."
+  },
+  {
+   "id": "p3",
+   "label": "How the Blessed die",
+   "ref": "Chapters XIII-XV",
+   "lines": [
+    15471,
+    15511
+   ],
+   "anchor": {
+    "line": 15478,
+    "words": "Then the soul quits the body and"
+   },
+   "speaker": "The Blessed Ones",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Describes death without pain: angels receive the soul, bury the body, and the son of God takes the soul to the Father.",
+   "limit": "It concerns the sinless Blessed of the story, not what happens to people in general."
+  }
+ ]
+}

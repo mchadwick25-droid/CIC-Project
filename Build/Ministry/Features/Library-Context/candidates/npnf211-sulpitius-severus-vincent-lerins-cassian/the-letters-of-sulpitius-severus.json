@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/the-letters-of-sulpitius-severus",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "Three letters of Sulpitius Severus about Martin",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--the-letters-of-sulpitius-severus"
+ ],
+ "work_lines": [
+  1980,
+  2525
+ ],
+ "in_brief": "Three letters by Sulpitius Severus defending and mourning Martin of Tours. He answers a critic, tells a deacon of a vision that came as news of Martin's death arrived, and describes the death and funeral for his mother-in-law.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Letters two and three open in Sulpitius's name, though Halm omits the second greeting. The volume lists all three as undoubted, and the Dialogues credit Sulpitius with the first.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2144,
+     "words": "Sulpitius Severus to"
+    },
+    {
+     "line": 2145,
+     "words": "This salutation is"
+    },
+    {
+     "line": 4348,
+     "words": "Sulpitius there, though passing over it in his book"
+    },
+    {
+     "line": 417,
+     "words": "2. Letters (undoubted)."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "All three follow the writing of the Life of Martin. The second is written as news of Martin's death arrives, and the third after the second.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1996,
+     "words": "mention was made of the little work which I"
+    },
+    {
+     "line": 2191,
+     "words": "they have brought word that Martin is dead."
+    },
+    {
+     "line": 2346,
+     "words": "which I recently wrote to Aurelius the Deacon."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Sulpitius says he was at Toulouse when he wrote to Aurelius, while his mother-in-law was at Treves. A note calls the identification of Tolosa with modern Toulouse uncertain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2348,
+     "words": "as I was situated at Toulouse"
+    },
+    {
+     "line": 2350,
+     "words": "while you were dwelling at Treves"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letters go to Eusebius, whom the Dialogues call a presbyter at the time and later a bishop, to the deacon Aurelius, and to Bassula, the writer's mother-in-law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1990,
+     "words": "Letter I. To Eusebius."
+    },
+    {
+     "line": 4350,
+     "words": "Eusebius, who was then a presbyter, and is now a bishop"
+    },
+    {
+     "line": 2140,
+     "words": "Letter II. To the Deacon Aurelius."
+    },
+    {
+     "line": 2308,
+     "words": "Letter III. To Bassula, His Mother-In-Law."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first letter answers someone who asked why Martin, said to have raised the dead, had lately been hurt by fire himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2000,
+     "words": "under the influence of an evil spirit, had asked why Martin"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The third answers Bassula, who had read the letter to Aurelius and wrote that he should also have described how Martin died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2356,
+     "words": "epistle? For I have received your letter in which you write"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The three differ in kind: a defence meant for any reader, a lament telling of a dream vision, and an account of a holy man's death.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2132,
+     "words": "Considering all which, let every one who reads this letter"
+    },
+    {
+     "line": 2161,
+     "words": "Martin appear to me in the character of"
+    },
+    {
+     "line": 2379,
+     "words": "I have to state, then, that Martin was aware"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Sulpitius writes as Martin's devoted follower who says Martin loved him specially, and who hopes to reach heaven through Martin's prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2265,
+     "words": "had the happiness of enjoying this grace in him"
+    },
+    {
+     "line": 2295,
+     "words": "remains, one last and solitary hope"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Sulpitius tells Bassula to ask those present at the death, then offers what he says is within his own knowledge. He cites those present for how Martin's face looked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2365,
+     "words": "direct your enquiries rather to those who were present"
+    },
+    {
+     "line": 2377,
+     "words": "comprised within my own knowledge"
+    },
+    {
+     "line": 2479,
+     "words": "those who were there present have testified to us"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Sulpitius complains, in a tone the notes call jocular, that Bassula gets and publishes his private writings, often through his secretaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2323,
+     "words": "bit of writing at home, no book, not even a letter"
+    },
+    {
+     "line": 2353,
+     "words": "Of course, this is all"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The translator's notes discuss Latin wording and variant readings behind the English, so the letters come from a Latin text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2030,
+     "words": "magis insignes"
+    },
+    {
+     "line": 2083,
+     "words": "in secretario"
+    },
+    {
+     "line": 2402,
+     "words": "Halm reads simply"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Alexander Roberts's English version in the Nicene and Post-Nicene Fathers. Its notes follow or report readings of Halm's Latin edition, and flag a confused sentence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "Rev. Alexander Roberts, D.D."
+    },
+    {
+     "line": 406,
+     "words": "(1609), of Hornius (1664), of Vorstius (1709), and of Halm"
+    },
+    {
+     "line": 2041,
+     "words": "The writer here"
+    },
+    {
+     "line": 2044,
+     "words": "sentence which soon follows is very confused"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume's introduction calls Sulpitius sincere, but says readers may often feel he is over-credulous in accepting miracles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "over-credulous in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Gennadius says Severus was led astray by the Pelagians in old age and then kept silent in penitence. The volume's introduction sees no ground for the charge of such opinions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42555,
+     "words": "In his old age, he was led",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 377,
+     "words": "incurred the charge of heresy"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a calendar year for the letters: the introduction, lines 343-495, and the three letters with their notes, lines 1980-2525"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a holy man could still be hurt",
+   "ref": "Letter I",
+   "lines": [
+    1999,
+    2135
+   ],
+   "anchor": {
+    "line": 2029,
+    "words": "what you seem ignorant of, that almost all the saints"
+   },
+   "speaker": "Sulpitius, answering a critic",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Sulpitius argues that almost all saints are more remarkable for dangers met than virtues shown. He reports Martin's own admission that the devil beguiled him and he was slow to pray.",
+   "limit": "A heated defence; the critic's words come only through Sulpitius. Here the flames burned Martin until he prayed; a speaker in the Dialogues says he had no sensation of being burnt.",
+   "read_with": "Dialogue II, ch. 9 (lines 4345-4353)"
+  },
+  {
+   "id": "p2",
+   "label": "A dream of Martin, and then the news",
+   "ref": "Letter II, opening",
+   "lines": [
+    2148,
+    2196
+   ],
+   "anchor": {
+    "line": 2160,
+    "words": "almost awake. In these circumstances"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "Half asleep, Sulpitius sees Martin, who blesses him and rises into the air; on waking he hears that Martin has died.",
+   "limit": "One man's account of his own vision, told to a friend who also loved Martin."
+  },
+  {
+   "id": "p3",
+   "label": "A martyr without bloodshed, and a helper in heaven",
+   "ref": "Letter II",
+   "lines": [
+    2205,
+    2303
+   ],
+   "anchor": {
+    "line": 2249,
+    "words": "the honor of martyrdom without shedding his blood"
+   },
+   "speaker": "Sulpitius",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He holds that Martin won a martyr's honour through hardships, not blood, and hopes for Martin's presence, protection and prayers.",
+   "limit": "A mourner's praise, written in grief. It is one follower's hope about one man."
+  },
+  {
+   "id": "p4",
+   "label": "The death and burial of Martin",
+   "ref": "Letter III",
+   "lines": [
+    2379,
+    2524
+   ],
+   "anchor": {
+    "line": 2465,
+    "words": "is not fitting that a Christian should die except among ashes"
+   },
+   "speaker": "Sulpitius, quoting Martin and the monks",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Martin dies praying on sackcloth and ashes after settling a church quarrel; monks, virgins and townspeople follow his body with hymns and mixed grief and joy.",
+   "limit": "Sulpitius relies partly on those present, and the speeches are as he gives them. The count of nearly two thousand monks is what he says people reported.",
+   "read_with": "Letter III, opening"
+  }
+ ]
+}

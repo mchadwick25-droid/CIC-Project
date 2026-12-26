@@ -1,0 +1,528 @@
+{
+ "schema_version": 1,
+ "work_key": "egeria-pilgrimage-of-etheria-mcclure-feltoe1919/peregrinatio-aetheriae-pilgrimage-of-etheria",
+ "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+ "title": "The Pilgrimage of Etheria (Egeria's travel account)",
+ "row_ids": [
+  "egeria_pilgrimage-of-etheria_mcclure-feltoe1919--peregrinatio-aetheriae-pilgrimage-of-etheria-3",
+  "egeria_pilgrimage-of-etheria_mcclure-feltoe1919--peregrinatio-aetheriae-pilgrimage-of-etheria",
+  "egeria_pilgrimage-of-etheria_mcclure-feltoe1919--peregrinatio-aetheriae-pilgrimage-of-etheria-2"
+ ],
+ "work_lines": [
+  2149,
+  6025
+ ],
+ "in_brief": "A woman pilgrim's account, here in English, of journeys to biblical places and monks and of worship at Jerusalem, written for her sisters. The 1919 editors call her Etheria. Her date and homeland have been disputed. The text is incomplete.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer speaks in the first person as a woman pilgrim. She addresses her readers as sisters, and a bishop she quotes calls her daughter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2323,
+     "words": "have you to know, ladies, reverend sisters"
+    },
+    {
+     "line": 3419,
+     "words": "As I see, daughter, that for the sake of devotion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1919 editors, like Duchesne, take her to be the Etheria named by the seventh-century abbot Valerius. They note Eucheria or Egeria as other suggested forms. Bernard in 1896 provisionally called her Silvia.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "identified her with the abbess named Etheria"
+    },
+    {
+     "line": 163,
+     "words": "Dom FeVotin's theory, amounting almost to a"
+    },
+    {
+     "line": 180,
+     "words": "It may, however, be mentioned that Eucheria or Egeria has"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 5978,
+     "words": "qu'était  partie  la  vierge  Etheria"
+    },
+    {
+     "file": "egeria_pilgrimage-of-silvia_bernard1896.txt",
+     "line": 7948,
+     "words": "we have adopted provisionally Gamurrini's title"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The date is disputed. Bernard puts the journey in 379 to 388, and the 1919 editors late in the fourth century. They report that Karl Meister argued for about 534.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "egeria_pilgrimage-of-silvia_bernard1896.txt",
+     "line": 7867,
+     "words": "We conclude from these indications that the date of the"
+    },
+    {
+     "line": 166,
+     "words": "end of the fourth century"
+    },
+    {
+     "line": 792,
+     "words": "This again seems to corroborate the date we"
+    },
+    {
+     "line": 403,
+     "words": "Meister allows that the pilgrimage must have taken"
+    },
+    {
+     "line": 405,
+     "words": "he assigns it to 534, or thereabouts"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "She reports the bishop of Haran saying that Romans now had no access to Ur, as the Persians held the whole country. The 1919 translation's note connects this with the surrender of 363.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3671,
+     "words": "there is now no access for Romans"
+    },
+    {
+     "line": 3688,
+     "words": "The Emperor Jovian had been forced to sign a treaty"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Her homeland is disputed. The 1919 editors argue for Gallaecia in north-west Spain, Bernard for Gaul, and Meister, as they report him, for south-east Gaul.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "almost necessarily to connect Etheria with the"
+    },
+    {
+     "line": 196,
+     "words": "Meister, however, maintains that they do not of"
+    },
+    {
+     "line": 202,
+     "words": "came from S.-E. Gaul"
+    },
+    {
+     "file": "egeria_pilgrimage-of-silvia_bernard1896.txt",
+     "line": 7912,
+     "words": "statement that our author came from Gaul"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "At the end of the travel story she writes from Constantinople, sends the account to her sisters, and says she plans to go on to Ephesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3851,
+     "words": "stantinople. When I had arrived there"
+    },
+    {
+     "line": 3856,
+     "words": "From which place, ladies, light of my eyes"
+    },
+    {
+     "line": 3859,
+     "words": "to go to Ephesus in Asia"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "She writes to women she calls reverend sisters and light of her eyes. She expects to tell them more in person or by letter, so they are away from her.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3856,
+     "words": "ladies, light of my eyes"
+    },
+    {
+     "line": 3863,
+     "words": "either tell it to your affection in person"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "She sends her sisters word of what she has seen. Introducing the Jerusalem services, she says she knows they would like to learn the daily order of worship.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3878,
+     "words": "Now that your affection may know what is the"
+    },
+    {
+     "line": 3880,
+     "words": "places, I must inform you, for I know that you would"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The surviving text is a travel account of visits to biblical places, monks and martyr shrines, followed by a description of Jerusalem's worship through the year.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2553,
+     "words": "there, we had seen all the holy places we desired"
+    },
+    {
+     "line": 3878,
+     "words": "Now that your affection may know what is the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "On her travels she depends on local clergy and monks, who show her sites and tell her their stories. She looks for places named in Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2562,
+     "words": "all those holy men who deigned with willing mind to"
+    },
+    {
+     "line": 3676,
+     "words": "the other holy bishops and holy monks, but all they"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "She wrote in Latin and used many Greek words. The 1919 editors call her Latin very slipshod, even allowing for copyists' mistakes. This file holds only English; Bernard's held 1896 edition prints the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 241,
+     "words": "she wrote a very slipshod Latin"
+    },
+    {
+     "line": 247,
+     "words": "uses quite a large number of Greek words and phrases"
+    },
+    {
+     "file": "egeria_pilgrimage-of-silvia_bernard1896.txt",
+     "line": 11208,
+     "words": "ostendebantur luxta scripturas"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The work is known from an eleventh-century manuscript found at Arezzo by Gamurrini, who first published it in 1887. The editors add that Peter the Deacon used her narrative heavily in the twelfth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "THIS book was discovered by Signer Gamurrini in"
+    },
+    {
+     "line": 119,
+     "words": "published it first in 1887"
+    },
+    {
+     "line": 538,
+     "words": "Peter the Deacon (twelfth century), who made large"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The text is incomplete. The start is missing, leaves are lost inside, and it breaks off while describing the dedication festival.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2151,
+     "words": "(Much is -wanting.}"
+    },
+    {
+     "line": 3290,
+     "words": "[A leaf is torn out.']"
+    },
+    {
+     "line": 4155,
+     "words": "[A leaf is wanting.']"
+    },
+    {
+     "line": 6025,
+     "words": "of Olives. But on the fourth day"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The 1919 English owes mainly to George Herbert, brother of M. L. McClure. She added most footnotes but died before writing the introduction, which C. L. Feltoe largely drafted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "andCL PELTOE ,DX)."
+    },
+    {
+     "line": 442,
+     "words": "brother the Rev. George Herbert"
+    },
+    {
+     "line": 447,
+     "words": "of the text which now appears with the same assist"
+    },
+    {
+     "line": 451,
+     "words": "made in this Introduction. Most of the footnotes"
+    },
+    {
+     "line": 460,
+     "words": "This she had hardly done, when she was called away"
+    },
+    {
+     "line": 475,
+     "words": "various points, yet he has had very largely to"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Long footnotes quote an Old Armenian Lectionary known from later manuscripts. Its psalms and readings are not part of her text, though they are printed beside it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4167,
+     "words": "The Old Armenian Lectionary of the eighth or ninth"
+    },
+    {
+     "line": 4170,
+     "words": "for us the antiphons, psalms and lections in use at Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The translation usually renders the Latin missa as dismissal, though a note says it must sometimes have meant the Mass. Check this before drawing conclusions about the Eucharist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3944,
+     "words": "It should be noted that the word missa in the text is almost"
+    },
+    {
+     "line": 3946,
+     "words": "occasions have meant \" Mass.\""
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Climbing Sinai and praying at the holy places",
+   "ref": "The Ascent of Sinai, Horeb, The Bush",
+   "lines": [
+    2243,
+    2439
+   ],
+   "anchor": {
+    "line": 2379,
+    "words": "with very earnest prayer, and also read the passage"
+   },
+   "speaker": "Egeria",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "At holy sites her party prayed and read the matching Bible passage, sometimes with a psalm and the oblation; she says reading the passage was their special custom.",
+   "limit": "One pilgrim party's practice on the road, with local monks and clergy. It does not show how any congregation prayed at home. Page headings and footnotes interrupt her text."
+  },
+  {
+   "id": "p2",
+   "label": "Edessa: Thomas's shrine and the letter of Abgar",
+   "ref": "Edessa; The Story of King Abgarus",
+   "lines": [
+    3394,
+    3544
+   ],
+   "anchor": {
+    "line": 3458,
+    "words": "straightway Abgar, bearing the letter of the Lord to"
+   },
+   "speaker": "Egeria, reporting the bishop of Edessa",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "She prayed at Thomas's memorial. The bishop told how Jesus's letter saved the city from the Persians, read her the letters, and she was glad to receive them from him.",
+   "limit": "The siege story is the bishop's, as she reports it. It shows what was told and honoured at Edessa, not that the events or letters are genuine."
+  },
+  {
+   "id": "p3",
+   "label": "Haran: the feast of Helpidius and the monks",
+   "ref": "Gharri (Haran)",
+   "lines": [
+    3546,
+    3696
+   ],
+   "anchor": {
+    "line": 3585,
+    "words": "of obligation that all the monks from all parts and"
+   },
+   "speaker": "Egeria, with the bishop of Haran in dialogue",
+   "questions": [
+    "C12.S3",
+    "C13.S5"
+   ],
+   "establishes": "Monks of Mesopotamia gathered for a martyr's feast at a church on the site held to be Abraham's house. She found very few Christians in the city apart from clergy and monks.",
+   "limit": "A two-day visit. Her remark on the city's religion is a visitor's impression of one town at one time."
+  },
+  {
+   "id": "p4",
+   "label": "Thecla's shrine and the deaconess Marthana",
+   "ref": "Visit to S. Thecla's Church; return to Constantinople",
+   "lines": [
+    3771,
+    3868
+   ],
+   "anchor": {
+    "line": 3789,
+    "words": "the East bore testimony, a holy deaconess named"
+   },
+   "speaker": "Egeria",
+   "questions": [
+    "C8.S1",
+    "C8.S2",
+    "C6.S6"
+   ],
+   "establishes": "At Thecla's shrine she met her friend Marthana, a deaconess in charge of the cells of apotactitae and virgins. The acts of Thecla were read. She then writes to her sisters.",
+   "limit": "One named woman in one place. It does not set out what a deaconess did elsewhere. The footnotes are the edition's, not hers."
+  },
+  {
+   "id": "p5",
+   "label": "Daily and Sunday services at Jerusalem",
+   "ref": "Jerusalem, I Daily Offices and II Sunday Offices",
+   "lines": [
+    3871,
+    4127
+   ],
+   "anchor": {
+    "line": 4067,
+    "words": "when the reading is begun, there is so great a moaning"
+   },
+   "speaker": "Egeria",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "The daily round of psalms, hymns and prayers with bishop, clergy, monks and lay people; on Sunday the Resurrection Gospel, then preaching by willing priests and last the bishop.",
+   "limit": "A visitor's description of Jerusalem's holy places. She calls some Sunday customs in the greater church usual everywhere and others Jerusalem's own, so it does not show how other churches worshipped each day."
+  },
+  {
+   "id": "p6",
+   "label": "Lent and fasting at Jerusalem",
+   "ref": "IV Lent",
+   "lines": [
+    4360,
+    4585
+   ],
+   "anchor": {
+    "line": 4570,
+    "words": "For no one exacts from any how much he"
+   },
+   "speaker": "Egeria",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Jerusalem kept eight weeks before Easter against the forty days she knew at home. Some fasted all week; each did what he could, without praise or blame.",
+   "limit": "Describes Jerusalem, and the strictest fasting concerns those who undertook it. The long footnotes are the editors' and are not her words."
+  },
+  {
+   "id": "p7",
+   "label": "Good Friday: the wood of the Cross and the three hours",
+   "ref": "Holy Week, Good Friday (c) and (d)",
+   "lines": [
+    5063,
+    5203
+   ],
+   "anchor": {
+    "line": 5119,
+    "words": "cause the custom is that the people, both faithful and"
+   },
+   "speaker": "Egeria",
+   "questions": [
+    "C13.S5",
+    "C7.S6",
+    "C5.S2c"
+   ],
+   "establishes": "People filed past to kiss what was shown as the wood of the Cross, guarded by deacons. Then three hours of readings showed the Passion as foretold and fulfilled, amid weeping.",
+   "limit": "Jerusalem's rite as one visitor saw it. That the wood was genuine is the belief of the worshippers and writer, not something the passage proves."
+  },
+  {
+   "id": "p8",
+   "label": "Preparing for baptism, and interpreting into other languages",
+   "ref": "VII Baptism",
+   "lines": [
+    5767,
+    5951
+   ],
+   "anchor": {
+    "line": 5841,
+    "words": "during those forty days, explaining them, first literally"
+   },
+   "speaker": "Egeria, quoting the bishop",
+   "questions": [
+    "C7.S1",
+    "C5.S2b",
+    "C12.S2"
+   ],
+   "establishes": "Candidates were examined, exorcised and taught Scripture literally then spiritually, then the Creed; baptism was explained after Easter. Greek was interpreted into Syriac and Latin.",
+   "limit": "Jerusalem's practice for those baptised at Easter. Footnotes and page headings interrupt the text."
+  }
+ ]
+}

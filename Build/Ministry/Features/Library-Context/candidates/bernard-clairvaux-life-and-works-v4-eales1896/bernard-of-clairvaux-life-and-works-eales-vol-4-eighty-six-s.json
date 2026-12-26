@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "bernard-clairvaux-life-and-works-v4-eales1896/bernard-of-clairvaux-life-and-works-eales-vol-4-eighty-six-s",
+ "file": "bernard-clairvaux_life-and-works-v4_eales1896.txt",
+ "title": "Bernard of Clairvaux, Sermons on the Song of Songs (Eales's English, volume 4)",
+ "row_ids": [
+  "bernard-clairvaux_life-and-works-v4_eales1896--bernard-of-clairvaux-life-and-works-eales-vol-4-eighty-six-sermo"
+ ],
+ "work_lines": [
+  1887,
+  33272
+ ],
+ "in_brief": "Eighty-six sermons by Bernard to his monks at Clairvaux, begun in 1135 by Mabillon's reckoning and left unfinished. They read the Song of Songs as speaking of Christ, the Church and the soul. This is Eales's English of 1896, with his notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints eighty-six sermons on the Song of Songs by Bernard, abbot of Clairvaux, from Mabillon's edition, translated with added notes by Samuel J. Eales.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "Translated and Edited with Additional Notes"
+    },
+    {
+     "line": 334,
+     "words": "EIGHTY SIX SERMONS ON THE SONG OF SOLOMON"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Mabillon infers from the second sermon that the series was begun in Advent 1135.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1960,
+     "words": "that this book was begun during the Advent of the year named above"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Mabillon says twenty-four sermons were finished by 1137, work resumed after Bernard's return from Italy, and Sermon 80 followed the Council of Rheims of 1148.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2094,
+     "words": "had finished four-and-twenty sermons in the year"
+    },
+    {
+     "line": 2105,
+     "words": "Finally, Sermon LXXX."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Mabillon reports that the series was never completed and breaks off at chapter 3, verse 1 of the Song; Gilbert of Hoiland, a Cistercian, continued it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2147,
+     "words": "That exposition breaks off in the third"
+    },
+    {
+     "line": 2150,
+     "words": "continued it to this verse of"
+    },
+    {
+     "line": 33259,
+     "words": "when death arrested his"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The sermons were preached to the monks of Clairvaux. Mabillon says novices attended but the lay brothers did not.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2072,
+     "words": "auditorium of the Brethren, and even the Novices"
+    },
+    {
+     "line": 2546,
+     "words": "rule call us forth to the labour of our hands"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Mabillon argues that Bernard preached some sermons before writing them; Sermon 54, as he quotes it, says they were written down as delivered.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2037,
+     "words": "he sometimes preached them when not yet"
+    },
+    {
+     "line": 2051,
+     "words": "written down by his disciples after he had delivered them"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Bernard des Portes, a Carthusian, had asked for a work on the Song. Mabillon says he at least encouraged the undertaking, and Bernard sent him the first sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1966,
+     "words": "at least the encourager, of this undertaking"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "They are sermons expounding the Song verse by verse in figurative senses; Sermon 1 reads it as praise of Christ and the Church and of the holy soul's longing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2431,
+     "words": "he sang the praises of Christ and His Church"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Eales notes that Bernard addresses monks and treats their occupations, temptations and ideals; he calls the allegories mostly without foundation in the text, yet spiritually rich.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1032,
+     "words": "He was addressing an audience of monks"
+    },
+    {
+     "line": 1043,
+     "words": "wholly without foundation in the text treated"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The sermons were composed in Latin; this volume is an English translation. The held Latin text is in Migne's Patrologia Latina 183.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernard-clairvaux_opera-t2-sermones-pl183-lat_migne1854.txt",
+     "line": 69368,
+     "words": "SERMONES IN CANTICA NUMERO LXXXVI"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The volume was published in London by John Hodges in 1896, with an introductory essay by Eales and Mabillon's preface translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "Mabillon, has prefixed to the"
+    },
+    {
+     "line": 339,
+     "words": "BEDFORD STREET, COVENT GARDEN, LONDON"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Sermons 65 and 66 attack heretics, and Eberwin's letter about them is printed before them. Here the accused are described by their opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24937,
+     "words": "LETTER OF EBERWIN, PROVOST OF STEINFELD, TO"
+    },
+    {
+     "line": 25228,
+     "words": "OF SECRET HERETICS, WHOSE PERVERSE DOCTRINES"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan carries optical errors, page headers and footnotes mixed into the sermon text; footnotes marked Ed. are the editor's, not Bernard's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11136,
+     "words": "is the collective patronymic"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Mabillon says most manuscripts have eighty-six sermons and a few eighty-seven. Bernard reworked Sermon 24 with a new opening and ending, so copies of it differ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2098,
+     "words": "repeating Sermon XXIV. with another exordium and another"
+    },
+    {
+     "line": 2111,
+     "words": "In most MSS. the sermons are in number eighty-six"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Mabillon's preface, lines 1887-2218"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Song is to be read and sung",
+   "ref": "Sermon 1, sections 7-12",
+   "lines": [
+    2403,
+    2551
+   ],
+   "anchor": {
+    "line": 2431,
+    "words": "he sang the praises of Christ and His Church"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2c"
+   ],
+   "establishes": "Bernard reads the love song as sung of Christ and the Church and the soul, known by experience, and fit only for the spiritually mature.",
+   "limit": "One abbot's opening sermon to monks on one book; it does not set out a rule for reading all scripture."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christ is to be loved",
+   "ref": "Sermon 20, sections 1-4",
+   "lines": [
+    8373,
+    8548
+   ],
+   "anchor": {
+    "line": 8421,
+    "words": "Above all things, it is the cup which Thou didst"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Bernard makes Christ's redeeming death the strongest motive for love: a price paid, death overcome, the devil deceived, the Father's wrath placated.",
+   "limit": "A sermon on loving God, not a full account of the atonement; several images stand side by side."
+  },
+  {
+   "id": "p3",
+   "label": "Grief for his brother Gerard",
+   "ref": "Sermon 26, sections 3-5",
+   "lines": [
+    11184,
+    11350
+   ],
+   "anchor": {
+    "line": 11223,
+    "words": "with dry eyes1 the sad funeral train"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C12.S5",
+    "C14.S2"
+   ],
+   "establishes": "Bernard says he held back tears at his brother's funeral, then pours out his loss, while holding that Gerard is now with Christ.",
+   "limit": "A preacher's lament for his own brother; it shows how grief was voiced from this pulpit, not ordinary mourning custom.",
+   "read_with": "Sections 12-13 of the same sermon, where Bernard defends weeping as no sign of unbelief."
+  },
+  {
+   "id": "p4",
+   "label": "Corruption inside the church",
+   "ref": "Sermon 33, sections 14-16",
+   "lines": [
+    15124,
+    15218
+   ],
+   "anchor": {
+    "line": 15149,
+    "words": "contagious corruption is creeping through"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Bernard charges that clergy seek office for wealth and display, and calls the church's present evil inward, worse than persecution or heresy.",
+   "limit": "A reforming preacher's charge in sweeping terms; it names no person and is not a measured survey."
+  },
+  {
+   "id": "p5",
+   "label": "What learning is for",
+   "ref": "Sermon 36, sections 1-4",
+   "lines": [
+    15742,
+    15941
+   ],
+   "anchor": {
+    "line": 15806,
+    "words": "I am not ignorant how great are"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Bernard says ignorance of the liberal arts does not bar salvation, praises learned service to the church, judges study by its order and aim, and quotes a Roman satirist to mock learning for show.",
+   "limit": "It concerns a monk's priorities in knowledge; it is not a verdict on pagan philosophy as such."
+  },
+  {
+   "id": "p6",
+   "label": "Infant baptism, prayer for the dead, purgatory",
+   "ref": "Sermon 66, sections 9-11",
+   "lines": [
+    25876,
+    26008
+   ],
+   "anchor": {
+    "line": 25876,
+    "words": "They make it a cause of"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C7.S1",
+    "C3.S5"
+   ],
+   "establishes": "Bernard defends baptising infants on the church's faith, prayer for the dead, the saints' prayers and a purging fire after death.",
+   "limit": "Polemic against people whose views we have here only through their opponents.",
+   "read_with": "Section 12 of the same sermon on how to deal with them."
+  },
+  {
+   "id": "p7",
+   "label": "Faith, force and heretics",
+   "ref": "Sermon 66, sections 12-13",
+   "lines": [
+    26009,
+    26073
+   ],
+   "anchor": {
+    "line": 26046,
+    "words": "faith is to be produced by persuasion"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "On heretics killed by a crowd, Bernard approves the crowd's zeal but not the deed, since faith comes by persuasion. Yet he says coercion by the ruler's sword beats letting heretics win others.",
+   "limit": "Both halves belong together; it is one abbot's judgment, and the footnote harmonising it with Sermon 64 is the editor's.",
+   "read_with": "Sermon 64, section 8, where he says heretics should be taken by arguments, not arms."
+  },
+  {
+   "id": "p8",
+   "label": "The Word's visits to the soul",
+   "ref": "Sermon 74, sections 5-7",
+   "lines": [
+    29025,
+    29134
+   ],
+   "anchor": {
+    "line": 29037,
+    "words": "that the Word has visited me"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Bernard says the Word has often visited him, never perceived by the senses, known by the quickening and amendment of his heart.",
+   "limit": "His own testimony, offered hesitantly for his hearers' good; it is not a claim about what every believer feels."
+  }
+ ]
+}

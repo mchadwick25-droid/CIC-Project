@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-scotland-acts-of-the-general-assembly-16/acts-of-the-general-assembly-of-the-church-of-scotland-1638",
+ "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt",
+ "title": "Acts of the General Assembly of the Church of Scotland, 1638 to 1649",
+ "row_ids": [
+  "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843--acts-of-the-general-assembly-1638-1650"
+ ],
+ "work_lines": [
+  4182,
+  19822
+ ],
+ "in_brief": "These are the Scottish Kirk's own printed acts from the Glasgow Assembly of 1638 to 1649, in an 1843 reprint. They remove bishops, order worship, family religion and discipline, and address the king. They are the Covenanting Assembly's own voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work gathers the Assembly's acts, overtures, letters and declarations, beginning with the Assembly at Glasgow in November 1638, which the King had called.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4191,
+     "words": "THE PRINCIPAL ACTS OF THE SOLEMNE GENERAL ASSEMBLY OF"
+    },
+    {
+     "line": 4192,
+     "words": "INDICTED BY THE KING’S MAJESTIE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "These are corporate acts of the Kirk's General Assembly. The 1843 reprint was made by the Church Law Society; its preface is signed by Thomas Pitcairn for the committee.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "THOMAS PITCAIRN,"
+    },
+    {
+     "line": 242,
+     "words": "THE CHurcH Law Society have ventured to undertake the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The 1843 editors leave out the Assembly's proceedings and matters of form, do not print overtures later enacted, and say they compared the work with the Assembly's copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "As the proceedings of the Assembly do not constitute any part of the"
+    },
+    {
+     "line": 304,
+     "words": "In passing through the press, the work has been compared with the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The 1638 preface says the acts of most general concern were printed because enough correct handwritten copies could not be made in time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4216,
+     "words": "semblie aa are of most generall concernement should be published in print"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The 1843 editors say no acts of the July 1650 Assembly were printed, and that the lawfulness of the 1651 and 1652 Assemblies was protested. The acts here end in 1649.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19775,
+     "words": "appointment of the Assembly preceding, but none of the Acts thereof have been printed."
+    },
+    {
+     "line": 19780,
+     "words": "Another Assembly met at Edinburgh in July 1652, but against the lawfulness"
+    },
+    {
+     "line": 19755,
+     "words": "Edinburgh, August 6, 1649."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The 1638 Assembly says novations in the Kirk, and a new Book of Common Prayer commanded without its consent, led people to renew the National Covenant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5088,
+     "words": "being, without consent of the Kirk, commanded to receive with"
+    },
+    {
+     "line": 5092,
+     "words": "moved by God, and drawne by necessitie, to renew the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The voice is that of the Covenanting Assembly defending its own reforms. Its 1638 preface calls some critics incendiaries and says its proceedings are already being misconstrued.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4249,
+     "words": "We know there be some incendiaries, who would, with great joy"
+    },
+    {
+     "line": 4252,
+     "words": "before they be seen, are misconstrued"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The acts were meant for use in the parishes: a 1645 act asks every parish and session to buy the printed Acts and orders presbyteries to check.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13330,
+     "words": "The Generall Assembly, considering how necessar it is that every session in a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The acts are in English, in the Scottish spelling of the period, with some Latin quoted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5089,
+     "words": "reverence a new Book of Common Prayer, as the only forme to be used in God’s"
+    },
+    {
+     "line": 5409,
+     "words": "In ista prima propositione enumeratio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Claims of one voice are the Assembly's own record. When it approved the old registers, the King's Commissioner protested that this must not prejudice the King or the bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4292,
+     "words": "The Commissioner his Grace protested that the Assemblie’s approving these books,"
+    },
+    {
+     "line": 4293,
+     "words": "be no wayes prejudiciall to his Majestie"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The text is an uncorrected machine scan with misread words and page headings in mid-act. Names, numbers and Latin need checking against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4283,
+     "words": "Act Sess. ip November 28. Act approving the Registers."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In 1649 the Assembly told Charles II that it detested the sectaries' killing of his father and wished monarchy upheld, while pressing him to accept the Covenant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19613,
+     "words": "detest that horrid fact of the sectaries against the life of your royall father"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Assembly's letter to the King says his Commissioner left the 1638 meeting and forbade it to continue. It says it chose to go on, claiming this agreed better with the King's own declared will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6663,
+     "words": "did arise himself, commanded us"
+    },
+    {
+     "line": 6665,
+     "words": "prohibited our further meeting by"
+    },
+    {
+     "line": 6682,
+     "words": "of that course which was most agreeable to your Majestie’s will"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bishops declared abjured and removed",
+   "ref": "Glasgow Assembly, Sess. 16, 8 December 1638",
+   "lines": [
+    5068,
+    5448
+   ],
+   "anchor": {
+    "line": 5443,
+    "words": "jured, and ought to bee removed out of this Kirk"
+   },
+   "speaker": "The General Assembly at Glasgow",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The Assembly argues from the old Confession and registers that episcopacy was rejected, that the only bishop is a pastor of one flock, and votes it removed, forbidding anyone to accept or obey it.",
+   "limit": "The Kirk's case for its own vote, reading its earlier history in its own favour. The bishops' side is not set out in these lines."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Kirk was troubled",
+   "ref": "Edinburgh Assembly, Sess. 8, 17 August 1639",
+   "lines": [
+    6830,
+    6916
+   ],
+   "anchor": {
+    "line": 6830,
+    "words": "Sess. 8, Aug. 17, 1639.—Act containing the Causes and Remedie of the bygone Evils of"
+   },
+   "speaker": "The General Assembly, answering the King's Commissioner",
+   "questions": [
+    "C6.S1",
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "It names main causes: the imposed Service Book, canons and High Commission, Perth Articles (festival days, kneeling at communion), bishops, churchmen's civil power, unlawful assemblies and too few free ones. It orders yearly Assemblies.",
+   "limit": "One side's account of a dispute. A note after the act says the King's Commissioner consented aloud and promised written consent."
+  },
+  {
+   "id": "p3",
+   "label": "Weekly catechising and family worship",
+   "ref": "Act anent Ministers Catechising and Family Exercises, 1639",
+   "lines": [
+    7310,
+    7328
+   ],
+   "anchor": {
+    "line": 7310,
+    "words": "Act anent Ministers Catechising, and Family E'rercises."
+   },
+   "speaker": "The General Assembly",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Every minister is to catechise weekly; every family is to worship morning and evening; heads of households are to catechise children and servants, with ministers and elders checking.",
+   "limit": "A rule of what was required, not evidence of what households did. A 1649 act says weekly catechising was much neglected.",
+   "read_with": "The 1649 Act concerning Catechising, about lines 19135 to 19157."
+  },
+  {
+   "id": "p4",
+   "label": "Monuments destroyed, witches and charmers pursued",
+   "ref": "Acts of July to August 1640",
+   "lines": [
+    7426,
+    7455
+   ],
+   "anchor": {
+    "line": 7426,
+    "words": "Act anent the Demolishing of Idolatrous Monuments."
+   },
+   "speaker": "The General Assembly",
+   "questions": [
+    "C2.S8",
+    "C13.S6",
+    "C9.S5"
+   ],
+   "establishes": "Crucifixes and images of Christ, Mary and saints are ordered destroyed. Ministers are to take note of charmers and witches and urge that Parliament's laws be carried out against them.",
+   "limit": "Orders from the Assembly. These lines do not show how far they were carried out or what happened to anyone accused."
+  },
+  {
+   "id": "p5",
+   "label": "Lykwakes, Yule and penny bridals",
+   "ref": "Acts of February 1645",
+   "lines": [
+    13315,
+    13398
+   ],
+   "anchor": {
+    "line": 13339,
+    "words": "Sess. Ult., February 13, 1645, post meridiem.—Act for censuring the Observers of"
+   },
+   "speaker": "The General Assembly",
+   "questions": [
+    "C7.S6",
+    "C12.S1"
+   ],
+   "establishes": "Lykwakes are forbidden as fostering superstition and profanity; keeping Yule brings church censure and public repentance, with students especially disciplined; abuses at pennie brydals are to be restrained.",
+   "limit": "Prohibitions show that the customs were being kept by some. The description of them is the hostile view of those banning them."
+  },
+  {
+   "id": "p6",
+   "label": "Catechisms in every reading household",
+   "ref": "Act concerning Catechising, 30 July 1649",
+   "lines": [
+    19135,
+    19157
+   ],
+   "anchor": {
+    "line": 19135,
+    "words": "Sess. 30, July 30, 1649, ante meridiem.—Act concerning Catechising."
+   },
+   "speaker": "The General Assembly",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Every house with a reader is to have the catechisms, the Confession and the family worship directory; ministers who neglect weekly catechising are admonished, then rebuked, then suspended.",
+   "limit": "It is a rule, not a report of practice; it names great ignorance in the kingdom and admits the earlier order was neglected."
+  },
+  {
+   "id": "p7",
+   "label": "The Assembly warns young Charles II",
+   "ref": "Letter to the King's Majesty, 6 August 1649",
+   "lines": [
+    19587,
+    19755
+   ],
+   "anchor": {
+    "line": 19613,
+    "words": "detest that horrid fact of the sectaries against the life of your royall father"
+   },
+   "speaker": "The ministers and elders of the National Assembly",
+   "questions": [
+    "C9.S6",
+    "C6.S7"
+   ],
+   "establishes": "It professes loyalty, condemns the killing of Charles I, rebukes the new king's counsellors and his peace with Irish Catholics, and urges him to approve and join the Covenant.",
+   "limit": "A political appeal in the Kirk's own terms, with harsh language about Catholics and opponents. The King's earlier paper is mentioned only as a disappointment; his side is not given."
+  }
+ ]
+}

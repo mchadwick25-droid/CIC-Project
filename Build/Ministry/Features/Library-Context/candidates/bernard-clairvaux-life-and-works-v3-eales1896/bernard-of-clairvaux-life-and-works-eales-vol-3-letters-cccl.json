@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "bernard-clairvaux-life-and-works-v3-eales1896/bernard-of-clairvaux-life-and-works-eales-vol-3-letters-cccl",
+ "file": "bernard-clairvaux_life-and-works-v3_eales1896.txt",
+ "title": "Bernard of Clairvaux, Life and Works, volume 3 (Eales): later letters and sermons for Advent and Christmas",
+ "row_ids": [
+  "bernard-clairvaux_life-and-works-v3_eales1896--bernard-of-clairvaux-life-and-works-eales-vol-3-letters-ccclxxxi"
+ ],
+ "work_lines": [
+  378,
+  21103
+ ],
+ "in_brief": "Bernard's remaining letters, numbered from 381, some newly found, and nineteen sermons from the first Sunday in Advent to the first for the Nativity, including four on Mary's annunciation. Editors' prefaces discuss the letters and how, when and in what language he preached.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives the rest of Bernard's letters as then known. Some pieces in it are by others, such as a letter written to Bernard, and Mabillon's prefaces to the sermons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 383,
+     "words": "remainder of the Letters of S. Bernard"
+    },
+    {
+     "line": 5478,
+     "words": "To his dear father and venerable Lord Bernard, Brother"
+    },
+    {
+     "line": 2779,
+     "words": "Of Dom. John Mabillon to the Sermons"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Samuel Eales translated it from the Gaume fourth edition of Mabillon (Paris 1839), with new letters from later scholarship and Migne. It was published in 1896.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "from which, as before stated, we are here"
+    },
+    {
+     "line": 650,
+     "words": "derived from that edition, in all six"
+    },
+    {
+     "line": 316,
+     "words": "COVENT GARDEN, LONDON I896"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Eales says letters doubtful, spurious or written by others are mostly left untranslated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 387,
+     "words": "These latter it has not been thought needful to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Besides letters, the volume holds sermons for the church year: nineteen from Advent to Christmas, four of them homilies on the Missus est, praising the Virgin Mother.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 812,
+     "words": "nineteen m all."
+    },
+    {
+     "line": 15299,
+     "words": "These four Homilies"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The letters carry editors' dates from different years, for example 1138 and 1152. An editorial note calls the four Missus est homilies one of his earliest works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10288,
+     "words": "LETTER CDLXI. (A. D. 1138)."
+    },
+    {
+     "line": 1100,
+     "words": "CDXXXII. 1152."
+    },
+    {
+     "line": 15300,
+     "words": "are one of the earliest works of S. Bernard"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Mabillon judged the sermons composed, preached and reported in Latin, though he called the question difficult and knew a French manuscript of them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3085,
+     "words": "It is by no means easy to reply"
+    },
+    {
+     "line": 3234,
+     "words": "composed in Latin,"
+    },
+    {
+     "line": 3110,
+     "words": "written in the French of the time of S. Bernard"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters go to named people and communities. Mabillon says Bernard's sermons were mostly for men versed in spiritual things and the Scriptures, though he also preached to lay brothers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6902,
+     "words": "To Guy, Abbot of Montier-Ramey"
+    },
+    {
+     "line": 2816,
+     "words": "hearers only men who were versed in spiritual things"
+    },
+    {
+     "line": 3347,
+     "words": "in the habit of preaching to the conversi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Letters 485 and 486 are circulars for the Second Crusade, sent, the editor says, after the Pope charged Bernard with urging the nations to take part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "two (Nos. 485, 486) are"
+    },
+    {
+     "line": 655,
+     "words": "entrusted by the Pope with"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The sermons and letters give Bernard's own teaching and appeals; the prefaces are the judgments of Mabillon, a Benedictine editor, and of Eales.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "Presbyter and Monk of the Benedictine Congregation of S. Maur"
+    },
+    {
+     "line": 2779,
+     "words": "Of Dom. John Mabillon to the Sermons"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Eales reports that Georg Huffer found twenty-four new letters in various libraries, and thinks further search may bring more to light.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "He has discovered in all twenty-four new letters"
+    },
+    {
+     "line": 671,
+     "words": "It is probable that further search in libraries"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Eales judges one letter attributed to Bernard, on managing property, to be certainly by Bernard Sylvester, and leaves it out though Migne printed it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "from the pen of Bernard Sylvester"
+    },
+    {
+     "line": 647,
+     "words": "The present Editor has not seen his"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan of fair quality, with advertisements, running heads and footnotes mixed in. Check wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR quality: fair."
+    },
+    {
+     "line": 45,
+     "words": "Catholic Standard Library."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Mabillon reports Bernard's opinion that holy souls see Christ's humanity, but not his divinity, until the resurrection. He finds other passages in Bernard hard to square with it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3582,
+     "words": "behold Christ in His Humanity"
+    },
+    {
+     "line": 3644,
+     "words": "But how are these expressions of Bernard to be recon"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Before its index, volume 3 prints corrections to volume 1. Eales explains there that he had condensed letters 1 and 2 in translating them, and supplies the missing sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20855,
+     "words": "that in view of the prolix style of the Letters"
+    },
+    {
+     "line": 20860,
+     "words": "these two letters escaped notice"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the title page, Eales's preface and the openings of the letters and sermons cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Son of God came",
+   "ref": "Sermon 1 for Advent",
+   "lines": [
+    13627,
+    14071
+   ],
+   "anchor": {
+    "line": 13632,
+    "words": "We celebrate to-day, brethren"
+   },
+   "speaker": "Bernard, preaching to his brethren",
+   "questions": [
+    "C1.S1",
+    "C1.S2"
+   ],
+   "establishes": "Bernard asks who came, whence, to whom, why and when: the Son, equal to the Most High, came down to seek the lost and also comes invisibly into the soul.",
+   "limit": "A monastic sermon, not a creed or a debate. Its account is one preacher's."
+  },
+  {
+   "id": "p2",
+   "label": "Three comings of Christ and the body's renewal",
+   "ref": "Sermons 5 and 6 for Advent",
+   "lines": [
+    14874,
+    15210
+   ],
+   "anchor": {
+    "line": 14876,
+    "words": "Of that coming of the Lord which is between"
+   },
+   "speaker": "Bernard, preaching to his brethren",
+   "questions": [
+    "C2.S6",
+    "C3.S6"
+   ],
+   "establishes": "Between Christ's first and last comings he comes invisibly into the souls of the elect; the soul is healed now and the body transformed at the last.",
+   "limit": "Devotional preaching to monks on the soul and body. The middle coming is said to be seen only by the elect."
+  },
+  {
+   "id": "p3",
+   "label": "Look to the star, call on Mary",
+   "ref": "Sermon 9, homily 2 on the Missus est",
+   "lines": [
+    16436,
+    16493
+   ],
+   "anchor": {
+    "line": 16439,
+    "words": "The word Mary means Star of the Sea"
+   },
+   "speaker": "Bernard, preaching",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "In temptation, sorrow or despair Bernard tells the hearer to invoke Mary, seek her prayers and follow the example of her life.",
+   "limit": "A single devotional passage from an early work. It joins her prayers with imitating her life."
+  },
+  {
+   "id": "p4",
+   "label": "Rules for a saint's office and its singing",
+   "ref": "Letter 398, to Abbot Guy of Montier-Ramey",
+   "lines": [
+    6900,
+    7104
+   ],
+   "anchor": {
+    "line": 6934,
+    "words": "You ask me, my dear Abbot Guy"
+   },
+   "speaker": "Bernard, writing to Abbot Guy and his monks",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Festival texts should be true, serious and ancient in tone; chant should be solemn and sweet, not frivolous, and serve the sense of the words.",
+   "limit": "Advice for one office for St Victor. A footnote quoting later writers is editorial matter."
+  },
+  {
+   "id": "p5",
+   "label": "Call to arms against pagans, destroy or convert",
+   "ref": "Letter 485, to all faithful Christian people",
+   "lines": [
+    12532,
+    12650
+   ],
+   "anchor": {
+    "line": 12545,
+    "words": "I do not doubt that it has been heard"
+   },
+   "speaker": "Bernard, writing a circular letter",
+   "questions": [
+    "C4.S7",
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "Bernard calls Christians to take the cross against pagans, promises indulgence, and forbids any treaty for money or tribute until their worship is reformed or the nation destroyed.",
+   "limit": "A recruiting circular, written on the Pope's charge. A note says the manuscript is apparently imperfect at one point, and the words \"be reformed\" stand in brackets as a supplement."
+  },
+  {
+   "id": "p6",
+   "label": "How, when and in what language Bernard preached",
+   "ref": "Mabillon's preface to the sermons, sections 7 to 14",
+   "lines": [
+    3043,
+    3402
+   ],
+   "anchor": {
+    "line": 3043,
+    "words": "He chose for preaching, sometimes the morning"
+   },
+   "speaker": "Mabillon, the editor, not Bernard",
+   "questions": [
+    "C7.S4",
+    "C12.S2"
+   ],
+   "establishes": "Bernard preached morning or evening. Lay brothers knew no Latin, yet Mabillon argues the main sermons were in Latin. Bernard used the common tongue for conversi and outsiders, perhaps also for lay brothers.",
+   "limit": "An editor's later reconstruction and argument, not Bernard's own words."
+  }
+ ]
+}

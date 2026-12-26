@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/reply-to-faustus-the-manichaean-contra-faustum",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "Reply to Faustus the Manichaean (Augustine, Contra Faustum)",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+  "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum-2"
+ ],
+ "work_lines": [
+  4260,
+  9301
+ ],
+ "in_brief": "Augustine's reply in thirty-three books, dated by its edition about 400, to a volume by the Manichaean teacher Faustus, whom he quotes and then answers. Much of the dispute is over the Old Testament, Christ's birth and which scriptures are genuine. Faustus is heard here only through his opponent.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Augustine's: he writes in the first person, names his Confessions, and undertakes the reply himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4308,
+     "words": "I undertake the task"
+    },
+    {
+     "line": 4305,
+     "words": "He is mentioned in my Confessions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The occasion was Faustus' published book: a copy reached Augustine's circle, the brethren read it, and they asked him to answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4308,
+     "words": "A copy reached us, and was read by the brethren"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This edition says the work was written about the year 400. Schaff's list in the first volume of the series gives 400-404.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4292,
+     "words": "Written about the year 400"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2389,
+     "words": "in thirty-three books"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Augustine sets Faustus' words under Faustus' name and his own replies under his. The English has \"opinions ... as if stated by himself\"; the Latin has \"his words\". The edition counts thirty-three books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4312,
+     "words": "I will give the opinions of Faustus as if stated by himself"
+    },
+    {
+     "file": "augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt",
+     "line": 15469,
+     "words": "sub ejus nomine verba ejus"
+    },
+    {
+     "line": 628,
+     "words": "Libri XXXIII"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Augustine says Faustus was an African from Mileum, eloquent and clever, who had adopted the Manichaean heresy, and refers readers to his Confessions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4305,
+     "words": "Faustus was an African by race, a citizen of Mileum"
+    },
+    {
+     "line": 4305,
+     "words": "He is mentioned in my Confessions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "In the opening words Augustine quotes, Faustus praises Adimantus as the one teacher since Manichaeus worth attention, for refuting Judaism and \"semi-Christianity\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4314,
+     "words": "As the learned Adimantus, the only teacher since the sainted Manichæus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Augustine writes for \"all my readers\". At the end he tells Manichaeans that, if they accept Scripture's supreme authority, they should recognise the authority handed down from Christ through the apostles and their successor bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4308,
+     "words": "that all my readers may know"
+    },
+    {
+     "line": 9296,
+     "words": "I close with a word of counsel to you"
+    },
+    {
+     "line": 9296,
+     "words": "you should recognise that authority which from the time of Christ Himself"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editor's preface says Augustine first met Faustus at Carthage in 383, and that he had nine years' personal experience of Manichaeism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1280,
+     "words": "He first met him at Carthage in 383"
+    },
+    {
+     "line": 1323,
+     "words": "nine years’ personal experience of the vanity of Manichæism"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor's preface says Faustus' book is not reproduced but holds that his arguments are fairly represented, probably even in their original wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1277,
+     "words": "the book of Faustus is not indeed reproduced"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "How much of Faustus' book survives here is disputed: the preface reports that Beausobre and Cave think all of it, Lardner the beginning and perhaps most.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1279,
+     "words": "Beausobre and Cave suppose that we have the whole"
+    },
+    {
+     "line": 1279,
+     "words": "Lardner is of opinion that the commencement"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Faustus speaks here only as his opponent quotes him. Augustine also charges him with luxurious habits; that is an adversary's accusation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4312,
+     "words": "and mine as if in reply to him"
+    },
+    {
+     "line": 4609,
+     "words": "the luxurious habits of Faustus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The preface calls Faustus clever but flippant and Augustine very defensive. Albert Newman's bracketed note calls that estimate of Faustus too disparaging.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1283,
+     "words": "Augustin is very much on the defensive"
+    },
+    {
+     "line": 1285,
+     "words": "This estimate of Faustus is somewhat too disparaging"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Newman, in the headnote, calls Augustine's answers only partly satisfactory, because of an imperfect view of how the old dispensation relates to the new.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4294,
+     "words": "answers are only partially satisfactory"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Richard Stothert's translation, one of four made for Dods' 1872 edition and revised by Albert Newman for the American one, as Schaff's preface describes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "Translated by the Rev. R. Stothert"
+    },
+    {
+     "line": 548,
+     "words": "Four of these were translated by the Rev. Richard Stothert"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The held text is an English translation of the Latin Contra Faustum. Schaff says the American editor compared the Edinburgh translation with the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 551,
+     "words": "compared it sentence by sentence with the Latin original"
+    },
+    {
+     "line": 628,
+     "words": "Contra Faustus Manichæum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Newman's headnote says Faustus attacked the Old Testament, and the New where it contradicted Manichaeism. He rejected Christ's birth from a woman and held the Gospels, as they stand, to be later falsifiers' work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4292,
+     "words": "attack on the Old Testament Scriptures"
+    },
+    {
+     "line": 4293,
+     "words": "involving his birth from a woman, is one of the main points of attack"
+    },
+    {
+     "line": 4293,
+     "words": "rather of later Judaizing falsifiers"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "heading, headnote and Book I, lines 4260-4332; editor's preface, lines 1186-1333; ending, lines 9284-9301"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who Faustus was and how the reply is laid out",
+   "ref": "Book I",
+   "lines": [
+    4301,
+    4326
+   ],
+   "anchor": {
+    "line": 4305,
+    "words": "Faustus was an African by race"
+   },
+   "speaker": "Augustine, with Faustus quoted",
+   "questions": [],
+   "establishes": "Augustine introduces Faustus, says why he answers, and gives the first exchange, in which each side attacks the other's claim to be Christian.",
+   "limit": "Augustine's framing of an opponent. The quotation of Faustus reaches us through him."
+  },
+  {
+   "id": "p2",
+   "label": "Faustus: the gospel is what Christ commanded",
+   "ref": "Book V, secs. 1-3",
+   "lines": [
+    4508,
+    4559
+   ],
+   "anchor": {
+    "line": 4512,
+    "words": "my obedience to its commands shows that I do"
+   },
+   "speaker": "Faustus, as Augustine quotes him",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faustus argues that he believes the gospel because he has given up family, money and ease, and that Christ promises the kingdom to those who obey rather than to those who confess his birth.",
+   "limit": "A Manichaean teacher's self-defence as his opponent records it. It states a claim about conduct, which Augustine disputes."
+  },
+  {
+   "id": "p3",
+   "label": "Catholic ascetics, and those who keep families and property",
+   "ref": "Book V, sec. 9",
+   "lines": [
+    4619,
+    4634
+   ],
+   "anchor": {
+    "line": 4620,
+    "words": "fraternities whose members have no property of their own"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S1",
+    "C10.S3",
+    "C8.S5"
+   ],
+   "establishes": "Augustine says many in his church are continent, fast or give up property, some living with all things in common, while others marry and hold goods and are still within salvation.",
+   "limit": "An apologetic picture answering Faustus. He adds that many in such ways of life prove false or fall away."
+  },
+  {
+   "id": "p4",
+   "label": "Scripture's authority and apparent contradictions",
+   "ref": "Book XI, secs. 2-5",
+   "lines": [
+    4930,
+    4990
+   ],
+   "anchor": {
+    "line": 4985,
+    "words": "either the manuscript is faulty, or the translation is wrong"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S3a",
+    "C6.S4"
+   ],
+   "establishes": "Augustine separates the canonical books from all later writings, gives a method for doubtful readings, and says an apparent contradiction means a faulty copy, a wrong translation or the reader's misunderstanding.",
+   "limit": "One bishop's rule, argued against selective rejection of verses. He says the books' authority came down from the apostles through the successions of bishops and the spread of the Church."
+  },
+  {
+   "id": "p5",
+   "label": "Abel read as Christ, Cain as the Jewish people",
+   "ref": "Book XII, secs. 9-13",
+   "lines": [
+    5163,
+    5223
+   ],
+   "anchor": {
+    "line": 5202,
+    "words": "the ungodly race of carnal Jews"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S1",
+    "C5.S2c"
+   ],
+   "establishes": "Augustine reads Abel's death as Christ's and Cain as the Jews: cursed because, after killing Christ, they keep the old observances, yet not to be destroyed, their survival a proof to Christians.",
+   "limit": "Hostile typology by a Christian writer. It is not evidence of what Jews believed or how they lived."
+  },
+  {
+   "id": "p6",
+   "label": "Sacrifice, love-feasts and honouring martyrs",
+   "ref": "Book XX, secs. 18-21",
+   "lines": [
+    7129,
+    7176
+   ],
+   "anchor": {
+    "line": 7157,
+    "words": "we build altars not to any martyr, but to the God of martyrs"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S2",
+    "C13.S5",
+    "C7.S7",
+    "C10.S4"
+   ],
+   "establishes": "Augustine describes the Christian sacrament as commemorating Christ's sacrifice, love-feasts that feed the poor, and honour and prayers sought from martyrs, with sacrifice offered to God alone.",
+   "limit": "A defence against Faustus' charge of pagan practice. He admits some drink too much at martyrs' feasts, so practice differed from teaching."
+  },
+  {
+   "id": "p7",
+   "label": "War, obedience and Christ's command not to resist",
+   "ref": "Book XXII, secs. 74-78",
+   "lines": [
+    8128,
+    8204
+   ],
+   "anchor": {
+    "line": 8142,
+    "words": "A great deal depends on the causes for which men undertake wars"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S4",
+    "C5.S7a"
+   ],
+   "establishes": "Augustine defends Moses' wars and argues that war's real evils are cruelty and lust for power, that soldiers may obey lawful authority, and that turning the cheek concerns inward disposition.",
+   "limit": "An argument for the Old Testament against Faustus. It is one writer's reasoning, not a church rule on military service."
+  },
+  {
+   "id": "p8",
+   "label": "Fasting, virginity and marriage",
+   "ref": "Book XXX, secs. 5-6",
+   "lines": [
+    8888,
+    8908
+   ],
+   "anchor": {
+    "line": 8903,
+    "words": "marriage is good, and virginity better"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Augustine says Catholics abstain from foods to discipline the body without calling them unclean, and rank virginity above marriage while holding marriage good and meant for children.",
+   "limit": "His account of Catholic teaching set against his account of Manichaean teaching. The latter is an opponent's description."
+  }
+ ]
+}

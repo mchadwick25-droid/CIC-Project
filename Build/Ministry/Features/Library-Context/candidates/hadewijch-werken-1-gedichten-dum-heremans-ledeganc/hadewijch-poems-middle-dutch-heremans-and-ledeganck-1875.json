@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "work_key": "hadewijch-werken-1-gedichten-dum-heremans-ledeganc/hadewijch-poems-middle-dutch-heremans-and-ledeganck-1875",
+ "file": "hadewijch_werken-1-gedichten-dum_heremans-ledeganck1875.txt",
+ "title": "Hadewijch's poems in Middle Dutch (Heremans and Ledeganck, 1875)",
+ "row_ids": [
+  "hadewijch_werken-1-gedichten-dum_heremans-ledeganck1875--hadewijch-poems-middle-dutch-heremans-and-ledeganck-1875"
+ ],
+ "work_lines": [
+  117,
+  8799
+ ],
+ "in_brief": "Middle Dutch poems printed in 1875 under Sister Hadewijch's name: songs, then mixed poems and verse letters, mostly about Minne, love. The editors say the mixed poems from XVIII on are missing from the older manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Sister Hadewijch as the author of these poems, edited for a society of Flemish book lovers.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "ZUSTER HADEWIJCH."
+    },
+    {
+     "line": 59,
+     "words": "WERKEN VAN ZUSTER HADEWIJCH."
+    },
+    {
+     "line": 35,
+     "words": "VLAAMSCHE BIBLIOPHILEN."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dbnl library's 2009 note on this file says the original work dates from the thirteenth century.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "Het oorspronkelijke werk dateert uit de dertiende eeuw."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is the 1875 Ghent edition by Heremans and Ledeganck, a diplomatic printing made from two manuscripts in the Royal Library at Brussels.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "DIPLOMATISCH UITGEGEVEN NAAR TWEE HANDSCHRIFTEN TER"
+    },
+    {
+     "line": 27,
+     "words": "J. Heremans en C. Ledeganck uit 1875"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The poems are in Middle Dutch, with some Latin lines, such as a repeated Latin refrain in the first song.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "Ay al es nu die winter cout"
+    },
+    {
+     "line": 141,
+     "words": "Si dixero non satis est"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The file holds two series of poems: songs headed \"Liederen\" and then mixed poems headed \"Mengeldichten\", each numbered afresh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "{>>pagina-aanduiding<<} Liederen."
+    },
+    {
+     "line": 5092,
+     "words": "Mengeldichten."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Several of the mixed poems are verse letters: they greet a \"you\", counsel that person and commend them to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5987,
+     "words": "God si met u in alre tijt"
+    },
+    {
+     "line": 6036,
+     "words": "God bevele ic uwe sinne"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Some verse letters urge a young reader to seek virtue while still young and to serve those who love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6068,
+     "words": "Die wile dat ghi hebbet uwe ioget"
+    },
+    {
+     "line": 5800,
+     "words": "Want gi sijt ionc ende u es onbekint"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The central subject is Minne, love, spoken of as a lady and queen. One verse letter opens by calling God \"our love\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 284,
+     "words": "Die minne es joncfrouwe ende conincginne"
+    },
+    {
+     "line": 6455,
+     "words": "In gode die es onse minne"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The first song speaks as a woman in misery who can neither love nor leave off loving.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "Ay wat salic doen ellendech wijf"
+    },
+    {
+     "line": 163,
+     "words": "Ic en mach minnen noch laten"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The poems draw on Latin Scripture phrases, and one poem, speaking of Mary Magdalene, appeals to what Origen says about Mary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6492,
+     "words": "Steet oec in audi filia"
+    },
+    {
+     "line": 6767,
+     "words": "Dats ecce ancilla domini"
+    },
+    {
+     "line": 5643,
+     "words": "Ja origenes seget van marien"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors mark mixed poem XVIII and say it and those after it are missing from the older manuscript; they are printed from the younger one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7264,
+     "words": "XVIII (*). Mi en pijnt"
+    },
+    {
+     "line": 8799,
+     "words": "Dit gedicht en de volgende ontbreken in het oudste onzer HSS."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Just before poem XVIII, mixed poem XVII closes with a Latin formula that ends a book: \"Explicit liber iste\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7257,
+     "words": "Explicit liber iste."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "When citing mixed poems XVIII to XXXII, say that they rest on the younger manuscript alone, although the title page prints the whole volume under Hadewijch's name.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8799,
+     "words": "De tekst is naar het jongste HS. gedrukt."
+    },
+    {
+     "line": 61,
+     "words": "ZUSTER HADEWIJCH."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The numbered notes at page heads, giving line numbers and other wordings, appear to be editorial variant readings, not lines of the poems.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "5. dats nu in schine. - 8. teken oppenbare."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The first mixed poem says it was written because its reader wanted it and had asked the writer to speak. It speaks of love's nature, while saying that nature is hidden from the writer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5105,
+     "words": "Dan omme dat ghijt hebben wout"
+    },
+    {
+     "line": 5109,
+     "words": "Daer ghi af spreken hiet"
+    },
+    {
+     "line": 5113,
+     "words": "Der minnen nature es mi oncont"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "an occasion for the songs or the collection as a whole: title pages and dbnl notes, lines 17-116; openings and endings of the two series, lines 117-268, 5092-5130 and 8774-8799"
+  },
+  {
+   "field": "place",
+   "looked_in": "title pages and dbnl notes, lines 17-116; the passages cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First song: winter, love's hardship and complaint",
+   "ref": "Liederen I",
+   "lines": [
+    128,
+    268
+   ],
+   "anchor": {
+    "line": 160,
+    "words": "Ay wat salic doen ellendech wijf"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A woman's voice in her own language: she can neither love nor leave off, says friends and strangers all want to condemn her, and cries to God.",
+   "limit": "A lyric poem, not a report of events; its \"I\" should not be read as plain biography."
+  },
+  {
+   "id": "p2",
+   "label": "Given up by all, living on love",
+   "ref": "Liederen XXIV",
+   "lines": [
+    2642,
+    2760
+   ],
+   "anchor": {
+    "line": 2717,
+    "words": "Ende ic ben nu begheven"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The speaker says they have left those they once served, given up honour and rest, and is forsaken by everyone living.",
+   "limit": "One poem's account of the cost of love, in lyric language; it does not describe a community's rule or how common this was."
+  },
+  {
+   "id": "p3",
+   "label": "Mary, the prophets and humility",
+   "ref": "Liederen XXIX",
+   "lines": [
+    3223,
+    3387
+   ],
+   "anchor": {
+    "line": 3336,
+    "words": "Die propheten ende al hare kinder"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "The poem reads prophets' promises and offerings as going before Mary and her Son, then urges the humble to give up all for love.",
+   "limit": "A poet's devotional reading of the Old Testament, not a commentary or a teaching of church authority."
+  },
+  {
+   "id": "p4",
+   "label": "Love is not met by church services alone",
+   "ref": "Mengeldichten IX",
+   "lines": [
+    6102,
+    6141
+   ],
+   "anchor": {
+    "line": 6110,
+    "words": "Met alden dienste der heileger kerken"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [],
+   "establishes": "Love cannot be satisfied even by all the service of holy church; the poem turns to the one who gives self up wholly to love.",
+   "limit": "Short and poetic. It ranks self-giving above service; these lines call the services not enough, which is not a rejection of them."
+  },
+  {
+   "id": "p5",
+   "label": "Counsel to a young reader",
+   "ref": "Mengeldichten VIII",
+   "lines": [
+    6033,
+    6101
+   ],
+   "anchor": {
+    "line": 6068,
+    "words": "Die wile dat ghi hebbet uwe ioget"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [],
+   "establishes": "A verse letter urges haste in virtue, learning from those who carry high love to God, humility, patience and readiness to be friendless for love.",
+   "limit": "Advice from one writer to one addressee; the addressee is not named in these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Nine months of carrying love",
+   "ref": "Mengeldichten XV",
+   "lines": [
+    6694,
+    6923
+   ],
+   "anchor": {
+    "line": 6752,
+    "words": "Getrouwe vrese es de eerste maent"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "After a greeting on the depth of love, the poem traces nine months, likened to Mary's conceiving and bearing, in which a soul carries love like a child until it is born full grown.",
+   "limit": "An extended allegory by one writer, not a report of a practice followed by others."
+  },
+  {
+   "id": "p7",
+   "label": "The seven names of love",
+   "ref": "Mengeldichten XVII",
+   "lines": [
+    7004,
+    7263
+   ],
+   "anchor": {
+    "line": 7007,
+    "words": "De minne hevet vij namen"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Love is named bond, light, coal, fire, dew, living spring and hell; under the first, he who is love itself gives himself to be eaten, to show love's closeness.",
+   "limit": "Figurative teaching on experiencing love. The eating image explains union and is not a description of how the meal was held."
+  },
+  {
+   "id": "p8",
+   "label": "The raging of love",
+   "ref": "Liederen XXVIII",
+   "lines": [
+    3117,
+    3222
+   ],
+   "anchor": {
+    "line": 3157,
+    "words": "Orewoet van minnen"
+   },
+   "speaker": "The poem's first-person voice",
+   "questions": [],
+   "establishes": "The poem calls love's raging a rich fief that makes the strong weak and heals the wounded, and says it is learned in love's high school.",
+   "limit": "A lyric description of love in one poet's vocabulary; it offers no test for telling such experience from others."
+  }
+ ]
+}

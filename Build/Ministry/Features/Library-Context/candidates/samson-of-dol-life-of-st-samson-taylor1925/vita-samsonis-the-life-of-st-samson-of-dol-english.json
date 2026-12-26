@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "samson-of-dol-life-of-st-samson-taylor1925/vita-samsonis-the-life-of-st-samson-of-dol-english",
+ "file": "samson-of-dol_life-of-st-samson_taylor1925.txt",
+ "title": "The Life of St. Samson of Dol, in English",
+ "row_ids": [
+  "samson-of-dol_life-of-st-samson_taylor1925--life-of-samson"
+ ],
+ "work_lines": [
+  1792,
+  5100
+ ],
+ "in_brief": "An unnamed writer's Latin life of Samson, written for Tigernomalus, in Thomas Taylor's 1925 English. It tells of Samson's life and miracles, and ends with an address on keeping his feast. Its date and reliability are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Taylor calls the writer anonymous. In the prologue the writer says he is the oldest of them all and in the last stage of his life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1615,
+     "words": "The anonymous author"
+    },
+    {
+     "line": 2032,
+     "words": "as I am the oldest of them all"
+    },
+    {
+     "line": 2040,
+     "words": "in the brief space of this last stage of my life"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "He says he relied on an old man, on holy and competent men, and on written statements by the deacon Henoc found in the same monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1975,
+     "words": "but on what I derived from a"
+    },
+    {
+     "line": 2054,
+     "words": "any fallible, erroneous, or uncertain conjecture"
+    },
+    {
+     "line": 2057,
+     "words": "and elaborate statements which I found in the same"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The translated prologue makes Henoc Samson's cousin. Taylor's introduction makes him Samson's nephew, and presents Henoc's own nephew first as the writer's informant, later as the writer himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1992,
+     "words": "his uncle, a most holy deacon, who himself was cousin to"
+    },
+    {
+     "line": 1998,
+     "words": "the said holy deacon, Henoc by name"
+    },
+    {
+     "line": 583,
+     "words": "are a life of the saint written by the deacon Henoc"
+    },
+    {
+     "line": 584,
+     "words": "nephew of St. Samson, and handed down to his nephew"
+    },
+    {
+     "line": 1709,
+     "words": "the work of the anonymous writer as that of Henoc"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The date is disputed. Taylor favours 610 to 615; Williams (1899), citing another edition, probably as early as the mid-seventh century. Taylor says Fawtier calls the work spurious, and Duine and Loth answered him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "argument in favour of the date 610-615"
+    },
+    {
+     "line": 568,
+     "words": "so far as to charge our author with untruthfulness"
+    },
+    {
+     "line": 574,
+     "words": "M. Fawtier has been answered by the"
+    },
+    {
+     "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+     "line": 18724,
+     "words": "The first of these was written probably as early as the middle of"
+    },
+    {
+     "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+     "line": 18737,
+     "words": "The Vita Samsonis cannot be anterior to the seventh century"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Taylor's note takes the prologue's monastery, where Henoc's account was read to the writer, to be the one at Dol.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2000,
+     "words": "we have already spoken, who lived with me in this"
+    },
+    {
+     "line": 2023,
+     "words": "assert that Henoc brought from Britain to the monastery at Dol"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The writer addresses Tigernomalus, a bishop who asked for the work. The second book also speaks to \"dearest brothers\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1917,
+     "words": "in thy spiritual judgment, O most blessed Tigernomalus"
+    },
+    {
+     "line": 4354,
+     "words": "Well then, dearest brothers, we have made plain"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Tigernomalus asked for a brief account of Samson's history and sayings. The second book was composed as the yearly feast in Samson's honour drew near.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1964,
+     "words": "dost command, O man most dear, that I furnish a brief"
+    },
+    {
+     "line": 4362,
+     "words": "holy and yearly celebration, by which in his 2 deserved"
+    },
+    {
+     "line": 4364,
+     "words": "succeeds year, is at hand, and puts it into our mind"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a saint's life with a prologue and two parts: a narrative of Samson's life and miracles, then an address on keeping his feast by imitating him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2086,
+     "words": "HERE BEGINS THE LIFE OF SAINT SAMSON THE"
+    },
+    {
+     "line": 4305,
+     "words": "PART II I. Our Lord Jesus Christ"
+    },
+    {
+     "line": 5083,
+     "words": "Take heed, therefore, dearest brothers, that"
+    },
+    {
+     "line": 1643,
+     "words": "In the much-criticised sermon which"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer venerates Samson and presents his miracles as true. He expects that some will find the subject hard to believe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2043,
+     "words": "will be held by some to be incredible"
+    },
+    {
+     "line": 2046,
+     "words": "I could not refuse to declare what in my"
+    },
+    {
+     "line": 2004,
+     "words": "comparable work of fortitude achieved through the holy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Life was written in Latin. Taylor describes its grammar as hard to reconcile with school rules and its style as inflated, with involved sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1611,
+     "words": "The student who is led to consult the Latin text will"
+    },
+    {
+     "line": 1634,
+     "words": "The pretentious language, inflated"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Thomas Taylor's English, published by SPCK in 1925, uses the Acta Sanctorum and Fawtier's transcript, and in places adopts Taylor's own readings. The held file is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "THOMAS “TAYLOR, B.D."
+    },
+    {
+     "line": 1698,
+     "words": "In making the present translation I have used the"
+    },
+    {
+     "line": 1704,
+     "words": "may be suspected of an error in transcription"
+    },
+    {
+     "line": 5,
+     "words": "New York, Macmillan, 1925"
+    },
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Taylor reports that Fawtier collated at least twenty manuscripts of the parent version, and traced seven of eight extant versions to the one printed in the Acta Sanctorum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1655,
+     "words": "the eight extant versions of it and has traced them all"
+    },
+    {
+     "line": 1688,
+     "words": "the parent version. He has found and examined no less"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Taylor reports Duine's finding that the writer borrows words and phrases from earlier religious writers, among them Gregory the Great, Sulpicius Severus and Jerome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 712,
+     "words": "language and literature. The Abbé Duine has carefully"
+    },
+    {
+     "line": 716,
+     "words": "nine are from St. Gregory the Great, eight from Sulpicius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Taylor says in his introduction that Samson attended a council at Paris between 556 and 573 and signed his name among the bishops.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1247,
+     "words": "at Tours, and that St. Samson himself attended a similar"
+    },
+    {
+     "line": 1248,
+     "words": "one held at Paris, and signed his name among the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Taylor says the Life's statement that St. German ordained Illtud priest does not agree with the accepted chronology.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "Samson (i. 7) we are told that Iltut (Eltut)"
+    },
+    {
+     "line": 321,
+     "words": "agree with the accepted chronology"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Taylor says the oldest surviving manuscripts of the Life are no older than the eleventh century. Elsewhere he dates the hands of the Metz manuscript, which Fawtier printed, to the tenth and eleventh.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 757,
+     "words": "most ancient extant manuscripts of the Life, which are"
+    },
+    {
+     "line": 1691,
+     "words": "made by different hands in the tenth and"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the writer says he knows Samson's story",
+   "ref": "Prologue, chs. I-IV",
+   "lines": [
+    1900,
+    2083
+   ],
+   "anchor": {
+    "line": 1972,
+    "words": "And first of all I wish it to be believed that these"
+   },
+   "speaker": "The anonymous writer, addressing Tigernomalus",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The writer names his sources: an old man's telling, written statements by the deacon Henoc, and competent witnesses. He calls Christ to witness that he has not guessed.",
+   "limit": "This is the author's own claim for his work. Taylor's footnote says one sentence about Henoc needs emending, and the date and reliability are disputed."
+  },
+  {
+   "id": "p2",
+   "label": "A boy's schooling under Illtud",
+   "ref": "Book I, chs. VI-X",
+   "lines": [
+    2261,
+    2476
+   ],
+   "anchor": {
+    "line": 2339,
+    "words": "conducting their son to the school 4 of the famous master"
+   },
+   "speaker": "The writer, with speeches by Samson's parents and Illtud",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "In this account a father first opposes his son becoming a cleric. The boy then learns letters and psalms at Illtud's school, where the master restrains excessive fasting.",
+   "limit": "A saint's childhood told to show his calling, with heavenly warnings and marvellous learning. It is not a record of ordinary schooling."
+  },
+  {
+   "id": "p3",
+   "label": "Amon confesses and the family gives itself to God",
+   "ref": "Book I, chs. XXIX-XXX",
+   "lines": [
+    3175,
+    3238
+   ],
+   "anchor": {
+    "line": 3190,
+    "words": "more ado Amon himself, craving their indulgence, in the"
+   },
+   "speaker": "The writer, reporting Amon, his wife and Samson",
+   "questions": [
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "Sick Amon confesses a hidden mortal sin before his son Samson, a deacon and his wife, and vows to serve God. His wife and brother's household follow; most of their property goes to the poor.",
+   "limit": "One family in a saint's story, shown as exemplary. It does not show how confession or giving was usually practised.",
+   "read_with": "Book I, ch. XXII, for Amon's sickness"
+  },
+  {
+   "id": "p4",
+   "label": "How Samson is made abbot and bishop",
+   "ref": "Book I, chs. XLII-XLIV",
+   "lines": [
+    3608,
+    3731
+   ],
+   "anchor": {
+    "line": 3628,
+    "words": "And they had in that same place an accustomed day"
+   },
+   "speaker": "The writer, including what Samson and Dubricius reportedly related",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Elders appoint Samson abbot against his will. Visions mark him out, the council agrees without division, and he is ordained bishop with two others on an accustomed yearly day.",
+   "limit": "A hagiographer's account of one British ordination, shaped by dreams and signs. It does not set out a general rule."
+  },
+  {
+   "id": "p5",
+   "label": "An idol destroyed and its worshippers baptised",
+   "ref": "Book I, chs. XLVIII-L",
+   "lines": [
+    3874,
+    3984
+   ],
+   "anchor": {
+    "line": 3888,
+    "words": "standing stone. When St. Samson saw it (the image)"
+   },
+   "speaker": "The writer, who says he has been on the hill",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Samson finds people in Tricurius (Trigg in Cornwall, says Taylor) honouring an image in a play. After he revives a fallen boy on their promise to destroy it, they do so and are baptised.",
+   "limit": "The writer's side only, told as a miracle story. The worshippers' defence, that they kept their forebears' rites, is reported by him."
+  },
+  {
+   "id": "p6",
+   "label": "Samson pleads with King Hiltbert for Judual",
+   "ref": "Book I, chs. LIII-LIX",
+   "lines": [
+    4051,
+    4259
+   ],
+   "anchor": {
+    "line": 4074,
+    "words": "and promptly set forth to go to King Hiltbert on Judual"
+   },
+   "speaker": "The writer",
+   "questions": [],
+   "establishes": "In this account Samson goes to the king for Judual, the captive son of a ruler done to death, survives the queen's plots, and brings Judual to Brittany, where Judual wins rule.",
+   "limit": "A miracle narrative about royal politics, told from Samson's side. The queen is drawn as wholly wicked, and a lion and a serpent yield to the saint."
+  },
+  {
+   "id": "p7",
+   "label": "A deacon's sin, burial and masses for his soul",
+   "ref": "Book II, chs. VII-IX",
+   "lines": [
+    4633,
+    4767
+   ],
+   "anchor": {
+    "line": 4757,
+    "words": "that masses should be sung ! for him by Samson himself"
+   },
+   "speaker": "The writer, addressing the brothers; he cites letters from beyond the sea",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "After the deacon Morinus confesses and dies, Samson has him buried outside the gate, then fasts, prays and offers masses until he learns the soul is free.",
+   "limit": "An edifying story about one deacon, in a sermon. It shows belief that prayer and masses could help the dead. The devil is pictured in racial terms."
+  },
+  {
+   "id": "p8",
+   "label": "Cures at the feast and honouring a saint by imitation",
+   "ref": "Book II, chs. III-V",
+   "lines": [
+    4407,
+    4611
+   ],
+   "anchor": {
+    "line": 4539,
+    "words": "Therefore, my brothers, to honour the festivals"
+   },
+   "speaker": "The writer, preaching to the brothers",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The preacher says the sick are healed through Samson's intercession, and that honouring a saint means imitating him, since feasting while living wickedly profits nothing.",
+   "limit": "A feast-day sermon by a devotee of this saint. The cures are his assertion, and it speaks for his own community's keeping of the day."
+  }
+ ]
+}

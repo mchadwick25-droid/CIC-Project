@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-patience",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On Patience (Augustine)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-patience"
+ ],
+ "work_lines": [
+  42626,
+  43491
+ ],
+ "in_brief": "Augustine's short discourse on patience. It argues that endurance counts as patience only in a good cause, and that true patience is God's gift, given with love, not the will's own achievement. An older doubt about its authorship is recorded.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's letter to Darius names a work on Patience among his writings sent with it. The NPNF headnote says the Benedictine editors kept this treatise as genuine on that testimony.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56746,
+     "words": "my works on Faith in Things Unseen, on Patience"
+    },
+    {
+     "line": 42651,
+     "words": "they feel themselves bound to retain it"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The headnote reports that Erasmus judged from the style that the work is not Augustine's. The Benedictine editors granted suspicious peculiarities, especially studied rhymes, but still counted it genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42642,
+     "words": "Erasmus infers from the style"
+    },
+    {
+     "line": 42646,
+     "words": "acknowledge that it has peculiarities of style"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A list in the NPNF's first volume gives De patientia the date 418.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2598,
+     "words": "viduitatis (418); De patientia (418)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Augustine sends the work on Patience with a letter to Darius, which that edition dates to 429; so it existed by then.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56519,
+     "words": "a.d. 429.) To Darius, His Son"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56746,
+     "words": "my works on Faith in Things Unseen, on Patience"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The Benedictine editors conjecture it was preached before 420, since it leaves unanswered an argument Donatists began using that year. They add that it still withholds the Pelagians' name, which Augustine usually gave from 418.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 41293,
+     "words": "quo loco si quidem non respondetur ad Razix exemplum"
+    },
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 41295,
+     "words": "parcitur adhuc Pelagianorum"
+    },
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 41295,
+     "words": "quos quidem ab anno"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a discourse on one virtue that speaks of its own brevity. The headnote says it appears to have been delivered as a sermon; Bardenhewer (1924) also counts it a pulpit address.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 42689,
+     "words": "the brevity of the"
+    },
+    {
+     "line": 42655,
+     "words": "it appears to have been"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3187,
+     "words": "der Mauriner sind Kanzel"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The speaker addresses his hearers or readers as \"beloved\" and speaks of what \"we\" as Christians believe and confess.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42716,
+     "words": "Look we then, beloved"
+    },
+    {
+     "line": 42672,
+     "words": "we not only faithfully believe"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The stated aim is to set out what human patience is, the kind people can understand and are bound to have.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42687,
+     "words": "Now therefore as concerning human patience"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author argues that true patience does not come from free will without help. It comes from God, through love poured into the heart by the Holy Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43024,
+     "words": "who attribute it to the strength"
+    },
+    {
+     "line": 43095,
+     "words": "is shed abroad in our hearts"
+    },
+    {
+     "line": 43132,
+     "words": "unless aided and inflamed from above"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Chapter 13 states at length the case that the human will is enough. These are opponents' words, quoted to be answered, not the author's view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43061,
+     "words": "But they answer and speak"
+    },
+    {
+     "line": 43087,
+     "words": "They which say these things, do not understand"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A footnote in the NPNF edition identifies those who credit patience to the will's own strength as Pelagians.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43024,
+     "words": "Pelagians who attribute it to the strength"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A footnote in the NPNF edition identifies those who kill themselves and claim a martyr's glory, in chapter 10, as Donatists.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 42953,
+     "words": "Donatists look who put themselves to death"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The argument is built from scripture: among much else, Job's trials and Paul's words that God's love is poured out by the Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42906,
+     "words": "As such had holy Job experience"
+    },
+    {
+     "line": 43158,
+     "words": "is shed abroad in our hearts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The headnote says the work is not named in Augustine's Retractations, and explains this by its being a sermon; he did not live to review his popular discourses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42654,
+     "words": "That it is not named in the Retractations"
+    },
+    {
+     "line": 42656,
+     "words": "did not live to fulfill his intention"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work is in Latin, under the title De Patientia; the headnote quotes its rhyming Latin phrases.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42632,
+     "words": "De Patientia."
+    },
+    {
+     "line": 42648,
+     "words": "cautior fuit iste in doloribus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is H. Browne's English translation in NPNF Series I, volume III. The volume preface says the moral treatises were first translated for the Oxford Library of the Fathers (1847).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42634,
+     "words": "Translated by Rev. H. Browne"
+    },
+    {
+     "line": 511,
+     "words": "The moral treatises (contained in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the headnote and whole treatise, lines 42626-43491, and Letter 231 in npnf101, lines 56515-56766"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Patience is judged by its cause",
+   "ref": "chs. 2-6",
+   "lines": [
+    42695,
+    42813
+   ],
+   "anchor": {
+    "line": 42783,
+    "words": "for this is only shown by the cause"
+   },
+   "speaker": "The author",
+   "questions": [],
+   "establishes": "Enduring hardship for gain, lust or crime is hardness, not patience. Patience bears evils with an even mind for a good cause, so as not to abandon the good things that lead to better.",
+   "limit": "One author's moral definition. The examples are rhetorical contrasts: general types, and one enemy of his country taken from secular writers, whom a footnote traces to Sallust's Catiline."
+  },
+  {
+   "id": "p2",
+   "label": "Patience of mind and of body, shown in Job",
+   "ref": "chs. 8-9",
+   "lines": [
+    42849,
+    42948
+   ],
+   "anchor": {
+    "line": 42899,
+    "words": "It is indeed a greater"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Patience bears insults and bodily suffering alike. Job held fast through loss of goods, children and health; the devil willed the harm, but God had given him the power; wife and friends pressed him too.",
+   "limit": "An exhortation reading Job as an example. It does not set out to explain all suffering."
+  },
+  {
+   "id": "p3",
+   "label": "Against killing oneself, even to win a martyr's glory",
+   "ref": "ch. 10",
+   "lines": [
+    42953,
+    42993
+   ],
+   "anchor": {
+    "line": 42960,
+    "words": "holy Job would have killed himself"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S2",
+    "C3.S7"
+   ],
+   "establishes": "Suicide to escape evils is called a loss of patience and worse than killing another; those who kill themselves and seek martyrs' glory are refused it.",
+   "limit": "A polemical judgement; an edition footnote takes the targets to be Donatists. It is not pastoral counsel to someone in distress."
+  },
+  {
+   "id": "p7",
+   "label": "Suffering as the discipline of a loved child",
+   "ref": "ch. 11",
+   "lines": [
+    42996,
+    43017
+   ],
+   "anchor": {
+    "line": 43006,
+    "words": "faint not thou in the discipline"
+   },
+   "speaker": "The author, quoting Ecclesiasticus and Proverbs",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "God tests and chastens those he receives as children. Humanity was driven from Paradise for doing evil and is brought back by humbly suffering evil for the sake of righteousness.",
+   "limit": "An exhortation to believers, built on scripture. It is one author's account of what suffering is for."
+  },
+  {
+   "id": "p4",
+   "label": "Can the will alone be patient?",
+   "ref": "chs. 12-15",
+   "lines": [
+    43022,
+    43162
+   ],
+   "anchor": {
+    "line": 43061,
+    "words": "But they answer and speak"
+   },
+   "speaker": "The author, with opponents' objection quoted in ch. 13",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Against the claim that free will suffices, the author answers that lust may strengthen a false endurance unaided, but true patience needs love given by the Holy Spirit.",
+   "limit": "One side of a dispute about grace and will; the opponents' case is known here only as the author states it."
+  },
+  {
+   "id": "p5",
+   "label": "Election by grace before any merit",
+   "ref": "chs. 17-18",
+   "lines": [
+    43194,
+    43271
+   ],
+   "anchor": {
+    "line": 43219,
+    "words": "With a view therefore to this grace"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Election comes before all good merits, even before faith; the righteous before Christ were also saved by grace through faith in the one to come.",
+   "limit": "Augustine's reading of Paul and John, given inside a sermon on patience; it is not a full treatment of predestination."
+  },
+  {
+   "id": "p6",
+   "label": "Is a schismatic's endurance God's gift?",
+   "ref": "chs. 23-26",
+   "lines": [
+    43379,
+    43489
+   ],
+   "anchor": {
+    "line": 43403,
+    "words": "But it may well be asked"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S4",
+    "C3.S7"
+   ],
+   "establishes": "A schismatic without charity who, fearing hell, suffers rather than deny Christ is praised, and perhaps judged less severely than a denier. This is God's gift, but not the heirs' gift that reaches the kingdom.",
+   "limit": "A Catholic writer's judgement on those outside his church. The judgement's milder punishment is stated with a \"perhaps\"."
+  }
+ ]
+}

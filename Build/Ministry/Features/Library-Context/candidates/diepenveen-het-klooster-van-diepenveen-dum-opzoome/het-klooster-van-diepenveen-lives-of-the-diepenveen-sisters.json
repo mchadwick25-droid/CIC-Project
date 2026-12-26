@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "work_key": "diepenveen-het-klooster-van-diepenveen-dum-opzoome/het-klooster-van-diepenveen-lives-of-the-diepenveen-sisters",
+ "file": "diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886.txt",
+ "title": "Lives of the sisters of Diepenveen convent (Middle Dutch)",
+ "row_ids": [
+  "diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886--het-klooster-van-diepenveen-lives-of-the-diepenveen-sisters"
+ ],
+ "work_lines": [
+  188,
+  6800
+ ],
+ "in_brief": "Middle Dutch lives of devout women of the Diepenveen convent, edited by Opzoomer with a Dutch preface. The scan holds four lives: Salome Sticke, Swieder van Runen, Jutte van Ahuys and Katherina van Naeldewick. They are admiring portraits of the sisters' virtues from inside the community. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The text presents itself as an account of the virtues of fervent and edifying sisters of Diepenveen, told life by life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "Hijr begint een weynich, van den doechden der vuriger"
+    },
+    {
+     "line": 435,
+     "words": "Ten iersten: van der eer"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor quotes the view that the lives were written in the convent itself by women who saw and heard what they tell. The scan has lost some line edges here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "in het klooster zelf en de schrijfsters"
+    },
+    {
+     "line": 243,
+     "words": "og- en oorgetuigen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "In Salome's life the writer speaks as a witness: \"I\" too found her sitting with a glowing face, perhaps eight days before she died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2121,
+     "words": "Het was lichte"
+    },
+    {
+     "line": 2122,
+     "words": "sie ock also vant sytten myt soe vurigen ansichte"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor says Gelder's tower library holds two manuscripts of devout sisters' lives. He prints the beginning of the one on Diepenveen, which seems to run on to Armgert van Lissen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "Uit dien schat zijn het vooral twee handschriften"
+    },
+    {
+     "line": 230,
+     "words": "rvan thans het begin"
+    },
+    {
+     "line": 232,
+     "words": "enveen handelt"
+    },
+    {
+     "line": 241,
+     "words": "met die van Armgert van Lissen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editor reports the original stayed at Diepenveen and a copy was made in Master Geert's house. The heading says some of the sisters came from \"our house\", which he takes as that Deventer house.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "Diepenveen gebleven zijn, dat van"
+    },
+    {
+     "line": 245,
+     "words": "is daarnaar geschreven in Meester"
+    },
+    {
+     "line": 434,
+     "words": "welker eendeels uut"
+    },
+    {
+     "line": 453,
+     "words": "shuJE te Deventer"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The editor gives 1534 for the writing of the manuscript. The line is damaged, so the date should be checked on the page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "gelijke duidelijke hand op zwaar"
+    },
+    {
+     "line": 238,
+     "words": "1534. Zooals reeds gezegd is"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "A remark after Katherina's death scene speaks of a sister who lived over forty years more, so that passage was written long afterwards.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6416,
+     "words": "Dese suster levede"
+    },
+    {
+     "line": 6435,
+     "words": "langer dan viertich yaer na suster Kathrinen doet"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Opzoomer says he kept the manuscript's spelling faithfully but not its punctuation or its way of dividing and joining words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "Van interpunctie is nauwelijks sprake"
+    },
+    {
+     "line": 294,
+     "words": "De spelling daarentegen heb ik volmaakt trouw gevolgd"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The publication came in two parts. The second preface says the first two lives appeared that spring, and it adds two more lives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3364,
+     "words": "Toen ik in de lente van dit jaar de twee"
+    },
+    {
+     "line": 3498,
+     "words": "onser gemynder suster"
+    },
+    {
+     "line": 4731,
+     "words": "Van suster Kathrina van Naeldewick"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Middle Dutch with very unsettled spelling, which the editor notes varies even on one page and in names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "In ons handschrift komt dit al heel sterk uit"
+    },
+    {
+     "line": 313,
+     "words": "van vastheid"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The writers speak from inside the community. Salome was an example of virtue \"to us all\", and \"we\" wept when she left the office of mother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1952,
+     "words": "Ende was ons allen een exempel"
+    },
+    {
+     "line": 1939,
+     "words": "worde wy beroeft van also trouwene"
+    },
+    {
+     "line": 1940,
+     "words": "sonder vele tranen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The 1886 editor praises the sisters' sincerity but objects to the monotony, sickly-sounding mysticism and scorn of learning he finds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 367,
+     "words": "Daar is iets eentonigs"
+    },
+    {
+     "line": 374,
+     "words": "ontzenuwends in die mystiek"
+    },
+    {
+     "line": 382,
+     "words": "dat ijveren tegen geleerdheid"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The lives show the house under male clergy: Salome takes her trouble to Johan Brinckerinck, and the \"pater\" of Windesheim later releases her from office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 696,
+     "words": "belyde siet onsen weerdigen vader here Johan Brinckerinck"
+    },
+    {
+     "line": 1930,
+     "words": "dat onsen weer"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor says one printed date for Katherina's family, which reads 1494, should be understood as 1394.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4735,
+     "words": "In den jaer ons Heren MCCCC"
+    },
+    {
+     "line": 4760,
+     "words": "is het jaar 1394 bedoeld"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This scan mixes footnotes into the text and has misread letters and lost line edges, so check every quotation against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "usteren van het gemeene leven te"
+    },
+    {
+     "line": 244,
+     "words": "Diepenveen gebleven zijn"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "A reviewer called the manuscript most remarkable for its language. The editor did not take up that study, saying that fixing the region where such a text was written lay beyond his aim and ability.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3382,
+     "words": "uit linguistisch oogpunt allermerkwaardigst"
+    },
+    {
+     "line": 3416,
+     "words": "grenzen de streek te bepalen"
+    },
+    {
+     "line": 3418,
+     "words": "maar ook verre boven mijn vermogen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "both prefaces, lines 184-425 and 3360-3495; openings of the lives at lines 433, 2393, 3498 and 4731"
+  },
+  {
+   "field": "audience",
+   "looked_in": "both prefaces, lines 184-425 and 3360-3495; opening of the first life, lines 433-460; closing of Salome's life, lines 2295-2390"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Salome weeps among the men at mass",
+   "ref": "Life of Salome Sticke",
+   "lines": [
+    762,
+    808
+   ],
+   "anchor": {
+    "line": 801,
+    "words": "het is een dolle"
+   },
+   "speaker": "The narrator; a man in the church calls her a mad beguine",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Lost in prayer at a first mass, Salome lies unknowingly among the men, weeps and makes some noise, and one man calls her a mad beguine.",
+   "limit": "An admiring story from one sister's life. It shows one onlooker's scorn, not a general attitude."
+  },
+  {
+   "id": "p2",
+   "label": "Salome's last communion and death",
+   "ref": "Life of Salome Sticke",
+   "lines": [
+    2177,
+    2330
+   ],
+   "anchor": {
+    "line": 2233,
+    "words": "onse pater mytten hilligen sacramente. Ende sie bijchtede"
+   },
+   "speaker": "The narrator, with words of the sisters at the bedside",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Communion is held back while her mind seems gone; roused, she confesses, affirms her faith and receives. Sisters watch, one urges her into the heart of Jesus, and all gather as she dies.",
+   "limit": "One idealised death of a revered mother, told by her community."
+  },
+  {
+   "id": "p3",
+   "label": "Help sought at Salome's grave",
+   "ref": "After the death of Salome Sticke",
+   "lines": [
+    2337,
+    2390
+   ],
+   "anchor": {
+    "line": 2337,
+    "words": "Dese gracie verwarf sie eenre suster na hore doet"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Sisters tell Salome their troubles before and after her death, visit her grave for help, and report being freed.",
+   "limit": "The community's own reports of favours. They show what sisters believed, not a church judgment on her."
+  },
+  {
+   "id": "p4",
+   "label": "Little written rolls lent as shields",
+   "ref": "Life of Swieder van Runen",
+   "lines": [
+    2988,
+    3015
+   ],
+   "anchor": {
+    "line": 2990,
+    "words": "Soe grote mynne hadde sie totter hilliger schrift"
+   },
+   "speaker": "The narrator, quoting Swieder",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Told to show her love of scripture: Swieder carries small written rolls, calls them shields and lends them to sisters. She calls books Diepenveen's treasure, reads at meals and keeps the books.",
+   "limit": "One noblewoman turned sister. The one roll quoted is a maxim of obedience, that what superiors say is good and true, not a Bible verse."
+  },
+  {
+   "id": "p5",
+   "label": "Giving up her dogs and her household",
+   "ref": "Life of Jutte van Ahuys",
+   "lines": [
+    3615,
+    3676
+   ],
+   "anchor": {
+    "line": 3620,
+    "words": "digen vader. Doe hadde sie twie hondekens"
+   },
+   "speaker": "The narrator; Brinckerinck gives the order",
+   "questions": [
+    "C12.S6",
+    "C8.S1"
+   ],
+   "establishes": "Told to, the abbess drowns her two small dogs herself, then feasts rich and poor and leaves her weeping household.",
+   "limit": "Told as a model of obedience. It records what this convent admired, and the distress the story itself shows."
+  },
+  {
+   "id": "p6",
+   "label": "An abbess who will not be called lady",
+   "ref": "Life of Jutte van Ahuys",
+   "lines": [
+    4054,
+    4099
+   ],
+   "anchor": {
+    "line": 4054,
+    "words": "Sie was soe rechte oetmod"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C8.S1",
+    "C10.S7"
+   ],
+   "establishes": "She refuses the title of lady, seeks out the lowest work, and teaches devout country girls the Our Father and Hail Mary.",
+   "limit": "A portrait of humility in one noblewoman's life in the house."
+  },
+  {
+   "id": "p7",
+   "label": "A young woman's fear and first choice",
+   "ref": "Life of Katherina van Naeldewick",
+   "lines": [
+    4835,
+    4891
+   ],
+   "anchor": {
+    "line": 4852,
+    "words": "sande soe groten anxt des dodes"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C3.S1",
+    "C8.S4",
+    "C12.S6"
+   ],
+   "establishes": "Courted by suitors, she is seized with fear of death and hell, yet is torn by love for her parents.",
+   "limit": "The writer reads her fear as Christ's call. It is one life told afterwards."
+  },
+  {
+   "id": "p8",
+   "label": "An appearance after death, and doubt about it",
+   "ref": "Life of Katherina van Naeldewick, after her death",
+   "lines": [
+    6402,
+    6456
+   ],
+   "anchor": {
+    "line": 6455,
+    "words": "daer holt ment al voer fantesyen"
+   },
+   "speaker": "The narrator, reporting Katherina's words to a devout woman and an Observant",
+   "questions": [
+    "C13.S7",
+    "C3.S5"
+   ],
+   "establishes": "Katherina is said to report a short purgatory, warn sisters against idle talk, and say that at Diepenveen such appearances are put down to fancies and weakness of the head.",
+   "limit": "A report at second hand from outside the house. The doubt about appearances is itself told as Katherina's words."
+  }
+ ]
+}

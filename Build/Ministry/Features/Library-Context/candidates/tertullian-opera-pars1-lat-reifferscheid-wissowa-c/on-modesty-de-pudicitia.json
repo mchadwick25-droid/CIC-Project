@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/on-modesty-de-pudicitia",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "On Modesty (Tertullian, De pudicitia), Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--on-modesty-de-pudicitia"
+ ],
+ "work_lines": [
+  12447,
+  15445
+ ],
+ "in_brief": "A Latin treatise by Tertullian attacking an edict that pardons repentant adulterers and fornicators. Writing as a follower of the New Prophecy, he holds that such sins after baptism can be forgiven by God alone, and answers opposing arguments from Scripture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1890 editors print De pudicitia among Tertullian's works. The writer says he once held, in their company, the view he now attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "VIII. De pudicitia (BC) 219"
+    },
+    {
+     "line": 12511,
+     "words": "aduersus meae quoque sententiae retro"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note in a 19th-century English edition says it was written not before 208, and probably very much later.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 7131,
+     "words": "Written not earlier than a.d. 208"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It answers an edict, which the writer quotes, that remits the sins of adultery and fornication to those who have done repentance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12497,
+     "words": "etiam edictum esse propositum"
+    },
+    {
+     "line": 12499,
+     "words": "ego et moechiae et fornicationis delicta"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The writer mockingly calls the edict's issuer chief pontiff, \"bishop of bishops\", without naming him; the English edition's notes suggest Victor or Zephyrinus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12498,
+     "words": "quod est episcopus episcoporum"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 7183,
+     "words": "Zephyrinus (de Genoude): Zephyrinus or (his predecessor) Victor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He directs the work against those he calls psychics, and at times addresses an opponent among them directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12511,
+     "words": "aduersus psychicos titulus"
+    },
+    {
+     "line": 15317,
+     "words": "At tu iam et in martyras"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A polemical treatise that states the opponents' arguments from scripture and answers them in turn.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12734,
+     "words": "Sed prius decidam intercedentem ex diuerso"
+    },
+    {
+     "line": 13719,
+     "words": "Nouimus plane et hic suspiciones eorum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a follower of the new prophecy. He quotes the Paraclete speaking in new prophets: the Church can forgive sin, \"but I will not do it\", lest others sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15213,
+     "words": "qui ipsum paracletum in prophetis nouis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He divides sins into pardonable and unpardonable: lighter ones the bishop may pardon after baptism, but greater, unpardonable ones only God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14760,
+     "words": "aut leuioribus delictis ueniam ab episcopo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He rejects The Shepherd, which he says favours adulterers, and says every council of churches, even his opponents', judged it apocryphal and false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13578,
+     "words": "sed cederem tibi, si scriptura Pastoris"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Jerome lists this among books Tertullian wrote \"directly against the church\", after telling how he turned to the teaching of Montanus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40511,
+     "words": "directly against the church, volumes"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40508,
+     "words": "doctrine of Montanus, and mentions the new prophecy"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The treatise is in Latin; the writer explains his use of the Latin words adulterium and stuprum.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12785,
+     "words": "ceterum si adulterium et si stuprum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the 1890 Vienna edition (CSEL 20) of Reifferscheid and Wissowa, held as an uncorrected scan in which apparatus and line numbers are mixed into the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "F. Tempsky; G. Freytag"
+    },
+    {
+     "line": 9,
+     "words": "Critical apparatus is interleaved with the text"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors say no surviving manuscript contains this work; they rest on the 1545 Paris edition and on readings reported from a lost manuscript of John Clement, an Englishman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "de baptismo, de pudicitia, de ieiunio"
+    },
+    {
+     "line": 555,
+     "words": "VIII. De pudicitia (BC) 219"
+    },
+    {
+     "line": 390,
+     "words": "Ioannis Clementis Angli"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors' apparatus notes that the end of the book seems to be missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15443,
+     "words": "finis libri deesse uidetur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The practice and reasoning he attacks reach us here through an opponent writing with heavy sarcasm; weigh his account of their motives with care.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12632,
+     "words": "talia et tanta futilia eorum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "An English edition reports that Neander and Kaye both counted this a Montanist work. A note there says its opening apparently refers to Tertullian's On Repentance.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1085,
+     "words": "30. De Pudicitia.",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 1142,
+     "words": "26. De Pudicitia.",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 1097,
+     "words": "apparently in <i>de Pudic.</i>",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, closing and cited chapters within lines 12447-15445"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The edict of pardon and why he attacks it",
+   "ref": "ch. 1",
+   "lines": [
+    12449,
+    12622
+   ],
+   "anchor": {
+    "line": 12497,
+    "words": "etiam edictum esse propositum"
+   },
+   "speaker": "Tertullian, quoting the edict",
+   "questions": [
+    "C7.S5",
+    "C8.S4"
+   ],
+   "establishes": "He quotes the edict, says it defiles the virgin Church, admits he has changed his own mind, and says his side shuts out those who marry a second time.",
+   "limit": "Sharp irony from an opponent; the edict is known here through his quotation."
+  },
+  {
+   "id": "p2",
+   "label": "God's mercy, God's severity, and sins that cannot be remitted",
+   "ref": "chs. 2-3",
+   "lines": [
+    12624,
+    12778
+   ],
+   "anchor": {
+    "line": 12715,
+    "words": "alia erunt remissibilia, alia inremis"
+   },
+   "speaker": "Tertullian, quoting opponents first",
+   "questions": [
+    "C4.S8",
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Against appeals to mercy he sets God's severity and the sin unto death, and says repentance for an unpardonable sin, asked from God alone, is still not useless.",
+   "limit": "His classification in a controversy; the opponents' objections are as he reports them."
+  },
+  {
+   "id": "p3",
+   "label": "The lost sheep on the cups, and lapsed believers",
+   "ref": "ch. 7",
+   "lines": [
+    13072,
+    13232
+   ],
+   "anchor": {
+    "line": 13073,
+    "words": "procedant ipsae pic"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "He reads the lost sheep as a heathen. Even granting it means a Christian, those lost to shows, feasts or careless words of denial may be restored, but adulterers are dead.",
+   "limit": "His side of a dispute over a parable. It also reports that his opponents painted the shepherd on their cups."
+  },
+  {
+   "id": "p4",
+   "label": "The penitent in haircloth and ashes",
+   "ref": "ch. 13",
+   "lines": [
+    13719,
+    13918
+   ],
+   "anchor": {
+    "line": 13743,
+    "words": "et tu quidem paenitentiam"
+   },
+   "speaker": "Tertullian, addressing an opponent",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He rejects the view that Paul pardoned the Corinthian offender, and describes an opponent leading in a penitent adulterer, prostrate before widows and presbyters, pleading with all.",
+   "limit": "Told in mockery, yet a vivid picture of public penance as he presents it."
+  },
+  {
+   "id": "p5",
+   "label": "No pardon for idolatry, fornication and blood?",
+   "ref": "ch. 12",
+   "lines": [
+    13629,
+    13717
+   ],
+   "anchor": {
+    "line": 13701,
+    "words": "hinc est, quod neque"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He reads the apostles' decree as leaving idolatry, fornication and bloodshed without pardon, and says churches give no peace to idolatry or blood.",
+   "limit": "His reading of Acts to support his case; the remark about the churches is his claim."
+  },
+  {
+   "id": "p6",
+   "label": "Hebrews, the Shepherd and no second repentance",
+   "ref": "ch. 20",
+   "lines": [
+    15046,
+    15168
+   ],
+   "anchor": {
+    "line": 15052,
+    "words": "extat enim et Barnabae titulus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S1a",
+    "C4.S5"
+   ],
+   "establishes": "He quotes Hebrews under Barnabas's name against a second repentance for adultery, and calls Barnabas's letter more widely received by churches than the Shepherd.",
+   "limit": "His attribution and ranking of books, offered to support his case."
+  },
+  {
+   "id": "p7",
+   "label": "Peter, the keys and who may forgive",
+   "ref": "ch. 21",
+   "lines": [
+    15170,
+    15315
+   ],
+   "anchor": {
+    "line": 15263,
+    "words": "ecclesiae usurpes, si quia dixerit Petro"
+   },
+   "speaker": "Tertullian, against an opponent's claim",
+   "questions": [
+    "C6.S2",
+    "C7.S5"
+   ],
+   "establishes": "He argues the promise of the keys was to Peter personally, and that forgiving belongs to the Church of the Spirit through spiritual people, not a body of bishops.",
+   "limit": "A dissident argument against a claim he reports; it does not show how widely that claim was held."
+  },
+  {
+   "id": "p8",
+   "label": "Pardon sought from imprisoned confessors",
+   "ref": "ch. 22",
+   "lines": [
+    15317,
+    15443
+   ],
+   "anchor": {
+    "line": 15317,
+    "words": "At tu iam et in martyras"
+   },
+   "speaker": "Tertullian, addressing opponents",
+   "questions": [
+    "C9.S2",
+    "C7.S5"
+   ],
+   "establishes": "He attacks adulterers seeking peace from people imprisoned for the faith, denies a martyr can cover another's sin, and says those broken by torture deserve pardon more.",
+   "limit": "A hostile, lurid account of the practice; the allegations about the prisons rest here on his word. It concerns living prisoners."
+  }
+ ]
+}

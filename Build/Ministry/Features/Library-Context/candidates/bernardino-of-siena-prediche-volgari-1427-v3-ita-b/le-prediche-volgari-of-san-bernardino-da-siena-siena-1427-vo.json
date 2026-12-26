@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "bernardino-of-siena-prediche-volgari-1427-v3-ita-b/le-prediche-volgari-of-san-bernardino-da-siena-siena-1427-vo",
+ "file": "bernardino-of-siena_prediche-volgari-1427-v3-ita_banchi.txt",
+ "title": "Bernardino of Siena's Italian sermons at Siena, 1427, volume 3 (sermons 31 to 45)",
+ "row_ids": [
+  "bernardino-of-siena_prediche-volgari-1427-v3-ita_banchi--le-prediche-volgari-of-san-bernardino-da-siena-siena-1427"
+ ],
+ "work_lines": [
+  60,
+  22950
+ ],
+ "in_brief": "Volume 3 of Bernardino's 1427 sermons in Siena's main square, in Italian. The Franciscan preacher speaks to citizens and women. He urges action against witches and attacks lending at interest and sodomy in harsh terms.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives Bernardino of Siena's vernacular sermons preached in the Campo in 1427, first edited by Luciano Banchi. In them the preacher calls himself brother Bernardino.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "ORA  'PRIMAMENTE  EDITE"
+    },
+    {
+     "line": 223,
+     "words": "se  tu  frate  Bernardino"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The prologue printed in volume 1 says a Sienese cloth shearer, Benedetto, took down the sermons, writing on wax tablets as Bernardino preached.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt",
+     "line": 1252,
+     "words": "ed era cimatore 'di panni"
+    },
+    {
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt",
+     "line": 1263,
+     "words": "scriveva in tavole di cera collo stile"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The cycle belongs to 1427. Banchi notes that it began on 15 August, and reckons that a sermon near the start of this volume was given about mid September.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 806,
+     "words": "a'  15  d'agosto  dal  1427,  dovette  recitare"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Volume 1 quotes Bernardino saying that the pope and Siena's bishop, having heard of the city's divisions, wanted him to come.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt",
+     "line": 430,
+     "words": "che io venissi qua; et anco il vostro vescovo"
+    },
+    {
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt",
+     "line": 433,
+     "words": "modo volevano eh’ io ci venisse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preacher speaks straight to a mixed public of citizens and women, at times turning to the women, the young or office-holders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12744,
+     "words": "e  voi  donne,  suore  e  fratelli  miei"
+    },
+    {
+     "line": 5923,
+     "words": "giovani  e  vechi,  omini  e  donne"
+    },
+    {
+     "line": 22593,
+     "words": "a  voi  ufiziali,  che  voi  sete  tenuti"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are popular sermons kept in spoken form, with imagined replies from hearers, asides and calls such as telling people not to leave yet.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12822,
+     "words": "Poco  poco  starai,  e  entendaràle"
+    },
+    {
+     "line": 22471,
+     "words": "Non  si  parta  ninno"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The speaker is a Franciscan friar. Banchi notes that Bernardino entered the Franciscan Order in September 1402.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "Bernardino  entrò  nell’  Ordine  Francescano"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The sermons are in Italian and open from Latin Bible texts, which the preacher then gives in the vernacular.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "le  parole  prealegate  so’di"
+    },
+    {
+     "line": 92,
+     "words": "Colui  il  quale  perseverarà"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the third and last volume of Banchi's edition. Its notes report readings from other manuscripts and mark words supplied where the base text lacks them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "Volume  Terzo  ed  ultimo"
+    },
+    {
+     "line": 103,
+     "words": "Le  paiole  che  sono  tra  parentesi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Banchi notes that the account of witches and spells in sermon 35 also forms part of a separate booklet, Le streghe in Roma.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5527,
+     "words": "fa  parte  del  cit.  opuscolo  Le  streghe  in  Roma"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Bernardino names authorities as he argues, among them Scotus and Alexander of Hales for rules on trade and almsgiving.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9737,
+     "words": "che  è  di  Scoto  nel  quarto"
+    },
+    {
+     "line": 12796,
+     "words": "e  sicondo  Alisandro"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The preacher urges hearers to denounce witches to the Inquisitor and wishes them destroyed. His story of a woman burned at Rome is his own account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5679,
+     "words": "acusala:  ogni  strega"
+    },
+    {
+     "line": 5508,
+     "words": "Avendo  io  predicato  di  questi  incantamenti"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Sermons here attack lending at interest, by Jew or Christian, and men who commit sodomy, in harsh terms. Read them as this preacher's demands, not as a record of what Siena did.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6764,
+     "words": "consentire  che  mai  si  presti  a  usura"
+    },
+    {
+     "line": 11366,
+     "words": "reprende  V  abominabile  peccato"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This is a scanned text in which running heads and Banchi's footnotes break into the sermons and letters are often misread. Check quotations against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "1  Le  paiole  che  sono"
+    },
+    {
+     "line": 119,
+     "words": "PREDICA  TRIDESIMAPRIMA"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "An English volume of selected sermons, by Orlandi and Robins, is also held. It is a selection, so it does not replace Banchi's full Italian cycle.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernardino-of-siena_sermons_orlandi-robins1920.txt",
+     "line": 125,
+     "words": "Selected and edited by"
+    },
+    {
+     "file": "bernardino-of-siena_sermons_orlandi-robins1920.txt",
+     "line": 119,
+     "words": "SAINT BEANARDINE OF SIENA"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Banchi says the original has not survived. He knew four fifteenth-century copies, chose one at Siena as his text and compared it with the others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt",
+     "line": 640,
+     "words": "archetipo  non  ci  è  pervenuto"
+    },
+    {
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt",
+     "line": 725,
+     "words": "Elessi  ancor  io  quel  Codice  come  testo"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Perseverance: a good life can be lost at the end",
+   "ref": "Sermon XXXI, opening",
+   "lines": [
+    87,
+    246
+   ],
+   "anchor": {
+    "line": 223,
+    "words": "se  tu  frate  Bernardino"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He teaches that only perseverance wins: a hundred years of good deeds, his own included, count for nothing if one dies in mortal sin.",
+   "limit": "One friar's preaching, meant to urge persistence. The same cycle also speaks of return after sin, so read it as exhortation."
+  },
+  {
+   "id": "p2",
+   "label": "Against spells and witches",
+   "ref": "Sermon XXXV",
+   "lines": [
+    5434,
+    5772
+   ],
+   "anchor": {
+    "line": 5508,
+    "words": "Avendo  io  predicato  di  questi  incantamenti"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C13.S6",
+    "C9.S5"
+   ],
+   "establishes": "He condemns charms and divining, tells how women accused after his Roman preaching were burned, says the devil only makes them seem to become cats, and tells Siena to denounce every witch.",
+   "limit": "The preacher's own report and demand. He says one confession came without torture and was checked with bereaved fathers; that is his claim, not proof that such acts happened."
+  },
+  {
+   "id": "p3",
+   "label": "Lending at interest and the Jewish lender",
+   "ref": "Sermon XXXV",
+   "lines": [
+    6648,
+    6808
+   ],
+   "anchor": {
+    "line": 6764,
+    "words": "consentire  che  mai  si  presti  a  usura"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C10.S5",
+    "C11.S1"
+   ],
+   "establishes": "He calls lending at interest theft, says whoever voted to keep a Jewish lender in Siena is excommunicated, and tells confessors to withhold absolution from unrepentant lenders.",
+   "limit": "Hostile preaching by one friar, who bans Christian lenders too. It does not show what Jews in Siena did or how officials answered. The scan loses some letters at the margins."
+  },
+  {
+   "id": "p4",
+   "label": "Care for prisoners",
+   "ref": "Sermon XXXV",
+   "lines": [
+    6944,
+    7006
+   ],
+   "anchor": {
+    "line": 6948,
+    "words": "tre  scalzi  in  prigione"
+   },
+   "speaker": "Bernardino, speaking to the women of Siena",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He says prisoners lack bread, bedding, water and a chaplain, and asks women to send mattresses, linen, food and wine, calling this a work of mercy.",
+   "limit": "A preacher's picture of the city prison, given to move hearers. It does not show how they responded."
+  },
+  {
+   "id": "p5",
+   "label": "Sodomy, childlessness and threatened fire",
+   "ref": "Sermon XXXIX",
+   "lines": [
+    11955,
+    12200
+   ],
+   "anchor": {
+    "line": 11976,
+    "words": "purgare  questo  peccato:  fuoco  e  fummo"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C8.S6",
+    "C8.S5"
+   ],
+   "establishes": "He threatens Siena with Sodom's punishment, tells mothers to send daughters out rather than sons, as a lesser evil, and condemns women who prevent conception or end pregnancies.",
+   "limit": "A severe attack by one preacher. Its claims about how widespread this was are rhetoric, not a count."
+  },
+  {
+   "id": "p6",
+   "label": "Who must give alms, and why",
+   "ref": "Sermon XL, opening",
+   "lines": [
+    12737,
+    13161
+   ],
+   "anchor": {
+    "line": 12827,
+    "words": "La  prima  legge  si  chiama  legge  di  natura"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "He grounds the duty to help the needy in three laws, of nature, Scripture and grace, ending with Christ's judgment on those who fed or refused him, and says pity must act.",
+   "limit": "Only the first part of a longer argument on almsgiving. It states what he taught, not how much the Sienese gave."
+  },
+  {
+   "id": "p7",
+   "label": "Why faith was left to Peter, who had denied",
+   "ref": "Final sermon (XLV), goods that come from a sinner's return",
+   "lines": [
+    22369,
+    22444
+   ],
+   "anchor": {
+    "line": 22409,
+    "words": "elli  avesse  compassione  a  chi"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C4.S4",
+    "C6.S2"
+   ],
+   "establishes": "A sinner who returns learns compassion. Christ, he says, left the faith to Peter rather than John because Peter had fallen and would not drive sinners away.",
+   "limit": "A preacher's explanation in a moral argument, not a treatise on the papacy."
+  },
+  {
+   "id": "p8",
+   "label": "Farewell: clergy, peace, and the preacher's authority",
+   "ref": "Final sermon (XLV), closing",
+   "lines": [
+    22520,
+    22843
+   ],
+   "anchor": {
+    "line": 22604,
+    "words": "papa  è  el  nostro  Idio  in  terra"
+   },
+   "speaker": "Bernardino, taking leave of Siena",
+   "questions": [
+    "C6.S8",
+    "C6.S2"
+   ],
+   "establishes": "He asks honour for priests even if bad, calls the pope our God on earth, urges feast days, peace and care of prisoners, and says his teaching is not his own but God's.",
+   "limit": "His closing exhortation. The words about the pope sit in a warning about excommunication over the city's laws on churches."
+  }
+ ]
+}

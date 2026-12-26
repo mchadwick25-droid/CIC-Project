@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "austin-friars-kerkeraads-protocollen-1569-1571-nld/kerkeraads-protocollen-der-hollandsche-gemeente-te-londen-15",
+ "file": "austin-friars_kerkeraads-protocollen-1569-1571-nld_kuyper1870.txt",
+ "title": "Consistory minutes of the Dutch church in London, 1569-1571",
+ "row_ids": [
+  "austin-friars_kerkeraads-protocollen-1569-1571-nld_kuyper1870--kerkeraads-protocollen-der-hollandsche-gemeente-te-londen-1569-1571",
+  "austin-friars_kerkeraads-protocollen-1569-1571-nld_kuyper1870--kerkeraads-protocollen-der-hollandsche-gemeente-te-londen-1569-1571-3",
+  "austin-friars_kerkeraads-protocollen-1569-1571-nld_kuyper1870--kerkeraads-protocollen-der-hollandsche-gemeente-te-londen-1569-1571-2"
+ ],
+ "work_lines": [
+  68,
+  15292
+ ],
+ "in_brief": "Dutch minutes of the consistory of the London Dutch church from November 1569 to May 1571. They record quarrels, discipline, a dispute over a sermon on image-breaking and care in plague time. The 1870 editors could not go back to the manuscript to check doubtful readings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is the register of the consistory of the Dutch church in London. It opens with lists of the church's ministers, elders and deacons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "Op dat dese Consistorybouck voor auctentijck"
+    },
+    {
+     "line": 202,
+     "words": "EEGISTEREN OFTE COXSISTOEIEBOUCK"
+    },
+    {
+     "line": 212,
+     "words": "D. Gottfridus Wingius, D. Bartholdus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It opens on 10 November 1569. The preface says the printed volume runs from that day to May 1571.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "Begonnen bij HEEcrxEs Fremault"
+    },
+    {
+     "line": 142,
+     "words": "protocollen der Londensche Gemeente van 10 November"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The preface says the folio volume is in several hands, mainly that of H. Fremault, and is very legible. The register's heading calls him an elder.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "maar voornamelijk door H. Fremaült geschreven"
+    },
+    {
+     "line": 207,
+     "words": "Begonnen bij HEEcrxEs Fremault"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The consistory ordered that the scribe's entries be read aloud at the next meeting and corrected by vote, so they could not be called his own invention.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "bij den scriver alleene naer zijn goetduncken"
+    },
+    {
+     "line": 284,
+     "words": "eenich ander werck zal beghinnen , opentlick overlesen zal"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The register is in sixteenth-century Dutch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "Op dat dese Consistorybouck voor auctentijck"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The Marnix-Vereeniging published it at Utrecht in 1870. Its preface, signed by its committee with A. Kuyper among them, says the records are printed without annotation except for some obsolete words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "de archiefstukken zonder aanteekeningen uittegeven"
+    },
+    {
+     "line": 177,
+     "words": "Uteecht, 1 December 1870."
+    },
+    {
+     "line": 180,
+     "words": "G. Groen van Prinsterer"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The preface says the documents were lent for a limited time, so obscure places in the copy could not be compared with the manuscript; doubtful readings are noted at the foot of pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "gave de copie met het handschrift te vergelijken op"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The rule for the minutes aims to have the book accepted as authentic and to forestall later objections, so it seems meant for the church's own later use.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "ende naermaels gheen zwaricheit voor ghe"
+    },
+    {
+     "line": 276,
+     "words": "Op dat dese Consistorybouck voor auctentijck"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The book begins amid a quarrel in which Franciscus Marguina complained against the minister Gottfridus Wingius, who asked the consistory to discipline him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 330,
+     "words": "D. Gottfridus beclaechde sich van Francisco Marguina"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The minutes show the church in dispute with the French congregation's consistory over its sentence concerning Marguina, and expecting to treat objections before deputies appointed by the Bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "derlinghen der Franscher ghemeinte"
+    },
+    {
+     "line": 381,
+     "words": "zulck eene bittere"
+    },
+    {
+     "line": 568,
+     "words": "bij den E. Bisschop ghecommitteert"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The entries record accusations, denials and unfinished cases side by side; a charge entered here is not thereby shown to be true.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 330,
+     "words": "D. Gottfridus beclaechde sich van Francisco Marguina"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "Its entries include discipline cases, a dispute over a sermon on image-breaking, and the appointment of visitors for plague victims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3787,
+     "words": "Joncheer Jaspar Sul, in consistorien"
+    },
+    {
+     "line": 7582,
+     "words": "Verschenen Jan Serlot. Gabriel Bert"
+    },
+    {
+     "line": 10001,
+     "words": "dacr onlancx twee visiterders van den ziecke"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The preface infers that no deliberate minutes were kept before this. The acts mention an older consistory book; the editors think it held documents rather than minutes, and found no trace of it in London.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "toont genoegzaam"
+    },
+    {
+     "line": 150,
+     "words": "in het Londensch archief is van dit oudere actenhoek"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the minutes were to be checked",
+   "ref": "Folio a to the first sitting",
+   "lines": [
+    196,
+    322
+   ],
+   "anchor": {
+    "line": 276,
+    "words": "Op dat dese Consistorybouck voor auctentijck"
+   },
+   "speaker": "The consistory",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The register names the church's ministers, elders and deacons, and sets a rule for reading out and correcting the minutes, signed by ministers and others.",
+   "limit": "One church's own arrangement in 1569."
+  },
+  {
+   "id": "p2",
+   "label": "Drunkenness, gambling and the Lord's Supper",
+   "ref": "Sitting of 28 January 1570",
+   "lines": [
+    3786,
+    3892
+   ],
+   "anchor": {
+    "line": 3787,
+    "words": "Joncheer Jaspar Sul, in consistorien"
+   },
+   "speaker": "The consistory's ministers, recorded by the scribe; some accused speak",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Members were admonished for drinking and gambling; some were told to stay from the Supper, and one confession was to be read from the pulpit.",
+   "limit": "Cases in one congregation; they show how discipline was applied here, not how common the faults were."
+  },
+  {
+   "id": "p3",
+   "label": "Should a Lutheran sympathiser share the table?",
+   "ref": "Entry before 25 March 1570",
+   "lines": [
+    5431,
+    5465
+   ],
+   "anchor": {
+    "line": 5443,
+    "words": "deselve behoorde voortan met ons niet meer ten avontmale"
+   },
+   "speaker": "Nicolas Bendt, whose complaint the minutes report",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A complainant argued that one holding Luther's view of the Supper, who had attended a Lutheran communion, should no longer be admitted.",
+   "limit": "One man's argument. The ministers present answered only that they would take it to the full consistory."
+  },
+  {
+   "id": "p4",
+   "label": "Complaints about a sermon on image-breaking",
+   "ref": "Sitting of 25 June 1570",
+   "lines": [
+    7563,
+    7700
+   ],
+   "anchor": {
+    "line": 7582,
+    "words": "Verschenen Jan Serlot. Gabriel Bert"
+   },
+   "speaker": "Members of the congregation, reported by the scribe",
+   "questions": [
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "Members challenged a sermon blaming the image-breaking for the troubles in the Netherlands and asked the elders to judge its teaching. The consistory promised to act and told preachers to avoid the subject meanwhile.",
+   "limit": "The arguments are those of some members, not a judgment of the consistory, which had not yet decided on the sermon."
+  },
+  {
+   "id": "p5",
+   "label": "The minister suspended from preaching",
+   "ref": "Sitting of 15 July 1570",
+   "lines": [
+    8282,
+    8452
+   ],
+   "anchor": {
+    "line": 8436,
+    "words": "Dewijle D. Gottfridus tbesluyt der Consistorie"
+   },
+   "speaker": "The consistory, with Wingius's replies reported",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "The consistory asked Wingius to acknowledge he had spoken without distinction; he refused, and it suspended him from preaching until he complied.",
+   "limit": "One stage of a dispute; these lines do not show how it ended."
+  },
+  {
+   "id": "p6",
+   "label": "New visitors for the plague-stricken",
+   "ref": "Sitting of 17 September 1570",
+   "lines": [
+    10001,
+    10027
+   ],
+   "anchor": {
+    "line": 10001,
+    "words": "dacr onlancx twee visiterders van den ziecke"
+   },
+   "speaker": "The consistory with the deacons",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Two visitors of plague patients had died, and more visiting was needed. Two brothers were appointed, their cost shared between the deacons and the consistory, with pay until they were back at their trades.",
+   "limit": "It records an arrangement, not what the visitors then did."
+  },
+  {
+   "id": "p7",
+   "label": "Witnesses on rescuing prisoners for religion",
+   "ref": "Sitting of 21 January 1571 (the heading prints 1570)",
+   "lines": [
+    12624,
+    12675
+   ],
+   "anchor": {
+    "line": 12624,
+    "words": "Guillame Cocq, in consistorien ontboden"
+   },
+   "speaker": "Witnesses before the consistory",
+   "questions": [],
+   "establishes": "Two former elders of Antwerp's secret church recalled a synod there, around 1562, on freeing Christians imprisoned for religion. One said it allowed this only without violence; the other said even by force.",
+   "limit": "Recollections years later, given in a case against the minister Joris Sylvanus. Neither witness confirmed the charge against him."
+  },
+  {
+   "id": "p8",
+   "label": "May an elder who once sought pardon serve?",
+   "ref": "Sittings before 13 May 1571",
+   "lines": [
+    15153,
+    15247
+   ],
+   "anchor": {
+    "line": 15214,
+    "words": "De zaeke int langhe ghedebatert"
+   },
+   "speaker": "The consistory, weighing objections from some members",
+   "questions": [
+    "C6.S1",
+    "C9.S2"
+   ],
+   "establishes": "Objectors cited a letter he had drafted seeking help to get a pardon; the consistory held it was never sent and judged him fit to serve.",
+   "limit": "The consistory's judgment; the objectors said they were still not satisfied."
+  }
+ ]
+}

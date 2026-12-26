@@ -1,0 +1,368 @@
+{
+ "schema_version": 1,
+ "work_key": "calecas-opera-omnia-pg152-grc-lat-migne1866/patriarchal-diplomata-synodal-constitutions-and-letters-1310",
+ "file": "calecas_opera-omnia-pg152-grc-lat_migne1866.txt",
+ "title": "Patriarchal acts and letters of Constantinople, 1310-1372: the Palamite controversy (Migne PG 152)",
+ "row_ids": [
+  "calecas_opera-omnia-pg152-grc-lat_migne1866--patriarchal-diplomata-synodal-constitutions-and-letters-1310"
+ ],
+ "work_lines": [
+  81563,
+  108711
+ ],
+ "in_brief": "Greek acts and letters of the Patriarchate of Constantinople, printed by Migne. Among them are the condemnation of Barlaam, a patriarch's account of the Palamas affair, a synod's tome against Akindynos and that patriarch, and Isidore's testament. The sides change within the register.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section is a register of the Patriarchate's business: synodal decisions, letters and related acts, grouped under the patriarchs of the time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81566,
+     "words": "DIPLOMATA, SYNODIC/E CONSTITUTIONES; EPISTOLA;"
+    },
+    {
+     "line": 81578,
+     "words": "ZYNOAIKQN HAPAZHMEIQZEQN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The printed heading gives the span as 1310 to 1372.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81569,
+     "words": "AB ANNO MCCCX AD ANNUM 1372."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The documents are not one author's work. They are issued by patriarchs and synods, and some, such as Isidore's testament, speak in one man's first person.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96661,
+     "words": "O OIKOYMENIKOE IIATPIAPXHS"
+    },
+    {
+     "line": 97742,
+     "words": "XIV. Isidori testamentum."
+    },
+    {
+     "line": 95895,
+     "words": "nem monuchorum Darlaam et Acindyni."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Addressees differ by document: an order about Barlaam's writings goes to monks and residents of the capital and other cities, and one letter answers the monks of Mount Athos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93500,
+     "words": "αἰς μοναῖΐῖς μοναχοῖς χαὶ τοῖς οἰχήτορσι τῆς"
+    },
+    {
+     "line": 95734,
+     "words": "Joannes notam facit monachis Montis Sancti"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The synod on Barlaam met over his charges against monks who practise stillness (hesychasm); he had accused them in writing, and Gregory Palamas was called to answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93492,
+     "words": "κροτηθείσης ἱερᾶς χαὶ θείας συνόδον χάριν"
+    },
+    {
+     "line": 93683,
+     "words": "σαν ἐπὶ τοῦ μέσου, ἃς ὁ Βαρλάαμ φθάσας ἐποιήσατο"
+    },
+    {
+     "line": 93686,
+     "words": "ἱερομόναχος χῦρ Γρηγόριος ὁ Παλαμᾶς"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Miklosich and Muller, printing the same documents, date the condemnation of Barlaam July 1341, the letter to Athos November 1344 and the tome against Akindynos February 1347.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 9665,
+     "words": "XCVI. (6849— 1341) iulio ind. IX."
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 11280,
+     "words": "CVII. (6853—1344) novembri ind."
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 11508,
+     "words": "CIX. (6855—1347) februario ind. XV."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are official and partisan texts. The 1347 tome and Isidore's testament condemn Barlaam and Akindynos and side with Palamas; opponents' views are reported in order to refute them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 95898,
+     "words": "Συνοδιχὸς τόμος ἐπιχυρῶν"
+    },
+    {
+     "line": 97753,
+     "words": "ἴσασι πάντες τὴν ἀθεωτάτην τοῦ Καλαθροῦ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The register changes sides. John XIV's 1344 letter about Palamas reports a decision to hold apart a man, evidently Palamas; the 1347 tome condemns the patriarch.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 11433,
+     "words": "τηϑῆναι τοῦτον καὶ κωλυηϑῆναι"
+    },
+    {
+     "line": 95740,
+     "words": "ρήνη ἀπὸ Θεοῦ. Περὶ τοῦ Παλαμᾶ"
+    },
+    {
+     "line": 96286,
+     "words": "ἔχειν αὐτὸν μοῖραν μετὰ τῶν εὐσεδῶν ἀπεφήναντο."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The documents are in Greek under Latin headings. No parallel Latin translation appears in the pages read for this record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95734,
+     "words": "Joannes notam facit monachis Montis Sancti"
+    },
+    {
+     "line": 95745,
+     "words": "διὰ τοῦτο ἀχοὰς δεχόμενοι ματαίας"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca 152, with 1866 on the title page of the scan. The section is headed as acts of the patriarchate from Vienna Palatine library manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "NUNC VELO INTRA MOENIA PARISUNA. 1866"
+    },
+    {
+     "line": 81572,
+     "words": "(Acta Patriarchatus Cpolitapi, ia codd. mss. Ribliothecee Palatine Vindobon.)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Miklosich and Muller's first register volume (1860) prints the documents checked here, with year and month headings and a much cleaner Greek scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 208,
+     "words": "duobus libris manu scriptis bibliothecae palatinae"
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 11286,
+     "words": "DBarlaam et Palamae,"
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 13575,
+     "words": "leidori testamentum."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This scan runs two columns together and drops text. In the 1344 letter to Athos, the decision to hold Palamas apart is unreadable here; read it in Miklosich and Muller.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 95829,
+     "words": "τοῦ ἀφορισμυῦ φροντίσας * ἐφωράθη δὲ ἔπειτα"
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 11433,
+     "words": "τηϑῆναι τοῦτον καὶ κωλυηϑῆναι"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The 1347 tome is damaged: Migne's footnotes say eleven lines were erased and one cut out, and that the end is lost, two leaves having been cut from the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96262,
+     "words": "ndeciin linea in codice erase, una cxscissa."
+    },
+    {
+     "line": 96651,
+     "words": "(a) Reliqua desuut, folia duo c codice exscissa."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "section heading and the passages listed, lines 81563-81600, 93481-96651 and 97742-98137"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Patriarch orders Barlaam's writings handed in",
+   "ref": "John XIV, order to collect Barlaam's writings",
+   "lines": [
+    93481,
+    93525
+   ],
+   "anchor": {
+    "line": 93500,
+    "words": "αἰς μοναῖΐῖς μοναχοῖς χαὶ τοῖς οἰχήτορσι τῆς"
+   },
+   "speaker": "the patriarch (heading names John)",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Anyone holding a writing of Barlaam, great or small, must hand it in to be destroyed publicly, on pain of excommunication.",
+   "limit": "A patriarchal order against one man's writings. It shows what was commanded, not how far it was obeyed."
+  },
+  {
+   "id": "p2",
+   "label": "Synod's condemnation of Barlaam",
+   "ref": "Synodus condemnat dogmata monachi Barlaam (July 1341 in Miklosich-Muller)",
+   "lines": [
+    93527,
+    94448
+   ],
+   "anchor": {
+    "line": 94383,
+    "words": "Βαρλαὰμ βλα:φήμως καὶ χαχοδόξως λαλὸς:."
+   },
+   "speaker": "patriarch and synod; Barlaam's words are quoted to be refuted",
+   "questions": [
+    "C6.S5",
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "Barlaam is condemned for what he said about the light of the Transfiguration and about the Jesus prayer, and is to be cut off unless he repents. Further doctrinal argument on these matters is barred.",
+   "limit": "The winning side's account of the hearing. Barlaam's sentences appear as extracts chosen by his judges. The scan is two-column and damaged."
+  },
+  {
+   "id": "p3",
+   "label": "John XIV explains the Palamas affair to Athos",
+   "ref": "Letter to the monks of Mount Athos (November 1344)",
+   "lines": [
+    95734,
+    95840
+   ],
+   "anchor": {
+    "line": 95747,
+    "words": "Ὃ Παλαμᾶς καὶ ὁ Βαρλαὰμ εἶχον."
+   },
+   "speaker": "Patriarch John XIV Calecas",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The patriarch recounts the dispute, cites canons against laymen teaching, reports that Palamas (so the context shows) was to be held apart until he proved orthodox, and asks the monks to urge him.",
+   "limit": "One side's account, written while the quarrel ran. This scan loses a column of it.",
+   "read_with": "Miklosich and Muller vol. 1, lines 11280-11458, for the full text"
+  },
+  {
+   "id": "p4",
+   "label": "Synodal tome against Akindynos and the patriarch",
+   "ref": "Libellus synodalis confirming the condemnation of Barlaam and Akindynos (February 1347)",
+   "lines": [
+    95894,
+    96651
+   ],
+   "anchor": {
+    "line": 96245,
+    "words": "κα: δέσποιναν χυρὰν Ἄνναν τὴν Παλαιολο-"
+   },
+   "speaker": "a synod of bishops, speaking against the patriarch then in office",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "The bishops say the empress Anne summoned them to the palace over the patriarch's conduct; they uphold Palamas, condemn Akindynos, and declare the patriarch condemned unless he repents.",
+   "limit": "A hostile account of the patriarch by his opponents. It sits under his section heading but is not his. Lines were erased in the manuscript and its end is lost."
+  },
+  {
+   "id": "p5",
+   "label": "Isidore's testament",
+   "ref": "Isidore, testament (February 1350)",
+   "lines": [
+    97742,
+    98137
+   ],
+   "anchor": {
+    "line": 97753,
+    "words": "ἴσασι πάντες τὴν ἀθεωτάτην τοῦ Καλαθροῦ"
+   },
+   "speaker": "Patriarch Isidore in the first person",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Isidore recalls his life in Thessalonica and on Athos, his support against Barlaam for the churchman he calls 'the most holy of Thessalonica', and confirms the synodal tomes.",
+   "limit": "His own account of himself, written in illness, by a party to the quarrel. Lines are missing or damaged."
+  }
+ ]
+}

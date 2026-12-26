@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "admonition-to-parliament-puritan-manifestoes-frere/an-exhortation-to-the-bishops-to-deal-brotherly-with-their-b",
+ "file": "admonition-to-parliament_puritan-manifestoes_frere-douglas1907.txt",
+ "title": "Two Exhortations to the Bishops (1572)",
+ "row_ids": [
+  "admonition-to-parliament_puritan-manifestoes_frere-douglas1907--an-exhortation-to-the-bishops-1572"
+ ],
+ "work_lines": [
+  4203,
+  5133
+ ],
+ "in_brief": "Two short English tracts of 1572 that press the bishops to treat imprisoned reformers as brothers and to answer their book from Scripture. The preface is dated from London. The 1907 editors see both as keeping the quarrel over the Admonition going.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is two exhortations to the bishops with a shared preface; the second also addresses the clergy and other brethren. The 1907 editors say the two form one publication.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4212,
+     "words": "AN EXHORTATION TO THE BISHOPS AND"
+    },
+    {
+     "line": 606,
+     "words": "The two together form one publication"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writing speaks as \"I\" or \"we\". The 1907 editors say the tracts show that, with Field and Wilcox in prison, others would take up their cause.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1124,
+     "words": "though Field and Wilcox were in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The first writer says he falls short in learning and experience, and speaks to discharge his conscience about the bishops' unbrotherly dealing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4385,
+     "words": "Although both through lacke of learning"
+    },
+    {
+     "line": 4403,
+     "words": "conscience in shewing my dislike of that"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface is signed from a chamber in London on 30 September 1572. The 1907 editors say the second tract is undated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4375,
+     "words": "From my chamber in London, this 30"
+    },
+    {
+     "line": 603,
+     "words": "preface to this is dated September 30"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Two treatises printed in the time of the last Parliament, asking for reformation, were disliked and their authors imprisoned. The preface defends their sharp speech and offers these exhortations as friendly admonitions to the bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4241,
+     "words": "there shuld be why those two treatises"
+    },
+    {
+     "line": 4245,
+     "words": "authors thereof so cruelly entreted"
+    },
+    {
+     "line": 4339,
+     "words": "thankfully receive these freendly admonitions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface speaks to the Christian reader. The tracts address the bishops; the second turns also to the clergy of lower rank and simpler brethren.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4360,
+     "words": "prelates of this realm"
+    },
+    {
+     "line": 4883,
+     "words": "Nowe to you my brethren, which are"
+    },
+    {
+     "line": 4370,
+     "words": "good christian reader"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The first tract leaves to the learned whether the reformers' book agrees with God's word, yet calls its authors sound in doctrine and blameless in life, as far as the writer has heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4480,
+     "words": "But whether their booke agree"
+    },
+    {
+     "line": 4604,
+     "words": "but in doctrine they are sounde"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The second writer speaks as one of the simple and unlearned, asking to be shown from Scripture whether the book is true, though he counts it true until confuted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4764,
+     "words": "us the simpler and unlearned sort"
+    },
+    {
+     "line": 5000,
+     "words": "confuted by the scriptures) then wil I"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The second tract's harsh words about the imprisoned authors are conditional: they are justly held if they have falsely robbed the church of truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4704,
+     "words": "are in the place of theeves"
+    },
+    {
+     "line": 4706,
+     "words": "there justly, if falsely and untruly"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The 1907 editors judge both tracts of little value beyond keeping the quarrel going, and call the second partisan under a show of fairness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1123,
+     "words": "The two Exhortations were of no great value"
+    },
+    {
+     "line": 1128,
+     "words": "The second under a parade of impartiality"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The tracts are in Elizabethan English with scripture references and a few Latin sayings. The reprint keeps old spelling, but its editors changed some letters and rearranged paragraphs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4645,
+     "words": "Principes gentium"
+    },
+    {
+     "line": 4381,
+     "words": "EXHORTATION TO THE BYSHOPS TO"
+    },
+    {
+     "line": 1620,
+     "words": "paragraphs has been suited to convenience"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the 1907 Frere and Douglas reprint. Its editors printed the two tracts from a British Museum copy and report no variation of editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1612,
+     "words": "There is no variation of editions in their case"
+    },
+    {
+     "line": 1613,
+     "words": "a careful reprint of one of the copies"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The 1907 editors say the pair came out probably after the Admonition's second edition, as a separate pamphlet, and is often found bound up with it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 599,
+     "words": "later date, probably after the second edition"
+    },
+    {
+     "line": 601,
+     "words": "often found bound up with it"
+    },
+    {
+     "line": 1476,
+     "words": "made  one  pamphlet,  independent  in  form"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The 1907 editors say the second tract was obviously meant to discredit beforehand the official reply to the Admonition, then known to be in hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1129,
+     "words": "obviously intended to dis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The printers of this group of books have not been fully identified. The editors think Cartwright's secret press at Wandsworth a very likely guess, but one without positive evidence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1491,
+     "words": "The printers employed have not been fully identified"
+    },
+    {
+     "line": 1494,
+     "words": "likely is a true conjecture"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "editors' introduction, lines 570-640, 1105-1135 and 1470-1525, and both tracts, lines 4203-5133, for the name of either writer"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why plain and sharp speech against the bishops",
+   "ref": "Preface",
+   "lines": [
+    4224,
+    4377
+   ],
+   "anchor": {
+    "line": 4241,
+    "words": "there shuld be why those two treatises"
+   },
+   "speaker": "The writer of the preface, to the Christian reader",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He defends the reformers' vehement words by the prophets, Christ and Paul, likens the bishops to the Pharisees, and prays that they will cease to persecute their brethren.",
+   "limit": "A partisan preface defending one side's manner of speaking. It shows how that side justified itself, not how the bishops understood their own action."
+  },
+  {
+   "id": "p2",
+   "label": "Imprisoned brethren and the bishops' silence",
+   "ref": "First Exhortation",
+   "lines": [
+    4418,
+    4570
+   ],
+   "anchor": {
+    "line": 4490,
+    "words": "Your brethren are in prison"
+   },
+   "speaker": "The writer of the first tract, to the bishops",
+   "questions": [
+    "C14.S6",
+    "C6.S8"
+   ],
+   "establishes": "He reports close imprisonment and poverty, asks which bishop has spoken or paid for the prisoners' relief, and says bishops dislike the book because it would cost them lordly dignity and income.",
+   "limit": "A supporter's charges and his reading of the bishops' motives, not evidence of what every bishop did or thought."
+  },
+  {
+   "id": "p3",
+   "label": "Bishop, yes; Lord Bishop, no",
+   "ref": "First Exhortation, end",
+   "lines": [
+    4571,
+    4666
+   ],
+   "anchor": {
+    "line": 4629,
+    "words": "of bishop I finde apointed by scripture"
+   },
+   "speaker": "The writer of the first tract",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He finds the office of bishop appointed by Scripture but no warrant there for Lord Bishop, and urges bishops to join their fellow ministers as equals.",
+   "limit": "One anonymous reformer's argument in 1572. He says he will not pursue the question of the office further here."
+  },
+  {
+   "id": "p4",
+   "label": "Answer a schism by Scripture, not only by prison",
+   "ref": "Second Exhortation",
+   "lines": [
+    4734,
+    4838
+   ],
+   "anchor": {
+    "line": 4821,
+    "words": "There is a better way for Bishops"
+   },
+   "speaker": "The writer of the second tract, to the bishops and clergy",
+   "questions": [
+    "C9.S5",
+    "C6.S3"
+   ],
+   "establishes": "He asks the learned to answer the whole book openly, from Scripture, in a tongue people know. Prison he allows as a godly magistrate's weapon only after such teaching.",
+   "limit": "A request by one side. He does accept imprisonment by a magistrate; his objection is to bishops using it in place of argument."
+  },
+  {
+   "id": "p5",
+   "label": "Is what is old therefore true?",
+   "ref": "Second Exhortation",
+   "lines": [
+    4990,
+    5055
+   ],
+   "anchor": {
+    "line": 5019,
+    "words": "Antiquitie may deceive us"
+   },
+   "speaker": "The writer of the second tract",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "He argues that age does not make a thing good nor newness bad: what is found in Scripture is old, and what is not found there is new, whatever fathers are cited.",
+   "limit": "An argument for one side in a church-order quarrel, stating its own rule of judgement."
+  },
+  {
+   "id": "p6",
+   "label": "Is half a gospel better than none?",
+   "ref": "Second Exhortation",
+   "lines": [
+    5043,
+    5133
+   ],
+   "anchor": {
+    "line": 5057,
+    "words": "better it is to have a gospel of Christ"
+   },
+   "speaker": "The writer of the second tract, supposing the thinking of the church's defenders and answering it",
+   "questions": [],
+   "establishes": "He supposes the defenders of the present order would keep a gospel joined with a piece of Antichrist rather than lose it, and rejects this: God's truth must not be traded for preaching.",
+   "limit": "The defenders' reasoning is the writer's own guess at it ('peradventure'), worded by their opponent."
+  }
+ ]
+}

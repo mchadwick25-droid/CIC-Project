@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-oration-and-panegyric-addressed-to-origen",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Gregory's farewell speech of thanks to Origen",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-oration-and-panegyric-addressed-to-origen",
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-oration-and-panegyric-addressed-to-origen-3",
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-oration-and-panegyric-addressed-to-origen-2"
+ ],
+ "work_lines": [
+  2288,
+  4265
+ ],
+ "in_brief": "A pupil's farewell speech of thanks to a teacher the edition identifies as Origen, delivered at Caesarea. It tells how the speaker came to study there and describes the teacher's method in logic, science, ethics, philosophy and scripture. It is warm praise from a devoted student.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition's heading says Gregory Thaumaturgus delivered the speech. The speaker speaks in the first person as a pupil of the man he praises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2294,
+     "words": "Delivered by Gregory Thaumaturgus in the Palestinian"
+    },
+    {
+     "line": 2417,
+     "words": "For it is my purpose to speak of one"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's heading has a bracketed date, about 238. Harnack in 1904 put the speech between 240 and 242. A note to Eusebius reports the case for 239 but says the matter cannot be decided.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2297,
+     "words": "238.] Gallandi"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36657,
+     "words": "the oration must be put as late as 239"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5782,
+     "words": "wenn  man  die  Dankrede"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36667,
+     "words": "The truth is, the matter cannot be decided"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The heading places delivery in Caesarea in Palestine. The speaker tells of being carried past Berytus and settled here with the teacher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2294,
+     "words": "Delivered by Gregory Thaumaturgus in the Palestinian"
+    },
+    {
+     "line": 2897,
+     "words": "that carried us past other places, and Berytus in especial"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It is a farewell speech of thanks. The speaker is about to go away from the teacher, and says it voices both thanks and regret at parting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4007,
+     "words": "that I should now be"
+    },
+    {
+     "line": 4203,
+     "words": "which I have had the boldness to deliver"
+    },
+    {
+     "line": 4208,
+     "words": "has given expression to our regrets"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is spoken before the teacher himself, whom the speaker addresses directly as a dear soul and asks for prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4202,
+     "words": "Wherefore let me now have done with this address"
+    },
+    {
+     "line": 4222,
+     "words": "But, O dear soul, arise thou and offer prayer"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The speaker calls it a eucharistic discourse, an address of thanksgiving. It is a formal speech of praise that also tells the story of the speaker's own life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2578,
+     "words": "Be this, then, the method of my"
+    },
+    {
+     "line": 2774,
+     "words": "It seemed good to the only one of my parents"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is a devoted pupil's praise. The speaker admits it may contain childish things or flattery, but insists that all of it is sincere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4209,
+     "words": "And whether this speech of"
+    },
+    {
+     "line": 4213,
+     "words": "there is in it nothing unreal"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The speaker says eight years have passed without composing any speech, and repeatedly pleads lack of skill in polished Greek style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2319,
+     "words": "art. Besides, it is now eight years since"
+    },
+    {
+     "line": 2309,
+     "words": "For I am unpractised"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The edition treats the work as Greek: its notes quote the Greek wording as the text and compare a Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2343,
+     "words": "if I should desire to make any speech, however brief, with the voice of"
+    },
+    {
+     "line": 2424,
+     "words": "the rendering according to the Latin version. The text is"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36641,
+     "words": "Original Greek in Migne"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The English is from the Ante-Nicene Fathers, volume 6; the section on Gregory is marked as translated by S. D. F. Salmond.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 596,
+     "words": "Translated by the Rev. S. D. F."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The speaker says the teacher came from Alexandria, and the edition identifies him as Origen. The American editor thinks the speech doubtless called forth Origen's letter to Gregory.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2822,
+     "words": "coming from Egypt, from the city of Alexandria"
+    },
+    {
+     "line": 762,
+     "words": "of Origen that decided him to choose"
+    },
+    {
+     "line": 764,
+     "words": "valedictory, doubtless called forth that letter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The American editor says the speech abounds with faults and resembles college performances, though its sincerity redeems it from fulsome flattery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 767,
+     "words": "itself abounds with faults, and greatly resembles"
+    },
+    {
+     "line": 771,
+     "words": "and its evident sincerity"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A bracketed note suggests the speaker was probably only a catechumen at this time, on the evidence of the closing prayer.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4258,
+     "words": "He may probably have been only a"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A note says some consider one passage mutilated, and many notes record editors' differing readings of the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2403,
+     "words": "The passage is considered by some to be mutilated"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Harnack, writing in 1904, called the speech's authenticity undisputed. He says it was given before Origen and a large audience in Caesarea.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5943,
+     "words": "die  Echtheit  ist  unbestritten"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5944,
+     "words": "einem  großen  Publikum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Harnack thought the speech probably survives because Pamphilus took it into his defence of Origen; he cites the church historian Socrates for its being attached to that work.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5950,
+     "words": "Ihre  Erhaltung  verdanken  wir  wohl"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6343,
+     "words": "Nach  Socrat."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "introductory note, lines 600-904; the oration, lines 2288-4265"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praise through the Word, and a guardian angel",
+   "ref": "Argument IV",
+   "lines": [
+    2612,
+    2711
+   ],
+   "anchor": {
+    "line": 2620,
+    "words": "is the Healer of our infirmity"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [
+    "C1.S2",
+    "C13.S4"
+   ],
+   "establishes": "Thanks go to the Father only through God the Word, one with the Father, equal in power, given this place first and alone of all creatures. The speaker then thanks his guardian angel.",
+   "limit": "One pupil's theology in a speech of praise; an editor's note here sees the unformed theological mind of a youth. The guardian angel is his reading of his own life."
+  },
+  {
+   "id": "p2",
+   "label": "A heathen boyhood and a road to Caesarea",
+   "ref": "Argument V",
+   "lines": [
+    2715,
+    2909
+   ],
+   "anchor": {
+    "line": 2739,
+    "words": "Yet from this very time this sacred Word began"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Tells of a heathen home, a father's death at fourteen, a first turn to the Word, rhetoric and Roman law, and the journey that ended with the teacher.",
+   "limit": "His own account, read through providence; he sets the apparent reasons for the journey beside what he holds to be truer ones."
+  },
+  {
+   "id": "p3",
+   "label": "Won over to philosophy and to the teacher",
+   "ref": "Argument VI",
+   "lines": [
+    2922,
+    3028
+   ],
+   "anchor": {
+    "line": 2995,
+    "words": "he continued to do with us"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Shows the teacher arguing that no one can be truly pious without philosophy, and the pupil giving up law and homeland for it.",
+   "limit": "A grateful pupil's memory of one teacher's school, not a general church teaching on philosophy."
+  },
+  {
+   "id": "p4",
+   "label": "Virtue taught by deeds, not only words",
+   "ref": "Argument IX",
+   "lines": [
+    3274,
+    3365
+   ],
+   "anchor": {
+    "line": 3295,
+    "words": "Nor was it only by words,"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Describes moral training: watching one's own impulses, rooting out passions early, cultivating prudence, temperance, justice and fortitude, led by the teacher's example.",
+   "limit": "A grateful pupil's picture of one school. He sets this teacher above other philosophers, whom he charges with teaching virtue only in words."
+  },
+  {
+   "id": "p5",
+   "label": "Read everything except the atheists",
+   "ref": "Arguments XIII to XIV",
+   "lines": [
+    3661,
+    3905
+   ],
+   "anchor": {
+    "line": 3673,
+    "words": "For he deemed it right for us to"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "The teacher had pupils read all the philosophers and poets except atheists, join no one school, and keep what was true in each.",
+   "limit": "One teacher's method as a pupil reports it. It does not show how other churches treated Greek learning."
+  },
+  {
+   "id": "p6",
+   "label": "Only God and the prophets on divine things",
+   "ref": "Argument XV",
+   "lines": [
+    3909,
+    3993
+   ],
+   "anchor": {
+    "line": 3914,
+    "words": "With respect to these human teachers, indeed, he"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [
+    "C5.S2",
+    "C5.S2a"
+   ],
+   "establishes": "The teacher told pupils to rest on God and the prophets, and explained obscure sayings. The speaker holds that hearing a prophet rightly takes the same Spirit who prophesies.",
+   "limit": "A pupil's praise of one interpreter's gift; it shows the ideal more than worked examples of exegesis."
+  },
+  {
+   "id": "p7",
+   "label": "Grief at leaving, and seeds carried away",
+   "ref": "Arguments XVI to XVII",
+   "lines": [
+    3997,
+    4196
+   ],
+   "anchor": {
+    "line": 4164,
+    "words": "But why should I utter such lamentations?"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [],
+   "establishes": "Likens departure to Adam leaving paradise, the prodigal son and the exile to Babylon, then takes comfort in the Word and in what was learned.",
+   "limit": "Deliberately heightened rhetoric about one pupil's parting; he says he also goes of his own will."
+  },
+  {
+   "id": "p8",
+   "label": "The farewell and a request for prayer",
+   "ref": "Argument XIX",
+   "lines": [
+    4219,
+    4265
+   ],
+   "anchor": {
+    "line": 4229,
+    "words": "commend us continually to that God"
+   },
+   "speaker": "Gregory, the speaker",
+   "questions": [
+    "C13.S4",
+    "C12.S6"
+   ],
+   "establishes": "Asks the teacher to pray for the departing pupil, and for God to send a good angel as companion on the way.",
+   "limit": "A personal request to a living teacher at a parting. An editor's note thinks the speaker may still have been only a catechumen."
+  }
+ ]
+}

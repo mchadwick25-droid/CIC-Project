@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/on-the-sole-government-of-god",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "On the Sole Government of God (handed down under Justin's name)",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--on-the-sole-government-of-god"
+ ],
+ "work_lines": [
+  27588,
+  28346
+ ],
+ "in_brief": "A short argument that there is one God, built mostly from lines of Greek poets and dramatists. It blames envy for turning people to idols and calls readers to honour the one God. It has come down under Justin's name, and the held texts disagree on whether he wrote it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translators' introduction lists it among works bearing Justin's name that some critics accept and others reject. A bracketed note at its end calls it probably genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13900,
+     "words": "The second class consists of those works which are regarded by some critics as Justin’s"
+    },
+    {
+     "line": 28329,
+     "words": "This tractate is probably the genuine work of Justin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Otto's 1879 edition judges it should be denied to Justin, chiefly for style. An 1890 note on Eusebius calls the extant text a later writer's.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 213,
+     "words": "maximeque ob stili differentiam censeo abiudicandos"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24288,
+     "words": "which is the production of a later writer"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Eusebius credits Justin with a work on God's sole rule, from scripture and Greek books in the 1890 translation. Its note denies this is that work; Maran affirms it, reading Eusebius as excluding scripture.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24283,
+     "words": "And besides these another, On the Sovereignty of God"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24285,
+     "words": "It is not to be identified with the extant work"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11427,
+     "words": "totum hunc librum Iustino vindicat"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11437,
+     "words": "non modo non ex sacris apud nos Scripturis, sed etiam ex"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translators' introduction in this volume says the disputed works under Justin's name are early, and that the latest of them was probably written no later than the third century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13906,
+     "words": "but one opinion as to their earliness. The latest of them, in all probability, was not written later"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The author says he writes to remind people who have neglected it of the worship due to the one Lord, after custom had handed idol-making down as if true.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27609,
+     "words": "and this superstitious custom, after continuing for a long period"
+    },
+    {
+     "line": 27612,
+     "words": "to remind men who have neglected it"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He proposes to convict those who handed down idol worship from their own poets and literature, and sets his speech before those who have intelligence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27631,
+     "words": "For from these the famous men"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a short treatise made largely of quoted verse, grouped to show one God, a coming judgment, what God asks of people and the emptiness of false gods.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27642,
+     "words": "First, then, Æschylus"
+    },
+    {
+     "line": 27923,
+     "words": "And that God is not appeased by the libations"
+    },
+    {
+     "line": 28007,
+     "words": "But concerning those who think that they shall share"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author speaks as a lover of God and of man who argues from old Greek poetry and common writings, so that those who spread idol worship are answered from their own literature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27629,
+     "words": "by altogether using demonstration drawn from the old poetry"
+    },
+    {
+     "line": 27821,
+     "words": "I can adduce witnesses from your own ranks"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The quoted witnesses carry the names of Aeschylus, Sophocles, Philemon, Orpheus, Pythagoras, Euripides, Menander, Plato and Homer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27713,
+     "words": "And Philemon also, who published many explanations"
+    },
+    {
+     "line": 27792,
+     "words": "agrees with him when he writes"
+    },
+    {
+     "line": 28025,
+     "words": "The same Menander, in the Sacerdos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Footnotes report doubts about who wrote several quoted lines: Clement of Alexandria and others give some to different poets, and some call one passage spurious. One note calls the manuscripts corrupt in the Plato quotation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27885,
+     "words": "Grotius joins these lines to the preceding"
+    },
+    {
+     "line": 27925,
+     "words": "Some attribute these lines to Menander, others regard them as spurious"
+    },
+    {
+     "line": 27992,
+     "words": "The mss. are corrupt here"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "It was written in Greek: this volume translates it, and a note on the title discusses a Greek word missing in the manuscripts.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27593,
+     "words": "of itself implies it"
+    },
+    {
+     "line": 27597,
+     "words": "Translated by the Rev. G. Reith, M.A."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is G. Reith's English translation in the Ante-Nicene Fathers, with footnotes on the quotations and a closing bracketed note on authorship.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27597,
+     "words": "Translated by the Rev. G. Reith, M.A."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Maran reports that others thought this a different work from the one Eusebius describes, or the same work with its scripture section lost. He rejects any loss.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11417,
+     "words": "plerique alii secuti sunt"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11420,
+     "words": "totam periisse"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11427,
+     "words": "nec illius integritatem in dubium venire patitur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Otto says Robert Stephanus first published almost all of Justin's reputed works at Paris in 1551, from the manuscript Paris 450, and that this text was among them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1285,
+     "words": "Omnia fere illius Patris quae feruntur Opera"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1290,
+     "words": "De monarchia praebet"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Verses given here to Orpheus and to Sophocles are also quoted, in nearly the same words, in the Hortatory Address to the Greeks, another work under Justin's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27689,
+     "words": "for Sophocles also thus describes"
+    },
+    {
+     "line": 27722,
+     "words": "Even Orpheus, too"
+    },
+    {
+     "line": 26342,
+     "words": "remind you what Orpheus"
+    },
+    {
+     "line": 26543,
+     "words": "hear even Sophocles"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the 1885 introductory note, lines 13750-13933; the treatise, lines 27588-28346; Otto's 1879 preface, lines 180-232"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why people turned to idols, and the plan",
+   "ref": "ch. 1",
+   "lines": [
+    27604,
+    27633
+   ],
+   "anchor": {
+    "line": 27606,
+    "words": "Although human nature at first received a union"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C11.S2",
+    "C11.S3"
+   ],
+   "establishes": "The author says people first knew the one Lord, that envy and custom led them to idols, and that he will answer from their own poets.",
+   "limit": "One apologist's account of where idolatry came from. It is his argument, not a report of pagan belief about itself."
+  },
+  {
+   "id": "p2",
+   "label": "Greek poets cited for a coming judgment",
+   "ref": "ch. 3",
+   "lines": [
+    27815,
+    27914
+   ],
+   "anchor": {
+    "line": 27821,
+    "words": "I can adduce witnesses from your own ranks"
+   },
+   "speaker": "The author, quoting verses under Greek poets' names",
+   "questions": [
+    "C3.S1",
+    "C11.S3"
+   ],
+   "establishes": "He offers verses on a fire that will consume all things, two roads to Hades and a seat of judgment, as pagan witness that God will judge.",
+   "limit": "Footnotes report that others give the lines under Philemon's and Euripides' names to Diphilus. The verses prove what this author quoted, not what those poets held."
+  },
+  {
+   "id": "p3",
+   "label": "One God, free will, and the judge",
+   "ref": "ch. 6",
+   "lines": [
+    28296,
+    28329
+   ],
+   "anchor": {
+    "line": 28300,
+    "words": "recur to the communion of the unity"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He urges readers to hold to the one God, use the free will placed in them, refuse gods who share human passions, and remember that they must give account to the Judge.",
+   "limit": "A short closing exhortation; free will is mentioned in passing and not argued."
+  }
+ ]
+}

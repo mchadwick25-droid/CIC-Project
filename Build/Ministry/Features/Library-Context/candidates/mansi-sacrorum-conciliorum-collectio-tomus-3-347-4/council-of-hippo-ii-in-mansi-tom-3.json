@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-3-347-4/council-of-hippo-ii-in-mansi-tom-3",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt",
+ "title": "A second Council of Hippo: one surviving canon (in Mansi, volume 3)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--council-of-hippo-ii-in-mansi-tom-3"
+ ],
+ "work_lines": [
+  82431,
+  82456
+ ],
+ "in_brief": "Mansi prints one rule from a council of Hippo, known through the canon collector Ferrandus: bishops and presbyters must give reasons before moving things from where they were ordained. The edition dates it about 395; a footnote gives 427.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A single church rule, printed with a short editorial introduction, not the acts of a council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82435,
+     "words": "Oncilio Hipponienfe alteri fub annum"
+    },
+    {
+     "line": 82438,
+     "words": "celebrato, unicus Canon occurrit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The edition knows only this one canon that can be assigned to the council, because Ferrandus cites it as from a council of Hippo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82438,
+     "words": "unicus Canon occurrit, qui poffit"
+    },
+    {
+     "line": 82439,
+     "words": "nempe quem Ferrandus allegat cap. 34."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Hefele calls Ferrandus a Carthaginian deacon and well-known collector of canons in the sixth century. He mentions such citations under the Hippo synod of 393.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 24540,
+     "words": "Lastly, the Carthaginian deacon Ferrandus,"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 24542,
+     "words": "few more canons supposed to be of the Synod of Hippo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Attributed to a council of bishops at Hippo; the printed text names no bishop or presiding officer.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 82439,
+     "words": "adfcribi: nempe quem Ferrandus"
+    },
+    {
+     "line": 82440,
+     "words": "ex Concilio Hipponenf tit. v."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The edition assigns the canon to a second council of Hippo held about 395.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 82435,
+     "words": "Oncilio Hipponienfe alteri fub annum 395"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "A footnote says the Ballerini show this council to be the same as the council of Hippo of 427.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 82537,
+     "words": "concilio ejufdem nominis An. 427. probant Ballerini"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The rule applies to bishops and presbyters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82442,
+     "words": "Ut epifcopi, five presbyteri"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Mansi takes this entry from Harduin's collection of councils.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82418,
+     "words": "Ex Harduino Tomo r,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The canon is given in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82442,
+     "words": "Ut epifcopi, five presbyteri , ea quz"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Mansi's fourth volume prints the same canon again, as the fifth canon of a council at Hippo Regius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 44098,
+     "words": "CONCILIUM HIPPONIREGIENSE"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 44105,
+     "words": "Ut Epifcopi five Presbyteri ea que funt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "A note in Mansi's fourth volume thinks this canon began at the Carthage council of 421 and was repeated at Hippo in 427. The Carthage text treats unjustified giving away as theft.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 45243,
+     "words": "Hic canon cum in anterioribus Conciliis"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 45010,
+     "words": "vindicetur , tamquam in furto"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the Hippo II entry and its notes, Mansi tom. 3, lines 82431-82455 and 82525-82540"
+  },
+  {
+   "field": "perspective",
+   "looked_in": "the Hippo II entry and its notes, Mansi tom. 3, lines 82431-82455"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The one canon: nothing to be moved without giving reasons",
+   "ref": "Council of Hippo II, single canon",
+   "lines": [
+    82431,
+    82445
+   ],
+   "anchor": {
+    "line": 82442,
+    "words": "Ut epifcopi, five presbyteri"
+   },
+   "speaker": "The canon as cited by Ferrandus, with the editor's introduction",
+   "questions": [],
+   "establishes": "Bishops or presbyters are not to move to other places what is in the places where they are ordained unless they first give their reasons.",
+   "limit": "A single rule known at second hand. These printed words do not say what kind of things are meant or why the rule was made.",
+   "read_with": "Mansi volume 4, lines 45002-45011, the fuller Carthage form of the rule, and lines 44098-44110, the same canon under Hippo Regius."
+  }
+ ]
+}

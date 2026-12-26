@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-gospel-of-pseudo-matthew",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Gospel of Pseudo-Matthew (the Birth of Mary and the Infancy of the Saviour)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-gospel-of-pseudo-matthew"
+ ],
+ "work_lines": [
+  37186,
+  38755
+ ],
+ "in_brief": "A Latin story of Mary's parents, her girlhood in the temple, Jesus' birth, the flight to Egypt and his childhood miracles. Its heading claims Matthew wrote it and Jerome translated it, but one prefaced letter leaves that open and the volume's translator rejects a Jerome letter. Its date is uncertain.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading says Matthew wrote the book in Hebrew and Jerome translated it. A letter in two bishops' names, and a reply in Jerome's, repeat the claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37193,
+     "words": "Here beginneth the book of the"
+    },
+    {
+     "line": 37219,
+     "words": "Reply to Their Letter by"
+    },
+    {
+     "line": 37206,
+     "words": "who said that your Holiness had found a Hebrew volume"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume's translator says nobody who knows Jerome's letter style will think the prefaced letter authentic. Two manuscripts have a prologue in the name of James, son of Joseph.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35984,
+     "words": "no one who is acquainted with the style of Jerome"
+    },
+    {
+     "line": 37287,
+     "words": "have this prologue:  I James"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator reports that most authorities put this book in the first four centuries. A bracketed note by Riddle says the prefaced letter itself shows a late origin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35955,
+     "words": "however, seem to agree in assigning to the first four centuries"
+    },
+    {
+     "line": 37204,
+     "words": "is, of itself, an evidence of late origin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The translator says it is not very clear whether the Latin is original or translated from Greek. Most seems original, but some terms in chapter 31 look like mistranslated Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35989,
+     "words": "It is not very clear whether the Latin be original"
+    },
+    {
+     "line": 35993,
+     "words": "mistranslations of Greek technical terms"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an infancy gospel in narrative chapters, running from Joachim and Anna to incidents in Jesus' childhood and family meals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37194,
+     "words": "Birth of the Blessed Mary and the Infancy of the Saviour"
+    },
+    {
+     "line": 37294,
+     "words": "Joachim by name, of the tribe of Judah"
+    },
+    {
+     "line": 38742,
+     "words": "the first to begin to eat and drink"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prefaced letter in Jerome's name presents the translation as answering bishops, and expects some readers to object. This framing does not show who first read it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 37221,
+     "words": "To my lords the holy and most blessed Bishops"
+    },
+    {
+     "line": 37244,
+     "words": "Let the snapping of those that bark against us"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The bishops' letter gives its stated aim: to shut out heretics who had mixed lies into the story of Christ's nativity. This belongs to the prefaced frame.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37212,
+     "words": "as for the exclusion of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The story magnifies Mary's holiness and vowed virginity and shows the child Jesus as knowing and powerful from the start.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 37501,
+     "words": "And Mary was held in admiration by all the people"
+    },
+    {
+     "line": 37570,
+     "words": "because I can offer what is dear to God"
+    },
+    {
+     "line": 38039,
+     "words": "consider me to be a little child"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The translator treats the Protevangelium of James, the Gospel of Thomas and the Acts of Pilate as sources of these traditions, with most other gospels adapting them.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 35947,
+     "words": "of the traditions are the"
+    },
+    {
+     "line": 35949,
+     "words": "All or most of the others can be referred to these three"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 8 translation. The translator says Thilo edited chapters 1 to 24, and Tischendorf first edited the rest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35987,
+     "words": "were edited by Thilo, chapters xxv. to the end"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The manuscripts differ, and footnotes give other readings and additions. One note says a list of letter shapes in chapter 31 is hopelessly corrupt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37310,
+     "words": "Only they vowed that, if God"
+    },
+    {
+     "line": 38413,
+     "words": "<i>curvistratos</i>—is hopelessly"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Professor Riddle, introducing the Apocrypha, says none of these writings ever gained general recognition among Christians or a place in the New Testament canon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The translator says the Gospel of the Nativity of Mary has the same substance as the earlier part of this book but differs in important points.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35996,
+     "words": "which is in substance the same as the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A second letter attributed to Jerome says one Seleucus composed the book and invented much in it. It leaves Matthew's authorship open and calls the matter doubtful, not clearly false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37257,
+     "words": "For one Seleucus"
+    },
+    {
+     "line": 37266,
+     "words": "this be true or not, I leave to the author of the preface"
+    },
+    {
+     "line": 37268,
+     "words": "doubtful; I do not affirm that they are clearly false"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "On the road to Bethlehem an angel explains Mary's vision: Jews weeping because they have left God, Gentiles rejoicing because they are now brought near.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37830,
+     "words": "For she saw the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Introductory notices, lines 35819-36005, the prefaces, lines 37193-37285, and the ending, lines 38710-38751."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Letters claiming Matthew and Jerome",
+   "ref": "Preface letters",
+   "lines": [
+    37193,
+    37280
+   ],
+   "anchor": {
+    "line": 37232,
+    "words": "Matthew himself did not write for the purpose of publishing"
+   },
+   "speaker": "Letter-writers in the names of bishops Chromatius, Heliodorus and Jerome",
+   "questions": [
+    "C5.S1c",
+    "C16.S2"
+   ],
+   "establishes": "The first pair claims a hidden Hebrew book by Matthew, kept apart from the canonical writings. The other letter credits Seleucus, leaves Matthew's part open, and allows that the stories may be true or invented.",
+   "limit": "The volume's translator rejects the Jerome attribution. These letters are claims about the book, not evidence of its origin."
+  },
+  {
+   "id": "p2",
+   "label": "Joachim's flocks shared with the poor",
+   "ref": "ch. 1",
+   "lines": [
+    37286,
+    37314
+   ],
+   "anchor": {
+    "line": 37300,
+    "words": "all things whatsoever he possessed, he used to divide"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Joachim divides his goods into three shares: for orphans, widows, strangers and poor; for those who worship God; and for his household.",
+   "limit": "A story's picture of a righteous man, not a rule any church is shown to have kept."
+  },
+  {
+   "id": "p3",
+   "label": "Mary's day of prayer and weaving",
+   "ref": "ch. 6",
+   "lines": [
+    37500,
+    37547
+   ],
+   "anchor": {
+    "line": 37514,
+    "words": "morning to the third hour she remained in prayer"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The child Mary keeps set hours of prayer and weaving, searches the law, and gives the priests' food to the poor.",
+   "limit": "An idealised portrait. It may suggest what the author admired, not how any community actually lived."
+  },
+  {
+   "id": "p4",
+   "label": "Mary refuses marriage for virginity",
+   "ref": "ch. 7",
+   "lines": [
+    37552,
+    37572
+   ],
+   "anchor": {
+    "line": 37560,
+    "words": "God is worshipped in chastity"
+   },
+   "speaker": "Mary as a character, answering the priests",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Mary argues from Abel and Elijah that God is worshipped in chastity and says she has resolved to know no man.",
+   "limit": "A speech put in Mary's mouth by the story. It ranks virginity highly; it is not her own testimony."
+  },
+  {
+   "id": "p5",
+   "label": "Midwives at the birth",
+   "ref": "ch. 13",
+   "lines": [
+    37836,
+    37890
+   ],
+   "anchor": {
+    "line": 37864,
+    "words": "It has never been heard or thought of"
+   },
+   "speaker": "Narrator, with the midwives Zelomi and Salome",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The midwife Zelomi declares Mary still a virgin after the birth. Salome doubts and tests it, her hand withers, and it is healed when she adores the child and touches his wrappings.",
+   "limit": "Legendary detail beyond the canonical Gospels. It shows a belief in virginity during birth, within this story."
+  },
+  {
+   "id": "p6",
+   "label": "The idols of Egypt fall",
+   "ref": "chs. 22-24",
+   "lines": [
+    38140,
+    38190
+   ],
+   "anchor": {
+    "line": 38160,
+    "words": "went into the temple with the little child"
+   },
+   "speaker": "Narrator",
+   "questions": [],
+   "establishes": "When Mary brings the child into an Egyptian temple, the idols fall and shatter, and the governor and city believe.",
+   "limit": "A miracle tale built around Isaiah's prophecy, not a record of events in Egypt."
+  },
+  {
+   "id": "p7",
+   "label": "A child who curses, raises and makes sparrows",
+   "ref": "chs. 26-27",
+   "lines": [
+    38208,
+    38266
+   ],
+   "anchor": {
+    "line": 38230,
+    "words": "He deserved death, because he"
+   },
+   "speaker": "Narrator, with Jesus, Mary and Joseph as characters",
+   "questions": [],
+   "establishes": "The young Jesus curses a boy, who dies; he raises him at his mother's plea, and makes clay sparrows fly on the Sabbath.",
+   "limit": "Legendary childhood stories. They are not evidence about the historical Jesus."
+  }
+ ]
+}

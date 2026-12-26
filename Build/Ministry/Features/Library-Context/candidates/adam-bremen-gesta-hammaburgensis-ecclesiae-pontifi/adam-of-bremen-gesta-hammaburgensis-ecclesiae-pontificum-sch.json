@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "adam-bremen-gesta-hammaburgensis-ecclesiae-pontifi/adam-of-bremen-gesta-hammaburgensis-ecclesiae-pontificum-sch",
+ "file": "adam-bremen_gesta-hammaburgensis-ecclesiae-pontificum-lat_schmeidler1917.txt",
+ "title": "Adam of Bremen, Deeds of the Bishops of the Church of Hamburg (Latin, Schmeidler 1917)",
+ "row_ids": [
+  "adam-bremen_gesta-hammaburgensis-ecclesiae-pontificum-lat_schmeidler1917--adam-of-bremen-gesta-hammaburgensis-ecclesiae-pontificum-schmeid"
+ ],
+ "work_lines": [
+  3676,
+  22703
+ ],
+ "in_brief": "Adam, a canon of Bremen, writes in Latin to Archbishop Liemar the history of his church's archbishops and their northern mission, ending with a description of the northern islands. His editor warns that he magnifies Hamburg.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface's writer calls himself A., least of the canons of the church of Bremen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3681,
+     "words": "Liemaro A. minimus^ sanctae Bremensis ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schmeidler identifies him as magister Adam, named by Helmold and in a 1069 charter as master of the school, and says this has never been contested.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2746,
+     "words": "nennt ihn magister Adam"
+    },
+    {
+     "line": 2748,
+     "words": "schreibt^ Adam magister scolariim"
+    },
+    {
+     "line": 2749,
+     "words": "ausgeber Vedel hat zweifellos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Schmeidler says Adam came to Bremen in 1066 or 1067 as a newcomer, and guesses his home lay between the upper Main and upper Werra, perhaps Bamberg.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2756,
+     "words": "fang Mai 1066 und Ende April 1067, nach Bremen"
+    },
+    {
+     "line": 2970,
+     "words": "Gebiet en zwischen detn oberen Lauf des Mains"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Schmeidler thinks Adam began after Archbishop Adalbert's death, finished books one and two about 1074, the rest by 1076, and added notes until about 1081 or 1085.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3553,
+     "words": "kann also annekmen, da/3 Adam wohl bald nach Adalberts"
+    },
+    {
+     "line": 3559,
+     "words": "Von etwa 1076 bis etwa 1081"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Adam says he wrote because the memory of the bishops of Bremen and Hamburg had not been put into writing, and because he was a son of that church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3704,
+     "words": "rerum memoria latet et pontificum"
+    },
+    {
+     "line": 3745,
+     "words": "Hac ego necessitate persuasus^ appuli me"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The work is offered to Archbishop Liemar; the preface says its aim is to please him and his church, not everyone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3804,
+     "words": "Nobis propositum est non omnibus placere"
+    },
+    {
+     "line": 3681,
+     "words": "Liemaro A. minimus^ sanctae Bremensis ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A history of the archbishops of Hamburg-Bremen and their northern mission, with a fourth part describing the northern islands and a verse epilogue to Liemar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13392,
+     "words": "LIBER TEBTIUS."
+    },
+    {
+     "line": 18899,
+     "words": "DESCRIPTION INSULARUM AQUILONIS"
+    },
+    {
+     "line": 22556,
+     "words": "EPILOGUS AD LIEMABUM"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Adam says he gathered some things from scattered notes, borrowed much from histories and Roman privileges, and learned nearly everything from the tradition of older people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3810,
+     "words": "aliqua per scedulas dispersa collegi"
+    },
+    {
+     "line": 3813,
+     "words": "seniorum, quibus res nota est, traditione didici"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Schmeidler lists King Svein Estridsen of Denmark first among Adam's personal informants, and says Adam used many lives of saints, annals and charters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3444,
+     "words": "Konig Svend Estridseyi von Ddnemark"
+    },
+    {
+     "line": 3024,
+     "words": "Von Lebensbeschreibungen hat er die Vita Anskarii^"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Adam writes from the Bremen church's side: he tells Liemar he holds by inheritance the right to preach across the whole breadth of the north.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3833,
+     "words": "a te, qui hereditariam predicandi legationem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Schmeidler praises Adam's care but says he tends to overstate the greatness and success of Hamburg and its archbishops, and that early books rest on uncertain reports.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3492,
+     "words": "beiden Bucheryi arbeitet er mit vielfach sehr nnsiclieren"
+    },
+    {
+     "line": 3500,
+     "words": "Grope und die Erfolge Hamburg s"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Schmeidler calls the charter in Charlemagne's name, which Adam used in Book I, a Bremen forgery, and says Adam also used forged imperial charters for Hamburg and Ramelsloh.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3277,
+     "words": "Von Kaiserurkunden^ hatte Adam die Bremer"
+    },
+    {
+     "line": 3309,
+     "words": "die gefdlschte Stiftungsurkunde"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The text survives in differing manuscript families with marginal notes. Schmeidler suggests version C was made without Adam by a Bremen canon, perhaps around 1085 to 1090.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2975,
+     "words": "1st Adams erste Originalhandschrift A = X von fremder"
+    },
+    {
+     "line": 2976,
+     "words": "die Urhandschrijt C ohne Adams"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 3681,
+     "words": "sanctae Bremensis ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Bernhard Schmeidler's third edition (Hannover and Leipzig, 1917), with German introduction and notes. The uncorrected scan is only fair and garbles many letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "HERAUSGEGEBEN VON"
+    },
+    {
+     "line": 31,
+     "words": "ADAM VON BREMEN,"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Adam reports Poppo's ordeal under King Erik; a marginal note found only in version C sets it under Harald. Schmeidler thinks an older Poppo's deed was wrongly given to later men of that name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10183,
+     "words": "burgensis episcopi quidam^ Poppo"
+    },
+    {
+     "line": 9341,
+     "words": "sunt per Popponem quendam conversi"
+    },
+    {
+     "line": 9386,
+     "words": "Das nur in"
+    },
+    {
+     "line": 10233,
+     "words": "ist dann diese Tat des"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Adam wrote: the preface, lines 3676-3893, and Schmeidler's account of his life, lines 2742-3010"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Adam wrote and where he got it",
+   "ref": "Preface to Liemar",
+   "lines": [
+    3676,
+    3868
+   ],
+   "anchor": {
+    "line": 3813,
+    "words": "seniorum, quibus res nota est, traditione didici"
+   },
+   "speaker": "Adam, addressing Archbishop Liemar",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He expects doubters, names scattered notes, histories, privileges and elders' tradition as sources, says he will support statements with testimony, and hopes others will write better.",
+   "limit": "An author's own claim for his method, in conventional modest language. It does not show how well he kept to it."
+  },
+  {
+   "id": "p2",
+   "label": "Saxons conquered, baptised and tithed",
+   "ref": "Book I, ch. 12",
+   "lines": [
+    4574,
+    4777
+   ],
+   "anchor": {
+    "line": 4587,
+    "words": "ipsos et bellis vicimus'^ et ad baptismi gratiam"
+   },
+   "speaker": "A charter in Charlemagne's name, copied by Adam",
+   "questions": [
+    "C9.S5",
+    "C10.S2"
+   ],
+   "establishes": "The document says the conquered and baptised Saxons are released from royal tribute, but rich and poor must pay tithes to Christ and his priests; it sets Bremen's bounds.",
+   "limit": "Judged a Bremen forgery by the editor. It shows what Bremen held about its founding, not reliably what Charlemagne ordered."
+  },
+  {
+   "id": "p3",
+   "label": "Poppo carries red-hot iron before the Danes",
+   "ref": "Book II, ch. 35",
+   "lines": [
+    10180,
+    10265
+   ],
+   "anchor": {
+    "line": 10250,
+    "words": "signum quaererent, nil moratum^ statim ferrum*^"
+   },
+   "speaker": "Adam, passing on what is said of Poppo",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Asked for a sign, Poppo holds glowing iron unhurt and, in a waxed tunic set alight, stays unburnt; many thousands believe, and the Danes still honour his name.",
+   "limit": "A miracle report heard at second hand; Adam says some place it at Ribe, others at Haithabu. A marginal note in one manuscript family sets it earlier, under Harald."
+  },
+  {
+   "id": "p4",
+   "label": "Church treasure broken up for money",
+   "ref": "Book III, ch. 46",
+   "lines": [
+    16459,
+    16588
+   ],
+   "anchor": {
+    "line": 16527,
+    "words": "cruces, altaria, coronas et cetera ornamenta ecclesiae"
+   },
+   "speaker": "Adam, with a goldsmith's account in one version",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Archbishop Adalbert, buying up counties and power, has crosses, altars and ornaments taken down to raise money; Adam laments that the gathered treasure was wasted in one wretched hour.",
+   "limit": "A canon's criticism of his own archbishop. The cry of sacrilege and the goldsmith's story appear only in some manuscript families."
+  },
+  {
+   "id": "p5",
+   "label": "The 1066 uprising and its dead",
+   "ref": "Book III, chs. 50-51",
+   "lines": [
+    16775,
+    16950
+   ],
+   "anchor": {
+    "line": 16779,
+    "words": "convertere. Et quidem vir omni aevo memorabilis magnam"
+   },
+   "speaker": "Adam, the Bremen canon",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Prince Gottschalk is killed by pagans he sought to convert; priests, monks and others die, Hamburg is destroyed and the Slavs return to their old religion.",
+   "limit": "A mission church's account of its own losses, casting Gottschalk as a martyr. The pagan side is not heard."
+  },
+  {
+   "id": "p6",
+   "label": "The temple and sacrifices at Uppsala",
+   "ref": "Book IV, chs. 26-27",
+   "lines": [
+    20983,
+    21174
+   ],
+   "anchor": {
+    "line": 21029,
+    "words": "statuas trium deorum^ veneratur populus"
+   },
+   "speaker": "Adam, partly from a Christian informant",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He describes images of Thor, Wodan and Fricco, priests, sacrifice in need, a nine-yearly festival with animal and human victims, and a sacred grove.",
+   "limit": "An outsider's hostile account, second-hand; he says a Christian told him of the hanging bodies. It is not a Swedish worshipper's own view."
+  },
+  {
+   "id": "p7",
+   "label": "Should the pagan temple be destroyed?",
+   "ref": "Book IV, chs. 29-30",
+   "lines": [
+    21240,
+    21310
+   ],
+   "anchor": {
+    "line": 21305,
+    "words": "Talibus regis allegationibus^' consentientes episcopi omnes"
+   },
+   "speaker": "Adam, with King Stenkil's counsel",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Two bishops want to destroy the Uppsala temple; King Stenkil warns they would die, he would be expelled and believers would lapse; they instead break idols elsewhere.",
+   "limit": "One case of restraint chosen on grounds of danger, as Adam reports it, not a principle against destroying temples."
+  },
+  {
+   "id": "p8",
+   "label": "Christian Iceland and its bishop",
+   "ref": "Book IV, ch. 36",
+   "lines": [
+    21879,
+    22090
+   ],
+   "anchor": {
+    "line": 22020,
+    "words": "liabent pro rege; ad illius^ nutum respicit omnis populus"
+   },
+   "speaker": "Adam, reporting what he says he learned truly",
+   "questions": [
+    "C10.S3",
+    "C6.S1",
+    "C12.S1"
+   ],
+   "establishes": "He praises Icelanders' simple life and shared goods, says their bishop is treated as king, and tells of Isleif's consecration and the archbishop's letter to them.",
+   "limit": "An idealised picture from Bremen, far from Iceland, mixed with old geography."
+  }
+ ]
+}

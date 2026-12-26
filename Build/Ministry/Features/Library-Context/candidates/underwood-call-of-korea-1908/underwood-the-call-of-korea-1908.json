@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "underwood-call-of-korea-1908/underwood-the-call-of-korea-1908",
+ "file": "underwood_call-of-korea_1908.txt",
+ "title": "Underwood, The Call of Korea (1908)",
+ "row_ids": [
+  "underwood_call-of-korea_1908--underwood-the-call-of-korea-1908"
+ ],
+ "work_lines": [
+  28,
+  8275
+ ],
+ "in_brief": "A 1908 survey of Korea and its Protestant missions by Horace Underwood, one of the earliest missionaries there. It describes Korean religion, mission methods and the young churches, and calls on American Christians to send more workers. It writes from a missionary's side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Horace G. Underwood, a Presbyterian missionary in Korea. He says he was among the very first missionaries there and had watched the work for twenty-three years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "among  the  very  first  missionaries"
+    },
+    {
+     "line": 43,
+     "words": "YEARS  A  MISSIONARY  IN  KOREA"
+    },
+    {
+     "line": 2,
+     "words": "Presbyterian missionary in Korea"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book is copyrighted 1908, and parts of it were written during 1907, which the text calls this year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "Copyright,  iqoS"
+    },
+    {
+     "line": 4200,
+     "words": "press,  and  in  the  fall  of  this  year,  1907"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Underwood writes so that the church may hear a call from Korea and send more missionaries at once; he treats the revival of 1907 as part of that moment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "Christian  Church  to  hear  the"
+    },
+    {
+     "line": 202,
+     "words": "year  1907  will  ever  be  memorable"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses Christians in America, asking the American church whether it will take up what Underwood calls Korea's crisis hour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "the  people  of  America  to  realize"
+    },
+    {
+     "line": 5579,
+     "words": "Korea's  crisis  hour"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A missionary survey of the country, the people's secular and religious life, mission methods, past work and the denominations, followed by study questions and reading lists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "I.  The Counts y"
+    },
+    {
+     "line": 7065,
+     "words": "QUESTIONS   AND    REFERENCES"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It writes from a Protestant missionary's side: Korea's older religions are man-made faiths, and Christianity is the truth the people are being won to.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3604,
+     "words": "their  man-made  faiths"
+    },
+    {
+     "line": 3322,
+     "words": "won  to  the  Cross"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "An introduction by Arthur T. Pierson precedes the text and presents the book as a plea for at least twenty more missionaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "ABTHUR   T.    PIEESON"
+    },
+    {
+     "line": 304,
+     "words": "of  at  least  twenty  more  missionaries"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Its figures count different things: Pierson's introduction gives about 120,000 Christians, while a chapter gives almost 30,000 communicants and over 120,000 adherents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "there  are  about  120,000  Christians"
+    },
+    {
+     "line": 5506,
+     "words": "almost  30,000"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The account of the first Korean Presbytery in September 1907 is quoted from a letter of Dr. S. A. Moffett, who chaired it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6437,
+     "words": "when  a  Presbytery  was  organized"
+    },
+    {
+     "line": 6441,
+     "words": "letter  just  received  he  says"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "On Roman Catholics, Underwood says their totals include baptised infants and formal adherents whom Protestants might not count. His brief history of them is an outsider's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4693,
+     "words": "A  formal  adherence  will  warrant  baptism"
+    },
+    {
+     "line": 4604,
+     "words": "THE  past  of  Missions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in English. Korean words and speech in it reach the reader in Underwood's or his sources' English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "THE  CALL  of  KOREA"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held file is uncorrected scan text of the 1908 Fleming H. Revell printing, with stray library stamps and garbled characters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Fleming H. Revell Company, 1908"
+    },
+    {
+     "line": 7,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Underwood says Peter, the first baptised Korean, was martyred in 1791. Dallet's Catholic history of 1874 says he was beheaded in 1801 without taking back his denial of the faith, and was no martyr.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4620,
+     "words": "Peter,  who  was  baptized  in  1783"
+    },
+    {
+     "line": 20309,
+     "words": "Pierre Ni Seng-houn-i",
+     "file": "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt"
+    },
+    {
+     "line": 20362,
+     "words": "marcha à la mort avec",
+     "file": "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Underwood calls his table of church growth partial, and reaches his totals for all the Protestant missions by what he calls a conservative computation from known facts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5494,
+     "words": "This  table,  partial  though  it  be"
+    },
+    {
+     "line": 5502,
+     "words": "Making  a  conservative  computation"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A possessed girl and the Christians' prayers",
+   "ref": "Chapter III, the end of Shamanism",
+   "lines": [
+    3264,
+    3306
+   ],
+   "anchor": {
+    "line": 3305,
+    "words": "and  shortly  she  falls  prostrate"
+   },
+   "speaker": "Underwood",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "He says belief in demon possession is common, and tells how village Christians prayed and fasted for a girl until, he says, she rose healed.",
+   "limit": "Underwood's telling of one case. He himself speaks of people said to be possessed who were, to say the least, not of sound mind."
+  },
+  {
+   "id": "p2",
+   "label": "No attack on the old religions",
+   "ref": "Chapter III, end",
+   "lines": [
+    3308,
+    3345
+   ],
+   "anchor": {
+    "line": 3316,
+    "words": "attack  upon  any  religion"
+   },
+   "speaker": "Underwood",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He calls Shamanism the most stubborn opponent, says missionaries usually attack no religion but hold up Christ, before whom no other faith can live, and says Koreans were already losing faith in old ones.",
+   "limit": "A missionary's own account of his approach and of Korean opinion."
+  },
+  {
+   "id": "p3",
+   "label": "Study rooms, a secret inquirer and the first baptism",
+   "ref": "Chapter IV",
+   "lines": [
+    3788,
+    3862
+   ],
+   "anchor": {
+    "line": 3859,
+    "words": "baptism  on  the  eleventh  day  of  July"
+   },
+   "speaker": "Underwood",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "English classes drew Koreans; Mr. No came secretly to learn about Christianity, slipped away with two Gospels in Chinese, and was baptised on 11 July 1886.",
+   "limit": "Underwood's memory of the mission's first convert of its own work; other Koreans had already been converted through Ross in China."
+  },
+  {
+   "id": "p4",
+   "label": "The Nevius method",
+   "ref": "Chapter IV",
+   "lines": [
+    3971,
+    4054
+   ],
+   "anchor": {
+    "line": 3975,
+    "words": "known  as  the  I^evius  method"
+   },
+   "speaker": "Underwood",
+   "questions": [
+    "C10.S6",
+    "C6.S1"
+   ],
+   "establishes": "Adopted after Nevius's visit in 1890: believers keep their trade and witness locally, local churches build their own buildings and support leaders, who are trained in classes.",
+   "limit": "The missionary's statement of policy; it also notes the mission sometimes paid half of a helper at first."
+  },
+  {
+   "id": "p5",
+   "label": "Schools and work for women and girls",
+   "ref": "Chapter IV",
+   "lines": [
+    4217,
+    4330
+   ],
+   "anchor": {
+    "line": 4285,
+    "words": "Instruction  for  women  and  girls"
+   },
+   "speaker": "Underwood",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Missionary women teach and evangelise; there are women's hospitals and girls' schools. He says few women could read, and the first pupils were very poor children.",
+   "limit": "The mission's own description of its work and aims, not Korean women's words."
+  },
+  {
+   "id": "p6",
+   "label": "Catholics before the Protestants",
+   "ref": "Chapter V",
+   "lines": [
+    4601,
+    4697
+   ],
+   "anchor": {
+    "line": 4654,
+    "words": "Christians  could  not  worship  their  ancestors"
+   },
+   "speaker": "Underwood",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He says Catholicism reached Korea through Chinese books, persecution followed its refusal of ancestor rites, and hundreds or perhaps thousands died rather than deny Christ.",
+   "limit": "A Protestant's brief summary of another church's history. Dallet's Catholic history contradicts it on the death of Peter, the first baptised.",
+   "read_with": "Dallet, History of the Church of Korea, volume 1"
+  },
+  {
+   "id": "p7",
+   "label": "Ross, McIntyre and Soh Sang Ryun",
+   "ref": "Chapter V",
+   "lines": [
+    4735,
+    4778
+   ],
+   "anchor": {
+    "line": 4757,
+    "words": "Among  the  early  converts"
+   },
+   "speaker": "Underwood",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Ross and McIntyre translated Scripture in Manchuria; their convert Soh Sang Ryun carried books home and laid the foundation of the church at Sorai.",
+   "limit": "Underwood's account of work before his own arrival."
+  },
+  {
+   "id": "p8",
+   "label": "The first Presbytery sends its own missionary",
+   "ref": "Chapter VI",
+   "lines": [
+    6437,
+    6510
+   ],
+   "anchor": {
+    "line": 6494,
+    "words": "Sixteen  years  ago,  he  stoned  me"
+   },
+   "speaker": "Dr. S. A. Moffett's letter, quoted by Underwood",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "In 1907 the Presbytery ordains seven Korean ministers and sends Yi Ki Poung, who had once stoned Moffett, to Quelpart.",
+   "limit": "The quoted words, including the stoning, are Moffett's; the lines after are Underwood's comment."
+  }
+ ]
+}

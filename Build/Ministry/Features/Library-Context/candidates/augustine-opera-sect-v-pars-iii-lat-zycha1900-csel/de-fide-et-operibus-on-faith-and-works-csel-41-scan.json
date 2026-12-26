@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-fide-et-operibus-on-faith-and-works-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "Augustine, On Faith and Works (CSEL 41 Latin scan)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-fide-et-operibus-on-faith-and-works-csel-41-scan"
+ ],
+ "work_lines": [
+  3787,
+  6786
+ ],
+ "in_brief": "Augustine's Latin reply to Christians who would baptise people who openly meant to stay in serious sin, and who held that faith saves without good works. He argues that candidates must learn how to live before baptism, while the church still bears with sinners it cannot correct.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine lists On Faith and Works among his own books in his Retractations and quotes its opening words, which match this text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11938,
+     "words": "DE FIDE ET OPERIBVS LIBER VNVS."
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11950,
+     "words": "Hic liber sic incipit: Quibusdam uidetur."
+    },
+    {
+     "line": 3789,
+     "words": "Quibusdam uidetur indiscrete omnes admittendos esse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says some lay brothers sent him writings arguing that eternal life cannot be reached without faith but can be reached without good works. He wrote this book in reply.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11941,
+     "words": "Interea missa simt mihi a quibusdam fratribus laicis quidem,"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11944,
+     "words": "sine illis autem posse perueniri suaderetur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bardenhewer's 1924 handbook dates the book to the beginning of 413.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1471,
+     "words": "Die Schrift ..De fiele et operibus\""
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1472,
+     "words": "dern Anfang des Jahres 413,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The author says he had already published a long book, On the Spirit and the Letter, about being justified by faith without the works of the law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5087,
+     "words": "prolixum librum edidi, qui inscribitur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A book of argument. At its end Augustine names its three questions: good and bad mixed in the church, what candidates for baptism should be taught, and whether faith without works saves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6653,
+     "words": "ubi tres quaestiones mouerunt:"
+    },
+    {
+     "line": 6654,
+     "words": "unam de permixtione in ecclesia bonorum et malorum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Augustine argues that baptism should be refused to people who openly say they will stay in adultery and like sins, and that candidates must be taught how to live, not only what to believe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6006,
+     "words": "omni modo a baptismo prohibenda sunt,"
+    },
+    {
+     "line": 6746,
+     "words": "non solum audiant atque suscipiant, quid credere,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The other side speaks here through Augustine's report, often marked by \"they say\". Their lines must not be quoted as his view, and this book is his account of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4222,
+     "words": "Sed prius, inquiunt, baptizetur, deinde doceatur,"
+    },
+    {
+     "line": 3841,
+     "words": "Ad hanc autem disputationem uidentur inpulsi,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He also rejects the opposite error: those who try to separate the weeds before the harvest and break church unity. He names the Donatist schism as a case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4083,
+     "words": "ut conentur ante tempus separare zizania"
+    },
+    {
+     "line": 4086,
+     "words": "qualis nobis causa est aduersus schisma Donati,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "He writes against a view held among fellow Christians. He calls those who think otherwise brothers and says they ought to give up their opinion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5850,
+     "words": "quod fratres, qui aliter sapiunt,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "On Paul's \"saved, yet so as by fire\" Augustine says he would rather hear wiser readers. He offers his own reading briefly and says a better one should be preferred if found.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5421,
+     "words": "fateor, hinc mallem audire intellegentiores atque"
+    },
+    {
+     "line": 5433,
+     "words": "etiam ipse quid sentiam de illa sententia"
+    },
+    {
+     "line": 5623,
+     "words": "non occurrit, potius eligendus; istum quamdiu"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3789,
+     "words": "Quibusdam uidetur indiscrete omnes admittendos esse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Zycha's text in volume 41 of the Vienna corpus, 1900, with manuscript variants below the page. The file is an uncorrected scan; a machine-corrected transcription of the work is also held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Corpus scriptorum ecclesiasticorum Latinorum, vol. XXXXI"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1900"
+    },
+    {
+     "file": "augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt",
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Zycha describes a sixth-century manuscript from Corbie that holds this work. He says it keeps the author's words very well but still has faults, including dropped words and sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "II. DE FIDE ET OPERIBVS."
+    },
+    {
+     "line": 454,
+     "words": "Codex olim Corbeiensis nunc Parisinus"
+    },
+    {
+     "line": 502,
+     "words": "tamen mendis non uacat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's scan lines 3787-6786, the Retractations entry on the book, and Bardenhewer's paragraph on it (lines 1469-1478)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The view Augustine answers",
+   "ref": "sections 1-2",
+   "lines": [
+    3789,
+    3882
+   ],
+   "anchor": {
+    "line": 3789,
+    "words": "Quibusdam uidetur indiscrete omnes admittendos esse"
+   },
+   "speaker": "Augustine, reporting the view he opposes",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Some held that all should be baptised, even those who refused to leave evil living, and taught morals afterwards; Augustine suggests that pity for people caught in unlawful marriages moved them.",
+   "limit": "This is an opponent's position as Augustine states it, with his guess at their motive. It is not his own view."
+  },
+  {
+   "id": "p2",
+   "label": "Discipline without splitting the church",
+   "ref": "sections 6-7",
+   "lines": [
+    4078,
+    4176
+   ],
+   "anchor": {
+    "line": 4127,
+    "words": "Nos uero ad sanam doctrinam pertinere arbitramur"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Augustine holds together two duties: bear with the wicked when discipline cannot remove them without breaking the church's peace, and use discipline when peace allows.",
+   "limit": "His rule for church discipline, argued from scripture and set partly against the Donatists. It does not show how often any church acted on it."
+  },
+  {
+   "id": "p3",
+   "label": "Teaching candidates before baptism",
+   "ref": "sections 8-9",
+   "lines": [
+    4178,
+    4283
+   ],
+   "anchor": {
+    "line": 4277,
+    "words": "quod autem fit per omne tempus,"
+   },
+   "speaker": "Augustine, answering his opponents' objection",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Catechumens were taught faith and conduct before baptism, more intensely once they gave in their names as candidates; he mentions fasting, exorcisms and abstaining from marital relations in those days.",
+   "limit": "Augustine arguing from a practice he and his readers had been through; it does not show what every church or candidate did."
+  },
+  {
+   "id": "p4",
+   "label": "Is it enough to confess that Christ is God's Son?",
+   "ref": "section 14",
+   "lines": [
+    4541,
+    4621
+   ],
+   "anchor": {
+    "line": 4564,
+    "words": "de spiritu sancto, nihil de sancta"
+   },
+   "speaker": "Augustine, answering an argument from the eunuch Philip baptised",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "He lists what a candidate is asked to profess: the Spirit, the church, forgiveness, resurrection, and Christ's birth, death, rising and ascension, even when time is short.",
+   "limit": "He reads the story in Acts in the light of the practice he knows. It is not evidence for what happened in the apostles' day."
+  },
+  {
+   "id": "p5",
+   "label": "Is the fire for evildoers eternal?",
+   "ref": "section 26, with the end of section 25",
+   "lines": [
+    5374,
+    5418
+   ],
+   "anchor": {
+    "line": 5383,
+    "words": "erit ergo aeterna conbustio, sicut ignis;"
+   },
+   "speaker": "Augustine, rejecting a reading some had put forward",
+   "questions": [
+    "C3.S2"
+   ],
+   "establishes": "Augustine rejects the idea that the fire is everlasting but the burning of those in it is not, and argues from Christ's words that the punishment is eternal.",
+   "limit": "His argument against this one reading, aimed at those who had faith but no good works."
+  },
+  {
+   "id": "p6",
+   "label": "Saved as by fire",
+   "ref": "sections 27-29",
+   "lines": [
+    5419,
+    5632
+   ],
+   "anchor": {
+    "line": 5437,
+    "words": "fundamentum Christus est"
+   },
+   "speaker": "Augustine, giving his own reading",
+   "questions": [
+    "C4.S1",
+    "C3.S5"
+   ],
+   "establishes": "He reads the foundation as faith working through love, and the fire as the pain of losing what one loved too much, in this life or perhaps also after it.",
+   "limit": "He offers it as his opinion and allows for a better one. The possibility of such trials after death is stated cautiously, not taught as settled."
+  },
+  {
+   "id": "p7",
+   "label": "Who was turned away from baptism",
+   "ref": "sections 33-36",
+   "lines": [
+    5850,
+    6055
+   ],
+   "anchor": {
+    "line": 5855,
+    "words": "quando meretrices et histriones"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S1",
+    "C8.S4",
+    "C10.S7"
+   ],
+   "establishes": "He says prostitutes, actors and others in openly shameful trades were not admitted unless they broke with them, and discusses doubtful marriage cases, including a concubine who vows to know no other man.",
+   "limit": "His account of church custom and his judgement of hard cases; he calls some marriage questions obscure and leaves them open."
+  },
+  {
+   "id": "p8",
+   "label": "His conclusion: faith that works by love",
+   "ref": "sections 48-49",
+   "lines": [
+    6571,
+    6765
+   ],
+   "anchor": {
+    "line": 6746,
+    "words": "non solum audiant atque suscipiant, quid credere,"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C7.S1",
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "He wants both baptism and a Christian life, and names remedies for sins: exclusion, penance, private correction, the Lord's Prayer. He concludes: bear with the wicked, teach conduct, promise nothing to dead faith.",
+   "limit": "His own summary of his argument in this book; read it with his other works for his teaching on grace."
+  }
+ ]
+}

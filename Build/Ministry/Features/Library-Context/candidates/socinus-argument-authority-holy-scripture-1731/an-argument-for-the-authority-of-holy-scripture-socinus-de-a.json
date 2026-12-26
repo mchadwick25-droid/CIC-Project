@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "socinus-argument-authority-holy-scripture-1731/an-argument-for-the-authority-of-holy-scripture-socinus-de-a",
+ "file": "socinus_argument-authority-holy-scripture_1731.txt",
+ "title": "Socinus, An Argument for the Authority of Holy Scripture (English of 1731), with a short account of his life",
+ "row_ids": [
+  "socinus_argument-authority-holy-scripture_1731--argument-for-the-authority-of-holy-scripture"
+ ],
+ "work_lines": [
+  24,
+  8474
+ ],
+ "in_brief": "This 1731 English version of Socinus's Latin treatise argues that the books of both Testaments deserve belief, answering doubts of Christians first and then of others. A Latin preface of 1611 says he wrote it more than forty years earlier. A hostile account of his life is prefixed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this as an argument for the authority of Scripture from the Latin of Socinus, after the Steinfurt copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "LATIN of SOCINUS,"
+    },
+    {
+     "line": 25,
+     "words": "After the STEINFURT Copy."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The dedication to the Queen is signed Edward Combe. The book was printed and sold in London in 1731.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "EpwarD CoMBE."
+    },
+    {
+     "line": 55,
+     "words": "aud T. ASTLEY in St. Paul's Church-yard. | 731."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The Advertisement says the Latin original is not strict in its purity of language, one reason for putting it into English; it grants that the version might have been more accurate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "the Purity of Language not being"
+    },
+    {
+     "line": 114,
+     "words": "If any shall judge the Version might"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A preface dated Raków, April 1611, printed with the Latin, says the author wrote the little book more than forty years earlier, for a certain great man.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+     "line": 38579,
+     "words": "Au&or in gratiam magni cujufdam viri,"
+    },
+    {
+     "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+     "line": 38580,
+     "words": "fi quadraginta & aliquot confcripferat."
+    },
+    {
+     "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+     "line": 38590,
+     "words": "Racovix , Calend. April, Anno"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The same preface says the book had appeared at Seville twenty-three years before under a Jesuit's name, Dominic Lopez. Its preface affirmed that God is known naturally, which the book itself denies.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+     "line": 38580,
+     "words": "Editus idem erat Hifpali"
+    },
+    {
+     "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+     "line": 38581,
+     "words": "fub nomine cujufdam Dominici"
+    },
+    {
+     "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+     "line": 38584,
+     "words": "Affirmabat enim proditio ,dari naturalem Dei"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Socinus opens by saying that many, even among those who profess Christ, doubt the truth of the Christian religion and the authority of Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1486,
+     "words": "AANY, even among those,"
+    },
+    {
+     "line": 1491,
+     "words": "Truth of the Christian"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He divides the doubters in two, those who accept the religion of Jesus as true and those who do not, and speaks to the first first. Later chapters turn to Jews, Muslims, pagans and atheists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1516,
+     "words": "two Heads. For, either thase who"
+    },
+    {
+     "line": 1523,
+     "words": "false. We will speak first to the former"
+    },
+    {
+     "line": 1376,
+     "words": "namely, Jews, MAHOMETANS and"
+    },
+    {
+     "line": 1382,
+     "words": "The same shewn to Atheists"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is an argument in numbered chapters that answers one cause of doubt after another about the books of both Testaments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1302,
+     "words": "DEMONSTRATION, that the"
+    },
+    {
+     "line": 2601,
+     "words": "The Second Cause of Doubting"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The prefixed account of Socinus's life is hostile to his teaching, calling it the Socinian heresy. It is not Socinus's own voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "nus, the first Broacher of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The account draws on a Polish knight, a disciple of Socinus, whom it says wrote a panegyric rather than a history of him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 987,
+     "words": "us, 2a Polish Knight, who was one"
+    },
+    {
+     "line": 990,
+     "words": "of his Disciples, and wrote"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan gives his birth as 1639, yet the account has him die in 1604 in his 65th year, and makes him fourteen years younger than an uncle born in 1525. Read 1539.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 605,
+     "words": "born the fifth of December 1639,"
+    },
+    {
+     "line": 974,
+     "words": "65th Year, he died Anno 1604."
+    },
+    {
+     "line": 238,
+     "words": "born likewise at Siena, anno 1525"
+    },
+    {
+     "line": 606,
+     "words": "being younger than his Uncle by"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The account calls Faustus's uncle Laelius the first author of these principles, and says Faustus took possession of his papers after Laelius died at Zurich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 584,
+     "words": "the Socinian Heresy ; and the first"
+    },
+    {
+     "line": 566,
+     "words": "arriv'd at Zurich before his Papers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The title page quotes Dr Smallbrook's charge to his clergy: Grotius, writing on the truth of the Christian religion, was especially helped by this book, though its writer was otherwise 'justly of ill Fame'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Grotius, in the Composure of his Book of the Truth of"
+    },
+    {
+     "line": 40,
+     "words": "Faustus Socinus' little Boot de Auctoritate"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The Advertisement calls the Steinfurt edition the best. This English follows it, so its wording may not match the Latin printed in 1656.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "by it self, especially that of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Socinus says that through long-standing error some things are falsely affirmed as necessary Christian doctrines. He says he will explain those errors in a later work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4931,
+     "words": "by an inveterate Error, some Things"
+    },
+    {
+     "line": 4946,
+     "words": "Errors I reserve to explain, when I"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The question and the writers of the Gospels",
+   "ref": "Chapter I",
+   "lines": [
+    1472,
+    1890
+   ],
+   "anchor": {
+    "line": 1574,
+    "words": "Four Causes for suspeFing the Books"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C5.S3a",
+    "C5.S3c"
+   ],
+   "establishes": "He sets out four reasons to doubt any book and begins with the writers' credit: Matthew and John were disciples, Mark and Luke were close to the events and the apostles.",
+   "limit": "An argument for believers who doubt; its facts about the writers are his premises, not proved in these lines."
+  },
+  {
+   "id": "p2",
+   "label": "Who wrote the New Testament books",
+   "ref": "Chapter II",
+   "lines": [
+    2598,
+    3252
+   ],
+   "anchor": {
+    "line": 2786,
+    "words": "the Age of the same Eusebius,"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C5.S3c",
+    "C5.S1a"
+   ],
+   "establishes": "He cites Eusebius that no one in the church doubted the Gospels, Acts, Paul's letters except Hebrews, 1 Peter or 1 John. He defends the once-questioned books, yet himself doubts that Paul wrote Hebrews.",
+   "limit": "Early church opinion as Socinus reports it, in a defence of the books. He holds that a book can have authority even when its writer is unknown."
+  },
+  {
+   "id": "p3",
+   "label": "Were the New Testament books corrupted",
+   "ref": "Chapter III",
+   "lines": [
+    3264,
+    3507
+   ],
+   "anchor": {
+    "line": 3280,
+    "words": "an REeaon why the"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "He argues that a serious change would show itself, because the parts agree. Small copying differences exist, he grants, but leave the substance intact, and comparing readings helps recover the text.",
+   "limit": "Part of a longer chapter, argued from general reasons rather than from particular manuscripts. It takes Christianity's truth for granted."
+  },
+  {
+   "id": "p4",
+   "label": "Moses and the text of the Old Testament",
+   "ref": "Chapter V",
+   "lines": [
+    4066,
+    4465
+   ],
+   "anchor": {
+    "line": 4366,
+    "words": "But if that Depravation was effected"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C5.S3c",
+    "C5.S3a",
+    "C11.S1"
+   ],
+   "establishes": "He defends Moses on events before his birth, and thinks Jews unlikely to have altered the books except where they foretell the Messiah or condemn themselves. Reading them is useful, not absolutely necessary to salvation.",
+   "limit": "His words on Jewish 'obstinacy' are a polemical Christian view of Jews, and he takes the New Testament's authority as already granted."
+  },
+  {
+   "id": "p5",
+   "label": "Christianity set beside other religions",
+   "ref": "Chapter VI",
+   "lines": [
+    4695,
+    4890
+   ],
+   "anchor": {
+    "line": 4834,
+    "words": "Mahomet likewise promis'd to them"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "He praises the Christian rule of life and promises, and says neither Moses nor Muhammad obtained for himself what he promised as Christ did.",
+   "limit": "Polemic for Christianity against other faiths, with hostile language about Muhammad; it is not a description of Islam or Judaism by their own voices."
+  },
+  {
+   "id": "p6",
+   "label": "Scripture compared with ancient historians",
+   "ref": "Chapter IX",
+   "lines": [
+    6680,
+    6830
+   ],
+   "anchor": {
+    "line": 6749,
+    "words": "Credit is annex'd to Thucydides,"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "He says the New Testament writers who saw events deserve at least the belief readily given to Thucydides and Sallust, who often did not.",
+   "limit": "An appeal to ordinary standards of history, as he applies them; it is argument, not evidence about the events."
+  },
+  {
+   "id": "p7",
+   "label": "Why the reward is not made self-evident",
+   "ref": "Chapter X",
+   "lines": [
+    7974,
+    8214
+   ],
+   "anchor": {
+    "line": 8148,
+    "words": "ty God thought not fit that"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "He argues that God did not make the reward of immortality beyond all dispute, so that the honest and the dishonest might be told apart.",
+   "limit": "His answer to those who demand proof no one can refute. It blames lasting unbelief on a bad disposition."
+  },
+  {
+   "id": "p8",
+   "label": "The Unitarians after Socinus",
+   "ref": "Short Account of the Life",
+   "lines": [
+    1140,
+    1275
+   ],
+   "anchor": {
+    "line": 1205,
+    "words": "Lutherans and Calvinisis, as"
+   },
+   "speaker": "The writer of the prefixed Short Account",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The account tells of the Polish college's demolition, the 1658 law that forced abjuration or exile, and Dutch edicts against Socinian teaching.",
+   "limit": "A hostile writer's later summary, outside Socinus's own work. It is his report of the laws, not their text; dates are as this scan prints them."
+  }
+ ]
+}

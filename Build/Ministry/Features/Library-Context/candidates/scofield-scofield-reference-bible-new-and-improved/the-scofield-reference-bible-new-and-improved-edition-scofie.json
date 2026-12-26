@@ -1,0 +1,415 @@
+{
+ "schema_version": 1,
+ "work_key": "scofield-scofield-reference-bible-new-and-improved/the-scofield-reference-bible-new-and-improved-edition-scofie",
+ "file": "scofield_scofield-reference-bible-new-and-improved-edition_1917.txt",
+ "title": "The Scofield Reference Bible, new and improved edition of 1917 (Scofield's notes)",
+ "row_ids": [
+  "scofield_scofield-reference-bible-new-and-improved-edition_1917--the-scofield-reference-bible-new-and-improved-edition"
+ ],
+ "work_lines": [
+  432,
+  282321
+ ],
+ "in_brief": "An English study Bible of 1909, revised 1917: the Authorized Version with Scofield's notes, which read Scripture through seven dispensations and keep Israel and the Church apart. The Bible text is not his; the notes are. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "C. I. Scofield edited it, with consulting editors named on the title page. He says he alone is responsible for the final form of the notes and definitions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "CONSTATING  EDITORS"
+    },
+    {
+     "line": 542,
+     "words": "due  to  them  to  say  that  the  Editor  alone  is  responsible"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction is signed January 1, 1909, and the preface to this new edition January 1, 1917.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 557,
+     "words": "Jan.  1,  1909."
+    },
+    {
+     "line": 605,
+     "words": "Douglaston,  L.  I.,  Jan.  1,  1917"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Scofield says it grew from thirty years of study and teaching, and a conviction that existing editions of the Bible left much to be desired.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 437,
+     "words": "thirty  years’  study  and  use  of  the  Scriptures  as  pastor"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The 1917 new edition reset the whole Bible in new type and added a \"Panoramic View of the Bible\" and dates of events, among other helps.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "to  reset  the  entire  Bible  in  new  type"
+    },
+    {
+     "line": 584,
+     "words": "The  Panoramic  View  of  the  whole  Bible"
+    },
+    {
+     "line": 588,
+     "words": "Chronological  data  have  also  been  supplied"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A study Bible: the Authorized Version with chains of topical references, summaries, definitions, book introductions and footnotes on the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 448,
+     "words": "by  a  new  system  of  connected  topical  references"
+    },
+    {
+     "line": 471,
+     "words": "analytic  summaries"
+    },
+    {
+     "line": 513,
+     "words": "determined  to  use  the  Authorized  Version"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is meant for ordinary readers and Christian workers who cannot reach, afford or find time for the large recent literature of Bible study.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "inaccessible  for  bulk,  cost,  and  time"
+    },
+    {
+     "line": 536,
+     "words": "to  most  Christian  workers."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The notes are in English. The Bible text is the Authorized Version, not Scofield's writing, with some textual changes placed in the margins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "determined  to  use  the  Authorized  Version"
+    },
+    {
+     "line": 527,
+     "words": "demands  have  been  placed  in  the  margins"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Seven dispensations organise the notes: periods in which man is tested in obedience to some revelation, from innocency to the kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 509,
+     "words": "dispensations  are  distinguished,  exhibiting"
+    },
+    {
+     "line": 1846,
+     "words": "during  which  man  is  tested  in  respect  of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The notes set Jew, Gentile and Church apart. They reject, as a Protestant legacy from post-apostolic and Roman Catholic theology, the idea that the Church is the true Israel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 791,
+     "words": "the  Jew,  the  Gentile,  and  the  Church  of  God"
+    },
+    {
+     "line": 200309,
+     "words": "a  legacy  in  Protestant  thought"
+    },
+    {
+     "line": 200310,
+     "words": "that  the  Church  is  the  true  Israel"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Scofield disclaims originality: he says he summarised and arranged the last fifty years' Bible study, and thanks scholars and teachers including Sayce, Margoliouth, Walter Scott and Erdman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "The  Editor  disclaims  originality"
+    },
+    {
+     "line": 547,
+     "words": "Professors  Sayce  and  Margoliouth"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Dates follow an older reckoning: Genesis covers 2,315 years on Ussher's figures, and the margin of Genesis 1 prints 4004 B.C. Yet a note puts the first creative act in a dateless past.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1443,
+     "words": "cover  a  period  of  2,315  years  (Ussher)"
+    },
+    {
+     "line": 1457,
+     "words": "darkness  was] B.C.  4004."
+    },
+    {
+     "line": 1511,
+     "words": "refers  to  the  dateless  past"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is poor scan reading that runs Bible text and notes together by column. Check any note against a page image before quoting it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The OCR runs text and notes together by column"
+    },
+    {
+     "line": 8,
+     "words": "a note must be checked against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Scofield says he rejected novelties and merely personal views, and that his definitions were approved by many teachers of all the evangelical bodies. This is his own account of his notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "merely  personal  views  and  interpretations"
+    },
+    {
+     "line": 482,
+     "words": "These  definitions  have  been  submitted  to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the notes were written: introduction and preface, lines 432-606"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Bible as one book centred on Christ",
+   "ref": "A Panoramic View of the Bible",
+   "lines": [
+    611,
+    814
+   ],
+   "anchor": {
+    "line": 626,
+    "words": "The  Bible  is  one  book."
+   },
+   "speaker": "Scofield",
+   "questions": [
+    "C5.S2a",
+    "C5.S2c"
+   ],
+   "establishes": "Scofield presents sixty-six books as one unfolding story with Christ as theme, traces Israel's periods, and says the Church fills the scene from Acts 2 to Revelation 4.",
+   "limit": "His own framework for reading, set out briefly. The scan is damaged in places."
+  },
+  {
+   "id": "p2",
+   "label": "Creation, ruin and the days",
+   "ref": "Notes on Genesis 1",
+   "lines": [
+    1446,
+    1546
+   ],
+   "anchor": {
+    "line": 1511,
+    "words": "gives  scope  for  all  the  geologic  ages"
+   },
+   "speaker": "Scofield's footnotes",
+   "questions": [
+    "C5.S4",
+    "C15.S2"
+   ],
+   "establishes": "He reads the first act as allowing all the geologic ages, finds a judgment that laid the earth waste before the six days, and reads the lights as made visible.",
+   "limit": "One editor's harmonising of Genesis with geology in his day. Bible text and notes are mixed on the page.",
+   "read_with": "the note on Genesis 1:26, from line 1814, where he says man was created, not evolved (badly scanned)"
+  },
+  {
+   "id": "p3",
+   "label": "The Church is not Israel; the Gospels and grace",
+   "ref": "Introduction to the Four Gospels",
+   "lines": [
+    200295,
+    200403
+   ],
+   "anchor": {
+    "line": 200325,
+    "words": "Sermon  on  the  Mount  is  law,  not  grace"
+   },
+   "speaker": "Scofield",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He denies that the Church fulfils the Old Testament kingdom, calls the Sermon on the Mount law, not grace, and seeks grace's doctrines in the Epistles, while allowing the Gospels a moral application to all.",
+   "limit": "Scofield's own rule of reading, set against a view he says Protestants inherited; it is not the Gospel text."
+  },
+  {
+   "id": "p4",
+   "label": "Peter and the rock",
+   "ref": "Note on Matthew 16",
+   "lines": [
+    206661,
+    206700
+   ],
+   "anchor": {
+    "line": 206682,
+    "words": "upon  Peter,  but  upon  Himself"
+   },
+   "speaker": "Scofield's footnote",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He reads Peter as a little rock and the rock of the promise as Christ himself, not Peter.",
+   "limit": "A short note on one verse, giving Scofield's own reading as the plain sense."
+  },
+  {
+   "id": "p5",
+   "label": "Law and grace",
+   "ref": "Summary on Grace",
+   "lines": [
+    230221,
+    230241
+   ],
+   "anchor": {
+    "line": 230225,
+    "words": "Law  is  connected  with  Moses  and  works"
+   },
+   "speaker": "Scofield's summary",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Grace is set against law: God gives righteousness rather than demanding it; under this dispensation the test is accepting or rejecting Christ, with good works as fruit.",
+   "limit": "Scofield's summary of the doctrine within his dispensational scheme. The scan is damaged here."
+  },
+  {
+   "id": "p6",
+   "label": "Election",
+   "ref": "Summary on Election",
+   "lines": [
+    272928,
+    272942
+   ],
+   "anchor": {
+    "line": 272935,
+    "words": "wholly  of  grace,  apart  from  human  merit"
+   },
+   "speaker": "Scofield's summary",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Election is corporate or individual, according to God's foreknowledge and wholly of grace; it is God's sovereign choice of some for himself, and of some for special service.",
+   "limit": "A brief definition. A separate note says Scripture does not declare what in foreknowledge decides the choice.",
+   "read_with": "the note on 1 Peter 1, from line 273185"
+  },
+  {
+   "id": "p7",
+   "label": "Two resurrections",
+   "ref": "Summary on Resurrection",
+   "lines": [
+    256144,
+    256185
+   ],
+   "anchor": {
+    "line": 256153,
+    "words": "Two  resurrections  are  yet  future"
+   },
+   "speaker": "Scofield's summary",
+   "questions": [
+    "C3.S6",
+    "C3.S8"
+   ],
+   "establishes": "Believers are raised, and living believers changed, at Christ's coming; martyrs of the tribulation are raised at its end; the wicked are raised to judgment after a thousand years.",
+   "limit": "Scofield's own scheme, put together from texts across several biblical books."
+  },
+  {
+   "id": "p8",
+   "label": "The final judgment and the second death",
+   "ref": "Notes on Revelation 20",
+   "lines": [
+    281866,
+    281895
+   ],
+   "anchor": {
+    "line": 281888,
+    "words": "That  the  second  death  is  not  annihilation"
+   },
+   "speaker": "Scofield's footnotes",
+   "questions": [
+    "C3.S2",
+    "C3.S4"
+   ],
+   "establishes": "The wicked dead are judged by works, with degrees of punishment; the second death is eternal separation from God, not annihilation.",
+   "limit": "His reading of one chapter, with a brief argument from two verses in Revelation."
+  }
+ ]
+}

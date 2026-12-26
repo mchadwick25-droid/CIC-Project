@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-second-council-of-constantinople-553-extracts-from-the-a",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Second Council of Constantinople (553): extracts from the Acts, sentence, capitula and anathemas against Origen",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-second-council-of-constantinople-553-extracts-from-the-2",
+  "npnf214_seven-ecumenical-councils--the-second-council-of-constantinople-553-extracts-from-the"
+ ],
+ "work_lines": [
+  22841,
+  24531
+ ],
+ "in_brief": "Percival gives extracts from the council Justinian summoned over the Three Chapters: his letter, the striking of Pope Vigilius's name, the sentence and fourteen capitula, anathemas against Origen, and Vigilius's later letter of assent. The Acts' soundness and the Origen anathemas are debated.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section combines extracts from the Acts, an emperor's letter, a synodal sentence and capitula, two sets of anathemas against Origen and a papal letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22856,
+     "words": "The Emperor’s Letter."
+    },
+    {
+     "line": 22865,
+     "words": "Historical Note to the Decretal Letter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The extracts have different voices: Justinian writes to the bishops, the synod pronounces its sentence, and Vigilius writes to the patriarch Eutychius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23061,
+     "words": "In the Name of our Lord God Jesus Christ."
+    },
+    {
+     "line": 24344,
+     "words": "Vigilius to his beloved brother Eutychius."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The historical introduction says the synod opened on 5 May 553 at Constantinople, at the imperial command and without the Pope's assent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22877,
+     "words": "In accordance with the imperial command, but without the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "At issue were the Three Chapters: Theodore of Mopsuestia, Theodoret's writings against Cyril, and the letter of Ibas to Maris the Persian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22886,
+     "words": "The three chapters were the point in question"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Justinian's letter is addressed to the patriarchs and other bishops gathered in the royal city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23063,
+     "words": "to the most blessed bishops and patriarchs, Eutychius of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Theodore, Theodoret, Ibas and Origen appear here through those condemning them. Their teaching is quoted or summarised in order to be anathematized.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 23670,
+     "words": "Three Chapters before-mentioned, that is, the impious Theodore of"
+    },
+    {
+     "line": 23935,
+     "words": "Theodore and his impious writings, in which he vomits the blasphemies"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The extracts are partial. Justinian's letter is printed condensed, including material from Hefele's digest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23069,
+     "words": "The following is the letter condensed, including"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Percival reports suspicion about the Acts: the manuscripts vary, and two shown at the next council held forged additions. He takes the rest to be substantially accurate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23003,
+     "words": "acts of the Fifth Ecumenical Council may be relied upon"
+    },
+    {
+     "line": 23008,
+     "words": "kept in the patriarchal archives at Constantinople had been tampered"
+    },
+    {
+     "line": 23036,
+     "words": "accuracy of the rest of the acts have been established"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Whether this council itself adopted the fifteen anathemas against Origen is disputed. Percival says a dogmatic answer would be rash; others assign them to a synod of 543.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23992,
+     "words": "it would be the height of rashness to give a dogmatic answer"
+    },
+    {
+     "line": 24038,
+     "words": "Those who deny that the XV. Anathemas were adopted by the Fifth Synod"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Percival judges that Origen was certainly condemned by name in the eleventh anathema, though some scholars have argued that his name was inserted later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23985,
+     "words": "That Origen was condemned by name in the Eleventh Canon"
+    },
+    {
+     "line": 23865,
+     "words": "Vincenzi maintains with great zeal, that the name of Origen is a later"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Some have doubted that Vigilius's letter of assent is genuine; Percival's note says the learned have generally accepted it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24339,
+     "words": "Some doubts have been expressed about its genuineness"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In the Paris manuscript the synod accepts the Emperor's order to drop Vigilius's name from the diptychs, yet keeps unity with Rome's see. The Ballerini thought the Emperor's letter spurious; Hefele did not.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23275,
+     "words": "concerning the name of Vigilius, that it be no more inserted in"
+    },
+    {
+     "line": 23286,
+     "words": "Let us preserve unity to"
+    },
+    {
+     "line": 23296,
+     "words": "The Ballerini consider this letter of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Vigilius's letter was first published, with a Latin translation, by Peter de Marca from a manuscript he found in Paris. Percival says a Greek text is printed beside it in Labbe and Cossart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24333,
+     "words": "(The manuscript from which this letter was printed was"
+    },
+    {
+     "line": 24336,
+     "words": "these with the Greek text are found in Labbe"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The closing historical note says the council was long resisted in parts of the West and elsewhere, and in Istria until 700.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24515,
+     "words": "The council however was not received in all parts of the West"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Bossuet, quoted here, says Vigilius condemned the Three Chapters in 548, withdrew that ruling, declined to attend the council, and issued a Constitutum sparing the three men's names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22952,
+     "words": "April, 548, issues his"
+    },
+    {
+     "line": 22961,
+     "words": "Constantinople he publishes his"
+    },
+    {
+     "line": 22968,
+     "words": "in which he disapproved of what Theodore"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The fifteen anathemas against Origen were found by Peter Lambeck in the seventeenth century. Their Vienna manuscript heading names the fifth synod, but Hefele and others distrust it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24007,
+     "words": "Peter Lambeck, the Librarian of Vienna"
+    },
+    {
+     "line": 24015,
+     "words": "this caption as untrustworthy"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Justinian's letter to the assembled bishops",
+   "ref": "Session I",
+   "lines": [
+    23055,
+    23180
+   ],
+   "anchor": {
+    "line": 23086,
+    "words": "When, now, the grace of God raised us to the throne, we regarded it as"
+   },
+   "speaker": "The emperor Justinian, his letter condensed by the editor",
+   "questions": [
+    "C6.S7",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Justinian states his aim of uniting the churches, says he banished some who kept opposing Chalcedon, and presses the bishops to condemn the Three Chapters, the dead included.",
+   "limit": "The emperor's own case for his policy, printed condensed. His account of Vigilius and of opponents is one party's."
+  },
+  {
+   "id": "p2",
+   "label": "The Pope's name is struck from the diptychs",
+   "ref": "Session VII",
+   "lines": [
+    23184,
+    23289
+   ],
+   "anchor": {
+    "line": 23271,
+    "words": "Constantine, the most glorious Quæstor, said:"
+   },
+   "speaker": "The imperial quaestor Constantine, then the holy Synod",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "An imperial minute orders Vigilius's name no longer recited, and the synod agrees, while saying it will keep unity with the Roman see.",
+   "limit": "Printed from one manuscript; the editor notes that the manuscripts differ and that some questioned the additions."
+  },
+  {
+   "id": "p3",
+   "label": "The sentence: condemning the Three Chapters",
+   "ref": "Sentence of the Synod",
+   "lines": [
+    23648,
+    23695
+   ],
+   "anchor": {
+    "line": 23648,
+    "words": "Having thus detailed all that has been done by us, we"
+   },
+   "speaker": "The bishops of the council",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The bishops affirm the four earlier synods and anathematize Theodore with his writings, certain writings of Theodoret, the letter ascribed to Ibas, and their defenders.",
+   "limit": "The closing part of a long sentence. It gives the judges' own account of the writings they condemn."
+  },
+  {
+   "id": "p4",
+   "label": "The capitula on the Trinity and on Christ",
+   "ref": "Capitula I to XI",
+   "lines": [
+    23698,
+    23860
+   ],
+   "anchor": {
+    "line": 23704,
+    "words": "If anyone shall not confess that"
+   },
+   "speaker": "The council's anathemas",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "The council requires confession of one Godhead in three Persons, two nativities of the Word, one person of Christ in a hypostatic union, and Mary as Mother of God.",
+   "limit": "Technical conciliar anathemas of one party to a long quarrel. Percival notes uncertain text in two of them."
+  },
+  {
+   "id": "p5",
+   "label": "Fifteen anathemas against Origen",
+   "ref": "Anathemas against Origen",
+   "lines": [
+    24096,
+    24250
+   ],
+   "anchor": {
+    "line": 24100,
+    "words": "If anyone asserts the fabulous"
+   },
+   "speaker": "Anathemas ascribed to the fifth synod; their origin is disputed",
+   "questions": [
+    "C3.S3"
+   ],
+   "establishes": "They reject pre-existence of souls, a final restoration in which spirits alone remain, and related teaching about Christ, demons and resurrection bodies.",
+   "limit": "Whether this council adopted them is contested. They state opinions in order to condemn them and are not Origen's own words."
+  },
+  {
+   "id": "p6",
+   "label": "Justinian's own anathemas against Origen",
+   "ref": "Anathematisms of Justinian",
+   "lines": [
+    24253,
+    24308
+   ],
+   "anchor": {
+    "line": 24299,
+    "words": "If anyone says or thinks that the punishment of demons"
+   },
+   "speaker": "The emperor Justinian",
+   "questions": [
+    "C3.S2",
+    "C3.S3"
+   ],
+   "establishes": "Among nine anathemas, Justinian rejects the view that the punishment of demons and impious people is temporary and will end in restoration.",
+   "limit": "Part of the emperor's tractate, not a decree of the council. It is evidence of what he condemned."
+  },
+  {
+   "id": "p7",
+   "label": "Vigilius accepts the condemnation",
+   "ref": "Decretal Letter of Pope Vigilius",
+   "lines": [
+    24331,
+    24492
+   ],
+   "anchor": {
+    "line": 24368,
+    "words": "Therefore, my dear brothers, I do you to wit, that in"
+   },
+   "speaker": "Pope Vigilius, writing to Eutychius",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Vigilius says further study changed his judgment, condemns the Three Chapters and annuls what he or others had said in their defence.",
+   "limit": "Doubts about its genuineness are reported, though generally not shared. It gives his stated reasons, not the pressures on him."
+  },
+  {
+   "id": "p8",
+   "label": "Why disputes of faith need a common decision",
+   "ref": "Sentence of the Synod",
+   "lines": [
+    23342,
+    23400
+   ],
+   "anchor": {
+    "line": 23374,
+    "words": "Nor is there any other way in which the truth can be"
+   },
+   "speaker": "The bishops of the council",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The bishops argue from the apostles' meeting and the four councils that truth in disputes of faith is made plain only by common discussion.",
+   "limit": "The council's defence of acting without Vigilius. It is their principle, stated in their own cause."
+  }
+ ]
+}

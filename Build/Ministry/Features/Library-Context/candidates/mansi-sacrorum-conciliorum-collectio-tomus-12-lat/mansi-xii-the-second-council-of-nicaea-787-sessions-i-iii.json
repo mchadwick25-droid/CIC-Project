@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-12-lat/mansi-xii-the-second-council-of-nicaea-787-sessions-i-iii",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-12-lat_welter-facsimile1901.txt",
+ "title": "Second Council of Nicaea (787), sessions one to three, in Mansi volume 12",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-12-lat_welter-facsimile1901--mansi-xii-the-second-council-of-nicaea-787-sessions-i-iii"
+ ],
+ "work_lines": [
+  99135,
+  118569
+ ],
+ "in_brief": "The minutes of the first three sessions of the Second Council of Nicaea, with letters read there and later front matter, in Mansi's volume 12. The council was called over holy images. It speaks for the side that restored them. The scan's Latin is usable; its Greek is garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section holds the acts of the council's first three sessions: speeches, statements, letters read aloud and acclamations. Other pieces stand before the first session.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102959,
+     "words": "PRIMA ACTIO."
+    },
+    {
+     "line": 108329,
+     "words": "ACTIO SECUNDA.,"
+    },
+    {
+     "line": 114405,
+     "words": "ACGCTIO TERITLA:"
+    },
+    {
+     "line": 118569,
+     "words": "FINIS TOM] DECIMI SECUNDI."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts record many speakers, among them Patriarch Tarasius of Constantinople, two legates of Pope Hadrian both called Peter, John and Thomas for the eastern sees, bishops and monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108346,
+     "words": "id eft , Petro reverendiffimo primo"
+    },
+    {
+     "line": 108348,
+     "words": "&i apoftoli Petri , & Petro"
+    },
+    {
+     "line": 105079,
+     "words": "Tarafius fandiffimus patriarcha dixit : Si"
+    },
+    {
+     "line": 108359,
+     "words": "nove Rome , * Joanne ac Thoma"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Latin dates the first three sessions to the eighth, sixth and third days before the Kalends of October, indiction 11, in the rulers' eighth consular year. A margin gives 787.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102969,
+     "words": "o&avo anno confulatus eorum, octavo"
+    },
+    {
+     "line": 108337,
+     "words": "anno confulatus eorum odtavo, fexto"
+    },
+    {
+     "line": 114414,
+     "words": "tus eorum, * tertio Kalendas O@obrias"
+    },
+    {
+     "line": 103181,
+     "words": "787. — ymnotas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The sessions met at Nicaea, chief city of Bithynia, seated before the pulpit of the great church called Holy Wisdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108344,
+     "words": "imperatorum congregata eft in Nicenfium"
+    },
+    {
+     "line": 108363,
+     "words": "bonem templi fan&ifime magnz ecclefiz"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The emperors wrote to Pope Hadrian that earlier rulers had destroyed venerable images, and that they had decided a general council should be held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102258,
+     "words": "venerabiles imagines; qualiter qui ante nos"
+    },
+    {
+     "line": 102273,
+     "words": "crevimus , ut fieret univerfale concilium."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "A short account says soldiers broke up a first attempt to meet in Constantinople. About a year later the emperors ordered the council to Nicaea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102672,
+     "words": "tes furore ferventes, infaniamque fpirantes"
+    },
+    {
+     "line": 102912,
+     "words": "fieret fynodus in Nicenorum metrdpoli:"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Anastasius the Librarian addresses a preface to Pope John VIII, offering him a Latin version of the council so that the Roman church should not lack it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101923,
+     "words": "Domino coangelico Joanni pontifict"
+    },
+    {
+     "line": 101982,
+     "words": "hane nifus fum interpretari Latinis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Anastasius says an earlier Latin version followed the Greek so word for word that it could hardly be understood. An editorial note names him as this council's translator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101941,
+     "words": "fuerit verbum e verbo fecutus"
+    },
+    {
+     "line": 110219,
+     "words": "terpretatus eft fynodum, & circa tempora illa floruit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The page sets Greek beside Latin. The Library's note on this scan says the Greek columns are garbled and the Latin is fair.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Greek columns are garbled"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Welter's 1901 facsimile, Paris and Leipzig, of the Florence 1766 printing of Mansi's collection, held as an uncorrected scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "reproduction en fac-similé pour H. Welter, Paris et Leipzig"
+    },
+    {
+     "line": 4,
+     "words": "the facsimile's own title leaf"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "An editorial note, citing Anastasius, says the Greek of Hadrian's letter to the emperors omits complaints about a layman made patriarch and the title 'ecumenical'; the letter to Tarasius was treated similarly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110267,
+     "words": "de ordinatione ex Jaico, & deOecumenici"
+    },
+    {
+     "line": 110284,
+     "words": "Ab hine ufque ad finem hujus epiftole codex Greeus non habet"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Before the first session stand pieces that are not its minutes, including a later Latin history, two letters of Pope Gregory II to Emperor Leo, and Anastasius's preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99146,
+     "words": "HISTORIA CONCILITI"
+    },
+    {
+     "line": 99817,
+     "words": "decreta confirmata poftmodum funt"
+    },
+    {
+     "line": 99854,
+     "words": "Epiftola prima."
+    },
+    {
+     "line": 101923,
+     "words": "Domino coangelico Joanni pontifict"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Editors' notes differ on Gregory II's two letters. Ducaeus, publishing them, warned that much in the first does not hang together; Pagi argues for 730, where the margin has 726; Labbe holds them Gregory's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 99959,
+     "words": "In lucem edidit P. Fronto Duczus"
+    },
+    {
+     "line": 99963,
+     "words": "Has duas Gregorii If. PP. Epiftolas fcriptas anno Ch. 730."
+    },
+    {
+     "line": 99964,
+     "words": "Effe vero Gregorii If. cenfer Labbeus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The acts speak for those restoring images. A bishop's statement says the gathering called the seventh council was a false one, and anathematises those who call sacred images idols.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104424,
+     "words": "pleudofyllogos legaliter & regulariter appel-"
+    },
+    {
+     "line": 104451,
+     "words": "facras iconas fimulacra, anathema"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Anastasius writes that the Roman church and the universal church had long venerated images as this council teaches, except some among the Gauls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102170,
+     "words": "taxat Gallorum exceptis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Anastasius's summary of the council goes on to later actions, from the fourth onward; this volume's section ends after the third.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 102156,
+     "words": "Quarta dehinc aéio circumfert teftimonia"
+    },
+    {
+     "line": 118569,
+     "words": "FINIS TOM] DECIMI SECUNDI."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "not traced; only the opening of session one, Basil's statement and the start of session two were read for sources, lines 103737-104470 and 108650-109420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The emperors tell the bishops why they are summoned",
+   "ref": "Session I, imperial letter",
+   "lines": [
+    103737,
+    104266
+   ],
+   "anchor": {
+    "line": 103987,
+    "words": "dantes unicuique licentiam"
+   },
+   "speaker": "Letter of Emperors Constantine and Irene, read to the synod",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The emperors explain their new patriarch's election and the call for a council, give everyone leave to speak freely, and present the pope's and eastern letters.",
+   "limit": "The rulers' own account of their motives, preserved in the acts of the council they sponsored. It is not an outside report."
+  },
+  {
+   "id": "p2",
+   "label": "Basil of Ancyra's confession on relics, saints and images",
+   "ref": "Session I, Basil's written statement",
+   "lines": [
+    104267,
+    104585
+   ],
+   "anchor": {
+    "line": 104400,
+    "words": "venerabiles imagines tam difpenfationis"
+   },
+   "speaker": "Basil, bishop of Ancyra, reading his statement",
+   "questions": [
+    "C13.S5",
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "Returning to the church, he confesses the Trinity, asks the saints' intercession, honours their relics and images of Christ and saints, and curses those who attack images.",
+   "limit": "A recantation by a bishop seeking readmission, made before those who would judge him. It shows what was required, not only what he thought."
+  },
+  {
+   "id": "p3",
+   "label": "Bishops who opposed images are asked to explain themselves",
+   "ref": "Session I, questioning of bishops",
+   "lines": [
+    104981,
+    105302
+   ],
+   "anchor": {
+    "line": 105062,
+    "words": "xit : Peccavimus in confpedu Dei"
+   },
+   "speaker": "Tarasius questioning Leo of Rhodes, Hypatius of Nicaea and others",
+   "questions": [
+    "C6.S5",
+    "C6.S8"
+   ],
+   "establishes": "The bishops admit they sinned and blame ignorance and bad teachers. Tarasius asks why one long in office had not obeyed; they are told bishops should teach others, not need teaching.",
+   "limit": "An examination by the winning side; the answers are those of accused men hoping for pardon."
+  },
+  {
+   "id": "p4",
+   "label": "Hadrian defends images from Peter's see and old practice",
+   "ref": "Session II, Hadrian's letter to the emperors",
+   "lines": [
+    108876,
+    109420
+   ],
+   "anchor": {
+    "line": 109368,
+    "words": "adoramus . Nam abfit a nobis , ut ipfas"
+   },
+   "speaker": "Pope Hadrian I, in his letter read to the council (the Latin column)",
+   "questions": [
+    "C6.S2",
+    "C7.S4",
+    "C7.S8"
+   ],
+   "establishes": "Hadrian appeals to Peter's primacy, tells of Sylvester showing Constantine the apostles' image, cites Gregory on pictures for the unlettered, and denies that images are made gods.",
+   "limit": "A pope's argument. The Sylvester story is offered by him as proof; these lines do not test it."
+  },
+  {
+   "id": "p5",
+   "label": "Hadrian's conditions for a council on images",
+   "ref": "Session II, end of Hadrian's letter to the emperors",
+   "lines": [
+    110180,
+    110620
+   ],
+   "anchor": {
+    "line": 110315,
+    "words": "erit folutum & in celis . Cujus fedes in toto"
+   },
+   "speaker": "Pope Hadrian I, with an editor's note on the Greek",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "He urges restoring images, asks that the earlier gathering held without the apostolic see be anathematised first, asks imperial sworn assurances, and asserts Rome's headship over all churches.",
+   "limit": "Rome's claim as the pope states it. The editor's note says the Greek version omits part of the letter and does not match the Latin well."
+  },
+  {
+   "id": "p6",
+   "label": "Did a repentant bishop beat those who kept images?",
+   "ref": "Session III, Gregory of Neocaesarea",
+   "lines": [
+    114631,
+    114855
+   ],
+   "anchor": {
+    "line": 114728,
+    "words": "intolerabiles perfecutiones piis viris"
+   },
+   "speaker": "Tarasius, the legates, bishops and Gregory of Neocaesarea",
+   "questions": [
+    "C14.S6",
+    "C6.S8"
+   ],
+   "establishes": "Tarasius raises a rumour that some bishops harmed the devout. The synod says a bishop who struck or tortured them is unfit; Gregory denies it, and accusers may still complain.",
+   "limit": "Shows the rule the council stated and one man's denial. The text reports a rumour; it proves no particular violence. Debate over receiving him goes on after these lines."
+  }
+ ]
+}

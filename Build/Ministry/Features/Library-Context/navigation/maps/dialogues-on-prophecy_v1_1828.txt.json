@@ -1,0 +1,11 @@
+{"file":"dialogues-on-prophecy_v1_1828.txt","sha256":"6bee997f18683b4f64fab2870fa9f9e10438e2401eb87e30877e214ca71f7b1c","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":114816,"covered":0.971,"families":{"conversation":{"n":7,"missing":0,"resets":0,"quality":0.97,"clean":0.86,"median_words":12650,"ok":true}},"contents_lines":[[145,157],[536,577]]},"sections":[
+["preface",1,"PREFACE.",100,524,2873,1,"13ecaf8c5b7a"],
+["contents",1,"CONTENTS.",527,641,374,1,"6d6d83630134"],
+["conversation1",1,"CONVERSATION | Page",644,3342,14751,0,"4da2a85de153"],
+["conversation2",1,"CONVERSATION THE SECOND.",3345,4981,12061,0,"ebfc9b4116b2"],
+["conversation3",1,"CONVERSATION THE THIRD.",4984,6723,11830,0,"f0c0a913b5cf"],
+["conversation4",1,"CONVERSATION THE FOURTH.",6726,7904,8307,0,"290820c94e01"],
+["conversation5",1,"CONVERSATION THE FIFTH.",7907,9665,13240,0,"19faaa497b49"],
+["conversation6",1,"CONVERSATION THE SIXTH. / SEE",9668,12021,17174,0,"f448e60ec8c3"],
+["conversation7",1,"CONVERSATION THE SEVENTH.",12024,17025,34097,0,"7a953719ceab"]
+]}

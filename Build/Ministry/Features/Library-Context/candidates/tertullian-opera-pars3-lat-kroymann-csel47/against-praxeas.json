@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars3-lat-kroymann-csel47/against-praxeas",
+ "file": "tertullian_opera-pars3-lat_kroymann-csel47.txt",
+ "title": "Against Praxeas (Tertullian, Latin text, Kroymann's edition)",
+ "row_ids": [
+  "tertullian_opera-pars3-lat_kroymann-csel47--against-praxeas-2",
+  "tertullian_opera-pars3-lat_kroymann-csel47--against-praxeas-3",
+  "tertullian_opera-pars3-lat_kroymann-csel47--against-praxeas"
+ ],
+ "work_lines": [
+  11686,
+  14504
+ ],
+ "in_brief": "Tertullian's Latin attack on the teaching that the Father himself was born and suffered. He defends one God who has a Son and Spirit, argues from scripture, and writes as a supporter of the New Prophecy, after separating from its opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Kroymann prints the work as Tertullian's, under running heads carrying his full name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12086,
+     "words": "Quinti Septimi Florentis Tertulliani"
+    },
+    {
+     "line": 11686,
+     "words": "ADVERSVS PRAXEAN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The work answers a teaching that the Father himself came down into the virgin, was born and suffered, and was himself Jesus Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11692,
+     "words": "ipsum dicit patrem descendisse in uirginem"
+    },
+    {
+     "line": 11693,
+     "words": "ipsum esse lesum Christum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Tertullian says Praxeas made the Roman bishop, who had begun accepting Montanus's, Prisca's and Maximilla's prophecies, recall letters of peace to churches of Asia and Phrygia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11732,
+     "words": "tunc episcopum Romanum, agnoscentem iam prophetias"
+    },
+    {
+     "line": 11736,
+     "words": "coegit et litteras pacis reuocare"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The Ante-Nicene Fathers note suggests the unnamed Roman bishop in this story was probably Victor.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51044,
+     "words": "Probably Victor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author writes from the side of the New Prophecy: recognising and defending the Paraclete, he says, later separated 'us' from the 'psychics'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11745,
+     "words": "et nos quidem postea agnitio paracleti"
+    },
+    {
+     "line": 11746,
+     "words": "disiunxit a psychicis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a theological polemic: though he holds that lateness already condemns the teaching, he still examines it at length to instruct and protect some people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11793,
+     "words": "propter instructionem et munitionera"
+    },
+    {
+     "line": 11788,
+     "words": "ipsa nouellitas Praxeae hesterni"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He aims to instruct and fortify readers, while also arguing directly with opponents who speak of holding to the 'monarchy'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11793,
+     "words": "propter instructionem et munitionera"
+    },
+    {
+     "line": 11834,
+     "words": "'monarchiam', inquiunt, 'tenemus,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He reports that simple believers, always the majority, took fright at talk of an 'economy' in God, as if it divided the one God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11823,
+     "words": "Simplices enim quique"
+    },
+    {
+     "line": 11824,
+     "words": "quae maior semper credentium pars est"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A bracketed note in the Ante-Nicene Fathers translation puts the probable date not earlier than 208.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51001,
+     "words": "Probable date not earlier than"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin, using some Greek terms such as the 'oikonomia', the divine ordering or economy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11772,
+     "words": "sub liac tamen dispensatione"
+    },
+    {
+     "line": 11837,
+     "words": "student Latini, oikonomiam intellegere nolunt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Emil Kroymann's critical text (CSEL 47, 1906), here as uncorrected scan with apparatus mixed into the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "ex recensione Aemilii Kroymann, Pars III"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Kroymann lists the manuscripts P, M and F and Rhenanus's first and third editions as witnesses for this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1559,
+     "words": "Aduersus Praxean {PMFR"
+    },
+    {
+     "line": 1499,
+     "words": "Montepessulanus 54 saec. XI"
+    },
+    {
+     "line": 1501,
+     "words": "Paterniacensis 439 saec. XI"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Kroymann suspects that the end of chapter 3, from 'cum alius deus', comes from an interpolator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11897,
+     "words": "mihi totm hic locus inde a uerbis cum alius deus"
+    },
+    {
+     "line": 11899,
+     "words": "interpolatoris esse uidetur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Tertullian says Praxeas's 'tares' had sprouted 'here too'. Neander, quoted by the Ante-Nicene Fathers translator, concludes from these words that he wrote in Carthage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11740,
+     "words": "auenae Praxeanae hic quoque"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51060,
+     "words": "forms an antithesis to Rome"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "How far the separation from the 'psychics' went is disputed. An Ante-Nicene Fathers note says perhaps only from the Roman bishop's communion; Bishop Bull took it as his final separation from the African church.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11745,
+     "words": "et nos quidem postea agnitio paracleti"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51077,
+     "words": "only denote a withdrawal from the communion of the Bishop of Rome"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 51080,
+     "words": "Bull too easily concludes, define his ultimate separation"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praxeas, the Roman bishop and the New Prophecy",
+   "ref": "ch. 1",
+   "lines": [
+    11686,
+    11751
+   ],
+   "anchor": {
+    "line": 11737,
+    "words": "ita duo negotia diaboli Praxeas Romae"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S5",
+    "C2.S4"
+   ],
+   "establishes": "He says Praxeas brought this teaching from Asia to Rome, turned its bishop against the New Prophecy, was exposed, and that the teaching has now broken out again.",
+   "limit": "A hostile partisan's account of an opponent. It is one side of the story and calls the bishop only the Roman bishop."
+  },
+  {
+   "id": "p2",
+   "label": "The rule of faith and the one God with a Son",
+   "ref": "ch. 2",
+   "lines": [
+    11753,
+    11821
+   ],
+   "anchor": {
+    "line": 11770,
+    "words": "iit instructiores per"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He states a rule of faith: one God, whose Word is his Son, born of the virgin, man and God, who sends the Spirit. Three in degree, one substance.",
+   "limit": "His own wording of the rule, from a supporter of the Paraclete. Later creedal terms should not be read into it."
+  },
+  {
+   "id": "p3",
+   "label": "Simple believers and the 'monarchy'",
+   "ref": "ch. 3",
+   "lines": [
+    11823,
+    11890
+   ],
+   "anchor": {
+    "line": 11827,
+    "words": "expauescunt, quod oikonomiam"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He says many believers fear that three means division; he answers that a single rule shared with a Son remains one rule.",
+   "limit": "His report of fellow believers' worries and his reply. The chapter's last lines are suspected by the editor as interpolated."
+  },
+  {
+   "id": "p4",
+   "label": "God, his reason, his Word and Wisdom",
+   "ref": "chs. 5-7",
+   "lines": [
+    11937,
+    12150
+   ],
+   "anchor": {
+    "line": 11958,
+    "words": "ante omnia enim deus erat solus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Before creation God was alone, yet had reason within him; the Word, also called Wisdom, was fully born when God said 'Let there be light'.",
+   "limit": "One writer's explanation of the Son's origin, speaking of his becoming Son. Later writers' definitions should not be read into it."
+  },
+  {
+   "id": "p5",
+   "label": "Root, spring and sun; the Father greater",
+   "ref": "chs. 8-9",
+   "lines": [
+    12152,
+    12282
+   ],
+   "anchor": {
+    "line": 12248,
+    "words": "pater enim tota substantia est, filius uero"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Images of root and shoot, spring and river, sun and ray show distinction without separation. The Father is the whole substance, the Son a portion derived.",
+   "limit": "His analogies and ranking of Father and Son, offered against opponents. They are one writer's images, not an agreed definition."
+  },
+  {
+   "id": "p6",
+   "label": "Two substances in one person",
+   "ref": "ch. 27",
+   "lines": [
+    14062,
+    14204
+   ],
+   "anchor": {
+    "line": 14159,
+    "words": "eius substantia docet"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Against a split between a human Son and a divine Father, he holds that Jesus is one person, God and man, neither substance mixed into the other.",
+   "limit": "A polemical argument from scripture. The wording comes from this dispute and the apparatus shows emendations."
+  },
+  {
+   "id": "p7",
+   "label": "Did the Father suffer?",
+   "ref": "chs. 29-30",
+   "lines": [
+    14317,
+    14462
+   ],
+   "anchor": {
+    "line": 14369,
+    "words": "quam impassibilis etiam filius"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C1.S3",
+    "C2.S3"
+   ],
+   "establishes": "Christ died as flesh and man, not as God. The Father did not suffer with him; the cry of forsakenness was the voice of the man.",
+   "limit": "His solution to an opponent's claim. Parts of the Latin here are marked as damaged by the editor."
+  },
+  {
+   "id": "p8",
+   "label": "The difference from Jewish faith",
+   "ref": "ch. 31",
+   "lines": [
+    14464,
+    14503
+   ],
+   "anchor": {
+    "line": 14464,
+    "words": "Ceterum ludaicae fidei ista res"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S1",
+    "C2.S3"
+   ],
+   "establishes": "He says believing in one God while refusing to count the Son and Spirit belongs to Jewish faith, and that the gospel's newness is one God believed as Father, Son and Spirit.",
+   "limit": "A passing contrast used against Christian opponents. It is not a description of Judaism from Jews."
+  }
+ ]
+}

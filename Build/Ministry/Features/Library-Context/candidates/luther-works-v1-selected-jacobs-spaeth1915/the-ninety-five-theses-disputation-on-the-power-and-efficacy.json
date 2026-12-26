@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/the-ninety-five-theses-disputation-on-the-power-and-efficacy",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "The Ninety-Five Theses on indulgences, with three explanatory letters",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--the-ninety-five-theses-disputation-on-the-power-and-efficacy"
+ ],
+ "work_lines": [
+  434,
+  1954
+ ],
+ "in_brief": "Luther's 1517 propositions for academic debate on indulgences, with his letter to the archbishop of Mainz and two 1518 letters, to Staupitz and Pope Leo X. The theses challenge what the indulgence preachers promise. They do not reject the pope; several defend what Luther takes to be his mind.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The theses are put forward under the presidency of Martin Luther, lecturer at Wittenberg; the three letters with them carry his name as sender.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1147,
+     "words": "the presidency of the Reverend Father Martin Luther"
+    },
+    {
+     "line": 1098,
+     "words": "Brother Martin Luther."
+    },
+    {
+     "line": 1620,
+     "words": "Brother Martin Luther,"
+    },
+    {
+     "line": 1807,
+     "words": "Martin Luther,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The theses are headed 31 October 1517 and the archbishop's letter is dated the same eve. The letters to Staupitz and Leo X, sent with Luther's later defence of the theses, are dated 1518.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1142,
+     "words": "OCTOBER 31, 1517"
+    },
+    {
+     "line": 1090,
+     "words": "From Wittenberg on the Vigil of All Saints, MDXVII."
+    },
+    {
+     "line": 1744,
+     "words": "Wittenberg, Day of the Holy Trinity, MDXVIII"
+    },
+    {
+     "line": 1797,
+     "words": "LETTER TO POPE LEO X, ACCOMPANYING THE \"RESOLUTIONS\" TO THE XCV"
+    },
+    {
+     "line": 800,
+     "words": "accompany the \"Resolutions,\" [36] an exhaustive explanation and"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The disputation was announced for Wittenberg, and those unable to attend were invited to take part by letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1145,
+     "words": "Out of love for the truth and the desire to bring it to light"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Luther tells Leo X the theses were made public at his university and for it only, inviting the more learned to dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1874,
+     "words": "Therefore I published a set of theses, inviting only the more"
+    },
+    {
+     "line": 1895,
+     "words": "It was made public at our University and for our"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther wrote to Archbishop Albrecht that people had drawn false ideas from the preaching of the indulgence for St. Peter's, such as being sure of salvation by buying letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1014,
+     "words": "Papal indulgences for the building of St. Peter's are circulating"
+    },
+    {
+     "line": 1019,
+     "words": "wit,--the unhappy souls believe that if they have purchased"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are theses for a university debate. Luther told the pope they were not doctrines or dogmas, and were put obscurely according to custom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1896,
+     "words": "University only, and it was made public in such wise"
+    },
+    {
+     "line": 1897,
+     "words": "cannot believe it has become known to all men. For it is a set of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The 1915 translator says Luther was then a devoted servant of the pope, attacking what he took to be mere abuses, and did not see how far he had already diverged from Roman teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 510,
+     "words": "remember that at this time Luther was a devoted son of the Church"
+    },
+    {
+     "line": 515,
+     "words": "remember that the Theses were no attempt at a searching"
+    },
+    {
+     "line": 513,
+     "words": "entirely without suspicion of the extent to which he had inwardly"
+    },
+    {
+     "line": 517,
+     "words": "but were directed against what Luther conceived to be merely"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The translator says the theses were written in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 476,
+     "words": "next day's festival might read them, for they were written in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The 1915 Philadelphia volume I prints an introduction signed Charles M. Jacobs, and a new translation of the theses with the three letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 793,
+     "words": "5. Conclusion--The editors of this Translation present herewith a"
+    },
+    {
+     "line": 842,
+     "words": "CHARLES M. JACOBS."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The translator says three Latin editions were printed before the end of 1517, at Wittenberg, Nuremberg and Basel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "with a rapidity that was startling. Within two months"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The translator says the theses refer constantly to the indulgence preachers' claims and to the instruction issued under the archbishop's name, and so have little logical order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 782,
+     "words": "The Theses are formulated with continual reference to the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Luther tells Staupitz, his teacher and order superior, that a saying of his about true penitence set him comparing it with Scripture and, later, with the Greek word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1632,
+     "words": "thee say as with a voice from heaven, that there is no true"
+    },
+    {
+     "line": 1649,
+     "words": "After this it came about that, by the grace of the learned men"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This transcription misnumbers some theses: the twelfth reads 13, the twenty-sixth 36, the fifty-second 53, and the seventy-second 73. Check numbers by sequence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1198,
+     "words": "13. In former times the canonical penalties were imposed not"
+    },
+    {
+     "line": 1249,
+     "words": "36. The pope does well when he grants remission to souls"
+    },
+    {
+     "line": 1348,
+     "words": "53. The assurance of salvation by letters of pardon is vain"
+    },
+    {
+     "line": 1419,
+     "words": "73. But he who guards against the lust and license"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Several theses defend what Luther takes to be the pope's mind: that he does not rank pardons with works of mercy, and would hate the preachers' exactions if he knew of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1309,
+     "words": "42. Christians are to be taught that the pope does not intend the"
+    },
+    {
+     "line": 1338,
+     "words": "50. Christians are to be taught that if the pope knew the"
+    },
+    {
+     "line": 1502,
+     "words": "91. If, therefore, pardons were preached according to the spirit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1915 introduction says the theses do not dispute the Sacrament of Penance or the pope's right to forgive sins, and admit some virtue in indulgences, within limits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "them; the validity of the Sacrament of Penance is not disputed"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1915 introduction says the theses were nailed to the Castle Church door in Wittenberg at mid-day, the customary place for such notices, and that Luther did not at first have them printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 464,
+     "words": "the University,[2] and Luther did not even have them printed at"
+    },
+    {
+     "line": 468,
+     "words": "posted on the door of the Church of All Saints--called the"
+    },
+    {
+     "line": 474,
+     "words": "but mid-day[3] when the Theses were nailed up, and the Eve of All"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Luther warns the archbishop about what people believe",
+   "ref": "Letter to Albrecht of Mainz",
+   "lines": [
+    995,
+    1098
+   ],
+   "anchor": {
+    "line": 1029,
+    "words": "O God, most good! Thus souls committed to your care"
+   },
+   "speaker": "Luther, to Albrecht of Magdeburg and Mainz",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Luther reports beliefs that indulgences make salvation sure and free souls, asks the archbishop to do away with the preachers' instruction, and says works of love are better.",
+   "limit": "Luther says he has not heard the preachers himself; he reports impressions people drew. He supposes the Instruction was issued without the archbishop's knowledge."
+  },
+  {
+   "id": "p2",
+   "label": "Repentance, penalties and purgatory",
+   "ref": "Theses 1-25",
+   "lines": [
+    1154,
+    1247
+   ],
+   "anchor": {
+    "line": 1170,
+    "words": "5. The pope does not intend to remit"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S7",
+    "C3.S5",
+    "C7.S5"
+   ],
+   "establishes": "All life is to be repentance; the pope can remit only penalties he or the canons imposed; preachers who promise release from every penalty are wrong.",
+   "limit": "Propositions offered for debate. They assume purgatory and question what is known about it; the numbering here has errors."
+  },
+  {
+   "id": "p3",
+   "label": "Mercy to the needy is better than buying pardons",
+   "ref": "Theses 41-51",
+   "lines": [
+    1305,
+    1346
+   ],
+   "anchor": {
+    "line": 1312,
+    "words": "43. Christians are to be taught that he who gives to the poor"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "Giving to the poor or lending to the needy is better than buying pardons; families' needs come first; pardons are useful only if not trusted.",
+   "limit": "Framed as what Christians are to be taught; it speaks of what the pope would wish, which is Luther's supposition."
+  },
+  {
+   "id": "p4",
+   "label": "What is the treasure of the Church",
+   "ref": "Theses 56-68",
+   "lines": [
+    1365,
+    1407
+   ],
+   "anchor": {
+    "line": 1387,
+    "words": "62. The true treasure of the Church is the Most Holy Gospel"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Luther denies the treasure is temporal goods or the merits of Christ and saints, names the keys, and calls the Gospel the true treasure.",
+   "limit": "Brief propositions put forward for debate, not a full treatment of the doctrine."
+  },
+  {
+   "id": "p5",
+   "label": "Sharp questions from the laity",
+   "ref": "Theses 81-91",
+   "lines": [
+    1453,
+    1504
+   ],
+   "anchor": {
+    "line": 1457,
+    "words": "82. To wit:--\"Why does not the pope empty purgatory"
+   },
+   "speaker": "Luther, voicing questions he attributes to the laity",
+   "questions": [
+    "C4.S7",
+    "C10.S6"
+   ],
+   "establishes": "Lay questions about purgatory, masses for the dead and St. Peter's being built with poor believers' money, which Luther says must be answered with reasons.",
+   "limit": "The questions are put in the laity's mouths by Luther; he says preaching according to the pope's mind would resolve them."
+  },
+  {
+   "id": "p6",
+   "label": "How the word penitence changed for Luther",
+   "ref": "Letter to Staupitz",
+   "lines": [
+    1626,
+    1709
+   ],
+   "anchor": {
+    "line": 1645,
+    "words": "has for me a sweeter or more pleasing sound"
+   },
+   "speaker": "Luther, to Staupitz",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Luther says Staupitz taught that true penitence begins with love of righteousness and of God. The Greek word then showed him that it means a change of heart, not an outward act.",
+   "limit": "A 1518 account written after controversy broke out, to defend the Disputation; the word history is Luther's."
+  },
+  {
+   "id": "p7",
+   "label": "Luther submits his case to Pope Leo",
+   "ref": "Letter to Leo X",
+   "lines": [
+    1813,
+    1940
+   ],
+   "anchor": {
+    "line": 1934,
+    "words": "call, recall, approve, reprove, as you will"
+   },
+   "speaker": "Luther, to Pope Leo X",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Luther defends his right to dispute, says he cannot recant the theses, and lays himself at the pope's feet, to accept his voice as Christ's.",
+   "limit": "A letter of 1518 seeking protection, in deferential form; it shows his stated stance then, not his later view."
+  }
+ ]
+}

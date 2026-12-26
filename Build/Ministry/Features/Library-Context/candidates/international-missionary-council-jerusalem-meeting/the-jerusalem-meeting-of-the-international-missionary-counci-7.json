@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "international-missionary-council-jerusalem-meeting/the-jerusalem-meeting-of-the-international-missionary-counci-7",
+ "file": "international-missionary-council_jerusalem-meeting-1928-v7_1928.txt",
+ "title": "International Missionary Cooperation (Jerusalem Meeting 1928, volume VII)",
+ "row_ids": [
+  "international-missionary-council_jerusalem-meeting-1928-v7_1928--the-jerusalem-meeting-of-the-international-missionary"
+ ],
+ "work_lines": [
+  57,
+  7189
+ ],
+ "in_brief": "Volume seven of the Jerusalem Meeting report, on how mission bodies and churches of different nations should work together. It holds John R. Mott's preparatory paper, a voted statement on National Christian Councils, a revised constitution for the International Missionary Council, and reference appendices.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is number seven of eight, on international missionary cooperation, with a preparatory paper, the Council's statements, a directory and appendices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "International Missionary"
+    },
+    {
+     "line": 111,
+     "words": "TABLE OF CONTENTS"
+    },
+    {
+     "line": 177,
+     "words": "DIRECTORY OF INTERNATIONAL AND NATIONAL"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was copyrighted 1928, the year of the Jerusalem Meeting, which ran from 24 March to 8 April.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "MARCH 24-APRIL 8, 1928"
+    },
+    {
+     "line": 102,
+     "words": "Copyright, 1928, by"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The preparatory paper on the future of cooperation is by John R. Mott, chairman of the International Missionary Council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "THE FUTURE OF INTERNATIONAL"
+    },
+    {
+     "line": 122,
+     "words": "JOHN R. MOTT, LL.D."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Mott's paper was sent to all delegates before the meeting and revised afterwards in the light of its discussions and actions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "was distributed in advance of the"
+    },
+    {
+     "line": 252,
+     "words": "the paper has been revised in the light of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The volume says the Council is not responsible for opinions or statements in it unless they were adopted by formal vote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "Council is not responsible for the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The statement on National Christian Councils was prepared by a committee, amended by the whole Council and accepted by formal vote as its official statement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2359,
+     "words": "was prepared by a"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The revised constitution was drafted by the Council's Committee and approved at the meeting for submission to national organizations for ratification.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2365,
+     "words": "The Revised Constitution of the"
+    },
+    {
+     "line": 2370,
+     "words": "it was approved for submission to the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The statement reaffirms the value of National Christian Councils in the light of eighteen years' experience since the Edinburgh conference of 1910.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2411,
+     "words": "in the light of eighteen years"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The Council's voted statement holds cooperation to be a vital necessity. It answers a fear that National Christian Councils were a plan for church federation, saying federation is not their objective.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2481,
+     "words": "We note that misunderstanding has at times arisen"
+    },
+    {
+     "line": 2486,
+     "words": "but rather to recognize the different"
+    },
+    {
+     "line": 2498,
+     "words": "but that it is a vital necessity"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The volume reprints a 1923 resolution saying working out doctrine is not the Council's function and that it would not press cooperation that strains consciences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3403,
+     "words": "has never sought nor is it its"
+    },
+    {
+     "line": 3459,
+     "words": "would be entirely out of harmony"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Mott says the Edinburgh conference of 1910 appointed a Continuation Committee, later succeeded, with a wartime Emergency Committee, by the International Missionary Council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1272,
+     "words": "Its one and only creative act was the appointment"
+    },
+    {
+     "line": 1295,
+     "words": "been succeeded by the International Missionary Council"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "Mott speaks of the leaders as having gathered on the Mount of Olives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "recently assembled on the Mount of Olives"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The volume is mainly in English, the meeting's official language. It prints some constitutions in unofficial English translation, noting that the German, Swedish or Norwegian version is the authoritative one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4243,
+     "words": "The authoritative version of this constitution is the German"
+    },
+    {
+     "line": 4245,
+     "words": "unofficial English translation"
+    },
+    {
+     "line": 4536,
+     "words": "The authoritative version of this constitution 1s the Swedish"
+    },
+    {
+     "line": 4799,
+     "words": "The authoritative version of this constitution is the Norwegian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The International Missionary Council published the volume in New York and London in 1928. It reprints Mott's paper in revised form, not as delegates first received it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "New York City: 419 Fourth Avenue"
+    },
+    {
+     "line": 251,
+     "words": "Before reprinting in this volume"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The Council's statement says only two national Christian councils existed at the Edinburgh conference of 1910, and that at least twenty-six were represented at Jerusalem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2421,
+     "words": "in 1910 only two"
+    },
+    {
+     "line": 2423,
+     "words": "twenty-six such bodies are represented"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why cooperation: every people enriches the message",
+   "ref": "Mott, preparatory paper, section I",
+   "lines": [
+    416,
+    584
+   ],
+   "anchor": {
+    "line": 417,
+    "words": "that the Christian message is"
+   },
+   "speaker": "John R. Mott",
+   "questions": [],
+   "establishes": "Mott argues that no nation, race or communion fully holds Christ's revelation, and that cooperation enriches the message and is its defence before the world.",
+   "limit": "A preparatory paper by one leader, not a voted statement of the Council."
+  },
+  {
+   "id": "p2",
+   "label": "Rules for fruitful international cooperation",
+   "ref": "Mott, section V",
+   "lines": [
+    2021,
+    2084
+   ],
+   "anchor": {
+    "line": 2033,
+    "words": "The most distinctive principle is that everything in the"
+   },
+   "speaker": "John R. Mott",
+   "questions": [],
+   "establishes": "Only churches and missions decide policy in a field; cooperative bodies advise rather than legislate and avoid doctrine on which members differ.",
+   "limit": "Mott's summary of working principles, in a preparatory paper revised after the meeting; not a voted statement."
+  },
+  {
+   "id": "p3",
+   "label": "Unity through National Christian Councils",
+   "ref": "Ch. II, functions and scope",
+   "lines": [
+    2398,
+    2564
+   ],
+   "anchor": {
+    "line": 2457,
+    "words": "that unity of the Spirit stressed in Apostolic"
+   },
+   "speaker": "The International Missionary Council, voted statement",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Finds in cooperation a desire for the unity lost through divisions, without seeking church federation, and credits the councils with helping indigenous churches.",
+   "limit": "The Council's own assessment of bodies it affiliates; it is not an outside or local church's judgment."
+  },
+  {
+   "id": "p4",
+   "label": "Principles for a National Christian Council",
+   "ref": "Ch. II, principles and conclusion",
+   "lines": [
+    2565,
+    2708
+   ],
+   "anchor": {
+    "line": 2609,
+    "words": "The national Christian council should be fully national"
+   },
+   "speaker": "The International Missionary Council, voted statement",
+   "questions": [],
+   "establishes": "Asks councils to hold only delegated power, call out indigenous leadership, stay international in membership; its conclusion calls for penitence over past divisions.",
+   "limit": "Recommendations to councils; it does not show how far they were followed."
+  },
+  {
+   "id": "p5",
+   "label": "The Council's constitution: freedom and justice",
+   "ref": "Ch. III, revised constitution",
+   "lines": [
+    2742,
+    2908
+   ],
+   "anchor": {
+    "line": 2894,
+    "words": "freedom of conscience and"
+   },
+   "speaker": "The Council, constitution submitted for ratification",
+   "questions": [],
+   "establishes": "Names as functions uniting Christian opinion for freedom of conscience and religion and uniting Christian forces to seek justice in international and inter-racial relations.",
+   "limit": "A constitution approved for ratification by national bodies; the text states aims, not results."
+  },
+  {
+   "id": "p6",
+   "label": "Cooperation despite doctrinal differences",
+   "ref": "Appendix B, Oxford resolution of 1923",
+   "lines": [
+    3387,
+    3463
+   ],
+   "anchor": {
+    "line": 3395,
+    "words": "Council has given attention to the"
+   },
+   "speaker": "The International Missionary Council at Oxford, 1923",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Says members share a duty to proclaim the Gospel and loyalty to Christ, and that no church should be pressed into work against conscience.",
+   "limit": "An earlier resolution reprinted in an appendix; the scan breaks up part of it."
+  }
+ ]
+}

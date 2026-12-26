@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "regula-magistri-cresconius-pl88-lat-migne1862/the-rule-of-the-master-regula-magistri-latin",
+ "file": "regula-magistri-cresconius-pl88-lat_migne1862.txt",
+ "title": "The Rule of the Master (Regula Magistri), in Latin",
+ "row_ids": [
+  "regula-magistri-cresconius-pl88-lat_migne1862--regula-magistri"
+ ],
+ "work_lines": [
+  78495,
+  86517
+ ],
+ "in_brief": "A long Latin rule for monks living under an abbot, cast as a disciple's questions and a master's answers. Its author is unknown. Older editors guess Gaul, the seventh century perhaps, and borrowing from Benedict; the repository's file note makes it older than Benedict's Rule. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a long monastic rule in Latin: the note before it counts ninety-five chapters, besides a prologue and an explanation of the Lord's Prayer for monks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78514,
+     "words": "continens XCV capita"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1862 printing's note calls the author uncertain. He is called the Master because each chapter opens with a disciple's question, which a master answers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78515,
+     "words": "Auctor tamen incertus est"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59313,
+     "words": "Regul Magistri ita appelatur in hac Concordia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1862 note reports that Trithemius named a deacon Vigilantius as author, and that Calmet denied this for want of authority. Menard, citing Trithemius, gives the name as Vigilius, abbot and deacon.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 78518,
+     "words": "diaconum Vigilanlium : sed hanc senteiitiara nulla"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59332,
+     "words": "et Vigilius abbas et diaconus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The 1862 note guesses Gaul, from words such as major domus and from his bringing wandering monks from neighbouring Italy. Menard likewise thought him a Gaul, or someone who had lived there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 78519,
+     "words": "illum in Gallia"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59383,
+     "words": "certe aliquandiu in Gallia vixit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Dates differ. The 1862 note says perhaps the seventh century; Menard, about the time of the Frankish king Clovis II. The repository's file header gives about 500 to 530.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 78522,
+     "words": "forsan vixit sxculo septiino"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59370,
+     "words": "Cloltovi secundi, Francorum regis"
+    },
+    {
+     "line": 3,
+     "words": "author of the Regula Magistri, c. 500-530"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Which rule came first is disputed. The 1862 note, Menard and Hunter Blair (1907) make this author draw on Benedict; the repository's file note says Benedict's Rule reworks this older one.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 78523,
+     "words": "auctor inulta hausitex sancii Benedicti regula"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59367,
+     "words": "nam mulla a sancto Benedicto"
+    },
+    {
+     "file": "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907.txt",
+     "line": 10888,
+     "words": "and is in great part an"
+    },
+    {
+     "line": 18,
+     "words": "older rule that Benedict's Rule reworks"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Menard, editing Benedict of Aniane's Concordia, used a Corbie manuscript of this Rule. He says it has ninety-five chapters, among which nearly all the chapters of Benedict's Rule are counted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 58526,
+     "words": "Regula Magistri ms. ex bibliotheca"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59317,
+     "words": "det. Exatit in yYeteri codice ms."
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59319,
+     "words": "inter quz omnia fere capita"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Menard judged that manuscript to have been written about the year 701, going by a list of popes at its end in the same hand.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59324,
+     "words": "Codex autem citatus videtur"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 59325,
+     "words": "ra annum Domini Septingentesimum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The testimonies printed before the Rule say Benedict of Aniane copied most of it into his Concordia of rules, and that Smaragdus often cites it in commenting on Benedict's Rule.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78504,
+     "words": "Sancius Bsnedictds Aniana; abbas mas:iinam par-"
+    },
+    {
+     "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+     "line": 63915,
+     "words": "Ex Recura Macistri (cap. 93)."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The Rule claims divine authority. Its answers are headed \"The Lord replies through the Master\", and the prologue tells the hearer that God addresses him through the writer's mouth and this writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79569,
+     "words": "DOMINUS PER HAGISTRUH"
+    },
+    {
+     "line": 78541,
+     "words": "el me tibi loquentem, et per os meum Deum te con-"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The Rule is addressed to monks. It ranks first the cenobites, who serve in a monastery under a rule and an abbot, and legislates for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78530,
+     "words": "AD MONACHOS MAGISTRI"
+    },
+    {
+     "line": 79230,
+     "words": "ad ipsorum regulain"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The Theme, an opening address after the prologue, ends by calling for a school of the Lord's service, where monks keep to his teaching in the monastery until death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78997,
+     "words": "Conslituenda esl ergo a nubis Doniiniei schula"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Chapter 1 counts four kinds of monks and attacks two of them, the sarabaites and the wanderers. Of the wanderers it says that their stomachs, not need, keep them moving.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79043,
+     "words": "genus noniinatur gyrovagum"
+    },
+    {
+     "line": 79128,
+     "words": "cogil voluntas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The monastery's farms are to be let to outside tenants, so that the monks may think only of the soul while still receiving the yearly rents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85212,
+     "words": "Casas roonasterii oportet esse localas"
+    },
+    {
+     "line": 85181,
+     "words": "securos suscipere, nihil nos nisi de sola anima"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The Rule is in Latin. The note in the 1862 volume calls its style rough and barbarous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78524,
+     "words": "etsi ille slilo rudi et barh:iru usus sit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The held copy is Migne's Patrologia Latina 88 (1862) as raw, uncorrected scan text. Columns are often interleaved and words garbled, so wording needs checking against page images before quotation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR (rough but readable)"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the reasons for the file header's date of about 500 to 530: the note before the Rule, lines 78495-78530, and Menard on the Rule in the Concordia volume (PL 103), lines 59313-59366"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "a founding house, person or event: the note before the Rule, the prologue and the Theme, lines 78495-79005"
+  },
+  {
+   "field": "edition",
+   "looked_in": "the manuscript or earlier printing this text follows: the note before the Rule, lines 78495-78530"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism as a new birth",
+   "ref": "Theme (Thema), opening",
+   "lines": [
+    78609,
+    78704
+   ],
+   "anchor": {
+    "line": 78648,
+    "words": "qu% abrenunliamu^ euiiies ad fontem baplismi"
+   },
+   "speaker": "The Rule's opening address to the brothers",
+   "questions": [
+    "C4.S5",
+    "C4.S2"
+   ],
+   "establishes": "People born of Adam and Eve, loaded with sins, are called to the spring of baptism, lay the load down and call God Father. Unless reborn, our race was going down to hell.",
+   "limit": "A figurative preamble to a rule for monks, not a treatise on baptism or original sin. Scan errors make some clauses hard to read."
+  },
+  {
+   "id": "p2",
+   "label": "The abbot: one love for all, slave or free",
+   "ref": "ch. 2",
+   "lines": [
+    79284,
+    79443
+   ],
+   "anchor": {
+    "line": 79334,
+    "words": "Non cunvertenti tervu pro nierito"
+   },
+   "speaker": "The Master, as the voice of the Rule, in answer to a disciple",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The abbot must love all equally, preferring only those better in good works. Freeborn men are not set above slaves who enter, since all are one in Christ. He consults the brothers but decides.",
+   "limit": "What an abbot ought to do in one kind of monastery, not how former slaves were treated. The slave sentence is badly scanned. Columns are interleaved: lines 79392-79395 and 79414-79428 hold parts of chapter 3."
+  },
+  {
+   "id": "p3",
+   "label": "The tools of the holy art",
+   "ref": "ch. 3",
+   "lines": [
+    79444,
+    79541
+   ],
+   "anchor": {
+    "line": 79453,
+    "words": "Quae ha^c est ars (ancia? primo credere"
+   },
+   "speaker": "The Master, as the voice of the Rule, in answer to a disciple",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A monk must practise faith in the Trinity, love of God and neighbour, the commandments, care for the needy and dead, and prayer, never despairing of God; reward follows at judgment.",
+   "limit": "A list of duties for monks, not an argument about faith or grace. Columns are interleaved: part is printed inside chapter 2 (lines 79392-79395, 79414-79428), including crediting any good in oneself to God."
+  },
+  {
+   "id": "p4",
+   "label": "Excommunication and penance",
+   "ref": "chs. 13-14",
+   "lines": [
+    80774,
+    81176
+   ],
+   "anchor": {
+    "line": 80782,
+    "words": "Cuni soggeslum fuerit a prxposiiis abbati meri"
+   },
+   "speaker": "The Master, as the voice of the Rule, in answer to a disciple",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Faulty brothers are shut from table, for grave faults also oratory, returning by prostration. Those refusing amends by day three are beaten, the Latin says to death, and may be expelled. Under-fifteens are beaten instead.",
+   "limit": "A monastery's discipline, not lay penance. It prescribes and does not show how often this was done. The words for 'to death' (usque ad necem) come from a rough scan."
+  },
+  {
+   "id": "p5",
+   "label": "How much monks were to eat and drink",
+   "ref": "chs. 26-28",
+   "lines": [
+    82176,
+    82516
+   ],
+   "anchor": {
+    "line": 82184,
+    "words": "Suilicere namque credinius"
+   },
+   "speaker": "The Master, as the voice of the Rule, in answer to a disciple",
+   "questions": [
+    "C12.S1",
+    "C7.S5"
+   ],
+   "establishes": "Two cooked dishes and a raw one with fruit, a pound of bread daily, drinks measured by season. Most days they fast until the ninth hour, with relief for children, old and sick.",
+   "limit": "A prescribed diet, not a record of what was eaten, and for monks only. Quantities and calendar details need checking against a clean text."
+  },
+  {
+   "id": "p6",
+   "label": "No private property",
+   "ref": "ch. 82",
+   "lines": [
+    84943,
+    85028
+   ],
+   "anchor": {
+    "line": 84982,
+    "words": "Si d.bil in monatterio [rnler aVujind peculiare habere"
+   },
+   "speaker": "The Master, as the voice of the Rule, in answer to a disciple",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "No brother may own anything, because the abbot provides food, clothing and shoes; Ananias and Sapphira are the warning. Hidden property brings long excommunication. A thing a brother delights in goes to another.",
+   "limit": "Common ownership inside a monastery under an abbot, prescribed for monks. The columns are interleaved: the lines printed before the chapter heading (84943-84961) belong in its middle."
+  },
+  {
+   "id": "p7",
+   "label": "Priests living in the monastery",
+   "ref": "ch. 83",
+   "lines": [
+    85029,
+    85112
+   ],
+   "anchor": {
+    "line": 85038,
+    "words": "Fercgritm u.ii liico habcanliir"
+   },
+   "speaker": "The Master, as the voice of the Rule, in answer to a disciple",
+   "questions": [],
+   "establishes": "Resident priests count as strangers, called fathers in name only. They may lead prayers and bless, claim no share in governing, and must work or return to their churches.",
+   "limit": "One rule's arrangement for priests who choose to live among monks; it places their rank and honour in the churches. It does not describe their work there. The columns are interleaved with chapter 86."
+  },
+  {
+   "id": "p8",
+   "label": "Choosing the next abbot",
+   "ref": "chs. 92-94 (ch. 95 is interleaved)",
+   "lines": [
+    85992,
+    86517
+   ],
+   "anchor": {
+    "line": 86208,
+    "words": "Dn ordlnulione navi abbal t etecii de omnibiu a priore."
+   },
+   "speaker": "The Master, as the voice of the Rule, in answer to a disciple",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No second is named in advance. The dying abbot designates the best brother; the local bishop ordains him. After a sudden death, bishop and clergy find an abbot to live there and choose.",
+   "limit": "A monastery's own succession rule, not the choosing of bishops or parish clergy. Ch. 95, on the gatekeepers, falls within these lines."
+  }
+ ]
+}

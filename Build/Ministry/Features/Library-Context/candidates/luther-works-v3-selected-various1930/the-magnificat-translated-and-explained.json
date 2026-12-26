@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v3-selected-various1930/the-magnificat-translated-and-explained",
+ "file": "luther_works-v3-selected_various1930.txt",
+ "title": "The Magnificat: Translated and Explained (Luther on Mary's hymn)",
+ "row_ids": [
+  "luther_works-v3-selected_various1930--the-magnificat-translated-and-explained"
+ ],
+ "work_lines": [
+  6281,
+  10440
+ ],
+ "in_brief": "Luther explains Mary's hymn in Luke for the young Duke John Frederick of Saxony, in a work issued in 1521. He reads it as showing that God lifts the lowly and brings down the proud, and draws lessons on faith, honouring Mary, and ruling.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication is signed by Dr. Martin Luther, who calls himself the prince's obedient chaplain and says he is sending him this little exposition of the Magnificat.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6634,
+     "words": "Your Grace’s obedient chaplain"
+    },
+    {
+     "line": 6513,
+     "words": "of reply I send you this little exposition of the Magnificat"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dedication is dated Wittenberg, March 1521; the scan reads \"to March\", and the introduction gives the 10th. It says the work came in two instalments, complete around the end of August 1521.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6638,
+     "words": "Wittenberg, to March, 1521"
+    },
+    {
+     "line": 6336,
+     "words": "printed, including the letter of dedication, dated March 10"
+    },
+    {
+     "line": 6382,
+     "words": "brought out at the close of August or the beginning of September, 1521"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The introduction says Luther was summoned to Worms partway through, and finished the exposition at the Wartburg, sending the rest to Spalatin by June 10.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6332,
+     "words": "The most serious interruption of all was his citation to"
+    },
+    {
+     "line": 6374,
+     "words": "The completion of the treatise was one of the first fruits of the"
+    },
+    {
+     "line": 6379,
+     "words": "June 10 the remainder of the exposition was completed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to John Frederick, duke of Saxony, whom Luther hopes will one day rule Saxony. The introduction calls him seventeen when he wrote to Luther in 1520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6305,
+     "words": "seventeen-year-old son of the Elector John of Saxony"
+    },
+    {
+     "line": 10315,
+     "words": "rule of Saxony shall come into"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther says he sends it in reply to the prince's kind letter, having long promised it, and that quarrels with many adversaries repeatedly interrupted the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6514,
+     "words": "which I long since promised you, but which the trouble"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It explains Mary's hymn phrase by phrase, with a dedication and a closing address to the prince. The introduction classes it as devotional writing and a \"mirror for princes\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6384,
+     "words": "The Magnificat belongs to the class of devotional writings"
+    },
+    {
+     "line": 6426,
+     "words": "a true “mirror for princes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Luther reads the hymn as Mary speaking from her own experience, taught by the Holy Spirit, that God looks into the depths, exalting the lowly and putting down the mighty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6734,
+     "words": "Mary is speaking out of her own experience"
+    },
+    {
+     "line": 6746,
+     "words": "God is a Lord whose work consists but in this"
+    },
+    {
+     "line": 6763,
+     "words": "His eyes look only into the depths"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Luther writes against the teaching of his opponents as he sees it: self-chosen religious orders and works, and \"the pope and his herd\", whom he calls unwilling to hear or give way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7110,
+     "words": "never commanded by God, but invented"
+    },
+    {
+     "line": 8956,
+     "words": "Such, above all others, are the pope and his herd"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Luther fills in Mary's background by his own reasoning (\"we must needs believe\", \"doubtless\"), such as that she tended cattle and did housework.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6898,
+     "words": "we must needs believe that she came of poor, despised"
+    },
+    {
+     "line": 6909,
+     "words": "maiden, tending the cattle and doing the house-work"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The work keeps some appeal to Mary: Luther asks that she procure him wisdom, calls her without sin, and says we should call upon her, though she gives nothing and God gives all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6623,
+     "words": "May the tender Mother of God herself procure"
+    },
+    {
+     "line": 8480,
+     "words": "For though she was without sin"
+    },
+    {
+     "line": 8629,
+     "words": "We ought to call upon her"
+    },
+    {
+     "line": 8565,
+     "words": "She gives nothing, God gives all"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Steinhaeuser's introduction reports that the Roman Catholic biographer Grisar, then recent, called the work polemical and a misrepresentation of the Catholic position. Steinhaeuser disputes this and asks readers to judge.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6465,
+     "words": "in the recent Roman Catholic life of Luther by Hartmann Grisar"
+    },
+    {
+     "line": 6468,
+     "words": "a polemical not a devotional writing"
+    },
+    {
+     "line": 6472,
+     "words": "We ask the reader carefully to peruse these pages"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Luther calls most Jews hardened and says they turned the advantage of the law into a disadvantage, yet urges Christians not to treat them unkindly, since there are future Christians among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10262,
+     "words": "Although the vast majority of them are hardened"
+    },
+    {
+     "line": 10269,
+     "words": "not to treat the Jews in so unkindly a spirit"
+    },
+    {
+     "line": 10236,
+     "words": "But they turned this advantage into a"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Luther wrote it in German; the introduction values it for the study of his German style, and notes that Lonicer made a Latin translation in 1525.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6436,
+     "words": "the Magnificat is an important document for the study of"
+    },
+    {
+     "line": 6481,
+     "words": "prepared a Latin translation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is A. T. W. Steinhaeuser's English translation in the 1930 Philadelphia Edition. He omits Solomon's prayer, which Luther appended, and, with one or two exceptions, does not mark Luther's varying renderings of the verses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6492,
+     "words": "ALBERT T. W. STEINHAEUSER"
+    },
+    {
+     "line": 6444,
+     "words": "omitted to translate the prayer of Solomon"
+    },
+    {
+     "line": 6446,
+     "words": "There are one or two places, however"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Luther refers readers to his treatise on Good Works for his fuller case that people are made righteous by faith, not by any work or outward thing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7132,
+     "words": "solely by faith, that is, a firm confidence"
+    },
+    {
+     "line": 7134,
+     "words": "greater length in the Good Works"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Steinhaeuser's introduction treats Luther's calling Mary sinless and invoking her aid as isolated relics of older views, and calls the work a classical discussion of her place in \"the Protestant system\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6387,
+     "words": "it contains relics of older views"
+    },
+    {
+     "line": 6388,
+     "words": "classical discussion of the place which the"
+    },
+    {
+     "line": 6391,
+     "words": "these are isolated instances"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God looks into the depths",
+   "ref": "Introduction to the hymn",
+   "lines": [
+    6732,
+    6956
+   ],
+   "anchor": {
+    "line": 6763,
+    "words": "His eyes look only into the depths"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C14.S1",
+    "C2.S2"
+   ],
+   "establishes": "Luther says God makes something out of nothing and looks to the lowly, and that he lets his children suffer so as to help them and make himself known.",
+   "limit": "Luther's reading of Mary's situation; her lowly birth is his inference from the hymn."
+  },
+  {
+   "id": "p2",
+   "label": "Faith alone against self-chosen works",
+   "ref": "On \"My soul doth magnify the Lord\": spirit, soul and body",
+   "lines": [
+    7020,
+    7172
+   ],
+   "anchor": {
+    "line": 7132,
+    "words": "solely by faith"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Luther divides a person into spirit, soul and body, places faith in the spirit, and says works and religious orders breed discord while faith alone makes people pious and united.",
+   "limit": "A polemical statement by Luther about monastic orders; their own account is not given here."
+  },
+  {
+   "id": "p3",
+   "label": "Loving God for himself, not for gifts or reward",
+   "ref": "On \"my spirit hath rejoiced in God my Saviour\"",
+   "lines": [
+    7364,
+    7579
+   ],
+   "anchor": {
+    "line": 7392,
+    "words": "love and praise God for Himself alone"
+   },
+   "speaker": "Luther, including a story of a woman's vision",
+   "questions": [
+    "C4.S1",
+    "C2.S6"
+   ],
+   "establishes": "Luther says Mary trusted God as Saviour without seeing or feeling it. God's goodness should be loved whether felt or not, and since God saves without merit of works, good works should seek no reward.",
+   "limit": "This is Luther's own reading of Mary's words. He adds that a reward will follow unsought. The vision of three virgins is a story he tells as illustration, not a documented event."
+  },
+  {
+   "id": "p4",
+   "label": "How to honour Mary",
+   "ref": "On \"all generations shall call me blessed\"",
+   "lines": [
+    8166,
+    8330
+   ],
+   "anchor": {
+    "line": 8182,
+    "words": "From this we may learn how to show her the honor"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Honour Mary by praising God's grace to her, as an example of it, and come through her to God. Luther fears that people who come to her for help as if divine commit idolatry.",
+   "limit": "Luther's view, and only part of it: later (line 8629) he says we ought to call upon her, so that for her sake God may grant what we ask.",
+   "read_with": "Lines 8536-8633, on what Mary can and cannot give"
+  },
+  {
+   "id": "p5",
+   "label": "Right, war and leaving victory to God",
+   "ref": "First work of God: mercy",
+   "lines": [
+    8967,
+    9222
+   ],
+   "anchor": {
+    "line": 9080,
+    "words": "To confess the right and good is one thing, to obtain it is another"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Luther says to confess what is right but not seize it by rage; rulers must defend subjects, yet without doing greater harm than the wrong.",
+   "limit": "Brief counsel to a prince; he says there is no time to treat war fully."
+  },
+  {
+   "id": "p6",
+   "label": "The hungry filled, the rich sent away",
+   "ref": "Fifth and sixth works",
+   "lines": [
+    9656,
+    9930
+   ],
+   "anchor": {
+    "line": 9668,
+    "words": "by the hungry are not meant those"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Riches do not bar anyone whose heart does not cling to them; the hungry are those who willingly suffer want. Luther also rebukes trusting in goods laid up, and says the verse terrifies the rich.",
+   "limit": "Luther's interpretation of Mary's words, not a detailed rule about property."
+  },
+  {
+   "id": "p7",
+   "label": "The promise to Abraham and the Jews",
+   "ref": "On \"as He spake to our fathers\"",
+   "lines": [
+    10061,
+    10303
+   ],
+   "anchor": {
+    "line": 10269,
+    "words": "not to treat the Jews in so unkindly a spirit"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C11.S1",
+    "C5.S2c"
+   ],
+   "establishes": "Luther says the whole Bible hangs on God's oath to Abraham fulfilled in Christ, that the fathers shared this faith, and that Jews should be treated kindly and told the truth.",
+   "limit": "Includes harsh judgments on Jewish unbelief. It is Luther's position in this work only."
+  },
+  {
+   "id": "p8",
+   "label": "A prince's peril and a prayer",
+   "ref": "Epilogue",
+   "lines": [
+    10305,
+    10438
+   ],
+   "anchor": {
+    "line": 10406,
+    "words": "yourself converse with God"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Luther warns that power tempts rulers, tells the prince to distrust his own opinion, and gives him a plain prayer to say himself instead of relying on others'.",
+   "limit": "Pastoral counsel to one young ruler."
+  }
+ ]
+}

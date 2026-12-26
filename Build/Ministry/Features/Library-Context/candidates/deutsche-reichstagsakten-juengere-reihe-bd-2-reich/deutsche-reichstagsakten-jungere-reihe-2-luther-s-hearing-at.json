@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "deutsche-reichstagsakten-juengere-reihe-bd-2-reich/deutsche-reichstagsakten-jungere-reihe-2-luther-s-hearing-at",
+ "file": "deutsche-reichstagsakten_juengere-reihe-bd-2-reichstag-zu-worms-1521-deu-lat-fra_wrede1896.txt",
+ "title": "German Reichstag records, volume 2: Luther's hearing at Worms, April 1521",
+ "row_ids": [
+  "deutsche-reichstagsakten_juengere-reihe-bd-2-reichstag-zu-worms-1521-deu-lat-fra_wrede1896--deutsche-reichstagsakten-jungere-reihe-2-luther-s-hearing-at-worms"
+ ],
+ "work_lines": [
+  35639,
+  39037
+ ],
+ "in_brief": "The 1896 Reichstag edition prints reports of Luther's hearings at Worms from his side and the emperor's: a Latin narrative with his speech, a short German report, and a record the editor traces largely to the emperor's spokesman. It also discusses the famous closing words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is volume two of the Reichstag records under Charles V, prepared by Adolf Wrede, published at Gotha in 1896 for the Historical Commission of the Royal Academy of Sciences, under the King of Bavaria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "BEARBEITET VON ADOLF WREDE"
+    },
+    {
+     "line": 286,
+     "words": "SEINER MAJESTÄT DES KÖNIGS VON BAYERN"
+    },
+    {
+     "line": 293,
+     "words": "KÖNIGLICHEN AKADEMIE DER WISSENSCHAFTEN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The hearing is documented here by several separate reports, printed with variant readings: a long Latin narrative, a short German report, and a record drafted for a notary to put in form.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 35956,
+     "words": "Post dominicam miscricordia doraini feria tertia"
+    },
+    {
+     "line": 37460,
+     "words": "Kureer Bericht über die Verhandlungen mit Luiher"
+    },
+    {
+     "line": 38678,
+     "words": "Constitutus notarius alta et intelligibill voce"
+    },
+    {
+     "line": 38676,
+     "words": "Notarius ponat formalia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editor cannot settle who wrote the Latin narrative: a well informed friend of Luther, and most probably, he thinks with Köstlin, Spalatin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35724,
+     "words": "Wer der Verfasser dieses Berichts ist,"
+    },
+    {
+     "line": 35728,
+     "words": "mit Köstlin (s. u.) für Spalatin als den Verf."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The Latin narrative takes in a separate piece, Luther's speech of 18 April with the official's answer and Luther's reply. The editor thinks this piece probably goes back to Luther.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35813,
+     "words": "Luthers Rede vom 18. Aprü, die Antwort des Officials"
+    },
+    {
+     "line": 35814,
+     "words": "in dieser Form wohl auf Luther selbst"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The editor thinks the record of 17 and 18 April very probably comes largely from Johann von Eck, official of Trier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38697,
+     "words": "Daß die Aufzeichnung, ut ihrem größten Teile wenigstens, von Eck selbst"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The editor will not name the author of the short German report. He calls him a friend of Luther, and says Spalatin's handwritten copy does not prove Spalatin wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37481,
+     "words": "zerstreuen. ThatsäMich aber beufeist das gar nichts;"
+    },
+    {
+     "line": 37499,
+     "words": "daß er ein Freund Luthers war,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The German report has Luther arrive on a Tuesday in 1521, appear on Wednesday, and be heard on Thursday after six. The Latin narrative's editor marks that Wednesday as 17 April.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37732,
+     "words": "Im jai' nach Cristi gebnrt 1521"
+    },
+    {
+     "line": 36027,
+     "words": "feria quarta (April 17),"
+    },
+    {
+     "line": 37797,
+     "words": "Am donnerstag «) darnach bald nach vier hör"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The official of Trier, for the emperor, asked Luther whether he owned the books under his name and would retract anything. Luther's speech of 18 April is addressed to the emperor and princes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36086,
+     "words": "officialis generalis episcopi Treverensis"
+    },
+    {
+     "line": 36089,
+     "words": "Caesarea Maiestas huc te, Martine Luthere,"
+    },
+    {
+     "line": 36092,
+     "words": "ex eis revocare velis"
+    },
+    {
+     "line": 36337,
+     "words": "Serenissime imperator, illustrissimi*) principes,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The Latin and German reports side with Luther; the record traced to Eck speaks for the emperor and treats Luther as in error. Read each as its own side's account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36769,
+     "words": "honiinem dci Lutheruni longo rugitu prosequuti"
+    },
+    {
+     "line": 37755,
+     "words": "Aber der gut pater ist kommen"
+    },
+    {
+     "line": 38799,
+     "words": "cor redire, errore» suos agnoscerc et revocare."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor quotes the papal envoy Aleander, writing on 17 April: Luther was to answer only what was asked, and Aleander had composed the articles, though they were not put forward in the envoys' name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36105,
+     "words": "tino comparesse a responder solum iuxta interrogata"
+    },
+    {
+     "line": 36106,
+     "words": "composto li articoli, ancora che prodotti non nostro nomine,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The editor holds that on 18 April, as on 17, Luther spoke first in German and then in Latin; he notes that Köstlin and others think Latin came first.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36284,
+     "words": "Köstlin I 448. 450,"
+    },
+    {
+     "line": 36291,
+     "words": "eine ganze Beihe sehr guter Berichte"
+    },
+    {
+     "line": 36293,
+     "words": "deutsch, dann lateinisch geredet hat."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor finds 'I cannot do otherwise, here I stand' only in two contemporary prints, both from one Wittenberg press. Against Köstlin and Knaake, he judges it an addition the sources do not support.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36651,
+     "words": "Die Worte: Ich kann nicht änderst, hie stehe ich,"
+    },
+    {
+     "line": 36652,
+     "words": "finden sich nur in zwei gleichzeitigen Drucken"
+    },
+    {
+     "line": 36671,
+     "words": "und daß es sich um eine Hinzufügung handelt,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Luther's speech went quickly into print, in Latin and in German translations. The editor finds the Wittenberg prints relatively late reprints, not first editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35911,
+     "words": "schon sehr früh erfolgt sein;"
+    },
+    {
+     "line": 37715,
+     "words": "um verhältnismäßig späte Nachdrucke;"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scan mixes the sources, their variant readings and the editor's notes on each page, with many reading errors. Check any quotation against the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36034,
+     "words": "4a primo suo imperii"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The editor says the Latin narrative was in print in May 1521, probably only after the 8th, and that the German report was written while still at Worms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35688,
+     "words": "Erschienen war der Druck bereits im Mai 1521"
+    },
+    {
+     "line": 37496,
+     "words": "Daß das Stück noch in Worms entstanden ist,"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The editor links Eck's record to Aleander's letter of 8 May: he was gathering the acts to print, notarised, because the people were stirred by Luther's own version, which lacked the official's reply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38700,
+     "words": "Aleander berichtete am 8. Mai"
+    },
+    {
+     "line": 38702,
+     "words": "per causa del populo,"
+    },
+    {
+     "line": 38703,
+     "words": "li quali Mariino ha scritto a suo modo senza la risposta"
+    },
+    {
+     "line": 38704,
+     "words": "Damit bezidd sich Aleander wohl auf die vorliegende Auf"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first hearing, 17 April",
+   "ref": "No. 79, Latin narrative",
+   "lines": [
+    36027,
+    36219
+   ],
+   "anchor": {
+    "line": 36089,
+    "words": "Caesarea Maiestas huc te, Martine Luthere,"
+   },
+   "speaker": "The narrator, with the official's question and Luther's answer",
+   "questions": [],
+   "establishes": "Luther is asked about the books and whether he will retract; he owns them, asks for time because faith and God's word are at stake, and is given a day.",
+   "limit": "A friendly narrator's report; the footnotes, including Aleander's letter, are the 1896 editor's. Luther had been told to answer only what was asked."
+  },
+  {
+   "id": "p2",
+   "label": "Luther's speech to the emperor, 18 April",
+   "ref": "No. 79, inserted speech",
+   "lines": [
+    36320,
+    36595
+   ],
+   "anchor": {
+    "line": 36588,
+    "words": "Nisi convictus fuero testimoniis"
+   },
+   "speaker": "Martin Luther, in the printed Latin version",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Luther sorts his books into three kinds and will not retract unless convinced by Scripture or clear reason, since popes and councils have erred and his conscience is bound by God's word.",
+   "limit": "The editor thinks this printed piece goes back to Luther, but it is a published version, not a shorthand record. It ends here with 'God help me. Amen.'"
+  },
+  {
+   "id": "p3",
+   "label": "The official's reply and the closing answer",
+   "ref": "No. 79, after the speech",
+   "lines": [
+    36693,
+    36731
+   ],
+   "anchor": {
+    "line": 36702,
+    "words": "vis; in quo vehementer deliras."
+   },
+   "speaker": "The official of Trier, then Luther as reported",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The official says Luther is reviving what the Council of Constance condemned and demands yes or no; Luther says councils have erred and he cannot retract against Scripture.",
+   "limit": "The editor says these last paragraphs give again the end of the inserted speech and reply. The scan prints the Latin for 'God help me' as 'Dens adiuvet me'.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "The emperor's answer, 19 April",
+   "ref": "No. 79",
+   "lines": [
+    36771,
+    36787
+   ],
+   "anchor": {
+    "line": 36774,
+    "words": "Maiores nostri et ipsi christiani principes"
+   },
+   "speaker": "Charles V's written statement, as summarised",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Charles says his forebears obeyed the Roman church, that he will proceed against Luther and his followers by excommunication and other ways, but keep the safe-conduct.",
+   "limit": "A short Latin summary inside the narrative. The volume prints the emperor's French statement separately as No. 82."
+  },
+  {
+   "id": "p5",
+   "label": "Luther before the princes' committee, 24 April",
+   "ref": "No. 79",
+   "lines": [
+    36906,
+    37100
+   ],
+   "anchor": {
+    "line": 37031,
+    "words": "sim commonendus. Nee omnia concilia"
+   },
+   "speaker": "Doctor Vehus for the princes, then Luther",
+   "questions": [
+    "C6.S3",
+    "C6.S4",
+    "C6.S5"
+   ],
+   "establishes": "Luther says he has blamed not all councils but only Constance, chiefly for condemning a teaching of Hus on the church; he will obey rulers in all else but not deny God's word.",
+   "limit": "A friendly report; Vehus's speech is summarised by the same narrator, and the editor points to Vehus's own report, No. 86. The scan is damaged in places."
+  },
+  {
+   "id": "p6",
+   "label": "Talk with the Archbishop of Trier",
+   "ref": "No. 79, 25 April",
+   "lines": [
+    37272,
+    37348
+   ],
+   "anchor": {
+    "line": 37331,
+    "words": "meliora non esse, quam de quibus Gamaliel"
+   },
+   "speaker": "Luther and the Archbishop of Trier, as reported",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Luther offers Gamaliel's counsel: if the work is from men it will fail. He will not submit to a council articles that Constance condemned.",
+   "limit": "A friendly narrator's summary. The first part was held without witnesses; a friend of Luther was let in before the words about Gamaliel. The editor's notes give other accounts of it."
+  },
+  {
+   "id": "p7",
+   "label": "The official's answer in Eck's record",
+   "ref": "No. 81, 18 April",
+   "lines": [
+    38883,
+    39037
+   ],
+   "anchor": {
+    "line": 38983,
+    "words": "Quid haec audientes dicent Judei,"
+   },
+   "speaker": "Johann von Eck, official of Trier, speaking for the emperor; the record calls him 'the notary'",
+   "questions": [
+    "C6.S4",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The official tells Luther not to set his own reading above doctors and councils, asks what Jews, Turks and Saracens would say, and warns his books may perish as earlier heretics' books were burned.",
+   "limit": "The other side of the debate, in the official's voice, not a neutral record; the editor thinks Eck himself wrote most of it."
+  },
+  {
+   "id": "p8",
+   "label": "The editor on 'Here I stand'",
+   "ref": "Note to No. 79",
+   "lines": [
+    36615,
+    36746
+   ],
+   "anchor": {
+    "line": 36618,
+    "words": "sich zu der Ansicht, daß im Gegensatz zu dieser"
+   },
+   "speaker": "Adolf Wrede's edition (the editor)",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The editor traces the longer closing words to two Wittenberg prints and finds only a short cry for God's help behind the translations and in several other reports.",
+   "limit": "An 1896 editor's judgment in a footnote, argued against other scholars of his day. The note runs across three pages, with narrative text between its parts."
+  }
+ ]
+}

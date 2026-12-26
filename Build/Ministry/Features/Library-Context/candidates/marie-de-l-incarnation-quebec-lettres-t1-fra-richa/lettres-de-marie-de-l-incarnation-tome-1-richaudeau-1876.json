@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "marie-de-l-incarnation-quebec-lettres-t1-fra-richa/lettres-de-marie-de-l-incarnation-tome-1-richaudeau-1876",
+ "file": "marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt",
+ "title": "Letters of Marie de l'Incarnation, volume 1 (Richaudeau edition, 1876)",
+ "row_ids": [
+  "marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876--lettres-de-marie-de-l-incarnation-tome-1-richaudeau-1876"
+ ],
+ "work_lines": [
+  1033,
+  38813
+ ],
+ "in_brief": "French letters by the first superior of the Quebec Ursulines to her director, son, relatives, nuns and patrons, from the 1630s to 1652. They tell of her inner life, her school for girls, converts and war, as a Catholic missionary saw them. The 1876 editor admired her.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters by Marie de l'Incarnation, born Marie Guyard, first superior of the Ursuline monastery at Quebec, in an edition annotated by the abbé Richaudeau.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "première supérieure du monastère des Ursulines de Québec"
+    },
+    {
+     "line": 1,
+     "words": "annotée par l'abbé Richaudeau, tome premier"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Letters with a year in this volume run from 3 May 1633 at Tours to 24 October 1652 at Quebec. The first letters carry no year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1808,
+     "words": "De Tours, le 3 Mai 1633."
+    },
+    {
+     "line": 38802,
+     "words": "De Québec, le 24 octobre 1652"
+    },
+    {
+     "line": 1126,
+     "words": "Cette lettre n'est pas datée"
+    },
+    {
+     "line": 1253,
+     "words": "De Tours, le 27 juillet."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The letters were written from Tours, Paris, Rouen, Dieppe and Quebec. Those from Quebec begin after her arrival in 1639.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5244,
+     "words": "De Rouen, le 2 avril 1639"
+    },
+    {
+     "line": 5075,
+     "words": "De Paris, le 26 février 1639."
+    },
+    {
+     "line": 5554,
+     "words": "De Dieppe, le 18 avril 1639"
+    },
+    {
+     "line": 5768,
+     "words": "De Québec, le 1"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Her correspondents include her spiritual director Dom Raymond, her son, relatives, Ursuline and Visitation nuns, and ladies whose help she sought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1043,
+     "words": "A SON DIRECTEUR, DOM RAYMOND DE SAINT-BERNARD"
+    },
+    {
+     "line": 8548,
+     "words": "A SON FILS."
+    },
+    {
+     "line": 13896,
+     "words": "A UNE RELIGIEUSE DE LA VISITATION."
+    },
+    {
+     "line": 5828,
+     "words": "A UNE DAME DE QUALITÉ."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In an early letter she says that, praying as the year began, she understood a place seen in a dream to be New France, and felt ordered to found a house there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1684,
+     "words": "la pensée que ce lieu si affligé que j'avais vu était la"
+    },
+    {
+     "line": 1771,
+     "words": "une maison à JESUS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The volume is a collection of personal letters, mixing spiritual self-account with news of Canada. The editor sets them in date order instead of dividing spiritual from historical letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 896,
+     "words": "Abandonner la méthode purement"
+    },
+    {
+     "line": 898,
+     "words": "diviser les Lettres en deux parties, l'une spirituelle"
+    },
+    {
+     "line": 911,
+     "words": "les Lettres présentées dans leur ordre chronologique"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "She writes as a Catholic Ursuline missionary. She calls Native people savages and speaks of their life before baptism as barbarism; her reports of converts are her own view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7464,
+     "words": "Elles perdent"
+    },
+    {
+     "line": 7465,
+     "words": "tout ce qu'elles ont de sauvage sitôt qu'elles sont lavées"
+    },
+    {
+     "line": 9141,
+     "words": "sur des âmes qui sortent de la barbarie"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters are in seventeenth-century French. Richaudeau keeps old turns of phrase, glosses obsolete words in parentheses, and replaces the old spelling of the earlier edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 779,
+     "words": "Conserver fidèlement le style de la"
+    },
+    {
+     "line": 786,
+     "words": "Pousser ce respect du texte"
+    },
+    {
+     "line": 845,
+     "words": "Abandonner entièrement l'orthographe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is volume one of Richaudeau's 1876 edition. He says it adds eight letters printed for the first time to the 217 that her son could recover.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 406,
+     "words": "deux cent dix-sept, auxquelles nous en ajoutons huit"
+    },
+    {
+     "line": 47,
+     "words": "TOME PREMIER."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Her son Claude Martin published the letters in 1681. Richaudeau says Martin had the autographs, and supposes he cut greetings from her letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19048,
+     "words": "édition publiée par D. CI. Martin en 1681"
+    },
+    {
+     "line": 780,
+     "words": "son fils, qui avait les"
+    },
+    {
+     "line": 369,
+     "words": "salutations, supprimées par Claude Martin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Richaudeau charges Claude Martin with deliberately changing his mother's words about the Heart of Jesus in the letter summaries, for example writing of the side of Jesus Christ instead.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "il devrait exprimer la pensée de sa mère"
+    },
+    {
+     "line": 499,
+     "words": "dont elle-même s'est servie, il les change à dessein"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Richaudeau writes as an admirer who had published her life and hopes readers will imitate her. His notes and judgements on her holiness are devotional.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "l'Incarnation, Ursuline, que nous avons publiée en 1873"
+    },
+    {
+     "line": 1007,
+     "words": "admirer, aimer et imiter autant qu'il est possible"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is rough: margin fragments repeat words, running heads and footnotes break into sentences, letters are often misread, and one date reads 1659 among letters of 1639. Check page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair; many lines are cut short at the margin"
+    },
+    {
+     "line": 4935,
+     "words": "De Tours, le 13 février 1659."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "She points readers more than once to the Relation, a separate account, for fuller news than her letters give.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6668,
+     "words": "La Relation vous en dira quelque chose"
+    },
+    {
+     "line": 28281,
+     "words": "le voyiez plus au long dans la Relation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Richaudeau says Martin sometimes split one letter into two printed far apart. He also moves a letter that Martin dated 1643, calling the date plainly wrong.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 907,
+     "words": "diviser une même lettre en deux, qu'il sépare par plusieurs"
+    },
+    {
+     "line": 19048,
+     "words": "cette lettre est datée du"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The Quebec letters report on the school for Native and French girls, on baptisms and new Christians, and on Iroquois attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7451,
+     "words": "Nous avons toujours fait nos fonctions envers"
+    },
+    {
+     "line": 7488,
+     "words": "que douze cents personnes ont été baptisées"
+    },
+    {
+     "line": 27989,
+     "words": "la nouvelle que les Iroquois avaient martyrisé"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "For who besides Claude Martin handled the autograph letters and whether any survive: the Avertissement, lines 85-1030"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "For where the eight added letters come from: the Avertissement, lines 85-1030"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A mother explains to her son why she left him",
+   "ref": "Letter XXXIX, to her son, 4 September 1641",
+   "lines": [
+    8547,
+    8815
+   ],
+   "anchor": {
+    "line": 8584,
+    "words": "Vous avez été abandonné de votre mère"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C12.S6",
+    "C8.S1",
+    "C9.S2"
+   ],
+   "establishes": "She says she left him before he was twelve, obeying God in great pain, rejoices that he is in a religious order, and says news of his martyrdom would make her die of joy.",
+   "limit": "One mother's account years later, to a son now in religious life. His side of it is not in these lines."
+  },
+  {
+   "id": "p2",
+   "label": "The first Native girls in the Ursuline school",
+   "ref": "Letter XXVIII, to a lady of rank, 3 September 1640",
+   "lines": [
+    5827,
+    6678
+   ],
+   "anchor": {
+    "line": 6422,
+    "words": "Quand on nous les donne elles sont"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C8.S7",
+    "C8.S1",
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Her report on pupils: their baptisms, prayers and lessons, washing and clothing them, a smallpox outbreak that killed four, non-Christians blaming baptism and the French, and cramped, poor housing.",
+   "limit": "A letter asking for alms, to a lady who was godmother to one pupil. The girls' own thoughts reach us only as the teacher reports them."
+  },
+  {
+   "id": "p3",
+   "label": "Feasts used to draw people to the faith",
+   "ref": "Letter XXXII, to a brother-in-law, 4 September 1640",
+   "lines": [
+    7374,
+    7518
+   ],
+   "anchor": {
+    "line": 7513,
+    "words": "à la faveur"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "She describes studying Algonquin, teaching French and Native girls, and feeding Native guests, and says plainly that a material attraction is how they are drawn to the grace of Jesus Christ.",
+   "limit": "The missionary's own explanation of her method, to a relative. It does not show how the guests understood the meal."
+  },
+  {
+   "id": "p4",
+   "label": "Converts punishing their own members",
+   "ref": "Letter LVI, to a Visitation nun, 12 August 1644",
+   "lines": [
+    13893,
+    14023
+   ],
+   "anchor": {
+    "line": 13938,
+    "words": "que jamais inexorables à ceux qui s'éloignent"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "She reports that Native Christian leaders wanted to expel one offender, barred drinkers from the chapel for three days, and fined them beaver skins to adorn the altar.",
+   "limit": "Her report of a new community's discipline, given approvingly. It does not give the offenders' view."
+  },
+  {
+   "id": "p5",
+   "label": "A convert asks whether he may defend himself",
+   "ref": "Letter XLI, to the Ursuline superior at Tours, 15 September 1641",
+   "lines": [
+    9007,
+    9306
+   ],
+   "anchor": {
+    "line": 9053,
+    "words": "Pigaroouich me disait"
+   },
+   "speaker": "Marie de l'Incarnation, reporting what Native converts said",
+   "questions": [
+    "C9.S4",
+    "C9.S2"
+   ],
+   "establishes": "Pigaroouich asked whether the command not to kill bound him to die undefended; told he might defend himself, he said that if attacked for the faith he would not.",
+   "limit": "Speech reported by a nun in French, with no Native account beside it. The later part of the letter turns to her own inner life."
+  },
+  {
+   "id": "p6",
+   "label": "The killing of Daniel, Brébeuf and Lalemant",
+   "ref": "Letter XCI, to the Ursulines of Tours, 1649",
+   "lines": [
+    27977,
+    28307
+   ],
+   "anchor": {
+    "line": 28097,
+    "words": "Le martyre des révérends Pères Jean de Brébeuf"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Her account of Iroquois attacks on the Huron mission, the deaths of three Jesuits, the tortures of two of them, and the Christians' flight; it includes a report of Daniel appearing after death.",
+   "limit": "She was not there; she passes on news and points to the Relation for more. It is written to honour the dead as martyrs."
+  },
+  {
+   "id": "p7",
+   "label": "Her way of prayer, told to her son",
+   "ref": "Letter LXXX, to her son, 1647",
+   "lines": [
+    23452,
+    23891
+   ],
+   "anchor": {
+    "line": 23608,
+    "words": "Cette voie n'est autre que son amoureuse familiarité"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C7.S3",
+    "C2.S6",
+    "C12.S6"
+   ],
+   "establishes": "She answers his reproach for leaving him, promises to hide nothing of her inner state, and describes a continual, familiar presence of God that lasts through business affairs. She then copies a written prayer.",
+   "limit": "One woman's own account of an unusual prayer life; the editor's footnote calls such a presence extremely rare. He prints only the prayer's opening here."
+  },
+  {
+   "id": "p8",
+   "label": "Jogues's captivity, and houses and clothing in Canada",
+   "ref": "Letter LVIII, to her son, 26 August 1644",
+   "lines": [
+    14165,
+    14967
+   ],
+   "anchor": {
+    "line": 14502,
+    "words": "Voilà ce que"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C12.S2",
+    "C9.S1"
+   ],
+   "establishes": "She retells what Isaac Jogues told her of his torture and escape, then answers her son's questions about houses, cold, dress, and the manners and public penances of Native Christians.",
+   "limit": "Jogues's ordeal is second-hand. Descriptions of Native dress and manners are an outsider's, from within a convent."
+  }
+ ]
+}

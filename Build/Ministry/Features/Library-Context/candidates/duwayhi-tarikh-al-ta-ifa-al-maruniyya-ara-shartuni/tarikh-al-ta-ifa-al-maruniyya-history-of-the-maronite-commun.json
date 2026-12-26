@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "work_key": "duwayhi-tarikh-al-ta-ifa-al-maruniyya-ara-shartuni/tarikh-al-ta-ifa-al-maruniyya-history-of-the-maronite-commun",
+ "file": "duwayhi_tarikh-al-ta-ifa-al-maruniyya-ara_shartuni1890.txt",
+ "title": "Duwayhi, History of the Maronite Community (Shartuni's edition, 1890)",
+ "row_ids": [
+  "duwayhi_tarikh-al-ta-ifa-al-maruniyya-ara_shartuni1890--tarikh-al-ta-ifa-al-maruniyya-history-of-the-maronite"
+ ],
+ "work_lines": [
+  14,
+  15052
+ ],
+ "in_brief": "A Maronite patriarch's history of his church, written to defend its origin and its union with Rome. The 1890 Beirut editor added events from the author's own chronicle, which began with the rise of Islam and, the editor says, ended a year before the author's death. The held scan is badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Mar Istifan al-Duwayhi, patriarch of Antioch and all the East, as author, and Rashid al-Khuri al-Shartuni as the one who printed and annotated it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "مار اسطفان الدوبهى بطريرك انطاكة وسار"
+    },
+    {
+     "line": 56,
+     "words": "عى بطبعه وعلق"
+    },
+    {
+     "line": 57,
+     "words": "رشيد ال حوري"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The editor says Duwayhi divided the book in two: a history of the community up to John Maron's rise as patriarch, and a second part answering doubts and accusations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "ان ارف رج لله قىم کتابه الى"
+    },
+    {
+     "line": 258,
+     "words": "والثافي دن الشه ورد الم » وقد"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "To the first part the editor added selected events from Duwayhi's chronicle, items from other chronicles that he says he marked off, and material on the Maronite monastic order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "الذکور قستا ندا اخنت له ع ن"
+    },
+    {
+     "line": 263,
+     "words": "قبل وفاته بسنة واحدة ٠‏ وقد"
+    },
+    {
+     "line": 3860,
+     "words": "غير الموٴلف بماتين الملامتين"
+    },
+    {
+     "line": 295,
+     "words": "ضمت ما تبسر لي جعه من تاريخ الرهبانية"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The author says he searched churches and monasteries and collected papal letters to patriarchs, the church's rites, and Christian and Muslim writing on Syrian history since the Hijra.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1056,
+     "words": "فلذلك طفنا ما امكننا من"
+    },
+    {
+     "line": 1061,
+     "words": "من رسائل المابارات المنفذة الى البطاركة . واستحصنا"
+    },
+    {
+     "line": 1062,
+     "words": "عن توارځ لاد الشام منذ مدا"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Duwayhi says some historians gave contradictory accounts of the Maronites' origin, so he set out to show the truth about it with historical reports and clear proofs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 926,
+     "words": "وبمد فاي ا رات بعض الورخين بذهيون في"
+    },
+    {
+     "line": 927,
+     "words": "متناقضة ويزعون ازعاما تخالفة اى الغبرة على"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a Maronite defending his church's union with Rome. He argues that a community's own witnesses deserve more trust than outsiders who relied on hearsay and opponents' writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 931,
+     "words": "الشرمة ان من حضر وابصر ولو فردا کانت"
+    },
+    {
+     "line": 932,
+     "words": "ولال ان معظم الاجانب الذين كوا عن اا"
+    },
+    {
+     "line": 1068,
+     "words": "ورهن ان رهاتة الذين اروا على انذار م"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The author says many friends urged him to bring them a history setting out the community's origin and its union with the Roman church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1055,
+     "words": "مكذا ج علبنا كير من الاصدقاء لنأتهم بارج"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The editor says the chronicle he selected from ended one year before Duwayhi's death. Its section heading seems to give 1699, which does not fit the biography's dates; the digits are damaged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "قبل وفاته بسنة واحدة"
+    },
+    {
+     "line": 3857,
+     "words": "واتتهی به الى نة ۱۹۹۹"
+    },
+    {
+     "file": "duwayhi_tarikh-al-taifa-al-maruniyya-ara_shartuni189x.txt",
+     "line": 3772,
+     "words": "واتھی به الى سنة ۱۰۹۹"
+    },
+    {
+     "line": 842,
+     "words": "ارب وثلاثين سنة الا"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The biography printed with it, condensed from one by Patriarch Simeon Awwad, lists three books on the Maronite community among works written after his election as patriarch, an office held almost thirty-four years.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "ومن حان ما"
+    },
+    {
+     "line": 498,
+     "words": "وثلائة كنب في الامة الارونبة"
+    },
+    {
+     "line": 842,
+     "words": "ارب وثلاثين سنة الا"
+    },
+    {
+     "line": 909,
+     "words": "لصت هذه الترحجمة عن ترججمة من تاليف"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in Arabic, written in Syriac letters in the two copies the editor relied on. He kept its wording partly to show the Arabic of people newly come from Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "اعران الأول اطلاع القرّاء على حال العربية"
+    },
+    {
+     "line": 218,
+     "words": "ولا تلف عا الا في امور جزنمة"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Shartuni relied on two closely agreeing copies, one from the Louaize monastery and one supplied by a priest of the Jbeil district. He says he changed wording only where grammar or clear sense required it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "بها احد كهنة بلاد جبيل"
+    },
+    {
+     "line": 226,
+     "words": "فعلی هوزى النسعية ولسيئة دير اللوزة لت اعټادي"
+    },
+    {
+     "line": 227,
+     "words": "وتمدملها مطاقًا الا في ما اقتضتة القوانين الاءراية"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The Catholic Press of the Jesuit Fathers in Beirut printed the book. The editor's preface is dated at Beirut, 1 June 1890.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 386,
+     "words": "ببروت ف غرة حزیران سنة ۱۸۹۰"
+    },
+    {
+     "line": 73,
+     "words": "المطبمة الكاثويكية للاباء السوعيين"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The author planned a third part answering charges made by missionaries. The editor says he searched for it and did not find it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 378,
+     "words": "ركني إ اعثر على الإزء"
+    },
+    {
+     "line": 378,
+     "words": "وقد جشت عله"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor writes as an admirer: he calls Duwayhi the first historian to uncover Maronite history and praises his refutation of those who charged the community with one-will teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "فهو وال تال الورخ الارل الذي"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan is badly damaged, with letters and digits confused. Years and names need checking against a page image, and no wording should be quoted from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "SECOND WITNESS ONLY: do not quote from this"
+    },
+    {
+     "line": 9,
+     "words": "Arabic text is recognisable but heavily damaged (dotted"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Duwayhi sets out to refute rival writers. Some date the Maronites' return to Rome to various years from 1182 to 1633; some trace them to a monk Maron who taught one will in Christ.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "من جهة رجوعهم الى الكنيسة"
+    },
+    {
+     "line": 957,
+     "words": "انرون ان ذلك حدث في سنة الف وستمائة وثلاث وثلاثين"
+    },
+    {
+     "line": 977,
+     "words": "الراهب الذي ابدع في امسج مشية واحدة"
+    },
+    {
+     "line": 943,
+     "words": "اما مزاعم الو رخين"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, editor's preface and author's introduction, lines 14-386 and 920-1095, for where the author wrote"
+  },
+  {
+   "field": "date",
+   "looked_in": "author's introduction (lines 920-1095) and the printed biography (lines 395-850), for the year the author wrote the history"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the author wrote, and what he gathered",
+   "ref": "Author's introduction and plan",
+   "lines": [
+    926,
+    1101
+   ],
+   "anchor": {
+    "line": 1056,
+    "words": "فلذلك طفنا ما امكننا من"
+   },
+   "speaker": "Duwayhi, the author",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "Duwayhi states his aim, argues that insiders' testimony outweighs outsiders', lists the churches' books and papal letters he gathered, and sets out a three-part plan.",
+   "limit": "His own account of his method, written to defend his community; it is a case for trusting its witnesses, not a neutral test of them."
+  },
+  {
+   "id": "p2",
+   "label": "A campaign against the Kisrawan mountains",
+   "ref": "Chronicle section, early fourteenth century",
+   "lines": [
+    4684,
+    4706
+   ],
+   "anchor": {
+    "line": 4685,
+    "words": "ٿان حرم سار اقوش الافرم ن"
+   },
+   "speaker": "Chronicle entry citing Ibn al-Hariri and Ibn Sibat",
+   "questions": [],
+   "establishes": "Troops from Damascus fought Druze and Kisrawan mountaineers, walled refugees into a cave until they died, and destroyed villages, vines and churches, killing or capturing those they met.",
+   "limit": "A later compilation from older chroniclers. These lines speak of Druze, Kisrawanis and others without setting Maronites apart. The scan damages the year and the numbers."
+  },
+  {
+   "id": "p3",
+   "label": "Restrictions on Christians, Jews and Samaritans read in Damascus",
+   "ref": "Chronicle section, mid fourteenth century",
+   "lines": [
+    4800,
+    4807
+   ],
+   "anchor": {
+    "line": 4800,
+    "words": "قریء امع دمشق مرسوم الساطان في"
+   },
+   "speaker": "Chronicle entry reporting a sultan's decree",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "A decree read at the Damascus mosque barred non-Muslims from government offices, limited their turbans and mounts, and set distinguishing marks and colours of dress.",
+   "limit": "It reports what was ordered, not how far it was enforced in Mount Lebanon."
+  },
+  {
+   "id": "p4",
+   "label": "Reprisals after a Cypriot raid, and a patriarch put to death",
+   "ref": "Chronicle section, fourteenth century",
+   "lines": [
+    4828,
+    4839
+   ],
+   "anchor": {
+    "line": 4835,
+    "words": "ونما كان على أككرمي‌الاطا كي البطر برك"
+   },
+   "speaker": "Chronicle entry, partly from a note by Bishop Yaqub of Ehden",
+   "questions": [
+    "C9.S1",
+    "C11.S4"
+   ],
+   "establishes": "After Cyprus raided Alexandria, church leaders were jailed in Damascus. Patriarch Gabriel hid; men of Hajula were seized to make them produce him, and on 1 April he was burned outside Tripoli.",
+   "limit": "A later account. The scan damages the word for burning here; part two, chapter 10, says plainly that he died by fire, citing his nephew's elegy. Dates need a page image.",
+   "read_with": "Part two, chapter 10, lines 12587-12608, where the author retells the arrests and the patriarch's death by fire"
+  },
+  {
+   "id": "p5",
+   "label": "The envoy to Florence and arrests in Tripoli",
+   "ref": "Part two, chapter 11",
+   "lines": [
+    12611,
+    12726
+   ],
+   "anchor": {
+    "line": 12647,
+    "words": "يوحنا للاجي ان بطرك اقتبل من"
+   },
+   "speaker": "Duwayhi, quoting Ibn al-Qilai and Pope Eugenius",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Arguing that Maronites never strayed, Duwayhi tells how Patriarch John sent Brother Juan to Florence for confirmation, how arrests in Tripoli and raids on the patriarch's monastery followed, and quotes Eugenius's reply.",
+   "limit": "Told to answer an opponent, with later Maronite verse as evidence. The quoted papal letter is as this book prints it."
+  },
+  {
+   "id": "p6",
+   "label": "A time of peace, with many priests and copyists",
+   "ref": "Chronicle section, 1470",
+   "lines": [
+    5153,
+    5173
+   ],
+   "anchor": {
+    "line": 5157,
+    "words": "کان في قر ب حدشت وحدها"
+   },
+   "speaker": "Chronicle entry",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "The entry describes security in Mount Lebanon: many schools and churches, twenty priests in Hadshit, more than a hundred and ten copyists counted from their books, and newcomers from afar.",
+   "limit": "A later, warm picture of good rule. The count of copyists rests on names the writer says were gathered from surviving books."
+  },
+  {
+   "id": "p7",
+   "label": "A dispute over Jacobite teaching in Bsharri",
+   "ref": "Chronicle section, 1487 to 1488",
+   "lines": [
+    5206,
+    5241
+   ],
+   "anchor": {
+    "line": 5229,
+    "words": "سنة ۸۸۹٤(۱ ٤۸۸‏ )کان"
+   },
+   "speaker": "Chronicle narrator, Maronite side",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The local chief's leaning to one-nature teaching split Mount Lebanon; after warnings, allies brought against Ehden were ambushed, and the Jacobite party scattered from the Bsharri district.",
+   "limit": "Told from the Maronite side; the Jacobites' own account is not given here. The year is unclear in the scan."
+  },
+  {
+   "id": "p8",
+   "label": "Letters to and from Pope Leo X",
+   "ref": "Chronicle section, 919 to 921 AH (1513 to 1515)",
+   "lines": [
+    5363,
+    5446
+   ],
+   "anchor": {
+    "line": 5366,
+    "words": "ویخبرہ فما عا يقاسون من ظلم"
+   },
+   "speaker": "Chronicle narrator, reporting the letters",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Patriarch Shimun asked Rome to confirm him. Leo asked about his election, vestments, prayer and holy oil, then praised the community, sent the pallium, and required the oil to be olive oil and balsam only.",
+   "limit": "A summary of the correspondence, not the letters themselves; it shows how this Maronite account presents the tie with Rome. The Christian-year digits are damaged in the scan.",
+   "read_with": "Part two, chapter 15, lines 13764-13853, which retells the exchange with its dates written out in words"
+  }
+ ]
+}

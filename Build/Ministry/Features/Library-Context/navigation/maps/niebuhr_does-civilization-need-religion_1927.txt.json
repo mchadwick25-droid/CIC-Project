@@ -1,0 +1,12 @@
+{"file":"niebuhr_does-civilization-need-religion_1927.txt","sha256":"cf04a79fecb99f134fd5cf94fbdfb3de35c015e86132e058ed7079313f4cbad1","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":44922,"covered":0.993,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":4996,"ok":true}},"contents_lines":[]},"sections":[
+["contents",1,"CONTENTS",131,186,124,1,"b887da5f64f6"],
+["chapter1",1,"CHAPTER I / THE STATE OF RELIGION IN MODERN SOCIETY",189,765,3238,0,"b23677867c4d"],
+["chapter2",1,"CHAPTER II / NATURE AND CIVILIZATION AS FOES OF / PERSONALITY",768,1290,2892,0,"3cbba151cfd7"],
+["chapter3",1,"CHAPTER III / THE SOCIAL RESOURCES OF RELIGION",1293,2247,5329,0,"ed945342d593"],
+["chapter4",1,"CHAPTER IV. / THE SOCIAL CONSERVATISM OF MODERN RELIGION",2250,2766,2799,0,"56991d6666b4"],
+["chapter5",1,"CHAPTER V / RELIGION AND LIFE: CONFLICT AND COMPROMISE",2769,4290,8512,0,"54cfb6551e36"],
+["chapter6",1,"CHAPTER VI / SOCIAL COMPLEXITY AND ETHICAL IMPOTENCE",4293,5598,7552,0,"b4d8f9665cd2"],
+["chapter7",1,"CHAPTER VII / TRANSCENDING AND TRANSFORMING THE WORLD",5601,6406,4664,0,"09c03c8730a7"],
+["chapter8",1,"CHAPTER VIII / A PHILOSOPHICAL BASIS FOR AN ETHICAL / RELIGION",6409,7346,5431,0,"03a57690a00e"],
+["chapter9",1,"CHAPTER IX / CONCLUSION",7349,8083,4204,0,"ce416d1dce3a"]
+]}

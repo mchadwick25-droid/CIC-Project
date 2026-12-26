@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "eckhart-deutsche-mystiker-bd2-gmh-pfeiffer1857/meister-eckhart-german-sermons-and-tractates-pfeiffer-s-edit",
+ "file": "eckhart_deutsche-mystiker-bd2-gmh_pfeiffer1857.txt",
+ "title": "Meister Eckhart's German sermons, tractates and sayings (Pfeiffer's edition)",
+ "row_ids": [
+  "eckhart_deutsche-mystiker-bd2-gmh_pfeiffer1857--meister-eckhart-german-sermons-and-tractates-pfeiffer-s"
+ ],
+ "work_lines": [
+  539,
+  35649
+ ],
+ "in_brief": "Franz Pfeiffer's 1857 Middle High German collection of sermons, tractates and sayings under Eckhart's name. It prints the texts without the promised introduction and notes. Pfeiffer warns that many copies are poor, and Eckhart himself complained that sermons ascribed to him were misreported.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Pfeiffer prints these as Meister Eckhart's, first the pieces transmitted under his name, then those standing among them without it. Evans, translating them in 1924, thought a few attributions wrong.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "echten» unter Eckharts namen überiieferten predigten"
+    },
+    {
+     "line": 396,
+     "words": "die zwar mitten unter"
+    },
+    {
+     "file": "eckhart_meister-eckhart-vol1_evans1924.txt",
+     "line": 564,
+     "words": "attributions would seem to have been wrongly made"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Pfeiffer had no outside witness that the Liber positionum, a dialogue of pupil and master, is Eckhart's. He accepted it on its thought and on the company it keeps in manuscripts.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "gegeben habe, steht mir kein äusseres zeugniss zu geböte"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Answering charges in Latin, Eckhart says that even clergy and learned men often report what they hear incompletely and wrongly, so he need not answer for articles taken from sermons ascribed to him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
+     "line": 1528,
+     "words": "Porro de aliis articulis extractis ex sermonibus qui michi"
+    },
+    {
+     "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
+     "line": 1529,
+     "words": "ascribuntur respondere non haberem cum passim"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "In that defence Eckhart says he wrote a book beginning 'Benedictus deus'. Its introduction reports that nearly all the passages cited from it recur in the German book of divine consolation, printed here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
+     "line": 902,
+     "words": "scripsi qui incipit"
+    },
+    {
+     "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
+     "line": 338,
+     "words": "Tat finden sich, wie Büttner sah"
+    },
+    {
+     "line": 22208,
+     "words": "DAZ BÜOCH DER GÖTLICHEN TRGESTUNGE."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The volume holds sermons, tractates, sayings and a 'Liber positionum'. Pfeiffer says the sorting into sermons, tractates and sayings suggested itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 358,
+     "words": "in grössere abschnitte: predigten, tractate, Sprüche"
+    },
+    {
+     "line": 420,
+     "words": "Für den vierteti abschnitt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Pfeiffer used mostly fourteenth- and fifteenth-century manuscripts and early Tauler prints. Many pieces survive once, in late poor copies; where better copies differ, he thinks later additions can hardly be separated with certainty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "I. PERGAMENTHANDSCHRIFTEN."
+    },
+    {
+     "line": 253,
+     "words": "PAPIERHANDSCHRIFTEN."
+    },
+    {
+     "line": 288,
+     "words": "der alte druck der Tauler"
+    },
+    {
+     "line": 435,
+     "words": "einmal in späten imd schbcbten handschriften erhalten sind"
+    },
+    {
+     "line": 446,
+     "words": "ursprüngliche echte von den anechten, spätem Zusätzen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "A papal bull of 27 March 1329 condemns 28 articles, 17 as heretical, 11 as suspect. It says Eckhart confessed to preaching 26 and at life's end revoked these in any heretical sense.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt",
+     "line": 35586,
+     "words": "Bulle Johanns XXII"
+    },
+    {
+     "file": "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt",
+     "line": 35813,
+     "words": "in fine vite sue fidem catholicam profitens predictos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Pfeiffer says the sermons cannot be arranged by date. He guesses that numbers 105 to 110 are early, perhaps preached about 1307 while Eckhart was vicar-general in Bohemia.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "hätte erkennen lassen, war unmöglich"
+    },
+    {
+     "line": 368,
+     "words": "frühesten, vielleicht während seines generalvicariats in Böhmen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The texts are Middle High German; Pfeiffer follows the oldest and best manuscripts, written almost wholly in the Alemannic dialect. His preface and manuscript list are in modern German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 458,
+     "words": "burtsort, Strassburg, fast durchweg in alemannischer mundart"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This 1857 Leipzig volume is a first part giving the text only. Pfeiffer says an introduction, notes and glossary will follow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "den text enthaltende abtheilung auszugeben"
+    },
+    {
+     "line": 150,
+     "words": "mit literarhistorischer cinleitung, anmerkungen, glossar"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The preface quotes Eckhart's public statement at Cologne, 13 February 1327: he revokes any error that may be found in what he wrote, said or preached through faulty understanding.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "in der Dominikanerkirche zu Köln geschehenen öffentlichen"
+    },
+    {
+     "line": 527,
+     "words": "Quapropter siquid errorum reper"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The counsels on discernment are headed as talks that Brother Eckhart, vicar of Thuringia and prior of Erfurt, held with 'children' who asked him many things as they sat together in conferences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28315,
+     "words": "DAZ SINT DIE REDE DER ÜNDERSCHEIDÜNGE"
+    },
+    {
+     "line": 28316,
+     "words": "YICARIUS VON DÜRINGEN. DER PRIOR VON ERFORT"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The book of consolation says it was written to give teaching by which a person may be comforted in any hardship, trouble or sorrow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22220,
+     "words": "Her umbe sd hhn ich willen an disem buoche ze"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Much of the volume is one Dominican teacher's preaching and counsel, but the sayings and some pieces report him in the third person: what others say he said.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31362,
+     "words": "Meister Eckehart sprach: der mensche"
+    },
+    {
+     "line": 3975,
+     "words": "Meister Eckeharl sprach zc einem male"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The piece called Sister Katrei is a story in dialogue between a woman, named in its heading as Eckhart's daughter from Strasbourg, and her confessor. Their speeches are not Eckhart speaking.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 23695,
+     "words": "DAZ IST SWESTER KATREI"
+    },
+    {
+     "line": 23696,
+     "words": "MEISTER EKEHARTES TOHTER VON STRAZBURC"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Evans's English of 1924, also held, translates Pfeiffer's text with some omissions and additions and follows his numbering.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eckhart_meister-eckhart-vol1_evans1924.txt",
+     "line": 9,
+     "words": "Evans translates with some omissions and additions"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the sermons were preached: Pfeiffer's preface, lines 145-535, and the opening of Sermons I and IX"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "a general account of sources: Pfeiffer's preface, lines 145-535 (the sermons themselves quote Augustine, Dionysius and others)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The eternal birth of the Word in the soul",
+   "ref": "Sermon I",
+   "lines": [
+    556,
+    912
+   ],
+   "anchor": {
+    "line": 556,
+    "words": "DIZ IST MEISTER ECKEHART"
+   },
+   "speaker": "Eckhart, preaching (as Pfeiffer prints it)",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God speaks his Word in the soul's purest ground, beyond images and powers; the person should be still, withdraw from images and let God work.",
+   "limit": "Said of a perfected person who has walked in God's ways, not of the untrained. One sermon; its wording is as Pfeiffer's manuscripts give it."
+  },
+  {
+   "id": "p2",
+   "label": "Martha placed above Mary",
+   "ref": "Sermon IX, on Luke 10",
+   "lines": [
+    2760,
+    3099
+   ],
+   "anchor": {
+    "line": 2999,
+    "words": "als ob er spreche: gehab dich wol, Martha"
+   },
+   "speaker": "The preacher of the sermon",
+   "questions": [],
+   "establishes": "Martha works amid cares without being hindered and is the more mature; Mary is still learning. No saint is beyond being moved by joy and sorrow.",
+   "limit": "A deliberately unusual reading of the story. It is one sermon, not all the preacher says about action and contemplation."
+  },
+  {
+   "id": "p3",
+   "label": "Detachment praised above love",
+   "ref": "Tractate IX, On detachment",
+   "lines": [
+    25405,
+    25464
+   ],
+   "anchor": {
+    "line": 25405,
+    "words": "VON ABEGESCHEIDENHEIT."
+   },
+   "speaker": "The writer of the tractate",
+   "questions": [],
+   "establishes": "After searching pagan masters, the prophets and both Testaments, the writer finds pure detachment from all creatures the highest virtue, above love, because it brings God to the soul.",
+   "limit": "Opening argument only; the tractate goes on to compare other virtues. Pfeiffer prints it as Eckhart's."
+  },
+  {
+   "id": "p4",
+   "label": "What prayer can do if God is unmoved",
+   "ref": "Tractate IX, On detachment",
+   "lines": [
+    25565,
+    25635
+   ],
+   "anchor": {
+    "line": 25577,
+    "words": "alliu gebet unde guotiu werc, diu der mensche"
+   },
+   "speaker": "The writer of the tractate, answering an imagined objection",
+   "questions": [
+    "C7.S3",
+    "C14.S2"
+   ],
+   "establishes": "No prayer or good work changes God, yet none is lost: in his eternal first sight God already saw each prayer and whether he would grant or refuse it.",
+   "limit": "A speculative argument about God's eternity. The objection that prayer is useless is raised to be answered, not held."
+  },
+  {
+   "id": "p5",
+   "label": "God as near in the street as in church",
+   "ref": "Counsels on discernment",
+   "lines": [
+    28511,
+    28657
+   ],
+   "anchor": {
+    "line": 28513,
+    "words": "Ich wart gefrAget: etliche Hute"
+   },
+   "speaker": "Brother Eckhart answering a question",
+   "questions": [
+    "C7.S4",
+    "C2.S6"
+   ],
+   "establishes": "Withdrawing to church or solitude is not best in itself; one who truly has God has him everywhere. Yet prayer is better than spinning and church nobler than street.",
+   "limit": "Spiritual counsel to a small group. It does not reject church or prayer."
+  },
+  {
+   "id": "p6",
+   "label": "Receiving the Lord's body often, and confession before it",
+   "ref": "Counsels on discernment",
+   "lines": [
+    29370,
+    29543
+   ],
+   "anchor": {
+    "line": 29392,
+    "words": "sacramente g^st, ie daz verre bezzer unde nutzer ist"
+   },
+   "speaker": "Brother Eckhart counselling",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "With a will turned to God, do not wait to feel devout; coldness is more reason to go. Confess beforehand; if hindered, own the guilt to God with sorrow until one can confess.",
+   "limit": "One teacher's advice; it shows what he urged, not how often people received. Text is uncorrected scan."
+  },
+  {
+   "id": "p7",
+   "label": "Comfort in loss and sickness",
+   "ref": "Book of divine consolation",
+   "lines": [
+    22385,
+    22458
+   ],
+   "anchor": {
+    "line": 22423,
+    "words": "Nu setze ich, daz ein mensche hat hundert marc"
+   },
+   "speaker": "The writer of the book",
+   "questions": [
+    "C14.S1",
+    "C14.S2"
+   ],
+   "establishes": "All sorrow comes from loving what loss has taken. One who loses forty marks of a hundred should look at the sixty left, and the sick should think of the poor.",
+   "limit": "A few reasons out of about thirty the book announces; consolation reasoning, not a full account of why God allows suffering."
+  },
+  {
+   "id": "p8",
+   "label": "Sayings on the sacrament, the learned and dead bones",
+   "ref": "Sayings (III)",
+   "lines": [
+    31362,
+    31452
+   ],
+   "anchor": {
+    "line": 31441,
+    "words": "Liute, waz suochet ir an dem totem gebeine?"
+   },
+   "speaker": "Sayings reported as Meister Eckehart's",
+   "questions": [
+    "C7.S2",
+    "C13.S5"
+   ],
+   "establishes": "A person with love, fear of God and faith may receive God's body daily. A master of living outweighs a thousand of reading. Seek the living holy thing, not dead bones.",
+   "limit": "Short detached sayings handed down by others, without their setting. They should not be pressed into a settled view on relics."
+  }
+ ]
+}

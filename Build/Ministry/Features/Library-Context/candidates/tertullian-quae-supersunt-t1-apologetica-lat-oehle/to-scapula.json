@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/to-scapula",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "To Scapula (Tertullian)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--to-scapula"
+ ],
+ "work_lines": [
+  51159,
+  52350
+ ],
+ "in_brief": "A short Latin appeal to Scapula, a governor, to stop condemning Christians. It argues that worship cannot be forced, that Christians are loyal to the emperor, and that persecutors meet judgement. It names officials who found ways to release the accused.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a short written appeal to Scapula, sent, he says, not out of fear for Christians but out of concern for their enemies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51207,
+     "words": "ad scapalam Liber incipit"
+    },
+    {
+     "line": 51200,
+     "words": "libeDum *non nobis tnnentes misimus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Oehler prints it among Tertullian's works. The heading he reports from the Vienna manuscript calls it Tertullian's book to Scapula.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51205,
+     "words": "Ineiplt  liber  Tertnllieni"
+    },
+    {
+     "line": 51169,
+     "words": "cpdicem  ViDdobonarsem"
+    },
+    {
+     "line": 2,
+     "words": "Creator: Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The Ante-Nicene editor identifies Scapula as proconsul at Carthage. The text speaks to him as a judge with power over accused Christians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8922,
+     "words": "was Proconsul of"
+    },
+    {
+     "line": 51886,
+     "words": "'empUus tibi mandatur quam"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Ante-Nicene editor calls the date conjectural, A.D. 217, and places the work after the death of Severus, to whom chapter 4 alludes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8923,
+     "words": "its date is conjectural"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8925,
+     "words": "Severus, to whom there is an allusion"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "A note in the Ante-Nicene volume finds no trace of Montanism here, while the same volume reports Neander and Kaye listing it among Montanist writings, Kaye as probable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8647,
+     "words": "this tract contains no trace"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1088,
+     "words": "33. Ad Scapulam."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1145,
+     "words": "28. Ad Scapulam."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Christians were being condemned. He recalls a cry, under Hilarian's rule, to deny them burial grounds, and Scapula's own sentencing of Mavilus of Hadrumetum to the wild beasts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8752,
+     "words": "no burial-grounds for the Christians"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8792,
+     "words": "condemned Mavilus of Adrumetum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He speaks as a Christian who says believers love their enemies, honour the emperor as set up by God, and leave vengeance to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51356,
+     "words": "est hostis, nedum impmitoris"
+    },
+    {
+     "line": 51472,
+     "words": "ultionem a nobis aliquam machinemur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His claim that Christians are nearly the greater part of every city is made inside an appeal to restrain a governor; it is not a count.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51468,
+     "words": "pars ^paene.maior cirilatis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51193,
+     "words": "Nos' qaidein neqae"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Oehler's Latin text of 1853; the held header calls it an older recension than the CSEL volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 9,
+     "words": "An older recension than CSEL"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held text is raw scan with apparatus mixed into the pages and many damaged words. Check any wording before quoting it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He argues that each person may worship by conviction and that religion must not be forced. He also warns Scapula with cases of governors who persecuted Christians and came to suffer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51273,
+     "words": "nec  religionis  est  cogere  religionem"
+    },
+    {
+     "line": 51654,
+     "words": "exitus  qnonmdam  praesidmn"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "He names officials, among them Cincius Severus, Candidus, Asper and Pudens, who found ways to dismiss or spare accused Christians, as examples for Scapula.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51896,
+     "words": "satisfacere  dimisit:  ut  Asper"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8817,
+     "words": "Cincius Severus"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8825,
+     "words": "meddle with such a case. Pudens, too"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Oehler's own note says when Scapula governed Africa as proconsul, but the year is damaged in the scan. Check the printed page before using it to date the work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 51223,
+     "words": "Scapola  Arrieam"
+    },
+    {
+     "line": 51224,
+     "words": "pro  conrale  rexit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, lines 51193-51270, the closing, lines 52249-52350, and the Ante-Nicene notes and elucidation"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Freedom of worship and loyalty to the emperor",
+   "ref": "chs. 1-2",
+   "lines": [
+    51193,
+    51473
+   ],
+   "anchor": {
+    "line": 51271,
+    "words": "Tamen bumani iuris et naturalis potestatis"
+   },
+   "speaker": "Tertullian, to Scapula",
+   "questions": [
+    "C11.S8",
+    "C9.S3"
+   ],
+   "establishes": "Each may worship as he is persuaded and religion cannot be forced. Christians pray for the emperor to their own God and do not take vengeance.",
+   "limit": "A plea to a persecuting official by one writer. The same lines call his hearer's gods demons, so this is freedom to worship, not a claim that all worship is equal."
+  },
+  {
+   "id": "p2",
+   "label": "Warnings from portents and persecutors' deaths",
+   "ref": "ch. 3",
+   "lines": [
+    51474,
+    51882
+   ],
+   "anchor": {
+    "line": 51656,
+    "words": "qai primas hic gUdiam in nos egit"
+   },
+   "speaker": "Tertullian, to Scapula",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He reads rains, fires and a darkened sun as signs of God's anger at Christian blood, and tells how persecuting governors suffered.",
+   "limit": "His interpretation of events, meant to warn. It is not independent evidence of what happened to those officials."
+  },
+  {
+   "id": "p3",
+   "label": "How other officials avoided condemning Christians",
+   "ref": "ch. 4",
+   "lines": [
+    51883,
+    52248
+   ],
+   "anchor": {
+    "line": 51894,
+    "words": "quomodo responderent Christiani"
+   },
+   "speaker": "Tertullian, to Scapula",
+   "questions": [
+    "C9.S1",
+    "C13.S2"
+   ],
+   "establishes": "He names officials who released or spared Christians, tells of exorcisms and healings, including of the emperor Severus by a Christian, and lists Christians' honest conduct.",
+   "limit": "Selected examples offered to persuade a governor; they are the writer's reports."
+  },
+  {
+   "id": "p4",
+   "label": "A crowd of Christians before a governor",
+   "ref": "ch. 5",
+   "lines": [
+    52249,
+    52350
+   ],
+   "anchor": {
+    "line": 52252,
+    "words": "Antoninus* in Asia cum"
+   },
+   "speaker": "Tertullian, also quoting Arrius Antoninus",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He recalls Christians presenting themselves together to a governor in Asia, asks what Scapula would do if thousands did so at Carthage, and says martyrs' endurance draws others in.",
+   "limit": "A warning framed to make persecution look hopeless. Numbers and effects are the writer's claims."
+  }
+ ]
+}

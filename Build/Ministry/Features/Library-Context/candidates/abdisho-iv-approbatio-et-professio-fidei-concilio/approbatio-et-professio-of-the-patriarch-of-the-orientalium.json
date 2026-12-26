@@ -1,0 +1,358 @@
+{
+ "schema_version": 1,
+ "work_key": "abdisho-iv-approbatio-et-professio-fidei-concilio/approbatio-et-professio-of-the-patriarch-of-the-orientalium",
+ "file": "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562.txt",
+ "title": "Abdisho IV's profession of faith and oath for the Council of Trent, with Cardinal Amulio's letter (1562)",
+ "row_ids": [
+  "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562--approbatio-et-professio-fidei-abdisho-iv-1562",
+  "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562--approbatio-et-professio-fidei-abdisho-iv-1562-3",
+  "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562--approbatio-et-professio-fidei-abdisho-iv-1562-2"
+ ],
+ "work_lines": [
+  11,
+  296
+ ],
+ "in_brief": "A short Latin print of 1562. Cardinal Amulio tells the legates at Trent about Abdisu, an eastern patriarch confirmed at Rome. It also gives Abdisu's sworn profession of the Roman faith and his promise to receive the councils' decrees, with a list of his sees. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This short Latin print holds Cardinal Amulio's letter to the legates at Trent, a profession of faith by the patriarch Abdisu, a certification of his signed writing, and his oath to receive councils' decrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "LITERAE ILLVSTRISSIMI DOMlNt"
+    },
+    {
+     "line": 183,
+     "words": "FIDEI R. D. A B DI ST"
+    },
+    {
+     "line": 217,
+     "words": "hocfcriptum inclufum"
+    },
+    {
+     "line": 248,
+     "words": "tenere omnia Decreta Conciliorum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The covering letter is signed by Cardinal Marcantonio Amulio. The profession and oath speak in the first person as Abdisu, a former monk, primate or patriarch of the city of Mosul in eastern Assyria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "antonius Cardinalis Amulhtr"
+    },
+    {
+     "line": 193,
+     "words": "E CO Abd, Iftt.fHht/ 1 oannis"
+    },
+    {
+     "line": 250,
+     "words": "Ego Abdi fu filius loannis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The profession is dated at Rome on 7 March 1562. A certification of 23 July records Abdisu acknowledging the enclosed writing as his own. Amulio's letter is dated at Rome in August.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "Ro mt die vii , Martii"
+    },
+    {
+     "line": 214,
+     "words": "Die xxiii. 7ulii"
+    },
+    {
+     "line": 171,
+     "words": "Roma die xxviiiiJcugifii"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Amulio writes to the legates of the Council of Trent, sending them the patriarch's profession of obedience to the council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "Legatis Sacri CoiuUq T ridentini"
+    },
+    {
+     "line": 169,
+     "words": "confejftone ipfiius Pa*"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Amulio says Abdisu, chosen by clergy with the people's consent, came to Rome the previous year for papal confirmation. After his election was verified and months learning Roman rites, he was declared patriarch in consistory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "elertvs a clero"
+    },
+    {
+     "line": 115,
+     "words": "frequenti Conffforic, Patriarcha"
+    },
+    {
+     "line": 112,
+     "words": "menfies abfolutam noftrorum rituum cogni"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "According to Amulio, age and haste to return home kept Abdisu from attending the council. He asked for its canons and decrees to be sent to him and promised to keep them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "chiuio cufi oditur . Quod nififenioiam"
+    },
+    {
+     "line": 128,
+     "words": "ifcederet,petijt fiudiofiffime"
+    },
+    {
+     "line": 130,
+     "words": "omnino fieruaturum promifit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The account of the patriarch's learning, people and doctrine is a Roman cardinal's commendation. Amulio also uses them to argue against those he calls heretics.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "mittimus confirmauit . Vos autem libenter fecimus"
+    },
+    {
+     "line": 162,
+     "words": "inania improborum hareticorum commenta refelluntur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "In the profession Abdisu swears to the faith of the Roman church, approving all it approves and condemning all it condemns, and undertakes to teach this to the bishops under him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Sanfttq-, R ornant Ecclejif fidem"
+    },
+    {
+     "line": 200,
+     "words": "omne/fratre/ meo s Metropolita/"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The print is in Latin. Amulio says the patriarch wrote in the Chaldean tongue and was heard through an interpreter; the certification says his writing was in Chaldean or Syriac script.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "rographo fiuo caldaica lingua conferto"
+    },
+    {
+     "line": 143,
+     "words": "magna omnium admirar"
+    },
+    {
+     "line": 218,
+     "words": "{fere Ca’.daico,Jiue Syriaco exaratum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is raw scan text of a 1562 print, often garbled, long s read as f. The file header advises checking any quotation against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1562"
+    },
+    {
+     "line": 9,
+     "words": "SECOND WITNESS for exact wording"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The certifier attests in his own hand so that authentic writings could be sent to the council and public documents made if needed, and says he has added a Latin version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "propria manu fidem faeio"
+    },
+    {
+     "line": 226,
+     "words": "fcripta autentica mitti ad Jacrum Concilium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The figure of up to 200,000 faithful under the patriarchate is reported by Amulio as what is said, not as a count he made.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "fideles aute kuio Patriarchatui"
+    },
+    {
+     "line": 161,
+     "words": "dicunt efifie vfquo ad ducentamilia"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Amulio says Abdisu had earlier differed from Roman rites in some points, though not serious ones. The profession follows months of instruction at Rome, so it is weak evidence for his church's usual teaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "tionem,a quibus antea in nonnullis"
+    },
+    {
+     "line": 188,
+     "words": "C ONTESSVS futn puro corde"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The profession, the certification and Amulio's letter are all dated from Rome. The library's file header reports that another copy of the print is catalogued as printed at Riva.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "Ro mt die vii"
+    },
+    {
+     "line": 171,
+     "words": "Roma die xxviiiiJcugifii"
+    },
+    {
+     "line": 3,
+     "words": "is catalogued as printed at Riva"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "a printer's name: title page and end of the print, lines 11-30 and 225-296"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch-elect comes to Rome and asks for Trent's decrees",
+   "ref": "Amulio's letter to the legates, first part",
+   "lines": [
+    98,
+    143
+   ],
+   "anchor": {
+    "line": 107,
+    "words": "elertvs a clero"
+   },
+   "speaker": "Cardinal Amulio, writing to the legates at Trent",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "Abdisu was chosen by clergy with the people's consent and came to Rome for confirmation. He learned Roman rites, was declared patriarch, and asked for the council's decrees. Amulio vouches for his character.",
+   "limit": "A sponsoring cardinal's commendation of one man. It reports the election from Rome's side and is not an account by his own church."
+  },
+  {
+   "id": "p2",
+   "label": "What the patriarch reported of his church's books, origins and rites",
+   "ref": "Amulio's letter to the legates, second part",
+   "lines": [
+    138,
+    171
+   ],
+   "anchor": {
+    "line": 145,
+    "words": "libros omnes ueteris,& noui"
+   },
+   "speaker": "Cardinal Amulio, reporting what Abdisu said through an interpreter",
+   "questions": [
+    "C5.S1a",
+    "C3.S5",
+    "C7.S5",
+    "C6.S4"
+   ],
+   "establishes": "Amulio reports Abdisu claiming all the biblical books, even those Jews or heretics reject; teaching from Thomas, Thaddaeus and their disciple Mari; and nearly Rome's sacraments, with private confession and prayer for the dead.",
+   "limit": "Second-hand, through an interpreter and a cardinal arguing that these agreements refute heretics. It shows what was said at Rome, not how the churches in the East practised."
+  },
+  {
+   "id": "p3",
+   "label": "The oath to receive the councils, with the list of sees",
+   "ref": "Oath of Abdisu",
+   "lines": [
+    247,
+    293
+   ],
+   "anchor": {
+    "line": 250,
+    "words": "Ego Abdi fu filius loannis"
+   },
+   "speaker": "Abdisu, in the first person",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "Abdisu names the sees under him in Turkish and Persian lands and in Portuguese India, explains why he cannot attend, and promises for himself and his bishops to receive the councils, Trent especially.",
+   "limit": "A sworn formula given at Rome for a Roman council. The place names are badly garbled in the scan, and listing a see does not show how far his authority was accepted there."
+  }
+ ]
+}

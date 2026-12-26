@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "gebhardt-acta-martyrum-selecta-lat-grc-deu-1902/passio-of-marianus-and-jacobus-latin-gebhardt-1902-no-xiii",
+ "file": "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt",
+ "title": "The martyrdom of Marianus and Jacobus (Latin)",
+ "row_ids": [
+  "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902--passio-of-marianus-and-jacobus-latin-gebhardt-1902-no-xiii"
+ ],
+ "work_lines": [
+  6920,
+  7479
+ ],
+ "in_brief": "A companion of the two martyrs tells of their journey in Numidia, their arrest, torture, visions and beheading. Cyprian appears in one vision. Monceaux and Harnack date the deaths to 259 and treat the account as substantially genuine.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The narrator writes in the first person as a close companion of Marianus and Jacobus, and says they told him to make their struggle known to the brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6933,
+     "words": "ı0 Jacobum, quos mihi scitis praeter communem"
+    },
+    {
+     "line": 6939,
+     "words": "15 caelestis inierunt, in notitiam fraternitatis per nos"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Monceaux and Harnack both conclude that the narrator was a layman, which is why he did not share his companions' fate.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9087,
+     "words": "C'est qu'il était laïque. Les deux édits de Yalérien, dirigés"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26344,
+     "words": "Er  war  Laie  und  daher  von  der  Verfolgung"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Monceaux and Harnack place the deaths at Lambaesis on 6 May 259; Monceaux notes that some martyrologies give 30 April instead.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9054,
+     "words": "douter que les martyres de Lambèse aient eu lieu le 6 mai 259,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26310,
+     "words": "am  6.  Mai  259  3.  Die  Erzählung"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Monceaux thinks it was written within about a year, reading a prophecy as pointing to Valerian's capture. Harnack says the prophecy does not presuppose that news.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9122,
+     "words": "pieuse relation a dû être rédigée vers ce temps-là, c'est-à-dire,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26396,
+     "words": "2)  Diese  Prophezeiung  der  Rache  des  Himmels  setzt  die  Kunde  vom"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The narrator addresses dearest brothers, and says the martyrs wished the people of God to be armed by their example of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6941,
+     "words": "suae gloriam per iactantiam praedicari, sed ut"
+    },
+    {
+     "line": 7064,
+     "words": "in loco possumus, fratres dilectissimi, gaudia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "It tells of a persecution then raging around Cirta, in which the governor's soldiers sought out Christians, including some already in exile.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6963,
+     "words": "eoloniae- suburbana uicinitas, in qua tunc maxime"
+    },
+    {
+     "line": 6979,
+     "words": "bilem porrigebat, quos iamdudum in exilia submotos,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "The journey runs through Numidia to Muguas near Cirta; the prisoners go from Cirta to the governor and prison at Lambaesis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6958,
+     "words": "IH. Nam pergebamus in Numidiam simul, ut"
+    },
+    {
+     "line": 6962,
+     "words": "loecum qui appellatur Muguas, cui est Cirtensis"
+    },
+    {
+     "line": 7321,
+     "words": "praesidi adnıotos iterum Lambesitanus carcer accepit."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a martyrdom account that joins narrative with several visions, some told in the dreamer's own voice, and a closing praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7145,
+     "words": "6 Ostensum est, inquit, mihi, fratres, tribunalis excelsi"
+    },
+    {
+     "line": 7247,
+     "words": "suae uisionis arcana patefecit. 2 Producto mihi,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The narrator sides wholly with the prisoners and presents the persecution as the work of the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6967,
+     "words": "rabies diaboli infestantis inhiabat. ® unde Marianus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Harnack judges the account essentially authentic but says one can no longer tell which visions go back to the martyrs; he reports that Victor Schultze disputed its trustworthiness.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26312,
+     "words": "wesentlichen  Stücken  als  authentisch  zu  betrachten"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26365,
+     "words": "Kern  des  Berichts  im  Sinne  des  Verfassers.  Was  von  ihnen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26348,
+     "words": "würdigkeit) hat  sich  Victor  Schulze  ausgesprochen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text printed here is Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6923,
+     "words": "I. Quotiens aliquid beatissimi martyres dei"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Gebhardt (1902) had Franchi de' Cavalieri's new recension, built on many manuscripts, and notes under the text where he departs from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "hergestellte Recension Franchi de"
+    },
+    {
+     "line": 264,
+     "words": "Verfügung: wo ich davon abweiche, habe ich es,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Monceaux reports that Augustine, preaching on these martyrs' anniversary, praised what the account says about Marianus's mother.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9063,
+     "words": "indirecte, on la trouverait chez saint Augustin : dans un sermon"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9065,
+     "words": "ce que les Actes nous rapportent sur la mère de Marianus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan has letter errors, and Gebhardt records variant readings; check a quoted word against a page image and his notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7321,
+     "words": "praesidi adnıotos iterum Lambesitanus carcer accepit."
+    },
+    {
+     "line": 7188,
+     "words": "4s. in quo quidam iudieis ad uicem praesidebat R."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Harnack calls Marianus's vision an imitation of the Passion of Perpetua. Delehaye (1921) grants a possible literary influence but says the visions here were not copied.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26360,
+     "words": "in  den  eigenen  Worten  desselben  erzählt  (c.  6,  Nachbildung  des"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3425,
+     "words": "parler du style, peuvent relever d'une influence littéraire"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3436,
+     "words": "Les visions racontées"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Monceaux says some placed the deaths at Cirta because of a rock inscription there naming both martyrs; he argues that the account clearly puts them near Lambaesis.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9001,
+     "words": "On a dit que Jacobus et Marianus avaient succombé à Cirta"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9010,
+     "words": "De la relation, il résulte clairement"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two exiled bishops on the road to judgment",
+   "ref": "Passio III",
+   "lines": [
+    6983,
+    7040
+   ],
+   "anchor": {
+    "line": 6984,
+    "words": "ad praesidem Agapius et Secundinus episcopi"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Bishops Agapius and Secundinus, brought back from exile to the governor, stop at the travellers' lodging and strengthen them by their teaching.",
+   "limit": "The narrator's admiring account of two bishops; it gives their conduct, not their words."
+  },
+  {
+   "id": "p2",
+   "label": "Arrest, confession and torture",
+   "ref": "Passio IV-V",
+   "lines": [
+    7042,
+    7120
+   ],
+   "anchor": {
+    "line": 7090,
+    "words": "tantum, sed et diaconum confiteri. ® Marianum autem"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Soldiers seize the group; Jacobus says he is a deacon; Marianus, saying he is only a reader, is hung by his thumbs with weights on his feet.",
+   "limit": "One case at Cirta, told by a companion in a heightened style. It is not a measure of how prisoners were treated generally."
+  },
+  {
+   "id": "p3",
+   "label": "Marianus sees Cyprian in a vision",
+   "ref": "Passio VI.6-15",
+   "lines": [
+    7145,
+    7173
+   ],
+   "anchor": {
+    "line": 7155,
+    "words": "prouiso mihi sedens ad dexteram eius iudieis Oyprianus ."
+   },
+   "speaker": "Marianus, as quoted by the narrator",
+   "questions": [
+    "C13.S7",
+    "C3.S6"
+   ],
+   "establishes": "Marianus dreams of a judge sentencing confessors, of Cyprian seated beside the judge, and of a green meadow and a spring from which Cyprian gives him drink.",
+   "limit": "One prisoner's dream as his companion retells it. Harnack says it can no longer be settled what in the visions goes back to the martyrs."
+  },
+  {
+   "id": "p4",
+   "label": "Aemilian's fasting and his dream of rewards",
+   "ref": "Passio VIII",
+   "lines": [
+    7230,
+    7301
+   ],
+   "anchor": {
+    "line": 7266,
+    "words": "caelum: iam uidebis innumerabilem turbam micantium"
+   },
+   "speaker": "the narrator, then Aemilian as quoted",
+   "questions": [
+    "C7.S5",
+    "C3.S6"
+   ],
+   "establishes": "A prisoner fasts and prays; in a dream he tells his pagan brother that heaven's rewards differ, as stars differ in brightness though the light is one.",
+   "limit": "One man's practice and one dream. It is not a church teaching on fasting or on ranks in heaven."
+  },
+  {
+   "id": "p5",
+   "label": "Clergy held back, and Jacobus's dream of a feast",
+   "ref": "Passio X-XI",
+   "lines": [
+    7325,
+    7414
+   ],
+   "anchor": {
+    "line": 7362,
+    "words": "expectatur carnifex, Et bene, inquit Iacobus, ad"
+   },
+   "speaker": "the narrator, with Jacobus and a child in his dream as quoted",
+   "questions": [
+    "C13.S7",
+    "C3.S6",
+    "C9.S1"
+   ],
+   "establishes": "Lay Christians die first while clergy wait. Jacobus, awaiting the executioner, tells of seeing the dead Agapius at a joyful feast. The prisoners are led to the riverside.",
+   "limit": "The narrator's account of one dream and of the governor's method, including his own reading of the governor's motive."
+  },
+  {
+   "id": "p6",
+   "label": "The executions and Marianus's mother",
+   "ref": "Passio XII-XIII",
+   "lines": [
+    7416,
+    7479
+   ],
+   "anchor": {
+    "line": 7462,
+    "words": " _ XIH. His peractis Machabaico gaudio Mariani"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C9.S2",
+    "C9.S1",
+    "C12.S5"
+   ],
+   "establishes": "Prisoners beheaded in rows by a river; many report seeing white horses; Marianus foretells plagues as vengeance; his mother rejoices and kisses his neck wounds.",
+   "limit": "A shaped, praising account. The mother's response is one woman's as the narrator presents it, not a rule for mourning."
+  }
+ ]
+}

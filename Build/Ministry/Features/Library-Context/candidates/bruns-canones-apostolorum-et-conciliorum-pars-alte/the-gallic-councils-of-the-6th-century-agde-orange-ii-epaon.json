@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "bruns-canones-apostolorum-et-conciliorum-pars-alte/the-gallic-councils-of-the-6th-century-agde-orange-ii-epaon",
+ "file": "bruns_canones-apostolorum-et-conciliorum-pars-altera-lat_1839.txt",
+ "title": "Church councils in Gaul in the 6th century (Agde, Orange II, Epaon, Orleans, Macon, Tours II, Clermont II)",
+ "row_ids": [
+  "bruns_canones-apostolorum-et-conciliorum-pars-altera-lat_1839--gallic-councils"
+ ],
+ "work_lines": [
+  10481,
+  18604
+ ],
+ "in_brief": "Latin rulings of bishops who met in Gaul in the 500s. Orange II sets out a position on grace and free will, using chapters from the apostolic see that the 1893 editor traces to Augustine. The volume's Clermont II largely repeats Orleans V, and the held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are canons, or numbered rulings, of church councils in Gaul, some with prefaces, a closing statement or a letter attached.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10485,
+     "words": "sancta synodus convenisset"
+    },
+    {
+     "line": 12111,
+     "words": "ad ClodoTeam"
+    },
+    {
+     "line": 13626,
+     "words": "Ac sic secundum suprascriptas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The texts speak as the assembled bishops or clergy. At Macon in the 580s, for example, metropolitan and other bishops open the acts in their own voices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18094,
+     "words": "JKesidentihus Priflco"
+    },
+    {
+     "line": 18099,
+     "words": "Cetm episcopi metropoUtimi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume's index dates Agde to 506, Epaon to 517, Orleans from 511 to 549, Macon to 581 and 585, and Tours II to 567.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22953,
+     "words": "il.gattieiise «. 506"
+    },
+    {
+     "line": 22979,
+     "words": "«AureliaBena&L a. 511"
+    },
+    {
+     "line": 22987,
+     "words": "V. a. 549"
+    },
+    {
+     "line": 23045,
+     "words": "^Epaonense a. 517"
+    },
+    {
+     "line": 23091,
+     "words": "Matisconense l. a* 581"
+    },
+    {
+     "line": 23104,
+     "words": "n. a. 585"
+    },
+    {
+     "line": 23198,
+     "words": "IL a. 567"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The second Council of Orange met in 529, by the consul's name in its signed closing. That closing is in the 1893 edition; this volume's text stops before it, and its index year is damaged.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4142,
+     "words": "CONCILIUM ARAUSICANUM A. 529",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    },
+    {
+     "line": 4800,
+     "words": "Notavi sub die V. non. lulias, Decio iuniore",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    },
+    {
+     "line": 22963,
+     "words": "n. a. 6se"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The 1893 editor says a letter of Pope Boniface II to Bishop Caesarius of Arles confirmed Orange II's acts, above all its confession of faith.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4159,
+     "words": "confrmata sunt litteris Bonifacii papac II",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The bishops at Orleans in 511 tell King Clovis they answered the headings he gave, and hope his judgement will approve. A footnote says many manuscripts lack this letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12120,
+     "words": "titulos quos dedistis"
+    },
+    {
+     "line": 12122,
+     "words": "vestro recta esse judicio comproban"
+    },
+    {
+     "line": 12153,
+     "words": "Deest haec epistola in tribas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Orange II met at the dedication of a basilica built by the prefect Liberius. It had heard that some, through simplicity, held incautious views on grace and free will, against the catholic rule of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13262,
+     "words": "um ad dedicationem basilicae"
+    },
+    {
+     "line": 13268,
+     "words": "qui de gratia et Iibero arbitrio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Orange II says it puts forward a few chapters sent by the apostolic see, gathered by ancient fathers from scripture, for all to observe, and that its members should sign them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13309,
+     "words": "ab apostolica nobift sede transmissa"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Orange II rejects the idea that divine power predestines anyone to evil, and anathematizes any who would believe it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13675,
+     "words": "AUquos vero ad malum divina potestate praedestinatos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Orange II says it wants its statement to be medicine for lay people as well as religious, and that leading laymen at the dedication were to sign it too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13714,
+     "words": "sed etiam laiois medi"
+    },
+    {
+     "line": 13716,
+     "words": "et illustres ac magnifici viri"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The 1893 editor says Orange II did not compose its canons: 9 and 11 to 25 match Prosper's extracts from Augustine word for word, and the rest stay close to passages of Augustine.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4119,
+     "words": "canones vero non a patrihus concilii concepti",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    },
+    {
+     "line": 4125,
+     "words": "cum nonnuUis 'sententiis' S. Prosperi",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    },
+    {
+     "line": 4126,
+     "words": "cum locis ex variis S. Augustini scriptis",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A footnote says many of the oldest copies give Agde only 48 canons, and that Sirmond judged the other 25 added later, mostly from Epaon. The Spanish manuscripts have 71.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10491,
+     "words": "extare tantum48"
+    },
+    {
+     "line": 10493,
+     "words": "ut dabium ei minime vi"
+    },
+    {
+     "line": 10495,
+     "words": "reliquos vero 25 alionde"
+    },
+    {
+     "line": 10497,
+     "words": "omnes exstant 71 canooes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume's Clermont II largely repeats the canons of the fifth Council of Orleans; a note says the old Toulouse manuscript behind its first printing gives sixteen in the same words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15944,
+     "words": "Primo hoc conciliam"
+    },
+    {
+     "line": 15946,
+     "words": "editi fuerant in Synodo Anrelianensi"
+    },
+    {
+     "line": 15951,
+     "words": "deest concilium Anrelianense"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Bruns (Berlin, 1839) says the Maurist Benedictine collection of 1789, using Sirmond's text with added manuscript variants, holds first place among Gallic collections he uses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "editio Benedictina"
+    },
+    {
+     "line": 210,
+     "words": "in qua quidem textum ex recensione"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The canons are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11017,
+     "words": "Judaei quorum perfidia frequenter"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is rough and uncorrected: variant notes break into the canons, and many words are garbled. Check any wording against a clean edition.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Orange II on grace, the fall and the first steps of faith",
+   "ref": "Orange II, preface and canons 1-8",
+   "lines": [
+    13250,
+    13462
+   ],
+   "anchor": {
+    "line": 13268,
+    "words": "qui de gratia et Iibero arbitrio"
+   },
+   "speaker": "The council of Orange",
+   "questions": [
+    "C4.S2",
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "The council holds that Adam's sin harmed body and soul and passed to his descendants, and that even the first move toward faith is God's gift.",
+   "limit": "One Gallic council's ruling, in Latin, against views it rejects; canon 1 names the error of Pelagius. The OCR is rough and footnotes cut across the canons.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Orange II's closing statement",
+   "ref": "Orange II, closing definition",
+   "lines": [
+    13626,
+    13717
+   ],
+   "anchor": {
+    "line": 13626,
+    "words": "Ac sic secundum suprascriptas"
+   },
+   "speaker": "The council of Orange",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "No one can love God, believe or do good unless grace comes first; the baptised can and must, with Christ's help, do what salvation needs; predestination to evil is rejected.",
+   "limit": "A summary signed at one gathering. It states a position; it does not give the other side's case.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Keeping Sunday",
+   "ref": "Macon II (585), canon 1",
+   "lines": [
+    18125,
+    18188
+   ],
+   "anchor": {
+    "line": 18127,
+    "words": "Videmus enim popuhim"
+   },
+   "speaker": "The bishops at Macon",
+   "questions": [
+    "C7.S6",
+    "C12.S1"
+   ],
+   "establishes": "The bishops complain that people treat Sunday like any working day, forbid lawsuits and yoking oxen, and set penalties that differ for lawyers, peasants, slaves and clergy.",
+   "limit": "Shows what these bishops required and complained of, not how people actually spent the day. It threatens beating for rural people and slaves."
+  },
+  {
+   "id": "p4",
+   "label": "New Year customs and food for the dead",
+   "ref": "Tours II (567), canon 22",
+   "lines": [
+    17228,
+    17246
+   ],
+   "anchor": {
+    "line": 17230,
+    "words": "Enimvero quoniam cognovimus"
+   },
+   "speaker": "The council of Tours",
+   "questions": [
+    "C11.S2",
+    "C12.S5"
+   ],
+   "establishes": "Some, it says, keep the January Kalends or offer food to the dead on Peter's chair feast. Those who persist, or do pagan things at stones, trees or springs, are barred from the altar.",
+   "limit": "A hostile report by bishops of practices they wanted stopped. It does not show how widespread they were or what those who did them meant."
+  },
+  {
+   "id": "p5",
+   "label": "Each city to feed its own poor",
+   "ref": "Tours II (567), canon 5",
+   "lines": [
+    16605,
+    16610
+   ],
+   "anchor": {
+    "line": 16607,
+    "words": "egcnos incolas"
+   },
+   "speaker": "The council of Tours",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Each city is to feed its poor according to its means, with rural priests and citizens each supporting their own, so the poor need not wander.",
+   "limit": "A rule, not a report of what was done. It covers the poor of that community and ties relief to their staying put."
+  },
+  {
+   "id": "p6",
+   "label": "Choosing a bishop",
+   "ref": "Orleans V (549), canons 10-11",
+   "lines": [
+    15655,
+    15672
+   ],
+   "anchor": {
+    "line": 15657,
+    "words": "cum voluntate regis"
+   },
+   "speaker": "The bishops at Orleans",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A bishop is not to buy the office; he is consecrated with the king's consent after election by clergy and people, and none may be forced on them.",
+   "limit": "A norm these bishops set, citing older canons; it does not show how elections went in practice."
+  },
+  {
+   "id": "p7",
+   "label": "Ending the consecration of widow deaconesses",
+   "ref": "Epaon (517), canon 21",
+   "lines": [
+    12808,
+    12811
+   ],
+   "anchor": {
+    "line": 12809,
+    "words": "Viduanim eoDsecrationem"
+   },
+   "speaker": "The council of Epaon",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "The council abolishes in its whole region the consecration of widows called deaconesses, leaving them only the blessing of penance if they seek to be 'converted'.",
+   "limit": "One regional council's ruling. It implies the practice existed there, but not how common it was or what these women did."
+  },
+  {
+   "id": "p8",
+   "label": "Receiving Jews who ask to join",
+   "ref": "Agde (506), canon 34",
+   "lines": [
+    11014,
+    11022
+   ],
+   "anchor": {
+    "line": 11017,
+    "words": "Judaei quorum perfidia frequenter"
+   },
+   "speaker": "The council of Agde",
+   "questions": [
+    "C11.S1",
+    "C7.S1"
+   ],
+   "establishes": "Jews wishing to join the church are to spend eight months among the catechumens, then be baptised if their faith seems pure, or be baptised sooner if desperately ill.",
+   "limit": "Christian bishops speaking about Jews in contemptuous language; no Jewish voice is here, and nothing shows how many this affected."
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "reyes-la-sensacional-memoria-spa-1899/la-sensacional-memoria-de-isabelo-de-los-reyes-sobre-la-revo",
+ "file": "reyes_la-sensacional-memoria-spa_1899.txt",
+ "title": "Isabelo de los Reyes's memorial on the Philippine revolution of 1896-97",
+ "row_ids": [
+  "reyes_la-sensacional-memoria-spa_1899--la-sensacional-memoria-de-isabelo-de-los-reyes-sobre-la"
+ ],
+ "work_lines": [
+  44,
+  8664
+ ],
+ "in_brief": "A Spanish pamphlet printed in 1899. A Filipino journalist, writing from a Manila political prison in 1897, blames the friar orders for the uprising, lists grievances, and proposes reforms. Later sections tell of his part in events, his imprisonment in Spain and a disputed retraction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Isabelo de los Reyes signs the memorial. He calls himself a son of the country and director of the Filipino newspapers El Ilocano and La Lectura Popular.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 388,
+     "words": "modesto hijo del país, direclor ie los"
+    },
+    {
+     "line": 6194,
+     "words": "Isabelo de los Beyes,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The first part opens dated from Manila's political prisons, 25 April 1897. The second part, headed January to May 1897, is signed at Manila on 31 May 1897.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 385,
+     "words": "á 25 de Abril de 1R97."
+    },
+    {
+     "line": 2125,
+     "words": "SEGüNO.-^ P\\RTE"
+    },
+    {
+     "line": 6195,
+     "words": "Manila, SI de Mayo de 1897."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to General Fernando Primo de Rivera, governor of the archipelago, in the name of political prisoners from all the provinces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "Memoria que en númbi-e de los preaos polílicag"
+    },
+    {
+     "line": 381,
+     "words": "vincias de Filipinas, eleva uno de ellos al Excmo."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He was a prisoner accused of heading a conspiracy in the Ilocano provinces; he writes to explain the revolution's causes and to ask that the guilty be punished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "periódicos filipinos El Ilocano y La Lectura Popular, y"
+    },
+    {
+     "line": 517,
+     "words": "que estoy dispuesto á i-atificarme oficialniente en las"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The pamphlet is a two-part political memorial of grievances and reforms, followed by sections on Aguinaldo's adoption of the programme, the author's role, and his efforts in Spain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 369,
+     "words": "LA REVOLUCIÓN FILIPINA"
+    },
+    {
+     "line": 6203,
+     "words": "Aguinaldo aceptó y publicó por medio de hojas"
+    },
+    {
+     "line": 6287,
+     "words": "MI PAPEL EN LA REVOLUCIÓN"
+    },
+    {
+     "line": 7014,
+     "words": "MIS GESTIONES EN ESPAÑA"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a fierce opponent of the friar orders. He says their abuses provoked the uprising, and that he and his fellow prisoners are wholly innocent of rebellion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "sólo deseo representar los rios de sangre que el fraílismo"
+    },
+    {
+     "line": 1806,
+     "words": "1.* Los frailes han provocado la insurrección con sus"
+    },
+    {
+     "line": 456,
+     "words": "pesar de nuestra absoluta inocencia del delito de rebelión,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He says his information came from insurgent generals, founders, ministers and councillors of the Katipunan society, members of the Liga Filipina and many others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 422,
+     "words": "mos datos que sobre este asunto me comunicaron varios"
+    },
+    {
+     "line": 423,
+     "words": "generales insurrectos (1), fundadores (2), ministros (3), y"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Miguel Morayta's prologue praises the author and backs his attack on the friars; it is a supporter's introduction, not the author's own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "No es ni puede ser la obra de-I>. Isabelo de los Reyes,"
+    },
+    {
+     "line": 342,
+     "words": "Mkhui. Mu1!AY1-."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "He says Spanish republican papers published the memorial in July 1897. This pamphlet with added sections is later; the file header, from the page image, dates it 1899.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1899"
+    },
+    {
+     "line": 7026,
+     "words": "publiianos [lulliíiion la presente Memoria en Julio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He says Aguinaldo adopted and printed a manifesto that he had drafted in late May 1897, which carried the revolutionary programme.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6203,
+     "words": "Aguinaldo aceptó y publicó por medio de hojas"
+    },
+    {
+     "line": 6204,
+     "words": "sas un Manifiesto que redacté en ta^ío & fines de Mayo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "He denies that he sat on the Katipunan's Supreme Council, as official files said, and says he first came to know the society in December 1896.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6295,
+     "words": "en Diciembre de 1896, cuando se levantó mi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Spanish. The scan's text is uneven, with garbled words and page marks, so quotations should be checked against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 381,
+     "words": "vincias de Filipinas, eleva uno de ellos al Excmo."
+    },
+    {
+     "line": 1159,
+     "words": "El clero indígena victima áe íog /caiíes."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The title page says the pamphlet was published by the Filipino delegation in Europe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "PQblicada por la Delegación TlUplna en Enropa"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A retraction of his was published by Retana. He says it was forced from him by hunger in Montjuich prison and altered, and denies that it was a true retraction.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8164,
+     "words": "Me obligaron á escribir esa especie de retractación"
+    },
+    {
+     "line": 8175,
+     "words": "tal, porque hice en ella salvedades que Retana, abusando"
+    },
+    {
+     "line": 8224,
+     "words": "No hubo tal retractación, y aunque hubiese habido, no"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The memorial pleads innocence of rebellion. A later section says that, once fighting began, he offered a thousand pesos for revolvers and himself as a common soldier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "pesar de nuestra absoluta inocencia del delito de rebelión,"
+    },
+    {
+     "line": 6915,
+     "words": "cheque de mil pesos, que podemos emplear en"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "A note says he was freed in May 1897, then deported to Montjuich castle because of this memorial, and released in January 1898.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "fué deportado al célebre castillo de Muntjuich"
+    },
+    {
+     "line": 533,
+     "words": "á causa de esta Memoria"
+    },
+    {
+     "line": 540,
+     "words": "libertad en 9 de Bnero ,de 1898"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The list of complaints against the friars",
+   "ref": "Part one, 'Sus quejas'",
+   "lines": [
+    634,
+    785
+   ],
+   "anchor": {
+    "line": 640,
+    "words": "1.\" De que los frailes elevaran arbitrariamente cada"
+   },
+   "speaker": "Isabelo de los Reyes, reporting Filipinos' complaints",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "He lists complaints: raised land rents, seized land, excessive burial and parish fees, no free burial for the poor, pressure on native priests, and scandalous lives.",
+   "limit": "A prisoner's accusations in a polemic, printed as what Filipinos complained of; the friars' side is not given."
+  },
+  {
+   "id": "p2",
+   "label": "Native priests accused, tortured and shot",
+   "ref": "Part one, 'El clero indígena víctima de los frailes'",
+   "lines": [
+    1159,
+    1222
+   ],
+   "anchor": {
+    "line": 1169,
+    "words": "frailes han deelaratlo desde un princimo una guerra sin"
+   },
+   "speaker": "Isabelo de los Reyes",
+   "questions": [
+    "C6.S8",
+    "C9.S6"
+   ],
+   "establishes": "He says friars made war on native priests, that accusations were forced by torture, and that eleven innocent people were shot, three of them poor priests.",
+   "limit": "His report of one region's cases, partly from people he says told him; not an independent inquiry. The footnote on who told him (lines 1220-1222) is damaged in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "The Katipunan's account of friar Christianity",
+   "ref": "Part two, 'Origen y organización del Katipunan', 'Las iniciaciones'",
+   "lines": [
+    4785,
+    4850
+   ],
+   "anchor": {
+    "line": 4832,
+    "words": "cho más que enseñar las formas del catolicismo sin"
+   },
+   "speaker": "The answers a Katipunan initiate is to give, as the author reports them",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Initiates were taught to answer that friar missionaries taught only Catholicism's outward forms, dazzled Tagalogs with splendid feasts that Filipinos paid for, and oppressed the people with abuses and illegal privileges.",
+   "limit": "A secret society's catechism reported second-hand by the author; not his own statement of faith."
+  },
+  {
+   "id": "p4",
+   "label": "Church reforms he proposes",
+   "ref": "'Mi plan de reformas', 'Lo eclesiástico'",
+   "lines": [
+    7236,
+    7330
+   ],
+   "anchor": {
+    "line": 7248,
+    "words": "1.\" Nombrar obispos seculares que puedan juzgar"
+   },
+   "speaker": "Isabelo de los Reyes",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "If friars stay, he asks for bishops from the secular (non-friar) clergy, parishes returned to Filipino clergy, competitive examination for curacies, fixed parish fees, and bishops' power to remove friar parish priests.",
+   "limit": "One writer's reform plan, sent to the Spanish overseas ministry; a proposal, not what was done."
+  },
+  {
+   "id": "p5",
+   "label": "The retraction he says was forced",
+   "ref": "'¿Mi retractación?'",
+   "lines": [
+    8125,
+    8228
+   ],
+   "anchor": {
+    "line": 8164,
+    "words": "Me obligaron á escribir esa especie de retractación"
+   },
+   "speaker": "Isabelo de los Reyes",
+   "questions": [],
+   "establishes": "He says he wrote a kind of retraction while hungry, ill and isolated, and that Retana cut its reservations. He grants writing that he was wrong to think any power could counter the friars.",
+   "limit": "His own defence. He quotes a line of his letter and sums up part of it, so compare Retana's printed version before judging what it said."
+  }
+ ]
+}

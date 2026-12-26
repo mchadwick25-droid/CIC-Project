@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-vision-of-paul",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Vision of Paul (also called the Apocalypse of Paul)",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-vision-of-paul"
+ ],
+ "work_lines": [
+  10935,
+  12255
+ ],
+ "in_brief": "A later work speaking as the apostle Paul. An angel shows him how souls leave the body, the rewards of the just and the punishments of sinners. Augustine called such a book a forgery. The translator dates it about 388 and translates a Latin version.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A first-person tour of the next world: an angel leads Paul through heaven, Paradise and places of punishment, after a story of how the book was found.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11040,
+     "words": "While I was in the body in which I was snatched"
+    },
+    {
+     "line": 11155,
+     "words": "Follow me, and I will show you"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It speaks as Paul, but the translator treats it as a later compilation, and Augustine calls a Revelation of Paul a forgery full of fables.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10982,
+     "words": "The book was probably composed, or rather compiled"
+    },
+    {
+     "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+     "line": 11361,
+     "words": "have forged a"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator dates its composition to about 388, the year of the consuls under which the opening says it was found at Tarsus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10983,
+     "words": "about the time"
+    },
+    {
+     "line": 11022,
+     "words": "At what time was this revelation made?"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The translator thinks the story of a copy sent to Jerusalem probably shows where the work was composed, or at least first circulated.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10986,
+     "words": "The alleged sending of a copy of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Of the three main versions, the Latin and Syriac are longer than the Greek, which in its present form has been shortened.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10995,
+     "words": "Of the three main versions, the Latin and Syriac are"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This English version is from a Latin text edited by M. R. James from an eighth-century Paris manuscript; margin notes mark differences from the Greek and Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10946,
+     "words": "The present translation of the"
+    },
+    {
+     "line": 10999,
+     "words": "by notes in the margin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The translator says it is largely indebted to earlier apocalyptic writings. The same volume's introduction to the Revelation of Peter names that work as one of its sources.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10983,
+     "words": "it is largely indebted to previous Apocalyptic writings"
+    },
+    {
+     "line": 10672,
+     "words": "certainly was one of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Sozomen writes that the ancients did not recognize the Apocalypse of Paul, yet most monks esteemed it; a Tarsus presbyter told him the discovery story was false.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 41835,
+     "words": "the Apostle Paul"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 41837,
+     "words": "found during this reign"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The translator says it seems to have been very popular in the Middle Ages, with many Latin manuscripts and forms in other languages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10989,
+     "words": "seems to have enjoyed great"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "It addresses people at large: Paul is told to warn the people, and the work calls on the sons of men to bless God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11042,
+     "words": "until when will ye transgress"
+    },
+    {
+     "line": 11115,
+     "words": "bless the Lord God without fail"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It ranks ascetic lives higher: married people who kept chastity receive great good, but virgins and those who afflicted themselves receive seven times more.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11483,
+     "words": "the chastity of their nuptials"
+    },
+    {
+     "line": 11486,
+     "words": "seven times greater than these"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Latin and Greek break off abruptly; a note gives a longer ending from the Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12228,
+     "words": "here breaks off abruptly"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Another held volume prints an English version of the Greek text. Its editor sees no doubt that this is the book Augustine and Sozomen mention.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 36484,
+     "words": "There seems to be no doubt that the"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 55025,
+     "words": "Revelation of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Sections 48 and 49 speak harshly of Israel: Moses tells Paul that the people hanged Jesus and that Israel has not entered God's promises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12130,
+     "words": "but Israel has not entered"
+    },
+    {
+     "line": 12131,
+     "words": "when the people hanged Jesus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the introduction, lines 10943-11002, and the opening story, lines 11022-11039"
+  },
+  {
+   "field": "language",
+   "looked_in": "the original language: the introduction, lines 10943-11002, names versions but not the first language"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the book was said to be found at Tarsus",
+   "ref": "sections 1-2",
+   "lines": [
+    11010,
+    11039
+   ],
+   "anchor": {
+    "line": 11031,
+    "words": "And digging he found a"
+   },
+   "speaker": "The work's narrator",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The work claims an angel led a man to dig a sealed box from Paul's house, and that it reached the emperor Theodosius.",
+   "limit": "This is the book's own claim about itself. Sozomen reports a denial of it."
+  },
+  {
+   "id": "p2",
+   "label": "Angels meet the just and the wicked at death",
+   "ref": "sections 14-18",
+   "lines": [
+    11200,
+    11381
+   ],
+   "anchor": {
+    "line": 11205,
+    "words": "and I looked carefully and saw a certain"
+   },
+   "speaker": "Paul narrating; an angel, the souls and God",
+   "questions": [
+    "C3.S5",
+    "C3.S1",
+    "C13.S4"
+   ],
+   "establishes": "At death angels come for each soul, with the angel who watched it daily. The just soul goes to Paradise; the wicked soul, its time for repentance lost, is judged and handed to torment.",
+   "limit": "A visionary drama of one apocryphal work. It is not a church's formal teaching."
+  },
+  {
+   "id": "p3",
+   "label": "Land of promise, the lake baptism and the higher reward",
+   "ref": "sections 21-23",
+   "lines": [
+    11422,
+    11527
+   ],
+   "anchor": {
+    "line": 11496,
+    "words": "Michael and he baptizes him"
+   },
+   "speaker": "Paul narrating; the angel",
+   "questions": [
+    "C3.S5",
+    "C8.S5"
+   ],
+   "establishes": "The just wait after death in a land of promise. A penitent sinner is baptized by Michael before entering Christ's city. Virgins and ascetics are promised seven times more than the married.",
+   "limit": "Images of this vision only; the baptism after death is Michael's act in the story, not a church rite."
+  },
+  {
+   "id": "p4",
+   "label": "David sings Alleluia at the heavenly altar",
+   "ref": "sections 29-30",
+   "lines": [
+    11606,
+    11675
+   ],
+   "anchor": {
+    "line": 11648,
+    "words": "Because Christ the Son of God sits at the right"
+   },
+   "speaker": "Paul narrating; the angel",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The vision links David's psalms in heaven to psalm-singing at the offering of Christ's body and blood, and faults those present who will not join.",
+   "limit": "A visionary justification of singing; it does not describe a particular church's service."
+  },
+  {
+   "id": "p5",
+   "label": "Punishments, including failed clergy",
+   "ref": "sections 31-36",
+   "lines": [
+    11676,
+    11777
+   ],
+   "anchor": {
+    "line": 11754,
+    "words": "see was a bishop, and did not perform well his episcopate"
+   },
+   "speaker": "Paul narrating; the angel",
+   "questions": [
+    "C3.S1",
+    "C6.S8"
+   ],
+   "establishes": "Among those punished are a presbyter, a bishop, a deacon and a reader who did not live up to their office.",
+   "limit": "Shows the author's condemnation of bad clergy. It is not evidence about particular persons."
+  },
+  {
+   "id": "p6",
+   "label": "Punishments for usury, sexual sins, harm to infants and more",
+   "ref": "sections 37-40",
+   "lines": [
+    11778,
+    11900
+   ],
+   "anchor": {
+    "line": 11865,
+    "words": "These are women who defiled"
+   },
+   "speaker": "Paul narrating; the angel and the infants",
+   "questions": [
+    "C3.S1",
+    "C10.S5",
+    "C8.S5",
+    "C8.S6",
+    "C4.S6"
+   ],
+   "establishes": "Lists punished sins, among them interest on interest, sex between men, and casting out newborn infants, who are led to mercy. People who gave alms but did not know God are punished too.",
+   "limit": "A vivid list from one apocryphal writer. Its wording on infants is obscure and should be read with the notes."
+  },
+  {
+   "id": "p7",
+   "label": "Punishment for denying flesh, Eucharist and resurrection",
+   "ref": "sections 41-42",
+   "lines": [
+    11910,
+    11948
+   ],
+   "anchor": {
+    "line": 11926,
+    "words": "They are whoever shall not confess that Christ has come in the flesh"
+   },
+   "speaker": "Paul narrating; the angel",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Those who deny Christ's coming in flesh, his birth from Mary, or that the Eucharist is his body and blood go into a sealed well; those who deny resurrection suffer cold and worms.",
+   "limit": "The author's view of error. An angel speaks it within the vision."
+  },
+  {
+   "id": "p8",
+   "label": "A day and night of rest for the damned on the Lord's Day",
+   "ref": "sections 43-44",
+   "lines": [
+    11949,
+    12029
+   ],
+   "anchor": {
+    "line": 12012,
+    "words": "on the day on which I rose from the"
+   },
+   "speaker": "Michael, the punished, the Son of God and the angels",
+   "questions": [
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "For Michael, Paul, the living brothers' offerings and his own kindness, the Son grants the punished a night and day of respite on the Lord's Day.",
+   "limit": "A respite, not release: the punishment goes on. The idea belongs to this apocryphal work."
+  }
+ ]
+}

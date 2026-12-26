@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "campion-rationes-decem-ten-reasons-lat-eng-rickaby/ten-reasons-proposed-to-his-adversaries-for-disputation-rick",
+ "file": "campion_rationes-decem-ten-reasons-lat-eng_rickaby1914.txt",
+ "title": "Campion's Ten Reasons in Rickaby's English, with his Challenge to the Privy Council",
+ "row_ids": [
+  "campion_rationes-decem-ten-reasons-lat-eng_rickaby1914--ten-reasons-english"
+ ],
+ "work_lines": [
+  105,
+  5795
+ ],
+ "in_brief": "Edmund Campion's case of 1581 for a public debate on the Catholic faith, in a 1914 English translation, with Pollen's introduction and Campion's own English Challenge. It is fierce, one-sided argument against Protestants, written by a Jesuit under threat of arrest.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Ten Reasons is Edmund Campion's; the English here is Joseph Rickaby's translation, and J. H. Pollen wrote the introduction. The Challenge printed there is Campion's own English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 347,
+     "words": "We  may  now  turn  to  The  Challenge  itself"
+    },
+    {
+     "line": 132,
+     "words": "The  present  translation"
+    },
+    {
+     "line": 138,
+     "words": "was  at  hand  to  satisfy  it.  [J.H.P.]"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "Pollen says the Ten Reasons was written in Latin, as agreed with Persons. The English given with it is a later translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "It  was  in  Latin,  as"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Pollen says Campion landed in late June 1580 and soon wrote the Challenge. The Ten Reasons went to Persons in March 1581 and its printing finished near the end of June.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "Campion  landed  at  Dover  late  in  June,  1580,"
+    },
+    {
+     "line": 601,
+     "words": "His  book  was  finished"
+    },
+    {
+     "line": 765,
+     "words": "and  the  book  was  not  finished"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Pollen says Thomas Pounde urged Campion to write a statement in case he was captured, and Campion wrote the Challenge in half an hour.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "Thomas  Pounde,  of  Belmont"
+    },
+    {
+     "line": 281,
+     "words": "and  wrote  off  in  half  an  hour  an  open  letter  To"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Campion says his written statement was shown to many without his knowledge, opponents replied, and he now sets out the chief grounds of his confidence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3691,
+     "words": "deposited  a  copy  with  a  friend"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Challenge is addressed to the Privy Council; the Ten Reasons to the learned members of Oxford and Cambridge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "THE  RIGHT  HONOURABLE,  THE  LORDS  OF  HER"
+    },
+    {
+     "line": 3671,
+     "words": "Edmund  Campion,  to  the  Learned  Members  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Rickaby calls the Ten Reasons theses Campion wished to defend at Oxford's Divinity School, with as much rhetoric as logic and vehement language.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3636,
+     "words": "The  Ten  Reasons  represent  the  ten  theses,"
+    },
+    {
+     "line": 3645,
+     "words": "rhetoric  as  of  logic"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Campion writes as a Catholic priest of the Society of Jesus, and says he is strictly forbidden to deal in the realm's matters of state.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 381,
+     "words": "i.  I  confesse  that  I  am  (albeit  unworthie)  a  priest"
+    },
+    {
+     "line": 405,
+     "words": "iv.  I  never  had  mind,  and  am  strictly  forbidden  by"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the 1914 Manresa Press and Herder volume. Rickaby's preface is dated May 1910, and Pollen calls this the fifth English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3662,
+     "words": "Popfs  Hall,  Oxford,  May  1910."
+    },
+    {
+     "line": 132,
+     "words": "The  present  translation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Pollen says Campion gave an unsealed copy of the Challenge to Pounde, who began sharing it; opponents then named it the challenge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 288,
+     "words": "had  consigned  the  other  copy"
+    },
+    {
+     "line": 305,
+     "words": "Before  he  left  London  he"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This is one side of a bitter quarrel. Campion abuses Luther, Calvin and others, and reports their teaching as he chooses it, in order to refute it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3805,
+     "words": "What  induced  that  crime-laden  apostate  Luther  to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The English is not always literal: a note says one obscure passage of the Tenth Reason was paraphrased. Check the Latin in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5568,
+     "words": "I  have  here  paraphrased,  as  any  literal  translation  would"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Pollen says Persons insisted that Campion's many references be checked again, which was done with help from others, especially Thomas Fitzherbert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 621,
+     "words": "pion  declared  that  he  was  sure  he  had  verified"
+    },
+    {
+     "line": 629,
+     "words": "especially  through  Mr.  Thomas  Fitzherbert"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Pollen says Campion was seized the week after publication and died a martyr on 1 December 1581. Pollen writes as an admiring Catholic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1108,
+     "words": "last  act  of  Campion's  life  of  freedom"
+    },
+    {
+     "line": 107,
+     "words": "THOUGH  Blessed  Edmund  Campion's  Decent"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Pollen judges that the Challenge, though addressed to the Council, was really composed for Campion's fellow Catholics and their friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 517,
+     "words": "Catholics and their friends, and it is for them in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Pollen says the Ten Reasons was printed on a secret press at Stonor and left on seats at St Mary's, Oxford. He knew of three surviving copies of that first edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "Oxfordshire border where the secret press then"
+    },
+    {
+     "line": 991,
+     "words": "go out, then slipped his little books under the"
+    },
+    {
+     "line": 797,
+     "words": "to pick up two copies of this extremely rare volume"
+    },
+    {
+     "line": 800,
+     "words": "is the happy owner of a third copy"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Challenge: a priest's offer to dispute",
+   "ref": "The Challenge to the Privy Council, articles i-ix",
+   "lines": [
+    351,
+    512
+   ],
+   "anchor": {
+    "line": 429,
+    "words": "vi.  I  would  be  loth  to  speak  anything  that  might"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C9.S2",
+    "C9.S3"
+   ],
+   "establishes": "He states his mission, denies dealing in state affairs, seeks disputation, and says Jesuits will bear racking and death to restore the faith, praying for reconciliation.",
+   "limit": "His own declaration of 1580, written in case of arrest. It is not a record of how the Council received it."
+  },
+  {
+   "id": "p2",
+   "label": "Who may cut books from the Bible",
+   "ref": "First Reason, Holy Writ",
+   "lines": [
+    3778,
+    3998
+   ],
+   "anchor": {
+    "line": 3832,
+    "words": "Seven  whole"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C5.S1",
+    "C5.S1a",
+    "C5.S1b"
+   ],
+   "establishes": "He charges Protestants with cutting books from Scripture and says the Church, guardian not mistress of the canon, upheld the whole through councils, ending with Trent.",
+   "limit": "A polemical account of opponents' views. Check claims about Luther, Calvin and others against their own works."
+  },
+  {
+   "id": "p3",
+   "label": "The words of the Supper and who interprets",
+   "ref": "Second Reason, The Sense of Holy Writ",
+   "lines": [
+    3999,
+    4090
+   ],
+   "anchor": {
+    "line": 4013,
+    "words": "If  they  name  the  Gospel,  we  meet  them"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "He argues 'this is my body' favours Catholics, and that where the two sides dispute the sense, the ancient writers should decide.",
+   "limit": "One side's argument about the meaning of the words. The Protestant answers appear only as he states them."
+  },
+  {
+   "id": "p4",
+   "label": "A Church that can be seen",
+   "ref": "Third Reason, The Nature of the Church",
+   "lines": [
+    4091,
+    4212
+   ],
+   "anchor": {
+    "line": 4106,
+    "words": "Church:  that  it  is  called  the  holy  city,  the  fruit"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He argues the Church of Scripture was visible, and that a hidden church leaves opponents without any traceable people across fifteen centuries.",
+   "limit": "His reading of the opposing doctrine. It includes insults against Reformers and a disputed history."
+  },
+  {
+   "id": "p5",
+   "label": "Claiming the Fathers for Catholics",
+   "ref": "Fifth Reason, Fathers",
+   "lines": [
+    4394,
+    4665
+   ],
+   "anchor": {
+    "line": 4420,
+    "words": "ours  as  is  Gregory  XIII.  himself"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He says the early writers wholly support Catholic teaching, reports harsh Protestant remarks on them, and recalls John Jewel's challenge and the Catholic reply from Louvain.",
+   "limit": "The remarks of opponents are chosen by an adversary. Check each before repeating it."
+  },
+  {
+   "id": "p6",
+   "label": "Charges about evil, Christ, baptism and faith",
+   "ref": "Eighth Reason, Paradoxes",
+   "lines": [
+    4863,
+    5178
+   ],
+   "anchor": {
+    "line": 4889,
+    "words": "God is the author and"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C4.S1",
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "He lists sayings he attributes to Protestant leaders: that God causes evil, on Christ's sufferings, faith alone, assurance and infant baptism, and treats them as monstrous.",
+   "limit": "Quotations are clipped by an opponent with brief references. They do not fairly show what the authors taught."
+  },
+  {
+   "id": "p7",
+   "label": "Answering Protestant arguments",
+   "ref": "Ninth Reason, Sophisms",
+   "lines": [
+    5180,
+    5272
+   ],
+   "anchor": {
+    "line": 5215,
+    "words": "Find  me  Mass  or  Purgatory  in  the  Scriptures"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C13.S5",
+    "C5.S1d"
+   ],
+   "establishes": "He names four fallacies: attacking what Catholics do not hold, such as worship of many gods; quibbling over words; playing on double meanings; and arguing in a circle.",
+   "limit": "A sketch in a few lines each. It does not set out the Protestant case fully."
+  },
+  {
+   "id": "p8",
+   "label": "Saints in heaven, enemies in hell",
+   "ref": "Tenth Reason, All Manner of Witness",
+   "lines": [
+    5274,
+    5746
+   ],
+   "anchor": {
+    "line": 5395,
+    "words": "either  there  is  no  heaven  at  all,  or  heaven  belongs"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C3.S7",
+    "C11.S1",
+    "C11.S4"
+   ],
+   "establishes": "He claims the saints for Catholics, places Jews, pagans, Turks and heretics in hell as enemies of his Church, and appeals to Elizabeth to join his side.",
+   "limit": "A harsh, sweeping claim from a disputation piece. Give it only as his view. Verses demanding church gold are a persecutor's speech from Prudentius."
+  }
+ ]
+}

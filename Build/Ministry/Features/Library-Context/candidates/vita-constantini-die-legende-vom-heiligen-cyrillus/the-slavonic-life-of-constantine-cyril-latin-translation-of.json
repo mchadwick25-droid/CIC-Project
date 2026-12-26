@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "vita-constantini-die-legende-vom-heiligen-cyrillus/the-slavonic-life-of-constantine-cyril-latin-translation-of",
+ "file": "vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt",
+ "title": "The Slavonic Life of Constantine (Cyril), in the Latin translation of 1870",
+ "row_ids": [
+  "vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870--the-slavonic-life-of-constantine-cyril-latin-translation-of"
+ ],
+ "work_lines": [
+  19552,
+  20456
+ ],
+ "in_brief": "A saint's Life of Constantine, later called Cyril, who made letters for the Slavs, read here in the editors' Latin. It tells his debates, his Moravian mission and his death in Rome. It takes his side throughout, and its copies are late.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A saint's Life of Constantine the Philosopher, called Cyril at the end. It runs from his birth at Thessalonica to his death in Rome, with long reported debates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19556,
+     "words": "Vita  beati  doctoris  nostri  Constantini  philosophi,  primi  institutoris  slovenicae"
+    },
+    {
+     "line": 19577,
+     "words": "In  Thessalonicensi  urbe  vir  erat  quidam"
+    },
+    {
+     "line": 20414,
+     "words": "indidit  sibi  nomen  Cyrilli"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writer does not name himself in the text read here. Duemmler takes him for a Slav and a cleric, perhaps a disciple, and sees no decisive reason to name Clement, as Safarik did.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18140,
+     "words": "für  einen  Slaven  gibt"
+    },
+    {
+     "line": 18143,
+     "words": "Dass  er  ein  Geistlicher  gewesen"
+    },
+    {
+     "line": 18146,
+     "words": "An  Clemens  gerade"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Duemmler (1869) judges it the work of a well-informed contemporary. He finds no closer date, since the narrative ends with the saint's death and adds little about later events.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18458,
+     "words": "wohl  unterrichteten  Zeitgenossen"
+    },
+    {
+     "line": 18147,
+     "words": "Uber  die  Abfassungszeit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Duemmler says the Life survives only in a late fifteenth-century reworking and partly later copies. Outside support for its genuineness is lacking, so it must be judged from within.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18087,
+     "words": "in  einer  späten  Überarbeitung  des  fünfzehnten  Jahrhunderts"
+    },
+    {
+     "line": 18089,
+     "words": "äussere  Beglaubigung"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editors list seventeen manuscripts, none older than the fifteenth century, all Serbian or Russian forms of Slavonic. They think all probably rest on a Bulgarian source, and leave a Greek original open.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18031,
+     "words": "keiner  der  vielen  Texte  über  das  fünfzehnte"
+    },
+    {
+     "line": 18037,
+     "words": "Höchst  wahrscheinlich  beruhen  alle  auf"
+    },
+    {
+     "line": 18046,
+     "words": "aus  einer  griechischen  abzuleiten"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The 1870 Vienna edition prints a Slavonic text following a Lemberg manuscript to chapter 15, then mainly Vladislav's copy of 1479. Its Latin translation is Duemmler's and Miklosich's joint work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18055,
+     "words": "habe  ich  mich  an  die  Handschrift  4  angeschlossen"
+    },
+    {
+     "line": 18056,
+     "words": "von  da  an  folge  ich  haupt"
+    },
+    {
+     "line": 18065,
+     "words": "gemeinschaftliche  Arbeit  der  Genannten"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "What can be read here is the editors' Latin, a translation. The Slavonic text in this scan is unreadable, so no Slavonic wording should be quoted from it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Church Slavonic is unreadable"
+    },
+    {
+     "line": 19552,
+     "words": "Übersetzung  des  serbisch-slovenischen  Textes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer honours Constantine as \"our\" teacher who gave light to \"our\" people. The Life sides with him against image-breakers, Muslims, Jews and Latin clergy who allowed only three sacred languages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19571,
+     "words": "excitato  nobis  magistro  hoc,  qui  illuminavit  gentem  nostram"
+    },
+    {
+     "line": 20267,
+     "words": "nominavit  eos  trium  linguarum"
+    },
+    {
+     "line": 19681,
+     "words": "ne  adorarentur  sanctae  imagines"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "It was apparently written to be heard or read among Slavs as an example: it opens by asking a blessing and hopes that hearers will become like its subject.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19560,
+     "words": "Benedic,  pater"
+    },
+    {
+     "line": 19573,
+     "words": "ut,  qui  voluerit,  haec"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the full debate with the Jews the Life refers readers to Constantine's books, translated by Methodius in eight parts. It also cites an account of finding Clement's relics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20087,
+     "words": "inveniet  eam  in  libris  eius,  quos  ver"
+    },
+    {
+     "line": 19855,
+     "words": "ut  scribitur  in  inventione  eius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Duemmler compares it with the Pannonian Life of Methodius: alike in outlook, he says, but composed quite independently, with small contradictions between them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18459,
+     "words": "stantins  steht  dem  des  Methodius"
+    },
+    {
+     "line": 18460,
+     "words": "ganz  unabhängig  von  einander  entstanden"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Duemmler calls the work's nearest purpose the glorifying of its hero. He also says it gains liveliness from weaving in conversations and sayings, which he takes to be real ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18463,
+     "words": "Verherrlichung"
+    },
+    {
+     "line": 18467,
+     "words": "wirklicher  Unterredungen  und  Äusserungen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The report that Constantine found a gospel and psalter in \"Russian\" letters at Cherson troubled Duemmler greatly. He weighs Wattenbach's view that it is a later addition against a mix-up with a Gothic Bible.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19846,
+     "words": "evangelio  et  psalterio  rossicis  litteris  scripto"
+    },
+    {
+     "line": 18305,
+     "words": "Grosses  Bedenken  erregt"
+    },
+    {
+     "line": 18310,
+     "words": "als  späteren  Zusatz  beseitigen"
+    },
+    {
+     "line": 18312,
+     "words": "wechselung  muthmassen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The Life puts Constantine's death at Rome on 14 February, aged forty-two, in the year 6377 from creation. Duemmler reads this as 869, against an earlier reckoning of 868.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20429,
+     "words": "obdormivit  in  domino,  quadraginta"
+    },
+    {
+     "line": 20430,
+     "words": "a  creatione  totius  mundi"
+    },
+    {
+     "line": 18431,
+     "words": "Todesjahr  869"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The opening note thinks this Life is in all likelihood the one already recommended for reading in a Russian-Slavonic collection written in 1076, long before the surviving copies.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17946,
+     "words": "ist  aller  Wahrscheinlichkeit  nach"
+    },
+    {
+     "line": 17947,
+     "words": "in  dem  im  Jahre  1076"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Duemmler says other sources fail him for the debate with the patriarch and the mission to the Saracens. No other witness knows the Venice debate, he adds, though nothing attested contradicts it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18256,
+     "words": "lassen  die  anderen  Quellen  uns  auch  im  Stiche"
+    },
+    {
+     "line": 18381,
+     "words": "weiss  kein  anderer  Zeuge"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Life was written: opening note and Duemmler's introduction, lines 17939-18495"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "what prompted its writing: the Life's opening and Duemmler's introduction, lines 18075-18495 and 19552-19576"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The debate with the deposed patriarch on images",
+   "ref": "ch. V",
+   "lines": [
+    19681,
+    19718
+   ],
+   "anchor": {
+    "line": 19681,
+    "words": "Excitaverat  vero  Iannes  patriarcha  haeresim"
+   },
+   "speaker": "The narrator, reporting Iannes and Constantine",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Constantine defends honouring holy images: an image shows the form of the one pictured, and the law against likenesses is read as forbidding only shameful ones.",
+   "limit": "A debate as told by the hero's admirer, who also supplies the loser's arguments. Duemmler found no other source for it."
+  },
+  {
+   "id": "p2",
+   "label": "Debate with Muslims on the Trinity, enemies and tribute",
+   "ref": "ch. VI",
+   "lines": [
+    19719,
+    19806
+   ],
+   "anchor": {
+    "line": 19719,
+    "words": "Post  haec  vero  Agareni"
+   },
+   "speaker": "The narrator, reporting Saracen questioners and Constantine",
+   "questions": [
+    "C2.S3",
+    "C11.S4",
+    "C9.S4"
+   ],
+   "establishes": "Constantine answers objections that Christians divide God into three, fight despite the command to love enemies, and refuse tribute to the Arabs.",
+   "limit": "A Christian account of Muslim challenges, with the answers always winning; not a Muslim record. Duemmler found no other source for this mission."
+  },
+  {
+   "id": "p3",
+   "label": "Debate with Jews on law, Messiah and images",
+   "ref": "ch. X",
+   "lines": [
+    19930,
+    20096
+   ],
+   "anchor": {
+    "line": 19930,
+    "words": "Cum  vero  iterum  kaganum  convenisset"
+   },
+   "speaker": "The narrator, reporting Constantine and Jewish disputants at the Khazar court",
+   "questions": [
+    "C11.S1",
+    "C5.S2d",
+    "C5.S2c",
+    "C2.S8"
+   ],
+   "establishes": "Constantine argues from the prophets that the law of Moses has given way, that Christ has come, and that an image differs from an idol.",
+   "limit": "Christian polemic in which the Jewish speakers end by agreeing or falling silent. It shows how the writer's side argued, not what Jews held."
+  },
+  {
+   "id": "p4",
+   "label": "Khazar baptisms, and a threat of death",
+   "ref": "ch. XI, closing part",
+   "lines": [
+    20138,
+    20156
+   ],
+   "anchor": {
+    "line": 20146,
+    "words": "mox,  qui  potest,  ita  iubemus"
+   },
+   "speaker": "The Khazar ruler's side, then the narrator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Baptism is offered to the willing; a death penalty is announced for those who bow toward the west, pray in the Jewish way or hold the Saracen faith. About two hundred are baptised.",
+   "limit": "One report in a saint's Life, with difficult wording in the order itself. It does not show the threat was carried out.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "The sacred oak cut down",
+   "ref": "ch. XII",
+   "lines": [
+    20165,
+    20203
+   ],
+   "anchor": {
+    "line": 20165,
+    "words": "erat  autem  in  regione  Phul"
+   },
+   "speaker": "The narrator and Constantine, with the people who sacrificed at the tree",
+   "questions": [
+    "C11.S2",
+    "C9.S5"
+   ],
+   "establishes": "Constantine preaches to people who sacrifice at an oak and pray there for rain, though he calls them already baptised. They kiss the gospel, then fell and burn the tree.",
+   "limit": "A missionary story told as a success. The people say they had the custom from their fathers and feared death and drought."
+  },
+  {
+   "id": "p6",
+   "label": "Moravia asks for a teacher; letters are made",
+   "ref": "chs. XIV-XV",
+   "lines": [
+    20216,
+    20291
+   ],
+   "anchor": {
+    "line": 20219,
+    "words": "doctorem  non  habemus,  qui  nos  nostra  lingua"
+   },
+   "speaker": "The narrator, with Rastislav, the emperor and Constantine",
+   "questions": [
+    "C5.S6b",
+    "C12.S2"
+   ],
+   "establishes": "Rastislav asks for a teacher in his people's tongue; after prayer Constantine composes letters, begins the gospel, translates church services and meets Latin clergy who object.",
+   "limit": "The writer's account of a disputed mission, including opponents' teachings as he reports them.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p7",
+   "label": "The defence of Slavonic at Venice",
+   "ref": "ch. XVI",
+   "lines": [
+    20292,
+    20377
+   ],
+   "anchor": {
+    "line": 20292,
+    "words": "Venetiis  vero  cum  esset,  convenerunt"
+   },
+   "speaker": "Latin bishops, priests and monks, answered by Constantine",
+   "questions": [
+    "C5.S6b",
+    "C12.S2"
+   ],
+   "establishes": "Against the claim that only Hebrew, Greek and Latin may praise God, Constantine cites rain and sun given to all, many peoples' own letters, and scripture, chiefly 1 Corinthians 14.",
+   "limit": "A speech given to the hero by his biographer, much of it long quotation of scripture. Duemmler knew no other witness to this debate."
+  },
+  {
+   "id": "p8",
+   "label": "Welcome in Rome, death and burial",
+   "ref": "chs. XVII-XVIII",
+   "lines": [
+    20379,
+    20456
+   ],
+   "anchor": {
+    "line": 20384,
+    "words": "libros  slovenicos  consecratos  deposuit"
+   },
+   "speaker": "The narrator, with the pope, Roman bishops, Constantine and Methodius",
+   "questions": [
+    "C6.S2",
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "The pope receives the Slavonic books and has disciples ordained; Constantine takes the monk's habit and the name Cyril, prays, dies and is buried in St Clement's, where miracles are reported.",
+   "limit": "A Slavonic admirer's picture of Rome's approval. Miracles and honours are told as part of praising the saint."
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "cranmer-miscellaneous-writings-and-letters-cox1846/letters-of-thomas-cranmer-1533-1556",
+ "file": "cranmer_miscellaneous-writings-and-letters_cox1846.txt",
+ "title": "Letters of Thomas Cranmer (Cox's edition, 1846)",
+ "row_ids": [
+  "cranmer_miscellaneous-writings-and-letters_cox1846--letters-of-thomas-cranmer"
+ ],
+ "work_lines": [
+  22261,
+  44571
+ ],
+ "in_brief": "Letters of Thomas Cranmer from 1531 to his imprisonment under Mary, with some letters to him, edited by J. E. Cox in 1846. They include embassy reports, church business, sermon reports, theological argument, and pleas from prison. Some dates are disputed and some originals damaged.",
+ "claims": [
+  {
+   "field": "authorship",
+   "statement": "Cox's numbered series is mainly Thomas Cranmer's own letters, but also prints some letters to him from others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22264,
+     "words": "ARCHBISHOP CRANMER."
+    },
+    {
+     "line": 24728,
+     "words": "THE DUKE OF NORFOLK TO CRANMER"
+    },
+    {
+     "line": 38706,
+     "words": "DANTISCUS TO CIIANMER"
+    }
+   ],
+   "id": "c1"
+  },
+  {
+   "field": "date",
+   "statement": "The first letter is dated 13 June, with 1531 supplied in brackets; the series reaches Cranmer's imprisonment, with letters from prison dated 1555.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22449,
+     "words": "xiii. day of June"
+    },
+    {
+     "line": 44265,
+     "words": "consilium et auxilium. Vale. £Nov. 1555.]"
+    }
+   ],
+   "id": "c2"
+  },
+  {
+   "field": "audience",
+   "statement": "He writes to Henry VIII, Cromwell, Queen Mary, the council, clergy and religious houses, private persons and Continental reformers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22456,
+     "words": "TO KING HENRY VIII"
+    },
+    {
+     "line": 27428,
+     "words": "not but you do right well remember"
+    },
+    {
+     "line": 41725,
+     "words": "WE read in the Acts of the Apostles"
+    },
+    {
+     "line": 42940,
+     "words": "TO MRS WILKINSON"
+    }
+   ],
+   "id": "c3"
+  },
+  {
+   "field": "genre",
+   "statement": "Working letters of many kinds: embassy reports, church administration, sermon reports, theological argument, petitions and letters from prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22458,
+     "words": "PLBASETH it your highness to understand"
+    },
+    {
+     "line": 31135,
+     "words": "The scope and effect of both my sermons"
+    }
+   ],
+   "id": "c4"
+  },
+  {
+   "field": "occasion",
+   "statement": "The early letters to Henry include reports sent from the emperor's court, where Cox's note says Cranmer was sole ambassador.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22482,
+     "words": "This and the following letter are reports from"
+    }
+   ],
+   "id": "c5"
+  },
+  {
+   "field": "perspective",
+   "statement": "Under Henry he upholds royal supremacy: he reports preaching at Canterbury, by the king's command, that the king is supreme head and the bishop of Rome not God's vicar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31120,
+     "words": "your grace commanded all"
+    },
+    {
+     "line": 31124,
+     "words": "is the supreme head of this church of England"
+    },
+    {
+     "line": 31136,
+     "words": "that the bishop of Rome was not God's vicar"
+    }
+   ],
+   "id": "c6"
+  },
+  {
+   "field": "perspective",
+   "statement": "In 1553, asking Mary's pardon, he says private subjects may not reform what is amiss but must quietly suffer what they cannot amend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42929,
+     "words": "To private subjects it appertaineth not to reform"
+    }
+   ],
+   "id": "c7"
+  },
+  {
+   "field": "language",
+   "statement": "Most letters are in English; letters to Continental reformers are in Latin, and the edition prints English translations of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41383,
+     "words": "QUOD ad litteras tuas Tiguri datas"
+    },
+    {
+     "line": 41461,
+     "words": "[TRANSLATION.]"
+    }
+   ],
+   "id": "c8"
+  },
+  {
+   "field": "edition",
+   "statement": "John Edmund Cox edited them for the Parker Society (1846), saying the letters were checked against the original manuscripts as far as practicable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22305,
+     "words": "lated with and corrected by the original"
+    }
+   ],
+   "id": "c9"
+  },
+  {
+   "field": "transmission",
+   "statement": "Some letters are damaged: the letter to Henry about Anne Boleyn was much injured by fire, and its missing sentences are supplied from Burnet.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30903,
+     "words": "letter is much injured by fire"
+    }
+   ],
+   "id": "c10"
+  },
+  {
+   "field": "caution",
+   "statement": "Order is not strictly chronological: a letter to the king dated 1541 stands last because it was found too late to be placed properly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44504,
+     "words": "It was not discovered in sufficient time"
+    }
+   ],
+   "id": "c11"
+  },
+  {
+   "field": "uncertainty",
+   "statement": "The date of the Canterbury sermons letter was disputed: some writers named 1534, Strype and Todd 1535; Cox prints Jenkyns's argument for 1536.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31077,
+     "words": "Dr Jenkyns has fixed the date of this letter."
+    },
+    {
+     "line": 31079,
+     "words": "Some writers have named 1534"
+    },
+    {
+     "line": 31080,
+     "words": "Strype (Mem. of Abp. Cran"
+    }
+   ],
+   "id": "c12"
+  },
+  {
+   "field": "relationship",
+   "statement": "In April 1534 he told Cromwell that Fisher and More would swear to the succession but not its preamble, and advised accepting that oath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27428,
+     "words": "not but you do right well remember, that my lord of Rochester"
+    },
+    {
+     "line": 27551,
+     "words": "should not be refused, if they will be sworn"
+    }
+   ],
+   "id": "c13"
+  },
+  {
+   "field": "dependency",
+   "statement": "Cox's footnotes draw heavily on earlier historians such as Strype, Burnet, Foxe and Jenkyns, so his notes carry their views.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22313,
+     "words": "Dr Jenkyns considers, that this letter was"
+    },
+    {
+     "line": 22321,
+     "words": "See Todd's Life of Abp. Cran"
+    }
+   ],
+   "id": "c14"
+  },
+  {
+   "field": "caution",
+   "statement": "The scan mixes marginal source notes and footnotes into the letters and misreads words; check quotations against the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 30917,
+     "words": "a perplexity, that jniy mind is clean amazed"
+    },
+    {
+     "line": 22458,
+     "words": "PLBASETH it your highness"
+    }
+   ],
+   "id": "c15"
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1555 prison letter to Peter Martyr was found at Zurich in 1843. Cox quotes a judgement that it appears undoubtedly to be in Cranmer's own hand, with the signature added by another.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44418,
+     "words": "The signature is added by another hand"
+    },
+    {
+     "line": 44433,
+     "words": "This letter was discovered at Zurich by the Rev."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "label": "Counsel to Henry on Anne Boleyn's arrest",
+   "ref": "Letter CLXXIV (3 May 1536)",
+   "lines": [
+    30860,
+    30958
+   ],
+   "anchor": {
+    "line": 30917,
+    "words": "I never had better opinion in woman"
+   },
+   "speaker": "Cranmer, to Henry VIII",
+   "questions": [],
+   "establishes": "Urges patience; he had never thought better of a woman, but if guilty she must be hated as slandering the gospel. A postscript regrets such faults can be proved.",
+   "limit": "A careful letter to the king in a crisis, with fire damage filled from Burnet. It is not evidence of her guilt; Cox notes that historians judge the letter differently.",
+   "id": "p1"
+  },
+  {
+   "label": "Preaching against papal authority at Canterbury",
+   "ref": "Letter CLXXVII to Henry VIII",
+   "lines": [
+    31038,
+    31319
+   ],
+   "anchor": {
+    "line": 31135,
+    "words": "The scope and effect of both my sermons"
+   },
+   "speaker": "Cranmer, to Henry VIII",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Sets out his sermons: the pope is not God's vicar, Rome's holiness is only a name, its laws and ceremonies do not remit sin. He says a prior preached the opposite.",
+   "limit": "His own summary of preaching done at royal command, giving only his side of the quarrel with the prior.",
+   "id": "p2"
+  },
+  {
+   "label": "Asking licence for an English Bible",
+   "ref": "Letters CXCIV-CXCVII (August 1537)",
+   "lines": [
+    32930,
+    33101
+   ],
+   "anchor": {
+    "line": 32954,
+    "words": "the same may be sold and read"
+   },
+   "speaker": "Cranmer, to Cromwell",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "He asks that a new translation be licensed for everyone to read until the bishops make a better one, then thanks Cromwell that the king has allowed it.",
+   "limit": "Short letters among other business. They show the request and his joy, not how widely it was read.",
+   "id": "p3"
+  },
+  {
+   "label": "Abolishing old ceremonies with teaching",
+   "ref": "Letter to Henry VIII, January 1545 or 1546",
+   "lines": [
+    39847,
+    39910
+   ],
+   "anchor": {
+    "line": 39897,
+    "words": "would be set forth some doctrine"
+   },
+   "speaker": "Cranmer, to Henry VIII",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Sends a draft letter ending some rites and asks that teaching explain the change, or the ignorant will think honour to Christ is taken away.",
+   "limit": "Advice to the king; editors dispute the year. In Foxe's account, quoted in Cox's note, Henry then declined to sign the letters for the time being.",
+   "id": "p4",
+   "read_with": "The draft royal letter just before, lines 39797-39828, and Cox's note, lines 39919-39974"
+  },
+  {
+   "label": "Marriage and divorce, against polygamy",
+   "ref": "Letter CCLXXII to Osiander (December 1540), translation",
+   "lines": [
+    39067,
+    39195
+   ],
+   "anchor": {
+    "line": 39093,
+    "words": "when you allow a man after a divorce"
+   },
+   "speaker": "Cranmer, to Andreas Osiander",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Argues from scripture and the early church that marriage joins one to one until death, and challenges German reformers' allowances, asking why \"Philip\" let a husband take a second wife.",
+   "limit": "A private theological challenge in Latin, read here in the edition's translation; it gives only Cranmer's side. Cox's note identifies \"Philip\" as Melanchthon.",
+   "id": "p5"
+  },
+  {
+   "label": "Calling for a Protestant council",
+   "ref": "Letter CCXCVIII to Melanchthon (March 1552), translation",
+   "lines": [
+    41723,
+    41776
+   ],
+   "anchor": {
+    "line": 41753,
+    "words": "that the sacrament of unity is made"
+   },
+   "speaker": "Cranmer, to Melanchthon",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Wishes learned reformers would meet, after the apostles' example, to settle doctrine, especially disputes over the Lord's Supper, while Trent sits; reports that the king offers England and his help.",
+   "limit": "One appeal; it shows his aim and the king's promised support as he reports it, not that a synod met.",
+   "id": "p6"
+  },
+  {
+   "label": "Seeking Mary's pardon",
+   "ref": "Letter CCCX (1553)",
+   "lines": [
+    42675,
+    42939
+   ],
+   "anchor": {
+    "line": 42785,
+    "words": "I never liked"
+   },
+   "speaker": "Cranmer, to Queen Mary",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Asks mercy for signing Edward's will, says he opposed it, denies plotting with Northumberland, and asks leave to write on religion, whose reform he says lies with the queen alone.",
+   "limit": "A prisoner's plea, shaped to win pardon; his account of the signing should be compared with other witnesses.",
+   "id": "p7"
+  },
+  {
+   "label": "Advising Mrs Wilkinson to flee persecution",
+   "ref": "Letter CCCXI to Mrs Wilkinson",
+   "lines": [
+    42940,
+    43033
+   ],
+   "anchor": {
+    "line": 43022,
+    "words": "to withdraw yourself from the malice"
+   },
+   "speaker": "Cranmer, to Mrs Wilkinson",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Urges her to go where God is truly served, citing Christ, Paul and the apostles, who fled when they could and stood firm when caught.",
+   "limit": "Counsel to one woman from a prisoner; it does not say all should flee.",
+   "id": "p8"
+  }
+ ]
+}

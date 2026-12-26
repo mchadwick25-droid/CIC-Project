@@ -1,0 +1,543 @@
+{
+ "schema_version": 1,
+ "work_key": "eghishe-history-of-vartan-and-the-armenian-war-neu/elishe-history-of-vartan-and-of-the-battle-of-the-armenians",
+ "file": "eghishe_history-of-vartan-and-the-armenian-war_neumann1830.txt",
+ "title": "Elishe, History of Vartan and of the Battle of the Armenians (Neumann's 1830 English)",
+ "row_ids": [
+  "eghishe_history-of-vartan-and-the-armenian-war_neumann1830--history-of-vartan"
+ ],
+ "work_lines": [
+  1032,
+  4876
+ ],
+ "in_brief": "An Armenian history of the religious war with Persia under Yazdgerd II, written for a priest named David from the side of those who held to the church. The author says he saw the miseries himself. This 1830 English version leaves out passages of religious reflection, and its translator suspected that copyists had damaged the text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication tells the priest David, of the house of the Mamigonians, that the history he asked for is composed. The first chapter says the author was an eyewitness of the miseries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1035,
+     "words": "TO THE PRIEST DAVID, OF THE HOUSE OF THE MAMIGONIANS"
+    },
+    {
+     "line": 1037,
+     "words": "thou hast requested, I have composed"
+    },
+    {
+     "line": 1118,
+     "words": "all the miseries of which we ourselves have been eye-witnesses"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Neumann identifies the author as Elisaeus, pupil of Sahag and Mesrob, Vartan's secretary and a bishop, more probably after leaving that office. Langlois in 1869 gives both posts as what some writers say.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 573,
+     "words": "Elisseus, as has been above stated, was a disciple of Sahag and"
+    },
+    {
+     "line": 576,
+     "words": "At the same time, or what is more probable"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 77881,
+     "words": "Selon d’autres écrivains , Élisée"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 77887,
+     "words": "prétendent qu’il exerça les fonctions épiscopales"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Neumann calls the author a contemporary of what he relates. Langlois says the date of his birth is unknown and that some writers place his death in 480.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 510,
+     "words": "following work ofElisaeus, a contemporary of the circumstances related"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 77874,
+     "words": "Élisée appartient à la classe des seconds"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 77875,
+     "words": "On ignore le lieu et la date de sa naissance"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 77979,
+     "words": "écrivains, à lan 480 de notre ère"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "By Neumann's reckoning the story runs from Yazdgerd II's accession in 439 to a battle in June 451, closing with judgement on the governor Vasag. Ormanian in 1912 dates the battle 26 May 451.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 749,
+     "words": "Eliseeus commences his history with the accession of Yasgerd II"
+    },
+    {
+     "line": 758,
+     "words": "in June 451 of our era"
+    },
+    {
+     "line": 761,
+     "words": "Vasag, was condemned"
+    },
+    {
+     "file": "ormanian_church-of-armenia_gregory1912.txt",
+     "line": 2256,
+     "words": "26th  of  May,  451"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The dedication gives comfort, hope and encouragement to the brave as the aim. The close adds that the account makes Vasag's misdeeds known so that hearers keep away from his ways.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1078,
+     "words": "thing in love, to the comfort of friends, to the hope of the hopeful"
+    },
+    {
+     "line": 4873,
+     "words": "I have written down these recollections, to make known his excesses"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A history planned in seven chapters, which quotes royal orders, letters and speeches. The dedication says it may give a foretaste of heavenly government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1038,
+     "words": "in the following seven chapters"
+    },
+    {
+     "line": 1051,
+     "words": "may give a foretaste of the heavenly government"
+    },
+    {
+     "line": 1239,
+     "words": "this is a copy of the order"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The telling takes the church's side: King Yazdgerd is counted among Satan's accomplices, Vasag, who went over to the Persian creed, is condemned as an apostate, and the burning of fire temples is praised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1133,
+     "words": "belonged to the accomplices of Satan"
+    },
+    {
+     "line": 2828,
+     "words": "whole heart gone over to the Persian creed"
+    },
+    {
+     "line": 2990,
+     "words": "before this excellent consummation was effected"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The work addresses the priest David. It also says it narrates some of the persecutions so that fellow believers may be moved to pity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1035,
+     "words": "TO THE PRIEST DAVID"
+    },
+    {
+     "line": 2578,
+     "words": "believers should be moved thereby to pity us"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is Armenian; this file is C. F. Neumann's English translation, published in London in 1830 for the Oriental Translation Fund, held as uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "TRANSLATED FROM THE ARMENIAN"
+    },
+    {
+     "line": 88,
+     "words": "PRINTED FOR THE ORIENTAL TRANSLATION FUND"
+    },
+    {
+     "line": 12,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Neumann translated from the 1828 St Lazaro (Venice) edition, which he says drew on two Constantinople printings and six manuscripts, and still left much to be desired critically.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "Constantinople editions were consulted"
+    },
+    {
+     "line": 620,
+     "words": "this edition leavea much to be desired"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The English is not complete. Neumann's footnotes say he omitted passages of religious reflection, including two pages at one place, and a sermon before the battle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1218,
+     "words": "Here some spiritual reflections are passed over"
+    },
+    {
+     "line": 2612,
+     "words": "I here omit two pages of religious reflections"
+    },
+    {
+     "line": 4017,
+     "words": "I have omitted the sermon"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Neumann says chapter five is wanting in all manuscripts and that editors split chapter six to fill it. Whether a chapter is really lost he finds hard to decide; elsewhere he suspects deliberate mutilation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 644,
+     "words": "manuscripts, the fifth chapter is wanting"
+    },
+    {
+     "line": 645,
+     "words": "earliest edition divided the sixth chapter into two parts"
+    },
+    {
+     "line": 647,
+     "words": "being so small, in comparison with the others"
+    },
+    {
+     "line": 649,
+     "words": "The manuscript of Elisaeus appears in other parts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Langlois repeats Thomas Artsruni's report that Barsauma erased Artsruni mentions from Elishe's history. Neumann holds that the history Barsauma obtained was a different, general history of Armenia.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 78110,
+     "words": "Alors Barsouma,"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 78111,
+     "words": "par esprit de vengeance, effaca toutes les"
+    },
+    {
+     "line": 709,
+     "words": "had also prepared a general history of Armenia"
+    },
+    {
+     "line": 710,
+     "words": "battle of the Armenians cannot possibly have been meant"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Editions add an eighth chapter on the priests' sufferings, not translated here. Neumann calls it a separate work; Langlois reports critics who give it to a continuator, and finds their reason insufficient.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "An Eighth Chapter beside"
+    },
+    {
+     "line": 747,
+     "words": "The editors have, then, joined two"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 78076,
+     "words": "continuateur anonyme"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 78080,
+     "words": "Cette raison n’est pas suffisante"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The battle's death figures clash: 1,036 Armenians and 3,544 on the Persian side, whose loss is then called seven times the Armenian. Neumann notes some error in the writing of the numbers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4227,
+     "words": "In the whole, there fell one thousand and thirty-six"
+    },
+    {
+     "line": 4229,
+     "words": "on this day there fell 3544"
+    },
+    {
+     "line": 4232,
+     "words": "seven times as great as that of the Armenians"
+    },
+    {
+     "line": 4250,
+     "words": "There mast be some error in the writing of the numbers"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Neumann says the three principal manuscripts behind the 1828 edition were written in 1120, 1146 and 1207. The last, by a notice in it, copies one written in 616.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 617,
+     "words": "manuscripts, of which the three principal were written"
+    },
+    {
+     "line": 619,
+     "words": "is a faithful transcript of a copy written"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the history was written: the dedication, lines 1032-1091, the closing lines 4856-4876, and Neumann's preface, lines 560-790"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year of composition: the dedication, lines 1032-1091, the closing lines 4856-4876, Neumann's preface, lines 505-790, and Langlois's introduction to Elisha, from line 77874 of his volume"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Persian vizier's case against Christianity",
+   "ref": "Chapter II, the proclamation of Mihr-Narseh",
+   "lines": [
+    1605,
+    1715
+   ],
+   "anchor": {
+    "line": 1614,
+    "words": "Know, that all men who dwell under heaven and hold not the belief"
+   },
+   "speaker": "Mihr-Narseh, Grand Vizier, in a proclamation quoted by the author",
+   "questions": [],
+   "establishes": "Tells of two sons of the god Zruan, one the source of good and one of evil, and attacks Christian teaching on death, God's birth and crucifixion, poverty and celibacy.",
+   "limit": "An opponent's words as this Christian author gives them, in order to be answered. Not independent evidence for Persian teaching."
+  },
+  {
+   "id": "p2",
+   "label": "The bishops answer: one God, evil, and Christ",
+   "ref": "Chapter II, reply of Joseph and the bishops",
+   "lines": [
+    1717,
+    2161
+   ],
+   "anchor": {
+    "line": 1845,
+    "words": "that one God is the creator"
+   },
+   "speaker": "Bishop Joseph and those with him, in a letter quoted by the author",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C1.S3",
+    "C2.S7",
+    "C9.S3"
+   ],
+   "establishes": "Pledges prayer for the king, denies an evil creator, traces sin to free will, confesses Christ as truly God and man who died and rose, and refuses to give up the faith.",
+   "limit": "A letter as reported within this history, in 1830 English; some sentences, on Christ especially, are hard to follow. The list of senders includes an Elisaeus, bishop of the Amadunians.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Nobles before the king, and a feigned submission",
+   "ref": "Chapter II, at the royal court",
+   "lines": [
+    2184,
+    2460
+   ],
+   "anchor": {
+    "line": 2332,
+    "words": "for religion is no institution of man"
+   },
+   "speaker": "The Armenian princes, the king, and the narrator",
+   "questions": [
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "The princes tell the king the sun is no god; he threatens chains, exile and demolished churches. On a secretly Christian adviser's counsel they announce that they will conform, while vowing to stay firm.",
+   "limit": "The speeches are as the author gives them. He presents the submission as a stratagem; how others judged it at home comes in the next chapter."
+  },
+  {
+   "id": "p4",
+   "label": "Resistance at the church doors",
+   "ref": "Chapter III, the Magi arrive in Armenia",
+   "lines": [
+    2623,
+    2790
+   ],
+   "anchor": {
+    "line": 2650,
+    "words": "But the holy priest Leont was"
+   },
+   "speaker": "The narrator, then the chief Mogbed speaking to the governor Vasag",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Bishops rally men and women of every rank; a crowd led by the priest Leont drives off the Magi with stones. The Mogbed recalls how earlier persecution failed and advises against forcing the religion.",
+   "limit": "A Christian account of a local clash. The Persian official's admiring speech is the author's report of it, and should be weighed as such."
+  },
+  {
+   "id": "p5",
+   "label": "The night before the battle",
+   "ref": "Chapter V, Vartan's address and the eve of battle",
+   "lines": [
+    3836,
+    4015
+   ],
+   "anchor": {
+    "line": 4009,
+    "words": "all the Catechumens in the army"
+   },
+   "speaker": "The narrator, and the general Vartan addressing his allies",
+   "questions": [
+    "C9.S4",
+    "C9.S2"
+   ],
+   "establishes": "Vartan urges that what they did bravely for a mortal king be done for the immortal one, and reads of the Maccabees; clergy attend; catechumens are baptised overnight and receive the Eucharist next morning.",
+   "limit": "Shows how this author understood armed defence of the faith. The translator leaves out part of Vartan's speech and the priest Leont's sermon."
+  },
+  {
+   "id": "p6",
+   "label": "Faithful in caves and mountains after the defeat",
+   "ref": "Chapter VII",
+   "lines": [
+    4354,
+    4405
+   ],
+   "anchor": {
+    "line": 4390,
+    "words": "Each was to himself a church"
+   },
+   "speaker": "The narrator, quoting the people's resolve",
+   "questions": [
+    "C12.S6",
+    "C9.S2"
+   ],
+   "establishes": "Households flee to remote places, live on herbs, sing psalms and read scripture, and give up property rather than accept the faith of the Magi.",
+   "limit": "An idealising picture by a partisan writer of those who fled; it does not show what all Armenians did."
+  },
+  {
+   "id": "p7",
+   "label": "The Armenians strike back and destroy the fire temples",
+   "ref": "Chapter III, the attack on the Magi's camp and the Persian strongholds",
+   "lines": [
+    2866,
+    3006
+   ],
+   "anchor": {
+    "line": 2961,
+    "words": "burned the houses of idolatry"
+   },
+   "speaker": "The narrator, with words of the bishops, the soldiers and the people",
+   "questions": [
+    "C9.S5",
+    "C9.S4"
+   ],
+   "establishes": "A dissenting prince is stoned to death; the league storms the camp and Persian strongholds, takes captives, burns fire temples, puts their vessels in churches and sets up crosses. The author sees divine favour.",
+   "limit": "One partisan's approving account of a single year's revolt. He tells the violence and the conversions that followed as triumph; the lines give only the Armenian side."
+  },
+  {
+   "id": "p8",
+   "label": "An appeal to the Christian emperor fails",
+   "ref": "Chapter III, letter to Theodosius and its outcome",
+   "lines": [
+    3048,
+    3126
+   ],
+   "anchor": {
+    "line": 3108,
+    "words": "In the place of Theodosius reigned"
+   },
+   "speaker": "The Armenian league in a letter, then the narrator",
+   "questions": [],
+   "establishes": "The league asks Theodosius for help; he dies first, and Marcian, advised against it, makes a treaty with the Persian king and withdraws aid.",
+   "limit": "The author's account and judgement of Marcian, whom he calls a coward; the letter is as he reproduces it."
+  }
+ ]
+}

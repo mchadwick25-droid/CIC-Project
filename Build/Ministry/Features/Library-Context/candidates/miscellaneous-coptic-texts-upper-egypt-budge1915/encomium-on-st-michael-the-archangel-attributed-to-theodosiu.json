@@ -1,0 +1,510 @@
+{
+ "schema_version": 1,
+ "work_key": "miscellaneous-coptic-texts-upper-egypt-budge1915/encomium-on-st-michael-the-archangel-attributed-to-theodosiu",
+ "file": "miscellaneous-coptic-texts-upper-egypt_budge1915.txt",
+ "title": "Encomium on Saint Michael the Archangel, under the name of Theodosius of Alexandria",
+ "row_ids": [
+  "miscellaneous-coptic-texts-upper-egypt_budge1915--theodosius-encomium-michael"
+ ],
+ "work_lines": [
+  50732,
+  53012
+ ],
+ "in_brief": "A festival sermon on the archangel Michael, in Coptic with Budge's 1915 English. Its manuscript title names Theodosius, Archbishop of Alexandria, but treat that as the manuscript's claim. It urges alms and offerings in Michael's name and tells of a charitable couple.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Coptic manuscript's title says Apa Theodosius, Archbishop of Rakote (Alexandria in Budge's heading), pronounced this sermon on Saint Michael.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50738,
+     "words": "THE ENCOMIUM WHICH OUR HOLY FATHER"
+    },
+    {
+     "line": 50740,
+     "words": "THEODOSIUS/ ARCHBISHOP OF RAKOTE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Treat Theodosius's authorship as the manuscript's claim, not a proven fact. The name comes from the title; the editor repeats it, which is not independent proof.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50738,
+     "words": "THE ENCOMIUM WHICH OUR HOLY FATHER"
+    },
+    {
+     "line": 5629,
+     "words": "Theodosius opens his discourse with an acknowledgement"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Budge notes that Theodosius took the patriarchal throne about 536. That dates the man named in the title, not the writing of this text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50762,
+     "words": "He ascended the patriarchal throne about"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Budge describes manuscript Oriental 7021, which contains only this work. His description dates the copying to A.D. 987, though his translated colophon marks the date as obliterated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2073,
+     "words": "The copying of the"
+    },
+    {
+     "line": 2077,
+     "words": "of the Indiction of the year 703"
+    },
+    {
+     "line": 2088,
+     "words": "tains one composition only"
+    },
+    {
+     "line": 53059,
+     "words": "The date is obliterated"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "A second manuscript, Oriental 6781, which Budge dates to A.D. 983, also holds the sermon, lacking six leaves at the start, with readings for Michael's feast.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2135,
+     "words": "8th day of the month Meshir"
+    },
+    {
+     "line": 2146,
+     "words": "The Encomium which Theodosius, Archbishop of"
+    },
+    {
+     "line": 2147,
+     "words": "Alexandria, pronounced on Saint Michael. Six leaves"
+    },
+    {
+     "line": 2150,
+     "words": "The Service for the commemoration festival of Saint"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The title places the sermon on Michael's festival, the twelfth of Athor. The speaker says his hearers asked him to speak about the archangel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50742,
+     "words": "ARCHANGEL MICHAEL, WHICH IS THE TWELFTH"
+    },
+    {
+     "line": 50890,
+     "words": "as ye have asked me to make a discourse"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The speaker addresses hearers as his beloved, God-loving children, and reports them as small and great, male and female, asking him to lead them to the festival.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50835,
+     "words": "I conjure you, O my beloved, my God-loving children"
+    },
+    {
+     "line": 50824,
+     "words": "Ye all cry out to me, whether small or"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a festival sermon of praise. It includes a heavenly banquet where saints and angels answer the preacher, a long story about a couple, and a closing prayer to Michael.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51153,
+     "words": "I will enquire of them"
+    },
+    {
+     "line": 51863,
+     "words": "whilst they are in the world, listen to"
+    },
+    {
+     "line": 52850,
+     "words": "O thou archangel and Commander-in-Chief of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The sermon presses hearers to give alms and offerings in Michael's name, promising that Michael presents them to God and that givers are repaid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51808,
+     "words": "whatsoever thou shalt give to men, Michael shall take"
+    },
+    {
+     "line": 52668,
+     "words": "ye will hesitate any longer to give gifts"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The speaker holds that only the Trinity is God, yet Michael, like a king's favoured soldier, can always approach God and carries the givers' offerings to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51833,
+     "words": "There is no god except the God of heaven"
+    },
+    {
+     "line": 51835,
+     "words": "answer unto thee, saying, Thou speakest well"
+    },
+    {
+     "line": 51848,
+     "words": "And he hath power to"
+    },
+    {
+     "line": 51854,
+     "words": "for the archangel taketh the sacrifices and gifts"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The preacher has an imagined listener remind him that he has already given a discourse on the New Moon and an encomium on John the Baptist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50787,
+     "words": "uttered a Discourse on the New Moon"
+    },
+    {
+     "line": 50789,
+     "words": "hast already pronounced an Encomium on the life of him"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The sermon is held in the Coptic dialect of Upper Egypt, printed with Budge's English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "All these texts are written in the dialect"
+    },
+    {
+     "line": 1040,
+     "words": "XIII. The Encomium of Theodosius, Archbishop of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "E. A. Wallis Budge edited and translated it for the British Museum (1915), in a pioneer edition he says could not treat historical or theological questions adequately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 864,
+     "words": "The chief object of the publication of this pioneer"
+    },
+    {
+     "line": 867,
+     "words": "Its plan and scope rendered it impossible"
+    },
+    {
+     "line": 7,
+     "words": "printed by order of the Trustees, sold at the British Museum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The speeches of Adam, Abel and the other banqueters are part of the preacher's staging. Do not quote them as scripture or as those figures' own words.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 51153,
+     "words": "I will enquire of them"
+    },
+    {
+     "line": 51202,
+     "words": "Adam saith, ' Hearken unto me, O my son"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan carries OCR errors, and Budge marks places where damp has obliterated words or where his rendering is doubtful. Check any quotation against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2047,
+     "words": "the lower part of the"
+    },
+    {
+     "line": 51063,
+     "words": "Some words obliterated by damp"
+    },
+    {
+     "line": 52496,
+     "words": "Rendering doubtful. Perhaps the oboli"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Budge places both manuscripts in the Edfu collection. By his account, each colophon names a donor who gave the book to a shrine of Michael for blessing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5627,
+     "words": "This Encomium is extant in two manuscripts of the Edfu"
+    },
+    {
+     "line": 2083,
+     "words": "He gave the"
+    },
+    {
+     "line": 2142,
+     "words": "the volume was given by her to the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the sermon was composed: preface lines 690-760, manuscript descriptions 2040-2200, summary 5624-6001, translation 50732-53059"
+  },
+  {
+   "field": "place",
+   "looked_in": "where it was preached: translation title and text lines 50732-53012, summary 5624-6001"
+  },
+  {
+   "field": "language",
+   "looked_in": "whether it was first composed in Greek or Coptic: preface lines 184-200 and 690-900, summary 5624-6001, manuscript descriptions 2040-2200"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "independent evidence for or against Theodosius: preface lines 690-900, summary 5624-6001, manuscript descriptions 2040-2200, translation title and footnote 50732-50765"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "sources of the Satanael story and the Dorotheus story: summary 5624-6001 and translation footnotes 50732-53012"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening: the Eucharist and the small boat",
+   "ref": "Budge pp. 893-897",
+   "lines": [
+    50759,
+    50896
+   ],
+   "anchor": {
+    "line": 50773,
+    "words": "broken in His Holy Body by my sinful hands"
+   },
+   "speaker": "The preacher, named in the title as Theodosius",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The speaker describes the Word as broken in his holy body by the speaker's own hands, and his blood poured into the cup for those who crave it; he then pleads weakness for his task.",
+   "limit": "A passing line in one sermon's opening, not a teaching on the Eucharist. The authorship is unproven."
+  },
+  {
+   "id": "p2",
+   "label": "Why earth keeps the feast: the devil cast down",
+   "ref": "Budge pp. 898-901",
+   "lines": [
+    50964,
+    51097
+   ],
+   "anchor": {
+    "line": 50996,
+    "words": "haughty one speedily. And when he had made him helpless"
+   },
+   "speaker": "The preacher, named in the title as Theodosius",
+   "questions": [
+    "C13.S1",
+    "C13.S4"
+   ],
+   "establishes": "The preacher says Michael defeated and bound the devil and cast him into the lake of fire until the Judgement, or a dark region under the earth, while demons still carry out his will.",
+   "limit": "One preacher's account, which answers an imagined objector about Job; he calls what he has just told a fable or legend (Budge's alternatives)."
+  },
+  {
+   "id": "p3",
+   "label": "Adam tells how Satanael fell",
+   "ref": "Budge pp. 903-908",
+   "lines": [
+    51158,
+    51418
+   ],
+   "anchor": {
+    "line": 51245,
+    "words": "Satanael, hearken unto Me"
+   },
+   "speaker": "Adam, as voiced by the preacher",
+   "questions": [
+    "C2.S7",
+    "C13.S1",
+    "C13.S4"
+   ],
+   "establishes": "In Adam's staged speech, Satanael refuses to worship Adam, is stripped and expelled, and Michael takes his office and is charged to intercede for God's image.",
+   "limit": "A speech the preacher puts in Adam's mouth. It is a story of the devil's fall, not scripture's own wording, and not a full account of evil."
+  },
+  {
+   "id": "p4",
+   "label": "The wedding garment of the banquet",
+   "ref": "Budge pp. 914-917",
+   "lines": [
+    51699,
+    51822
+   ],
+   "anchor": {
+    "line": 51776,
+    "words": "anoint thy head, and wash thy face"
+   },
+   "speaker": "The preacher, named in the title as Theodosius",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Fit dress for Michael's banquet is a cleansed heart, leaving backbiting and fornication, and giving to widows, orphans and strangers on the feast.",
+   "limit": "Exhortation in a feast-day sermon; it shows what this preacher urged, not what hearers did."
+  },
+  {
+   "id": "p5",
+   "label": "Objection: give to God, not to Michael",
+   "ref": "Budge pp. 917-918",
+   "lines": [
+    51824,
+    51866
+   ],
+   "anchor": {
+    "line": 51832,
+    "words": "Michael is not God that I should offer"
+   },
+   "speaker": "The preacher, named in the title as Theodosius",
+   "questions": [
+    "C13.S5",
+    "C10.S2"
+   ],
+   "establishes": "An imagined hearer objects that offerings belong to God alone. The preacher agrees, but likens Michael to a king's favoured soldier with constant access, and says Michael carries feast-day gifts to God.",
+   "limit": "The objection is voiced by the preacher himself in order to answer it. It concerns an archangel, not the human saints."
+  },
+  {
+   "id": "p6",
+   "label": "Dorotheus and Theopiste in the famine",
+   "ref": "Budge pp. 918-925",
+   "lines": [
+    51868,
+    52140
+   ],
+   "anchor": {
+    "line": 52131,
+    "words": "The Apostle hath already fully proved to us that"
+   },
+   "speaker": "The preacher, named in the title as Theodosius",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "A story of a couple who feed the poor monthly for Michael, lose everything in three years of low Nile, and give up their cloaks for the feast.",
+   "limit": "An edifying story told inside the sermon, not a documented household. Theopiste's words are a character's speech. The story runs on: Michael comes disguised as a nobleman and rewards the couple.",
+   "read_with": "The rest of the story, lines 52142-52660"
+  },
+  {
+   "id": "p7",
+   "label": "What each gift on the feast will bring",
+   "ref": "Budge pp. 938-940",
+   "lines": [
+    52665,
+    52756
+   ],
+   "anchor": {
+    "line": 52716,
+    "words": "a naked man on the festival of the Archangel Michael"
+   },
+   "speaker": "The preacher, named in the title as Theodosius",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C4.S7"
+   ],
+   "establishes": "The preacher matches gifts on Michael's day to rewards: clothing, drink, visiting the sick and prisoners, building a church; he adds that charity covers many sins.",
+   "limit": "Promises tied to this feast, in one sermon. They are not a general statement of how salvation works."
+  },
+  {
+   "id": "p8",
+   "label": "Closing prayer to Michael",
+   "ref": "Budge pp. 941-946",
+   "lines": [
+    52820,
+    53012
+   ],
+   "anchor": {
+    "line": 52983,
+    "words": "found freedom of speech before God through thee"
+   },
+   "speaker": "The preacher, named in the title as Theodosius",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The preacher asks Michael to entreat God for forgiveness, food and peace, and names the ministrations of Mary, the God-bearer, among the prayers on the people's behalf.",
+   "limit": "A liturgical-style close in one sermon; it shows how this text speaks to an archangel, not the practice of every church."
+  }
+ ]
+}

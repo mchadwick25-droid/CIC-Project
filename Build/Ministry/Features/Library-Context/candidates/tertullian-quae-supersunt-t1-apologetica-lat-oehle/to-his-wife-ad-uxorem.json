@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/to-his-wife-ad-uxorem",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "To His Wife (Tertullian)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--to-his-wife-ad-uxorem"
+ ],
+ "work_lines": [
+  61859,
+  64332
+ ],
+ "in_brief": "Two Latin books of counsel from Tertullian to his wife. He urges her to remain a widow if he dies, and, if she remarries, to marry only a Christian. He describes a believing wife's religious life and praises marriage between two believers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Two books of counsel from a husband to his wife: the first urges her not to remarry if he dies first; the second, if she does, to marry only a Christian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61941,
+     "words": "renonties noptiis"
+    },
+    {
+     "line": 62988,
+     "words": "disciplinae meminisse voluerunt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A note Oehler prints from Rigault says Tertullian, an ageing presbyter of Carthage, wrote these books to his wife as a kind of will. Kaye reports doubts about whether, and where, he was a presbyter.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 61892,
+     "words": "mns] Tertollianos Ecclesiae Carthag."
+    },
+    {
+     "line": 61893,
+     "words": "presbyter aeUte iam ingrateseente"
+    },
+    {
+     "line": 61895,
+     "words": "dam doos qoasi testamenti tabolas"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 639,
+     "words": "whether Tertullian was a presbyter"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 643,
+     "words": "respecting the place where Tertullian officiated"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "An Ante-Nicene editor gives about A.D. 207; some, he reports, say no earlier than about De Pallio. Another volume lists them as pre-Montanist for Neander, who counts De Pallio Montanist, and probably pre-Montanist for Kaye.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 3814,
+     "words": "207.  Tertullian"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 3816,
+     "words": "the time of his writing the De Pallio"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1063,
+     "words": "4. Ad Uxorem i."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1086,
+     "words": "31. De Pallio."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1100,
+     "words": "4. Ad Uxorem i."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The books are addressed to his wife, but he says the advice may profit any other woman who belongs to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61953,
+     "words": "Tel cuicumque"
+    },
+    {
+     "line": 61868,
+     "words": "dilectissima nmhi in domino conserra"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He wrote the second book because some women, freed by divorce or a husband's death, had remarried without keeping to marriage in the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62986,
+     "words": "quae divortio yel mariti excessu"
+    },
+    {
+     "line": 62988,
+     "words": "disciplinae meminisse voluerunt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "One recent case prompted him too: a woman took her marriage outside the church and married a Gentile, and he wondered whether such people relied on a passage of Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63071,
+     "words": "cum quaedam istis diebus nuptias"
+    },
+    {
+     "line": 63073,
+     "words": "ac gentiU coniungeretur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He does not forbid marriage, calling it blessed by God as the seed-bed of humankind, but holds abstinence better and says second marriages harm faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62772,
+     "words": "sanctitati nuptiae"
+    },
+    {
+     "line": 62019,
+     "words": "excogitatam atqoe exinde permissamt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61868,
+     "words": "Dignum daxi , dilectissima nmhi"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Oehler's Latin text of 1853; the held header calls it an older recension than the CSEL volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 9,
+     "words": "An older recension than CSEL"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Oehler's apparatus reports readings from the Codex Agobardinus and Vienna and Leiden manuscripts, against earlier printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61842,
+     "words": "- VindoboneDsem."
+    },
+    {
+     "line": 61844,
+     "words": "- - Leidehsem."
+    },
+    {
+     "line": 61915,
+     "words": "Codex Agobardi qnemad"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held text is raw scan with apparatus mixed into the pages and many damaged words. Check any wording before quoting it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He warns that a pagan husband will hinder a believing wife's fasts, visits, night meetings and hospitality, and he praises a marriage of two believers who pray and fast together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63508,
+     "words": "ad  impedienda  fideiium  studia"
+    },
+    {
+     "line": 64239,
+     "words": "Simid  orant"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening of Book I and of Book II, lines 61868-61960 and 62982-63080, and the editors' headnotes"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A husband's testament: stay a widow",
+   "ref": "I, ch. 1",
+   "lines": [
+    61868,
+    62011
+   ],
+   "anchor": {
+    "line": 61941,
+    "words": "renonties noptiis"
+   },
+   "speaker": "Tertullian, to his wife",
+   "questions": [
+    "C8.S4",
+    "C3.S6"
+   ],
+   "establishes": "He asks her not to remarry if he dies first, says no marriage is restored in the resurrection, and denies that he asks this out of jealousy.",
+   "limit": "One husband's counsel to one wife, offered as useful to other women. It is advice, not a church rule."
+  },
+  {
+   "id": "p2",
+   "label": "Answering the reasons for marrying again",
+   "ref": "I, chs. 4-5",
+   "lines": [
+    62214,
+    62529
+   ],
+   "anchor": {
+    "line": 62443,
+    "words": "Nam quid gestiamus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He rejects the pleas of bodily weakness, wealth and wish for children, and holds up widows of the community who stayed unmarried.",
+   "limit": "A rigorous argument made to persuade. The pleas he rejects show what others were saying."
+  },
+  {
+   "id": "p3",
+   "label": "Widowhood and the church's offices",
+   "ref": "I, chs. 7-8",
+   "lines": [
+    62709,
+    62981
+   ],
+   "anchor": {
+    "line": 62773,
+    "words": "cum digamos non"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4",
+    "C6.S6"
+   ],
+   "establishes": "Continence is offered through a husband's death. The twice married may not preside, a widow enrolled must have had one husband, and widows are specially honoured.",
+   "limit": "His reading of Paul and of church discipline as he knows it. The advice on how a widow should behave is his own counsel to his wife."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage to a Gentile forbidden",
+   "ref": "II, chs. 1-3",
+   "lines": [
+    62982,
+    63504
+   ],
+   "anchor": {
+    "line": 63420,
+    "words": "tatis, ex litteris apostoli"
+   },
+   "speaker": "Tertullian, also quoting someone who called such a marriage a very small sin",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He reads Paul as allowing only marriages made before conversion to continue, and says believers who marry Gentiles are to be excluded from the brotherhood.",
+   "limit": "His interpretation and demand. The cases show that some did marry outside, with others advising or excusing it."
+  },
+  {
+   "id": "p5",
+   "label": "What a pagan husband would hinder",
+   "ref": "II, ch. 4",
+   "lines": [
+    63505,
+    63569
+   ],
+   "anchor": {
+    "line": 63561,
+    "words": "soUemDibus Pascbae"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C10.S4",
+    "C12.S1"
+   ],
+   "establishes": "He lists what a believing wife does: fasts, visiting poor brothers, night meetings, the Easter vigil, the Lord's supper, visiting prisoners, washing saints' feet, hospitality.",
+   "limit": "The husband's obstruction is imagined for argument. The activities are named as ones he expects a Christian woman to share."
+  },
+  {
+   "id": "p6",
+   "label": "Hidden practice in a mixed home",
+   "ref": "II, ch. 5",
+   "lines": [
+    63570,
+    63754
+   ],
+   "anchor": {
+    "line": 63631,
+    "words": "et non magiae aliquid"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S2",
+    "C7.S3",
+    "C12.S6"
+   ],
+   "establishes": "Signing bed and body and rising at night to pray may look like magic, and secretly tasted bread raise suspicion. A husband may use her secrets to extort property.",
+   "limit": "A warning from one writer. It shows practices at home more surely than how pagan husbands generally behaved."
+  },
+  {
+   "id": "p7",
+   "label": "Wealth, rank and the happiness of two believers",
+   "ref": "II, ch. 8",
+   "lines": [
+    64074,
+    64332
+   ],
+   "anchor": {
+    "line": 64233,
+    "words": "eius matrimonii quod"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S7",
+    "C8.S4",
+    "C10.S7"
+   ],
+   "establishes": "He says some richer women shun poorer Christian men. A Christian marriage, joined by the church and confirmed by an offering, shares prayer, fasting and alms.",
+   "limit": "An ideal held up to persuade, with sharp words about rich women. It is not a description of actual households or a set wedding rite."
+  }
+ ]
+}

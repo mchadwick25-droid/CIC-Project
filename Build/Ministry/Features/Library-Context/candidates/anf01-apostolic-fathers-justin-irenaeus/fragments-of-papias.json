@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Fragments of Papias",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--fragments-of-papias"
+ ],
+ "work_lines": [
+  13417,
+  13744
+ ],
+ "in_brief": "Ten short pieces about or from Papias, bishop of Hierapolis, gathered from later writers. Papias says he valued a living voice, learning from followers of the elders. Much is the later writers' own wording, and it is disputed whether one piece is his at all.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The collection quotes Irenaeus calling Papias an ancient man, a hearer of John and friend of Polycarp, who composed five books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13436,
+     "words": "Now testimony is borne to these things in writing by"
+    },
+    {
+     "line": 13437,
+     "words": "Papias, an ancient man, who was a hearer of John, and a friend of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Eusebius argues Papias's preface shows no hearing of the apostles, against Irenaeus. McGiffert agrees and reports scholars who deny a second John.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13439,
+     "words": "Moreover, Papias himself, in the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20384,
+     "words": "to deny that Papias meant to refer to a second John"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20437,
+     "words": "Eusebius is right in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Eusebius names five books, Expositions of Oracles of the Lord. McGiffert calls them lost and their character disputed: oral traditions with commentary, a complete Gospel, or, as he prefers, commentary on existing Gospel writing.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20291,
+     "words": "There are extant five books of Papias"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20294,
+     "words": "This work is no longer extant, but a number of fragments"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20300,
+     "words": "The exact character of the work has been long"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The ten pieces come from Eusebius, Irenaeus, scholia of Maximus, Oecumenius, Andrew of Caesarea, Anastasius of Sinai and a Bodleian manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13429,
+     "words": "is found in Eusebius, Hist. Eccl. iii. 39."
+    },
+    {
+     "line": 13480,
+     "words": "Scholia of Maximus on the works of Dionysius"
+    },
+    {
+     "line": 13495,
+     "words": "found in Œcumenius."
+    },
+    {
+     "line": 13672,
+     "words": "made from Andreas Cæsariensis"
+    },
+    {
+     "line": 13705,
+     "words": "rather reference, is taken from Anastasius Sinaita"
+    },
+    {
+     "line": 13721,
+     "words": "found by Grabe in a ms. of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Not every line is Papias. Brackets often hold the quoting writer's framing, and VIII and IX only refer to him. The ANF note calls V's link to Papias a mere guess; Routh argued for it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13559,
+     "words": "it is a mere guess that the"
+    },
+    {
+     "line": 13606,
+     "words": "[Papias, who is now mentioned by us, affirms that he"
+    },
+    {
+     "line": 13544,
+     "words": "[Testimony is borne to these things in writing by Papias"
+    },
+    {
+     "line": 13705,
+     "words": "rather reference, is taken from Anastasius Sinaita"
+    },
+    {
+     "line": 13695,
+     "words": "regard to the inspiration of the book (Revelation)"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 2041,
+     "words": "Ex Opere Papiano, ut mihi quidem videtur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Fragment X is disputed. The ANF note reports Westcott, who places it in a dictionary by a medieval Papias. Grabe credited its main part to the bishop, and Routh thought that probable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13723,
+     "words": "Westcott states that it forms part of a dictionary"
+    },
+    {
+     "line": 13724,
+     "words": "a mediæval Papias."
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 3893,
+     "words": "Priora vero ex Papise nostri libris"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 3907,
+     "words": "modo ut a Papia profecta fuerint"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The American editor heads him A.D. 70–155. McGiffert puts his birth near 70 and death before 150, and says his work is commonly dated about mid-century, probably nearer 130 than 150.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13360,
+     "words": "70–155.] It seems unjust"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20332,
+     "words": "middle of the second century, probably nearer 130 than 150"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19708,
+     "words": "born in the neighborhood of 70"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The ANF notice says later writers report martyrdom about 163. McGiffert cites Lightfoot: such a notice rests on a confusion of names and is untrustworthy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13394,
+     "words": "Later writers affirm that he suffered martyrdom"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19697,
+     "words": "to rest upon a confusion of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "Eusebius calls Papias bishop of the community at Hierapolis; the ANF notice places that city in Phrygia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19714,
+     "words": "bishop of the parish of Hierapolis"
+    },
+    {
+     "line": 13393,
+     "words": "bishop of the Church in Hierapolis, a city of Phrygia"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Papias says he took pleasure in those who taught the truth, questioned followers of the elders, and valued a living voice above what came from books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13453,
+     "words": "For I did not, like the multitude, take pleasure in those"
+    },
+    {
+     "line": 13471,
+     "words": "disciples of the Lord, say. For I imagined that what was to be got from"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Papias addresses a \"you\". McGiffert has him put things down \"for you\", matching Routh's Greek; the ANF has him \"assuring you\" of their truth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20444,
+     "words": "not hesitate also to put down for you along with my"
+    },
+    {
+     "line": 13452,
+     "words": "assuring you at the same time of"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 2617,
+     "words": "ὀκνήσω δέ σοι"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "McGiffert's notes give the title and key phrases of Papias's work in Greek; this collection prints English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20292,
+     "words": "title Expositions of Oracles of the Lord."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20292,
+     "words": "λογίων κυριακῶν ἐξηγήσεις"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Eusebius judges Papias very limited in understanding. McGiffert largely agrees; the American editor credits reports of his learning and calls him only a narrator of millennial ideas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20659,
+     "words": "of very limited understanding"
+    },
+    {
+     "line": 13366,
+     "words": "Eusebius, that he was a learned man,"
+    },
+    {
+     "line": 13370,
+     "words": "of which he was but a narrator"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20665,
+     "words": "think that Eusebius was not far wrong in his estimate of the man"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Eusebius says many later church writers, Irenaeus among them, took up a material kingdom on earth because of Papias's antiquity.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20668,
+     "words": "But it was due to him that so many of the Church"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "ANF volume 1. The pieces are translated from Routh's Reliquiæ Sacræ; the American editor says he bracketed all his own notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13411,
+     "words": "capacity. The fragments of Papias are translated from the text given in"
+    },
+    {
+     "line": 178,
+     "words": "add, that he has bracketed all his own notes"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The ANF notes cite Eusebius for the praise of Papias as most learned. McGiffert says most of the best manuscripts lack those words and calls them an interpolation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13409,
+     "words": "Papias as a man most learned in all things"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19723,
+     "words": "The large majority of the best"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19726,
+     "words": "regarded as an interpolation, intended perhaps to offset"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Papias's preface in fragment I (13446-13473), the introductory notes (13355-13413) and Eusebius III.39 (npnf201, 20285-20830)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Papias's own preface on how he gathered teaching",
+   "ref": "Fragment I",
+   "lines": [
+    13432,
+    13473
+   ],
+   "anchor": {
+    "line": 13446,
+    "words": "But I shall not be unwilling to put down, along with my"
+   },
+   "speaker": "Papias, introduced by Eusebius's bracketed framing",
+   "questions": [
+    "C1.S5",
+    "C5.S1e"
+   ],
+   "establishes": "Papias describes asking followers of the elders what named disciples had said. He also names Aristion and the presbyter John, disciples of the Lord, in the present tense, as people who \"say\" such things.",
+   "limit": "One man's account. The ANF note thinks Aristion and John told Papias themselves, but allows the usual reading: he asked visitors what they say. McGiffert takes 'books' to mean written interpretations, not the Gospels."
+  },
+  {
+   "id": "p2",
+   "label": "The vines of the coming age",
+   "ref": "Fragment IV",
+   "lines": [
+    13524,
+    13552
+   ],
+   "anchor": {
+    "line": 13527,
+    "words": "grow, having each ten thousand branches"
+   },
+   "speaker": "Elders reporting John's account of the Lord, quoted by Irenaeus; then, from 'And he added', Papias quoted by Irenaeus",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "A saying of immense fruitfulness and peace among animals, credited to the Lord through elders who saw John. Irenaeus says Papias attested it in his fourth book. Isaiah's wolf and lamb are linked to it.",
+   "limit": "A report at several removes. The American editor dismisses such hearsay as evidence, and McGiffert calls the parable evidently apocryphal."
+  },
+  {
+   "id": "p3",
+   "label": "Three degrees of dwelling for the saved",
+   "ref": "Fragment V",
+   "lines": [
+    13563,
+    13596
+   ],
+   "anchor": {
+    "line": 13570,
+    "words": "habitation of those who produce an hundred-fold"
+   },
+   "speaker": "The presbyters, as quoted by Irenaeus",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Presbyters are quoted as ranking the saved among heaven, Paradise and the city, ascending through the Spirit to the Son and the Father.",
+   "limit": "The ANF note calls the link to Papias's work a mere guess, though Routh argued for it. Read it as what Irenaeus reports from presbyters."
+  },
+  {
+   "id": "p4",
+   "label": "Eusebius on wonders and the thousand years",
+   "ref": "Fragment VI, first part",
+   "lines": [
+    13606,
+    13636
+   ],
+   "anchor": {
+    "line": 13620,
+    "words": "For he relates that a dead man"
+   },
+   "speaker": "Eusebius, summarising Papias",
+   "questions": [
+    "C13.S3",
+    "C3.S8"
+   ],
+   "establishes": "Eusebius reports Papias telling of a dead man raised and of Justus unharmed by a deadly poison, and expecting a millennium after the resurrection, with Christ reigning on earth.",
+   "limit": "Summary by Eusebius, not Papias's words. He calls some of the material more fabulous in nature."
+  },
+  {
+   "id": "p5",
+   "label": "How Mark and Matthew wrote",
+   "ref": "Fragment VI, second part",
+   "lines": [
+    13636,
+    13665
+   ],
+   "anchor": {
+    "line": 13645,
+    "words": "interpreter of"
+   },
+   "speaker": "Papias, quoted by Eusebius; he credits the Mark saying to the presbyter",
+   "questions": [
+    "C1.S7",
+    "C1.S5"
+   ],
+   "establishes": "Mark, Peter's interpreter, wrote down accurately what he remembered, but not in exact order. Matthew put the Lord's oracles together in Hebrew, and each interpreted them as best he could.",
+   "limit": "One early report. The Mark saying is credited to an unnamed \"presbyter\"; McGiffert thinks he is probably, not certainly, the presbyter John. He says the Matthew sentence cannot be assigned to the presbyter."
+  },
+  {
+   "id": "p6",
+   "label": "Angels set over the world who failed",
+   "ref": "Fragment VII",
+   "lines": [
+    13677,
+    13681
+   ],
+   "anchor": {
+    "line": 13677,
+    "words": "Papias thus speaks, word for word"
+   },
+   "speaker": "Papias, quoted by Andrew of Caesarea",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "Two sentences: some angels were given rule over the world's arrangement, and their arrangement came to nothing.",
+   "limit": "A brief extract from a writer about 500, by the note's date. The note reads a failure of government, but reports an ancient writer who understood evil angels arrayed in battle against God."
+  }
+ ]
+}

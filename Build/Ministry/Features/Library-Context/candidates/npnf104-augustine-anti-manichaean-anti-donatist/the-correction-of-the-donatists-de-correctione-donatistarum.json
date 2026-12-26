@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/the-correction-of-the-donatists-de-correctione-donatistarum",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "The Correction of the Donatists (Augustine, Letter 185, to Boniface)",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--the-correction-of-the-donatists-de-correctione-donatistarum",
+  "npnf104_augustine-anti-manichaean-anti-donatist--the-correction-of-the-donatists-de-correctione-donatistarum-2"
+ ],
+ "work_lines": [
+  19266,
+  19904
+ ],
+ "in_brief": "Augustine's long letter to the officer Boniface, dated by its edition about 417, defends imperial laws that compelled Donatists into the Catholic Church. He recounts first favouring a narrower measure. Donatist arguments appear here as he reports them in order to answer them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Augustine's. The edition quotes his Retractations, where he says he wrote a treatise On the Correction of the Donatists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19305,
+     "words": "wrote also a treatise"
+    },
+    {
+     "line": 19271,
+     "words": "St. AUGUSTIN:"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates it about 417, citing the Retractations, which places it about the time Augustine wrote On the Proceedings of Pelagius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19305,
+     "words": "about the year 417"
+    },
+    {
+     "line": 19300,
+     "words": "Written c. 417."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Boniface, a man occupied with war. The edition says Epistle 220 shows he was a tribune and afterwards a count in Africa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19307,
+     "words": "Tribune, and afterwards Count in Africa"
+    },
+    {
+     "line": 19320,
+     "words": "amid all the cares of wars and arms"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says Boniface is eager to know about the things of God, and sets out briefly how the Donatists' errors differ from those of the Arians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19320,
+     "words": "eagerly anxious to know concerning the things that are of God"
+    },
+    {
+     "line": 19320,
+     "words": "between the errors of the Arians and the Donatists"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In the Retractations, as the edition quotes it, Augustine says he wrote for those unwilling that the Donatists should be corrected by the imperial laws.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19305,
+     "words": "for the sake of those who were not willing"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a long letter that Augustine also counted as a treatise. He says Boniface may have it read to him in portions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19900,
+     "words": "a somewhat lengthy epistle"
+    },
+    {
+     "line": 19900,
+     "words": "may be read to you even in portions"
+    },
+    {
+     "line": 19305,
+     "words": "wrote also a treatise"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine writes as a Catholic party to the quarrel. He defends the imperial laws that compelled Donatists into Catholic communion, and speaks of the conference held with their bishops at Carthage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19664,
+     "words": "the conference and disputation which took place between us"
+    },
+    {
+     "line": 19466,
+     "words": "great mercy is shown towards them"
+    },
+    {
+     "line": 19624,
+     "words": "by which men are compelled to come in to the sacred Supper"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Donatist positions, such as that the true Church suffers persecution and does not inflict it, appear here as Augustine reports them in order to answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19431,
+     "words": "as they said in the course of the conference"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine says that he and some others first wanted only fines limited to places where Catholics suffered violence, not a ban on the heresy. Others among them disagreed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19624,
+     "words": "it seemed to certain of the brethren, of whom I was one"
+    },
+    {
+     "line": 19627,
+     "words": "a different view was held by other brethren"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The council that sent the envoys is dated differently: this edition's footnote says June 401, Monceaux 16 June 404. The held African canons list a June 404 council and record a legation against the Donatists.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19631,
+     "words": "That of Carthage, held June 26"
+    },
+    {
+     "line": 19628,
+     "words": "it was decreed in our council"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 34212,
+     "words": "le  16  juin  404"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 32294,
+     "words": "IX.   “   (June)—404"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 35830,
+     "words": "received a legation against the Donatists"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is J. R. King's English, revised with added notes by Chester D. Hartranft, in the series edited by Philip Schaff, whose preface is dated 1887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "The Translation revised, with additional annotations"
+    },
+    {
+     "line": 10005,
+     "words": "rev. chester d. hartranft"
+    },
+    {
+     "line": 565,
+     "words": ", June, 1887."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The held text is an English translation of a Latin work. Schaff says Hartranft revised King's translation after comparing it with the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "after a careful comparison with the Latin"
+    },
+    {
+     "line": 19277,
+     "words": "de correctione donatistarum, liber seu epistola"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "King, writing in 1870, calls Augustine's reading of \"Compel them to come in\" forced. He says love softened these principles of coercion in Augustine, but that they later grew into intolerance and the Inquisition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10741,
+     "words": "Starting with a forced interpretation"
+    },
+    {
+     "line": 10741,
+     "words": "principles of coercion"
+    },
+    {
+     "line": 10741,
+     "words": "rendered practically of little moment by the spirit of love"
+    },
+    {
+     "line": 10752,
+     "words": "March , 1870."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The edition's editors say Boniface had asked first. Hartranft says he wanted instruction on how Donatists relate to Arians; King says he asked the best means of dealing with the Donatists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10550,
+     "words": "Boniface had requested from Augustin a letter of instructions"
+    },
+    {
+     "line": 10740,
+     "words": "to consult him as to the best means of dealing with the Donatists"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "King says Augustine practically begs the question by assuming that he, not the Donatists, was in the Catholic communion. King adds that the argument itself is conducted independently of that premise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10717,
+     "words": "He practically begs the very point at issue"
+    },
+    {
+     "line": 10717,
+     "words": "though his argument is conducted independently of this premise"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Older editions numbered this letter 50, not 185. A footnote says it was produced at the council of 553, in a debate on condemning Theodore of Mopsuestia after his death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19306,
+     "words": "old editions was No. 50"
+    },
+    {
+     "line": 19347,
+     "words": "This epistle was produced in the fifth conference"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "heading, editor's notes and opening, lines 19266-19325; closing lines 19900-19904; introductory essay, lines 10547-10551"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Donatists, Arians, and the Church spread through the world",
+   "ref": "ch. 1, secs. 1-5",
+   "lines": [
+    19317,
+    19375
+   ],
+   "anchor": {
+    "line": 19321,
+    "words": "solely on the question of communion"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Augustine holds that the dispute with the Donatists is over communion rather than the Trinity, and that scripture shows a Church spread among all nations, which no charge against Caecilian can justify leaving.",
+   "limit": "A Catholic bishop's case against a rival church. What he says Donatists believe is his report."
+  },
+  {
+   "id": "p2",
+   "label": "True and false martyrs, just and unjust persecution",
+   "ref": "ch. 2, secs. 9-11",
+   "lines": [
+    19408,
+    19450
+   ],
+   "anchor": {
+    "line": 19443,
+    "words": "there is a righteous persecution"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Augustine argues that the cause, not the suffering, makes a martyr, and that the Church may persecute the impious in love to correct them.",
+   "limit": "One side's defence of coercion, argued from biblical figures. It shows Augustine's reasoning, not how others received it."
+  },
+  {
+   "id": "p3",
+   "label": "Self-killing Donatists and whether to coerce anyway",
+   "ref": "ch. 3, secs. 12-14",
+   "lines": [
+    19451,
+    19480
+   ],
+   "anchor": {
+    "line": 19454,
+    "words": "by throwing themselves over precipices"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "Augustine says crowds of Donatists once sought death at others' hands or killed themselves, and argues that such threats by a few should not stop the rescue of many.",
+   "limit": "A hostile account by an opponent, partly hearsay: he introduces the tale of the judge as a story. The motives he gives them are his own reading."
+  },
+  {
+   "id": "p4",
+   "label": "Kings, fear, Paul, and \"compel them to come in\"",
+   "ref": "chs. 5-6, secs. 19-24",
+   "lines": [
+    19508,
+    19623
+   ],
+   "anchor": {
+    "line": 19609,
+    "words": "compel them to come in"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Augustine argues that Christian rulers serve God by law, that fear can prepare the way for teaching, and that Christ's treatment of Paul and the parable of the supper support compulsion.",
+   "limit": "His own theological defence, written to a Roman officer. It answers Donatist objections as he states them."
+  },
+  {
+   "id": "p5",
+   "label": "How Augustine's side came to accept the laws",
+   "ref": "ch. 7, secs. 25-31",
+   "lines": [
+    19624,
+    19680
+   ],
+   "anchor": {
+    "line": 19634,
+    "words": "our envoys could not obtain"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "Augustine recounts the plan for limited fines, the attack on the Catholic bishop of Bagai, the stricter law of fines and exile without death penalty, and the conversions and violence that followed.",
+   "limit": "A participant's account told to justify the result. The motives of those who conformed are his judgement."
+  },
+  {
+   "id": "p6",
+   "label": "The property of the Donatist churches",
+   "ref": "ch. 9, secs. 35-36",
+   "lines": [
+    19703,
+    19725
+   ],
+   "anchor": {
+    "line": 19708,
+    "words": "pass to the Catholic Church"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Augustine says the emperors' laws passed property held by Donatist churches, with the buildings, to the Catholic Church, and answers the charge that Catholics covet it.",
+   "limit": "The gaining side's answer to a complaint of seizure, which is reported only in his words."
+  },
+  {
+   "id": "p7",
+   "label": "Donatist clergy received as clergy",
+   "ref": "ch. 10, secs. 44-47",
+   "lines": [
+    19816,
+    19859
+   ],
+   "anchor": {
+    "line": 19830,
+    "words": "after doing penance for any mortal sin"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Augustine grants that the usual rule barred penitents from the clergy, and argues that it should yield so that returning Donatist clergy and bishops keep office for the sake of peace.",
+   "limit": "His defence of one exception to a church rule. It does not show how penance was practised everywhere."
+  },
+  {
+   "id": "p8",
+   "label": "The sin against the Holy Spirit",
+   "ref": "ch. 11, secs. 48-50",
+   "lines": [
+    19860,
+    19899
+   ],
+   "anchor": {
+    "line": 19874,
+    "words": "shall not receive the remission of that sin"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S8"
+   ],
+   "establishes": "Augustine holds that the unforgivable sin is a hardness that refuses forgiveness in the unity of Christ's body to the end of life, so no living person can be shown to have committed it.",
+   "limit": "One bishop's interpretation, tied to his claim that the Spirit gives life only in the Catholic Church."
+  }
+ ]
+}

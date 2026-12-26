@@ -1,0 +1,14 @@
+{"file":"suso_little-book-of-eternal-wisdom_1910.txt","sha256":"dbab468299be258fe0aaff66f0191f4336e87c55b0376f4fed0b7f27b13fb1d6","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":48163,"covered":0.895,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":19966,"ok":true},"heading":{"n":8,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":1257,"ok":true}},"contents_lines":[[82,118],[185,233],[231,252]]},"sections":[
+["contents",1,"CONTENTS.",77,252,482,1,"7edfeebe7c27"],
+["foreword",2,"A FOREWORD",255,359,695,0,"36a42a7cde06"],
+["the-parable-of-the-pilgrim",2,"The Parable of the Pilgrim",361,668,2320,0,"bf84ac067275"],
+["translator-note",2,"TRANSLATOR'S NOTE",671,690,114,0,"37e6123b8f6a"],
+["blessed-henry-suso-preface-to",2,"BLESSED HENRY SUSO'S / PREFACE TO HIS BOOK",693,873,1324,0,"9b500214e5aa"],
+["part1",1,"PART THE FIRST. / CDapter I. / HOW SOME PERSONS ARE UNCONSCIOUSLY / ATTRACTED BY GOD.",876,4457,26929,0,"37ff72c511b4"],
+["part1/what-happened-before-the-crucifixion",2,"WHAT HAPPENED BEFORE THE CRUCIFIXION.",1027,1199,1257,0,"86969c6c7d84"],
+["part1/how-it-was-with-him",2,"HOW IT WAS WITH HIM ON THE CROSS ACCORDING / TO THE EXTERIOR MAN.",1201,1352,1136,0,"27e62264ce45"],
+["part1/and-gentle-pardon-under-the",2,"AND GENTLE PARDON UNDER THE CROSS.",1353,1598,1975,0,"d1096101fa2b"],
+["part1/how-deceitful-the-loue-of",2,"HOW DECEITFUL THE LOVE OF THIS WORLD IS, / AND HOW AMIABLE GOD IS.",1600,4457,21486,4,"defe8d3a8f1c"],
+["part2",1,"THE SECOND PART. / Cbapter XXI* / HOW WE SHOULD LEARN TO DIE, AND OF THE / NATURE OF AN UNPROVIDED DEATH.*",4460,6154,13003,0,"c2c190156672"],
+["part3",1,"THE THIRD PART. / One hundred meditations and Prayers, / COMPRISED IN FEW WORDS.",6157,6613,3194,0,"7d516d27cc8a"]
+]}

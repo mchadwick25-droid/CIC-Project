@@ -1,0 +1,20 @@
+{"file":"morison_st-basil-and-his-rule_1912.txt","sha256":"c3988086fd21c7db96077b87b37c834a3f3b165587a9fb411d1fa44916469ad2","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":44583,"covered":0.868,"families":{"chapter":{"n":14,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":2769,"ok":true}},"contents_lines":[[188,222],[1792,1966],[7844,7980]]},"sections":[
+["preface",1,"PREFACE",114,182,267,1,"dcccd6b63609"],
+["contents",1,"CONTENTS",184,396,689,1,"6a5ce30a22fe"],
+["chapter1",1,"CHAPTER I / INTRODUCTORY AND HISTORICAL",398,874,1995,0,"32f7d4393205"],
+["chapter2",1,"CHAPTER II / THE RETREAT IN PONTUS",876,1218,1573,0,"ebc1b085ee26"],
+["chapter3",1,"CHAPTER III / ST. BASIL'S ASCETIC WRITINGS",1220,1640,1757,0,"f8be8878d9fb"],
+["chapter4",1,"CHAPTER IV / THE INSPIRATION OF THE MONASTIC LIFE",1642,2232,2769,0,"5ab027a76285"],
+["chapter5",1,"CHAPTER V / THE PRACTICE OF ASCETICISM",2234,2724,2151,0,"8a52c9d68f1f"],
+["chapter6",1,"CHAPTER VI / THE COMMUNITY LIFE",2726,3244,2313,0,"8339b5fa4bab"],
+["chapter7",1,"CHAPTER VII / OBEDIENCE AND DISCIPLINE",3246,3938,3173,0,"2abd34aacfe8"],
+["chapter8",1,"CHAPTER VIII / THE MONK AT PRAYER",3940,5340,6389,0,"70cab84ea67c"],
+["chapter9",1,"CHAPTER IX / THE MONK AT WORK",5342,5802,2028,0,"6476a6b12b44"],
+["chapter10",1,"CHAPTER X / VOCATION AND VOWS",5804,6468,2980,0,"5b496b83396d"],
+["chapter11",1,"CHAPTER XI / WOMEN, CHILDREN, AND SLAVES",6470,7386,4088,0,"1c23f363fb0b"],
+["chapter12",1,"CHAPTER XII / FOOD AND CLOTHING",7388,8040,2952,0,"16bc6571423b"],
+["chapter13",1,"CHAPTER XIII / HOSPITALITY AND CHARITY",8042,8730,3091,0,"eee8bc58fde4"],
+["chapter14",1,"CHAPTER XIV / CONCLUSION",8732,9060,1433,0,"70a41f150229"],
+["appendix",1,"APPENDIX",9062,9940,4157,1,"cd9c06289538"],
+["index",1,"INDEX",9942,10278,590,1,"f3ce449074ef"]
+]}

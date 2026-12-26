@@ -1,0 +1,17 @@
+{"file":"groote_epistolae-xiv-lat_acquoy1857.txt","sha256":"455844a1b341df45d088a04af45d36d66f122c0d7f22767e9e8a556d4507515a","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":39725,"covered":0.848,"families":{"letter":{"n":14,"missing":0,"resets":0,"quality":0.96,"clean":0.93,"median_words":1686,"ok":true}},"contents_lines":[[791,848],[1140,1151],[7959,8073]]},"sections":[
+["preface",1,"PRAEFATIO.",605,1376,4569,1,"6b79e354a384"],
+["letter1",1,"EPISTOLA I.",1380,1624,1277,0,"2c672785efbe"],
+["letter2",1,"EPISTOLA II.",1628,2508,4477,0,"7f178e9ecd04"],
+["letter3",1,"EPISTOLA III.",2512,2739,1191,0,"7690c669ac07"],
+["letter4",1,"EPISTOLA IV.",2743,2824,480,0,"826bbf46b5c2"],
+["letter5",1,"EPISTOLA V.",2828,3177,2293,0,"775a7e4dd0f1"],
+["letter6",1,"EPISTOLA VI.",3181,3453,1192,0,"999a82f05de9"],
+["letter7",1,"EPISTOLA VII.",3457,3748,1540,0,"3b3042ff76be"],
+["letter8",1,"EPISTOLA Vili.",3752,4630,4364,0,"01b494e0f2aa"],
+["letter9",1,"EPISTOLA IX.",4634,5350,3455,0,"2a9035e675c6"],
+["letter10",1,"EPISTOLA X.",5354,6044,3445,0,"e9b57a4a910f"],
+["letter11",1,"EPISTOLA XI.",6048,6660,3083,0,"09de9acfcb3a"],
+["letter12",1,"EPISTOLA XII.",6664,6975,1686,0,"cc1a9052e265"],
+["letter13",1,"EPISTOLA XIII.",6979,7167,921,0,"c38fdc0dddb0"],
+["letter14",1,"EPISTOLA XIV.",7171,8087,4274,0,"ed2418197b88"]
+]}

@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "akty-arkheograficheskoi-ekspeditsii-akty-t2-1598-1/akty-arkheograficheskoi-ekspeditsii-vol-2-acts-and-documents",
+ "file": "akty-arkheograficheskoi-ekspeditsii_akty-t2-1598-1615-rus_1836.txt",
+ "title": "Acts of the Archaeographic Expedition, volume 2: documents of 1598 to 1613",
+ "row_ids": [
+  "akty-arkheograficheskoi-ekspeditsii_akty-t2-1598-1615-rus_1836--akty-arkheograficheskoi-ekspeditsii-vol-2-acts-and-documents"
+ ],
+ "work_lines": [
+  11,
+  41775
+ ],
+ "in_brief": "Russian official papers from 1598 to 1613, printed in Saint Petersburg: church circulars, royal grants, town reports and appeals from the Time of Troubles. They are participants' own documents, not a neutral history. The scan needs checking before quotation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A printed collection of official papers, among them patriarchal circulars, tsars' grants, governors' reports, petitions and monastery appeals, numbered and headed one by one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "1598, Марта 15."
+    },
+    {
+     "line": 1204,
+     "words": "5.—1598 въ Іюлѣ. Привѣтственная рѣчь"
+    },
+    {
+     "line": 38002,
+     "words": "223.— 1604, Октября 1. Извѣтъ Пат"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title page names the Archaeographic Expedition of the Imperial Academy of Sciences as collector. The documents themselves come from many senders, not one author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "археографическою экспедиціею"
+    },
+    {
+     "line": 112,
+     "words": "Благословеніе великаго господина Іева"
+    },
+    {
+     "line": 32958,
+     "words": "1611, въ Іюлѣ. Воззваніе."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The dated headings run from March 1598 to January 1613, with a short supplement of papers from 1600 to after 1605. The title page's year range is garbled in the scan.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "1598, Марта 15."
+    },
+    {
+     "line": 37795,
+     "words": "221. —1613,Января 14. Грамота воеводъ"
+    },
+    {
+     "line": 37858,
+     "words": "ДОПОЛНЕНІЯ ко ВТОРОМУ ТОМУ"
+    },
+    {
+     "line": 46,
+     "words": "і 398- І6І 5ф-"
+    },
+    {
+     "line": 38531,
+     "words": "225.— Послѣ 1603"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is volume 2, printed in Saint Petersburg; the file header reads the garbled title-page date as 1836. The body is arranged by reign, ending with the interregnum, then a supplement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "САНКТПЕТЕРБУРГЪ."
+    },
+    {
+     "line": 65,
+     "words": "1 8 ^^ 6"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1836"
+    },
+    {
+     "line": 101,
+     "words": "VII. ЦАРСТВОВАНІЕ БОРИСА"
+    },
+    {
+     "line": 27882,
+     "words": "XI. МЕЖДУЦАРСТВІЕ."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The editors add notes at the back and a list of printing errors. Check both before relying on a wording, date or figure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39209,
+     "words": "ПРИМѢЧАНІЯ ко ВТОРОМУ ТОМУ"
+    },
+    {
+     "line": 41486,
+     "words": "ПОГРѢШНОСТИ Стран»"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The documents are Russian church and chancery prose of the period, in old orthography, under nineteenth-century Russian headings. This rests on the passages read.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Благословеніе великаго господина Іева, Пат"
+    },
+    {
+     "line": 33201,
+     "words": "Въ нынѣшнемъ, господа, во 119 году"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Each document has its own addressee. Examples are a Kostroma monastery with local clergy and people, Russians who had gone over to the pretender, and the Metropolitan and people of Kazan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "ріарха Московскаго и всеа Русіи, на Кострому"
+    },
+    {
+     "line": 28847,
+     "words": "вы же, забывъ обѣщанія"
+    },
+    {
+     "line": 33073,
+     "words": "му господину преосвященному Ефрему, Митро"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Many documents answer the political crisis of these years: a vacant throne, new tsars, pretenders, Polish and Lithuanian forces, and calls to arm for Moscow.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "по случаю восшествія на престола"
+    },
+    {
+     "line": 28801,
+     "words": "Ермогена ко всему Русскому народу"
+    },
+    {
+     "line": 32958,
+     "words": "1611, въ Іюлѣ. Воззваніе."
+    },
+    {
+     "line": 9384,
+     "words": "IX. ЦАРСТВОВАНІЕ ЛЖЕДИМИТРІЯ."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "These are voices of people and institutions taking part: patriarchs, rulers, officials, towns and monks. They argue, order and petition, and are not a neutral history.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 28819,
+     "words": "Азъ смиренный Ермогенъ"
+    },
+    {
+     "line": 32992,
+     "words": "датели христіанскіе Михайло Салтыковъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors give a source note after documents: for example, a manuscript collection in the Imperial Public Library, or a paper in the Solikamsk district court archive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "Выписано изъ рукописнаго Сборника грамотъ"
+    },
+    {
+     "line": 33508,
+     "words": "въ архнвп Соликамскаго Упзднаго Суда"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The heading dates Patriarch Hermogenes's two appeals (no. 169) to 1611. The editors' note says that by content they belong to 1609, after the February riot.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28800,
+     "words": "169. —1611. Два. воззванія Патріарха"
+    },
+    {
+     "line": 39312,
+     "words": "19. — Къ № 169. Два воззванія Патріарха Ермогена"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan garbles headings and some figures: the absolution file, no. 67, reads as 61 in its heading. Confirm numbers and exact words on page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15045,
+     "words": "61 —1607, въ Февралѣ"
+    },
+    {
+     "line": 15935,
+     "words": "Государя Царя и N 4 67"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "A note after Job's 1604 ruling on clergy discipline says it is attached to the Stoglav as chapter 103 in a Trinity Lavra Academy manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38269,
+     "words": "Сей прпгоеор'6 присоедпнеш т Стоглаву"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors say their charter electing Tsar Boris (no. 7) differs in many significant ways from the text printed in 1788; that one, they say, is signed only by clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39221,
+     "words": "Къ № 7. Въ VII томѣ Древней Россійской"
+    },
+    {
+     "line": 39232,
+     "words": "подписана только духовенствомъ"
+    },
+    {
+     "line": 39233,
+     "words": "есть многія значительныя отмѣны"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title pages and opening, lines 11-105, and the end matter, lines 39195-41775: no individual editor's name or preface was found"
+  },
+  {
+   "field": "edition",
+   "looked_in": "title pages, lines 11-105: the host title's end year 1615 is not matched by any document read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Patriarch Job orders prayers for the new tsar Boris",
+   "ref": "No. 1, 15 March 1598",
+   "lines": [
+    106,
+    575
+   ],
+   "anchor": {
+    "line": 309,
+    "words": "рѣхъ, пѣли молебны по три дни"
+   },
+   "speaker": "Patriarch Job of Moscow, writing to a Kostroma monastery and the clergy and people there",
+   "questions": [
+    "C7.S3",
+    "C9.S6"
+   ],
+   "establishes": "Job reports that the clergy and crowd begged Boris to reign and that he blessed him; he orders three days of prayer with bells, and gives the wording for petitions.",
+   "limit": "Job's own account of Boris's accession, written to announce and support the new reign. It is one circular, not evidence of what ordinary people thought."
+  },
+  {
+   "id": "p2",
+   "label": "Muscovites ask the former Patriarch Job to free them from broken oaths",
+   "ref": "No. 67, February 1607",
+   "lines": [
+    15921,
+    16232
+   ],
+   "anchor": {
+    "line": 16205,
+    "words": "прощаемъ васъ и разрѣшаемъ соборнѣ"
+   },
+   "speaker": "An official record; the former Patriarch Job and Patriarch Hermogenes are the chief actors",
+   "questions": [
+    "C7.S5",
+    "C9.S6"
+   ],
+   "establishes": "In the Dormition cathedral the townspeople tearfully ask Job's forgiveness for breaking their oaths to Boris and his son; he absolves them and warns them not to do it again.",
+   "limit": "A government record of a public absolution arranged by Tsar Vasily; it shows how the ceremony was told, not what each person felt."
+  },
+  {
+   "id": "p3",
+   "label": "Hermogenes calls rebels back from the pretender",
+   "ref": "No. 169, two appeals",
+   "lines": [
+    28800,
+    29318
+   ],
+   "anchor": {
+    "line": 29024,
+    "words": "тѣ; всѣ идутъ въ небесное царьство"
+   },
+   "speaker": "Patriarch Hermogenes, addressing Russians who had gone over to the pretender",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "He calls them to repent, says his side's fallen soldiers go to heaven with the martyrs while the other side's dead go to hell, and prays for captives.",
+   "limit": "One patriarch's polemic in a civil war. The editors date it to 1609 against the printed heading of 1611.",
+   "read_with": "c11"
+  },
+  {
+   "id": "p4",
+   "label": "The Trinity monastery calls Kazan to send men and money",
+   "ref": "No. 190, July 1611",
+   "lines": [
+    32958,
+    33185
+   ],
+   "anchor": {
+    "line": 33028,
+    "words": "Русіи, безчестне изринуша и въ изгнаніи нуж"
+   },
+   "speaker": "Archimandrite Dionisy, cellarer Avraamy and the elders of the Trinity-Sergius monastery",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "The monks blame named traitors and Poles for Moscow's burning and Hermogenes's deposing and confinement, and beg Kazan to send soldiers and money quickly.",
+   "limit": "A monastery's appeal for help, with a sharp account of enemies it opposes. A note says another edition prints it under October 1611."
+  },
+  {
+   "id": "p5",
+   "label": "Kazan passes on Hermogenes's letter against Marina's son",
+   "ref": "No. 194, August 1611",
+   "lines": [
+    33446,
+    33571
+   ],
+   "anchor": {
+    "line": 33498,
+    "words": ".го проклятого паньина Маринкина сына на го"
+   },
+   "speaker": "Kazan's officials and people, then Patriarch Hermogenes in a copied letter",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Kazan says it rejects Marina's son as tsar; Hermogenes's letter asks Nizhny to press the camps to reject him, stop robbery and drinking, and keep brotherhood.",
+   "limit": "Hermogenes's words come through copies passed from Nizhny to Kazan to Perm. The heading's 30 August is when Nizhny wrote to Kazan. It shows one instruction and Kazan's agreement, not wider obedience."
+  },
+  {
+   "id": "p6",
+   "label": "Patriarch Job sets rules for Moscow's unruly priests",
+   "ref": "No. 223, October 1604",
+   "lines": [
+    38002,
+    38318
+   ],
+   "anchor": {
+    "line": 38224,
+    "words": "божественною бъ литоргѣею не торговали"
+   },
+   "speaker": "An official reports to Patriarch Job; Job's ruling to the priest elders follows",
+   "questions": [
+    "C7.S4",
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "After a complaint that unattached priests brawl and priests serve too early, Job orders elders to oversee clergy, processions and daily services, and caps the fee for hired liturgies.",
+   "limit": "A rule for Moscow clergy in 1604; the complaint is one official's. It shows what was ordered, not whether it was kept. The scan prints the final column out of order."
+  }
+ ]
+}

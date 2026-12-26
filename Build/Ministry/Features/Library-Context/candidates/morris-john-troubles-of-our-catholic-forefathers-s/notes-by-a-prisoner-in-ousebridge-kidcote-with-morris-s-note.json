@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "morris-john-troubles-of-our-catholic-forefathers-s/notes-by-a-prisoner-in-ousebridge-kidcote-with-morris-s-note",
+ "file": "morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt",
+ "title": "Notes by a Prisoner in Ousebridge Kidcote (1594), with Morris's Note",
+ "row_ids": [
+  "morris-john_troubles-of-our-catholic-forefathers-ser3_1877--notes-by-a-prisoner-in-ousebridge-kidcote"
+ ],
+ "work_lines": [
+  10651,
+  15717
+ ],
+ "in_brief": "William Hutton, a Catholic draper imprisoned in York, set down in 1594 what he remembered of fellow Catholics jailed, banished, executed or dead. Morris printed it in 1877 with city records before it and further accounts from Father Grene after it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Morris reports that the first page of the manuscript is endorsed as by William Hutton, an ancient Catholic prisoner upon Ousebridge, and identifies him as a York draper.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10669,
+     "words": "Hutton, an ancient Catholic prisoner upon Ousebridge"
+    },
+    {
+     "line": 10675,
+     "words": "William  Hutton  was  a draper"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The notes are headed 10 December 1594. Most entries look back over some twenty-eight years of imprisonments; the earliest goes back to the first year of Elizabeth's reign.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14240,
+     "words": "of December, 1594"
+    },
+    {
+     "line": 14285,
+     "words": "committed the first year of"
+    },
+    {
+     "line": 14292,
+     "words": "Sir Nicholas Grene, priest, being committed"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "A Catholic prisoner writes as one of those locked up: he tells his own examination in the first person and counts himself among men confined in the low prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14526,
+     "words": "said he, “yooii"
+    },
+    {
+     "line": 14660,
+     "words": "First, that we should be locked"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Short remembered entries on priests, lay men and women: when each was committed, where moved, and whether they died, were banished or remain in prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14285,
+     "words": "Sir John Bowlton, priest, committed the first year"
+    },
+    {
+     "line": 14983,
+     "words": "These are the most that I can remember"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer trusts an unnamed \"you\" to put the items in better order when reading them over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14984,
+     "words": "where they are not set in good order"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "A footnote reports Father Grene's statement that Holtby sent Hutton's paper to Rome, and that the marginal notes are in Holtby's hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14649,
+     "words": "Father Grene says that this paper by William Hutton was sent to Rome"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Morris prints it from the manuscript at Stonyhurst, four leaves once in Grene's collections, after long extracts from the York city records called the Housebooks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14237,
+     "words": "From the Original Manuscript at Stonyhurst College."
+    },
+    {
+     "line": 10662,
+     "words": "are four leaves, which are paged"
+    },
+    {
+     "line": 10678,
+     "words": "introduction to"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Morris's closing Note is not Hutton's paper. It gives information from Father Grene's volume M, taken from his volume F, about many who died at York and Hull.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14989,
+     "words": "Father Grene has given in his volume M some"
+    },
+    {
+     "line": 14991,
+     "words": "York and Hull prisons, taken from his volume F"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "A marginal note by Grene suggests Michael Tyrye perhaps wrote the passage in that Note about his own long imprisonment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15293,
+     "words": "Michael Tyrye forte scripsit"
+    },
+    {
+     "line": 15260,
+     "words": "He is at this present time"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Another hand wrote on the paper that crossed names deserve no record, because those persons did not prove well to the end; a footnote says Thomas Bell became a notorious spy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14313,
+     "words": "At the top of the paper there is written in another hand"
+    },
+    {
+     "line": 14316,
+     "words": "Thomas Bell, an apostate"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A footnote says Hutton's account of Margaret Clitherow does not quite agree in some particulars with John Mush's narrative, printed next in the volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14741,
+     "words": "Hutton is not quite in accordance with Mr. Mush"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The notes are in English, as Morris prints them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14955,
+     "words": "Until this last Parliament the prisoners of Ousebridge"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan has misread letters and running heads inside the text; figures, names and dates should be checked against the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14321,
+     "words": "in Onsebridgc Kidcote."
+    },
+    {
+     "line": 14526,
+     "words": "said he, “yooii"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Morris, who edits it, presents the York records as showing only a small and less severe part of the persecution of these Catholics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10685,
+     "words": "books are, they represent but a very small portion"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Morris's headnote (lines 10657-10688) and Hutton's notes (lines 14233-14987)"
+  },
+  {
+   "field": "audience",
+   "looked_in": "who the unnamed 'you' is: headnote, the notes and their footnotes (lines 10657-10688, 14233-14987)"
+  },
+  {
+   "field": "language",
+   "looked_in": "whether Morris modernised the spelling of this paper: headnote (lines 10657-10688), preface (lines 100-270), notes (lines 14233-14987)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The search for Doctor Vavasour",
+   "ref": "Opening of the notes",
+   "lines": [
+    14242,
+    14283
+   ],
+   "anchor": {
+    "line": 14244,
+    "words": "was bewrayed by a schoolmaster"
+   },
+   "speaker": "William Hutton",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "A schoolmaster informs; armed searchers wreck the house, the wife loses her reason, and Vavasour gives himself up and dies a prisoner in Hull.",
+   "limit": "Hutton's retrospect of events about twenty years earlier. Morris's closing Note tells the same search with differences."
+  },
+  {
+   "id": "p2",
+   "label": "Martyrs' heads vanish; a boy is questioned",
+   "ref": "Women in Ousebridge",
+   "lines": [
+    14409,
+    14551
+   ],
+   "anchor": {
+    "line": 14415,
+    "words": "it chanced that they were taken away"
+   },
+   "speaker": "William Hutton",
+   "questions": [
+    "C9.S1",
+    "C8.S7"
+   ],
+   "establishes": "Women prisoners are thrust into a low prison when displayed martyrs' heads disappear. Magistrates threaten children with rods; a boy names his mother and two maids; Hutton says he spoke from fear.",
+   "limit": "Told by a Catholic whose own wife and boy were involved. The passage does not itself settle who removed the heads."
+  },
+  {
+   "id": "p3",
+   "label": "Terms imposed on eleven men",
+   "ref": "The low prison",
+   "lines": [
+    14642,
+    14674
+   ],
+   "anchor": {
+    "line": 14660,
+    "words": "First, that we should be locked"
+   },
+   "speaker": "William Hutton",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "For a year and thirty weeks, eleven men in the low prison lost charity and writing materials, visitors were searched and examined, and Hutton's family was kept from him.",
+   "limit": "One prisoner's memory of an agreement by the Lord Mayor and aldermen, recalled about ten years later."
+  },
+  {
+   "id": "p4",
+   "label": "Margaret Clitherow's last days",
+   "ref": "Margaret Clitherow",
+   "lines": [
+    14676,
+    14766
+   ],
+   "anchor": {
+    "line": 14684,
+    "words": "pressed to death because she would not be"
+   },
+   "speaker": "William Hutton, reporting Clitherow and her visitors",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Arrest, refusal of jury trial, preachers' pleas and slanders, her answer, and her death by pressing on the feast of the Annunciation.",
+   "limit": "A short account by a fellow Catholic; an editorial footnote says it differs in some particulars from Mush's life of her."
+  },
+  {
+   "id": "p5",
+   "label": "Robert Bickerdike condemned",
+   "ref": "Robert Bickerdike",
+   "lines": [
+    14768,
+    14818
+   ],
+   "anchor": {
+    "line": 14797,
+    "words": "being demanded if the Pope"
+   },
+   "speaker": "William Hutton",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "A man once acquitted is retried on spoken words and a question about a papal and Spanish invasion, then condemned as a traitor.",
+   "limit": "Hutton's account of motives and jury; he says he has forgotten the exact words of one charge."
+  },
+  {
+   "id": "p6",
+   "label": "A widow who will not go to church",
+   "ref": "Dorothy Browne",
+   "lines": [
+    14899,
+    14935
+   ],
+   "anchor": {
+    "line": 14907,
+    "words": "Lord Mayor will not suffer her to brew"
+   },
+   "speaker": "William Hutton",
+   "questions": [
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "A widow with five children is jailed repeatedly, charged fees, barred from brewing, and refused pity by the Lord Mayor.",
+   "limit": "A single case from a fellow Catholic, written on a separate sheet to be added to the notes. The mayor's words are reported as spoken before forty persons."
+  },
+  {
+   "id": "p7",
+   "label": "Dorothy Vavasour and the deaths of 1587",
+   "ref": "Morris's Note, from Grene",
+   "lines": [
+    15043,
+    15098
+   ],
+   "anchor": {
+    "line": 15091,
+    "words": "Mary Hutton, wife to William Hutton"
+   },
+   "speaker": "Unnamed accounts given by Father Grene, printed by Morris",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Officers seize Catholics met for Mass at Dorothy Vavasour's house in 1578; she is later jailed. In October 1587 she, Mary Hutton and Alice Aldcorne die after confinement in an infected low prison.",
+   "limit": "Not Hutton's paper. Accounts collected by a later Jesuit, written to honour the sufferers.",
+   "read_with": "Hutton's own shorter entry on the same three women, lines 14402-14407"
+  },
+  {
+   "id": "p8",
+   "label": "Frances Webster and her mother",
+   "ref": "Morris's Note, from Grene",
+   "lines": [
+    15434,
+    15480
+   ],
+   "anchor": {
+    "line": 15434,
+    "words": "One Arthur Webster, out of spite"
+   },
+   "speaker": "Unnamed account given by Father Grene, printed by Morris",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "A son who left Catholicism and became a pursuivant arrests his mother and sister; in prison the daughter helps a priest and fellow prisoners, and dies a month after her mother.",
+   "limit": "An edifying account that praises the two women; it is not from Hutton's own notes."
+  }
+ ]
+}

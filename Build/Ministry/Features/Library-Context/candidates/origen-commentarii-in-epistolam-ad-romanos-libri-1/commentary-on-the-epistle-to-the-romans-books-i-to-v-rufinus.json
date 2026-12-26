@@ -1,0 +1,508 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-commentarii-in-epistolam-ad-romanos-libri-1/commentary-on-the-epistle-to-the-romans-books-i-to-v-rufinus",
+ "file": "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt",
+ "title": "Origen's Commentary on Romans, Books I to V (Rufinus's Latin)",
+ "row_ids": [
+  "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836--commentary-on-romans-books-i-v",
+  "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836--commentary-on-romans-books-i-v-transmission"
+ ],
+ "work_lines": [
+  176,
+  25409
+ ],
+ "in_brief": "Origen's commentary on Romans, Books I to V, in the Latin version Rufinus made for Heraclius. It defends free will against heretics and argues with Marcion's school. Rufinus says he shortened the work and added to it, and an editor's note calls his version untrustworthy. Do not quote it as Origen's exact words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Rufinus presents this Latin as his translation of Origen's discussion of Romans, and refuses to put his own name in the title in place of Origen's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58866,
+     "words": "the fifteen volumes in which he discussed"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58944,
+     "words": "to steal the title from the man who laid"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Early printed editions named Jerome as the translator. De la Rue assigns the translation to Rufinus, citing Cassiodorus, the manuscripts and the closing address.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "presbyteri praefatio in explanationem epistolae"
+    },
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 352,
+     "words": "interpretationem Hieronymo itidem adscripserunt"
+    },
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 353,
+     "words": "Sed hanc Rufino esse tribuendam evidentissime"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Rufinus says that some volumes were missing from almost all libraries, and that the books themselves had been interpolated.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58873,
+     "words": "the books themselves have been interpolated"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58875,
+     "words": "some of the volumes are absent from the body of the work"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "How long the Greek was is disputed. Printed texts of Rufinus's preface say fifteen volumes; De la Rue reports old manuscripts with ten or twelve, and Cassiodorus, who says twenty.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 302,
+     "words": "ginti libros in hanc ep. ab Origene conscriptos"
+    },
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 309,
+     "words": "lectiones, et pro quindecim; ut legunt omnes editi"
+    },
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 312,
+     "words": "habent alius decem, alius duodecim"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Rufinus allows that he added things to supply gaps and shortened what was too long. Critics told him the title should bear his own name, since much of the writing was his.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58943,
+     "words": "some things to supply what was wanting; and that I have abbreviated"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58935,
+     "words": "should place your own name in the title"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "A note signed R. calls Rufinus's rendering untrustworthy, pointing to Greek kept in Philocalia chapter 25. De la Rue's introduction agrees: compare the Philocalia extracts, and the wrong done to Origen shows.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1028,
+     "words": "Quam infida sit^ Rufini interpretatio"
+    },
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 327,
+     "words": "ut vix Origenem in Origene reperias"
+    },
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 415,
+     "words": "From Book I. of the Commentary on the Epistle to the Romans"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "At the end of the preface the translator marks an addition of his own: the discussion of Paul's two names, which he says the author of the work had left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "Haec ab ipso auctore operis"
+    },
+    {
+     "line": 580,
+     "words": "nos, quia id dissertationis initium videbatur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "De la Rue dates the Greek commentary about 246, under Philip, and before Origen's Against Celsus, which mentions it. The scan garbles his numerals.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 271,
+     "words": "contra Celsum suas in"
+    },
+    {
+     "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+     "line": 283,
+     "words": "imperante Philippo, eodem"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 62710,
+     "words": "we have in our exposition of the Epistle to the Romans"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The English editor heads Rufinus's preface to this translation as addressed to Heraclius at Aquileia about 407.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58850,
+     "words": "Addressed to Heraclius at"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "It is a running commentary that quotes Romans portion by portion and explains each, often weighing difficulties and objections. This file holds Books I to V.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Books I-V, preceded by the prefaces"
+    },
+    {
+     "line": 1006,
+     "words": "Segregatus !?) in!?) Evangelium Dei"
+    },
+    {
+     "line": 4495,
+     "words": "Existimas?) autem hoc, o homo omnis"
+    },
+    {
+     "line": 25006,
+     "words": "medicina sanare non potuit. Ajunt enim"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Rufinus says Heraclius persuaded him to leave his translating of Origen's homilies for this work, and advised him to abbreviate it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58858,
+     "words": "compelled me, brother Heraclius"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58881,
+     "words": "abbreviate this whole body of fifteen volumes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Rufinus says of the Latin work that he sought the good of those who wish to be edified, not the applause of students.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58949,
+     "words": "but the good of those who wish to be edified"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The preface opposes heretics who use Romans to argue that conduct comes from one's nature, not one's purpose. It says all Scripture teaches that God gave human beings free will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "quod quaestiones in ea plurimas movet"
+    },
+    {
+     "line": 186,
+     "words": "tatem concessam a Deo homini docet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The commentary argues against Marcion and his school, who it says rejected the Old Testament over questions like that of God handing sinners over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3493,
+     "words": "Marcion ergo, et omnes, qui de schola ejus"
+    },
+    {
+     "line": 3496,
+     "words": "Vetus Instrumentum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The original was Greek. This file is Rufinus's Latin, with the edition's Latin notes, which include some Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58881,
+     "words": "abbreviate this whole body of fifteen volumes, which in the Greek"
+    },
+    {
+     "line": 6,
+     "words": "Lommatzsch's notes and variant readings are Latin, with some Greek"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is volume VI of Origen's works, Lommatzsch's 1836 Berlin revision of De la Rue's edition. The file is uncorrected scan text with garbled words and footnotes breaking in, so check quotations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "CAROLUS rr CAROL. VINCENT. DELARUE"
+    },
+    {
+     "line": 52,
+     "words": "Carol. Henric. Eduard. Lommatzsch"
+    },
+    {
+     "line": 8,
+     "words": "The text below is the host's OCR, unchanged"
+    },
+    {
+     "line": 25160,
+     "words": "major *) est, omnem creaturam continebit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "For Origen's first hearers or readers: the preface, lines 176-600, and the Philocalia headings."
+  },
+  {
+   "field": "place",
+   "looked_in": "Where Origen wrote the Greek: the preface, lines 176-600, Rufinus's preface and peroration, and De la Rue's introduction in the volume of Books VI to X, lines 136-425."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Romans is hard, and free will",
+   "ref": "Preface",
+   "lines": [
+    176,
+    218
+   ],
+   "anchor": {
+    "line": 177,
+    "words": "Qoa P) caeteris Apostoli Pauli epistolis"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Romans is thought hard because its wording is sometimes unclear and it raises many questions, which heretics use to deny the freedom God gave human beings.",
+   "limit": "The commentator's opening view. It reports opponents' position briefly and in order to reject it; it is not their own account. Scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "Set apart by foreknowledge, not by fate",
+   "ref": "Book I, on Romans 1:1",
+   "lines": [
+    1006,
+    1189
+   ],
+   "anchor": {
+    "line": 1112,
+    "words": "Praecedit ergo praescientia Dei"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Against heretics who credit Paul's inborn good nature, Paul was set apart because God foresaw what he would do. Foreknowledge comes before predestination, yet is not to be thought its cause.",
+   "limit": "Latin that the edition's own note calls unreliable at this point; compare the Greek extract in Philocalia chapter 25.",
+   "read_with": "Philocalia ch. 25 (origen_philocalia_lewis1911.txt)"
+  },
+  {
+   "id": "p3",
+   "label": "The soul between flesh and spirit",
+   "ref": "Book I, on Romans 1:24-25",
+   "lines": [
+    3529,
+    3858
+   ],
+   "anchor": {
+    "line": 3544,
+    "words": "media procul"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C4.S3",
+    "C13.S1",
+    "C13.S4"
+   ],
+   "establishes": "The soul stands between flesh and spirit and freely joins either. The devil and his angels favour the flesh, good angels the spirit. If it chooses flesh, the good helpers leave it to its desires.",
+   "limit": "A teacher's explanation of one hard verse, argued against Marcionites; known here only in Latin translation."
+  },
+  {
+   "id": "p4",
+   "label": "Good deeds of those who do not believe in Christ",
+   "ref": "Book II, on Romans 2:9-11",
+   "lines": [
+    5972,
+    6418
+   ],
+   "anchor": {
+    "line": 6221,
+    "words": "vitam non habet aeternam, quia credens soli vero Deo"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C4.S6",
+    "C11.S5",
+    "C3.S7"
+   ],
+   "establishes": "A Jew or Gentile who does good without believing in Christ does not have eternal life, yet may not wholly lose the glory, honour and peace of good works.",
+   "limit": "Offered tentatively, and left to the reader's judgment. It denies such people entry to the kingdom; do not read it as saying they are saved."
+  },
+  {
+   "id": "p5",
+   "label": "The thief on the cross and faith without works",
+   "ref": "Book III, on Romans 3:27-28",
+   "lines": [
+    13229,
+    13576
+   ],
+   "anchor": {
+    "line": 13334,
+    "words": "Quantum igitur ad exemplum pertinet"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faith alone can justify, shown by the thief and the sinful woman; but one who acts unjustly afterwards has scorned the grace, since pardon covers past sins only.",
+   "limit": "One commentator's reading in Latin translation. Read the warning with the claim about faith alone; neither stands without the other."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism and dying to sin",
+   "ref": "Book V, on Romans 6:3-4",
+   "lines": [
+    23088,
+    23564
+   ],
+   "anchor": {
+    "line": 23227,
+    "words": "Mori prius oportet te"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C4.S5",
+    "C7.S1",
+    "C7.S8"
+   ],
+   "establishes": "All are baptized in visible water and chrism, but whoever has died to sin is truly baptized from above in the Spirit. In apostolic times the meaning was taught, not only the outward form.",
+   "limit": "A teacher's ideal of baptism, with a complaint about his own day. A remark on what 'we Latins' call new birth shows the translator's hand, so the wording may not be Origen's."
+  },
+  {
+   "id": "p7",
+   "label": "Infant baptism from the apostles",
+   "ref": "Book V, on Romans 6:5-6",
+   "lines": [
+    24048,
+    24296
+   ],
+   "anchor": {
+    "line": 24222,
+    "words": "Pro hoc et ecclesia ab Apostolis"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C4.S2",
+    "C7.S1",
+    "C7.S8"
+   ],
+   "establishes": "The church received from the apostles the tradition of baptizing even infants, because all carry an inborn stain of sin to be washed by water and Spirit. It rejects blaming an earlier life.",
+   "limit": "The commentary's own claim about apostolic origin, not independent proof of it. It supports one of two readings of 'body of sin', and the choice is left to the reader. Known here through Rufinus."
+  },
+  {
+   "id": "p8",
+   "label": "Can the restored fall again?",
+   "ref": "Book V, on Romans 6:9-10",
+   "lines": [
+    24946,
+    25285
+   ],
+   "anchor": {
+    "line": 25067,
+    "words": "tantam esse vim crucis Christi"
+   },
+   "speaker": "Origen in Rufinus's Latin",
+   "questions": [
+    "C3.S3",
+    "C4.S4"
+   ],
+   "establishes": "Against those who expect Christ to suffer again in future ages, free will remains, but the cross avails for all ages and heavenly powers, and love will keep creatures from falling.",
+   "limit": "The objectors' argument comes first; do not quote it as the commentator's view. The lines treat falling again. They mention Lucifer's fall, but do not by themselves state that the devil will be saved."
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/preface-to-an-ordinance-of-a-common-chest-1523",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "Preface to an Ordinance of a Common Chest (1523)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--preface-to-an-ordinance-of-a-common-chest"
+ ],
+ "work_lines": [
+  4264,
+  4733
+ ],
+ "in_brief": "Luther introduces the Leisnig congregation's ordinance for a common chest. He advises rulers how to take over emptying monasteries fairly, support their former inmates and use the rest for the needy. The editor says the Leisnig experiment failed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface names Martin Luther, Preacher, as its writer and is addressed to the Christians of the congregation of Leisnig.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4448,
+     "words": "Martin Luther, Preacher"
+    },
+    {
+     "line": 4450,
+     "words": "To all Christians in the Congregation of Leisnig"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says the Ordinance itself is not Luther's work; it was probably drawn up by Leisnig's recently elected clergy and is only summarised here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4305,
+     "words": "by its recently elected clergymen"
+    },
+    {
+     "line": 4335,
+     "words": "Not being the work of Luther, this ordinance has not"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says Luther wrote the preface and had the ordinance published about Whitsuntide, 1523, as a model for other communities.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4334,
+     "words": "had it published, about Whitsuntide, 1523"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Luther publishes Leisnig's new order of service and common chest in the hope that other congregations will follow it as a public example.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4463,
+     "words": "I have seen fit to print and"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He also writes to head off greedy people seizing the property of emptying monasteries and blaming him for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4494,
+     "words": "lest the possessions of such vacated foundations become"
+    },
+    {
+     "line": 4504,
+     "words": "should grab these spiritual possessions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He says his advice on property is written only for those who understand the Gospel and have the right to act in their own territories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4561,
+     "words": "am writing this for those only who understand the Gospel"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a preface that gives numbered advice on what should become of the property of monasteries, foundations and bishoprics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4565,
+     "words": "In the second place: such possessions of monasteries"
+    },
+    {
+     "line": 4686,
+     "words": "In the fifth place: mendicant houses within cities"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Luther calls monastic life as known these four hundred years a harmful error, yet says remaining inmates should not be expelled and should be supported for life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4516,
+     "words": "as we have had them"
+    },
+    {
+     "line": 4543,
+     "words": "but supported for the rest"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English translator and editor is Albert T. W. Steinhaeuser; the volume appeared in the 1931 Philadelphia Edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4415,
+     "words": "ALBERT T. W. STEINHAEUSER"
+    },
+    {
+     "line": 54,
+     "words": "ComiGHT, 1931, BT"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The editor quotes Luther's own German words about waiting until God makes some Christians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4395,
+     "words": "unsser herr gott Christen macht"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor reports that the Leisnig plan failed, partly through opposition from the temporal authorities and partly for lack of suitable people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4380,
+     "words": "He regretted the failure of the Leisnig experiment"
+    },
+    {
+     "line": 4383,
+     "words": "the opposition of the temporal authorities"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This is advice, not a report of what was done; Luther says he knows few will accept it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4724,
+     "words": "Well do I know that few will"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He advises temporal authorities to take over monastery property, provide for those who stay or leave and for founders' needy heirs, and best of all give the rest to a common chest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4552,
+     "words": "I advise the temporal authorities"
+    },
+    {
+     "line": 4586,
+     "words": "devote all remaining possessions to the common fund"
+    },
+    {
+     "line": 4604,
+     "words": "heirs of the founders are impoverished"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The editor says the Leisnig ordinance was drawn up under the influence of the Wittenberg ordinance of early 1522, and perhaps not without Luther's own direct influence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4302,
+     "words": "followed early in 1522. Under"
+    },
+    {
+     "line": 4303,
+     "words": "perhaps not without Luther’s direct"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The introduction to the companion treatise says Leisnig sent two representatives to Wittenberg on January 25, 1523, seeking Luther's approval of the ordinance, which the congregation had unanimously adopted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3631,
+     "words": "the congregation sent"
+    },
+    {
+     "line": 3634,
+     "words": "adopted ordinance of a common chest"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A common chest after the apostles' example",
+   "ref": "Opening",
+   "lines": [
+    4448,
+    4521
+   ],
+   "anchor": {
+    "line": 4462,
+    "words": "after the example of the apostles"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Luther praises Leisnig's new order of service and common chest after the apostles' example, hopes others follow, and warns that emptied monasteries' property must not become plunder.",
+   "limit": "His hope for one town's ordinance; it does not show the chest working."
+  },
+  {
+   "id": "p2",
+   "label": "What to do with monastery property",
+   "ref": "Advice, first and second places",
+   "lines": [
+    4523,
+    4638
+   ],
+   "anchor": {
+    "line": 4552,
+    "words": "I advise the temporal authorities"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Authorities should take over monastery property, support those who stay or leave, let founders' needy heirs have what they need, and best of all put the rest into a chest for the needy.",
+   "limit": "Advice to authorities who share his Gospel; he asks Christian love, not law, to judge the cases."
+  },
+  {
+   "id": "p3",
+   "label": "Interest-bearing endowments and three evils",
+   "ref": "Advice, fourth and fifth places, and close",
+   "lines": [
+    4652,
+    4730
+   ],
+   "anchor": {
+    "line": 4653,
+    "words": "a great part of the prebends are based"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C10.S5",
+    "C10.S6"
+   ],
+   "establishes": "Wrongly taken interest should go back to those who paid it before endowments enter the chest. If God let the advice be carried out, begging, abuse of the ban and annuities would end.",
+   "limit": "Luther's charge against church endowments and his hope for reform; he refers to his usury treatise."
+  },
+  {
+   "id": "p4",
+   "label": "How the Leisnig chest was to be run",
+   "ref": "Introduction, summary of the ordinance",
+   "lines": [
+    4299,
+    4360
+   ],
+   "anchor": {
+    "line": 4350,
+    "words": "flow. Over it ten wardens shall be appointed"
+   },
+   "speaker": "Steinhaeuser, the editor, summarising the ordinance",
+   "questions": [
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "All church income goes into one chest under ten elected wardens who report three times a year. It pays pastors, schoolmasters, repairs and support of the poor; taxes cover any shortfall.",
+   "limit": "An editor's summary of rules, not Luther's words and not a report of practice. The same introduction says the experiment failed."
+  }
+ ]
+}

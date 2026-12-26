@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "anglo-saxon-chronicle-two-of-the-saxon-chronicles/the-anglo-saxon-chronicle-old-english-plummer-1892",
+ "file": "anglo-saxon-chronicle_two-of-the-saxon-chronicles-parallel-v1-ang_plummer1892.txt",
+ "title": "The Anglo-Saxon Chronicle in Old English (two manuscripts in parallel, Plummer 1892)",
+ "row_ids": [
+  "anglo-saxon-chronicle_two-of-the-saxon-chronicles-parallel-v1-ang_plummer1892--the-anglo-saxon-chronicle-old-english-plummer-1892"
+ ],
+ "work_lines": [
+  434,
+  16620
+ ],
+ "in_brief": "Year-by-year English annals in Old English, two manuscript copies side by side, the Laud copy running to 1154. Many hands wrote them, and much of the early part draws on Bede. Church houses shaped the copies. This scan garbles the Old English, so quote from a page image.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Year-by-year annals of English affairs, printed here with the Parker manuscript (A) and the Laud manuscript (E) side by side, plus extracts from other copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "WITH  SUPPLEMENTARY  EXTRACTS  FROM  THE  OTHERS"
+    },
+    {
+     "line": 261,
+     "words": "This,  the  first  of  our  two  parallel  texts"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Plummer's account shows many hands: the Laud book was written about 1122 and continued in various hands to 1154.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "sertion of  many  pieces  of  local  history.  It  was  written  in  the"
+    },
+    {
+     "line": 331,
+     "words": "hands  to  11 54"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The writer of the notice on William I writes as one who had looked on the king and once lived at his court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12877,
+     "words": "hine  ageaton.  (Se  him  on  locodan.  •]  oSre  hwile  on  his  hirede"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Plummer places the Laud copy at Peterborough, because many pieces of local history are inserted in it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 328,
+     "words": "origin  was  Peterborough,  as  is  abundantly  proved"
+    },
+    {
+     "line": 329,
+     "words": "sertion of  many  pieces  of  local  history.  It  was  written  in  the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Plummer says the Parker copy belonged to Christ Church, Canterbury, and is believed to rest on a lost Winchester chronicle.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "Chronicle,  because  it  is  believed  to  be  based  upon  a  Chronicle"
+    },
+    {
+     "line": 268,
+     "words": "now  lost  which  had  its  origin  at  \"Winchester.  It  belonged,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The entries run from before the birth of Christ to 1154. The early years are retrospective: Plummer says much of the earlier part is based on Bede.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 602,
+     "words": "Sixtigum  wintrum  ser  ]?am  ]?e  Crist  were  acenned.  Gams"
+    },
+    {
+     "line": 147,
+     "words": "earlier  part  of  the  Saxon  Chronicle  is  based  on  Bede,  it  would"
+    },
+    {
+     "line": 331,
+     "words": "hands  to  11 54"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Much of the earlier part draws on Bede. Plummer says the Laud copy largely follows manuscript D or a sister copy, with other materials.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "earlier  part  of  the  Saxon  Chronicle  is  based  on  Bede,  it  would"
+    },
+    {
+     "line": 334,
+     "words": "D.  in  1079.  This  MS.  is,  as  I  have  said,  largely  based  on  D."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "At William I's death one writer addresses anyone who wishes to know what kind of man the king was.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12874,
+     "words": "Gif  hwa  ge  wilnige'S  ^  to  ge  witane  hu  ge  don  mann  he  wses."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Church houses shaped these copies. The Parker book has many insertions, mostly in a twelfth-century hand, a large number about Canterbury and its see. The Laud book has Peterborough's local history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "are  due  to  a  hand  of  the twelfth  century"
+    },
+    {
+     "line": 271,
+     "words": "A  large  number  of  these  interpolations"
+    },
+    {
+     "line": 328,
+     "words": "origin  was  Peterborough,  as  is  abundantly  proved"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The annals are in Old English, changed in form in the late Peterborough entries, with some Latin entries and notes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1097,
+     "words": "449  *.  Huius  tempore  celebratur  Calcedonente  concihiim  f.  7."
+    },
+    {
+     "line": 14995,
+     "words": "1137.  Dis  gaere  for  'pe  \\ing'  StepliTie  ofer  sae  to  Normandi  ■^"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Charles Plummer's 1892 text, on the basis of John Earle's edition, aims to reproduce the manuscripts. This volume holds text, appendices and glossary; introduction and notes were deferred.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "ON  THE  BASIS   OF  AN  EDITION  BY"
+    },
+    {
+     "line": 150,
+     "words": "The  publication  of  the  introduction  and  notes  to  the  Chronicle"
+    },
+    {
+     "line": 161,
+     "words": "The  i^lan  of  this  work  aims  at  reproducing  the  MSS.  as"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This machine scan garbles Old English letters and cannot show the small type and italics that mark insertions. Quote only from a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "bulk  of  these  interpolations,  however,  are  due  to  a  hand  of  the"
+    },
+    {
+     "line": 482,
+     "words": "\"Orittene  iglancP  is  ehta  bund  mila  lang.  -3  twa  hund  brad."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The end of the Laud manuscript is mutilated and defaced, and words Plummer prints there in brackets are partly conjecture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15264,
+     "words": "The  MS.  at  this  point  is  both"
+    },
+    {
+     "line": 15265,
+     "words": "mutilated  and  defaced.    The  words       jectural."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The 1909 translator, E. E. C. Gomme, thinks King Alfred had scattered records gathered into one national chronicle and probably wrote the account of his own wars, though no definite judgement is possible.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "Alfred collected such scanty records together and",
+     "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
+    },
+    {
+     "line": 245,
+     "words": "probably from the pen",
+     "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
+    },
+    {
+     "line": 246,
+     "words": "no definite judgement can be given",
+     "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Gomme thinks the chronicle behind the Laud copy was kept at St Augustine's, Canterbury, until 1121, then copied at Peterborough, where the local entries were added.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 372,
+     "words": "The original probably had its home at",
+     "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
+    },
+    {
+     "line": 375,
+     "words": "There a fresh transcription was made",
+     "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Gomme's 1909 English translation is also held. It follows the Parker manuscript, with extracts from the others, and can guide a reader through this Old English text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "The Parker MS. is the text which I have used",
+     "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Columba converts the Picts, and Iona's abbot",
+   "ref": "Laud MS, annal 565",
+   "lines": [
+    1480,
+    1493
+   ],
+   "anchor": {
+    "line": 1491,
+    "words": "he  resta'5  mid  manegum  halguw  wserum.    Nu  sceal  beon  sefre  on"
+   },
+   "speaker": "The Laud annalist",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Columba's mission to the Picts and his monastery on Iona; Ninian's much earlier preaching to the southern Picts, with his church at Whithorn; and the rule that Iona's abbot stands over the Scottish bishops.",
+   "limit": "An entry in a copy written about 1122, centuries after the events. It is not a witness from Columba's own day."
+  },
+  {
+   "id": "p2",
+   "label": "A king drops his baptism and Laurence nearly leaves",
+   "ref": "Laud MS, annal 616",
+   "lines": [
+    1730,
+    1742
+   ],
+   "anchor": {
+    "line": 1733,
+    "words": "feder  lafe  to  wife.  Da  mynte  Laurentius  Ipe  'Sawses  ercebiscop"
+   },
+   "speaker": "The Laud annalist",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Eadbald forsakes his baptism, lives by heathen custom and takes his father's widow; Laurence means to leave, is scourged at night by the apostle Peter, and the king is then converted and baptised.",
+   "limit": "A miracle story entered long after the events. It shows how it was told, not what an eyewitness saw."
+  },
+  {
+   "id": "p3",
+   "label": "Three pilgrims from Ireland in a boat without oars",
+   "ref": "Parker MS, annal 891",
+   "lines": [
+    5079,
+    5106
+   ],
+   "anchor": {
+    "line": 5090,
+    "words": "hie  waeron  genemnde,  Dubslane^  ~}  Maccbethu^.  \"j"
+   },
+   "speaker": "The Parker annalist",
+   "questions": [],
+   "establishes": "Three men leave Ireland in a hide boat, caring not where, to be pilgrims for the love of God, and reach Cornwall and King Alfred.",
+   "limit": "A short annal about three named travellers. It does not describe a wider practice."
+  },
+  {
+   "id": "p4",
+   "label": "Armed men attack the monks of Glastonbury",
+   "ref": "Laud MS, annal 1083",
+   "lines": [
+    12632,
+    12684
+   ],
+   "anchor": {
+    "line": 12632,
+    "words": "1083.  On  J?isum  geare  aras  seo  ungehwsernes  on  Glsestinga"
+   },
+   "speaker": "The Laud annalist",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "The writer blames abbot Thurstan's folly: the abbot brought armed laymen, who broke into the church and attacked monks around the altar, killing three and wounding eighteen.",
+   "limit": "One side's account, sympathetic to the monks. The abbot's case is not given in this entry."
+  },
+  {
+   "id": "p5",
+   "label": "A writer who knew the court weighs William I",
+   "ref": "Laud MS, annal dated 1086",
+   "lines": [
+    12855,
+    12992
+   ],
+   "anchor": {
+    "line": 12877,
+    "words": "hine  ageaton.  (Se  him  on  locodan.  •]  oSre  hwile  on  his  hirede"
+   },
+   "speaker": "A writer who counts himself among those who had lived at the king's court",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The king's wisdom, church building and good peace, set beside his harshness, castles, greed and forest laws, with a prayer for his soul.",
+   "limit": "One English observer's verdict. He states his own basis, having seen the king; it is still a single view."
+  },
+  {
+   "id": "p6",
+   "label": "Castles, torture and famine in Stephen's reign",
+   "ref": "Laud MS, annal 1137",
+   "lines": [
+    14995,
+    15075
+   ],
+   "anchor": {
+    "line": 15072,
+    "words": "War  see  me  tilede.  f>e  erthe  ne  bar  nan  corn,  for  ]?e  land"
+   },
+   "speaker": "The Peterborough continuator",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Lords' castles, tortures and ruined land through nineteen winters; people said openly that Christ and his saints slept, and the writer says they suffered for sins.",
+   "limit": "A lament written after the reign's nineteen winters, at one church house. Its sweeping words are not measured counts."
+  },
+  {
+   "id": "p7",
+   "label": "The accusation against the Jews of Norwich",
+   "ref": "Laud MS, annal 1137",
+   "lines": [
+    15096,
+    15110
+   ],
+   "anchor": {
+    "line": 15097,
+    "words": "On  his  time  pe  ludeus  of  Noruuic  bohton  an  xpisten"
+   },
+   "speaker": "The Peterborough continuator",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The writer says Jews of Norwich bought a Christian child, tortured and crucified him, and that monks buried him in the minster, where he worked miracles as St William.",
+   "limit": "An accusation told as fact by one writer, who names no witness in these lines. It shows what was said against Jews, not that it happened."
+  }
+ ]
+}

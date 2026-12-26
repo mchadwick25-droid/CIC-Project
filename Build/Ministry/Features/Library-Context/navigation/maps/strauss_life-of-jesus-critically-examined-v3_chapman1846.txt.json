@@ -1,0 +1,8 @@
+{"file":"strauss_life-of-jesus-critically-examined-v3_chapman1846.txt","sha256":"ed818dac80d5a7eb588e24fcf89adb0ea2bda8c9ff3926a42b2cc139e2ebef0a","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":174248,"covered":0.897,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":32175,"ok":true}},"contents_lines":[[171,383],[196,329],[224,381],[4664,4669]]},"sections":[
+["contents",1,"CONTENTS",151,2663,17850,1,"1406f1128a6d"],
+["chapter1",1,"CHAPTER I.",2667,6026,25750,0,"ef88a31a8fbf"],
+["chapter2",1,"CHAPTER II.",6030,9374,25277,0,"c75636342ce1"],
+["chapter3",1,"CHAPTER III.",9378,14561,39482,0,"a34443fbbd31"],
+["chapter4",1,"CHAPTER IV. / DBATH AND BBSUBBBCTION OF JBSUS.",14565,19580,38600,0,"9ee79cae23f3"],
+["chapter5",1,"CHAPTER V.",19584,23336,27206,0,"acbff08505b0"]
+]}

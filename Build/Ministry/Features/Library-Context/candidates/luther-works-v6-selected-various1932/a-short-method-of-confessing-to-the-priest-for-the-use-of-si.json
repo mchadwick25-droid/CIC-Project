@@ -1,0 +1,260 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/a-short-method-of-confessing-to-the-priest-for-the-use-of-si",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "A short way of confessing to the priest, for simple people (1529)",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--short-method-of-confessing"
+ ],
+ "work_lines": [
+  10603,
+  10676
+ ],
+ "in_brief": "This short script gives two forms of words a simple person may use to confess to a priest and ask for forgiveness or comfort, then a brief exchange about why they want the Sacrament. The edition says it was appended to the Small Catechism of 1529.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this among Luther's liturgical writings and says it was appended to the Small Catechism, first Wittenberg edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10622,
+     "words": "This short Form of Confession"
+    },
+    {
+     "line": 10624,
+     "words": "to the Small Catechism"
+    },
+    {
+     "line": 10652,
+     "words": "Luther’s Liturgical Writings"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading gives 1529, and the edition says the form was appended to the first Wittenberg edition of the Small Catechism in that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10615,
+     "words": "1529\n\n\nA SHORT METHOD OF CONFESSING"
+    },
+    {
+     "line": 10624,
+     "words": "First Wittenberg Edition, 1529."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The title says it is for the use of simple folk, and the penitent's words address the priest as \"Reverend, dear Sir\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10618,
+     "words": "A SHORT METHOD OF CONFESSING TO THE"
+    },
+    {
+     "line": 10627,
+     "words": "Reverend, dear Sir: I beseech you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The edition calls it the Evangelical substitute for the Roman method of auricular (private, spoken) confession.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10622,
+     "words": "the Evangelical substitute"
+    },
+    {
+     "line": 10623,
+     "words": "for the Roman method"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a model script: a request for counsel, two forms of confession, and a short question-and-answer about receiving the Sacrament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10627,
+     "words": "Reverend, dear Sir: I beseech you"
+    },
+    {
+     "line": 10641,
+     "words": "Another Form of Confession."
+    },
+    {
+     "line": 10661,
+     "words": "Why dost thou desire to receive the Sacrament"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The form has the penitent ask the priest to declare forgiveness \"in God's stead\" and to comfort them with God's Word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10637,
+     "words": "I beseech you that in God’s stead you"
+    },
+    {
+     "line": 10638,
+     "words": "will declare forgiveness to me"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The edition gives a German title, \"Eine kurze Weise zu beichten\", above its English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10606,
+     "words": "EINE KURZE WEISE ZU BEICHTEN"
+    },
+    {
+     "line": 10618,
+     "words": "A SHORT METHOD OF CONFESSING TO THE"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the English of the Philadelphia Edition, Volume VI (1932). The Contents line crediting the translation is badly scanned; its initials, P. Z., fit Strodach, whom the file's header names as a translator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Philadelphia: A. J. Holman Company"
+    },
+    {
+     "line": 153,
+     "words": "T«AN»t,ATION (P. Z. ST«ni)A<'}()"
+    },
+    {
+     "line": 2,
+     "words": "translators and introducers by individual work (P. Z. Strodach and others)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The held modern translation of the Small Catechism words a simple confession differently, with examples for a servant and for a master or lady of a house.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_small-catechism_smith1994.txt",
+     "line": 440,
+     "words": "Please suggest to me a simple way to confess."
+    },
+    {
+     "file": "luther_small-catechism_smith1994.txt",
+     "line": 460,
+     "words": "A master or a lady of the house should speak this way"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan has slips, such as \"sul\" where the sense calls for soul, and \"full of all of unbelief\", where a word seems lost. Check the wording before quoting it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10628,
+     "words": "good counsel for the comfort of my sul"
+    },
+    {
+     "line": 10644,
+     "words": "ner and full of all of unbelief"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First form: confessing weakness and asking for forgiveness",
+   "ref": "First form",
+   "lines": [
+    10627,
+    10639
+   ],
+   "anchor": {
+    "line": 10632,
+    "words": "Answer : I, miserable one, confess and lament"
+   },
+   "speaker": "A model penitent speaking to a priest",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The penitent admits not keeping God's commandments or rightly believing the Gospel, names the sins burdening the conscience, and asks the priest to declare forgiveness in God's stead and comfort them with God's Word.",
+   "limit": "A script for simple folk, with a blank for the person's own sins; it shows what was proposed, not what people actually said."
+  },
+  {
+   "id": "p2",
+   "label": "Second form: unbelief, envy and a weak conscience",
+   "ref": "Another Form of Confession",
+   "lines": [
+    10641,
+    10659
+   ],
+   "anchor": {
+    "line": 10643,
+    "words": "I confess before God and you, that I am"
+   },
+   "speaker": "A model penitent speaking before God and the priest",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The penitent confesses unbelief, lack of love and other sins, and asks to have faith strengthened and conscience comforted by the divine Word and promise.",
+   "limit": "A model text, not one person's own confession; it is an alternative to the first form."
+  },
+  {
+   "id": "p3",
+   "label": "Why receive the Sacrament when forgiveness is already given",
+   "ref": "Closing questions",
+   "lines": [
+    10661,
+    10670
+   ],
+   "anchor": {
+    "line": 10666,
+    "words": "But in this Office thou dost obtain forgiveness"
+   },
+   "speaker": "Questions and answers; the edition labels no speakers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The answerer wants the Sacrament to strengthen the soul with God's Word and tokens and to obtain grace. Told forgiveness comes \"in this Office\", they want to add God's token too.",
+   "limit": "A brief model exchange, compressed in wording. \"This Office\" is not explained in these lines; it seems to mean the confession just made."
+  }
+ ]
+}

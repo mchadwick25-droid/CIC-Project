@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "merswin-buch-von-den-neun-felsen-gmh-schmidt1859/rulman-merswin-book-of-the-nine-rocks-schmidt-s-edition-from",
+ "file": "merswin_buch-von-den-neun-felsen-gmh_schmidt1859.txt",
+ "title": "The Book of the Nine Rocks, attributed to Rulman Merswin, in Schmidt's 1859 edition",
+ "row_ids": [
+  "merswin_buch-von-den-neun-felsen-gmh_schmidt1859--rulman-merswin-book-of-the-nine-rocks-schmidt-s-edition-from"
+ ],
+ "work_lines": [
+  293,
+  6655
+ ],
+ "in_brief": "A German visionary dialogue begun in 1352, in which a man is shown the failings of Christendom and nine rocks rising one above another. Its editor attributes it to Rulman Merswin of Strasbourg. It criticises clergy and laity alike and speaks of some Jews and pagans being saved.",
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Schmidt's preface, lines 90-285, and the opening and close of the book, lines 293-350 and 6620-6655, for where it was written"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Schmidt's preface, lines 90-285, for written sources the book draws on"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a dialogue between a man and a voice called 'the Answer', which shows him visions, among them a mountain with nine rocks one above another, and tells him to write them down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "Es bcfchach in einen ziten in eime"
+    },
+    {
+     "line": 336,
+     "words": "wart gelascn sehen ein gar grüwelich groser liocher berg mit"
+    },
+    {
+     "line": 469,
+     "words": "also dich es gol anderwerbe wrl befcheidende"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schmidt identifies the author as Rulman Merswin of Strasbourg from a record of the Knights of St John. A 1907 editor of Suso agrees, noting that this had been challenged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "lichen Memorial des Slrassburger Johannilerhauses"
+    },
+    {
+     "line": 108,
+     "words": "Strassburger Bürger Hulmann Merswin"
+    },
+    {
+     "line": 9767,
+     "words": "durch  Bieder",
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt"
+    },
+    {
+     "line": 9769,
+     "words": "immer  noch  zuzuschreiben",
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The book itself hides its author: the man asks that no creature ever learn through whom it came, and the close repeats this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 627,
+     "words": "gere an dich das keine creature niemer befinde durch wen du"
+    },
+    {
+     "line": 6648,
+     "words": "halp hunderl iar und zwei iar. Nieman bedarf nocli ensol"
+    },
+    {
+     "line": 6650,
+     "words": "wcnnc dirre menrche gclruwel"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The book says it was begun in Lent 1352.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6646,
+     "words": "Dis blich wart anegevangen zu rchribende in der vaften"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses all Christian people, sinful or holy, and asks them to take its warning seriously and mend their lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "Alle criflon menfchen nemcn war dirre warnenden lerc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In the book, the Answer orders the man to write what he has seen, to help and warn Christendom in a dangerous time, though he protests he is unworthy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "also dich es gol anderwerbe wrl befcheidende"
+    },
+    {
+     "line": 491,
+     "words": "eine also rehthe arme unwrdige snedc"
+    },
+    {
+     "line": 570,
+     "words": "also in diesen cithen die criflenheit zu warnende"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Answer calls the man little learned in Scripture; he writes as one taught by God, and the book sharply faults popes, cardinals, priests and lay people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 497,
+     "words": "riebe gnode feliüte in menfehen die also lüccel gelerct"
+    },
+    {
+     "line": 1087,
+     "words": "Dise naehgefchribcne redde ift von den bebbeftcn"
+    },
+    {
+     "line": 1581,
+     "words": "Dise nochgcfchribene rede ift von den weltlichen phaffen"
+    },
+    {
+     "line": 2924,
+     "words": "ftette fol sint und die clefter fol und pfaffen und leggen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The book is in the German of its time, with Merswin's own uneven spellings, which Schmidt kept; he added the punctuation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "die Interpunktion , die in dem Original schlechterdings fehlt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Schmidt printed from a manuscript he judged Merswin's own, bought at auction. Lost leaves are filled from the oldest copy and marked by brackets. This scan often reads long s as f.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "Unlängst halle ich nun das Glück in einer Bücher- Audion"
+    },
+    {
+     "line": 231,
+     "words": "besten ältesten Copie, Codex E. Sie sind durch Klammern"
+    },
+    {
+     "line": 9,
+     "words": "Provenance note: Header prepended by the Library thread"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Schmidt says Merswin showed it only to Nicholas of Basel; after his death the Knights of St John found it in a sealed box.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "während seiner Lebzeiten Niemandem mit"
+    },
+    {
+     "line": 136,
+     "words": "nem Siegel versiegeltes Kästchen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Printed with Heinrich Suso's works, it was partly shortened; Schmidt says the passage on God-fearing Jews and pagans was left out and another statement deliberately falsified.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "letzterer ist theilweise nur ein Auszug"
+    },
+    {
+     "line": 204,
+     "words": "über gollesfürchlige Juden und Heiden"
+    },
+    {
+     "line": 206,
+     "words": "geflissentlich verfälscht; so heisst es bei Suso"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Schmidt says it arose under the influence of a secret head of the Friends of God 'in the Oberland', and names Nicholas of Basel as Merswin's one reader of it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "flüsse des geheimen Oberhauptes der Goltesfreunde"
+    },
+    {
+     "line": 134,
+     "words": "Gollesfreunde\" Nicolaus von Basel"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A held 1885 study says Denifle proved the 'Friend of God from the Oberland' was Merswin's own invention, so Schmidt's account of that influence is disputed.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6483,
+     "words": "die alte Merkwürdigkeit des angeblidien geheimen Hauptes",
+     "file": "haupt_beitraege-sekte-vom-freien-geiste-zeitschrift-kirchengeschichte-bd7-deu_1885.txt"
+    },
+    {
+     "line": 6485,
+     "words": "grofsartige, von Kuhnan Merswin vollzogene",
+     "file": "haupt_beitraege-sekte-vom-freien-geiste-zeitschrift-kirchengeschichte-bd7-deu_1885.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "A 1907 English volume of Tauler quotes, in a footnote, the passage on God saving some Jews and heathens.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6973,
+     "words": "The following curious passage is extracted from Rulman Merswin’s",
+     "file": "tauler_history-and-life-with-sermons_winkworth1907.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "On the killing of the Jews, the Answer blames both Christians' greed and the Jews' secret sins. Schmidt's preface quotes only the part about greed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2907,
+     "words": "criftenhcile grit und der gudden heimellichc sunden"
+    },
+    {
+     "line": 209,
+     "words": "du soll wifsen das es det der chriflenheite grit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Schmidt warns that Mosheim cited another 14th-century book 'of the nine rocks', with sayings of the sect of the Free Spirit. Schmidt says those sayings are not in Merswin's book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "dert geschriebenen Codex de novem rupibus an"
+    },
+    {
+     "line": 225,
+     "words": "men sind, kommen in Merswins Schrift nicht vor"
+    }
+   ]
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The man is told to write, though unlearned",
+   "ref": "Foreword",
+   "lines": [
+    343,
+    716
+   ],
+   "anchor": {
+    "line": 560,
+    "words": "sinnen frunden was er wolthe, sage mir, odder ift got minrc"
+   },
+   "speaker": "The man and the Answer",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The Answer presses a reluctant, little-learned man to write, saying God still works through friends as before, and that hearts will find the book true, without speaking against Scripture.",
+   "limit": "The book's own account of its authority; it shows the claim made for it, not that the visions happened."
+  },
+  {
+   "id": "p2",
+   "label": "Why so few popes and cardinals now are holy",
+   "ref": "The popes and the cardinals",
+   "lines": [
+    1087,
+    1227
+   ],
+   "anchor": {
+    "line": 1154,
+    "words": "der bebbefte gar lüccel und gar wennig ift gesin"
+   },
+   "speaker": "The Answer, to the man's questions",
+   "questions": [
+    "C6.S8",
+    "C6.S2"
+   ],
+   "establishes": "Earlier popes sought God's honour, it says, while now few are holy; cardinals once feared election, but now seek honour for their kin and wish to be pope.",
+   "limit": "A visionary's sweeping judgement with an idealised past; the Answer declines to name anyone. Headings in this part come from a copy, not the original."
+  },
+  {
+   "id": "p3",
+   "label": "The secular priests",
+   "ref": "On the secular clergy",
+   "lines": [
+    1581,
+    1666
+   ],
+   "anchor": {
+    "line": 1623,
+    "words": "Ach die sache daz men also luzel priefter findet"
+   },
+   "speaker": "The Answer, to the man",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Priests squander church goods in unchastity, gluttony and pride and seek learning for honour; few holy ones remain, and without them Christendom would end.",
+   "limit": "One writer's complaint against the clergy of his day; it is not a measure of how priests actually lived."
+  },
+  {
+   "id": "p4",
+   "label": "Can a Jew or pagan be saved?",
+   "ref": "On holy marriage",
+   "lines": [
+    2600,
+    2699
+   ],
+   "anchor": {
+    "line": 2615,
+    "words": "ein deil heiden und ein deil gudden in diesen eilen fil lieber"
+   },
+   "speaker": "The man, then the Answer",
+   "questions": [
+    "C3.S7",
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "The Answer says God loves some upright Jews and pagans more than many bad Christians and saves them in hidden ways: at death he may light up faith in them, their desire counting as baptism.",
+   "limit": "The man first calls Jews and pagans all lost; the Answer corrects him, while agreeing that baptism is needed. This is one writer's teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Greed, sin and the killing of the Jews",
+   "ref": "Within the teaching on warnings",
+   "lines": [
+    2866,
+    2917
+   ],
+   "anchor": {
+    "line": 2905,
+    "words": "det das nüt die criftenheit"
+   },
+   "speaker": "The Answer, to the man",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Asked whether Christendom killed the Jews, the Answer says Christendom's greed and the Jews' secret sins did it, then warns that God may strike Christians too.",
+   "limit": "It blames victims as well as killers; do not quote only half. It is a brief aside, not an account of events."
+  },
+  {
+   "id": "p6",
+   "label": "A vision of the Origin and the school of the Spirit",
+   "ref": "After the ninth rock",
+   "lines": [
+    5664,
+    5849
+   ],
+   "anchor": {
+    "line": 5718,
+    "words": "mit keinen wollen uzgefprechen"
+   },
+   "speaker": "The man and the Answer",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "For a moment the man sees into the Origin, is filled with joy he cannot put into words, and is told he has been in the school where the Spirit teaches.",
+   "limit": "A description of one vision in the book's own language; not general teaching that all should expect it."
+  },
+  {
+   "id": "p7",
+   "label": "How Christendom once chose its heads",
+   "ref": "On those who have seen the Origin",
+   "lines": [
+    6180,
+    6280
+   ],
+   "anchor": {
+    "line": 6188,
+    "words": "hiefor wenne es befehaeh das der criflenheit"
+   },
+   "speaker": "The Answer, to the man",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Once, when a head died, people humbly prayed and God gave one who had seen into the Origin; now such a person's counsel would be mocked and he would be thought a fool.",
+   "limit": "An ideal of the past offered against the present; it is not a record of how any election went. It goes on to say such people 'become God by grace'."
+  },
+  {
+   "id": "p8",
+   "label": "Whether those who see God are sure of life",
+   "ref": "On those who have seen the Origin",
+   "lines": [
+    6052,
+    6154
+   ],
+   "anchor": {
+    "line": 6110,
+    "words": "sichert ewigem, lebbendes"
+   },
+   "speaker": "The man and the Answer",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Those who have seen the Origin keep only a childlike fear, suffer for Christendom, and are sure of eternal life because they are one with God.",
+   "limit": "This assurance is stated only of a very few who have seen the Origin, not of Christians generally."
+  }
+ ]
+}

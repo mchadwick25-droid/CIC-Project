@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/on-two-souls-against-the-manichaeans",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "On Two Souls, Against the Manichaeans (Augustine)",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--on-two-souls-against-the-manichaeans",
+  "npnf104_augustine-anti-manichaean-anti-donatist--on-two-souls-against-the-manichaeans-2"
+ ],
+ "work_lines": [
+  2798,
+  3179
+ ],
+ "in_brief": "Augustine argues against the Manichaean teaching that there are two kinds of souls, one from God and one not. He looks back on his own time among them, defines will and sin, and argues that souls are not evil by nature. This edition dates it to 391; another held volume says 392.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition presents it as Augustine's book, and his Retractations, quoted in a note, say he wrote it while still a presbyter against the Manichaeans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2828,
+     "words": "I wrote, while still a"
+    },
+    {
+     "line": 2829,
+     "words": "presbyter, against the Manichæans Concerning Two Souls"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This edition dates it to 391, just after On the Profit of Believing. Philip Schaff's introduction to the first volume of the same series dates it to 392.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2826,
+     "words": "Contra Manichæos.] a.d. 391."
+    },
+    {
+     "line": 1310,
+     "words": "391, under the title De Utilitate Credendi"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2385,
+     "words": "against the psychological dualism of the Manichæans (392)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Augustine says that, restored to the Catholic Church, he now wants to consider and deplore how the Manichaeans' error uprooted the religion planted in him from boyhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2841,
+     "words": "having been restored at length to the bosom of the Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It closes with an appeal to dear friends, and a prayer that those with whom he had lived in harmony from boyhood may not differ from him in worship.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3172,
+     "words": "Give heed to these things, I beseech you, dearly beloved"
+    },
+    {
+     "line": 3173,
+     "words": "with whom from boyhood I have lived most harmoniously"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "An argument that mixes personal regret with what he says he should have asked the Manichaeans, with a prayer in its last chapter.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2842,
+     "words": "if I had soberly and diligently considered"
+    },
+    {
+     "line": 3172,
+     "words": "Great God, God omnipotent"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as one who was once a Manichaean hearer, who won arguments against uninformed Christians and followed the sect for a long time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3018,
+     "words": "almost always noxiously victorious in arguing with ignorant Christians"
+    },
+    {
+     "line": 3022,
+     "words": "after I had become an auditor among them"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work was written in Latin, under the title De Duabus Animabus; what is read here is an English translation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2809,
+     "words": "de duabus animabus contra manichæos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Albert H. Newman's translation. The volume's general editor, Philip Schaff, believes Newman's three treatises here were translated for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2815,
+     "words": "albert h. newman"
+    },
+    {
+     "line": 548,
+     "words": "I believe for the first time"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The note says Augustine's later Retractations recognise rash statements here and explain in what sense they can or cannot be held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2828,
+     "words": "he recognizes the rashness of some of his statements"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Augustine later explained his saying that sin is only in the will, against Pelagian use of it: original sin too was committed by will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3039,
+     "words": "The Pelagians may think that thus was said in their interest"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Augustine later tried to show his earlier and later views agreed. The American editor finds this only partly successful: here he went too far on free will, later too near the fatalism he fought.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3045,
+     "words": "a marked change of base on Augustin"
+    },
+    {
+     "line": 3045,
+     "words": "His efforts to show the consistency of his earlier"
+    },
+    {
+     "line": 3046,
+     "words": "in the Anti-Manichæan time he went too far"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He argues from what the Manichaeans themselves grant, such as that light is from God and that repenting of sin is useful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3151,
+     "words": "the Manichæans themselves not only confess but also teach"
+    },
+    {
+     "line": 2887,
+     "words": "that the light is from the Father of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "A note quotes the Retractations on the teaching he opposes: two souls in one man, the good one part of God, the evil one from an uncreated race of darkness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2829,
+     "words": "they say that one part is of God, the other from the race of darkness"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He defines will as a movement of mind with no one compelling, defines sin as willing what justice forbids, and concludes that souls cannot be evil by nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3053,
+     "words": "will is a movement of mind, no one compelling"
+    },
+    {
+     "line": 3074,
+     "words": "Sin therefore is the will to retain and follow after what justice forbids"
+    },
+    {
+     "line": 3101,
+     "words": "But by nature souls can in no way be evil"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The American editor tells the reader to bear in mind that Augustine argues throughout from his early entanglement with the Manichaeans, asking how he should then have guarded himself and defended the truth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2860,
+     "words": "from the point of view of his early entanglement in Manichæan error"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title page and notes (lines 2803-2835), editor's preface (540-565), preface to the anti-Manichaean writings (1309-1315), ending (3170-3179)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How he came to argue and win for the Manichaeans",
+   "ref": "ch. 9",
+   "lines": [
+    3016,
+    3029
+   ],
+   "anchor": {
+    "line": 3018,
+    "words": "urged me through wonderful circuits"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He names two things that drew him in: a familiarity with a false look of goodness, and repeated victories over ignorant Christians who tried to defend their faith.",
+   "limit": "His own later account of his past, written against the sect."
+  },
+  {
+   "id": "p2",
+   "label": "Evil people: of God as living, not as sinners",
+   "ref": "ch. 7",
+   "lines": [
+    2958,
+    2990
+   ],
+   "anchor": {
+    "line": 2982,
+    "words": "so far as he is alive, he is of God"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Faced with seemingly clashing verses, he would seek a skilled teacher rather than condemn Scripture, and distinguishes nature, which is from God, from sinful will.",
+   "limit": "Framed as what he should have said when a Manichaean; one reading of particular verses."
+  },
+  {
+   "id": "p3",
+   "label": "Sin is only in the will",
+   "ref": "ch. 10-11",
+   "lines": [
+    3031,
+    3080
+   ],
+   "anchor": {
+    "line": 3053,
+    "words": "Sinning therefore takes place only by exercise of will"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Argues from common sense that no one sins without willing, and defines will as uncompelled movement of mind and sin as willing what justice forbids.",
+   "limit": "An early position that his Retractations later qualify, as the notes report.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Against evil souls by nature",
+   "ref": "ch. 12",
+   "lines": [
+    3086,
+    3112
+   ],
+   "anchor": {
+    "line": 3101,
+    "words": "But by nature souls can in no way be evil"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7",
+    "C4.S3",
+    "C11.S7"
+   ],
+   "establishes": "From the definitions of will and sin he argues that no soul is evil by nature, so the Manichaean class of evil souls does not exist.",
+   "limit": "States Manichaean teaching in his words. A note reports that he later explained 'by nature' as humanity as created, without vice; the American editor says that was not his meaning when he wrote this."
+  },
+  {
+   "id": "p5",
+   "label": "One soul pulled two ways",
+   "ref": "ch. 13",
+   "lines": [
+    3118,
+    3140
+   ],
+   "anchor": {
+    "line": 3121,
+    "words": "it was my own experience to feel that I am one"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Inner struggle shows one soul free to turn either way, not two souls; bodily habit formed by sin now hinders the good we seek.",
+   "limit": "Appeals to his own experience; the editor's notes mark points he later explained differently."
+  },
+  {
+   "id": "p6",
+   "label": "A prayer for friends still in error",
+   "ref": "ch. 15",
+   "lines": [
+    3170,
+    3179
+   ],
+   "anchor": {
+    "line": 3173,
+    "words": "have experienced in myself Thy mercy"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "He appeals to old friends and prays that God will not let them differ from him in worship.",
+   "limit": "One former member's hope for particular friends."
+  }
+ ]
+}

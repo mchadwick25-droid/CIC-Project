@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "french-reformed-synods-tous-les-synodes-nationaux/tous-les-synodes-nationaux-des-eglises-reformees-de-france-t",
+ "file": "french-reformed-synods_tous-les-synodes-nationaux-t1-fra_aymon1710.txt",
+ "title": "All the national synods of the Reformed Churches of France, volume 1 (1559-1612)",
+ "row_ids": [
+  "french-reformed-synods_tous-les-synodes-nationaux-t1-fra_aymon1710--tous-les-synodes-nationaux-des-eglises-reformees-de-france"
+ ],
+ "work_lines": [
+  26,
+  55970
+ ],
+ "in_brief": "French acts of the Reformed churches' national synods from Paris 1559 to Privas 1612, printed by Aymon at The Hague with nuncio letters and a defensive preface. They show the churches' own rules and rulings. The scan is rough, so check wording before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Tome one gathers the acts of the French Reformed national synods, set out largely as numbered articles; the Paris synod's section of 1559 opens with a church discipline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28486,
+     "words": "MATIERES GENERALES"
+    },
+    {
+     "line": 25658,
+     "words": "TOUS LES SYNODES NATIONAUX"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The synods printed here run from Paris, May 1559, to Privas, 1612, each headed with its place and date.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28469,
+     "words": "Tenu à Paris le 25. jour du Mois de Mai"
+    },
+    {
+     "line": 51973,
+     "words": "VINTIEME SYNODE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The acts are the assemblies' own decisions. At Paris in 1559 François Morel, minister there, was chosen to preside and to draw up the statutes and rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28474,
+     "words": "Monfienr François Morel"
+    },
+    {
+     "line": 29122,
+     "words": "François Morel, élu Modérateur pour"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is the first of two volumes by Aymon, a Reformed theologian and lawyer by the title page, printed at The Hague by Charles Delo in 1710.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "Théologien & Juriiconfulte Reformé"
+    },
+    {
+     "line": 100,
+     "words": "Chez CHARLES DELO"
+    },
+    {
+     "line": 101,
+     "words": "M. D C C. X."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Aymon says the acts come from manuscripts signed by the synods' officers. He used a copy of a compilation of the first 26 synods, revised at Alençon in 1637, adding three.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "tirés des Manufcrits fignes en Forme Autentique"
+    },
+    {
+     "line": 226,
+     "words": "un Exemplaire Manufcrit, contenant la Compilation des XXVl"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Aymon says Quick, a London minister, made an English translation that helps with old and unclear expressions, but that better French was found in the compiled manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "enafaituneTraduftion Angloife"
+    },
+    {
+     "line": 225,
+     "words": "mais on les a trouvées en meilleur François"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Aymon allows that some names of ministers and churches may be misspelled where other manuscripts differ, but says nothing essential in the decrees varies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "II n'y a que l'Orthographe de quelques Noms propres"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Aymon's preface takes the Reformed side. He says France's troubles over religion should be charged to the court of Rome and the Gallican clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 561,
+     "words": "c'eft à la Cour de Rome èc au Clergé de VEglife"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Before the acts Aymon prints letters of Cardinal Santa Croce, papal nuncio to Catherine de Medici, to Cardinal Borromeo, on the troubles of the early 1560s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "CIN Q^UANTE LETTRES ANECDOTES"
+    },
+    {
+     "line": 715,
+     "words": "Qui furent écrites au"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The decisions were meant to govern the churches: a synod ordered the articles of the Discipline to be read to their consistories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29859,
+     "words": "Les articles de la Difcipline feront lus aux Confiftoires"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The 1559 articles were not fixed for ever: they could be changed for the church's good, but only with the advice and consent of the General Council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28834,
+     "words": "Ces articles qui font contenus ici touchant la Difcipline"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "Besides general rules, the synods answered particular questions brought by ministers of named churches, such as Dieppe, Angers and Poitiers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28859,
+     "words": "SUr la Queftion propofée par le Miniftre de Dieppe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The acts and Discipline are in French. The nuncio's letters are printed in Italian beside a French version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28490,
+     "words": "Ucune Eglife ne pourra prétendre primauté"
+    },
+    {
+     "line": 735,
+     "words": "in quefta Citta di"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scanned text reads the old long s as f and garbles accents and some names, so wording should be checked against a page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28556,
+     "words": "Ceux qui feront élus figneront la Confefiion de foi"
+    },
+    {
+     "line": 55840,
+     "words": "Admonitions qui ont été faites audit Terrier"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1559 articles were only a beginning. An editor's note says the Discipline later grew to fourteen chapters with 222 fuller articles, as later synods show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28844,
+     "words": "contenant deux cent vingt deux Articles"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Aymon says some ministers would have suppressed these acts, fearing disputes. He published them anyway, granting that every council has had something bad mixed with the good.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "quelques Miniftres trop fcrupuleux"
+    },
+    {
+     "line": 266,
+     "words": "il n'y a jamais eu de Concile"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Paris 1559: no primacy, and how ministers are chosen",
+   "ref": "Paris 1559, general matters, arts. 1-9",
+   "lines": [
+    28486,
+    28563
+   ],
+   "anchor": {
+    "line": 28490,
+    "words": "Ucune Eglife ne pourra prétendre primauté"
+   },
+   "speaker": "The first national synod, Paris 1559",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No church, minister, elder or deacon may claim rule over another. Each synod chooses a president. Ministers are elected by several ministers with their consistories, or a synod or colloquy, then presented to the people.",
+   "limit": "Rules the Reformed churches set for themselves in 1559; they show what was ordered, not how churches behaved. Later synods changed and enlarged the Discipline."
+  },
+  {
+   "id": "p2",
+   "label": "Who is excommunicated, and how to return",
+   "ref": "Paris 1559, general matters, arts. 30-32",
+   "lines": [
+    28747,
+    28783
+   ],
+   "anchor": {
+    "line": 28749,
+    "words": "Les hérétiques, les contentieux , les contempteurs de Dieu"
+   },
+   "speaker": "The first national synod, Paris 1559",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "Heretics, rebels against the consistory, traitors and grave offenders are cut off from sacraments and assembly; the excommunicated may ask the consistory to be reconciled, with public penance if publicly declared.",
+   "limit": "A rule on paper from 1559. It does not show how often anyone was excommunicated or readmitted."
+  },
+  {
+   "id": "p3",
+   "label": "A church in danger: oaths of silence and baptism",
+   "ref": "Paris 1559, particular matters, arts. 6-7",
+   "lines": [
+    28914,
+    28950
+   ],
+   "anchor": {
+    "line": 28916,
+    "words": "promettre par ferment à ceux qu'on introduit dans l'Eglife"
+   },
+   "speaker": "The first national synod, answering ministers' questions",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "Churches could make newcomers swear not to reveal fellow believers; a prisoner's oath bound no one against God's honour or charity; where worship was not public, ministers could use discretion over baptism.",
+   "limit": "Answers to questions from particular churches in 1559. The OCR is rough, and the exact wording of the oath rules needs the page image."
+  },
+  {
+   "id": "p4",
+   "label": "Burial without prayers, and money at interest",
+   "ref": "Orleans 1561, arts. 15-17",
+   "lines": [
+    29855,
+    29868
+   ],
+   "anchor": {
+    "line": 29862,
+    "words": "Les Eglifes condamneront les ufures"
+   },
+   "speaker": "The synod of Orleans",
+   "questions": [
+    "C10.S5",
+    "C12.S5"
+   ],
+   "establishes": "Ministers were to say no prayers at burials, to prevent superstition. Churches were to condemn usury and extortion but not a moderate return on money under royal ordinance and charity.",
+   "limit": "One synod's rulings in brief; 'moderate' is not given a figure in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "What 'substance' means in the Lord's Supper",
+   "ref": "La Rochelle 1571, on article 36 of the Confession",
+   "lines": [
+    33780,
+    33830
+   ],
+   "anchor": {
+    "line": 33787,
+    "words": "l'opinion de ceux qui ne veulent pas recevoir le mot de Subfiance"
+   },
+   "speaker": "The synod of La Rochelle",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The synod keeps the word 'substance': no carnal mixing or change of matter, but a true and very close spiritual union with Christ, received by faith through the Holy Spirit.",
+   "limit": "A confessional definition by one synod, answering those who rejected the word. The next synod softened the rejection, so this is not the churches' last word.",
+   "read_with": "Nimes 1572, art. 2 (lines 34526-34541): drops the words of rejection out of regard for foreign churches that avoid 'substance', but keeps the word."
+  },
+  {
+   "id": "p6",
+   "label": "Apostates: whether to name them publicly",
+   "ref": "Nimes 1572, on the article about offenders",
+   "lines": [
+    34552,
+    34603
+   ],
+   "anchor": {
+    "line": 34553,
+    "words": "demandèrent , de quelle manière on fc comporteroit envers ceux"
+   },
+   "speaker": "The churches of Poitou asking; the synod of Nimes answering",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Apostates turned persecutors were not formally excommunicated, having already left, but were to be shunned, unnamed if naming was dangerous. Members who kept company with them would be censured. Prayer and moderation were urged.",
+   "limit": "Advice to consistories on people the church saw as enemies; their own account is not in these lines."
+  },
+  {
+   "id": "p7",
+   "label": "The Pope as Antichrist, and the first pastors' calling",
+   "ref": "Gap 1603, on the Confession of Faith",
+   "lines": [
+    42829,
+    42868
+   ],
+   "anchor": {
+    "line": 42831,
+    "words": "une Monarchie dans la Chrétienté"
+   },
+   "speaker": "The synod of Gap",
+   "questions": [
+    "C6.S2",
+    "C6.S4",
+    "C3.S8"
+   ],
+   "establishes": "The synod adopts an article calling the Pope the Antichrist. It says the first Reformed pastors' authority to reform rests on an extraordinary inward calling from God, not on what remained of their Roman calling.",
+   "limit": "A polemical statement from one side of a bitter quarrel. The article offended the king, and a later synod agreed to hold back its printing.",
+   "read_with": "Synod of La Rochelle's letter to the king (lines 49344-49362), agreeing to suspend printing the article on conditions."
+  },
+  {
+   "id": "p8",
+   "label": "Excommunication of the pastor Jeremie Ferrier",
+   "ref": "Privas 1612, end of the volume",
+   "lines": [
+    55810,
+    55968
+   ],
+   "anchor": {
+    "line": 55878,
+    "words": "Monfieur Jeremie Ferrier , ci-devant Miniftre"
+   },
+   "speaker": "Bas Languedoc pastors and elders, authorised by the national synod of Privas",
+   "questions": [
+    "C14.S7",
+    "C6.S8"
+   ],
+   "establishes": "A minister and theology professor is cut off after leaving the ministry for a royal judicial office and defying church discipline, with warnings read publicly and a solemn sentence.",
+   "limit": "The church's own case against him, in severe language; Ferrier's side is not given here. The name is sometimes misread 'Terrier' in the scan."
+  }
+ ]
+}

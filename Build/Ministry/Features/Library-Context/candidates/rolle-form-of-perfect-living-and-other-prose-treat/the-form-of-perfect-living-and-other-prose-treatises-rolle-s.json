@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "work_key": "rolle-form-of-perfect-living-and-other-prose-treat/the-form-of-perfect-living-and-other-prose-treatises-rolle-s",
+ "file": "rolle_form-of-perfect-living-and-other-prose-treatises_hodgson1910.txt",
+ "title": "The Form of Perfect Living and other prose treatises by Richard Rolle, in modern English",
+ "row_ids": [
+  "rolle_form-of-perfect-living-and-other-prose-treatises_hodgson1910--the-form-of-perfect-living-and-other-prose-treatises-rolle-s-english-prose-modern-english-by-geraldine-e-hodgs"
+ ],
+ "work_lines": [
+  71,
+  2935
+ ],
+ "in_brief": "Spiritual counsel on sin, prayer, grace and the love of God, put into modern English by Geraldine Hodgson in 1910 and printed as Richard Rolle's. The Form of Perfect Living is a rule for a woman living enclosed. Rolle's authorship of some of the other pieces is uncertain, and the Epistle on Charity also stands in Walter Hilton's Scale of Perfection.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1910 volume presents these prose pieces as Richard Rolle of Hampole's, and its editor says four treatises were selected from his works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "Volume, four of his Prose Treatises have been selected from the rest of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1910 editor says Rolle was born in or about 1300 and died in 1349.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "Mystics. Born in or about 1300, he died in 1349"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The editor says The Form of Perfect Living is a rule of life Rolle wrote for Margaret Kirkby, a nun of Anderby. The work itself addresses a Margaret, and speaks of her as enclosed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "The first, _The Form of Perfect Living_, is a Rule of Life which he"
+    },
+    {
+     "line": 1514,
+     "words": "Lo, Margaret, I have told thee shortly the Form of Living"
+    },
+    {
+     "line": 1007,
+     "words": "enclosed: but I may not love thee so lig"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Hodgson says Our Daily Work was meant for people 'in the world'. Horstman, whose printed text she used, thought it seemed to be a rule for anchorets.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "which was meant for"
+    },
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2783,
+     "words": "Our daily work (a rule, it seems, for anchorets)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The Form of Perfect Living is direct spiritual counsel on sin, cleansing, love of God and the active and contemplative lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 867,
+     "words": "thou shalt understand four things. The first thing is"
+    },
+    {
+     "line": 1085,
+     "words": "win to the highest. The first degree is called"
+    },
+    {
+     "line": 1453,
+     "words": "Two lives there are that Christian men live"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The volume also holds a treatise on grace, a short letter on charity, a tale of contrition and verse scraps from the Arundel manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "of the two MSS. containing the Treatise. The shorter form of his work"
+    },
+    {
+     "line": 2883,
+     "words": "Richard Hermit rehearses a ... tale of perfect contrition"
+    },
+    {
+     "line": 2904,
+     "words": "Scraps from the Arundel MS."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer of the Form also speaks of his own practice: he says he loved to sit, because he then loved God more, and will do so till death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1406,
+     "words": "are fixed.\" And I have loved for to sit"
+    },
+    {
+     "line": 1411,
+     "words": "is not best that another should sit, as I did and will do to my death"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editor reads Rolle as taking the Church for granted as the background of his counsel, not the individual soul alone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 325,
+     "words": "It may be remarked, by the way, that Rolle is not inclined to substitute"
+    },
+    {
+     "line": 333,
+     "words": "all has the Church as its immediate background"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Hodgson rendered the text into modern English from Horstman's printed texts, keeping old words and word order where she thought them clear.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "The rendering is made from the texts printed by Professor Horstman"
+    },
+    {
+     "line": 79,
+     "words": "could use the old word or phrase"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The editor made this modern version for readers not at home in Anglo-Saxon and Middle English, rendering texts printed by Horstman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "This book is not intended for those who are acquainted with Anglo-Saxon"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor takes Our Daily Work from the longer of two manuscripts. Printed notes mark places where the text is imperfect or the manuscript defective.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "The present rendering has been taken from the longer and more elaborate"
+    },
+    {
+     "line": 1524,
+     "words": "[3] The text is imperfect here."
+    },
+    {
+     "line": 2618,
+     "words": "[6] The MS. is defective."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor left out a work on Purgatory and warns that the fear passages in Daily Work and On Grace are not the whole of Catholic teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 226,
+     "words": "There is, among his voluminous writings, a curious and interesting"
+    },
+    {
+     "line": 239,
+     "words": "If any one should think that there, and in one portion of the treatise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Hodgson says the Form was written to meet the needs of the 'religious' life. She herself placed Our Daily Work beside it as a supplement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "This treatise was written of course to meet the requirements of the"
+    },
+    {
+     "line": 195,
+     "words": "It has seemed expedient, because supplementary"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "Horstman's 1895 edition lists The Form of Living among the English works that bear Rolle's name, as an epistle to Margaret Kirkby.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2676,
+     "words": "Works bearing his name"
+    },
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2679,
+     "words": "The form of living—an epistle to Margaret Kirkby"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Horstman lists On Grace and Our Daily Work among anonymous works 'probably or possibly' Rolle's. He does not count two contrition tales from Caesarius as genuine; Hodgson prints one such tale.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2773,
+     "words": "probably or possibly his"
+    },
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2782,
+     "words": "On grace, and"
+    },
+    {
+     "line": 183,
+     "words": "Volume, four of his Prose Treatises have been selected from the rest of"
+    },
+    {
+     "line": 2706,
+     "words": "De imperfecta contritione, 2 tales from",
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt"
+    },
+    {
+     "line": 2747,
+     "words": "Moralia de natura apis and the treatise on the com",
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The Epistle on Charity printed here as Rolle's is, almost word for word, part of chapter 70 of Walter Hilton's Scale of Perfection in the 1923 edition.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2821,
+     "words": "By what tokens thou shalt know if thou lovest thine enemy"
+    },
+    {
+     "line": 2837,
+     "words": "Love your enemies, do good to them that hate you"
+    },
+    {
+     "file": "hilton_scale-of-perfection_underhill1923.txt",
+     "line": 7757,
+     "words": "CHAPTER  SEVENTY"
+    },
+    {
+     "file": "hilton_scale-of-perfection_underhill1923.txt",
+     "line": 7795,
+     "words": "Look  and  bethink  thee"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "preface and introduction, lines 71-511, and the headings and endings of the treatises; no date of composition found for any piece"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cleansing from sin, confession, and measure in fasting",
+   "ref": "The Form of Perfect Living, ch. 5-6",
+   "lines": [
+    844,
+    1036
+   ],
+   "anchor": {
+    "line": 946,
+    "words": "shrift of mouth_; against the sin of"
+   },
+   "speaker": "Rolle, in Hodgson's modern English",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "The writer tells one solitary to confess all to one priest, make satisfaction by fasting, prayer and alms, and avoid excess and over-great fasting.",
+   "limit": "Counsel to one woman in the enclosed life, in one author's voice; it is advice, not a church rule."
+  },
+  {
+   "id": "p2",
+   "label": "Three degrees of the love of Jesus",
+   "ref": "The Form of Perfect Living, ch. 8",
+   "lines": [
+    1081,
+    1172
+   ],
+   "anchor": {
+    "line": 1110,
+    "words": "The third degree is highest and most wondrous to win."
+   },
+   "speaker": "Rolle, in Hodgson's modern English",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The writer describes love of God in three degrees, the highest felt as burning and song, which he says very few reach.",
+   "limit": "One hermit's mystical teaching to a solitary; it describes an experience he says God gives to whom he will."
+  },
+  {
+   "id": "p3",
+   "label": "What love is, and whether one can know one has it",
+   "ref": "The Form of Perfect Living, ch. 10",
+   "lines": [
+    1197,
+    1414
+   ],
+   "anchor": {
+    "line": 1351,
+    "words": "that no man wots on earth that they are in"
+   },
+   "speaker": "Rolle, in Hodgson's modern English",
+   "questions": [
+    "C4.S4",
+    "C2.S6"
+   ],
+   "establishes": "The writer answers that none knows on earth that they are in charity, save by special grace, and offers seven tests of it.",
+   "limit": "His own answer to questions he puts in the reader's mouth; the closing remarks on sitting are about his own practice."
+  },
+  {
+   "id": "p4",
+   "label": "Active life, works of mercy, and contemplative life",
+   "ref": "The Form of Perfect Living, ch. 12",
+   "lines": [
+    1450,
+    1520
+   ],
+   "anchor": {
+    "line": 1471,
+    "words": "Another is that they do, so far as they can, the seven works of mercy."
+   },
+   "speaker": "Rolle, in Hodgson's modern English",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "The writer ranks contemplative life higher, yet binds those in active life with property to do all seven works of mercy.",
+   "limit": "One writer's ranking of two ways of life, addressed to a woman who had chosen the contemplative one."
+  },
+  {
+   "id": "p5",
+   "label": "How to pray, for whom, and what hinders prayer",
+   "ref": "Our Daily Work, Second Part",
+   "lines": [
+    1796,
+    1975
+   ],
+   "anchor": {
+    "line": 1861,
+    "words": "Saints we honour and pray to, not as givers of goodness, but as GOD'S"
+   },
+   "speaker": "The treatise's writer, printed as Rolle, in Hodgson's modern English",
+   "questions": [
+    "C7.S3",
+    "C7.S7",
+    "C14.S2",
+    "C3.S5"
+   ],
+   "establishes": "The treatise teaches preparation for prayer, honouring saints as helpers, praying for all including souls in Purgatory, and six hindrances to being heard.",
+   "limit": "One devotional treatise citing Scripture and church writers; its stories of hermits are told as examples. Horstman held it only probably or possibly Rolle's."
+  },
+  {
+   "id": "p6",
+   "label": "Meals, evening prayers and examining the day",
+   "ref": "Our Daily Work, Second Part",
+   "lines": [
+    2268,
+    2448
+   ],
+   "anchor": {
+    "line": 2363,
+    "words": "hold a chapter with thine heart, and ask it in what things it is better"
+   },
+   "speaker": "The treatise's writer, printed as Rolle, in Hodgson's modern English",
+   "questions": [
+    "C12.S1",
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "The treatise sets out how to eat with measure, say Evensong and Compline, examine the conscience before bed and turn to God on waking.",
+   "limit": "An ideal rule urged on a devout reader; it does not show what people in fact did. Horstman held it only probably or possibly Rolle's."
+  },
+  {
+   "id": "p7",
+   "label": "Grace and free will",
+   "ref": "On Grace",
+   "lines": [
+    2634,
+    2815
+   ],
+   "anchor": {
+    "line": 2658,
+    "words": "of his soul; for neither free-will, without this grace stirring, nor"
+   },
+   "speaker": "The treatise's writer, printed as Rolle, in Hodgson's modern English",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "The treatise teaches that neither free will without grace nor grace without the will's assent can do what pleases God.",
+   "limit": "One treatise's account, leaning on Augustine and Anselm as it quotes them; it is not a council's definition. Horstman held it only probably or possibly Rolle's."
+  },
+  {
+   "id": "p8",
+   "label": "Loving enemies, with Christ and Judas as the example",
+   "ref": "An Epistle on Charity",
+   "lines": [
+    2819,
+    2878
+   ],
+   "anchor": {
+    "line": 2837,
+    "words": "\"Love your enemies, do good to them that hate you, pray for those who"
+   },
+   "speaker": "The letter's writer, printed here as Rolle; the words also stand in Walter Hilton's Scale of Perfection",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "The letter asks the reader to pity and pray for one who wrongs them, as Christ showed love to Judas.",
+   "limit": "A short counsel on the reader's own heart, to someone 'shut in a house'. Do not quote it as Rolle's without saying that it also appears as Hilton's."
+  }
+ ]
+}

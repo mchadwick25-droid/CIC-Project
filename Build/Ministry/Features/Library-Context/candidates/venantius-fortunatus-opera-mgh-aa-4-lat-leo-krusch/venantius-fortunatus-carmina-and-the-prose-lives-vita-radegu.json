@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "venantius-fortunatus-opera-mgh-aa-4-lat-leo-krusch/venantius-fortunatus-carmina-and-the-prose-lives-vita-radegu",
+ "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+ "title": "Venantius Fortunatus: the poems, the verse Life of Martin and the prose Lives of saints",
+ "row_ids": [
+  "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881--venantius-poems-and-lives"
+ ],
+ "work_lines": [
+  53,
+  50678
+ ],
+ "in_brief": "Latin works by Fortunatus, who was born in Italy and lived in Gaul at Poitiers. They include a hymn on the cross, epitaphs for bishops, a verse Life of Martin and prose saints' Lives, among them Radegund's. The prose editor calls nearly half of the prose volume spurious.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The prose preface to the poems is written in Fortunatus's own name and addressed to Gregory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1354,
+     "words": "Gkegouio PArAE FoKT^NATVs"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Fortunatus says Gregory pressed him to hand over some of his small works. Elsewhere a poem greets a bishop Gregory as pastor of Tours.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1376,
+     "words": "quia viritim fla"
+    },
+    {
+     "line": 10333,
+     "words": "Turouicum foveas pastor in urbe gregem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "A poem says Fortunatus was born in Italy, lives in the lands of Gaul and resides at Poitiers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15990,
+     "words": "Italiac gcuituni Ciallica rura teneut"
+    },
+    {
+     "line": 15991,
+     "words": "Pietavis residens"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Krusch says the prose Life of Hilary takes most of its matter from Sulpicius Severus and, fables apart, hands down nothing new about him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41146,
+     "words": "Pleraque quae de 8. Hilario"
+    },
+    {
+     "line": 41150,
+     "words": "Practcr fabulas Fortuuatus uiliil novi de"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface asks Gregory either to keep the pieces to himself or to share them only with close friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1454,
+     "words": "intiniorum auribus tocuiii ainicalitev"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1885 editor, Krusch, reasons that Fortunatus wrote on Hilary of Poitiers not long after reaching Gaul in 565, and before a church council of 573.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 41199,
+     "words": "Quod haud nuilto postquam a. 565 in Gallias venit factum esse"
+    },
+    {
+     "line": 41208,
+     "words": "Cum quarto coucilio a. 573 acto"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Krusch holds it certain that Fortunatus wrote the prose Life of Radegund after her death, which he puts in 587.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 41893,
+     "words": "Vita Radegundis reginae, quam post mortem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Fortunatus says his four verse books on Martin rework Sulpicius's prose Life and Dialogue, done hurriedly among other business.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24732,
+     "words": "de vita eius vir disertus domnus Sulpicius"
+    },
+    {
+     "line": 24737,
+     "words": "inpolite inter frivulas occupationes sulcarem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Krusch reports that the nun Baudonivia added a second book to Fortunatus's Life of Radegund, saying she would not repeat what he had written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41899,
+     "words": "librum sccundum Vitac Hadeguudis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Leo judges that all but one of the surviving manuscripts of the poems go back to a single damaged and corrupt copy, apparently of the mid-eighth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 702,
+     "words": "ad uuum exemplar redeunt mutilum"
+    },
+    {
+     "line": 703,
+     "words": "et corruptum saeculo ut videtur octavo medio"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Krusch says nearly half of his prose volume is taken up by works he calls spurious, kept because an earlier edition had printed them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41103,
+     "words": "diam fere partem spuria ut ita dicam opuscula occupaut"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Krusch notes that a ninth-century writer and most scholars gave the Life of Medard to Fortunatus, but judges otherwise after comparing it with Fortunatus's poem on Medard.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42472,
+     "words": "tractanti res aliter se habere videtur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "At the end of the Life of Martin, Fortunatus says oil from a lamp below Saint Martin's picture in a Ravenna church cured his failing eyes, and he remembers the gift.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31370,
+     "words": "oeultiruni luce tcnestris"
+    },
+    {
+     "line": 31371,
+     "words": "luiiien olivo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The works are in Latin, in both verse and prose.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1354,
+     "words": "Acumiuuiii suoruui luculenta veteris aetatis"
+    },
+    {
+     "line": 4424,
+     "words": "Vexillii regis"
+    },
+    {
+     "line": 45664,
+     "words": "Nubit ergo terreno priucipi nec tamen separata caelesti"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This volume joins Leo's 1881 edition of the poems and Krusch's 1885 edition of the prose works. The held file is uncorrected scan text with many misreadings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "OPERA POETICA"
+    },
+    {
+     "line": 41092,
+     "words": "BRVNO RRVSCH"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The poetry includes a hymn on the cross, epitaphs for bishops, and a verse Life of Martin; the volume also prints prose saints' Lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4424,
+     "words": "Vexillii regis"
+    },
+    {
+     "line": 8206,
+     "words": "Epitaphium domni Galli episcopi"
+    },
+    {
+     "line": 24732,
+     "words": "de vita eius vir disertus domnus Sulpicius"
+    },
+    {
+     "line": 45664,
+     "words": "Nubit ergo terreno priucipi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "For where the collected books were put together: the preface to the poems, lines 1346-1460, and Leo's manuscript preface, lines 80-300"
+  },
+  {
+   "field": "date",
+   "looked_in": "For Fortunatus's birth and death years: the file header, the preface to the poems, lines 1346-1460, and Krusch's preface, lines 41100-41440 and 41890-41910"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface to Gregory: a poet's journey from Italy",
+   "ref": "Preface to the poems",
+   "lines": [
+    1346,
+    1458
+   ],
+   "anchor": {
+    "line": 1424,
+    "words": "Padnni Atesiin Brintani"
+   },
+   "speaker": "Fortunatus",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Fortunatus describes his route from Ravenna across the Alps to Gaul and Aquitaine, composing on the way, and says Gregory urged him to publish.",
+   "limit": "A writer's modest, ornate self-presentation to a patron. The scan is damaged in places, especially place names."
+  },
+  {
+   "id": "p2",
+   "label": "Hymn on the cross, Vexilla regis",
+   "ref": "Book II, poem 6",
+   "lines": [
+    4418,
+    4493
+   ],
+   "anchor": {
+    "line": 4424,
+    "words": "Vexillii regis"
+   },
+   "speaker": "Fortunatus",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The poem presents Christ's death on the cross as a sacrifice that washes away guilt, the price of the world, and a reign from the wood.",
+   "limit": "Devotional poetry, not a treatise on atonement. Apparatus notes are mixed into the scanned lines."
+  },
+  {
+   "id": "p3",
+   "label": "Bishop Avitus and the Jews of Clermont",
+   "ref": "Book V, poem 5",
+   "lines": [
+    10340,
+    10744
+   ],
+   "anchor": {
+    "line": 10585,
+    "words": "nos ludaea inanus iam tua caula sumus"
+   },
+   "speaker": "Fortunatus, with speeches he gives to Avitus and to Jewish envoys",
+   "questions": [
+    "C11.S1",
+    "C9.S5",
+    "C2.S3"
+   ],
+   "establishes": "After a crowd destroys the synagogue, Avitus tells the Jews to join his flock or leave. Attacked in a house, they send to ask for baptism, fearing death.",
+   "limit": "A praise poem written at Gregory's urging, hostile to Jews. The envoys' words are the poet's verse; no Jewish account is given here. Coercion frames the baptisms."
+  },
+  {
+   "id": "p4",
+   "label": "Virginity set above marriage, addressed to Agnes",
+   "ref": "Book VIII, poem 3 (part)",
+   "lines": [
+    16945,
+    17123
+   ],
+   "anchor": {
+    "line": 17100,
+    "words": "non veto coniugium , sed praefero virginis alvum"
+   },
+   "speaker": "Fortunatus",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The poem urges Agnes to virginity, dwelling on the pains of childbirth, dead children and widowhood, while saying it does not forbid marriage.",
+   "limit": "One poet's rhetoric of praise for consecrated life, not a woman's own account of marriage."
+  },
+  {
+   "id": "p5",
+   "label": "Forgive us our debts",
+   "ref": "Book X, poem 1 (prose exposition of the Lord's Prayer), sections 58-61",
+   "lines": [
+    19885,
+    19953
+   ],
+   "anchor": {
+    "line": 19947,
+    "words": "summa est eleemosyna alteri remittere quod in te videatur"
+   },
+   "speaker": "Fortunatus",
+   "questions": [
+    "C7.S3",
+    "C4.S4",
+    "C10.S2"
+   ],
+   "establishes": "God forgives those who forgive; the greatest almsgiving is to remit another's wrong. Even after baptism and communion, people need God's grace and pardon.",
+   "limit": "A short exposition offered for the building up of the church; it gives one teacher's reading of the prayer. The scan breaks the text with the edition's apparatus notes."
+  },
+  {
+   "id": "p6",
+   "label": "Radegund as queen: serving the poor and fasting",
+   "ref": "Life of Radegund, chapters 9-18",
+   "lines": [
+    45664,
+    45765
+   ],
+   "anchor": {
+    "line": 45685,
+    "words": "virorum capita diluens , ministerium faciens"
+   },
+   "speaker": "Fortunatus",
+   "questions": [
+    "C10.S4",
+    "C7.S5"
+   ],
+   "establishes": "The Life shows Radegund as a married queen giving tithes and alms, washing and feeding poor women and men, fasting and wearing haircloth in Lent.",
+   "limit": "A saint's Life written to praise her; an admirer's portrait of one royal woman, not ordinary practice."
+  },
+  {
+   "id": "p7",
+   "label": "Radegund leaves the king and is consecrated deaconess",
+   "ref": "Life of Radegund, chapters 26-28",
+   "lines": [
+    45838,
+    45852
+   ],
+   "anchor": {
+    "line": 45852,
+    "words": "manu superposita consecravit diaconam"
+   },
+   "speaker": "Fortunatus, with a speech given to Radegund",
+   "questions": [
+    "C6.S6",
+    "C8.S2",
+    "C8.S4"
+   ],
+   "establishes": "After her brother is killed, Radegund asks Medard to consecrate her. Nobles resist and he hesitates, citing marriage; pressed by her, he lays hands on her as deaconess.",
+   "limit": "One exceptional case involving a queen, told in praise. It does not show what deaconesses generally did."
+  },
+  {
+   "id": "p8",
+   "label": "The fall of Thuringia, in Radegund's voice",
+   "ref": "Appendix of poems, 1",
+   "lines": [
+    23125,
+    23450
+   ],
+   "anchor": {
+    "line": 23216,
+    "words": "tibi tune Radeguudis eram"
+   },
+   "speaker": "A first-person voice naming herself Radegund, addressing her cousin Amalafrid",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The speaker mourns her ruined homeland, captivity and slain brother, and longs for letters from a kinsman far away.",
+   "limit": "A poem printed among Fortunatus's works. The voice is Radegund's, but these lines do not settle how much of it she composed.",
+   "read_with": "Life of Radegund, chapters 2-5 and 26"
+  }
+ ]
+}

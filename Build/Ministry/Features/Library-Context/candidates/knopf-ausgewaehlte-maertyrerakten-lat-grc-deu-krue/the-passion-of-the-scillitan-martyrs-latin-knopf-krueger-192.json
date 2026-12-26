@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "knopf-ausgewaehlte-maertyrerakten-lat-grc-deu-krue/the-passion-of-the-scillitan-martyrs-latin-knopf-krueger-192",
+ "file": "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+ "title": "The Passion of the Scillitan Martyrs (Latin, Knopf-Krueger 1929)",
+ "row_ids": [
+  "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929--the-passion-of-the-scillitan-martyrs-latin-knopf-krueger"
+ ],
+ "work_lines": [
+  2437,
+  2485
+ ],
+ "in_brief": "A short Latin record of a hearing before the proconsul Saturninus at Carthage, dated by older editors to 180. Accused Christians answer him, he reads out a sentence, and a Christian ending says they were crowned with martyrdom.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short Latin record of a hearing: a proconsul questions accused Christians, they answer, he reads a sentence from a tablet, and a brief Christian ending follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2443,
+     "words": "Saturninus proconsul dixit: Potestis indulgentiam"
+    },
+    {
+     "line": 2476,
+     "words": "Saturninus proconsul decretum ex tabella recitauit"
+    },
+    {
+     "line": 2484,
+     "words": "et ita omnes simul martyrio coronati sunt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The ending is in a Christian voice: all together were crowned with martyrdom, and they reign with Father, Son and Holy Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2484,
+     "words": "et ita omnes simul martyrio coronati sunt, et regnant cum Patre"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text dates the hearing to 17 July, in the consulship of Praesens, for the second time, and Claudianus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2441,
+     "words": "Praesente bis et Claudiano consulibus, XVI Kalendas Augustas"
+    },
+    {
+     "line": 19769,
+     "words": "seventeenth day of",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Older editors identify that consulship as the year 180. Robinson credits the suggestion to Renier and says newly found documents confirmed it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7135,
+     "words": "M. Léon Renier suspected that the",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7148,
+     "words": "The ingenious conjecture of M. Renier has been completely",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The hearing is set at Carthage, 'in secretario'. The Anti-Nicene translation renders this 'in the judgment-hall'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2441,
+     "words": "Kartagine in secretario inpositis Sperato"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 19770,
+     "words": "there were set in the judgment-hall Speratus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "This text is Latin. Robinson and Monceaux judged Latin the original language and the Greek a translation; Robinson reports that Aubé, Bonnet and Sittl held for a Greek original.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7178,
+     "words": "have at last the original Latin form of the Martyrdom"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7166,
+     "words": "Aubé contended that the original document"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7168,
+     "words": "Bonnet and Sittl pronounced the"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 5300,
+     "words": "En fin de compte, ce texte grec"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "In 1890 Robinson found this short Latin form in a ninth-century British Museum manuscript, then two later ones. They match it closely but add words, and end instead with a beheading for Christ's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7179,
+     "words": "30th of August, 1890, I found in the British Museum",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7208,
+     "words": "Shortly after my first discovery",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7213,
+     "words": "consist almost entirely of additions",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7674,
+     "words": "15 et ita—amen] et statim"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the Latin text in Knopf's collection, third edition revised by Krueger, 1929. Its note names Usener and Robinson as the sources of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "DRITTE. NEUBEARBEITETE AUFLAGE"
+    },
+    {
+     "line": 2505,
+     "words": "Text nach H. Usener, Index scholarum von Bonn"
+    },
+    {
+     "line": 2506,
+     "words": "und J. A. Robinson, The Passion of 8. Perpetua"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "This scan has slips, such as 'objata' and 'dommnum' where Robinson prints 'oblata' and 'domnum'. Check the wording before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2478,
+     "words": "quoniam objata sibi facultate"
+    },
+    {
+     "line": 2462,
+     "words": "quia cognosco dommnum meum"
+    },
+    {
+     "line": 7403,
+     "words": "quia cognosco domnum meum",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7648,
+     "words": "quoniam oblata sibi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Six accused are named at the opening and six by name in the decree, which adds 'and the rest'. The herald's list has twelve names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2442,
+     "words": "in secretario inpositis Sperato, Nartzalo et Cittino"
+    },
+    {
+     "line": 2477,
+     "words": "Secundam et ceteros ritu Christiano"
+    },
+    {
+     "line": 2481,
+     "words": "per praeconem dici iussit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Longer Latin forms also circulated, one naming two emperors, Severus and Antoninus. Robinson treats their extra wording as interpolation and alteration of the older form.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7118,
+     "words": "The recension of Baronius mentioned Severus and Antoninus",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7254,
+     "words": "interpolations and modifications will be found",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Older editors identify this proconsul with the Vigellius Saturninus whom Tertullian calls the first to use the sword against Christians in Africa.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 19737,
+     "words": "Vigellius Saturninus",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 8777,
+     "words": "Vigellius Saturninus, who first here used the sword against us",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 7126,
+     "words": "as Tertullian tells us (Ad Scap. 3) that he was",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The Anti-Nicene editors point to 1 Timothy 6:16 behind Speratus's words on the unseen God, and to Romans 13:7 behind Donata's on Caesar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19789,
+     "words": "1 Tim. vi. 16",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 19802,
+     "words": "Rom. xiii. 7",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Robinson restored the consuls' line from the eleventh-century Vienna manuscript, since his oldest copy garbles it. He kept 'Claudianus', though the consul of 180 was Condianus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7332,
+     "words": "the Vienna MS., ‘Praesente bis et Claudiano"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7411,
+     "words": "1 Praesente bis et Claudiano consulibus] B; In diebus"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7348,
+     "words": "As to the second Consul, all our witnesses give"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 19738,
+     "words": "The consuls for the year were Præsens II. and"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Speratus's answer about the case varies. Here it is 'books and letters of Paul, a just man'; two later manuscripts have venerable books of the divine law, and call Paul apostle.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2473,
+     "words": "Libri et epistulae Pauli uiri iusti"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 7634,
+     "words": "20 libri] A; uenerandi"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Monceaux (1901) says the Latin versions give the martyrs' home only in their titles, and judges the Greek version's note of it a later addition. He accepts Scillium from old tradition.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 4954,
+     "words": "Quant à la patrie des martyrs, elle n'est pas"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 4995,
+     "words": "3) Sauf dans les titres"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 5000,
+     "words": "montrerons plus loin que ce passage est"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "Knopf no. 6 with its note, lines 2437-2521; Robinson's introduction and text, lines 7095-7750; Anti-Nicene introduction to the work; Monceaux, volume 1, lines 4820-5110 and 5250-5410"
+  },
+  {
+   "field": "audience",
+   "looked_in": "Knopf no. 6 with its note, lines 2437-2521; Robinson's introduction, lines 7095-7370; Anti-Nicene introduction to the work; Monceaux, volume 1, lines 4820-5110 and 5250-5410"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why and when the record was written down: Knopf no. 6, lines 2437-2521; Robinson's introduction, lines 7095-7370; Anti-Nicene introduction; Monceaux, volume 1, lines 4820-5110 and 5250-5410"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Speratus answers the offer of pardon",
+   "ref": "no. 6, secs. 1-6",
+   "lines": [
+    2437,
+    2462
+   ],
+   "anchor": {
+    "line": 2459,
+    "words": "Speratus dixit: Ego imperium huius"
+   },
+   "speaker": "The proconsul Saturninus and the accused Speratus, as the record reports them",
+   "questions": [
+    "C9.S3",
+    "C11.S2"
+   ],
+   "establishes": "Speratus claims innocence and respects the emperor. He does not acknowledge this world's rule, serves the unseen God, and pays tax on purchases because he knows his Lord, king of kings. Saturninus demands an oath.",
+   "limit": "One accused man's answers in a short trial record. It shows this exchange, not a general Christian position on the state."
+  },
+  {
+   "id": "p2",
+   "label": "The others speak, and delay is refused",
+   "ref": "no. 6, secs. 7-13",
+   "lines": [
+    2463,
+    2475
+   ],
+   "anchor": {
+    "line": 2473,
+    "words": "Libri et epistulae Pauli uiri iusti"
+   },
+   "speaker": "Saturninus, Speratus, Cittinus, Donata, Vestia and Secunda, as the record reports them",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Cittinus fears only God; Donata gives Caesar honour, God fear; Vestia and Secunda stand firm. Speratus names books and letters of Paul. Offered thirty days, he repeats that he is Christian; all agree.",
+   "limit": "The answers are very brief and reach us through the record. The lines do not say which books were in the case, in what language, or who could read them.",
+   "read_with": "Augustine's sermon Guelferbytanus 30, for the feast of these martyrs, which quotes Donata's answer (augustine_sermones-post-maurinos-reperti-lat_morin1930.txt, lines 42608-42830)."
+  },
+  {
+   "id": "p3",
+   "label": "Sentence, thanks and death",
+   "ref": "no. 6, secs. 14-17",
+   "lines": [
+    2476,
+    2485
+   ],
+   "anchor": {
+    "line": 2479,
+    "words": "gladio animaduerti placet"
+   },
+   "speaker": "Saturninus reading the decree; Speratus, Nartzalus and all the accused; then the narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The decree's ground: they confessed Christian practice and persisted when offered a return to Roman custom. The sentence is the sword. The accused give thanks; the narrator says all were crowned with martyrdom.",
+   "limit": "One hearing before one proconsul. It does not show how often or how widely Christians were tried."
+  }
+ ]
+}

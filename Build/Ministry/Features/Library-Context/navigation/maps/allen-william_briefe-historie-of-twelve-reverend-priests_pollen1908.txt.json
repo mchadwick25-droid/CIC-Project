@@ -1,0 +1,15 @@
+{"file":"allen-william_briefe-historie-of-twelve-reverend-priests_pollen1908.txt","sha256":"7ba5d894061014b85479224f481c0118cc56c3268815144c3b739efb1d95ab94","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",4,4,3421]],"evidence":{"words":44944,"covered":0.888,"families":{"chapter":{"n":13,"missing":1,"resets":0,"quality":0.91,"clean":0.92,"median_words":2407,"ok":true}},"contents_lines":[[628,679]]},"sections":[
+["chapter1",1,"Chap. I / ~HESE THREE GLORIOUS",704,2684,10347,0,"b7893ac8cf37"],
+["chapter2",1,"Chap. II",2686,3419,3709,0,"cde045063622"],
+["chapter3",1,"Chap. Ill",3421,4090,3864,0,"700730b12d8e"],
+["chapter5",1,"Chap. V",4092,4383,1230,0,"7490483f5c8d"],
+["chapter6",1,"Chap. VI",4384,4681,1253,0,"3188a94aca8d"],
+["chapter7",1,"Chap. VII",4683,4788,744,0,"6e5f456d23d0"],
+["chapter8",1,"Chap. VIII / Innocencie",4790,5145,2544,0,"d1cfc8674866"],
+["chapter9",1,"Chap. IX / Here ht",5147,5760,3834,0,"26134ef22274"],
+["chapter10",1,"Chap. X",5762,6375,3060,0,"68591f3f8143"],
+["chapter11",1,"Chap. XI",6377,6681,1831,0,"dce7a4d1b3eb"],
+["chapter12",1,"Chap. XII",6682,7050,2071,0,"1af4114c55e0"],
+["chapter13",1,"Chapter XIII",7052,7479,2271,0,"7a1fdeef0e13"],
+["chapter14",1,"Chap. XIV",7481,8102,3170,0,"ba9b5915ae6f"]
+]}

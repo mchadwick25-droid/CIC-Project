@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "azariah-christ-in-the-indian-villages-1930/azariah-and-whitehead-christ-in-the-indian-villages",
+ "file": "azariah_christ-in-the-indian-villages_1930.txt",
+ "title": "Christ in the Indian Villages, by Bishops Azariah and Whitehead",
+ "row_ids": [
+  "azariah_christ-in-the-indian-villages_1930--azariah-and-whitehead-christ-in-the-indian-villages"
+ ],
+ "work_lines": [
+  172,
+  4554
+ ],
+ "in_brief": "Two Anglican bishops describe how outcaste, caste and tribal villagers in India became Christians, and what the church needed next. It is an advocate's book that leaves failures aside. A footnote marks chapter IV as Azariah's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A joint book by V. S. Azariah, Bishop of the Anglican diocese of Dornakal, and Henry Whitehead, formerly Bishop of Madras; both sign the foreword.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "V. S. DORNAKAL,"
+    },
+    {
+     "line": 41,
+     "words": "Formerly Bishop of Madras."
+    },
+    {
+     "line": 4192,
+     "words": "in the Anglican diocese of Dornakal"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A footnote says chapter IV, on the transformation of villages, is by the Bishop of Dornakal, so its first-person account there is Azariah's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1754,
+     "words": "This chapter is by the Bishop of Dornakal."
+    },
+    {
+     "line": 1726,
+     "words": "THE TRANSFORMATION OF VILLAGES!"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The foreword is dated May 1930, and the book was first published on 3 June 1930.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "Bishop. May 1930."
+    },
+    {
+     "line": 94,
+     "words": "First published 3 June 1930"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The authors write to make known the Spirit's work among village people who were taught and cared for, and to urge a serious effort before the opportunity passes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "but to describe the"
+    },
+    {
+     "line": 193,
+     "words": "should be made to seize the opportunity"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The authors write as to readers in England and the West, and close by addressing missionary societies and Indian Christian leaders.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 367,
+     "words": "natural for us in England"
+    },
+    {
+     "line": 4133,
+     "words": "missionary Societies in the west and the Church in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A short missionary book in eight chapters: reports of village conversions among outcastes, caste people and tribal peoples, then an argument about evangelism and church building.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 349,
+     "words": "THE IMPORTANCE OF THE VILLAGE"
+    },
+    {
+     "line": 2211,
+     "words": "A MOVEMENT AMONG THE CASTES"
+    },
+    {
+     "line": 3060,
+     "words": "THE CONVERSION OF THE ABORIGINES"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It advocates the mass movements and says openly that it does not deal with places where thousands were admitted without preparation and left untended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "Unhappily in some"
+    },
+    {
+     "line": 188,
+     "words": "But we are not"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The authors draw mainly on their own experience, and also quote missionaries' reports, government documents and historians of early Christianity such as Harnack and Glover.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 516,
+     "words": "drawn mainly from our own experience,"
+    },
+    {
+     "line": 3732,
+     "words": "Mission and Expansion of Christianity Harnack"
+    },
+    {
+     "line": 1577,
+     "words": "The Influence of Christ in the Ancient World"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "John R. Mott's introduction praises both bishops as workers for the Mass Movement and says Dornakal holds its largest and most productive work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 310,
+     "words": "have more ably and fruitfully wrought"
+    },
+    {
+     "line": 316,
+     "words": "in the Diocese of Dornakal, under"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "It speaks of outcaste and tribal religion in harsh terms, as a religion of fear and terror. Those are the authors' and their witnesses' judgements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 761,
+     "words": "It is a religion of fear."
+    },
+    {
+     "line": 3200,
+     "words": "Satan held supreme"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Voices of converts and Hindu neighbours come through the bishops or missionaries who chose and reported them, to show that the Gospel changes lives.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2021,
+     "words": "is the strongest possible evidence"
+    },
+    {
+     "line": 1219,
+     "words": "missionaries in the Telugu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in English, and conversations with Indian villagers are reported in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1778,
+     "words": "We have come to tell you that we want to"
+    },
+    {
+     "line": 515,
+     "words": "In the following pages we have given a brief"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is the 1930 Student Christian Movement Press edition, a scan with misread words and publisher's advertisements at the end.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: London: Student Christian Movement Press"
+    },
+    {
+     "line": 7,
+     "words": "OCR quality: fair"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The foreword presents the book as joint work. The footnote to chapter IV is the only chapter credit found, so who wrote other passages is uncertain.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1754,
+     "words": "This chapter is by the Bishop of Dornakal."
+    },
+    {
+     "line": 208,
+     "words": "V. S. DORNAKAL,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Mott's introduction admits grave perils in the Mass Movement: too few workers, thin teaching, and lapses of whole villages. He says a survey of the movement is planned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "are grave perils."
+    },
+    {
+     "line": 282,
+     "words": "inevitable that there be grievous"
+    },
+    {
+     "line": 295,
+     "words": "a comprehensive and thorough survey and"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the book was written: title pages and foreword, lines 25-215"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Venkayya, a robber who sought God",
+   "ref": "Chapter II, Telugu country",
+   "lines": [
+    821,
+    924
+   ],
+   "anchor": {
+    "line": 846,
+    "words": "teach me who Thou art"
+   },
+   "speaker": "The authors, telling an earlier story",
+   "questions": [],
+   "establishes": "Venkayya, an outcaste who could not read, prayed for years to know God, met a missionary, was baptised and preached; church numbers in Kistna later grew greatly.",
+   "limit": "A conversion story told some eighty years later as a founding account. The source of its details and spoken words is not given in the passage."
+  },
+  {
+   "id": "p2",
+   "label": "What joining the church cost",
+   "ref": "Chapter III, persecution",
+   "lines": [
+    1181,
+    1276
+   ],
+   "anchor": {
+    "line": 1194,
+    "words": "often subjected to bitter and cruel persecution"
+   },
+   "speaker": "The authors, quoting missionaries and villagers",
+   "questions": [
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "New converts in outcaste villages were often beaten or stripped of land by masters; cases include a burned hand and a man refusing a village sacrifice.",
+   "limit": "Reports chosen to show steadfastness, from the early days of movements. They do not show how often persecution happened or how many gave way."
+  },
+  {
+   "id": "p3",
+   "label": "A village asks to become Christian",
+   "ref": "Chapter IV, Kondur",
+   "lines": [
+    1738,
+    2017
+   ],
+   "anchor": {
+    "line": 1789,
+    "words": "we must become Christians now."
+   },
+   "speaker": "Azariah, in his own voice",
+   "questions": [
+    "C7.S1",
+    "C12.S6"
+   ],
+   "establishes": "Villagers give several motives, and about twenty cut off their hair tufts that night despite fear of their landlord. They ask for a teacher, are baptised a year later, and the landlord praises the change.",
+   "limit": "One bishop's account of one village; the landlord's praise is as he reports it. The villagers' stated motives include not being left behind and finding marriage partners for their children."
+  },
+  {
+   "id": "p4",
+   "label": "Caste inside the church",
+   "ref": "Chapter V",
+   "lines": [
+    2229,
+    2317
+   ],
+   "anchor": {
+    "line": 2265,
+    "words": "Christianity with caste is no Christianity at all."
+   },
+   "speaker": "The authors, quoting Nehemiah Goreh and a Roman Catholic missionary",
+   "questions": [],
+   "establishes": "They blame stagnation in earlier caste churches on caste surviving conversion, call accepting it a fatal blunder, and hope the new Telugu movement will break it.",
+   "limit": "The judgement of two Anglican bishops on earlier missions and churches, with hopes for their own day that they could not yet test."
+  },
+  {
+   "id": "p5",
+   "label": "The Indian church as evangelist",
+   "ref": "Chapter VII",
+   "lines": [
+    3933,
+    4083
+   ],
+   "anchor": {
+    "line": 3935,
+    "words": "witness of the"
+   },
+   "speaker": "The authors, quoting an article on the Afghan Frontier",
+   "questions": [],
+   "establishes": "They argue the Indian Church's changed lives persuade most, and report that sweeper Christians from the mass movements became evangelists on the north-west frontier.",
+   "limit": "The argument rests partly on one quoted article. Its description of the sweepers is condescending, and they do not speak for themselves."
+  },
+  {
+   "id": "p6",
+   "label": "Sacraments and unpaid village ministers",
+   "ref": "Chapter VIII",
+   "lines": [
+    4264,
+    4398
+   ],
+   "anchor": {
+    "line": 4315,
+    "words": "The breaking of bread in"
+   },
+   "speaker": "The authors, giving recommendations",
+   "questions": [
+    "C7.S2",
+    "C6.S1"
+   ],
+   "establishes": "Many village Christians received communion only every two or three months; the authors urge more clergy, local building and unpaid ministry, citing Roland Allen on ordaining elders.",
+   "limit": "Recommendations offered as experiments. The authors note doubts about ordaining village elders where few can read, but say these need not set the proposal aside."
+  }
+ ]
+}

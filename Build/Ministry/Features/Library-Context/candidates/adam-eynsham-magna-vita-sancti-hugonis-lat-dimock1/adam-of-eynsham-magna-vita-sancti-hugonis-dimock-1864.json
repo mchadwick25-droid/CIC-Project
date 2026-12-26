@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "adam-eynsham-magna-vita-sancti-hugonis-lat-dimock1/adam-of-eynsham-magna-vita-sancti-hugonis-dimock-1864",
+ "file": "adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt",
+ "title": "The Great Life of Saint Hugh of Lincoln, by Adam of Eynsham (Latin)",
+ "row_ids": [
+  "adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864--adam-of-eynsham-magna-vita-sancti-hugonis-dimock-1864"
+ ],
+ "work_lines": [
+  3732,
+  29925
+ ],
+ "in_brief": "A Latin Life of Hugh, bishop of Lincoln, by Adam, who attended him in his last three years. Written for the monks of Witham, it mixes eyewitness report, Hugh's own recollections and miracle stories, in Dimock's 1864 edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication calls the writer brother Adam. Dimock adds it from Molanus and Leland, as it is missing from the Paris manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3738,
+     "words": "minimus frater Adam"
+    },
+    {
+     "line": 3753,
+     "words": "This dedicatory address to the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Dimock sees no reasonable doubt that this Adam became abbot of Eynsham in 1213, having been Hugh's chaplain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1999,
+     "words": "no reasonable doubt. In 1219, when"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Adam says Hugh took him as companion after twelve years as bishop of Lincoln. For Hugh's last three years he was away from him only one night.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6761,
+     "words": "Hugo bissenis, diebus quinquaginta tribus"
+    },
+    {
+     "line": 6770,
+     "words": "ejus nunquam nisi per 2 unam solam noctem abfui"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "For those last years Adam says nearly everything in the book he either saw himself or heard from Hugh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6777,
+     "words": "vidi oculis, aut a sanctis ipsius labiis audivi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Carthusian monks of Witham told Adam to write down what he had seen, heard and learned about Hugh, and he says he obeyed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3806,
+     "words": "Jubetis, inquam, nec a jubendo flecti acquiescitis"
+    },
+    {
+     "line": 3814,
+     "words": "vidi, audivi, et certius cognovi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The work is addressed to the prior and monks of Witham, whom Adam leaves to share it with those they see fit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3732,
+     "words": "amicis in Christo carissimis, R. Priori"
+    },
+    {
+     "line": 3843,
+     "words": "elimata et castigata quibus visum fuerit communicanda"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's Life, but Adam says he does not undertake a full life in order, since he believes others have already written one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3853,
+     "words": "quia non seriatim et inteore vitam scribere viri huius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Adam writes as a devoted member of Hugh's household who calls him most blessed and tells of miracles. Read it as a disciple's account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3906,
+     "words": "ex gestis beati viri"
+    },
+    {
+     "line": 6765,
+     "words": "lateri sociare. A quo tempore"
+    },
+    {
+     "line": 20127,
+     "words": "De vivifico autem sacrosanctse eucharistise sacramento"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Dimock concludes Adam was writing during the interdict and around 1212, and finished before Hugh was made a saint in 1220.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1950,
+     "words": "It appears that he was engaged at this time"
+    },
+    {
+     "line": 1955,
+     "words": "that the Life was completed and published before 1 220"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin. Dimock's page headings, side notes and footnotes are in English, and the scan runs them into the Latin lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4019,
+     "words": "INCIPIT LIBER PEIMUS DE VITA BEATI"
+    },
+    {
+     "line": 4174,
+     "words": "Nam et ab iilius ore"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Dimock's 1864 Rolls Series text rests mainly on a late thirteenth-century Bodleian manuscript. A Paris manuscript supplies the lost opening.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "taken from a MS. in tlie Bodleian"
+    },
+    {
+     "line": 220,
+     "words": "From this Parisian MS. is taken the whole of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Adam's dates assume Hugh became bishop in 1185. Dimock argues this is wrong and the year was 1186; an earlier editor defended 1185.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1190,
+     "words": "author must have believed that Hugh"
+    },
+    {
+     "line": 1251,
+     "words": "That our author is wrong is certain"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Dimock judges Adam truthful and accurate, partly because Adam reports a vision story without saying Hugh confirmed it. This is an editor's verdict of 1864.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2569,
+     "words": "us a proof of his rigid accuracy and truthfulness"
+    },
+    {
+     "line": 2583,
+     "words": "consider him a most truthful and accurate writer"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Dimock reports that the Dunstable Annals say Adam was deposed as abbot in 1228 for perjury and wasting the abbey's goods. He finds this hard to believe but offers no evidence against it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2211,
+     "words": "a perjured person, and a manifest dilapidator of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Dimock's preface, lines 1769-2400, and Adam's prologue, lines 3732-3928"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Adam's prologue: why and how he writes",
+   "ref": "Prologue",
+   "lines": [
+    3732,
+    3928
+   ],
+   "anchor": {
+    "line": 3814,
+    "words": "vidi, audivi, et certius cognovi"
+   },
+   "speaker": "Adam, to the prior and monks of Witham",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Adam's own statement that he was told to write what he saw, heard and learned, that he does not attempt a full life, and that others had already written about Hugh.",
+   "limit": "His own account of his aims, in the humble style of a preface. It does not test any particular story that follows."
+  },
+  {
+   "id": "p2",
+   "label": "Hugh's childhood with the canons, as he told it",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    4171,
+    4305
+   ],
+   "anchor": {
+    "line": 4185,
+    "words": "ego rnundi hujus gaudia"
+   },
+   "speaker": "Adam, quoting Hugh and, within that, Hugh's old teacher",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Hugh, who lost his mother young, entered a house of canons with his father at about eight. His teacher held him back from the other boys' games.",
+   "limit": "One man's memory of a noble boy brought up for religious life, retold years later by a disciple. It does not show how children were usually raised."
+  },
+  {
+   "id": "p3",
+   "label": "Hugh, the king's forester and an angry Henry II",
+   "ref": "Book III, chs. 9-10",
+   "lines": [
+    12189,
+    12676
+   ],
+   "anchor": {
+    "line": 12508,
+    "words": "Quam similis es modo cognatis tuis"
+   },
+   "speaker": "Adam as narrator, with speeches by Hugh, courtiers and Henry II",
+   "questions": [],
+   "establishes": "Adam tells how Hugh excommunicated the chief forester, refused a church post for a courtier, and won over the angry Henry II with a joke.",
+   "limit": "A disciple's story of events from before he joined Hugh. It shows how he presents a bishop facing royal power, not the king's side."
+  },
+  {
+   "id": "p4",
+   "label": "Hugh and people with leprosy",
+   "ref": "Book IV, ch. 3",
+   "lines": [
+    14755,
+    14968
+   ],
+   "anchor": {
+    "line": 14808,
+    "words": "mares smgillatim circumiens"
+   },
+   "speaker": "Adam, with Hugh's words to close companions",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Adam says Hugh washed and kissed the feet of the sick, gave them food and money, visited their houses and embraced the men, and spoke of them as blessed.",
+   "limit": "One bishop's practice as an admiring witness describes it. It is not evidence of how people with leprosy were generally treated."
+  },
+  {
+   "id": "p5",
+   "label": "What Hugh taught lay people and women",
+   "ref": "Book IV, ch. 9",
+   "lines": [
+    17018,
+    17140
+   ],
+   "anchor": {
+    "line": 17023,
+    "words": "monachi, sed nec eremitas tantummodo"
+   },
+   "speaker": "Adam, quoting Hugh",
+   "questions": [
+    "C4.S1",
+    "C8.S5",
+    "C8.S2"
+   ],
+   "establishes": "Hugh told lay people that God asks love, truth and chastity of every Christian, not monastic life. Faithful married people share heaven's glory with virgins. God's birth from a woman honoured all women.",
+   "limit": "One bishop's counsel as Adam reports it. Adam's own framing still ranks monastic life as the more perfect way."
+  },
+  {
+   "id": "p6",
+   "label": "Hugh buries the dead",
+   "ref": "Book V, ch. 1",
+   "lines": [
+    19035,
+    19200
+   ],
+   "anchor": {
+    "line": 19042,
+    "words": "Generali siquidem inhibitione statuerat"
+   },
+   "speaker": "Adam",
+   "questions": [
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "Where Hugh was present, Adam says, parish priests were to leave burials to him, especially of adults, or act by his leave. He stopped on journeys for funerals and kept kings waiting.",
+   "limit": "Shows one bishop's unusual zeal, and some of what a funeral involved. The custom he imposed was his own."
+  },
+  {
+   "id": "p7",
+   "label": "A bleeding host, and Hugh's refusal to see it",
+   "ref": "Book V, ch. 4",
+   "lines": [
+    20127,
+    20335
+   ],
+   "anchor": {
+    "line": 20305,
+    "words": "habeant sibi signa infidelitatis"
+   },
+   "speaker": "Adam; an old priest's story told within it; Hugh's reply",
+   "questions": [
+    "C7.S2",
+    "C13.S3"
+   ],
+   "establishes": "A priest reports that the host turned to flesh and blood when he celebrated in unconfessed sin and doubt. Hugh declines to look, saying believers see the whole sacrifice by faith daily.",
+   "limit": "The miracle rests on the priest's story as passed to Hugh. Hugh's reply is one bishop's view; it does not deny the miracle in these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Hugh's last confession, communion, anointing and will",
+   "ref": "Book V, ch. 16",
+   "lines": [
+    26763,
+    26885
+   ],
+   "anchor": {
+    "line": 26845,
+    "words": "Jam medicis et morbis nostris"
+   },
+   "speaker": "Adam, quoting Hugh",
+   "questions": [
+    "C7.S5",
+    "C7.S7"
+   ],
+   "establishes": "Near death Hugh confessed to Adam and three other priests, received the eucharist and last anointing, and left whatever goods might be his to Christ for the poor.",
+   "limit": "A deathbed account of a bishop, by a disciple who was present. It is not the usual experience of a lay person."
+  }
+ ]
+}

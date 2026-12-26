@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-acts-of-philip",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Acts of Philip",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-acts-of-philip"
+ ],
+ "work_lines": [
+  48488,
+  49712
+ ],
+ "in_brief": "A legend of the apostle Philip in Hierapolis and Athens, told in three pieces. He heals, debates, curses his persecutors, is rebuked by Jesus, and dies. It strongly praises chastity, and its Athens story is hostile to a Jewish high priest. The translator infers that only part of the book survives.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a narrative of the apostle Philip's mission, with healings, miracles, disputes and his death. It is printed in three pieces: the journeyings with his martyrdom, his visit to Athens, and an addition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48495,
+     "words": "Of the Journeyings of Philip the"
+    },
+    {
+     "line": 49067,
+     "words": "Acts of Saint Philip the Apostle When He Went to Upper"
+    },
+    {
+     "line": 49404,
+     "words": "Addition to Acts of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator reports that a book called Acts of Philip was condemned in Pope Gelasius's decree, and that traditions about Philip were well known early. Neither statement dates this text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36258,
+     "words": "under this name was condemned in the decree of Pope Gelasius"
+    },
+    {
+     "line": 36259,
+     "words": "the traditions about Philip were well known from an early date"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator judges the account of Philip in Hellas to be obviously later than the first part, though written in the same style. He says it comes from an eleventh-century Paris manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36271,
+     "words": "It is obviously a later document than the preceding"
+    },
+    {
+     "line": 36272,
+     "words": "It is from a Parisian"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The translator says the first part's Greek text combines two manuscripts, one from the eleventh century and one Venetian. The Venetian heading suggests that only a portion of the book survives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36263,
+     "words": "The Greek text, now first published, is a"
+    },
+    {
+     "line": 36267,
+     "words": "leaving us to infer that we have only a portion"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The addition comes from an eleventh-century Paris manuscript and breaks off unfinished. A note signed R. reports that Tischendorf regards this form as Gnostic in origin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49410,
+     "words": "is of the eleventh century"
+    },
+    {
+     "line": 49410,
+     "words": "Tischendorf regards this"
+    },
+    {
+     "line": 49707,
+     "words": "(The rest is"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The addition retells events from the first part with differences. In it Mariamme greets Nicanora in Syriac rather than Hebrew, and Philip's penalty is forty years instead of forty days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48875,
+     "words": "paradise for forty days, in terror under the flaming"
+    },
+    {
+     "line": 48578,
+     "words": "the Hebrew tongue before Philip and Bartholomew"
+    },
+    {
+     "line": 49439,
+     "words": "Mariamme spoke to her in the Syriac"
+    },
+    {
+     "line": 49601,
+     "words": "in the next world for forty years from being in the place"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "These Acts were translated from Greek. The translator describes the Greek text, and the volume's translations were made from Tischendorf's critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36263,
+     "words": "The Greek text, now first published"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is Alexander Walker's English translation in the Ante-Nicene Fathers, which aims to be as literal as possible. The introduction says the variant readings could not all be included.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 35932,
+     "words": "has been to give a rendering of the original as literal as possible"
+    },
+    {
+     "line": 35831,
+     "words": "It was found impossible to introduce the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The story praises sexual restraint. Nicanora will live with her husband only in chastity, and virgins are spared from the abyss because of their chastity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48630,
+     "words": "thyself to live in chastity and self-restraint"
+    },
+    {
+     "line": 48835,
+     "words": "and a hundred virgins who had not been"
+    },
+    {
+     "line": 48836,
+     "words": "swallowed up because of their chastity"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "An unnamed narrator takes the apostles' side. Philip is shown as at fault for cursing his enemies, and the Saviour rebukes and punishes him for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48859,
+     "words": "And how hast thou become, O Philip, unmerciful"
+    },
+    {
+     "line": 48869,
+     "words": "And the Saviour says to Philip"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Athens story portrays Jews with hostility. Satan enters the high priest Ananias, who is made to say that the Jews crucified Jesus, and is finally swallowed into the abyss.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49164,
+     "words": "that is, Satan"
+    },
+    {
+     "line": 49198,
+     "words": "destroyed the law, we stood up against him, and crucified him"
+    },
+    {
+     "line": 49381,
+     "words": "went down into Hades alive"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The opening places the story under the emperor Trajan, in the city of Hierapolis of Asia. This is the narrative's own setting, not evidence of when or where it was written.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 48501,
+     "words": "About the time when the"
+    },
+    {
+     "line": 48509,
+     "words": "And having come to the city of Ophioryma"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The volume's introduction says of these apocryphal books in general that in most cases their vocabulary is evidence of a late origin. This is a general remark, not a date for these Acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35881,
+     "words": "In most cases the"
+    },
+    {
+     "line": 35882,
+     "words": "vocabulary of the books furnishes positive evidence of the late"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the translator's notice on these Acts, lines 36257-36273, and each part's opening and ending"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36257-36273, and each part's opening and ending"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the translator's notice, lines 36257-36273, and the introductory notice, lines 35820-35920"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's notice, lines 36257-36273, for where the text was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mariamme teaches at the door and Nicanora believes",
+   "ref": "Journeyings: at the house of Stachys",
+   "lines": [
+    48509,
+    48611
+   ],
+   "anchor": {
+    "line": 48518,
+    "words": "sister Mariamme, sitting in the"
+   },
+   "speaker": "the narrator, with Mariamme, Nicanora and the apostles",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Philip's sister Mariamme urges those arriving to hear the apostles. The proconsul's wife Nicanora, healed, comes to them, and the apostles and those with them pray for her.",
+   "limit": "A woman's teaching role inside a legend. It shows what this story could picture, not the rule of any real church."
+  },
+  {
+   "id": "p2",
+   "label": "Nicanora tells her husband to live in chastity",
+   "ref": "Journeyings: the proconsul's anger",
+   "lines": [
+    48612,
+    48657
+   ],
+   "anchor": {
+    "line": 48627,
+    "words": "make for thyself a life chaste and pure"
+   },
+   "speaker": "the narrator, with Nicanora and her husband",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "A believing wife offers to stay with her unbelieving husband only if he leaves idols and lives chastely. He assaults her and has the apostles seized.",
+   "limit": "A scene from a story with an ascetic outlook. It is not a church ruling on marriage."
+  },
+  {
+   "id": "p3",
+   "label": "Philip curses the city and Jesus rebukes him",
+   "ref": "Journeyings: the abyss",
+   "lines": [
+    48771,
+    48923
+   ],
+   "anchor": {
+    "line": 48839,
+    "words": "Thou shalt not render"
+   },
+   "speaker": "the narrator, with John, Philip and the Saviour",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Hanged head down, Philip refuses the others' appeals to be patient and curses the city into the abyss. Jesus faults him for repaying evil and brings the crowd up.",
+   "limit": "A legendary scene. It teaches against revenge through miracle and penalty, and gives this text's view only."
+  },
+  {
+   "id": "p4",
+   "label": "Philip's last instructions, death and burial",
+   "ref": "Journeyings: end",
+   "lines": [
+    48924,
+    49058
+   ],
+   "anchor": {
+    "line": 48971,
+    "words": "I command you, that when I have gone forth"
+   },
+   "speaker": "Philip, then the narrator",
+   "questions": [
+    "C3.S5",
+    "C6.S1",
+    "C12.S5"
+   ],
+   "establishes": "Philip orders a church, a bishop who is not young, virgins to watch over the sick, and forty days of prayer for his forgiveness. The narrator reports the church, the bishop Stachys and the offering.",
+   "limit": "Instructions put in an apostle's mouth by a later narrative. They are not evidence of apostolic practice."
+  },
+  {
+   "id": "p5",
+   "label": "The high priest argues against Philip at Athens",
+   "ref": "Philip in Upper Hellas",
+   "lines": [
+    49139,
+    49395
+   ],
+   "anchor": {
+    "line": 49193,
+    "words": "this Philip believes in a man"
+   },
+   "speaker": "the narrator, with Ananias the high priest and Philip",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Summoned by Athenian philosophers, the Jewish high priest attacks Jesus and Philip. Miracles convert the five hundred men he brought, and he is swallowed alive.",
+   "limit": "A hostile, fictional portrayal of a Jewish leader in one later story. It is no record of what Jews said or did."
+  },
+  {
+   "id": "p6",
+   "label": "Warning about virginity and false virgins",
+   "ref": "Addition: Philip's last instructions, after a gap in the text",
+   "lines": [
+    49635,
+    49673
+   ],
+   "anchor": {
+    "line": 49652,
+    "words": "are virgins in the members of their flesh"
+   },
+   "speaker": "Philip, speaking to Bartholomew",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Philip foresees people who are virgins in body but not in heart, and tells virgins to go out two by two. He says Peter prayed over scandal about his daughter, and she was paralysed.",
+   "limit": "Much of the text is missing just before this. The printed note fills part of the gap from another manuscript, in Oxford. It is one story's ascetic teaching."
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/the-twelve-books-on-the-institutes-of-the-coenobia",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "Cassian's Institutes of the monasteries and remedies for the eight principal faults",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--the-twelve-books-on-the-institutes-of-the-coenobia"
+ ],
+ "work_lines": [
+  16391,
+  25862
+ ],
+ "in_brief": "Cassian's handbook for a new monastery in Gaul, written at Castor's request. It sets out monastic customs of Egypt and Palestine, then treats eight principal faults and their remedies. He holds these customs up as the standard and softens what seems too hard for Gaul. The translator says he knew the Thebaid only by hearsay. This English version omits Book VI.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator names John Cassian as author, and says he wrote the Institutes at Marseilles after settling there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14916,
+     "words": "The Works of John Cassian."
+    },
+    {
+     "line": 15510,
+     "words": "At Marseilles, then, Cassian settled; and here it"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Castor, whom the translator identifies as Bishop of Apta Julia, asked him to set out monastic customs seen in Egypt and Palestine, for a province then without monasteries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16433,
+     "words": "since, then, you are anxious that the"
+    },
+    {
+     "line": 16443,
+     "words": "and you charge me to declare, although with inexpert"
+    },
+    {
+     "line": 16436,
+     "words": "request this work was written, was Bishop of Apta Julia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Castor and meant to be passed on to the brethren in his newly founded monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16489,
+     "words": "the assurance that these trifles would be"
+    },
+    {
+     "line": 16491,
+     "words": "them to the congregation of the brethren dwelling in your newly founded"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator dates it between 419 and 426, arguing from its dedication to Castor, who he says died in 426.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15522,
+     "words": "As Castor died in 426,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The translator says that when Cassian speaks of the Thebaid and its monasteries, it is from hearsay and not personal knowledge. Book IV draws partly on the Thebaid monastery of Tabenna.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15384,
+     "words": "penetrated, as, when he speaks of the Thebaid and the monasteries"
+    },
+    {
+     "line": 18531,
+     "words": "some from that of the monks of Tabenna"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It sets out monastery rules and then eight principal faults with their remedies. The writer says he will leave out tales of miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16503,
+     "words": "certainly shall I try to weave a tale of"
+    },
+    {
+     "line": 16508,
+     "words": "shall try, so far as I can, with the help of God, faithfully to explain"
+    },
+    {
+     "line": 20091,
+     "words": "which have been composed on the customs of the monasteries, we now"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as one who lived among these monks from earliest youth, passing on what he received from elders. He admits that after many years away he can scarcely retain it all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16454,
+     "words": "because that which we either tried to do or learnt or saw when from our"
+    },
+    {
+     "line": 16456,
+     "words": "this we can scarcely retain in its"
+    },
+    {
+     "line": 16514,
+     "words": "the attainment of the perfect life, in accordance with that which we"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He holds up Egyptian and Palestinian custom as the standard, but says he will soften what Gaul's climate or habits make too hard, using customs of Pontus and Mesopotamia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16522,
+     "words": "I do not believe that a new establishment in the West"
+    },
+    {
+     "line": 16527,
+     "words": "venture to exercise this discretion in my work"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He names Basil and Jerome among earlier writers on the subject, saying earlier writers described what they had heard rather than experienced; he will tell what they left untouched.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16474,
+     "words": "several little books, I mean Basil and Jerome, and some others"
+    },
+    {
+     "line": 16498,
+     "words": "masters which were altogether left untouched by those who preceded us"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He plans a companion work, the Conferences of the Elders, on the inner life and the anchorites, while these books mainly treat outward life and coenobium customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17356,
+     "words": "And as the plan of these"
+    },
+    {
+     "line": 17382,
+     "words": "Since, though these books, which"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin: a held critical edition of 1888 prints it in that language.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13878,
+     "words": "De principali correctione aduersus spiritum fornicationis",
+     "file": "cassian_institutes-and-contra-nestorium_petschenig1888.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This English version by Edgar C. S. Gibson omits all of Book VI, on fornication. The held Latin edition of 1888 prints that book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21565,
+     "words": "We have thought best to omit"
+    },
+    {
+     "line": 13870,
+     "words": "LIBER SEXTUS.",
+     "file": "cassian_institutes-and-contra-nestorium_petschenig1888.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The translator says Petschenig's critical text of the Institutes appeared too late to translate from, and that the notes point out the chief differences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16335,
+     "words": "translation it has been used throughout the Conferences. The volume"
+    },
+    {
+     "line": 16341,
+     "words": "attention is"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The translator says Cassian's works were often expurgated and copyists changed the text in many manuscripts to protect orthodoxy. The Institutes often passed as two treatises, Books I-IV and V-XII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15989,
+     "words": "anxious to avoid propagating their errors. Hence they were often"
+    },
+    {
+     "line": 15991,
+     "words": "text has suffered considerably from the changes made by copyists in the"
+    },
+    {
+     "line": 16068,
+     "words": "contain the complete work. The institutes were often regarded as made"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The translator says Benedict's Rule and Cassiodorus commended Cassian's monastic writings, though Cassiodorus warned readers about his teaching on free will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16048,
+     "words": "Incidental mention has been already made of the"
+    },
+    {
+     "line": 16060,
+     "words": "at the same time he reminds his readers that Cassian"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "On Book XII, chapter 14, the translator judges the language perilously near semi-Pelagianism. That is his later label and verdict, not the author's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25162,
+     "words": "chapter is perilously near semi-Pelagianism"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why twelve psalms: the story of the angel",
+   "ref": "Book II, chs. 5-6",
+   "lines": [
+    17135,
+    17250
+   ],
+   "anchor": {
+    "line": 17140,
+    "words": "For in the early days of"
+   },
+   "speaker": "Cassian, reporting a tradition of the Egyptian fathers",
+   "questions": [
+    "C7.S3",
+    "C7.S8"
+   ],
+   "establishes": "Cassian says early monks, taught their way of life by Mark, debated how many psalms to sing until a singer finished twelve and vanished; they took him for an angel. Two optional lessons were added.",
+   "limit": "A founding story told long afterwards to commend one rule; it is evidence of what Cassian presents as tradition, not of what happened in Mark's time."
+  },
+  {
+   "id": "p2",
+   "label": "How the Egyptians prayed and sang the psalms",
+   "ref": "Book II, chs. 7-11",
+   "lines": [
+    17252,
+    17521
+   ],
+   "anchor": {
+    "line": 17278,
+    "words": "profit and benefit from the prayer. Among them, therefore, it is not"
+   },
+   "speaker": "Cassian, comparing Egyptian practice with that of Gaul",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "One voice sings while the rest keep silent; they stand to pray with outspread hands, prostrate themselves briefly, pray often and shortly, and divide psalms into parts for the sake of understanding.",
+   "limit": "Cassian's admiring account of Egyptian monastic services, set against faults he sees in the country where he writes; it does not describe ordinary congregations."
+  },
+  {
+   "id": "p3",
+   "label": "How a newcomer was tested and received",
+   "ref": "Book IV, chs. 3-7",
+   "lines": [
+    18566,
+    18739
+   ],
+   "anchor": {
+    "line": 18574,
+    "words": "be admitted to the discipline of the monastery"
+   },
+   "speaker": "Cassian, describing Egyptian and Tabennesiote monasteries",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "A candidate waits ten days or more outside the doors amid insults, gives up money and clothes, and serves a year with the guests before joining the rest of the brethren.",
+   "limit": "A rule for monks, not about becoming a Christian. Cassian blends Egyptian and Tabennesiote rules; the translator says he knew the Thebaid by hearsay and stands alone in giving a full year."
+  },
+  {
+   "id": "p4",
+   "label": "No single rule of fasting fits everyone",
+   "ref": "Book V, ch. 5",
+   "lines": [
+    20255,
+    20286
+   ],
+   "anchor": {
+    "line": 20262,
+    "words": "And so on the manner of fasting"
+   },
+   "speaker": "Cassian, passing on an explanation he says was handed down",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The amount and timing of fasting should differ with strength, sickness, age and sex, while the same restraint of mind applies to all.",
+   "limit": "Written for monks fighting gluttony; it is not a rule about church fast days.",
+   "read_with": "Book V, chs. 23-24, on food and on breaking a fast for guests."
+  },
+  {
+   "id": "p5",
+   "label": "Harmful sorrow and useful sorrow",
+   "ref": "Book IX, chs. 9-13",
+   "lines": [
+    23317,
+    23408
+   ],
+   "anchor": {
+    "line": 23324,
+    "words": "the most destructive"
+   },
+   "speaker": "Cassian, in his own teaching voice",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "One sorrow leads to despair; another, over sin or longing for perfection, is gentle and useful. Hope in what is promised is offered as the remedy.",
+   "limit": "Moral teaching for monks about a vice; it is not a medical account of depression and should not be read as one."
+  },
+  {
+   "id": "p6",
+   "label": "Accidie: the restless weariness of the cell",
+   "ref": "Book X, chs. 1-2",
+   "lines": [
+    23419,
+    23500
+   ],
+   "anchor": {
+    "line": 23424,
+    "words": "Our sixth combat is with what"
+   },
+   "speaker": "Cassian, in his own teaching voice",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Accidie brings disgust with one's place and companions, restlessness, watching the sun, and longing for sleep or visits, even pious ones.",
+   "limit": "A monastic description of one of eight faults, which he says especially troubles solitaries; not a clinical diagnosis.",
+   "read_with": "Book X, ch. 25, where Abbot Moses advises facing it rather than fleeing."
+  },
+  {
+   "id": "p7",
+   "label": "Manual work that fed the hungry and prisoners",
+   "ref": "Book X, chs. 22-23",
+   "lines": [
+    24158,
+    24212
+   ],
+   "anchor": {
+    "line": 24164,
+    "words": "And so taught by these"
+   },
+   "speaker": "Cassian, praising the Egyptian fathers",
+   "questions": [
+    "C10.S4",
+    "C10.S7"
+   ],
+   "establishes": "Cassian says Egyptian monks lived by their own work, fed visitors, and sent food to famine districts in Libya and to prisoners. He blames idleness for the lack of such large monasteries in the West.",
+   "limit": "Cassian's praise, used to rebuke monks in the West; the scale of the gifts rests on his word here."
+  },
+  {
+   "id": "p8",
+   "label": "Effort and grace in reaching perfection",
+   "ref": "Book XII, chs. 13-18",
+   "lines": [
+    25131,
+    25382
+   ],
+   "anchor": {
+    "line": 25165,
+    "words": "Nor do I say this to cast"
+   },
+   "speaker": "Cassian, saying he gives the opinion of the elders",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Effort alone never gains perfection. Grace goes only to those who labour, yet even striving needs God's help; God sometimes draws us to salvation even against our will, and turns the free will towards virtue.",
+   "limit": "Argued against pride in a monastic setting, as the elders' opinion. The translator judged ch. 14 perilously near semi-Pelagianism; that is his verdict, not Cassian's own description.",
+   "read_with": "Book XII, chs. 9-12."
+  }
+ ]
+}

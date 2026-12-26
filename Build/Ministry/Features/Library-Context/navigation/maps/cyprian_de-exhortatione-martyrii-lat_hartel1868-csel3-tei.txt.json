@@ -1,0 +1,21 @@
+{"file":"cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei.txt","sha256":"f349fc1b77b76b728b6bd05be367b6093e90ef802c4c1200ea4af63655a647a8","extractor":"1.0","language":["lat"],"method":"markup","grade":"marked-up","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":6530},"sections":[
+["sectionpr",1,"section pr",107,311,914,0,"62937b6ce9e0"],
+["sectionpr.section1",2,"section 1",108,123,90,0,"62937b6ce9e0"],
+["sectionpr.section2",2,"section 2",124,154,135,0,"9c675bab30ae"],
+["sectionpr.section3",2,"section 3",155,173,149,0,"b3b1623942a0"],
+["sectionpr.section4",2,"section 4",174,209,168,0,"c3b01194700e"],
+["sectionpr.section5",2,"section 5",210,311,372,0,"643ad5524015"],
+["section1",1,"section 1",312,361,205,0,"f3ab59ed81ba"],
+["section2",1,"section 2",362,407,191,0,"3f0f9108bdb2"],
+["section3",1,"section 3",408,446,151,0,"45633c2a4710"],
+["section4",1,"section 4",447,490,194,0,"11e52ad7e1ee"],
+["section5",1,"section 5",491,579,417,0,"60d26cf534bb"],
+["section6",1,"section 6",580,620,166,0,"809798414d4a"],
+["section7",1,"section 7",621,668,221,0,"79a07698cd24"],
+["section8",1,"section 8",669,760,393,0,"6fce28383a18"],
+["section9",1,"section 9",761,803,166,0,"646aef17feee"],
+["section10",1,"section 10",804,897,452,0,"bf178784e71d"],
+["section11",1,"section 11",898,1290,2084,0,"27709219ab03"],
+["section12",1,"section 12",1291,1415,524,0,"6c40559ff493"],
+["section13",1,"section 13",1416,1496,340,0,"be1f7a1ba678"]
+]}

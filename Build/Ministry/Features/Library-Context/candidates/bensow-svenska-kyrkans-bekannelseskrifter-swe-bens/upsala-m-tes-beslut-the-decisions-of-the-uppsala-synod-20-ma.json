@@ -1,0 +1,374 @@
+{
+ "schema_version": 1,
+ "work_key": "bensow-svenska-kyrkans-bekannelseskrifter-swe-bens/upsala-m-tes-beslut-the-decisions-of-the-uppsala-synod-20-ma",
+ "file": "bensow_svenska-kyrkans-bekannelseskrifter-swe_bensow1912.txt",
+ "title": "The Decision of the Uppsala Meeting, 20 March 1593, with its Preface (Swedish)",
+ "row_ids": [
+  "bensow_svenska-kyrkans-bekannelseskrifter-swe_bensow1912--upsala-motes-beslut-1593"
+ ],
+ "work_lines": [
+  30909,
+  31184
+ ],
+ "in_brief": "The 1593 Uppsala decision binds its signers to Scripture as rule, the three creeds and the unaltered Augsburg Confession. It rejects a liturgy some clergy had taken up and other teachings, keeps some ceremonies under conditions, and bars public meetings by people of heretical teaching. A preface is dated July 1593.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The decision speaks in the name of Duke Karl and the undersigned council, bishops and clergy gathered at Uppsala; signatures follow. The preface speaks as \"we, the undersigned\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30974,
+     "words": "Yi Carl medh Gudhz"
+    },
+    {
+     "line": 30976,
+     "words": "biscopar och menige"
+    },
+    {
+     "line": 30913,
+     "words": "underskrefne"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The meeting is dated in the text to Sunday Esto mihi, 25 February 1593; the decision was issued at Uppsala on 20 March 1593, and the preface at Stockholm on 30 July.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31003,
+     "words": "efter Christi"
+    },
+    {
+     "line": 31161,
+     "words": "Upsaliæ xx martii anno"
+    },
+    {
+     "line": 30966,
+     "words": "Datum Stockholm, then 30 Julij"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The text gives past years of religious strife and division in Sweden as the reason for a free Christian meeting within the realm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30985,
+     "words": "tvist och oenighet"
+    },
+    {
+     "line": 30985,
+     "words": "oenighet och intet nyttigere"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Bensow's note says Duke Karl, asked by the clergy, called the meeting because a king of the Roman Catholic church made a counter-reformation seem imminent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31723,
+     "words": "romersk-katolska kyrkan"
+    },
+    {
+     "line": 31725,
+     "words": "hertig Karl på"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a formal joint resolution of a meeting called to agree on doctrine, church rites, discipline and the election of bishops, confirmed by signatures and seals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31005,
+     "words": "uthi then christeliga"
+    },
+    {
+     "line": 31158,
+     "words": "secret och insigler"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface addresses every Christian who reads or hears the confession that follows, and says it was printed so that foreigners as well as natives might know it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30911,
+     "words": "Allom och serdeles"
+    },
+    {
+     "line": 30931,
+     "words": "Bekännelse må så wäl främmande som"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for one side of the dispute: it rejects the liturgy some clergy had adopted, likens it to the papal mass, and rejects Zwinglians, Calvinists and Anabaptists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31089,
+     "words": "påfveske messa"
+    },
+    {
+     "line": 31104,
+     "words": "alle sacramenterers"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It names the Apostles', Nicene and Athanasian creeds, the unaltered Augsburg Confession, and the doctrine and rites of Gustav's last years and Archbishop Laurentius Petri's lifetime, set out in the 1572 Church Order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31033,
+     "words": "Apostoliske, Niceniske"
+    },
+    {
+     "line": 31042,
+     "words": "erchiebiscop Lars Petri Nericiani"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Bensow's note says the Swedish church adopted the whole Book of Concord only through measures of 1663 and 1686, not at Uppsala.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31705,
+     "words": "helhet antogs däremot"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is in the Swedish of 1593. The square-bracketed glosses are modern explanations that are not part of the synod's wording.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31004,
+     "words": "[öfverenskommelse]"
+    },
+    {
+     "line": 31002,
+     "words": "lärde och lekte [lekmän]"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the text as printed in Oscar Bensow's 1912 edition of the Swedish Lutheran confessions, in Projekt Runeberg's digital text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "UTGIFNA AF OSCAR BENSOW"
+    },
+    {
+     "line": 7,
+     "words": "conversion of the Projekt Runeberg edition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The preface says the decision was afterwards read out, approved, signed and sealed throughout the country. Bensow's note calls it, for that reason, a decision of the whole Swedish people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30926,
+     "words": "alle landzendar"
+    },
+    {
+     "line": 31751,
+     "words": "Sedermera undertecknades"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Bensow's note says the meeting was called for 25 February and opened on 1 March in the presence of the duke and council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31734,
+     "words": "mötet den 1 mars i"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The decision calls the rejected liturgy superstitious and wholly like the papal mass. Bensow's 1912 note says the liturgy in itself hardly supports the charge of moving towards Rome.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31089,
+     "words": "påfveske messa"
+    },
+    {
+     "line": 31712,
+     "words": "torde knappast gifva verkligt stöd"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The digital text has misreadings in the 1593 wording, such as \"Yi Carl\" where the sense needs \"we, Karl\". Check quotations against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30974,
+     "words": "Yi Carl medh Gudhz"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who drafted the wording: preface and decision, lines 30909-31184; Bensow's note, lines 31694-31755"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface: why the confession was printed",
+   "ref": "Företal",
+   "lines": [
+    30909,
+    30966
+   ],
+   "anchor": {
+    "line": 30916,
+    "words": "Efter thet at then splijt"
+   },
+   "speaker": "The undersigned, as \"we\"",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The signers say strife over religion has been removed at a free council with the consent of those present, and that their faith rests on the prophets' and apostles' writings.",
+   "limit": "The winning side's account of its own meeting. The preface asks readers to take the words as written and to disregard opponents' slander."
+  },
+  {
+   "id": "p2",
+   "label": "Scripture as rule, the creeds and the Augsburg Confession",
+   "ref": "Beslutet, first two articles",
+   "lines": [
+    30972,
+    31045
+   ],
+   "anchor": {
+    "line": 31015,
+    "words": "Först att vi alle"
+   },
+   "speaker": "The assembled signers",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Holy Scripture, from the Holy Spirit, contains everything needed for Christian teaching and judges every dispute; the creeds, the unaltered Augsburg Confession and the earlier Swedish Church Order are affirmed.",
+   "limit": "A confessional resolution of one national church in 1593, stating what it will hold, not arguing for it at length."
+  },
+  {
+   "id": "p3",
+   "label": "Old ceremonies at baptism and the Lord's Supper",
+   "ref": "Beslutet, on ceremonies and exorcism",
+   "lines": [
+    31043,
+    31082
+   ],
+   "anchor": {
+    "line": 31046,
+    "words": "ceremonier beholne"
+   },
+   "speaker": "The assembled signers",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Salt, candles, elevation and some other customs stay for now; clergy teach against abuse; if that fails, bishops consider how to drop them quietly. Baptismal exorcism is not essential but usable, with milder words.",
+   "limit": "A compromise on disputed rites as resolved at Uppsala; it shows what was decided, not what parishes then did.",
+   "read_with": "Bensow's notes on elevation and exorcism, lines 32211-32221."
+  },
+  {
+   "id": "p4",
+   "label": "Rejection of the liturgy and of other teachings",
+   "ref": "Beslutet, on the liturgy",
+   "lines": [
+    31084,
+    31108
+   ],
+   "anchor": {
+    "line": 31084,
+    "words": "Om then liturgia"
+   },
+   "speaker": "The assembled signers",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The liturgy some clergy had taken up is wholly rejected as a root of unrest and like the papal mass; sacramentarians, Zwinglians, Calvinists, Anabaptists and other heretics are disowned.",
+   "limit": "Polemical language of one side. Bensow identifies the liturgy as Johan III's order of worship (line 32222) and doubts that it truly leaned towards Rome (lines 31707-31721)."
+  },
+  {
+   "id": "p5",
+   "label": "Dissenters, discipline and the pledge to stand fast",
+   "ref": "Beslutet, final provisions",
+   "lines": [
+    31111,
+    31162
+   ],
+   "anchor": {
+    "line": 31122,
+    "words": "Och ändoch then"
+   },
+   "speaker": "The assembled signers",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "As trade makes exclusion impractical, people of heretical teaching may be in the realm but not hold public meetings; offenders and scorners of the religion are to be punished. Church discipline is to be renewed.",
+   "limit": "States the rule resolved; it is not evidence of how or how often it was enforced."
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "beza-histoire-ecclesiastique-t2-fra-baum-cunitz188/histoire-ecclesiastique-des-eglises-reformees-au-royaume-de",
+ "file": "beza_histoire-ecclesiastique-t2-fra_baum-cunitz1884.txt",
+ "title": "Ecclesiastical History of the Reformed Churches of France, volume 2 (first war of religion)",
+ "row_ids": [
+  "beza_histoire-ecclesiastique-t2-fra_baum-cunitz1884--histoire-ecclesiastique-des-eglises-reformees-au-royaume-de",
+  "beza_histoire-ecclesiastique-t2-fra_baum-cunitz1884--histoire-ecclesiastique-des-eglises-reformees-au-royaume-de-2"
+ ],
+ "work_lines": [
+  131,
+  50330
+ ],
+ "in_brief": "A history of the French Reformed churches in the first war of religion, dated 1580, without an author's name and long given to Beza. Reuss thinks it was mostly compiled from churches' memoirs. Its preface openly takes the Reformed side; this 1884 reprint adds modern footnotes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Reuss, writing in 1889, says the book was published without an author's name and presents itself as anonymous, though it was almost universally given to Beza.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 823,
+     "words": "publié  sans  nom  d'auteur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Reuss concludes that the work was mostly assembled from memoirs sent to Geneva from across France, with Beza directing rather than writing it. He sees more of Beza in Book VI, which opens this volume.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 3425,
+     "words": "l'ouvrage  est  formée  par  la  réunion  des  mémoires"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 3460,
+     "words": "d'un  directeur  responsable"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 3466,
+     "words": "Nous  n'entendons  pas  nier"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 3471,
+     "words": "frappé  du  ton  plus  particulièrement  personnel"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A footnote in Book VI finds it surprising, if Beza wrote it, that his companion is introduced as a certain Francourt, yet says all signs point to Beza's pen.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "Cette  manière  de  désigner  son  compagnon"
+    },
+    {
+     "line": 324,
+     "words": "il  n'a  pu  sortir  que  de  sa  plume"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Reuss thinks Simon Goulart was very probably the chief compiler, but says he stops short of calling him the author.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 3644,
+     "words": "Si  nous  nous  gardons"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 3647,
+     "words": "d'en  avoir  été  le  principal  compilateur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The second volume's title page is dated 1580, though the scan garbles the last figure. It covers events under Charles IX from the massacre of Vassy through the first civil war.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "DEVXIESME    VOLVME"
+    },
+    {
+     "line": 138,
+     "words": "EGLISES     REFORMEES     AV"
+    },
+    {
+     "line": 172,
+     "words": "nouvelles du malfacre"
+    },
+    {
+     "line": 156,
+     "words": "1  5  8  ()"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The title page names Antwerp, but Reuss says the work is well known to have appeared at Geneva.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "De r Impinmerie de lean Remy"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 430,
+     "words": "Malgré  l'indication  d'Anvers"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a history of the French Reformed churches, told by events and places, with later books arranged under the areas of the parlements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "EGCLESIASTIQVE    DES"
+    },
+    {
+     "line": 21405,
+     "words": "DES    VILLES    ET    LIEUX"
+    },
+    {
+     "line": 21407,
+     "words": "refortiffans    du    Parlement    de    Paris."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preface to the whole work, in volume 1, says the author speaks not as neutral but as one on the side of the Religion, while swearing he has invented nothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 466,
+     "words": "C'eft  que  je  confelle  que  je  parle"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 469,
+     "words": "je  n'ay  ici  rien  forgé  du"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in sixteenth-century French; the modern editors' footnotes add other languages, including Latin and Italian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "nouvelles du malfacre"
+    },
+    {
+     "line": 217,
+     "words": "Hora  la  Maiesta  sua  si  trova"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Paris reprint of 1884, with commentary by G. Baum and Edouard Cunitz. The footnotes are theirs, not the 1580 text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "EDITION    NOUVELLE"
+    },
+    {
+     "line": 104,
+     "words": "avec commentaire, notice bibliographique"
+    },
+    {
+     "line": 119,
+     "words": "PARIS LIBRAIRIE     FISCHBACHER"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Reuss notes that some copies of the 1580 printing lack or alter short passages about the siege of Dieppe in this second volume.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 469,
+     "words": "A  la  page  683  du  tome  II"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 471,
+     "words": "manque  entièrement  dans  un  certain  nombre"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan reads the old long s as f and breaks words. Check the printed page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2712,
+     "words": "avoit  efté  le  S3mode  national"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The preface to the whole work says earlier writers do not fully explain how the renewed churches were governed. The author wants at least to show later writers the way for France, 1521 to 1563.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 414,
+     "words": "Voyant  donc  ce  deffaut"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 418,
+     "words": "Royaume  de  France  pour  le  faicl  de  la  Religion"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The preface hopes to encourage those already on the good path and to wake those whose eyes are still shut. Reuss thinks the small format was meant for smuggling into France.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 556,
+     "words": "de  mettre  devant  les  yeux  de  ceux"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 562,
+     "words": "refveiller  ceux  qui  ont  eu  jufques  ici  les"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+     "line": 420,
+     "words": "l'introduction  clandestine  en  France"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The narrative says Spifame presented the churches' confession to the imperial assembly. The editors call this mistaken: the 1564 printing says the roads were closed and it never got there.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10161,
+     "words": "journée,  prefenta  en  premier  lieu"
+    },
+    {
+     "line": 10187,
+     "words": "Cette  assertion  est  erronée"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "After Vassy: seeking justice from the king, and Beza's anvil",
+   "ref": "Livre VI, opening",
+   "lines": [
+    172,
+    430
+   ],
+   "anchor": {
+    "line": 426,
+    "words": "une  enclume  qui  a  ufé  beaucoup  de  marteaux"
+   },
+   "speaker": "The compiled Reformed narrative",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Paris ministers refuse to pause preaching; leading members choose to seek justice from the king first. Beza defends going armed to sermons, yet says God's church must endure blows, not give them.",
+   "limit": "A Reformed account of its own side's restraint, telling Beza's words long after. The footnotes quote Catholic and other reports that differ."
+  },
+  {
+   "id": "p2",
+   "label": "A national synod condemns election of ministers by the whole people",
+   "ref": "Livre VI, synod of Orléans, 1562",
+   "lines": [
+    2712,
+    2800
+   ],
+   "anchor": {
+    "line": 2712,
+    "words": "avoit  efté  le  S3mode  national"
+   },
+   "speaker": "The compiled Reformed narrative",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The synod condemned Morelli's book, which wanted election by all. Organised churches chose through ministers and elders or colloquies, and the people could then consent or object.",
+   "limit": "The churches' official side of a dispute; Morelli's case is told by those who condemned him."
+  },
+  {
+   "id": "p3",
+   "label": "Images broken in Orléans despite Condé and the ministers' preaching against theft",
+   "ref": "Livre VI, Orléans, April 1562",
+   "lines": [
+    2629,
+    2710
+   ],
+   "anchor": {
+    "line": 2639,
+    "words": "ayés  patience  que  j'aye  abatu"
+   },
+   "speaker": "The compiled Reformed narrative",
+   "questions": [
+    "C7.S4",
+    "C9.S5"
+   ],
+   "establishes": "Images were thrown down though Condé struck and threatened; all Roman worship then stopped in Orléans. Relics and ornaments were protected by order, yet thefts occurred.",
+   "limit": "A Reformed account that calls the breaking God's work more than men's. It is told from inside Condé's party, not by the clergy who lost their churches."
+  },
+  {
+   "id": "p4",
+   "label": "A confession of faith: ancient councils and Scripture alone",
+   "ref": "Livre VI, Confession for the Emperor and German princes",
+   "lines": [
+    10249,
+    10285
+   ],
+   "anchor": {
+    "line": 10255,
+    "words": "nous  proteftons  qu'en  tous  les  articles"
+   },
+   "speaker": "A confession in the churches' name; the editors say Calvin wrote it",
+   "questions": [
+    "C6.S4",
+    "C2.S5"
+   ],
+   "establishes": "The signers accept what ancient councils decided on the Trinity and Christ's two natures as drawn from Scripture, holding the Old and New Testaments as their only rule.",
+   "limit": "A statement to win over the Emperor and German princes. The narrative says it was presented to them; the editors say it never reached the Frankfurt Diet."
+  },
+  {
+   "id": "p5",
+   "label": "The same confession on the Lord's Supper",
+   "ref": "Livre VI, Confession for the Emperor and German princes",
+   "lines": [
+    10820,
+    11060
+   ],
+   "anchor": {
+    "line": 11036,
+    "words": "participans  de  la  fubftance"
+   },
+   "speaker": "A confession in the churches' name; the editors say Calvin wrote it",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "It rejects sacrifice, private masses, withholding the cup and an unknown tongue, and holds that believers truly share Christ's body and blood by the Spirit.",
+   "limit": "A defence framed for German readers during a dispute over the Supper. The narrative says it was presented; the editors say it never arrived."
+  },
+  {
+   "id": "p6",
+   "label": "Guyenne churches still resolve not to resist",
+   "ref": "Livre IX, opening",
+   "lines": [
+    44550,
+    44600
+   ],
+   "anchor": {
+    "line": 44595,
+    "words": "colloque  tenu  à  Clerae"
+   },
+   "speaker": "The compiled Reformed narrative",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Amid killings and bans on preaching, many saw they must prepare a just defence, suffer open tyranny or leave. Yet a colloquy at Clérac still concluded not to resist.",
+   "limit": "One regional meeting at one moment, told afterwards by the Reformed side, which also mentions image-breaking as a source of the troubles."
+  },
+  {
+   "id": "p7",
+   "label": "Prisoners massacred by Montluc's men, some dying with psalms",
+   "ref": "Livre IX, Lectoure and Terraube",
+   "lines": [
+    47215,
+    47295
+   ],
+   "anchor": {
+    "line": 47276,
+    "words": "bruflé  leurs  pfeaumes"
+   },
+   "speaker": "The compiled Reformed narrative",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Starved of food, the men at Terraube surrendered at mercy; Lectoure's commander said Montluc's son had sworn to spare them. Two hundred and twenty-five were tied and killed, several singing psalms.",
+   "limit": "The victims' own side writing. A footnote just before quotes Montluc's memoirs, where he says he ordered the killing because Lectoure broke faith during talks.",
+   "read_with": "Montluc's own account, quoted in the footnotes at lines 47060-47200"
+  }
+ ]
+}

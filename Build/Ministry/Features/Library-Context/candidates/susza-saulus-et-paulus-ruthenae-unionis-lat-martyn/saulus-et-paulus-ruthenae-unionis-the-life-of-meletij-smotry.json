@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "susza-saulus-et-paulus-ruthenae-unionis-lat-martyn/saulus-et-paulus-ruthenae-unionis-the-life-of-meletij-smotry",
+ "file": "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt",
+ "title": "Saul and Paul of the Ruthenian Union: Susza's life of Meletij Smotrytsky (1864 edition)",
+ "row_ids": [
+  "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864--saulus-et-paulus-the-life-of-meletij-smotrycki-2",
+  "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864--saulus-et-paulus-the-life-of-meletij-smotrycki"
+ ],
+ "work_lines": [
+  246,
+  6250
+ ],
+ "in_brief": "A Latin life of Meletij Smotrytsky by Jakob Susza, a bishop in union with Rome. It tells how an Orthodox opponent of the union became its defender, quoting letters and documents. It argues one side, and reports wonders at his death. This printing is Martinov's 1864 re-edition, with added material.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Jakob Susza, who signs his dedication as united bishop of Chelm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "Jacobus Susza,"
+    },
+    {
+     "line": 341,
+     "words": "episcopus Chelmensis unitus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is a \"new, corrected and enlarged\" edition by the Jesuit Joannes Martinov, printed at Brussels by Vromant in 1864.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "BDITIO 2V0VA, BHBHDATIOB BT AUCTIOB"
+    },
+    {
+     "line": 127,
+     "words": "BRUXELLIS \nTYPIS FRANCISCI VROMANT"
+    },
+    {
+     "line": 242,
+     "words": "coUegio S, MichaeUi, anno 1S64"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Martinov says the Rome copies were so rare he never found one for sale, and that he worked from a copy made from one in the Ossolinski library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "ut eum venalem repererim numquam"
+    },
+    {
+     "line": 194,
+     "words": "quod JosephusBroum, sociekUis nostrm decus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Martinov dates the Rome printing to 1665. The header of the other held Rome printing reads its scanned title page, \"MDCLXVL\", as 1666.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "cujus eccemplaria anno"
+    },
+    {
+     "file": "susza_saulus-et-paulus-lat_rome1666.txt",
+     "line": 50,
+     "words": "R O M iE , Ex Typ ogr aphia Varefi j . MDCLXVL"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Susza speaks of Smotrytsky's writings held \"here\" in Rome, in the Barberini library and the papal library at Castel Sant'Angelo, so he seems to have written the preface there.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 363,
+     "words": "que oris dispersa, quam hic in urbe rerum domina"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Susza dedicates the life to Cardinal Francesco Barberini, whose uncle was Pope Urban VIII, and also addresses a Catholic reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "FRANCISCO BARBERINO"
+    },
+    {
+     "line": 264,
+     "words": "simi Eminentia^ Yestrae patrui, Urbani YIII tempore"
+    },
+    {
+     "line": 392,
+     "words": "nigne et catholice lector"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Martinov says he reissued it because the union was being shaken more each day, and Smotrytsky's rare writings, with his life, could serve it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Quwn sanctissima ecclesicB unioj"
+    },
+    {
+     "line": 165,
+     "words": "turbatissimis his temporibus in dies"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A life in two parts, first Smotrytsky as the union's \"Saul\", then as its \"Paul\", after the persecutor who became an apostle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "duplici vadam"
+    },
+    {
+     "line": 439,
+     "words": "ejusordiar amunere Sauli, terminabo in munere"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Susza says he drew on Smotrytsky's scattered writings, letters of Metropolitan Josyf Rutsky about him, a printed sermon by the Jesuit Kortyski, and living memory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 361,
+     "words": "Breve dextrae prodigiis accipi velim. Supersunt"
+    },
+    {
+     "line": 372,
+     "words": "excerpsi. Sunt prae manibus literae de vita Meletii"
+    },
+    {
+     "line": 380,
+     "words": "Adest concio"
+    },
+    {
+     "line": 387,
+     "words": "Ne memorem tot etiamnum viventium"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It is written from the union's side: Smotrytsky's Orthodox years are called schism, and his attacks on Rome wounds and poison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "In quotam acriter"
+    },
+    {
+     "line": 637,
+     "words": "acrius haereticorum nemo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Susza claims more than human certainty for his account, above all for the wonders of Smotrytsky's right hand, and asks the reader to accept everything as firm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 354,
+     "words": "asseruerim, ut omni humanae certitudini"
+    },
+    {
+     "line": 357,
+     "words": "vel maxime de grandibus dextrae Meletianae"
+    },
+    {
+     "line": 392,
+     "words": "nigne et catholice lector, omnia in hoc proposita"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The life is in Latin. It prints Duke Alexander Zaslavsky's letter to Smotrytsky, which Susza says was composed in both Polish and Latin, in Latin only.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1339,
+     "words": "Quas tum polonice, tumlatineconcinnatas"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Martinov adds footnotes, and appends Smotrytsky's 1630 letter to Urban VIII, which he says Susza did not know, and a letter of Cyril Lucaris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 516,
+     "words": "Seu poliu9 cum texlu grseco"
+    },
+    {
+     "line": 5578,
+     "words": "Tantaego quoque permotus"
+    },
+    {
+     "line": 6051,
+     "words": "CYRILLI LUCARI"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Rutsky, the united metropolitan, received Smotrytsky's profession at Dubno and let him keep an outward appearance of separation from Rome for a time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2383,
+     "words": "rentur, vel infirmarentur, JosephusRutscius"
+    },
+    {
+     "line": 2384,
+     "words": "nem simulato schismatis pallio"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text. Headings and many words are garbled, so names, figures and quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Header prepended; the OCR text follows unchanged"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Susza says neither church examinations nor the royal court at Vitebsk showed Smotrytsky thirsting for Archbishop Josaphat's blood. He holds that Smotrytsky's heated writing stirred the crowd, which did what he neither ordered nor planned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 846,
+     "words": "neutro testium examine, de mandato"
+    },
+    {
+     "line": 850,
+     "words": "sanguinem tanti sitiret"
+    },
+    {
+     "line": 864,
+     "words": "neque imperata ab eo, neque cogitata"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when Susza composed the life: both dedications and the address to the reader, lines 150-400"
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "how other held accounts judge Susza's story of Smotrytsky: not checked beyond the dedications, chapters cited and the appendix heading, lines 150-6065"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Smotrytsky as monk in Vilnius and his Lament",
+   "ref": "Part I, ch. 2",
+   "lines": [
+    614,
+    760
+   ],
+   "anchor": {
+    "line": 635,
+    "words": "In quotam acriter"
+   },
+   "speaker": "Susza",
+   "questions": [],
+   "establishes": "Susza says Smotrytsky became a monk at Vilnius in 1617, brought out his long-planned Lament against Rome, prized by those Susza calls schismatics and heretics, and practised real austerities.",
+   "limit": "A hostile account of the Orthodox years, by a defender of the union."
+  },
+  {
+   "id": "p2",
+   "label": "Flight after Josaphat's killing, and years of wavering",
+   "ref": "Part I, ch. 4",
+   "lines": [
+    891,
+    985
+   ],
+   "anchor": {
+    "line": 900,
+    "words": "Postcrudele porroin pastorcm patratum facinus"
+   },
+   "speaker": "Susza",
+   "questions": [],
+   "establishes": "After Archbishop Josaphat was killed, Smotrytsky fled toward Kyiv. Susza says he struggled with doubts, blamed himself for the blood, and planned a journey east.",
+   "limit": "Susza tells the inner struggle as a conversion story, comparing it with Saul on the road.",
+   "read_with": "Part I, ch. 3 (lines 841-866), where Susza weighs Smotrytsky's share in the killing"
+  },
+  {
+   "id": "p3",
+   "label": "A secret profession of the Catholic faith at Dubno",
+   "ref": "Part II, ch. 1",
+   "lines": [
+    2326,
+    2402
+   ],
+   "anchor": {
+    "line": 2383,
+    "words": "rentur, vel infirmarentur, JosephusRutscius"
+   },
+   "speaker": "Susza",
+   "questions": [],
+   "establishes": "Smotrytsky professed the Catholic faith before Rutsky, wrote to Rome, and was allowed to hide the change for a time, receive Derman monastery and still commemorate the Jerusalem patriarch.",
+   "limit": "Susza's account of a private act, approving it as useful for souls."
+  },
+  {
+   "id": "p4",
+   "label": "The Kyiv synod of 1628: retraction and protest",
+   "ref": "Part II, ch. 5",
+   "lines": [
+    3726,
+    4235
+   ],
+   "anchor": {
+    "line": 4062,
+    "words": "Smotriscius impos sui"
+   },
+   "speaker": "Susza, drawing on Smotrytsky's own Protestation",
+   "questions": [],
+   "establishes": "Pressed by threats and tumult, Smotrytsky signed against his Apology; afterwards at Lviv he publicly withdrew what he had signed and confessed it as sin.",
+   "limit": "The retraction and its causes come from his side only; the synod's members are described as enemies."
+  },
+  {
+   "id": "p5",
+   "label": "Life at the Derman monastery: austerity and prayer",
+   "ref": "Part II, ch. 8",
+   "lines": [
+    4821,
+    5117
+   ],
+   "anchor": {
+    "line": 4926,
+    "words": "sarciens debiliores, et gravissimo affectus morbo"
+   },
+   "speaker": "Susza, from Rutsky's letters and Kortyski's sermon",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Susza describes plain dress, long prayer in church, severe fasting, a hair shirt and scourge, care for the monastery's dependants and library, and unbroken work during illness.",
+   "limit": "A portrait meant to show holiness, built on friends' accounts; it is one man's practice, not a rule for his church."
+  },
+  {
+   "id": "p6",
+   "label": "His death and the papal brief held in his hand",
+   "ref": "Part II, ch. 9",
+   "lines": [
+    5262,
+    5435
+   ],
+   "anchor": {
+    "line": 5300,
+    "words": "Verum emortua sinistra"
+   },
+   "speaker": "Susza, reporting sworn statements made to Rutsky",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Susza relates that the dead hand gripped the pope's brief, refused a Constantinople patriarch's letter and first released the brief to Rutsky, later to anyone. Some Orthodox suspected the papers were stitched or glued on.",
+   "limit": "A miracle story told to prove Rome's authority. Witnesses named are monastery people and soldiers; it is not independent evidence."
+  },
+  {
+   "id": "p7",
+   "label": "Smotrytsky urges Rome to compel the unwilling",
+   "ref": "Appendix, letter to Urban VIII, 1630",
+   "lines": [
+    5752,
+    6032
+   ],
+   "anchor": {
+    "line": 5758,
+    "words": "noli permitUre opinioeos"
+   },
+   "speaker": "Smotrytsky, to Pope Urban VIII",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He argues the obstinate must be compelled. Catholic patrons sheltering Orthodox clergy should be refused absolution and communion, and made to expel Orthodox bishops. Orthodox pupils of the Jesuits should keep their own rite.",
+   "limit": "One convert's proposal to the pope, printed by Martinov, not Susza. It shows what was urged, not what was done."
+  }
+ ]
+}

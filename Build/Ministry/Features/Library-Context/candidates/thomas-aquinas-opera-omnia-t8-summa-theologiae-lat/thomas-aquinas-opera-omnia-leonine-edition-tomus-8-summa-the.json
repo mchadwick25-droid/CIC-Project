@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t8-summa-theologiae-lat/thomas-aquinas-opera-omnia-leonine-edition-tomus-8-summa-the",
+ "file": "thomas-aquinas_opera-omnia-t8-summa-theologiae-lat_leonine1895.txt",
+ "title": "Summa theologiae, second half of the Second Part, questions 1 to 56: faith, hope, charity and prudence (with Cajetan's commentary)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t8-summa-theologiae-lat_leonine1895--thomas-aquinas-opera-omnia-leonine-edition-tomus-8-summa-theolog"
+ ],
+ "work_lines": [
+  36,
+  78182
+ ],
+ "in_brief": "Thomas Aquinas's Latin questions on faith, hope, charity and prudence, printed in 1895 with Cardinal Cajetan's later commentary. Each article opens with arguments Thomas answers, so read his reply.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the text as the work of Thomas Aquinas of the Order of Preachers, with commentaries by Thomas de Vio Cajetan, a cardinal of the same order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "THOMAE  AQUINATIS"
+    },
+    {
+     "line": 72,
+     "words": "THOMAE  DE  YIO  CAIETANI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This volume holds questions 1 to 56 of the second half of the Second Part, on faith, hope, charity and prudence, argued article by article.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "A   QUAESTIONE  I   AD   QUAESTIONEM    LVI"
+    },
+    {
+     "line": 5280,
+     "words": "UTRUM  OBIECTUM  FIDEI  SIT  VERITAS  PRIMA"
+    },
+    {
+     "line": 26401,
+     "words": "UTRUM  SPES  SIT  VIRTUS"
+    },
+    {
+     "line": 33040,
+     "words": "UTRUM  CARITAS  SIT  AMICITIA"
+    },
+    {
+     "line": 66056,
+     "words": "UTRUM  PRUDENTIA  SIT  IN  VI  COGNOSCITIVA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "An article opens with arguments Thomas means to answer. His own view comes after 'Respondeo dicendum' and in the numbered answers. Quoting an opening 'it seems' as his teaching reverses him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19991,
+     "words": "D  ocTAvuM  sic  PROCEDiTUR.  Videtur  quod"
+    },
+    {
+     "line": 20069,
+     "words": "Respondeo  dicendum  quod  infidelium  quidam"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Blocks headed 'Commentaria Cardinalis Caietani' are Cajetan's commentary, not Thomas's words. It can be long and can fall in the middle of the machine-read article text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8487,
+     "words": "Commentaria  Cardinalis  Caietani"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Thomas's part is older than his death, which a chronological table in the 1735 Acta Sanctorum puts in 1274. No year for writing these questions was fixed here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_martii-tomus-1-lat_1735.txt",
+     "line": 9489,
+     "words": "An.  1 274  S.  Thomas  Aquinas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Cajetan's preface to this half of the Second Part, printed here, dedicates the commentary to Pope Leo X, says Leo had made him a cardinal, and says he composed it in the preceding years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4920,
+     "words": "tua,  Leo  Decime  Pontifex"
+    },
+    {
+     "line": 4963,
+     "words": "in  sacrum  CardinaHum  ordinem  cooptasti"
+    },
+    {
+     "line": 4969,
+     "words": "proximis  annis  in  Secundam  Secundae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Commenting on question 1, Cajetan argues that the pope cannot err when he judges and defines what the Church must believe, though as a single person he can err in faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8731,
+     "words": "persona  possit  errare  in  fide"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The prologue to the whole work, printed in volume 4 of this edition, says Thomas means to set out Christian teaching in a way suited to the instruction of beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 870,
+     "words": "gruit  ad  eruditionem  incipientium."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The same prologue says beginners were hindered by others' writings: too many useless questions, teaching out of proper order, and repetition that bred weariness and confusion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 874,
+     "words": "plurimum  impediri :  partim  quidem  propter"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is in Latin: Thomas's articles, Cajetan's commentary and the editors' preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20069,
+     "words": "Respondeo  dicendum  quod  infidelium  quidam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is volume 8 of the Leonine edition, printed at Rome by the press of the Propaganda Fide in 1895. Its title page says the text was checked against Vatican manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "AD  CODICES  MANUSCRIPTOS  VATICANOS  EXACTA"
+    },
+    {
+     "line": 90,
+     "words": "PROPAGANDA  FIDE MDCCCXCV"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors report comparing about a hundred and twenty manuscripts. They found no trace of a second family: all share errors that point to one early copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "ad  centum  viginti"
+    },
+    {
+     "line": 310,
+     "words": "unam  familiam  pertinent."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Thomas argues from scripture, the Fathers and church law: on the pope and the creed he cites the Decretum and Luke 22, and on compelling heretics he quotes Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8450,
+     "words": "ut  dicitur  in  Decretis"
+    },
+    {
+     "line": 8452,
+     "words": "Unde  et  Dominus,  Luc.  xxii"
+    },
+    {
+     "line": 20114,
+     "words": "Haec  primitus  mea"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Thomas puts the Church's custom above any single teacher: one must stand by the Church's authority, he says, rather than that of Augustine, Jerome or any other doctor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21102,
+     "words": "unde  magis  standum  est  auctoritati"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Commenting on question 1, Cajetan writes of Leo X as the reigning pope, says the Lateran council is still sitting, and quotes a declaration read before Leo in June 1513.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8664,
+     "words": "qui  vivit  et  regnat,  omnes  mundi  principes"
+    },
+    {
+     "line": 8665,
+     "words": "concilio  Lateranensi,  quod  adhuc  durat"
+    },
+    {
+     "line": 8696,
+     "words": "die  Lunae,  27  *  die  mensis  lunii"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "The title pages and front matter (lines 36-310 and 4905-5030) and the volume's end (lines 78100-78211); no place of writing for Thomas's text was found."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who may set out the creed?",
+   "ref": "Summa theologiae II-II, q. 1, art. 10",
+   "lines": [
+    8354,
+    8546
+   ],
+   "anchor": {
+    "line": 8503,
+    "words": "Et  ideo  ad  solam"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Thomas holds that a new edition of the creed, like calling a general council, belongs to the pope's authority alone, because one head must settle disputed questions of faith.",
+   "limit": "One theologian's position. Cajetan's commentary after it reports that some did not accept it, citing the Council of Constance. The machine-read copy inserts a commentary heading inside the article."
+  },
+  {
+   "id": "p2",
+   "label": "Must everyone believe in Christ explicitly?",
+   "ref": "Summa theologiae II-II, q. 2, art. 7",
+   "lines": [
+    10180,
+    10466
+   ],
+   "anchor": {
+    "line": 10440,
+    "words": "non  fuerunt  salvati  absque  fide"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "After grace was revealed, all are bound to explicit faith in the mysteries of Christ. Any gentiles saved without revelation were not saved without faith in the Mediator: they had it implicitly, trusting God's providence.",
+   "limit": "The implicit-faith answer meets an objection about gentiles given no revelation. It sits beside the duty of explicit faith once grace was revealed; do not stretch it."
+  },
+  {
+   "id": "p3",
+   "label": "May unbelievers be forced to believe?",
+   "ref": "Summa theologiae II-II, q. 10, art. 8",
+   "lines": [
+    19987,
+    20210
+   ],
+   "anchor": {
+    "line": 20071,
+    "words": "nullo  modo  sunt  ad  fidem"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Jews and pagans must in no way be forced to believe, though they may be restrained from hindering the faith, even by war. Heretics and apostates may be compelled bodily.",
+   "limit": "Read both halves together: the protection covers only those who never accepted the faith. The answer quotes Augustine's change of mind on coercion."
+  },
+  {
+   "id": "p4",
+   "label": "Baptising Jewish children against their parents' will",
+   "ref": "Summa theologiae II-II, q. 10, art. 12",
+   "lines": [
+    20984,
+    21228
+   ],
+   "anchor": {
+    "line": 21105,
+    "words": "nunquam  habuit  quod"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Thomas says Church custom never allowed it and that it breaks natural justice: a child without use of reason is in the parents' care. Once reasoning, the child may choose.",
+   "limit": "An argument within a society he describes as holding Jews in civil servitude to princes. It is not evidence of whether such baptisms happened."
+  },
+  {
+   "id": "p5",
+   "label": "Should heretics be tolerated?",
+   "ref": "Summa theologiae II-II, q. 11, art. 3",
+   "lines": [
+    22118,
+    22247
+   ],
+   "anchor": {
+    "line": 22182,
+    "words": "sed  et  iuste  occidi."
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Thomas holds heretics deserve death; the Church first warns once and twice, then excommunicates the obstinate and leaves them to the secular judge to be put to death.",
+   "limit": "A theologian's justification, not a record of any trial or of how many were executed."
+  },
+  {
+   "id": "p6",
+   "label": "Can the sin against the Holy Spirit be forgiven?",
+   "ref": "Summa theologiae II-II, q. 14, art. 3",
+   "lines": [
+    24932,
+    25110
+   ],
+   "anchor": {
+    "line": 24996,
+    "words": "finalis  impoenitentia"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C4.S8"
+   ],
+   "establishes": "Final refusal to repent is never forgiven. In other senses the sin deserves no pardon, or shuts out what brings it, though God can still heal.",
+   "limit": "Thomas sets out several meanings and answers according to each; quoting only one of them misstates him."
+  },
+  {
+   "id": "p7",
+   "label": "Is almsgiving commanded?",
+   "ref": "Summa theologiae II-II, q. 32, art. 5",
+   "lines": [
+    49281,
+    49517
+   ],
+   "anchor": {
+    "line": 49414,
+    "words": "de  superfluo  est"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Giving from surplus and to someone in extreme need is a command; otherwise it is counsel. Surplus is judged after one's own needs and dependants.",
+   "limit": "A rule for conscience with stated conditions. It quotes Ambrose and Basil. It is not evidence of how much people gave.",
+   "read_with": "Cajetan's commentary after it (from line 49520) says many misread Thomas as requiring both surplus and extreme need together."
+  },
+  {
+   "id": "p8",
+   "label": "Is war always sinful?",
+   "ref": "Summa theologiae II-II, q. 40, art. 1",
+   "lines": [
+    59578,
+    59825
+   ],
+   "anchor": {
+    "line": 59619,
+    "words": "tria  requiruntur"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A war is just when three things hold: the authority of the ruler, a just cause and a right intention. Private persons may not start one.",
+   "limit": "Conditions argued from Augustine and Romans 13. They judge wars in principle and are not evidence of how any war was fought."
+  }
+ ]
+}

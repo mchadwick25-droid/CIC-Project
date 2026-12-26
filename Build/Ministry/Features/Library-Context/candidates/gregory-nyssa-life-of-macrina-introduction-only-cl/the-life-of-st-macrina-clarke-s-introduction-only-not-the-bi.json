@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nyssa-life-of-macrina-introduction-only-cl/the-life-of-st-macrina-clarke-s-introduction-only-not-the-bi",
+ "file": "gregory-nyssa_life-of-macrina-introduction-only_clarke1916.txt",
+ "title": "Clarke's introduction to the Life of St. Macrina (introduction only)",
+ "row_ids": [
+  "gregory-nyssa_life-of-macrina-introduction-only_clarke1916--the-life-of-st-macrina-clarke-s-introduction-only-not-the"
+ ],
+ "work_lines": [
+  29,
+  95
+ ],
+ "in_brief": "W. K. Lowther Clarke's 1916 introduction to his translation of Gregory of Nyssa's Life of Macrina. It sketches Gregory's life, explains the text and translation, and describes the monasteries of Pontus. The narrative about Macrina is not in this file; another held file has it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This introduction is by W. K. Lowther Clarke, the modern translator. Gregory of Nyssa is the author of the Life it introduces, not of these pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "W. K. LOWTHER CLARKE, B.D."
+    },
+    {
+     "line": 43,
+     "words": "the younger brother of Basil and author of the present book"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This file holds only Clarke's introduction to his 1916 Early Church Classics translation, in Roger Pearse's 2003 transcription.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "this file is Clarke's INTRODUCTION only"
+    },
+    {
+     "line": 13,
+     "words": "Early Church Classics."
+    },
+    {
+     "line": 99,
+     "words": "This text was transcribed by Roger Pearse, 2003."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Another held file carries this same introduction followed by the narrative itself. Go there for what Gregory wrote about Macrina.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_life-of-macrina_clarke1916.txt",
+     "line": 8,
+     "words": "this is the COMPLETE work"
+    },
+    {
+     "file": "gregory-nyssa_life-of-macrina_clarke1916.txt",
+     "line": 102,
+     "words": "[TO THE MONK OLYMPIUS]"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Clarke's introduction is dated 1916.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1916"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Clarke has in mind English readers new to the subject. He opens by telling apart three Gregories: the Wonder-worker, Gregory of Nazianzus and Gregory of Nyssa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "READERS to whom the subject is unfamiliar"
+    },
+    {
+     "line": 35,
+     "words": "as to the distinction between the three Gregories"
+    },
+    {
+     "line": 63,
+     "words": "make a readable narrative for the English reader"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The pages introduce Clarke's translation. He says the story had until then been accessible only to scholars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "Hitherto it has not been accessible to any but scholars."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A translator's introduction in three parts: Gregory's life, remarks on the Life of Macrina and its translation, and a sketch of the monasteries of Pontus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "I. THE LIFE OF GREGORY OF NYSSA"
+    },
+    {
+     "line": 57,
+     "words": "II. THE LIFE OF ST. MACRINA"
+    },
+    {
+     "line": 71,
+     "words": "III. THE MONASTERIES OF PONTUS"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Clarke writes as an admirer of Gregory's family, doubting that church history holds another so uniformly brilliant. He had also written a study of Basil and monasticism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "a family so uniformly brilliant"
+    },
+    {
+     "line": 83,
+     "words": "St. Basil the Great: a Study in Monasticism (Cambridge, 1913), by the present writer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The introduction is in English. The Life is a Greek work, which Clarke translated from Migne's text because he knew of no critical edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "There is as yet no critical edition of this part of Gregory's works"
+    },
+    {
+     "line": 63,
+     "words": "doubt as to the meaning of the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Gregory's marriage to Theosebeia is disputed. Clarke accepts it conditionally; another held editor finds each supporting passage inconclusive by itself and cites the view that she was a sister.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "if this is the true interpretation of some difficult passages"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 610,
+     "words": "mainly on two passages, which taken separately are not in the least"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 618,
+     "words": "in this Theosebeia a sister of the Cappadocian brothers"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Clarke cites Macrina's words to suggest Gregory showed little early promise. In the narrative she says them to the grown bishop, crediting his fame to his parents' prayers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "Apparently he showed no special promise as a boy"
+    },
+    {
+     "file": "gregory-nyssa_life-of-macrina_clarke1916.txt",
+     "line": 218,
+     "words": "that it is your parents' prayers that are lifting you up on high"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Clarke argues that because the style turns plain once Gregory reaches the monastery, he must be giving a true account of actual facts. This is a literary judgment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "describes his arrival at the monastery"
+    },
+    {
+     "line": 65,
+     "words": "is a convincing proof that he is giving a true account of actual facts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Clarke does not know how far the double monastery followed Basil's Rules. He only surmises that Basil's monks moved across the river and came under Macrina and Peter.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "We do not know to what extent it conformed to the regulations"
+    },
+    {
+     "line": 81,
+     "words": "It may be surmised that, when Basil became bishop of Caesarea"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Dates in Gregory's life vary between editors. Clarke puts his banishment in 376; the date table in the held Nicene Fathers volume, based on Heyns and Rupp, puts his exile in 374.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "He was deposed and banished in 376"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 387,
+     "words": "(Based on Heyns and Rupp.)"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 405,
+     "words": "374. Gregory is exiled under Valens."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Clarke says the monk Olympius had been with Gregory at the Council of Antioch in 379. Gregory's own opening recalls meeting him in Antioch while on the way to Jerusalem.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "in September of the same year Gregory attended a Council at Antioch"
+    },
+    {
+     "line": 59,
+     "words": "who had been with him at the Council of Antioch"
+    },
+    {
+     "file": "gregory-nyssa_life-of-macrina_clarke1916.txt",
+     "line": 108,
+     "words": "when, on my way to Jerusalem in pursuance of a vow"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "In his 1925 translation of Basil's ascetic works Clarke returned to double monasteries, saying his former book, a 1913 study of Basil, had not treated such problems adequately. Read that discussion beside this one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2948,
+     "words": "Under this head I propose to discuss certain"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2950,
+     "words": "were not adequately treated in my former book"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2952,
+     "words": "(a) Double Monasteries."
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 4334,
+     "words": "Clarke = St Basil the Great, Cambridge 1913"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clarke's short life of Gregory of Nyssa",
+   "ref": "Introduction I",
+   "lines": [
+    43,
+    55
+   ],
+   "anchor": {
+    "line": 47,
+    "words": "Gregory was born about 335, probably at Caesarea."
+   },
+   "speaker": "W. K. Lowther Clarke, translator, writing in 1916",
+   "questions": [],
+   "establishes": "A 1916 outline of Gregory's family, youth, monastic years, forced appointment as bishop of Nyssa, exile, visit to Macrina after a council in September 379, and later travels.",
+   "limit": "A modern translator's summary, not an ancient witness. He himself marks the marriage as uncertain, and points to Basil's Letter 58 for the forged letter.",
+   "read_with": "Basil, Letter 58 (npnf208_basil-letters-select-works.xml), where Basil complains of three letters in turn, not one"
+  },
+  {
+   "id": "p2",
+   "label": "The form, text and translation of the Life of Macrina",
+   "ref": "Introduction II",
+   "lines": [
+    59,
+    69
+   ],
+   "anchor": {
+    "line": 59,
+    "words": "couched in the form of a letter addressed to"
+   },
+   "speaker": "W. K. Lowther Clarke, translator, writing in 1916",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The Life takes the form of a letter to the monk Olympius. Clarke used Migne's Greek, sometimes recasting it, and warns that Migne's Latin version is in places only a paraphrase.",
+   "limit": "The state of editions is as of 1916. His confidence that the account is true rests on his judgment of its style."
+  },
+  {
+   "id": "p3",
+   "label": "Basil, Macrina and the monasteries of Pontus",
+   "ref": "Introduction III",
+   "lines": [
+    73,
+    85
+   ],
+   "anchor": {
+    "line": 81,
+    "words": "In the Life of St. Macrina we find a double"
+   },
+   "speaker": "W. K. Lowther Clarke, translator, writing in 1916",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Clarke's account of how Basil's community and Macrina's monastery began at the Iris, leading to a double monastery with Peter over the men and Macrina over the women.",
+   "limit": "A modern historian's reconstruction, with parts he marks as unknown or surmised. It is not testimony from Macrina or the women themselves.",
+   "read_with": "Clarke's 1925 discussion of double monasteries (basil_ascetic-works-longer-shorter-rules_clarke1925.txt)"
+  }
+ ]
+}

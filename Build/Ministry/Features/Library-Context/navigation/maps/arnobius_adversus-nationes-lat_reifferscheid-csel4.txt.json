@@ -1,0 +1,10 @@
+{"file":"arnobius_adversus-nationes-lat_reifferscheid-csel4.txt","sha256":"5afca8e536b0b8f6843647094f7704403cf639fe8f02ec73510dbf9da7829a19","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":129192,"covered":0.77,"families":{"book":{"n":6,"missing":0,"resets":0,"quality":0.99,"clean":0.5,"median_words":13017,"ok":true}},"contents_lines":[[12697,12810]]},"sections":[
+["preface",1,"PRAEFATIO",243,872,4004,1,"5398946fb0c0"],
+["book1",1,"LIBER PRIMVS / Uuoniam comperi nonnullos , qui se plurimum sapere suis I",876,3324,15119,0,"329641e8c088"],
+["book2",1,"LIBER 8ECVNDVS",3328,7041,22846,2,"0d4a9690effc"],
+["book3",1,"LIBER TERTIVS",7045,8822,10347,0,"7256b307e0a1"],
+["book4",1,"LIBER QVARTV8",8826,10824,12276,0,"619dfa50f5f2"],
+["book5",1,"Liber V.",10828,12911,13017,0,"eb6169be6383"],
+["book6",1,"LIBER SEXTV8",12915,17071,25809,0,"020b9f00ab54"],
+["index",1,"INDEX NOMINUM ET RERUM",17075,25619,25188,1,"df89744220db"]
+]}

@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "benedict-rule-of-saint-benedict-gasquet1925/the-rule-of-saint-benedict-english",
+ "file": "benedict_rule-of-saint-benedict_gasquet1925.txt",
+ "title": "The Rule of Saint Benedict (Gasquet's English)",
+ "row_ids": [
+  "benedict_rule-of-saint-benedict_gasquet1925--rule-of-benedict"
+ ],
+ "work_lines": [
+  620,
+  4304
+ ],
+ "in_brief": "A code for monks living together under an abbot: prayer, work, reading, discipline and admission, in a Prologue and seventy-three chapters. Gasquet's introduction ascribes it to Benedict of Nursia. This English revises a seventeenth-century version, and the scan is badly damaged around chapter XXX.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gasquet names Benedict of Nursia as author and sees no serious doubt that the text is substantially his; Gregory the Great's Dialogues also say Benedict wrote a rule.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 569,
+     "words": "There appears never to have been any serious"
+    },
+    {
+     "line": 571,
+     "words": "now is substantially what came from the pen of the"
+    },
+    {
+     "file": "gregory-great_dialogues_gardner1911.txt",
+     "line": 5567,
+     "words": "rule  for  his  monks,  both  excellent  for  discretion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "In Gregory the Great's Dialogues, Gregory says Benedict wrote a rule for his monks, and that its reader may understand Benedict's own manner of life.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-great_dialogues_gardner1911.txt",
+     "line": 5567,
+     "words": "rule  for  his  monks,  both  excellent  for  discretion"
+    },
+    {
+     "file": "gregory-great_dialogues_gardner1911.txt",
+     "line": 5570,
+     "words": "tion  of  that  rule  understand  all  his  manner  of  life"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Gasquet thinks Benedict probably conceived the code at Subiaco and compiled it finally about 528, on moving to Monte Cassino. Hunter Blair's 1907 edition says about 535.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "It was here,"
+    },
+    {
+     "line": 199,
+     "words": "monastic code, which he compiled finally when, about"
+    },
+    {
+     "file": "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907.txt",
+     "line": 150,
+     "words": "About 535 a. d."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Gasquet says Benedict wrote to meet laxity among monks, which he links to Eastern ideals unsuited to Italy and Gaul.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "It was to meet this real danger that St. Benedict"
+    },
+    {
+     "line": 308,
+     "words": "The danger of adopting Eastern ideals by Westerns"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Rule sets aside other kinds of monks and legislates for cenobites, monks living in a monastery under a rule or an abbot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 798,
+     "words": "Ir is recognized that there are four kinds of monks"
+    },
+    {
+     "line": 849,
+     "words": "Leaving these therefore aside, let us by God's help"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a monastic code of a Prologue and seventy-three chapters, covering the abbot, the Divine Office, discipline, work, meals, guests and admission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 768,
+     "words": "We are therefore now about to institute a school"
+    },
+    {
+     "line": 4267,
+     "words": "CHAPTER LXXIII"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The closing chapter calls this a little Rule for beginners. It sends those seeking perfection on to Scripture, the Catholic Fathers, the Fathers' Collations, Institutes and Lives, and Basil's Rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4298,
+     "words": "eth forward to the heavenly country, accomplish first"
+    },
+    {
+     "line": 4284,
+     "words": "the heights of perfection. For what page or what"
+    },
+    {
+     "line": 4290,
+     "words": "are the Co//ations of the Fathers, their Institutes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Gasquet holds that the Prologue's opening draws on a Latin Admonition to a spiritual son, which he ascribes to Basil. Clarke in 1925 suggested a different tract linked with Basil may have influenced it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 448,
+     "words": "life, and the beginning makes it clear that St. Benedict"
+    },
+    {
+     "line": 450,
+     "words": "Admonitio ad filium spiritualem"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 470,
+     "words": "may have been known to Benedict as an introduction to Basil"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is an English translation. The Rule's Latin text is printed, with a second English version, in Hunter Blair's 1907 edition, also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4891,
+     "words": "Translated with an intro"
+    },
+    {
+     "file": "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907.txt",
+     "line": 174,
+     "words": "The Latin text adopted"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Gasquet says his English is based on the 1638 version connected with the English Benedictine nuns of Cambrai, with which he took considerable liberties.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 610,
+     "words": "nuns of Cambrai. This was published first in 1638"
+    },
+    {
+     "line": 613,
+     "words": "must be confessed that I have found it necessary"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Gasquet reports that what was believed to be Benedict's own copy perished by fire, and names Hatton MS. 42, from England, as the oldest manuscript then known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 583,
+     "words": "original, or what was believed to have been the"
+    },
+    {
+     "line": 589,
+     "words": "to know that the oldest MS. at present known is"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In this scan chapter XXX and the opening of chapter XXXI are too badly damaged to follow; use another copy for those lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2428,
+     "words": "THAPTER XXX Biene yumnz ibis"
+    },
+    {
+     "line": 2442,
+     "words": "Mass maus F mae tee rupe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Clarke, translating Basil in 1925, says the Rule rests partly on Basil's Rules, known in the West through Rufinus's Latin version, and prints parallels between the two taken from Dom Butler.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2230,
+     "words": "which is based partly on St. Basil"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2254,
+     "words": "The following parallels are taken from Dom Butler"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The printing is dated 1925, but the file's header calls Gasquet's introduction scholarship of 1909. Read its dates and its statements about manuscripts as an older view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "London, Chatto and Windus, 1925"
+    },
+    {
+     "line": 18,
+     "words": "introduction is scholarship of 1909"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A school for the Lord's service",
+   "ref": "Prologue",
+   "lines": [
+    623,
+    791
+   ],
+   "anchor": {
+    "line": 768,
+    "words": "We are therefore now about to institute a school"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The Rule asks for deeds and obedience, says any good in the monks comes from the Lord, and tells them to beg grace for what nature cannot do.",
+   "limit": "Spoken to those entering this monastic life; it is a call to obedience, not a treatise on grace and works."
+  },
+  {
+   "id": "p2",
+   "label": "What the abbot should be",
+   "ref": "Chapter II",
+   "lines": [
+    856,
+    1022
+   ],
+   "anchor": {
+    "line": 860,
+    "words": "An abbot to be fit to rule a monastery should ever"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The abbot is held to take Christ's place, must teach by deed and word without favouritism, adapt to each person, and answer to God for every soul.",
+   "limit": "Governs a monastery's head, not a bishop or a parish. It also orders bodily punishment for the stubborn.",
+   "read_with": "Chapter III on taking counsel of all the brethren."
+  },
+  {
+   "id": "p3",
+   "label": "How to sing the Office and pray",
+   "ref": "Chapters XIX-XX",
+   "lines": [
+    2132,
+    2180
+   ],
+   "anchor": {
+    "line": 2171,
+    "words": "certain that we shall be heard, not because we use"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "God is present everywhere, mind and voice should agree in psalmody, and prayer should be humble, pure and short unless grace prolongs it.",
+   "limit": "Directions for monks, at the Office and in their prayers; not a general account of how all Christians prayed."
+  },
+  {
+   "id": "p4",
+   "label": "Daily work, reading and Lent",
+   "ref": "Chapters XLVIII-XLIX",
+   "lines": [
+    3109,
+    3233
+   ],
+   "anchor": {
+    "line": 3205,
+    "words": "Tue mode of a monk's life ought at all times to"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C12.S1"
+   ],
+   "establishes": "The day is divided between manual labour and holy reading. In Lent each monk is urged to add prayer and abstinence of his own will, with the abbot's approval.",
+   "limit": "A monastic timetable and discipline: what was ordered, not a report of any one day. It does not show what lay people did in Lent."
+  },
+  {
+   "id": "p5",
+   "label": "Receiving guests",
+   "ref": "Chapter LIII",
+   "lines": [
+    3305,
+    3380
+   ],
+   "anchor": {
+    "line": 3309,
+    "words": "Ler all guests who come be received as Christ"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Guests are to be received as Christ, with prayer, foot-washing and special care for the poor and pilgrims. No monk may talk with them unless ordered.",
+   "limit": "A rule of what should be done; by itself it does not show how any house behaved."
+  },
+  {
+   "id": "p6",
+   "label": "Admitting a newcomer",
+   "ref": "Chapter LVIII",
+   "lines": [
+    3535,
+    3641
+   ],
+   "anchor": {
+    "line": 3582,
+    "words": "his neck from the yoke of the Rule which after"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Entry is made hard: the newcomer is tested, hears the Rule three times and may leave until he promises. He then vows stability, amendment and obedience, and gives up all property.",
+   "limit": "This is admission to a monastery, not baptism or joining the church."
+  },
+  {
+   "id": "p7",
+   "label": "Children offered to the monastery",
+   "ref": "Chapter LIX",
+   "lines": [
+    3644,
+    3677
+   ],
+   "anchor": {
+    "line": 3648,
+    "words": "Ir any nobleman shall offer his son to God in the"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Parents, rich or poor, could offer a son to the monastery, making the petition for him if under age. Those with property swear never to give him any, or make any gift to the monastery.",
+   "limit": "Concerns sons given to a monastery; for a child under age the parents make the petition and promise.",
+   "read_with": "Chapter LXX on discipline of children up to fifteen."
+  },
+  {
+   "id": "p8",
+   "label": "Choosing and removing an abbot",
+   "ref": "Chapter LXIV",
+   "lines": [
+    3896,
+    3978
+   ],
+   "anchor": {
+    "line": 3900,
+    "words": "In the election of an abbot let the following points"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The whole community, or a wiser part however small, chooses the abbot for life and wisdom. If they choose one who backs their vices, bishop, abbots or neighbouring Christians should annul it and appoint another.",
+   "limit": "About a monastery's abbot, not the choice of bishops. The abbot is also told to aim at being loved rather than feared."
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/moses-of-chorene-history-of-armenia-extract",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Moses of Chorene, History of Armenia (extract on King Abgar and the apostles)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--moses-of-chorene-history-of-armenia-extract"
+ ],
+ "work_lines": [
+  65844,
+  66358
+ ],
+ "in_brief": "Chapters from an Armenian history, in English made from a French translation. They tell of King Abgar, his letters with Jesus and Tiberius, Thaddaeus's preaching in Edessa and the deaths that followed. Old editors dispute the letters with Jesus, and held works date the author differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as an extract from the History of Armenia by Moses of Chorene.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65850,
+     "words": "Moses of Chorene."
+    },
+    {
+     "line": 65850,
+     "words": "This extract"
+    },
+    {
+     "line": 65858,
+     "words": "History of Armenia."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The French edition cited here, and an editor of Eusebius, call him a fifth-century author. A Latin work of 1794, also held, puts him in the fourth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 65853,
+     "words": "auteur du Ve Siècle"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9503,
+     "words": "the celebrated Armenian historian of the"
+    },
+    {
+     "file": "paulinus-a-s-bartholomaeo_india-orientalis-christiana-lat_1794.txt",
+     "line": 10786,
+     "words": "Mosis Chorenensis Armcni saeculi iv"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The English was made from Le Vaillant de Florival's French translation, printed at Paris with the Armenian text. It gives Book II, chapters 26 to 36.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60940,
+     "words": "French translation of Moses of Chorene, have also been inserted"
+    },
+    {
+     "line": 65854,
+     "words": "texte Arménien et traduction Francaise"
+    },
+    {
+     "line": 65859,
+     "words": "Book ii. chapter."
+    },
+    {
+     "line": 66323,
+     "words": "Chapter xxxvi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The history was written in Armenian; this English stands two steps from it, by way of French.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65854,
+     "words": "texte Arménien et traduction Francaise"
+    },
+    {
+     "line": 60940,
+     "words": "French translation of Moses of Chorene"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This is a chaptered national history: reigns, wars, treaties, letters quoted at length, and the coming of the gospel to Abgar's court.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 65861,
+     "words": "Reign of Abgar; Armenia becomes completely tributary"
+    },
+    {
+     "line": 66042,
+     "words": "letter to the Saviour Jesus Christ"
+    },
+    {
+     "line": 66287,
+     "words": "murder of Abgar’s children"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author writes as an Armenian. He speaks of \"our illuminator\" and says the Apostle Bartholomew suffered martyrdom among us.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65940,
+     "words": "Persia; reconciles his brothers from whom our illuminator"
+    },
+    {
+     "line": 66273,
+     "words": "There came then into Armenia the Apostle Bartholomew"
+    },
+    {
+     "line": 66274,
+     "words": "martyrdom among us in the town of Arepan"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The author cites Josephus and words of the Gospels, refers to earlier accounts by others, and says Gheroupna collected the facts of Abgar's and Sanadroug's time into the Edessa archives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65887,
+     "words": "Christ, as Josephus relates"
+    },
+    {
+     "line": 66061,
+     "words": "fact confirmed by these words of the Gospel"
+    },
+    {
+     "line": 66254,
+     "words": "circumstances related by others"
+    },
+    {
+     "line": 66356,
+     "words": "Gheroupna, son of the scribe Apchatar, collected all"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "An editor of Eusebius in this library calls Moses an independent witness that the Abgar letters existed in Edessa's archives, while judging the letters themselves forged.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9503,
+     "words": "Moses Chorenensis, the celebrated Armenian historian of the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9505,
+     "words": "witness to their existence in the Edessene archives"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9510,
+     "words": "The epistles were forged"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The volume's translator finds it inconceivable that anything Christ wrote stayed unknown until Eusebius, and an editor of Eusebius calls the letters forged. Cureton, who gathered these documents, believed them genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60889,
+     "words": "that it is inconceivable how anything written by"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9510,
+     "words": "The epistles were forged"
+    },
+    {
+     "line": 60875,
+     "words": "He was himself firmly persuaded"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The extract's letters and speech blame the Jews for the crucifixion, and have Abgar wishing to destroy them. Read them as hostile polemic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66121,
+     "words": "at the head of my troops to destroy the Jews"
+    },
+    {
+     "line": 66149,
+     "words": "The Jews who dwell in the cantons of Palestine have"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The author separates legend from report in one place, preferring a white dog to a tale of a divine animal that guarded the infant Sanadroug.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66343,
+     "words": "Legend has taken"
+    },
+    {
+     "line": 66347,
+     "words": "a white dog, which was amongst the men sent in search"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The volume's translator doubts Abgar's conversion, because the cross is said to appear first on a later king's coins; Cureton thought it established. The translator sees nothing in itself to disprove Thaddaeus's visit.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60893,
+     "words": "conversion of Abgar is a distinct matter of inquiry"
+    },
+    {
+     "line": 60868,
+     "words": "establish the fact of the early conversion of the inhabitants of that"
+    },
+    {
+     "line": 60912,
+     "words": "disprove the visit of Thadd"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the extract, lines 65844-66358, and the translator's introduction, lines 60850-60975"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the extract, lines 65844-66358, and the translator's introduction, lines 60850-60975"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abgar's letter to Jesus and the reply",
+   "ref": "Chs. 30-32 (V-VII)",
+   "lines": [
+    66007,
+    66087
+   ],
+   "anchor": {
+    "line": 66043,
+    "words": "Abgar, son of Archam, prince of the land, to"
+   },
+   "speaker": "The historian, quoting Abgar's letter and a reply written by Thomas",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Abgar concludes that Jesus is God or the Son of God and asks him to come and heal him. Thomas writes the reply for Jesus, and a portrait comes, said to remain in Edessa.",
+   "limit": "Letters given by an Armenian historian, and disputed by the editors. The portrait report is his. Abgar's letter also accuses the Jews."
+  },
+  {
+   "id": "p2",
+   "label": "Thaddaeus heals Abgar and baptizes Edessa",
+   "ref": "Ch. 33 (VIII), first part",
+   "lines": [
+    66097,
+    66141
+   ],
+   "anchor": {
+    "line": 66129,
+    "words": "Abgar was baptized, and all the town with him"
+   },
+   "speaker": "The historian, with Abgar and Thaddaeus",
+   "questions": [
+    "C9.S5",
+    "C13.S3"
+   ],
+   "establishes": "Thaddaeus heals the king and others; the town believes and idol temples close, yet Abgar is said to have compelled no one to accept the faith.",
+   "limit": "A national history's account of first-century conversion, not independent proof of it. In it Abgar also says he wished to destroy the Jews."
+  },
+  {
+   "id": "p3",
+   "label": "Letters between Abgar and Tiberius about the crucifixion",
+   "ref": "Ch. 33 (VIII), correspondence",
+   "lines": [
+    66144,
+    66199
+   ],
+   "anchor": {
+    "line": 66171,
+    "words": "God.  Therefore I myself also wished to do what"
+   },
+   "speaker": "Letters given as Abgar's and Tiberius's",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The letters blame the Jewish nation for the crucifixion, and Tiberius promises to treat the Jews as they deserve. He reports that the Roman senate refused to admit Christ among the gods.",
+   "limit": "Letters quoted inside a history of Armenia, with sharp anti-Jewish blame. They show what the historian passed on, not what Rome's records held."
+  },
+  {
+   "id": "p4",
+   "label": "Deaths of the apostles and of Attaeus",
+   "ref": "Ch. 34 (IX)",
+   "lines": [
+    66243,
+    66280
+   ],
+   "anchor": {
+    "line": 66267,
+    "words": "does not worship Christ the living God"
+   },
+   "speaker": "The historian",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Attaeus refuses to make a head-dress for an idol-worshipping king and is killed; the author names Bartholomew's death in Armenia and admits uncertainty about Simon.",
+   "limit": "The historian's compilation from earlier accounts, as he says; places and deaths are traditions he reports."
+  },
+  {
+   "id": "p5",
+   "label": "Sanadroug's broken oath and Helena's corn for the poor",
+   "ref": "Ch. 35 (X), end",
+   "lines": [
+    66298,
+    66317
+   ],
+   "anchor": {
+    "line": 66313,
+    "words": "treasures she bought in Egypt an immense quantity of"
+   },
+   "speaker": "The historian",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Edessa asks Sanadroug to leave its Christian worship undisturbed; he promises, breaks his oath and kills Abgar's children except the daughters. Helena goes to Jerusalem and gives corn to the poor during famine.",
+   "limit": "One historian's story about a royal woman, for which he cites Josephus. It shows charity praised, not a church's organised relief."
+  }
+ ]
+}

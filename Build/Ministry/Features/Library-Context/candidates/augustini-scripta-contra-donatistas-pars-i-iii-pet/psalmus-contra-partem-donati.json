@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/psalmus-contra-partem-donati",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Augustine's alphabet song against the party of Donatus",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--psalmus-contra-partem-donati"
+ ],
+ "work_lines": [
+  1254,
+  2081
+ ],
+ "in_brief": "A Latin song Augustine wrote to be sung, so that even unschooled people would know the Catholic case against the Donatists. It tells how the split began, urges peace, rejects baptising again, and ends with Mother Church calling the separated back. It is one side's polemic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says he wrote the psalm himself, to be sung, about the case of the Donatists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2064,
+     "words": "Dolens etiam causam Donatistarum ad ipsius humillimi"
+    },
+    {
+     "line": 2067,
+     "words": "psalmum, qui eis cantaretur, per latinas litteras feci"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He wanted the Donatists' case to reach the humblest, unlearned and ignorant people, and to fix it in their memory as far as he could.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2065,
+     "words": "uulgi et omnino inperitorum atque idiotarum notitiam"
+    },
+    {
+     "line": 2066,
+     "words": "et eorum, quantum fieri per nos posset, inhaerere"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is an alphabetical song. Augustine says its stanzas run through the letters to U (V), with a sung refrain, a prelude, and a closing epilogue spoken as Mother Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2068,
+     "words": "usque ad U litteram, quales abecedarias appellant"
+    },
+    {
+     "line": 2069,
+     "words": "ultimas omisi, sed pro eis nouissimum quasi epilogum adiunxi"
+    },
+    {
+     "line": 2070,
+     "words": "tamquam eos mater adloqueretur ecclesia"
+    },
+    {
+     "line": 2071,
+     "words": "quod respondetur, et prooemium causae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "It is in Latin. Augustine says he avoided a metrical form so that metre would not force him into words ordinary people used less.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2067,
+     "words": "per latinas litteras feci"
+    },
+    {
+     "line": 2074,
+     "words": "ne me necessitas metrica ad aliqua uerba, quae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Petschenig (1908) thinks it was written in 393 or 394, from its place in Augustine's Retractations. Monceaux (1922) puts it at the end of 393.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "Italmm Psalmus contra partem Donati"
+    },
+    {
+     "line": 228,
+     "words": "compositus esse uidetur anno 393 uel 394"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 26199,
+     "words": "Psalmus contra partent DonatiK Composé à la fin de 393"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Its refrain calls on all who rejoice in peace to judge the truth. Monceaux held it was aimed at Donatists, as much as or more than at Catholics.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1294,
+     "words": "Omnes qui gaudetis de pace, modo uerum iudicate"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 26263,
+     "words": "Autant et plus qu'aux Catholiques"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues one side: it says the Donatists themselves handed over the holy books and then accused Catholics of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1320,
+     "words": "ipsi tradiderunt libros et nos audent accusare"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The song gives the Catholic account of the split, refuses baptising again, and urges hearers to embrace peace and unity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1403,
+     "words": "cum Carthaginem uenissent episcopum ordinare"
+    },
+    {
+     "line": 1637,
+     "words": "amplectamur ergo pacem. quid ad nos quod gestum est ante?"
+    },
+    {
+     "line": 1870,
+     "words": "ideo non rebaptizamus, quod unum signum est in fide"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Monceaux held that Augustine wrote it to counter the popular psalms Donatists sang, which Monceaux traces to their bishop Parmenian.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 11650,
+     "words": "Leur succès est attesté par"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 11652,
+     "words": "l'effet des Psaumes donatistes, il écrivit lui-même son célèbre"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Monceaux judged that the poem's history and arguments are taken from Optatus of Milevis, and that Augustine was then not yet very familiar with the dispute.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 26273,
+     "words": "de mettre en vers un sommaire de l'ouvrage d'Optat"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 26284,
+     "words": "Peu familier encore avec les choses du Donatisme"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Petschenig's Latin edition (CSEL 51, 1908). The text has 288 lines; the editor finds a line missing in stanza C and reckons two lost in stanza Q.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "Vol. LI (Pars I, 1908)"
+    },
+    {
+     "line": 234,
+     "words": "extant nunc uersus ducenti"
+    },
+    {
+     "line": 250,
+     "words": "uero in stropha C unum"
+    },
+    {
+     "line": 257,
+     "words": "etiam in stropha Q duos uersus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is raw scan text, with the critical notes mixed into the poem between pages. Check wording before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 1323,
+     "words": "PSALMUS— DONATI August. Retract. I 18 (20)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Petschenig knew six surviving manuscripts, all late, the best and perhaps the oldest from the twelfth century. The prelude Augustine mentions is missing from the text we have.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "Codices Psalmi manserunt sex, omnes recentiores"
+    },
+    {
+     "line": 275,
+     "words": "codex capituli Coloniensis 77 saec. XII"
+    },
+    {
+     "line": 248,
+     "words": "desideratur uero"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Petschenig's preface (file lines 222-300), the poem (lines 1254-2055) and the Retractations note (lines 2058-2078)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Augustine made a song",
+   "ref": "Retractations I 18 (20), printed after the psalm",
+   "lines": [
+    2058,
+    2081
+   ],
+   "anchor": {
+    "line": 2064,
+    "words": "Dolens etiam causam Donatistarum"
+   },
+   "speaker": "Augustine, looking back",
+   "questions": [],
+   "establishes": "He made a song to be sung so that unschooled people would learn and remember the case, and kept to simple words.",
+   "limit": "His own later account of his aim. It does not show who sang it or how widely."
+  },
+  {
+   "id": "p2",
+   "label": "The net with good and bad fish",
+   "ref": "Refrain and stanza A",
+   "lines": [
+    1293,
+    1309
+   ],
+   "anchor": {
+    "line": 1298,
+    "words": "comparans regnum caelorum reticulo misso in mare"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "The church is a net holding good and bad together until the end of the world; separating is for the shore.",
+   "limit": "Augustine's reading of the parable, turned against the Donatists."
+  },
+  {
+   "id": "p3",
+   "label": "How the split began, as the song tells it",
+   "ref": "Stanzas D and E, on the ordination of Caecilian",
+   "lines": [
+    1372,
+    1441
+   ],
+   "anchor": {
+    "line": 1399,
+    "words": "erant quidam traditores librorum de sancta lege"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Numidian bishops, themselves surrenderers of the books by this account, found Caecilian already ordained at Carthage. In anger they joined with his enemies to charge that his ordainer had surrendered them.",
+   "limit": "A hostile, sung summary written many decades after the events. It is not a neutral record."
+  },
+  {
+   "id": "p4",
+   "label": "Violence on both sides",
+   "ref": "Stanzas L to N, on Macarius and the clubs",
+   "lines": [
+    1629,
+    1736
+   ],
+   "anchor": {
+    "line": 1674,
+    "words": "Modum si excessit Macarius conscriptum in christiana lege"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He answers the charge about Macarius: he does not say Macarius did nothing wrong, but says Donatist violence was worse.",
+   "limit": "A partisan comparison. It reports Donatist clubs and fire from the other side only."
+  },
+  {
+   "id": "p5",
+   "label": "Why not baptise again; count the bishops from Peter",
+   "ref": "Stanza S, on the vine and the see of Peter",
+   "lines": [
+    1864,
+    1888
+   ],
+   "anchor": {
+    "line": 1870,
+    "words": "ideo non rebaptizamus, quod unum signum est in fide"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Catholics do not rebaptise because the sign is one; a cut branch keeps the vine's form without life; he points to the succession from Peter's seat.",
+   "limit": "One side's short, sung argument, not a full account of either church's teaching on baptism."
+  },
+  {
+   "id": "p6",
+   "label": "Mother Church calls her separated children",
+   "ref": "Epilogue",
+   "lines": [
+    1973,
+    2050
+   ],
+   "anchor": {
+    "line": 1979,
+    "words": "et dicat: 'o filii mei, quid querimini de matre?"
+   },
+   "speaker": "Mother Church, a voice Augustine gives her",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Church speaks as a mother who says she bears with the bad until the end and asks why her children left her.",
+   "limit": "A poetic speech Augustine composed. It shows how he wanted Donatists addressed, not how they replied."
+  }
+ ]
+}

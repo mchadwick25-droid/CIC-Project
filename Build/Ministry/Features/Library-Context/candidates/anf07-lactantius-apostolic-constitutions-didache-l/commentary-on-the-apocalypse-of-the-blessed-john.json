@@ -1,0 +1,502 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/commentary-on-the-apocalypse-of-the-blessed-john",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "Commentary on the Apocalypse (Victorinus of Pettau, as revised by Jerome)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--commentary-on-the-apocalypse-of-the-blessed-john",
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--commentary-on-the-apocalypse-of-the-blessed-john-2"
+ ],
+ "work_lines": [
+  11547,
+  12167
+ ],
+ "in_brief": "A short Latin commentary on Revelation by Victorinus, bishop of Pettau, read here in English. The printed text is Jerome's revision with later additions: its ending rejects the earthly thousand-year reign that Victorinus is reported to have held. A 1916 Latin edition separates the two.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives this as Victorinus's commentary, in Wallis's translation. Jerome lists a commentary on John's Apocalypse among the works of Victorinus, bishop of Pettau.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11411,
+     "words": "translated by the rev. robert ernest wallis"
+    },
+    {
+     "line": 40945,
+     "words": "bishop of Pettau, was not equally",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Haussleiter's 1916 Latin edition prints Victorinus's own text and Jerome's revision separately. Jerome's preface says he corrected copyists' faults, added older writers on the thousand years, and removed Victorinus's literal views.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4193,
+     "words": "ablatis  inde  quae  ipse  secundum  litteram  senserit",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 4195,
+     "words": "A  principio  libri  usque  ad  crucis  signum",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 4223,
+     "words": "correximus,  exinde  usque  ad  finem",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The closing rejection of an earthly thousand-year reign, as printed here, belongs to Jerome's revision. In Haussleiter's Victorinus text the ending instead describes a coming earthly kingdom.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10222,
+     "words": "ergo  audiendi  non  sunt,  qui  mille",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 10244,
+     "words": "De  hoc  regno  meminit  dominus",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 9836,
+     "words": "Hieronymus  se  addidisse  in  prologo",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Haussleiter wrote that before his edition the original form was known only as Jerome had greatly changed and reversed it. He rebuilt it chiefly from one late Vatican manuscript with a badly corrupted text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 803,
+     "words": "nisi  ab  Hieronymo  ualde  commutata",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 1128,
+     "words": "Principem  locum  tenet  codex  Ottobonianus",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 1188,
+     "words": "horribiTem  in  modum  textum  deprauasse",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Later hands added matter too. Haussleiter marks added portions in chapter 20, close to Augustine, and says the name Genseric crept in after Jerome's time. The English printed here carries both.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3342,
+     "words": "particulas  p.  139,  13",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 9754,
+     "words": "Augusttnum  ct  Hieromjmi  interpolatorem",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 2894,
+     "words": "post  Hieronyrai  aetatera  in  testes",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 12029,
+     "words": "there is another name in Gothic of him"
+    },
+    {
+     "line": 12126,
+     "words": "Those years wherein Satan is bound"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The volume's editor says Victorinus flourished towards the end of the third century and died in persecution in 304. Haussleiter holds the martyrdom under Diocletian certain but the year uncertain, with 304 likely.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11421,
+     "words": "flourished towards the end of the third century"
+    },
+    {
+     "line": 331,
+     "words": "martyrio  coronatum  esse  certum  est;  incertum  autem,  quo",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 338,
+     "words": "consecutum  esse  uerisimile  est",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "Victorinus was bishop of Pettau, which the volume's editor places in Pannonia Superior, not at Poitiers in Gaul.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11421,
+     "words": "His See must not be confounded"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The commentary is Latin. Jerome says Victorinus did not know Latin as well as Greek, so that his works, great in thought, seem weaker in style.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "non  aeque  latine  ut  graece  nouerat",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Jerome reports that Victorinus held, like Papias, to a thousand-year reign. Read the printed text's opposite view with this in mind.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39884,
+     "words": "Victorinus of Petau and",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 4189,
+     "words": "annorum  regno  ita  ut  Victorinus  senserunt",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "It is a commentary that quotes verses of Revelation chapter by chapter and explains selected ones, under headings such as 'From the first chapter'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11555,
+     "words": "from the first chapter."
+    },
+    {
+     "line": 12073,
+     "words": "I saw another great and wonderful sign"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The commentary holds that Revelation does not tell events in order: the Spirit goes to the end and then returns to fill in the same times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11845,
+     "words": "We must not regard the order of what is said"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Haussleiter argues that Victorinus had Greek church writers before him, including Irenaeus, Hippolytus and especially Origen, whom Jerome often says he followed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "principem  autem  locum  inter  eos",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Jerome's preface to his revision is addressed to an Anatolius who had sent him the book and asked for his judgement.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4227,
+     "words": "Anatoli  carissime",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 4180,
+     "words": "Diuersos  mavina  discrimina  transuadantes",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the English in Ante-Nicene Fathers volume 7. Where it says the thousand-year reign is not 'eternal', Haussleiter's Latin of the revision reads 'earthly', recording 'eternal' as a variant.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12136,
+     "words": "I do not think the reign of a thousand years is eternal"
+    },
+    {
+     "line": 9822,
+     "words": "Nam  mille  ann  or  um  regnum  non  arbitror",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 9852,
+     "words": "terreuum  T  et  Riuinus",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The commentary speaks harshly of Jews, for example calling a returning Nero a king worthy 'as the Jews merited' and expecting them to receive him as Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12102,
+     "words": "worthy in such a way as the Jews merited"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The American editor doubted the text's soundness and raised confusion with Marius Victorinus. Haussleiter edits the commentary as the Pettau bishop's own.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12232,
+     "words": "if, indeed, it be the work of Caius Marius Victorinus"
+    },
+    {
+     "line": 118,
+     "words": "EPISCOPI  PETAVIONENSIS",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 804,
+     "words": "atque  in  contrarium  redacta  nota  non  erat,  genuinus",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 4240,
+     "words": "EDITIO  VICTORINI",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the commentary's opening and ending in English, Jerome's preface in Haussleiter lines 4180-4227, and Haussleiter's prolegomena, lines 150-320 and 790-920"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "John on Patmos and the reason for his Gospel",
+   "ref": "Chs. 10-11",
+   "lines": [
+    11918,
+    11931
+   ],
+   "anchor": {
+    "line": 11929,
+    "words": "there assembled together to him from the neighbouring"
+   },
+   "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
+   "questions": [
+    "C1.S7"
+   ],
+   "establishes": "It says John saw the visions while condemned to the mines by Domitian, and later wrote his Gospel when bishops compelled him to testify against named heretics, giving a measure of faith.",
+   "limit": "A later writer's account of John, not independent proof. It comes through a revised Latin text."
+  },
+  {
+   "id": "p2",
+   "label": "Seven churches as the one Catholic Church",
+   "ref": "Ch. 1",
+   "lines": [
+    11623,
+    11636
+   ],
+   "anchor": {
+    "line": 11623,
+    "words": "Those seven stars are the seven churches"
+   },
+   "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
+   "questions": [
+    "C5.S5"
+   ],
+   "establishes": "The seven churches stand for all churches, one Catholic Church, and each kind of member named there is called to repentance and warned of judgment.",
+   "limit": "A symbolic reading by number. It does not describe how the churches of the writer's day were organised."
+  },
+  {
+   "id": "p3",
+   "label": "Four living creatures, the Gospels, and the older books",
+   "ref": "Ch. 4",
+   "lines": [
+    11732,
+    11750
+   ],
+   "anchor": {
+    "line": 11746,
+    "words": "the books of the Old Testament that are received are twenty-four"
+   },
+   "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
+   "questions": [
+    "C5.S1a",
+    "C5.S2c",
+    "C1.S7"
+   ],
+   "establishes": "The creatures are the four Gospels; the New Testament gains no faith without the Old Testament's foretellings; the Old Testament books received are twenty-four.",
+   "limit": "One reading of the imagery and one count of books. Its attack on heretics and Jews is polemic."
+  },
+  {
+   "id": "p4",
+   "label": "Where the souls of the slain wait",
+   "ref": "Ch. 6",
+   "lines": [
+    11808,
+    11811
+   ],
+   "anchor": {
+    "line": 11810,
+    "words": "a place of repose for the saints"
+   },
+   "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Under the altar means under the earth: Hades has a region free from punishment and fire where the saints rest and await their final reward.",
+   "limit": "An interpretation of one vision, about the slain saints. It should not be stretched to every question about the dead."
+  },
+  {
+   "id": "p5",
+   "label": "Do not look for order in Revelation",
+   "ref": "Ch. 7",
+   "lines": [
+    11845,
+    11848
+   ],
+   "anchor": {
+    "line": 11847,
+    "words": "Nor must we look for order in the Apocalypse"
+   },
+   "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
+   "questions": [
+    "C5.S5",
+    "C5.S2a"
+   ],
+   "establishes": "The same things recur in trumpets and bowls; the reader should follow the meaning of what is prophesied, not the order in which it is told.",
+   "limit": "A reading principle for this one book. It does not say how other scripture should be read."
+  },
+  {
+   "id": "p6",
+   "label": "Babylon as Rome and the beast as Nero returned",
+   "ref": "Ch. 17",
+   "lines": [
+    12084,
+    12111
+   ],
+   "anchor": {
+    "line": 12094,
+    "words": "since then reigned Cæsar Domitian"
+   },
+   "speaker": "The commentary, printed as Victorinus's in Jerome's revision",
+   "questions": [
+    "C3.S8",
+    "C9.S3",
+    "C5.S5"
+   ],
+   "establishes": "The woman is Rome, the kings are emperors up to Domitian's time and after, and Antichrist is Nero raised again and received by Jews as Christ.",
+   "limit": "A reading of prophecy by a writer under or near persecution, with hostile claims about Jews. It is not history."
+  },
+  {
+   "id": "p7",
+   "label": "The thousand years read as the present age",
+   "ref": "Ch. 20",
+   "lines": [
+    12124,
+    12138
+   ],
+   "anchor": {
+    "line": 12126,
+    "words": "Those years wherein Satan is bound"
+   },
+   "speaker": "Later additions and Jerome's revision, printed under Victorinus's name",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "Satan's binding runs from Christ's first coming to the end of the age; the first resurrection is of souls by faith; reigning with Christ is read of virginity and keeping the commandments.",
+   "limit": "Haussleiter traces parts to later additions that share a source with Augustine, and part to Jerome. Do not cite this as Victorinus's view."
+  },
+  {
+   "id": "p8",
+   "label": "The square city, and no earthly millennium",
+   "ref": "Chs. 21-22",
+   "lines": [
+    12147,
+    12167
+   ],
+   "anchor": {
+    "line": 12159,
+    "words": "Therefore they are not to be heard"
+   },
+   "speaker": "Jerome's revision, printed under Victorinus's name",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "The city's square shape, gates and river are read as the saints, the apostles and their virtues, and spiritual teaching; those expecting an earthly thousand-year reign, with Cerinthus, are rejected.",
+   "limit": "The rejection is in Jerome's revision. Victorinus himself is reported to have expected the thousand years."
+  }
+ ]
+}

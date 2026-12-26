@@ -1,0 +1,510 @@
+{
+ "schema_version": 1,
+ "work_key": "synodicon-orientale-das-buch-der-synhados-deu-brau/das-buch-der-synhados-the-synods-from-akak-486-onward-german",
+ "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
+ "title": "The Book of the Synods: the synods of the Church of the East from Akak (486) onward, in German",
+ "row_ids": [
+  "synodicon-orientale_das-buch-der-synhados-deu_braun1900--synods-of-akak-486-onward-german"
+ ],
+ "work_lines": [
+  2973,
+  18526
+ ],
+ "in_brief": "Synods of the Church of the East from Akak (probably 486) to Henanisho (775/6), with letters and confessions of faith, in Braun's German of 1900. They take up clergy marriage and the two natures in Christ. Braun's own introductions stand among the texts, and his manuscript copy was faulty and had gaps.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This stretch holds synod acts and canons of the Church of the East, with letters and confessions of faith bound among them, from Akak's synod to Henanisho's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2973,
+     "words": "Es folgt die Synode des Katholikos Mar Akak."
+    },
+    {
+     "line": 18526,
+     "words": "Zu Ende ist das Buch der orientalischen Synoden,"
+    },
+    {
+     "line": 3754,
+     "words": "Erster Brief."
+    },
+    {
+     "line": 15056,
+     "words": "Es folgt der Tomus des Glaubens, auf Befehl des"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts come from many hands: catholicoi and bishops who sign them, letters by single writers such as Bar Sauma and Isoyahb, and a collector's own notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3623,
+     "words": "Ich Akak B. K. des Orients stimme Allem zu, was oben"
+    },
+    {
+     "line": 3800,
+     "words": "Dem h. Gott liebenden Mar Akak, dem P. dein Verehrer"
+    },
+    {
+     "line": 3705,
+     "words": "Die Ursache, warum wir (diese Synode) nicht in dieses"
+    },
+    {
+     "line": 11663,
+     "words": "Es folgen die Kanonen desselben Mar"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Braun judges that the unknown compiler of the collection was probably a contemporary of Henanisho, whose synod closes it. He rejects the view that it is Elias I's nomocanon.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "Verfasser muss vielmehr wol ein Zeitgenosse"
+    },
+    {
+     "line": 164,
+     "words": "vorliege, kann desshalb nicht richtig sein. Der unbekannte"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Braun dates the first synod here, under Akak, probably to February 486. The last, under Henanisho, dates itself to 1087 of the Greeks, 775/6. Chabot's 1902 French edition also gives 486 and 775.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3289,
+     "words": "Also wol Febr. 486"
+    },
+    {
+     "line": 18130,
+     "words": "Im Jahre 1087 der Griechen"
+    },
+    {
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+     "line": 19440,
+     "words": "A. D. 486"
+    },
+    {
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+     "line": 34165,
+     "words": "A. D. 775"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "This is a German translation, with introductions and notes by Oskar Braun of Würzburg, printed in 1900. Braun says the synodical text is in Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "ÜBERSETZT UND ERLÄUTERT"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1900"
+    },
+    {
+     "line": 198,
+     "words": "Der syrische Originaltext dieses Synodikons findet sich in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Braun worked from a Borgia manuscript copied from an Alqosh exemplar. He judges the exemplar was in bad state, leaving gaps, and says the copy is handsome but incorrect, forcing many corrections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "Auf ihr beruht"
+    },
+    {
+     "line": 189,
+     "words": "entsprechende Lücken. Anfang und Schluss fehlen."
+    },
+    {
+     "line": 195,
+     "words": "die Abschrift ebenso incorrect als kalligraphisch schön und"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Square brackets mark Braun's filling of gaps, round brackets his other additions. He says he sometimes condensed long-winded Syriac, while sparing whatever seemed worth notice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "den so weit als möglich ergänzt und als solche durch eckige"
+    },
+    {
+     "line": 218,
+     "words": "mich etwas knapper fasste"
+    },
+    {
+     "line": 221,
+     "words": "sorgfältig geschont"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Braun added from the same manuscript two letters of Bar Sauma and the bishops' address to Khosrau II, which he says stand outside the synodical series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "nommen: 2 Briefe Bar Saumäs S. 691 f. und die Apologie an"
+    },
+    {
+     "line": 4060,
+     "words": "halb des Synodikons"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Braun sets his own historical introductions before the synods and his notes beneath them, running on with the translation. Those lines are a scholar of 1900 speaking, not the synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2976,
+     "words": "Die Regierung Akaks ist charakterisirt durch die Einführung"
+    },
+    {
+     "line": 9484,
+     "words": "Die Synode fällt in d. J. 585/6."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The synods address their own church. Joseph writes to the bishops of the eastern provinces; George's synod, on the island of Dirin, legislates for \"the flocks of the sea\" in the south.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7334,
+     "words": "Den h. Gott liebenden Brüdern und Mitdienern, den MM."
+    },
+    {
+     "line": 16337,
+     "words": "gefiel, dass es (das Gesetz?) durch uns auch den Heerden des"
+    },
+    {
+     "line": 16347,
+     "words": "der h. Kirche der Insel Dirin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Some gatherings answer a ruler: Babai's synod was shown the Great King Zamasp's order to reform marriage among covenant members, and Gregor's election synod was summoned to Khosrau's court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4409,
+     "words": "u. zeigte uns die odxpa, die von dem friedliebenden"
+    },
+    {
+     "line": 4411,
+     "words": "war, dass die ihm untergebenen BB. sich bei ihm versammeln"
+    },
+    {
+     "line": 14528,
+     "words": "schnell zum Hofe zu kommen, um der katholischen Kirche ein"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Akak's and Joseph's synods confess two natures in Christ, godhead and manhood, without mixture. Gregor's synod binds its teachers to the writings of Theodore of Mopsuestia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3378,
+     "words": "Bekenntnisse der zwei Naturen der Gottheit und Menschheit"
+    },
+    {
+     "line": 7463,
+     "words": "das rechte Bekenntniss der beiden Naturen"
+    },
+    {
+     "line": 14660,
+     "words": "des seligen Mar 'Theodor"
+    },
+    {
+     "line": 14732,
+     "words": "liegen, die Schriften dieses Mannes studiren"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The collector deliberately leaves Bar Sauma's synod of Beth Lapat out of the series, explaining that Bar Sauma himself later renounced it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3705,
+     "words": "Die Ursache, warum wir (diese Synode) nicht in dieses"
+    },
+    {
+     "line": 3752,
+     "words": "jener Synode wissen, dass sie mit Recht aus der Zal"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Later synods look back on earlier ones: Babai's synod accepts Beth Lapat only on clergy marriage, together with Akak's tome and the true faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4428,
+     "words": "tue. Nur in diesem Punkt stimmen wir jener Synode zu, die"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The collection is not of one mind on Beth Lapat. The collector strikes it from the series, yet Gregor's synod calls it godly and quotes its defence of Theodore.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3752,
+     "words": "mit Recht aus der Zal"
+    },
+    {
+     "line": 14691,
+     "words": "dass die göttliche Synode"
+    },
+    {
+     "line": 14696,
+     "words": "Niemand von uns soll"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Braun says the acts of Mar Aba survive incomplete and lie partly scattered in the manuscript among pseudo-Nicene texts ascribed to Maruta of Maipherkat, not all in the main series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "geschlossener Reihe. Nur die, ohnediess"
+    },
+    {
+     "line": 202,
+     "words": "von Maipherkat zugeschriebenen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Braun's preface, lines 60-230, and the synod openings; the synods met in different places, so no single place of writing is given here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Akak's synod frees clergy to marry",
+   "ref": "Synod of Akak, canon III",
+   "lines": [
+    3453,
+    3625
+   ],
+   "anchor": {
+    "line": 3455,
+    "words": "uns folgende Bestimmung. Von nun an soll kein B. an dem"
+   },
+   "speaker": "the synod under the catholicos Akak",
+   "questions": [
+    "C6.S6",
+    "C8.S5"
+   ],
+   "establishes": "The synod forbids forced vows of celibacy, permits lawful marriage to deacons and priests, including a widowed priest's remarriage, and tells each, bishops included, to choose continence or marriage.",
+   "limit": "A ruling of one East Syrian synod, dated by Braun to 486. Its stated reasons include scandal among outsiders. Its footnotes are Braun's. The scan has slips.",
+   "read_with": "Babai's synod, lines 4411-4432"
+  },
+  {
+   "id": "p2",
+   "label": "Joseph's synod on grabbing office and informing",
+   "ref": "Synod of Joseph, canons I-IV",
+   "lines": [
+    7480,
+    7598
+   ],
+   "anchor": {
+    "line": 7480,
+    "words": "Kanon I. Es wurde auf der Synode gesagt"
+   },
+   "speaker": "the synod under the catholicos Joseph",
+   "questions": [
+    "C6.S1",
+    "C9.S2",
+    "C6.S8"
+   ],
+   "establishes": "Cases brought to the synod: a man uses non-Christian nobles to win ordination and a church is destroyed; a congregation informs against a rival church; bishops seize sees; laity secretly choose a bishop. Penalties follow.",
+   "limit": "The synod's own account of abuses, dated by Braun to January 554. It shows these were raised, not how often they happened. The footnotes are Braun's."
+  },
+  {
+   "id": "p3",
+   "label": "Against sorcery and loud mourning",
+   "ref": "Synod of Ezekiel, third and fourth rulings",
+   "lines": [
+    8656,
+    8709
+   ],
+   "anchor": {
+    "line": 8656,
+    "words": "Drittens: Ueber die Namenchristen, die"
+   },
+   "speaker": "the synod under the catholicos Ezekiel",
+   "questions": [
+    "C13.S6",
+    "C12.S5"
+   ],
+   "establishes": "It condemns baptised people who consult sorcerers and soothsayers or wear amulets, and mourners, especially women, who cut hair, tear clothes and wail; the bereaved are to sit quietly and take comfort.",
+   "limit": "A synod's rule against practices it says exist among its own people; it shows what leaders opposed, not what most Christians did. Some words are uncertain in Braun's rendering."
+  },
+  {
+   "id": "p4",
+   "label": "Slaves forced into prostitution, freed or ordained",
+   "ref": "Synod of Ezekiel, ninth to twelfth rulings",
+   "lines": [
+    8791,
+    8845
+   ],
+   "anchor": {
+    "line": 8791,
+    "words": "Neuntens. Auf der Synode wurde gesagt: An vielen"
+   },
+   "speaker": "the synod under the catholicos Ezekiel",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Believers who force their slave women into prostitution for gain are anathematised; heirs who withhold bequeathed freedom for slaves are bound; a slave may receive church rank only after being freed with secure papers.",
+   "limit": "A church rule, not evidence of how it was enforced. It accepts slave owning and also speaks of slaves given to churches as workers."
+  },
+  {
+   "id": "p5",
+   "label": "Lending at interest",
+   "ref": "Isoyahb I to Jacob of Darai, canon XII",
+   "lines": [
+    12570,
+    12620
+   ],
+   "anchor": {
+    "line": 12574,
+    "words": "Die h. Schriften befehlen den Hausgenossen oftmals, mit"
+   },
+   "speaker": "Isoyahb I, catholicos",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Isoyahb calls taking no interest perfect. Whoever takes it should take little, mindful of the poor, and never practise usury. He says the church's own \"hundredth\" is meant for poor relief.",
+   "limit": "One catholicos answering one bishop's questions; a letter, not a synod vote. The wording is dense and partly uncertain in the German. Braun's note cites both a yearly and a monthly sense of the \"hundredth\"."
+  },
+  {
+   "id": "p6",
+   "label": "Keeping Sunday",
+   "ref": "Isoyahb I to Jacob of Darai, canon XIX",
+   "lines": [
+    13063,
+    13138
+   ],
+   "anchor": {
+    "line": 13066,
+    "words": "Die Juden hielten den Sabbat, als sie Hausgenossen waren."
+   },
+   "speaker": "Isoyahb I, catholicos",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Sunday replaces the Sabbath as the day of resurrection; it is kept evening to evening with hymns, readings, alms and reconciliation. Some rest from work and travel; pearl divers who stop freely are praised.",
+   "limit": "It opens with a hostile statement that Jews are rejected for the crucifixion; that is the author's polemic. It also shows that practice on Sunday work varied."
+  },
+  {
+   "id": "p7",
+   "label": "Consecrated virgins and a deaconess",
+   "ref": "Synod of George, canon IX",
+   "lines": [
+    16655,
+    16694
+   ],
+   "anchor": {
+    "line": 16659,
+    "words": "Die Weiber, welche sich einmal für den jungfräulichen"
+   },
+   "speaker": "the synod under the catholicos George",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "Consecrated virgins are to learn psalms, serve in church, sing at burials and live in convents under an elder. One is ordained deaconess to anoint and baptise women, as far as modesty requires.",
+   "limit": "A rule made in 676 for churches of the southern islands, issued by the catholicos and bishops. It is not the women's own voice. The canon number is damaged in the scan."
+  },
+  {
+   "id": "p8",
+   "label": "Marriage with a priest's blessing",
+   "ref": "Synod of George, canons XIII-XIV",
+   "lines": [
+    16762,
+    16814
+   ],
+   "anchor": {
+    "line": 16767,
+    "words": "Weiber, die (noch) nicht verheiratet waren"
+   },
+   "speaker": "the synod under the catholicos George",
+   "questions": [
+    "C8.S4",
+    "C7.S7"
+   ],
+   "establishes": "Women not yet married need parental consent, the cross and a priest's blessing; couples who skip this and betray each other are released without claims and anathematised. Christian women may not marry pagans.",
+   "limit": "A rule of one synod in 676 for churches of the southern islands. Footnotes among the lines are Braun's; one describes a later wedding rite and another a different canonist's exception."
+  }
+ ]
+}

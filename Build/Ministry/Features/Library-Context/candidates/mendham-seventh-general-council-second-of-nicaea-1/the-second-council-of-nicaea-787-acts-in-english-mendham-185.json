@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "mendham-seventh-general-council-second-of-nicaea-1/the-second-council-of-nicaea-787-acts-in-english-mendham-185",
+ "file": "mendham_seventh-general-council-second-of-nicaea_1850.txt",
+ "title": "The Second Council of Nicaea (787): the acts in English (Mendham, 1850)",
+ "row_ids": [
+  "mendham_seventh-general-council-second-of-nicaea_1850--second-council-of-nicaea-acts-english-mendham-1850"
+ ],
+ "work_lines": [
+  4683,
+  30908
+ ],
+ "in_brief": "Mendham's 1850 English version of the Second Council of Nicaea (787), which ordered holy images set up and honoured. Its sessions record speeches, readings, a definition and canons. Mendham strongly opposes the council, and his notes argue against it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are the council's proceedings, with many speakers: bishops, papal legates, Patriarch Tarasius of Constantinople, representatives of eastern sees, monks and officials who read documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6012,
+     "words": "most religious Presbyters and Monks, Legates"
+    },
+    {
+     "line": 6148,
+     "words": "most noble Secretary, having taken it"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The book holds letters sent before the council, session records with speeches, recantations and long readings, then the doctrinal definition, letters and canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4680,
+     "words": "ANTE-CONCILIAR DOCUMENTS"
+    },
+    {
+     "line": 4293,
+     "words": "Recantation of the seyeral Bishops"
+    },
+    {
+     "line": 29207,
+     "words": "The Definition of the Council is read at length"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first session is dated 24 September. The contents list gives the year as 787 and dates the eighth and last session to 20 October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6001,
+     "words": "(24th of September), the eleventh indiction"
+    },
+    {
+     "line": 4222,
+     "words": "of September, 787"
+    },
+    {
+     "line": 4631,
+     "words": "opened on the 20th October"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The first and seventh sessions met in the great church of Sophia at Nicaea, in Bithynia. The last was held in the Magnaura palace in the capital, before the rulers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29222,
+     "words": "Nice, the metropolis of Bithynia, in the great Church"
+    },
+    {
+     "line": 6023,
+     "words": "pulpit of the nave of the most holy great church named"
+    },
+    {
+     "line": 30571,
+     "words": "and this took place in the palace which is called"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The emperors' convocation letter addresses the assembled bishops. The council's own letters here address the rulers, the clergy of Constantinople and Pope Adrian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6180,
+     "words": "Faith, to the most holy Bishops"
+    },
+    {
+     "line": 29209,
+     "words": "one to be sent to Irene and Constantine"
+    },
+    {
+     "line": 4647,
+     "words": "Final Letter and Report of the Council"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Constantine and his mother Irene say they called the council to restore unity and settle the question of images, after Tarasius was chosen patriarch and asked for a general council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6205,
+     "words": "unity of the Priesthood"
+    },
+    {
+     "line": 6364,
+     "words": "at which should be found Legates from the Pope of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Tarasius says an earlier assembly at Constantinople, in August of the year before, was broken up by an angry mob backed by certain bishops. Mendham's introduction dates it to September 786.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6082,
+     "words": "in the year now past, we were holding our sessions"
+    },
+    {
+     "line": 2394,
+     "words": "Session in the great Church of St. Peter, in the month"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The council speaks for those who venerate images. Its definition orders holy images set up and calls for honour to them, not the worship due to God alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29372,
+     "words": "shall holy images, whether formed of colours"
+    },
+    {
+     "line": 29413,
+     "words": "not that true worship which is according"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Mendham, translating in 1850, is openly hostile. He calls image worship practical idolatry and a corruption, and many of his notes press that case against the council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "practical idolatry, not only without"
+    },
+    {
+     "line": 803,
+     "words": "to rid the Church of her idols"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text here is English; the title page says it was translated from the originals. A preface by Anastasius the Librarian describes his own Latin version and faults earlier ones as word-for-word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "REV. JOHN MENDHAM"
+    },
+    {
+     "line": 5395,
+     "words": "did so translate word by word"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Mendham's English translation, published in London in 1850, with copious notes drawn from the Caroline Books, compiled by order of Charlemagne to refute the council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "COMPILED BY ORDER OP CHARLEMAGNE"
+    },
+    {
+     "line": 118,
+     "words": "REV. JOHN MENDHAM"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The sovereigns' letter to the council says east, north, west and south are represented. Mendham denies it: he says the bishops were mainly eastern, and two monks merely posed as legates of Alexandria and Antioch.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6206,
+     "words": "Chiefs  of  the  Sacerdotal  Order  of"
+    },
+    {
+     "line": 6218,
+     "words": "That this boast, more than once repeated in this Council"
+    },
+    {
+     "line": 6221,
+     "words": "only two Monks, who assumed the person and character of Legates"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Mendham says the iconoclast council of Constantinople is known only from this council, where its definition was read out in sections and answered in the sixth session.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1753,
+     "words": "no other record than is to be"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Mendham says Charlemagne's divines answered the council in the Caroline Books, and that some of their objections came from the very faulty Latin translation Pope Adrian sent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3583,
+     "words": "large portions of these"
+    },
+    {
+     "line": 3697,
+     "words": "very faulty translation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Mendham says much of Pope Adrian's letter was left untranslated when read to the council in Greek, and other parts were softened.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2663,
+     "words": "small portion of A drian's letter"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The canons are incomplete here. Mendham gave some only as titles, and the held scan repeats pages 454-455, then jumps from Canon II to page 458. Page 462, opening the eighth session, is also missing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30259,
+     "words": "length— of the rest the titles only"
+    },
+    {
+     "line": 30358,
+     "words": "Inasmuch as some clergymen, despising"
+    },
+    {
+     "line": 30557,
+     "words": "SESSION THE EIGHTH. 463"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title page, contents (lines 4180-4680), Anastasius preface (lines 5378-5480) and Mendham's introduction where sampled; how the Greek text reached print was not found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The emperors' letter calling the council",
+   "ref": "Session I, letter of convocation",
+   "lines": [
+    6150,
+    6436
+   ],
+   "anchor": {
+    "line": 6205,
+    "words": "unity of the Priesthood"
+   },
+   "speaker": "Constantine and Irene, in a letter read aloud by a secretary",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The rulers say they gathered the bishops, describe Tarasius's election, promise free discussion, and ask for a decision in line with earlier councils.",
+   "limit": "This is the rulers' own account of why and how they acted. Mendham's notes dispute parts of it. It does not show how free the debate was in practice."
+  },
+  {
+   "id": "p2",
+   "label": "Leontius on images, against a Jewish objector",
+   "ref": "Session IV, reading from Leontius of Neapolis",
+   "lines": [
+    14578,
+    14914
+   ],
+   "anchor": {
+    "line": 14618,
+    "words": "Come now, and let us, in conclusioo"
+   },
+   "speaker": "Leontius of Neapolis, read by Stephen the deacon at the papal legates' request",
+   "questions": [
+    "C13.S5",
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "A reply to the idolatry charge: honour shown to the cross, images and holy places goes to Christ and his saints, not to wood or stone.",
+   "limit": "The Jewish objector speaks inside Leontius's earlier defence. Mendham's notes call him a convenient device and dispute the argument. Only the opening of the reading is covered."
+  },
+  {
+   "id": "p3",
+   "label": "How image destruction began, as told to the council",
+   "ref": "Session V, roll of John the eastern legate",
+   "lines": [
+    21790,
+    22006
+   ],
+   "anchor": {
+    "line": 21904,
+    "words": "a ringleader of the"
+   },
+   "speaker": "John, legate of the eastern sees, then others present",
+   "questions": [
+    "C11.S1",
+    "C11.S4",
+    "C9.S5"
+   ],
+   "establishes": "John blames a Jewish wizard and the caliph Jezid for the first image destruction. The papal legates propose bringing in an image and destroying writings against images, and the council agrees.",
+   "limit": "A polemical story, hostile to Jews and Muslims, told by one side. Mendham's notes set out how other accounts contradict it. It is not proof of what happened."
+  },
+  {
+   "id": "p4",
+   "label": "Is the Eucharist the only true image of Christ?",
+   "ref": "Session VI, on the Eucharist",
+   "lines": [
+    24818,
+    25100
+   ],
+   "anchor": {
+    "line": 24835,
+    "words": "true image of Christ, offering it up"
+   },
+   "speaker": "Gregory reading the iconoclast definition; Epiphanius reading the council's reply",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The iconoclasts call the consecrated bread the true image of Christ. The reply insists that after consecration it is not an image but truly his body and blood.",
+   "limit": "The iconoclast words survive here inside their opponents' record. Keep the two readers apart. The long footnotes are Mendham's and argue his own view."
+  },
+  {
+   "id": "p5",
+   "label": "The definition on holy images",
+   "ref": "Session VII, definition of the council",
+   "lines": [
+    29204,
+    29456
+   ],
+   "anchor": {
+    "line": 29372,
+    "words": "shall holy images, whether formed of colours"
+   },
+   "speaker": "The council's definition, read by Theodore, bishop of Tauriana",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C13.S5",
+    "C6.S3"
+   ],
+   "establishes": "Images of Christ, Mary, angels and saints are to be set up and honoured with greeting, lights and incense; the honour passes to the one shown.",
+   "limit": "The council's formal ruling, with penalties for dissent. It shows what was decreed, not how every church practised. Footnotes are Mendham's and his sources'."
+  },
+  {
+   "id": "p6",
+   "label": "Canons on bishops, clergy and monasteries",
+   "ref": "Canons of the council",
+   "lines": [
+    30329,
+    30554
+   ],
+   "anchor": {
+    "line": 30348,
+    "words": "should know the Psalter"
+   },
+   "speaker": "The council, in canons as Mendham abridges them",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Among other rules: a bishop should know the Psalter; clergy should not hold two churches, though distant parishes short of men are excused; admission to priesthood or monastery must carry no presents.",
+   "limit": "Rules show what was required or forbidden, not what was done. Several canons are only titles here, and some are missing from this scan."
+  }
+ ]
+}

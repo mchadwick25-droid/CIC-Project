@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "theologia-germanica-theologia-deutsch-gmh-pfeiffer/theologia-deutsch-pfeiffer-s-1851-edition-middle-high-german",
+ "file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
+ "title": "Theologia Deutsch, the Middle High German text (Pfeiffer's edition of 1851)",
+ "row_ids": [
+  "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851--theologia-deutsch-the-text-luther-edited-in-1516-and-1518",
+  "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851--theologia-deutsch-pfeiffer-s-1851-edition-middle-high-german"
+ ],
+ "work_lines": [
+  611,
+  4723
+ ],
+ "in_brief": "An anonymous German treatise in short chapters on giving up self-will and following the life of Christ. Its preface credits a priest of the German Order in Frankfurt. Franz Pfeiffer printed it in 1851 from a manuscript of 1497, which he found fuller than earlier printings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface says God spoke this book through a wise and righteous man, a German lord, priest and custos in the German lords' house at Frankfurt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 622,
+     "words": "dutſcher herre, ein prieſter und ein cuſtos in der dutſchen"
+    },
+    {
+     "line": 619,
+     "words": "Ds buchlin hat der almechtig ewig got uß gefprochen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Pfeiffer (1851) says nothing is known of the author beyond the preface, and judges that the name was deliberately hidden.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 473,
+     "words": "Über den Verfaſſer iſt lediglich nichts weiter bekannt, als was"
+    },
+    {
+     "line": 539,
+     "words": "zweifelhaft, daß der Name auch in dieſem Falle abſichtlich ver:"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Pfeiffer dates the work, with fair certainty, to the end of the fourteenth century. Winkworth's introduction reasons instead from its naming Tauler as already well known; the year it gives is damaged in the scan.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "Theologia darf daher nach Allem mit ziemlicher Sicherheit in den"
+    },
+    {
+     "line": 508,
+     "words": "Schluß dieſes Jahrhunderts geſetzt werden."
+    },
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 1347,
+     "words": "was probably"
+    },
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 1349,
+     "words": "as already well known"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The preface says the book teaches especially how to tell the true, righteous friends of God from the unrighteous, false free spirits who do great harm to the holy church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 625,
+     "words": "wie und wa mit man erkennen muge die warhaf⸗"
+    },
+    {
+     "line": 627,
+     "words": "ungerechten valſchen frien geiſte, die"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Pfeiffer places the author among the Friends of God, a circle of clergy and lay people within the church who opposed the Brethren of the Free Spirit.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "maßen dem Pereine der myſtiſchen Gottes freunde an, jener geheimen"
+    },
+    {
+     "line": 496,
+     "words": "Secte der Brüder des freien Geiſtes, deren verderbliche Lehren und"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work is a spiritual treatise in numbered chapters with headings. It teaches giving up self and one's own will, taking on the life of Christ, and union with God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "Was das volkomen ſi und die teil, und wie man hin legt die"
+    },
+    {
+     "line": 643,
+     "words": "Anctus Paulus ſpricht alſs wenne das"
+    },
+    {
+     "line": 3012,
+     "words": "Wie man das leben Kriſti an ſich nemen ſol"
+    },
+    {
+     "line": 4711,
+     "words": "gen und alle dink durch get vorläßen und unfern eigen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The text itself names Tauler, Boethius and Dionysius and draws on what they say.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1423,
+     "words": "Es ſpricht der Tauler, es fin eiliche menſchen in"
+    },
+    {
+     "line": 927,
+     "words": "En meiſter, Boctius genant, der ſpricht das wir"
+    },
+    {
+     "line": 1063,
+     "words": "unmüglich in diſer zit. Aber fant Dysniſtus der wil,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is in German. Pfeiffer says he kept the manuscript's central German dialect and silently simplified its crowded spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 458,
+     "words": "Conſonanten. Ich habe den allzu üppigen Buchſtabenwald ſtill⸗"
+    },
+    {
+     "line": 462,
+     "words": "und auch für Frankfurt geltende mitteldeutſche Mundart iſt bewahrt,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Pfeiffer printed from a paper manuscript of 1497, the only one then known to him. He says it is fuller than the printed editions, especially in the first third and near the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "nach der einzigen bis jetzt bekannten"
+    },
+    {
+     "line": 455,
+     "words": "ziemlich jungen Urſprungs und erſt im Jahre 1497 geſchrieben."
+    },
+    {
+     "line": 468,
+     "words": "iſt die Hſ. vollftändiger, als die gedruckten Ausgaben, namentlich im"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Pfeiffer reports that Luther first printed about a quarter of the book in 1516, then a full form in 1518, on which the later editions he lists depend.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "Anfänglich erſchien bloß ein Theil desſelben (ungeführ ein"
+    },
+    {
+     "line": 261,
+     "words": "Dieſe erſchien im Jahre 1518 mit einer neuen"
+    },
+    {
+     "line": 404,
+     "words": "Alle dieſe Ausgaben leiten"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Some had counted the author a forerunner of the Reformation. Pfeiffer disagrees, saying the book holds nothing reforming or against Catholic teaching.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 582,
+     "words": "Man hat nämlich den Verfaſſer der Theologia ſchon öfter unter die"
+    },
+    {
+     "line": 586,
+     "words": "nichts reformatoriſches oder mit der katholiſchen Lehre im Widerſpruch"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Pfeiffer's stated aim was a careful print of the genuine and complete text. He kept the manuscript's chapter divisions and added Luther's numbering in brackets where it differs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "forgfältigen Abdruck des echten und vollſtaͤndigen Textes zu geben,"
+    },
+    {
+     "line": 470,
+     "words": "bald erſehen wird. Auch die Kapiteleintheilung iſt zum Theil eine"
+    },
+    {
+     "line": 472,
+     "words": "wo ſie abweicht, in Klammern beigefügt."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This digital text is an uncorrected scan. It misreads some chapter numbers and letters, so quotations need checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1260,
+     "words": "Das ri. Capitel."
+    },
+    {
+     "line": 1361,
+     "words": "Das rij. Capitel."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Pfeiffer traces the book's title to Luther, who called it a German Theology. The manuscript calls it the Franckforter, and it already holds the preface that some had credited to Luther.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 553,
+     "words": "Er rührt von Luther ſelbſt her"
+    },
+    {
+     "line": 571,
+     "words": "Den Frankfurter"
+    },
+    {
+     "line": 474,
+     "words": "in der Vorrede darüber geſagt wird."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Winkworth's English version is based on Pfeiffer's edition. It puts passages missing from Luther's edition in brackets and corrects one or two places from Luther's text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 563,
+     "words": "The passages not"
+    },
+    {
+     "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+     "line": 560,
+     "words": "merely correcting from the former, one"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Pfeiffer rejects Tauler as the author, though he agrees with Luther's remark that the matter is in Tauler's manner. He also dismisses an older story that gave the author a name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "Tauler iſt nicht zu denken"
+    },
+    {
+     "line": 530,
+     "words": "rede gewiß richtig bemerkt hat, die matery"
+    },
+    {
+     "line": 516,
+     "words": "und Andern wiederholte Fabel"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Pfeiffer's preface (lines 179-608), the manuscript preface and the opening and closing chapters of the treatise"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the manuscript preface (lines 616-630), the opening chapters, chapters 11-14 and the closing chapter; Pfeiffer's preface, lines 473-608"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface and the perfect: God known only as self falls away",
+   "ref": "Preface; ch. 1",
+   "lines": [
+    616,
+    722
+   ],
+   "anchor": {
+    "line": 659,
+    "words": "ſprechlich: aber das volkomen iſt allen creatüren"
+   },
+   "speaker": "The preface writer, then the treatise's author",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The perfect Being cannot be grasped or named by a creature as creature; as far as is possible, it is known and tasted in the soul when creatureliness and self are given up.",
+   "limit": "One anonymous German treatise's opening teaching. The short preface speaks of the author as a man of former times, so it reads as another writer's."
+  },
+  {
+   "id": "p2",
+   "label": "How Adam fell and how the fall is mended",
+   "ref": "ch. 3-4",
+   "lines": [
+    753,
+    838
+   ],
+   "anchor": {
+    "line": 793,
+    "words": "widerbrengunge und beſſerunge kan ich und mag und ſol"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Adam fell by claiming things for himself, not by the apple. Mending needs God to become man in me; I can add nothing but suffer God's work, and my unwillingness hinders it.",
+   "limit": "One author's account of fall and restoration, put in terms of self-claiming rather than the wording of a church definition."
+  },
+  {
+   "id": "p3",
+   "label": "Hell and heaven within this life",
+   "ref": "ch. 11",
+   "lines": [
+    1260,
+    1360
+   ],
+   "anchor": {
+    "line": 1269,
+    "words": "Kniſti ſele müſte in die helle"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Whoever truly sees their sin feels rightly damned and accepts it; God then takes them into peace. This hell and heaven alternate; both are safe ways. Whoever enters this hell now comes to heaven afterwards.",
+   "limit": "Devotional language for inner states in this life. The saying that hell has no release is applied here to that state; do not quote it as the author's teaching on hell after death."
+  },
+  {
+   "id": "p4",
+   "label": "The peace Christ left is inward, not freedom from trouble",
+   "ref": "ch. 12",
+   "lines": [
+    1361,
+    1418
+   ],
+   "anchor": {
+    "line": 1385,
+    "words": "betwenknis haben. Aber Kriſtus meint den wären"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Christ's peace is not outward ease; his disciples suffered. No one on earth has unbroken rest, so give yourself to what must be borne and seek the heart's peace.",
+   "limit": "Devotional counsel to people under trial, on how to bear trouble rather than on why God allows it."
+  },
+  {
+   "id": "p5",
+   "label": "Not giving up images and guides too soon; three stages",
+   "ref": "ch. 13-14",
+   "lines": [
+    1419,
+    1480
+   ],
+   "anchor": {
+    "line": 1443,
+    "words": "men das crüze und"
+   },
+   "speaker": "The treatise's author, citing Tauler",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "No one is made perfect in a day: deny self, follow Christ, take guidance from devout servants of God, and pass through cleansing (with contrition, confession, penance), enlightening and union.",
+   "limit": "One treatise's programme for a serious seeker, not a church rule."
+  },
+  {
+   "id": "p6",
+   "label": "Spiritual pride and false freedom",
+   "ref": "ch. 25",
+   "lines": [
+    2109,
+    2189
+   ],
+   "anchor": {
+    "line": 2169,
+    "words": "der heilgen kriſtlichen kirchen und die ſacrament vor nicht"
+   },
+   "speaker": "The treatise's author, describing people he opposes",
+   "questions": [],
+   "establishes": "The proud who think themselves beyond Scripture and teaching scorn the church's order, laws and sacraments, and expect others to serve them.",
+   "limit": "A hostile description of opponents by the author; it is not their own account of themselves."
+  },
+  {
+   "id": "p7",
+   "label": "Why keep order and law if they do not earn heaven",
+   "ref": "ch. 38-39",
+   "lines": [
+    3009,
+    3158
+   ],
+   "anchor": {
+    "line": 3127,
+    "words": "nunge und redeligkeit beſſer iſt dan unredligkeit. Dar"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Christ's life is loved for itself, not for reward. Enlightened people keep ordinances from love, knowing their salvation does not rest on them, unlike hirelings and free spirits.",
+   "limit": "The author's sorting of four kinds of people; the other groups appear only as he sees them.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p8",
+   "label": "Christ's life and receiving Christ in the sacrament",
+   "ref": "ch. 45",
+   "lines": [
+    3899,
+    3943
+   ],
+   "anchor": {
+    "line": 3938,
+    "words": "das enpföhet in dem heiligen ſacrament, der hät Kriſtum"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Where Christ's life is, there Christ is; whoever receives it in the holy sacrament has truly received Christ, and the more of that life received, the more of Christ.",
+   "limit": "One sentence on the sacrament within a chapter on Christ's life, not a worked-out teaching on the eucharist."
+  }
+ ]
+}

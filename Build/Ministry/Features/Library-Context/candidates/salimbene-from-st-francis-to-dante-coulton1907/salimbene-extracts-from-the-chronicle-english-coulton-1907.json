@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "salimbene-from-st-francis-to-dante-coulton1907/salimbene-extracts-from-the-chronicle-english-coulton-1907",
+ "file": "salimbene_from-st-francis-to-dante_coulton1907.txt",
+ "title": "From St. Francis to Dante: extracts from Salimbene's Chronicle, translated by G. G. Coulton",
+ "row_ids": [
+  "salimbene_from-st-francis-to-dante_coulton1907--salimbene-extracts-from-the-chronicle-english-coulton-1907"
+ ],
+ "work_lines": [
+  57,
+  21517
+ ],
+ "in_brief": "G. G. Coulton's 1907 English selection from the chronicle of Salimbene, a Franciscan writing in the 1280s, woven into Coulton's own argument and other sources. Check who is speaking, and remember that Coulton reorders and trims the friar's text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "G. G. Coulton translates passages from the Chronicle of the Franciscan Salimbene (1221-1288) and surrounds them with his own narrative, notes and other medieval sources.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "TRANSLATIONS   FROM   THE   CHRONICLE   OF   THE"
+    },
+    {
+     "line": 1082,
+     "words": "public  is  to  translate  or  summarize  all  the  really  characteristic"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Coulton says Salimbene di Adamo was born to a noble family at Parma in 1221 and joined the Franciscans there at sixteen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1097,
+     "words": "was  born  of  a  noble  family  at"
+    },
+    {
+     "line": 2551,
+     "words": "and  on  February  4th,  at  the  age"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Salimbene says he is writing in 1284, forty-six years after he entered the Order. Other entries are dated 1287, and Coulton says the last event referred to belongs to May 1288.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2832,
+     "words": "say  :  for  it  is  46  years  to-day,  Saturday  the  Feast  of  St.  Gilbert,"
+    },
+    {
+     "line": 11710,
+     "words": "in  this  year  1287"
+    },
+    {
+     "line": 9993,
+     "words": "is  a  Papal  Bull  of  May  14,  1288"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Coulton says the chronicle was apparently first meant to edify Salimbene's niece, a nun of St. Clare, and quotes Salimbene saying he wrote plainly for her.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 772,
+     "words": "icle was  apparently  designed  at  first  for  the  edification  of  his  dear"
+    },
+    {
+     "line": 775,
+     "words": "style,  that  my  niece  for  whom  I  wrote  might  understand  as  she"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Coulton says he began after finding accredited textbooks unsatisfactory, and with a conviction that the key to modern problems lies in the so-called Ages of Faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Eleven  years  ago,  finding  it  impossible  to  get  from  the  accredited"
+    },
+    {
+     "line": 362,
+     "words": "modern  problems  is  to  be  found  in  the  so-called  Ages  of  Faith."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The source is a first-person chronicle that mixes autobiography, stories, digressions, long strings of Scripture and material from other chronicles; Coulton reduces it to order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1064,
+     "words": "the  Chronicle  in  the  exact  state  in  which  Salimbene  left  it."
+    },
+    {
+     "line": 1069,
+     "words": "pages  are  filled  with  mere  lists  of  Scripture  texts"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Coulton rearranges, summarizes and omits. He says omissions inside quotations are not marked, though page references let readers check his translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 990,
+     "words": "possible,  not  even  marking  the  necessarily  frequent  omissions"
+    },
+    {
+     "line": 993,
+     "words": "but  simply  giving  page-references  by  means  of  which  students"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Coulton disclaims impartiality and argues openly against the medieval ideal and Roman Catholic apologists; weigh his commentary as his own case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "This  present  study  lays  no  claim  to  impartiality  in  one"
+    },
+    {
+     "line": 190,
+     "words": "criticism  of  many  misstatements"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The held text is Coulton's English. He points readers to an appendix giving original Latin for matter he would not discuss in the main text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1090,
+     "words": "student  will,  however,  find  in  Appendix  C  the  original  Latin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the second edition, revised and enlarged, published in London by David Nutt in 1907, with more of the chronicle than the first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "REVISED  AND  ENLARGED"
+    },
+    {
+     "line": 114,
+     "words": "The  present  edition  contains  a  considerable  amount  of  fresh"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Coulton reports that the 1857 Parma edition was mutilated, that sheets were cut from the manuscript and parts erased, and that Holder-Egger was then publishing it whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "published  in  1857  at  Parma"
+    },
+    {
+     "line": 616,
+     "words": "will  never  be  read  ;  for  many  sheets  have  been  cut  out  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Coulton judges that Salimbene is partial here and there but shows it naively, and that he stands comparison with independent documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 872,
+     "words": "boasts.  With  all  his  partiality  here  and  there"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Salimbene says he let Abbot Joachim's doctrine go after Emperor Frederick's death and the passing of 1260, though Coulton says he still honoured Joachim as a prophet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8060,
+     "words": "Frederick,  and  the  passing  of  the  year  1260,  then  I  let  that  whole"
+    },
+    {
+     "line": 7791,
+     "words": "end  in  Joachim  as  a  prophet,  even  after  he  had  long  given  up"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Coulton says Salimbene spent his old age in his native Emilia, mainly at Reggio and Montefalcone, near Parma.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9987,
+     "words": "native  province  of  Emilia"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Coulton reports that the present manuscript breaks off, and that the author's own heading shows it once held more.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11758,
+     "words": "present  manuscript  breaks  off"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "lines 9985-9998 and 11755-11765, for when Salimbene stopped writing and died; Coulton reports only guesses, about 1288 to 1290"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The revival of 1233, the Alleluia",
+   "ref": "Chapter III",
+   "lines": [
+    1505,
+    1576
+   ],
+   "anchor": {
+    "line": 1509,
+    "words": "Alleluia,  which  endured  for  a  certain  season,  was  a  time  of  peace"
+   },
+   "speaker": "Salimbene, in Coulton's translation",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He describes crowds with banners, songs, sermons and a simple preacher of no religious order who blew a horn and led children in praise during the north Italian revival.",
+   "limit": "A recollection written decades later of what he saw as a boy; the chapter's opening lines are Coulton's."
+  },
+  {
+   "id": "p2",
+   "label": "Preachers who arranged their wonders",
+   "ref": "Chapter III",
+   "lines": [
+    1689,
+    1718
+   ],
+   "anchor": {
+    "line": 1690,
+    "words": "\"  One  thing  1  must  not  omit,  namely  that,  at  the  time  of  the"
+   },
+   "speaker": "Salimbene, in Coulton's translation",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "He reports that revival preachers agreed their times and themes beforehand, so that one could announce what another was preaching as if seen in the spirit.",
+   "limit": "One friar's report of particular preachers, told without open blame; it does not judge all reported miracles."
+  },
+  {
+   "id": "p3",
+   "label": "Leaving home for the friars",
+   "ref": "Chapter IV",
+   "lines": [
+    2655,
+    2776
+   ],
+   "anchor": {
+    "line": 2655,
+    "words": "Salimbene's  own  words  will  show.  (39.)  \"  My  father  was  sore"
+   },
+   "speaker": "Salimbene, in Coulton's translation",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "His father sought him back through the Emperor and the General, wept and cursed him; the boy refused, and recalls a vision of the Virgin.",
+   "limit": "The friar's own telling, long after; the father's side comes only through him.",
+   "read_with": "Lines 2600-2654 for his reception and the friars' rule for novices."
+  },
+  {
+   "id": "p4",
+   "label": "Why superiors should change often",
+   "ref": "Chapter VIII",
+   "lines": [
+    4839,
+    4960
+   ],
+   "anchor": {
+    "line": 4840,
+    "words": "be  noted  that  the  conservation  of  religious  Orders  lieth  in  the"
+   },
+   "speaker": "Salimbene, in Coulton's translation, with some parts summarised by Coulton",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "He argues that religious orders are kept sound by changing superiors often, and attacks abbots and other superiors who eat and drink better than those under them.",
+   "limit": "One Franciscan's complaint about his own order and others; it shows his view, not how all houses lived. \"Prelates\" here means officials of religious orders."
+  },
+  {
+   "id": "p5",
+   "label": "Two Joachites and a warning",
+   "ref": "Chapter XIII",
+   "lines": [
+    7800,
+    7900
+   ],
+   "anchor": {
+    "line": 7800,
+    "words": "(237)  \"When  King  Louis  was  on  his  first  passage  to  succour  the"
+   },
+   "speaker": "Salimbene, in Coulton's translation",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Two friars pressed him to study Joachim and foretold the crusade's failure from those books; a learned friend warned him off. One of the two, Gerardino, later died in the order's prison for his book.",
+   "limit": "His retrospect on a movement he later left. He defends the order's punishment of Gerardino, whose own side is not given.",
+   "read_with": "Lines 8059-8062 for when he gave the doctrine up."
+  },
+  {
+   "id": "p6",
+   "label": "The wine-porter taken for a saint",
+   "ref": "Chapter XXIV",
+   "lines": [
+    14998,
+    15080
+   ],
+   "anchor": {
+    "line": 14998,
+    "words": "temporaries.  (501)  \"  In  this  same  year  1279"
+   },
+   "speaker": "Salimbene, in Coulton's translation",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "A popular cult of a dead wine-porter spread with processions and gifts; a relic proved to be a clove of garlic, and he blames clergy and bishops who profited.",
+   "limit": "A hostile Franciscan witness with a stake in his own Order's saints. Coulton notes another chronicle speaks better of the man."
+  },
+  {
+   "id": "p7",
+   "label": "The Flagellants of 1260",
+   "ref": "Chapter XVI",
+   "lines": [
+    9520,
+    9594
+   ],
+   "anchor": {
+    "line": 9530,
+    "words": "among  the  common  people.      (465)      \"  The   Flagellants   came"
+   },
+   "speaker": "Salimbene, in Coulton's translation",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "After famine and plague, townspeople of all ranks scourged themselves in procession, made peace, restored goods and confessed; refusers were treated as limbs of Satan.",
+   "limit": "An approving participant's account of towns he knew; some rulers kept the movement out."
+  },
+  {
+   "id": "p8",
+   "label": "Antichrist already born, says Gerard",
+   "ref": "Chapter XIII",
+   "lines": [
+    8069,
+    8199
+   ],
+   "anchor": {
+    "line": 8081,
+    "words": "to  him  '  My  question  is  of  Antichrist"
+   },
+   "speaker": "Salimbene, reporting his talk with Gerard of Borgo San Donnino, in Coulton's translation",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Gerard tells him Antichrist is already born and is the reigning King of Castile. Salimbene mocks this, and later advises burning Gerard's book.",
+   "limit": "One friar's prediction, told by a man who had himself given up Joachim's doctrine after 1260. Salimbene still calls Gerard friendly, modest and devout."
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "chronica-minora-2-marcellinus-victor-tunnunensis-b/john-of-biclaro-chronicon-567-590",
+ "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+ "title": "John of Biclaro, Chronicle (567-590)",
+ "row_ids": [
+  "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894--john-biclaro"
+ ],
+ "work_lines": [
+  19379,
+  20489
+ ],
+ "in_brief": "A short Latin chronicle continuing Victor of Tunnuna. It sets emperors beside Visigothic kings and reaches Reccared's turn to the Catholic faith and the Council of Toledo. Its author writes as a Catholic about his own times, partly as an eyewitness.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The chronicle is headed as the work of John, abbot of the monastery of Biclaro.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19379,
+     "words": "lOHANNIS ABBATIS BICLARENSIS"
+    },
+    {
+     "line": 19822,
+     "words": "lOHANNIS ABBATIS MONASTERII BICLARENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Isidore, quoted by the editor, says John was a Goth from Lusitania, studied in Constantinople, was exiled to Barcelona for resisting Arianism, founded Biclaro, and became bishop of Gerona.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19387,
+     "words": "lohaunes, Isidoms"
+    },
+    {
+     "line": 19392,
+     "words": "huuc snpra dictus rex cum ad ncfandac haercsis"
+    },
+    {
+     "line": 19388,
+     "words": "Geruudcnsis eoclesutc episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A year-by-year chronicle, counted by emperors and Visigothic kings, which John's preface presents as the continuation of Eusebius, Jerome, Prosper and Victor of Tunnuna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19769,
+     "words": "Post Eusebium Caesariensis ecclesiae episcopum"
+    },
+    {
+     "line": 19842,
+     "words": "QVI EST LEOVEGILDI REGIS SECVNDVS ANNVS"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "John says he records events of his own times, partly as he saw them himself and partly as he learned them from trustworthy people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19776,
+     "words": "quod oculata fide pcrvidimus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He states his purpose as passing on to later generations, briefly, what was done in his times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19778,
+     "words": "ad posteros notcscenda brevi stilo transmittere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a Catholic: Arianism is for him an abominable heresy, and he likens Reccared at Toledo to Constantine and Marcian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20412,
+     "words": "nefanda haeresis"
+    },
+    {
+     "line": 20401,
+     "words": "renovans temporibus nostris antiquum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The editor notes that although John suffered under Leovigild, the chronicle treats that king with great admiration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19432,
+     "words": "quod nihilominus in chronicis eundem regem summa"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The text runs to Reccared's fourth year. The editor dates John's writing to 590; later imperial and papal dates may be John's own additions, though a note says the papal one is not his.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19744,
+     "words": "scripsit autem lohannes, si haec recte se habent"
+    },
+    {
+     "line": 19443,
+     "words": "itaque qui in chronicis"
+    },
+    {
+     "line": 20301,
+     "words": "praeest anuis XV non sunt lohannis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor finds the chronology faulty: John, like other writers of his age, did not avoid errors, partly misled at the start by Victor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19472,
+     "words": "Egregius scriptor in chronologia ab erroribus"
+    },
+    {
+     "line": 19711,
+     "words": "Erravit in ipso principio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The editor says the site of the monastery of Biclaro is unknown and rejects a proposed identification resting on a likeness of names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19435,
+     "words": "Biclarum ei nomen fuisse"
+    },
+    {
+     "line": 19437,
+     "words": "ignoratur. nam quod auctores Hispani"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor says Isidore of Seville plundered this chronicle, as he did Victor's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19763,
+     "words": "Expilavit eum paritcr atque Victorem Isidorus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Marginal notes, many about Saragossa, were once attributed to John; the editor calls that wholly wrong and prints them separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20496,
+     "words": "a Perezio attributa lohanni Biclarensi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The chronicle is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19774,
+     "words": "annorum et quac acta sunt in mundo"
+    },
+    {
+     "line": 14,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Mommsen's Latin edition (MGH Auctores antiquissimi 11, 1894), held as raw scan text with critical notes mixed into the pages.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Chronica minora saec. IV. V. VI. VII., vol. II"
+    },
+    {
+     "line": 18,
+     "words": "Raw djvu OCR of a critical edition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The oldest surviving manuscript is of the thirteenth century. The editor also depends on the copies of the sixteenth-century collector Perez, whose best manuscripts are now lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17201,
+     "words": "antiquissimus libcr Matritensis"
+    },
+    {
+     "line": 16863,
+     "words": "a Perezio usurpati nunc desiderantur"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The editor places the writing in John's years as abbot at Biclaro, before he became bishop of Gerona.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19439,
+     "words": "ibi abbas constitutus et"
+    },
+    {
+     "line": 19440,
+     "words": "scripsit chronica haec continuata"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's preface, lines 19379-19765, John's preface, lines 19769-19778, and the ending, lines 20428-20479; beyond later generations no readers found named there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Justin II restores Chalcedon and adds the creed",
+   "ref": "Justin II, year 1",
+   "lines": [
+    19780,
+    19790
+   ],
+   "anchor": {
+    "line": 19785,
+    "words": "ea, quae contra synodum C!alchcdonensem fuerant commentiita"
+   },
+   "speaker": "John",
+   "questions": [
+    "C6.S7",
+    "C7.S4"
+   ],
+   "establishes": "John says Justin undid measures against Chalcedon and had the people in every catholic church sing the creed of the 150 fathers before the Lord's Prayer.",
+   "limit": "A pro-Chalcedon writer's short report of an emperor's order, not of how widely it was done. He wrote later, in Spain; the editor thinks he was living in Constantinople at the time."
+  },
+  {
+   "id": "p2",
+   "label": "African peoples and the faith",
+   "ref": "Justin II, year 3",
+   "lines": [
+    19827,
+    19835
+   ],
+   "anchor": {
+    "line": 19834,
+    "words": "Maccurritarum gens his temporibus Christi fidem recepit"
+   },
+   "speaker": "John",
+   "questions": [],
+   "establishes": "He records that the Garamantes asked through envoys for peace with the Roman state and a share in the Christian faith, and got both; and that the Makurritae received the faith of Christ.",
+   "limit": "One sentence each; who brought the faith is left open. So is who the Makurritae were: the 1894 editor's note suggests a people of Mauretania, the held file's header Makuria.",
+   "read_with": "Lines 19941-19942: Makurrite envoys bring gifts to Justin in Constantinople."
+  },
+  {
+   "id": "p3",
+   "label": "Leovigild's Arian synod at Toledo",
+   "ref": "Leovigild, year 12",
+   "lines": [
+    20154,
+    20160
+   ],
+   "anchor": {
+    "line": 20154,
+    "words": "Leovegildus rex in urbera Toletanam synodum episcoporum sectae Arrianac"
+   },
+   "speaker": "John",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C7.S1"
+   ],
+   "establishes": "John says Leovigild gathered the Arian bishops and changed their rule: converts from the Roman religion need no rebaptism, only laying on of hands, communion and an altered doxology. Many went over, he says.",
+   "limit": "A Catholic opponent's summary; that greed moved converts more than force is his judgment. 'From our catholic faith' is the editor's correction: the manuscripts read 'to'."
+  },
+  {
+   "id": "p4",
+   "label": "Hermenegild's revolt and death",
+   "ref": "Leovigild, years 11-17",
+   "lines": [
+    20114,
+    20246
+   ],
+   "anchor": {
+    "line": 20187,
+    "words": "Leovegildus rex civitatcm Ilispalenscm congregato exercitu obsidet"
+   },
+   "speaker": "John",
+   "questions": [],
+   "establishes": "Hermenegild rebels at Seville in Queen Gosuintha's faction; Leovigild besieges, captures and exiles him; Sisbert kills him at Tarragona; the Suevic kingdom is taken.",
+   "limit": "John's compact political narrative, which treats the son as a rebel. These entries tell of a revolt; they do not present it as a quarrel over faith. Other events stand between."
+  },
+  {
+   "id": "p5",
+   "label": "Reccared becomes Catholic",
+   "ref": "Reccared, year 1",
+   "lines": [
+    20313,
+    20324
+   ],
+   "anchor": {
+    "line": 20313,
+    "words": "Reccaredus primo regni sui anno"
+   },
+   "speaker": "John",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "John says Reccared turned Catholic, won Arian clergy more by reasoned talk than command, brought Goths and Sueves into the church, and restored seized property.",
+   "limit": "A Catholic's favourable summary, written close to the events. It shows how the change was presented, not how every Goth received it."
+  },
+  {
+   "id": "p6",
+   "label": "The Council of Toledo",
+   "ref": "Reccared, year 4 (a. 590 in the margin)",
+   "lines": [
+    20391,
+    20422
+   ],
+   "anchor": {
+    "line": 20391,
+    "words": "Sancta synodus cpiscoporum totius Ilispaniac"
+   },
+   "speaker": "John",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C2.S5"
+   ],
+   "establishes": "Seventy-two bishops meet at the king's order; Reccared hands in a written confession; Leander and Eutropius lead the business; John traces Arianism's history.",
+   "limit": "An admiring account by a Catholic contemporary; a summary, not the council's own acts. The marginal year is the editor's reckoning; in a note he dates the council to 589."
+  },
+  {
+   "id": "p7",
+   "label": "Plague in Constantinople",
+   "ref": "Justin II, year 7",
+   "lines": [
+    19930,
+    19934
+   ],
+   "anchor": {
+    "line": 19933,
+    "words": "In regia urbe mortalitas inguinalis plagae"
+   },
+   "speaker": "John, speaking as one who saw it",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Justin falls gravely ill, variously explained as a brain disorder or demons; a plague breaks out in which John says he saw many thousands die.",
+   "limit": "A very brief notice. The eyewitness claim covers the deaths; the explanations of the emperor's illness are reported opinions."
+  }
+ ]
+}

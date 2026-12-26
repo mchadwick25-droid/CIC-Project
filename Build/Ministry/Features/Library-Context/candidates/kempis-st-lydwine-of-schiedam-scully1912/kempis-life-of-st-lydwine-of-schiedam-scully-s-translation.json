@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-st-lydwine-of-schiedam-scully1912/kempis-life-of-st-lydwine-of-schiedam-scully-s-translation",
+ "file": "kempis_st-lydwine-of-schiedam_scully1912.txt",
+ "title": "Life of Lydwine of Schiedam, by Thomas a Kempis (Scully's English)",
+ "row_ids": [
+  "kempis_st-lydwine-of-schiedam_scully1912--kempis-life-of-st-lydwine-of-schiedam-scully-s-translation"
+ ],
+ "work_lines": [
+  102,
+  7248
+ ],
+ "in_brief": "A life of Lydwine, a sick woman of Schiedam who died in 1433, reworked by Thomas a Kempis from an earlier Life for fellow canons near Briel. It tells of long suffering, prayer, care for the poor, visions and miracles. Scully's translator's introduction argues for accepting the facts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Scully calls this Thomas a Kempis's least original work: an edition of John Brugman's Life that keeps Brugman's wording almost throughout.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "of all the works of Thomas a Kempis cer"
+    },
+    {
+     "line": 127,
+     "words": "A comparison with the latter shows that almost"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The prologue's writer calls himself \"Brother N., a poor pilgrim\" and says he has read a Life of Lydwine and rewritten it more briefly and clearly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1354,
+     "words": "Brother N., a poor pilgrim"
+    },
+    {
+     "line": 1365,
+     "words": "read through the book1 of the life of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Scully says Brugman's first Life is little more than a Latin version of a German biography by John Gerlac, a relative who lived in Lydwine's house.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "biography of his holy kinswoman soon after her death in German"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The prologue addresses the Canons Regular of the monastery of St Elizabeth near Briel, men of the writer's own Order and Rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1352,
+     "words": "Regular of the monastery of St. Eliza"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says the brothers had long wanted the book and their Prior urged him to do it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1381,
+     "words": "counsel of your venerable Prior came and urged"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer says that on the advice of certain religious he left out many things that might trouble simple souls, choosing what would teach virtue and humble imitation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1389,
+     "words": "advice of certain religious I have omitted"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's life in two parts: the first mainly on Lydwine's sufferings and works of mercy, the second on her inner life, visions and death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "In the First Book he narrates"
+    },
+    {
+     "line": 638,
+     "words": "Second Book treats more directly of the inner"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The last chapter dates three miracles to 1448, so the book in this form was probably finished no earlier. Lydwine herself died in 1433.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7204,
+     "words": "miracles have come to pass by God"
+    },
+    {
+     "line": 784,
+     "words": "the Saint's happy death"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Whether Brugman wrote the first Life was questioned: Hirsche denied it. Pohl argues against Hirsche, and says nobody doubts that Thomas used that Life.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 20122,
+     "words": "Atque quin Thomas in sua Vita Lidewigis"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 20127,
+     "words": "Neque praeter Hirschium"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 20132,
+     "words": "opinatus Brugmannum illam scripsisse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Scully argues that the reported facts, however marvellous, should be accepted once proof is given, and prints a 1421 letter of Schiedam's town officers about her ailments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "there is nothing for it but to accept the facts"
+    },
+    {
+     "line": 282,
+     "words": "letter which the Governors of the city of Schiedam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book was written in Latin; Scully translates from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "from the quaint Latin of a Kempis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Scully translated from Pohl's text, edited from Thomas's autograph at Louvain. He signs his introduction at St Ives, All Hallows 1910; this London printing was passed for print in 1912.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "London: Burns & Oates"
+    },
+    {
+     "line": 1317,
+     "words": "edited from the autograph of a Kempis"
+    },
+    {
+     "line": 1334,
+     "words": "All Hallows, 1910"
+    },
+    {
+     "line": 44,
+     "words": "Die 25 Mariiit 1912"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected machine reading, with page heads and footnotes running into the text. Check quotations against the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged apart from this header"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The writer says almost all he tells is matter for wonder, beyond his own experience, and he leaves the judgment of it to his betters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1398,
+     "words": "fit subject for wonder, surpassing my"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Scully says the author does not follow the order of time, gives very few dates, and wrote simply to edify his brothers. For most of the visions, Scully says, Lydwine is the only authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 596,
+     "words": "his time, our Author does not follow the"
+    },
+    {
+     "line": 235,
+     "words": "herself is our sole authority"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "A note in the Louvain autograph, which Pohl thinks sixteenth-century, says it is in the author's own hand and shortened from the main legend, leaving out what seemed faulty and superstitious.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 18555,
+     "words": "manu saeculi, ut videtur, sexti decimi"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 18558,
+     "words": "prototypus est manu authoris scriptus"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 18560,
+     "words": "relictis lis quae mendosa et superstitiosa"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 102-1345, and the prologue; where Thomas did this work was not settled there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: what the writer changed in his source, and why",
+   "ref": "Part I, prologue",
+   "lines": [
+    1348,
+    1430
+   ],
+   "anchor": {
+    "line": 1389,
+    "words": "I have omitted"
+   },
+   "speaker": "The writer, calling himself Brother N.",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The writer says he shortened an existing Life, divided it into two parts and left out matter that might cause doubt, so as to teach imitation.",
+   "limit": "His own short account of his editing, given in general terms."
+  },
+  {
+   "id": "p2",
+   "label": "Long fevers borne for others",
+   "ref": "Part I, ch. 8",
+   "lines": [
+    2211,
+    2337
+   ],
+   "anchor": {
+    "line": 2302,
+    "words": "for the conversion of any sinner"
+   },
+   "speaker": "The writer, reporting Lydwine's words",
+   "questions": [
+    "C14.S1",
+    "C3.S5"
+   ],
+   "establishes": "Her illness is read as God's discipline for her good, borne willingly to win sinners' conversion and souls' release from purgatory.",
+   "limit": "A saint's life written to edify; the meaning given to her suffering is the writer's and his sources'."
+  },
+  {
+   "id": "p3",
+   "label": "Learning to meditate on the Passion through sickness",
+   "ref": "Part II, ch. 1",
+   "lines": [
+    3554,
+    3695
+   ],
+   "anchor": {
+    "line": 3672,
+    "words": "according to the number of the Seven Canonical Hours"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C14.S1",
+    "C7.S3"
+   ],
+   "establishes": "At first she complained and wept bitterly; her confessor taught her to meditate on the Passion, and after struggle she found sweetness in it.",
+   "limit": "One woman's case as told by clergy; it is not a general method shown to work for all who suffer."
+  },
+  {
+   "id": "p4",
+   "label": "Lydwine sees purgatory and receives a veil from Mary",
+   "ref": "Part II, ch. 7",
+   "lines": [
+    4239,
+    4422
+   ],
+   "anchor": {
+    "line": 4247,
+    "words": "rapt by the spirit who bore her"
+   },
+   "speaker": "The writer, narrating her vision",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls are shown tormented according to their faults, and she afflicts her own body afterwards for her friends' relief; saints and Mary comfort her.",
+   "limit": "A reported vision in a saint's life; it shows what was believed and told, not doctrine defined."
+  },
+  {
+   "id": "p5",
+   "label": "Her caution in saying whether the dead were saved",
+   "ref": "Part II, ch. 18",
+   "lines": [
+    5744,
+    5803
+   ],
+   "anchor": {
+    "line": 5750,
+    "words": "Very cautious and circumspect was this"
+   },
+   "speaker": "The writer, quoting Lydwine's replies",
+   "questions": [],
+   "establishes": "Asked about a rumour that she had declared the dead Duke William saved, she gave a guarded reply that left the messenger more uncertain, though she sometimes said that certain departed religious were saved.",
+   "limit": "The writer offers it as a warning about visions of the dead. Her reply about the Duke is indirect, though its wording points against the rumour."
+  },
+  {
+   "id": "p6",
+   "label": "The crucified Child, the host and frequent communion",
+   "ref": "Part II, ch. 22",
+   "lines": [
+    6052,
+    6261
+   ],
+   "anchor": {
+    "line": 6137,
+    "words": "changed into a sacramental host"
+   },
+   "speaker": "The writer, with a translator's footnote",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "She longs to receive often; a vision becomes a host, which the doubtful parish priest gives her, and she later receives more frequently.",
+   "limit": "A miracle story about one exceptional woman; the footnote says the writer passes over the priest's conduct."
+  },
+  {
+   "id": "p7",
+   "label": "Giving what she had to the poor",
+   "ref": "Part I, ch. 16",
+   "lines": [
+    2899,
+    2941
+   ],
+   "anchor": {
+    "line": 2914,
+    "words": "distributed to the poor"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "After her mother's death Lydwine sold the silver ornaments and household goods left to her, passed on alms, and sent food and drink to the poor through her attendants.",
+   "limit": "An example in a saint's life of one woman's charity."
+  },
+  {
+   "id": "p8",
+   "label": "Three healings credited to her after her death",
+   "ref": "Part II, ch. 33",
+   "lines": [
+    7045,
+    7247
+   ],
+   "anchor": {
+    "line": 7064,
+    "words": "worthy men testifying to her sanctity"
+   },
+   "speaker": "The writer, citing Doctor William Sonderdank",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Cures at Delft, Gouda and Leyden are credited to her merits, with a physician's witness offered as proof.",
+   "limit": "Testimony gathered to show holiness and reported through the writer; not an independent medical record."
+  }
+ ]
+}

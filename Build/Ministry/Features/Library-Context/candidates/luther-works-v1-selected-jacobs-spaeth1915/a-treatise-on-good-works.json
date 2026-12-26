@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/a-treatise-on-good-works",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "A Treatise on Good Works (Luther, 1520)",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--a-treatise-on-good-works"
+ ],
+ "work_lines": [
+  6237,
+  10628
+ ],
+ "in_brief": "Luther's 1520 German treatise for lay readers. It argues that good works are what God commands and become good through faith, then works through the Ten Commandments, taking up prayer, fasting, Sunday, household duties and failings in church and state.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is Luther's; the dedicatory letter to Duke John of Saxony is signed Dr. Martin Luther at Wittenberg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6809,
+     "words": "Dr. Martin Luther.\n\nFrom Wittenberg"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume dates it 1520; the introduction says Luther could send Melanchthon a printed copy on June 8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6713,
+     "words": "A TREATISE ON GOOD WORKS\n\n1520"
+    },
+    {
+     "line": 6343,
+     "words": "on June 8. he could send Melanchthon"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The introduction says Spalatin reminded Luther of a promise; it began as a sermon for his congregation and outgrew that form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6329,
+     "words": "reminded\nLuther of a promise"
+    },
+    {
+     "line": 6339,
+     "words": "it far outgrew the bounds of a sermon"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Luther writes that the question of good works has been raised, and that he is accused of forbidding good works when he exalts faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6745,
+     "words": "the\nquestion of Good Works, in which"
+    },
+    {
+     "line": 6858,
+     "words": "they accuse me of forbidding good works"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a treatise in numbered sections. Good works are those God has commanded, faith is the chief of them and makes the rest good, and this is worked out commandment by commandment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6817,
+     "words": "We ought first to know that there are no good works"
+    },
+    {
+     "line": 6841,
+     "words": "all good works must be done and receive from\nit"
+    },
+    {
+     "line": 7459,
+     "words": "The second work, next to faith, is the work of the Second"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Dedicated to Duke John of Saxony, it is written in German for unlearned lay people, which Luther says he is not ashamed to do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6722,
+     "words": "John, Duke of\nSaxony"
+    },
+    {
+     "line": 6775,
+     "words": "to preach and to\nwrite in German for the unlearned laymen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Luther argues his own side against church teaching that, as he describes it, counts mainly praying in church, fasting, almsgiving, rites and pilgrimages as good works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6868,
+     "words": "they are made to\nconsist only of praying in church"
+    },
+    {
+     "line": 7174,
+     "words": "running to Rome and to\nthe saints"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It was composed in German, under a title the introduction gives in its early German spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6344,
+     "words": "_Von den gutenwerckenn"
+    },
+    {
+     "line": 6361,
+     "words": "preaching and writing German to the\nuntaught laity"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The dedication mentions an earlier small book accepted by Elector Frederick, John's brother; the introduction identifies it as the Tessaradecas, a book of consolation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6737,
+     "words": "has not despised, but graciously accepted my slight book"
+    },
+    {
+     "line": 6364,
+     "words": "_Tessaradecas\nconolatoria_"
+    },
+    {
+     "line": 10437,
+     "words": "The _Tessaradecas consolatoria_, printed in the present"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The introduction reports eight editions within seven months, six more from 1521 to 1525, and a Latin translation in 1521.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6654,
+     "words": "passed through eight editions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "In this 1915 Philadelphia volume the contents page gives both introduction and translation to A. T. W. Steinhaeuser, but the introduction printed here is signed M. Reu.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "Print Basis: Philadelphia: A. J. Holman Company, 1915"
+    },
+    {
+     "line": 63,
+     "words": "Introduction (A. T. W. Steinhaeuser)\n    Translation (A. T. W. Steinhaeuser)\nTREATISE ON THE NEW"
+    },
+    {
+     "line": 6677,
+     "words": "M. Reu.\n\nWartburg Seminary"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The held text dates the dedication from Wittenberg \"March 39th\", an impossible date that is probably a scanning or printing fault; check it before citing a day.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6811,
+     "words": "March 39th, A.D. 1520"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The introduction is warmly admiring, calling the work's principle a return to New Testament teaching; that is a 1915 Lutheran judgment, not a finding of the text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6632,
+     "words": "a return to the dear teaching of the New Testament"
+    },
+    {
+     "line": 6677,
+     "words": "M. Reu.\n\nWartburg Seminary"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Section numbers start again at each commandment from the Third onward, so a reference must name the commandment as well as the number.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6418,
+     "words": "a new numeration of sections begins with the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Luther builds on the Ten Commandments and scripture, and cites Augustine and Bernard along the way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6820,
+     "words": "to know God's\ncommandments"
+    },
+    {
+     "line": 7109,
+     "words": "St. Augustine well says"
+    },
+    {
+     "line": 8212,
+     "words": "So St Bernard[27] instructs"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The introduction says the Third and Fourth Commandments fill nearly half the work: worship, prayer, bodily discipline and rest, then the duties of children, parents, and those under church or civil superiors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6523,
+     "words": "The argument on the Third and Fourth Commandments claims nearly"
+    },
+    {
+     "line": 6532,
+     "words": "Luther discusses the Fourth Commandment as fully"
+    },
+    {
+     "line": 6533,
+     "words": "The exercise of faith, according to this Commandment, consists in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the treatise itself was written, beyond the dedication's Wittenberg: introduction and dedication, lines 6237-6811"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith as the first and best good work",
+   "ref": "Sections I to III",
+   "lines": [
+    6813,
+    6902
+   ],
+   "anchor": {
+    "line": 6817,
+    "words": "there are no good works except"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Luther teaches that only what God commands is a good work, that faith in Christ is the highest, and that daily tasks done in faith please God.",
+   "limit": "His argument in 1520 against narrower ideas of good works; the opponents' views appear only as he states them."
+  },
+  {
+   "id": "p2",
+   "label": "Trusting God in suffering and torment of conscience",
+   "ref": "Sections VII and VIII",
+   "lines": [
+    7006,
+    7059
+   ],
+   "anchor": {
+    "line": 7010,
+    "words": "when\nthey suffer in body"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C14.S1",
+    "C4.S4"
+   ],
+   "establishes": "He ranks trusting God's favour amid suffering above active works, and trusting it when conscience feels condemned as the highest faith.",
+   "limit": "A teacher's counsel to believers; he says few experience the highest stage. It says God in mercy appoints such sufferings, but it is not a full answer to why God allows them."
+  },
+  {
+   "id": "p3",
+   "label": "Daily sins, and where faith comes from",
+   "ref": "Sections XVI and XVII",
+   "lines": [
+    7370,
+    7449
+   ],
+   "anchor": {
+    "line": 7373,
+    "words": "at times I fall"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C4.S4",
+    "C4.S1"
+   ],
+   "establishes": "Faith trusts that daily sins are forgiven and rises again even after a deadly sin; it does not come from works but is given through Christ.",
+   "limit": "Luther's own answer to an imagined objector. It adds that one must still fear because of the works."
+  },
+  {
+   "id": "p4",
+   "label": "Praying in faith when the answer is not given",
+   "ref": "Third Commandment, sections IV to VI",
+   "lines": [
+    8206,
+    8331
+   ],
+   "anchor": {
+    "line": 8208,
+    "words": "We should pray, not as the custom is"
+   },
+   "speaker": "Martin Luther, citing Bernard and scripture",
+   "questions": [
+    "C7.S3",
+    "C14.S2",
+    "C14.S4"
+   ],
+   "establishes": "Prayer should ask earnestly for a real need, trust it is heard, set God no terms, and be begun even with weak faith.",
+   "limit": "Instruction, not a record of how people prayed. The answer to unanswered prayer is Luther's own pastoral one."
+  },
+  {
+   "id": "p5",
+   "label": "Common prayer in the mass",
+   "ref": "Third Commandment, sections XI and XII",
+   "lines": [
+    8484,
+    8566
+   ],
+   "anchor": {
+    "line": 8487,
+    "words": "the prayer which really belongs"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "He wants the whole congregation praying together for all people, friend and foe, calls this the church's greatest power, and says only a trace of the ancient practice survives at the end of the sermon.",
+   "limit": "What he wished for, set against his complaint about current custom; his claim about ancient practice is brief and unargued."
+  },
+  {
+   "id": "p6",
+   "label": "Sunday, rest and fasting",
+   "ref": "Third Commandment, sections XVII to XXI",
+   "lines": [
+    8745,
+    8970
+   ],
+   "anchor": {
+    "line": 8749,
+    "words": "in Hebrew \"Sabbath\" means \"rest,\""
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "The Sabbath is now Sunday. Bodily rest is no longer God's command; the church ordains it so people can hear God's word. Fasting is only for subduing the flesh and should not ordinarily ruin health.",
+   "limit": "Luther's position in 1520, including his wish that saints' festivals move to Sunday; not a description of actual practice."
+  },
+  {
+   "id": "p7",
+   "label": "Failings of church authority and resisting abuses",
+   "ref": "Fourth Commandment, sections VII to XI",
+   "lines": [
+    9375,
+    9553
+   ],
+   "anchor": {
+    "line": 9377,
+    "words": "to honor and obey the\nspiritual mother"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C6.S2",
+    "C6.S8",
+    "C6.S3"
+   ],
+   "establishes": "He orders obedience to the church except against the first three Commandments, attacks neglect and Roman office-trading, calls councils useless while rulers must swear to leave Rome unchanged, and asks lay rulers to open reform.",
+   "limit": "Sharp polemic from one side in 1520; it is evidence of his charges, not proof of each abuse."
+  },
+  {
+   "id": "p8",
+   "label": "Servants, masters, wives, and the limits of obedience",
+   "ref": "Fourth Commandment, sections XVIII to XXI",
+   "lines": [
+    9766,
+    9896
+   ],
+   "anchor": {
+    "line": 9768,
+    "words": "obedience of\nservants and workmen"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C9.S4",
+    "C8.S2"
+   ],
+   "establishes": "He teaches servants and wives to obey and masters and husbands to be considerate, but says obedience ends where rulers command against God, as in an unrighteous war.",
+   "limit": "Household and civic advice of one preacher; the wife is treated only briefly. Servants here are servants and workmen.",
+   "read_with": "Fourth Commandment, sections XII and XIII (lines 9556-9620): unjust temporal rule is still to be obeyed unless it compels wrongdoing"
+  }
+ ]
+}

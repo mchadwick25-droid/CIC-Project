@@ -1,0 +1,508 @@
+{
+ "schema_version": 1,
+ "work_key": "macarius-metropolitan-velikie-minei-chetii-septemb/joseph-of-volokolamsk-dukhovnaia-gramota-monastic-rule-in-th",
+ "file": "macarius-metropolitan_velikie-minei-chetii-september-1-13-chu_arkheograficheskaia-kommissiia1868.txt",
+ "title": "Joseph of Volokolamsk's Spiritual testament: the rule for his monastery",
+ "row_ids": [
+  "macarius-metropolitan_velikie-minei-chetii-september-1-13-chu_arkheograficheskaia-kommissiia1868--joseph-of-volokolamsk-dukhovnaia-gramota-monastic-rule-in-the-great-menaion-reader-september-9"
+ ],
+ "work_lines": [
+  33926,
+  41303
+ ],
+ "in_brief": "Joseph's long rule for his Dormition monastery, in Church Slavonic, set down in old age and illness. It orders prayer, meals, clothing, work and enclosure, defends written rules from Russian example, and sets penalties. Its stories of Russian monasteries serve his argument.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself as the abbot Joseph and says he set these things down while still alive, so they would be kept during his life and after it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33946,
+     "words": "ный и недостойный Тосихъ игуменъ противу"
+    },
+    {
+     "line": 33949,
+     "words": "и еще живъ сый изложихь с1а написана,"
+    },
+    {
+     "line": 33950,
+     "words": "'ако да и сущу ми съ вами и по моемь"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says old age and many illnesses warn him of death, and that an abbot must answer for those under him if he does not correct them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33954,
+     "words": "смертнаа, чала, уготовляется. Въпадохъ убо"
+    },
+    {
+     "line": 33955,
+     "words": "въ многа и различныя болёзни, и"
+    },
+    {
+     "line": 33962,
+     "words": "истязанъ имать быти о всфхъ настомтель"
+    },
+    {
+     "line": 33968,
+     "words": "сфщи ихъ отъ зла, ‘и не отефцаетъ. Кровь"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to the abbot who follows him and to all his brothers, from first to last, in the monastery of the Dormition of the Mother of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33935,
+     "words": "ДО ПОСЛЬДНЯГО, ВЪ ОБИТЕЛИ ПРЕСЛАВНЫЯ"
+    },
+    {
+     "line": 33941,
+     "words": "ха, зав5щеваю и мвляю духовному"
+    },
+    {
+     "line": 33944,
+     "words": "п всфмь, мже о Христф, браллямь МОиМЪ,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "This is a monastic rule with a testament's opening. Its list of chapters covers church order, meals, clothing, night talk, leaving, work, drink, women and boys.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33930,
+     "words": "О МАНАСТЫРСКОМЪ И ИНОЧЕСКОМЪ УСТРОЕНШ,"
+    },
+    {
+     "line": 34076,
+     "words": "1. О еже како подобаетъ попечеше"
+    },
+    {
+     "line": 34106,
+     "words": "отрочятомъ и о иныхъ нужныхъ винахъ."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The later chapters defend writing rules, instruct the abbot, restate the rule briefly, charge the senior brothers, and set penalties for those who break it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34108,
+     "words": "10. Отв$щаше любозазорнымъ и"
+    },
+    {
+     "line": 34113,
+     "words": "11. 1Мко подобаетъ настоятелю учити"
+    },
+    {
+     "line": 34116,
+     "words": "12. Духовная грамота вторая въкратцЪ"
+    },
+    {
+     "line": 34122,
+     "words": "13. О еже како подобаетъ съборнымъ и"
+    },
+    {
+     "line": 34132,
+     "words": "не сущу настоятелю, давати запр5шеше"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says he dares nothing of his own will and supports each rule from the divine writings. At the end he says he changed a few things to suit the custom of the land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36831,
+     "words": "ви, о пищи же и о питм и о одеждахъ и о"
+    },
+    {
+     "line": 36834,
+     "words": "ради коемуждо пр$дашю свфдЪте|льство"
+    },
+    {
+     "line": 36836,
+     "words": "чет‘ши разумютъ, мко мы отъ своея воля"
+    },
+    {
+     "line": 41277,
+     "words": "жественыхь писанй, точию мало что"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The chapter on penalties says it draws on sacred canons, the ascetic words of Basil the Great and the Typikon of Theodore the Studite.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40868,
+     "words": "правилъь и отъ постныхъ словесъ"
+    },
+    {
+     "line": 40869,
+     "words": "Великаго Васила и отъ Типика"
+    },
+    {
+     "line": 40870,
+     "words": "таго Оеодора Стущйскаго. Слово 14."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He answers critics who say Russia's holy fathers taught by word only and wrote no rules, and argues from their lives that they upheld strict order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36964,
+     "words": "не, кольма паче нын$. | Аще ли кто"
+    },
+    {
+     "line": 36968,
+     "words": "ши, иже в Рус'стЪй земли не писали предана"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "His stories of Russian monasteries serve his argument. Some he says he heard from elders, so treat them as his case, not as tested history.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 37171,
+     "words": "Киршла. Такоже слышахомъ отъ великаго"
+    },
+    {
+     "line": 37325,
+     "words": "же слышахомъ отъ благоговЪфйныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The Life printed before it places the writing of this rule after Joseph's dispute with the archbishop ended. That is a disciple's ordering of events, not a stated year.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32874,
+     "words": "менъ же Тосифъ оть сея велика напасти"
+    },
+    {
+     "line": 32877,
+     "words": "бралю множащуся, и написа имъ о"
+    },
+    {
+     "line": 32880,
+     "words": "всвхъ службахъ, мже суть въ обители, мже"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The Life says the brothers often read this work, as if hearing Joseph speak, and try to keep what he handed down, the abbot and senior elders especially.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32884,
+     "words": "наа бралля чясто прочитающе, и коже въ"
+    },
+    {
+     "line": 32885,
+     "words": "зерцало смотряще, и ако отъ живыхъ устъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "An editors' footnote says the copy marked 'С.' (Sofia) lacks both Joseph's Life and this testament. Their foreword calls the Sofia copy earlier than the other two, with some articles not yet in it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31180,
+     "words": "*#) Въ С. этого «житйя» и слфдующей за нимъ «духовной грамоты» нЪтъ."
+    },
+    {
+     "line": 244,
+     "words": "Этотъ списокъ составленъ ранфе"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The Archaeographic Commission printed it in 1868 within the Great Menaion, edited by P. Savvaitov, with the Tsarsky manuscript as base and two copies compared.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "(ем. стр. 0. По полнот$ и исправности этоть списокъ въ нашемъ изданши принятъ за"
+    },
+    {
+     "line": 232,
+     "words": "оеновной. Лруме спиеки употреблены для с личешя: изъ нихъ взяты слова,"
+    },
+    {
+     "line": 253,
+     "words": "} П. Саввайтовъ."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The text is Church Slavonic; the edition keeps the manuscript's spelling in part, replaces some letters and numerals, and adds punctuation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "ОЛАВЯНО-РУССКОЙ ПИСЬМЕННОСТИ"
+    },
+    {
+     "line": 209,
+     "words": "Для сохранешя въ печатномъ текет$ Великихь Миней Четихъ главнфишихЪь"
+    },
+    {
+     "line": 218,
+     "words": "| 0, кс и пс; 2) чиелительныя славянекя у квы замВнены арабекими цыфрами; 3) слова,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Life also quotes a short testament to the Grand Prince. This long rule is a different text, so say which one is meant when citing Joseph's testament.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33346,
+     "words": "не къ Господу, и написа с1ю духовную:"
+    },
+    {
+     "line": 33364,
+     "words": "ради симъ моимъ писашемъ предаю"
+    },
+    {
+     "line": 33930,
+     "words": "О МАНАСТЫРСКОМЪ И ИНОЧЕСКОМЪ УСТРОЕНШ,"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan garbles many Slavonic letters and drops headings and column numbers into the lines. Check any wording against page images before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33927,
+     "words": "ПРЕПОДОБНАГО ИГУМЕНА Т0оСиФА"
+    },
+    {
+     "line": 34789,
+     "words": "пиши и о пити. Слово 2-е."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement of where it was written: the opening, lines 33926-34076, and the ending, lines 41150-41303"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Joseph writes: the abbot's account at the judgment",
+   "ref": "Opening and list of chapters",
+   "lines": [
+    33926,
+    34206
+   ],
+   "anchor": {
+    "line": 33962,
+    "words": "истязанъ имать быти о всфхъ настомтель"
+   },
+   "speaker": "Joseph, in his own person",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Sick and ageing, he fears judgment, urges his brothers to care for their souls now, and lists the chapters, promising reward to keepers and punishment to neglecters.",
+   "limit": "An abbot speaking to his own monks. The fear of judgment is used to press monastic discipline."
+  },
+  {
+   "id": "p2",
+   "label": "How to stand at prayer in church",
+   "ref": "Chapter 1, church order",
+   "lines": [
+    34207,
+    34785
+   ],
+   "anchor": {
+    "line": 34378,
+    "words": "сътисни свои руцв, и съедини свои нозЪВ, и"
+   },
+   "speaker": "Joseph, quoting fathers",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Monks are to come early, stay to the dismissal, stand with hands clasped and feet together, eyes closed, mind gathered, without talk; talkers are corrected.",
+   "limit": "A rule for monks' common prayer. It includes quoted authorities who allow forceful correction of talkers; it does not show how often this was done."
+  },
+  {
+   "id": "p3",
+   "label": "Silence, equal food and care of the sick at table",
+   "ref": "Chapter 2, the refectory",
+   "lines": [
+    34786,
+    35210
+   ],
+   "anchor": {
+    "line": 34902,
+    "words": "самъ тоже постражешь. На трапезф пища"
+   },
+   "speaker": "Joseph, quoting fathers",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Monks eat together in silence while a reading is heard, bring nothing of their own and share the same food, though each may fast at one of three levels. The sick get what they need.",
+   "limit": "What the rule requires in one monastery. It is not a record of daily practice."
+  },
+  {
+   "id": "p4",
+   "label": "Poor clothing and nothing of one's own",
+   "ref": "Chapter 3, clothing and goods",
+   "lines": [
+    35211,
+    35695
+   ],
+   "anchor": {
+    "line": 35455,
+    "words": "устроеше: аще кто въехощеть съвръшеное"
+   },
+   "speaker": "Joseph, quoting fathers",
+   "questions": [
+    "C10.S3",
+    "C12.S2"
+   ],
+   "establishes": "Clothes are to be plain and few, nothing taken without blessing and nothing held as private. Three levels are set out, from one worn garment of most kinds to a few spares.",
+   "limit": "An ideal for monks who have renounced the world, not a teaching that lay believers must own nothing."
+  },
+  {
+   "id": "p5",
+   "label": "No women and no beardless boys in the monastery",
+   "ref": "Chapters 8 and 9",
+   "lines": [
+    36649,
+    36830
+   ],
+   "anchor": {
+    "line": 36708,
+    "words": "Не подобаетъ же в’ монастыр жити"
+   },
+   "speaker": "Joseph, quoting fathers",
+   "questions": [],
+   "establishes": "Women and boys are kept out as dangers to monks' chastity; boys who come are fed outside the walls, and business with them is done there.",
+   "limit": "It leans on older writers' harsh words about women, though Joseph says the ban is not from disgust at their nature. It shows a monastic fear of temptation and is bound to that setting."
+  },
+  {
+   "id": "p6",
+   "label": "Russian abbots who kept the rule, and resistance to those who did not",
+   "ref": "Chapter 10, the Russian fathers",
+   "lines": [
+    36853,
+    37170
+   ],
+   "anchor": {
+    "line": 37130,
+    "words": "глаголаху. Блажен’ный же Досией толико"
+   },
+   "speaker": "Joseph, telling what he read and heard",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "He defends written rules, praises Sergius and Kirill, and tells how elders at Kirill's monastery resisted three later abbots who neglected his customs, even under blows. A prince had the third removed.",
+   "limit": "Told to prove his own case for strict order. The abbots criticised have no voice here."
+  },
+  {
+   "id": "p7",
+   "label": "The whole rule in short",
+   "ref": "Chapter 12, the second testament",
+   "lines": [
+    38113,
+    38358
+   ],
+   "anchor": {
+    "line": 38132,
+    "words": "подобаеть имЪфти попечеше о"
+   },
+   "speaker": "Joseph, in his own person",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He repeats briefly the rules on church, table, clothing, night talk, going out, common work, drink, women and boys. A woman who wishes to pray may be led into the church and out again.",
+   "limit": "A summary for those who want it short. It gives rules, not reasons."
+  },
+  {
+   "id": "p8",
+   "label": "Penalties for breaking the common rule",
+   "ref": "Chapter 14 and its penalties",
+   "lines": [
+    40858,
+    41303
+   ],
+   "anchor": {
+    "line": 40910,
+    "words": "Аще кто не поспфетъ ко всякому изню"
+   },
+   "speaker": "Joseph, citing Basil, Theodore and the Ladder",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A willing brother is forgiven without penance. Careless monks are given bread and water, prostrations, exclusion from church and table, iron bonds or expulsion, by the abbot and senior brothers' judgment.",
+   "limit": "A penal code for a monastery. It says other sins are dealt with under the canons; it does not show how penalties were applied."
+  }
+ ]
+}

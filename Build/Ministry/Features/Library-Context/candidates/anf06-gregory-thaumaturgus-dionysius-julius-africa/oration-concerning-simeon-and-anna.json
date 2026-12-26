@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/oration-concerning-simeon-and-anna",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Oration on Simeon and Anna (the meeting in the temple)",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--oration-concerning-simeon-and-anna"
+ ],
+ "work_lines": [
+  37071,
+  38138
+ ],
+ "in_brief": "A festival sermon on the day Simeon and Anna met the child Jesus in the temple, printed under Methodius's name. It praises Mary at length and speaks sharply of unbelieving Jews. The edition's own notes doubt its soundness and early date.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the oration among the works of Methodius. The preacher refers back to his own dialogue on chastity, which is how the sermon presents itself as his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37083,
+     "words": "Although I have"
+    },
+    {
+     "line": 37084,
+     "words": "in my dialogue on chastity"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "An editorial note calls the text obviously corrupt and reports Dupin's statement that neither the ancients nor Photius mention it. It adds that the style resembles Methodius in many places.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37077,
+     "words": "Published by Pantinus, 1598, and obviously corrupt"
+    },
+    {
+     "line": 37078,
+     "words": "not mentioned by the ancients, nor even by"
+    },
+    {
+     "line": 37079,
+     "words": "The style resembles that of Methodius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The edition's notes judge that the Marian passages show interpolation, and one says the whole oration is probably later than the Council of Ephesus of 431.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37844,
+     "words": "suggests at least interpolation, subsequent to the"
+    },
+    {
+     "line": 37917,
+     "words": "This must have been interpolated after the Council of Ephesus"
+    },
+    {
+     "line": 37918,
+     "words": "The whole Oration is probably"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The introduction says Methodius was martyred about the year 312. If the oration is his, it was preached before then; one of the edition's notes thinks the whole of it probably later than 431.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29763,
+     "words": "about the year 312, he suffered martyrdom"
+    },
+    {
+     "line": 37918,
+     "words": "The whole Oration is probably"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The sermon was given on a feast day recalling how Mary presented the child in the temple and Simeon received him. An editorial note calls it the feast of the Purification.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37159,
+     "words": "We keep festival, not"
+    },
+    {
+     "line": 37351,
+     "words": "she presented Him there to God the Father"
+    },
+    {
+     "line": 37841,
+     "words": "feast of the Purification"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preacher addresses a gathered church of hearers, asks them to keep silence, and calls them a most holy congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37156,
+     "words": "And do you, my divine and"
+    },
+    {
+     "line": 37299,
+     "words": "ye congregation most holy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a festival sermon in high rhetorical style. It expounds Isaiah's temple vision and Luke's account, gives speeches to Mary and Simeon, and closes with long greetings of praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37169,
+     "words": "Come, therefore, Isaiah, most solemn of preachers"
+    },
+    {
+     "line": 37609,
+     "words": "in words to this effect: Receive, O reverend senior"
+    },
+    {
+     "line": 38099,
+     "words": "Hail to thee for ever, thou virgin"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher speaks of the Son and Spirit as sharing one essence or substance with the Father, calls Mary mother of God, and speaks to her and to Simeon directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37246,
+     "words": "who is of one and the same essence with Him"
+    },
+    {
+     "line": 38046,
+     "words": "Light of one substance with God and the Father"
+    },
+    {
+     "line": 38120,
+     "words": "O holy mother of God, remember us"
+    },
+    {
+     "line": 38122,
+     "words": "And do thou also, O honoured"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translator's notes quote the sermon's Greek wording and compare an earlier editor Pantinus's renderings of it into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37151,
+     "words": "It seems better to retain this. Pantinus would substitute"
+    },
+    {
+     "line": 37441,
+     "words": "Pantinus translates triplicem sanctitatis rationem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text here is an English translation in the Ante-Nicene Fathers series. The introduction says Methodius's works were translated almost entirely from Migne's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29795,
+     "words": "The following translation has been made almost"
+    },
+    {
+     "line": 29796,
+     "words": "entirely from the text of Migne"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The sermon speaks harshly of Jews who did not believe: it calls them foolish, contrasts Anna with an ungrateful synagogue, and reads their city's destruction as punishment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37967,
+     "words": "therefore, the foolish Jewish children"
+    },
+    {
+     "line": 38018,
+     "words": "the dreadful destruction"
+    },
+    {
+     "line": 38027,
+     "words": "foreknowledge of these events, oppose the bringing in of the thankful"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The edition's notes argue that the addresses to Mary are rhetoric, not prayer or worship. That is the editors' reading; the preacher himself asks Mary to remember the congregation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37479,
+     "words": "This apostrophe is not prayer nor worship"
+    },
+    {
+     "line": 37896,
+     "words": "Apostrophes like the above; panegyrical"
+    },
+    {
+     "line": 38120,
+     "words": "remembrance. O holy mother of God, remember us"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The translator, unlike the added notes, treats the sermon as Methodius's: he suggests its \"storms of the enemy\" may allude to Diocletian's persecution, in which Methodius died.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38085,
+     "words": "Methodius perhaps alludes to Diocletian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "An editorial note says the oration was published by Pantinus in 1598.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37077,
+     "words": "Published by Pantinus, 1598"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the oration, lines 37071-38138, and the introduction to Methodius, lines 29728-29820"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "manuscript history in the introduction, lines 29728-29820, and the oration's notes"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The feast and its joy",
+   "ref": "section I",
+   "lines": [
+    37083,
+    37167
+   ],
+   "anchor": {
+    "line": 37089,
+    "words": "For to-day the council chamber of the divine oracles"
+   },
+   "speaker": "the preacher",
+   "questions": [],
+   "establishes": "The sermon opens a feast day, contrasts it with pagan Greek banquets, and announces grace in place of the law's stern decree.",
+   "limit": "One preacher's festal rhetoric; the edition's notes question the text's date and soundness."
+  },
+  {
+   "id": "p2",
+   "label": "The virgin birth and the Son",
+   "ref": "sections III (end) and IV",
+   "lines": [
+    37298,
+    37372
+   ],
+   "anchor": {
+    "line": 37328,
+    "words": "she might conceive without"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The preacher teaches that Mary conceived without a man, and that the Son begotten of the Father without mother was born of her without a human father.",
+   "limit": "Shows how this sermon argues the point; it does not show how widely or how early such language was used."
+  },
+  {
+   "id": "p3",
+   "label": "The hymn put in Simeon's mouth",
+   "ref": "section VIII",
+   "lines": [
+    37661,
+    37753
+   ],
+   "anchor": {
+    "line": 37726,
+    "words": "was, not of works of righteousness"
+   },
+   "speaker": "Simeon, in a speech the preacher composes beyond Luke's words",
+   "questions": [
+    "C4.S1",
+    "C4.S2"
+   ],
+   "establishes": "The speech ties salvation to God's own love and mercy, not to works of righteousness, and traces human weakness to the first forefather's sin.",
+   "limit": "A sermon speech, not Simeon's recorded words; it is praise, not a worked-out doctrine of grace or original sin."
+  },
+  {
+   "id": "p4",
+   "label": "Praise addressed to Mary",
+   "ref": "section X",
+   "lines": [
+    37833,
+    37919
+   ],
+   "anchor": {
+    "line": 37849,
+    "words": "mother of God, thou that givest light"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The preacher greets Mary with a long chain of titles and Old Testament figures and says her praise is not empty flattery.",
+   "limit": "The edition's notes judge this language a later interpolation; do not take it as third-century practice without that warning.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p5",
+   "label": "Against restoring the demons",
+   "ref": "section XIII",
+   "lines": [
+    38032,
+    38098
+   ],
+   "anchor": {
+    "line": 38068,
+    "words": "did He come into the world to restore; nor will He restore"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C3.S3"
+   ],
+   "establishes": "The preacher denies that Christ came or will come to restore the fallen demons, and calls those who imagine this impious advocates of the devil.",
+   "limit": "One sermon of disputed date. It speaks only of the demons here, not of the fate of all people."
+  },
+  {
+   "id": "p6",
+   "label": "Asking Mary and Simeon to remember",
+   "ref": "section XIV",
+   "lines": [
+    38099,
+    38138
+   ],
+   "anchor": {
+    "line": 38120,
+    "words": "remembrance. O holy mother of God, remember us"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The sermon ends by asking Mary to remember the congregation and Simeon to be their patron and advocate, then praises Christ as true God and true man.",
+   "limit": "Disputed text: the notes suggest interpolation here. It is one sermon's address, not a rule of prayer."
+  },
+  {
+   "id": "p7",
+   "label": "Unbelief and the smoke in the temple",
+   "ref": "sections XI-XII",
+   "lines": [
+    37920,
+    38031
+   ],
+   "anchor": {
+    "line": 37967,
+    "words": "therefore, the foolish Jewish children"
+   },
+   "speaker": "the preacher",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Simeon stands for Israel and Anna for the Gentile church; the smoke in Isaiah's vision is read as wrath on Jews who refused to believe.",
+   "limit": "Polemic from a preacher about Jews; it is not evidence of what Jews of his day said or did."
+  }
+ ]
+}

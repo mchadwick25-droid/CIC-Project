@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "suso-little-book-of-eternal-wisdom-1910/walter-hilton-parable-of-the-pilgrim-printed-with-suso-s-lit",
+ "file": "suso_little-book-of-eternal-wisdom_1910.txt",
+ "title": "Walter Hilton, Parable of the Pilgrim (the form printed with Suso's Little Book, 1910)",
+ "row_ids": [
+  "suso_little-book-of-eternal-wisdom_1910--walter-hilton-parable-of-the-pilgrim-printed-with-suso-s"
+ ],
+ "work_lines": [
+  361,
+  668
+ ],
+ "in_brief": "A short parable of a pilgrim bound for Jerusalem, whose guide teaches him humility, love of Jesus and perseverance through temptation. It comes from Walter Hilton's Scale of Perfection, and the 1910 volume says Father Baker abridged it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1910 volume ascribes the parable to Walter Hilton; its title page calls him Canon of Thurgarton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "PARABLE OF THE PILGRIM"
+    },
+    {
+     "line": 48,
+     "words": "BY WALTER HILTON Canon of Thurgarton"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The 1910 foreword calls Hilton a Carthusian monk; Underhill (1923) says it is now established that he was an Augustinian canon of Thurgarton.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "the celebrated \"Parable of the Pilgrim,\" taken"
+    },
+    {
+     "line": 111,
+     "words": "describe him as a Carthusian monk",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 113,
+     "words": "it is now estab",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Underhill reports that Hilton died on 24 March 1395-6; this dates the author, not the 1910 wording.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "He died, according to the most",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 137,
+     "words": "March 24th, 1395-6",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The parable comes from Hilton's Scale of Perfection, Book II: a pilgrim's story in chapter 21, with warnings about enemies matching chapter 22.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1876,
+     "words": "He inserts the whole of the parable",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 11727,
+     "words": "There was a man that would go to Jerusalem",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 12049,
+     "words": "How a man that is in this waij shall have enemies",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The foreword says Father Baker, a Benedictine, abridged it; Underhill says Baker put the whole parable into his Holy Wisdom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "monk, and afterwards abridged by the venerable"
+    },
+    {
+     "line": 1876,
+     "words": "He inserts the whole of the parable",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a teaching parable: a guide directs a pilgrim on a long and dangerous road to Jerusalem, with humility and charity as companions and temptations to be endured.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 363,
+     "words": "A certain man had a great desire to go to Jeru"
+    },
+    {
+     "line": 376,
+     "words": "and directions that I shall give you"
+    },
+    {
+     "line": 408,
+     "words": "two necessary instruments, Humility and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In the Scale, Hilton offers this example to a reader who wants some way of working to come nearer to the soul's reforming.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11718,
+     "words": "for thou covetest for to have",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 11724,
+     "words": "I shall tell thee by example of a good pilgrim",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The 1910 foreword asks devout readers to read it again and again before studying Suso's book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "The devout reader is earnestly requested to read"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Underhill says Hilton addressed the Scale to an anchoress, and that Book I was first a complete work; this parable stands in Book II.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1197,
+     "words": "addressed himself, it is true, to a recluse",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 1562,
+     "words": "Book I was originally a complete Work",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The guide speaks as one who has never reached Jerusalem himself, yet assures the pilgrim that his directions will bring him there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "you have so good a will,\" said the guide"
+    },
+    {
+     "line": 395,
+     "words": "never so happy as to be in Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This version is in modern English. The Scale it comes from is an English work, whose spelling Underhill modernized for her 1923 edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 363,
+     "words": "A certain man had a great desire to go to Jeru"
+    },
+    {
+     "line": 1923,
+     "words": "regarded as one of the greatest treasures of",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 1924,
+     "words": "English religious literature. The spelling is",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "It was printed in 1910 by the Angelus Company as an addition to Suso's Little Book of Eternal Wisdom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "TO WHICH IS ADDED THE CELEBRATED"
+    },
+    {
+     "line": 53,
+     "words": "THE ANGELUS COMPANY"
+    },
+    {
+     "line": 30,
+     "words": "die 14° Apritis, 1910"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The wording differs from Underhill's text of the same chapter, so quote it as this abridged form, not as Hilton's own words.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 402,
+     "words": "must be firmly grounded in the truths of the"
+    },
+    {
+     "line": 11798,
+     "words": "The beginning of the high way",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In Underhill's text of the chapter, Jerusalem means 'sight of peace' and stands for contemplation in perfect love of God; the 1910 foreword likewise speaks of the Vision of Peace.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hilton_scale-of-perfection_underhill1923.txt",
+     "line": 11790,
+     "words": "for to say as sight of peace, and betokeneth"
+    },
+    {
+     "line": 350,
+     "words": "which Hilton designates as the Vision of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "Underhill (1923) thinks Hilton's works were probably written at Thurgarton Priory in Nottinghamshire, though his last years may have been spent elsewhere.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "Thurgarton Priory near Southwell",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 130,
+     "words": "possibility, however, that his last years",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Underhill (1923) suggests Book II of the Scale, the parable's source, was written in the last quarter of the fourteenth century, probably after 1380.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1628,
+     "words": "that it was composed during the last quarter",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 1629,
+     "words": "of the fourteenth century",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The road to Jerusalem: faith, humility and love",
+   "ref": "opening directions",
+   "lines": [
+    361,
+    465
+   ],
+   "anchor": {
+    "line": 400,
+    "words": "The advice is briefly this"
+   },
+   "speaker": "the guide to the pilgrim",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Before setting out the pilgrim needs Catholic faith and penance, then humility and charity, looking more to Jesus's goodness than to his own vileness.",
+   "limit": "One English mystic's direction for those seeking perfection, in an abridged modern form; it is not a full account of salvation."
+  },
+  {
+   "id": "p2",
+   "label": "Falling, and fears about past sins",
+   "ref": "the journey's trials",
+   "lines": [
+    466,
+    635
+   ],
+   "anchor": {
+    "line": 481,
+    "words": "If it should ever happen that through some of"
+   },
+   "speaker": "the guide to the pilgrim",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "A pilgrim who falls should return by the Church's remedies and go on; he should not believe suggestions that his penance or confession was insufficient.",
+   "limit": "Addressed to a pilgrim who has already done penance and received absolution before setting out; one mystic's counsel, not church law."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer and practices may be changed",
+   "ref": "the works on the way",
+   "lines": [
+    527,
+    578
+   ],
+   "anchor": {
+    "line": 534,
+    "words": "To conclude, remember that your principal aim"
+   },
+   "speaker": "the guide to the pilgrim",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Rest and innocent recreation are allowed; prayer, reading and other works are means to love Jesus and may be changed when they stop helping.",
+   "limit": "Advice on personal devotions for a serious seeker, not a rule about public worship or the sacraments."
+  }
+ ]
+}

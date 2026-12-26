@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "all-saints-bristol-pre-reformation-records-part2-b/the-pre-reformation-records-of-all-saints-church-bristol-par",
+ "file": "all-saints-bristol_pre-reformation-records-part2_burgess2000.txt",
+ "title": "All Saints' Church, Bristol: the churchwardens' accounts to 1530 (ed. Burgess, Part 2)",
+ "row_ids": [
+  "all-saints-bristol_pre-reformation-records-part2_burgess2000--the-pre-reformation-records-of-all-saints-church-bristol-part-2-the-churchwardens-accounts-ed-clive-burgess-br"
+ ],
+ "work_lines": [
+  185,
+  27262
+ ],
+ "in_brief": "The yearly money accounts of the wardens of All Saints', Bristol, up to 1530, with Clive Burgess's introduction. They cover rents, repairs, lights, church equipment and anniversaries for benefactors. Burgess modernises the English and warns that much parish life goes unrecorded here.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are the churchwardens' yearly accounts of rents and other receipts and of spending, kept as unbound booklets that show signs of audit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "It  prints  the  churchwardens’  accounts"
+    },
+    {
+     "line": 462,
+     "words": "The  latter  appear  to  be  audited  documents"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The accounts are reported by the parish's wardens, whom contemporaries called proctors. Burgess finds that handwriting often changes from year to year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "accounts  (or  proctors’  accounts,  to  employ  the  term"
+    },
+    {
+     "line": 545,
+     "words": "generally  changes  from  one  year  to  the  next"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume prints accounts from two early survivals of the 1440s and a series from 1463-64 to 1530. Burgess chose 1530 as a stopping point, though the series continues.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "These  survive  in  a  reasonably  complete"
+    },
+    {
+     "line": 198,
+     "words": "A  terminal  date  of  1530  has  been  imposed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Burgess holds that the records were kept so that at an official church visitation the parish could show that the laity's basic duties were being met.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1327,
+     "words": "records  were  kept  so  that  at  visitation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The early accounts read as the wardens reporting to the parish, addressing it as 'Sirs'. The 1530 account is closed before the vicar and parishioners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 669,
+     "words": "This,  Sirs,  is  the  money  which"
+    },
+    {
+     "line": 27254,
+     "words": "in  the  presence  of  the  vicar  and  parisshons  the  day"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "All Saints' was a small, central parish at the heart of Bristol, with about 180 communicants according to Burgess.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "With  180  houselling"
+    },
+    {
+     "line": 309,
+     "words": "At  the  heart  of  Bristol"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Burgess says the accounts hold much information from lay people about their part in running the parish, and that All Saints' had an unusually large share of wealthy parishioners.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "lay-generated  information"
+    },
+    {
+     "line": 388,
+     "words": "disproportionate  number  of  wealthy  parishioners"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Burgess warns that much parish activity and money lies outside these accounts, which more often record extras and top-up payments than the essentials.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1376,
+     "words": "over  and  above  canonical  necessities"
+    },
+    {
+     "line": 1466,
+     "words": "more  often  occupied  with  extras  rather  than  essentials"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The series has gaps and damage, and some totals were left blank, so sums and runs of years need checking before use.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "There  are  obviously  gaps"
+    },
+    {
+     "line": 506,
+     "words": "totals  have  been  left  blank"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The accounts are in English, with occasional Latin headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1993,
+     "words": "While  the  accounts  are  in  English"
+    },
+    {
+     "line": 7594,
+     "words": "[Heading  in  Latin]  Rental  of  the  church"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Burgess's edition (Bristol Record Society, 2000) modernises vocabulary and syntax, turns roman numerals into arabic, keeps surnames as written and marks doubtful readings with question marks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1999,
+     "words": "has  been  modernised  with  both"
+    },
+    {
+     "line": 1995,
+     "words": "I  have  substituted  their  arabic  equivalents"
+    },
+    {
+     "line": 2030,
+     "words": "I  have  inserted  a  question  mark"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Because the wording is modernised, a quotation from this volume gives Burgess's version and not the wardens' exact late medieval English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1999,
+     "words": "has  been  modernised  with  both"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "This is the second of the parish's volumes. The first printed the Church Book, whose copies of the accounts are shortened and often drop details about devotion and ceremony.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "This  is  the  second  volume  in  a  series"
+    },
+    {
+     "line": 725,
+     "words": "accounts  included  in  the  All  Saints’  Church  Book  are  abbreviated"
+    },
+    {
+     "line": 842,
+     "words": "devotional  details  are  often  omitted"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The unbound booklets are kept in the Bristol Record Office. Burgess says most are in sound condition and easily legible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "presently  kept  in  the  Bristol"
+    },
+    {
+     "line": 551,
+     "words": "great  majority  of  which  are  in  sound  condition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Burgess says the wardens' spending went on rented property and the church building, on services owed to benefactors, and on cleaning, lights, vestments, books and other equipment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1210,
+     "words": "Not  only  did  churchwardens  have  to  maintain"
+    },
+    {
+     "line": 1253,
+     "words": "wardens  had  to  orchestrate  the  reciprocal"
+    },
+    {
+     "line": 1302,
+     "words": "Third,  the  wardens  paid  for"
+    },
+    {
+     "line": 1426,
+     "words": "obliged  to  provide  lights"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "How fully such accounts reflect parish life is disputed. Burgess says Kümin and Hutton assume they record most of what went on; he argues that they do not.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1395,
+     "words": "Both  authors  proceed  on  the"
+    },
+    {
+     "line": 1378,
+     "words": "serious  shortcomings  in  the  accounts"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The General Mind and the wardens' duties",
+   "ref": "Introduction",
+   "lines": [
+    1252,
+    1300
+   ],
+   "anchor": {
+    "line": 1260,
+    "words": "This  was  a  two-part  observance"
+   },
+   "speaker": "Clive Burgess, editor",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Benefactors and their gifts were declared to the parish before Ash Wednesday, followed by a communal anniversary with requiem; its cost grew despite a parish rule to limit it.",
+   "limit": "A modern editor's summary and judgement, quoting the parish's own wording in places."
+  },
+  {
+   "id": "p2",
+   "label": "Seats, burial places and the costs of 1449",
+   "ref": "Accounts, 1449",
+   "lines": [
+    2224,
+    2398
+   ],
+   "anchor": {
+    "line": 2357,
+    "words": "for  his  seat  and  his  wife"
+   },
+   "speaker": "The wardens of All Saints'",
+   "questions": [
+    "C10.S6",
+    "C12.S5"
+   ],
+   "establishes": "The wardens record Easter costs, and money received for seats for named men and women, for burial places in the church and for hiring a black cloth.",
+   "limit": "One year's entries from one parish; some amounts and names are uncertain in the edition."
+  },
+  {
+   "id": "p3",
+   "label": "A rood loft and new organs",
+   "ref": "Accounts, 1472-73",
+   "lines": [
+    4640,
+    4676
+   ],
+   "anchor": {
+    "line": 4661,
+    "words": "for  your  new  organs"
+   },
+   "speaker": "The wardens of All Saints'",
+   "questions": [
+    "C7.S4",
+    "C10.S6"
+   ],
+   "establishes": "Payments for making a rood loft with a singers' desk and enclosure, and over thirteen pounds to an organ maker for new organs to stand on it.",
+   "limit": "Shows what one wealthy urban parish paid for; the accounts alone do not show all who contributed."
+  },
+  {
+   "id": "p4",
+   "label": "Anniversaries for the dead",
+   "ref": "Accounts, 1521",
+   "lines": [
+    19283,
+    19455
+   ],
+   "anchor": {
+    "line": 19350,
+    "words": "prisoners  of  Newgate  in  bread"
+   },
+   "speaker": "The wardens of All Saints'",
+   "questions": [
+    "C3.S5",
+    "C10.S4"
+   ],
+   "establishes": "Yearly obits paid the vicar, priests, clerk and bellman, with bread for poor people, prisoners of Newgate, almshouses and a lazar house.",
+   "limit": "Payments that fulfil benefactors' terms; each obit differs, and the entries do not record what the recipients thought."
+  },
+  {
+   "id": "p5",
+   "label": "Closing the account before vicar and parish",
+   "ref": "Accounts, 1530, end",
+   "lines": [
+    27210,
+    27262
+   ],
+   "anchor": {
+    "line": 27254,
+    "words": "in  the  presence  of  the  vicar  and  parisshons"
+   },
+   "speaker": "The closing audit record of the 1530 account",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The year's surplus is reckoned, money put in the treasure coffer or given to the next proctor, and the accountant discharged before the vicar and parishioners.",
+   "limit": "Shows the procedure in one year; earlier accounts are less formal."
+  },
+  {
+   "id": "p6",
+   "label": "How the edition treats the originals",
+   "ref": "Introduction, Editorial technique",
+   "lines": [
+    1982,
+    2076
+   ],
+   "anchor": {
+    "line": 1999,
+    "words": "has  been  modernised  with  both"
+   },
+   "speaker": "Clive Burgess, editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The booklets, their dating, and the editor's rules: modernised English, nothing of substance omitted, guesses queried, unreadable words marked.",
+   "limit": "The editor's own account of his practice, in which he admits mistakes are likely."
+  }
+ ]
+}

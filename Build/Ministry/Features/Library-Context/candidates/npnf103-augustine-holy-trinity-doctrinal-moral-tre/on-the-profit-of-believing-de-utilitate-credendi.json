@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-profit-of-believing-de-utilitate-credendi",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On the Profit of Believing",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-profit-of-believing-de-utilitate-credendi",
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-profit-of-believing-de-utilitate-credendi-2"
+ ],
+ "work_lines": [
+  28696,
+  30448
+ ],
+ "in_brief": "Augustine, newly a presbyter, writes to his friend Honoratus, whom he had drawn toward the Manichees. He argues that trusting the Church's teaching before understanding it is reasonable, defends the Old Testament against Manichee attack, and tells of his own way back.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Retractations, quoted at the head of the work, claim it as Augustine's own book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28708,
+     "words": "Moreover now at Hippo-Regius as Presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introductory note says Augustine lists it first among the works he wrote as presbyter, an order he received at Hippo about the beginning of 391.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28717,
+     "words": "on the Profit of Believing first amongst those he"
+    },
+    {
+     "line": 28719,
+     "words": "beginning of the year 391"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is written to Honoratus, a friend Augustine himself had encouraged toward the Manichees; he hopes it may also profit anyone into whose hands it comes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28806,
+     "words": "You, not yet a Christian, who, through encouragement from me"
+    },
+    {
+     "line": 28762,
+     "words": "all, into whose hands it shall chance to come"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine sets out to show that the Manichees rashly attack those who follow the Catholic faith and believe before they can see the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28774,
+     "words": "prove to you, if I can, that the Manichees profanely and rashly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Augustine says he followed the Manichees for nearly nine years, remaining among those they call Hearers, drawn by their promise to teach by reason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28783,
+     "words": "during nearly nine years, spurning the religion"
+    },
+    {
+     "line": 28797,
+     "words": "they call of Hearers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "He says that in Italy certain disputations of the Bishop of Milan, whom an editor's note names as Ambrose, had almost moved him to want to inquire into the Old Testament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29558,
+     "words": "certain disputations of"
+    },
+    {
+     "line": 29560,
+     "words": "had almost moved me to desire"
+    },
+    {
+     "line": 29559,
+     "words": "i.e. S. Ambrose."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a book of argument written as a letter from one friend to another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28760,
+     "words": "you will perceive, I trust, from this letter of mine"
+    },
+    {
+     "line": 30427,
+     "words": "here let us end the book"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a Catholic against the group he left. In this book, he says, he has not yet begun to refute the Manichees, only tried to remove a false idea of Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30428,
+     "words": "that I have not yet begun to refute the Manichees"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For four ways of reading the Old Testament (history, aetiology, analogy, allegory) he uses Greek terms, saying he passes on what he has received.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28910,
+     "words": "according to ætiology, according to analogy, according to"
+    },
+    {
+     "line": 28912,
+     "words": "because I have so received"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The notes quote Augustine's later Retractations, which qualify several statements here. For one, he says his words on miracles meant that not so great ones happen now, not that none do.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30303,
+     "words": "there are none wrought even now"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The introductory note says Honoratus appears to have returned from Manichaeism, if he is the man who later wrote to Augustine from Carthage about 412.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28720,
+     "words": "appears to have been recovered from"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work has the Latin title De Utilitate Credendi, and the note quotes its Latin opening words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28702,
+     "words": "De Utilitate Credendi"
+    },
+    {
+     "line": 28713,
+     "words": "Si mihi Honorate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is C. L. Cornish's English translation; the introductory note says remarks from the Retractations are given in notes where the passages occur.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28704,
+     "words": "Translated by Rev. C. L. Cornish."
+    },
+    {
+     "line": 28731,
+     "words": "Retractations are given in notes to the passages where they"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The Retractations passage places the writing at Hippo Regius, where Augustine was then a presbyter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28708,
+     "words": "Moreover now at Hippo-Regius as Presbyter"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why two friends joined the Manichees",
+   "ref": "paragraphs 1-2",
+   "lines": [
+    28737,
+    28822
+   ],
+   "anchor": {
+    "line": 28780,
+    "words": "by pure and simple"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He says the Manichees promised to lead by reason without the terror of authority, and that this drew a proud young man and then his friend.",
+   "limit": "An account by a former member now arguing against them; what the Manichees taught is reported from his side."
+  },
+  {
+   "id": "p2",
+   "label": "Four ways of reading the Old Testament",
+   "ref": "paragraphs 5-9",
+   "lines": [
+    28907,
+    29123
+   ],
+   "anchor": {
+    "line": 28910,
+    "words": "according to ætiology, according to analogy, according to"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2c"
+   ],
+   "establishes": "The Old Testament is handed down by history, cause, agreement of the Testaments and allegory; he shows Christ and the Apostles using them, and says Christ removes the Law's veil.",
+   "limit": "One presbyter's method, argued against Manichee rejection of the Old Testament. A note records that he later explained 'the letter killeth' differently."
+  },
+  {
+   "id": "p3",
+   "label": "Do not learn a book from its enemies",
+   "ref": "paragraph 13",
+   "lines": [
+    29258,
+    29334
+   ],
+   "anchor": {
+    "line": 29266,
+    "words": "to desert expounders, who profess that they hold them"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He holds the Old Testament wholly true and lofty, and says one should learn it from teachers who love it, as pupils learn Virgil.",
+   "limit": "An argument to a friend who despised these books; it asserts their worth and does not here explain the hard passages."
+  },
+  {
+   "id": "p4",
+   "label": "His own search after leaving",
+   "ref": "paragraph 20",
+   "lines": [
+    29527,
+    29575
+   ],
+   "anchor": {
+    "line": 29554,
+    "words": "continued to unsew myself"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "He tells of doubting that truth could be found, praying with tears, being almost moved by the Bishop of Milan's disputations, and deciding to be a catechumen until he found what he wished.",
+   "limit": "His own telling, shaped to invite Honoratus to do likewise."
+  },
+  {
+   "id": "p5",
+   "label": "Is it wrong to believe before knowing?",
+   "ref": "paragraphs 22-24",
+   "lines": [
+    29605,
+    29765
+   ],
+   "anchor": {
+    "line": 29753,
+    "words": "there can be no friendship"
+   },
+   "speaker": "Augustine, answering questions he puts in his friend's mouth",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "Believing is not the same as being credulous; friendship and trust need it, and beginners in religion must trust before they understand.",
+   "limit": "The objections are Augustine's framing of his friend's view, not Honoratus's recorded words."
+  },
+  {
+   "id": "p6",
+   "label": "We believe who our parents are",
+   "ref": "paragraph 26",
+   "lines": [
+    29913,
+    29932
+   ],
+   "anchor": {
+    "line": 29914,
+    "words": "in what way may children do service to"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Children honour parents whom they cannot know by reason to be theirs; he says human society would fail if nothing unproved were believed.",
+   "limit": "An analogy in an argument for religious belief."
+  },
+  {
+   "id": "p7",
+   "label": "Miracles, and why they are not seen now",
+   "ref": "paragraph 34",
+   "lines": [
+    30243,
+    30316
+   ],
+   "anchor": {
+    "line": 30294,
+    "words": "Why, say you, do not those things take place now?"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Authority moves the unwise by miracles and by numbers; Christ's miracles gathered believers, and if such things were usual they would not amaze.",
+   "limit": "His early view. A note quotes his Retractations: not so great miracles now, not none at all.",
+   "read_with": "c10"
+  },
+  {
+   "id": "p8",
+   "label": "The authority of the Catholic Church",
+   "ref": "paragraph 35",
+   "lines": [
+    30321,
+    30371
+   ],
+   "anchor": {
+    "line": 30355,
+    "words": "through successions of Bishops"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He points to the Church's spread among many nations, its austere lives, martyrs, miracles and succession of bishops as reasons to trust its teaching.",
+   "limit": "A Catholic's case for his own church, in polemic. He says few live these virtues well. The editor's note takes 'apostolic chair' to mean the apostolic office in general."
+  }
+ ]
+}

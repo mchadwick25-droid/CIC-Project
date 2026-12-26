@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "work_key": "zacharias-scholasticus-vie-de-severe-po2-syr-fra-k/john-of-beth-aphthonia-life-of-severus-syriac-with-french",
+ "file": "zacharias-scholasticus_vie-de-severe-po2-syr-fra_kugener1903.txt",
+ "title": "Life of Severus by John, superior of the monastery of Beth Aphthonia (Syriac with French)",
+ "row_ids": [
+  "zacharias-scholasticus_vie-de-severe-po2-syr-fra_kugener1903--life-of-severus-john-beth-aphthonia"
+ ],
+ "work_lines": [
+  13112,
+  17121
+ ],
+ "in_brief": "A Life of Severus of Antioch from birth to death, written for Dometius by John, a monastery superior. It presents him as a holy opponent of Chalcedon and tells of prophecies and cures. The heading's John is a superior of Beth Aphthonia; the Life itself reports Bar Aphthonia's death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading says this Life was written by John, superior of the holy monastery of Beth Aphthonia, at the request of Dometius, who later became a bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13113,
+     "words": "Celle-ei a &te &crite par Jean"
+    },
+    {
+     "line": 13113,
+     "words": "du saint monastere de Deith-Aphthonia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The Life reports that Severus wrote a last long letter to the archimandrite John bar Aphthonia, who lived fifteen days after it and then died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16610,
+     "words": "au saint et vengrable archimandrite Jean"
+    },
+    {
+     "line": 16666,
+     "words": "venerable Jean surv&eut quinze jours"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Kugener notes that an eleventh-century manuscript extract attributes this Life to John bar Aphthonia, and calls that attribution false.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13049,
+     "words": "Le troisieme (A), le plus court"
+    },
+    {
+     "line": 13050,
+     "words": "attrıbue faussement A Jean"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The author says Dometius, having studied Severus's writings, wanted to know his life and urged him to write it, since no one else was able.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13180,
+     "words": "tu as egalement voulu connaitre la vie"
+    },
+    {
+     "line": 13185,
+     "words": "personne n’est ä m&me d’eerire l’histoire"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Dometius, and the closing words offer it to him and to other readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13120,
+     "words": "Je loue ton amour de la science"
+    },
+    {
+     "line": 17079,
+     "words": "je te l’ai oflerte"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a Life from birth to death with prophecies and miracles. The author says he has not written eulogies and could not cover the whole of Severus's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17069,
+     "words": "Je n’ai pas fait d’eloges"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The author writes after Severus's death: he recounts it, and says that cures happen above all now at his tomb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16744,
+     "words": "Peu de temps avant sa mort"
+    },
+    {
+     "line": 17058,
+     "words": "c'est, en eflet, surtout maintenant"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author writes as an opponent of Chalcedon and admirer of Severus: he calls the Leo of the Tome impious and presents Severus as an intercessor with God after death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15095,
+     "words": "selon le Tome (zus) de ’impie"
+    },
+    {
+     "line": 16915,
+     "words": "Dieu l’ayant institu& notre"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The author says he dealt with John the Canopite, one of Peter the Iberian's heirs, and passes on stories that older fathers told about the monk Theodore.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14363,
+     "words": "J’ai eu commerce avee Jean, dit le Canopite"
+    },
+    {
+     "line": 14480,
+     "words": "Quand nous nous sommes inform& au sujet"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Life says Severus wrote to a companion named Zachariah to sell his goods, give to the poor and send home his servants, when he turned to monastic life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14295,
+     "words": "du nom de Zacharie, de vendre ses"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The closing note says the abbot Mar Sergius translated the Life from Greek into Syriac; Kugener says the Greek is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17119,
+     "words": "Est finie Uhistoire de la vie"
+    },
+    {
+     "line": 17123,
+     "words": "a traduite du gree en syriaque"
+    },
+    {
+     "line": 182,
+     "words": "primitivement en grec, mais le texte grec en est perdu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Kugener prints the Berlin manuscript's Syriac, checked against a damaged London manuscript with lost leaves, with his own French translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12941,
+     "words": "TRADUITS ET ANNOTES"
+    },
+    {
+     "line": 12993,
+     "words": "Nous reproduisons"
+    },
+    {
+     "line": 12995,
+     "words": "Le manuserit de Londres a beaucoup soulfert"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Kugener says the Berlin manuscript is the older. Sachau had dated it to 741; Kugener thinks it probably ninth-century, and reports Wright's eleventh-century date for the London one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13017,
+     "words": "Sachau avait cru pouvoir dater de 741"
+    },
+    {
+     "line": 13018,
+     "words": "Wright le date du"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Kugener also used extracts of this Life in later Syriac chronicles: one by Pseudo-Dionysius, who does not name his source, and one by Michael the Syrian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13040,
+     "words": "Le premier (J) fait partie de la Chronique de Pseudo-Denys"
+    },
+    {
+     "line": 13045,
+     "words": "figure dans la Chronique de Michel le Syrien"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This file is raw scan text of the volume. The Syriac pages are garbled and only the French, itself full of scanning errors, can be read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "Raw djvu OCR of a whole PO volume"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Life's opening and ending (lines 13112-13390 and 16999-17127) and Kugener's notice (lines 12984-13060)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Severus reads Basil and Gregory and is baptised",
+   "ref": "Student years",
+   "lines": [
+    13676,
+    13925
+   ],
+   "anchor": {
+    "line": 13825,
+    "words": "ne füt baptise avant la eroissance"
+   },
+   "speaker": "John, the biographer",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Basil's and Gregory's sermons urging the unbaptised not to delay, a home custom of waiting until the beard grew unless death threatened, Severus's baptism at a martyr's shrine and journey to Jerusalem.",
+   "limit": "Told by a later admirer. The custom is stated for Severus's own country only.",
+   "read_with": "Zacharias's account of the same baptism, lines 4869-5306."
+  },
+  {
+   "id": "p2",
+   "label": "Peter the Iberian, ascetic and exorcist",
+   "ref": "Digression on Peter",
+   "lines": [
+    13985,
+    14282
+   ],
+   "anchor": {
+    "line": 14070,
+    "words": "possession * des demons"
+   },
+   "speaker": "John, the biographer",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "The story of an Iberian prince turned monk and bishop near Gaza, including his foresight and his casting a demon out of a girl.",
+   "limit": "Hagiography, told as a digression in praise of the man whose monastery Severus later joined and who is said to have foretold him."
+  },
+  {
+   "id": "p3",
+   "label": "Severus chosen and received as patriarch of Antioch",
+   "ref": "Accession",
+   "lines": [
+    15296,
+    15590
+   ],
+   "anchor": {
+    "line": 15305,
+    "words": "Severe sur le tröne"
+   },
+   "speaker": "John, the biographer",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "A council deposes Flavian, bishops, monks and lay people call for Severus, the emperor confirms, and crowds at Antioch demand that Chalcedon be anathematised.",
+   "limit": "A partisan account that stresses unanimity; the acclamations are as the author reports them.",
+   "read_with": "Zacharias, lines 7186-7262."
+  },
+  {
+   "id": "p4",
+   "label": "The patriarch's austerity, preaching and hymns",
+   "ref": "Patriarchate",
+   "lines": [
+    15621,
+    15763
+   ],
+   "anchor": {
+    "line": 15693,
+    "words": "il forma des chantres"
+   },
+   "speaker": "John, the biographer",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Severus keeps his monk's diet, removes the palace baths, and trains singers and composes hymns to draw people from the theatre to church.",
+   "limit": "An admirer's portrait of one patriarch; the effects he claims are his own judgment."
+  },
+  {
+   "id": "p5",
+   "label": "Severus prays against demons afflicting people in Antioch",
+   "ref": "Patriarchate",
+   "lines": [
+    15765,
+    15832
+   ],
+   "anchor": {
+    "line": 15765,
+    "words": "des demons en fureur"
+   },
+   "speaker": "John, the biographer, with Severus's prayer",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "A story that demons tormented people until Severus prayed, confessing the city's sins, and they left.",
+   "limit": "A miracle story from an admirer, written after the events."
+  },
+  {
+   "id": "p6",
+   "label": "Severus against the teaching that Christ's body could not suffer",
+   "ref": "Exile",
+   "lines": [
+    16135,
+    16282
+   ],
+   "anchor": {
+    "line": 16269,
+    "words": "Le grand docteur Severe montra"
+   },
+   "speaker": "John, reporting an opponent and then Severus",
+   "questions": [],
+   "establishes": "The author reports a bishop's view that Christ only seemed to suffer and die, and Severus's answer that the body was passible and mortal until the resurrection.",
+   "limit": "The opponent is quoted by a hostile writer in order to be refuted; read his own position elsewhere before judging it."
+  },
+  {
+   "id": "p7",
+   "label": "Anthimus of Constantinople comes over to Severus",
+   "ref": "Last visit to the capital",
+   "lines": [
+    16342,
+    16597
+   ],
+   "anchor": {
+    "line": 16467,
+    "words": "lui dit le docteur"
+   },
+   "speaker": "John, with speeches by Anthimus and Severus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Severus argues that accepting a council's condemnations means accepting its faith, and that a council rejecting Peter's faith has no power to bind or loose.",
+   "limit": "Speeches written by a partisan of Severus; they give one side's argument about which councils bind."
+  },
+  {
+   "id": "p8",
+   "label": "Severus's death, burial and relics",
+   "ref": "Ending",
+   "lines": [
+    16744,
+    17065
+   ],
+   "anchor": {
+    "line": 16848,
+    "words": "rien qu’en touchant cette pierre"
+   },
+   "speaker": "John, the biographer",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Severus resists a bath and is carried in clothed; his last words; belief that he now intercedes; and cures at the stone he lay on and at his tomb.",
+   "limit": "Devotional testimony from his own side about miracles; it shows how he was venerated, not independent evidence of cures."
+  }
+ ]
+}

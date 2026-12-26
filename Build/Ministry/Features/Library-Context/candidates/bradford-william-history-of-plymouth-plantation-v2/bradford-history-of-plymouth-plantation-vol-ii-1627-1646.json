@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "bradford-william-history-of-plymouth-plantation-v2/bradford-history-of-plymouth-plantation-vol-ii-1627-1646",
+ "file": "bradford-william_history-of-plymouth-plantation-v2_ford1912.txt",
+ "title": "Bradford's history of Plymouth Plantation, second volume, 1627 to 1646",
+ "row_ids": [
+  "bradford-william_history-of-plymouth-plantation-v2_ford1912--history-of-plymouth-plantation-v2"
+ ],
+ "work_lines": [
+  517,
+  19969
+ ],
+ "in_brief": "William Bradford, who served as governor at Plymouth, records the colony year by year from 1627 to 1646, copying letters into his narrative. He reads events as God's providence and writes from his church's side. The 1912 edition's footnotes are mixed into the scanned text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this history to William Bradford. It is Volume II of the Massachusetts Historical Society's edition, holding the yearly annals from 1627.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "By William Bradford"
+    },
+    {
+     "line": 517,
+     "words": "Anno Dom: -1627"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1912 edition's opening note says Bradford began writing in 1630, ended the annals at 1646 and wrote as late as 1650. The passenger list calls 1650 the present year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 1389,
+     "words": "Bradford began to write his History in 1630"
+    },
+    {
+     "line": 19926,
+     "words": "this present year,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The history runs year by year, mixing Bradford's narrative with copied letters and documents, such as a letter from Winthrop about the Pequot war.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12310,
+     "words": "I shall only relate the same as it is in a leter which came from Mr. Winthrop"
+    },
+    {
+     "line": 4856,
+     "words": "This second leter sheweth ther proceedings in their church"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "In Volume I Bradford says he dwells on the early troubles so that the settlers' children may see what their fathers came through and how God brought them along.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 8436,
+     "words": "that their children may see with what"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He also hopes that others in later times, engaged in similar weighty work, may make some use of it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 8439,
+     "words": "some use may be made hereof in after times by others"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Bradford writes as a member of the Plymouth church who also served as governor, though not in every year. He mourns Elder Brewster as a dear friend and reads events as God's providence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16750,
+     "words": "my dear and loving friend,"
+    },
+    {
+     "line": 17146,
+     "words": "the marvelous providence of God, that notwithstanding"
+    },
+    {
+     "line": 9555,
+     "words": "Bradford, was chosen Governor"
+    },
+    {
+     "line": 17833,
+     "words": "MR. EDWARD WINSLOW was chosen Gov"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The history is written in seventeenth-century English, and this edition keeps the old spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 1423,
+     "words": "graphy of the original has been preserved"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Worthington Chauncey Ford edited this 1912 edition. Most footnotes are his; others are marked as by Bradford, Thomas Prince or Charles Deane. Check who is speaking, since the notes interrupt the scanned text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 169,
+     "words": "now been carried out by Mr."
+    },
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 1430,
+     "words": "Notes by Bradford and Prince are not quoted"
+    },
+    {
+     "line": 5041,
+     "words": "Prince in Bradford MS"
+    },
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 1432,
+     "words": "All else has been added by the Editor"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The 1912 account says the manuscript was lost from view after Revolutionary Boston, was identified in the Bishop of London's Fulham Palace library, and was copied for Charles Deane's first printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20132,
+     "words": "All trace of it was lost for nearly"
+    },
+    {
+     "line": 20157,
+     "words": "then in the possession of the Bishop of London"
+    },
+    {
+     "line": 20196,
+     "words": "A transcript of the History was made and sent"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He tells the burning of the Pequot fort from the English side, reporting that they gave praise to God for a victory they thought wonderfully given.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12230,
+     "words": "but the victory seemed a sweete sacrifice"
+    },
+    {
+     "line": 12231,
+     "words": "they gave the prays therof to God"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Bradford says Elder William Brewster had borne his part with the Plymouth church for over thirty-six years in England, Holland and New England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16752,
+     "words": "had bore his parte in well and woe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is scan OCR with doubled spaces and damaged places, so quotations need checking against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17916,
+     "words": "thus was this poo re church left"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The 1912 opening note says this edition prints the whole text in type for the first time, checked twice against a photographic facsimile of the manuscript. Earlier printed editions had omissions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1417,
+     "words": "In the present edition of the Bradford History the text is printed in its",
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt"
+    },
+    {
+     "line": 1419,
+     "words": "has the printer’s proof been collated with the fac-simile",
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The passenger list closes with entries dated 1679 to 1698. The edition says these are in a later hand, so they are not Bradford's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19956,
+     "words": "Twelfe persons liveing of the old stock"
+    },
+    {
+     "line": 19971,
+     "words": "The following memoranda are in a later hand"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1912 opening note says that from 1630 John Winthrop's History complements and enlarges Bradford's record. The footnotes often set Winthrop beside him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1392,
+     "words": "beginning with that year the History of",
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt"
+    },
+    {
+     "line": 15161,
+     "words": "Winthrop makes the same complaint"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prosperity scatters the town and divides the church",
+   "ref": "Book II, annals of 1632",
+   "lines": [
+    7477,
+    7632
+   ],
+   "anchor": {
+    "line": 7484,
+    "words": "come and catle rose to"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Bradford says rising corn and cattle prices enriched many but led settlers to spread out for land, leaving the town thin and dividing the church. He fears this will ruin New England's churches.",
+   "limit": "The governor's own judgment on his neighbours. A 1912 footnote cites a contemporary, Wood, who gave a milder reading of the moves."
+  },
+  {
+   "id": "p2",
+   "label": "Salem chooses and ordains its pastor and teacher",
+   "ref": "Book II, annals of 1629, Charles Gott's letter",
+   "lines": [
+    4856,
+    4994
+   ],
+   "anchor": {
+    "line": 4866,
+    "words": "the choyce of a pastor and teacher"
+   },
+   "speaker": "Charles Gott, writing to Bradford",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "At Salem in 1629 ministers were asked about an inward and outward calling, chosen by the votes of the covenanted men and set apart by laying on of hands.",
+   "limit": "Gott's account of one congregation, copied by Bradford. The editor's footnotes on it are not part of the letter."
+  },
+  {
+   "id": "p3",
+   "label": "Smallpox among Indians near the trading house",
+   "ref": "Book II, annals of 1634",
+   "lines": [
+    9462,
+    9530
+   ],
+   "anchor": {
+    "line": 9463,
+    "words": "fell sick of the small poxe,"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C12.S4",
+    "C10.S4"
+   ],
+   "establishes": "Smallpox killed most of the Indians near the Connecticut trading house; the English there, though afraid, brought wood, water and food and buried the dead.",
+   "limit": "Bradford's report of his colony's own traders, who he says were praised and rewarded. He credits God's providence that none of them caught it. It is not the Indians' account."
+  },
+  {
+   "id": "p4",
+   "label": "The attack on the Pequot fort",
+   "ref": "Book II, annals of 1637",
+   "lines": [
+    12141,
+    12308
+   ],
+   "anchor": {
+    "line": 12194,
+    "words": "brought out fire, and sett them one fire"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "English and Narragansett forces surrounded a Pequot fort before dawn and the English set it on fire. Bradford calls the deaths a fearful sight, yet says the English praised God for the victory.",
+   "limit": "Told in the third person from the victors' side. The death figure is given as what was conceived, not a count.",
+   "read_with": "The Winthrop letter that follows, on captives sent away."
+  },
+  {
+   "id": "p5",
+   "label": "Why wickedness broke out in a strict colony",
+   "ref": "Book II, annals of 1642",
+   "lines": [
+    15144,
+    15235
+   ],
+   "anchor": {
+    "line": 15148,
+    "words": "wickednes did grow and breake forth here"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C13.S1",
+    "C2.S7"
+   ],
+   "establishes": "Puzzled by serious sins despite strict punishment, Bradford offers reasons: the devil's spite, stopped waters breaking out, and closer watching that brings more to light.",
+   "limit": "Offered as possible reasons by a magistrate who helped enforce the laws. It is his reflection, not a church ruling."
+  },
+  {
+   "id": "p6",
+   "label": "A young servant is executed, and a mixed population",
+   "ref": "Book II, annals of 1642",
+   "lines": [
+    16125,
+    16212
+   ],
+   "anchor": {
+    "line": 16127,
+    "words": "a youth whose name was Thomas Granger"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A servant of about sixteen or seventeen was executed for bestiality, the animals killed first as Leviticus required; Bradford then asks how so many wicked people had come over.",
+   "limit": "A distressing case, told by the governing side. It shows how this court applied scripture in one instance."
+  },
+  {
+   "id": "p7",
+   "label": "Elder Brewster's preaching, prayer and care of the church",
+   "ref": "Book II, annals of 1643",
+   "lines": [
+    17041,
+    17143
+   ],
+   "anchor": {
+    "line": 17051,
+    "words": "he taught twise every Saboth"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C7.S3",
+    "C7.S4",
+    "C6.S1"
+   ],
+   "establishes": "When the church had no other minister, Brewster taught twice each Sunday; he favoured shorter, more frequent prayers, and guarded the church's order, its doctrine and the purity of its fellowship.",
+   "limit": "A memorial by a close friend, warmly favourable, about one elder."
+  },
+  {
+   "id": "p8",
+   "label": "The church left like an aged mother",
+   "ref": "Book II, annals of 1644",
+   "lines": [
+    17830,
+    17923
+   ],
+   "anchor": {
+    "line": 17917,
+    "words": "an anciente mother, growne olde"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Many left for better land; a plan to move the whole church failed, some went anyway, and Bradford likens the church left behind to a forsaken mother.",
+   "limit": "One leader's grief at the departures. He also reports that some said they could not stay."
+  }
+ ]
+}

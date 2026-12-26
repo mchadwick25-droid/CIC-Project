@@ -1,0 +1,15 @@
+{"file":"new-york-state-historian_ecclesiastical-records-state-of-new-york-v4_1902.txt","sha256":"cc0fda5a09dba11880c4d609f07b32cefd9f63b324b099513920a00fd04f1bb3","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["article",1,1,11487]],"evidence":{"words":404539,"covered":0.828,"families":{"article":{"n":11,"missing":1,"resets":0,"quality":0.72,"clean":0.82,"median_words":8832,"ok":true}},"contents_lines":[[74,185],[309,427],[432,458],[466,572],[617,708],[746,956],[1054,1130],[1161,1493],[1608,1727],[1875,1992],[2035,2387],[2389,5222],[2396,2405],[2437,3005],[2887,2925],[3036,3325],[3365,3508],[3513,3534],[3539,3565],[3599,4309]]},"sections":[
+["contents",1,"Table of Contents.",1505,4937,19776,1,"055e89239566"],
+["preface",1,"Preface.",4940,11486,41394,1,"5b4bf6f1b9b9"],
+["article2",1,"Article 2. / Philadelphia.",11487,17399,41740,0,"b47c01dd5074"],
+["article3",1,"Art. 33. Classical Changes.",17401,18589,9480,2,"794f8298ce33"],
+["article4",1,"*Art. 22. \" The Elders shall be chosen by the suffrages of the Consistory, and",18591,35853,135385,6,"92dacd3ce5ea"],
+["article5",1,"Art. 5. / Classis of Amsterdam.",35854,36754,6500,0,"82046e28be94"],
+["article6",1,"Art. 6, The Rev. Deputies rendered a report on the letters",36756,37851,7740,0,"cceeacb943ce"],
+["article7",1,"Art. 7. The Revs. Schipliout and Goris, who as Deputies ad",37853,38889,8127,0,"a169f1f92950"],
+["article8",1,"Art. 8. The candidate Ulpianus van Zinderen preached on",38891,40643,13833,0,"c25c472d14a1"],
+["article9",1,"Art. 9. An extract was read from a letter from Mr. Boels",40645,42906,18819,0,"f952ca050228"],
+["article10",1,"Art. 10. Whereas, by their Noble Great Mightinesses, the",42908,44050,8185,0,"d5edeadadfd2"],
+["article11",1,"Art. 11. \"Whereas by reason of the present war it often occurs",44052,44065,97,0,"df58a8552747"],
+["article12",1,"Art. 12. The following letters were read by the Rev. Depp,",44067,54718,85152,4,"93c1212f1c1c"]
+]}

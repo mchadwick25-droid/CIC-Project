@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "nestorius-nestoriana-fragmenta-grc-lat-deu-loofs19/nestoriana-the-fragments-of-nestorius-greek-and-latin-with-g",
+ "file": "nestorius_nestoriana-fragmenta-grc-lat-deu_loofs1905.txt",
+ "title": "Nestoriana: the surviving fragments of Nestorius (Loofs, 1905)",
+ "row_ids": [
+  "nestorius_nestoriana-fragmenta-grc-lat-deu_loofs1905--nestoriana-antiochene"
+ ],
+ "work_lines": [
+  145,
+  24069
+ ],
+ "in_brief": "Friedrich Loofs's 1905 collection of letters, other writings and sermon fragments of Nestorius, in Greek, Latin and German renderings of Syriac. Much of it reaches us through opponents, and Loofs doubts some pieces. It includes Nestorius's own account of the quarrel over calling Mary theotokos (God-bearer). This scan has errors, visibly in the Greek.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Loofs collected, studied and edited these texts as fragments of Nestorius, though he prints some he doubts or rejects. Stanley Cook copied Syriac texts and Georg Kampffmeyer put them into German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "DIE FRAGMENTE DES NESTORIUS"
+    },
+    {
+     "line": 252,
+     "words": "Über die Mitarbeit der beiden auf dem Titel"
+    },
+    {
+     "line": 254,
+     "words": "Stanley A. Cook, der damals in London weilte"
+    },
+    {
+     "line": 216,
+     "words": "Daß B VId"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Loofs arranges the texts in three main groups: letters; other works that are neither letters nor sermons; and sermons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8756,
+     "words": "A. Briefe. I. Ad Caelestinum I."
+    },
+    {
+     "line": 10873,
+     "words": "B. Die Werke verschiedenartigen Inhalts und"
+    },
+    {
+     "line": 12118,
+     "words": "C. Predigten. a) Aus dem Codex I"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Loofs says that, apart from the then unpublished Book of Heraclides, no work, sermon or letter of Nestorius survived as something copied for its own worth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 839,
+     "words": "Abgesehen von dem eben erwähnten, noch nicht"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Loofs says most who passed on the fragments wanted to show Nestorius was godless or to justify his punishment. Very little survives through those who agreed with him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 862,
+     "words": "Zumeist sind die Vermittler solche Männer"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Loofs judges Nestorius no great mind but an honest man, whose sermon fragments express, tirelessly and clearly, the ideas that became famous as heretical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8590,
+     "words": "Nestorius war kein großer Geist; aber er war ein"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Some of Nestorius's words survive in the original Greek, as quoted in the Ephesus records or by Cyril; other pieces survive only in Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 707,
+     "words": "lateinischen Texte des Marius Mercator den griechischen"
+    },
+    {
+     "line": 5972,
+     "words": "1) ep. I ad Caelestinum Romanum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Texts known only in Syriac are given among the fragments in German translation, made as literally as possible by Kampffmeyer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8705,
+     "words": "diejenigen zum Abdruck kommen, die griechisch"
+    },
+    {
+     "line": 8708,
+     "words": "Bei der deutschen Übersetzung der nur syrisch bekannten"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Loofs calls his Greek and Latin texts, with two exceptions and apart from Syriac evidence, no more than careful reprints of older printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8713,
+     "words": "Die griechischen und lateinischen Texte"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This scanned copy has scanning errors, visibly in the Greek, and the Syriac script of the appendix is unreadable.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20430,
+     "words": "Fragment Nr. 258. Cod. syr. Mus. Brit. 729, add. 12156, fol. 86 b."
+    },
+    {
+     "line": 20433,
+     "words": "loo Juany e?"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Loofs dates the ten complete letters from early 429 to August 431, leaving the one to Caelestius uncertain. He places three fragmentary letters in the time of Nestorius's exile.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6030,
+     "words": "Zeit im Gange: ep. I ad Caelestin. wird etwa den Anfängen"
+    },
+    {
+     "line": 6037,
+     "words": "p. 74) dem Nestorius eingehündigt war; die Briefe 8, 9"
+    },
+    {
+     "line": 6046,
+     "words": "Fraglich ist nur, wo Nr. 4"
+    },
+    {
+     "line": 6078,
+     "words": "Nr. 2, 3 und 4 stammen aus der Zeit des Exils, 2"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Nestorius writes that on arriving in Constantinople he found church members quarrelling: some called the virgin only theotokos (God-bearer), others mother of a man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9896,
+     "words": "mox ut venimus huc, aliquos hie adversum semet ipsos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The letters go to people such as Celestine of Rome, Cyril of Alexandria, John of Antioch, the emperor Theodosius and officials; sermons address a church congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8762,
+     "words": "Ad Caelestinum I."
+    },
+    {
+     "line": 9215,
+     "words": "Ad Cyrillum II."
+    },
+    {
+     "line": 9781,
+     "words": "Ad Johannem Antiochenum."
+    },
+    {
+     "line": 9974,
+     "words": "Ad imperatorem Theodosium."
+    },
+    {
+     "line": 10437,
+     "words": "Ad Antiochum praefeetum."
+    },
+    {
+     "line": 16371,
+     "words": "Ejusdem sermo in ecclesia habitus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Loofs's preface rejects fragments 201 and 202, probably 197, 198 and 200, and now thinks the Logidia not by Nestorius himself. He doubts the Syriac anathemas more than before.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "Daß B VId"
+    },
+    {
+     "line": 219,
+     "words": "Die Logidia B V stammen gleichfalls"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Loofs says Marius Mercator's Latin version of the well-known first sermon on the word theotokos is incomplete and in part gives grave cause for doubt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6245,
+     "words": "dies, daß der berüchtigte erste Sermon des Nestorius über"
+    },
+    {
+     "line": 6265,
+     "words": "zu einem Teile, nämlich von p. 55 Z.25 an, zu ernsten"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Loofs warns that Garnier's older edition built eight extra sermons by combining quotations, and that at least a third of their Latin is not Marius Mercator's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 729,
+     "words": "Die Zusammenstellung dieses Stoffes zu acht"
+    },
+    {
+     "line": 755,
+     "words": "geboten wird, ist zu einem Drittel"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Nestorius complained that Cyril changed his words: he had said Mary did not bear \"the deity\", not \"God\". Loofs cannot trace the change in Cyril, but finds two other fragments supporting Nestorius's wording.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7521,
+     "words": "Nestorius selbst beklagt sich"
+    },
+    {
+     "line": 7530,
+     "words": "diesen Wortlaut bestütigen in dem ent"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Loofs's preface and sections 15 to 17 of the introduction, and the headings of the letters; no single place of writing for the whole collection"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Second letter to Cyril: two natures, and Christotokos",
+   "ref": "A. Letters, Ad Cyrillum II",
+   "lines": [
+    9215,
+    9686
+   ],
+   "anchor": {
+    "line": 9449,
+    "words": "χριστοτόχον, οὐ ϑεοτόχον"
+   },
+   "speaker": "Nestorius, writing to Cyril",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Nestorius reads the creed as using names that cover both natures of the one Christ, assigns birth and suffering to the humanity, and calls Christotokos (Christ-bearer) more exact than theotokos.",
+   "limit": "His side of a dispute, answering Cyril's letter; it reports Cyril's view in order to refute it. Loofs dates it to summer 430."
+  },
+  {
+   "id": "p2",
+   "label": "Sermon against theotokos: has God a mother?",
+   "ref": "C. Sermons, first sermon against theotokos (Marius Mercator's Latin)",
+   "lines": [
+    13561,
+    13803
+   ],
+   "anchor": {
+    "line": 13719,
+    "words": "habet matrem deus?"
+   },
+   "speaker": "Nestorius preaching; he quotes others' question about theotokos",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Nestorius argues that Mary did not give birth to the deity: a creature bore a man, the instrument of the deity, and God raised up the one in whom he was incarnate.",
+   "limit": "Mostly Mercator's Latin, with a few Greek sentences from other witnesses. The opening only: Loofs marks a gap where it stops. He finds Mercator's text of this sermon incomplete and partly doubtful."
+  },
+  {
+   "id": "p3",
+   "label": "Letter to John of Antioch: how the quarrel began",
+   "ref": "A. Letters, Ad Johannem Antiochenum",
+   "lines": [
+    9781,
+    9972
+   ],
+   "anchor": {
+    "line": 9810,
+    "words": "Omnem rem facilius contra me"
+   },
+   "speaker": "Nestorius, writing to John of Antioch",
+   "questions": [
+    "C1.S2",
+    "C6.S3"
+   ],
+   "establishes": "He says he found two factions, proposed calling Mary mother of Christ, allowed theotokos in a careful sense, and hoped a synod would settle the matter.",
+   "limit": "His own account to a fellow bishop, answering charges against him; only in Latin. The heading places it before he received Celestine's letter; Loofs dates it just after that, 6 December 430."
+  },
+  {
+   "id": "p4",
+   "label": "Sermons: eating Christ's flesh, and the words over bread and cup",
+   "ref": "C. Sermons, III (on Matthew 5:23) and IV (In Judam adversus haereticos)",
+   "lines": [
+    12254,
+    12448
+   ],
+   "anchor": {
+    "line": 12435,
+    "words": "τὸ τεοτήριον τῶν μυστηρίων διδοὺς"
+   },
+   "speaker": "Nestorius preaching; he argues with opponents he calls heretics",
+   "questions": [
+    "C7.S2",
+    "C1.S2"
+   ],
+   "establishes": "He argues that Jesus spoke of eating his flesh, not his deity, and at the supper named his body and blood, not his deity. He urges separating the natures but joining them in union.",
+   "limit": "Fragments of two sermons, using the meal to argue about Christ, not to explain the rite. He frames his opponents' view himself. The closing words on separating the natures are in Latin only."
+  },
+  {
+   "id": "p5",
+   "label": "Sermon rebuke: the faithful leave before communion",
+   "ref": "C. Sermons, on Hebrews 3:1, closing section",
+   "lines": [
+    13072,
+    13158
+   ],
+   "anchor": {
+    "line": 13072,
+    "words": "βούλομαι δέ τι 7τλημμελούμενον"
+   },
+   "speaker": "Nestorius preaching to his congregation",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He rebukes believers who slip out with the catechumens when the mysteries are set out. He says Christ is crucified there in figure, and warns them with the saying about eating Christ's flesh.",
+   "limit": "One sermon's complaint about one congregation. The full Greek text was earlier printed as a homily of John Chrysostom; Loofs assigns it to Nestorius because it contains his quoted fragments."
+  },
+  {
+   "id": "p6",
+   "label": "Report from Ephesus to the emperor",
+   "ref": "A. Letters, Ad imperatorem Theodosium",
+   "lines": [
+    9974,
+    10197
+   ],
+   "anchor": {
+    "line": 10087,
+    "words": "συμφέρον ταῖς ἐχχλησίαις λογισάμενοι"
+   },
+   "speaker": "Nestorius and the bishops signing with him",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "They say the Egyptian and Asian bishops met alone without waiting, and that Memnon of Ephesus shut churches against them. They ask the emperor for protection and a lawful council, or safe return home.",
+   "limit": "A letter signed by many, from one of two rival assemblies; a partisan report of events. Loofs thinks Nestorius probably, not certainly, drafted it."
+  },
+  {
+   "id": "p7",
+   "label": "Twelve counter-anathemas against Cyril",
+   "ref": "B. Other works, counter-anathemas",
+   "lines": [
+    11344,
+    11682
+   ],
+   "anchor": {
+    "line": 11411,
+    "words": "Si quis eum, qui est Emmanuel, deum verbum esse"
+   },
+   "speaker": "Nestorius, condemning positions he rejects",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "In twelve condemnations he rejects calling Emmanuel simply God the Word, calling Mary mother of God the Word, and attributing suffering to the Word without distinction.",
+   "limit": "Latin, through Marius Mercator, with a short Greek piece of the first; Loofs accepts them on Mercator's witness, no other tradition being known. Cyril's anathemas, which these answer, are left out here."
+  },
+  {
+   "id": "p8",
+   "label": "Letters from exile to the governor of the Thebaid",
+   "ref": "A. Letters, to the governor of the Thebaid, I and II",
+   "lines": [
+    10638,
+    10815
+   ],
+   "anchor": {
+    "line": 10641,
+    "words": "Aus der epistula I ad praesidem Thebaidis."
+   },
+   "speaker": "Nestorius, writing as an exile",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He reports living at the Oasis by imperial order, capture by raiders and release, then forced moves that left his ageing, sick body with an injured hand and side.",
+   "limit": "His own appeal to an official, preserved as excerpts in Evagrius. It shows what happened to one condemned bishop, not to heretics in general."
+  }
+ ]
+}

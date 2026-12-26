@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "irving-collected-writings-v5-carlyle1866/the-collected-writings-of-edward-irving-edited-by-his-nephew",
+ "file": "irving_collected-writings-v5_carlyle1866.txt",
+ "title": "Edward Irving, Collected Writings, volume 5: the Incarnation, the Church and the gifts of the Spirit",
+ "row_ids": [
+  "irving_collected-writings-v5_carlyle1866--the-collected-writings-of-edward-irving-edited-by-his-nephew"
+ ],
+ "work_lines": [
+  147,
+  24305
+ ],
+ "in_brief": "Edward Irving's sermons on the Incarnation and two treatises on the Church and on the gifts of the Spirit, edited by his nephew in 1866. He argues that Christ took fallen human nature, kept sinless by the Holy Spirit, and that gifts such as tongues and healing still belong to the Church.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writings are Edward Irving's, gathered in five volumes edited by his nephew, the Rev. G. Carlyle. This is the fifth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "OF  EDWARD  IRVING"
+    },
+    {
+     "line": 41,
+     "words": "Edited  by  his  Nephew,  the  Rev.  G.  CARLYLE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume holds six sermons on the Incarnation, a treatise on the Church's holiness and power, one on the supernatural gifts, and an appendix.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "IN  SIX  SERMONS."
+    },
+    {
+     "line": 19346,
+     "words": "THE  CHURCH,"
+    },
+    {
+     "line": 21839,
+     "words": "COMMONLY  CALLED  SUPERNATURAL."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Irving says that with four sermons all but printed, an outcry arose over his teaching on Christ's human nature; he delayed publication and added two to defend it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "there  arose,  I  say  not  by  what  influence  of  Satan"
+    },
+    {
+     "line": 199,
+     "words": "two  other  sermons"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The sermons' dedication is dated November 1828 and the appendix preface January 1830. The volume was published in 1866.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "Nov.  lo,  1828."
+    },
+    {
+     "line": 24304,
+     "words": "io(/i  Jan.  1830."
+    },
+    {
+     "line": 49,
+     "words": "N  E  W    YORK 1866"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Incarnation sermons were first given for the instruction of Irving's own congregation, to whom he dedicates them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "designed  for  the  instruction  of  the  church  committed  to"
+    },
+    {
+     "line": 305,
+     "words": "TO  MY  FLOCK  AND  CONGREGATION."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The appendix preface is signed at the National Scotch Church, London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24303,
+     "words": "National  Scotch  Church,  London"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Irving writes as a minister defending what he calls the orthodox and Scottish Church's doctrine, and calls the opposite view a pestilent heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "it  is  the  doctrine  of  the  Scottish"
+    },
+    {
+     "line": 234,
+     "words": "is  a  pestilent  heresy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The editor says he left out Irving's more controversial treatises on Christ's human nature, printing only one preface from them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24141,
+     "words": "I  have  considered  it"
+    },
+    {
+     "line": 24142,
+     "words": "unnecessary  to  include  in  this  Collection"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor says Irving was deposed from the Church of Scotland ministry, ostensibly for his opinions on Christ's human nature.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24149,
+     "words": "ostensibly  for  his  opinions  on  this  subject"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The writings are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "mystery  after  a  dogmatical"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is volume five, published by Alexander Strahan in London and New York in 1866.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "ALEXANDER    STRAHAN,    PUBLISHER"
+    },
+    {
+     "line": 44,
+     "words": "IN  FIVE    VOLUMES"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Irving's account of his critics is his own side of a sharp quarrel. Do not take it as a fair statement of their views.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24282,
+     "words": "assailed  with  all  maimer  of  personal"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Irving holds that Christ took up fallen human nature, mortal and corruptible in itself, and that the Holy Spirit kept it sinless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "that  it  was  manhood  fallen"
+    },
+    {
+     "line": 215,
+     "words": "The  point  at  issue  is  simply  this"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Irving holds that tongues, healing and the other gifts were meant to last until Christ returns, and that they faded through the Church's own failings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21553,
+     "words": "have  decayed  just"
+    },
+    {
+     "line": 21564,
+     "words": "the  gifts  of  prophecy  and  healing"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Irving calls his teaching on Christ's fallen human nature orthodox. Edward Miller, writing in 1878, calls it a grievous error, though more inadvertence than positive heresy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "which,  with  all  orthodox  churches"
+    },
+    {
+     "line": 3591,
+     "words": "This  was  a  grievous  error",
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt"
+    },
+    {
+     "line": 3619,
+     "words": "of  intellectual  inadvertence  than  of  positive  heresy",
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Miller says the Presbytery of Annan tried Irving on 13 March 1833 for heretical teaching on Christ's human nature, condemned him, and expelled him from the ministry.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3998,
+     "words": "Presbytery  of  Annan",
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt"
+    },
+    {
+     "line": 4018,
+     "words": "On  March  13th,  1833",
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt"
+    },
+    {
+     "line": 4061,
+     "words": "thereupon  expelled  by  the",
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for the Church and gifts treatises: their openings and closings (19346-19440, 21520-21900, 22830-22900) and the front matter (13-330)"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "preface (159-300), appendix (24134-24305), openings of the Church and gifts treatises (19346-19440, 21834-21900)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: did Christ take fallen human nature?",
+   "ref": "Preface to the Incarnation sermons",
+   "lines": [
+    159,
+    300
+   ],
+   "anchor": {
+    "line": 215,
+    "words": "The  point  at  issue  is  simply  this"
+   },
+   "speaker": "Irving, in his own voice, answering critics.",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Christ's flesh was of itself like his mother's, and was kept sinless and incorruptible by the Holy Spirit; his human will was perfectly holy.",
+   "limit": "Irving's own statement of the dispute. Critics' positions appear only as he reports them.",
+   "read_with": "The appendix preface of 1830."
+  },
+  {
+   "id": "p2",
+   "label": "Appendix: what Irving and his opponents each maintain",
+   "ref": "Preface to On the Human Nature of Christ",
+   "lines": [
+    24134,
+    24305
+   ],
+   "anchor": {
+    "line": 24140,
+    "words": "Mr  Irving's  opinions  on  the  human  nature  of  Christ"
+   },
+   "speaker": "Irving, after a bracketed note by the editor.",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Christ's human nature, unchanged in substance until the resurrection, shared all our liability to temptation; its holiness was upheld by the Holy Spirit.",
+   "limit": "A polemical preface. The opening bracketed paragraph is the editor's, not Irving's.",
+   "read_with": "The 1828 preface."
+  },
+  {
+   "id": "p3",
+   "label": "Antinomians, Arminians and Calvinists on God's will",
+   "ref": "Incarnation sermons, on the fruits",
+   "lines": [
+    15180,
+    15345
+   ],
+   "anchor": {
+    "line": 15233,
+    "words": "The  second  class  are  the  Arminians"
+   },
+   "speaker": "Irving.",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Irving faults Antinomians for stopping at the Father's decree and Arminians for making God's will depend on the creature's, and takes the Calvinist position between them.",
+   "limit": "His own classification; he says he uses the name Calvinist for want of another. It is not a neutral account of either party."
+  },
+  {
+   "id": "p4",
+   "label": "Signs that follow believers",
+   "ref": "The Church, on Mark 16",
+   "lines": [
+    19808,
+    19990
+   ],
+   "anchor": {
+    "line": 19830,
+    "words": "out  devils  ;  they  shall  speak  with  new  tongues"
+   },
+   "speaker": "Irving.",
+   "questions": [
+    "C2.S4",
+    "C13.S2"
+   ],
+   "establishes": "Casting out devils and speaking in new tongues are signs Christ gave the Church, showing his lordship over evil and human spirits.",
+   "limit": "His reading of the closing verses of Mark. It states what he holds the Church has been given, not events he saw."
+  },
+  {
+   "id": "p5",
+   "label": "Speaking in tongues: what the speaker does and understands",
+   "ref": "The Church, on divers kinds of tongues",
+   "lines": [
+    21075,
+    21260
+   ],
+   "anchor": {
+    "line": 21075,
+    "words": "This  also  having  handled  formerly"
+   },
+   "speaker": "Irving.",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Tongues were not learned languages mastered at Pentecost: the Spirit gave words the speaker usually did not understand, and interpretation was a separate gift.",
+   "limit": "Irving's interpretation of Acts and Corinthians. It describes no particular meeting."
+  },
+  {
+   "id": "p6",
+   "label": "Why the gifts disappeared",
+   "ref": "The Church, conclusion on the gifts",
+   "lines": [
+    21536,
+    21720
+   ],
+   "anchor": {
+    "line": 21553,
+    "words": "have  decayed  just"
+   },
+   "speaker": "Irving, answering those who say the gifts were withdrawn.",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The gifts were meant to last until Christ returns; they declined, as faith and holiness did, and can be revived.",
+   "limit": "The view of those who think they ceased is given to be answered. His history of earlier Protestant belief is his own. The scan is damaged at the edge of the first page."
+  },
+  {
+   "id": "p7",
+   "label": "Perfect holiness after baptism, and the second gift",
+   "ref": "The Church, closing pages",
+   "lines": [
+    21725,
+    21832
+   ],
+   "anchor": {
+    "line": 21751,
+    "words": "after  baptism,  for  a  perfect  holiness"
+   },
+   "speaker": "Irving.",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "Every member of Christ is bound to perfect holiness and has the means; the gift of power is a further endowment that unbelief shuts out.",
+   "limit": "One preacher's teaching. It states an obligation, and allows in argument that no one may have met it."
+  },
+  {
+   "id": "p8",
+   "label": "A miracle alone does not prove God's hand",
+   "ref": "On the Gifts of the Holy Ghost, on the evidence of miracles",
+   "lines": [
+    22756,
+    22854
+   ],
+   "anchor": {
+    "line": 22799,
+    "words": "every  superhuman  work  is  necessarily  of  God"
+   },
+   "speaker": "Irving, against the view he says now satisfies the churches.",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Demons too work wonders, so Irving tests a miracle by its goodness and by whether it frees from sin's bondage. Unless God has stopped witnessing to Christ's work, he argues, miracles are not past.",
+   "limit": "One preacher's argument from Scripture, against a view he says is widespread. The scan is damaged at the page edge."
+  }
+ ]
+}

@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "eusebius-werke-bd2-2-historia-ecclesiastica-vi-x-r/rufinus-of-aquileia-historia-ecclesiastica-books-x-xi-his-ow",
+ "file": "eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+ "title": "Rufinus of Aquileia, Church History Books 10 and 11 (his own continuation of Eusebius)",
+ "row_ids": [
+  "eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908--rufinus-historia-ecclesiastica-x-xi-latin"
+ ],
+ "work_lines": [
+  26375,
+  31591
+ ],
+ "in_brief": "Rufinus's Latin continuation of Eusebius, in two books, runs from Constantine to the death of Theodosius. He drew on older traditions, his own memory and named informants, and wrote from the Nicene side. A later Greek historian, Socrates, found it wrong on chronology.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Rufinus says he compiled the two books added after Eusebius himself, partly from the traditions of earlier generations and partly from what his own memory held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26099,
+     "words": "decimum vero vel undecimum librum nos"
+    },
+    {
+     "line": 26100,
+     "words": "conseripsimus partim ex maiorum traditionibus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "His preface says Chromatius told him to put Eusebius's history into Latin, after Alaric the Goth broke into Italy, to draw troubled minds away from the disaster.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26046,
+     "words": "Alarico duce Gothorum se pestifer"
+    },
+    {
+     "line": 26054,
+     "words": "iniungis mihi ut ecclesiasticam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface addresses \"father Chromatius\", whom the 1890s translator names as bishop of Aquileia, and speaks of the people entrusted to him who would hear the history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26045,
+     "words": "venerande pater Chromati"
+    },
+    {
+     "line": 26056,
+     "words": "cuius lectione animus audientium"
+    },
+    {
+     "line": 44548,
+     "words": "This work was composed at Aquileia",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "W. H. Fremantle, the 1890s translator of Rufinus, says the work was composed at Aquileia at the bishop's request.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44548,
+     "words": "This work was composed at Aquileia",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 44550,
+     "words": "of the Bishop, Chromatius",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Fremantle dates it probably to 401, because the preface says the translation was requested while Alaric was invading Italy, which he takes as the first invasion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44550,
+     "words": "The date is probably 401",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 44552,
+     "words": "at the time when Alaric was invading Italy",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is church history in two books, running from Constantine's time, after the persecution ended, to the death of the emperor Theodosius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26107,
+     "words": "libelli a temporibus Constantini post persecutionem"
+    },
+    {
+     "line": 26110,
+     "words": "usque ad obitum Theodosi Augusti"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Rufinus says he dropped most of Eusebius's tenth book as speeches praising bishops, joined what history it had to the ninth, and then wrote his own tenth and eleventh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26095,
+     "words": "mus liber huius operis in Graeco"
+    },
+    {
+     "line": 26098,
+     "words": "historiae si quid habuit, nono eoniunximus libro"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He names some informants: Aedesius, Frumentius's companion and later a presbyter at Tyre, for the mission to \"India\", and Bacurius, a king of the Iberians who served as a Roman officer, for Iberia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27383,
+     "words": "sed ipso Edesio Tyri"
+    },
+    {
+     "line": 27545,
+     "words": "ita gesta fidelissimus vir Bacurius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as a partisan of the Nicene side: the faith Meletius began to preach, against Arius's, he calls \"ours\", and his opponents are \"heretics\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28391,
+     "words": "non Arrii, sed nostram fidem coepit"
+    },
+    {
+     "line": 27799,
+     "words": "haeretiei, veriti"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "On some points he says he cannot be sure, for example whether Bishop Liberius of Rome was let back from exile because he agreed to sign or as a favour to the Roman people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28511,
+     "words": "seribendum, an ad populi Romani gratiam"
+    },
+    {
+     "line": 28512,
+     "words": "pro certo conpertum non habeo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Fremantle judges that it gives only the chief events, with poor proportion and much credulity, and that Rufinus lacked the critical power of a true historian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44556,
+     "words": "attempt to give more than the chief events",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 44562,
+     "words": "is much credulity",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 44565,
+     "words": "Rufinus has none of the critical power",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Socrates, a later Greek historian, says he first followed Rufinus, then found from Athanasius's writings that Rufinus had erred, notably on chronology, and revised his own first two books.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5651,
+     "words": "has erred in respect to chronology",
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    },
+    {
+     "line": 5655,
+     "words": "our history following Rufinus",
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is the 1908 Berlin Academy series edition: Mommsen edited Rufinus and died before printing ended, and Schwartz saw it through. The scan is uncorrected, with apparatus mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Die lateinische Übersetzung des Rufinus, bearbeitet"
+    },
+    {
+     "line": 446,
+     "words": "war, ist Th. Mommsen durch den Tod"
+    },
+    {
+     "line": 452,
+     "words": "sowie die Entlehnungen der griechischen Kirchenhistoriker"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Rufinus wrote in Latin. Greek printed beneath much of Book XI is not his: the edition says it comes from a chronicle by George the Monk.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "Die griechische Übersetzung, die zu großen Partien des elften"
+    },
+    {
+     "line": 467,
+     "words": "aus der zweiten Recension der Chronik des Georgios Monachos"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Rufinus numbers twenty-two Nicene rules. Hefele, a 19th-century historian, says these are the usual twenty with two divided, and that Rufinus's wording of the sixth, on Rome, caused a lively seventeenth-century dispute.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27117,
+     "words": "Sed et diaconissas, quoniam quidem manus"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 22603,
+     "words": "also knew only of these twenty"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 25326,
+     "words": "The translation of this canon by Rufinus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1890s editor of Socrates says Rufinus's history was put into Greek by Gelasius and Cyril of Jerusalem, and reports a conjecture that Socrates read it in Greek.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 5645,
+     "words": "translated into Greek by Gelasius"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 930,
+     "words": "conjectures that Socrates read Rufinus in a Greek translation"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Constantine will not judge the bishops",
+   "ref": "Book X, ch. 2",
+   "lines": [
+    26572,
+    26601
+   ],
+   "anchor": {
+    "line": 26581,
+    "words": "deus vos constituit sacerdotes et"
+   },
+   "speaker": "Rufinus narrating, with a speech he gives to Constantine",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Bishops hand the emperor complaints against each other. He says God empowered them to judge him too, that no man may judge them, has the petitions burned unread, and turns them to questions of faith.",
+   "limit": "A scene told long after the council; the speech is as Rufinus reports it. Hefele, a 19th-century historian, thought it possibly an amplified version of Eusebius, yet not improbable in itself."
+  },
+  {
+   "id": "p2",
+   "label": "An old confessor and a philosopher; Paphnutius",
+   "ref": "Book X, chs. 3-4",
+   "lines": [
+    26602,
+    26736
+   ],
+   "anchor": {
+    "line": 26654,
+    "words": "Christum lesum et hune crucifixum"
+   },
+   "speaker": "Rufinus narrating; an unnamed confessor and a philosopher speak",
+   "questions": [
+    "C11.S3",
+    "C9.S1"
+   ],
+   "establishes": "A plain confession of faith silences a skilled debater, who becomes a Christian. Paphnutius, one of the confessors whose right eye was put out and left leg hamstrung before the mines, is honoured by Constantine.",
+   "limit": "Stories told to show the power of simple faith and of confessors. Rufinus marks some of Paphnutius's healings, of the blind and the paralysed, as things said of him. Hefele called the philosopher story \"singular\"."
+  },
+  {
+   "id": "p3",
+   "label": "Nicaea debates Arius and settles on 'homousion'",
+   "ref": "Book X, ch. 5, with the creed",
+   "lines": [
+    26806,
+    26914
+   ],
+   "anchor": {
+    "line": 26843,
+    "words": "decernitur homousion seribi"
+   },
+   "speaker": "Rufinus narrating, then the creed text he gives",
+   "questions": [
+    "C2.S5",
+    "C6.S3",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "After long discussion the word homousion is adopted. Constantine honours the verdict as God's and threatens exile. Of seventeen said to dissent, six leave with Arius and eleven sign insincerely. The creed follows.",
+   "limit": "Rufinus's account and his Latin form of the creed, written from the Nicene side. He gives the number seventeen as something said; the charge of insincerity is his."
+  },
+  {
+   "id": "p4",
+   "label": "Rules he lists as made at Nicaea",
+   "ref": "Book X, ch. 6",
+   "lines": [
+    26916,
+    27126
+   ],
+   "anchor": {
+    "line": 27007,
+    "words": "qui absque tormentis in persecutionibus"
+   },
+   "speaker": "The statutes as Rufinus gives them",
+   "questions": [
+    "C6.S1",
+    "C9.S2",
+    "C10.S5",
+    "C6.S6",
+    "C7.S6",
+    "C6.S2"
+   ],
+   "establishes": "Numbered rules on clergy, ordaining bishops, Rome and Alexandria, those who fell in persecution, clergy taking interest, deaconesses counted as laity, and rebaptism of one group; then an Easter ruling.",
+   "limit": "Rufinus's Latin version and numbering, written long after the council. Hefele counts twenty canons, two of them divided here. The wording on Rome's churches has been much disputed."
+  },
+  {
+   "id": "p5",
+   "label": "A captive woman brings the Iberians to Christ",
+   "ref": "Book X, ch. 11",
+   "lines": [
+    27387,
+    27548
+   ],
+   "anchor": {
+    "line": 27492,
+    "words": "edocet deum Christum, supplieandi ritus"
+   },
+   "speaker": "Rufinus, on the report of Bacurius",
+   "questions": [
+    "C8.S2",
+    "C13.S3"
+   ],
+   "establishes": "A captive woman's prayer heals a child and the queen; the king turns to Christ, she instructs him as far as was proper for a woman, and the king and queen lead their people.",
+   "limit": "One informant's account, with miracles including a column that sets itself in place. The limit on what a woman might disclose is in Rufinus's telling."
+  },
+  {
+   "id": "p6",
+   "label": "A mother hurries to martyrdom at Edessa",
+   "ref": "Book XI, ch. 5",
+   "lines": [
+    29602,
+    29720
+   ],
+   "anchor": {
+    "line": 29716,
+    "words": "martyrium consequi mereatur"
+   },
+   "speaker": "Rufinus narrating; a woman and a prefect speak",
+   "questions": [
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "Under the emperor Valens, a prefect sent against a gathering of ejected worshippers sees a woman rushing there with her child to die as martyrs, and persuades the emperor to stop.",
+   "limit": "A story of worshippers threatened by an emperor who, Rufinus says, favoured heretics. It is told in honour of those the woman calls catholics."
+  },
+  {
+   "id": "p7",
+   "label": "The fall of the Serapeum in Alexandria",
+   "ref": "Book XI, chs. 22-23",
+   "lines": [
+    30688,
+    30928
+   ],
+   "anchor": {
+    "line": 30893,
+    "words": "putris ligni fumosum genium caedit"
+   },
+   "speaker": "Rufinus narrating; an imperial rescript is summarised",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Conflict over a disused basilica turns to bloodshed. The emperor declines vengeance for the Christian dead but orders the cause of discord removed. A soldier strikes Serapis's statue; it is broken up and burned.",
+   "limit": "A Christian account that praises the outcome and lays the violence on pagans. It is no neutral record of who did what."
+  },
+  {
+   "id": "p8",
+   "label": "Theodosius does public penance",
+   "ref": "Book XI, ch. 18",
+   "lines": [
+    30525,
+    30581
+   ],
+   "anchor": {
+    "line": 30569,
+    "words": "publicam paenitentiam in conspectu"
+   },
+   "speaker": "Rufinus narrating",
+   "questions": [
+    "C7.S5",
+    "C9.S4"
+   ],
+   "establishes": "After ordering a massacre at Thessalonica, Theodosius is rebuked by priests of Italy, confesses with tears, does public penance, and makes a law delaying severe sentences thirty days.",
+   "limit": "A brief account within praise of Theodosius. The rebuke is credited here to priests of Italy as a group."
+  }
+ ]
+}

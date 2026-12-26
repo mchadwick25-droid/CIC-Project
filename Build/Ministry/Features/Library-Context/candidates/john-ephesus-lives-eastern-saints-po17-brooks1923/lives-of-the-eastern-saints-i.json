@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-lives-eastern-saints-po17-brooks1923/lives-of-the-eastern-saints-i",
+ "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+ "title": "Lives of the Eastern Saints, first part (John of Ephesus)",
+ "row_ids": [
+  "john-ephesus_lives-eastern-saints-po17_brooks1923--lives-of-the-eastern-saints-i"
+ ],
+ "work_lines": [
+  156,
+  17448
+ ],
+ "in_brief": "John of Ephesus's lives of ascetics and others of his own time, written from the side that rejected the Council of Chalcedon. This is the first part of Brooks's edition, with English translation. It is admiring and partisan, reports divine judgments, and is loosely dated.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work names its author as John the pilgrim, once a solitary of the house of Mar John of Amida. Brooks identifies him as John of Ephesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 945,
+     "words": "COMPILED AND WRITTEN BY Joun THE PILGRIM"
+    },
+    {
+     "line": 155,
+     "words": "JOHN OF EPHESUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Brooks dates John's birth about 507, says he was made bishop of Ephesus probably in 558, and thinks he probably died in 586.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "was born about 507"
+    },
+    {
+     "line": 313,
+     "words": "was made bishop of Ephesus"
+    },
+    {
+     "line": 321,
+     "words": "-bably be fixed to 558"
+    },
+    {
+     "line": 360,
+     "words": "probably died in 586"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Brooks judges that the Lives seem to have been written in 566, then enlarged in 567 and again in 568.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "This seems to have"
+    },
+    {
+     "line": 432,
+     "words": "been written in 566"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Brooks counts 58 short lives or stories of hermits and others of John's own time. This first part runs from Habib to Simeon the solitary, the twenty-third history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 427,
+     "words": "58 short lives or stories of hermits"
+    },
+    {
+     "line": 1149,
+     "words": "FIRST HISTORY, OF THE GREAT AND DIVINE OLD MAN"
+    },
+    {
+     "line": 16990,
+     "words": "Next THE TWENTY-THIRD HISTORY"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "John says he writes so that readers may glorify God, and so that people caught in the world's vanities may be enlightened and imitate these lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 993,
+     "words": "that when they see their good deeds"
+    },
+    {
+     "line": 998,
+     "words": "shines upon souls entangled in the vanities"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface looks to later generations: John says he leaves these likenesses in writing for posterity, for those who read them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 986,
+     "words": "for posterity"
+    },
+    {
+     "line": 987,
+     "words": "when they read and see their good"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "John writes from the side that rejected the Council of Chalcedon. He calls it an impious synod and describes those refusing it as persecuted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10893,
+     "words": "divisions and contentions in the church of God by introdueing the impious"
+    },
+    {
+     "line": 10896,
+     "words": "lived under persecution and expulsion"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "John was brought up among the ascetics he describes. He says Maro's prayers saved him from death as an infant, and two years later his parents gave him to Maro.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4147,
+     "words": "used to die at the end of a year and a half"
+    },
+    {
+     "line": 4322,
+     "words": "they gave me to the blessed man my spiritual"
+    },
+    {
+     "line": 4323,
+     "words": "by whose prayers I was saved from death"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "John wrote in Syriac, with many Greek words mixed in. The English here is Brooks's translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 740,
+     "words": "musthave had an extensive knowledge of colloquial Greek"
+    },
+    {
+     "line": 741,
+     "words": "words are interspersed in his Syriac"
+    },
+    {
+     "line": 159,
+     "words": "SYRIAC TEXT EDITED AND TRANSLATED"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Brooks's 1923 edition (Patrologia Orientalis 17) is held as uncorrected scan text, with garbled Syriac pages between the English ones. Unrelated works follow the Lives in the same file.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "the source is a raw OCR (djvu) text layer"
+    },
+    {
+     "line": 159,
+     "words": "SYRIAC TEXT EDITED AND TRANSLATED"
+    },
+    {
+     "line": 17449,
+     "words": "AU CONCILE DE FLORENCE"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Brooks reports only one manuscript that held the whole work, written in 688, now with leaves lost. Several other manuscripts carry some lives or extracts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "one ms. only which contained the whole work"
+    },
+    {
+     "line": 434,
+     "words": "written in 688"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Besides what he saw, John draws on what his subjects told him, as when Simeon the mountaineer described his work among mountain villagers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13475,
+     "words": "blessed man were as he used to state to us"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "John says he records only people whose every action he long witnessed. Brooks notes this cannot be taken literally, since one subject died before John was born.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1047,
+     "words": "that a few days ago and now also"
+    },
+    {
+     "line": 1049,
+     "words": "I have been an eye-witness"
+    },
+    {
+     "line": 1065,
+     "words": "This statement cannot be taken literally"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Brooks warns that John is no literary writer: he rambles, strings sentences together loosely, and often gives loose or even wild dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "John is not a literary writer"
+    },
+    {
+     "line": 771,
+     "words": "His chronological statements are aften loose or even wild"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "John tells that Agapetus of Rome, who had threatened Z'ura, died by divine judgment on the day Z'ura named. Brooks thinks the story very probably baseless.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2503,
+     "words": "which the blessed man fixed as the term"
+    },
+    {
+     "line": 2552,
+     "words": "Very probablyihe whole story is baseless"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "John also wrote an Ecclesiastical History. Brooks calls the Lives the most characteristic of all his works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 384,
+     "words": "Ecelesiastical History, which extended"
+    },
+    {
+     "line": 394,
+     "words": "teristic of all his works"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Lives were written: Brooks's introduction, lines 187-940, and John's preface, lines 944-1148"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why John writes, and whom he will write about",
+   "ref": "Author's preface",
+   "lines": [
+    944,
+    1110
+   ],
+   "anchor": {
+    "line": 1049,
+    "words": "I have been an eye-witness"
+   },
+   "speaker": "John, in his own voice",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "John states his aim and his rule: plain record, no ornament, and only people whose deeds he himself witnessed over a long time.",
+   "limit": "His own claim about his method. Brooks's footnote says it cannot be taken literally. Syriac pages are interleaved as scan noise."
+  },
+  {
+   "id": "p2",
+   "label": "Habib presses rich lenders to cancel debts",
+   "ref": "History 1, Habib",
+   "lines": [
+    1264,
+    1469
+   ],
+   "anchor": {
+    "line": 1318,
+    "words": "to busy himself greatly in matters of debt-remission"
+   },
+   "speaker": "John, narrating",
+   "questions": [
+    "C10.S5",
+    "C10.S4"
+   ],
+   "establishes": "Habib goes to creditors holding old bonds against poor people. Some cancel them; others, John says, are struck down, and fear leads more to remit.",
+   "limit": "Holy-man stories told by an admirer, with punishments given as God's acts. Brooks notes lost leaves nearby, and the scan is damaged in places."
+  },
+  {
+   "id": "p3",
+   "label": "Z'ura confronts the emperor over the persecution",
+   "ref": "History 2, Z'ura",
+   "lines": [
+    1987,
+    2277
+   ],
+   "anchor": {
+    "line": 2156,
+    "words": "You are apostates and corrupters, and the synod"
+   },
+   "speaker": "John, narrating, with speeches given to Z'ura and the emperor (Justinian, says Brooks)",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Z'ura is brought down from his column, goes to the capital and rebukes the ruler. The ruler defends the synod, falls ill, and later eases his violence, but does not set the church right.",
+   "limit": "One side's telling, years after, with a sign of divine judgment. The English of one page, about lines 2031-2070, is unreadable in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "A Persian debate over who Christ is, before a Magian governor",
+   "ref": "History 10, Simeon of Beth Arsham",
+   "lines": [
+    8673,
+    9032
+   ],
+   "anchor": {
+    "line": 8872,
+    "words": "stated in the presence of your highness that an ordinary man like us was"
+   },
+   "speaker": "John, narrating; the catholicos Babai and Simeon speak within the story, the governor judges",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Babai is made to say Christ is Son of God by grace, not nature. Simeon answers from the birth without human seed, and the governor finds against Babai.",
+   "limit": "Told wholly from Simeon's side; the opponents' view is not in their own words. Brooks thinks the account probably comes from Simeon or his books, and doubts the governor spoke as reported."
+  },
+  {
+   "id": "p5",
+   "label": "Harfat's iron chains, and John's case against them",
+   "ref": "History 11, Harfat",
+   "lines": [
+    9411,
+    9833
+   ],
+   "anchor": {
+    "line": 9766,
+    "words": "no commandment about irons"
+   },
+   "speaker": "John, narrating, and arguing with Harfat",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "A rich man leaves his house and wears heavy irons for his sins. John argues God commanded no irons but love and humility; Harfat at last lets them be removed.",
+   "limit": "One ascetic and one visitor's counsel. John still praises the hard life Harfat went on to lead."
+  },
+  {
+   "id": "p6",
+   "label": "Two sisters: a pilgrim ascetic and a worker among the city's poor",
+   "ref": "History 12, Mary and Euphemia",
+   "lines": [
+    9836,
+    10841
+   ],
+   "anchor": {
+    "line": 10130,
+    "words": "to the relief of the poor and the sick and"
+   },
+   "speaker": "John, narrating, with words he gives to Euphemia",
+   "questions": [
+    "C10.S4",
+    "C8.S1",
+    "C9.S5"
+   ],
+   "establishes": "Mary prays for years at Golgotha. Her sister Euphemia earns her bread by weaving, visits the sick and prisoners, rebukes the rich, shelters the expelled, and is jailed for refusing Chalcedonian communion.",
+   "limit": "A man's admiring account of two women, not their own writing. Church opponents' motives are given as John sees them. Brooks finds its dates for the persecution careless."
+  },
+  {
+   "id": "p7",
+   "label": "A hermit finds mountain villages with no priest or scripture",
+   "ref": "History 16, Simeon the mountaineer",
+   "lines": [
+    13199,
+    14180
+   ],
+   "anchor": {
+    "line": 13474,
+    "words": "themselves we have not seen"
+   },
+   "speaker": "John, narrating what Simeon used to tell him",
+   "questions": [
+    "C5.S6a",
+    "C7.S2",
+    "C8.S7"
+   ],
+   "establishes": "Villagers who call themselves Christians know scripture only by hearing from their fathers. Simeon teaches them, shaves children for church life without parents' consent, and runs a school.",
+   "limit": "One remote district, told in praise of the hermit. John reports the forced dedications without blaming them, and the deaths of two children are given as God's doing."
+  },
+  {
+   "id": "p8",
+   "label": "A rich heir gives up office and estate",
+   "ref": "History 21, Thomas the Armenian",
+   "lines": [
+    16077,
+    16499
+   ],
+   "anchor": {
+    "line": 16332,
+    "words": "comes from the blood of the souls"
+   },
+   "speaker": "John, narrating, with words he gives to Thomas",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Thomas asks the emperor to release him from his father's governorship, gives alms from wealth he calls taken from the poor, sells his lands, and builds a monastery with separate places for men and women.",
+   "limit": "One exceptional household, told by an admirer who knew Thomas for years. It shows one man's judgment on his own father's wealth, not a rule for all."
+  }
+ ]
+}

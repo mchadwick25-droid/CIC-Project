@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "riley-christ-the-incomparable-1924/riley-christ-the-incomparable",
+ "file": "riley_christ-the-incomparable_1924.txt",
+ "title": "Christ the Incomparable",
+ "row_ids": [
+  "riley_christ-the-incomparable_1924--riley-christ-the-incomparable"
+ ],
+ "work_lines": [
+  53,
+  7958
+ ],
+ "in_brief": "Twelve sermons on Christ by W. B. Riley, a Minneapolis Baptist pastor, published in 1924. He defends Christ's virgin birth, deity, miracles, atonement and resurrection against critics and what he calls modernism. The closing sermon argues that such teachers must not be given church fellowship.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the author as W. B. Riley, D.D., pastor of the First Baptist Church of Minneapolis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "W. B. RILEY, D.D."
+    },
+    {
+     "line": 70,
+     "words": "Pastor, First Baptist Church,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Its twelve chapters began as sermons, prepared separately at different times and with different aims, and later gathered into one book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "chapters of this volume were prepared"
+    },
+    {
+     "line": 107,
+     "words": "ject, and were delivered from the pulpit of"
+    },
+    {
+     "line": 8,
+     "words": "XII. CHRIST AND THE CHANGING ORDER at 7228"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The foreword says he gathered the sermons for publication hoping they would instruct and strengthen a greater multitude.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "strengthen a greater multitude."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The sermons were first preached to his Minneapolis congregation; in print they aim to confirm readers' faith in Christ and increase their affection for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "ject, and were delivered from the pulpit of"
+    },
+    {
+     "line": 130,
+     "words": "of readers both a confirmation of faith in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The book carries a 1924 copyright notice. The foreword says its chapters were prepared separately in time, so sermons may be older than the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "Copyright, 1924, by"
+    },
+    {
+     "line": 106,
+     "words": "separately in time and independently in ob"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Riley writes as a defender of Christ's deity, confident that Modernism will not succeed in discrediting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "His brow we have no fears whatever. Modernism"
+    },
+    {
+     "line": 121,
+     "words": "will no more succeed in effectually sealing Him in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The sermons are in English. The held text is an uncorrected scan of fair quality, with garbled headings and stray marks, so quoted wording should be checked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR quality: fair."
+    },
+    {
+     "line": 107,
+     "words": "ject, and were delivered from the pulpit of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held text is from the Fleming H. Revell printing, issued in New York, Chicago, London and Edinburgh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "FLEMING H. REVELL COMPANY"
+    },
+    {
+     "line": 96,
+     "words": "New York: 158 Fifth Avenue"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The closing sermon attacks named movements and groups, including Unitarians and Christian Science, in Riley's own terms; it is not their account of themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7782,
+     "words": "powerlessness of the Unitarian propaganda. It has"
+    },
+    {
+     "line": 7709,
+     "words": "cept it. She took two of the noblest words known"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The sermons lean often on other writers and preachers, such as Joseph Parker, Spurgeon and Dr. Lorimer, whose words reach the reader through Riley.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1006,
+     "words": "Joseph Parker has said truly,"
+    },
+    {
+     "line": 330,
+     "words": "Dr. Lorimer, in one of his volumes, speaks of the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He argues that God still works miracles, pointing to promises in Scripture, early and medieval claims, and recent healings, including one in Minneapolis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3782,
+     "words": "Lord shall raise him up”? Were Justin Martyr,"
+    },
+    {
+     "line": 3804,
+     "words": "come nearer home, who is it that having known the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He calls modernism an enemy inside the church, saying a church's greatest enemy is a teacher who stays in it while denying Christ's deity and disputing the Bible's authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7364,
+     "words": "the greatest enemy of any church of Jesus Christ"
+    },
+    {
+     "line": 7371,
+     "words": "most patent truth when I say that ‘‘ modernism,”"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He distinguishes friendship from church fellowship: a Unitarian may be his closest friend, but cannot share the fellowship of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7829,
+     "words": "must come. ‘The Unitarian may be my closest per"
+    },
+    {
+     "line": 7833,
+     "words": "But the fellowship of faith is altogether another"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Separate sermons defend the virgin birth, argue that Christ died in sinners' place, and argue for his resurrection and ascension.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 991,
+     "words": "issue: Was Christ begotten by the Holy Ghost?"
+    },
+    {
+     "line": 5785,
+     "words": "by standing in their stead, and dying, so that they"
+    },
+    {
+     "line": 6015,
+     "words": "name of Christ, rests with this question, Did He"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Was Christ begotten by the Holy Spirit",
+   "ref": "Sermon II, opening",
+   "lines": [
+    966,
+    1087
+   ],
+   "anchor": {
+    "line": 991,
+    "words": "issue: Was Christ begotten by the Holy Ghost?"
+   },
+   "speaker": "W. B. Riley",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "His framing of the virgin birth against biblical criticism, and the start of the first of his three arguments, from Old Testament prophecy.",
+   "limit": "One pastor's polemical case; these lines give only the question and the opening of his first argument."
+  },
+  {
+   "id": "p2",
+   "label": "Miracles in answer to prayer today",
+   "ref": "Sermon VI, on the miracle promised",
+   "lines": [
+    3727,
+    3845
+   ],
+   "anchor": {
+    "line": 3782,
+    "words": "Lord shall raise him up”? Were Justin Martyr,"
+   },
+   "speaker": "W. B. Riley",
+   "questions": [
+    "C13.S3",
+    "C2.S6"
+   ],
+   "establishes": "His case that healing promises still hold, with cases he reports from history and from his own acquaintance.",
+   "limit": "The healings are his report; the passage gives no independent check of them."
+  },
+  {
+   "id": "p3",
+   "label": "Atonement by standing in sinners' place",
+   "ref": "Sermon IX, on the atonement",
+   "lines": [
+    5747,
+    5790
+   ],
+   "anchor": {
+    "line": 5785,
+    "words": "by standing in their stead, and dying, so that they"
+   },
+   "speaker": "W. B. Riley",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "His account of atonement as reconciliation through Christ dying in the place of sinners, told through a couple he reconciled and a story from a novel.",
+   "limit": "Two illustrations and his gloss on them, not a full theory."
+  },
+  {
+   "id": "p4",
+   "label": "The empty tomb and the sceptical witnesses",
+   "ref": "Sermon X",
+   "lines": [
+    6013,
+    6242
+   ],
+   "anchor": {
+    "line": 6068,
+    "words": "That statement is either true or false. If false,"
+   },
+   "speaker": "W. B. Riley",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "How he argued the resurrection from the empty tomb, the angel's word to doubting followers, those said to have seen Jesus, and the risen Christ's own speech.",
+   "limit": "An apologetic argument that takes the Gospel accounts as reliable."
+  },
+  {
+   "id": "p5",
+   "label": "Modernism as the enemy within",
+   "ref": "Sermon XII, on John's warning",
+   "lines": [
+    7316,
+    7417
+   ],
+   "anchor": {
+    "line": 7364,
+    "words": "the greatest enemy of any church of Jesus Christ"
+   },
+   "speaker": "W. B. Riley",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "His charge that teachers who deny the physical manifestation of God in Christ stand in John's line of deceivers.",
+   "limit": "A combatant's description of opponents in a church dispute; their own views are not set out fully."
+  },
+  {
+   "id": "p6",
+   "label": "Science, education and Darwinism",
+   "ref": "Sermon XII",
+   "lines": [
+    7640,
+    7703
+   ],
+   "anchor": {
+    "line": 7683,
+    "words": "versity student has thereby stumbled. Darwinism,"
+   },
+   "speaker": "W. B. Riley",
+   "questions": [
+    "C15.S2"
+   ],
+   "establishes": "His claim that science cannot oppose Scripture and that Darwinism lacks scientific data.",
+   "limit": "A preacher's assertion from 1924, quoting a scientist in support; it is not a scientific study."
+  },
+  {
+   "id": "p7",
+   "label": "Friendship and church fellowship",
+   "ref": "Sermon XII, on participants in the anti-Christ",
+   "lines": [
+    7799,
+    7891
+   ],
+   "anchor": {
+    "line": 7833,
+    "words": "But the fellowship of faith is altogether another"
+   },
+   "speaker": "W. B. Riley",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Where he draws the line between social kindness to those who differ and fellowship in the church, and his refusal to recommend a pastor who denies Christ's deity.",
+   "limit": "Riley's own rule for his side; it is not a decision of any church body."
+  }
+ ]
+}

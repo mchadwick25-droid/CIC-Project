@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "romanos-melodist-cantica-grc-pitra1888/romanos-the-melodist-cantica-kontakia-ed-pitra-greek-latin-a",
+ "file": "romanos-melodist_cantica-grc_pitra1888.txt",
+ "title": "Three hymns of Romanos the Melodist, edited by Pitra (1888)",
+ "row_ids": [
+  "romanos-melodist_cantica-grc_pitra1888--kontakia"
+ ],
+ "work_lines": [
+  605,
+  8410
+ ],
+ "in_brief": "Three hymns under Romanos's name, on Stephen, Joseph and the ten virgins, edited by Pitra from Patmos manuscripts. In this scan the Greek is unreadable, but a Latin version and Latin notes can be read. Pitra leaves open which emperor Anastasius dates the poet.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "The 1888 volume prints three hymns chosen from many poems sent from Patmos under Romanos's name, offered in honour of Pope Leo XIII with brief notes and bare variant readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6965,
+     "words": "ad nos usque missa humanissime fuerunt plurima"
+    },
+    {
+     "line": 6967,
+     "words": "his tria selegimus, quae votivo Bibliothecae Vaticanae"
+    },
+    {
+     "line": 6970,
+     "words": "paratus, cantica damus cum brevibus scholiis, nudisque"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Pitra reports two Patmos manuscripts, said to be of the eleventh century (the scan misprints the numeral). His notes mark readings differently where only a copy of codex 212 reached him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6979,
+     "words": "dices Patmenses, quos breviter descripsit cl. v."
+    },
+    {
+     "line": 6981,
+     "words": "saeculi XL, ut aiunt, tempora referunt"
+    },
+    {
+     "line": 6983,
+     "words": "unica littera P vel cod. quum ex solo cod. 212 inscripto"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Beside the Greek, the edition gives the hymns in a Latin prose version with numbered paragraphs, and its notes are in Latin too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6995,
+     "words": "lectiones significamus. Numeri romani referuntur ad"
+    },
+    {
+     "line": 6932,
+     "words": "I. Paradisi flores intueor, quorum suavi fragrantia omnis terra perfunditur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "In this scan the Greek comes out as scrambled letters. What can be read of the hymns is the Latin version, so no wording here is Romanos's own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "This scan's OCR engine could not read the Greek script at all"
+    },
+    {
+     "line": 6765,
+     "words": "\"Pouavas Unnoys iv &mó"
+    },
+    {
+     "line": 6996,
+     "words": "ragraphos versionis latinae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The hymns sign themselves by acrostic: the headings give \"Humilis Romani\" for the Stephen and Ten Virgins hymns and \"Alphabetum Romani\" for the Joseph hymn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6929,
+     "words": "milis Romani."
+    },
+    {
+     "line": 7400,
+     "words": "Post XXIV. litteras. acrostichis: Alphabetum Romani."
+    },
+    {
+     "line": 8082,
+     "words": "Acrostichis: Humilis Romani."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "A menologion entry Pitra prints says Romanos was born in Syria, served as deacon at Beirut, and came to Constantinople under an emperor Anastasius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6811,
+     "words": "Sanctus Romanus fuit ex Syria ortus,"
+    },
+    {
+     "line": 6812,
+     "words": "sanctae ecclesiae Beryti diaconus. Profectus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The same entry says the Mother of God gave him a scroll to eat in a dream, and that he went on to write up to a thousand kontakia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6822,
+     "words": "somnis sanctissima Deipara, chartaeque"
+    },
+    {
+     "line": 6832,
+     "words": "rum contacia ad mille scripsisset, migravit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Pitra asks whether the entry means the first or second Anastasius. He hopes the Ten Virgins hymn, with its many signs of the times, can settle it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6808,
+     "words": "Utrum primus an secundus Anastasius imperator"
+    },
+    {
+     "line": 6838,
+     "words": "et plurimas praebet temporum notas"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Pitra weighs both reigns. Arabs were barely rising under Anastasius I, yet most signs hardly fit Anastasius II (713-716), and it is not wholly clear Romanos lived then.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8235,
+     "words": "Sed tunc Ismaelitae vix surgunt"
+    },
+    {
+     "line": 8240,
+     "words": "terrae motus a. 677, 718. Sed pleraque vix concurrunt"
+    },
+    {
+     "line": 8243,
+     "words": "omnino liquet an Romanus tunc floruerit circa infausta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Pitra places the Joseph hymn in the office for Monday of Holy Week. The Ten Virgins hymn also belongs to a weekday of that week, but the scan garbles which one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7418,
+     "words": "spectat enim ad officium secundae feriae in"
+    },
+    {
+     "line": 8101,
+     "words": "ita in eadem feria mr maioris"
+    },
+    {
+     "line": 8104,
+     "words": "hebdomadis, alterum est de decem virginibus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Pitra describes Holy Week worshippers attending church day and night, and says the Joseph hymn's mix of verse and spoken exchanges was meant to refresh such crowds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7419,
+     "words": "maiori et sancta hebdomade, in qua singulis diebus"
+    },
+    {
+     "line": 7428,
+     "words": "mate pars metrica et harmonica alternis et solutis"
+    },
+    {
+     "line": 7429,
+     "words": "quiis miscetur, quibus piae turbae facilius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The hymns retell Bible stories in song. Stephen, Jacob, Joseph, his brothers and Christ are given speeches, the singer urges the hearers on, and stanzas close on returning words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7043,
+     "words": "Cernentes sanctum, iustum, vere Deum"
+    },
+    {
+     "line": 7476,
+     "words": "eum in foveam, clamantem"
+    },
+    {
+     "line": 8093,
+     "words": "sponsus venit, ne restemus foris, clamantes: Nobis aperi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The Ten Virgins hymn speaks as a penitent: the singer urges his own soul to get ready for judgment and calls himself the first of sinners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8088,
+     "words": "Quid moraris, humi iacens, anima mea?"
+    },
+    {
+     "line": 8212,
+     "words": "rum ego primus sum!"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Stephen hymn uses harsh language against Jews, calling them murderers and enemies of Christ. It is there in Stephen's speech and in the singer's own praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7053,
+     "words": "quem potius adorare oportuit, o homicidae!"
+    },
+    {
+     "line": 7315,
+     "words": "Christi hostes redarguens infamavisti"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Pitra had earlier printed the first three Stephen stanzas from a Turin manuscript, which he says the Patmos copies correct more than once, and another Ten Virgins hymn by Romanos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6999,
+     "words": "Priora tria troparia"
+    },
+    {
+     "line": 7086,
+     "words": "Non semel Patmenses emendant Taurinen-"
+    },
+    {
+     "line": 8101,
+     "words": "sunt de losepho cantica, ita in eadem feria"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The modern header added to this file dates Romanos about 490 to 556, without giving its grounds. Pitra himself left open which Anastasius reigned when the poet came to Constantinople.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Romanos the Melodist (c. 490-c. 556 CE)"
+    },
+    {
+     "line": 6808,
+     "words": "Utrum primus an secundus Anastasius imperator"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who made the Latin version: title pages, lines 605-690; the entry and preface, lines 6759-7000"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the three hymns were composed: lines 6759-7000, 7414-7437 and 8096-8260"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The later story of Romanos and his gift of song",
+   "ref": "Menologion entry, 1 October (Latin version)",
+   "lines": [
+    6759,
+    6850
+   ],
+   "anchor": {
+    "line": 6811,
+    "words": "Sanctus Romanus fuit ex Syria ortus,"
+   },
+   "speaker": "A church calendar entry, in the Latin version Pitra's volume prints",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "How a later liturgical commemoration told Romanos's life: Syria, Beirut, Constantinople, the dream of the scroll, and the first hymn sung from the ambo.",
+   "limit": "A saint's-day notice, not Romanos's own account. Pitra takes it from a menologion he links to Constantine Porphyrogenitus, and says little more about Romanos is recorded elsewhere."
+  },
+  {
+   "id": "p2",
+   "label": "Stephen answers his accusers",
+   "ref": "Canticle I (Stephen), stanzas IV-IX",
+   "lines": [
+    7036,
+    7081
+   ],
+   "anchor": {
+    "line": 7036,
+    "words": "Quo capto, Dei hostes ad horridum coetum clamant"
+   },
+   "speaker": "The hymn's singer, voicing the accusers and Stephen",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "How this hymn retells Stephen's trial and death: long speeches blaming the hearers for the cross, the stoning, his prayer for his killers, and worship of Christ against idols.",
+   "limit": "Sharply hostile to Jews, in a sung retelling that expands the story. It is a Latin version of one poet's hymn, not a report of relations between Christians and Jews in his day."
+  },
+  {
+   "id": "p3",
+   "label": "The martyr praised and asked to plead",
+   "ref": "Canticle I (Stephen), stanzas X-XVIII",
+   "lines": [
+    7288,
+    7395
+   ],
+   "anchor": {
+    "line": 7387,
+    "words": "Exaltavit te Christus et Deus"
+   },
+   "speaker": "The hymn's singer, addressing Stephen",
+   "questions": [
+    "C13.S5",
+    "C1.S2"
+   ],
+   "establishes": "Stephen is praised as first martyr, is said to have proclaimed Christ God before the ages, and is asked to win pardon for those who keep his memory, and for the singer.",
+   "limit": "One hymn's devotional address, read in Latin. It shows a request for a martyr's help in song and does not argue the practice. Stanza XIV is hostile to Jews."
+  },
+  {
+   "id": "p4",
+   "label": "Where the hymn sat in Holy Week worship",
+   "ref": "Pitra's note on Canticle II",
+   "lines": [
+    7414,
+    7437
+   ],
+   "anchor": {
+    "line": 7418,
+    "words": "spectat enim ad officium secundae feriae in"
+   },
+   "speaker": "Jean-Baptiste Pitra, the 1888 editor",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Pitra's account of how sung pieces came to be set among psalms and readings in the Holy Week offices, and where the Joseph hymn belonged.",
+   "limit": "A nineteenth-century editor's reconstruction, not a sixth-century description. The history is told briefly, and the note is mainly about this one hymn's place and form."
+  },
+  {
+   "id": "p5",
+   "label": "Joseph as a figure of Christ",
+   "ref": "Canticle II (Joseph), stanzas I-IX",
+   "lines": [
+    7399,
+    7498
+   ],
+   "anchor": {
+    "line": 7407,
+    "words": "Hauriamus, o homines, salutis latices"
+   },
+   "speaker": "The hymn's singer, with speeches for Jacob and others",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Joseph in the pit is read as a pattern of Christ who gives living water. Judah, who proposes the sale, is an old image of the traitor. Joseph also models chastity.",
+   "limit": "One hymn's way of reading Genesis, in Latin version. It shows the practice at work and states no general rule for reading scripture."
+  },
+  {
+   "id": "p6",
+   "label": "The ten virgins and the coming judgment",
+   "ref": "Canticle III (Ten Virgins), stanzas I-VIII",
+   "lines": [
+    8079,
+    8263
+   ],
+   "anchor": {
+    "line": 8085,
+    "words": "Lampadem extingui nesciam sponso"
+   },
+   "speaker": "The singer, addressing his own soul",
+   "questions": [
+    "C3.S1",
+    "C3.S8"
+   ],
+   "establishes": "Judgment preached in song: the shut door, wars and earthquakes read as signs, the sky folding up, the threat of Gehenna, and a plea to repent while there is time.",
+   "limit": "A penitential hymn's warning, not a teaching treatise. The signs it lists are the poet's reading of his times; the page margins in the scan are noise."
+  },
+  {
+   "id": "p7",
+   "label": "Christ the judge and the plea at the door",
+   "ref": "Canticle III (Ten Virgins), stanzas XIII-XIX",
+   "lines": [
+    8295,
+    8393
+   ],
+   "anchor": {
+    "line": 8303,
+    "words": "Oh! quantum frenum et quale capistrum"
+   },
+   "speaker": "The singer, with Christ speaking as judge",
+   "questions": [
+    "C3.S1",
+    "C1.S3"
+   ],
+   "establishes": "Christ as judge shows what he suffered and says he died willingly for the debtor; the singer asks for mercy and calls all to repent amid disasters and captivity.",
+   "limit": "One hymn's picture, in Latin version, voiced as dramatic speech. The disasters it names are part of the dating problem Pitra discusses.",
+   "read_with": "p6"
+  }
+ ]
+}

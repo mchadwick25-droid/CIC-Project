@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "isidore-seville-encyclopedist-of-the-dark-ages-ext/isidore-of-seville-etymologiae-english-extracts-books-vi-vii",
+ "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+ "title": "Isidore of Seville, Etymologies: English extracts translated by Ernest Brehaut (1912)",
+ "row_ids": [
+  "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912--etymologiae-english-extracts"
+ ],
+ "work_lines": [
+  3120,
+  10317
+ ],
+ "in_brief": "Ernest Brehaut's 1912 English selections from Isidore of Seville's Latin Etymologies, with Brehaut's own introductions and notes. The extracts from Books VI to VIII include short accounts of the Bible, councils, Easter, angels, heresy, magic and pagan gods. It is a selection, made from a Latin text Brehaut judged uncertain.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are passages from the Etymologies of Isidore, who became bishop of Seville probably in 600. Ernest Brehaut translated them in a Columbia University doctoral study dated 1912.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "translate passages from Isidore’s"
+    },
+    {
+     "line": 71,
+     "words": "SUBMITTED IN PARTIAL FULFILMENT"
+    },
+    {
+     "line": 695,
+     "words": "Isidore succeeded his brother Leander in the bishopric of Seville"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Brehaut calls the Etymologies a sort of dictionary or encyclopedia of all knowledge. His English part mixes introductions, analyses of contents and extracts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1031,
+     "words": "This is a sort of dictionary or encyclopedia of"
+    },
+    {
+     "line": 92,
+     "words": "introduction to the more important subjects"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "This is a selection, not the whole. Book VI prints only chapters 1, 2, 4, 7, 16 and 17, section numbers skip inside chapters, and Book XX has only an outline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7338,
+     "words": "Chapter 4. On translators."
+    },
+    {
+     "line": 7358,
+     "words": "Chapter 7. Those who wrote much."
+    },
+    {
+     "line": 7374,
+     "words": "Chapter 16. On the canons of the councils."
+    },
+    {
+     "line": 10292,
+     "words": "ON PROVISIONS AND UTENSILS OF THE HOUSEHOLD"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The introductions, analyses, footnotes and at least some bracketed words are Brehaut's, not Isidore's. One note says a list of heresies precedes the section printed from Book VIII, chapter 5.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7119,
+     "words": "three books are not grouped by Isidore under one"
+    },
+    {
+     "line": 7700,
+     "words": "A list of heresies precedes."
+    },
+    {
+     "line": 7415,
+     "words": "95-year cycle"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Brehaut says there was no modern critical edition to give reasonable certainty about the Latin text, which he calls corrupt. Some notes compare readings of older editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "There is no modern critical edition of the"
+    },
+    {
+     "line": 103,
+     "words": "nevertheless corrupt"
+    },
+    {
+     "line": 7702,
+     "words": "Du Breul, _hominum_ instead of _omnium_"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Isidore's work is in Latin and built largely on word derivations, which Brehaut says usually defy any attempt to render them into English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "defy any attempt to render them into English"
+    },
+    {
+     "line": 102,
+     "words": "while far superior to the degenerate language"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Brehaut says the work occupied Isidore's last years, with parts circulating before his death, and reports a contemporary account that Isidore died in April 636.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1153,
+     "words": "it occupied the last years of"
+    },
+    {
+     "line": 704,
+     "words": "he died in April of 636"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Brehaut says Braulio, bishop of Saragossa, asked for the work. Braulio's account, as translated, says Isidore left it unfinished and Braulio divided it into twenty books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1152,
+     "words": "It was a work undertaken at the request of"
+    },
+    {
+     "line": 823,
+     "words": "work which he left unfinished, and which I have divided"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Brehaut supposes that Books I to VIII survey an education for priests, with the three books on church matters as its final stage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3061,
+     "words": "was concerned with the education of the priest"
+    },
+    {
+     "line": 7133,
+     "words": "their purpose was"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Brehaut says the sources of Books VI to VIII are almost exclusively Christian, unlike those of the other books, and that the work as a whole contains verbatim extracts from earlier writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7139,
+     "words": "remaining books of the _Etymologies_ in being almost exclusively"
+    },
+    {
+     "line": 1160,
+     "words": "contained verbatim extracts from"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Brehaut says Isidore treats the subjects of Books VI to VIII more fully in other writings, among them the Sententiae and De Ecclesiasticis Officiis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7141,
+     "words": "more fully the subjects which he here treats in a summary"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Isidore writes from within the church: it has the apostles as authorities, and no one may choose a belief of his own will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7676,
+     "words": "not permitted to believe anything of our own"
+    },
+    {
+     "line": 7679,
+     "words": "We have God’s apostles as authorities"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Brehaut reads Isidore as evidence for the thought of the 'dark ages', and calls his writings of no importance in themselves, though important as a phenomenon. His comments are a 1912 scholar's judgments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "which should serve to illustrate the intellectual"
+    },
+    {
+     "line": 113,
+     "words": "of no importance in themselves"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Brehaut's outline of Books VI to VIII lists the Testaments, councils, Easter and services; God, angels, clergy and monks; and the church, heresy, magi and heathen gods. The extracts cover only part of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7154,
+     "words": "The books and services of the Church (Book VI)"
+    },
+    {
+     "line": 7167,
+     "words": "God, the angels and the orders of the faithful (Book VII)"
+    },
+    {
+     "line": 7178,
+     "words": "The Church and the different sects (Book VIII)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Brehaut warns that Isidore drew on books, mostly centuries old, not on observation, and tells us practically nothing about his own period.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1097,
+     "words": "he drew, not upon life, but upon books for his ideas"
+    },
+    {
+     "line": 1099,
+     "words": "He tells us practically"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The library also holds W. M. Lindsay's 1911 Latin edition of all twenty books. It lets a reader check Brehaut's English and see what he left out.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "isidore-seville_etymologiae-origines-lat_lindsay1911.txt",
+     "line": 1,
+     "words": "Isidori Hispalensis episcopi Etymologiarum sive Originum libri XX"
+    },
+    {
+     "file": "isidore-seville_etymologiae-origines-lat_lindsay1911.txt",
+     "line": 15,
+     "words": "holds all twenty books"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 85-137; Brehaut's account of Isidore's life and of the Etymologies, lines 628-720 and 1150-1170; introduction to Books VI-VIII, lines 7114-7142"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which books make up the Old and New Testaments",
+   "ref": "Book VI, ch. 1",
+   "lines": [
+    7192,
+    7266
+   ],
+   "anchor": {
+    "line": 7251,
+    "words": "church of Christ honors and preaches them"
+   },
+   "speaker": "Isidore, in Brehaut's English",
+   "questions": [
+    "C5.S1",
+    "C5.S2"
+   ],
+   "establishes": "Isidore's list of books, including ones the Jews set aside as apocryphal that he says the church honors as divine, and a threefold division into history, morals and allegory.",
+   "limit": "One bishop's summary in an abridged translation. It is not a council's decree and does not show how ordinary believers read."
+  },
+  {
+   "id": "p2",
+   "label": "Sacred writers, apocrypha and translators",
+   "ref": "Book VI, chs. 2 and 4",
+   "lines": [
+    7268,
+    7356
+   ],
+   "anchor": {
+    "line": 7322,
+    "words": "there are other volumes called apocrypha"
+   },
+   "speaker": "Isidore, in Brehaut's English",
+   "questions": [
+    "C5.S1",
+    "C5.S3b",
+    "C5.S3c"
+   ],
+   "establishes": "Isidore reports who wrote some of the sacred books, says why doubted works called apocrypha lack authority, tells of the seventy translators into Greek, and prefers Jerome's Latin.",
+   "limit": "Selected sections. Old Testament authors follow 'the Hebrew tradition'. Apocrypha here means works of hidden origin, not the books of chapter 1 that the church honours though the Jews set them aside."
+  },
+  {
+   "id": "p3",
+   "label": "The four chief councils",
+   "ref": "Book VI, ch. 16",
+   "lines": [
+    7374,
+    7411
+   ],
+   "anchor": {
+    "line": 7376,
+    "words": "there are four venerable"
+   },
+   "speaker": "Isidore, in Brehaut's English",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "What Isidore says Nicaea, Constantinople, Ephesus and Chalcedon condemned and taught, and the standing he gives them and other councils the Fathers ratified.",
+   "limit": "A later catholic bishop's summary. It is not a record of what the councils did, and gives no voice to those condemned."
+  },
+  {
+   "id": "p4",
+   "label": "Keeping Easter",
+   "ref": "Book VI, ch. 17",
+   "lines": [
+    7413,
+    7498
+   ],
+   "anchor": {
+    "line": 7449,
+    "words": "The eve of Easter is spent in watching"
+   },
+   "speaker": "Isidore, in Brehaut's English; the bracketed note and footnote 313 are Brehaut's",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The reason Isidore gives for the date of Easter, what he says Nicaea changed, the night watch, the meanings he reads in the season, and differing Latin and Greek limits for the date.",
+   "limit": "An explanation, much of it symbolic, from a bishop, not a report of one congregation's night. Footnote 313 dates the fourth council of Toledo 643, but Brehaut's own study gives 633."
+  },
+  {
+   "id": "p5",
+   "label": "The angels and their orders",
+   "ref": "Book VII, ch. 5",
+   "lines": [
+    7520,
+    7600
+   ],
+   "anchor": {
+    "line": 7522,
+    "words": "The word angel is the name of a function"
+   },
+   "speaker": "Isidore, in Brehaut's English",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "Isidore names nine orders of angels, explains each name, and says angels have charge over places and people.",
+   "limit": "Selected sections of a learned account built on names. It does not show what ordinary believers thought or did about angels."
+  },
+  {
+   "id": "p6",
+   "label": "Church, heresy, and who is a heretic",
+   "ref": "Book VIII, chs. 1, 3 and 5",
+   "lines": [
+    7634,
+    7712
+   ],
+   "anchor": {
+    "line": 7669,
+    "words": "chooses for himself what seems to him"
+   },
+   "speaker": "Isidore, in Brehaut's English; the footnotes are Brehaut's",
+   "questions": [
+    "C6.S5",
+    "C5.S1e"
+   ],
+   "establishes": "Isidore defines heresy as self-chosen belief, sets apostolic teaching against it, and says even one inside the church who misreads Scripture can be called a heretic.",
+   "limit": "A catholic bishop's definitions, hostile to those outside. Most of chapter 5 is not printed here. These are not heretics' own words."
+  },
+  {
+   "id": "p7",
+   "label": "Magic, divination and charms",
+   "ref": "Book VIII, ch. 9",
+   "lines": [
+    7839,
+    7950
+   ],
+   "anchor": {
+    "line": 7948,
+    "words": "must be avoided by"
+   },
+   "speaker": "Isidore, in Brehaut's English, quoting poets and other writers",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Isidore traces magic arts to bad angels, describes kinds of divination, says star-reading was allowed only until the Gospel, and tells Christians to avoid and reject them all, charms and tied-on remedies included.",
+   "limit": "Largely drawn from books, some named in the text and notes. It states a bishop's condemnation and does not show how common these practices were among his people."
+  },
+  {
+   "id": "p8",
+   "label": "Heathen gods, demons, the devil and Antichrist",
+   "ref": "Book VIII, chs. 10 and 11",
+   "lines": [
+    7952,
+    8084
+   ],
+   "anchor": {
+    "line": 7962,
+    "words": "known to have been men"
+   },
+   "speaker": "Isidore, in Brehaut's English",
+   "questions": [
+    "C11.S2",
+    "C13.S1",
+    "C3.S8"
+   ],
+   "establishes": "Isidore says the pagan gods were once men, that demons put themselves in their place to be worshiped, and explains the names devil, Satan and Antichrist.",
+   "limit": "A polemical catholic account of others' religion, abridged by the translator. It is not evidence of what pagans themselves believed."
+  }
+ ]
+}

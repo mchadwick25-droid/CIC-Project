@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Hortatory Address to the Greeks (handed down under Justin's name)",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--hortatory-address-to-the-greeks-2",
+  "anf01_apostolic-fathers-justin-irenaeus--hortatory-address-to-the-greeks"
+ ],
+ "work_lines": [
+  25571,
+  27587
+ ],
+ "in_brief": "A Christian urges Greeks to leave their inherited religion. Their poets and philosophers disagree, he argues, while Moses and the prophets are older and agree. It has come down under Justin's name. Several editors in the held texts say he did not write it, and they differ widely on its date.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translators' introduction in this volume lists it among works bearing Justin's name that some critics accept as his and others reject.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13900,
+     "words": "The second class consists of those works which are regarded by some critics as Justin’s"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Otto's 1879 edition judges that it should be denied to Justin, along with related works, chiefly because the style differs.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 213,
+     "words": "maximeque ob stili differentiam censeo abiudicandos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "An 1890 note on Eusebius calls it a later writer's work. Maran, reprinted in 1872, counts it as genuine, and takes it to be the Refutation that Eusebius lists among Justin's books.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24274,
+     "words": "are to be regarded as the productions of later writers"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11179,
+     "words": "fuisse et in germanissimis lustini scriptis numerandam multis"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11185,
+     "words": "eam quae Elenchus sive Confutatio inscribebatur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translators' introduction in this volume says the disputed works under Justin's name are early, and that the latest of them was probably written no later than the third century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13906,
+     "words": "but one opinion as to their earliness. The latest of them, in all probability, was not written later"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer addresses the men of Greece and speaks to them throughout as people who still hold the religion of their forefathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25588,
+     "words": "As I begin this hortatory address"
+    },
+    {
+     "line": 27361,
+     "words": "The time, then, ye men of Greece, is now come"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He wants those who received a false religion from their fathers to be freed from it, by examining who the teachers on each side were and when they lived.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25605,
+     "words": "I think it well first of all to examine the teachers of religion"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a sustained appeal in argument: first that Greek poets and philosophers cannot teach true religion, then that what they said rightly they took from Moses and the prophets.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 26025,
+     "words": "Since therefore it is impossible to learn anything true concerning religion"
+    },
+    {
+     "line": 27349,
+     "words": "That ye may know that it is not possible to learn the true religion"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks as a Christian who calls Moses \"our first prophet and lawgiver\" and holds that the prophets taught by a gift from God, without contradicting one another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26063,
+     "words": "our first prophet and lawgiver, Moses"
+    },
+    {
+     "line": 26042,
+     "words": "Wherefore, as if with one mouth and one tongue"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He builds his case on Homer, Plato, Aristotle and Diodorus, on verses under the names of Orpheus, the Sibyl and Sophocles, and on the Old Testament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26094,
+     "words": "And he in the first book, having said"
+    },
+    {
+     "line": 26342,
+     "words": "remind you what Orpheus"
+    },
+    {
+     "line": 26457,
+     "words": "mention what the ancient and exceedingly remote Sibyl"
+    },
+    {
+     "line": 26543,
+     "words": "hear even Sophocles"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He says he himself saw the remains of the translators' cells near Alexandria and was shown the Sibyl's stone chamber at Cumae, and he repeats local tradition about both.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26284,
+     "words": "we ourselves having been in Alexandria, saw the remains"
+    },
+    {
+     "line": 27476,
+     "words": "And being in that city, we saw also a certain place"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translator's footnote says the writer mistook Menes for Moses in quoting Diodorus. The American editor adds in brackets that the writer's copy may have read so. Otto's 1879 note gives Diodorus's name as Mneues.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26099,
+     "words": "Unfortunately, Justin here mistook Menes for Moses"
+    },
+    {
+     "line": 26100,
+     "words": "But he may have so read the name in"
+    },
+    {
+     "line": 178,
+     "words": "he has bracketed all his own notes"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 6342,
+     "words": "Mveunv Diod."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "It was written in Greek: this volume prints it as translated, with notes that give the Greek words behind the English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 25578,
+     "words": "Translated by the Rev. M. Dods, M.A."
+    },
+    {
+     "line": 25972,
+     "words": "the completion or actuality to which each thing"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Marcus Dods's English translation in the Ante-Nicene Fathers. A bracketed note at its end says modern critics do not suppose the work is Justin's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25578,
+     "words": "Translated by the Rev. M. Dods, M.A."
+    },
+    {
+     "line": 27570,
+     "words": "This work is not supposed to be Justin’s by modern critics"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Harnack, in 1904, says the many manuscripts all give the work to Justin, yet it cannot be his. The scholar who defended it most fully in 1840 later withdrew, he adds.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8770,
+     "words": "in  zahlreichen  Handschriften"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8773,
+     "words": "obgleich  die  gesamte  Überlieferung  sie  ihm"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8803,
+     "words": "selbst  diesen  Ver such  nachträglich  für  vergeblich  erklärt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Harnack dates it after 221, because he finds it using Julius Africanus, and probably before 302, more likely late in that span. He reports that Gaul placed it before 221.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8905,
+     "words": "in  der  Zeit  vor  221  verfaßt  worden  ist"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9066,
+     "words": "hat  zweifellos  den  Africanus  ausgeschrieben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9115,
+     "words": "innerhalb  der  80  Jahre  (221—302)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Maran holds that Justin wrote it at Rome, probably early in Antoninus's reign. Harnack rules out Egypt, Rome and Italy, and points to Greece proper or Asia Minor.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11269,
+     "words": "nem scriptam fuisse primis Antonini annis"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11299,
+     "words": "Romae scriptum est hoc opus"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9143,
+     "words": "Ägypten  durch  c.  13,  Rom  und  Italien  durch  c.  37  ausgeschlossen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9144,
+     "words": "im  eigentlichen  Griechenland"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the writer addresses the Greeks",
+   "ref": "ch. 1",
+   "lines": [
+    25585,
+    25611
+   ],
+   "anchor": {
+    "line": 25598,
+    "words": "discourse of the true religion"
+   },
+   "speaker": "The writer, to Greeks",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "The writer asks Greeks to test what their fathers handed down, and to compare teachers on both sides by who they were and when they lived.",
+   "limit": "One Christian apologist's plan of argument, under a disputed name. It states his aim, not how Greeks answered."
+  },
+  {
+   "id": "p2",
+   "label": "Prophets as instruments of the Spirit, in harmony",
+   "ref": "ch. 8",
+   "lines": [
+    26022,
+    26051
+   ],
+   "anchor": {
+    "line": 26040,
+    "words": "using righteous men as an instrument like a harp or lyre"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C5.S3"
+   ],
+   "establishes": "This writer says the Spirit played on righteous men like a harp or lyre, so that they taught in harmony about God, creation, the soul and judgment.",
+   "limit": "One writer's account of inspiration, set against the philosophers' quarrels. He asserts the harmony here and does not work through hard cases."
+  },
+  {
+   "id": "p3",
+   "label": "How the Hebrew books came into Greek",
+   "ref": "ch. 13",
+   "lines": [
+    26250,
+    26305
+   ],
+   "anchor": {
+    "line": 26256,
+    "words": "Ptolemy, king of Egypt, when he had built the library"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C5.S3",
+    "C5.S6",
+    "C11.S1"
+   ],
+   "establishes": "He tells that seventy translators, kept apart, produced identical wording, and holds that the books kept by Jews teach the Christians' religion, not the Jews'.",
+   "limit": "A tradition as the writer heard it, which an editor's note calls into question. His claim about Jews is one side of a dispute.",
+   "read_with": "The editor's bracketed note on the fables about the Septuagint."
+  },
+  {
+   "id": "p4",
+   "label": "Orpheus made a witness to one God",
+   "ref": "chs. 14-15",
+   "lines": [
+    26311,
+    26448
+   ],
+   "anchor": {
+    "line": 26342,
+    "words": "remind you what Orpheus"
+   },
+   "speaker": "The writer, quoting verses under Orpheus's name",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He argues that Orpheus and others learned in Egypt from Moses, and quotes Orphic verses about one God and the divine voice, which he reads as the Word.",
+   "limit": "The writer's own theory of borrowing. The verses are quoted under Orpheus's name; these lines do not test whether they are his."
+  },
+  {
+   "id": "p5",
+   "label": "Plato read as a cautious pupil of Moses",
+   "ref": "chs. 20-22",
+   "lines": [
+    26603,
+    26735
+   ],
+   "anchor": {
+    "line": 26694,
+    "words": "Plato accordingly having learned this in Egypt"
+   },
+   "speaker": "The writer, quoting Plato and Exodus",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He holds that Plato learned the one God from Moses in Egypt and veiled it for fear of the Athenians, matching \"That which is\" to \"He who is\".",
+   "limit": "An apologist's reading of Plato. It shows how one Christian claimed Greek philosophy, not what Plato meant."
+  },
+  {
+   "id": "p6",
+   "label": "Judgment and the body raised, found in Plato",
+   "ref": "chs. 27-28",
+   "lines": [
+    26931,
+    27024
+   ],
+   "anchor": {
+    "line": 26966,
+    "words": "not only the doctrine of the judgment, but also of the resurrection"
+   },
+   "speaker": "The writer, quoting Plato's Republic and Homer",
+   "questions": [
+    "C3.S1",
+    "C3.S6",
+    "C11.S3"
+   ],
+   "establishes": "From Plato's tale of punished tyrants and Homer's sufferers, he argues that both learned that body and soul are judged and punished together.",
+   "limit": "The argument turns on this writer's reading of myths. It shows his own belief in bodily judgment more securely than theirs."
+  },
+  {
+   "id": "p7",
+   "label": "Appeal to leave ancestral error and read the prophets",
+   "ref": "ch. 35",
+   "lines": [
+    27359,
+    27399
+   ],
+   "anchor": {
+    "line": 27387,
+    "words": "that, renouncing the error of your fathers, ye read"
+   },
+   "speaker": "The writer, to Greeks",
+   "questions": [
+    "C11.S6",
+    "C3.S7"
+   ],
+   "establishes": "He asks Greeks to give up their forefathers' error and read the prophets for eternal life, not polished style. Their forefathers, he thinks it likely, are now repenting too late in Hades.",
+   "limit": "A persuader's appeal. The words about the forefathers are his guess, used to press the living; they are not a worked-out teaching."
+  },
+  {
+   "id": "p8",
+   "label": "Closing appeal: the Sibyl and the coming of Christ",
+   "ref": "ch. 38",
+   "lines": [
+    27527,
+    27569
+   ],
+   "anchor": {
+    "line": 27537,
+    "words": "who, being the Word of God"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He calls Christ the Word of God, who took on man to restore the knowledge of the ancestors' true religion. This translation reads \"inseparable from Him in power\".",
+   "limit": "One brief statement in an appeal to pagans, leaning on Sibylline verses, not a full account of Christ. \"Inseparable\" is disputed: Otto's 1879 edition follows other manuscripts and reads \"incomprehensible in power\".",
+   "read_with": "Otto's 1879 edition, ch. 38, note 3 (lines 12301-12316)."
+  }
+ ]
+}

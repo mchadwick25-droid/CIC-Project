@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "work_key": "andrewes-preces-privatae-grc-lat-pickering1848/andrewes-preces-privatae-gr-lat-1848",
+ "file": "andrewes_preces-privatae-grc-lat_pickering1848.txt",
+ "title": "Lancelot Andrewes, Private Daily Prayers, in Greek and Latin (third edition, 1848)",
+ "row_ids": [
+  "andrewes_preces-privatae-grc-lat_pickering1848--andrewes-preces-privatae-gr-lat-1848"
+ ],
+ "work_lines": [
+  34,
+  19506
+ ],
+ "in_brief": "Bishop Lancelot Andrewes's private daily prayers, printed in Greek and Latin. They gather confession, thanksgiving and intercession, largely from Scripture and Greek liturgies. A later translator says Andrewes compiled them for his own use. The Greek scan here is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Lancelot Andrewes, Bishop of Winchester, as author of these private daily prayers in Greek and Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "REVERENDI PATRIS LANCELOTI"
+    },
+    {
+     "line": 2,
+     "words": "Creator: Lancelot Andrewes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Andrewes died in 1626. Translator Brightman (1903) says the book was not published until some years after his death.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "1626, zetatis fuze feptuagefimo primo"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 389,
+     "words": "and  distinction  in  devotional  literature,1  was  compiled  for  his"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 390,
+     "words": "own  use  and  was  not  published  till  some  years  after  his  death."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Brightman says Andrewes compiled the collection for his own use, to meet the daily and occasional needs of his own devotional life.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 390,
+     "words": "own  use  and  was  not  published  till  some  years  after  his  death."
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 391,
+     "words": "It  is  a  collection  of  material  to  supply  the  needs,  daily  and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Brightman sets the book within Andrewes's long daily hours of prayer, which Bishop Buckeridge's funeral sermon said took a great part of five hours.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 398,
+     "words": "great  part  of  five  hours  every  day  did  he  spend"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 404,
+     "words": "Preces  Privatae  is  a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A manual of daily prayer: set times and places, morning and evening offices, an office for each day of the week, confessions, intercessions, thanksgivings and meditations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19446,
+     "words": "Officium Matutinum"
+    },
+    {
+     "line": 1733,
+     "words": "OFFICIUM VESPERTINUM"
+    },
+    {
+     "line": 19456,
+     "words": "Officium Diei Secunde"
+    },
+    {
+     "line": 19465,
+     "words": "Meditatio Judicii Extremi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The 1675 preface, reprinted here, says the book is made up very largely of Bible sentences and of the Greek liturgies bearing the names James, Basil and Chrysostom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "aureolus hic Liber de Sententiis Biblicis atque"
+    },
+    {
+     "line": 114,
+     "words": "Jturgiis, quz, in Ecclefiis Grecorum, Jacobi, Bafilii"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is one bishop's own devotion. Peter Hall's 1828 preface, reprinted here, says King James named him to defend royal authority against Bellarmine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "que addidit, et eum regiz auctoritatis defenforem"
+    },
+    {
+     "line": 119,
+     "words": "Hactenus Prazfationem hujus opuículi reftituimus, ex"
+    },
+    {
+     "line": 196,
+     "words": "P. HALL. Regni-Sylvz."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is printed in Greek and Latin. The 1903 translator says the 1675 Latin may not all be Andrewes's, though its editor used what Latin Andrewes left.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc, lat"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 721,
+     "words": "shew  that,  if  this  Latin  as  a  whole  is  not  to  be  attributed  to"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 722,
+     "words": "Andrewes,  yet  Lamphire  at  least  used  and  incorporated"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the third edition (London, Pickering, 1848). Its note says it follows the 1675 first edition closely, joining evening to morning prayers and checking Scripture references.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "religio fuit eam accuratifüme íequi, quz anno"
+    },
+    {
+     "line": 210,
+     "words": "tare aufi fumus, nifi quod Precibus Matutinis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The 1675 preface says Richard Drake supplied a Greek copy by Andrewes's secretary Samuel Wright, with much Latin. Nearly all the rest came from a collection by 'William Stoke' (David Stokes in Brightman).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "mentum, nefcius ne fis, apographum Graecum, quod"
+    },
+    {
+     "line": 176,
+     "words": "Samuel Wright optimo Antiftiti a chartis"
+    },
+    {
+     "line": 181,
+     "words": "tionum collectione Gulielmi Stoke, S. T. D. et eidem"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 678,
+     "words": "David  Stokes,  published  at  the  Clarendon  Press  in  i668.1"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Brightman says the 1848 edition is Peter Hall's 1828 edition with a short added preface, issued by an unnamed editor.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 774,
+     "words": "and  an  editio  tertia"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 776,
+     "words": "being  Peter  Hall's  edition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Brightman says much Hebrew in the manuscript Andrewes gave Laud was not in the 1675 text, which this edition says it follows.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 54,
+     "words": "MSS.,    especially    the     Laudian     MS."
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 55,
+     "words": "considerable  mass  of  Hebrew  matter  that  was  not  represented"
+    },
+    {
+     "line": 209,
+     "words": "1675 primum prodiit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Greek in this scan is poor, scattered and garbled; quote from page images, not from this text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR fair for the Latin and poor for the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Brightman says Wright's copy, which lies behind the 1675 text, left out most petitions for the departed, perhaps for popular use. Several of its omissions were filled in before 1675.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 557,
+     "words": "corresponding  Septuagint  text  is  substituted:  (4)  most  of"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 558,
+     "words": "the  petitions  for  the  departed.  In  many  or  most  cases"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 590,
+     "words": "adapted  to  more  or  less  popular  use ;  and  it  might  well  be"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 628,
+     "words": "omissions,  including  the  personal  references,  have  been  sup"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Not every piece is by Andrewes. The book also prints a prayer under Thomas Bradwardine's name, two ancient hymns, and an ode on the Passion that Brightman gives to Thomas Master.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18369,
+     "words": "ORATIO THO. BRADWARDINI"
+    },
+    {
+     "line": 19061,
+     "words": "Sequitur Hymnus Matutinus"
+    },
+    {
+     "line": 19250,
+     "words": "IN CHRISTUM CRUCIFIXUM"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 734,
+     "words": "lished  in  1647  ;  and  a  Greek  Ode  on  the  Passion,  written"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 735,
+     "words": "Ap.  19,  1633,  by  Thomas  Master,  Fellow  of  New  College,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and prefaces, lines 20-220, for where Andrewes wrote the prayers"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Times and places of prayer",
+   "ref": "Opening pages, Hours and places",
+   "lines": [
+    311,
+    420
+   ],
+   "anchor": {
+    "line": 325,
+    "words": "Vefpere et mane et meridie narrabo et annunciabo"
+   },
+   "speaker": "Andrewes, arranging Scripture verses (Latin text)",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Gathers biblical warrants for praying at set hours and in any place, the framework for the daily offices.",
+   "limit": "A string of quotations as one bishop arranged them for private use, not an argument."
+  },
+  {
+   "id": "p2",
+   "label": "An evening confession of sin",
+   "ref": "Confessio vespertina",
+   "lines": [
+    1968,
+    2169
+   ],
+   "anchor": {
+    "line": 1981,
+    "words": "et in toto corde ad te revertor"
+   },
+   "speaker": "Andrewes, addressing God",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Shows private confession at evening: repeated sin, turning back with the whole heart, and pleas for mercy drawn from the psalms.",
+   "limit": "A private prayer of one bishop. It does not describe any public rite of penance."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer for the world and the whole Catholic Church",
+   "ref": "Monday office, intercession",
+   "lines": [
+    5087,
+    5369
+   ],
+   "anchor": {
+    "line": 5199,
+    "words": "Pro Ecclefia Catholica, ut"
+   },
+   "speaker": "Andrewes, interceding",
+   "questions": [
+    "C6.S4",
+    "C11.S6"
+   ],
+   "establishes": "Prays for the conversion of atheists, pagans, Turks and Jews, and for the Catholic Church: the Eastern freed and united, the Western restored and at peace, the British made good where it lacks.",
+   "limit": "The bracketed layout is garbled in the scan. One bishop's prayer, not a doctrine of church unity or a plan of mission."
+  },
+  {
+   "id": "p4",
+   "label": "A longer intercession for church, king and people",
+   "ref": "Second part, morning prayers",
+   "lines": [
+    13619,
+    13720
+   ],
+   "anchor": {
+    "line": 13623,
+    "words": "Pro Ecclefia noftra"
+   },
+   "speaker": "Andrewes, interceding",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Asks truth and unity for all churches, correction of what is lacking in his own, and help for clergy, king, poor and benefactors.",
+   "limit": "His wish that the people yield to superiors' authority is his own view, in a prayer."
+  },
+  {
+   "id": "p5",
+   "label": "Meditation on the Last Judgment",
+   "ref": "Meditatio prima, Judicii extremi",
+   "lines": [
+    12856,
+    13143
+   ],
+   "anchor": {
+    "line": 12870,
+    "words": "Peccavi Tibi, Domine"
+   },
+   "speaker": "Andrewes, as a sinner before the judge",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Imagines the final judgment, the opened books and searched thoughts, with an everlasting Gehenna and unquenched fire, and pleads for tears and mercy before it.",
+   "limit": "Devotional self-examination; it shows how one man prayed about judgment, not a full teaching on hell."
+  },
+  {
+   "id": "p6",
+   "label": "Prayer including the living and the dead",
+   "ref": "Act of adoration",
+   "lines": [
+    17793,
+    17838
+   ],
+   "anchor": {
+    "line": 17834,
+    "words": "Da vivis mifericordiam et gratiam"
+   },
+   "speaker": "Andrewes, addressing the Trinity",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Praises the Trinity and asks mercy for the living and rest and light for the dead.",
+   "limit": "One petition in a private prayer. It does not set out a doctrine of the state after death."
+  },
+  {
+   "id": "p7",
+   "label": "A string of personal 'I believe' prayers",
+   "ref": "Saturday office",
+   "lines": [
+    10019,
+    10131
+   ],
+   "anchor": {
+    "line": 10111,
+    "words": "Credo, quod Jefüs Chriftus venit in mundum"
+   },
+   "speaker": "Andrewes, addressing God",
+   "questions": [
+    "C1.S8"
+   ],
+   "establishes": "Turns belief into petition: Christ the Lamb takes away sin and came to save sinners, so save me, the first of them. The Spirit gives grace in the sacraments.",
+   "limit": "Prayer language, not a confession of faith drawn up for others."
+  }
+ ]
+}

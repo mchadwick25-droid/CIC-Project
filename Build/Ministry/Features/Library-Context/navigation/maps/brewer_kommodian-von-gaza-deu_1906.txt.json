@@ -1,0 +1,10 @@
+{"file":"brewer_kommodian-von-gaza-deu_1906.txt","sha256":"149de6bc25283d906dd163a1724cce64971350893cf648ea71a2443b17cb124c","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":120932,"covered":0.915,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":23335,"ok":true}},"contents_lines":[[149,366],[180,344],[197,235],[220,239],[242,274],[257,300],[296,306],[350,359],[1744,1990],[6386,6444],[7603,7782],[7915,8104],[11249,11280],[11583,11699],[14190,16085],[14307,14734],[15091,15116],[16579,17155],[17192,17302],[17603,17666]]},"sections":[
+["preface",1,"Vorwort.",118,170,330,1,"0c22aad6430f"],
+["contents",1,"Inhalt.",173,372,749,1,"d6dbdff4af19"],
+["introduction",1,"Einleitung.",375,1621,9084,1,"430270f355a8"],
+["chapter1",1,"Erstes Kapitel. / Das Zeitalter Kommodians.",1624,7146,38630,0,"30105e9144e7"],
+["chapter2",1,"Zweites Kapitel. / Die Lebensverhältnisse Kommodians.",7149,10139,20924,0,"1fe48e1ebc55"],
+["chapter3",1,"Drittes Kapitel. / Die religiösen Anschauungen Kommodians.",10142,14164,25747,0,"9c15e62264f6"],
+["chapter4",1,"Viertes Kapitel. / Vorbilder und Nachahmer des Dichters.",14167,16440,12260,0,"9c9a482a5b72"],
+["chapter5",1,"Fünftes Kapitel. / Der sprachliche Charakter der Dichtungen",16443,19624,13090,0,"d358eed17a5a"]
+]}

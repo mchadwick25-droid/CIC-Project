@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-opera-omnia-v3-meditatio-incarnatione-sermo/kempis-opera-omnia-vol-3-meditatio-de-incarnatione-sermones",
+ "file": "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt",
+ "title": "Thomas a Kempis: Meditation on the Incarnation and sermons on the life and passion of Christ (Pohl, volume 3, Latin)",
+ "row_ids": [
+  "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904--kempis-opera-omnia-vol-3-meditatio-de-incarnatione-sermones"
+ ],
+ "work_lines": [
+  539,
+  16733
+ ],
+ "in_brief": "Pohl's Latin volume gathers a meditation on the incarnation, sermons through the church year, a short alphabet for a monk, a Middle Dutch piece and prayers. Pohl holds them to be Thomas's work; all but the prayers come from his own manuscript, which ends 1456. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds a Meditation on the Incarnation, sermons on the Lord's life and passion, a short alphabet for a monk, a Middle Dutch piece, and prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 539,
+     "words": "INCIPIT MEDITATIO DE INCARNATIONE"
+    },
+    {
+     "line": 2794,
+     "words": "ET PASSIONE DOMINI SCILICET"
+    },
+    {
+     "line": 13315,
+     "words": "INCIPIT PARVVM ALPHABETVM MONACHI"
+    },
+    {
+     "line": 81,
+     "words": "VAN GOEDEN WOERDEN TO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The manuscript's closing note names brother Thomas of Kempen as scribe. Pohl holds nobody can doubt he also wrote the works, citing an old list of his books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18065,
+     "words": "manu scripta sequuntur: Finitus et script"
+    },
+    {
+     "line": 18070,
+     "words": "exponamus; sed quin auctor sit, nemini"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The autograph ends with the year 1456. Pohl says this strictly shows only when the last tract was copied, but thinks the others were not written long before.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18032,
+     "words": "manu scriptis: ANNO DNI. M.CCCC.LVI"
+    },
+    {
+     "line": 18034,
+     "words": "sequi mihi videtur, ultimum codicis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The 1907 translator infers the sermons were preached to the faithful; he grants much seems addressed to religious, and answers that most hearers were closely connected with the Windesheim canons.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 625,
+     "words": "Ghost, were in the first instance actually preached",
+     "file": "kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907.txt"
+    },
+    {
+     "line": 626,
+     "words": "The difficulty is that much there",
+     "file": "kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907.txt"
+    },
+    {
+     "line": 639,
+     "words": "class of faithful who would form the majority",
+     "file": "kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer speaks from religious life: a sermon says all the faithful, but religious above all, should take up Lent, and urges silence and keeping to the cell.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6006,
+     "words": "libus maxime autem religiosis devote"
+    },
+    {
+     "line": 6049,
+     "words": "nibus, et laboribus, in silentio et custodia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The sermons follow the church's year, from Advent through Christ's birth, Lent, Passion and Easter to Pentecost, and end with one on the first church in Jerusalem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2795,
+     "words": "AB ADVENTV DOMINI"
+    },
+    {
+     "line": 5998,
+     "words": "tum quadragesimae tempus salubriter ab"
+    },
+    {
+     "line": 12473,
+     "words": "IN FESTO PENTECOSTES, DE DONIS"
+    },
+    {
+     "line": 12989,
+     "words": "DE SANCTA ET VNANIMI"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer uses sharp language against Jews, speaking of Jewish faithlessness when urging readers to confess the incarnation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2596,
+     "words": "quemadmodum contra Iudaicam perfidiam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The works are in Latin, except one short piece in Middle Dutch, for which Pohl supplies a Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 522,
+     "words": "a fragment in Low German, \"Van goeden woerden",
+     "file": "kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907.txt"
+    },
+    {
+     "line": 81,
+     "words": "VAN GOEDEN WOERDEN TO"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Michael Joseph Pohl's 1904 edition, published at Freiburg by Herder, follows Thomas's own manuscript for all but the prayers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "PRAETER ORATIONES EX AVTOGRAPHO"
+    },
+    {
+     "line": 97,
+     "words": "MICHAEL IOSEPHVS POHL"
+    },
+    {
+     "line": 105,
+     "words": "MDCCCCIIII VINDOBONAE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Pohl found the prayers on the Passion, Mary and saints in no manuscript and did not know where the early editor Sommalius got them. He still accepts them, chiefly on old lists of Thomas's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18123,
+     "words": "unde Sommalius sumpserit, neque in ullo"
+    },
+    {
+     "line": 18126,
+     "words": "credam, moveor inprimis testimoniis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Pohl thinks the Prayers and Meditations on the Life of Christ are the older work, reworked here by expanding and compressing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17997,
+     "words": "existimem antiquius opus esse, quod in"
+    },
+    {
+     "line": 18007,
+     "words": "quasi retractatum sit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Scully's 1907 English of the Meditation, sermons and the Dutch piece, made from Pohl's edition, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Scully's English of the Meditation on the Incarnation, the Sermons",
+     "file": "kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with stray marks and garbled page heads. Check each quotation against the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The sampled text pages read with occasional errors"
+    },
+    {
+     "line": 2839,
+     "words": "SERMONES DE VITA ET PASSIONE DOMINI"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file's own header calls the monk's alphabet the Middle Dutch piece. In the text the alphabet is Latin; the Dutch piece is the separate one on good words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "the Alphabetum monachi (the one Middle Dutch piece"
+    },
+    {
+     "line": 13315,
+     "words": "INCIPIT PARVVM ALPHABETVM MONACHI"
+    },
+    {
+     "line": 13804,
+     "words": "pe godes in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and contents, lines 24-520; the end of the works, lines 13280-13340 and 13900-13915; Pohl's notes on date and author, lines 18015-18130"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The prophets foretold Christ",
+   "ref": "Meditation on the Incarnation, opening",
+   "lines": [
+    539,
+    648
+   ],
+   "anchor": {
+    "line": 544,
+    "words": "Crutamini scripturas dicit Do"
+   },
+   "speaker": "The writer, praying to Christ",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "The whole Old Testament series holds testimonies to Christ's divinity and humanity, foretold openly or obscurely by patriarchs and prophets, for our instruction and confirmation of faith.",
+   "limit": "One devotional writer's stated approach at the start of a long meditation. It is a way of reading that he prays to follow, not a commentary."
+  },
+  {
+   "id": "p2",
+   "label": "How to keep the Lent fast",
+   "ref": "Sermon on the institution of fasting",
+   "lines": [
+    5993,
+    6270
+   ],
+   "anchor": {
+    "line": 6009,
+    "words": "ad strictius ieiunandum"
+   },
+   "speaker": "The preacher to a servant of God, ending in an imagined exchange with Christ",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Keep Lent, instituted by the church, with stricter fasting, more prayer and psalm singing; take it one day at a time, gladly, following Christ's forty days and earlier saints.",
+   "limit": "Exhortation addressed to all the faithful but especially religious. The full practices listed, such as keeping the cell, suit religious life."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's poverty and daily cares",
+   "ref": "Sermon on following the poverty of Jesus",
+   "lines": [
+    6853,
+    7029
+   ],
+   "anchor": {
+    "line": 7011,
+    "words": "Tu paupertatem Christi sectare"
+   },
+   "speaker": "The preacher, to a hearer",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Put away useless worry over temporal things, work more for the soul than for wealth, be content with little and trust God to add what is needed.",
+   "limit": "A devotional ideal, put to one who wants to lead a religious life; the passage says Christ allowed weaker brothers the necessities of life. It is not a rule on property."
+  },
+  {
+   "id": "p4",
+   "label": "The first church and later divisions",
+   "ref": "Sermon on the common life of the Jerusalem church",
+   "lines": [
+    12989,
+    13303
+   ],
+   "anchor": {
+    "line": 13004,
+    "words": "fecte tenendam, maxime iuvant abdicatio"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C10.S3",
+    "C6.S8"
+   ],
+   "establishes": "The early church's unity is held up, helped by giving up private property and obedience, commended especially to religious and prelates; murmuring and imperfect members should not scandalize the weak.",
+   "limit": "A sermon's idealized picture drawn from Acts, applied to the writer's own world. It also says earthly miseries borne patiently lessen purgatorial penalty."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer to Mary for the hour of death",
+   "ref": "Prayer to Mary, no. VIII",
+   "lines": [
+    14947,
+    15087
+   ],
+   "anchor": {
+    "line": 15027,
+    "words": "angustia, sed in hora mortis maxime"
+   },
+   "speaker": "The one praying, in the first person",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The one praying asks Mary to be near at death, guard the soul from foul spirits, plead with her Son and lead it to paradise.",
+   "limit": "A personal prayer in one writer's devotion. Pohl found these prayers in no manuscript and relied on a later printed text."
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/nineteen-hymns-on-the-nativity-of-christ-in-the-flesh",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Ephraim's nineteen hymns on the birth of Christ",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--nineteen-hymns-on-the-nativity-of-christ-in-the-flesh"
+ ],
+ "work_lines": [
+  17505,
+  20027
+ ],
+ "in_brief": "Nineteen Syriac hymns for the feast of Christ's birth, printed as Ephraim's. They praise the child, weigh Old Testament types, give Mary long speeches and urge mercy on the feast night. They speak sharply against the Jewish people.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition presents these nineteen hymns as the work of Ephraim, whom its preface calls the great light of the Syrian Church of the fourth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10435,
+     "words": "selection from the voluminous writings of Ephraim"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Hymns I to XIII come from the Roman edition of 1743. XIV to XIX were unknown to it; they were recovered from a Nitrian manuscript and printed by Professor Lamy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12847,
+     "words": "Of (2) the Nativity Hymns, the first"
+    },
+    {
+     "line": 10469,
+     "words": "six complete hymns, and some fragments"
+    },
+    {
+     "line": 10473,
+     "words": "text published by Professor Lamy"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "J. B. Morris translated I to XIII (1847) and A. Edward Johnston XIV to XIX; John Gwynn revised them for this 1898 volume, softening Morris's very literal style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17514,
+     "words": "Translated, I.–XIII.,"
+    },
+    {
+     "line": 10482,
+     "words": "I have carefully revised and in parts rewritten"
+    },
+    {
+     "line": 10489,
+     "words": "it expedient to tone down somewhat"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The hymns were written in Syriac; the English is translated from Syriac texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10445,
+     "words": "and are translated from Syriac texts"
+    },
+    {
+     "line": 10466,
+     "words": "from the text printed in the great Roman edition"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor says these hymns yield no internal evidence of their date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12891,
+     "words": "Of the compositions contained in this volume, none yields internal"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor says the titles assign these hymns to a great church festival and that portions are still used in Syriac rites. The hymns celebrate the birth on its day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12861,
+     "words": "ecclesiastical class"
+    },
+    {
+     "line": 12862,
+     "words": "Festivals of the Church, and portions"
+    },
+    {
+     "line": 17530,
+     "words": "This is the day that gladdened them"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The hymns speak to a gathered community keeping a night vigil, calling them brethren and beloved and urging them to stay awake well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17685,
+     "words": "Satan teaches, O my"
+    },
+    {
+     "line": 17694,
+     "words": "Ye then watch as"
+    },
+    {
+     "line": 19157,
+     "words": "Let us not count our vigil like vigils"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are verse hymns for worship, several with a repeated response, and some give long speeches to Mary and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19316,
+     "words": "Celebrate, O nations, this feast"
+    },
+    {
+     "line": 18842,
+     "words": "The Virgin Mother to Her"
+    },
+    {
+     "line": 19320,
+     "words": "Blessed be He Who sufficed to heal our pains"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Christ is praised as God become man: while in the womb or on the cross he was still wholly everywhere and upholding all things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18116,
+     "words": "wholly in the depths and wholly in the highest"
+    },
+    {
+     "line": 18129,
+     "words": "when He was wholly on the Cross, yet again He was wholly"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The hymns draw heavily on Scripture, reading Old Testament people and things as looking forward to Christ and his birth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17621,
+     "words": "longed, that in their generation"
+    },
+    {
+     "line": 17556,
+     "words": "Travail Adam on the woman brought"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor notes that Hymn XIII should be compared with the second of the Epiphany hymns, which its own heading calls nearly identical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18997,
+     "words": "(Compare Hymn II. For the"
+    },
+    {
+     "line": 20139,
+     "words": "(Nearly identical with Hymn XIII. On the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The hymns speak harshly of the Jewish people, for instance calling them rejected and unconverted, and saying their mind is blinded.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19857,
+     "words": "that was rejected and is not converted"
+    },
+    {
+     "line": 19723,
+     "words": "The People whose mind is blinded, the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Hymn III sets Christ's birth in winter, in December (note: \"Conum\"). Hymn IV puts it on the thirteenth day of lengthening sunlight. Hymn XV puts his conception in Nisan and his birth in Conun.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17937,
+     "words": "when the seed is"
+    },
+    {
+     "line": 18063,
+     "words": "In December when the nights are long"
+    },
+    {
+     "line": 18239,
+     "words": "It was twelve days since it had gone"
+    },
+    {
+     "line": 19343,
+     "words": "His Conception was in Nisan"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The first hymn urges its hearers to keep the feast without anger, to give alms and to forgive those who ask.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17729,
+     "words": "In this night of reconcilement"
+    },
+    {
+     "line": 17743,
+     "words": "Let us therefore bestow alms"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to keep the feast night",
+   "ref": "Hymn I, closing stanzas",
+   "lines": [
+    17712,
+    17752
+   ],
+   "anchor": {
+    "line": 17729,
+    "words": "In this night of reconcilement let no man be wroth"
+   },
+   "speaker": "The hymn-writer, to the gathered community",
+   "questions": [
+    "C7.S6",
+    "C10.S2"
+   ],
+   "establishes": "The feast calls for peace and no anger, masters stooping to servants, the rich sharing their table with the poor, alms, and forgiveness for those who ask.",
+   "limit": "Exhortation in a hymn; it shows what was urged for the feast, not what people did."
+  },
+  {
+   "id": "p2",
+   "label": "Old Testament figures longing for Christ",
+   "ref": "Hymn I",
+   "lines": [
+    17578,
+    17668
+   ],
+   "anchor": {
+    "line": 17588,
+    "words": "Melchizedek expected Him"
+   },
+   "speaker": "The hymn-writer, addressing the Lord and the community",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Seth, Noah, Melchizedek, Moses, Rahab, Elijah, Abraham and many others are presented as having longed and looked for the Son.",
+   "limit": "A poetic reading of Scripture in one hymn, not a verse-by-verse commentary."
+  },
+  {
+   "id": "p3",
+   "label": "The one Bread and the one Cup",
+   "ref": "Hymn III",
+   "lines": [
+    18018,
+    18043
+   ],
+   "anchor": {
+    "line": 18033,
+    "words": "The one Bread that He brake has no bound"
+   },
+   "speaker": "The hymn-writer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ's bread and cup are without limit; the bread is to be received discerningly, as medicine of life, and the mystery handled with care.",
+   "limit": "Poetry that teaches by contrast with other foods; it does not set out a theory of the sacrament."
+  },
+  {
+   "id": "p4",
+   "label": "Wholly in the womb and wholly everywhere",
+   "ref": "Hymn III",
+   "lines": [
+    18095,
+    18160
+   ],
+   "anchor": {
+    "line": 18116,
+    "words": "wholly in the depths and wholly in the highest"
+   },
+   "speaker": "The hymn-writer, to the brethren",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The child at Mary's breast sustains all creatures, is equal to the divine Essence, and was not bound by the womb or weakened in power on the cross.",
+   "limit": "Praise in paradox; later doctrinal terms should not be read into it."
+  },
+  {
+   "id": "p5",
+   "label": "The mother speaks of Bread and Body",
+   "ref": "Hymn XI",
+   "lines": [
+    18843,
+    18892
+   ],
+   "anchor": {
+    "line": 18857,
+    "words": "Hast Thou then shown me alone Thy Beauty"
+   },
+   "speaker": "Mary, as voiced by the hymn-writer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Mary prays that the Church may see her Son in the Bread as she sees him in the body, and speaks of her own second birth from the waters.",
+   "limit": "Words the poet gives to Mary; they show the hymn's piety, not a record of her speech."
+  },
+  {
+   "id": "p6",
+   "label": "Free your servant and come",
+   "ref": "Hymn XII",
+   "lines": [
+    18915,
+    18956
+   ],
+   "anchor": {
+    "line": 18945,
+    "words": "He that has a servant, let him set"
+   },
+   "speaker": "Mary, as voiced by the hymn-writer",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The song invites all to her Son and urges whoever has a servant to free him. It promises a slave under two masters two rewards, and says a bondwoman serving Christ is free.",
+   "limit": "One hymn's appeal; it also assumes slaves still bear two masters' yokes. The editor's note says Fathers who urged this generally held that slaves, given the choice, should rather remain.",
+   "read_with": "Hymn XV, stanza 5 (line 19337), on releases of slaves in the month of the feast"
+  },
+  {
+   "id": "p7",
+   "label": "The blessed Church and forsaken Sion",
+   "ref": "Hymn XVIII",
+   "lines": [
+    19805,
+    19875
+   ],
+   "anchor": {
+    "line": 19811,
+    "words": "forsaken of festivals"
+   },
+   "speaker": "The hymn-writer, to the Church",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The Church is called blessed because the festivals have left Sion for her and the Prophets find rest in her. The nations are said to have silenced the People, on whom a woe is spoken.",
+   "limit": "This is polemic from the Christian side, sung in praise; it is not evidence of what Jews then did or believed."
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "borromeo-lettere-ita-bassaglia1762/lettere-del-glorioso-arcivescovo-di-milano-s-carlo-borromeo",
+ "file": "borromeo_lettere-ita_bassaglia1762.txt",
+ "title": "Letters of Saint Carlo Borromeo, Archbishop of Milan (Venice, 1762)",
+ "row_ids": [
+  "borromeo_lettere-ita_bassaglia1762--lettere-1762"
+ ],
+ "work_lines": [
+  54,
+  3616
+ ],
+ "in_brief": "Italian letters, chiefly from Archbishop Carlo Borromeo to his agent in Rome, many of them on his quarrel with the Jesuit preacher Giulio Mazzarino. Some letters by others are printed with them. It is a selection printed in 1762, not everything available, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The unsigned opening notice says Borromeo's secretary drew up the letters, and Borromeo annotated, signed and sealed them. It thinks every letter may well be his own dictation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "E preferiti Lettere furono"
+    },
+    {
+     "line": 100,
+     "words": "meno è certo, che le rivedeva"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not every piece is Borromeo's. The volume also prints writing by his agent Speciano, by the Jesuit Francesco Adorno, by the Archbishop of Urbino and by the Bishop of Novara.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2859,
+     "words": "Ue cofe mi occorre di ricordare"
+    },
+    {
+     "line": 3055,
+     "words": "Francefco Adorno."
+    },
+    {
+     "line": 3352,
+     "words": "Di Urbino li xxv. Agoflo mdlxxxiiii."
+    },
+    {
+     "line": 3541,
+     "words": "Di Novarra alli xxii. di Feb. mdlxxxii."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Borromeo's main run of letters to Speciano is dated from March to July 1579. Other pieces printed after them carry dates from 1580 to 1584. Several dates are damaged in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1560,
+     "words": "Di Milano allì ìx. Aprile mdlxxviiii."
+    },
+    {
+     "line": 2727,
+     "words": "Avanti al primo pofcritto trovafi la data così li xxx."
+    },
+    {
+     "line": 3049,
+     "words": "Da Roma li xxv. Feb. mdlxxxi."
+    },
+    {
+     "line": 3352,
+     "words": "Di Urbino li xxv. Agoflo mdlxxxiiii."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Borromeo wrote to Cesare Speciano, apostolic protonotary at Rome, telling him what to report to the Pope and to cardinals there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "CESARE SPETIANO"
+    },
+    {
+     "line": 1071,
+     "words": "Dite a N. S., & a Monfig."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A large part of the letters concerns Giulio Mazzarino, a Jesuit preacher whose sermons Borromeo says attacked his reform ordinances, and the case then opened against him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 683,
+     "words": "il Padre Giulio Mazzarino"
+    },
+    {
+     "line": 690,
+     "words": "tamente contra le Ordinazioni"
+    },
+    {
+     "line": 1118,
+     "words": "dato al P. Giuglio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are business letters and extracts, with postscripts and single paragraphs taken from longer letters, many followed by a note of where each is registered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1068,
+     "words": "Paragrafo cavato dalla lettera 66. in"
+    },
+    {
+     "line": 1065,
+     "words": "Quella lettera trovafi regiftrata nel"
+    },
+    {
+     "line": 2480,
+     "words": "Uanto al P. Mazzarino mi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Borromeo writes as a party to the dispute: he asks that Mazzarino be kept from preaching and removed, whatever is found about his faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 900,
+     "words": "cofe a me è manifelliflìma la colpa"
+    },
+    {
+     "line": 948,
+     "words": "che fi abbia a levar di qui"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The 1762 preface presents the letters as models of reform and discipline, useful to lay believers, priests, confessors and above all pastors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "Troveran tutti in quelle lettere"
+    },
+    {
+     "line": 197,
+     "words": "I Confeffori vi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letters are in Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "Ltre alle Mafchere, &giollre"
+    },
+    {
+     "line": 6,
+     "words": "Language: ita"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Pietro Bassaglia printed the book at Venice. The preface says the letters are given unchanged, even in spelling, from the originals, with no notes added, though short biographical and explanatory footnotes appear.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Pretto Pietro Bassaglia"
+    },
+    {
+     "line": 238,
+     "words": "li , quali fono le doniamo"
+    },
+    {
+     "line": 634,
+     "words": "( a ) Monfig, Cefare Spetiano è nativo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The opening notice says Speciano took the letters back to Milan, where they are kept beside the Ambrosian Library. Borromeo's handwritten additions are marked (a).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "fuo Agente Monfignor Cefare Spetiano"
+    },
+    {
+     "line": 69,
+     "words": "Biblioteca Ambrofiana regiftrate"
+    },
+    {
+     "line": 75,
+     "words": "chiamate indicate con quello fegno (a)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The selection is not complete: the opening notice says some other letters were left out, naming the Jesuits' unwillingness to wear the surplice in the confessional.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "feiate alcune altre rifpetto alla poca"
+    },
+    {
+     "line": 117,
+     "words": "ne al non v* lere portar la Cotta"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A third collection, printed in 1763, offers itself and the two already published as proof of the Jesuits' deplorable state in Borromeo's day. This suggests the letters were chosen with a case in view.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "forma irrefragabile monumento dello",
+     "file": "borromeo_terza-raccolta-lettere-ita_agnelli1763.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The held text is an uncorrected scan. Dates, numbers and many words are garbled, so wording should be checked against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
+    },
+    {
+     "line": 619,
+     "words": "Di Milano a!li xi r. di Marzo"
+    },
+    {
+     "line": 2145,
+     "words": "Di Milano .li xxm."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "A late paragraph, unsigned and unsealed, says the Pope did not want the sentence on Mazzarino published. The compiler guesses that the secretary was to recopy it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2756,
+     "words": "quanto fcrive a me, & al mio"
+    },
+    {
+     "line": 2831,
+     "words": "Quella lettera , o Paragrafo di"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, Avviso and preface, lines 14-262; beyond the Venice imprint, no statement about where the editor worked"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who edited the 1762 selection: title page, Avviso, preface and licence, lines 14-262 and 3745-3790"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Carnival on the first Sunday of Lent",
+   "ref": "Letter of March (day and year damaged)",
+   "lines": [
+    270,
+    671
+   ],
+   "anchor": {
+    "line": 300,
+    "words": "fia quello il quarto anno"
+   },
+   "speaker": "Borromeo to Speciano",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Borromeo says his edict stopped masks and jousts on the Sunday Milan keeps as first day of Lent, against the governor's plans; he also insists church singers wear the surplice.",
+   "limit": "Borromeo's own account of a clash with the governor, sent for use in Rome. The claims about public obedience are his. The day and year are damaged in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "The charges against a Jesuit preacher",
+   "ref": "Letter of 27 March",
+   "lines": [
+    679,
+    1066
+   ],
+   "anchor": {
+    "line": 840,
+    "words": "fu rifoiuto che vi erano"
+   },
+   "speaker": "Borromeo to Speciano",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Borromeo tells how he complained of Mazzarino to his superiors, then opened a case over suspect statements, especially on papal power, and confined him to the Jesuit house at Brera.",
+   "limit": "One side of a live case before any judgement. Mazzarino's sermons and defence are reported by his accuser."
+  },
+  {
+   "id": "p3",
+   "label": "Taking the seminary from the Jesuits",
+   "ref": "Letter of April 1579 (day damaged)",
+   "lines": [
+    1348,
+    1476
+   ],
+   "anchor": {
+    "line": 1382,
+    "words": "d’incamminare una volta il"
+   },
+   "speaker": "Borromeo to Speciano",
+   "questions": [],
+   "establishes": "Borromeo says he is moving the seminary to secular clergy and his Oblates, gives reasons from rite, practice and the future, and denies it punishes the Jesuits for Mazzarino.",
+   "limit": "His stated reasons only. It concerns one diocese's seminary."
+  },
+  {
+   "id": "p4",
+   "label": "A papal bull and talk on the Pope's power",
+   "ref": "Letter of 23 April",
+   "lines": [
+    2090,
+    2160
+   ],
+   "anchor": {
+    "line": 2106,
+    "words": "la Bolla eftravagante, Unam"
+   },
+   "speaker": "Borromeo to Speciano",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Borromeo cannot see how Mazzarino's statements on papal power could be defended against the bull Unam Sanctam, and says arguing expressly against it suits neither the times nor the Council of Trent.",
+   "limit": "A passing judgement in an archbishop's letter; it does not quote the preacher's statements or argue the doctrine."
+  },
+  {
+   "id": "p5",
+   "label": "Should an order's good name shield a member?",
+   "ref": "Letter of 30 July 1579, from Desio",
+   "lines": [
+    2580,
+    2742
+   ],
+   "anchor": {
+    "line": 2615,
+    "words": "dodeci Appoltoli vi fu un Giuda"
+   },
+   "speaker": "Borromeo to Speciano",
+   "questions": [
+    "C14.S6",
+    "C6.S8"
+   ],
+   "establishes": "Borromeo argues the truth should be made public: even the twelve apostles had a Judas, and hushing the case would embolden others and seem to approve the teaching.",
+   "limit": "An argument made to win a particular outcome in Rome, from the accuser's side."
+  },
+  {
+   "id": "p6",
+   "label": "The Archbishop of Urbino's complaint",
+   "ref": "Letter of 25 August 1584",
+   "lines": [
+    3123,
+    3366
+   ],
+   "anchor": {
+    "line": 3308,
+    "words": "Quello Padre fi chiama Giulio"
+   },
+   "speaker": "The Archbishop of Urbino, writing to Borromeo",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He alleges that Mazzarino gained influence at the ducal court, heard confessions and visited nunneries without leave, insulted him, and worked to replace his seminary with a Jesuit college.",
+   "limit": "Another bishop's grievance, not Borromeo's words; no reply or defence appears with it."
+  },
+  {
+   "id": "p7",
+   "label": "A sentence the Pope would not have published",
+   "ref": "Unsigned paragraph after the letter of 30 July 1579",
+   "lines": [
+    2753,
+    2836
+   ],
+   "anchor": {
+    "line": 2770,
+    "words": "direte , che mi pare inconveniente"
+   },
+   "speaker": "Borromeo to Speciano, as the book presents it; the paragraph itself is unsigned",
+   "questions": [
+    "C14.S6"
+   ],
+   "establishes": "Told not to publish the sentence, the writer says he does not much mind, but calls it unfitting that more respect be shown to Mazzarino or others than to the harm done in his diocese.",
+   "limit": "The accuser's reaction. These lines do not give the sentence itself, and the compiler notes the missing signature and seal."
+  }
+ ]
+}

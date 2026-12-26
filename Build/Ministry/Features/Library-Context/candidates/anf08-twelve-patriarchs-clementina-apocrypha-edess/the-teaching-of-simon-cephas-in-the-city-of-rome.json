@@ -1,0 +1,329 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-teaching-of-simon-cephas-in-the-city-of-rome",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Teaching of Simon Cephas in the City of Rome",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-teaching-of-simon-cephas-in-the-city-of-rome"
+ ],
+ "work_lines": [
+  63150,
+  63428
+ ],
+ "in_brief": "A short Syriac account in which Simon Peter preaches at Rome, beats Simon the sorcerer by raising a dead man, founds churches, and is executed under Nero. Its editors judge the story unhistorical in places and do not agree on its age.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a narrative built around a speech: Peter's preaching at Rome, a contest with Simon the sorcerer, then Peter's ministry and death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63178,
+     "words": "city was gathered together about him, he stood up"
+    },
+    {
+     "line": 63307,
+     "words": "And immediately they sent and fetched Simon the"
+    },
+    {
+     "line": 63380,
+     "words": "And after these years Nero Cæsar seized him"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The account honours Simon Peter as founder and ruler of churches in Rome and Italy, and casts Simon the sorcerer as a deceiver.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63361,
+     "words": "And, when there was great rejoicing at his teaching, he"
+    },
+    {
+     "line": 63300,
+     "words": "Let not Simon the sorcerer delude you by semblances"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Within the story, Peter's speech addresses the people of Rome and the saints of all Italy. That is the speech's audience, not necessarily the writing's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63181,
+     "words": "Men, people of Rome, saints of all Italy, hear ye"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "One unmarked note, which by the volume's rule is in substance Cureton's, says the work seems to date from the late first or early second century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62273,
+     "words": "which seems to have been"
+    },
+    {
+     "line": 62274,
+     "words": "written early in the second century or at the end of the first"
+    },
+    {
+     "line": 60964,
+     "words": "by the translator.  The others, where the contrary is not"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "A bracketed editorial note on the title says the opposite: it looks like a later afterthought, from when Peter's teaching was raised into a subject of its own.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 63157,
+     "words": "like an afterthought of a later age, when"
+    },
+    {
+     "line": 63158,
+     "words": "the teaching of Peter was elevated into a specialty"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Editors reject parts as history: Peter reaching Rome before Paul, and twenty-five unbroken years there. One bracketed note still holds that Peter died at Rome under Nero.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 63162,
+     "words": "preceded St. Paul at Rome, which cannot be reconciled with"
+    },
+    {
+     "line": 63369,
+     "words": "demonstrated; but it is so entirely inconsistent with the scriptural"
+    },
+    {
+     "line": 63372,
+     "words": "conclusively established, that St. Peter closed his life in Rome"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editors use two manuscripts, called A and B. Where A is lost, for two stretches, the text is supplied from B.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63156,
+     "words": "There is also another copy of it in Cod. Add. 14,609"
+    },
+    {
+     "line": 63169,
+     "words": "From this place to"
+    },
+    {
+     "line": 63314,
+     "words": "From this place"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The ending is abrupt, breaking off at a famine in Rome, and an editor thinks more followed. The manuscript's opening date reads thirtieth where the translation gives third.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63419,
+     "words": "there was a great famine in the city of Rome"
+    },
+    {
+     "line": 63420,
+     "words": "termination seems to indicate that there was something more which"
+    },
+    {
+     "line": 63165,
+     "words": "reading of the ms. is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Peter's speech appeals to a report Pilate sent to Caesar about the signs at Jesus' death. An editor's note there discusses the Acts of Pilate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63272,
+     "words": "governor Pilate also was witness"
+    },
+    {
+     "line": 63274,
+     "words": "Acts of Pilate see Lardner"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Its rule on public reading agrees, the translator notes, with the tenth ordinance of the Syriac Teaching of the Apostles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63401,
+     "words": "with the tenth canon in the Teaching of the Apostles"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The English is translated from Syriac: the volume's translator describes his version of the Syriac documents as made with Cureton's in sight but independent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60941,
+     "words": "The translation of the Syriac portions, although"
+    },
+    {
+     "line": 60943,
+     "words": "be considered as independent"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is B. P. Pratten's English in Ante-Nicene Fathers volume 8, among the Edessene and other Syriac documents that Cureton selected from British Museum manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60770,
+     "words": "Translated by the Rev. B. P. Pratten"
+    },
+    {
+     "line": 60853,
+     "words": "selected by the late Dr. Cureton, from manuscripts acquired by the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The American editor's notice to these Syriac documents calls them interesting early relics, but neither wholly genuine nor authentic in detail, and says they have been interpolated and corrupted.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60785,
+     "words": "of the primitive ages, but neither wholly genuine nor in details"
+    },
+    {
+     "line": 60786,
+     "words": "They have been interpolated and corrupted"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the title, ending and notes, lines 63150-63428, and the introductory notices, lines 60776-60978"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "lines 63150-63428 and the introductory notices, lines 60776-60978"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the readers meant for the writing itself: lines 63150-63428 and lines 60776-60978"
+  },
+  {
+   "field": "place",
+   "looked_in": "a place of composition: lines 63150-63428 and lines 60776-60978"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peter preaches Christ, the Father and the Spirit",
+   "ref": "Peter's speech",
+   "lines": [
+    63181,
+    63262
+   ],
+   "anchor": {
+    "line": 63191,
+    "words": "And, inasmuch as He was"
+   },
+   "speaker": "Simon Peter, in the work's telling",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "The speech calls Jesus God and Son of God who became man, forgave sins and was crucified; Father, Son and Spirit are worshipped together; creatures must not be worshipped.",
+   "limit": "A speech put in Peter's mouth by an account editors judge unhistorical in part. It shows this writer's teaching, not Peter's own words."
+  },
+  {
+   "id": "p2",
+   "label": "Two Simons and a dead man",
+   "ref": "The contest",
+   "lines": [
+    63296,
+    63354
+   ],
+   "anchor": {
+    "line": 63338,
+    "words": "And forthwith Simon Cephas drew near boldly towards the"
+   },
+   "speaker": "Narrator, with Peter, the sorcerer and the Roman crowd",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "A public test decides between true and false wonders: the sorcerer's many words do nothing, while Peter raises the dead man with one command in Jesus Christ's name.",
+   "limit": "A story told to vindicate Peter. It shows how the writer distinguished a true sign, not that the event happened."
+  },
+  {
+   "id": "p3",
+   "label": "Peter's years in Rome, successor and death",
+   "ref": "The ending",
+   "lines": [
+    63355,
+    63424
+   ],
+   "anchor": {
+    "line": 63392,
+    "words": "Beside the New Testament and the Old let there not"
+   },
+   "speaker": "Narrator, quoting Peter's charge to Ansus",
+   "questions": [
+    "C6.S2",
+    "C5.S1"
+   ],
+   "establishes": "Peter is said to rule in Rome twenty-five years, appoint Ansus (read as Linus) bishop, forbid public reading beyond the New and Old Testaments, and be crucified head downwards; Paul is beheaded.",
+   "limit": "An account whose chronology editors dispute. The reading rule concerns what is read publicly before the people, as the editor notes."
+  }
+ ]
+}

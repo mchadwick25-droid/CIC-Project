@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "cell-of-self-knowledge-seven-early-english-mystica/the-cell-of-self-knowledge-seven-treatises-printed-by-pepwel",
+ "file": "cell-of-self-knowledge_seven-early-english-mystical-treatises_gardner1910.txt",
+ "title": "The Cell of Self-Knowledge: seven early English mystical treatises (Pepwell 1521, edited by Gardner 1910)",
+ "row_ids": [
+  "cell-of-self-knowledge_seven-early-english-mystical-treatises_gardner1910--the-cell-of-self-knowledge-seven-treatises-printed-by-pepwell-in-1521-ed-edmund-g-gardner-with-the-short-print"
+ ],
+ "work_lines": [
+  237,
+  4668
+ ],
+ "in_brief": "Seven devotional pieces printed together in London in 1521, edited in modern spelling in 1910. They include sayings from a life of Catherine of Siena, a short extract attributed to Margery Kempe, Walter Hilton on angels' song, and guidance on prayer and discernment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Henry Pepwell printed these seven tracts together in London in 1521. They are devotional treatises, letters of spiritual counsel and sayings on contemplation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "The  seven  tracts  or  treatises  before  us  were  published"
+    },
+    {
+     "line": 267,
+     "words": "Henry  Pepwell.  In  the  yere  of  our  lorde  God"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Gardner says the pieces may loosely be regarded as fourteenth-century, though the first professes to translate an earlier writer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "somewhat  loosely  speaking,  be  regarded  as  belonging  to  the  fourteenth"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The Benjamin paraphrases parts of Richard of St Victor's Benjamin Minor, with a few additions and large omissions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "It  is  a  paraphrase  of  certain  portions  of  this  work"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The Catherine sayings come from the English life of her, itself a free translation of Raymond of Capua's Latin Legenda. Gardner doubts Pepwell took them straight from Caxton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "which  is  a  free  translation,  by  an  anonymous"
+    },
+    {
+     "line": 507,
+     "words": "but  it  seems  probable  that  he  was  not  borrowing  directly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Gardner knew the Kempe extract only from Wynkyn de Worde's print and Pepwell's, and no manuscript or trace of the fuller Book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "The  only  known  copy  is  preserved  in  the  University"
+    },
+    {
+     "line": 545,
+     "words": "of  the  work  is  known  to  exist"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Pepwell adds phrases to the Kempe extract and calls her an ancress. Gardner's link with a Margeria Kempe of the 1280s is only his \"perhaps possible\" guess.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 531,
+     "words": "merely  inserts  a  few  words  like"
+    },
+    {
+     "line": 551,
+     "words": "It  is,  perhaps,  possible  that  the  writer  or"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The Song of Angels is headed as Walter Hilton's. Gardner says Hilton, who died in 1396, headed an Augustinian house at Thurgarton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2606,
+     "words": "A  Devout  Treatise  compiled  by  Master  Walter"
+    },
+    {
+     "line": 625,
+     "words": "Augustinian,  the  head  of  a  house  of  canons"
+    },
+    {
+     "line": 617,
+     "words": "March  24,  1396"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "Gardner gives the Benjamin, both Epistles and the Discerning of Spirits to the Cloud of Unknowing's unknown author. Others had credited the Cloud to named people, or the treatises to a school.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 699,
+     "words": "These  seven  treatises  are  all  apparently  by"
+    },
+    {
+     "line": 700,
+     "words": "has  been  credited  to  Walter  Hilton"
+    },
+    {
+     "line": 748,
+     "words": "appears  to  me  undoubtedly  from  the  same"
+    },
+    {
+     "line": 745,
+     "words": "regards  these  treatises  as  the  work  of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Hilton's piece and the two Epistles each address one reader, a \"dear brother\" or \"ghostly friend\", who had asked about angels' song, prayer or ascetic habits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2616,
+     "words": "DEAR  brother  in  Christ,  I  have  understanding"
+    },
+    {
+     "line": 2973,
+     "words": "GHOSTLY  friend  in  God,  as  touching  thine  asking"
+    },
+    {
+     "line": 3524,
+     "words": "Thou  askest  me  counsel  of  silence  and  of  speaking"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The Epistle of Discretion answers a correspondent unsure whether to choose silence, special fasting and solitude, or ordinary speech, food and company.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3524,
+     "words": "Thou  askest  me  counsel  of  silence  and  of  speaking"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Gardner sees the Epistles and the Discerning of Spirits as mysticism made practical, guiding the beginner in contemplation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 725,
+     "words": "for  the  practical  guidance"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The treatises are in English, two of them going back to Latin works. Gardner modernised the spelling completely while trying to keep enough old wording to preserve its flavour.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 803,
+     "words": "the  orthography  has  been"
+    },
+    {
+     "line": 348,
+     "words": "It  is  a  paraphrase  of  certain  portions  of  this  work"
+    },
+    {
+     "line": 483,
+     "words": "a  free  translation,  by  an  anonymous"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Gardner's 1910 text is based on Pepwell and checked against manuscripts or earlier prints. For the Benjamin, the Epistles and the Discerning of Spirits he mostly prefers the manuscripts' readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 788,
+     "words": "Pepwell's  volume  has  been  made  the  basis"
+    },
+    {
+     "line": 794,
+     "words": "readings  of  the  manuscripts"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1910"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Reason, affection and the wandering mind at prayer",
+   "ref": "Benjamin, Prologue",
+   "lines": [
+    814,
+    965
+   ],
+   "anchor": {
+    "line": 868,
+    "words": "so  many  divers  fantasies  of  idle"
+   },
+   "speaker": "The English paraphraser, following Richard of St Victor",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Rachel and Leah stand for reason and affection; their maids, imagination and sense appetite, are needed servants, yet crowd prayer with idle thoughts and take away sweetness in it.",
+   "limit": "An allegory of the soul for those seeking contemplation, adapted from a twelfth-century Latin work. It is teaching, not a report of anyone's experience."
+  },
+  {
+   "id": "p2",
+   "label": "Catherine's sayings on temptation and judging others",
+   "ref": "Divers Doctrines (Saint Katherin of Seenes)",
+   "lines": [
+    1891,
+    2278
+   ],
+   "anchor": {
+    "line": 2069,
+    "words": "we  should  never  dispute  nor  make  questions"
+   },
+   "speaker": "Sayings ascribed to Christ and to Catherine of Siena",
+   "questions": [
+    "C13.S1",
+    "C7.S3"
+   ],
+   "establishes": "Do not argue with the fiend but pray; keep up exercises when devotion grows cold; do not judge or despise others, even open sinners.",
+   "limit": "Extracts chosen from an English life of Catherine that goes back to Raymond's Latin. They are not her Dialogue or letters."
+  },
+  {
+   "id": "p3",
+   "label": "Thinking and weeping above fasting and many prayers",
+   "ref": "A Short Treatise of Contemplation (Margery Kempe)",
+   "lines": [
+    2279,
+    2605
+   ],
+   "anchor": {
+    "line": 2364,
+    "words": "thinking,  weeping,  and  high  contemplation  is  the  best"
+   },
+   "speaker": "Margery Kempe extract, chiefly Christ speaking to her mind",
+   "questions": [
+    "C7.S3",
+    "C4.S7",
+    "C8.S1"
+   ],
+   "establishes": "Christ tells her that silent contemplation pleases him more than harsh penance or many spoken prayers; she is promised pardon for herself and for others who repent and do penance.",
+   "limit": "One woman's revelations in a short printed selection, not the full Book, told partly in the third person. Gardner explains the \"pardon\" as the indulgences attached to Jerusalem's holy places."
+  },
+  {
+   "id": "p4",
+   "label": "True and false angels' song",
+   "ref": "Hilton, Of the Song of Angels",
+   "lines": [
+    2606,
+    2966
+   ],
+   "anchor": {
+    "line": 2803,
+    "words": "deceived  by  their  own  imagination"
+   },
+   "speaker": "The writer, headed Walter Hilton",
+   "questions": [
+    "C2.S6",
+    "C13.S4"
+   ],
+   "establishes": "Only a soul in perfect charity may truly hear it; an overstrained mind can mistake fancies for heavenly sounds; meekness guards sweet inner experiences.",
+   "limit": "One spiritual director's advice, which he offers without insisting on it. It concerns contemplatives, not all believers."
+  },
+  {
+   "id": "p5",
+   "label": "Pray as though you will die at its end",
+   "ref": "The Epistle of Prayer, opening",
+   "lines": [
+    2967,
+    3190
+   ],
+   "anchor": {
+    "line": 2979,
+    "words": "thou  shalt  die  at"
+   },
+   "speaker": "The unnamed author to a spiritual friend",
+   "questions": [
+    "C7.S3",
+    "C4.S1"
+   ],
+   "establishes": "Think you will die before the prayer ends, then hope in God's mercy: dread and hope together breed reverent love; bodily penance helps only towards it.",
+   "limit": "Assumes prior confession according to the Church's common order. It is one writer's method for a beginner."
+  },
+  {
+   "id": "p6",
+   "label": "Loving God for himself, not for his gifts",
+   "ref": "The Epistle of Prayer",
+   "lines": [
+    3186,
+    3511
+   ],
+   "anchor": {
+    "line": 3263,
+    "words": "chaste  love  is  to  love  God  for  Himself"
+   },
+   "speaker": "The unnamed author to a spiritual friend",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Perfect, \"chaste\" love asks of God nothing but God, caring neither about pain nor reward; fear and hope of forgiveness are only a first stage.",
+   "limit": "A counsel of perfection for a contemplative. The writer still counts great kindnesses as worthy causes of love in common perfection."
+  },
+  {
+   "id": "p7",
+   "label": "Fasting, silence and solitude need discretion",
+   "ref": "Epistle of Discretion in Stirrings of the Soul",
+   "lines": [
+    3512,
+    4203
+   ],
+   "anchor": {
+    "line": 3555,
+    "words": "it  is  full  perilous  to  strain"
+   },
+   "speaker": "The unnamed author to a spiritual friend",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Forcing nature into silence, fasting or solitude without grace is dangerous; let love of God lead, and do not copy others' practices like an ape.",
+   "limit": "Addressed to one person drawn to contemplation. The writer excepts religious and those with imposed penances, whose obedience gives profit."
+  },
+  {
+   "id": "p8",
+   "label": "Telling which spirit prompts a thought",
+   "ref": "Treatise of Discerning of Spirits",
+   "lines": [
+    4204,
+    4668
+   ],
+   "anchor": {
+    "line": 4256,
+    "words": "the  spirit  of  the  flesh  speaketh  soft  things"
+   },
+   "speaker": "The unnamed author",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Thoughts may come from flesh, world, fiend or God, or from a spirit enslaved by habitual sin; bitterness, anger and unrest mark the fiend's spirit; consent is always the soul's own.",
+   "limit": "A guide to inner discernment for devout readers, drawing on Scripture. It does not describe possession or exorcism."
+  }
+ ]
+}

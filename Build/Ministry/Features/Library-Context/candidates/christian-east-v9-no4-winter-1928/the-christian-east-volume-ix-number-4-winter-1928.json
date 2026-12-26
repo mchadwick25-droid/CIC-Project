@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v9-no4-winter-1928/the-christian-east-volume-ix-number-4-winter-1928",
+ "file": "christian-east_v9-no4-winter-1928.txt",
+ "title": "The Christian East, volume IX, number 4 (Winter 1928)",
+ "row_ids": [
+  "christian-east_v9-no4-winter-1928--whole"
+ ],
+ "work_lines": [
+  13,
+  2688
+ ],
+ "in_brief": "One number of a periodical whose chronicle speaks for the Anglican and Eastern Churches Association. It holds church news, a paper on the Orthodox mind, travel impressions of Orthodox lands, articles on Old Catholics and Penance, and a requiem sermon. Much of the news is quoted from others.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The number mixes news and comment with signed pieces: 'Chronicle and Causerie', a read paper, travel impressions, articles on Old Catholics and Penance, and Association notes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "CHRONICLE AND CAUSERIE."
+    },
+    {
+     "line": 628,
+     "words": "A paper read at Sion College"
+    },
+    {
+     "line": 1123,
+     "words": "HOLIDAY IMPRESSIONS IN THE NEAR EAST."
+    },
+    {
+     "line": 2363,
+     "words": "A. AND E.C.A. NOTES."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Named writers include Kenneth Mackenzie, C. B. Moss, and Milosh Parenta in L. Patterson's translation. The notes print Bishop Bury's sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 625,
+     "words": "By KENNETH MACKENZIE."
+    },
+    {
+     "line": 1940,
+     "words": "By C. B. Moss."
+    },
+    {
+     "line": 2175,
+     "words": "The substance of an article in Glasntk"
+    },
+    {
+     "line": 2364,
+     "words": "SERMON’ AT THE REQUIEM."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The travel article's writer, whose byline gives the title Canon, speaks of a co-editor, and travelled with his cousin Dr. A. R. J. Douglas. The scan loses the name in the byline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1124,
+     "words": "By Canon g ler Church Times"
+    },
+    {
+     "line": 1156,
+     "words": "my co-editor’s representation"
+    },
+    {
+     "line": 1132,
+     "words": "my cousin, Dr. A. R. J. Douglas, of Rangoon"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The masthead reads Winter 1928. The news reports events into early December 1928, so the number was made up after those.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "WINTER, 1928.] |Vot. IX. No 4."
+    },
+    {
+     "line": 289,
+     "words": "On December 5th the Society of St. Willibrord"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The chronicle calls the Anglican and Eastern Churches Association 'our Association' and mourns its Orthodox President. Mackenzie writes as one 'of the Anglican Communion' who venerates the Orthodox Churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "Anglican and Eastern Churches Association loses one who has been"
+    },
+    {
+     "line": 43,
+     "words": "our Association. Archbishop Agathangel was full of tact"
+    },
+    {
+     "line": 635,
+     "words": "which we of the Anglican Communion regard the holy Orthodox"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The travel writer says most readers also read the Church Times. He speaks of 'our movement' and urges Anglicans, and motoring well-wishers of the Association, to visit Orthodox countries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1127,
+     "words": "Church Times is read by most readers of the Christian East"
+    },
+    {
+     "line": 1193,
+     "words": "because one of the first needs of our"
+    },
+    {
+     "line": 1197,
+     "words": "any motoring well-wishers of A. & E.C.A."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Pieces arise from particular events: Metropolitan Agathangel's death, a paper for the Association's anniversary, and a May and June motor tour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "the death of the Most Reverend Agathangel"
+    },
+    {
+     "line": 629,
+     "words": "occasion of the Sixty-Fourth Anniversary"
+    },
+    {
+     "line": 1134,
+     "words": "Jugo-Slavia last May and"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The number is in English. At least one article is rendered from a Serbian review, Glasnik, and is given only as its substance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2175,
+     "words": "The substance of an article in Glasntk"
+    },
+    {
+     "line": 558,
+     "words": "In the Serbian ecclesiastical review Glasnik"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Mackenzie says his 'Orthodox mind' does not describe the actual Eastern churches, but a spirit found in many parts of divided Christendom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 706,
+     "words": "presuming to describe the spirit or mentality of the actual churches"
+    },
+    {
+     "line": 712,
+     "words": "or spirit which can be found in many quarters of our divided"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The travel writer says a few weeks could give only 'a whiff' of Orthodox life. His church attendance figure is a rough estimate, not a count.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1184,
+     "words": "au naturel, but to get a whiff of it"
+    },
+    {
+     "line": 1459,
+     "words": "it represents about 30 per cent. of the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The scan has running heads, page numbers, photograph captions and runs of garbled characters; some words are misread, so quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1205,
+     "words": "I. The Orthodox Church is very much alive."
+    },
+    {
+     "line": 1528,
+     "words": "Orthodox Church ts ‘idea upon a great transition"
+    },
+    {
+     "line": 2648,
+     "words": "NIZATION IN YORK MINSTER."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The travel writer says the trip had already been described in the Church Times; a note lists its issues of August and September.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1131,
+     "words": "editor of the former has already published"
+    },
+    {
+     "line": 1140,
+     "words": "in the issues of the Church Times"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Much of the chronicle is quotation: an address by London's Greek Orthodox community, a speech by the Armenian Bishop Tourian, letters to The Times, a Y.M.C.A. bulletin. Those words are not the journal's own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "and an address, which ran as follows"
+    },
+    {
+     "line": 257,
+     "words": "As a Bishop of the"
+    },
+    {
+     "line": 450,
+     "words": "The following interesting extract is from the Bulletin issued by"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Penance article is not Parenta's full text. A bracketed note sums up, rather than prints, his complaints about how confession was conducted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2175,
+     "words": "The substance of an article in Glasntk"
+    },
+    {
+     "line": 2223,
+     "words": "The writer goes on to deplore the many and grave defects"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The travel writer may be Canon J. A. Douglas: the Spring 1928 number carries a Canon of that name, and an article there signed 'John A.' also speaks of a 'fellow-editor'.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1156,
+     "words": "my co-editor’s representation"
+    },
+    {
+     "file": "christian-east_v9-no1-spring-1928.txt",
+     "line": 1337,
+     "words": "By Canon J. A. Douctas"
+    },
+    {
+     "file": "christian-east_v9-no1-spring-1928.txt",
+     "line": 677,
+     "words": "for my fellow-editor’s consent"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the travel article's byline and opening, lines 1123-1203, for the Canon's name; the head and end of the number, lines 13-30 and 2590-2688, for an editor's name"
+  },
+  {
+   "field": "place",
+   "looked_in": "the masthead and opening, lines 13-60, and the end of the number, lines 2590-2688, for a place of publication"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Death of Metropolitan Agathangel; cathedrals in the Baltic",
+   "ref": "Chronicle and Causerie, opening",
+   "lines": [
+    19,
+    110
+   ],
+   "anchor": {
+    "line": 29,
+    "words": "Agathangel began his ministerial life as a secular priest"
+   },
+   "speaker": "The journal's chronicler",
+   "questions": [],
+   "establishes": "The journal's account of Agathangel's life, imprisonment and exile under the Soviets, and its regret at calls to destroy Orthodox cathedrals at Riga and Tallinn.",
+   "limit": "An obituary and comment by a friendly Association voice in 1928, not an independent record."
+  },
+  {
+   "id": "p2",
+   "label": "The Orthodox attitude to dogma and prayer",
+   "ref": "Mackenzie, 'The Orthodox Mind and Re-union'",
+   "lines": [
+    705,
+    890
+   ],
+   "anchor": {
+    "line": 717,
+    "words": "It is twofold: an attitude to dogma, and an attitude to prayer."
+   },
+   "speaker": "Kenneth Mackenzie, an Anglican",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Mackenzie holds that unity needs real agreement in belief, that rite expresses dogma, and that religion is more a matter of corporate experience than of magisterial authority.",
+   "limit": "An Anglican's reading of an 'Orthodox mind' that he says is not a description of the actual Eastern churches."
+  },
+  {
+   "id": "p3",
+   "label": "Orthodox practice and churchgoing seen on a tour",
+   "ref": "Holiday Impressions, I",
+   "lines": [
+    1205,
+    1527
+   ],
+   "anchor": {
+    "line": 1205,
+    "words": "I. The Orthodox Church is very much alive."
+   },
+   "speaker": "The Canon who wrote the travel article",
+   "questions": [],
+   "establishes": "He judges the Church very much alive in its own way, not measured by social service. He reports churchgoing in Roumania and Jugo-Slavia, and one poor Roumanian village school.",
+   "limit": "A sympathetic visitor's impressions from a few weeks; figures are his estimates."
+  },
+  {
+   "id": "p4",
+   "label": "How Anglicans should help Orthodoxy in a time of change",
+   "ref": "Holiday Impressions, II",
+   "lines": [
+    1528,
+    1677
+   ],
+   "anchor": {
+    "line": 1634,
+    "words": "That we can serve them in the task with sympathy and patient"
+   },
+   "speaker": "The Canon who wrote the travel article",
+   "questions": [],
+   "establishes": "He expects the Orthodox to keep their faith while restating and adjusting, and warns Anglicans against forcing their pace, dictating, or backing breakaway minorities.",
+   "limit": "One Anglican's forecast and counsel in 1928, not an Orthodox statement."
+  },
+  {
+   "id": "p5",
+   "label": "The Sofia agreement on the Y.M.C.A.",
+   "ref": "Holiday Impressions, III",
+   "lines": [
+    1678,
+    1815
+   ],
+   "anchor": {
+    "line": 1728,
+    "words": "a concordat was reached at Sofia this summer that"
+   },
+   "speaker": "The Canon who wrote the travel article, printing the agreed terms",
+   "questions": [],
+   "establishes": "He reports earlier friction and prints seven points: Y.M.C.A. work in Orthodox countries in harmony with Orthodox principles and leaders, and proselytizing discouraged and condemned.",
+   "limit": "The terms as this writer prints them; his account of the earlier friction rests partly on reputation."
+  },
+  {
+   "id": "p6",
+   "label": "Old Catholics as a Latin element in a reunited church",
+   "ref": "Moss, 'The Place of the Old Catholics'",
+   "lines": [
+    1944,
+    2171
+   ],
+   "anchor": {
+    "line": 2018,
+    "words": "It is clear that the dogmatic basis of the re-united Church"
+   },
+   "speaker": "C. B. Moss",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Moss says reunion must rest on Orthodox doctrine but not Eastern forms, calls Anglicans a third development beside Latins and Easterns, and sees Old Catholics as the Latin element.",
+   "limit": "One Anglican writer's hope for reunion, not a church's official position."
+  },
+  {
+   "id": "p7",
+   "label": "A requiem sermon on the Russian Church",
+   "ref": "A. and E.C.A. Notes, Bishop Bury's sermon",
+   "lines": [
+    2364,
+    2595
+   ],
+   "anchor": {
+    "line": 2578,
+    "words": "pray for refreshment and peace and eternal rest for"
+   },
+   "speaker": "Bishop Bury, preaching for the Association's departed",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Bury preaches at a requiem: Patriarch Tikhon's lead when church treasures were seized, Russia's mystical worship and suffering as its gift, and prayer for the departed's rest.",
+   "limit": "One Anglican bishop's sermon; it shows his practice and view, not Anglican teaching as a whole."
+  },
+  {
+   "id": "p8",
+   "label": "How a priest should hear confession",
+   "ref": "Parenta, 'Penance'",
+   "lines": [
+    2172,
+    2358
+   ],
+   "anchor": {
+    "line": 2196,
+    "words": "sincere and deep repentance of the soul is combined with"
+   },
+   "speaker": "Milosh Parenta, in L. Patterson's shortened translation",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Parenta teaches that Penance needs real repentance and resolve, not words alone. Confession is made to the priest as God's representative, under secrecy, with patient questions suited to each person.",
+   "limit": "One Serbian writer's advice on what should happen, given in substance only; the bracketed note says he found many defects in actual practice."
+  }
+ ]
+}

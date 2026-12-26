@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "bacci-life-of-st-philip-neri-v1-antrobus1902/bacci-the-life-of-saint-philip-neri-english-vol-i",
+ "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+ "title": "Bacci, The Life of Saint Philip Neri, volume I (English, edited by Antrobus, 1902)",
+ "row_ids": [
+  "bacci_life-of-st-philip-neri-v1_antrobus1902--bacci-the-life-of-saint-philip-neri-english-vol-i"
+ ],
+ "work_lines": [
+  182,
+  16965
+ ],
+ "in_brief": "The Roman Oratory's own Life of its founder, Philip Neri, by Father Bacci, drawn from the canonization processes. Volume I tells of his life, his virtues, his visions and his prophecies. This English edition includes later additions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this as the Life from the Italian of Father Bacci of the Roman Oratory, edited by Frederick Ignatius Antrobus of the London Oratory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "FATHER BACCI"
+    },
+    {
+     "line": 206,
+     "words": "FREDERICK IGNATIUS ANTROBUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A 1794 Venetian editor says Bacci's work was printed in 1622 by the Congregation and dedicated to Pope Gregory XV.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1291,
+     "words": "who minutely examined the Processes instituted for"
+    },
+    {
+     "line": 1293,
+     "words": "entirely based. It was printed in the year 1622 by"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The same editor says Bacci's Life rests entirely on the processes for Philip's canonization, and that Gallonio, Philip's disciple, had published an earlier Life in 1600.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1261,
+     "words": "Antonio Gallonio, a priest of his Congregation and"
+    },
+    {
+     "line": 1292,
+     "words": "the canonization of the Saint, on which his work is"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Congregation's dedication asks Gregory XV to receive a Life drawn from the processes and to bring the canonization, then under way, to its end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1308,
+     "words": "profit and consolation of many, the Life of St. Philip"
+    },
+    {
+     "line": 1325,
+     "words": "that the canonization might be proceeded with"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The dedication says the book was published for the spiritual profit and consolation of many, under the Pope's protection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1307,
+     "words": "Being on the point of publishing, for the spiritual"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is the Oratory's own account of its founder, written by a member to honour him; it reads his life as holiness confirmed by gifts and miracles.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1290,
+     "words": "Father Pietro Giacomo Bacci of the Roman Oratory"
+    },
+    {
+     "line": 2023,
+     "words": "WHICH TREATS OF THE GIFTS WHICH GOD"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's Life arranged by theme: Philip's acts up to the move to the Vallicella, then his virtues, then gifts from God such as visions and prophecy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1788,
+     "words": "THE ACTIONS OF PHILIP FROM HIS BIRTH TILL HE"
+    },
+    {
+     "line": 1904,
+     "words": "BOOK II OF HIS VIRTUES"
+    },
+    {
+     "line": 2023,
+     "words": "WHICH TREATS OF THE GIFTS WHICH GOD"
+    },
+    {
+     "line": 2030,
+     "words": "Philips visions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Bacci wrote in Italian; this is an English version. The Venetian editor also records a shorter Latin edition by Bacci in 1645.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "FROM THE ITALIAN OF"
+    },
+    {
+     "line": 1350,
+     "words": "brought out in Rome, in 1645, an abridged edition"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Antrobus says Faber's 1847 series carried a translation; a one-volume second edition of 1868 added matter from an 1851 Florence text; this 1902 reprint restores omitted books and makes two volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 384,
+     "words": "WHEN Father Faber began, in 1847"
+    },
+    {
+     "line": 404,
+     "words": "in 1847, had been long out of print, when, in 1868, a"
+    },
+    {
+     "line": 417,
+     "words": "various additions made in the Florence edition of the"
+    },
+    {
+     "line": 424,
+     "words": "reprint the Fifth and Sixth Books and the Letters, and"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The Florence text adds material from Lives by Gallonio, Bernabei, Ricci and others, so not every passage in this English need be Bacci's own of 1622.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "comprising certain emendations, and additions from"
+    },
+    {
+     "line": 399,
+     "words": "Ricci, and others, which were incorporated in the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Bacci reports that Baronius, whom Philip set to write the church history known as the Annals, credited the work to Philip rather than to himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4379,
+     "words": "For this work he chose Cesare Baronius of Sora"
+    },
+    {
+     "line": 4402,
+     "words": "huge work Baronius after many vigils and labours"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Healings, foreknowledge and other wonders are told as fact from witnesses' testimony. The book shows what was testified and believed about Philip for his canonization.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1292,
+     "words": "the canonization of the Saint, on which his work is"
+    },
+    {
+     "line": 2023,
+     "words": "WHICH TREATS OF THE GIFTS WHICH GOD"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The 1794 Venetian editor says Bacci himself revised six printings, that Ricci's 1670 edition altered his text too freely, and that his own edition adds matter from other authors and archives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1336,
+     "words": "of these impressions were revised by the author"
+    },
+    {
+     "line": 1457,
+     "words": "it cannot be denied that he has too liberally laid hands"
+    },
+    {
+     "line": 1558,
+     "words": "notable illustrations and additions that are scattered"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Antrobus records an earlier English Life of Philip, printed at Paris in 1656 from Bacci's Latin, and published without the translator's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "English lives of the Saint, it is interesting to mention"
+    },
+    {
+     "line": 459,
+     "words": "8vo, Paris, 1656."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, Antrobus's preface and the Venetian editor's preface (lines 160-1600)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the gatherings of the Oratory were like",
+   "ref": "Book I, ch. XIV",
+   "lines": [
+    4821,
+    4927
+   ],
+   "anchor": {
+    "line": 4875,
+    "words": "form given by the Apostle in his Epistle to the"
+   },
+   "speaker": "Bacci, quoting Baronius's Annals",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "Daily meetings held mental prayer, a spiritual book with discussion, then three half-hour talks, on saints' lives, another subject and church history, and a song and prayer. Baronius saw early Christian assemblies renewed.",
+   "limit": "An admiring participant's description, quoted by an Oratorian; the comparison with the apostles is Baronius's own judgment."
+  },
+  {
+   "id": "p2",
+   "label": "Opposition, ill-treatment and unanswered prayer",
+   "ref": "Book I, ch. XVI",
+   "lines": [
+    5431,
+    5624
+   ],
+   "anchor": {
+    "line": 5495,
+    "words": "said, “O my good Jesus, why dost Thou not hear me ?"
+   },
+   "speaker": "Bacci, reporting Philip",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "Insulted at San Girolamo, Philip asked why his prayer for patience went unheard, and heard he would gain patience through that very treatment; later the Pope's Vicar rebuked him over his pilgrimages and restricted him.",
+   "limit": "Told to show a saint's patience; the persecutors are seen only through his followers' eyes, and the inner voice is reported."
+  },
+  {
+   "id": "p3",
+   "label": "Philip's way of praying and what he advised",
+   "ref": "Book II, ch. V",
+   "lines": [
+    8435,
+    8720
+   ],
+   "anchor": {
+    "line": 8441,
+    "words": "all the practices he instituted in his Congregation"
+   },
+   "speaker": "Bacci, with sayings of Philip",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Philip kept fixed hours, left prayer to serve people, loved the Lives of the Saints and Paul's letters, and taught short lifted-up prayers to all, especially those who could not meditate long.",
+   "limit": "A devotional portrait from canonization testimony; it shows an admired example, not how ordinary Romans prayed."
+  },
+  {
+   "id": "p4",
+   "label": "How Philip treated melancholy and scruples",
+   "ref": "Book II, ch. X",
+   "lines": [
+    10537,
+    10741
+   ],
+   "anchor": {
+    "line": 10542,
+    "words": "Puitie had a most singular gift of dispelling low spirits"
+   },
+   "speaker": "Bacci, reporting cases and Philip's advice",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Philip answered fear and gloom with company, affection, singing, running and confession, and told the scrupulous to stop re-examining themselves and to despise their scruples.",
+   "limit": "Stories chosen to show a saint's gift, one of them about a man who wrongly believed himself possessed, some with sudden cures; not evidence of what helps despair in general.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Winning Jews to baptism",
+   "ref": "Book I, ch. XII",
+   "lines": [
+    4057,
+    4260
+   ],
+   "anchor": {
+    "line": 4084,
+    "words": "found two young Jews under the portico of S. Peter"
+   },
+   "speaker": "Bacci",
+   "questions": [
+    "C11.S6",
+    "C11.S1"
+   ],
+   "establishes": "Bacci praises Philip's longing to convert Jews, by affection, prayer and persistence; he also tells of four nephews taken from the Jews by a convert relative and catechized.",
+   "limit": "Entirely the converting side's account; what the Jews and the youths' mother thought is reported only through it."
+  },
+  {
+   "id": "p6",
+   "label": "A condemned heretic recants on the way to the stake",
+   "ref": "Book I, ch. XII",
+   "lines": [
+    4262,
+    4350
+   ],
+   "anchor": {
+    "line": 4271,
+    "words": "was condemned to death, and as an obstinate heretic"
+   },
+   "speaker": "Bacci",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "A man held by the Inquisition was led to be burned; Philip halted the execution and drew a recantation; he wavered, repented again, and was later beheaded as relapsed.",
+   "limit": "Bacci approves of the aim of conversion and does not question the sentence; the man's own voice is scarcely heard."
+  },
+  {
+   "id": "p7",
+   "label": "A community without vows",
+   "ref": "Book I, ch. XIX",
+   "lines": [
+    6260,
+    6489
+   ],
+   "anchor": {
+    "line": 6288,
+    "words": "by vow or oath; for he said that if any"
+   },
+   "speaker": "Bacci, reporting Philip",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Secular priests lived together without vows, bound by charity. Four plain half-hour talks were given on most days. Priests ordinarily said mass daily; others took communion as their confessor judged.",
+   "limit": "The Oratory's own account of its rule, finally approved, it says, in 1612."
+  },
+  {
+   "id": "p8",
+   "label": "Alms to the sick, poor families and orphans",
+   "ref": "Book II, ch. XI",
+   "lines": [
+    10856,
+    11041
+   ],
+   "anchor": {
+    "line": 10861,
+    "words": "confine himself to this, but endeavoured also by all"
+   },
+   "speaker": "Bacci, reporting witnesses",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Philip visited the sick poor with money and goods, kept one family for four years, gave dowries to orphaned or poor girls, and helped prisoners and students.",
+   "limit": "Examples gathered to praise his charity; Bacci also tells of angels and of God showing Philip other people's needs."
+  }
+ ]
+}

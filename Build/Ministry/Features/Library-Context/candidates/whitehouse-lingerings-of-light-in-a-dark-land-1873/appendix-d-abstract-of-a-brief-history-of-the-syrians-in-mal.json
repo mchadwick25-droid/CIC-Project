@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "whitehouse-lingerings-of-light-in-a-dark-land-1873/appendix-d-abstract-of-a-brief-history-of-the-syrians-in-mal",
+ "file": "whitehouse_lingerings-of-light-in-a-dark-land_1873.txt",
+ "title": "Two Malabar Syrian documents: a brief history and the Angamale declaration of 1787",
+ "row_ids": [
+  "whitehouse_lingerings-of-light-in-a-dark-land_1873--appendix-d-abstract-of-a-brief-history-of-the-syrians-in"
+ ],
+ "work_lines": [
+  19012,
+  19411
+ ],
+ "in_brief": "Two documents from Christians in Malabar, printed in English in Whitehouse's 1873 book. A short history runs from Saint Thomas to 1770. A declaration of 1787 rehearses grievances and demands bishops from their own people. Whitehouse, no friend of Rome, links the declaration to Syrians then under Rome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Appendix D is an abstract of a short history the Malabar Syrians kept as their own genuine history, reprinted from a Church Missionary Society report of 1818-19.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19015,
+     "words": "Church Missionary Society Report for 1818-19"
+    },
+    {
+     "line": 19019,
+     "words": "ABSTRACT OF A BRIEF HISTORY OF THE SYRIANS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The opening of Appendix D is an English summary that says it has stripped away apparent fable. It is not a full translation of the Syrians' own telling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19027,
+     "words": "manifestly legendary"
+    },
+    {
+     "line": 19029,
+     "words": "The facts as stated, stripped of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "A Mr. Bailey translated the brief history from the original Malayalam into English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19024,
+     "words": "Mr. Bailey has translated it from the original"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Appendix D runs from Saint Thomas's arrival, which it puts in the year 52, to A.D. 1770. Whitehouse says the history professes to have been compiled in 1770.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19031,
+     "words": "Thomas arrived in the year 52"
+    },
+    {
+     "line": 19280,
+     "words": "A.D. 1770. Mar Dionysius is now our Metropolitan"
+    },
+    {
+     "line": 4371,
+     "words": "professes to have been compiled in 1770"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Appendix E is a signed declaration from an assembly at Angamale on 1 February 1787, sealing grievances and resolutions with a threat of excommunication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19288,
+     "words": "first of February (old reckoning) in the year of our"
+    },
+    {
+     "line": 19396,
+     "words": "All who act contrary to this agreement"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The declaration speaks as representatives of eighty-four churches in the diocese of Malankara, who say they signed it at Angamale.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19407,
+     "words": "We, the representatives of eighty-four churches"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Whitehouse treats Appendix E as evidence for the Romo-Syrians, those under Rome, who sent a deputation to Rome in 1777 asking for bishops of their own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14121,
+     "words": "in 1777, the Romo-Syrians"
+    },
+    {
+     "line": 14125,
+     "words": "the testimony of an existing Malayalim"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The brief history speaks for the side that separated from the Portuguese: its writers say they did not acknowledge the Roman bishop who settled at Cadamatta.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19196,
+     "words": "large church, but we did not acknowledge him"
+    },
+    {
+     "line": 19214,
+     "words": "other, who separated from the Portuguese, are called New Christians"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Whitehouse mentions a manuscript from Marcus, a priest of Cottayam, complaining of a mixed-race bishop, and points to Appendix E; this may be Appendix E's source.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11983,
+     "words": "kindly furnished by Marcus, Cattanar of Cottayam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The two documents tell Archdeacon Thomas's elevation differently: the history has a patriarch's letters authorising it; the declaration says the forefathers nominated him after a Syrian bishop's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19151,
+     "words": "gave them letters patent to Archdeacon Thomas"
+    },
+    {
+     "line": 19307,
+     "words": "inated Archdeacon Thoma as their Metran"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The history says the Portuguese drowned Patriarch Ignatius. Whitehouse thinks he was taken to Goa and burnt in 1654, and reports a supposition that the Jesuits invented the drowning story.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19168,
+     "words": "threw him into the sea"
+    },
+    {
+     "line": 10067,
+     "words": "At Goa he was thrown into the Inquisition"
+    },
+    {
+     "line": 10069,
+     "words": "story of the drowning at sea"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Both documents reach readers in English, in an 1873 book by a Church of England minister who had served in Cochin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "1852, to a sphere of labour on the Malabar Coast"
+    },
+    {
+     "line": 254,
+     "words": "as a Minister of the Church of England unconnected"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Whitehouse guesses that the writer of the brief history was probably a Jacobite priest, and so kept quiet about deeper theological differences.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11854,
+     "words": "the writer of this history was probably"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The declaration's signers say the Pope and Portugal's queen granted them their own Metropolitan, Cariatil, who died by treachery at Goa. They chose Paremakel to follow him and demanded bishops from among themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19373,
+     "words": "Pope and the faithful Queen were moved to grant the petition"
+    },
+    {
+     "line": 19376,
+     "words": "politan lost his life through treachery"
+    },
+    {
+     "line": 19383,
+     "words": "future we will have no Bishop but from among ourselves"
+    },
+    {
+     "line": 19387,
+     "words": "We have chosen Parem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Whitehouse quotes Paoli as saying the 1787 assembly drew up its reasons to lay before the Rajahs of Cochin and Travancore.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14146,
+     "words": "They drew up certain reasons for this secession to lay before the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Whitehouse is no neutral guide to these quarrels: his preface speaks of the doctrinal errors and usurping tyranny of Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "doctrinal errors, and usurping tyranny of Rome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Appendix D, lines 19012-19281, for whom the brief history was written"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Appendix D, lines 19012-19281, for why the brief history was compiled"
+  },
+  {
+   "field": "language",
+   "looked_in": "Appendix E and its footnotes, lines 19283-19411, for who translated it into English"
+  },
+  {
+   "field": "edition",
+   "looked_in": "Appendix D heading, preface and Appendix E, for the manuscripts behind either text"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Saint Thomas, the first settlers and two communities",
+   "ref": "Appendix D, opening",
+   "lines": [
+    19019,
+    19097
+   ],
+   "anchor": {
+    "line": 19031,
+    "words": "Thomas arrived in the year 52"
+   },
+   "speaker": "Abstract of the Syrians' brief history, partly summarised in English",
+   "questions": [
+    "C6.S9",
+    "C7.S7"
+   ],
+   "establishes": "How this history traces the church to Saint Thomas and bishops from Syria, and describes differing marriage and child-feeding customs of its North and South parties.",
+   "limit": "A history closing in 1770, not a record of the first centuries. The English summary says it removed apparent fable."
+  },
+  {
+   "id": "p2",
+   "label": "Mar Abraham, the Portuguese and the synod of 1599",
+   "ref": "Appendix D",
+   "lines": [
+    19099,
+    19131
+   ],
+   "anchor": {
+    "line": 19099,
+    "words": "Until 1545 we walked according to the law of the Syrians"
+   },
+   "speaker": "The Syrians' brief history",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The community's memory of being pressed into Roman obedience: refusing a bishop who accepted the Pope, the synod, persecution, and priests made to give up marriage.",
+   "limit": "A later, one-sided community account. Its dates and details are its own.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The patriarch, the oath and Mar Thomas",
+   "ref": "Appendix D, 1653-1654",
+   "lines": [
+    19133,
+    19186
+   ],
+   "anchor": {
+    "line": 19171,
+    "words": "all the Syrians assembled in the church at Muttoncherry"
+   },
+   "speaker": "The Syrians' brief history",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How this side remembered renouncing Portuguese bishops by oath and then making Archdeacon Thomas bishop with four priests to assist him.",
+   "limit": "Written as of 1770. Whitehouse disputes that the patriarch was drowned.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Two parties and the line of bishops",
+   "ref": "Appendix D, 1660-1770",
+   "lines": [
+    19188,
+    19280
+   ],
+   "anchor": {
+    "line": 19212,
+    "words": "At that time two parties were formed"
+   },
+   "speaker": "The Syrians' brief history",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The community's account of the split between those under Rome and those apart, Thomas's later consecration, teaching from Antioch, and bishops drawn from one family.",
+   "limit": "The separated side's account of its rivals; its charges of bribes and deceit are its own."
+  },
+  {
+   "id": "p5",
+   "label": "The declaration's account of the past",
+   "ref": "Appendix E, first part",
+   "lines": [
+    19283,
+    19348
+   ],
+   "anchor": {
+    "line": 19294,
+    "words": "Our forefathers received the true faith"
+   },
+   "speaker": "The 1787 assembly at Angamale",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "How the signers told their past: faith from the Apostle Thomas, Chaldean bishops until 1596, the oath against the Jesuits, and Carmelite appointments they resented.",
+   "limit": "A grievance statement of 1787, in translation, with Whitehouse's footnotes. Whitehouse connects it with Syrians under Rome.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "Grievances and the demand for their own bishops",
+   "ref": "Appendix E, second part",
+   "lines": [
+    19350,
+    19410
+   ],
+   "anchor": {
+    "line": 19378,
+    "words": "As nothing but strife and grievance must continue"
+   },
+   "speaker": "The 1787 assembly at Angamale",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "What the signers resolved: bishops only from among themselves, Paremakel as their Metropolitan, and, if Portugal refused, a turn to the Chaldean Patriarch, whom they describe as subject to the Holy Church.",
+   "limit": "One assembly's resolve; it does not show what followed. Charges against the two religious orders are the signers'.",
+   "read_with": "p5"
+  }
+ ]
+}

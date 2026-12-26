@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "smith-emma-collection-of-sacred-hymns-kirtland1835/a-collection-of-sacred-hymns-for-the-church-of-the-latter-da",
+ "file": "smith-emma_collection-of-sacred-hymns_kirtland1835.txt",
+ "title": "A Collection of Sacred Hymns for the Church of the Latter Day Saints, selected by Emma Smith",
+ "row_ids": [
+  "smith-emma_collection-of-sacred-hymns_kirtland1835--a-collection-of-sacred-hymns-for-the-church-of-the-latter"
+ ],
+ "work_lines": [
+  16,
+  7188
+ ],
+ "in_brief": "A words-only hymnbook of ninety hymns for the Latter Day Saints, selected by Emma Smith. Its preface asks for songs suited to the church's faith. Some hymns voice distinctive convictions about a prophet, restored priesthood and Zion. The scan is often garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the collection was selected by Emma Smith. It credits her with choosing the hymns, not with writing them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "SELECTED BY EMMA SMITH"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "A revelation dated July 1830, printed in the 1835 Doctrine and Covenants, tells Emma Smith to make a selection of sacred hymns for the church.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "latter-day-saints_doctrine-and-covenants_kirtland1835.txt",
+     "line": 9326,
+     "words": "Revelation given July, 1830"
+    },
+    {
+     "file": "latter-day-saints_doctrine-and-covenants_kirtland1835.txt",
+     "line": 9362,
+     "words": "it shall be given thee, also, to make a selection of sacred"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The History of Joseph Smith reports that a council in 1832 ordered W. W. Phelps to correct and print the hymns Emma Smith had selected.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "smith-joseph_history-of-the-church-v1_roberts1902.txt",
+     "line": 20448,
+     "words": "ordered that W. W. Phelps correct and print"
+    },
+    {
+     "file": "smith-joseph_history-of-the-church-v1_roberts1902.txt",
+     "line": 20449,
+     "words": "the hymns which had been selected by Emma Smith in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The unsigned preface says the church should have hymns suited to its faith, holding out promises of resurrection and a thousand-year reign with the Son of Man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "should have a collection of"
+    },
+    {
+     "line": 73,
+     "words": "adapted to their faith and belief in the gospel"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The preface hopes this selection will serve until more hymns are written or the church has a rich variety of songs of Zion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "till more are composed"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Library's file header gives 1835, read from the title page image, and a Kirtland printing by F. G. Williams and Company. The scanned text shows no year.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "the title page prints 1835"
+    },
+    {
+     "line": 43,
+     "words": "Printed by F. G. Williams & co"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The book is made for the Church of the Latter Day Saints, to be sung by its members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "adapted to their faith and belief in the gospel"
+    },
+    {
+     "line": 69,
+     "words": "order to sing by the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a words-only hymnbook of ninety numbered hymns, some grouped under headings such as morning, evening, farewell, baptism, sacrament and marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2547,
+     "words": "MORNING HYMNS"
+    },
+    {
+     "line": 5965,
+     "words": "HYMN 90. P. M."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Several hymns voice particular Latter Day Saint convictions, among them priesthood brought back by an angel, the Book of Mormon and a prophet named Joseph.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1577,
+     "words": "Brought the priesthood back again"
+    },
+    {
+     "line": 1587,
+     "words": "And the book of Mormon, true"
+    },
+    {
+     "line": 1581,
+     "words": "Even Joseph he inspires"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Hymn 63 puts words in the mouth of a 'Red Man' who calls himself Ephraim and speaks of 'savage customs'. It is the hymn's portrayal, not a Native witness.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4127,
+     "words": "I once was pleasant Ephraim"
+    },
+    {
+     "line": 4175,
+     "words": "And quit their savage customs"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The preface and hymns in this printing are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "its infancy, yet, as the song of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This copy is an uncorrected machine reading of a microfilm scan, rated fair. Words and hymn numbers are often garbled, so check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    },
+    {
+     "line": 5874,
+     "words": "HYMN 8s. C. M"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "For the writers of individual hymns: title page, preface, hymn headings read in lines 124-6068 and the first-line index from line 6070"
+  },
+  {
+   "field": "place",
+   "looked_in": "For where the selecting was done: title page, preface, Doctrine and Covenants revelation and History of the Church vol. 1 passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: why the church needs its own hymns",
+   "ref": "Preface",
+   "lines": [
+    62,
+    108
+   ],
+   "anchor": {
+    "line": 72,
+    "words": "should have a collection of"
+   },
+   "speaker": "The unsigned preface",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The preface speaks of singing with understanding, and calls the song of the righteous a prayer to God.",
+   "limit": "The compiler's statement of purpose. It does not describe how or when congregations actually sang."
+  },
+  {
+   "id": "p2",
+   "label": "Free will and grace",
+   "ref": "Hymn 1",
+   "lines": [
+    124,
+    191
+   ],
+   "anchor": {
+    "line": 138,
+    "words": "But never force the human mind"
+   },
+   "speaker": "The hymn's singer",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God calls and persuades but forces no one to heaven; the hymn affirms both free will and free grace, and warns of endless woe.",
+   "limit": "A sung statement in verse, not a doctrinal definition. The book does not say here who wrote it."
+  },
+  {
+   "id": "p3",
+   "label": "A prophet, an angel and the Book of Mormon",
+   "ref": "Hymn 26",
+   "lines": [
+    1557,
+    1624
+   ],
+   "anchor": {
+    "line": 1577,
+    "words": "Brought the priesthood back again"
+   },
+   "speaker": "The hymn, speaking of a prophet and of Joseph",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The hymn has the saints sing of a prophet told to prune God's vineyard, an angel restoring priesthood, a translated Book of Mormon and commandments given through him.",
+   "limit": "Praise from believers within the movement. It is not an eyewitness account of the events it celebrates."
+  },
+  {
+   "id": "p4",
+   "label": "A land of Zion by the Missouri",
+   "ref": "Hymn 34",
+   "lines": [
+    2177,
+    2267
+   ],
+   "anchor": {
+    "line": 2226,
+    "words": "from their homes the saints they drive"
+   },
+   "speaker": "The hymn's singers",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The hymn looks to fields along the Missouri as a promised land, and says wicked men and Satan strive to keep the saints from it and drive them from their homes.",
+   "limit": "Poetry of hope and grievance. It gives no dates, places of expulsion or numbers."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism: going down into the water",
+   "ref": "Hymns 53-56",
+   "lines": [
+    3494,
+    3712
+   ],
+   "anchor": {
+    "line": 3518,
+    "words": "by water and the Spirit"
+   },
+   "speaker": "Candidates and congregation in the hymns",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "These hymns speak of being born again by water and Spirit, baptism beneath the wave, repentance and belief, following Jesus at the Jordan.",
+   "limit": "Sung texts for baptism, not a rule on who may be baptised. The pages read here name no authors."
+  },
+  {
+   "id": "p6",
+   "label": "The bread and cup of wine",
+   "ref": "Hymn 57 (printed as 67 in the scan)",
+   "lines": [
+    3715,
+    3835
+   ],
+   "anchor": {
+    "line": 3725,
+    "words": "To bless and sanctify"
+   },
+   "speaker": "The congregation praying to God",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The hymn asks God to bless bread and wine for remembrance, adds 'if we are pure before thee', and speaks of sins remitted, taking Christ's flesh and blood, and having his Spirit.",
+   "limit": "One hymn's wording. It does not settle how the bread and wine were understood or how often they were taken."
+  },
+  {
+   "id": "p7",
+   "label": "Marriage from Adam and Eve",
+   "ref": "Hymn 62",
+   "lines": [
+    4044,
+    4110
+   ],
+   "anchor": {
+    "line": 4077,
+    "words": "For chaste and pure desire"
+   },
+   "speaker": "The hymn's singer",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "A marriage hymn tracing union to Eve's joining with Adam, urging chaste desire, goodness, and children who may come to God.",
+   "limit": "A wedding song. It gives no account of the wedding rite or of marriage law."
+  },
+  {
+   "id": "p8",
+   "label": "Signs of the end and the thousand years",
+   "ref": "Hymn 66",
+   "lines": [
+    4288,
+    4401
+   ],
+   "anchor": {
+    "line": 4380,
+    "words": "A thousand years: O glorious day"
+   },
+   "speaker": "The hymn's singer",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "The hymn expects the gospel to spread, signs in the heavens, Christ's coming, a thousand-year reign, then Satan's release before eternal day.",
+   "limit": "Sung expectation in verse. It sets no date and is not a systematic teaching on the last things."
+  }
+ ]
+}

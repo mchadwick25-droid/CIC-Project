@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "all-saints-bristol-pre-reformation-records-part1-b/the-pre-reformation-records-of-all-saints-bristol-part-i-the",
+ "file": "all-saints-bristol_pre-reformation-records-part1_burgess1995.txt",
+ "title": "The Church Book of All Saints', Bristol (Burgess edition, Part I)",
+ "row_ids": [
+  "all-saints-bristol_pre-reformation-records-part1_burgess1995--the-pre-reformation-records-of-all-saints-bristol-part-i-the-church-book-ed-clive-burgess-brs-46"
+ ],
+ "work_lines": [
+  2349,
+  13611
+ ],
+ "in_brief": "A Bristol parish's book of rules, gifts, inventories, wardens' deeds and accounts, with one separate account for 1427-8, edited by Clive Burgess. It was made to keep benefactors and wardens remembered and prayed for. Burgess warns that it selects and simplifies.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Church Book holds parish ordinances, lists of benefactors, two inventories, a list of churchwardens' achievements, accounts and some later memoranda. Many planned sections were left blank.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "The substance of the Book falls into three"
+    },
+    {
+     "line": 411,
+     "words": "But pages 7 to 67, apart from the headings,"
+    },
+    {
+     "line": 418,
+     "words": "358 there are two inventories of the goods in the church"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Burgess judges that much of the Book is in one hand, reasonably taken to be that of Sir John Thomas, vicar from 1479 to 1503. Others added to it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 383,
+     "words": "Substantial sections of the Book are the work of one"
+    },
+    {
+     "line": 624,
+     "words": "He was vicar from 1479 to 1503 but was also a scribe"
+    },
+    {
+     "line": 633,
+     "words": "But, what seems most likely, given the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Burgess thinks the second and third sections were gathered in the late 1460s. In the 1480s they were apparently recopied and the first section written down, with additions until the early sixteenth century.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 648,
+     "words": "provides a digest of some materials compiled long before"
+    },
+    {
+     "line": 650,
+     "words": "Its first section took longer to crystallise"
+    },
+    {
+     "line": 651,
+     "words": "in the 1480s, when apparently the second and third sections were also"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The older material reaches back well before the copying. One inventory is dated 1395, and Burgess says the accounts run from the early fifteenth century to the early 1480s.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4414,
+     "words": "This inventory! was made on the Sth day of March"
+    },
+    {
+     "line": 426,
+     "words": "starting in c.1410 and extending, with some gaps, until the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "An entry says the vicar Sir Maurice Hardwick laboured to make the book, so that wardens would enter yearly accounts and the names of benefactors and wardens to be prayed for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3001,
+     "words": "Item he laboured to compile and make this book"
+    },
+    {
+     "line": 3006,
+     "words": "they did in their days that they must yearly be prayed for"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Burgess suggests that a lawsuit over a bequeathed house, and a benefactor's fall from favour, helped shape what was recorded and what was left out.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 592,
+     "words": "keeping evidence safe and by moving to compile a memorial"
+    },
+    {
+     "line": 604,
+     "words": "minimises Haddon’s contribution, it is difficult not to conclude that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The names of benefactors were to be declared to parishioners at high mass on the Sunday before Ash Wednesday every year. Burgess leaves open whether this long list was the one read out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2553,
+     "words": "to be showed and declared unto the parishioners on"
+    },
+    {
+     "line": 768,
+     "words": "roll that was read out must be a point for debate"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is the parish's own memorial. Burgess says it records wealthier givers, that only a small share of parishioners were benefactors, and that small gifts could be forgotten.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 755,
+     "words": "The All Saints’ Church Book records the generosity of wealthier"
+    },
+    {
+     "line": 920,
+     "words": "emphasized that only a small proportion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Richard Haddon, a generous giver and warden, was largely cut from the parish's memory after, it seems, selling off a chantry endowment. Burgess warns that material might be left out on purpose.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 525,
+     "words": "seems to have reneged on arrangements he had made"
+    },
+    {
+     "line": 530,
+     "words": "excised from the collective memory of the parish"
+    },
+    {
+     "line": 678,
+     "words": "intentionally excised, so contrivance and calculation might determine"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Comparing one original account with the Book's copy, Burgess finds the copy shortened, partly inaccurate in dates and sums, and made for show rather than audit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1478,
+     "words": "reliable. It is for show, not audit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Burgess thinks the Book's accounts were very probably drawn from loose yearly accounts, and that its makers also imitated lists of goods and benefactors made in the 1390s.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "In all probability the accounts in the Book were"
+    },
+    {
+     "line": 496,
+     "words": "imitating earlier initiatives"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Burgess says the Church Book is almost entirely in English. The separate account for 1427-8 was written in Latin and is printed here in English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1872,
+     "words": "The text of the All Saints’ Church Book is almost entirely in English"
+    },
+    {
+     "line": 13481,
+     "words": "[The document is written on one side of a large sheet in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Burgess modernised spelling, added punctuation and sometimes changed wording and word order. He calls the result neither a verbatim edition nor a calendar, so quotations are not exact originals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1882,
+     "words": "understand. I have modernized spelling and, in the absence of"
+    },
+    {
+     "line": 1887,
+     "words": "two stools: it is neither a verbatim edition"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The Book survives as a leather-bound manuscript in the Bristol Record Office, with upward of 1100 pages, most of them blank.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 377,
+     "words": "The Book [BRO: P/AS/ChW/1], bound in brown leather"
+    },
+    {
+     "line": 385,
+     "words": "is, however, to be emphasized that the great majority"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "This is the first of three planned volumes. The second was to print the unbound accounts and the third the remaining papers, including wills and chantry material.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "The present volume, the first of three which are planned"
+    },
+    {
+     "line": 242,
+     "words": "material in the archive. The second volume will print"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The Book credits its own making to different people: vicar Hardwick, and the wardens Richard Haddon and John Schoppe. Burgess suggests the wardens may have worked with or for the vicar.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3001,
+     "words": "Item he laboured to compile and make this book"
+    },
+    {
+     "line": 5797,
+     "words": "evidence to be had for ever let ordained this book"
+    },
+    {
+     "line": 598,
+     "words": "compile’, the wardens may have worked either on the vicar’s"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the manuscript was written and copied: introduction, lines 370-680 and 1710-1800"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Parish rules on books, the clerk's pay, wardens and feasts",
+   "ref": "Church Book pp. 3-6, ordinances",
+   "lines": [
+    2389,
+    2516
+   ],
+   "anchor": {
+    "line": 2420,
+    "words": "disobeying and withholding against this ordinance be compelled to"
+   },
+   "speaker": "The vicar and parishioners' ordinances",
+   "questions": [
+    "C10.S6",
+    "C7.S2",
+    "C6.S1"
+   ],
+   "establishes": "Parishioners assess the clerk's wages; non-payers must stay from communion until they pay; a chosen proctor who refuses is fined; leasing houses needs parishioners' consent.",
+   "limit": "One Bristol parish's own rules, one section dated 1488. It shows what was ordered, not whether anyone was ever barred or fined."
+  },
+  {
+   "id": "p2",
+   "label": "Why benefactors' names are read out and prayed for",
+   "ref": "Church Book p. 68",
+   "lines": [
+    2546,
+    2580
+   ],
+   "anchor": {
+    "line": 2567,
+    "words": "they shall not be forgotten but be had in remembrance"
+   },
+   "speaker": "The parish, in the preamble to its list of benefactors",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Givers are to be named yearly and prayed for, as an example to the living, so that through God's mercy and the saints' intercession they may reach bliss.",
+   "limit": "A preamble urging generosity in one parish. The editor reads it as showing the doctrine of Purgatory at work in a town parish."
+  },
+  {
+   "id": "p3",
+   "label": "A vicar's book, a locked chest and a contested will",
+   "ref": "Church Book p. 83",
+   "lines": [
+    2996,
+    3027
+   ],
+   "anchor": {
+    "line": 3010,
+    "words": "Item he let make 1 coffer with lock and key"
+   },
+   "speaker": "The parish's record of Sir Maurice Hardwick's good deeds",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Hardwick had the book compiled and provided a chest under four keys for property documents; he and two wardens went to law against a son who tried to keep a bequeathed house.",
+   "limit": "A commemorative entry giving the parish's side. The son's case is not set out here."
+  },
+  {
+   "id": "p4",
+   "label": "A Doom painting, a Dance of Death and a chantry",
+   "ref": "Church Book pp. 135-137",
+   "lines": [
+    3213,
+    3310
+   ],
+   "anchor": {
+    "line": 3245,
+    "words": "William Wytteney let ordain and let made at his own cost"
+   },
+   "speaker": "The parish's list of benefactors",
+   "questions": [
+    "C3.S5",
+    "C7.S4"
+   ],
+   "establishes": "Parishioners paid for a Doom in an aisle, a Dance of Death so that all should remember their death, and chantries with a priest in perpetuity.",
+   "limit": "A record of gifts and prices kept by the parish, not of how people responded. That the doom was a wall painting of the Last Judgement is the editor's inference."
+  },
+  {
+   "id": "p5",
+   "label": "A widow's gifts: altars, images and a new rood loft",
+   "ref": "Church Book pp. 139-142",
+   "lines": [
+    3344,
+    3483
+   ],
+   "anchor": {
+    "line": 3436,
+    "words": "Moreover the said Alice, 2 years before her decease"
+   },
+   "speaker": "The parish's memorial of Alice Chestre",
+   "questions": [
+    "C7.S4",
+    "C10.S6"
+   ],
+   "establishes": "Alice Chestre and her husband endowed a Friday Jesus Mass; she paid for carved altar work, a cross and a rood loft, taking counsel on the loft with leading parishioners.",
+   "limit": "A memorial in the parish's voice, not Alice's own words, about one wealthy widow."
+  },
+  {
+   "id": "p6",
+   "label": "Wardens' deeds, a lawsuit and the making of the book",
+   "ref": "Church Book pp. 375-382",
+   "lines": [
+    5527,
+    5803
+   ],
+   "anchor": {
+    "line": 5532,
+    "words": "In primis John Derby and William Backe in their days"
+   },
+   "speaker": "The parish's list of churchwardens",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Successive wardens are credited with fittings, repairs, books, lawsuits and money brought in; some are noted as owing the church; all this was to be kept as evidence.",
+   "limit": "Short summaries made later from accounts. The editor says they select and celebrate, and some entries are out of order."
+  },
+  {
+   "id": "p7",
+   "label": "One year of parish income and spending, 1427-8",
+   "ref": "Parish account, Fox Ms 70",
+   "lines": [
+    13478,
+    13610
+   ],
+   "anchor": {
+    "line": 13487,
+    "words": "The account of Thomas Filer and William Haytfeld"
+   },
+   "speaker": "Two churchwardens' account",
+   "questions": [
+    "C10.S6",
+    "C12.S5"
+   ],
+   "establishes": "Money came from Good Friday and Easter collections, seats, burials with lights, and rents; it went on anniversaries, wax, books, carpentry, masonry and small needs.",
+   "limit": "A single year in one parish. Some sums are garbled in the scan. The editor says wardens' accounts hold nothing on tithes or the vicar's salary, so this is not all parish money."
+  }
+ ]
+}

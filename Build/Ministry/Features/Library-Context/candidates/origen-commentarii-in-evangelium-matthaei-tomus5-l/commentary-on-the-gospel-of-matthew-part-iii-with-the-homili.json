@@ -1,0 +1,535 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-commentarii-in-evangelium-matthaei-tomus5-l/commentary-on-the-gospel-of-matthew-part-iii-with-the-homili",
+ "file": "origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835.txt",
+ "title": "Origen's commentary on Matthew (last part), homilies on Luke, and fragments",
+ "row_ids": [
+  "origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835--commentary-on-the-gospel-of-matthew-part-iii-with-the-homilies-on-luke"
+ ],
+ "work_lines": [
+  1175,
+  19076
+ ],
+ "in_brief": "An 1835 edition holding the end of Origen's Matthew commentary, from the trial of Jesus to the guarded tomb, his Luke homilies in Jerome's Latin, and fragments. Much survives only in Latin. The text is uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume joins the Latin Matthew commentary from Jesus before Caiaphas to the guarded tomb, the Luke homilies, and Greek and Latin fragments, mostly on other New Testament books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "tractatuum in Matthaeum"
+    },
+    {
+     "line": 139,
+     "words": "scriptis (p. 237"
+    },
+    {
+     "line": 143,
+     "words": "in ep. ad Galatas (p. 261"
+    },
+    {
+     "line": 1259,
+     "words": "principem sacerdotum, ubi scribae"
+    },
+    {
+     "line": 6061,
+     "words": "Finis tractatuum Origenis in Matthaeum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editors give the Luke homilies to Origen. They say the surviving Greek proves the author wrote in Greek, and cite Jerome's statement that he translated them from Origen.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 964,
+     "words": "contextus, cujus maximam partem"
+    },
+    {
+     "line": 975,
+     "words": "istarum Homiliarum auctor sit Origenes"
+    },
+    {
+     "line": 1193,
+     "words": "Adamantii nostri in Lucam homilias"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Some writers, Dallaeus and Larroquanus among them, denied Origen the Luke homilies. The editors reject this, and say the real motive was to remove Homily 6 as a witness for Ignatius's letters.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 934,
+     "words": "wersaverint, ut Homilias in Lucam Origeni"
+    },
+    {
+     "line": 978,
+     "words": "Reclamat tamen Dallaei"
+    },
+    {
+     "line": 1048,
+     "words": "minus nullius est ponderis"
+    },
+    {
+     "line": 936,
+     "words": "veritatem adstruendam argumentum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The Luke homilies are read here in Jerome's Latin. The editors warn that he sometimes added things of his own when translating, and that Rufinus accused him of unfaithful renderings here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1194,
+     "words": "co habentur, interpreter"
+    },
+    {
+     "line": 959,
+     "words": "partim ad interpretem"
+    },
+    {
+     "line": 961,
+     "words": "lemnue esse nonnulla interdum de suo inserere"
+    },
+    {
+     "line": 973,
+     "words": "quid in hoc opere infide transtulerit Hieronymus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editors say the Greek of the Matthew commentary reaches only Matthew 22:33. After that, including this volume's part, an old, often rough Latin version carries it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 891,
+     "words": "partim graece et latine, partim latine"
+    },
+    {
+     "line": 910,
+     "words": "elegans, imo barbara"
+    },
+    {
+     "line": 913,
+     "words": "sinit, ubi desinit contextus graecus"
+    },
+    {
+     "line": 893,
+     "words": "33. primus in lucem edidit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The editors, following Eusebius, date Origen's twenty-five books on Matthew to about 245, under the emperor Philip.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 849,
+     "words": "Circa?) annum Christi CCXLY"
+    },
+    {
+     "line": 850,
+     "words": "Jippo, XXY. in Matthaeum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Jerome said Origen composed the Luke homilies young. Larroquanus objected that Origen let no homilies be written down until past sixty; the editors reply that scribes may have copied these without leave.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 958,
+     "words": "qui eas, teste Hieronymo, adhuc"
+    },
+    {
+     "line": 1037,
+     "words": "nam sexagenario major erat Origenes"
+    },
+    {
+     "line": 1052,
+     "words": "Id unum dicit, Origenem"
+    },
+    {
+     "line": 1057,
+     "words": "non permittente, aut inscio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "In Homily 22 the preacher speaks directly to men and women catechumens who are preparing to come to baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10930,
+     "words": "catechumeni et catechumenae"
+    },
+    {
+     "line": 10931,
+     "words": "tur. Qui disponius venire ad baptismum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Jerome's prologue says he translated the Luke homilies because those he addresses had read commentaries on Matthew and Luke that he mocks as trifles, and asked him for Origen's homilies instead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1188,
+     "words": "paucos dies quorundam in Matthaeo"
+    },
+    {
+     "line": 1193,
+     "words": "Adamantii nostri in Lucam homilias"
+    },
+    {
+     "line": 1192,
+     "words": "petiistis, uf contemtis istiusmodi nugis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Origen speaks harshly of Jews in places. He reads the first servant girl who pressed Peter as the synagogue that often forced believers to deny Christ; others stand for pagans and heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2291,
+     "words": "gam esse Judaeorum secundum carnem"
+    },
+    {
+     "line": 2292,
+     "words": "frequenter compulerunt fideles"
+    },
+    {
+     "line": 4535,
+     "words": "Unde ex tunc"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Preaching on the temptation, the preacher names Marcion, Valentinus and Basilides as heretics who took the devil's stone for bread.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12475,
+     "words": "Dixit et Marcion"
+    },
+    {
+     "line": 12478,
+     "words": "Unde sollicite providendum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Origen draws here on older voices, among them a letter of Ignatius, an unnamed elder's reading of the Good Samaritan, and the book called the Shepherd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7169,
+     "words": "martyris epistola scriptum reperi"
+    },
+    {
+     "line": 13461,
+     "words": "Aiebat quidam de presbyteris"
+    },
+    {
+     "line": 13753,
+     "words": "titulo Pastoris"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Origen reports that many copies of Matthew do not call Barabbas \"Jesus\", and judges this perhaps right, since the name should not belong to a wrongdoer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3224,
+     "words": "In multis exemplaribus non"
+    },
+    {
+     "line": 3226,
+     "words": "conveniat alicui iniquorum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The Matthew commentary and Luke homilies stand in Latin translation, with Greek extracts for Luke in the notes. Some later fragments are Greek; others come in Latin from Pamphilus's defence of Origen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 964,
+     "words": "contextus, cujus maximam partem"
+    },
+    {
+     "line": 913,
+     "words": "desinit contextus graecus"
+    },
+    {
+     "line": 15442,
+     "words": "Cf. Philocaliae"
+    },
+    {
+     "line": 16236,
+     "words": "Exstant haec fragmenta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Lommatzsch's 1835 Berlin revision of the De la Rue (Maurist) edition, volume five of Origen's works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "Carol. Henric. Eduard. Lommatzsch"
+    },
+    {
+     "line": 56,
+     "words": "Berolini 1835"
+    },
+    {
+     "line": 44,
+     "words": "Denuo Recensuit Emendavit Castigavit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with misread accents and stray footnote marks. Check any quotation against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "The OCR reads as Greek and Latin"
+    },
+    {
+     "line": 10,
+     "words": "Check any quotation against the page image"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "front matter and editors' prefaces, lines 136-1250"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "editors' prefaces, lines 839-920, for the name of the old Latin translator of the Matthew series"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "what first prompted Origen's Matthew commentary or Luke homilies: editors' prefaces and Jerome's prologue, lines 839-1241"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Four gospels and the many others",
+   "ref": "Homily 1 on Luke",
+   "lines": [
+    6080,
+    6229
+   ],
+   "anchor": {
+    "line": 6180,
+    "words": "Ecclesia quatuor habet evangelia"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S1a",
+    "C5.S1c",
+    "C1.S7"
+   ],
+   "establishes": "Many wrote gospels; the church holds four as approved. The preacher names others, including gospels of the Egyptians, of the Twelve, of Basilides and of Thomas, and says he has read more.",
+   "limit": "One preacher's account of which gospels the church accepts, read in Jerome's Latin with Greek extracts in the notes."
+  },
+  {
+   "id": "p2",
+   "label": "Why infants are baptized",
+   "ref": "Homily 14 on Luke",
+   "lines": [
+    8829,
+    9047
+   ],
+   "anchor": {
+    "line": 8989,
+    "words": "Parvuli baptizantur in"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S2",
+    "C7.S1"
+   ],
+   "establishes": "Infants are baptized for forgiveness of sins. The preacher explains this by the stain of birth, which he distinguishes from sin, and which baptism removes.",
+   "limit": "The preacher says the question is often asked among the brothers, so this is his answer to a live puzzle. It is read in Jerome's Latin."
+  },
+  {
+   "id": "p3",
+   "label": "A baptism of fire after this life",
+   "ref": "Homily 24 on Luke",
+   "lines": [
+    11524,
+    11578
+   ],
+   "anchor": {
+    "line": 11549,
+    "words": "sic stabit in igneo flumine"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Jesus will stand by a river of fire and baptize there those leaving this life who want to enter paradise and need cleansing. Only those already baptized in water and Spirit receive it.",
+   "limit": "A homily's picture built on the Baptist's words about Spirit and fire, read in Jerome's Latin."
+  },
+  {
+   "id": "p4",
+   "label": "Angels over peoples and two beside each person",
+   "ref": "Homily 12 on Luke",
+   "lines": [
+    8451,
+    8592
+   ],
+   "anchor": {
+    "line": 8531,
+    "words": "Unicuique duo assistunt angeli"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "Angels had charge of nations and needed Christ's coming. Each person has two angels, one of justice and one of wickedness, who speak to the heart.",
+   "limit": "The preacher offers this as a deeper reading beyond the simple sense, and says \"I think\". Read in Jerome's Latin."
+  },
+  {
+   "id": "p5",
+   "label": "Second marriages",
+   "ref": "Homily 17 on Luke",
+   "lines": [
+    9835,
+    9912
+   ],
+   "anchor": {
+    "line": 9884,
+    "words": "Sicut enim ab"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C8.S4",
+    "C6.S6"
+   ],
+   "establishes": "Widows are urged not to remarry; bishops, presbyters, deacons and widows cannot be twice married. The twice-married, the preacher says, miss God's kingdom without eternal fire: saved but uncrowned.",
+   "limit": "One preacher's strict view, partly put with \"perhaps\"; he notes that second, third and fourth marriages do occur. Read in Jerome's Latin."
+  },
+  {
+   "id": "p6",
+   "label": "An elder's allegory of the Good Samaritan",
+   "ref": "Homily 34 on Luke",
+   "lines": [
+    13390,
+    13650
+   ],
+   "anchor": {
+    "line": 13461,
+    "words": "Aiebat quidam de presbyteris"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "An elder read the traveller as Adam, Jerusalem as paradise, the Samaritan as Christ and the inn as the church. The preacher calls it reasonable and fine, but not fitting every person.",
+   "limit": "The opening allegory is the unnamed elder's. The preacher limits it, then develops much of it himself, so keep the two voices apart. Read in Jerome's Latin."
+  },
+  {
+   "id": "p7",
+   "label": "Judas, repentance and fixed natures",
+   "ref": "Latin series on Matthew 27:3-10 (section 117)",
+   "lines": [
+    2490,
+    2836
+   ],
+   "anchor": {
+    "line": 2550,
+    "words": "Respondeant mihi qui de naturis"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Against talk of fixed natures, Origen says Judas had the seed of virtue given every rational soul but did not tend it. Had he waited in repentance, he might have found mercy.",
+   "limit": "An argument from one example, with several \"perhaps\". Read in an old Latin version, not in Origen's Greek."
+  },
+  {
+   "id": "p8",
+   "label": "The darkness at the crucifixion",
+   "ref": "Latin series on Matthew 27:45 (section 134)",
+   "lines": [
+    4194,
+    4584
+   ],
+   "anchor": {
+    "line": 4196,
+    "words": "hunc textum quidam calumniantur"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Critics objected that no eclipse happens at Passover's full moon and that historians record no such darkness. Origen answers that it need not be an eclipse: it covered only Judaea or Jerusalem, perhaps through clouds.",
+   "limit": "Origen's apologetic answer, mixed with harsh judgements on Jews. His idea that hostile hands altered some copies' wording about the sun is a conjecture.",
+   "read_with": "Lines 2836-2900, where Origen weighs whether Matthew's naming of Jeremiah for a prophecy is an error for Zechariah or comes from a hidden book."
+  }
+ ]
+}

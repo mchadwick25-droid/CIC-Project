@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/a-metaphrase-of-the-book-of-ecclesiastes",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Gregory Thaumaturgus, A Paraphrase of the Book of Ecclesiastes",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--a-metaphrase-of-the-book-of-ecclesiastes"
+ ],
+ "work_lines": [
+  1036,
+  1980
+ ],
+ "in_brief": "A free retelling of Ecclesiastes in twelve chapters, with Solomon speaking to the whole Church of God. Jerome knew it as Gregory's work, though most manuscripts name Gregory of Nazianzus. It presents some bleak sayings as the errors of foolish men, and ends with each person judged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a metaphrase, a free retelling of Ecclesiastes in twelve chapters, spoken in Solomon's voice to the whole Church of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1040,
+     "words": "A Metaphrase of the"
+    },
+    {
+     "line": 1050,
+     "words": "These words speaketh"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Jerome says Theodorus, later called Gregory, bishop of Neocaesarea, wrote a short but very valuable paraphrase On Ecclesiastes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40789,
+     "words": "He wrote also a short, but very"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40776,
+     "words": "afterwards called Gregory, bishop"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A note finds a turn of phrase characteristic of Gregory here and in his address on Origen, and counts it as support for a common author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1614,
+     "words": "is characteristic of Gregory Thaumaturgus"
+    },
+    {
+     "line": 1618,
+     "words": "common authorship for"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A bracketed editorial note on chapter 12 judges that the metaphrase must have been a youthful work. This rests on its style.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1978,
+     "words": "youthful work"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It puts some bleak lines in the mouths of men of vanity, and calls the speaker's own earlier thought, that all come to a similar end, the reflections of fools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1713,
+     "words": "But now I know that these are the"
+    },
+    {
+     "line": 1738,
+     "words": "These are the things which men of vanity"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks of a pit of punishment for the impious and a different place for the pious, and of God as the injured person's helper.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1277,
+     "words": "I saw in the lower parts the pit of punishment"
+    },
+    {
+     "line": 1276,
+     "words": "Moreover, the man who is injured has God as his"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It ends by charging people to fear God, keep his commandments, and believe that each will be judged for good or evil deeds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1965,
+     "words": "O men, behold, I charge you now expressly"
+    },
+    {
+     "line": 1969,
+     "words": "ye believe that all shall be"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "A note on chapter 1 says the paraphrase gives the book meaning and consistency, but in the annotator's view often not Solomon's meaning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1046,
+     "words": "more apparent than his critical"
+    },
+    {
+     "line": 1049,
+     "words": "not Solomon’s meaning, I am persuaded"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A note on chapter 12 calls the metaphrase turgid and says it misses the kernel of almost every line of that chapter's poem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1975,
+     "words": "turgid metaphrase. It fails"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The notes print and discuss a Greek text behind this English, with variant readings from several codices and places where the text seems corrupt or incomplete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1385,
+     "words": "The sense is incomplete, and some words seem missing"
+    },
+    {
+     "line": 1602,
+     "words": "evidently corrupt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The text is printed in Ante-Nicene Fathers volume 6, translated by S. D. F. Salmond; its title note cites Gallandi's collection of the Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 596,
+     "words": "[Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 1042,
+     "words": "Gallandi, Biblioth. Vet. Patr."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Harnack (1904) says most manuscripts give the paraphrase to Gregory of Nazianzus, but that Rufinus and Jerome support Gregory Thaumaturgus so strongly that his authorship is not to be doubted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6002,
+     "words": "in den meisten Handschriften dem Gregor"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6003,
+     "words": "die Autorschaft unseres Gregors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Harnack says it is not known when Gregory wrote it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6027,
+     "words": "niedergeschrieben hat. weiß man nicht"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Harnack says it rests on the Greek Septuagint, not on the Hebrew text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6027,
+     "words": "Nicht der hebräische Text"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Notes in the held volumes report that Jerome's commentary on Ecclesiastes cites this work, and that Cyril of Jerusalem likewise read the old-age poem as the end of the world.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "Jerome cites the passage in his Commentary"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 17273,
+     "words": "is interpreted by Cyril of the end of the world"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "The whole paraphrase and its notes, lines 1036-1977; the opening address to the Church is put in Solomon's mouth"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "The paraphrase and its notes, lines 1036-1977, the translator's notice, lines 774-904, and Jerome's chapter on Gregory in npnf203"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Solomon speaks to the Church",
+   "ref": "Chapter I",
+   "lines": [
+    1045,
+    1108
+   ],
+   "anchor": {
+    "line": 1050,
+    "words": "These words speaketh"
+   },
+   "speaker": "Solomon, as the paraphrase voices him",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "How this reader recasts Ecclesiastes' opening as a king and prophet addressing the whole Church about the emptiness of earthly pursuits.",
+   "limit": "A third-century paraphrase as transmitted and translated; the additions are the paraphraser's reading, not the biblical wording."
+  },
+  {
+   "id": "p2",
+   "label": "The pit, the place for the pious, and death",
+   "ref": "Chapter III",
+   "lines": [
+    1220,
+    1305
+   ],
+   "anchor": {
+    "line": 1277,
+    "words": "I saw in the lower parts the pit of punishment"
+   },
+   "speaker": "Solomon, as the paraphrase voices him",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "The paraphrase speaks of a pit of punishment for the impious and another place for the pious, beside lines saying humans and beasts alike die.",
+   "limit": "The speaker also calls the soul's upward course uncertain and praises present pleasure. Do not quote one line as settled teaching.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The bleak sayings assigned to fools",
+   "ref": "Chapter IX",
+   "lines": [
+    1700,
+    1767
+   ],
+   "anchor": {
+    "line": 1713,
+    "words": "But now I know that these are the"
+   },
+   "speaker": "Solomon, as the paraphrase voices him, quoting men of vanity",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "A way of reading a hard book: that all share one end is reported as the speaker's past suspicion, denial of any reward after death is given to fools, and both are rejected.",
+   "limit": "One paraphraser's handling of one book. It does not state a general rule of interpretation."
+  },
+  {
+   "id": "p4",
+   "label": "Giving to the needy and remembering judgment",
+   "ref": "Chapter XI",
+   "lines": [
+    1834,
+    1875
+   ],
+   "anchor": {
+    "line": 1835,
+    "words": "Moreover, it is a righteous thing to give"
+   },
+   "speaker": "Solomon, as the paraphrase voices him",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "That the paraphrase reads casting bread on the water as giving bread and necessities, and portions to many; the translator supplies 'to the needy'.",
+   "limit": "A short piece of moral counsel within a paraphrase; it shows nothing about how any church organised giving."
+  },
+  {
+   "id": "p5",
+   "label": "Women judged by the preacher",
+   "ref": "Chapter VII",
+   "lines": [
+    1591,
+    1637
+   ],
+   "anchor": {
+    "line": 1623,
+    "words": "Moreover, among all women I sought for the chastity"
+   },
+   "speaker": "Solomon, as the paraphrase voices him",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "The speaker calls woman a snare and says he found the chastity proper to women in none, though one man in a thousand may be chaste.",
+   "limit": "A harsh saying in a paraphrase, with corrupt Greek at one point. The editor says the Greek word means discretion or balance of mind, and that the English Bible gives no such idea."
+  },
+  {
+   "id": "p6",
+   "label": "Old age, the last day and the final charge",
+   "ref": "Chapter XII",
+   "lines": [
+    1878,
+    1977
+   ],
+   "anchor": {
+    "line": 1965,
+    "words": "O men, behold, I charge you now expressly"
+   },
+   "speaker": "Solomon, as the paraphrase voices him",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "The paraphrase reads the closing poem of old age as the great day of God and ends with each person judged for good or evil.",
+   "limit": "A paraphraser's interpretation; a note on the chapter says it misses the poem's sense."
+  }
+ ]
+}

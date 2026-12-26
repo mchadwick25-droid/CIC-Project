@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "niemeyer-collectio-confessionum-lat-niemeyer1840/confessio-bohemica-of-1535-the-confession-of-the-bohemian-ba",
+ "file": "niemeyer_collectio-confessionum-lat_niemeyer1840.txt",
+ "title": "The Bohemian Confession of 1535, offered by barons and nobles to King Ferdinand",
+ "row_ids": [
+  "niemeyer_collectio-confessionum-lat_niemeyer1840--confessio-bohemica-of-1535-the-confession-of-the-bohemian-ba",
+  "niemeyer_collectio-confessionum-lat_niemeyer1840--confessio-bohemica-of-1535-the-confession-of-the-bohemian-ba-2"
+ ],
+ "work_lines": [
+  47954,
+  49848
+ ],
+ "in_brief": "A Latin confession of faith in twenty articles, titled as the confession of Bohemian barons and nobles and offered to King Ferdinand in 1535. A preface by ministers of the church called Picard defends it against slanders. The scan is very rough and pages seem to be missing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title calls it the confession of the barons and nobles of the kingdom of Bohemia; the closing words say it sets out what \"all our elders\" there unanimously teach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47956,
+     "words": "FIDEI AC RELIGIONIS"
+    },
+    {
+     "line": 47958,
+     "words": "9nm  AC  MOBILIUM  RE61VI"
+    },
+    {
+     "line": 49825,
+     "words": "quam Seniores nostri omnes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A preface is headed as by ministers of the church of the Picards, as they are called, in Bohemia and Moravia. Its writers tell how they joined the Brethren and were made ministers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47974,
+     "words": "PRAEFATIO MINISTRORUM"
+    },
+    {
+     "line": 48288,
+     "words": "in Ministros tandem ac sacerdotes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title says it was offered to the king at Vienna in the year 1535.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47961,
+     "words": "sub Anno Domini 1535. oblata."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses King Ferdinand first, then all pious readers; the preface says it was printed so that others could know it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48739,
+     "words": "Prirauin Re^"
+    },
+    {
+     "line": 48724,
+     "words": "pf qui haec scire diptabuntur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says opponents had spread false charges, and one of the group's priests had been imprisoned, so nobles and others sent delegates to present this booklet to the king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47979,
+     "words": "multa et falsa et impia de nohis"
+    },
+    {
+     "line": 48574,
+     "words": "earcerem coniict non abnueril"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a confession of faith: a preface, twenty articles from Scripture to the time of grace, and a closing appeal to the king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48744,
+     "words": "ArticuU teu Themata Confestioms."
+    },
+    {
+     "line": 49824,
+     "words": "Hactenus ex bis R. M. tnae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writers speak as the accused defending themselves: they deny being Anabaptists and say their earlier practice of rebaptising had by now been abolished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48510,
+     "words": "apud nos rebaptisatio illa abto^"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The preface says its writers found among the Brethren the four articles for which earlier Bohemians had fought Rome and which they had defended at the Council of Basel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48182,
+     "words": "eos quatuor ilU articuU"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Niemeyer, citing Salig, reports that it was drawn largely from much older confessions, including one of 1532 whose preface shows that Luther had welcomed it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4071,
+     "words": "e confettionibut longe antiquioriliat"
+    },
+    {
+     "line": 4073,
+     "words": "qoam etiam Luthero acceptam faitte"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Niemeyer says it went to the king and then to Wittenberg, where Luther, Melanchthon, Jonas, Bugenhagen and Cruciger approved it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4075,
+     "words": "regni Bohemiae Ferdinando regi"
+    },
+    {
+     "line": 4076,
+     "words": "deinde Wittebergam trantmitta"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This printing is Latin. Niemeyer says the confession came out first in Bohemian and afterwards in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4078,
+     "words": "Prodiit autem primum lingaa Bohemica"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the text in Niemeyer's Leipzig collection of 1840, as Additamentum 2. Niemeyer, following Walch, gives the title of a Latin printing at Wittenberg in 1538.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4079,
+     "words": "Vitembergae publid iarit iacta"
+    },
+    {
+     "line": 4083,
+     "words": "Vitemb. 1538."
+    },
+    {
+     "line": 3,
+     "words": "Publisher: Lipsiae: J. Klinkhardt, 1840"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan misreads letters throughout and seems to lack several pages: the page heads jump from 791 to 793, 795, 797 and 799. Articles on Christ, good works, ministers and secular power lack their openings.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 48976,
+     "words": "De poenitenttiu 791"
+    },
+    {
+     "line": 49096,
+     "words": "De bonis operibus. 795"
+    },
+    {
+     "line": 49212,
+     "words": "De ordine ecclesiastico."
+    },
+    {
+     "line": 49614,
+     "words": "De potestate secularL"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Niemeyer also describes a Latin edition printed at Wittenberg in 1573, revised and in a new translation. The wording printed here is therefore not the only Latin form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4114,
+     "words": "nora iaterpretalione aoDO Clirisli"
+    },
+    {
+     "line": 4116,
+     "words": "1573. plagg XIV"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the text was composed: the title, preface and conclusion, lines 47954-48724 and 49822-49848, and Niemeyer's note, lines 4065-4135"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the writers joined the Brethren",
+   "ref": "Ministers' preface",
+   "lines": [
+    47974,
+    48300
+   ],
+   "anchor": {
+    "line": 48182,
+    "words": "eos quatuor ilU articuU"
+   },
+   "speaker": "Ministers of the Brethren, in their preface",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The writers tell how they looked into the Brethren's teaching and life, found no departure from the ancient church's rule, joined them, and were later ordained among them.",
+   "limit": "Their own apology for their choice, within one community's defence. The claim of agreement with the early church is theirs."
+  },
+  {
+   "id": "p2",
+   "label": "Not Anabaptists, and no forced faith",
+   "ref": "Ministers' preface",
+   "lines": [
+    48484,
+    48600
+   ],
+   "anchor": {
+    "line": 48510,
+    "words": "apud nos rebaptisatio illa abto^"
+   },
+   "speaker": "Ministers of the Brethren, in their preface",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "They deny being Anabaptists, explain their former rebaptising by the practice of Roman and Bohemian priests, say it has ended, and say they force no one to their view.",
+   "limit": "A self-defence addressed to a Catholic king under accusation; the account of opponents' practice is polemical."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture and the catechism",
+   "ref": "Articles I and II",
+   "lines": [
+    48805,
+    48869
+   ],
+   "anchor": {
+    "line": 48822,
+    "words": "ut ab omnibus iutelligantury"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C5.S1d",
+    "C5.S6a"
+   ],
+   "establishes": "Scripture stands above all other writings; it is read aloud in the native language, above all the Gospels and Epistles; church teachers are useful where they agree with Scripture.",
+   "limit": "States what the church professes to teach; it does not show how reading was practised."
+  },
+  {
+   "id": "p4",
+   "label": "Justified freely, with works as witness",
+   "ref": "Articles VI and VII",
+   "lines": [
+    49034,
+    49158
+   ],
+   "anchor": {
+    "line": 49105,
+    "words": "ed facienda ideo bona opera"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "People are justified freely by faith in Christ without human merit; good works should follow as signs and fruit of living faith, and have promised reward.",
+   "limit": "A doctrinal summary offered to a ruler. A printed page seems to be missing between the two articles, so the opening of the one on good works is lost."
+  },
+  {
+   "id": "p5",
+   "label": "Ministers: called, not coercing, preferably unmarried",
+   "ref": "Article IX",
+   "lines": [
+    49212,
+    49275
+   ],
+   "anchor": {
+    "line": 49249,
+    "words": "nsuper docent, ne ulli qui Ecclesiis"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "No one serves as priest without being properly called; church leaders must force no one to faith by violence or threats; priests should avoid secular business and preferably be unmarried.",
+   "limit": "A rule as professed. The scan seems to lack the page with the article's opening. Article XIX treats celibacy further, including those who cannot keep it."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism of children",
+   "ref": "Article XII",
+   "lines": [
+    49345,
+    49408
+   ],
+   "anchor": {
+    "line": 49360,
+    "words": "Pueros in salotein"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Baptism is a saving institution; children are to be baptised, in the name of the Trinity; the article explains the older practice of rebaptising converts.",
+   "limit": "One church's statement. In the later part of the article the scan loses the ends of lines."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's Supper",
+   "ref": "Article XIII",
+   "lines": [
+    49409,
+    49483
+   ],
+   "anchor": {
+    "line": 49441,
+    "words": "mpliciter his Chrisli verbis"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread is Christ's body and the wine his blood, to be believed simply on his words; the church says it is attacked both by priests and by those denying this.",
+   "limit": "Holds to Christ's words without further explanation; do not read a particular theory of presence into it. The scan loses line ends early on and seems to lack the page after these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Obeying rulers and obeying God",
+   "ref": "Article XVI",
+   "lines": [
+    49614,
+    49635
+   ],
+   "anchor": {
+    "line": 49626,
+    "words": "Obedire oportet"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Render to Caesar what is Caesar's and to God what is God's; if forced to act against God's word, follow the apostles and obey God rather than men.",
+   "limit": "The opening of the article appears lost in the scan, so this is only its latter part."
+  }
+ ]
+}

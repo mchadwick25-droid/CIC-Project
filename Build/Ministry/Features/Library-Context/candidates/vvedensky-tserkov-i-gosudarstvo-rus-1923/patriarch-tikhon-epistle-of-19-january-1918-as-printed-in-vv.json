@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "vvedensky-tserkov-i-gosudarstvo-rus-1923/patriarch-tikhon-epistle-of-19-january-1918-as-printed-in-vv",
+ "file": "vvedensky_tserkov-i-gosudarstvo-rus_1923.txt",
+ "title": "Patriarch Tikhon's epistle of 19 January 1918, as printed by Vvedensky in 1923",
+ "row_ids": [
+  "vvedensky_tserkov-i-gosudarstvo-rus_1923--patriarch-tikhon-epistle-of-19-january-1918-as-printed-in"
+ ],
+ "work_lines": [
+  8188,
+  8351
+ ],
+ "in_brief": "Patriarch Tikhon's Russian epistle to the Orthodox Church of Russia condemns killings and attacks on the church, anathematizes those doing bloody reprisals who are still Christians by name and birth, and calls the faithful to defend the church. An opponent printed it in 1923 within Council minutes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The epistle speaks in the name of Tikhon, Patriarch of Moscow and all Russia, and ends with his signature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8193,
+     "words": "«Смиренный Тихон,"
+    },
+    {
+     "line": 8348,
+     "words": "Тихон, Патриарх Московский и всея России."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The print dates the epistle 19 January 1918. It stands in the minutes of the Council session of 20 January 1918.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8351,
+     "words": "Январь 19 дня, 1918 года."
+    },
+    {
+     "line": 8087,
+     "words": "„Деяние шестьдесят шестое. 20 января 1918 года."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to the bishops, clergy and all faithful children of the Orthodox Church of Russia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8198,
+     "words": "споде архипастырям, пастырям и всем"
+    },
+    {
+     "line": 8199,
+     "words": "верным чадам Православной Церкви"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The epistle gives its ground as open and secret persecution of Christ's truth, daily reports of savage beatings and killings without trial, and attacks on the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8208,
+     "words": "°ковь Христова в Русской земле: гонение воздвигли на истину"
+    },
+    {
+     "line": 8222,
+     "words": "без всякого суда и с попранием всякого права и законности"
+    },
+    {
+     "line": 8271,
+     "words": "Гонение жесточайшее воздвигнуто и на Святую Церковь"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a patriarchal epistle that rebukes, pronounces anathema, and summons the faithful to defend the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8229,
+     "words": "ловеческого с грозным словом обличения и прещения"
+    },
+    {
+     "line": 8258,
+     "words": "к Тайнам Христовым, анафематствуем вас"
+    },
+    {
+     "line": 8319,
+     "words": "Зовем всех вас, верующих и верных чад церкви"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Vvedensky prints it inside the Council's minutes, which record Archbishop Kirill of Tambov reading it aloud at a private meeting of members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8073,
+     "words": "ственных руководителей церкви, что я привожу его протокол"
+    },
+    {
+     "line": 8183,
+     "words": "оставить Соборную Палату. Заседание частного характера"
+    },
+    {
+     "line": 8188,
+     "words": "6. Архиепископ Тамбовский Кирилл оглашает послание"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Vvedensky, who had broken with Tikhon, prints the Council's records to open the eyes of Tikhon's supporters. He calls the Patriarch's church simply counter-revolution, blasphemously mixing Christ's cause with that of the White Guards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "кто разорвал с Тихоном и его церковью"
+    },
+    {
+     "line": 332,
+     "words": "Эти речи, эти цитаты, эти протоколы лучших деятелей"
+    },
+    {
+     "line": 335,
+     "words": "ней ничего этого: тихоновская церковь есть просто"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This copy is from Vvedensky's book on church and state, printed in 1923. The text is an uncorrected scan with misread letters and stray marks.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1923"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair to poor"
+    },
+    {
+     "line": 8285,
+     "words": "‘и учителей веры, признаются излишними"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The epistle is in Russian, with biblical quotations partly in Church Slavonic forms.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8207,
+     "words": "Тяжкое время переживает ныне Святая Православная Цер"
+    },
+    {
+     "line": 8268,
+     "words": "измите злаго от вас самех"
+    },
+    {
+     "line": 8344,
+     "words": "обетование самого Божественного Крестоносца: созижду"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The anathema falls on those shedding blood, if they still bear Christian names and belong by birth to the Orthodox Church. The faithful are told to have no fellowship with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8251,
+     "words": "Опомнитесь, безумцы, прекратите ваши кровавые расправы."
+    },
+    {
+     "line": 8258,
+     "words": "анафематствуем вас, если только вы"
+    },
+    {
+     "line": 8262,
+     "words": "Заклинаем и всех вас, верных чад Православной Церкви"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Protopriest Tsvetkov told the Council it should make clear who was anathematized. He would apply it to the authorities and their agents, though it could not touch the non-Christians in the government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10513,
+     "words": "44. Протоиерей Н. В. Цветков:"
+    },
+    {
+     "line": 10558,
+     "words": "Собор должен был бы выяснить, кого же анафематствует"
+    },
+    {
+     "line": 10560,
+     "words": "за то, что анафематствованию подлежат власти, ныне"
+    },
+    {
+     "line": 10563,
+     "words": "есть лица, которых, по их вере и национальности"
+    },
+    {
+     "line": 10591,
+     "words": "отношение к этим нехристианским лицам"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Tikhon speaks as Patriarch, by power he says God gave him. He also accuses the ruling power of breaking its promise of right and order and doing violence to all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8257,
+     "words": "Властию, данною нам от Бога"
+    },
+    {
+     "line": 8297,
+     "words": "власть, обещавшая водворить на Руси право"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Later writers differ on its cause. Spinka (1927) names attempts to seize church property. Emhardt (1929) names the decree separating church and state, yet dates it 23 January, later than the epistle's printed date.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5276,
+     "words": "attempts, to confiscate ecclesiastical property",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    },
+    {
+     "line": 1624,
+     "words": "In response to this decree, the Patriarch, in his own name",
+     "file": "emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+    },
+    {
+     "line": 1532,
+     "words": "on January 23, 1918, the whole structure of the State",
+     "file": "emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Spinka reports that the priest Krasnitsky, confronting Tikhon, called it an anathema on the government. Tikhon's later declaration, asking the Supreme Court for release, lists anathematizing the authorities among his hostile acts.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8852,
+     "words": "(1) the anathema pronounced against the government",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    },
+    {
+     "line": 6821,
+     "words": "anathematizing of the authorities in that same year",
+     "file": "emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Spinka and Emhardt print it in English. Where the Russian says those belonging to the church 'by birth', their English says 'on account of your baptism'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8259,
+     "words": "хотя по рождению своему при"
+    },
+    {
+     "line": 5349,
+     "words": "tians, even if merely on account of your baptism",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    },
+    {
+     "line": 1664,
+     "words": "bear the name of Christians, even if merely on account of your baptism",
+     "file": "emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Tsvetkov told the Council that the epistle has not a line about church property. The epistle as printed here does protest that monastery and church property is being taken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10546,
+     "words": "что во всем послании Патриарха нет ни строчки о церковном"
+    },
+    {
+     "line": 8294,
+     "words": "Имущества монастырей и церквей православных отбираются"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For the calendar style of the date 19 January: the epistle and its setting, lines 8040-8365, and the file header, lines 1-11."
+  },
+  {
+   "field": "place",
+   "looked_in": "The epistle, lines 8188-8351, for where it was written."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rebuke and anathema against bloodshed",
+   "ref": "Epistle, opening to the anathema",
+   "lines": [
+    8188,
+    8269
+   ],
+   "anchor": {
+    "line": 8258,
+    "words": "к Тайнам Христовым, анафематствуем вас"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C9.S1",
+    "C7.S2"
+   ],
+   "establishes": "Tikhon condemns the killings, bars from the Mysteries and anathematizes those doers still Christian by name and birth, and tells the faithful to shun them.",
+   "limit": "The Patriarch's own act and view in January 1918, as printed by an opponent. He describes the offenders by their deeds, and how far the anathema reached was afterwards disputed.",
+   "read_with": "Lines 10545-10600, one Council member's reading of the anathema."
+  },
+  {
+   "id": "p2",
+   "label": "What was being done to the church",
+   "ref": "Epistle, on the persecution",
+   "lines": [
+    8271,
+    8306
+   ],
+   "anchor": {
+    "line": 8271,
+    "words": "Гонение жесточайшее воздвигнуто и на Святую Церковь"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "His list of grievances: baptism and church marriage declared needless, churches shelled or robbed, monasteries and property seized, church schools turned to unbelief, and a ruling power doing violence to all.",
+   "limit": "The head of the church describing the attacks as he saw them; it is a protest, not an independent record of each event."
+  },
+  {
+   "id": "p3",
+   "label": "Summons to defend the church and to suffer",
+   "ref": "Epistle, close",
+   "lines": [
+    8319,
+    8351
+   ],
+   "anchor": {
+    "line": 8330,
+    "words": "А если нужно будет и пострадать за дело Христово"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He calls the faithful to resist by the force of faith and a nationwide outcry, and to suffer with him if need be. He tells bishops and pastors to form spiritual unions at once.",
+   "limit": "An appeal from the Patriarch; these lines do not show how many answered it."
+  }
+ ]
+}

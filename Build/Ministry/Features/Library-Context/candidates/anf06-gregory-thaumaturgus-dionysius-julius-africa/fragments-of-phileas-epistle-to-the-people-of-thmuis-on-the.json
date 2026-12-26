@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/fragments-of-phileas-epistle-to-the-people-of-thmuis-on-the",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Phileas of Thmuis: fragments on the Alexandrian martyrs, and a bishops' letter to Meletius",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--fragments-of-phileas-epistle-to-the-people-of-thmuis-on-the"
+ ],
+ "work_lines": [
+  16492,
+  16852
+ ],
+ "in_brief": "Two writings tied to Phileas, bishop of Thmuis in Egypt. Excerpts to his own church describe martyrs tortured at Alexandria. A Latin-preserved letter from four imprisoned bishops rebukes Meletius for ordaining outside his territory. A closing narrative about Meletius is not the bishops' voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The excerpts to the people of Thmuis are headed as Phileas's. The translator identifies them as fragments of a book praising the martyrs that Jerome says Phileas wrote, preserved by Eusebius.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16520,
+     "words": "he wrote a very, elegant book in praise of the"
+    },
+    {
+     "line": 16521,
+     "words": "Of this book certain fragments are preserved"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letter to Meletius opens in the names of four bishops, Hesychius, Pachomius, Theodorus and Phileas. It is a joint letter, although the edition heads it as Phileas's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16710,
+     "words": "Hesychius, Pachomius, Theodorus, and Phileas"
+    },
+    {
+     "line": 16698,
+     "words": "The Epistle of the Same"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "McGiffert, editing Eusebius, finds nothing in the letter to disprove that it is genuine, and says its authorship is commonly ascribed to Phileas.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 44329,
+     "words": "There seems to be nothing in the epistle to"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 44331,
+     "words": "authorship of the epistle is commonly ascribed to Phileas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator puts Phileas's martyrdom at Alexandria about 307. McGiffert calls the exact date unknown, but very likely not before 307. A bracketed note points to Neale's view of two men named Phileas.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16533,
+     "words": "The martyrdom of Phileas is fixed with much"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 44344,
+     "words": "cannot be determined with exactness"
+    },
+    {
+     "line": 16538,
+     "words": "for his view of two"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The translator says the Meletius letter was evidently written while the bishops were in prison, and dates it by its mention of Peter as bishop of Alexandria.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16531,
+     "words": "written evidently when those bishops were in prison"
+    },
+    {
+     "line": 16532,
+     "words": "mention of Peter as the then bishop"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Eusebius, as quoted in a footnote, says Phileas addressed the Thmuis letter to his church from prison, before the judge's final sentence, to report his condition and urge them to stand firm.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16673,
+     "words": "God than of wisdom, which, before the final sentence"
+    },
+    {
+     "line": 16674,
+     "words": "he addressed to the brethren in his church"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The bishops write because reports, confirmed by visitors, say Meletius has ordained in territories that are not his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16724,
+     "words": "ordination carried through by thee in parishes"
+    },
+    {
+     "line": 16719,
+     "words": "have lent some credibility to these"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Thmuis excerpts speak as one who lived among the sufferers: they call the dead blessed martyrs who lived with us, and the torturers our enemies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16553,
+     "words": "the blessed martyrs who lived with us"
+    },
+    {
+     "line": 16627,
+     "words": "torture our enemies devised"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The held writings are three numbered excerpts on the martyrs, then the opening and closing portions of a letter of rebuke, as the edition titles them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16551,
+     "words": "Having before them all these examples"
+    },
+    {
+     "line": 16702,
+     "words": "The Beginning of the Epistle of the"
+    },
+    {
+     "line": 16821,
+     "words": "Conclusion of the Epistle of the Bishops"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translator says the Meletius letter appears to have been written in Greek but survives only in a Latin version, which its abrupt style suggests is very old.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16525,
+     "words": "This epistle appears to have been"
+    },
+    {
+     "line": 16526,
+     "words": "we possess only a Latin version"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A footnote says the Meletius letter was first edited by Maffei from an old Verona manuscript, where a fragment of a history of the Meletian schism is given. Other footnotes propose corrections to the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16704,
+     "words": "was first edited by Scipio Maffeius"
+    },
+    {
+     "line": 16706,
+     "words": "Fragment of a History of the"
+    },
+    {
+     "line": 16793,
+     "words": "manuscript reads chrismata"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The section headed Conclusion of the Epistle is narrative about Meletius in the third person. It reports the bishops' martyrdom as past, so it should not be read as their words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16822,
+     "words": "After receiving and perusing this epistle"
+    },
+    {
+     "line": 16824,
+     "words": "all these bishops and presbyters and"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The accounts of the death differ in wording. The closing narrative says the bishops suffered martyrdom in prison at Alexandria; the translator, following Eusebius, says Phileas was condemned to be beheaded.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16825,
+     "words": "martyrdom in the prison at Alexandria"
+    },
+    {
+     "line": 16517,
+     "words": "condemned to lose his head"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The first writing is addressed to the Christians of Thmuis, the second to Meletius himself, called friend and fellow-minister in the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16546,
+     "words": "the Epistle of Phileas to the People of Thmuis"
+    },
+    {
+     "line": 16711,
+     "words": "our friend and fellow-minister in the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Held in the Ante-Nicene Fathers, volume 6, in English, with a translator's biographical notice, footnotes and bracketed editorial remarks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16499,
+     "words": "Translator’s Biographical"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Accounts of Meletius's break differ. A footnote elsewhere in this volume says Athanasius has him sacrifice to idols and be deposed; Epiphanius has him and Peter disagree in prison over restoring the lapsed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24339,
+     "words": "yielded to fear and sacrificed to"
+    },
+    {
+     "line": 24343,
+     "words": "Epiphanius, on the other hand"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Tortures at Alexandria",
+   "ref": "To the people of Thmuis, part II",
+   "lines": [
+    16579,
+    16630
+   ],
+   "anchor": {
+    "line": 16591,
+    "words": "For some had their hands bound"
+   },
+   "speaker": "Phileas",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Phileas describes beatings, racking, iron claws and hanging, carried on through almost the whole day, and the governor's orders to chain the victims and drag them along when dying.",
+   "limit": "An imprisoned bishop's account of what was done at Alexandria in his time, written to praise the sufferers. It should not be stretched to other places or used to count victims."
+  },
+  {
+   "id": "p2",
+   "label": "Sacrifice or die",
+   "ref": "To the people of Thmuis, part III",
+   "lines": [
+    16631,
+    16677
+   ],
+   "anchor": {
+    "line": 16650,
+    "words": "their choice between these alternatives"
+   },
+   "speaker": "Phileas; the closing footnote quotes Eusebius",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Some died under torture or soon after in prison. The rest recovered and, told to sacrifice or face death, went cheerfully to death, Phileas says, knowing scripture's sentence on sacrifice to other gods.",
+   "limit": "This honours those who held out. It is one leader's picture and does not by itself show how all Christians behaved. The bracketed remark on numbers of martyrs is a modern editor's."
+  },
+  {
+   "id": "p3",
+   "label": "Why the martyrs held firm",
+   "ref": "To the people of Thmuis, part I",
+   "lines": [
+    16544,
+    16578
+   ],
+   "anchor": {
+    "line": 16557,
+    "words": "learned that our Lord Jesus Christ endured"
+   },
+   "speaker": "Phileas",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Phileas grounds the martyrs' constancy in the examples in scripture, in Christ's humbling himself to death, and in love that casts out fear.",
+   "limit": "A bishop's interpretation of their motives, not the martyrs' own statements."
+  },
+  {
+   "id": "p4",
+   "label": "No ordaining in another bishop's territory",
+   "ref": "Letter to Meletius, beginning",
+   "lines": [
+    16696,
+    16818
+   ],
+   "anchor": {
+    "line": 16732,
+    "words": "that it is not lawful for any bishop"
+   },
+   "speaker": "Hesychius, Pachomius, Theodorus and Phileas, writing jointly",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Four imprisoned bishops state a law against ordaining in another bishop's territory. They want candidates carefully examined, and say Meletius should have written to them and waited for Peter of Alexandria's judgment.",
+   "limit": "One side of a dispute, in a Latin version with some doubtful readings. It shows the order these bishops claimed; Meletius's answer is only imagined by them."
+  },
+  {
+   "id": "p5",
+   "label": "What Meletius did next",
+   "ref": "Letter to Meletius, closing narrative",
+   "lines": [
+    16819,
+    16850
+   ],
+   "anchor": {
+    "line": 16822,
+    "words": "After receiving and perusing this epistle"
+   },
+   "speaker": "An unnamed narrator",
+   "questions": [],
+   "establishes": "The narrator says Meletius sent no reply, entered Alexandria after the bishops' deaths, was sought out by Isidorus and Arius, and ordained two men in place of Peter's appointees.",
+   "limit": "Hostile to Meletius, and not part of the bishops' letter although printed under a heading that says so. Athanasius and Epiphanius are reported elsewhere in the volume as telling his story differently."
+  }
+ ]
+}

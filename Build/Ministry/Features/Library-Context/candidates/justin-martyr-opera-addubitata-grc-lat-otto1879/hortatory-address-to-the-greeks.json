@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "justin-martyr-opera-addubitata-grc-lat-otto1879/hortatory-address-to-the-greeks",
+ "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+ "title": "Hortatory Address to the Greeks (Otto's Latin translation)",
+ "row_ids": [
+  "justin-martyr_opera-addubitata-grc-lat_otto1879--hortatory-address-to-the-greeks-2",
+  "justin-martyr_opera-addubitata-grc-lat_otto1879--hortatory-address-to-the-greeks"
+ ],
+ "work_lines": [
+  4292,
+  12561
+ ],
+ "in_brief": "A long appeal asking Greeks to leave their poets and philosophers for the prophets. It argues that Moses is far older and that Greek thinkers borrowed from him. Otto, McGiffert and Harnack deny it to Justin; Harnack dates it probably 221 to 302. This copy is readable only in Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is an exhortation to Greeks about true religion, comparing the teachers of the Greeks with those of the Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4296,
+     "words": "Instituens cohortationem ad vos, Graeci"
+    },
+    {
+     "line": 4423,
+     "words": "primum quidem de religionis nostrae pariter ac vestrae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The author argues as a Christian that truth about God cannot be learned from Greek poets or philosophers, only from the prophets inspired by God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12561,
+     "words": "posse nisi a prophetis solis, qui divinitus afflati vos docent"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It addresses Greeks and asks them to give up the errors of their ancestors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4298,
+     "words": "pristinam relinquentes pertinaciam et a"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Otto, the 1879 editor, judges that this and the other doubted works should be denied to Justin, for just reasons and above all differences of style.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Iustino iustis de causis"
+    },
+    {
+     "line": 213,
+     "words": "maximeque ob stili differentiam censeo abiudicandos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "McGiffert, translating Eusebius, calls this a later writer's work, not one of those Eusebius lists. He says Otto defends it, which Otto's 1879 preface does not.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24274,
+     "words": "to be regarded as the productions of later writers"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24276,
+     "words": "defends them both, and Semisch defends the latter"
+    },
+    {
+     "line": 212,
+     "words": "Iustino iustis de causis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Otto's oldest manuscript, a Paris book copied in 914, titles the work as Justin's. It breaks off in chapter 36 because leaves were already missing by the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 284,
+     "words": "thae anno p. Chr. n. 914 exaratus est"
+    },
+    {
+     "line": 241,
+     "words": "Titulus praefigitur"
+    },
+    {
+     "line": 243,
+     "words": "liber desinit verbis c. 36"
+    },
+    {
+     "line": 247,
+     "words": "iam saeculo quarto decimo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Scholars disputed who borrowed from whom: Otto reports Semisch's view that Africanus used this work, and Schürer's that its author used Africanus. Harnack in 1904 sided with Schürer.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6129,
+     "words": "loeum Africano ante oculos fuisse"
+    },
+    {
+     "line": 6137,
+     "words": "Paraenesis auctorem ex Africano"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9065,
+     "words": "Die  Cohortatio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Older views differ. The Ante-Nicene Fathers introduction puts the doubted works, this one among them, probably no later than the third century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13902,
+     "words": "They are: 1. An Address to the Greeks"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13906,
+     "words": "treatises, there is but one opinion as to their earliness. The latest of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The author reports as his own experience seeing remains of the translators' cells at Pharos near Alexandria and hearing local accounts of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7148,
+     "words": "Alexandriae fuimus vestigiaque cellularum in Pharo vidi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The author also says he saw the place at Cumae where the Sibyl was said to give oracles, and repeats what guides told him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12141,
+     "words": "Vidimus autem, quum in hac urbe essemus"
+    },
+    {
+     "line": 12275,
+     "words": "a perductoribus didieimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Otto prints the Greek with his own Latin translation. In this scan the Greek has come out as Latin-letter noise, so only the Latin and the notes can be read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "TRANSLATIONE LATINA ORNAVIT"
+    },
+    {
+     "line": 9,
+     "words": "the OCR holds zero Greek-script characters"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Otto's third edition (Jena, 1879), with his Latin translation and notes. The volume gathers works whose Justinian origin is doubted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "EDITIO TERTIA"
+    },
+    {
+     "line": 207,
+     "words": "In adornanda hae tertia editione operum Iustini"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Harnack in 1904 dated it after 221, and probably before 302, preferring 260 to 302. He granted that a fourth-century date was not wholly ruled out.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9083,
+     "words": "sich  die  Abfassungszeit  der  Cohortatio"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9135,
+     "words": "es  doch  viel  geratener,  die  JJ.  260—302  in  Anspruch  zu  nehmen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9120,
+     "words": "Das  von  Dräseke  ins  Auge  gefaßte  Datum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Harnack argued from chapters 13 and 37 that it was not written in Egypt or Italy, so in Greece proper or Asia Minor, and hardly in Syria.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9142,
+     "words": "Was  den  Ort  der  Abfassung  betrifft,  so  ist  Alexandrien  und"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 9144,
+     "words": "Der  Verfasser  schrieb  also  im  eigentlichen  Griechenland"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The author holds that Moses is far older than any Greek sage, and that Orpheus, Homer, Solon, Pythagoras and Plato learned from Moses's history in Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6151,
+     "words": "multo antiquiorem fuisse primum religio"
+    },
+    {
+     "line": 7290,
+     "words": "legeritis, Orpheum et Homerum et Solonem"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Harnack thought it likely, though not certain, that this is the 'Refutation' Eusebius lists among Justin's works, against McGiffert's note.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8817,
+     "words": "Hat  aber  Photius"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8820,
+     "words": "Zwingend  ist  dieser"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24275,
+     "words": "and are not to be identified with the two mentioned here"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the opening of the address and Otto's summary (lines 4292-4440, 2377-2460)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prophets as strings played by God",
+   "ref": "ch. 8",
+   "lines": [
+    6009,
+    6031
+   ],
+   "anchor": {
+    "line": 6012,
+    "words": "ad maiores nostros recurrere"
+   },
+   "speaker": "The author, to the Greeks",
+   "questions": [
+    "C5.S3a",
+    "C2.S4"
+   ],
+   "establishes": "The prophets needed no verbal skill or quarrels; the divine Spirit played them like a harp, so they teach consistently about God, creation and judgment.",
+   "limit": "The author's own view of inspiration and harmony, set against philosophers; it is argued, not demonstrated."
+  },
+  {
+   "id": "p2",
+   "label": "Philosophers cannot agree",
+   "ref": "chs. 3-7",
+   "lines": [
+    4973,
+    6006
+   ],
+   "anchor": {
+    "line": 5100,
+    "words": "Thales quidem Milesius, qui"
+   },
+   "speaker": "The author, to the Greeks",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "The author sets rival first principles, then Plato against Aristotle and against himself, to show that philosophers cannot teach true religion.",
+   "limit": "A polemical selection of philosophers' opinions, not a fair account of any school."
+  },
+  {
+   "id": "p3",
+   "label": "How the Greek scriptures were made",
+   "ref": "ch. 13",
+   "lines": [
+    7000,
+    7275
+   ],
+   "anchor": {
+    "line": 7000,
+    "words": "Quod si quis contendat Mosis quoque"
+   },
+   "speaker": "The author, to the Greeks",
+   "questions": [
+    "C5.S3b",
+    "C5.S6",
+    "C11.S1"
+   ],
+   "establishes": "Seventy translators working apart agreed word for word; the books are still kept in Jewish synagogues, yet the author says their teaching concerns Christians.",
+   "limit": "A story told to persuade, with the author's claim about Jewish books; it is not independent evidence for the translation."
+  },
+  {
+   "id": "p4",
+   "label": "God has no name",
+   "ref": "chs. 20-21",
+   "lines": [
+    8394,
+    8855
+   ],
+   "anchor": {
+    "line": 8691,
+    "words": "nemo praeexstitit qui deo nomen imponeret"
+   },
+   "speaker": "The author, to the Greeks",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Since no one existed before God to name him, God called himself 'the one who is', contrasting himself with gods who do not exist.",
+   "limit": "The author's reading of Exodus, used to argue Plato learned it from Moses."
+  },
+  {
+   "id": "p5",
+   "label": "Judgment and bodily resurrection",
+   "ref": "chs. 26-27",
+   "lines": [
+    9754,
+    10223
+   ],
+   "anchor": {
+    "line": 10213,
+    "words": "Plato non solum doctrinam de iudicio"
+   },
+   "speaker": "The author, to the Greeks, quoting Plato",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "The author says Plato learned judgment from the prophets and that his tale of punished souls implies belief in the resurrection of the body.",
+   "limit": "The author's interpretation of Plato; the borrowing from the prophets is his claim."
+  },
+  {
+   "id": "p6",
+   "label": "The Spirit under Plato's word 'virtue'",
+   "ref": "ch. 32",
+   "lines": [
+    11128,
+    11396
+   ],
+   "anchor": {
+    "line": 11267,
+    "words": "eundem spiritum in septem spiritus dividi"
+   },
+   "speaker": "The author, to the Greeks",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The author says Plato learned of the Holy Spirit from the prophets but called it virtue, divided into four, so as not to seem an enemy of the Greeks.",
+   "limit": "An apologetic reading of Plato's Meno, not Plato's own statement."
+  },
+  {
+   "id": "p7",
+   "label": "The Sibyl and the coming of Christ",
+   "ref": "chs. 37-38",
+   "lines": [
+    12013,
+    12426
+   ],
+   "anchor": {
+    "line": 12141,
+    "words": "Vidimus autem, quum in hac urbe essemus"
+   },
+   "speaker": "The author, to the Greeks",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "The author tells of the Sibyl's seat at Cumae, blames faulty verses on her lost memory and unlearned copyists, and says her oracles foretell Christ's coming.",
+   "limit": "The author treats Sibylline verses as genuine pagan prophecy; that is his assumption."
+  }
+ ]
+}

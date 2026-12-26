@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-de-catechizandis-rudibus-lat-krueger1893/augustine-de-catechizandis-rudibus-latin-krueger-1893",
+ "file": "augustine_de-catechizandis-rudibus-lat_krueger1893.txt",
+ "title": "Augustine, On Instructing Beginners in the Faith (Latin, Krueger's 1893 edition)",
+ "row_ids": [
+  "augustine_de-catechizandis-rudibus-lat_krueger1893--augustine-de-catechizandis-rudibus-latin-krueger-1893"
+ ],
+ "work_lines": [
+  475,
+  3242
+ ],
+ "in_brief": "Augustine answers Deogratias, a deacon of Carthage, who asked how to give newcomers their first instruction in the Christian faith. He gives advice on method and on teaching cheerfully, then two sample addresses. Krueger dates it about 400; another scholar puts it about 405. This file is the Latin, in an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote this book. His later review of his works lists one book on catechising the uninstructed and says it begins with his address to the brother Deogratias.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9962,
+     "words": "Est etiam liber unus de catechizandis rudibus"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10006,
+     "words": "Hic liber sic incipit: Fetisti me, frater"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Deogratias, a deacon at Carthage, asked Augustine for help. Newcomers were often brought to him, and he was unsure where to begin and end the story, or whether to add an exhortation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "Petisti me, frater Deogratias, ut aliquid ad te de"
+    },
+    {
+     "line": 478,
+     "words": "adducuntur qui fide christiana primitus imbuendi sunt"
+    },
+    {
+     "line": 483,
+     "words": "utrum exhortationem aliquam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Christopher says rudis here means someone seeking admission as a catechumen, whether a countryman or an educated man. It does not describe the person's learning.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 6437,
+     "words": "writers apply the term rudis to"
+    },
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 6440,
+     "words": "The rudis may be a rustic or he may be an educated man"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The book answers Deogratias. Augustine says he also writes because of the love and service he owes mother church at large.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 495,
+     "words": "quam matri ecclesiae universaliter debeo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a guide to giving first Christian instruction. Augustine plans to treat the telling of the story, then moral exhortation, then how the teacher can gain cheerfulness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "Itaque prius de modo narrationis quod"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "After the advice, Augustine gives a long sample address to an imagined inquirer, then a much shorter one for when time presses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1718,
+     "words": "iam fortasse debitum flagitas, ut aliquod ser"
+    },
+    {
+     "line": 3045,
+     "words": "Cum autem celeritate opus est, vide quam"
+    },
+    {
+     "line": 3052,
+     "words": "Vere, frater, illa magna et vera beatitudo est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Krueger dates the work about 400. Christopher reports that the Benedictine editors also say about 400, while Wundt would place it about 405, after the Confessions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "Die Schrift de catechizandis rudibus (um 400)"
+    },
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 1230,
+     "words": "tors who assign circa 400 A. D."
+    },
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 1231,
+     "words": "would place it about 405, after the Confessiones"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Christopher says the Maurists prepared their text from the Louvain edition, collations made for a planned Vatican edition, and their own. He names two principal manuscripts, Vaticanus 445 and Urbinas.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 383,
+     "words": "by the Benedictines of St. Maur (Paris, 1679)"
+    },
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 390,
+     "words": "Codex Vaticanus 445 and Codex"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine writes from his own practice. He says his own talk nearly always displeases him, because words lag far behind what he grasps within.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 529,
+     "words": "sermo meus displicet. Melioris enim avidus sum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "Christopher infers that Augustine wrote it at Hippo, his own see, because the opening speaks of people being brought to Deogratias at Carthage.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 6518,
+     "words": "The expression apud Carthaginem would lead us to infer"
+    },
+    {
+     "line": 477,
+     "words": "saepe apud Carthaginem, ubi diaconus es"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The sample address speaks of the Jews as a body: they crucified Christ partly from envy, partly from error; afterwards some persecuted the apostles and thousands believed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2669,
+     "words": "nomine, quem partim per invidiam, partim per errorem"
+    },
+    {
+     "line": 2687,
+     "words": "riserant , tanta miracula fierent"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Augustine later corrected one phrase: where the book speaks of God ordering 'souls' that desert him, he says 'spirits' would fit better, since the subject was angels.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9999,
+     "words": "nouit enim deus ordinare deserentes se animas"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10000,
+     "words": "deserentes se spiritus, quoniam de angelis agebatur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin, and this file gives the Latin, not a translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "Petisti me, frater Deogratias, ut aliquid ad te de"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Krueger's 1893 second edition of Wolfhard's student text is based on the Maurist edition, departing from it in three places. He keeps the Maurist chapters but numbers the paragraphs himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 440,
+     "words": "Diesem Neudruck liegt die Maurinerausgabe"
+    },
+    {
+     "line": 88,
+     "words": "Von den Maurinern habe ich die Kapitelein"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is uncorrected: line numbers, scripture notes and running heads break into the Latin, and some words are damaged. Check any wording before quoting it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR errors remain as scanned"
+    },
+    {
+     "line": 2150,
+     "words": "nunc permixtae corporibus , sed voluntatibus se"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Krueger says the two sample addresses give in small the history of God's kingdom that Augustine sets out more fully in The City of God.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "Die beiden Katechesen geben im kleinen jene Ge"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What to tell: the whole story, aimed at love",
+   "ref": "ch. 3-4",
+   "lines": [
+    631,
+    857
+   ],
+   "anchor": {
+    "line": 652,
+    "words": "sed cuncta summatim"
+   },
+   "speaker": "Augustine, advising Deogratias",
+   "questions": [
+    "C5.S1e",
+    "C5.S2c",
+    "C1.S1"
+   ],
+   "establishes": "Tell the story briefly from creation to the church's present, dwelling on the most striking points. All earlier scripture announces Christ; he came chiefly to show God's love, so teach everything toward love.",
+   "limit": "One teacher's counsel on first instruction. It gives his own rule for reading the scriptures, not a survey of how others taught."
+  },
+  {
+   "id": "p2",
+   "label": "Why people come, and what follows the story",
+   "ref": "ch. 5-7",
+   "lines": [
+    858,
+    1038
+   ],
+   "anchor": {
+    "line": 896,
+    "words": "Fides enim non res est salutantis corporis"
+   },
+   "speaker": "Augustine, advising Deogratias",
+   "questions": [
+    "C7.S1",
+    "C14.S5",
+    "C13.S6"
+   ],
+   "establishes": "Some come for gain or to avoid harm, some after dreams or warnings. Ask their motives and tell the story; then teach resurrection, judgment, and how not to follow bad Christians.",
+   "limit": "Advice on handling inquirers. It shows what Augustine expected to meet, not how common each motive or fault was."
+  },
+  {
+   "id": "p3",
+   "label": "Teaching the well read and the rhetoricians",
+   "ref": "ch. 8-9",
+   "lines": [
+    1039,
+    1172
+   ],
+   "anchor": {
+    "line": 1041,
+    "words": "te quisquam catechizandus venerit liberalibus doctrinis"
+   },
+   "speaker": "Augustine, advising Deogratias",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Educated inquirers have often read already; check their books. Those trained in speech must learn humility, not scorn plain scripture or clergy's bad grammar, and look for figurative meaning.",
+   "limit": "Augustine's counsel about two kinds of inquirer. It does not tell how such people actually responded."
+  },
+  {
+   "id": "p4",
+   "label": "The tired hearer, and whether listeners should sit",
+   "ref": "ch. 13",
+   "lines": [
+    1487,
+    1584
+   ],
+   "anchor": {
+    "line": 1536,
+    "words": "siis transmarinis non solum antistites sedentes loquuntur"
+   },
+   "speaker": "Augustine, advising Deogratias",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Draw out a silent hearer and refresh a weary one; offer a seat. In some churches across the sea bishops speak seated and people have seats too. A tired countryman once walked out on him.",
+   "limit": "His own practice and report. It implies standing was usual in some places, but does not say how widely."
+  },
+  {
+   "id": "p5",
+   "label": "Sample address: true rest and the city's pleasures",
+   "ref": "ch. 16-17",
+   "lines": [
+    1798,
+    2018
+   ],
+   "anchor": {
+    "line": 1847,
+    "words": "gaudere et requiescere volunt in popinis"
+   },
+   "speaker": "Augustine, in the sample address to an imagined unlearned townsman",
+   "questions": [
+    "C12.S1",
+    "C12.S7",
+    "C7.S1"
+   ],
+   "establishes": "Riches and honours give no rest; taverns, sexual vice, theatres and shows ruin people and stir quarrels. The inquirer should seek rest after this life, not worldly advantage.",
+   "limit": "A written model by a preacher turning a hearer from city pleasures. It is not a record of a real talk or a neutral account of daily life."
+  },
+  {
+   "id": "p6",
+   "label": "Sample address: rulers, taxes, slaves, prayer for kings",
+   "ref": "ch. 21",
+   "lines": [
+    2397,
+    2515
+   ],
+   "anchor": {
+    "line": 2443,
+    "words": "Iubentur autem etiam servi christiani et"
+   },
+   "speaker": "Augustine, in the sample address",
+   "questions": [
+    "C9.S3",
+    "C8.S3"
+   ],
+   "establishes": "As the Babylonian exile prefigured, the church serves earthly rulers for a time, paying taxes and praying for kings. Slaves must serve faithfully; they will judge unjust masters or reign equally with converted ones.",
+   "limit": "Augustine's model instruction for an imagined inquirer. It does not show how slaves or subjects themselves saw these duties."
+  },
+  {
+   "id": "p7",
+   "label": "Sample address: the body raised, punishment and joy",
+   "ref": "ch. 25",
+   "lines": [
+    2796,
+    2988
+   ],
+   "anchor": {
+    "line": 2850,
+    "words": "frater illa tormenta, ubi nec tortores deficiunt"
+   },
+   "speaker": "Augustine, in the sample address",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S6",
+    "C14.S5",
+    "C13.S6"
+   ],
+   "establishes": "God who made the body can restore it; punishment is endless, and the saints' joy is in God. Beware of crowds called Christian who live badly and fill the theatres too.",
+   "limit": "Exhortation to an inquirer, stated as settled faith. It shows Augustine's teaching, not the range of views in his day."
+  },
+  {
+   "id": "p8",
+   "label": "After assent: the signing, the sacrament, how to read",
+   "ref": "ch. 26",
+   "lines": [
+    2989,
+    3038
+   ],
+   "anchor": {
+    "line": 3026,
+    "words": "quod carnaliter sonet, etiamsi non intelligit"
+   },
+   "speaker": "Augustine, advising Deogratias",
+   "questions": [
+    "C7.S1",
+    "C5.S2b"
+   ],
+   "establishes": "Someone who believes and wishes to keep these things is signed and treated by church custom; visible signs honour unseen things. Scripture he cannot refer to love is to be taken as figurative.",
+   "limit": "A short note, not a full account of the rite. The Latin here says only 'the sacrament'; Christopher, following a conjecture, takes it as blessed salt."
+  }
+ ]
+}

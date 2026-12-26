@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/the-order-of-baptism-translated-into-german-1523-and-newly-r",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "Luther's German Order of Baptism (1523) and its revision (1526)",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--orders-of-baptism"
+ ],
+ "work_lines": [
+  9656,
+  10602
+ ],
+ "in_brief": "Luther's German baptism rite of 1523, his letter explaining it, and his shorter revision of 1526, with a brief direction whose authorship is disputed. He wanted those present to understand and be stirred to faith and devotion, and counted added ceremonies as the least important part.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This work gathers Luther's 1523 German baptism order, his letter to readers, the 1526 revision, and a short 1523 direction for baptizing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9850,
+     "words": "DAS TAUFF BUCHLIN VERDEUTSCHT"
+    },
+    {
+     "line": 10373,
+     "words": "AUFS NEUE ZUGERICHTET"
+    },
+    {
+     "line": 10537,
+     "words": "BRIEFLY INDICATED BY DOC"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1523 order is headed as translated into German by Martin Luther, and the revision is marked with his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9855,
+     "words": "TRANSLATED INTO GERMAN BY MARTIN LUTHER"
+    },
+    {
+     "line": 10378,
+     "words": "NEWLY REVISED Mar. Lu."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Luther's authorship of the short direction is disputed. Strodach reports objections and dismissals but judges it not proven spurious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9771,
+     "words": "Whether ffiis brief Direction is a forgery"
+    },
+    {
+     "line": 9822,
+     "words": "by no means been proven spurious"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The first order is dated 1523 and the revision 1526.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9856,
+     "words": "MARTIN LUTHER Wittemberg 1523"
+    },
+    {
+     "line": 10373,
+     "words": "AUFS NEUE ZUGERICHTET 1526"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther says baptism was given carelessly and those present understood nothing, so he began to baptize in German to stir faith and devotion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10249,
+     "words": "Since I see and hear daily with what indolence"
+    },
+    {
+     "line": 10258,
+     "words": "to baptize in German, in order"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The letter is addressed to all Christian readers and asks those who baptize, hold the children or witness it to take it seriously.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10243,
+     "words": "MARTIN LUTHER TO ALL CHRISTIAN READERS"
+    },
+    {
+     "line": 10265,
+     "words": "who hold the cliildren, or witness it"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Luther ranks salt, oil, spittle, robe and candle as the least important things, added by men, and unnecessary for baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10299,
+     "words": "in baptism the external things"
+    },
+    {
+     "line": 10307,
+     "words": "most assuredly baptism can be performed without all"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says he left the order as it was so as not to frighten weak consciences or prompt complaints that he sought a new baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10356,
+     "words": "I allow it to remain quite as it was"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Strodach calls the 1523 order a translation of the Roman order then used at Wittenberg, with few changes. In place of one Roman collect Luther put the Flood prayer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9693,
+     "words": "a translation of the customary"
+    },
+    {
+     "line": 9699,
+     "words": "instead of the Collect"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Strodach says the 1526 order is a thorough shortening, dropping salt, anointings and candle, and that Luther appended it to the Small Catechism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9737,
+     "words": "The revision amounted to a very thoroughgoing"
+    },
+    {
+     "line": 9761,
+     "words": "pended it to the Small Catechism"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Luther says he began to baptize in German what had until then been performed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10258,
+     "words": "performed in Latin, namely, to baptize in German"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The volume's Contents credit the introduction, translation and notes of these baptism texts to P. Z. Strodach.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "Tauff liuehtin, THANsiAncm ani"
+    },
+    {
+     "line": 9847,
+     "words": "PAUL ZELLER STRODACH"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The 1523 and 1526 orders say the child is dipped. Strodach says Luther strongly favoured immersion, though a picture in an early edition shows water poured over the head.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10082,
+     "words": "takes the child and dips"
+    },
+    {
+     "line": 10214,
+     "words": "Luther strongly favored immersion"
+    },
+    {
+     "line": 10217,
+     "words": "The administrator is holding"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Strodach says Luther's letter to readers was first added after the 1523 order, and was soon printed as its preface, even in some 1523 editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9704,
+     "words": "appended at first by Luther"
+    },
+    {
+     "line": 10368,
+     "words": "in a very short time became the Preface"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Strodach thinks the short direction probably came before the first baptism order. He offers this as part of his case that it may be genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9815,
+     "words": "for it is that more than an Order"
+    },
+    {
+     "line": 9816,
+     "words": "probably antedated"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Exorcism and the Flood prayer",
+   "ref": "1523 order, opening",
+   "lines": [
+    9853,
+    9992
+   ],
+   "anchor": {
+    "line": 9924,
+    "words": "thereby prefiguring"
+   },
+   "speaker": "the liturgy of the 1523 order, with the priest speaking",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C13.S1"
+   ],
+   "establishes": "The child is exorcised, signed and given salt; the Flood prayer asks that what is born in him from Adam be drowned.",
+   "limit": "A prescribed rite largely translated from the Roman order; the editor says Luther put the Flood prayer in place of a Roman collect. It gives the words to be said."
+  },
+  {
+   "id": "p2",
+   "label": "Gospel, renunciation and washing",
+   "ref": "1523 order, at the font",
+   "lines": [
+    9993,
+    10119
+   ],
+   "anchor": {
+    "line": 10036,
+    "words": "dost thou renounce the devil"
+   },
+   "speaker": "the liturgy of the 1523 order: priest and sponsors",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Sponsors answer for the child, renouncing the devil and professing the creed; the child is dipped, anointed, robed and given a candle.",
+   "limit": "A prescribed rite; it shows what was to be done, not how often each step was kept."
+  },
+  {
+   "id": "p3",
+   "label": "Luther on why baptism is in German",
+   "ref": "letter to all Christian readers",
+   "lines": [
+    10243,
+    10365
+   ],
+   "anchor": {
+    "line": 10275,
+    "words": "remember that it is by no means a light"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C4.S2"
+   ],
+   "establishes": "Luther calls baptism a new birth that frees the child from the devil, sin and death. Sponsors must pray earnestly; added ceremonies matter least.",
+   "limit": "Luther's own teaching and exhortation in 1523; his complaint about careless baptisms is his observation."
+  },
+  {
+   "id": "p4",
+   "label": "The shortened order of 1526",
+   "ref": "newly revised order",
+   "lines": [
+    10372,
+    10533
+   ],
+   "anchor": {
+    "line": 10516,
+    "words": "Then he takes the child and dips him"
+   },
+   "speaker": "the liturgy of the 1526 order",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Keeps one exorcism, the Flood prayer, Gospel, Our Father, renunciation, creed, dipping and robe; the salt, anointings and candle of 1523 are gone.",
+   "limit": "A prescribed rite in translation, not a record of what parishes did. That it became extremely popular is the editor's statement."
+  },
+  {
+   "id": "p5",
+   "label": "A short direction with pouring of water",
+   "ref": "How one shall baptize, 1523",
+   "lines": [
+    10535,
+    10602
+   ],
+   "anchor": {
+    "line": 10592,
+    "words": "water on him and says"
+   },
+   "speaker": "a direction headed as Luther's, at a burgomaster's request",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "A brief form in which the sponsor answers for the child, salt is given, and water is poured with the Latin formula, then the German.",
+   "limit": "Its genuineness is disputed; the editor says it follows the customary rite of the Bamberg book."
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-constantinople-under-nectarius",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Council of Constantinople under Nectarius (394), on deposing bishops",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-council-of-constantinople-under-nectarius"
+ ],
+ "work_lines": [
+  37490,
+  37618
+ ],
+ "in_brief": "Extracts from the record of a synod at Constantinople in 394. A quarrel over the see of Bostra raised the question whether two bishops could depose a bishop. The synod ruled that for the future even three could not.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is an extract from a synod's record, with named bishops speaking in turn, not a numbered set of canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37498,
+     "words": "Extracts from the Acts."
+    },
+    {
+     "line": 37546,
+     "words": "Nectarius, the bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The minutes report speeches by Nectarius of Constantinople, Arabianus of Ancyra, Theophilus of Alexandria and Flavian of Antioch; other clergy agreed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37555,
+     "words": "Not on account of this judgment"
+    },
+    {
+     "line": 37574,
+     "words": "And, after some further debate"
+    },
+    {
+     "line": 37591,
+     "words": "Flavian, the bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The record dates the meeting by the consuls Arcadius and Honorius, on the third day before the calends of October; the heading gives 394.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37541,
+     "words": "In the consulate of our most"
+    },
+    {
+     "line": 37535,
+     "words": "Theophilus of Alexandria. a.d. 394."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The record says the bishops sat in the baptistery of the church of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37544,
+     "words": "before the calends of October, in the baptistery"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Bagadius and Agapius disputed the see of Bostra; Bagadius had been deposed by only two bishops, both since dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37549,
+     "words": "see our brothers Bagadius"
+    },
+    {
+     "line": 37553,
+     "words": "shewn that the afore-named Bagadius was"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor says most scholars follow Tillemont's suggestion that a church consecration near Chalcedon had brought the patriarchs of Alexandria and Antioch to Constantinople.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 37517,
+     "words": "Most scholars have adopted Tillemont’s"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The ruling is for the future: not even three bishops may depose an accused bishop. Nectarius would not condemn the past; Arabianus says the Nicene synod condemns what was done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37564,
+     "words": "since it is impossible to go backward in judgment"
+    },
+    {
+     "line": 37566,
+     "words": "The synod of blessed fathers"
+    },
+    {
+     "line": 37588,
+     "words": "the future it shall be lawful not even for three, far less for two"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Arabianus appeals to Nicaea's rule that at least three bishops must ordain a bishop; Nectarius appeals to the Apostolic Canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37567,
+     "words": "who met at Nice condemns what has taken place"
+    },
+    {
+     "line": 37591,
+     "words": "according to the Apostolic Canons."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Percival gives English extracts with a short Ancient Epitome and commentators' notes. He says the translation follows Labbe's text, taken from Balsamon, and that another version survives in Leunclavius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37509,
+     "words": "has taken Balsamon’s text and"
+    },
+    {
+     "line": 37498,
+     "words": "Extracts from the Acts."
+    },
+    {
+     "line": 37595,
+     "words": "Notes. Ancient Epitome. In future"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The English is abridged: a bracket replaces the bishops' names, which Mansi's text of the same acts prints. The record itself only summarises some earlier business.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37545,
+     "words": "when the most holy bishops had taken their"
+    },
+    {
+     "line": 37552,
+     "words": "And after some things had been done"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt",
+     "line": 81805,
+     "words": "ftantinopolis, Theophilo Alexandrino"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The Council in Trullo, canon 2, confirms the canons of the council held under Nectarius and Theophilus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26740,
+     "words": "those also who again assembled in this"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Fleury, quoted under Trullo canon 2, identifies the council named there with this one of 394, but says its canons are not extant.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26788,
+     "words": "The Council of Constantinople under Nectarius and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The commentator Balsamon says this rule no longer had force in his day, a later Carthaginian canon requiring twelve bishops.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37608,
+     "words": "bishops.  But know that this constitution has no force"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Balsamon says the synod decreed Bagadius's deposition uncanonical, whereas in the extracts Nectarius proposes legislating for the future without condemning what was past.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37606,
+     "words": "was decreed that the deposition was not canonical"
+    },
+    {
+     "line": 37564,
+     "words": "since it is impossible to go backward in judgment"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editor quotes Tillemont's surprise at finding Theophilus of Alexandria there with Flavian of Antioch, although the two were not in communion with each other.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 37528,
+     "words": "It is remarkable to see"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "language",
+   "statement": "Leclercq's 1908 note says the long-known extract survives in a Greek canonical collection; Mansi prints Greek beside Hervetus's Latin translation. The held English is a translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hefele-leclercq_histoire-des-conciles-tome2-1-conciles-africains-slice-fra_1908.txt",
+     "line": 1698,
+     "words": "collection  canonique  grecque"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt",
+     "line": 81782,
+     "words": "pretatione Gentiani Hervetiy quam exhibemus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the introductory note, extracts and notes, lines 37490-37618"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "May two bishops depose a bishop?",
+   "ref": "Extracts from the Acts",
+   "lines": [
+    37533,
+    37594
+   ],
+   "anchor": {
+    "line": 37556,
+    "words": "henceforth for my whole life, I desire"
+   },
+   "speaker": "Named bishops in synod, chiefly Nectarius, Arabianus and Theophilus",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Arising from the Bostra dispute, the synod rules that not even three bishops may depose an accused bishop; the greater synod and provincial bishops must judge.",
+   "limit": "An abridged record of one synod's ruling for the future. Nectarius and Theophilus avoid condemning the earlier judgement; Arabianus says Nicaea condemns it."
+  }
+ ]
+}

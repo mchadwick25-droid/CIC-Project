@@ -1,0 +1,9 @@
+{"file":"anderson-rufus_memoir-of-catharine-brown_1825.txt","sha256":"a883898405c863409ff92a708f8c169128cee9d912dc1ddaeb3742963c9cd4e6","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":34700,"covered":0.97,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":5158,"ok":true}},"contents_lines":[[141,251]]},"sections":[
+["contents",1,"CONTENTS.",138,273,569,1,"cc7144b50c6c"],
+["chapter1",1,"CHAPTER I. / HER HISTORY UNTIL SHE ENTERED THE MISSION / SCHOOL AT BRAINERD.",276,585,1991,0,"1a43550c3158"],
+["chapter2",1,"CHAPTER II. / FROM HER ENTERING THE SCHOOL AT BRAINERD, / UNTIL HER REMOVAL EY HER PARENTS.",588,1559,5945,0,"36a2dabd69d1"],
+["chapter3",1,"CHAPTER III. / FROM HER RETURN TO BRAINERD, UNTIL SHE / TAKES CHARGE OF A SCHOOL AT CREEK- / PATH.",1562,2419,5158,0,"7ba8aa4888ed"],
+["chapter4",1,"CHAPTER IV. / FROM HER TAKING CHARGE OF A SCHOOL AT CREEK- / PATH, UNTIL HER SICKNESS.",2422,4025,9822,0,"f0458fe4e7ed"],
+["chapter5",1,"CHAPTER V. / HER SICKNESS AND DEATH.",4028,4810,4525,0,"b0fe8e6f807d"],
+["chapter6",1,"CHAPTER VI. / HER CHARACTER.",4813,5825,6228,0,"d7a29b39799f"]
+]}

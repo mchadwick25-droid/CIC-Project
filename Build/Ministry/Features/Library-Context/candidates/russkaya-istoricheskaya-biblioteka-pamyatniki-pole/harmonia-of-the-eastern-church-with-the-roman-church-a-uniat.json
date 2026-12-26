@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/harmonia-of-the-eastern-church-with-the-roman-church-a-uniat",
+ "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt",
+ "title": "Harmonia of the Eastern Church with the Roman Church (a Uniate pamphlet, 1608)",
+ "row_ids": [
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--harmonia-of-the-eastern-church-with-the-roman-1608"
+ ],
+ "work_lines": [
+  10513,
+  13509
+ ],
+ "in_brief": "A Uniate pamphlet with a preface dated at Vilnius in 1608. It sets Eastern and Roman faith, sacraments and rites side by side, in Ruthenian and Polish, to argue that they are one catholic church. It argues one side and attacks Orthodox opponents sharply.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1882 editor says a Uniate wrote the pamphlet. The writer himself speaks of the union with the Romans as one that 'we' have accepted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "упомянутая, и написана также ушатомь"
+    },
+    {
+     "line": 10567,
+     "words": "светая, которую мы прыняли есмо съ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated at Vilnius, 1 March 1608, by the old calendar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10684,
+     "words": "Писанъ у Вилни, року 1608, марта"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface is addressed to the Christian reader, Rusyn and Roman alike. Much of the argument then speaks directly to Orthodox Ruthenians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10548,
+     "words": "До ЧЫТАТЕЛЯ ХРЕСТТАНСКОГО"
+    },
+    {
+     "line": 13390,
+     "words": "Отожь и ты, пане Русине, не гань"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says some blame the union because they think Romans differ far in faith and rites, or think Protestant assemblies closer to the East.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10565,
+     "words": "подъ часъ и добрые речы ганити"
+    },
+    {
+     "line": 10578,
+     "words": "и то мовити, ижъ зборы евангелицые"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It takes the chief articles of faith, sacraments and ceremonies of both churches and compares them, to show the Eastern church is close to the Roman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10615,
+     "words": "лемъ нЪкоторые чельнЪйшые артыкулы"
+    },
+    {
+     "line": 10621,
+     "words": "ми перымовшями своими есть такъ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The writer says he set out the Eastern ceremonies in Ruthenian and the Roman in Polish, so that each side can learn what the other holds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10648,
+     "words": "церемони Восточное церкви по-Руску"
+    },
+    {
+     "line": 10657,
+     "words": "а Рымское по-Полеку написалемъ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is union polemic. The preface says others who claim to be the catholic church are chief enemies of both churches, and complains that Ruthenians would rather ally with them than with Romans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10632,
+     "words": "и овшемъ головными непрыятелми обоее"
+    },
+    {
+     "line": 10640,
+     "words": "вають. А наша милая Русь того не"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "It attacks named Orthodox figures: Stefan Zizanii, over his teaching on Christ's intercession and the state of the saints, and Bishop Balaban over his service book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11144,
+     "words": "а старый баламуть Стефанко Зизавя"
+    },
+    {
+     "line": 11245,
+     "words": "проклятую ересь тогожъ Стефана"
+    },
+    {
+     "line": 11999,
+     "words": "зъ владыковъ, Балабанъ"
+    },
+    {
+     "line": 12097,
+     "words": "же тутъ Балабана: откуль"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The 1882 editor calls its polemic very harsh, a sign of the author's extreme irritation, and lists the insults it throws at Zizanii and Balaban.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "полемичеекле— очень рЪзек1е"
+    },
+    {
+     "line": 150,
+     "words": "Особенно много доетаетея извфстному"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text is in volume 7 of the Russian Historical Library (St Petersburg, 1882), edited under P. Hiltebrandt of the Archaeographic Commission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "подъ редакщею Члена Коммисси"
+    },
+    {
+     "line": 2,
+     "words": "Creator: Published by the Archaeographic Commission"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors printed it from an old printed copy that had belonged to the Chertkov library and was then in the Moscow City Library. The 1882 editor calls it a bibliographic rarity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13512,
+     "words": "Издано по старопечатному экземпляру, сперва принадлежавшему"
+    },
+    {
+     "line": 139,
+     "words": "такая же библюграфическая рёдкость"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This held text is uncorrected OCR. The Cyrillic has many errors and the Polish passages are badly garbled, so check any quotation against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND SOURCE WITNESS FOR QUOTING: the Cyrillic text reads with many OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The writer leans on Patriarch Gennadius Scholarius. He sends readers to his book against his own Greeks, which he says defends the articles settled at Florence, and later quotes him on unleavened bread.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11063,
+     "words": "го, нехъ же чытаютъь книжки своего"
+    },
+    {
+     "line": 11075,
+     "words": "ковъ, боронечы тыхъ артыкуловъ, кото"
+    },
+    {
+     "line": 12413,
+     "words": "надей Школярей, патриарха, Царогород"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors note that their copy shows the arms of Eustachy Wolłowicz. By the custom of the time a dedication should follow, but this copy has none.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10584,
+     "words": "помфщенъ гербъ Евстаф1я Воловича"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "editors' preface, lines 138-155, and the pamphlet's preface and ending: no personal name for the writer read there"
+  },
+  {
+   "field": "place",
+   "looked_in": "nothing on a printing press or printer; editors' preface lines 138-155 and pamphlet lines 10513-10685"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why compare the two churches",
+   "ref": "Preface to the reader",
+   "lines": [
+    10548,
+    10685
+   ],
+   "anchor": {
+    "line": 10578,
+    "words": "и то мовити, ижъ зборы евангелицые"
+   },
+   "speaker": "the anonymous Uniate author",
+   "questions": [
+    "C6.S4",
+    "C15.S4"
+   ],
+   "establishes": "A Uniate writer argues East and West were always one catholic church, and that Protestants who take the Greek side are enemies of both.",
+   "limit": "One side's case in a live quarrel. Its picture of Protestants and Orthodox is an opponent's."
+  },
+  {
+   "id": "p2",
+   "label": "The procession of the Holy Spirit",
+   "ref": "Section on the procession",
+   "lines": [
+    10875,
+    11105
+   ],
+   "anchor": {
+    "line": 10883,
+    "words": "нымъ посыланьемъ. Ку тому вси немаль"
+   },
+   "speaker": "the anonymous Uniate author, citing Greek and Latin fathers and the Council of Florence",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "A Uniate defence of the Spirit proceeding from the Son, from Scripture, named fathers and Florence, against the Orthodox Ruthenians.",
+   "limit": "The patristic and conciliar reports are the pamphlet's own, chosen for its side; check them separately."
+  },
+  {
+   "id": "p3",
+   "label": "Which church is the true one",
+   "ref": "Section on the church",
+   "lines": [
+    11473,
+    11800
+   ],
+   "anchor": {
+    "line": 11506,
+    "words": "ижъ врата адовы не мЪли премочы"
+   },
+   "speaker": "the author, quoting words he gives to Patriarch Gennadius Scholarius",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Argues the Greek church under Muslim rule cannot alone be the church the gates of hell will not overcome, and praises the pope's sending of preachers.",
+   "limit": "The pamphlet says these are the patriarch's words, not its own. They are polemical testimony here and need checking."
+  },
+  {
+   "id": "p4",
+   "label": "Holy images and relics",
+   "ref": "Before the section on the church",
+   "lines": [
+    11375,
+    11423
+   ],
+   "anchor": {
+    "line": 11378,
+    "words": "Мощы светыхъ церковъ Восточная"
+   },
+   "speaker": "the anonymous Uniate author",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "Says both churches honour relics and icons, while Protestants call both Greeks and Romans idolaters.",
+   "limit": "A short statement of one writer, made to show agreement; it is not a theology of images."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism and the rebaptising of Latins",
+   "ref": "First sacrament",
+   "lines": [
+    11873,
+    12262
+   ],
+   "anchor": {
+    "line": 12101,
+    "words": "есть: яко прыймати оть Латинъ"
+   },
+   "speaker": "the anonymous Uniate author",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Describes Eastern baptism by triple immersion and attacks a rite in Balaban's service book that, as the writer reads it, baptises Latin converts again.",
+   "limit": "His account of the opposing service book and of its bishop is hostile."
+  },
+  {
+   "id": "p6",
+   "label": "Leavened and unleavened bread",
+   "ref": "Second sacrament, Body and Blood of Christ",
+   "lines": [
+    12262,
+    12685
+   ],
+   "anchor": {
+    "line": 12332,
+    "words": "Церковъ светая Восточная въ"
+   },
+   "speaker": "the anonymous Uniate author",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A Uniate view: both churches hold bread and wine become Christ's Body and Blood; Christ used unleavened bread, though each church may keep its custom; receiving under one kind is defended.",
+   "limit": "His reading of the Last Supper's date and bread is one side of a long dispute."
+  },
+  {
+   "id": "p7",
+   "label": "Married clergy and divorce",
+   "ref": "Seventh sacrament, marriage",
+   "lines": [
+    12942,
+    13006
+   ],
+   "anchor": {
+    "line": 12947,
+    "words": "о церкви». Тое въ церкви нашой и"
+   },
+   "speaker": "the anonymous Uniate author",
+   "questions": [
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "Says deacons and priests may marry only before ordination, and complains of remarried clergy, married monks and easy divorce among Ruthenians.",
+   "limit": "A polemical complaint about conduct, not a measured account of how common these things were."
+  },
+  {
+   "id": "p8",
+   "label": "Fasts, Saturday and Sunday",
+   "ref": "Section on fasts",
+   "lines": [
+    13198,
+    13401
+   ],
+   "anchor": {
+    "line": 13279,
+    "words": "Але ми речешъ: вшакъ есть"
+   },
+   "speaker": "the anonymous Uniate author, citing Augustine and Nilus",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Lists the Eastern fasts and argues that Roman Saturday fasting breaks no apostolic rule more than Ruthenian practice does.",
+   "limit": "An argument to end a quarrel between the rites; the cited authorities are as the pamphlet gives them."
+  }
+ ]
+}

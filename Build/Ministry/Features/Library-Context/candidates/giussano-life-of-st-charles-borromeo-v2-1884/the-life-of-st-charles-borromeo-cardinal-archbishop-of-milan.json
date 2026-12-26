@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "giussano-life-of-st-charles-borromeo-v2-1884/the-life-of-st-charles-borromeo-cardinal-archbishop-of-milan",
+ "file": "giussano_life-of-st-charles-borromeo-v2_1884.txt",
+ "title": "Giussano, Life of St. Charles Borromeo, volume II (Books V-IX)",
+ "row_ids": [
+  "giussano_life-of-st-charles-borromeo-v2_1884--life-of-st-charles-borromeo-vol-ii-2",
+  "giussano_life-of-st-charles-borromeo-v2_1884--life-of-st-charles-borromeo-vol-ii"
+ ],
+ "work_lines": [
+  457,
+  21614
+ ],
+ "in_brief": "The second half of Giussano's admiring Life of Charles Borromeo, in an English version of 1884. It carries his story from the aftermath of the Milan plague to his death in 1584, then describes his virtues and reports miracles. Giussano had served him and writes so that his deeds will be remembered.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This volume continues the Life from the aftermath of the Milan plague to Borromeo's death in 1584. A book on his virtues and a book of miracles attributed to him follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 464,
+     "words": "The fame of the saint's charity and labours during the"
+    },
+    {
+     "line": 9717,
+     "words": "St Charles died on the night of Saturday"
+    },
+    {
+     "line": 11094,
+     "words": "VIRTUE OF RELIGION"
+    },
+    {
+     "line": 17917,
+     "words": "OF THE MIRACLES WORKED THROUGH THE INTERCESSION"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title page names the author as John Peter Giussano, priest and Oblate of St. Ambrose, translated from his Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "JOHN PETEK GIUSSANOx"
+    },
+    {
+     "line": 105,
+     "words": "PRIEST AND OBLATE OF ST. AMBROSE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Giussano says in the Italian original that he received holy orders from Borromeo and served him until his death. Here he recalls being present at a cathedral incident.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 183,
+     "words": "ebbi grazia di"
+    },
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 185,
+     "words": "di servirlo poi in vari ministeri"
+    },
+    {
+     "line": 4466,
+     "words": "I was present at the time"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Closing, Giussano says he undertook the task for Borromeo's sake, so that his deeds would be remembered for God's glory and Christians' benefit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21174,
+     "words": "for whose sake only I undertook the task"
+    },
+    {
+     "line": 21176,
+     "words": "your deeds should be had in remembrance"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "He draws on testimony from the canonisation process, quoting witnesses such as the Jesuit Achille Gagliardi, and refers readers to the Acts of the Church of Milan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10619,
+     "words": "attested and registered documents of the process of"
+    },
+    {
+     "line": 12441,
+     "words": "minute points. These rules are to be found in the"
+    },
+    {
+     "line": 17960,
+     "words": "A few of these have been selected from the sworn"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1884 edition says the Life was first published in 1610. This volume reports the canonisation as completed under Pope Paul V.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 1270,
+     "words": "This life was first published in the year 1610"
+    },
+    {
+     "line": 10450,
+     "words": "completion amid the joy of the Christian world"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Giussano says in the Italian original that Cardinal Baronius told him to write plainly for ordinary readers, since the Life could serve everyone, bishops above all.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 287,
+     "words": "stile comune e facile alla capacità"
+    },
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 294,
+     "words": "ma principalmente ai"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is an insider's admiring Life. It calls Borromeo the Saint, sets out his virtues, and Giussano says his skill could not do them justice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21167,
+     "words": "press to my sorrow that my skill has not been equal"
+    },
+    {
+     "line": 10113,
+     "words": "UNIVERSAL MOURNING AT THE DEATH OF THE SAINT"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Giussano calls the Protestant preachers of the Grisons apostates, and says Luther, Calvin, Zwingli and others taught freedom to sin. That is an opponent's charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8075,
+     "words": "These men being apostates and fugitives"
+    },
+    {
+     "line": 8112,
+     "words": "this way Luther, Calvin, Zwinglius and others taught"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Book IX gathers miracles from sworn canonisation testimony and offers them as beyond reckoning. It is a case for sanctity, not a neutral inquiry.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17958,
+     "words": "that the miracles of St Charles are beyond reckoning"
+    },
+    {
+     "line": 17960,
+     "words": "A few of these have been selected from the sworn"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Giussano wrote in Italian; this is an English version of 1884. The Italian original is held separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 150,
+     "words": "a scrivere in lingua italiana"
+    },
+    {
+     "line": 2,
+     "words": "English version issued by the Oblates of St. Charles"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1884 edition says its footnotes are selected from Oltrocchi's additions in a Latin version of 1751, so they are not all Giussano's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 1283,
+     "words": "Mediolanensium. The notes are selected from the"
+    },
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 1285,
+     "words": "thassar Oltrocchi of the oblates of St. Charles"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The held files disagree on Giussano's birth: the 1884 note in volume I says 1553; the library header of this volume says 1548.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 1272,
+     "words": "in the year 1553"
+    },
+    {
+     "line": 2,
+     "words": "John Peter Giussano, 1548-1623"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "In the Italian original Giussano says he carried over the substance of Bascapè's Latin Life of Borromeo, and read the depositions of more than six hundred witnesses.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 240,
+     "words": "la cui storia posso dire"
+    },
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 242,
+     "words": "ho letto i processi predetti"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "In the Italian original he says the Oblates of St. Ambrose and several prelates urged him to write, and that Cardinal Baronius pressed for it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 147,
+     "words": "sospinto non solamente dalla veneranda congregazione degli Oblati"
+    },
+    {
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt",
+     "line": 200,
+     "words": "l'istanza che ne faceva"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Founding the Oblates of St. Ambrose",
+   "ref": "Book V, ch. 4",
+   "lines": [
+    1250,
+    1505
+   ],
+   "anchor": {
+    "line": 1270,
+    "words": "To supply these requirements he resolved to found"
+   },
+   "speaker": "Giussano",
+   "questions": [],
+   "establishes": "Borromeo forms secular priests under vow of obedience to the archbishop for schools, missions, vacant parishes and visitations, and adds lay companies of men and women.",
+   "limit": "Giussano was himself an Oblate and praises the institute. Numbers he gives are for his own time."
+  },
+  {
+   "id": "p2",
+   "label": "Schools of Christian Doctrine",
+   "ref": "Book VIII, ch. 6",
+   "lines": [
+    12279,
+    12634
+   ],
+   "anchor": {
+    "line": 12297,
+    "words": "Saint on taking up his residence made a decree in"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Parish priests are to gather children on Sundays and feasts; lay men and women teach; schools reach remote valleys. Giussano gives counts at Borromeo's death.",
+   "limit": "An admiring account. The figures are Giussano's and the scan garbles one of them."
+  },
+  {
+   "id": "p3",
+   "label": "Obedience to the Pope",
+   "ref": "Book VIII, ch. 3",
+   "lines": [
+    11547,
+    11838
+   ],
+   "anchor": {
+    "line": 11556,
+    "words": "He recognised the Supreme Pontiff as the"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Borromeo holds the Pope as God's vicar, teaches that whoever disobeys him disobeys God, and refers doubtful church questions to Rome.",
+   "limit": "One cardinal's conviction as his admirer reports it, in a Catholic dispute with Protestants."
+  },
+  {
+   "id": "p4",
+   "label": "His almsgiving",
+   "ref": "Book VIII, ch. 28",
+   "lines": [
+    17269,
+    17442
+   ],
+   "anchor": {
+    "line": 17275,
+    "words": "From his early years the Saint felt great compassion"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "He sells goods and a principality, funds pious houses and marriage portions, keeps almoners for the ashamed poor, and leaves his goods to the great Hospital.",
+   "limit": "Praise of one man's giving. It does not describe what ordinary believers gave."
+  },
+  {
+   "id": "p5",
+   "label": "His death",
+   "ref": "Book VII, ch. 12",
+   "lines": [
+    9467,
+    9732
+   ],
+   "anchor": {
+    "line": 9611,
+    "words": "devotion of which his weakness was capable"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Dying, he receives Communion and then the anointing, is clothed in a hair shirt with blessed ashes, and prayers and the Passion are read.",
+   "limit": "A holy death told by an admirer. It shows one archbishop's dying, not every believer's."
+  },
+  {
+   "id": "p6",
+   "label": "Veneration after his death",
+   "ref": "Book VII, ch. 16",
+   "lines": [
+    10217,
+    10276
+   ],
+   "anchor": {
+    "line": 10225,
+    "words": "was increased by his holy death"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "People pray for his intercession, multiply his pictures, give children his name and keep his death day as a feast before formal canonisation. His cousin the Cardinal tries to restrain them; Rome lets them continue.",
+   "limit": "Told by a supporter of the cause. It reports popular devotion in Milan and elsewhere, seen from one side."
+  },
+  {
+   "id": "p7",
+   "label": "Miracles counted",
+   "ref": "Book IX, ch. 1",
+   "lines": [
+    17914,
+    17969
+   ],
+   "anchor": {
+    "line": 17932,
+    "words": "importance. The attestations of miracles wrought"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Giussano reports processes in several places, over a thousand signed attestations from the burial, and ex-votos in the cathedral, and sorts miracles into six classes.",
+   "limit": "These are claims of sworn witnesses as gathered for canonisation. The passage does not test them."
+  },
+  {
+   "id": "p8",
+   "label": "Preachers and the Grisons",
+   "ref": "Book VII, ch. 6",
+   "lines": [
+    8059,
+    8309
+   ],
+   "anchor": {
+    "line": 8098,
+    "words": "who would soon deprive them of their liberty"
+   },
+   "speaker": "Giussano",
+   "questions": [],
+   "establishes": "Preachers accuse Borromeo of political designs. Swiss Catholic help frees prisoners. Of his priests, one escapes arrest, one is jailed and made to leave, one is cleared.",
+   "limit": "Entirely from the Catholic side. The preachers' motives are Giussano's charge."
+  }
+ ]
+}

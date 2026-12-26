@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "snow-biography-and-family-record-of-lorenzo-snow-1/eliza-r-snow-smith-biography-and-family-record-of-lorenzo-sn",
+ "file": "snow_biography-and-family-record-of-lorenzo-snow_1884.txt",
+ "title": "Biography and Family Record of Lorenzo Snow, by his sister Eliza R. Snow Smith",
+ "row_ids": [
+  "snow_biography-and-family-record-of-lorenzo-snow_1884--snow-biography-of-lorenzo-snow"
+ ],
+ "work_lines": [
+  75,
+  29290
+ ],
+ "in_brief": "A family memorial of the Latter-day Saint apostle Lorenzo Snow, written and compiled by his sister and printed in 1884. It draws on his journal, letters and discourses and on her own journal and recollection. It is an admiring insider's account, with much first-hand material inside it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the book was written and compiled by his sister, Eliza R. Snow Smith. Her preface, about 'my brother, Lorenzo Snow', is signed with her initials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "WRITTEN  AND  COMPILED  BY  HIS  SISTER"
+    },
+    {
+     "line": 80,
+     "words": "This  Biography  and  Autobiography  of  my  brother"
+    },
+    {
+     "line": 105,
+     "words": "E.  R.  S.  S."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives the date 1884. The book gathers earlier letters and journals, such as a letter from Italy dated 1 November 1850, so parts are much older.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "DESERET  NEWS  COMPANY,  PRINTERS. 1884."
+    },
+    {
+     "line": 6726,
+     "words": "Piedmont,  Italy,  Nov.  1,  1850"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface says it is meant to be handed down in the family, so that Lorenzo Snow's descendants in the church can trace their origin and profit by his teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "It  is  designed  to  be  handed  down"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "She wrote it as a tribute of sisterly affection for her brother and a token of respect to his family.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "token  of  sincere  respect  to  his  family"
+    },
+    {
+     "line": 81,
+     "words": "has  been  written  as"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It mixes biography, autobiography and family record: narrative by Eliza, journal extracts, letters, discourses, genealogies and a supplement on a tour to Palestine.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "This  Biography  and  Autobiography"
+    },
+    {
+     "line": 97,
+     "words": "selections  from  his  letters"
+    },
+    {
+     "line": 24225,
+     "words": "GENEALOGIES."
+    },
+    {
+     "line": 24833,
+     "words": "home  on  a tonr  to  Palestine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The narrator is a believing Latter-day Saint and his sister. She presents his life as guided by God, so the book is not a detached assessment of him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1088,
+     "words": "An  unseen  hand  evidently  was"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "WRITTEN  AND  COMPILED  BY  HIS  SISTER"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held text is the 1884 Salt Lake City printing by the Deseret News Company, taken from a library scan. The title page is badly garbled in places.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "DESERET  NEWS  COMPANY,  PRINTERS. 1884."
+    },
+    {
+     "line": 53,
+     "words": "Out  OY  THY"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Eliza says the Prophet Joseph Smith taught her plural, or celestial, marriage and that she was married to him for time and eternity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4093,
+     "words": "Prophet  Joseph  had  taught  me  the  principle"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Lorenzo's own words reach the reader as Eliza copied them: journal passages, letters and discourses, set inside her narrative. Check who is speaking before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1277,
+     "words": "In  my  brother’s  journal  I  find"
+    },
+    {
+     "line": 97,
+     "words": "selections  from  his  letters"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The book draws on Lorenzo Snow's journal and letters and on Eliza's own journal, and it clips a passage from the 'History of Joseph Smith'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4170,
+     "words": "From  my  brother’s  journal"
+    },
+    {
+     "line": 4199,
+     "words": "I  copy  from  my  own  journal"
+    },
+    {
+     "line": 4030,
+     "words": "I clip  the  following  paragraph"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Eliza's account of the Missouri troubles is a participant's recollection written long after, with strong judgements on neighbours. Treat it as her side of the events.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2800,
+     "words": "were  obsequiously  kind  and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Lorenzo Snow was ordained a member of the Quorum of the Twelve; the book heads his 1882 conference discourse as by 'Apostle Lorenzo Snow'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5400,
+     "words": "to  the  Quorum  of  the  Twelve,  and  was  then  ordained"
+    },
+    {
+     "line": 19956,
+     "words": "Discourse  by  Apostle  Lorenzo  Snow"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Other people also speak in the first person here. One chapter gives Eli H. Peirce's account of his own missions, so an 'I' may be neither Lorenzo nor Eliza.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20275,
+     "words": "Eli  H.  Peirce.— Called  on  a mission"
+    },
+    {
+     "line": 20292,
+     "words": "Just  why  my  name  was  suggested"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 28-105, for where the book was compiled; only the printing city was read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Lorenzo's baptism and the coming of the Holy Ghost",
+   "ref": "Chapter I, journal extract",
+   "lines": [
+    1277,
+    1375
+   ],
+   "anchor": {
+    "line": 1327,
+    "words": "I  had  no  sooner  opened  my  lips"
+   },
+   "speaker": "Lorenzo Snow, from his journal as Eliza copies it",
+   "questions": [
+    "C2.S4",
+    "C2.S6"
+   ],
+   "establishes": "He tells that after baptism he waited in gloom, then while praying in a grove felt the Spirit envelop him and received certainty about God, Christ and the restoration.",
+   "limit": "His own later account of a private experience; it shows what he reported and believed."
+  },
+  {
+   "id": "p2",
+   "label": "Choosing the Waldenses for the first mission in Italy",
+   "ref": "Chapter XX, letter to Brigham Young",
+   "lines": [
+    6724,
+    6808
+   ],
+   "anchor": {
+    "line": 6737,
+    "words": "the  history  of  the  Waldenses"
+   },
+   "speaker": "Lorenzo Snow, writing from Piedmont to Brigham Young",
+   "questions": [],
+   "establishes": "He explains why he began in the Waldensian valleys, praises the people's endurance under persecution, and recounts finding a book about them and choosing a companion in England.",
+   "limit": "A missionary's view of the Waldensians, written to his own leader; it is not their account of themselves."
+  },
+  {
+   "id": "p3",
+   "label": "Missouri: hostility, mills closed and an order to leave",
+   "ref": "Chapter VIII",
+   "lines": [
+    2795,
+    2990
+   ],
+   "anchor": {
+    "line": 2896,
+    "words": "all  of  the  Saints  to  leave"
+   },
+   "speaker": "Eliza R. Snow, recalling events in Daviess County",
+   "questions": [
+    "C9.S1",
+    "C8.S1"
+   ],
+   "establishes": "She describes mills closed to Saints, neighbours fleeing and raising an alarm, a military posse, the governor's order to leave and a winter departure.",
+   "limit": "One family's recollection in a Latter-day Saint telling. The settlers' charge that the Saints drove them out appears only as she reports and rejects it."
+  },
+  {
+   "id": "p4",
+   "label": "Joseph Smith teaches plural marriage to Lorenzo",
+   "ref": "Chapters XII-XIII",
+   "lines": [
+    4090,
+    4190
+   ],
+   "anchor": {
+    "line": 4170,
+    "words": "From  my  brother’s  journal"
+   },
+   "speaker": "Eliza R. Snow, with a passage from Lorenzo's journal",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "She tells of her marriage to Joseph Smith, his talk with Lorenzo by the river, and Smith's testimony that an angel with a sword required plural marriage.",
+   "limit": "Believers' testimony about Smith, partly secondhand; it shows how the Snows understood and defended the practice."
+  },
+  {
+   "id": "p5",
+   "label": "Lorenzo marries several wives at once",
+   "ref": "Chapter XV",
+   "lines": [
+    4862,
+    4935
+   ],
+   "anchor": {
+    "line": 4880,
+    "words": "two  wives  sealed  to  him"
+   },
+   "speaker": "Eliza R. Snow",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "She says he long put off marriage, then had two wives sealed to him at once and more later. He explained the law to each, and they agreed to keep it private for a time.",
+   "limit": "His sister's account of his conduct and reasons; the wives' own voices are not given here."
+  },
+  {
+   "id": "p6",
+   "label": "Brigham City's co-operative enterprise",
+   "ref": "Chapter XXXVIII, letter to Bishop Lunt",
+   "lines": [
+    14848,
+    15110
+   ],
+   "anchor": {
+    "line": 14856,
+    "words": "We  commenced  over  twelve  years  ago"
+   },
+   "speaker": "Lorenzo Snow, writing to Bishop Lunt in 1876",
+   "questions": [
+    "C10.S3",
+    "C10.S7"
+   ],
+   "establishes": "He recounts how a trading store with four stockholders grew into many home industries, with labour taken as capital and dividends drawn in goods.",
+   "limit": "The founder's own report, resting on shares and dividends, not on holding all things in common. Eliza's lines just before it say calamities had since partly suspended the work."
+  },
+  {
+   "id": "p7",
+   "label": "The Edmunds law and keeping faith under pressure",
+   "ref": "Chapter LIV, conference discourse of April 1882",
+   "lines": [
+    20195,
+    20263
+   ],
+   "anchor": {
+    "line": 20208,
+    "words": "feature  in  it  relating  to  plural  marriage"
+   },
+   "speaker": "Lorenzo Snow, preaching at General Conference",
+   "questions": [],
+   "establishes": "He says he knows plural marriage is revealed, notes with irony that the Edmunds law legitimates earlier children, and urges the Saints to move on.",
+   "limit": "A sermon to his own people on current law, as reported by George F. Gibbs; its humour is at opponents' expense.",
+   "read_with": "p4"
+  }
+ ]
+}

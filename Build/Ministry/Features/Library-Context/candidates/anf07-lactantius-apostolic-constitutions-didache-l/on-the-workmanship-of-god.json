@@ -1,0 +1,338 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/on-the-workmanship-of-god",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "On the Workmanship of God, or the Formation of Man, addressed to Demetrianus (Lactantius)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--on-the-workmanship-of-god"
+ ],
+ "work_lines": [
+  9296,
+  9907
+ ],
+ "in_brief": "Lactantius writes to his former pupil Demetrianus, arguing from the human body and mind that providence, not chance atoms, made them. He answers Epicurean complaints about human weakness and ends with the soul. It is read here in English, with parts left in Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the work as Lactantius's. Jerome's list of Lactantius's books includes one book On the work of God or the creation of man.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "In the treatise on The Workmanship of God"
+    },
+    {
+     "line": 41051,
+     "words": "On the work of God or the creation of man",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The author addresses Demetrianus, who had studied literature with him, and offers himself as his teacher again, now in a better subject.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9310,
+     "words": "even now an instructor, but of a more honourable subject"
+    },
+    {
+     "line": 9310,
+     "words": "a ready hearer in literature"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He also hopes to instruct others. He speaks of the philosophers of \"our sect\", which the volume's note explains as Christians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9310,
+     "words": "the philosophers of our sect"
+    },
+    {
+     "line": 9312,
+     "words": "i.e., Christians."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The author writes while greatly disturbed and in great necessities. He says public demands may be turning Demetrianus aside from true works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9310,
+     "words": "How disturbed I am, and in the greatest necessities"
+    },
+    {
+     "line": 9312,
+     "words": "the necessity of the state may turn you aside"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "It was written before the passage in Book II of the Divine Institutes, which says the author has lately written a book on this subject for Demetrianus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1869,
+     "words": "lately written a particular book on this subject to my disciple"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a treatise arguing from the parts and uses of the human body, and then the mind and soul, that divine providence made humankind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9330,
+     "words": "with what great power of providence each part has been made"
+    },
+    {
+     "line": 9419,
+     "words": "concerning the body of man only"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author writes as a Christian against followers of Epicurus, who deny providence, and sets out to explain what Cicero had almost left untouched.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9312,
+     "words": "which we uphold may become better instructed"
+    },
+    {
+     "line": 9326,
+     "words": "which a man of the greatest eloquence has almost left untouched"
+    },
+    {
+     "line": 9357,
+     "words": "the senselessness of the philosophers who follow Epicurus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The work draws on and disputes earlier writers, among them Cicero, Varro and Lucretius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9326,
+     "words": "a man of remarkable talent, in his fourth book"
+    },
+    {
+     "line": 9459,
+     "words": "For all the ravings of Lucretius"
+    },
+    {
+     "line": 9440,
+     "words": "as indeed Varro writes to Cicero"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "At the end the author says he is determined to write more, against the philosophers, on the happy life, and that Demetrianus will receive better things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9899,
+     "words": "about to receive more and better things"
+    },
+    {
+     "line": 9899,
+     "words": "the condition of a happy life"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The treatise is read here in English, but chapter 12 and the first part of chapter 13 are left in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9699,
+     "words": "not to translate this and the first part"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 7 printing. Fletcher's notice says the translation was made from Migne's edition, with most notes taken from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "head master of Queen"
+    },
+    {
+     "line": 516,
+     "words": "The translation has been made from Migne"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The volume's footnotes include bracketed remarks on modern science, such as one on survival of the fittest. These are a later editor's comments, not the author's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9353,
+     "words": "The survival of the fittest"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "On where the mind sits, the author gives his own view but says he will not affirm it, because the matter is doubtful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9777,
+     "words": "not that I should affirm that it is so"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notices, lines 418-520, and the work's opening and closing chapters"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year of writing: the introductory notices, lines 440-520, the work's opening and closing chapters, and the American editor's general note, lines 9910-9946"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Do not trust prosperity; remember your true parent",
+   "ref": "Ch. 1",
+   "lines": [
+    9306,
+    9324
+   ],
+   "anchor": {
+    "line": 9322,
+    "words": "not to believe that you have these enjoyments"
+   },
+   "speaker": "Lactantius, advising Demetrianus",
+   "questions": [
+    "C10.S1",
+    "C13.S1"
+   ],
+   "establishes": "He urges a prospering former pupil not to treat earthly goods as true blessings, warning that a crafty adversary uses them as snares.",
+   "limit": "Personal counsel from a teacher to one pupil. It warns against trusting prosperity; it is not a ruling on wealth."
+  },
+  {
+   "id": "p2",
+   "label": "Why humans are born weaker than beasts",
+   "ref": "Ch. 2-3",
+   "lines": [
+    9339,
+    9396
+   ],
+   "anchor": {
+    "line": 9370,
+    "words": "They complain that man is born in a more feeble"
+   },
+   "speaker": "Lactantius, answering critics who call nature a stepmother",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "He argues that reason and speech more than make up for the body's weakness, and that the design shows God's providence.",
+   "limit": "The complaint is the opponents', reported to be answered. The argument uses the natural knowledge of its day."
+  },
+  {
+   "id": "p3",
+   "label": "Why people fall ill and die young",
+   "ref": "Ch. 4",
+   "lines": [
+    9405,
+    9419
+   ],
+   "anchor": {
+    "line": 9409,
+    "words": "they who complain of the frailty of man"
+   },
+   "speaker": "Lactantius, answering the same critics",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He argues that a mortal body must be open to disease and early death, and that frailty draws people into society and makes them humane.",
+   "limit": "A general philosophical defence of providence. It is not comfort offered to a particular sufferer."
+  },
+  {
+   "id": "p4",
+   "label": "Eyes made for seeing, not by chance",
+   "ref": "Ch. 6",
+   "lines": [
+    9457,
+    9481
+   ],
+   "anchor": {
+    "line": 9475,
+    "words": "Were not the eyes produced for seeing?"
+   },
+   "speaker": "Lactantius, answering Epicurus and Lucretius",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "He argues that each limb was made for its use and that chance meetings of atoms would produce monstrous bodies.",
+   "limit": "Epicurus's view is given in the author's own report, in order to refute it."
+  },
+  {
+   "id": "p5",
+   "label": "Souls come from God, and the soul can gain life",
+   "ref": "Ch. 19",
+   "lines": [
+    9860,
+    9888
+   ],
+   "anchor": {
+    "line": 9874,
+    "words": "souls are not given by parents"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He says parents give only bodily matter while God gives each soul, and that one who keeps to virtue and is not enslaved to earth will gain eternal life.",
+   "limit": "His own reasoning. He introduces the soul's origin as a doubtful matter, then calls his answer evident. The words on eternal life are brief, not a full teaching on salvation."
+  }
+ ]
+}

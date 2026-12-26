@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/origen-against-celsus-contra-celsum",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Origen Against Celsus",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--origen-against-celsus-contra-celsum"
+ ],
+ "work_lines": [
+  35867,
+  63152
+ ],
+ "in_brief": "Origen answers, point by point in eight books, a treatise by Celsus attacking Christianity, at the request of his friend Ambrosius. Celsus's arguments are quoted in order to be refuted. The translation here is by Frederick Crombie, with W. H. Cairns for Books VII and VIII.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Origen writes this reply to Celsus's charges against Christians because his friend Ambrosius asked for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35886,
+     "words": "And I know not, my pious Ambrosius,"
+    },
+    {
+     "line": 35892,
+     "words": "why you wished"
+    },
+    {
+     "line": 21943,
+     "words": "His great apologetical work was the treatise undertaken"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a defence in eight books answering Celsus's treatise, which Celsus had called a \"True Discourse\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63132,
+     "words": "In eight books we have embraced all"
+    },
+    {
+     "line": 36000,
+     "words": "will allow to be a"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Origen first meant to list the main objections with brief answers and then write a systematic treatise. To save time, he changed to grappling closely with Celsus's charges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36054,
+     "words": "For my first intention was"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He says the book is not for firm believers but for those who know nothing of the Christian faith or are weak in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36048,
+     "words": "composed not for those who are thorough believers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Origen says some counted as believers might be shaken by Celsus's writings, so he answers the treatise that Ambrosius sent him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35994,
+     "words": "considered believers some such persons might be found"
+    },
+    {
+     "line": 35998,
+     "words": "to your injunction, and to furnish an answer to the treatise which you"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Eusebius places the work when Origen was, as they say, over sixty; his editor reckons that as 245 or later. The introduction in this volume also puts it in Origen's old age.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22156,
+     "words": "This work was written in the old age of our author"
+    },
+    {
+     "line": 37089,
+     "words": "At this time, as the faith extended",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 37093,
+     "words": "being, as they say, over sixty years old",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 37104,
+     "words": "He also at this time composed a work of eight books",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Redepenning, as the volume reports him, held that Celsus must have written under Marcus Aurelius, A.D. 161 to 180.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21952,
+     "words": "Redepenning is of opinion that Celsus must have composed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Origen has heard of two Epicureans named Celsus and takes his opponent to be the later, of Hadrian's time or after.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36319,
+     "words": "And we have heard that there were two individuals of the name of Celsus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Origen calls Celsus a hidden Epicurean, but Book IV leaves open that he only shares the name. The introduction reports others thought him a Platonist; Eusebius's editor says the work is clearly not an Epicurean's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36304,
+     "words": "other treatises of his it is ascertained that he was an Epicurean"
+    },
+    {
+     "line": 48838,
+     "words": "has nothing in common save the name, with Celsus,"
+    },
+    {
+     "line": 22151,
+     "words": "According to Origen, he was a follower of Epicures, but others"
+    },
+    {
+     "line": 37113,
+     "words": "was clearly the work, not of an Epicurean, but of a Platonist",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The volume's editor says nothing is known of Celsus's book apart from the quotations in Origen's answer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22148,
+     "words": "we know nothing, except from the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Celsus puts some of the attack, notably early in the work, in the mouth of a Jew disputing with Jesus, so speakers need checking.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36044,
+     "words": "Celsus introduces the Jew disputing with Jesus"
+    },
+    {
+     "line": 37350,
+     "words": "the Jew is introduced,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It is Origen's own side of the argument. He says he tries to answer every charge, but Celsus is heard only through Origen's quotations.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 35946,
+     "words": "we have endeavoured, to the best of our ability, to suggest"
+    },
+    {
+     "line": 57759,
+     "words": "have as far as possible passed over nothing"
+    },
+    {
+     "line": 22148,
+     "words": "we know nothing, except from the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Frederick Crombie translated the work for this series; W. H. Cairns, who assisted him, translated Books VII and VIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22171,
+     "words": "[Professor Crombie was assisted in the Contra"
+    },
+    {
+     "line": 22173,
+     "words": "Cairns (since deceased) was the translator of Books"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Eusebius's editor says all eight books survive in the original Greek; this text is an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37153,
+     "words": "The entire work of eight books is extant in the original Greek",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Eusebius's editor says Origen usually gives Celsus's arguments in Celsus's own words. He finds the reply very able in parts, but says in many places it does not succeed.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 37145,
+     "words": "in many places he does not succeed in answering his opponent",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 37147,
+     "words": "He attempts to answer every argument urged by Celsus",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Philocalia, a collection of extracts from Origen held in Lewis's 1911 English, also gives passages from several books of this work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 178,
+     "words": "Book III. against Celsus"
+    },
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 183,
+     "words": "Books I. and V. against Celsus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Origen wrote it: this volume's notes on the work, lines 21941-21981 and 22143-22162; Origen's preface, lines 35879-36072; Eusebius's notice in npnf201, lines 37085-37160"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why answer at all",
+   "ref": "Preface, sections 1-6",
+   "lines": [
+    35878,
+    36072
+   ],
+   "anchor": {
+    "line": 36043,
+    "words": "6. After proceeding with this work"
+   },
+   "speaker": "Origen",
+   "questions": [],
+   "establishes": "Origen says Jesus was silent before false witnesses and lets his disciples' lives defend him, yet he writes for readers whose faith might be shaken.",
+   "limit": "His own account of purpose and method. It shows whom he meant to help, not who actually read it."
+  },
+  {
+   "id": "p2",
+   "label": "The story of Panthera and the virgin birth",
+   "ref": "Book I, chs. 32-35",
+   "lines": [
+    37348,
+    37506
+   ],
+   "anchor": {
+    "line": 37350,
+    "words": "But let us now return to where the Jew is introduced"
+   },
+   "speaker": "Origen, quoting Celsus's Jew in order to answer him",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Origen rejects the charge that Jesus was born of adultery and defends the virgin birth from Isaiah and from what is fitting.",
+   "limit": "The charge is Celsus's, voiced through a Jewish character. The answer is Origen's argument, partly drawing on Greek ideas about souls."
+  },
+  {
+   "id": "p3",
+   "label": "Was the resurrection a dream or a trick?",
+   "ref": "Book II, chs. 55-62",
+   "lines": [
+    41472,
+    41811
+   ],
+   "anchor": {
+    "line": 41473,
+    "words": "The Jew continues his address to those of his"
+   },
+   "speaker": "Origen, quoting Celsus's Jew in order to answer him",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "The objection that a frantic woman and others dreamed or invented the appearances, and Origen's replies, including the disciples' willingness to face danger.",
+   "limit": "Celsus's Jew speaks the objections. Origen's replies are a defender's argument, not independent evidence about the events."
+  },
+  {
+   "id": "p4",
+   "label": "Wool-workers, women, children and slaves",
+   "ref": "Book III, chs. 54-58",
+   "lines": [
+    44925,
+    45114
+   ],
+   "anchor": {
+    "line": 44970,
+    "words": "We see, indeed, in private houses"
+   },
+   "speaker": "Origen, quoting Celsus in order to answer him",
+   "questions": [
+    "C10.S7",
+    "C8.S7"
+   ],
+   "establishes": "Celsus charges that uneducated workers win over children and women in secret. Origen answers that they teach self-restraint and speak openly, but grants that they keep silent before a father who hates virtue.",
+   "limit": "Celsus's picture is hostile and Origen's is a defence. Neither counts who the members were."
+  },
+  {
+   "id": "p5",
+   "label": "Gehenna as purifying punishment",
+   "ref": "Book VI, chs. 25-26",
+   "lines": [
+    55069,
+    55127
+   ],
+   "anchor": {
+    "line": 55091,
+    "words": "Now as we found that Gehenna was mentioned in the Gospel"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Origen links Gehenna with purification by torment, and says it is not safe to write fully about this, since some are barely restrained even by fear of eternal punishment.",
+   "limit": "A deliberately guarded statement by one teacher. He holds back his full explanation, so it should not be stretched."
+  },
+  {
+   "id": "p6",
+   "label": "Temples, altars, public feasts and holy days",
+   "ref": "Book VIII, chs. 20-23",
+   "lines": [
+    61053,
+    61191
+   ],
+   "anchor": {
+    "line": 61125,
+    "words": "If it be objected to us on this subject that we"
+   },
+   "speaker": "Origen, quoting Celsus in order to answer him",
+   "questions": [
+    "C7.S6",
+    "C11.S2",
+    "C7.S4"
+   ],
+   "establishes": "Origen says Christians refuse lifeless temples, statues and altars, and shun public feasts. They observe the Lord's day, Preparation, Passover and Pentecost; the perfect keep these always, but most believers need set days as reminders.",
+   "limit": "His spiritual reading, given in answer to Celsus. It names the days without giving a full account of how they were kept."
+  },
+  {
+   "id": "p7",
+   "label": "Can every soul be healed?",
+   "ref": "Book VIII, ch. 72",
+   "lines": [
+    62967,
+    63030
+   ],
+   "anchor": {
+    "line": 62981,
+    "words": "the Word shall prevail over the entire rational"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C3.S3",
+    "C3.S2"
+   ],
+   "establishes": "Origen holds that the Word will prevail over all rational creatures and that no evil in the mind is beyond his healing.",
+   "limit": "He calls the prophecies on this obscure, leaves open whether evil could ever arise again, and suggests that full agreement may be impossible for those still in the body."
+  },
+  {
+   "id": "p8",
+   "label": "Soldiers, public office and prayer for the emperor",
+   "ref": "Book VIII, chs. 73-75",
+   "lines": [
+    63034,
+    63124
+   ],
+   "anchor": {
+    "line": 63049,
+    "words": "And to those enemies of our faith"
+   },
+   "speaker": "Origen, quoting Celsus in order to answer him",
+   "questions": [
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "Origen says Christians will not fight under the king, but help by praying for those who fight in a righteous cause. They decline public office in order to serve the church.",
+   "limit": "One Christian apologist's answer to a challenge. It does not show that no Christian served as a soldier or official."
+  }
+ ]
+}

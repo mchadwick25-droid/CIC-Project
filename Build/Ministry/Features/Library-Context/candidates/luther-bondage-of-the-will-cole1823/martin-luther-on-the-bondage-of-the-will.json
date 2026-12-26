@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-bondage-of-the-will-cole1823/martin-luther-on-the-bondage-of-the-will",
+ "file": "luther_bondage-of-the-will_cole1823.txt",
+ "title": "Martin Luther on the Bondage of the Will (Cole's 1823 English translation)",
+ "row_ids": [
+  "luther_bondage-of-the-will_cole1823--martin-luther-on-the-bondage-of-the-will"
+ ],
+ "work_lines": [
+  135,
+  16229
+ ],
+ "in_brief": "Luther's long reply to Erasmus on free will, first published in 1525, in Henry Cole's 1823 English. Luther argues that without God's grace a person can will nothing but evil. The volume adds two letters about Erasmus. The scan is badly damaged, and several pairs of pages are missing, so every quotation needs checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is Martin Luther's reply to Erasmus's Diatribe on Free-Will, printed here in Rev. Henry Cole's English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Creator(s): Martin Luther"
+    },
+    {
+     "line": 273,
+     "words": "Martin Luther, to the venerable D. Erasmus"
+    },
+    {
+     "line": 102,
+     "words": "AND NOW TRANSLATED"
+    },
+    {
+     "line": 276,
+     "words": "I have been so long answering your Dia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page of this 1823 volume says the work was first published in 1525.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "FIRST PUBLISHED IN THE YEAR OF OUR LORD 1525"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Cole says he began on 23 December 1822 and translated from the edition Melanchthon published just after Luther's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "received and accepted the application, he sat down"
+    },
+    {
+     "line": 200,
+     "words": "1. The Work is translated from Melkncthon's"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Cole added the main division headings and numbered the sections. He marked quotations from Erasmus to separate exact words from summaries, but says the first three sheets do not make this distinction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "2. The division-heads of the Treatise"
+    },
+    {
+     "line": 212,
+     "words": "3. The subdividing Sections of the matter"
+    },
+    {
+     "line": 218,
+     "words": "4. The Quotations from the Diatribe, are, in the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "This is an English version. Cole says he kept Luther's wording as far as English allowed, and in places translated Scripture from Luther's own reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "retaining literally, as much of his own wordinq"
+    },
+    {
+     "line": 235,
+     "words": "are, in some instances, translated from his own words"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Luther says irksomeness, indignation and contempt damped his impulse to answer. His brethren pressed him, urging that Erasmus's authority should not be despised and that Christian truth was endangered in many hearts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 383,
+     "words": "your Diatribe, that my impetus to answer you was"
+    },
+    {
+     "line": 406,
+     "words": "without cause. My brethren in Christ press me to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Luther addresses Erasmus directly, from greeting to closing appeal. He also has other readers in view: those overthrown by the Diatribe who had not yet felt the Spirit's teaching in his writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 273,
+     "words": "Martin Luther, to the venerable D. Erasmus"
+    },
+    {
+     "line": 433,
+     "words": "those who have not yet felt the"
+    },
+    {
+     "line": 15117,
+     "words": "And now, my friend Erasmus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a long controversial treatise. Luther sets out three tasks: to confute the arguments for free will, to defend his own, and to contend for God's grace against it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4350,
+     "words": "confute the arguments adduced"
+    },
+    {
+     "line": 4359,
+     "words": "And, first of all, let us begin"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is one side of a sharp quarrel. Erasmus's views appear as Luther quotes, sums up and attacks them, so they should not be taken from here alone.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "4. The Quotations from the Diatribe, are, in the"
+    },
+    {
+     "line": 716,
+     "words": "dedaralions of yours amount to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Luther credits Erasmus alone with attacking the central point of the dispute, instead of wearying him with popery, purgatory and indulgences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15133,
+     "words": "ou alone in pre-eminent"
+    },
+    {
+     "line": 15135,
+     "words": "he grand turning point of the cause; and have not"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "After the treatise the volume prints two letters of Luther about Erasmus, one to an unnamed friend and one to Nicolas Armsdorff. The second refers back to this book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15209,
+     "words": "MARTIN LUTHER'S JUDGMENT"
+    },
+    {
+     "line": 15303,
+     "words": "MARTIN JiUTHEB TO NICOLAS ARMSDOFF"
+    },
+    {
+     "line": 16123,
+     "words": "Will proves to you how diflScult a task it is to cope"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The vendored file is an uncorrected scan with many character errors. Any quotation needs checking against a page image or better copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "Content note: OCR QUALITY IS MESSIER THAN THIS WORLD'S OTHER VENDORED"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Several pairs of pages are missing from this scan and the sense breaks: pages 54-55, 62-63, 84-85 and 156-157 among them. The image of God seated on the will breaks off at page 62.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2809,
+     "words": "where Ck>d wiU : as the Psahoai saith"
+    },
+    {
+     "line": 2813,
+     "words": "taniiot petfect"
+    },
+    {
+     "line": 3465,
+     "words": "I believe in the holy cathoHc"
+    },
+    {
+     "line": 3477,
+     "words": "baubles, which they could not say"
+    },
+    {
+     "line": 6115,
+     "words": "it can only go on to worse, and add to its sins"
+    },
+    {
+     "line": 6135,
+     "words": "is to be left to remain"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Luther's thesis is that no creature has free will. God foreknows and ordains all things, and a person without grace can do nothing but will evil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15064,
+     "words": "For if we believe it to be true, that God"
+    },
+    {
+     "line": 15075,
+     "words": "there can be no Free-will"
+    },
+    {
+     "line": 15099,
+     "words": "without grace, can do nothing but will evil"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The Library also holds the book Luther answers, Erasmus's Diatribe of 1524, in Latin. Its 1910 editor says Luther's reply cannot be understood without knowing it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt",
+     "line": 1,
+     "words": "De libero arbitrio"
+    },
+    {
+     "file": "erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt",
+     "line": 9,
+     "words": "the Latin text of the Diatribe of 1524"
+    },
+    {
+     "file": "erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt",
+     "line": 176,
+     "words": "ohne ihre Kenntnis ein Verständnis der demnächst"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "In a letter to Capito dated 9 July 1537, Luther says he scarcely cares to own any of his books except this one and the Catechism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_letters-of-martin-luther_currie1908.txt",
+     "line": 20404,
+     "words": "To  Wolfgang  Capito"
+    },
+    {
+     "file": "luther_letters-of-martin-luther_currie1908.txt",
+     "line": 20416,
+     "words": "I  scarcely  care  to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and translator's preface, lines 50-232; Luther's introduction, lines 269-478; conclusion, lines 15057-15201"
+  },
+  {
+   "field": "date",
+   "looked_in": "dates for the two appended letters about Erasmus: their headings and endings, lines 15205-15345 and 16104-16219"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Whether Scripture is clear",
+   "ref": "Preface, Sects. III-IV",
+   "lines": [
+    764,
+    1014
+   ],
+   "anchor": {
+    "line": 988,
+    "words": "But to be brief. The clearness of the scripture"
+   },
+   "speaker": "Luther, answering Erasmus",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Luther grants that some places are obscure through unfamiliar words and grammar, holds that their substance is plain in Christ, and distinguishes outward clearness in the preached word from inward understanding, which needs the Spirit.",
+   "limit": "Luther's argument against Erasmus, with Erasmus's position given as Luther reports it. The scan is badly damaged in places."
+  },
+  {
+   "id": "p2",
+   "label": "God foreknows nothing by chance",
+   "ref": "Preface, Sects. VIII-X",
+   "lines": [
+    1358,
+    1575
+   ],
+   "anchor": {
+    "line": 1416,
+    "words": "foreknows nothing by contingency"
+   },
+   "speaker": "Luther, answering Erasmus",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Luther holds that God foresees and does all things by an unchangeable will, that this overthrows free will, and that 'necessity' must not be heard as compulsion.",
+   "limit": "His own thesis, argued against Erasmus. Read the section on the word necessity (Sect. X) before citing the word."
+  },
+  {
+   "id": "p3",
+   "label": "The captive will that sins willingly",
+   "ref": "Preface, Sect. XXV",
+   "lines": [
+    2713,
+    2809
+   ],
+   "anchor": {
+    "line": 2789,
+    "words": "if we be tinder thei god of^ this iworld"
+   },
+   "speaker": "Luther, answering Erasmus",
+   "questions": [
+    "C4.S3",
+    "C13.S1"
+   ],
+   "establishes": "Without God's Spirit a person does evil willingly, not by force, and cannot change that will. Such people are held captive by 'the god of this world' until Christ, the stronger, takes them.",
+   "limit": "Luther's own teaching. The scan garbles the closing picture of the will that God sits upon, and the two pages that follow are missing."
+  },
+  {
+   "id": "p4",
+   "label": "The church and the saints are hidden",
+   "ref": "Exordium, Sects. XXXII-XXXIII",
+   "lines": [
+    3450,
+    3609
+   ],
+   "anchor": {
+    "line": 3539,
+    "words": "HE KEiSPS HIDDEN"
+   },
+   "speaker": "Luther, answering Erasmus",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Answering an appeal to the long agreement of the church, Luther says Christ preserved his church even under those wrongly called the church. True saints are hidden; he calls others saints by charity, not faith.",
+   "limit": "A reply within the dispute, aimed also at the Pope. Erasmus's objection appears as Luther states it. Two pages are missing after line 3465."
+  },
+  {
+   "id": "p5",
+   "label": "God preached and God hidden",
+   "ref": "Discussion, part first, Sect. LXIV",
+   "lines": [
+    6135,
+    6201
+   ],
+   "anchor": {
+    "line": 6162,
+    "words": "preached and God hidden"
+   },
+   "speaker": "Luther, answering Erasmus",
+   "questions": [
+    "C4.S3",
+    "C2.S2"
+   ],
+   "establishes": "Luther distinguishes God as given in his word, who desires that sinners be saved, from God hidden, who works life and death and whose will is to be adored, not searched.",
+   "limit": "Luther's answer on Ezekiel's saying about the death of a sinner. He declines to explain the hidden will. The two pages before this are missing, so the section's opening is lost."
+  },
+  {
+   "id": "p6",
+   "label": "Original sin and grace given freely",
+   "ref": "Discussion, part third, Sects. CLII-CLV",
+   "lines": [
+    13803,
+    14100
+   ],
+   "anchor": {
+    "line": 14043,
+    "words": "grace comes so free"
+   },
+   "speaker": "Luther, answering Erasmus",
+   "questions": [
+    "C4.S1",
+    "C4.S2"
+   ],
+   "establishes": "Luther argues from Paul that all are condemned by Adam's one sin, passed on by birth, not imitation, and that justification is by faith, grace coming to some who never sought it.",
+   "limit": "Luther's reading of Romans against Erasmus; he also sets aside Origen's threefold division of the person."
+  },
+  {
+   "id": "p7",
+   "label": "Why Luther would not want free will",
+   "ref": "Discussion, part third, Sect. CLXIV",
+   "lines": [
+    14814,
+    14878
+   ],
+   "anchor": {
+    "line": 14814,
+    "words": "openly confess, that I should not"
+   },
+   "speaker": "Luther, of himself",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "Luther says that if salvation rested on his own efforts he could never be certain he had done enough. Because God has taken it out of his will and promised it, he rests assured.",
+   "limit": "One man's testimony, offered as argument near the end of the book. He says his own years of striving taught him this 'to my bitter cost'."
+  },
+  {
+   "id": "p8",
+   "label": "Is God just? Three lights",
+   "ref": "Discussion, Sects. CLXV-CLXVI",
+   "lines": [
+    14880,
+    15053
+   ],
+   "anchor": {
+    "line": 15024,
+    "words": "light ofgracCy"
+   },
+   "speaker": "Luther, answering Erasmus",
+   "questions": [
+    "C14.S1",
+    "C4.S3"
+   ],
+   "establishes": "Luther says God's justice passes human judgment; the gospel answers why the wicked prosper by a life to come, and the light of glory will answer why God condemns those who cannot help sinning.",
+   "limit": "Luther's closing theodicy. He says the second question is insoluble by the light of grace, so it is not solved here."
+  }
+ ]
+}

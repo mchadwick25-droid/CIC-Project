@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "severus-of-antioch-select-letters-book6-part1-broo/select-letters-book-vi-part-1-letters-on-reconciling-the-sep",
+ "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+ "title": "Severus's letters on communion with the Egyptian church after the separated joined it (Sixth Book, Part I)",
+ "row_ids": [
+  "severus-of-antioch_select-letters-book6-part1_brooks1903--egypt-letters-reconciling-groups"
+ ],
+ "work_lines": [
+  5178,
+  6435
+ ],
+ "in_brief": "In exile, Severus writes that people long out of communion have joined the church in Egypt, and gives rules on communion, ministry and ordination. It is his own side's account. The letters also handle other disputes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Severus writes these letters in the first person, and speaks of his state of banishment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5875,
+     "words": "Cassian, Constantine, Antoninus, and the rest, Severus"
+    },
+    {
+     "line": 5373,
+     "words": "our state \" of banishment"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The headings of I.49, I.50, I.52 and I.55 place them after his banishment. Brooks's margins date I.49 and I.50 to 519-20, I.52 to 520-25 and I.55 to 525-31.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5172,
+     "words": "519 20. 4g"
+    },
+    {
+     "line": 5476,
+     "words": "519-20. 50. Of the sa)ue to the same John"
+    },
+    {
+     "line": 5761,
+     "words": "520-25. 52. Of the same to John and John"
+    },
+    {
+     "line": 6327,
+     "words": "525-31. 55. Of the same to Theodore presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "I.49, I.50 and I.52 go to two presbyters, both named John, and others. I.53 goes to Syrian bishops living in Alexandria, and I.55 to Theodore, head of the monastery of Romanus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5178,
+     "words": "Of the same to John and John presbyters and"
+    },
+    {
+     "line": 5871,
+     "words": "To the saintly God-loving brothers and fellow"
+    },
+    {
+     "line": 6327,
+     "words": "Of the same to Theodore presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Severus says a large number of people joined the church in Egypt. They had long not communicated, but were satisfied by records drawn up by the late Dioscorus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5203,
+     "words": "miserable self joined the catholic and orthodox church"
+    },
+    {
+     "line": 5205,
+     "words": "not communicated, but were satisfied by the minutes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Severus says Dioscorus, after receiving Severus's answer to his synodical letter, followed his advice as far as possible and satisfied those who were separated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5210,
+     "words": "after the sacred old man had received the epistle"
+    },
+    {
+     "line": 5214,
+     "words": "satisfied those who were separated"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The account of the reunion is Severus's own. He credits it to his own efforts, and reports being told in letters that trust in his reputation led people to communicate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5196,
+     "words": "followed these, through the efforts and endeavours"
+    },
+    {
+     "line": 5216,
+     "words": "It is because we have confidence in your reputation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are letters of direction, answering questions on who may receive communion, who may minister, and who may ordain. Several matters stand beside the Egyptian one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5621,
+     "words": "who are settled in the land of the Philistines"
+    },
+    {
+     "line": 5785,
+     "words": "As to clergymen who come from outside"
+    },
+    {
+     "line": 6374,
+     "words": "aiid that you must also have no vain hesitation about"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Brooks infers that the Syriac selection was translated from an existing Greek collection; the English is from the Syriac.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 275,
+     "words": "only, and that he therefore found the collection existing"
+    },
+    {
+     "line": 279,
+     "words": "A.S. 980 (669) by the presbyter Athanasius of Nisibis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "These letters are in E. W. Brooks's 1903 English translation of the Sixth Book, Part I, in a section on bishops, clergy and ordination.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Print Basis: Text and Translation Society"
+    },
+    {
+     "line": 619,
+     "words": "I. First section'-^; about bishops and clergymen and"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The book files these letters under bishops, clergy and ordination. I.49 and I.50 also deal at length with the ordination of Epimachus, a man twice married.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "I. First section'-^; about bishops and clergymen and"
+    },
+    {
+     "line": 5264,
+     "words": "beloved brother Epimachus, you know how distinct"
+    },
+    {
+     "line": 5509,
+     "words": "As to the religious Epimachus"
+    },
+    {
+     "line": 5296,
+     "words": "say that the man by his monastic habit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The file is a raw scan reading that may contain misreadings; quotations need checking by eye.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "NOTE ON THIS TRANSCRIPTION: the source is a raw OCR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "I.49 and I.50 are not printed whole: in both, the text jumps with the words \"And after other things\". In I.49 rows of dots also stand where a sentence breaks off.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5186,
+     "words": "And after other things. For do not think of me"
+    },
+    {
+     "line": 5222,
+     "words": "and cast them out [of] the way that leads"
+    },
+    {
+     "line": 5263,
+     "words": "And after other things. As to the devout and"
+    },
+    {
+     "line": 5619,
+     "words": "things. As to those who like the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Severus writes from hiding. He tells Theodore he lives in different places at different times; Brooks says he spent his later life mostly in hiding in Egypt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6332,
+     "words": "in hidino- and live in different"
+    },
+    {
+     "line": 201,
+     "words": "of his life lived for the most part in hiding in Egypt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "which group the long-separated people in Egypt had belonged to: letters I.49 and I.50, lines 5178-5642, and Brooks's introduction, lines 75-345"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Those long separated in Egypt join the church",
+   "ref": "I.49",
+   "lines": [
+    5178,
+    5258
+   ],
+   "anchor": {
+    "line": 5204,
+    "words": "in Egypt ; men who as you know for a long time had"
+   },
+   "speaker": "Severus, to the two Johns, archimandrites and others",
+   "questions": [],
+   "establishes": "Severus tells of people long out of communion who joined after Dioscorus's records satisfied them, and insists small stumbling blocks must still be removed.",
+   "limit": "His own account of the reunion and his part in it. It does not give the content of the records."
+  },
+  {
+   "id": "p2",
+   "label": "May a man twice married be a presbyter?",
+   "ref": "I.49, with the follow-up in I.50",
+   "lines": [
+    5263,
+    5368
+   ],
+   "anchor": {
+    "line": 5284,
+    "words": "No man who has been twice married"
+   },
+   "speaker": "Severus, to the two Johns, archimandrites and others",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Severus says a second marriage bars a man from ordination, and that a devout monastic life afterwards does not lift the bar. He suggests Epimachus share only in the prayers and other things.",
+   "limit": "His reading of the canons for one case, which he leaves to the recipients to judge. It concerns second marriage, not marriage as such.",
+   "read_with": "I.50, lines 5508-5563, where he lets Epimachus keep a presbyter's title but not offer the sacrifice"
+  },
+  {
+   "id": "p3",
+   "label": "Deaconesses ordained while living at home",
+   "ref": "I.49",
+   "lines": [
+    5406,
+    5438
+   ],
+   "anchor": {
+    "line": 5423,
+    "words": "of devout women living in their houses being ordained"
+   },
+   "speaker": "Severus, to the two Johns, archimandrites and others",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "While defending ordinations done by bishop Isidore, Severus remarks that ordaining devout women living in their own houses as deaconesses is very usual and spread over the whole world.",
+   "limit": "A passing remark in an argument about something else, and he softens it with \"if I may so say\". These lines do not describe the deaconesses' duties."
+  },
+  {
+   "id": "p4",
+   "label": "Sharing communion with a boy whose grandfather does not believe",
+   "ref": "I.50",
+   "lines": [
+    5578,
+    5642
+   ],
+   "anchor": {
+    "line": 5585,
+    "words": "churches in Alexandria and in Egypt, since it is now"
+   },
+   "speaker": "Severus, to the two Johns, archimandrites and others",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Severus says the Alexandrian and Egyptian churches are now free of communion with heretics, lets one child receive because his father believes, and wants no repeat of such cases.",
+   "limit": "One ruling on one family. He treats those in the land of the Philistines differently from doubters in Alexandria."
+  },
+  {
+   "id": "p5",
+   "label": "Clergy of right faith who are outside the communion",
+   "ref": "I.52",
+   "lines": [
+    5785,
+    5804
+   ],
+   "anchor": {
+    "line": 5786,
+    "words": "the correct faith but are not united in communion with"
+   },
+   "speaker": "Severus, to the two Johns and others",
+   "questions": [],
+   "establishes": "Outside clergy of correct faith may not minister, but are to be treated \"as with our own people\". A clergyman refusing communion with his own superiors may go to Alexandria's archbishop or the banished bishops.",
+   "limit": "His answer to a question from the two Johns, within a longer letter. It covers clergy he counts as sound in faith.",
+   "read_with": "I.52 as a whole, from line 5761"
+  },
+  {
+   "id": "p6",
+   "label": "One church of Syrian exiles and Egyptian bishops",
+   "ref": "I.55",
+   "lines": [
+    6327,
+    6435
+   ],
+   "anchor": {
+    "line": 6370,
+    "words": "in Egypt, and that you must reckon that to be one"
+   },
+   "speaker": "Severus, to Theodore, archimandrite",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "Severus tells Theodore to make no distinction between bishops banished from the East and bishops in Egypt, and to have monks ordained by the Egyptian bishops after testing.",
+   "limit": "His counsel to monasteries banished from Palestine that hold communion with him. The church he calls one is that of his own communion."
+  }
+ ]
+}

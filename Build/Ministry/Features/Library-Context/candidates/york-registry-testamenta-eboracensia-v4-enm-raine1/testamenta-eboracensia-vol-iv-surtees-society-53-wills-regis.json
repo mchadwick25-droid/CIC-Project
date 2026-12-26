@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "work_key": "york-registry-testamenta-eboracensia-v4-enm-raine1/testamenta-eboracensia-vol-iv-surtees-society-53-wills-regis",
+ "file": "york-registry_testamenta-eboracensia-v4-enm_raine1869.txt",
+ "title": "Wills registered at York, Testamenta Eboracensia volume IV (Surtees Society, 1869)",
+ "row_ids": [
+  "york-registry_testamenta-eboracensia-v4-enm_raine1869--testamenta-eboracensia-vol-iv-surtees-society-53-wills-registered-at-york-mostly-of-the-1460s-to-1509"
+ ],
+ "work_lines": [
+  156,
+  28142
+ ],
+ "in_brief": "A selection of York wills, in Latin and English, printed in 1869 with genealogical footnotes and an index. It runs to the start of Henry VIII's reign. The editor shortened wills where he could. Testators arrange burial, prayers, alms, schooling and property.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The fourth volume is a selection of wills from the York registry, printed with genealogical footnotes and an index.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "covers a period of about twenty-five years"
+    },
+    {
+     "line": 193,
+     "words": "devoted to genealogy it seemed inadvisable"
+    },
+    {
+     "line": 212,
+     "words": "added to the value of this volume by a capital"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The wills are by many testators. The Surtees Society resolved in December 1868 that its Secretary, James Raine, should prepare the volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "Resolved, That a fourth"
+    },
+    {
+     "line": 140,
+     "words": "At a meeting of the Council"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Notes signed R. H. S. are by Mr. Skaife, whom the editor also credits with the index.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "Por the notes to which the initials of R. H. S."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor says the volume covers about twenty-five years and brings the series down to the start of Henry VIII's reign.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "covers a period of about twenty-five years"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The wills are in Latin and in English: Archbishop Rotherham writes in Latin, John Carre of York in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8605,
+     "words": "condo testamentum meum, prout inferius"
+    },
+    {
+     "line": 1891,
+     "words": "sometyme mayre of the citee of York"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The volume was prepared as one of the Surtees Society's publications, with notes weighted toward genealogy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "should be prepared by the Secretary, if possible"
+    },
+    {
+     "line": 193,
+     "words": "devoted to genealogy it seemed inadvisable"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The wills set out what is to be done at and after death. Carre, in good health, orders prayers for his soul and wax for his burial; Joan Chamberleyn leaves money for poor children's schooling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1891,
+     "words": "in gude whart and gude hele"
+    },
+    {
+     "line": 1944,
+     "words": "to be maide for to bym aboute my bodie"
+    },
+    {
+     "line": 12230,
+     "words": "to the exhibicion of pure chylder"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor abridged wills where he could and generally dropped formal and valueless details, so a printed will may not be whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "Editor has not scrupled to abridge his materials where"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor judges that wills become less interesting after the early sixteenth century, though no less useful to genealogists. This is his taste, stated in 1869.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "Wills preserved at York become gradually less in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "There is no glossary. The editor says genealogical notes took the space, and a larger glossary of northern words was planned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "no glossary has been appended"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Rotherham's will is copied from the Dean and Chapter register, damaged by damp; bracketed words are supplied from Hearne's printed edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8586,
+     "words": "which is taken from the register of the dean and chapter"
+    },
+    {
+     "line": 8588,
+     "words": "The York register has suffered from damp"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "A list of marriage licences, dispensations and vows of chastity at the end completes the one in volume III with earlier and omitted entries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19983,
+     "words": "I now complete the list"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned text is damaged: words and names are often misread, and footnotes run into the wills. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2040,
+     "words": "bewit 1 beddys to be"
+    },
+    {
+     "line": 8586,
+     "words": "This cop3', which is taken"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Not every will comes from York: headings show that some, such as Richard Scrope's and Anne Scrope's, were taken from registers at Doctors' Commons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "at Doctors' Commons, 390"
+    },
+    {
+     "line": 9168,
+     "words": "Home at Doctors' Commons."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "the preface and the addenda, lines 156-322"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A York mayor's burial, prayers and alms, 1487",
+   "ref": "XVI, will of John Carre",
+   "lines": [
+    1886,
+    2118
+   ],
+   "anchor": {
+    "line": 1891,
+    "words": "sometyme mayre of the citee of York"
+   },
+   "speaker": "John Carre, former mayor of York, in English",
+   "questions": [
+    "C12.S5",
+    "C10.S4",
+    "C4.S7",
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Carre orders wax, torches and poor torchbearers, rings for Our Lady's image, friars' trentals, money for prisoners, anchoresses and lepers, marriage gifts for poor girls, beds, and road repairs.",
+   "limit": "A wealthy former mayor's arrangements for his soul; they show what one man of means provided, not what most townspeople could."
+  },
+  {
+   "id": "p2",
+   "label": "An archbishop explains the college he founded at Rotherham, will of 1498",
+   "ref": "LXXIII, will of Thomas Rotherham",
+   "lines": [
+    8560,
+    8736
+   ],
+   "anchor": {
+    "line": 8633,
+    "words": "quia natus fui in villa"
+   },
+   "speaker": "Thomas Rotherham, archbishop of York, in Latin",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Rotherham recalls the teacher of grammar who taught him in his birthplace, and provides free grammar, song, writing and reckoning, with chantry priests to live in common.",
+   "limit": "A founder's own account of his motives and plans. He dates the foundation-laying to Edward IV's twenty-second year, before this will. Bracketed words come from a printed copy; the register is damaged."
+  },
+  {
+   "id": "p3",
+   "label": "An archbishop's thousand Masses and closing statement of faith, 1498",
+   "ref": "LXXIII, will of Thomas Rotherham",
+   "lines": [
+    9054,
+    9120
+   ],
+   "anchor": {
+    "line": 9106,
+    "words": "Protestor etiam quod in passione"
+   },
+   "speaker": "Thomas Rotherham, in Latin",
+   "questions": [
+    "C4.S1",
+    "C3.S5"
+   ],
+   "establishes": "Rotherham orders a thousand Masses after his death that his soul be treated more gently. He rests his hope on Christ's passion and the sacraments, and renounces beforehand anything said, when dying, against the Church.",
+   "limit": "A formal declaration by a senior churchman in his will. It shows what he chose to declare, not the belief of ordinary people."
+  },
+  {
+   "id": "p4",
+   "label": "A York widow who had taken a vow, 1502",
+   "ref": "CV, will of Dame Joan Chamberleyn",
+   "lines": [
+    12115,
+    12257
+   ],
+   "anchor": {
+    "line": 12119,
+    "words": "I, dame Jane Chaumerleyn"
+   },
+   "speaker": "Dame Jane Chaumerleyn, vowess, of York",
+   "questions": [
+    "C12.S5",
+    "C7.S7",
+    "C10.S4",
+    "C3.S5"
+   ],
+   "establishes": "She asks burial before Saint Ursula's image, poor torchbearers, her wedding ring, girdle and beads for Saint Anne's image, her priest's pilgrimage to Canterbury for her, schooling for poor children, marriage help and daily Masses.",
+   "limit": "One rich widow's bequests. Footnotes about her vow and her husband's will are the editor's additions."
+  }
+ ]
+}

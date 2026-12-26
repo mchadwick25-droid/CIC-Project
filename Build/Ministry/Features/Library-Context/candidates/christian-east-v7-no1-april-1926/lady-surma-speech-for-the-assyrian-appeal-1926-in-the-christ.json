@@ -1,0 +1,353 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v7-no1-april-1926/lady-surma-speech-for-the-assyrian-appeal-1926-in-the-christ",
+ "file": "christian-east_v7-no1-april-1926.txt",
+ "title": "Lady Surma's broadcast speech for the Assyrian appeal (1926)",
+ "row_ids": [
+  "christian-east_v7-no1-april-1926--surma-speech-for-the-assyrian-appeal-1926"
+ ],
+ "work_lines": [
+  3612,
+  3682
+ ],
+ "in_brief": "Lady Surma, the Assyrian Patriarch's aunt, asks British listeners to help her uprooted people regain their homeland or be cared for. She speaks of their faith, losses and loyalty to Britain. The Christian East printed the broadcast speech in April 1926.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The journal presents the speech as Lady Surma d'Bait Mar Shimun's own words, printed verbatim, with Canon Douglas's introduction before it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3451,
+     "words": "A report of the farewell given Lady Surma"
+    },
+    {
+     "line": 3453,
+     "words": "her own speech and the words with which, Canon Douglas"
+    },
+    {
+     "line": 3465,
+     "words": "Lady Surma d’ Bait Mar Shimun is here"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The journal says the introduction and speech were broadcast on 17 February; it printed them in its April 1926 number.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3460,
+     "words": "on February 17th"
+    },
+    {
+     "line": 289,
+     "words": "APRIL, 1926.] VII. No.1."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The speech was broadcast by the British Broadcasting Company. She addresses British hearers and thanks the people of London for money to feed and house refugees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3456,
+     "words": "by the goodness of the British Broadcasting"
+    },
+    {
+     "line": 3631,
+     "words": "even you British cannot understand"
+    },
+    {
+     "line": 3671,
+     "words": "thanks to he generous people of London"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It served an appeal for Assyrian refugees. The journal says £70,000 was needed for seed and tools on land assigned by the King of Iraq.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3433,
+     "words": "The King of Iraq has assigned territory"
+    },
+    {
+     "line": 3437,
+     "words": "£70,000 is required"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short broadcast plea, spoken in the first person for her nation, which ends by asking listeners to pray the Lord's Prayer for her people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3644,
+     "words": "But I speak to"
+    },
+    {
+     "line": 3677,
+     "words": "pray it sometimes for my sisters and brothers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Canon Douglas introduces her as aunt of the Assyrians' hereditary chieftain and Archbishop, and as a source of courage to her people during the War.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3600,
+     "words": "She is the aunt of the present"
+    },
+    {
+     "line": 3602,
+     "words": "During the War she was the soul of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "A 1920 review in the same journal quotes the Archbishop of Canterbury: she was sister of two patriarchs, technically set apart as a religious, and educated by a mission priest.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v1-no3-september-1920.txt",
+     "line": 4792,
+     "words": "niece of the Patriarch Reuil Mar Shimun"
+    },
+    {
+     "file": "christian-east_v1-no3-september-1920.txt",
+     "line": 4793,
+     "words": "who is technically set apart as a religious"
+    },
+    {
+     "file": "christian-east_v1-no3-september-1920.txt",
+     "line": 4796,
+     "words": "of our most devoted mission priests"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She speaks as an Assyrian Christian pleading her own people's cause, stressing that they fought for England and stayed faithful to the Cross and the Union Jack.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3641,
+     "words": "We knew the risk we ran when we fought for"
+    },
+    {
+     "line": 3643,
+     "words": "because it has been faithful to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The journal prints the speech in English. She says she will now say the Lord's Prayer in Syriac; the journal reports that she recited it in Aramaic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3678,
+     "words": "I will say it now in Syriac"
+    },
+    {
+     "line": 3682,
+     "words": "then recited the Lord's Prayer in Aramaic"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text is in The Christian East, volume VII, number 1, read here in an uncorrected scan where page headings, stray marks and misread letters interrupt the words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "APRIL, 1926.] VII. No.1."
+    },
+    {
+     "line": 3665,
+     "words": "48 THE CHRISTIAN EAST"
+    },
+    {
+     "line": 3671,
+     "words": "thanks to he generous people"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "She herself claims descent from the ancient Assyrians and conversion by the Apostle Thaddeus (Addai). A 1920 review in the same journal begins the Assyrian Church's history in the third century.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3615,
+     "words": "We are the last survivors of the ancient"
+    },
+    {
+     "line": 3616,
+     "words": "We became Christians at"
+    },
+    {
+     "file": "christian-east_v1-no3-september-1920.txt",
+     "line": 4820,
+     "words": "of that history of the Assyrian Church which begins in the third century"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The same pages differ on the young Patriarch's age: the journal says he is eighteen, while Canon Douglas's introduction calls him a lad of seventeen.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3394,
+     "words": "he is now eighteen years old"
+    },
+    {
+     "line": 3602,
+     "words": "is a lad of seventeen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Refugee figures differ. The journal puts 30,000 Assyrians in Iraq and 70,000 in Persia and Russia; she says 30,000 wait in Iraq and Persia, perhaps under 100,000 remaining.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3424,
+     "words": "settling tre 30,000 Assynans now"
+    },
+    {
+     "line": 3425,
+     "words": "70,000 scattered through Persia and Russia"
+    },
+    {
+     "line": 3627,
+     "words": "people—less, perhaps, than 100,000"
+    },
+    {
+     "line": 3629,
+     "words": "Thirty thousand of us are waiting in Iraq and Persia"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "An earlier number of the journal calls her Regent of the Assyrian Nation and reports another speech of hers, delivered in Syriac and interpreted into English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v6-no4-january-1926.txt",
+     "line": 143,
+     "words": "Lady Surma d’Bait Mar Shimun, Regent of the Assyrian"
+    },
+    {
+     "file": "christian-east_v6-no4-january-1926.txt",
+     "line": 249,
+     "words": "her speech in Syriac, which was interpreted"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Canon Douglas's introduction says that by the days of Christ the Assyrians had come to think of themselves as Syrians and spoke the Syrian language, the tongue he says Christ spoke.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3499,
+     "words": "until in the days of Christ they had come to think of themselves as"
+    },
+    {
+     "line": 3502,
+     "words": "tongue spoken by Christ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where she stood when she spoke: the journal's heading note and introduction, lines 3446-3610, and the speech, lines 3612-3685"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who the Assyrians are and what they have lost",
+   "ref": "Speech, first part",
+   "lines": [
+    3612,
+    3636
+   ],
+   "anchor": {
+    "line": 3616,
+    "words": "We became Christians at"
+   },
+   "speaker": "Lady Surma, speaking for her nation",
+   "questions": [
+    "C6.S9",
+    "C12.S6"
+   ],
+   "establishes": "She traces their faith to the Apostle Thaddeus, recalls missions to China and India, and describes exile, massacre, enslaved women and girls, and love for their homeland.",
+   "limit": "One speaker's account in a fund-raising broadcast. Her account of origins and past greatness is her people's claim as she tells it."
+  },
+  {
+   "id": "p2",
+   "label": "Loyalty, the plea for land, and the Lord's Prayer",
+   "ref": "Speech, second part",
+   "lines": [
+    3637,
+    3682
+   ],
+   "anchor": {
+    "line": 3676,
+    "words": "say the Lord’s Prayer. for you often"
+   },
+   "speaker": "Lady Surma, speaking to British listeners",
+   "questions": [
+    "C12.S6",
+    "C12.S2"
+   ],
+   "establishes": "She says their ancestors suffered for the Gospel and her people risked all for England, asks for their homeland or at least care, and offers to say the Lord's Prayer in Syriac.",
+   "limit": "An appeal shaped for a British audience in 1926. It shows how she framed faith and loyalty then. That her words and accent match those heard from Christ is her own assertion."
+  }
+ ]
+}

@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "marie-de-l-incarnation-quebec-ecrits-spirituels-et/marie-de-l-incarnation-crits-spirituels-et-historiques-ed-ja-2",
+ "file": "marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930.txt",
+ "title": "Marie de l'Incarnation, Spiritual and Historical Writings, volume 2: retreats and the 1654 Relation (Jamet, 1930)",
+ "row_ids": [
+  "marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930--ecrits-spirituels-t2"
+ ],
+ "work_lines": [
+  44,
+  27648
+ ],
+ "in_brief": "French writings of the Ursuline Marie de l'Incarnation in Albert Jamet's 1930 edition: prayer notes from two retreats at Tours, and the life account she finished at Quebec in 1654 for her son, at her director's command. Editors' prefaces and notes are set among her words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Relation of 1654 is Marie de l'Incarnation's account of her own life, written at her son's request and on her director's order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5948,
+     "words": "prière de son fils et sur"
+    },
+    {
+     "line": 7747,
+     "words": "ayant été commandé de celui qui me tient"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Jamet's preface says she finished the Relation on 4 August 1654, after an earlier draft was lost in the monastery fire of December 1650.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6131,
+     "words": "achevé le 4 août 1654"
+    },
+    {
+     "line": 6127,
+     "words": "détruisit ce"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The headings date the two retreats 1634 and 1636. Jamet's own preface puts the second in the first half of 1635, and thinks the first more likely 1634.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 749,
+     "words": "DE DIX JOURS (1634)"
+    },
+    {
+     "line": 3137,
+     "words": "DE HUIT JOURS (1636)"
+    },
+    {
+     "line": 287,
+     "words": "La  seconde  Retraite  est  de  la  première"
+    },
+    {
+     "line": 521,
+     "words": "Retraite nous semblerait-elle plutôt de 1634"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The retreat notes belong to her Tours writings; the Relation of 1654 was written at Quebec.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Ursuline à Tours,"
+    },
+    {
+     "line": 5946,
+     "words": "écrit de Marie de l'Incarnation à Québec"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Relation was private. Jamet says she had expressly forbidden her son to pass it to anyone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6672,
+     "words": "Marie ayant fait défense expresse"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Her son pressed for her notes over years. Her director, the Jesuit Jérôme Lalemant, ordered her to take the work up again.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6127,
+     "words": "Sur de nouvelles prières de Dom Claude"
+    },
+    {
+     "line": 6129,
+     "words": "sur l'ordre du P. Jérôme Lalemant"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "She told her son it was a summary of all her experiences, inward and outward, including how she had raised him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6338,
+     "words": "je parle de toutes mes aventures"
+    },
+    {
+     "line": 6343,
+     "words": "vous ai élevé"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is one woman's first-person account of how God led her in prayer and mission, written looking back over many years.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6189,
+     "words": "la conduite qu'elle avait tenue sur"
+    },
+    {
+     "line": 7747,
+     "words": "ayant été commandé de celui qui me tient"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The writings are in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: fra"
+    },
+    {
+     "line": 7777,
+     "words": "voulant mettre des dispositions"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Jamet says her original is lost. He prints a copy kept by the Ursulines of Trois-Rivières, probably made in France, with 1672 and 1700 as its outer dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6545,
+     "words": "aujourd'hui perdu. Dom Claude Martin"
+    },
+    {
+     "line": 6588,
+     "words": "conservé aux archives des Ursulines des Trois"
+    },
+    {
+     "line": 6718,
+     "words": "années 1672 à 1700"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "For the 1654 account, Jamet prints the Trois-Rivières copy with variants from Martin's 1677 Life below. Brackets in the text mark words this edition supplies; in the variants, words found only in the Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7711,
+     "words": "les suppléances faites au texte du Manuscrit"
+    },
+    {
+     "line": 7729,
+     "words": "les parties propres à la Vie"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The retreat notes are not purely hers. Martin said he filled gaps in them, keeping her sense; Jamet says her text can rarely be separated from reworking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 702,
+     "words": "J'ai trouvé ces Méditations vides"
+    },
+    {
+     "line": 417,
+     "words": "remaniements de l'imprimé"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Her 1656 Supplement, answering her son's questions on the Relation, survives only as fragments that he placed in his Life of her.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25780,
+     "words": "Marie composa sa réponse"
+    },
+    {
+     "line": 25793,
+     "words": "fournissait aux passages"
+    },
+    {
+     "line": 25792,
+     "words": "plus aujourd'hui le Mémoire de 1656"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Jamet judges Martin's doctrinal corrections to the printed Relation insignificant, on the evidence of the Trois-Rivières copy. That is the editor's verdict.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6584,
+     "words": "doctrinales sont insignifiantes"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Her account of Indigenous girls uses the word 'Sauvages' and describes their dirt and smell, alongside her declared love for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19775,
+     "words": "La saleté des filles sauvages"
+    },
+    {
+     "line": 19818,
+     "words": "est toujours la même"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "Jamet says she made the retreat notes for her own use and to show her director.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "Marie avait pris ces notes sur son oraison pour son usage"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A child's dream of Christ",
+   "ref": "Relation of 1654, first state of prayer, I",
+   "lines": [
+    7774,
+    7900
+   ],
+   "anchor": {
+    "line": 7822,
+    "words": "Voulez-vous être à moi"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "At about seven she dreamed that Christ came from the sky, embraced her and asked if she would be his; she says it left a bent toward good.",
+   "limit": "Her memory of childhood, written in her fifties. Bracketed words in her text are supplied by the editor; the variants below come from the printed Life."
+  },
+  {
+   "id": "p2",
+   "label": "Daily communion and bodily penance",
+   "ref": "Relation of 1654, article XIV",
+   "lines": [
+    11279,
+    11374
+   ],
+   "anchor": {
+    "line": 11292,
+    "words": "communion journalière"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C7.S2",
+    "C8.S5"
+   ],
+   "establishes": "She found her chief relief in daily communion, insisted the Host was the incarnate Word, and describes beating her body and wearing a hair shirt.",
+   "limit": "One woman's severe practice, as she tells it of herself."
+  },
+  {
+   "id": "p3",
+   "label": "Temptations: the devil and her son",
+   "ref": "Relation of 1654, article XV",
+   "lines": [
+    11375,
+    11513
+   ],
+   "anchor": {
+    "line": 11377,
+    "words": "que je passasse par diverses"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "She tells of the devil urging her to drop her penances and obedience to a director, and of anguish that choosing poverty for her son and herself had burdened her conscience.",
+   "limit": "Her own reading of an inner struggle; her director reassured her, and she says the temptation did not then lessen."
+  },
+  {
+   "id": "p4",
+   "label": "Carried in spirit to all nations",
+   "ref": "Relation of 1654, the apostolic spirit",
+   "lines": [
+    16262,
+    16436
+   ],
+   "anchor": {
+    "line": 16268,
+    "words": "l'esprit apostolique, qui n'était"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C3.S7",
+    "C11.S6"
+   ],
+   "establishes": "In prayer she travelled in spirit to the Indies, Japan, America and Canada, saw demons ruling unreached souls, and pleaded with the Father for them.",
+   "limit": "A seventeenth-century nun's vision and conviction about people outside the faith; it shows her motive, not their view."
+  },
+  {
+   "id": "p5",
+   "label": "God's command to go to Canada",
+   "ref": "Relation of 1654, article XLI",
+   "lines": [
+    16568,
+    16660
+   ],
+   "anchor": {
+    "line": 16610,
+    "words": "Canada que je t'ai fait voir"
+   },
+   "speaker": "Marie de l'Incarnation, reporting words she attributes to God",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "She says God told her in prayer that the country shown her was Canada and that she must go and make a house for Jesus and Mary.",
+   "limit": "Her report of an inward experience, written many years later; words in brackets in her text are supplied by the editor."
+  },
+  {
+   "id": "p6",
+   "label": "Teaching Indigenous girls and learning their language",
+   "ref": "Relation of 1654, first years at Quebec",
+   "lines": [
+    19558,
+    19830
+   ],
+   "anchor": {
+    "line": 19775,
+    "words": "La saleté des filles sauvages"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C8.S7",
+    "C10.S4"
+   ],
+   "establishes": "She recounts smallpox in the crowded house, hard study of an Indigenous language, instruction for baptism, and washing, clothing and fondly holding orphan girls.",
+   "limit": "The missionary's side only, in the language of her time; the girls and their families do not tell it."
+  },
+  {
+   "id": "p7",
+   "label": "The monastery fire, taken as God's chastening",
+   "ref": "Relation of 1654, the fire of 1650, and article LXII",
+   "lines": [
+    23086,
+    23474
+   ],
+   "anchor": {
+    "line": 23088,
+    "words": "qui fut notre incendie"
+   },
+   "speaker": "Marie de l'Incarnation",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "She tells how a novice's banked coals burned the monastery and the sisters stood calm in the snow. She believed her own sins the cause, accepted it as a good father's chastisement, and blessed God.",
+   "limit": "Her reading of her own loss. She blames her own sins, not her sisters'; it is not a rule about why others suffer."
+  },
+  {
+   "id": "p8",
+   "label": "Claude Martin on following grace in prayer",
+   "ref": "Martin's preface to the Retreats",
+   "lines": [
+    600,
+    700
+   ],
+   "anchor": {
+    "line": 644,
+    "words": "Dieu opère dans les âmes en mille"
+   },
+   "speaker": "Claude Martin, her son and first editor",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Martin says her director gave her Scripture texts but left her free, and that God works in souls in a thousand ways, to be judged by their fruit.",
+   "limit": "Her son's advice to readers, not her own words. He names Raymond de Saint-Bernard as the director; Jamet thinks his memory is probably at fault."
+  }
+ ]
+}

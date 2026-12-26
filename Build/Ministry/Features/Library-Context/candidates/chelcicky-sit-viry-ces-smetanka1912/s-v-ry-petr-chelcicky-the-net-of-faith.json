@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "chelcicky-sit-viry-ces-smetanka1912/s-v-ry-petr-chelcicky-the-net-of-faith",
+ "file": "chelcicky_sit-viry-ces_smetanka1912.txt",
+ "title": "The Net of Faith (Síť víry), Peter of Chelčice, in Czech",
+ "row_ids": [
+  "chelcicky_sit-viry-ces_smetanka1912--sit-viry-petr-chelcicky-the-net-of-faith"
+ ],
+ "work_lines": [
+  407,
+  20722
+ ],
+ "in_brief": "A long Czech treatise by the layman Peter of Chelčice, printed in 1521. It argues that wealth and worldly power tore the church's net of faith, and measures the church of its day by Christ's law and the first Christians. The held text is uncorrected scan text of a 1912 edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface to the 1521 printing names the author as Peter of Chelčice, a man well known to Master Rokycana.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1049,
+     "words": "jménem Petra z Chelčic"
+    },
+    {
+     "line": 1050,
+     "words": "za času mistra Rokycana, mistru velmi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The 1521 preface calls the author a layman unlearned in Latin. It says many priests called his books mistaken and heretical, while people of many estates welcomed them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1106,
+     "words": "v latině neučený byl"
+    },
+    {
+     "line": 1069,
+     "words": "bludnými a kacieřskými"
+    },
+    {
+     "line": 1101,
+     "words": "Tyto kniehy i jiné Petra Chelčického mnozie lidé"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Smetánka, following Goll, places the writing in the kingless years after Albrecht of Austria's death, from 1440; the end year is damaged in this scan.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 425,
+     "words": "za bezkráloví po smrti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Smetánka rejects F. Bartoš's view, which linked a passage to George of Poděbrady and made the book later than a tract whose year is damaged in the scan.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "měla na liřího Poděbradského"
+    },
+    {
+     "line": 480,
+     "words": "pokládám za mglné"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The 1521 printing closes by saying the book was finished at the Vilémov monastery that year, on the Thursday before All Saints, through Chval Dubánek's care.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18504,
+     "words": "Skonávají se kniehy"
+    },
+    {
+     "line": 18507,
+     "words": "tisícieho pětistého dvadcátého prvnieho"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The 1521 preface describes a book in two parts: how ruin entered the church, and how the many bands within it arose and spread.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1189,
+     "words": "knih těchto zavierá v sobe"
+    },
+    {
+     "line": 1197,
+     "words": "kněh těchto zavierá v sobě"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The author says the worst time has come, full of deception, and that he and others of the last age want to look back to the first things and hold to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1225,
+     "words": "Nebo již jest došel^) čas najhoršie"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It argues that pope and emperor, the two great whales, entered the net of faith and tore it until little was left whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2952,
+     "words": "Petrova velmi zedrána, když jsta ta dva velryby"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author says he does not scorn secular power: it is good as God uses it, and the world needs it like a strong fence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12080,
+     "words": "tupuji. Nic toho neříkaj"
+    },
+    {
+     "line": 12086,
+     "words": "Moc světská svět zpravuje"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "It answers opponents from the council of Basel: an auditor who rejected the Czechs' appeal to the first church for the chalice, and Master Jiljí, who defended putting offenders to death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2691,
+     "words": "duovodové v Bazílei potupeni"
+    },
+    {
+     "line": 9662,
+     "words": "mistr  Jiljí,  že  zákon"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Smetánka says the book is not wholly original: Waldensians influenced it, probably giving its view that worldly power is unchristian; so did Wyclif, quoted as 'Protiva', and Hus's booklet on simony.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 781,
+     "words": "není dílo zcela původní"
+    },
+    {
+     "line": 786,
+     "words": "asi názor o nekřestanskosti světské"
+    },
+    {
+     "line": 790,
+     "words": "Chelčický nesouhlasí s učením"
+    },
+    {
+     "line": 796,
+     "words": "byly přímou předlohou Husovy Knížky"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in old Czech, transcribed here from the 1521 printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 809,
+     "words": "Základem byl tisk z r. 1521"
+    },
+    {
+     "line": 9,
+     "words": "Language: ces"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Smetánka's 1912 Prague edition is meant chiefly for general readers. He marks his additions in square brackets and words to drop in round ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 804,
+     "words": "Vydání toto určeno je především čtenářům neodborným"
+    },
+    {
+     "line": 812,
+     "words": "Co jsem přidal, na"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Smetánka warns that some places remain corrupt even after his corrections. The held file is also uncorrected scan text with its own errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 811,
+     "words": "nejedno místo zůstalo porušeno"
+    },
+    {
+     "line": 13,
+     "words": "including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Some chapters also stand in a chapter-library manuscript of 1508, D 82, which Smetánka saw after printing and used for variants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 818,
+     "words": "kapitulní rukopis D 82"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Smetánka sums up its teaching on the state: secular power is necessary for wicked people, but a Christian must not take part in it, even to improve them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "křesťan  se  ji  nesmi"
+    },
+    {
+     "line": 673,
+     "words": "křesťan  se  jí  činně  neúčastni"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the book was written: Smetánka's preface, lines 407-960, and the 1521 preface, lines 1041-1200"
+  },
+  {
+   "field": "audience",
+   "looked_in": "an intended first audience named by the author: the opening chapter, lines 1209-1275, and both prefaces"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The net is Christ's word and all Scripture",
+   "ref": "Part I, ch. 2",
+   "lines": [
+    1450,
+    1538
+   ],
+   "anchor": {
+    "line": 1479,
+    "words": "sieti najprvé sú Kristovy a potom Petrovy"
+   },
+   "speaker": "Chelčický",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "The apostles' net is Christ's word, his law, and all Scripture from God; its truths hang together like knots and draw believers out of the sea of this world.",
+   "limit": "Chelčický's own spiritual reading of Luke 5. It is preaching by image, not an argument about which books belong in Scripture."
+  },
+  {
+   "id": "p2",
+   "label": "Christians should not sue one another",
+   "ref": "Part I, chs. 8-9",
+   "lines": [
+    2202,
+    2421
+   ],
+   "anchor": {
+    "line": 2250,
+    "words": "že svati tento svét sauditi budau"
+   },
+   "speaker": "Chelčický, answering an opponent on 1 Corinthians 6",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Christians cannot follow Christ while bringing suits under heathen-style town law; Paul allowed judging among themselves only as a lesser evil, and preferred suffering wrong.",
+   "limit": "One writer's strict reading of Paul. It shows what he held, not how Czech Christians settled disputes."
+  },
+  {
+   "id": "p3",
+   "label": "The first church against the church of Basel",
+   "ref": "Part I, chs. 12-13",
+   "lines": [
+    2612,
+    2868
+   ],
+   "anchor": {
+    "line": 2655,
+    "words": "sta let po vstúpenie Kristovu"
+   },
+   "speaker": "Chelčický, quoting and answering the Basel auditor",
+   "questions": [
+    "C6.S4",
+    "C7.S4"
+   ],
+   "establishes": "He holds up three centuries of martyr church under apostolic teaching alone, and mocks the claim that later ornaments, organs and rites made the church wiser.",
+   "limit": "A polemical picture of early history. The auditor's words reach us only as Chelčický quotes them in order to answer them."
+  },
+  {
+   "id": "p4",
+   "label": "Pope and emperor tear the net",
+   "ref": "Part I, ch. 14",
+   "lines": [
+    2869,
+    3037
+   ],
+   "anchor": {
+    "line": 2952,
+    "words": "Petrova velmi zedrána, když jsta ta dva velryby"
+   },
+   "speaker": "Chelčický",
+   "questions": [
+    "C9.S3",
+    "C6.S8"
+   ],
+   "establishes": "When the highest priest accepted wealth and lordship from the emperor, two great whales entered the net; he repeats a story of the emperor leading the priest through Rome on a horse.",
+   "limit": "He credits the scene of the horse ride through Rome to writers who, he says, recorded it for later times. The passage shows his view of history, not what happened in the fourth century."
+  },
+  {
+   "id": "p5",
+   "label": "Soldiers, John the Baptist and war",
+   "ref": "Part I, chs. 39-41",
+   "lines": [
+    7048,
+    7322
+   ],
+   "anchor": {
+    "line": 7071,
+    "words": "jim Jan: Nižádného nepotlačujie"
+   },
+   "speaker": "Chelčický, quoting a defence of war (margin: Augustine) and answering it",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Against using John's advice to soldiers to justify Christian war, he says John taught under Moses' law, while Christ commands turning the other cheek and loving enemies.",
+   "limit": "The case for war is stated here to be refuted. The reply is one Czech writer's, against what he calls the Roman church."
+  },
+  {
+   "id": "p6",
+   "label": "When rulers command war",
+   "ref": "Part I, ch. 55",
+   "lines": [
+    8654,
+    8729
+   ],
+   "anchor": {
+    "line": 8702,
+    "words": "s kým by páni na vojnu jeli"
+   },
+   "speaker": "Chelčický, citing teachers on obedience",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "If subjects may not obey rulers in what God forbids, as teachers say, lords would have nobody to take to war, since war does to neighbours what God forbids.",
+   "limit": "He turns the teachers' rule to his own end. It is argument, not a report of anyone refusing service."
+  },
+  {
+   "id": "p7",
+   "label": "Why the world needs secular power",
+   "ref": "Part I, ch. 95",
+   "lines": [
+    12077,
+    12185
+   ],
+   "anchor": {
+    "line": 12086,
+    "words": "Moc světská svět zpravuje"
+   },
+   "speaker": "Chelčický",
+   "questions": [
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "Secular power is a fence the world needs; Christians who have left God need it as pagans do, while true Christians would not need compelling.",
+   "limit": "His general view of why such power exists, and a reply to the charge that he scorns it. Read it with his arguments on war and courts, and with the editor's summary."
+  },
+  {
+   "id": "p8",
+   "label": "Do the saints in heaven intercede?",
+   "ref": "Part II, chs. 47-48",
+   "lines": [
+    18056,
+    18300
+   ],
+   "anchor": {
+    "line": 18261,
+    "words": "věcech písmo svaté nic nepraví"
+   },
+   "speaker": "Chelčický, first citing Wyclif under the name Protiva",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "He calls newly devised intercessions empty beside Christ's. Saints helped others while they lived; now they rest in joy. Scripture states nothing certain about their wishes, so no binding belief should be made of them.",
+   "limit": "One writer's view in a dispute with Roman clergy. He leaves open how far the saints wish us good, and refuses to make claims about it into law."
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "stojanovic-stari-srpski-zapisi-i-natpisi-knj1-srp/stojanovi-i-1902",
+ "file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902.txt",
+ "title": "Old Serbian Notes and Inscriptions, Book I (compiled by Ljubomir Stojanović, 1902)",
+ "row_ids": [
+  "stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902--stojanovic-stari-srpski-zapisi-1"
+ ],
+ "work_lines": [
+  60,
+  34299
+ ],
+ "in_brief": "Ljubomir Stojanović's 1902 collection of dated Serbian notes and inscriptions from the twelfth to the seventeenth century. It carries scribes' own words, including requests to readers and complaints about troubles to their churches. The preface explains his markings. The scan of the Slavonic is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ljubomir Stojanović gathered and arranged the collection; the title page names him as its compiler.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "СКУПИО ИХ И СРЕДИО"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1902. The scan reads the preface date as March 1909; the file header reports that the page image reads 1902.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "ДРЖАВНОЈ ШТАМПАРИЈИ 1902."
+    },
+    {
+     "line": 202,
+     "words": "марта 1909 у Београду"
+    },
+    {
+     "line": 4,
+     "words": "the preface is signed"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says the Serbian Royal Academy resolved to publish all sources for national history up to 1830, and that this collection opens its Serbian-language section.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "Српска Краљевска Академија одлучила је да издаје"
+    },
+    {
+     "line": 126,
+     "words": "одељење почиње са овим Старим српским"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The first group holds contemporary notes and inscriptions that are dated or can be approximately dated. Other groups, including undated and later-copied records, are reserved for further publication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "У прву групу узети су савремени записи и натписи датирани"
+    },
+    {
+     "line": 137,
+     "words": "У другу групу доћи ће записи и натписи педатирани"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The contents list runs the dated records century by century, from the twelfth to the seventeenth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "ХП век (бр. 1—6)"
+    },
+    {
+     "line": 112,
+     "words": "ХУП век (бр. 912—2186)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "An asterisked number marks a record published for the first time, or first in full; a line under a number, a fresh collation; square brackets, one evidently not accurately published before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Редни бројеви ових записа и натписа обележени звездицом"
+    },
+    {
+     "line": 170,
+     "words": "редни бројеви у угластим"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Within the texts, the preface says, round brackets supply what a writer omitted or abbreviated, and square brackets mark wholly or partly corrupted text restored by conjecture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "У самоме тексту што је у обичним ваградама"
+    },
+    {
+     "line": 179,
+     "words": "Оно што је у угластим"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The compiler drew on a list of printed editions and admits that others, especially Russian ones, were probably left unused because he did not know or could not reach them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "Ниже је наштампан списак издања која су употребљена"
+    },
+    {
+     "line": 187,
+     "words": "јамачно је остало још"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The records are largely in Church Slavonic, with the compiler's Serbian headings and source notes. The file header rates the Slavonic scan as poor, so check readings against the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13296,
+     "words": "скпоспшенјемк сина н съвркшентвик"
+    },
+    {
+     "line": 9,
+     "words": "the Church Slavonic is poor"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The complaints and blessings are the words of individual scribes and donors. One scribe writes that Hagar's children greatly trouble 'us' and the holy churches.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18314,
+     "words": "досаждахв агаренска чеда"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "At least one scribe addresses old, grown and young readers as brothers in Christ. He asks them to correct his faults with a good mind and not to curse him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17817,
+     "words": "Молю же н азћ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan appears to repeat pages: one church inscription is printed twice, with its year read differently (7025 and 7079). Compare both copies before quoting a date.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9300,
+     "words": "1517., 1527."
+    },
+    {
+     "line": 9914,
+     "words": "1517., 1527."
+    },
+    {
+     "line": 9308,
+     "words": "вь лфто 7025"
+    },
+    {
+     "line": 9922,
+     "words": "вв лђто 7079"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Year headings in the scan do not run in order: ones reading 1521 and 1522 stand between ones reading 1570 and 1573. Check each entry's own year.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15507,
+     "words": "1521. Слава тек, коже"
+    },
+    {
+     "line": 15646,
+     "words": "1522. Цокљаљноај."
+    },
+    {
+     "line": 15404,
+     "words": "1570. (6841 (Спа"
+    },
+    {
+     "line": 15678,
+     "words": "1573. Прунин сего"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The preface promises a second book of records and a third holding the registers, where the compiler will explain how the work was done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "писима и натписима, којих ће бити још једна књига"
+    },
+    {
+     "line": 128,
+     "words": "у трећу књигу доћи ће регистри"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and preface, lines 60-202"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the collection was made and marked",
+   "ref": "Preface",
+   "lines": [
+    118,
+    202
+   ],
+   "anchor": {
+    "line": 164,
+    "words": "Редни бројеви ових записа"
+   },
+   "speaker": "Ljubomir Stojanović, compiler",
+   "questions": [
+    "C16.S4",
+    "C16.S1"
+   ],
+   "establishes": "The compiler's account of the Academy's plan, how he grouped the records, which were collated afresh, what his signs mean, and that some editions were out of reach.",
+   "limit": "A compiler's statement of method in 1902 (the scan of the date is damaged). The counts and fractions in the scan are partly garbled; do not quote them without the page image."
+  },
+  {
+   "id": "p2",
+   "label": "A Psalter finished at Mileševa in 1557",
+   "ref": "Records under 1557",
+   "lines": [
+    13296,
+    13315
+   ],
+   "anchor": {
+    "line": 13296,
+    "words": "Благоколтемьк МоЦА"
+   },
+   "speaker": "An afterword the compiler reports from an early printed Psalter; the writer's name is not established in these lines",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The afterword dates the book's completion at Mileševa monastery under abbot Daniel, names Makarije as archbishop holding the throne of St Sava, and names the reigning Ottoman sultan Suleiman.",
+   "limit": "One monastery's afterword. The OCR of the Slavonic is poor, so names and titles need the page image."
+  },
+  {
+   "id": "p3",
+   "label": "A church built under Selim and painted under Suleiman",
+   "ref": "Inscriptions of 1517 and 1527, Jašunja monastery",
+   "lines": [
+    9300,
+    9322
+   ],
+   "anchor": {
+    "line": 9305,
+    "words": "храмь светаго славнаго предтече"
+   },
+   "speaker": "An inscription, followed by the compiler's report of a second one",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "A church of John the Forerunner was built through the labour of Kantakuzen, Andronik and his brothers, under an abbot Theodor; a second inscription says it was painted under Sultan Suleiman.",
+   "limit": "The entry numbers stand in brackets, which the preface says marks inaccurately published records. The year differs between the two printed copies of this page."
+  },
+  {
+   "id": "p4",
+   "label": "A scribe's complaint about troubles to the churches",
+   "ref": "Colophon in a manuscript of the Bistrica church, 1595 (the compiler queries 1603)",
+   "lines": [
+    17781,
+    17830
+   ],
+   "anchor": {
+    "line": 17817,
+    "words": "Молю же н азћ"
+   },
+   "speaker": "A monk who names himself as the copyist, Benjamin",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The scribe asks readers to forgive his faults and says the children of Hagar greatly trouble the holy churches, so that the faithful grieve.",
+   "limit": "One scribe's complaint, in general terms, with no event named. The same colophon is printed again later in the scan, and the OCR is poor.",
+   "read_with": "The duplicate printing around lines 18283-18325."
+  },
+  {
+   "id": "p5",
+   "label": "Devastation by a passing Ottoman and Tatar army, 1597-98",
+   "ref": "Note in a manuscript the compiler dates to 1601",
+   "lines": [
+    18705,
+    18732
+   ],
+   "anchor": {
+    "line": 18705,
+    "words": "Ка акто 7106"
+   },
+   "speaker": "An unnamed writer recording events he says were seen and heard",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The writer tells of a large army, including Tatars, marching against the Hungarians and then returning into the Serbian land, where villages, towns and churches were ruined, people killed and families carried apart.",
+   "limit": "One writer's lament in strong language, not a count of losses. He blames the devil and tells of killing, plunder and spoiled holy places together. The OCR is poor."
+  },
+  {
+   "id": "p6",
+   "label": "Money paid to the Turks and an abbot held at Bač",
+   "ref": "Note from a Bođani monastery manuscript, entry 1088",
+   "lines": [
+    21748,
+    21762
+   ],
+   "anchor": {
+    "line": 21758,
+    "words": "пострада игвмень Басилне"
+   },
+   "speaker": "A monastery's record; writer not named",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The note sets out monastery boundaries, records a payment to the Turks in groschen, and says abbot Vasilije was held prisoner at Bač until money was given to them.",
+   "limit": "A single monastery's note, printed among entries of about 1620. The OCR is badly broken, so the sum and boundary names need the page image."
+  }
+ ]
+}

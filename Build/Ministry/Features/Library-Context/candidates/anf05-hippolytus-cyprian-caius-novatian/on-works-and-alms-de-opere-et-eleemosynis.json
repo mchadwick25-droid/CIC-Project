@@ -1,0 +1,371 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-works-and-alms-de-opere-et-eleemosynis",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On Works and Alms",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-works-and-alms-de-opere-et-eleemosynis"
+ ],
+ "work_lines": [
+  47307,
+  48086
+ ],
+ "in_brief": "A treatise ascribed to Cyprian urging Christians to give to the poor. It teaches that almsgiving cleanses sins committed after baptism, answers fears about poverty and children, and rebukes the wealthy. Its occasion and exact date are not settled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Treatise VIII of Cyprian, and Augustine quotes it as Cyprian's epistle on Works and Alms.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42095,
+     "words": "The Treatises of Cyprian."
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 18119,
+     "words": "In the epistle on “Works and Alms,” he says"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American edition's note says it is numbered tenth in the Oxford edition and assigned to A.D. 254.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47310,
+     "words": "assigned to a.d. 254.]"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Harnack placed it between 252 and early 256. Bardenhewer said its date cannot be fixed more closely, and reports that Watson put it in 250.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20655,
+     "words": "(7)  De  mortalitate  und"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1387,
+     "words": "Abfassungszeit  nicht  genauer"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1402,
+     "words": "E.  W.  Watson,  The  De  opere"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Bardenhewer (1914) said the text does not show its immediate cause, and offered the misery after the plague as a possibility.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1386,
+     "words": "Anlaß  des  Aufrufes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses \"beloved brethren\", and at one point turns on a wealthy woman who comes to the Lord's Supper without an offering.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47316,
+     "words": "1. Many and great, beloved brethren"
+    },
+    {
+     "line": 47709,
+     "words": "a wealthy and rich matron"
+    },
+    {
+     "line": 47718,
+     "words": "15. But you who are such as this, cannot"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an exhortation to give to the poor and make offerings to the church, argued from many passages of Scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47312,
+     "words": "He Powerfully Exhorts to the Manifestation of Faith by"
+    },
+    {
+     "line": 47315,
+     "words": "This He Proves Out of Many Scriptures"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer teaches that baptism forgives earlier sins once, and that almsgiving afterwards washes away sins contracted later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47343,
+     "words": "justice and mercy, so that by almsgiving we may wash away"
+    },
+    {
+     "line": 47353,
+     "words": "assuredly those sins which had been previously contracted"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Its rebukes show what the writer found wanting in some members; they do not measure how much this church gave.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47656,
+     "words": "Some suchlike we see now in the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in Latin, under the title De Opere et Eleemosynis. This record cites an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt",
+     "line": 107,
+     "words": "Multa et magna sunt, fratres carissimi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The English is that of the Ante-Nicene Fathers series. Its translator says he used mainly the form of Migne's Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27622,
+     "words": "Migne’s text has been used in the following translation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Augustine quoted it against the Pelagians, on the point that no one is without sin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 18119,
+     "words": "In the epistle on “Works and Alms,” he says"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Bardenhewer reports, citing Harnack, that the acts of the Council of Ephesus (431) contain Greek quotations from it.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1407,
+     "words": "griechische  Zitate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Bardenhewer reports the customary view that a barbarian raid on Numidia, for whose captives Cyprian collected money, prompted it. Harnack calls linking it with Cyprian's letter about that raid arbitrary.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1392,
+     "words": "jene  Heimsuchung  der  Provinz  Numidien"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20660,
+     "words": "mit  der  ep.  62  zu  kombinieren,  ist  willkürlich"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The writer answers reasons people give for not giving: fear of falling into poverty, and having many children at home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47561,
+     "words": "9. If you dread and fear, lest, if you begin"
+    },
+    {
+     "line": 47818,
+     "words": "18. Moreover, also, (you say) there are many"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and headnotes, lines 47307-48086"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alms for sins after baptism",
+   "ref": "ch. 1-3",
+   "lines": [
+    47316,
+    47400
+   ],
+   "anchor": {
+    "line": 47360,
+    "words": "sins is subdued. And because in baptism remission of sins is"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C4.S7",
+    "C10.S2",
+    "C4.S5"
+   ],
+   "establishes": "Baptism remits sins once; afterwards constant works of mercy, above all alms, cleanse the sins that follow, since no one is without sin.",
+   "limit": "One writer's teaching, argued from the scripture texts he cites."
+  },
+  {
+   "id": "p2",
+   "label": "Fear of running short",
+   "ref": "ch. 9-11",
+   "lines": [
+    47561,
+    47642
+   ],
+   "anchor": {
+    "line": 47561,
+    "words": "9. If you dread and fear, lest, if you begin"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C10.S2",
+    "C10.S1"
+   ],
+   "establishes": "He answers fear of poverty with promises that God will not let the generous lack, and warns that clinging to property destroys the soul.",
+   "limit": "A preacher's promise and warning; it shows a fear he meant to answer, not what became of givers."
+  },
+  {
+   "id": "p3",
+   "label": "The wealthy woman and the Lord's Supper",
+   "ref": "ch. 13-15",
+   "lines": [
+    47661,
+    47755
+   ],
+   "anchor": {
+    "line": 47721,
+    "words": "You are wealthy and rich, and do you think that you celebrate the"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C10.S1",
+    "C7.S2"
+   ],
+   "establishes": "He rebukes a rich woman who attends the Lord's Supper without an offering and takes part of what a poor person offered; the widow's two mites shame her.",
+   "limit": "A rebuke to a type of hearer. It shows that offerings were brought at the Supper, without describing the rite."
+  },
+  {
+   "id": "p4",
+   "label": "But I have children",
+   "ref": "ch. 16-19",
+   "lines": [
+    47756,
+    47880
+   ],
+   "anchor": {
+    "line": 47818,
+    "words": "18. Moreover, also, (you say) there are many"
+   },
+   "speaker": "Cyprian, as the edition ascribes, answering an objection",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "To parents who hold back for their children he answers that more children call for more giving, and that God is the safest guardian of an inheritance.",
+   "limit": "The objection is stated by the writer to be answered; the families do not speak."
+  },
+  {
+   "id": "p5",
+   "label": "The devil's challenge and the judgment",
+   "ref": "ch. 21-23",
+   "lines": [
+    47905,
+    48006
+   ],
+   "anchor": {
+    "line": 47918,
+    "words": "22. And that the indolent and the barren"
+   },
+   "speaker": "Cyprian, as the edition ascribes; in ch. 22 he voices the devil in an imagined speech",
+   "questions": [
+    "C10.S4",
+    "C3.S1"
+   ],
+   "establishes": "An imagined devil boasts that his followers spend more on public shows than Christ's people give; then Matthew 25 is set out as the standard of judgment.",
+   "limit": "The devil's speech is a rhetorical device, not a claim about any event."
+  },
+  {
+   "id": "p6",
+   "label": "Holding goods as the first believers did",
+   "ref": "ch. 25",
+   "lines": [
+    48023,
+    48052
+   ],
+   "anchor": {
+    "line": 48023,
+    "words": "25. Let us consider, beloved brethren, what"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "He holds up the sharing described in Acts as true imitation of God, and calls one who shares his fruits with the brethren an imitator of the Father.",
+   "limit": "An appeal to the apostolic past; it asks for generous sharing and does not say his church held goods in common."
+  }
+ ]
+}

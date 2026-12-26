@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "work_key": "gennadius-scholarius-opera-omnia-pg160-grc-lat-mig/matthew-camariotes-narratio-lamentabilis-on-the-capture-of-c",
+ "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+ "title": "Matthew Camariotes, A Lamentable Account of the capture of Constantinople",
+ "row_ids": [
+  "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866--matthew-camariotes-narratio-lamentabilis-on-the-capture-of"
+ ],
+ "work_lines": [
+  96996,
+  98290
+ ],
+ "in_brief": "A Greek Christian's lament, taken from a letter, for his priest father, the fall of Constantinople and his enslaved and scattered family. He reads the disaster as punishment for Christian sin. The scan's pages are out of order.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The printed heading names Matthew Camariotes as author of the account of Constantinople's capture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97000,
+     "words": "MATTHJEI CAMARIOTJE DE CPOLI CAPTA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a lament headed as a narrative, and the text shows it is drawn from a letter: a linking remark speaks of more in \"the same letter\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97006,
+     "words": "NARRATIO LAMENTABILIS"
+    },
+    {
+     "line": 97175,
+     "words": "debuntur plura in eadem epistola"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The index says the account comes from Martin Crusius's Turco-Graecia. It is an excerpt: between quoted stretches, third-person remarks sum up what the author went on to say.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112451,
+     "words": "Narratio ]amentabilis de Cpoli capta, ex Martini Crusii"
+    },
+    {
+     "line": 97009,
+     "words": "(Tarco-Graecia, p. 76.)"
+    },
+    {
+     "line": 97187,
+     "words": "His ita de"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A note on a rhetoric handbook elsewhere in the volume says Matthew Camariotes lived when the city was taken, as gathered from his letter about it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93815,
+     "words": "is vixerit c. pt» Constantinopolis te «poribus"
+    },
+    {
+     "line": 93816,
+     "words": "colligitur ex epistola ejus de illa occupatione"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The writer speaks of the enslaved and scattered as still so, and of kin not yet recovered, which suggests he wrote while the aftermath was still going on.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 98227,
+     "words": "magnus numerus, in varia loca dispersis"
+    },
+    {
+     "line": 98259,
+     "words": "mibi solatium restat, si nepotes ex fratre"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He writes because his city has been captured, the empire of the Romans ended, and his family broken up, killed or carried off.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97440,
+     "words": "llla igitur talis ac tanta patria"
+    },
+    {
+     "line": 98145,
+     "words": "mesticos el cognatos meos factum est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He speaks as a son of the city whose father, a priest, was killed, and he reads the disaster as God's punishment of Christians' sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97176,
+     "words": "quod eacerdos fuisset. Deo dignus"
+    },
+    {
+     "line": 97186,
+     "words": "lidam Deo gentem"
+    },
+    {
+     "line": 97241,
+     "words": "ejus iram justas poenas de peceatis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The account is printed in Greek with a Latin version beside it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97012,
+     "words": "Non lugebo patrem meum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Pages are shuffled and some repeat. Read lines 97006 to 97501, then 98023 to 98285. Other copies of some pages stand near lines 90346 and 90836.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 98023,
+     "words": "petuque intolerando quosvis invadunt"
+    },
+    {
+     "line": 90836,
+     "words": "petuque intolerando quosvis invadunt"
+    },
+    {
+     "line": 97499,
+     "words": "magnos conceperuot animos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He calls the conquerors barbarians and their religion impious. This is the voice of a bereaved man among the defeated, not a neutral report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97453,
+     "words": "impium Mahometi cultum conversi"
+    },
+    {
+     "line": 97460,
+     "words": "lnsultant barbari nostre"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This copy is in volume 160 of Migne's Greek patrology, Paris 1866, with a Latin version; the scan is rough.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Patrologiae cursus completus, Series graeca, tomus 160"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1866"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "The notice before his works calls Camariotes a philosopher and rhetorician, son of a priest killed at the city's fall, and present at its capture. It gives Constantinople, or by others Thessalonica, as his home.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93709,
+     "words": "patria Constantinopolitanus, aliis"
+    },
+    {
+     "line": 93711,
+     "words": "capte urbi prasens interfuit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The same notice says a notable part of a long letter on the city's capture survives, copied by Theodore Zygomalas into a letter of his own and printed in Crusius's book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93711,
+     "words": "Epistole de capta Constantinopoli portio"
+    },
+    {
+     "line": 93712,
+     "words": "Zygomala in epistolam suam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the account itself, lines 97006-97501 and 98023-98285, for an addressee, and the note at lines 93810-93818"
+  },
+  {
+   "field": "place",
+   "looked_in": "the same stretches, for where Camariotes was writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mourning a priest father killed at the capture",
+   "ref": "Opening",
+   "lines": [
+    97006,
+    97301
+   ],
+   "anchor": {
+    "line": 97213,
+    "words": "nomino beatum : pariqne. cum martyribus"
+   },
+   "speaker": "Camariotes, with a later excerptor's linking summaries",
+   "questions": [
+    "C9.S2",
+    "C12.S5"
+   ],
+   "establishes": "He counts his father blessed and worthy of the martyrs' memory, though killed by the sword and perhaps unburied, and grieves instead for himself as a survivor.",
+   "limit": "A son's tribute in high rhetoric. Calling his father a martyr is his own judgement, not a church's recognition."
+  },
+  {
+   "id": "p2",
+   "label": "The fallen city, its churches and people",
+   "ref": "Lament for the city",
+   "lines": [
+    97297,
+    97501
+   ],
+   "anchor": {
+    "line": 97446,
+    "words": "Templa Dei eversà sunt"
+   },
+   "speaker": "Camariotes",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He describes churches overturned, altars profaned, the old scorned, many of fighting age killed or enslaved, women and children abused, some of the young turned to Islam, and the dispersed begging.",
+   "limit": "A rhetorical lament, not a count. It gives no numbers, and its scale is that of one mourner's sweeping picture."
+  },
+  {
+   "id": "p3",
+   "label": "Why did Christians not unite?",
+   "ref": "On the general danger",
+   "lines": [
+    98023,
+    98143
+   ],
+   "anchor": {
+    "line": 98047,
+    "words": "hoc nemini nunc cu'^e est"
+   },
+   "speaker": "Camariotes",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He sees all in fear of further conquest, no one joining to resist, and faith's zeal grown cold; God's providence has left them through their own fault.",
+   "limit": "His diagnosis of his own side. It reports fear and disunity as he saw them, and calls for arms against the conqueror."
+  },
+  {
+   "id": "p4",
+   "label": "Nephews lost to another faith, and ransoming kin",
+   "ref": "His own household",
+   "lines": [
+    98144,
+    98285
+   ],
+   "anchor": {
+    "line": 98152,
+    "words": "$ed dequatuor fratris mei filiis"
+   },
+   "speaker": "Camariotes",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Three of his brother's four sons changed religion. He found and ransomed his sister, his mother and a nephew with great difficulty. He speaks of wanting to die and fearing judgement.",
+   "limit": "One family's story told by one of its members. The scan's Latin repeats and is damaged in places."
+  }
+ ]
+}

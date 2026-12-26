@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "schwenckfeld-bekandtnuss-vom-hayligen-sacrament-de/bekandtnu-vom-hailigen-sacrament-1534-enlarged-printing",
+ "file": "schwenckfeld_bekandtnuss-vom-hayligen-sacrament-deu_1534.txt",
+ "title": "Confession on the Sacrament of Christ's Body and Blood (1534, enlarged)",
+ "row_ids": [
+  "schwenckfeld_bekandtnuss-vom-hayligen-sacrament-deu_1534--bekandtnu-vom-hailigen-sacrament-1534-enlarged-printing"
+ ],
+ "work_lines": [
+  56,
+  3834
+ ],
+ "in_brief": "A German confession of 1534 on the Lord's Supper in questions and answers, enlarged from a first printing. It says he has never denied Christ's presence, teaches a spiritual eating by faith, and rejects any union of Christ's body with the bread.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The library's file header names Caspar Schwenckfeld von Ossig as author. The attribution here rests on that header, not on a name read in the work itself.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Caspar Schwenckfeld von Ossig (1489-1561)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1534; the scan misreads the last numeral of the year as an L.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "M. D. XXXIIIL"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The title calls this an enlarged confession, explained further than in the first printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "Gemehret/ vnd über den ersten dꝛuck"
+    },
+    {
+     "line": 65,
+     "words": "weytter erklaͤret. |"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The scan scrambles the preface's opening. It seems to say this confession had come to light through God's providence, so he looked it over and now issues it himself, to make his belief clearer.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "lag kommen / hab ich mirs ain vꝛsach sein la"
+    },
+    {
+     "line": 131,
+     "words": "diss mein bekandtnuß des glaubens"
+    },
+    {
+     "line": 135,
+     "words": "nun durch Gottes schickung"
+    },
+    {
+     "line": 137,
+     "words": "felbig zuͤüberschen"
+    },
+    {
+     "line": 142,
+     "words": "selbs außgehn lassen"
+    },
+    {
+     "line": 143,
+     "words": "Darauß dann menigflich klaͤrer wirt künden ver⸗"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He insists he has never denied Christ's presence, or the feeding on his body and blood, in the Supper, but wants them understood spiritually.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "vnd allweg gehalten hab / Das ich naͤmlich die gegen⸗"
+    },
+    {
+     "line": 150,
+     "words": "nyeverletignet/ auch / wills Gott / nymmer verleüg⸗"
+    },
+    {
+     "line": 151,
+     "words": "das ich gern diss gehaimnuß"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a confession of faith built as questions and answers, followed by a numbered summary and a short guide to telling the two sides of the sacrament apart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "3 Frag. | 3"
+    },
+    {
+     "line": 3063,
+     "words": "Das der Serꝛ Chꝛistus der aingeboꝛne ewige Sun"
+    },
+    {
+     "line": 3220,
+     "words": "Qin kurge anweysung"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface addresses readers at large, so that anyone may learn what he holds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "Darauß dann menigflich klaͤrer wirt künden ver⸗"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is written in early New High German.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: deu"
+    },
+    {
+     "line": 192,
+     "words": "halt vnd glaub / daß das Sacrament sey"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "It sends readers who want fuller explanation to two earlier Apologies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3144,
+     "words": "Wer hiebey etwas weyter erklaͤrung be⸗"
+    },
+    {
+     "line": 3148,
+     "words": "zwayen Apologien finden."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He supports his teaching from Scripture and from earlier church writers, quoting Augustine on the sacrament and Cyril on Leviticus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "Also sagt Augustinus"
+    },
+    {
+     "line": 3543,
+     "words": "Also schꝛeibet Cyrillus fiber den Leuiticum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He rejects both a change of the bread into Christ's body and any union of the two, holding that God unites himself through Christ only with human beings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3359,
+     "words": "Darumb sd mag auch der ware glaub kain wandlung/"
+    },
+    {
+     "line": 3360,
+     "words": "kain einbꝛoͤttung / ja kain ainigkait zwischen Chꝛisto / sei⸗"
+    },
+    {
+     "line": 3363,
+     "words": "allain mit dem menschen / al⸗"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The file header calls this microfilm scan readable with scattered misreads, and says each wording should be checked against the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Quotable once each wording is checked against the page image."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 56-188, the file header, lines 1-9, and the closing lines 3743-3834"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he writes: presence affirmed, understood spiritually",
+   "ref": "Preface",
+   "lines": [
+    124,
+    188
+   ],
+   "anchor": {
+    "line": 146,
+    "words": "vnd allweg gehalten hab / Das ich naͤmlich die gegen⸗"
+   },
+   "speaker": "Schwenckfeld, in his own voice",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says he has never denied Christ's presence and feeding in the Supper, and asks that all honour and working power be given to Christ and his living word, not to outward things.",
+   "limit": "His own account of his past teaching, given in his defence. The scan has moved two lines of the opening sentence above the heading, and the preface ends raggedly."
+  },
+  {
+   "id": "p2",
+   "label": "What the sacrament is, and eating that is not tied to the bread",
+   "ref": "First answers",
+   "lines": [
+    189,
+    504
+   ],
+   "anchor": {
+    "line": 338,
+    "words": "is ist nicht an das bꝛotbꝛechen oder widergedaͤchtnuß ge⸗"
+   },
+   "speaker": "Questions and Schwenckfeld's answers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The sacrament shows believers invisible grace under visible bread and wine. Spiritual eating is not bound to bread-breaking or memorial, but the memorial cannot rightly be held without that eating.",
+   "limit": "One teacher's doctrine of the Supper in 1534. It does not by itself show how any community practised or suspended the meal."
+  },
+  {
+   "id": "p3",
+   "label": "Should the sacrament be adored?",
+   "ref": "Question on adoring the sacrament",
+   "lines": [
+    505,
+    712
+   ],
+   "anchor": {
+    "line": 507,
+    "words": "Was haltest du vom anbetten des Sa⸗"
+   },
+   "speaker": "Question and Schwenckfeld's answer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He answers that the sacrament is not to be worshipped: hearts are to be lifted to Christ at the Father's right hand, and God worshipped in spirit and truth, in any place.",
+   "limit": "His argument from Scripture and early practice as he reads it; the claim about early practice is his."
+  },
+  {
+   "id": "p4",
+   "label": "\"This is my body\"",
+   "ref": "Questions on the words of the Supper",
+   "lines": [
+    714,
+    1430
+   ],
+   "anchor": {
+    "line": 1002,
+    "words": "Vnser Her: Chꝛistus / spꝛicht nit / Das bꝛot / oder mit dem"
+   },
+   "speaker": "Questions and Schwenckfeld's answers",
+   "questions": [
+    "C5.S8",
+    "C7.S2"
+   ],
+   "establishes": "He holds the words true, spiritual and living, reads them with John 6, and denies that \"this\" points to the visible bread or that Christ said the bread is, or will become, his body.",
+   "limit": "His own reading of the words, against other readings. The scan is rough in places; check wording before quoting."
+  },
+  {
+   "id": "p5",
+   "label": "The unworthy eater",
+   "ref": "Objection from Paul's words",
+   "lines": [
+    2414,
+    2532
+   ],
+   "anchor": {
+    "line": 2492,
+    "words": "der gehoͤꝛt nicht zum Sacrament des Nachrmals."
+   },
+   "speaker": "An objecting question and Schwenckfeld's answer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Unworthy eating of the sacrament brings guilt without Christ's body being bodily in the bread. One who has not begun a new life in Christ does not belong to the sacrament.",
+   "limit": "The objection is framed within his own dialogue. It states his rule of fitness, not how any congregation applied it."
+  },
+  {
+   "id": "p6",
+   "label": "What Judas received",
+   "ref": "The case of Judas",
+   "lines": [
+    2533,
+    2776
+   ],
+   "anchor": {
+    "line": 2645,
+    "words": "das sichtbarlich Sacrament / vnd das bꝛot des Herꝛen / nit"
+   },
+   "speaker": "An objecting question and Schwenckfeld's answer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Judas received only the visible sacrament and the Lord's bread, not body and blood. Schwenckfeld concludes there is no union of bread and body, and calls bodily giving an error.",
+   "limit": "A polemical argument. The opposing view is reported in his words, including a charge that Satan promotes it."
+  },
+  {
+   "id": "p7",
+   "label": "One bread, one body: who the true church is",
+   "ref": "On 1 Corinthians 10",
+   "lines": [
+    2778,
+    3028
+   ],
+   "anchor": {
+    "line": 2932,
+    "words": "Vnd das ist nun in Summa die rechte Chꝛistliche Kirch"
+   },
+   "speaker": "Question and Schwenckfeld's answer",
+   "questions": [
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "The shared body of Christ is spiritual and belongs only to true believers; the outward bread does not make them one. Outward church, word, sacraments and order are still to keep their place.",
+   "limit": "His reading of Paul, a teaching about the church and not a report of how any congregation lived."
+  },
+  {
+   "id": "p8",
+   "label": "Six-point summary",
+   "ref": "Conclusion of the confession",
+   "lines": [
+    3059,
+    3148
+   ],
+   "anchor": {
+    "line": 3096,
+    "words": "Das der war leib vnd blůt Chꝛisti im gehaimnuß des Sa"
+   },
+   "speaker": "Schwenckfeld, in his own voice",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ has a glorified, heavenly body that feeds believers; it is present in the Supper to faith, is given by Christ himself, and is not bodily in or under the bread.",
+   "limit": "His own summary of his position, the quickest entry to the work; its brevity leaves the arguments to the answers above."
+  }
+ ]
+}

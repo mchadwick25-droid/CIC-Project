@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-tours-opera-mgh-srm-1-lat-arndt-krusch1885/gregory-of-tours-historiarum-libri-x-and-the-miracle-books-g",
+ "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+ "title": "Gregory of Tours: the ten books of Histories and the miracle books, in Latin",
+ "row_ids": [
+  "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885--gregory-tours-historiae-and-miracula"
+ ],
+ "work_lines": [
+  2539,
+  65969
+ ],
+ "in_brief": "Gregory, bishop of Tours, wrote ten books of Histories and books on the wonders of saints, in Latin he calls rustic. This 1885 edition gives the Latin with manuscript variants. Manuscripts differ, some parts have been doubted, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gregory, naming himself the nineteenth bishop of Tours, lists as his own ten books of Histories, seven of Miracles, one on the Fathers' lives, a Psalter commentary and a book on church offices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35055,
+     "words": "Gregorius ego^ indignus ecclesiam urbis Turonicae"
+    },
+    {
+     "line": 35121,
+     "words": "libros riistoriarum, scptem Miraeulorum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Gregory says he finished these books in the twenty-first year of his ordination.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35137,
+     "words": "Hos enim libros in anno vigesimo primo^^ ordinationis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Arndt, following earlier study, divides the Histories into three stages: Books I-IV composed in 575, V-VI between 580 and 584 or 585, and VII-X from 585 to 591. He thinks Gregory later revised earlier books.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1329,
+     "words": "lihros anno 575. compositos fuisse"
+    },
+    {
+     "line": 1399,
+     "words": "inter annos 580. et 584."
+    },
+    {
+     "line": 1403,
+     "words": "Tertia pars Historiae Francoritm libros VII"
+    },
+    {
+     "line": 1419,
+     "words": "Gregorium post opus finitum lihros sex priores recognovisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The two editors differ on Gregory's death. Arndt thinks 17 November 594 likely; Krusch argues for 17 November 593, with the fourth Martin book left unfinished.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 967,
+     "words": "Ohiisse Gregorium anno 594"
+    },
+    {
+     "line": 35395,
+     "words": "Cum liber quartus clausula solemni"
+    },
+    {
+     "line": 35400,
+     "words": "a. 593, Nov. 17. morti occubuisse videtur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Arndt says Gregory, of senatorial family, was both cleric and Roman: he praises the victorious church and censures Frankish barbarity. Arndt holds he sometimes erred but was never a liar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1645,
+     "words": "ijisuni et clericuin. et Romanuvi fnisse"
+    },
+    {
+     "line": 1649,
+     "words": "sed num<iuam calumnicdor aut Iiomo mendax exstitit"
+    },
+    {
+     "line": 492,
+     "words": "mater Gregorii, senatorio loco orta erat"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The last chapter of the Histories, with Gregory's list of his books, was rejected as interpolated by Kries, and is cut off in the best manuscripts. Arndt answers the objections and keeps it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1541,
+     "words": "cntum esset, Kries"
+    },
+    {
+     "line": 1542,
+     "words": "optimis codicihus finis truncatus sit"
+    },
+    {
+     "line": 1618,
+     "words": "Omnes igitur quas Kries contra"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Opening the Histories, Gregory reports people lamenting that learning has died and no one can record present events. So he writes, for those to come, of the wicked and the upright, however unpolished his style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2542,
+     "words": "1 )cco(lent(; iitquc"
+    },
+    {
+     "line": 2549,
+     "words": "studium littcrarum a nobis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Gregory adjures all who will rule the church of Tours after him never to destroy, rewrite or select from his books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35123,
+     "words": "tamcn eoniuro"
+    },
+    {
+     "line": 35128,
+     "words": "scd ita\" omnia vobiscum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The miracle books are collections on the wonders of martyrs and confessors, on Julian and Martin, and on the lives of holy Fathers; Krusch gives eight books in all.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35259,
+     "words": "Gregorins ipse auctor est"
+    },
+    {
+     "line": 35269,
+     "words": "vero libellos de virtutibus sancti Martini"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The volume also prints smaller works. Bonnet reports doubts whether Gregory wrote the miracles of Andrew, and argues he did; Krusch says the star treatise's manuscript names no author, but accepts it as Gregory's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "liher de miracnlis heati Audreae npostoli"
+    },
+    {
+     "line": 62037,
+     "words": "num vere, ut fertur, Gregorii esset liber hic"
+    },
+    {
+     "line": 62051,
+     "words": "maximo mihi argumento esse videtur"
+    },
+    {
+     "line": 64274,
+     "words": "etsi auctor nullus laudatus erat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Arndt says Gregory used Eusebius's chronicle in Jerome's version, Orosius and Victorius, and the now lost histories of Renatus Frigeridus and Sulpicius Alexander.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1660,
+     "words": "Orosio et Victorii cursu paschali"
+    },
+    {
+     "line": 1686,
+     "words": "Sulpicii Alexandri Historiae"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Gregory wrote in Latin and calls his own style rustic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35123,
+     "words": "Quos libros liect stilo'i rustieiori"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Monumenta Germaniae Historica volume of 1885: Wilhelm Arndt edited the Histories and Bruno Krusch the eight miracle books; Max Bonnet edited the miracles of Andrew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "WILIIETJIUS ARNDT."
+    },
+    {
+     "line": 152,
+     "words": "liher de miracnlis heati Audreae npostoli ed. Max"
+    },
+    {
+     "line": 35244,
+     "words": "IMPENSIS BIBLIOPOLII HAHNIANI"
+    },
+    {
+     "line": 140,
+     "words": "eplscopi Tnronensis lihri octo Mirnculornm"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The preface signed by G. Waitz in 1883 warns that manuscripts differ widely, that those nearest Gregory's time hold only parts, and that the miracle-book copies are later and partly adapted to ninth-century usage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "Nam cum codices"
+    },
+    {
+     "line": 258,
+     "words": "longius ab eius remoti sunt aetate"
+    },
+    {
+     "line": 282,
+     "words": "Dabam Berolini,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "One manuscript group gives only a shorter form of six books. Arndt reports that Cointius thought the fuller text interpolated and Monod saw an earlier edition; Arndt holds the copies were cut down.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1422,
+     "words": "ut Gregorii textum interpolationihus repletum"
+    },
+    {
+     "line": 1454,
+     "words": "Omnes Historiae Francorum codices lacunis"
+    },
+    {
+     "line": 1466,
+     "words": "Etiam Monod, quippe qui totam classem B"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This file is raw, uncorrected scan text. Footnotes and manuscript variants run into Gregory's Latin, and letters are often misread, so check any quotation against a printed page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2736,
+     "words": "Scripturus'' bclla rcguni cuni gcntibus"
+    },
+    {
+     "line": 2748,
+     "words": "patrcmy omnipotentem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Arndt's life of Gregory, Krusch's preface to the miracle books, and Histories X.31 (lines 290-560, 35250-35620, 35055-35196)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory states his faith before beginning the Histories",
+   "ref": "Histories I, preface",
+   "lines": [
+    2736,
+    2880
+   ],
+   "anchor": {
+    "line": 2736,
+    "words": "Scripturus'' bclla rcguni"
+   },
+   "speaker": "Gregory, in his own voice",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C3.S8"
+   ],
+   "establishes": "Gregory confesses the Trinity, the Son eternal and not lesser, answers those who cite the Son's not knowing the last day, and expects Antichrist first.",
+   "limit": "One sixth-century bishop's confession, set out against those he calls heretics; the apparatus and scan errors break into the Latin."
+  },
+  {
+   "id": "p2",
+   "label": "Clotild, Remigius and the baptism of Clovis",
+   "ref": "Histories II.31",
+   "lines": [
+    7362,
+    7447
+   ],
+   "anchor": {
+    "line": 7362,
+    "words": "Tunc regina arcessire'* clam sanctum Remedium"
+   },
+   "speaker": "Gregory as narrator; speeches given to Remigius, Clovis and the people",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Remigius of Reims teaches Clovis in private. Gregory then tells of the king baptised in the Trinity's name and anointed with chrism, with more than three thousand of his army, amid hangings, candles and scent.",
+   "limit": "A later narrative that itself points to a written Life of Remigius; the speeches are as Gregory gives them, and Clovis is cast as a new Constantine."
+  },
+  {
+   "id": "p3",
+   "label": "Bishop Avitus and the Jews of Clermont",
+   "ref": "Histories V.11",
+   "lines": [
+    15856,
+    15974
+   ],
+   "anchor": {
+    "line": 15856,
+    "words": "quid Arverno"
+   },
+   "speaker": "Gregory as narrator; words given to Bishop Avitus",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "After foul oil is poured on a convert, a crowd destroys the synagogue. Avitus disclaims force but tells the Jews to believe or leave; over five hundred are baptised, and those refusing go to Marseilles.",
+   "limit": "A Christian bishop tells it as God's honour to his priests and calls the baptisms a joy; the Jews' request and reasons reach us only in his words."
+  },
+  {
+   "id": "p4",
+   "label": "Plague, dead children and the burning of tax books",
+   "ref": "Histories V.34",
+   "lines": [
+    17938,
+    18031
+   ],
+   "anchor": {
+    "line": 17948,
+    "words": "caros^\" nobis infantulos"
+   },
+   "speaker": "Gregory, lamenting in the first person; Queen Fredegund's speech to Chilperic",
+   "questions": [
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "Dysentery strikes down children; Gregory mourns with Job's words. Fredegund takes her sons' sickness as divine punishment for wealth wrung from the poor and has unjust tax lists burned; the royal sons still die.",
+   "limit": "One writer's telling of an epidemic. The reading of it as punishment is given in the queen's speech, which we have only as Gregory reports it."
+  },
+  {
+   "id": "p5",
+   "label": "A man claiming to be Christ draws crowds",
+   "ref": "Histories X.25",
+   "lines": [
+    34234,
+    34320
+   ],
+   "anchor": {
+    "line": 34247,
+    "words": "proferens se magnum ac profiteri'' sc"
+   },
+   "speaker": "Gregory as narrator",
+   "questions": [
+    "C13.S3",
+    "C3.S8"
+   ],
+   "establishes": "A healer calling himself Christ gathers more than three thousand followers, clergy among them, and robs travellers; a bishop's man kills him. Gregory credits his powers to diabolical arts and sees the gospel's false christs.",
+   "limit": "Gregory's hostile account of the movement. The woman's disclosure of tricks came under torture, and the judgement on the healings is his."
+  },
+  {
+   "id": "p6",
+   "label": "Why Gregory records miracles and not pagan fables",
+   "ref": "Glory of the Martyrs, preface",
+   "lines": [
+    37894,
+    37983
+   ],
+   "anchor": {
+    "line": 37894,
+    "words": "Hieronimus presbiter"
+   },
+   "speaker": "Gregory, in his own voice",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Recalling Jerome's punishment before God's judgment seat for reading pagan authors, Gregory refuses to tell pagan myths or follow philosophers hostile to God, and turns to divine and gospel miracles.",
+   "limit": "A literary preface by one bishop; he still shows knowledge of the poets he sets aside."
+  },
+  {
+   "id": "p7",
+   "label": "Gregory's cure with dust from Martin's tomb",
+   "ref": "Miracles of Saint Martin II.1",
+   "lines": [
+    46664,
+    46732
+   ],
+   "anchor": {
+    "line": 46664,
+    "words": "Anno centesimo septuagesimo secundo"
+   },
+   "speaker": "Gregory, about his own illness",
+   "questions": [
+    "C13.S5",
+    "C2.S6",
+    "C12.S4"
+   ],
+   "establishes": "Near death from dysentery soon after ordination, Gregory drinks dust from Martin's tomb in liquid and reports recovery that day. Later, when a priest's plain preaching is mocked, a vision warns against disputing God's mysteries.",
+   "limit": "His own testimony, written to honour Martin; it is a claim of healing, not an outside medical record."
+  },
+  {
+   "id": "p8",
+   "label": "Gregory lists his books and pleads for their preservation",
+   "ref": "Histories X.31, end",
+   "lines": [
+    35055,
+    35195
+   ],
+   "anchor": {
+    "line": 35123,
+    "words": "Quos libros liect"
+   },
+   "speaker": "Gregory, in his own voice",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Gregory lists his works, asks successors to keep them whole, allows verse versions if his own text is kept, and gives his sums of years from the creation to his own day.",
+   "limit": "His own statement of what he wrote; it cannot show how faithfully later copies kept it. Some scholars rejected this chapter as a later addition; Arndt defends it."
+  }
+ ]
+}

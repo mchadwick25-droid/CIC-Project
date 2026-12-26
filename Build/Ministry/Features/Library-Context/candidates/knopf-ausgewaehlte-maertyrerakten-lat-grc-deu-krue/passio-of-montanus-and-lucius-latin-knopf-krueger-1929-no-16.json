@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "knopf-ausgewaehlte-maertyrerakten-lat-grc-deu-krue/passio-of-montanus-and-lucius-latin-knopf-krueger-1929-no-16",
+ "file": "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+ "title": "The martyrdom of Montanus, Lucius and companions (Passio of Montanus and Lucius, Latin)",
+ "row_ids": [
+  "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929--passio-of-montanus-and-lucius-latin-knopf-krueger-1929-no-16"
+ ],
+ "work_lines": [
+  5629,
+  6244
+ ],
+ "in_brief": "A Latin account in two parts. First the arrested Christians write from prison about hunger, dreams and a quarrel. Then another writer, at Flavian's request, tells their executions and Flavian's own death. Cyprian is already dead, and appears in their dreams. Some scholars called it an imitation of Perpetua's Passion; Delehaye (1921) defends it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The first part speaks as we for the arrested Christians; the second writer says they all wrote it together from prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5644,
+     "words": "apprehensi sumus Lucius Montanus Flauianus"
+    },
+    {
+     "line": 5871,
+     "words": "Haec omnes de carcere simul scripserant"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A second writer completes the story. He says Flavian asked him to add whatever the prisoners' letter lacked, partly because they had spoken modestly of themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5873,
+     "words": "Flauianus quoque priuatim hoc nobis munus iniunxit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The prisoners address dearest brothers and say they write so that later brothers have a faithful witness to God's greatness and their endurance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5636,
+     "words": "ut fratribus post futuris et magnificentiae dei fidele testimonium"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The account follows Cyprian's death: a dream speaks of his having suffered, and a procurator is filling in for a dead proconsul.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6136,
+     "words": "noster solus passus fuisset"
+    },
+    {
+     "line": 5727,
+     "words": "qui defuncti proconsulis partes administrabat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Benson, in an 1897 footnote, cites this Passion with the year 259.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 29876,
+     "words": "Lucii, A.D. 259"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The prisoners say they were arrested after a popular uproar, which the governor's fierceness turned to killing, and a fierce pursuit of Christians the next day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5641,
+     "words": "Post popularem tumultum quem ferox uultus praesidis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a prison letter followed by a martyr narrative, with dream reports, an exhortation to unity, final speeches and closing praise of the martyrs as new examples.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5801,
+     "words": "Iam nunc, dilectissimi fratres, et de amore"
+    },
+    {
+     "line": 6209,
+     "words": "martyrum gloriosa documenta"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writers see their trial as a contest with the devil, carried by God's help, and hold that concord among Christians is needed to reign with Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5734,
+     "words": "prostrato diabolo uictores sumus in carcerem reuersi"
+    },
+    {
+     "line": 5839,
+     "words": "est concordia caritatis, dilectionis uinculis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The account says the Christians who gathered had learned their faith and devotion from Cyprian's teaching. Montanus dreams of meeting Cyprian; Flavian dreams of asking him whether the death blow hurts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5918,
+     "words": "quam Cypriano docente didicerant"
+    },
+    {
+     "line": 5858,
+     "words": "occurrerunt Cyprianus et Leucius"
+    },
+    {
+     "line": 6136,
+     "words": "quasi Cyprianum ipsum interrogarem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The writers model themselves on scripture: the three young men in the furnace, the patriarchs, and the mother of the Maccabees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5663,
+     "words": "qui gloriam istam operatus est in tribus pueris"
+    },
+    {
+     "line": 5764,
+     "words": "ut patriarchis, etsi non iustitia"
+    },
+    {
+     "line": 6025,
+     "words": "o Machabaeicam matrem!"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The account is printed here in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5632,
+     "words": "Et nobis est apud uos certamen, dilectissimi fratres"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1929 text follows Franchi de' Cavalieri's edition (Rome 1898), and after it von Gebhardt's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6216,
+     "words": "Text nach P. Franthi de’ Cavalieri(F.), Gli atti"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Delehaye places these deaths at Carthage. In the account itself the prisoners are led about the forum before being heard by the procurator.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3034,
+     "words": "souffrirent pour la foi à Carthage plus d'un demi-siècle"
+    },
+    {
+     "line": 5732,
+     "words": "circumducti sumus huc atque illue per totum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Delehaye (1921) reports that likenesses to the Passion of Perpetua led some scholars to call this work a mere imitation. He judges it an authentic record of Valerian's persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3134,
+     "words": "savants elle a produit l'effet d'un simple pastiche"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3230,
+     "words": "nument authentique de la persécution de Valérien"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Delehaye thinks Flavian wrote the prisoners' letter. From its prose rhythm he allows that the later writer smoothed its style, except in the visions, rather than copying it word for word.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3109,
+     "words": "difficile de deviner qui il est : c'est Flavianus"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3255,
+     "words": "permettrait de conclure que la lettre des martyrs n'a"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Delehaye reports an attempt to show that one writer, the deacon Pontius, wrote both this Passion and that of Marianus and James. He finds none of the arguments decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3280,
+     "words": "* On a essayé de démontrer que les deux Passions"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3287,
+     "words": "ble thèse ne nous a paru décisif"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Arrest and prison, told by the prisoners",
+   "ref": "Chapters II-IV",
+   "lines": [
+    5641,
+    5717
+   ],
+   "anchor": {
+    "line": 5645,
+    "words": "qui baptizatus in carcere statim spiritum reddidit"
+   },
+   "speaker": "The imprisoned group, writing as we",
+   "questions": [
+    "C9.S1",
+    "C4.S5"
+   ],
+   "establishes": "A catechumen is baptised in prison and dies at once; the writers say Primolus was baptised by his confession; they describe dark prison and brothers' visits.",
+   "limit": "The prisoners' own telling of one arrest; 'baptised by confession' is their judgment about one man."
+  },
+  {
+   "id": "p2",
+   "label": "Hunger in prison and help from outside",
+   "ref": "Chapters VI-IX",
+   "lines": [
+    5726,
+    5799
+   ],
+   "anchor": {
+    "line": 5793,
+    "words": "per Herennianum hypodiaconum et Ianuarium"
+   },
+   "speaker": "The imprisoned group, including reported dreams of Victor and a woman, Quartillosia",
+   "questions": [
+    "C9.S1",
+    "C13.S7"
+   ],
+   "establishes": "Prisoners go hungry and sick. Victor dreams of a radiant boy; Quartillosia dreams of her martyred son and of unfailing milk. Food then comes from Lucian through a subdeacon and a catechumen.",
+   "limit": "One prison's experience; the dreams are told as God's comfort by those who had them or heard them."
+  },
+  {
+   "id": "p3",
+   "label": "A quarrel in prison and a dream urging concord",
+   "ref": "Chapters X-XI",
+   "lines": [
+    5801,
+    5869
+   ],
+   "anchor": {
+    "line": 5853,
+    "words": "eam mulierem quae ad nostram communionem obrepsit"
+   },
+   "speaker": "The prisoners, with Montanus reporting his dream",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Montanus quarrels with Julian over a woman not in communion who had crept in, dreams of stains on his own heart, and urges peace.",
+   "limit": "A frank letter from one group, telling the quarrel from Montanus's side. These lines leave the woman unnamed."
+  },
+  {
+   "id": "p4",
+   "label": "Last charges of Montanus",
+   "ref": "Chapters XIII-XV",
+   "lines": [
+    5916,
+    6014
+   ],
+   "anchor": {
+    "line": 5942,
+    "words": "haereticorum quoque superbiam"
+   },
+   "speaker": "The second writer, reporting Montanus's words",
+   "questions": [
+    "C9.S2",
+    "C6.S4",
+    "C6.S8"
+   ],
+   "establishes": "Going to death, Montanus warns against sacrifice, calls heretics back to the church, delays peace for the lapsed until full penance and Christ's judgement, urges leaders to agree, and prays that Flavian will follow.",
+   "limit": "One confessor's exhortation as reported by an admirer; its view of heretics and lapsed is his."
+  },
+  {
+   "id": "p5",
+   "label": "Flavian's mother",
+   "ref": "Chapter XVI",
+   "lines": [
+    6016,
+    6030
+   ],
+   "anchor": {
+    "line": 6020,
+    "words": "haerebat lateri eius incomparabilis mater"
+   },
+   "speaker": "The second writer, with a short speech by Flavian",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Flavian returns to prison when friends' pleas delay him; his mother grieves that he has not yet died, and he consoles her.",
+   "limit": "Praise of one mother shaped on Abraham and the Maccabees; the speech quoted here is Flavian's."
+  },
+  {
+   "id": "p6",
+   "label": "Fellow students urge Flavian to sacrifice",
+   "ref": "Chapters XIX-XX",
+   "lines": [
+    6069,
+    6130
+   ],
+   "anchor": {
+    "line": 6078,
+    "words": "multo melius esse primo in loco"
+   },
+   "speaker": "The second writer, one of those standing beside Flavian, reporting both sides",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "Flavian's fellow students beg him to sacrifice; he answers that being killed is better than worshipping stones. Before the governor he insists he is a deacon, against a written note he calls false.",
+   "limit": "The friends' arguments come through a Christian reporter who means to answer them."
+  },
+  {
+   "id": "p7",
+   "label": "Flavian's dreams, farewell and death",
+   "ref": "Chapters XXI-XXIII",
+   "lines": [
+    6132,
+    6213
+   ],
+   "anchor": {
+    "line": 6139,
+    "words": "nequaquam corpus hoc sentit"
+   },
+   "speaker": "The second writer, with Flavian dictating dreams and giving a last speech",
+   "questions": [
+    "C13.S7",
+    "C9.S2"
+   ],
+   "establishes": "Flavian recounts Cyprian saying the body does not feel the blow when the mind is in heaven; he urges peace and love, then dies praying, his eyes bound.",
+   "limit": "Dream and speech reported by an admirer; the claim about pain is Flavian's dream, not a general teaching."
+  }
+ ]
+}

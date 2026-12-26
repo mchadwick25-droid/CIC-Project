@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-part-i-the-angel-s-ordinance",
+ "file": "pachomius_rules-ethiopic_schodde1885.txt",
+ "title": "The Rules of Pachomius, Part I: the angel's ordinance (Ethiopic version)",
+ "row_ids": [
+  "pachomius_rules-ethiopic_schodde1885--the-rules-of-pachomius-part-i-the-angel-s-ordinance"
+ ],
+ "work_lines": [
+  166,
+  184
+ ],
+ "in_brief": "The text says an angel gave Pachomius an iron tablet of rules on food, work, sleep, dress, strangers, newcomers and prayer. A report about the monasteries follows, including a women's house. Schodde links this part to a shorter Greek list in Palladius and Sozomen.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The rule says an angel of the Lord gave it to Pachomius on a tablet of iron.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "The ordinance which the angel of the Lord commanded to Abba"
+    },
+    {
+     "line": 170,
+     "words": "And he handed him a tablet of iron"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schodde judges this part, if not verbatim from Pachomius' pen, authentic enough for practical purposes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "if not verbatim from his pen, are yet authentic enough"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Schodde says this part matches a Greek form that reaches up almost to the days of Pachomius himself.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "which reaches up almost to the days of Pachomius himself"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A short story frames rules on food, work, sleep, dress, strangers, newcomers and prayer; a report then describes the monasteries, their work, meals and women's house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "upon which was written as follows"
+    },
+    {
+     "line": 174,
+     "words": "Suffer each one to eat and to drink"
+    },
+    {
+     "line": 174,
+     "words": "And when a stranger comes from another cloister"
+    },
+    {
+     "line": 182,
+     "words": "And many are the cloisters of this ordinance"
+    },
+    {
+     "line": 184,
+     "words": "And to these belongs a cloister"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The closing report speaks in the first person, of an old friend and of monasteries visited. The translator's bracket identifies the speaker as Palladius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "who is an old friend to me [i. e., Palladius]"
+    },
+    {
+     "line": 182,
+     "words": "I came and saw cloisters and found three hundred men"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The angel says the ordinance is for the weak and those without advisers; the perfect need no ordinance, having given their whole lives to the Lord in their dwellings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "that also the weak may be able to attain"
+    },
+    {
+     "line": 176,
+     "words": "the perfect do not desire for themselves an ordinance"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "As the text tells it, the angel told Pachomius he was perfected, and that he should leave his cave to gather and teach the less perfect young men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "collect together the less perfect young men"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Palladius, in the held English, tells the same angel story with much the same rules, but with a brass tablet where the Ethiopic has iron.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 399,
+     "words": "and he gave him a brass tablet on which this was inscribed"
+    },
+    {
+     "line": 170,
+     "words": "And he handed him a tablet of iron"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Gennadius, in the held English, says Pachomius wrote an order of discipline received by angelic dictation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42258,
+     "words": "which he received by angelic dictation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Figures differ. This text has five thousand men, three hundred in the first cloister. The held English Palladius has 7000 and 1300, as does the Sozomen account Schodde quotes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "and they amount to five thousand men"
+    },
+    {
+     "line": 182,
+     "words": "had three hundred men"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 405,
+     "words": "amounting to 7000 men"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 405,
+     "words": "it has 1300 members"
+    },
+    {
+     "line": 156,
+     "words": "they amounted to seven thousand men"
+    },
+    {
+     "line": 156,
+     "words": "numbered one thousand and three hundred monks"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Schodde used the Greek wherever it threw light on the Ethiopic; a bracketed line about a goatskin blanket is marked as coming from the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "Wherever this Greek text throws any light on the translation"
+    },
+    {
+     "line": 174,
+     "words": "[From the Greek: And let each one of them have a wooly blanket"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Schodde translates from Ethiopic, and identifies this part with a Greek form of the rule that he discusses through Palladius and Sozomen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "The Ethiopic versions of the rules of Pachomius"
+    },
+    {
+     "line": 148,
+     "words": "This shorter and better known list is found in the Historia Lausiaca"
+    },
+    {
+     "line": 162,
+     "words": "The first part is, as we have seen, the same as the Greek form"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The sentence about the first cloister and Aphthonius is broken in this scan; words appear to be missing between 'men.' and 'these is'.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "had three hundred men. these is Aphthonius"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 405,
+     "words": "there was also the noble Aphthonius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Dillmann published the Ethiopic in 1866 from a manuscript owned by d'Abbadi, compared with a copy in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "were published by Prof. Dillmann, in his Chrestomathia Aethiopica, 1866"
+    },
+    {
+     "line": 162,
+     "words": "compared with a copy in the British Museum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Schodde reports that some German scholars had tried to make the Rules of Pachomius in substance a reproduction of the order kept by the priests of Serapis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "the attempt has been made to make these very Rules of Pachomius in substance a reproduction"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the header and Schodde's introduction, lines 1-164, for when this Ethiopic translation of Part I was made"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The angel commissions Pachomius",
+   "ref": "Part I, opening",
+   "lines": [
+    166,
+    170
+   ],
+   "anchor": {
+    "line": 170,
+    "words": "the angel of the Lord appeared to him"
+   },
+   "speaker": "The narrator, quoting the angel",
+   "questions": [
+    "C6.S9",
+    "C13.S4"
+   ],
+   "establishes": "Pachomius, described as living a clean life and seeing angels, is told to gather young men and teach them by a tablet the angel gives.",
+   "limit": "The rule's own account of its origin; it shows what the text claims, not an independently witnessed event."
+  },
+  {
+   "id": "p2",
+   "label": "The tablet: food, sleep, dress, order, prayer",
+   "ref": "Part I, the ordinance",
+   "lines": [
+    174,
+    174
+   ],
+   "anchor": {
+    "line": 174,
+    "words": "Suffer each one to eat and to drink"
+   },
+   "speaker": "The angel's tablet",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "Work is fitted to each one's eating; neither fasting nor eating is forbidden. Three share a house. Dress, lettered groups, strangers, three years' service before entry, silent covered meals and daily prayers are set.",
+   "limit": "A rule saying what should be done, not a record of practice; one bracketed line comes from the Greek."
+  },
+  {
+   "id": "p3",
+   "label": "Why the prayers are few",
+   "ref": "Part I, dialogue with the angel",
+   "lines": [
+    176,
+    180
+   ],
+   "anchor": {
+    "line": 176,
+    "words": "Few are these prayers"
+   },
+   "speaker": "Pachomius and the angel, in the rule's story",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The angel answers that the prayer count is set low so the weak can keep it without grief, while the perfect need no ordinance.",
+   "limit": "The rule's own explanation, set in an angel's mouth. It concerns the set minimum, not how much any monk prayed."
+  },
+  {
+   "id": "p4",
+   "label": "Cloisters, work and meals",
+   "ref": "Part I, report",
+   "lines": [
+    182,
+    182
+   ],
+   "anchor": {
+    "line": 182,
+    "words": "And they worked at every art"
+   },
+   "speaker": "A first-person visitor, identified in brackets as Palladius",
+   "questions": [
+    "C10.S4",
+    "C10.S7",
+    "C12.S1",
+    "C12.S3"
+   ],
+   "establishes": "Monks work at many trades, providing for women's cloisters and the prison house, eat in shifts by letter group, and repeat the Gospel books from memory.",
+   "limit": "A visitor's report placed inside the rule; its numbers differ from Clarke's Palladius, and the scan has a break."
+  },
+  {
+   "id": "p5",
+   "label": "The women's cloister and their burial",
+   "ref": "Part I, end",
+   "lines": [
+    184,
+    184
+   ],
+   "anchor": {
+    "line": 184,
+    "words": "And to these belongs a cloister [for women]"
+   },
+   "speaker": "The same report",
+   "questions": [
+    "C8.S1",
+    "C12.S5"
+   ],
+   "establishes": "Women, numbered four hundred, live under the ordinance, except for the shaggy clothing, across the river. Brethren ferry their dead over with psalm-singing and bury them; otherwise only priest and deacon cross.",
+   "limit": "Told from outside the women's house, not in the women's words; Part II gives one hundred and eighty women."
+  }
+ ]
+}

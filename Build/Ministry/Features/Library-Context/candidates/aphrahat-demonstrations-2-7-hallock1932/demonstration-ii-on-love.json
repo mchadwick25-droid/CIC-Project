@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "aphrahat-demonstrations-2-7-hallock1932/demonstration-ii-on-love",
+ "file": "aphrahat_demonstrations-2-7_hallock1932.txt",
+ "title": "Aphrahat, Demonstration II: On Love",
+ "row_ids": [
+  "aphrahat_demonstrations-2-7_hallock1932--demonstration-ii-on-love-2",
+  "aphrahat_demonstrations-2-7_hallock1932--demonstration-ii-on-love"
+ ],
+ "work_lines": [
+  68,
+  115
+ ],
+ "in_brief": "A Syriac discourse by Aphrahat, the 'Persian Sage', in Hallock's English. It argues that the law and prophets hang on love of God and neighbour, that Christ ended the law's sacrifices, and that love, shown in forgiveness, holds faith together.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gwynn's 1898 introduction says fifth- and sixth-century manuscripts call the Demonstrations' author 'the Persian Sage', sometimes 'Mar Jacob'; the name Aphrahat emerges in the tenth century.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12983,
+     "words": "of the fifth and sixth centuries the"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12994,
+     "words": "It is not until the tenth century that the true name of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Gwynn says these writings were long ascribed to an earlier Jacob, the bishop of Nisibis in Constantine's day. He treats their author, Aphrahat, as a different man.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12990,
+     "words": "confusion of identity"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12992,
+     "words": "to an earlier Jacob, the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "In Demonstration XXII the author says he wrote his first ten discourses, including the one on love, in the year 648 of Alexander's kingdom.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 28556,
+     "words": "The first ten I wrote in the six hundred and"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 28525,
+     "words": "there are two commandments of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Gwynn reads that year as A.D. 337, the year Constantine died.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13035,
+     "words": "He wrote therefore in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The author calls it his second discourse to the reader, a reminder that all the law and the prophets depend on two commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "in this second discourse which I have written to thee"
+    },
+    {
+     "line": 115,
+     "words": "The Demonstration Concerning Love Is Completed"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It addresses one 'beloved' reader as 'thee'. In Demonstration XXII the author says these writings were for brethren, the children of the Church of God.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "all these things have I written to thee"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 28517,
+     "words": "These memorials I have written for our"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The series begins with an inquirer's letter asking what works faith requires, which the first Demonstration answers. This one follows that discourse on faith.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 24569,
+     "words": "what are the works required for"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 24590,
+     "words": "I have received thy letter, my beloved"
+    },
+    {
+     "line": 95,
+     "words": "in the former discourse concerning faith"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says Christ made the law and prophets hang on two commandments, abolishing nothing from them, and also says Christ abolished the law's sacrifices and observances.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "and did not abolish anything from them"
+    },
+    {
+     "line": 85,
+     "words": "He abolished the observances which are of the law"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "It argues against Jewish sacrifice and worship: it says Christ took the kingdom from them because they rejected his, and 'the children of Israel' were left without altar or prophets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "He took away the kingdom from them"
+    },
+    {
+     "line": 85,
+     "words": "the children of Israel remained without sacrifices and without altar"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The argument rests on scripture, cited throughout. For the idea that six thousand years were appointed for the world, he also cites 'our learned teachers'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "also our learned teachers say thus"
+    },
+    {
+     "line": 75,
+     "words": "all the law and the prophets depend upon the two commandments"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Gwynn says the author, a Persian by nationality, wrote in Syriac. Hallock's heading says this English is translated from the Syriac of Aphrahat.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12979,
+     "words": "wrote in Syriac as a Christian theologian"
+    },
+    {
+     "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+     "line": 1,
+     "words": "Syriac text with Latin translation and prefaces"
+    },
+    {
+     "line": 71,
+     "words": "TRANSLATED FROM THE SYRIAC OF APHRAATES"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The file gives the source as Journal of the Society of Oriental Research 14 (1930), pages 18-31, translated by Frank Hudson Hallock, transcribed by Roger Pearse in 2006.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "Journal of the Society of Oriental Research 14 (1930) pp.18-31"
+    },
+    {
+     "line": 73,
+     "words": "By Frank Hudson Hallock"
+    },
+    {
+     "line": 119,
+     "words": "This text was transcribed by Roger Pearse"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Hallock says one passage in section 6, on the two testaments, is obscure; his translation follows the Latin rather closely and is little more than a guess.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "whole passage is obscure and the translation, following the Latin rather closely"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Gwynn, writing in 1898, knew one complete and two incomplete copies of the twenty-three treatises. The oldest, dated 474, contains the first ten, the group this one belongs to.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13055,
+     "words": "one complete and two incomplete"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13079,
+     "words": "contains the first ten, and is dated 474"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He ranks love above all else: it is the bonds of the structure of faith, and where dissension enters love, faith falls. He presses forgiveness of brothers and enemies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "love is the bonds of the structure"
+    },
+    {
+     "line": 107,
+     "words": "love is more excellent than anything else"
+    },
+    {
+     "line": 99,
+     "words": "a man should forgive his brother four hundred and ninety times"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Gwynn infers that the author lived in a frontier region where Syriac was spoken, or moved to a Syriac-speaking country young. A scribe's heading of 1364 makes him bishop of Mar Mathai.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13287,
+     "words": "he must have lived in a frontier region where Syriac was"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13229,
+     "words": "of the Sage Aphrahat, who is Jacob, Bishop of Mar Mathai"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two commandments; the righteous before the law",
+   "ref": "Dem. II, sects. 1-2",
+   "lines": [
+    75,
+    77
+   ],
+   "anchor": {
+    "line": 77,
+    "words": "they were a law unto themselves"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [],
+   "establishes": "All the law and prophets hang on love of God and neighbour. The written law was given because of wrongdoers; Abraham, Isaac, Jacob, Joseph and Moses kept its righteousness before it was imposed.",
+   "limit": "One author's reading of Genesis and Exodus with Paul's language. It concerns Israel's ancestors before the law, not people who never heard of Christ."
+  },
+  {
+   "id": "p2",
+   "label": "Sacrifices ended in Christ's death",
+   "ref": "Dem. II, sect. 6",
+   "lines": [
+    85,
+    85
+   ],
+   "anchor": {
+    "line": 85,
+    "words": "He offered up Himself in the place of the sacrifices"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C11.S1",
+    "C1.S3"
+   ],
+   "establishes": "Aphrahat says Christ offered himself in place of the law's sacrifices and gave his blood in place of all, so those observances ended and Israel was left without altar, ephod or prophets.",
+   "limit": "A Christian argument against Jewish practice, one side only; it is not evidence of what Jews held or did. The translator marks part of the section as very uncertain."
+  },
+  {
+   "id": "p3",
+   "label": "God changes the times he announced",
+   "ref": "Dem. II, sects. 9-10",
+   "lines": [
+    91,
+    93
+   ],
+   "anchor": {
+    "line": 91,
+    "words": "there is no law for God"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Aphrahat says God may lengthen or cut short announced times, knowing what will come. In mercy he gives time to repent; when people despised his patience and did not repent, he changed the decreed time.",
+   "limit": "One author's explanation of dates in scripture that did not match. His examples and reckonings are his own."
+  },
+  {
+   "id": "p4",
+   "label": "Forgive four hundred and ninety times",
+   "ref": "Dem. II, sects. 12-15",
+   "lines": [
+    97,
+    103
+   ],
+   "anchor": {
+    "line": 99,
+    "words": "a man should forgive his brother four hundred and ninety times"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C1.S1"
+   ],
+   "establishes": "He gathers commands of Jesus to love enemies and forgive a brother four hundred and ninety times in a day. From the Lord's Prayer and the unforgiving servant he warns that the unforgiving stay unforgiven.",
+   "limit": "One author's teaching from Gospel sayings: what he urged, not what his hearers did. Section 13 also explains Jerusalem's fall as God's judgement for innocent blood, which is his polemic, not neutral history."
+  },
+  {
+   "id": "p5",
+   "label": "Love holds faith together",
+   "ref": "Dem. II, sects. 16-18",
+   "lines": [
+    105,
+    109
+   ],
+   "anchor": {
+    "line": 105,
+    "words": "love is the bonds of the structure"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C4.S1",
+    "C14.S5"
+   ],
+   "establishes": "Following Paul, Aphrahat says faith, gifts, almsgiving and even martyrdom profit nothing without love; Moses, David, Elisha and Jeremiah showed love to those who wronged them.",
+   "limit": "One author's exhortation. In section 11 he calls faith the foundation; here love is its bonds. Read it as moral urging, not a worked theory of justification."
+  },
+  {
+   "id": "p6",
+   "label": "What the Saviour did out of love",
+   "ref": "Dem. II, sects. 19-20",
+   "lines": [
+    111,
+    113
+   ],
+   "anchor": {
+    "line": 111,
+    "words": "He yielded up His innocence in the stead of the debtors"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C1.S3",
+    "C1.S1"
+   ],
+   "establishes": "Aphrahat recounts Christ's reconciling death in the debtors' place, the promises of the Beatitudes and a long run of healings and signs, all as acts of love to be imitated.",
+   "limit": "A devotional summary by one author. It is not a historical account."
+  }
+ ]
+}

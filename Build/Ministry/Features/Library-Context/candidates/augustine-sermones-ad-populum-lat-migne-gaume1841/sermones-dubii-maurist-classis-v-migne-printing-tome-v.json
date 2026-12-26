@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-ad-populum-lat-migne-gaume1841/sermones-dubii-maurist-classis-v-migne-printing-tome-v",
+ "file": "augustine_sermones-ad-populum-lat_migne-gaume1841-t5.txt",
+ "title": "Doubtful sermons printed under Augustine's name (Maurist class V, Migne printing)",
+ "row_ids": [
+  "augustine_sermones-ad-populum-lat_migne-gaume1841-t5--sermones-dubii-maurist-classis-v-migne-printing-tome-v"
+ ],
+ "work_lines": [
+  117124,
+  123338
+ ],
+ "in_brief": "Latin sermons the Maurist editors print as doubtfully Augustine's. Their notes show the doubts differ from sermon to sermon: some are patched or interpolated, some disputed by earlier critics. One appended sermon is by his disciple Eraclius. The scan is badly misread.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Maurist editors place these sermons in a fifth class as not certainly to be held Augustine's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "His in quinta Classe succedunt sermones dubii"
+    },
+    {
+     "line": 117124,
+     "words": "CLASSIS V. SERXffONES DUBII."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The editors set in smaller type those that seemed less like Augustine; the plain text of this scan does not show type size.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 117127,
+     "words": "typis miiiutioribus exhibenlur."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "On the sermon for an ordination anniversary (383), a note says the style is not Augustine's, while another reports Bossuet counted it genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 120842,
+     "words": "Augustinum qou sapit stilus"
+    },
+    {
+     "line": 120846,
+     "words": "Aljter Bossuetius, qui eum inler genuinos Augustim"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "On the second sermon on John the Baptist's birth (380), the editors do not doubt it is Augustine's but class it doubtful because it was interpolated and corrupted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119962,
+     "words": "Et DOS quidem quin vcre Augustini sil"
+    },
+    {
+     "line": 119965,
+     "words": "inedio lcre inlerpolalus ac vitiatus esl"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editors judge that the sermon to married people (392) was joined from at least two sermons, whose parts can hardly be doubted to be Augustine's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122590,
+     "words": "duobiu sallem sermonibus unusiste"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The sermon to penitents (393) also survives among works of Ambrose and Caesarius, with large differences, and earlier critics doubted or rejected it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122860,
+     "words": "nubius erat Lovaniensibus"
+    },
+    {
+     "line": 122862,
+     "words": "Exstal eUarn InteropuscuJa kmbrosii"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "A note says the sermon on a bishop's death (396) had been counted among spurious works of Fulgentius, but should perhaps stand among Augustine's genuine sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123182,
+     "words": "anlea inter FulgenUi"
+    },
+    {
+     "line": 123185,
+     "words": "germanos Auguslini sermones"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "A sermon printed at the end of the group is by the presbyter Eraclius, Augustine's disciple, delivered with Augustine present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123188,
+     "words": "SERMO S. PRESBYTERI ERAGLEI ,"
+    },
+    {
+     "line": 123191,
+     "words": "DISCIPULI S. AUGUSTINI,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The group is sermons: on Bible texts, church feasts, martyrs, moral conduct and occasions such as an ordination anniversary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117132,
+     "words": "De Samsone (b). Judic. capp. xin-xvi."
+    },
+    {
+     "line": 120783,
+     "words": "In die anniversaria ordinationiscpiscoi>alis"
+    },
+    {
+     "line": 121809,
+     "words": "De faciendis eleemostjnis"
+    },
+    {
+     "line": 122971,
+     "words": "De Natali SS. Perpetucc el Felicilatis."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The sermons address congregations, and in places particular groups: candidates for baptism, the faithful, penitents, catechumens, married people and young men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122613,
+     "words": "Quod dico competenlibus , audiant fideles"
+    },
+    {
+     "line": 122299,
+     "words": "Ad juvcnes (c)."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Titles tie many of them to days of the church year, a martyrs' feast and an ordination anniversary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119694,
+     "words": "SERMO CCCLXXVTI"
+    },
+    {
+     "line": 120783,
+     "words": "In die anniversaria ordinationiscpiscoi>alis"
+    },
+    {
+     "line": 122971,
+     "words": "De Natali SS. Perpetucc el Felicilatis."
+    },
+    {
+     "line": 123036,
+     "words": "De Ascensione Domini, vi."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "In the sermon to married people the preacher speaks as a bishop, commands in Christ's name and names himself Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122638,
+     "words": "Conlomuitiir AuguStirtus"
+    },
+    {
+     "line": 122716,
+     "words": "cpiscopus jubet, Christus in mc jubel."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The sermons are printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122972,
+     "words": "gemmce hodie in Ecclesia refulsernnt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "They are printed in volume five of the Maurist edition as issued by J.-P. Migne, after the four classes of sermons to the people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "ACCURANTE J.-P. MIGNE,"
+    },
+    {
+     "line": 692,
+     "words": "His in quinta Classe succedunt sermones dubii"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "editors' preface, lines 101-699; titles of the class V sermons and the editors' notes sampled within lines 117124-123338"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Samson read as a figure of Christ and the church",
+   "ref": "Sermon 364",
+   "lines": [
+    117130,
+    117447
+   ],
+   "anchor": {
+    "line": 117251,
+    "words": "lotum tamen ex persona"
+   },
+   "speaker": "The preacher, doubtfully Augustine",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Samson's deeds are read as signs of Christ the head and the church his body, the woman he marries as the church, the companion who took her as heretics.",
+   "limit": "Doubtful: Louvain editors doubted it, two critics rejected it; the Maurists think the corrected text less unworthy of Augustine. It reads Samson's blinding as Jewish unbelief, a hostile view. Columns run together early on."
+  },
+  {
+   "id": "p2",
+   "label": "Almsgiving and the forgiveness of sins",
+   "ref": "Sermon 388, secs. 1-2",
+   "lines": [
+    121807,
+    121857
+   ],
+   "anchor": {
+    "line": 121846,
+    "words": "peccata praterita, si mores mutaveris."
+   },
+   "speaker": "The preacher, doubtfully Augustine",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "Alms redeem sins, yet they help only those who change their ways; they cannot bribe the judge. Daily light sins are met by the Lord's Prayer.",
+   "limit": "Doubtful: Louvain editors questioned it, one critic rejected it and another held it altered. Do not cite it as certain Augustine."
+  },
+  {
+   "id": "p3",
+   "label": "Concubines and remarriage forbidden",
+   "ref": "Sermon 392, chs. 1-2",
+   "lines": [
+    122561,
+    122645
+   ],
+   "anchor": {
+    "line": 122623,
+    "words": "Concubinas vobis"
+   },
+   "speaker": "A bishop who names himself Augustine; the editors judge the parts are his",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Candidates and believers may not keep concubines, or marry anyone whose former spouse is alive; a man may put away an adulterous wife but not remarry while she lives.",
+   "limit": "The editors think this joins two sermons. It states what the preacher required, not what hearers did."
+  },
+  {
+   "id": "p4",
+   "label": "Repentance after baptism and at death",
+   "ref": "Sermon 393",
+   "lines": [
+    122821,
+    122969
+   ],
+   "anchor": {
+    "line": 122906,
+    "words": "Agons poenitentiam ad ultiinum"
+   },
+   "speaker": "The preacher, doubtfully Augustine",
+   "questions": [
+    "C7.S5",
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "One who repents while healthy and then lives well leaves safely. To one repenting only at the last, penance is not refused, but the preacher will not promise safety.",
+   "limit": "Doubted by earlier critics; also found, with differences, among works of Ambrose and Caesarius. The bracketed lines are absent from the homily manuscripts. A strict line, not every church's practice."
+  },
+  {
+   "id": "p5",
+   "label": "Perpetua and Felicity remembered",
+   "ref": "Sermon 394",
+   "lines": [
+    122970,
+    123033
+   ],
+   "anchor": {
+    "line": 122976,
+    "words": "non est in cis nlla discordia"
+   },
+   "speaker": "The preacher, doubtfully Augustine",
+   "questions": [],
+   "establishes": "On their feast day the preacher retells the two women's prison, childbirth and Perpetua's visions, including a shepherd and a fight in the arena, and calls hearers to honour them.",
+   "limit": "A retelling in a doubtful sermon, not the martyrs' own account. Do not quote the speeches it gives them as their words."
+  },
+  {
+   "id": "p6",
+   "label": "Consoling a church after its bishop's death",
+   "ref": "Sermon 396",
+   "lines": [
+    123109,
+    123185
+   ],
+   "anchor": {
+    "line": 123166,
+    "words": "eordibus vcstris. Vival scpultus"
+   },
+   "speaker": "The preacher, who calls the dead bishop 'our brother'; attribution disputed",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The bishop's flock may grieve but hope; he is best kept not in marble tombs but in their hearts, by holding to what he taught.",
+   "limit": "The two-column scan prints parts out of order, with another sermon's lines between. The note says it was once put among Fulgentius's spurious works, but may be genuine Augustine."
+  },
+  {
+   "id": "p7",
+   "label": "A presbyter preaches while his bishop listens",
+   "ref": "Sermon of Eraclius",
+   "lines": [
+    123188,
+    123338
+   ],
+   "anchor": {
+    "line": 123259,
+    "words": "hocquod nobis imposuitadhuc parvis,"
+   },
+   "speaker": "Eraclius, Augustine's disciple, not Augustine",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Eraclius, a presbyter told to speak before his teacher, praises him and asks correction, then urges the people to practise what they heard from their father.",
+   "limit": "Eraclius's own words, full of deference to Augustine, who was present. Do not cite any of it as Augustine's teaching."
+  }
+ ]
+}

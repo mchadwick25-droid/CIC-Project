@@ -1,0 +1,464 @@
+{
+ "schema_version": 1,
+ "work_key": "engelthal-buechlein-von-der-genaden-ueberlast-gmh/der-nonne-von-engelthal-b-chlein-von-der-genaden-berlast-the",
+ "file": "engelthal_buechlein-von-der-genaden-ueberlast-gmh_schroeder1871.txt",
+ "title": "The Engelthal nuns' book of the overflowing of grace",
+ "row_ids": [
+  "engelthal_buechlein-von-der-genaden-ueberlast-gmh_schroeder1871--der-nonne-von-engelthal-buechlein-von-der-genaden-ueberlast"
+ ],
+ "work_lines": [
+  172,
+  2570
+ ],
+ "in_brief": "A Middle High German book about how the Dominican convent of Engelthal began and the graces its sisters received, written by someone who says obedience compels them. Its author is disputed. Schröder, its 1871 editor, reads it as feeling and imagination, visions included. The held scan has many letter errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work calls itself a little book about the beginning of the Engelthal convent and the many graces God did with the women there, then and since.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "Ich heb ein buocbün liie an, da kämet man an dez dosten"
+    },
+    {
+     "line": 173,
+     "words": "die menig der geaaden gotes die er mit den"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The writer says they would gladly write, have too little understanding and learning, and are compelled to it by obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "Nu wolt ich gern schreiben etswaz"
+    },
+    {
+     "line": 187,
+     "words": "daz ich zu disen dingen mit der gehorsam betwungen bin"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The book opens by saying nobody came to great holiness through their own piety: God drew them all by his free will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "Niemant ist kumcn zu giozzer heilikeit von"
+    },
+    {
+     "line": 178,
+     "words": "er hat .sie alle ilur gezogen"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The book has been linked to Christina Ebner through a later hand in the manuscript. Editor Schröder leaves her off the title page. The held file's header says the host attributes it to her.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2710,
+     "words": "Si liet ein bflechlein gemacht von den"
+    },
+    {
+     "line": 2773,
+     "words": "scheint also trotz der werte des epilogs eine gewisse reserve"
+    },
+    {
+     "line": 2,
+     "words": "the host attributes the book to Christina Ebner"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Schröder's doubts: the book mentions Christina's sister Diemut without any sign of kinship, and Christina's other writings show a different, more learned spirit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2739,
+     "words": "daß da wo ihrer Schwester Diemut gedacht wird"
+    },
+    {
+     "line": 2782,
+     "words": "Es ist auch ein anderer geist"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Schröder dates the manuscript he printed from, a parchment book in the Germanic Museum, to the 14th century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2575,
+     "words": "entnehmen wir einer pergamenthandschrift"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The writer does not know the great things God did with Conrad of Lauffenholz, a Teutonic knight and friend of the founder, because they happened before the writer's time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "wann ez geschach vor minen zelten"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Schröder says this is the first printing. The manuscript had belonged to the Dominican women's convent of Engelthal in Middle Franconia, as later ownership notes inside its covers show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2573,
+     "words": "welches hier zum ersten male"
+    },
+    {
+     "line": 2580,
+     "words": "Die Iis. gehörte früher dem fraaenkloster"
+    },
+    {
+     "line": 2585,
+     "words": "auf den iiinenseiten des vor- und rückdeckels"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Karl Schröder's edition (Tübingen, 1871). The held file is an uncorrected scan with frequent letter errors, so no wording should be quoted without the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Tübingen: Litterarischer Verein in Stuttgart, 1871"
+    },
+    {
+     "line": 9,
+     "words": "Roman type with frequent letter errors in the text pages"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is in Middle High German. Schröder describes it as basically Bavarian dialect with strong Middle German influence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2796,
+     "words": "mundart benüiend, aber starken einwirkuugen des"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The writer speaks to readers as 'you' and mentions gifts 'we still have'. This suggests someone writing inside the house, possibly for its own members.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "das wil ieh ettoh aoeh kmit"
+    },
+    {
+     "line": 252,
+     "words": "cleinot die wir noch haben"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Schröder sets it beside the revelations of Mechthild of Magdeburg and the sisters' lives of other women's houses such as Unterlinden and Töss.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2611,
+     "words": "willkomineiies seiteostack 2a den offenbarnngen"
+    },
+    {
+     "line": 2620,
+     "words": "Wir werden eiugeftihrt in eines jener"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Schröder judges it a work of feeling and imagination, not systematic theology, and says its visions are not all free of extravagance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2614,
+     "words": "nnsere bliitter wenig bieten"
+    },
+    {
+     "line": 2657,
+     "words": "nicht aUe frei von extravagansen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Schröder's notes tie the women's leaving Nuremberg to the ban on Emperor Frederick II renewed on Palm Sunday 1239 (the scan reads '1289'), and the great darkness to the eclipse of October 1241.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3347,
+     "words": "am 29 aeptember 1227 von"
+    },
+    {
+     "line": 3349,
+     "words": "des Jahres 1289 erneuert"
+    },
+    {
+     "line": 3353,
+     "words": "große sonnenihiiiemia fand"
+    },
+    {
+     "line": 3354,
+     "words": "im j. 1241 uid awar"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The book sends the first prioress to Rome for the pope's confirmation. Schröder notes that the printed bull was issued at Lyon in October 1248; he thinks the writer probably meant only 'to the pope'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "swesti r DiinuL vun Gaileiiiiusen"
+    },
+    {
+     "line": 3432,
+     "words": "nicht za Bom, sond^n sn Ljon"
+    },
+    {
+     "line": 3438,
+     "words": "überhaupt nur sagen wollte"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The title 'Of the overflowing of grace' is Schröder's choice, taken from a phrase in the book's opening.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2574,
+     "words": "drackt erscheint and dem wir"
+    },
+    {
+     "line": 185,
+     "words": "der genaden nberlast"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "editor's introduction and inscription, lines 2572-2800, for a year of composition"
+  },
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 2572-2800, for where the writing was done"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A minstrel woman gathers a house of beguines in Nuremberg",
+   "ref": "Manuscript pp. 1-5",
+   "lines": [
+    189,
+    256
+   ],
+   "anchor": {
+    "line": 205,
+    "words": "Da gingen sie zn diser frawen Alheiden"
+   },
+   "speaker": "The Engelthal writer",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Alheit, once a minstrel to the child Elizabeth of Hungary, leads a small beguine group: shared goods, prayer hours, German table reading, a parish priest over them, women learning confession from them.",
+   "limit": "A house memory of its own founders, told to show their holiness. It is the writer's account, not a contemporary record of the beguine house."
+  },
+  {
+   "id": "p2",
+   "label": "Leaving Nuremberg for the Königstein farm, and refusing the grey monks",
+   "ref": "Manuscript pp. 5-8",
+   "lines": [
+    258,
+    314
+   ],
+   "anchor": {
+    "line": 275,
+    "words": "Da versuclit sie got als man daz golt"
+   },
+   "speaker": "The Engelthal writer",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "After the ban on the emperor the women move to a farm, reap, wash and bake for themselves, receive land and a chapel, and their founder-patron refuses the Cistercian abbots' invitation.",
+   "limit": "The house's own story of its start. Names, dates and motives rest on this telling and the editor's notes."
+  },
+  {
+   "id": "p3",
+   "label": "Hailrat sings an Advent verse in German",
+   "ref": "Manuscript pp. 15-16",
+   "lines": [
+    474,
+    500
+   ],
+   "anchor": {
+    "line": 481,
+    "words": "teutsch und sank so unmenschlichen wol"
+   },
+   "speaker": "The Engelthal writer",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "At matins in the first Advent under the order, the first cantor sang a verse in German so beautifully that the whole community fell down senseless, then finished the office.",
+   "limit": "One remembered moment in one convent's choir, told as a grace. It does not show that German was usual in their liturgy."
+  },
+  {
+   "id": "p4",
+   "label": "A sister returns after death: thirty days kept from God",
+   "ref": "Manuscript pp. 23-24",
+   "lines": [
+    641,
+    666
+   ],
+   "anchor": {
+    "line": 658,
+    "words": "Nach irm tod do kam sie her wider"
+   },
+   "speaker": "The writer, reporting the dead woman's words",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "A very strict woman of the house returns after death and says she was kept thirty days from God for allowing herself to be called 'lady' and liking to be honoured.",
+   "limit": "A vision story from one convent. The scan is damaged around who she was. It shows belief in delay after death, not a stated doctrine of purgatory.",
+   "read_with": "Lines 1569-1588, where another sister prays for souls in purgatory and names her own"
+  },
+  {
+   "id": "p5",
+   "label": "A child's vision of unbaptised infants, and her own baptism",
+   "ref": "Manuscript pp. 25-28",
+   "lines": [
+    679,
+    754
+   ],
+   "anchor": {
+    "line": 691,
+    "words": "Da ez do in under closter kom"
+   },
+   "speaker": "The writer, reporting Alheit of Trochau's visions",
+   "questions": [
+    "C3.S7",
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Unbaptised children say original sin keeps them from ever seeing God. After a vision of John baptising her, the friars learn a woman had baptised her hastily in Saint Nicholas's name, and baptise her.",
+   "limit": "Visions and one convent's case. The friars' reasoning is given briefly: a baptism of grace, yet the church rite should still be done."
+  },
+  {
+   "id": "p6",
+   "label": "The devil urges Alheit to leave; Christ raises her",
+   "ref": "Manuscript pp. 29-31",
+   "lines": [
+    783,
+    817
+   ],
+   "anchor": {
+    "line": 783,
+    "words": "Der teofel tet ir groses lait"
+   },
+   "speaker": "The Engelthal writer",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The devil urges her to leave and brings a letter an angel destroys. The prioress refuses her vow of obedience because her father was among the 'siechen' (sick, perhaps lepers); she weeps; Christ lifts her.",
+   "limit": "A hagiographic account of one sister. It shows how this house pictured temptation, not what every nun experienced."
+  },
+  {
+   "id": "p7",
+   "label": "Irmgard refuses to pray for release from her illness",
+   "ref": "Manuscript pp. 51-53",
+   "lines": [
+    1227,
+    1253
+   ],
+   "anchor": {
+    "line": 1235,
+    "words": "ich wol geleiden mag"
+   },
+   "speaker": "The writer, reporting Irmgard of Eichstätt",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Bedridden into a second year with bleeding sores, she will not ask God to take away the pain, saying she never felt impatience, and dies after visions of the Trinity and Mary.",
+   "limit": "An ideal of patient suffering told as praise. It is one sister's answer, not a rule that the sick should not seek relief."
+  },
+  {
+   "id": "p8",
+   "label": "Anna of Weiterstorf: hearing angels, seeing the host as a child",
+   "ref": "Manuscript pp. 69-74",
+   "lines": [
+    1590,
+    1690
+   ],
+   "anchor": {
+    "line": 1644,
+    "words": "daz ie daz oblat za einem"
+   },
+   "speaker": "The writer, reporting Anna of Weiterstorf",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Once the infirmarian, she tells a later prioress on her deathbed that she heard angels sing daily, and saw the consecrated wafer become a little child that behaved toward each sister according to her life.",
+   "limit": "A vision reported by one sister. It shows eucharistic devotion in this house and is not a doctrinal statement."
+  }
+ ]
+}

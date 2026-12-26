@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "jerome-epistulae-1-70-lat-hilberg-csel54-1910/letter-51-epiphanius-of-salamis-to-john-of-jerusalem-in-jero",
+ "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+ "title": "Epiphanius of Salamis to Bishop John, in Jerome's Latin (Letter 51)",
+ "row_ids": [
+  "jerome_epistulae-1-70-lat_hilberg-csel54-1910--letter-51-epiphanius-to-john-of-jerusalem-latin"
+ ],
+ "work_lines": [
+  19873,
+  20689
+ ],
+ "in_brief": "Epiphanius defends to Bishop John an ordination he performed by force for a monastery, and urges him to leave the teaching of Origen. He also tells how he tore a painted church curtain. It is one side of a quarrel, written in Greek and read here in Jerome's Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading presents the letter as sent by Epiphanius of Cyprus to Bishop John and translated by Saint Jerome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19875,
+     "words": "EPISTULA EPIPHANIl CYPRII MISSA AD IOHANNEM"
+    },
+    {
+     "line": 19878,
+     "words": "Domino dilectissimo fratri lohanni episcopo Epiphanius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "Fremantle says the letter was written in Greek and put into Latin at the writer's request. Jerome says the request for a Latin version came from Eusebius of Cremona.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10627,
+     "words": "Originally written in Greek, the letter was",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 25366,
+     "words": "coepit a me obnixe petere, ut sibi eam in Latinum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Jerome says Eusebius of Cremona, who knew no Greek, asked him for a Latin version; he dictated it quickly and asked that it be kept private.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25342,
+     "words": "uir apud suos haut ignobilis"
+    },
+    {
+     "line": 25370,
+     "words": "accito notario raptim celeriterque dictaui"
+    },
+    {
+     "line": 25375,
+     "words": "nec facile in uulgus proderet"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Jerome says the version reached Jerusalem about eighteen months later and he was called a falsifier. He answers that outside scripture he translates sense for sense, not word for word.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25375,
+     "words": "res ita anno et sex mensibus"
+    },
+    {
+     "line": 25383,
+     "words": "inperitos contionentur me falsarium"
+    },
+    {
+     "line": 25524,
+     "words": "rum ordo mysterium est, non uerbum e uerbo, sed sensum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Fremantle dates the letter to 394. Jerome, defending his version later, says Epiphanius had sent it about two years before.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10628,
+     "words": "Its date is 394",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 25337,
+     "words": "Ante hoc ferme biennium miserat Iohanni episcopo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is addressed to a bishop John, whom Fremantle's heading identifies as bishop of Jerusalem. Jerome says copies were eagerly snatched up all over Palestine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10607,
+     "words": "to John, Bishop of Jerusalem",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 25337,
+     "words": "Ante hoc ferme biennium miserat Iohanni episcopo"
+    },
+    {
+     "line": 25340,
+     "words": "harum exemplaria certatim Palaestinae rapiebantur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Epiphanius has heard that John is angry and threatens to write against him far and wide, after an ordination Epiphanius performed, by force, for a monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19885,
+     "words": "audiui quippe, quod"
+    },
+    {
+     "line": 19928,
+     "words": "ecclesia separari, ordinauimus diaconum"
+    },
+    {
+     "line": 19971,
+     "words": "ignorantem eum et nullam penitus habentem suspicionem per"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Fremantle identifies the man ordained as Jerome's brother Paulinian. He calls the ordination uncanonical and says it was meant to make the Bethlehem monastery independent of John.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 10613,
+     "words": "uncanonically conferred priests"
+    },
+    {
+     "line": 10614,
+     "words": "Jerome’s brother Paulinian, in order that the monastery at",
+     "file": "npnf206_jerome-principal-works.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a personal letter from one bishop to another. Fremantle calls it a kind of half-apology that seems to have made matters worse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10617,
+     "words": "letter is a kind of half-apology made by Epiphanius",
+     "file": "npnf206_jerome-principal-works.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Epiphanius writes as a party to the quarrel: he says the anger against him really springs from his calling Origen the father of Arius and root of other heresies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20113,
+     "words": "omnis uestra indignatio concitata sit, quod dixerim uobis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Origen's teachings appear here as his opponent selects, quotes and argues against them. They are not a neutral account of what Origen held.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20156,
+     "words": "est Origenes: sicut enim incongruum est dicere, quod"
+    },
+    {
+     "line": 20254,
+     "words": "doctor egregius audet docere diabolum id rursum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Hilberg's 1910 critical text prints its variant readings below each page, from manuscripts he dates from the ninth century to the thirteenth. In this scan they interrupt the letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19897,
+     "words": "Berolinensis lat. 17 s. IX."
+    },
+    {
+     "line": 19903,
+     "words": "Vindobonensis lat. 746 s. XIII."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "What caused the quarrel was disputed. Jerome's later treatise quotes John as saying Epiphanius wrote only because he was rebuked for an unlawful ordination; Jerome and Epiphanius say the issue was Origen.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 42392,
+     "words": "rely on his letter which he wrote only"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 42385,
+     "words": "that we have not had communion with you is the question of faith"
+    },
+    {
+     "line": 20113,
+     "words": "omnis uestra indignatio concitata sit, quod dixerim uobis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Epiphanius begs John to withdraw from the heresy of Origen and from all heresies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20111,
+     "words": "generatione peruersa; et recede ab heresi Origenis et a cunctis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Because some had complained about it, Epiphanius also explains why he tore a painted curtain hanging in a church doorway at Anablata.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20626,
+     "words": "quia audiui quosdam murmurare contra me"
+    },
+    {
+     "line": 20633,
+     "words": "inueni ibi uelum pendens in foribus"
+    },
+    {
+     "line": 20638,
+     "words": "scripturarum hominis pendere imaginem, scidi illud"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Letter 51, lines 19873-20689; Fremantle's headnote to Letter 51 in npnf206, around lines 10605-10635; Letter 57, around lines 25279-25390"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A forced ordination for the monastery",
+   "ref": "Letter 51, ch. 1",
+   "lines": [
+    19878,
+    19992
+   ],
+   "anchor": {
+    "line": 19971,
+    "words": "ignorantem eum et nullam penitus habentem suspicionem per"
+   },
+   "speaker": "Epiphanius, writing to Bishop John",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Epiphanius tells how he had deacons seize an unwilling man, stop his mouth, and ordain him deacon and then presbyter, so that the monks would have someone to celebrate the sacraments.",
+   "limit": "One bishop's defence of his own act, which the letter shows John resented. It does not show how ordinations were usually made."
+  },
+  {
+   "id": "p2",
+   "label": "Ordaining in another bishop's sphere",
+   "ref": "Letter 51, ch. 2",
+   "lines": [
+    19993,
+    20070
+   ],
+   "anchor": {
+    "line": 20023,
+    "words": "numquam autem ego ordinaui diaconissas"
+   },
+   "speaker": "Epiphanius, writing to Bishop John",
+   "questions": [],
+   "establishes": "He argues that he ordained in a monastery, not in John's diocese; says other bishops ordained presbyters in his own province; and denies any message from John, through the abbot Gregory, to ordain no one.",
+   "limit": "His side of a disputed point of jurisdiction. He says he never ordained deaconesses and sent them to other provinces; that need not mean he ordained none."
+  },
+  {
+   "id": "p3",
+   "label": "What was prayed for John at the offering",
+   "ref": "Letter 51, ch. 3",
+   "lines": [
+    20071,
+    20126
+   ],
+   "anchor": {
+    "line": 20080,
+    "words": "quando autem conplemus orationem secundum ritum"
+   },
+   "speaker": "Epiphanius, writing to Bishop John",
+   "questions": [
+    "C7.S3",
+    "C7.S2"
+   ],
+   "establishes": "He denies ever saying aloud that John should be brought to right belief, though he prays it in his heart. In the rite they ask God to keep him who preaches truth.",
+   "limit": "A short wording recalled in self-defence, from one bishop's practice; he allows that it varies with the prayer."
+  },
+  {
+   "id": "p4",
+   "label": "The charges against Origen on God, souls and the body",
+   "ref": "Letter 51, chs. 4-5",
+   "lines": [
+    20127,
+    20311
+   ],
+   "anchor": {
+    "line": 20159,
+    "words": "quoque quis Origene dicente patiatur, quod animae angeli"
+   },
+   "speaker": "Epiphanius, attacking Origen's teaching",
+   "questions": [
+    "C3.S3",
+    "C3.S6"
+   ],
+   "establishes": "He objects that Origen says the Son cannot see the Father, makes souls fallen angels shut in bodies, denies the raising of this flesh, and restores the devil to heaven.",
+   "limit": "A hostile summary with selected quotations. The scan garbles some Greek words and mixes in the apparatus."
+  },
+  {
+   "id": "p5",
+   "label": "Paradise as a real place",
+   "ref": "Letter 51, ch. 5",
+   "lines": [
+    20302,
+    20369
+   ],
+   "anchor": {
+    "line": 20320,
+    "words": "ego, ego uidi aquas Geon"
+   },
+   "speaker": "Epiphanius, attacking Origen's allegory",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Against reading Eden as an allegory of heaven, he argues that its rivers are real: he has seen the Gihon and drunk from the Euphrates, so the trees and Adam are real too.",
+   "limit": "One writer's argument against one allegorical reading; it does not show that he rejected every figurative reading."
+  },
+  {
+   "id": "p6",
+   "label": "The torn curtain at Anablata",
+   "ref": "Letter 51, ch. 9",
+   "lines": [
+    20626,
+    20689
+   ],
+   "anchor": {
+    "line": 20633,
+    "words": "inueni ibi uelum pendens in foribus eiusdem ecclesiae tinctum"
+   },
+   "speaker": "Epiphanius, writing to Bishop John",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "He found a curtain in a church doorway bearing an image as of Christ or a saint, tore it as against scripture, sent a replacement, and asked John to forbid such curtains.",
+   "limit": "Shows both that such a curtain hung in one village church and that one bishop objected. He says he does not well remember whose image it was."
+  },
+  {
+   "id": "p7",
+   "label": "Whether Adam lost the image of God",
+   "ref": "Letter 51, chs. 6-7",
+   "lines": [
+    20438,
+    20597
+   ],
+   "anchor": {
+    "line": 20439,
+    "words": "enim mala etiam illud ausus est dicere, perdidisse imaginem"
+   },
+   "speaker": "Epiphanius, attacking Origen's teaching",
+   "questions": [],
+   "establishes": "Against the view that Adam lost God's image, he offers seven scripture proofs that it remains in all people. In what respect people bear it, he leaves to God.",
+   "limit": "One bishop's argument from scripture. Origen's view is given in his opponent's words, and other opinions about the image are listed only to be dismissed."
+  }
+ ]
+}

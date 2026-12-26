@@ -1,0 +1,319 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-the-holy-apostle-and-evangelist-john-the-theologian",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of John the Theologian: his exile and departure",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-the-holy-apostle-and-evangelist-john-the-theologian"
+ ],
+ "work_lines": [
+  53836,
+  54173
+ ],
+ "in_brief": "A narrative of John before the emperor Domitian, his exile to Patmos, his return to Ephesus, his last words and his departure. The narrator speaks as one who was present. McGiffert calls it a much shortened Catholic extract from older Acts of John with Gnostic traits.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrative with long speeches and prayers. John survives poison and raises the dead before Domitian, is exiled, and at the end takes leave in a prayer, a meal and a grave.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53961,
+     "words": "And when he had drunk the cup, those"
+    },
+    {
+     "line": 54079,
+     "words": "And having broken the bread, he gave it to us"
+    },
+    {
+     "line": 54102,
+     "words": "them to dig.  And they dug"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "In the closing scenes the narrator says 'us' and 'we', speaking as one of the brethren present at John's departure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54106,
+     "words": "while we knew"
+    },
+    {
+     "line": 54159,
+     "words": "he stood and said to us"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator says it is doubtful whether the narrative part of the Acts of John is by the same hand as the discourses.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36432,
+     "words": "It is doubtful whether the narrative part of the Acts of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "McGiffert, annotating Eusebius, calls this piece a very much abridged Catholic extract from Acts of John that were of Gnostic origin, still showing clear Gnostic traits.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 18301,
+     "words": "They are also of Gnostic origin"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 18303,
+     "words": "A Catholic extract very much abridged"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The translator reports that a Latin work ascribed to Melito, whose author claimed to write with Leucius' original before him, resembles this text considerably in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36423,
+     "words": "Latin document published by Fabricius, Pseudo-Melitonis"
+    },
+    {
+     "line": 36425,
+     "words": "to write with the original of Leucius before his eyes"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Writers such as Eusebius and Augustine mention a book called Acts of John, and some ascribe it to Leucius. Their notices concern that title; how this text relates is a separate question.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36410,
+     "words": "under this title is mentioned by Eusebius"
+    },
+    {
+     "line": 36412,
+     "words": "The two last named and Photius ascribe the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The translator says the text is edited from a Paris manuscript of the eleventh century and an undated Vienna one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36430,
+     "words": "The text is edited from a Paris"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "A footnote discusses a Greek word in the prayer at the grave that is missing from the dictionaries, so the English is made from a Greek text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54109,
+     "words": "διγρωσίω is not"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Alexander Walker's English in the Ante-Nicene Fathers, from Tischendorf's critical edition. A footnote marks one clause as Tischendorf's conjecture where the original is illegible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 53970,
+     "words": "conjectures this clause, as the original is illegible"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The story makes some Jews the accusers: their petition to Domitian calls Christians a lawless nation, and he then orders a decree that all who confess to being Christians be put to death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53856,
+     "words": "And some of the Jews took courage, and"
+    },
+    {
+     "line": 53879,
+     "words": "the senate to publish a decree that they should put to death"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The history in it belongs to the story: Domitian's trial of John, a poison cup and a raised slave. It should not be read as a record of that reign.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 53885,
+     "words": "it came to the ears of Domitian"
+    },
+    {
+     "line": 53951,
+     "words": "And immediately John asked for a deadly poison"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The translator reports that Augustine tells at length of John going down alive into his grave, his breath stirring the dust. This text ends instead with sandals and a fountain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36417,
+     "words": "relates at length the story of John going down alive into his grave"
+    },
+    {
+     "line": 54162,
+     "words": "find him, but his sandals, and a fountain welling up"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Duchesne in 1907 describes the older Greek Acts of John as heretical and strongly docetic, seemingly in circulation from the early third century. That is a judgement on the older book, not on this text.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18543,
+     "words": "qui paraissent avoir été en circulation dès les premiè"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18565,
+     "words": "composé que les Actes de Jean. Ce dernier livre est"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18566,
+     "words": "sûrement hérétique, d'un docétisme très accentué"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the translator's notice, lines 36409-36433, McGiffert's note at Eusebius lines 18290-18320, and the work itself"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36409-36433, and the opening and ending of the work"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the translator's notice, lines 36409-36433, and the opening and ending of the work"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "John before Domitian: accusation, poison and exile",
+   "ref": "opening to Patmos",
+   "lines": [
+    53851,
+    54009
+   ],
+   "anchor": {
+    "line": 53956,
+    "words": "the cup which Thou wilt sweeten"
+   },
+   "speaker": "the narrator, with Jewish petitioners, Domitian and John",
+   "questions": [
+    "C11.S1",
+    "C13.S3"
+   ],
+   "establishes": "Domitian orders Christians put to death. John drinks poison unharmed; a condemned man dies of the dregs and John raises him, then a slave of the palace. Domitian banishes him instead.",
+   "limit": "A legendary court scene with a hostile portrayal of Jews. It is no evidence for Domitian's actual policy."
+  },
+  {
+   "id": "p2",
+   "label": "John's farewell address and last bread",
+   "ref": "at Ephesus",
+   "lines": [
+    54010,
+    54092
+   ],
+   "anchor": {
+    "line": 54046,
+    "words": "Keep the sureties of your God"
+   },
+   "speaker": "John, with a narrator who was among the brethren",
+   "questions": [
+    "C4.S4",
+    "C7.S2",
+    "C6.S1",
+    "C1.S2"
+   ],
+   "establishes": "John makes Polycarp bishop, warns that returning to old sins brings former offences back, calls Jesus Christ God, breaks bread and appoints a minister.",
+   "limit": "Words put in John's mouth by this text, which McGiffert thinks abridged from older Acts. The footnote gives 'deacon' as an alternative to 'minister'."
+  },
+  {
+   "id": "p3",
+   "label": "The grave, John's prayer and the empty place",
+   "ref": "ending",
+   "lines": [
+    54093,
+    54169
+   ],
+   "anchor": {
+    "line": 54162,
+    "words": "find him, but his sandals, and a fountain welling up"
+   },
+   "speaker": "the narrator and John",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "John has a trench dug, thanks Christ for keeping him from marriage and women, and next day only sandals and a fountain are found.",
+   "limit": "It shows the ascetic ideal of this text. The disappearance is the story's claim about John, not evidence of what happened."
+  }
+ ]
+}

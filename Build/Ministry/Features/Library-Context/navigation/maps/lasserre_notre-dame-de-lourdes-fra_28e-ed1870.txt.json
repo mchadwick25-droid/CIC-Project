@@ -1,0 +1,13 @@
+{"file":"lasserre_notre-dame-de-lourdes-fra_28e-ed1870.txt","sha256":"f90ffea34b47b1e9535fa16f7a912ccc87b6d7e2e30a6ccaadd89790db9f2ab5","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["book",4,4,5138]],"evidence":{"words":127532,"covered":0.985,"families":{"book":{"n":10,"missing":1,"resets":0,"quality":1.0,"clean":0.9,"median_words":12606,"ok":true}},"contents_lines":[[19348,19477],[19364,19484]]},"sections":[
+["preface",1,"PRÉFACE",220,420,1230,1,"ce3746d04f8c"],
+["book1",1,"LIVRE PREMIER.",423,2241,11522,0,"66945065c9ff"],
+["book2",1,"LIVRE DEUXIÈME.",2244,5135,19390,0,"9cd62b2f34d3"],
+["book3",1,"LIVRE TROISIÈME, / VI",5138,8389,21344,0,"25114710bbfa"],
+["book5",1,"LIVRE CINQUIÈiME. / I.",8392,10234,12080,0,"a218ee77ce5d"],
+["book6",1,"LIVRE SIXIÈME.",10237,12196,12606,0,"971cbba04fbd"],
+["book7",1,"LIVRE SEPTIÈME",12199,14178,13280,0,"50b5faca0a47"],
+["book8",1,"LIVRE HUITIEME. / Wcl",14181,15194,7204,0,"e34388f84a26"],
+["book9",1,"LIVRE NEUVIEME",15197,17191,13104,0,"13648dca7fbc"],
+["book10",1,"LIVRE DIXIÈME,",17194,18551,8968,0,"40be42b079b7"],
+["book11",1,"LIVRE ONZIÈME. / Retournons à Lourdes,",18554,19547,6123,0,"a399f31f0524"]
+]}

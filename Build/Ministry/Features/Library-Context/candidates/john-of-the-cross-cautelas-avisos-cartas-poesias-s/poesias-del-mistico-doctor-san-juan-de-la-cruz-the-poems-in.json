@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "john-of-the-cross-cautelas-avisos-cartas-poesias-s/poesias-del-mistico-doctor-san-juan-de-la-cruz-the-poems-in",
+ "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+ "title": "Poems of John of the Cross, in Spanish (Gerardo's edition, 1914)",
+ "row_ids": [
+  "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914--poesias"
+ ],
+ "work_lines": [
+  7232,
+  11010
+ ],
+ "in_brief": "John of the Cross's religious poems in Spanish, among them the Dark Night, the Spiritual Canticle and the Living Flame. The 1914 editor separates poems he accepts from poems only attributed to John, and places several in John's Toledo imprisonment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1914 editor, Gerardo, sorts the verse into poems he accepts as John's and poems attributed to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30954,
+     "words": "Poesías auténticas 157"
+    },
+    {
+     "line": 30956,
+     "words": "atribuidas a San Juan de la Cruz"
+    },
+    {
+     "line": 8318,
+     "words": "Esta poesía y las dos siguientes se vuelven a poner en este lugar"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The verse is religious. It includes songs, glosses on short refrains, and romances on the opening of John's Gospel and on the psalm of Babylon's rivers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7498,
+     "words": "Evangelio In principio y sobre el Salmo Super flumina Babilonis"
+    },
+    {
+     "line": 9033,
+     "words": "Sin arrimo y con arrimo"
+    },
+    {
+     "line": 9245,
+     "words": "Un Pastorcico solo está penado"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editor says the \"fonte\" poem, \"Vivo sin vivir\" and the romances on the Gospel and the psalm were written in prison at Toledo. He thinks John added two \"fonte\" stanzas late in life.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7499,
+     "words": "Todas estas composiciones poéticas fueron también escritas en la"
+    },
+    {
+     "line": 7513,
+     "words": "De esto infiero que el Místico Doctor"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor says John began the Spiritual Canticle in the Toledo prison, went on with it at Baeza and finished it at Granada.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7403,
+     "words": "Cántico espiritual.— Este divino Epitalamio le empezó a escribir"
+    },
+    {
+     "line": 7405,
+     "words": "en Baeza y le completó en la ciudad de Granada"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor dates the Living Flame poem to Granada, between 1581 and 1584. He thinks it very probable that the Dark Night poem was written, like the Canticle, in the Toledo prison.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7408,
+     "words": "La. primera de estas poesías es muy probable que se escribiera"
+    },
+    {
+     "line": 7411,
+     "words": "La segunda fué compuesta en Granada"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The Spiritual Canticle speaks as a dialogue between a bride and a bridegroom, with a reply from the creatures she questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8391,
+     "words": "Oh bosques y espesuras"
+    },
+    {
+     "line": 8397,
+     "words": "RESPUESTA DE LAS CRIATURAS"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The poems are in Spanish. They include \"En una noche oscura\" and the song of the \"fonte\" (spring).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8293,
+     "words": "En una noche oscura"
+    },
+    {
+     "line": 9186,
+     "words": "Que bien sé yo la fonte que mana y corre"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is volume three of Gerardo de San Juan de la Cruz's critical edition of John's works, printed at Toledo in 1914.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "Padre Gerardo de San Juan de la Cruz"
+    },
+    {
+     "line": 103,
+     "words": "TOLEDO-19I4 IMPRENTA, LIBRERÍA"
+    },
+    {
+     "line": 94,
+     "words": "TOMO TERCERO"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The editor made minor corrections to almost all the poems, mainly after a manuscript of the Carmelite nuns of Sanlúcar de Barrameda.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8807,
+     "words": "En casi todas las poesías se han hecho algunas correcciones accidentales"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The stanzas of the \"fonte\" poem beginning \"En esta noche oscura\" and \"Bien sé que tres\" are missing from some early copies. The editor still accepts them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7503,
+     "words": "Por lo que toca a la primera, noto que en el borrador del primer"
+    },
+    {
+     "line": 7513,
+     "words": "cientemente su autenticidad"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "\"Aquella niebla oscura\" and \"Oh dulce noche oscura\" were ascribed to John, but the editor gives them to two Carmelite nuns, Cecilia del Nacimiento and María de San Alberto.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7924,
+     "words": "ni una ni otra composición han sido escritas por"
+    },
+    {
+     "line": 7985,
+     "words": "La segunda poesía es indudablemente de la Madre María de San"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "\"Del agua de la vida\" and \"Si de mi baja suerte\" are printed among the authentic poems, though the editor's introduction stops short of certainty: the first he thinks nearly certain, the second less so.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7757,
+     "words": "No pretendo con esto afirmarlo de una manera absoluta"
+    },
+    {
+     "line": 7795,
+     "words": "autenticidad de esta poesía no están"
+    },
+    {
+     "line": 10027,
+     "words": "Incluyo esta poesía y la siguiente entre las auténticas del Santo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor doubts the eighth stanza of the Babylon romance, which he knows from only one manuscript, and also some marked lines of the ninth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9918,
+     "words": "Esta estrofa no sé que se halle en otro manuscrito"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Teresa wrote a poem on the same theme as \"Vivo sin vivir en mí\". The editor thinks it somewhat likely that John drew on hers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7522,
+     "words": "Madre tiene otra sobre el mismo asunto"
+    },
+    {
+     "line": 7536,
+     "words": "si podría disputarse es, si San Juan de la Cruz se inspiró en la de"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "An earlier biographer, Father José de Santa Teresa, doubted that John wrote the romances. The editor rejects this, citing a nun's testimony and a Sanlúcar manuscript he says John corrected.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7566,
+     "words": "Acerca de los Romances hay que decir que el Padre José de Santa"
+    },
+    {
+     "line": 7575,
+     "words": "Sacó el Santo Padre cuando salió de la"
+    },
+    {
+     "line": 7603,
+     "words": "venido a sus manos el manucristo de las Carmelitas Descalzas de"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "\"Del agua de la vida\" is printed at fifty-two stanzas, but the editor thinks the long description of heaven, beginning at the fourth stanza, was probably added by another hand.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7785,
+     "words": "ción larguísima del cielo y de la gloria de los bienaventurados"
+    },
+    {
+     "line": 7786,
+     "words": "auténticas esas estrofas? Me parece lo más probable que no"
+    },
+    {
+     "line": 10037,
+     "words": "Aquí empiezan las estrofas que yo creo interpoladas"
+    },
+    {
+     "line": 10503,
+     "words": "De Ti si me olvidare"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction to the poems, lines 7232-8277, and the headings of the poems, lines 8283-10520"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The dark night: going out unseen to meet the Beloved",
+   "ref": "Poem I, En una noche oscura",
+   "lines": [
+    8283,
+    8351
+   ],
+   "anchor": {
+    "line": 8293,
+    "words": "En una noche oscura"
+   },
+   "speaker": "The soul, in the first person, as a woman",
+   "questions": [
+    "C2.S6",
+    "C16.S5"
+   ],
+   "establishes": "The poem tells of a night journey that ends in union, the lover changed into the Beloved.",
+   "limit": "A love poem in figures. These lines give the images, not the prose teaching John built on them."
+  },
+  {
+   "id": "p2",
+   "label": "The Spiritual Canticle: the bride seeks the hidden Bridegroom",
+   "ref": "Poem II, forty stanzas",
+   "lines": [
+    8353,
+    8730
+   ],
+   "anchor": {
+    "line": 8359,
+    "words": "¿A dónde te escondiste"
+   },
+   "speaker": "Bride, bridegroom and creatures, in turn",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "It voices longing for a Beloved who has gone, a search for him through creation, and then a shared life with him.",
+   "limit": "Poetic dialogue with scan errors and editorial corrections. Check the page image before quoting."
+  },
+  {
+   "id": "p3",
+   "label": "The living flame of love",
+   "ref": "Poem III, four stanzas",
+   "lines": [
+    8732,
+    8773
+   ],
+   "anchor": {
+    "line": 8736,
+    "words": "¡Oh llama de amor viva"
+   },
+   "speaker": "The soul, addressing the flame",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The soul speaks of a love that wounds tenderly at its deepest centre and gives light and warmth.",
+   "limit": "Four stanzas of intense figures. They show how the experience is voiced, not how common it is."
+  },
+  {
+   "id": "p4",
+   "label": "Knowing by not knowing",
+   "ref": "Poem V, Entréme donde no supe",
+   "lines": [
+    8879,
+    8968
+   ],
+   "anchor": {
+    "line": 8881,
+    "words": "Éntreme donde no supe"
+   },
+   "speaker": "The poet, in the first person",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The speaker reports an understanding that passes all learning, a lofty sense of the divine being, given by God's mercy.",
+   "limit": "One poet's account in verse. It says learned argument cannot overcome this knowing; it offers no proof."
+  },
+  {
+   "id": "p5",
+   "label": "The spring that flows, although it is night",
+   "ref": "Poem IX, Que bien sé yo la fonte",
+   "lines": [
+    9182,
+    9239
+   ],
+   "anchor": {
+    "line": 9186,
+    "words": "Que bien sé yo la fonte que mana y corre"
+   },
+   "speaker": "The soul that rejoices to know God by faith",
+   "questions": [
+    "C2.S3",
+    "C7.S2"
+   ],
+   "establishes": "Faith knows a hidden spring: source of all, three in one living water, and hidden in living bread to give life.",
+   "limit": "A devotional poem, not a treatise on the Trinity or the eucharist. Some early copies lack two stanzas, including the one on the three."
+  },
+  {
+   "id": "p6",
+   "label": "The Word in the beginning: the first romance on the Trinity",
+   "ref": "Poem XI, Romance I",
+   "lines": [
+    9282,
+    9365
+   ],
+   "anchor": {
+    "line": 9289,
+    "words": "En el principio moraba"
+   },
+   "speaker": "A narrator",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "The romance tells of the Word born of the Father and of one love uniting three Persons who share one being.",
+   "limit": "Verse on the Gospel prologue. It states the belief and does not answer objections to it."
+  },
+  {
+   "id": "p7",
+   "label": "The shepherd boy who dies on a tree",
+   "ref": "Poem X, the Pastorcico",
+   "lines": [
+    9242,
+    9280
+   ],
+   "anchor": {
+    "line": 9245,
+    "words": "Un Pastorcico solo está penado"
+   },
+   "speaker": "A narrator, with the shepherd's lament",
+   "questions": [],
+   "establishes": "A shepherd, grieved that his beloved has forgotten him, climbs a tree, opens his arms and dies there.",
+   "limit": "The heading reads the song as about Christ and the soul. It is an allegory, not a teaching on what the death achieved."
+  },
+  {
+   "id": "p8",
+   "label": "The editor on poems wrongly given to John",
+   "ref": "Introduction, part IV",
+   "lines": [
+    7891,
+    8277
+   ],
+   "anchor": {
+    "line": 7894,
+    "words": "No es nuevo en el mundo atribuir a los celebrados escritores"
+   },
+   "speaker": "Gerardo de San Juan de la Cruz, the 1914 editor",
+   "questions": [
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "The editor lists poems ascribed to John and gives his reasons for rejecting or doubting each, from manuscripts, testimony and style.",
+   "limit": "A Carmelite editor's judgement in 1914. Several arguments rest on style and are matters of his own judgement."
+  }
+ ]
+}

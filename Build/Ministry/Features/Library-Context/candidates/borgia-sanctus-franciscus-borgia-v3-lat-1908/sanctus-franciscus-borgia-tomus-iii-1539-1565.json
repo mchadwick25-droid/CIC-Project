@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "borgia-sanctus-franciscus-borgia-v3-lat-1908/sanctus-franciscus-borgia-tomus-iii-1539-1565",
+ "file": "borgia_sanctus-franciscus-borgia-v3-lat_1908.txt",
+ "title": "Francis Borgia, letters and documents, volume III (1539-1565)",
+ "row_ids": [
+  "borgia_sanctus-franciscus-borgia-v3-lat_1908--sanctus-franciscus-borgia-tomus-iii-1539-1565"
+ ],
+ "work_lines": [
+  30,
+  53145
+ ],
+ "in_brief": "Letters by and to Francis Borgia, with related documents, from 1539 to 1565, printed by Jesuit editors at Madrid in 1908. Most of his own letters are in Spanish. He writes as duke, Jesuit, commissary for Spain and Portugal, and vicar in Rome. The scan has misreadings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of letters and documents about Francis Borgia from 1539 to 2 July 1565, when he became head of the Society of Jesus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "1539  usque  ad  diem  2  Julii  anni  1565"
+    },
+    {
+     "line": 94,
+     "words": "Borgiana  continens  monumenta,  ab"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editors count over 360 items. Of these 223 are letters Borgia wrote; 86 were written to him, and others concern him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "lis  igitur  monumentis  praetermissis"
+    },
+    {
+     "line": 137,
+     "words": "Epistolarum  maxima  pars"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The editors say almost all of Borgia's letters are in Spanish. Their preface and notes are in Latin, and some documents are in other languages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "stolae  Borgiae  fere  omnes  hispanico  sermone"
+    },
+    {
+     "line": 12,
+     "words": "with Spanish, Italian and Portuguese documents"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The items run from 1539 to 2 July 1565. The previous volume had reached 1550; the editors add here earlier pieces found since, and some already printed elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "1539  usque  ad  diem  2  Julii  anni  1565"
+    },
+    {
+     "line": 146,
+     "words": "Quamvis  autem  hoc  volumen  ab  anno  1550"
+    },
+    {
+     "line": 148,
+     "words": "nova  a  nobis  monumenta  ad  priores  Borgiae  annos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The editors say the largest part of the letters belongs to Borgia's private exchange with the Society's heads, Ignatius and Laynez, about governing it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "ma  quidem  earum  pars  ad  intimam  Borgiae  cum  praepositis  ge-"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Borgia wrote as duke of Gandia, then Jesuit, then commissary for Spain and Portugal, then vicar in Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "sanctum  ducem  ac  perfectum  Societatis  Jesu  reli-"
+    },
+    {
+     "line": 468,
+     "words": "commissarius  generalis  Hispaniae  ac  Lusitaniae"
+    },
+    {
+     "line": 911,
+     "words": "BORGIA    VICARIUS    ROMAE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Printed at Madrid in 1908 in the Jesuit series Monumenta Historica Societatis Iesu, as the third Borgia volume, edited by members of the Society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "A   PATRIBUS  EJUSDEM   SOCIETATIS  EDITA"
+    },
+    {
+     "line": 68,
+     "words": "TYPIS  GABRIELIS  LOPEZ  DEL  HORNO"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The editors say they left out letters already printed in their series and much of the Roman registers, choosing what seemed weighty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "Omittenda  pariter  duximus  multa  ex  regestis  romanis"
+    },
+    {
+     "line": 107,
+     "words": "sive  Borgiae,  sive  ad  Borgiam  datae,  a  nobis  non  denuo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Of the 223 letters by Borgia, the editors count 29 in his own hand, 115 originals they call archetypes, 37 from Roman registers, 32 from printed works and 10 from mostly old copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "tres,  sunt  Htterae  a  Borgia  conscriptae"
+    },
+    {
+     "line": 140,
+     "words": "et  septem  ex  romanis  regestis"
+    },
+    {
+     "line": 141,
+     "words": "decem  ex  antiquis  fere  apographis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The editors write as admirers within Borgia's order, presenting the letters as showing his holiness, obedience and gifts for government.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "Sancti  Francisci  Borgiae  vera  effigies  nuUibi  melius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In 1559 the Inquisition condemned a book printed under Borgia's name; the editors say booksellers printed it without his knowledge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 805,
+     "words": "libro  sub  ejusdem  nomine  edito"
+    },
+    {
+     "line": 808,
+     "words": "bibliopolis,  inscio  B"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors say the version of Borgia's 1559 letter on martyrdom printed in an early biography is heavily reworked, unlike the autograph printed here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26780,
+     "words": "RiBADENEiRA  prolatum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The editors say the letters up to 1550 are, with few exceptions, courtesy letters or concern Society business, especially the Gandia school and academy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "quae  ad  annum  usque  1550"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The editors print copyists' slips as they stand in the manuscripts, without marking them, and add notes where a slip might confuse or otherwise needs remark. The Latin summaries heading each item are theirs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Hac  de  causa  ab  his  mendis  annotandis  abstinendum  nobis"
+    },
+    {
+     "line": 209,
+     "words": "sive  in  summariis  initio  singulorum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan output with its own reading errors. Check any wording against the printed page before quoting it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Body unaltered, including its own OCR errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Borgia reports Queen Joanna's account of why she gave up sacraments",
+   "ref": "Letter 76, to Prince Philip, May 1554",
+   "lines": [
+    9344,
+    9635
+   ],
+   "anchor": {
+    "line": 9353,
+    "words": "Reginam  Joaunam  invisit,  et  remedia  ejus  infirmitati"
+   },
+   "speaker": "Borgia, reporting the queen's words and his advice; the prince's answers are interleaved",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Borgia judges the queen's tormenting attendants to be illusions or evil visions. He proposes telling her the Inquisition holds them, and holy water, exorcisms, Masses, prayers and religious persons gifted against evil spirits.",
+   "limit": "One Jesuit's handling of a royal patient whose judgement he calls weak; her words come through him. Philip puts off the exorcisms until other steps are tried. The editors supply the date, May 1554.",
+   "read_with": "Letter 77, 10 May 1554, on what followed (file lines from 9637)"
+  },
+  {
+   "id": "p2",
+   "label": "Consolation to Queen Catherine of Portugal on the king's death",
+   "ref": "Letter 121, 24 June 1557",
+   "lines": [
+    15965,
+    16073
+   ],
+   "anchor": {
+    "line": 15971,
+    "words": "Epistola  consolatoria  ob  Joannis  III"
+   },
+   "speaker": "Borgia, to the widowed queen",
+   "questions": [
+    "C12.S5",
+    "C3.S6",
+    "C14.S1"
+   ],
+   "establishes": "Borgia reads the king's death as God taking a support of the earthly church to build the heavenly one, and hopes both will reign in eternity.",
+   "limit": "A court consolation to a royal patron, printed from Cienfuegos's biography, not from a manuscript. It praises the dead king's role in the church."
+  },
+  {
+   "id": "p3",
+   "label": "Call for prayers as arrests for heresy begin in Castile",
+   "ref": "Letter 139, to Manuel Lopez, April 1558",
+   "lines": [
+    19517,
+    19754
+   ],
+   "anchor": {
+    "line": 19623,
+    "words": "Ordenad,  Padre,  que  en  esse  collegio"
+   },
+   "speaker": "Borgia, to the rector of a Jesuit college",
+   "questions": [],
+   "establishes": "Borgia orders Masses and prayers that God cleanse his church of heresies, lamenting what is coming to light in Castile and who is being arrested.",
+   "limit": "A private postscript within a business letter. It shows his alarm, not what those arrested believed."
+  },
+  {
+   "id": "p4",
+   "label": "Anna Enriquez and Cazalla at the Inquisition's public sentencing",
+   "ref": "Letter 177, to Laynez, June 1559",
+   "lines": [
+    26537,
+    26740
+   ],
+   "anchor": {
+    "line": 26559,
+    "words": "ut  indicarem  dominae  Annae  Henrichez"
+   },
+   "speaker": "Borgia, in Latin excerpts revised by the Jesuits Polanco and Ribadeneira",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Borgia says the inquisitors had him tell Anna Enriquez her sentence and strengthen her for it, and praises Cazalla's recantation before death; one who held out was burnt alive.",
+   "limit": "An account by a supporter of the Inquisition, excerpted and corrected by others. The condemned speak only as reported. An editors' note says Anna's sentence was public penance, not death."
+  },
+  {
+   "id": "p5",
+   "label": "Borgia tells Laynez he wishes to die for the Roman faith",
+   "ref": "Letter 178, 29 June 1559",
+   "lines": [
+    26741,
+    26803
+   ],
+   "anchor": {
+    "line": 26790,
+    "words": "desseo  que  de  algunos  nieses  aca  siento"
+   },
+   "speaker": "Borgia, to the head of the Society",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "A wish to die shedding his blood for the Roman church's truth, joined to near certainty that without God's great help he could not bear even a mosquito.",
+   "limit": "One man's private desire, offered to his superior. It is not a call for others to seek death."
+  },
+  {
+   "id": "p6",
+   "label": "Sending the first Jesuits to Florida under obedience",
+   "ref": "Letter 300, 12 May 1565",
+   "lines": [
+    40768,
+    40810
+   ],
+   "anchor": {
+    "line": 40777,
+    "words": "Para  los  que  uan  a  la  Florida"
+   },
+   "speaker": "Borgia as vicar, to the Jesuits chosen",
+   "questions": [],
+   "establishes": "At Pedro Menendez's request Borgia sends a Jesuit with two companions to help the souls of Florida's peoples and of the fleet, and promises God's help to those sent in obedience.",
+   "limit": "A short sending letter from a register copy. The editors say this first expedition failed and another sailed in 1566.",
+   "read_with": "Letter 274, Menendez to Borgia, March 1565 (file lines 39003-39094)"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"file":"alline-henry_hymns-and-spiritual-songs_1797.txt","sha256":"c64aa61c65cb36c6adf5a4f624ce32f790070d7a4f63cc181ba2fddf87f2798c","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":80962,"covered":0.989,"families":{"book":{"n":5,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":14761,"ok":true}},"contents_lines":[[18259,18267],[18269,18339],[18437,18468],[18486,18625],[18597,18623],[18631,18757],[18759,19030],[18899,18909],[19046,19156],[19261,19347],[19321,19369],[19948,20008],[20080,20200],[20248,20421],[20439,20461]]},"sections":[
+["preface",1,"PREFACE.",75,200,796,1,"b89e4867b8d0"],
+["book1",1,"BOOK I.",202,3422,13162,0,"11481e164519"],
+["book2",1,"BOOK II. / Chiefly confijling of goffcl invitations^ and &",3424,7365,16797,0,"9cc72edef815"],
+["book3",1,"BOOK III.",7367,10927,15228,0,"c3039bd99621"],
+["book4",1,"B o o K IV.",10929,14417,14294,0,"9c9f3936177a"],
+["book5",1,"BOOK V.",14418,20520,20603,0,"ec5242042168"]
+]}

@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/against-eunomius-books-i-xii-with-the-answer-to-eunomius-sec",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "Against Eunomius (Books I-XII) and the Answer to Eunomius' Second Book",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--against-eunomius-books-i-xii-with-the-answer-to-eunomius-2",
+  "npnf205_gregory-nyssa-dogmatic-treatises--against-eunomius-books-i-xii-with-the-answer-to-eunomius"
+ ],
+ "work_lines": [
+  2765,
+  27916
+ ],
+ "in_brief": "A very long reply to Eunomius, who called the Son created. After his brother Basil's death, Gregory defends Basil against abuse, refutes Eunomius's arguments and sets out his own side's teaching. It is sharp controversy: Eunomius is quoted in order to be answered, and in one place Gregory says he has altered the wording.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work opens with a letter from Gregory to his brother Peter about \"my reply to Eunomius\", followed by Peter's letter in answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2769,
+     "words": "Gregory to his brother Peter, Bishop of Sebasteia."
+    },
+    {
+     "line": 2773,
+     "words": "the sheets of my reply to Eunomius"
+    },
+    {
+     "line": 2846,
+     "words": "To his most pious brother Gregory. Peter greeting in the Lord."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Gregory says that when Basil died he inherited the controversy, and that Eunomius had spent most of his energy on written abuse of Basil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2788,
+     "words": "I received the legacy of Eunomius' controversy"
+    },
+    {
+     "line": 2792,
+     "words": "in laboriously-written abuse of our"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume's chronology, based on Heyns and Rupp, dates Books I-XII to 382-3 and the Answer to 384. A note in the same volume has an instalment of the twelve read at Constantinople in 381.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 427,
+     "words": "382-3. Against Eunomius, Books I-XII."
+    },
+    {
+     "line": 431,
+     "words": "384. Answer to Eunomius' Second Book."
+    },
+    {
+     "line": 27861,
+     "words": "twelve books, of which an instalment only was read to Gregory the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The NPNF editor says the twelve books answer Eunomius's \"Apologia Apologiae\" and the Answer to the Second Book came later. The Acta Sanctorum editor puts the Answer before Books III-XII, as numbered here.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2830,
+     "words": "Eunomius' pamphlet, Apologia Apologiæ,' itself a reply to Basil's"
+    },
+    {
+     "line": 2832,
+     "words": "during the composition of Gregory's 12 Books: and was afterwards"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-2-lat_palme1865.txt",
+     "line": 15472,
+     "words": "cui succedunt"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-2-lat_palme1865.txt",
+     "line": 15474,
+     "words": "tertius Gregorii labor adversus Eunomium"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-2-lat_palme1865.txt",
+     "line": 15482,
+     "words": "Legitime decertantibus laborum"
+    },
+    {
+     "line": 12004,
+     "words": "If, when a man \"strives lawfully"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Gregory says the lender of Eunomius's volume took it back, so in seventeen days he could not prepare an answer to both attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2777,
+     "words": "person who lent me the heretical volume most uncourteously sent for it"
+    },
+    {
+     "line": 2779,
+     "words": "the short space of seventeen days"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Gregory describes it as two things: a defence of Basil against personal abuse, then a refutation of the arguments, with a doctrinal statement of his own side's teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2818,
+     "words": "we have separated our work into two parts"
+    },
+    {
+     "line": 2822,
+     "words": "a dogmatic exposition of our own teaching"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The tone is openly hostile and partisan. Gregory admits anger and says it is on behalf of Basil, not of himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2794,
+     "words": "flame of my heart-felt indignation burst out against this"
+    },
+    {
+     "line": 2802,
+     "words": "this display of anger is not on our own behalf"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Gregory quotes Eunomius to answer him, and says of one set of charges that he has altered the wording to smooth its style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23761,
+     "words": "for we have made such alterations as were required"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Gregory's hostile life of Aetius, Eunomius's teacher, rests partly on what he says he heard from Athanasius, former bishop of the Galatians, and others who knew Aetius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3288,
+     "words": "I have heard it from the lips of those who knew him well. I"
+    },
+    {
+     "line": 3289,
+     "words": "have listened to Athanasius, the former bishop of the Galatians"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The headings summarising each section are not by Gregory, according to the editor, who calls them the work of an admirer or says they appear not to be his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2948,
+     "words": "which appear to be not Gregory's) and the two Introductory Letters."
+    },
+    {
+     "line": 2514,
+     "words": "some admirer of Gregory's) and the two introductory Letters."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Numbering varies. The Munich and Venice manuscripts call the last part an answer to Eunomius's second essay. Both Paris editions, 1615 and 1638, head it Essay XII, though 1638 also names the preceding book XII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27196,
+     "words": "This Book is entitled in the Munich and Venice mss."
+    },
+    {
+     "line": 27198,
+     "words": "Editions as \"Essay XII."
+    },
+    {
+     "line": 27202,
+     "words": "Book preceding this, i.e. Book XII., is named as such by the Paris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The translation, in the volume by William Moore and Henry Austin Wilson, almost entirely follows F. Oehler's 1865 Greek text for the books against Eunomius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2506,
+     "words": "For the 13 Books Against Eunomius, the text of F. Oehler"
+    },
+    {
+     "line": 95,
+     "words": "Translated, with prolegomena, notes, and indices,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is translated from Greek; the first book's manuscripts and Oehler's corrections of the Greek readings are discussed in the notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2958,
+     "words": "Oehler for ton monon...epitolmon which the text presents."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Gregory asked Peter whether to make the work public; Peter urged him to go on and answer both of Eunomius's pamphlets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2786,
+     "words": "consign this work to the public, or to take some other course."
+    },
+    {
+     "line": 2868,
+     "words": "both these heretical pamphlets"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Gregory puts the point at issue as whether the Father's essence begat the Son or made him as something external to it. He says the church teaches that the Son is essentially God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14511,
+     "words": "This was the very point at issue in the controversy, whether the"
+    },
+    {
+     "line": 14520,
+     "words": "teaches this in plain language, that the Only-begotten is essentially"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor says the first Paris edition of 1615 lacked Book I, and that Oehler, using manuscripts of one family, filled more than fifty gaps in the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2510,
+     "words": "The 1st Book was not in the 1st Paris Edition in two volumes (1615);"
+    },
+    {
+     "line": 2539,
+     "words": "family:\" and from them he has been able to supply more than 50 lacun"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the two opening letters, lines 2765-2881, and the editor's chronology, lines 385-450"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Uncreated and created; what marks each Person",
+   "ref": "Book I, §22",
+   "lines": [
+    5168,
+    5248
+   ],
+   "anchor": {
+    "line": 5168,
+    "words": "Now the ultimate division of all being"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "Divides being into what the mind grasps and what the senses grasp, then divides the unseen into uncreated and created. Puts Father, Son and Spirit together as uncreated, and names what distinguishes each.",
+   "limit": "A technical argument against ranking the Persons; it is one theologian's exposition inside a controversy."
+  },
+  {
+   "id": "p2",
+   "label": "Three lights",
+   "ref": "Book I, §36",
+   "lines": [
+    7309,
+    7355
+   ],
+   "anchor": {
+    "line": 7311,
+    "words": "But if a man keeps steadfast to the sound doctrine"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Summarises one Godhead and one cause, known from Father through Son to Spirit, with the image of a second and third light like the first, with no interval between them.",
+   "limit": "The writer warns that the sunbeam image is inadequate. It is a summary within polemic."
+  },
+  {
+   "id": "p3",
+   "label": "What the baptismal names teach",
+   "ref": "Book II, §§1-2",
+   "lines": [
+    8734,
+    8906
+   ],
+   "anchor": {
+    "line": 8734,
+    "words": "The Christian Faith, which in accordance with the command"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Argues that the Lord's baptismal names Father, Son and Holy Spirit are the rule of faith, against calling the Son a creature.",
+   "limit": "His side's case against Eunomian wording; the opponents' view appears only as he describes it."
+  },
+  {
+   "id": "p4",
+   "label": "Tradition handed down",
+   "ref": "Book IV, §6",
+   "lines": [
+    14505,
+    14557
+   ],
+   "anchor": {
+    "line": 14545,
+    "words": "And let no one interrupt me, by saying that what"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Holds that tradition coming from the apostles by succession is proof enough, and that it is the innovators who need arguments.",
+   "limit": "A brief remark in a dispute; elsewhere the same work argues at great length."
+  },
+  {
+   "id": "p5",
+   "label": "The nature of an ant",
+   "ref": "Book X, §1",
+   "lines": [
+    19673,
+    19807
+   ],
+   "anchor": {
+    "line": 19673,
+    "words": "Let us, however, keep to our subject"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Asks how anyone who cannot explain an ant can claim to grasp God's essence; God's many names describe his dealings with us, and faith is what lies within reach.",
+   "limit": "The words set in quotation marks as his opponent's are Eunomius's, given in order to be answered. It is one side of a dispute over whether God's essence can be known."
+  },
+  {
+   "id": "p6",
+   "label": "Who made the words in Genesis",
+   "ref": "Answer to Eunomius' Second Book",
+   "lines": [
+    24167,
+    24296
+   ],
+   "anchor": {
+    "line": 24179,
+    "words": "the distinguishing names of things, by"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C5.S2b",
+    "C5.S4"
+   ],
+   "establishes": "Argues that God made things and people made their names, that God did not speak Hebrew before creation, and that Moses used his own language.",
+   "limit": "One side of a dispute about language and divine names; the historical claims about Hebrew are the writer's and others he reports.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "Basil before the emperor's officials",
+   "ref": "Book I, §12",
+   "lines": [
+    4074,
+    4156
+   ],
+   "anchor": {
+    "line": 4074,
+    "words": "that kind of detail, I will be careful only in"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Tells how Basil refused the demand to remove the word Homoousios from the creed, despite threats and offers from the emperor's officials.",
+   "limit": "A brother's praise, written to refute a charge of cowardice; the speeches are his rendering."
+  }
+ ]
+}

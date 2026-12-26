@@ -1,0 +1,348 @@
+{
+ "schema_version": 1,
+ "work_key": "perpetua-scillitan-martyrs-lat-grc-robinson1891/the-passion-of-the-scillitan-martyrs",
+ "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+ "title": "The Passion of the Scillitan Martyrs (Latin, with Greek version)",
+ "row_ids": [
+  "perpetua-scillitan-martyrs-lat-grc_robinson1891--the-passion-of-the-scillitan-martyrs"
+ ],
+ "work_lines": [
+  7372,
+  7664
+ ],
+ "in_brief": "A very short Latin record of Christians heard before the proconsul at Carthage and condemned to the sword. Robinson's 1891 edition dates it to 180 by a reading of the consuls and argues the Latin is original.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short record of a hearing before the proconsul Saturninus: questions and answers, a sentence to the sword read from a tablet, a herald's list, and a closing line that they were crowned with martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7375,
+     "words": "Praesente bis et Claudiano consulibus"
+    },
+    {
+     "line": 7530,
+     "words": "Saturninus proconsul decretum ex tabella recitauit"
+    },
+    {
+     "line": 7650,
+     "words": "gladio animaduerti placet"
+    },
+    {
+     "line": 7659,
+     "words": "Et ita omnes simul martyrio coronati sunt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The closing words, that the dead reign with Father, Son and Holy Spirit, show a Christian hand in the text as it stands. The held file lists the author as anonymous.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7659,
+     "words": "martyrio coronati sunt, et regnant cum"
+    },
+    {
+     "line": 2,
+     "words": "Anonymous (Passio Sanctorum Scillitanorum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text gives consuls and the sixteenth day before the Kalends of August, 17 July. Robinson follows Renier's reading of the consuls as Praesens and Condianus, so 180. Baronius had printed it under 202.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7375,
+     "words": "Praesente bis et Claudiano consulibus, xvI Kalendas"
+    },
+    {
+     "line": 7137,
+     "words": "wished to refer the Martyrdom to 180"
+    },
+    {
+     "line": 7148,
+     "words": "The ingenious conjecture of M. Renier has been completely"
+    },
+    {
+     "line": 7111,
+     "words": "THE Acts of the Scillitan Martyrs were printed by Baronius under"
+    },
+    {
+     "line": 19734,
+     "words": "condemned and executed at Carthage on the 17th July",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The hearing opens in Carthage, in the proconsul's chamber.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7376,
+     "words": "Kartagine in secretario inpositis Sperato"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The record takes the accused Christians' side: it keeps the proconsul's offers of pardon and delay, and ends by calling the condemned crowned with martyrdom.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7378,
+     "words": "Potestis indulgentiam domi nostri imperatoris promereri"
+    },
+    {
+     "line": 7526,
+     "words": "Moram xxx dierum habete"
+    },
+    {
+     "line": 7659,
+     "words": "Et ita omnes simul martyrio coronati sunt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Robinson argues this Latin is the original and the Greek a translation. He reports that Aubé, Bonnet and Sittl held for Greek, and Usener and Hilgenfeld for Latin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7161,
+     "words": "Usener at once declared it to be a translation from"
+    },
+    {
+     "line": 7162,
+     "words": "a lost Latin original. In this he was followed by Hilgenfeld"
+    },
+    {
+     "line": 7259,
+     "words": "Although it is scarcely probable that the theory of a Greek"
+    },
+    {
+     "line": 7166,
+     "words": "Aubé contended that the original document"
+    },
+    {
+     "line": 7168,
+     "words": "Bonnet and Sittl pronounced the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Robinson prints the Latin from a ninth-century British Museum manuscript found in 1890, with the Greek facing and two later Latin recensions after.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7227,
+     "words": "In the critical notes A= Brit. Mus. 11,880"
+    },
+    {
+     "line": 7219,
+     "words": "I have collated afresh the Paris Codex of the Greek version"
+    },
+    {
+     "line": 7221,
+     "words": "I have also reprinted for the sake of reference the Latin recension"
+    },
+    {
+     "line": 7179,
+     "words": "30th of August, 1890, I found in the British Museum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Before 1890, Robinson says, the Latin was known in longer recensions and a fragment. Two further manuscripts he found agree closely with his, mostly differing by additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7111,
+     "words": "THE Acts of the Scillitan Martyrs were printed by Baronius under"
+    },
+    {
+     "line": 7208,
+     "words": "Shortly after my first discovery I found in the State Library"
+    },
+    {
+     "line": 7213,
+     "words": "consist almost entirely of additions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Robinson says this may perhaps claim to be the earliest consecutive piece of Christian Latin that survives. It is his judgement of 1891.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "for the first time what may perhaps claim to be the earliest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Robinson also prints two later Latin recensions that rewrite the dialogue. Both speak of emperors in the plural, and one turns the 'books' into the four Gospels. Quote the short Latin text, not these.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7256,
+     "words": "form is preserved in one or other of these recensions, which have"
+    },
+    {
+     "line": 7762,
+     "words": "a dominis nostris imperatoribus"
+    },
+    {
+     "line": 7826,
+     "words": "dominis nostris impe"
+    },
+    {
+     "line": 7900,
+     "words": "Quatuor Huangelia Domini nostri"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The opening names six prisoners as brought in; the herald's list names twelve. Do not count the group from the opening alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7376,
+     "words": "Sperato, Nartzalo et"
+    },
+    {
+     "line": 7654,
+     "words": "Saturninus proconsul per praeconem dici iussit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Robinson restores the opening line with the consuls by the aid of the Vienna manuscript; his chief manuscript garbles it. He prints Claudianus, not Condianus, because all his witnesses give that name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7331,
+     "words": "we now read by the aid of"
+    },
+    {
+     "line": 7411,
+     "words": "In diebus illis presidente bis"
+    },
+    {
+     "line": 7348,
+     "words": "As to the second Consul, all our witnesses give"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The ANF volume 9 text is Robinson's own English of this Latin. Its introduction says the martyrs belonged to Scili, in the part of Numidia that lay in proconsular Africa.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19758,
+     "words": "translation which follows, is from the Latin which he",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 19734,
+     "words": "The martyrs belonged to Scili",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the Acts, lines 7372-7664, and Robinson's introduction to them, lines 7108-7366"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the Acts, lines 7372-7664, and Robinson's introduction to them, lines 7108-7366"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Robinson's introduction, lines 7108-7366"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The hearing: emperor, taxes, books and no delay",
+   "ref": "opening to the second confession",
+   "lines": [
+    7372,
+    7529
+   ],
+   "anchor": {
+    "line": 7524,
+    "words": "Quae sunt res in capsa uestra"
+   },
+   "speaker": "Proconsul Saturninus and the accused, chiefly Speratus",
+   "questions": [
+    "C9.S4",
+    "C9.S3",
+    "C9.S1"
+   ],
+   "establishes": "Urged to swear by the emperor's genius, Speratus does not recognise this world's rule, yet pays tax on purchases. Donata gives honour to Caesar but fear to God. They have books and Paul's letters.",
+   "limit": "One hearing of a small group, recorded briefly. The books are not listed beyond these words; the Greek pages and apparatus are interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "Sentence, thanks and the herald's proclamation",
+   "ref": "end of the Acts",
+   "lines": [
+    7530,
+    7664
+   ],
+   "anchor": {
+    "line": 7648,
+    "words": "ritu Christiano se uluere confessos"
+   },
+   "speaker": "The narrator, quoting the sentence, Speratus and Nartzalus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Those who confessed living by Christian rite and refused the offered return to Roman custom are sentenced to the sword, and answer with thanks to God.",
+   "limit": "Shows the charge as this sentence words it in one African case; it is no general law."
+  }
+ ]
+}

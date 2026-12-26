@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "eckhart-lateinische-rechtfertigungsschrift-lat-dan/eckhart-s-latin-rechtfertigungsschrift-defence-in-the-cologn",
+ "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
+ "title": "Eckhart's Latin defence in the Cologne proceedings (edited by Daniels)",
+ "row_ids": [
+  "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923--eckhart-s-latin-rechtfertigungsschrift-defence-in-the"
+ ],
+ "work_lines": [
+  841,
+  4906
+ ],
+ "in_brief": "Eckhart's own Latin answers, dated 1326, to articles drawn from his books, sayings and sermons. He disputes his examiners' authority, stands by what he wrote, calls several sermon articles false as they sound, and says sermon reports are often faulty. Daniels edited it from one Soest manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The speaker names himself Eckhart, of the Order of Preachers, and answers in the first person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 847,
+     "words": "Ego irater Ekardus ordinis predicatorum prefatus respondeo"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The record is dated 1326, the sixth day before the October Kalends, the day set for answering the articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 841,
+     "words": "Anno domini 1326? sexto kalendas octobris die statuta ad"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Daniels identifies the manuscript as a copy of the document Eckhart handed to his heresy judges at Cologne in 1326 to defend himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 660,
+     "words": "Das Manuskript 33b der Soester Stadtbibliothek ist die"
+    },
+    {
+     "line": 661,
+     "words": "Glaubensrichtern zu Kóln im Jahr 1326 zur Selbstverteidigung"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He addresses commissioners: Master Benher Friso, doctor of theology, and friar Peter de Estate, lately custos of the Friars Minor. Their commission came from the archbishop of Cologne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 849,
+     "words": "Primo protestor coram vobis commissariis magistro Benhero"
+    },
+    {
+     "line": 860,
+     "words": "Ex quo patet secundo quod commissio vobis facta a vene"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The articles he answers were drawn from his books and sayings and from sermons ascribed to him. They seemed erroneous to some and, as they said, smacked of heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 842,
+     "words": "respondendum articulis extractis ex libris et dictis magistri"
+    },
+    {
+     "line": 843,
+     "words": "Ekardi et de sermonibus qui ascribuntur eidem et videntur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a point-by-point reply, first to 49 articles in four groups, then to further articles from a roll shown to him after he had answered the first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 899,
+     "words": "dum quod predicti articuli, cum sint 49, quadrifariam partiuntur"
+    },
+    {
+     "line": 2885,
+     "words": "Articuli qui sequuntur continentur in quodam rotulo michi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The 49 articles come from his book Benedictus deus, an earlier response, his first Genesis exposition and sermons ascribed to him. Baeumker finds nearly all the Benedictus passages in the German Book of Divine Consolation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 902,
+     "words": "scripsi qui incipit ,Benedictus deus"
+    },
+    {
+     "line": 907,
+     "words": "Tertio ponuntur 12 articuli excerpti de prima expositione"
+    },
+    {
+     "line": 913,
+     "words": "Quarto ponuntur articuli 16 extracti de sermonibus qui"
+    },
+    {
+     "line": 338,
+     "words": "Tat finden sich, wie Büttner sah, so gut wie alle in der Recht"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Eckhart says he need not answer before them, or anyone below the pope or University of Paris, unless faith were touched; he answers so as not to seem to flee.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1515,
+     "words": "autem quod de hiis et de omnibus que scripsi in diuersis expo"
+    },
+    {
+     "line": 1521,
+     "words": "ista notare et offerre, ne viderer fugere ea que michi perpe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "On the sermon articles, Eckhart says that what people hear is often reported incompletely and falsely, even by studious and learned clergy. The wording charged may not be his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1529,
+     "words": "ascribuntur respondere non haberem cum passim, et frequenter"
+    },
+    {
+     "line": 1530,
+     "words": "etiam a clericis, studiosis et doctis dimminute et falso que"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The defence is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 922,
+     "words": "scriptis falsum esset, quod ego non video, semper paratus sum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Augustinus Daniels prepared the edition but died in 1920. Clemens Baeumker saw it to press in 1923, after he and Albert Auer compared the text again with manuscript photographs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "am 25. November 1920 zu Maria Laach"
+    },
+    {
+     "line": 137,
+     "words": "Wesentlichen völlig abgeschlossene Manuskript zum Druck zu"
+    },
+    {
+     "line": 391,
+     "words": "mit den Photographien der Handschrift verglichen worden"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The edition rests on one copy, manuscript 33b of the Soest city library, in a hand Daniels places in the fourteenth century. He could not establish with certainty where it came from.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 660,
+     "words": "Das Manuskript 33b der Soester Stadtbibliothek ist die"
+    },
+    {
+     "line": 821,
+     "words": "seriptis et dictis magistri Eckharti. Sie besteht aus 14 Pergament"
+    },
+    {
+     "line": 828,
+     "words": "und leicht lesbar sind, weisen auf das XIV. Jahrhundert hin"
+    },
+    {
+     "line": 796,
+     "words": "Über die Herkunit derselben habe ich mit Gewißheit nichts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Daniels reports that over 100 of Eckhart's statements were originally objected to, and that Pope John XXII condemned only 28, on 27 March 1329. The condemnation itself is not this text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 684,
+     "words": "Nach unserer Urkunde wurden über 100 Sätze Eckharts"
+    },
+    {
+     "line": 685,
+     "words": "ursprünglich beanstandet. Am 27. März 1329 verurteilte Papst Johann XXII."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Baeumker judged in 1923 that some of Eckhart's explanations come, at least partly, to open or veiled withdrawal of challenged statements, and that some interpretations are neither obvious nor simple.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "daß sie wenigstens zum Teil auf eine offene oder verhüllte"
+    },
+    {
+     "line": 220,
+     "words": "Zurücknahme beanstandeter Sätze hinauslaufen. Insbesondere"
+    },
+    {
+     "line": 239,
+     "words": "Teil weder besonders naheliegend, noch besonders einfach"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The page feet mix the editor's notes with additions by a corrector of the scribe's own time. Daniels thinks one first-person addition was probably composed by Eckhart himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 831,
+     "words": "Schreibers, die ich mit S bezeichne, und jener des gleichzeitigen"
+    },
+    {
+     "line": 1581,
+     "words": "darum wahrscheinlich von Eckhart selbst verfaßte Bemerkung"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Eckhart admits the statements in the first three groups and thinks them all true, though most are rare, difficult and subtle. Several sermon articles he calls false or erroneous as they sound.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 917,
+     "words": "fateor me illa dixisse et scripsisse et estimo, sicut ex decla"
+    },
+    {
+     "line": 1786,
+     "words": "habet vnam operationem cum deo, error est sieut sonat"
+    },
+    {
+     "line": 3927,
+     "words": "Dicendum quod falsum est et error sieut sonat"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eckhart challenges his commissioners and their commission",
+   "ref": "Opening protest, fol. 1ra",
+   "lines": [
+    841,
+    897
+   ],
+   "anchor": {
+    "line": 849,
+    "words": "Primo protestor coram vobis commissariis magistro Benhero"
+   },
+   "speaker": "Eckhart, in his own name",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Eckhart says his order's privileges free him from answering these commissioners, that the commission is void, and that rivals attack him.",
+   "limit": "His own protest in his own case; it does not record how the commissioners answered."
+  },
+  {
+   "id": "p2",
+   "label": "'I can err, I cannot be a heretic'",
+   "ref": "Reply to the first three groups",
+   "lines": [
+    899,
+    928
+   ],
+   "anchor": {
+    "line": 925,
+    "words": "Errare enim possum, | hereticus"
+   },
+   "speaker": "Eckhart",
+   "questions": [],
+   "establishes": "He owns what he said and wrote in three groups and thinks it all true, offers to give way to a better understanding, and places error in the intellect but heresy in the will.",
+   "limit": "His own self-defence. The line on small minds and great matters is quoted from Jerome; 'I can err' is Eckhart's own. He treats the sermon group differently.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Sermon articles: faulty reports and denied errors",
+   "ref": "Section IV",
+   "lines": [
+    1524,
+    1565
+   ],
+   "anchor": {
+    "line": 1531,
+    "words": "audiunt reportantur Hoc vnum dico quod nullum eorum"
+   },
+   "speaker": "Eckhart",
+   "questions": [],
+   "establishes": "He says he held and preached none of the sermon articles in an erroneous sense, though some contain truth, and rejects errors they might breed.",
+   "limit": "Concerns articles from sermons ascribed to him; it does not say which reports are accurate."
+  },
+  {
+   "id": "p4",
+   "label": "The uncreated power in the soul denied as stated",
+   "ref": "Sermon article 6, reply",
+   "lines": [
+    1788,
+    1812
+   ],
+   "anchor": {
+    "line": 1790,
+    "words": "anima esset talis, ipsa esset increata et increabilis, falsum est"
+   },
+   "speaker": "Eckhart, answering an extracted article",
+   "questions": [],
+   "establishes": "He calls the uncreated-power statement false, denies saying it, and says he spoke of humans made in God's image; he grants the remark about intellect and distance.",
+   "limit": "One reply to one article; compare his other answers on the same subject before summarising his teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Genesis read as parable and also literally",
+   "ref": "Genesis articles, article 1",
+   "lines": [
+    1323,
+    1336
+   ],
+   "anchor": {
+    "line": 1331,
+    "words": "parabolice exponendam ete, dicendum quod verum est sicut"
+   },
+   "speaker": "Eckhart",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "He holds that scripture is to be expounded as parable, yet this does not make it less true or less to be expounded literally and historically.",
+   "limit": "A brief answer on one statement from his Genesis exposition, not a full account of his method."
+  },
+  {
+   "id": "p6",
+   "label": "Emphatic language in preaching",
+   "ref": "Second list, article 11, on one who seeks nothing but God",
+   "lines": [
+    3112,
+    3165
+   ],
+   "anchor": {
+    "line": 3158,
+    "words": "enim quod scriptura, sancti et predicator frequenter vtitur et"
+   },
+   "speaker": "Eckhart",
+   "questions": [],
+   "establishes": "He calls the article true. Its close, that God is as much the godly person's own as God's own, is emphatic speech, which scripture, saints and preachers often use to stir love of God.",
+   "limit": "His defence of one challenged phrase; it is his claim about rhetoric, not a verdict on every bold saying."
+  },
+  {
+   "id": "p7",
+   "label": "Why he says his accusers err",
+   "ref": "Closing list after 'Explicit'",
+   "lines": [
+    4815,
+    4906
+   ],
+   "anchor": {
+    "line": 4825,
+    "words": "solum pertinax adhesio erroris heresim faciat et hereticum sicut"
+   },
+   "speaker": "Eckhart",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He lists faults in his accusers: they call what they do not understand error, and every error heresy; only stubborn holding of error makes a heretic.",
+   "limit": "A polemical summary by the accused; his opponents' side is not given in their own words."
+  }
+ ]
+}

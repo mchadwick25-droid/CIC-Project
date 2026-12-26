@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "basil-address-to-young-men-padelford1902/address-to-young-men-on-the-right-use-of-greek-literature",
+ "file": "basil_address-to-young-men_padelford1902.txt",
+ "title": "Basil's address to young men on the right use of Greek literature",
+ "row_ids": [
+  "basil_address-to-young-men_padelford1902--address-to-young-men-on-the-right-use-of-greek-literature"
+ ],
+ "work_lines": [
+  38,
+  86
+ ],
+ "in_brief": "An address in which Basil counsels young students on reading pagan Greek writers. They should take what is of value and leave the rest, as training for the Scriptures, which lead to eternal life. It goes on to urge care for the soul, restraint of the body, and scorn for needless wealth and praise.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The held edition names Basil of Caesarea as author. Blomfield Jackson, editor in the Nicene series, and Morison (1912) likewise treat the address as Basil's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Basil of Caesarea"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7133,
+     "words": "on the study of pagan literature, is really not a homily"
+    },
+    {
+     "file": "morison_st-basil-and-his-rule_1912.txt",
+     "line": 7142,
+     "words": "tone of his Homily on pagan literature"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The speaker addresses young men who go to school daily and study the old authors. He says he stands to them as their parents do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "I stand in the same relationship to you as your parents"
+    },
+    {
+     "line": 42,
+     "words": "to you, who go to school every day"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Morison (1912) thinks it very doubtful that Basil would have addressed this homily to his monks.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "morison_st-basil-and-his-rule_1912.txt",
+     "line": 4906,
+     "words": "he would have addressed his Homily Ad adolescentes,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Drawing on his age, training and experience, the author sets out to show what to receive from pagan writers and what to ignore.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "my time of life, my many-sided training"
+    },
+    {
+     "line": 42,
+     "words": "while receiving whatever of value they have to offer"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Jackson, the Nicene series editor, says it seems written in Basil's later years, unless the experience it mentions is his earlier experience as student and teacher.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7143,
+     "words": "would seem to have been written in the Archbishop"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The held texts label it differently: the Nicene series editor calls it a short treatise, not really a homily, while Morison calls it a homily.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7133,
+     "words": "is really not a homily"
+    },
+    {
+     "file": "morison_st-basil-and-his-rule_1912.txt",
+     "line": 4906,
+     "words": "he would have addressed his Homily Ad adolescentes,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author writes as a Christian who values all things by the life eternal. The Holy Scriptures lead there; pagan writings are preparatory training for the young.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "in preparation for the life eternal do all things that we do"
+    },
+    {
+     "line": 48,
+     "words": "Into the life eternal the Holy Scriptures lead us"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It argues from Greek poets and thinkers, among them Hesiod, Homer, Solon, Theognis, Prodicus and Plato, and from biblical examples such as Moses and Daniel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "that Hesiod had in those universally admired lines"
+    },
+    {
+     "line": 56,
+     "words": "all the poetry of Homer is a praise of"
+    },
+    {
+     "line": 50,
+     "words": "the wise Daniel is said to have studied"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The translator's note takes the unnamed interpreter of Homer to be Libanius, a pagan teacher, and counts Basil among his students at Constantinople. Jackson says only that Basil may have attended his lectures there.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "Libanius, b. at Antioch in 314"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 1068,
+     "words": "there Basil may have attended his"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original is Greek. The held Migne volume prints it as To the Young, on how they might profit from Greek writings; its scanned Greek has many misread letters.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "basil_opera-omnia-pg31-grc-lat_migne1857.txt",
+     "line": 42822,
+     "words": "Πολλά με τὰ παραχαλοῦντά ἔστι ξυμθουλεῦσαι"
+    },
+    {
+     "file": "basil_opera-omnia-pg31-grc-lat_migne1857.txt",
+     "line": 42819,
+     "words": "ΠΡΟΣ ΤΟΥ͂Σ ΝΕΟΥ͂Σ"
+    },
+    {
+     "file": "basil_opera-omnia-pg31-grc-lat_migne1857.txt",
+     "line": 42820,
+     "words": "Ὅπως ἂν ἐξ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The file header identifies the English as Padelford's (1902), taken from a project list and not checked against a title page. Roger Pearse transcribed it in 2002.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "not independently re-verified against a title page"
+    },
+    {
+     "line": 246,
+     "words": "This text was transcribed by Roger Pearse, 2002"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The numbered Outline before the address is the translator's analysis, according to the file header. Cite the chapters, not the Outline, for Basil's words.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the translator's own analytical Outline"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The author says he recalls Prodicus only roughly, not word for word. The translator's note passes on Sommer's view that a line of Euripides is also misquoted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "I do not remember the exact words"
+    },
+    {
+     "line": 146,
+     "words": "Sommer notes that St. Basil has not quoted Euripides correctly"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Take care with the English on Moses. It says he came to appreciate \"their deity\", the Egyptians'; the Greek reads \"the contemplation of Him Who is\", as Jackson renders it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "thus became able to appreciate their deity"
+    },
+    {
+     "file": "basil_opera-omnia-pg31-grc-lat_migne1857.txt",
+     "line": 43128,
+     "words": "θεωρίᾳ τοῦ ὄντος"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7154,
+     "words": "contemplation of Him Who is"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The counsel reaches beyond reading. Listeners should care for the soul, hold the body under, scorn needless wealth, and not live for praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "What else than to care for the soul"
+    },
+    {
+     "line": 78,
+     "words": "discipline the flesh and hold it under"
+    },
+    {
+     "line": 82,
+     "words": "the temptation to live for praise"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "In a letter held in English, Basil speaks more harshly of his own schooling: he wasted nearly all his youth on wisdom \"made foolish by God\". Read the two together.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 39131,
+     "words": "Much time had I spent in vanity"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 39133,
+     "words": "acquiring the wisdom made foolish by God"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the address and file header, lines 1-86; the Nicene series editor's paragraph on the work, npnf208 lines 7133-7165"
+  },
+  {
+   "field": "date",
+   "looked_in": "a firm year: the address, lines 38-86; npnf208 lines 7133-7165"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eternal life, Scripture, and pagan learning as preparation",
+   "ref": "chs. II-III",
+   "lines": [
+    44,
+    50
+   ],
+   "anchor": {
+    "line": 48,
+    "words": "we exercise our spiritual perceptions upon profane writings"
+   },
+   "speaker": "The author (Basil), addressing young men",
+   "questions": [
+    "C11.S3",
+    "C12.S7"
+   ],
+   "establishes": "Christians set their hopes on the life to come. Before the young can grasp Scripture, they train on pagan writings, as Moses and Daniel first learned foreign wisdom.",
+   "limit": "One Christian teacher's case to students. It values pagan learning as preparation, below the Scriptures. The English on Moses and \"their deity\" does not follow the Greek."
+  },
+  {
+   "id": "p2",
+   "label": "Reading like bees: take the good, leave the harmful",
+   "ref": "ch. IV",
+   "lines": [
+    52,
+    52
+   ],
+   "anchor": {
+    "line": 52,
+    "words": "altogether after the manner of bees must we use these writings"
+   },
+   "speaker": "The author (Basil), addressing young men",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Readers should imitate the poets' good men and shun base conduct and tales of quarrelling, adulterous gods, taking only what helps and agrees with truth.",
+   "limit": "Advice to students on choosing what to read. It judges the poets' stories about the gods, and is not a full account of what Basil thought the gods were."
+  },
+  {
+   "id": "p3",
+   "label": "Virtue praised by the poets, and lived",
+   "ref": "chs. V-VI",
+   "lines": [
+    54,
+    58
+   ],
+   "anchor": {
+    "line": 54,
+    "words": "Since we must needs attain to the life to come through virtue"
+   },
+   "speaker": "The author (Basil), addressing young men",
+   "questions": [
+    "C4.S1",
+    "C11.S3"
+   ],
+   "establishes": "The life to come is reached through virtue; Hesiod, Homer, Solon and others praise it; words of praise must be matched by conduct.",
+   "limit": "An exhortation to students on reading and conduct, not a worked-out teaching on grace, faith and works."
+  },
+  {
+   "id": "p4",
+   "label": "Pagan deeds that match Christian precepts",
+   "ref": "ch. VII",
+   "lines": [
+    60,
+    64
+   ],
+   "anchor": {
+    "line": 64,
+    "words": "these examples almost coincide with our teachings"
+   },
+   "speaker": "The author (Basil), addressing young men",
+   "questions": [
+    "C4.S6",
+    "C11.S3"
+   ],
+   "establishes": "Pericles bore insults, Euclid a death threat and Socrates blows; Alexander would not look at captive princesses; Cleinias paid a fine rather than swear. The author matches these to biblical precepts and commends imitation.",
+   "limit": "Praise of particular acts, not a verdict on whether such people were saved. That Cleinias had heard the precept against swearing is the author's guess; a note calls him Plato's contemporary."
+  },
+  {
+   "id": "p5",
+   "label": "Care for the soul, restraint of the body",
+   "ref": "ch. IX",
+   "lines": [
+    74,
+    78
+   ],
+   "anchor": {
+    "line": 74,
+    "words": "we ought not to serve the body any more than is absolutely necessary"
+   },
+   "speaker": "The author (Basil), addressing young men",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Food, dress and care of the body are to be kept to what is needed and helps the soul. Buffoonery, perfumes and indulging the appetite are to be refused; some music is commended, some rejected.",
+   "limit": "An ideal urged on young students by one teacher, not evidence of how Christians generally lived. The music discussed is that of entertainment, David's playing for the king, and a Pythagoras story."
+  },
+  {
+   "id": "p6",
+   "label": "Riches, contentment and flattery",
+   "ref": "ch. IX",
+   "lines": [
+    80,
+    82
+   ],
+   "anchor": {
+    "line": 82,
+    "words": "if we have them, we should not think more of possessing them"
+   },
+   "speaker": "The author (Basil), addressing young men",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Superfluous wealth is to be scorned; those who have riches should care more for using them rightly than owning them; living for praise is to be avoided.",
+   "limit": "Moral counsel argued largely from Greek examples, addressed to students; not a ruling on whether holding wealth is sin."
+  }
+ ]
+}

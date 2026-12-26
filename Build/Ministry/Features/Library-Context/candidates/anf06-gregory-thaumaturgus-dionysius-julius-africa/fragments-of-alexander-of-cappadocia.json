@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/fragments-of-alexander-of-cappadocia",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Fragments of the letters of Alexander, bishop of Jerusalem",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--fragments-of-alexander-of-cappadocia"
+ ],
+ "work_lines": [
+  15623,
+  15772
+ ],
+ "in_brief": "Four short extracts from letters of Alexander, a third-century bishop who moved from Cappadocia to Jerusalem. They greet Antioch from prison, urge the Antinoites to be of one mind, recall teachers known to him and Origen, and defend inviting capable laymen to preach. All are traced to Eusebius's history. Who the last one was written to is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The extracts are headed as Alexander's. The translator says he was first a bishop in Cappadocia and was then made bishop of Jerusalem while its previous bishop, Narcissus, was alive.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15635,
+     "words": "Alexander was at first bishop of a"
+    },
+    {
+     "line": 15637,
+     "words": "while the previous bishop Narcissus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "These are excerpts from letters, not whole letters: to the church of Antioch, to the Antinoites, to Origen, and one headed as to Demetrius, bishop of Alexandria.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15662,
+     "words": "A fragment. In Eusebius"
+    },
+    {
+     "line": 15731,
+     "words": "to Demetrius, Bishop of Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The footnotes trace each extract to Eusebius's Church History. The translator says he knows only the writings these come from; Jerome says there were other letters to different people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15662,
+     "words": "A fragment. In Eusebius"
+    },
+    {
+     "line": 15714,
+     "words": "In Euseb., Hist. Eccles."
+    },
+    {
+     "line": 15645,
+     "words": "The only writings of his which we know"
+    },
+    {
+     "line": 40734,
+     "words": "There are other epistles of his to different",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator says Alexander died in prison at Caesarea in the Decian persecution, in 251. An editor of Jerome gives 250.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15643,
+     "words": "the Decian persecution he was thrown into prison"
+    },
+    {
+     "line": 40717,
+     "words": "Bishop at Jerusalem 212, died 250",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "McGiffert, editing Eusebius, says the Antioch letter was written just after Asclepiades became bishop. He sees no need to alter the Chronicle's date for that, 211; Harnack proposed about 209.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33594,
+     "words": "immediately after Asclepiades"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33559,
+     "words": "puts the accession of Asclepiades"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33564,
+     "words": "But Harnack contends that the date is not quite"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33586,
+     "words": "and hence it is quite possible"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Antioch letter was written in imprisonment. Alexander says news that Asclepiades had become bishop of Antioch made his bonds light.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15666,
+     "words": "light has the Lord made my bonds"
+    },
+    {
+     "line": 15667,
+     "words": "imprisonment since I have learned that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The last extract answers a claim that laymen had never preached with bishops present. Eusebius ties it to Origen, whom bishops in Palestine asked to preach before he was ordained presbyter.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15739,
+     "words": "added to his letter that this is a matter"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35320,
+     "words": "requested him to preach and expound the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35321,
+     "words": "although he had not yet been ordained"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The addressee of that extract is disputed. The heading says Demetrius; McGiffert, editing Eusebius, thinks it was more probably about him, since he appears in the third person. The ANF note explains this as courtesy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 35385,
+     "words": "is spoken of throughout the"
+    },
+    {
+     "line": 15734,
+     "words": "addressed in the third"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Alexander writes as a disciple of Pantaenus and Clement. He calls Pantaenus his master and Clement once his master and benefactor, and says that through such men he came to know Origen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15720,
+     "words": "soon go: Pantænus, namely, that man"
+    },
+    {
+     "line": 15721,
+     "words": "master; and also the holy Clement"
+    },
+    {
+     "line": 15722,
+     "words": "by whose means also"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Which Clement carried the Antioch letter is debated. The letter calls him a blessed presbyter; a footnote reports Jerome's view that this was Clement of Alexandria, and a bracketed editor's remark doubts it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15673,
+     "words": "was the opinion of Jerome"
+    },
+    {
+     "line": 15681,
+     "words": "these epistles one would certainly draw another inference"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The named recipients are churches and individuals: the church of Antioch, the Antinoites, Origen, and, by the heading, Demetrius.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15665,
+     "words": "sends greeting in the Lord to the blessed church"
+    },
+    {
+     "line": 15691,
+     "words": "From an Epistle to the Antinoites"
+    },
+    {
+     "line": 15713,
+     "words": "Epistle to Origen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The held text is an English translation. Its footnotes quote Greek words from behind it, such as the word rendered as public speaking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15698,
+     "words": "Jerome renders it"
+    },
+    {
+     "line": 15741,
+     "words": "take part in public speaking"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Held in the Ante-Nicene Fathers, volume 6, with a translator's notice, footnotes, bracketed editorial remarks and a closing note by the American editor. The bracketed remarks are not Alexander's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15632,
+     "words": "Translator’s Biographical"
+    },
+    {
+     "line": 15760,
+     "words": "Note by the American"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The last extract may not be Alexander's alone. Eusebius says Alexander of Jerusalem and Theoctistus of Caesarea wrote it, defending themselves. The heading here places it among Alexander's letters.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35372,
+     "words": "bishop of Jerusalem and",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 35388,
+     "words": "in regard to the matter, defending themselves thus",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 15731,
+     "words": "to Demetrius, Bishop of Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "McGiffert places the letter to the Antinoites between about 212, when Alexander became Narcissus's fellow bishop, and 216, by which time he thinks Narcissus was dead.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33540,
+     "words": "letter must have been written between 212",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 33542,
+     "words": "216, when Origen visited Palestine",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The held texts disagree on Narcissus's age in the letter to the Antinoites. This translation says he had reached his hundred and tenth year; McGiffert's Eusebius and the English Jerome say 116.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15702,
+     "words": "his hundred and tenth year"
+    },
+    {
+     "line": 33555,
+     "words": "one hundred and sixteen years of age",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 40728,
+     "words": "being about a hundred and sixteen years old",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Laymen who can help are asked to preach",
+   "ref": "Epistle IV, to Demetrius",
+   "lines": [
+    15729,
+    15755
+   ],
+   "anchor": {
+    "line": 15744,
+    "words": "wherever there are found persons capable of"
+   },
+   "speaker": "Alexander, by the heading; Eusebius names Theoctistus of Caesarea as joint writer",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The writer says holy bishops invite people able to help the brethren to address the congregation, and names cases at Laranda, Iconium and Synada. The opposing letter had called lay preaching before bishops unheard of.",
+   "limit": "One side of a dispute, in an excerpt. It shows invited speaking by capable people in the places named, not a general right of every layman. The bracketed remark at the end is the editor's."
+  },
+  {
+   "id": "p2",
+   "label": "Greeting to Antioch from prison",
+   "ref": "Epistle I, to the people of Antioch",
+   "lines": [
+    15656,
+    15687
+   ],
+   "anchor": {
+    "line": 15664,
+    "words": "a servant and prisoner of Jesus Christ"
+   },
+   "speaker": "Alexander",
+   "questions": [],
+   "establishes": "An imprisoned Alexander welcomes Asclepiades as the new bishop of Antioch and commends the presbyter Clement, who carries the letter.",
+   "limit": "A fragment of one letter. The long footnote about which Clement this was is editorial and records disagreement."
+  },
+  {
+   "id": "p3",
+   "label": "Teachers shared with Origen",
+   "ref": "Epistle III, to Origen",
+   "lines": [
+    15711,
+    15727
+   ],
+   "anchor": {
+    "line": 15718,
+    "words": "For we are well acquainted with those blessed"
+   },
+   "speaker": "Alexander",
+   "questions": [],
+   "establishes": "Alexander wants a friendship with Origen, inherited from their forefathers, to grow. He honours Pantaenus and Clement as blessed fathers gone before, whom he and Origen will soon follow.",
+   "limit": "A personal tribute between friends, in an excerpt. It shows how Alexander saw these ties, not what the teachers taught."
+  },
+  {
+   "id": "p4",
+   "label": "Two bishops and a call to be of one mind",
+   "ref": "Epistle II, to the Antinoites",
+   "lines": [
+    15689,
+    15708
+   ],
+   "anchor": {
+    "line": 15693,
+    "words": "Narcissus salutes you, who held the episcopate"
+   },
+   "speaker": "Alexander",
+   "questions": [],
+   "establishes": "Alexander passes on the greeting of the aged Narcissus, bishop there before him and now his colleague in prayer, and both urge the Antinoites to be of one mind.",
+   "limit": "One sentence from the end of a letter. The held translations differ on Narcissus's age."
+  }
+ ]
+}

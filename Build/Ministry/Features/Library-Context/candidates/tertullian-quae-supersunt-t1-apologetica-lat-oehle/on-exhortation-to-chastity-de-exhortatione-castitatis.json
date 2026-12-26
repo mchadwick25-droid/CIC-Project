@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/on-exhortation-to-chastity-de-exhortatione-castitatis",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "On Exhortation to Chastity (De exhortatione castitatis)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--on-exhortation-to-chastity-de-exhortatione-castitatis"
+ ],
+ "work_lines": [
+  67405,
+  68750
+ ],
+ "in_brief": "A Latin treatise of advice to a man whose wife has died. The writer urges him not to marry again, works through scripture, and holds lay people to the clergy's rule of one marriage. A saying of the prophetess Prisca stands in one manuscript only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler's 1853 edition prints the work as Tertullian's. Several of its witnesses, though not the Agobard manuscript, end by asking the reader to remember Tertullian in prayer.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia, Tomus I"
+    },
+    {
+     "line": 68748,
+     "words": "baec.  Memento  in"
+    },
+    {
+     "line": 68749,
+     "words": "orationibos  tois  Tertolliani"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to a fellow Christian man, called 'brother', whose wife has died and who is considering what to do next.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67413,
+     "words": "rfoD  dubito,  frater,  te  post  uxorem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer offers advice from outside to strengthen the man's faith against the pressure of the flesh towards marrying again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67417,
+     "words": "camis  '^necessitas  cogitatum"
+    },
+    {
+     "line": 67418,
+     "words": "opus  est  fidei  extrinsecus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a short treatise of moral persuasion that works through texts of scripture and meets objections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67424,
+     "words": "INCim  DE  EXHORTATIONE  CASTITATIS"
+    },
+    {
+     "line": 67943,
+     "words": "Sed  et  benedicti,  inquis,  patriarcbae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer argues for one marriage only, and says that on a close reading of Paul a second marriage is nothing but a kind of fornication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68219,
+     "words": "eQtt  eecundum  matrimoniuin"
+    },
+    {
+     "line": 68219,
+     "words": "quam  species  stupri"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He reads Paul's allowance of remarriage as Paul's own counsel, not a command from God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67814,
+     "words": "de  consilio  suo,  non  de  divino  praecepto"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He quotes a saying of 'the holy prophetess Prisca' on purity, visions and voices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68404,
+     "words": "prophetideaa  Priscam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The English translation held here suggests, as possible, about 204.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 4906,
+     "words": "[Written, possibly,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67413,
+     "words": "rfoD  dubito,  frater"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Oehler's 1853 Latin text, machine-scanned, with his notes on variant readings mixed into the pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67382,
+     "words": "scripturae  discrepantia  T^ertulliani"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The English edition's note calls Prisca a Marcionite prophetess. Rigaltius, quoted in Oehler's note, calls her a Montanist woman. The two held editions disagree, so do not rely on the English label.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 5505,
+     "words": "A Marcionite prophetess"
+    },
+    {
+     "line": 68442,
+     "words": "illias  Montaoicac"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The Prisca saying in chapter 10 stands only in the Agobard manuscript, Paris 1622, which Oehler thinks the best. Rigaltius supposed it was cut elsewhere for its praise of her; the scan is damaged here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "Prisca  prophetide"
+    },
+    {
+     "line": 68427,
+     "words": "Item  per  sanctam"
+    },
+    {
+     "line": 68437,
+     "words": "Heoc  reieda"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Elsewhere too the Agobard manuscript and the other witnesses often read differently. Oehler puts this down to separate recensions, so his notes on variant readings matter before a line is quoted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "scripturae  discrepantiae  praecipua"
+    },
+    {
+     "line": 302,
+     "words": "atque  recensiones"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The writer says lay people are priests too, and that what is not lawful for priests is not lawful for them. So the rule of one marriage binds them as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68079,
+     "words": "putaverimus  quod  sacerdotibus"
+    },
+    {
+     "line": 68080,
+     "words": "laici  sacerdotes  sumus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The English volume's table shows both Neander and Kaye placing the work in the writer's Montanist period; Kaye counts this certain.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1082,
+     "words": "De Ex. Cast."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "Montanist (certainly)"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1137,
+     "words": "De Exhortatione Castitatis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening and closing pages of the Latin, lines 67405-67500 and 68594-68750, and the English heading in anf04"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Three degrees of holiness",
+   "ref": "ch. 1",
+   "lines": [
+    67413,
+    67493
+   ],
+   "anchor": {
+    "line": 67481,
+    "words": "Prima  species  est  virginitas"
+   },
+   "speaker": "Tertullian, to a widower",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Holiness is ranked in three kinds: virginity from birth; virginity from baptism, kept by agreement in marriage or by choice in widowhood; and one marriage, with sex given up after a spouse's death.",
+   "limit": "One writer's ranking, given to a widower as advice."
+  },
+  {
+   "id": "p2",
+   "label": "God's will and our choice",
+   "ref": "ch. 2",
+   "lines": [
+    67494,
+    67635
+   ],
+   "anchor": {
+    "line": 67561,
+    "words": "nobis  est  yoluntas"
+   },
+   "speaker": "Tertullian, to a widower",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Not everything is to be put down to God's will; he commands and forbids, and people have the will to choose either, as Adam did.",
+   "limit": "Argued here to stop a reader treating remarriage as God's doing."
+  },
+  {
+   "id": "p3",
+   "label": "Are not laymen priests too",
+   "ref": "ch. 7",
+   "lines": [
+    68067,
+    68161
+   ],
+   "anchor": {
+    "line": 68080,
+    "words": "Nonne  «t  laici  sacerdotes  sumus"
+   },
+   "speaker": "Tertullian, to a widower",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "Clergy must be once married, and lay people are priests too: where no order of clergy is present, a layman offers, baptises and is priest for himself, and three together are a church.",
+   "limit": "A pointed argument for holding laity to the clergy's marriage rule; one writer's view of church order."
+  },
+  {
+   "id": "p4",
+   "label": "Second marriage, and sex and prayer",
+   "ref": "chs. 9-10",
+   "lines": [
+    68218,
+    68410
+   ],
+   "anchor": {
+    "line": 68404,
+    "words": "prophetideaa  Priscam"
+   },
+   "speaker": "Tertullian, to a widower",
+   "questions": [
+    "C8.S5",
+    "C8.S4",
+    "C2.S4"
+   ],
+   "establishes": "A second marriage is likened to fornication, even first marriage shares its bodily act, and abstaining is said to help prayer and spiritual perception.",
+   "limit": "A very strict position, stated by one writer to persuade one reader. The Prisca saying stands in only one of Oehler's manuscripts."
+  },
+  {
+   "id": "p5",
+   "label": "Praying for a dead wife",
+   "ref": "ch. 11",
+   "lines": [
+    68454,
+    68464
+   ],
+   "anchor": {
+    "line": 68457,
+    "words": "ut  iam  rec^tae  apud"
+   },
+   "speaker": "Tertullian, to a widower",
+   "questions": [
+    "C3.S5",
+    "C8.S4"
+   ],
+   "establishes": "A widower still prays for his first wife's spirit and makes yearly offerings for her, so a second wife would set two women before him at prayer.",
+   "limit": "Mentioned as part of an argument; it shows the writer takes such prayers and offerings for granted."
+  },
+  {
+   "id": "p6",
+   "label": "Household needs and children",
+   "ref": "ch. 12",
+   "lines": [
+    68465,
+    68593
+   ],
+   "anchor": {
+    "line": 68544,
+    "words": "dissolvas  medicaminibus  conceptum"
+   },
+   "speaker": "Tertullian, to a widower",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "The writer answers pleas about running a house and having heirs, and says it is no more lawful to harm a child coming to birth, by drugs that end a pregnancy, than one already born.",
+   "limit": "An opponent's reasons are voiced in order to be rejected. Manuscripts vary: some read 'kill' for 'harm'. The page is rough in this scan."
+  }
+ ]
+}

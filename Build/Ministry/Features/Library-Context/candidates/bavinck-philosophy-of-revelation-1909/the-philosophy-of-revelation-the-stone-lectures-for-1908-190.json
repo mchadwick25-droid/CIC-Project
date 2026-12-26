@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "bavinck-philosophy-of-revelation-1909/the-philosophy-of-revelation-the-stone-lectures-for-1908-190",
+ "file": "bavinck_philosophy-of-revelation_1909.txt",
+ "title": "Bavinck, The Philosophy of Revelation (Stone Lectures, 1908-1909)",
+ "row_ids": [
+  "bavinck_philosophy-of-revelation_1909--the-philosophy-of-revelation-the-stone-lectures-for-1908"
+ ],
+ "work_lines": [
+  90,
+  14458
+ ],
+ "in_brief": "Herman Bavinck's lectures, prepared for Princeton and printed in English in 1909, argue that the world rests on God's revelation. They weigh modern philosophy, science, history, religious experience and culture, and insist that a person becomes God's child by faith and conversion, not by science, good works or civilisation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Herman Bavinck wrote the lectures; the title page calls him doctor of theology and professor in the Free University of Amsterdam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "HERMAN BAVINCK"
+    },
+    {
+     "line": 99,
+     "words": "PROFESSOR IN THE FREE UKIVERSITY"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1909 and the lectures answered an invitation for the academic year 1908 to 1909.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "LONDON, BOMBAY, AND CALCUTTA 1909"
+    },
+    {
+     "line": 135,
+     "words": "academic year of 1908 and 1909"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Princeton Theological Seminary's faculty invited him to give the L. P. Stone Lectures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "an invitation from the faculty of Princeton"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Six lectures, printed as the first seven, were delivered at Princeton; some were also given in Michigan, Chicago, Louisville, New Jersey and New York.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "Only six of them were actually delivered"
+    },
+    {
+     "line": 143,
+     "words": "Some of the lectures have"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The book is a series of ten lectures on a philosophy of revelation, followed by mostly bibliographical notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "The Idea of a Philosophy of Reyslatiok"
+    },
+    {
+     "line": 332,
+     "words": "Christianity according to many a negligible factor"
+    },
+    {
+     "line": 153,
+     "words": "volume. These notes are almost entirely of a"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "This is an English version: Geerhardus Vos, Nicholas Steffens and Henry Dosker rendered the lectures into English for the author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "The author desires to express his thanks to Drs."
+    },
+    {
+     "line": 141,
+     "words": "dering these lectures for him into English"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Longmans, Green, and Co. published it; Vos and B. B. Warfield prepared the manuscript and saw it through the press.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "LONGMANS, GREEN, AND CO"
+    },
+    {
+     "line": 147,
+     "words": "Drs. G. Vos and B. B. Warfield have been good enough"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The preface says the lectures were published in Dutch and German at the same time as in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "It may be proper to mention that these lectures are"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Bavinck writes as a Christian theologian who takes special revelation as theology's starting point and defends it against accounts that leave the world to evolution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1247,
+     "words": "Belief in such a special revelation is the starting-point"
+    },
+    {
+     "line": 1377,
+     "words": "tion of all mysteries in the principle of evolution"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "His accounts of other thinkers are given inside his argument against them; check those authors before repeating the accounts as their views.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8471,
+     "words": "of religion not merely conceives conversion as a"
+    },
+    {
+     "line": 8537,
+     "words": "That this peculiar idea is not a private opinion of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The file is scan text with page headings and errors, and Greek words are badly garbled, so check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1213,
+     "words": "individuality of the prophets"
+    },
+    {
+     "line": 356,
+     "words": "THE IDEA OF A PHILOSOPHY OP BEVBLATION"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The lectures move from philosophy and nature to history, religion, Christianity, religious experience, culture and the future.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Revelation and Philosopht 29"
+    },
+    {
+     "line": 281,
+     "words": "Revelation and Religious Experience"
+    },
+    {
+     "line": 330,
+     "words": "Revelation and the Futdbb"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He holds that a person becomes God's child by faith and conversion, not by science, art, good works or civilisation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9247,
+     "words": "mously, — not by knowledge or action, nor yet by science"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He argues that the world itself rests on revelation, which underlies all created being and has its centre in the Person of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1387,
+     "words": "Revelation, while having its centre in the Person"
+    },
+    {
+     "line": 1396,
+     "words": "The world itself rests on revelation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He says the old theology took revelation too externally and too readily identified it with Scripture. He welcomes historical study, and argues that it cannot remove what is special to Israel's religion and Christianity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1193,
+     "words": "construed revelation after a quite external and mechanical"
+    },
+    {
+     "line": 1242,
+     "words": "essence of the religion of Israel and Christianity must"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the book was written: title page and preface, lines 90-160"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Revelation as theology's starting point",
+   "ref": "Lecture I",
+   "lines": [
+    1247,
+    1426
+   ],
+   "anchor": {
+    "line": 1247,
+    "words": "Belief in such a special revelation is the starting-point"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He holds that God makes known what nature, history and reason cannot, a will to save, and that general and special revelation need each other.",
+   "limit": "A theologian's programme stated at the outset. It asserts the position more than it proves it here."
+  },
+  {
+   "id": "p2",
+   "label": "Truth among the nations",
+   "ref": "Lecture VII",
+   "lines": [
+    6950,
+    7016
+   ],
+   "anchor": {
+    "line": 6973,
+    "words": "and wisdom found among the heathen have been generally"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "He reports that the church earlier and later traced truth among non-Christians to primitive revelation, the Logos, the Old Testament or common grace.",
+   "limit": "A brief historical summary within his argument, not a study of those writers."
+  },
+  {
+   "id": "p3",
+   "label": "Israel, Babylon and biblical criticism",
+   "ref": "Lecture VII",
+   "lines": [
+    7657,
+    7760
+   ],
+   "anchor": {
+    "line": 7684,
+    "words": "when this historical criticism had"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C5.S3"
+   ],
+   "establishes": "He grants Israel's links with its surroundings but says criticism did not explain away its religion, and that revelation, not Babylon, lies behind the Scriptures.",
+   "limit": "His judgement on the scholarship of his day, argued briefly and from a believing standpoint."
+  },
+  {
+   "id": "p4",
+   "label": "Can religious experience ground theology?",
+   "ref": "Lecture VIII",
+   "lines": [
+    8359,
+    8425
+   ],
+   "anchor": {
+    "line": 8394,
+    "words": "For whatever meaning religious experience may have"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He affirms real personal experience of God but says it cannot discover truth on its own: it follows revelation, as a child's piety follows teaching.",
+   "limit": "His answer to theologies of experience; their own case is given only in his summary."
+  },
+  {
+   "id": "p5",
+   "label": "How a person comes to God",
+   "ref": "Lecture VIII",
+   "lines": [
+    9160,
+    9280
+   ],
+   "anchor": {
+    "line": 9262,
+    "words": "from whatever point of view this plan of salvation"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Salvation is God's work alone, by faith and grace, realised in regeneration and conversion; no learning, rank or civilisation is needed to become God's child.",
+   "limit": "One Christian theologian's statement of the way of salvation, made against the psychology of religion and self-redemption."
+  },
+  {
+   "id": "p6",
+   "label": "Sin, creation and fall",
+   "ref": "Lecture VIII",
+   "lines": [
+    9281,
+    9400
+   ],
+   "anchor": {
+    "line": 9352,
+    "words": "The Christian religion alone maintains"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "He says sin is ethical, not our animal nature or illness; separating creation from fall keeps God from being its author and leaves redemption possible.",
+   "limit": "Argued against theories of his day. It does not explain how the fall came about."
+  },
+  {
+   "id": "p7",
+   "label": "The end: no earthly golden age",
+   "ref": "Lecture X",
+   "lines": [
+    12471,
+    12641
+   ],
+   "anchor": {
+    "line": 12564,
+    "words": "stands in direct opposition"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C3.S8",
+    "C3.S1",
+    "C3.S3",
+    "C3.S4"
+   ],
+   "establishes": "He rejects universal restoration, conditional immortality and a millennium, warns that fierce persecution may come before the end, affirms heaven and hell, and holds that Christ will judge justly.",
+   "limit": "A closing summary. The objections to universalism and conditional immortality are very brief."
+  }
+ ]
+}

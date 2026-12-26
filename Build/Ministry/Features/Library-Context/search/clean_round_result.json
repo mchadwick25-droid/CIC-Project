@@ -1,0 +1,152 @@
+{
+ "removed_after_grading": "bank:C14.S9:C14-15, on Mark's instruction",
+ "version 2 against today": {
+  "questions": 30,
+  "top 1": {
+   "version 2": {
+    "questions_with_a_useful_passage": 15,
+    "useful_passages": 15
+   },
+   "today": {
+    "questions_with_a_useful_passage": 10,
+    "useful_passages": 10
+   },
+   "version 2 against today": {
+    "wins": 8,
+    "losses": 3,
+    "p": 0.2266
+   }
+  },
+  "top 5": {
+   "version 2": {
+    "questions_with_a_useful_passage": 22,
+    "useful_passages": 54
+   },
+   "today": {
+    "questions_with_a_useful_passage": 19,
+    "useful_passages": 41
+   },
+   "version 2 against today": {
+    "wins": 12,
+    "losses": 5,
+    "p": 0.1435
+   }
+  },
+  "top 10": {
+   "version 2": {
+    "questions_with_a_useful_passage": 22,
+    "useful_passages": 87
+   },
+   "today": {
+    "questions_with_a_useful_passage": 23,
+    "useful_passages": 70
+   },
+   "version 2 against today": {
+    "wins": 12,
+    "losses": 7,
+    "p": 0.3593
+   }
+  }
+ },
+ "version 1 against today": {
+  "questions": 30,
+  "top 1": {
+   "version 1": {
+    "questions_with_a_useful_passage": 12,
+    "useful_passages": 12
+   },
+   "today": {
+    "questions_with_a_useful_passage": 10,
+    "useful_passages": 10
+   },
+   "version 1 against today": {
+    "wins": 4,
+    "losses": 2,
+    "p": 0.6875
+   }
+  },
+  "top 5": {
+   "version 1": {
+    "questions_with_a_useful_passage": 18,
+    "useful_passages": 45
+   },
+   "today": {
+    "questions_with_a_useful_passage": 19,
+    "useful_passages": 41
+   },
+   "version 1 against today": {
+    "wins": 9,
+    "losses": 7,
+    "p": 0.8036
+   }
+  },
+  "top 10": {
+   "version 1": {
+    "questions_with_a_useful_passage": 18,
+    "useful_passages": 70
+   },
+   "today": {
+    "questions_with_a_useful_passage": 23,
+    "useful_passages": 70
+   },
+   "version 1 against today": {
+    "wins": 9,
+    "losses": 10,
+    "p": 1.0
+   }
+  }
+ },
+ "version 2 against version 1": {
+  "questions": 30,
+  "top 1": {
+   "version 2": {
+    "questions_with_a_useful_passage": 15,
+    "useful_passages": 15
+   },
+   "version 1": {
+    "questions_with_a_useful_passage": 12,
+    "useful_passages": 12
+   },
+   "version 2 against version 1": {
+    "wins": 4,
+    "losses": 1,
+    "p": 0.375
+   }
+  },
+  "top 5": {
+   "version 2": {
+    "questions_with_a_useful_passage": 22,
+    "useful_passages": 54
+   },
+   "version 1": {
+    "questions_with_a_useful_passage": 18,
+    "useful_passages": 45
+   },
+   "version 2 against version 1": {
+    "wins": 7,
+    "losses": 2,
+    "p": 0.1797
+   }
+  },
+  "top 10": {
+   "version 2": {
+    "questions_with_a_useful_passage": 22,
+    "useful_passages": 87
+   },
+   "version 1": {
+    "questions_with_a_useful_passage": 18,
+    "useful_passages": 70
+   },
+   "version 2 against version 1": {
+    "wins": 8,
+    "losses": 2,
+    "p": 0.1094
+   }
+  }
+ },
+ "agreement": {
+  "passages": 207,
+  "same_grade": 176,
+  "same_usefulness": 200
+ }
+}

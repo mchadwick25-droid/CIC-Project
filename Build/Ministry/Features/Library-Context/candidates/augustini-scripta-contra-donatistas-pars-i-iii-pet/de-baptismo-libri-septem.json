@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/de-baptismo-libri-septem",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "On Baptism, against the Donatists (seven books, Latin)",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--de-baptismo-libri-septem"
+ ],
+ "work_lines": [
+  8474,
+  20475
+ ],
+ "in_brief": "Augustine's seven Latin books answering the Donatists on baptism, above all their appeal to Cyprian of Carthage. He argues that baptism can be given outside the church but does not profit there, and is not repeated for those who return.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine later says he wrote seven books on baptism against Donatists who were trying to defend themselves by the authority of Cyprian, bishop and martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20436,
+     "words": "Contra Donatistas auctoritate beatissimi episcopi et mar-"
+    },
+    {
+     "line": 20445,
+     "words": "ptismo scripsi, in quibus docui nihil sic ualere ad refellendos"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The work keeps a promise made in his books against Parmenian's letter to treat baptism more fully; brethren had also been asking for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8510,
+     "words": "quam dedit ad Tychonium scripsimus, promisimus uos diligentius"
+    },
+    {
+     "line": 8514,
+     "words": "tamen a nobis flagitantibus fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a polemical treatise: it sets out to refute Donatist objections on baptism and to show that Cyprian's authority does not help them but overturns them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8516,
+     "words": "domino suscepimus non solum ea refellere, quae de hac re"
+    },
+    {
+     "line": 8522,
+     "words": "per ipsam maxime conuinci adque subuerti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The editor's outline: book one, baptism can be given outside the church but cannot profit there; two, Cyprian's authority; three to five, his letters; six and seven, opinions at his Carthage council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "quorum primo"
+    },
+    {
+     "line": 567,
+     "words": "secundo auctoritatem Cypriani"
+    },
+    {
+     "line": 572,
+     "words": "sexto et septimo sententiae concilii"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes for readers not blinded by party loyalty, and at times turns to address the Donatists directly, saying he wishes them to return to the church's peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8520,
+     "words": "ut intellegant omnes, qui non studio partium caecati"
+    },
+    {
+     "line": 10204,
+     "words": "insani Donatistae, quos ad pacem adque unitatem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1887 English series heads the work about A.D. 400. The Latin editor says it was finished a little after the books against Parmenian, which the text itself mentions.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10773,
+     "words": "CIRCA A.D. 400."
+    },
+    {
+     "line": 565,
+     "words": "libris septem paulo post compositis"
+    },
+    {
+     "line": 8510,
+     "words": "quam dedit ad Tychonium scripsimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine argues the Catholic side, yet calls Cyprian a martyr of great merit. Donatist arguments appear inside the work, voiced so that he can answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10015,
+     "words": "Quid ergo isti dicunt cum ueritatis uiribus praefocantur"
+    },
+    {
+     "line": 10023,
+     "words": "magnum quidem meritum nouimus Cypriani"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Language: lat"
+    },
+    {
+     "line": 8474,
+     "words": "DE BAPTISMO LIBRI VII."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held text is Petschenig's Latin edition (CSEL 51, 1908) as raw scan text, with the critical apparatus mixed into the lines; quotations need checking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "Print Basis: Corpus Scriptorum Ecclesiasticorum Latinorum (CSEL),"
+    },
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR of a dense Latin critical"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor reports a good supply of manuscripts, including an Escorial copy of the sixth century that contains the books On Baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 575,
+     "words": "Huius operis satis magna est copia codicum"
+    },
+    {
+     "line": 478,
+     "words": "graphia codicis Escorialensis saec. VI libros De baptismo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "An English translation of this work, On Baptism, Against the Donatists, is held in the Nicene and Post-Nicene Fathers series.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10763,
+     "words": "SEVEN BOOKS OF AUGUSTIN,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Looking back, Augustine says that where these books call the church spotless and unwrinkled, this should be read of the church being prepared, not as already so.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20451,
+     "words": "non habentem maculam aut rugam"
+    },
+    {
+     "line": 20452,
+     "words": "quasi iam sit, sed quae praeparatur, ut sit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine also says the robber on the cross was not a sound enough example in book four, since it is uncertain whether he had been baptised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20458,
+     "words": "non satis idoneum posui illius latronis"
+    },
+    {
+     "line": 20459,
+     "words": "utrum non fuerit baptizatus incertum est"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He holds that people who leave the church's unity do not lose their baptism, so it is not given again when they return.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8530,
+     "words": "qui per sacrilegium"
+    },
+    {
+     "line": 8533,
+     "words": "non eis iterum datur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Looking back, he says book seven followed Cyprian on the gold and wooden vessels in the great house, but he now prefers the reading he later found in Tyconius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20462,
+     "words": "sensum Cypriani secutus sum"
+    },
+    {
+     "line": 20466,
+     "words": "magis approbo, quod apud Tyconium postea repperi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's opening and close and the editor's preface, lines 560-700, 8474-8540 and 20330-20475"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism given and kept outside the church",
+   "ref": "Book I, chs. 1-2",
+   "lines": [
+    8510,
+    8670
+   ],
+   "anchor": {
+    "line": 8525,
+    "words": "posse extra catholicam communionem dari baptismum"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Leaving unity does not remove baptism or ordination; returners are not rebaptised or reordained. Someone in extreme need who accepts baptism outside, keeping Catholic peace at heart, counts as Catholic.",
+   "limit": "Augustine's own position in a live dispute. The emergency case is one he puts forward as a supposition, not a recorded event."
+  },
+  {
+   "id": "p2",
+   "label": "Peter corrected; Scripture above bishops and councils",
+   "ref": "Book II, chs. 1-4",
+   "lines": [
+    10015,
+    10307
+   ],
+   "anchor": {
+    "line": 10203,
+    "words": "sanctam scripturam canonicam tam ueteris quam noui testa-"
+   },
+   "speaker": "Augustine, quoting the Donatist appeal and Cyprian's own words",
+   "questions": [
+    "C6.S3",
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Scripture stands above all later bishops' letters; these may be corrected by councils, regional councils yield to councils of the whole world, and even earlier general councils are often improved by later ones.",
+   "limit": "One bishop's account of authority, argued to answer an appeal to Cyprian. He grants Peter first place among the apostles; his point is that Paul corrected Peter."
+  },
+  {
+   "id": "p3",
+   "label": "A custom he traces to the apostles",
+   "ref": "Book II, ch. 7",
+   "lines": [
+    10633,
+    10678
+   ],
+   "anchor": {
+    "line": 10660,
+    "words": "consuetudinem — credo ex apostolica traditione uenientem"
+   },
+   "speaker": "Augustine, discussing Cyprian's account of Agrippinus",
+   "questions": [
+    "C7.S8",
+    "C6.S4"
+   ],
+   "establishes": "He believes the custom of correcting heretics without rebaptising came from the apostles, since the whole church keeps many things unwritten by them; Agrippinus, he argues, spoiled it.",
+   "limit": "He says 'I believe'. It is an inference from wide practice, set against Cyprian, who presented the change as a correction."
+  },
+  {
+   "id": "p4",
+   "label": "The robber on the cross and baptised infants",
+   "ref": "Book IV, chs. 22-24",
+   "lines": [
+    14241,
+    14411
+   ],
+   "anchor": {
+    "line": 14312,
+    "words": "quod latroni adfuit, perficitur salus. quod traditum tenet uni-"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Faith and conversion of heart can supply baptism where need, not contempt, prevents it. Infants are baptised though they cannot believe yet; others answer for them, and the whole church holds this.",
+   "limit": "Augustine's argument. He later called the robber a poor example, since it is uncertain whether that man had been baptised."
+  },
+  {
+   "id": "p5",
+   "label": "Many who seem outside are inside",
+   "ref": "Book V, ch. 27",
+   "lines": [
+    16126,
+    16224
+   ],
+   "anchor": {
+    "line": 16215,
+    "words": "dei multi qui foris uidentur intus sunt"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4",
+    "C4.S3"
+   ],
+   "establishes": "In God's foreknowledge many who seem outside the church are within and many who seem inside are without; a fixed number of the predestined saints forms the enclosed garden.",
+   "limit": "A theological claim about hidden membership, made while arguing that wicked people may share baptism with the just."
+  },
+  {
+   "id": "p6",
+   "label": "Closing: bear differences rather than split",
+   "ref": "Book VII, ch. 54",
+   "lines": [
+    20368,
+    20420
+   ],
+   "anchor": {
+    "line": 20397,
+    "words": "diligenda, ut in eo quod aliter sapiebant"
+   },
+   "speaker": "Augustine, summing up",
+   "questions": [],
+   "establishes": "He concludes that Cyprian and those with him bore with differing views rather than separate, which shows how much unity is to be loved and, he says, silences the Donatists.",
+   "limit": "Augustine's reading of Cyprian's conduct, written to win the argument."
+  }
+ ]
+}

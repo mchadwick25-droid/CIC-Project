@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-lord-s-prayer-de-dominica-oratione",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Lord's Prayer",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-lord-s-prayer-de-dominica-oratione"
+ ],
+ "work_lines": [
+  44621,
+  45604
+ ],
+ "in_brief": "A treatise ascribed to Cyprian that explains the Lord's Prayer clause by clause, with advice on how and when to pray. Its editor says it follows Tertullian's book on prayer. It is a Christian teacher's instruction to fellow believers, and it speaks harshly of the Jews.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Treatise IV of Cyprian, and Augustine quotes it as the blessed Cyprian's exposition of the Lord's Prayer.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42095,
+     "words": "The Treatises of Cyprian."
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 20063,
+     "words": "For the blessed Cyprian also understands this in this manner"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American edition's note dates it to A.D. 252.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44624,
+     "words": "[Written a.d. 252. Compare"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Harnack (1904) found no time markers in it and placed it after the works on the lapsed and on unity, following Pontius's Life. Bardenhewer (1914) suggested late 251 or early 252.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20643,
+     "words": "De  dominica  oratione.  Zeitspuren  fehlen."
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1191,
+     "words": "mag  sie  Ende  251  oder  Anfang"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses \"brethren beloved\" as people who pray, and speaks of their meeting together to celebrate divine sacrifices with God's priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44686,
+     "words": "Let us therefore, brethren beloved, pray"
+    },
+    {
+     "line": 44722,
+     "words": "And when we meet together with"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The editor's summary divides it into three parts: the excellence of the prayer, an explanation of its seven clauses, and the conditions of right prayer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44628,
+     "words": "Comprises Three Portions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The editor's summary says Cyprian imitates Tertullian's book On Prayer in the division of the work and follows him through the seven clauses. Bardenhewer also finds Tertullian's work diligently used.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44628,
+     "words": "in Which Division He Imitates Tertullian in"
+    },
+    {
+     "line": 44633,
+     "words": "And, Still Treading in the Footsteps of Tertullian"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1216,
+     "words": "fleißig  benutzt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The writer argues that God has ceased to be the Father of the Jews. This is polemic from one side and not a description of Jewish belief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44884,
+     "words": "In repudiation of these, we"
+    },
+    {
+     "line": 44886,
+     "words": "ours, and has ceased to be the Father of the Jews"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks from inside the church as one who prays with his hearers, and counts disunity so grave that even martyrdom cannot expiate it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44798,
+     "words": "Our prayer is public and common"
+    },
+    {
+     "line": 45293,
+     "words": "washed away by a baptism of blood"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in Latin, under the title De Dominica Oratione. This record cites an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei.txt",
+     "line": 109,
+     "words": "Euangelica praecepta, fratres dilectissimi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The English is that of the Ante-Nicene Fathers series. Its translator says he used mainly the form of Migne's Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27622,
+     "words": "Migne’s text has been used in the following translation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Augustine called it an antidote prepared long before against Pelagian teaching. He drew on it in his late works on grace, for example on \"Hallowed be Thy name\" and \"Thy will be done\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 20063,
+     "words": "For the blessed Cyprian also understands this in this manner"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 21127,
+     "words": "would have it to be understood that we say"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 21727,
+     "words": "what sort of an antidote was prepared against those poisons which the Pelagians"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "Bardenhewer (1914) says no particular circumstances prompted it. Monceaux (1902) thought it perhaps composed for the ceremonies of baptism. Koch (1926) connects its thoughts with the Decian persecution and the disputes over church unity.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1189,
+     "words": "sondere Zeitumstände  veranlaßt"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17563,
+     "words": "être, comme l'ouvrage analogue de Tertullien, pour les cérémo"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7441,
+     "words": "Sie stammt aus derselben Luft wie de lapsis, de"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Bardenhewer reports that Hilary, commenting on Matthew, passed over the Lord's Prayer because Cyprian had already explained it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1218,
+     "words": "Hilarius  glaubte  der  Notwendigkeit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text speaks of receiving the Eucharist daily. The American editor's notes qualify this, suggesting it belonged to times of persecution and that the petition is not tied to daily reception.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45099,
+     "words": "Eucharist for the food of salvation, may not"
+    },
+    {
+     "line": 45097,
+     "words": "[Probably in times of persecution. See Freeman,"
+    },
+    {
+     "line": 45119,
+     "words": "[Not tied to actual daily reception, however."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Benson (1897) reports an argument by E. J. Shepherd that the treatise is later than Cyprian. He rejects it and holds the work older than Chromatius of Aquileia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16976,
+     "words": "It  has  been  contended  that  the  treatise"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 17010,
+     "words": "E.  J.  Shepherd's"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 17174,
+     "words": "our  De  Dominica  Oratione  is  older"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 44621-45604"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Quiet and modest prayer",
+   "ref": "ch. 4-6",
+   "lines": [
+    44704,
+    44776
+   ],
+   "anchor": {
+    "line": 44704,
+    "words": "4. But let our speech and petition when we"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "The writer asks for quiet, modest prayer from the heart, with Hannah and the publican as examples, also when the church meets with God's priest.",
+   "limit": "One teacher's instruction on how people ought to pray. It does not show how they in fact prayed."
+  },
+  {
+   "id": "p2",
+   "label": "'Our Father', not 'my Father'",
+   "ref": "ch. 8",
+   "lines": [
+    44791,
+    44828
+   ],
+   "anchor": {
+    "line": 44798,
+    "words": "Our prayer is public and common"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The writer teaches that the prayer is common: each prays for the whole people, not for himself alone.",
+   "limit": "His reading of the wording of the prayer, offered as teaching."
+  },
+  {
+   "id": "p3",
+   "label": "New sons of God, and the Jews set aside",
+   "ref": "ch. 9-11",
+   "lines": [
+    44829,
+    44913
+   ],
+   "anchor": {
+    "line": 44884,
+    "words": "In repudiation of these, we"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He says the reborn may call God Father. He blames the Jews for Christ's death, claims they have lost the right to call God Father, and tells Christians to live as God's children.",
+   "limit": "Hostile Christian polemic about Jews. It shows what this writer taught, not what Jews held or did."
+  },
+  {
+   "id": "p4",
+   "label": "Daily bread and the daily Eucharist",
+   "ref": "ch. 18",
+   "lines": [
+    45083,
+    45118
+   ],
+   "anchor": {
+    "line": 45100,
+    "words": "some heinous sin, by being prevented, as withheld and not"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He reads the daily bread both spiritually, as Christ, and literally, speaks of receiving the Eucharist daily, and fears that grave sin may keep someone from communion.",
+   "limit": "The writer's own wording about those he addresses. It does not show how widely or in what setting daily communion was practised; the American editor thought it probably belonged to times of persecution."
+  },
+  {
+   "id": "p5",
+   "label": "Forgiveness, peace and the sin of division",
+   "ref": "ch. 23-24",
+   "lines": [
+    45231,
+    45294
+   ],
+   "anchor": {
+    "line": 45260,
+    "words": "Thus God does not receive the sacrifice of a person who is in"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [],
+   "establishes": "He ties God's pardon to forgiving others, and says one who is not at peace with the brethren cannot escape that sin even by being slain for Christ.",
+   "limit": "A strong claim made in teaching on peace within the church."
+  },
+  {
+   "id": "p6",
+   "label": "Temptation and the adversary",
+   "ref": "ch. 25-27",
+   "lines": [
+    45295,
+    45347
+   ],
+   "anchor": {
+    "line": 45297,
+    "words": "temptation.” In which words it is shown that the adversary"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C13.S1",
+    "C14.S1"
+   ],
+   "establishes": "The adversary can do nothing unless God permits it; power is given to evil as punishment for sin or to prove the faithful.",
+   "limit": "It concerns temptation and the devil's power; it does not explain where evil first came from."
+  },
+  {
+   "id": "p7",
+   "label": "Attention, and lifting up the heart",
+   "ref": "ch. 31",
+   "lines": [
+    45420,
+    45456
+   ],
+   "anchor": {
+    "line": 45426,
+    "words": "saying, “Lift up your hearts,”"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Before the prayer the priest says \"Lift up your hearts\" and the people answer; worshippers are to shut out other thoughts.",
+   "limit": "A brief glimpse of the words of worship inside an exhortation; it does not describe the whole service."
+  },
+  {
+   "id": "p8",
+   "label": "Hours of prayer",
+   "ref": "ch. 34-36",
+   "lines": [
+    45518,
+    45600
+   ],
+   "anchor": {
+    "line": 45543,
+    "words": "now increased in number. For we must also pray in the morning,"
+   },
+   "speaker": "Cyprian, as the edition ascribes",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "He names the third, sixth and ninth hours, morning and evening, and prayer by night, and gives each a meaning.",
+   "limit": "It is what the writer urges. It does not show how many believers kept these hours."
+  }
+ ]
+}

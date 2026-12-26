@@ -1,0 +1,519 @@
+{
+ "schema_version": 1,
+ "work_key": "palladius-dialogue-life-of-chrysostom-moore1921/dialogue-concerning-the-life-of-chrysostom",
+ "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+ "title": "Dialogue on the life of John Chrysostom, attributed to Palladius",
+ "row_ids": [
+  "palladius_dialogue-life-of-chrysostom_moore1921--dialogue-concerning-the-life-of-chrysostom",
+  "palladius_dialogue-life-of-chrysostom_moore1921--dialogue-concerning-the-life-of-chrysostom-2"
+ ],
+ "work_lines": [
+  1312,
+  12068
+ ],
+ "in_brief": "A Greek dialogue defending John Chrysostom, set in Rome soon after his death, in which an unnamed eastern bishop tells the story to a Roman deacon. Moore attributes it to Palladius of Helenopolis. It takes John's side strongly; Moore judges its author a contemporary and often a careful eyewitness.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Moore calls the treatise anonymous and argues, after Butler, for Palladius of Helenopolis; Duchesne agrees. Bardenhewer names the Lausiac author but denies he was that bishop. A Dutch professor contested Butler's case.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 730,
+     "words": "The treatise as it stands is anonymous"
+    },
+    {
+     "line": 920,
+     "words": "the author of the Lausiac History"
+    },
+    {
+     "line": 923,
+     "words": "he must not be confounded with the"
+    },
+    {
+     "line": 1225,
+     "words": "AEngenvoort, has contested it"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 2834,
+     "words": "à mon avis, la même personne"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The title makes Palladius the speaking bishop. Moore thinks a copyist's mistake lies behind that: the bishop is imaginary, and Palladius appears in the third person. Do not quote the bishop's self-description as Palladius's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "Its present title is"
+    },
+    {
+     "line": 869,
+     "words": "Some copyist, noticing that the chief"
+    },
+    {
+     "line": 761,
+     "words": "the bishop of the Dialogue is an entirely"
+    },
+    {
+     "line": 2631,
+     "words": "A month later, Palladius, Bishop of Helenopolis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The conversation is set soon after John's death: the deacon wants the news confirmed, and Heracleides has been in prison four years. Duchesne, in 1910, puts the supposed date about 408.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3059,
+     "words": "to his death, if it is true"
+    },
+    {
+     "line": 10801,
+     "words": "Heracleides of Ephesus has been confined"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 2833,
+     "words": "censé tenu vers 408"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Moore argues that the Dialogue was written after the Lausiac History, which he dates two years after 417, so well after its supposed setting. He puts Palladius's death between 420 and 430.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 799,
+     "words": "Two years later he wrote his Lausiac History"
+    },
+    {
+     "line": 1143,
+     "words": "smaller work preceded the greater"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The deacon says he may write the account down for his generation and for those who aspire to be bishops. Moore likewise reads a warning against seeking the priesthood improperly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10683,
+     "words": "I shall possibly commit it to writing"
+    },
+    {
+     "line": 834,
+     "words": "to warn them against"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In the story an unnamed eastern bishop reaches Rome, and the deacon Theodorus, who has heard many accounts, asks him for a true one about events at Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1595,
+     "words": "From the east. You may be sure"
+    },
+    {
+     "line": 1640,
+     "words": "It seems to me that you have been sent"
+    },
+    {
+     "line": 1649,
+     "words": "to give us a really true account"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a dialogue that mixes a memoir of John with moral teaching. Moore says it disregards historical order because the author aims to set out an ideal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 837,
+     "words": "It is cast in the form of a dialogue"
+    },
+    {
+     "line": 830,
+     "words": "The historical order of events is disregarded"
+    },
+    {
+     "line": 848,
+     "words": "two things at once"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The narrator takes John's side outright. He traces the trouble to the devil, and names the bishops Acacius, Antiochus, Theophilus and Severianus first among its channels, with some clergy, courtiers and wealthy women.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2960,
+     "words": "the fountain-head and beginning"
+    },
+    {
+     "line": 2987,
+     "words": "The channels conveying the foul effluence"
+    },
+    {
+     "line": 2995,
+     "words": "Then there are two, or at the most three, from the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Moore says the account is coloured by prejudice and doubts every denunciation was deserved. He still judges the author a contemporary, often a careful eyewitness, and a reliable authority for John's life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "naturally coloured"
+    },
+    {
+     "line": 1235,
+     "words": "the author is so clearly a contemporary"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The narrator reports as his enemies' allegation that John called the queen Jezebel. Moore thinks John did publicly compare her to Jezebel and Herodias, and that the author held back because saying more was dangerous.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5206,
+     "words": "offensive language against the queen"
+    },
+    {
+     "line": 543,
+     "words": "it seems impossible to doubt"
+    },
+    {
+     "line": 5229,
+     "words": "it would have been too dangerous"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The narrator says John deposed six bishops in Asia, not the sixteen Theophilus alleged. Moore's note reports thirteen from Socrates, and reconciles them as six in Asia and seven in Lycia and Phrygia.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7638,
+     "words": "was not sixteen, but six"
+    },
+    {
+     "line": 7590,
+     "words": "he deposed sixteen"
+    },
+    {
+     "line": 7607,
+     "words": "Socrates says"
+    },
+    {
+     "line": 7612,
+     "words": "Apparently the number was six in Asia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in late Greek. Moore says many words are used in senses unknown to classical authors and grammatical mistakes are frequent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 827,
+     "words": "It is written in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Moore says the only manuscript copy appears to be an eleventh-century one in Florence, checkable against extracts in George's Life. Bigot first edited it in 1680.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 821,
+     "words": "The only manuscript copy of the treatise"
+    },
+    {
+     "line": 826,
+     "words": "It was first edited"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Moore's 1921 English follows Bigot's Greek text as printed in Migne, adopting some emendations without always saying so. The Library also holds that Migne volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1244,
+     "words": "I have followed Bigot"
+    },
+    {
+     "line": 1261,
+     "words": "good emendation or conjecture"
+    },
+    {
+     "file": "john-chrysostom_opera-pg47-palladius-dialogus-grc-lat_migne1863.txt",
+     "line": 9,
+     "words": "the first Chrysostom volume"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The work carries letters, including John's to Innocent, Innocent's to Theophilus and Honorius's to Arcadius. Moore says the first, given only in substance, can hardly be what John actually wrote; the style is the author's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1754,
+     "words": "The substance of John"
+    },
+    {
+     "line": 2473,
+     "words": "The tenor of his letter"
+    },
+    {
+     "line": 2754,
+     "words": "Letter to Arcadius"
+    },
+    {
+     "line": 1791,
+     "words": "but can hardly be what he actually wrote"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In this file Moore's footnotes and page headings run into the translation, and the Greek is badly scanned. Check whose words you are reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1345,
+     "words": "The exordium is framed on the lines"
+    },
+    {
+     "line": 8,
+     "words": "The scan's OCR of the Greek passages"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Moore's introduction, lines 358-1300, for where the work was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rome refuses Theophilus's verdict",
+   "ref": "ch. III, Innocent calls for a synod",
+   "lines": [
+    2414,
+    2505
+   ],
+   "anchor": {
+    "line": 2482,
+    "words": "unless a proper judgment"
+   },
+   "speaker": "The deacon Theodorus, quoting Innocent's letter",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Innocent is reported to keep communion with both sides, set aside Theophilus's judgment, call for a western and eastern synod, and appeal to the canons of Nicaea.",
+   "limit": "A Roman deacon's account inside a pro-John work. It shows what this author says Rome claimed and did, not how the East received it.",
+   "read_with": "c15"
+  },
+  {
+   "id": "p2",
+   "label": "Chrysostom's reforms in the city",
+   "ref": "ch. V, reforms of clergy, laity, finance and widows",
+   "lines": [
+    3678,
+    3860
+   ],
+   "anchor": {
+    "line": 3751,
+    "words": "the bishop's expenditure"
+   },
+   "speaker": "The unnamed eastern bishop",
+   "questions": [
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "A friendly account of John's measures: against clergy living with women, moving the bishop's extravagant spending to hospitals, disciplining widows, urging night prayers for men, and rebuking the rich.",
+   "limit": "A partisan's praise of one bishop's reforms. The same telling shows they angered some clergy, described here in the narrator's hostile words."
+  },
+  {
+   "id": "p3",
+   "label": "The farewell to the bishops",
+   "ref": "ch. VIII, forebodings and words of consolation",
+   "lines": [
+    4872,
+    4981
+   ],
+   "anchor": {
+    "line": 4955,
+    "words": "Say no more, brother"
+   },
+   "speaker": "The unnamed eastern bishop, reporting John and the bishops",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "John tells forty bishops not to desert their churches on his account, to keep communion rather than split the Church, but not to sign his condemnation.",
+   "limit": "Speeches as this author tells them, one bishop's advice to his supporters when facing removal; not a general rule of the church."
+  },
+  {
+   "id": "p4",
+   "label": "The Easter vigil broken up",
+   "ref": "ch. IX, ejection, vigil and outrages in the church",
+   "lines": [
+    5537,
+    5765
+   ],
+   "anchor": {
+    "line": 5720,
+    "words": "400 Thracian swordsmen"
+   },
+   "speaker": "The unnamed eastern bishop",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "John being ejected, his clergy hold the vigil with baptisms in public baths. The narrator says soldiers, guided by opposing clergy, broke in, beat priests and poured away the sacramental elements.",
+   "limit": "A vivid, hostile account from John's side. The bishops named are blamed for urging the force on; the commander is only reported to be a Greek. Baptismal practice appears only in passing."
+  },
+  {
+   "id": "p5",
+   "label": "Olympias",
+   "ref": "ch. XVII, the life of Olympias and her charities",
+   "lines": [
+    9450,
+    9594
+   ],
+   "anchor": {
+    "line": 9508,
+    "words": "he would not have taken away my first"
+   },
+   "speaker": "The unnamed eastern bishop, reporting Olympias's reply to the emperor",
+   "questions": [
+    "C8.S1",
+    "C8.S4",
+    "C10.S6"
+   ],
+   "establishes": "A young widow refuses the emperor's push to remarry, welcomes losing control of her property until he restores it, lives austerely, and gives land, money and support to bishops, clergy, ascetics and virgins.",
+   "limit": "A man's admiring portrait; her replies come through him, not her own writing, and some details are common report. One exceptional wealthy woman.",
+   "read_with": "c8"
+  },
+  {
+   "id": "p6",
+   "label": "John's last journey and death",
+   "ref": "ch. XI, the journey to Pityus, death and burial",
+   "lines": [
+    6392,
+    6562
+   ],
+   "anchor": {
+    "line": 6498,
+    "words": "Glory to God"
+   },
+   "speaker": "The unnamed eastern bishop",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The forced march, a martyr's appearance by night, John's change into white clothes, communion, last prayer, and burial in the martyr's shrine with a great gathering.",
+   "limit": "A memorial account shaped to show a saint's death. The narrator writes of visions and hearsay as part of the story."
+  },
+  {
+   "id": "p7",
+   "label": "Six bishops who bought office",
+   "ref": "ch. XV, confession, sentence and replacement",
+   "lines": [
+    8183,
+    8310
+   ],
+   "anchor": {
+    "line": 8218,
+    "words": "We have given bribes"
+   },
+   "speaker": "The unnamed eastern bishop",
+   "questions": [
+    "C6.S8",
+    "C10.S6",
+    "C14.S6"
+   ],
+   "establishes": "After witnesses, six bishops confess to paying for ordination. The synod no longer counts them as priests, lets them commune, and orders repayment from the dead ordainer's heirs; six others are installed.",
+   "limit": "John's defender answering a charge of high-handed deposition. It shows this case as he reports it, including his claim that the minutes are on record.",
+   "read_with": "c11"
+  },
+  {
+   "id": "p8",
+   "label": "Why the wicked prosper",
+   "ref": "ch. XX, the problem, the last hour and the test of suffering",
+   "lines": [
+    11078,
+    11394
+   ],
+   "anchor": {
+    "line": 11118,
+    "words": "occurred by the permission of the"
+   },
+   "speaker": "Theodorus asks; the unnamed eastern bishop answers",
+   "questions": [
+    "C14.S1",
+    "C4.S3",
+    "C3.S8"
+   ],
+   "establishes": "The bishop says the end is near; suffering is permitted to train the saints; God bears long with the wicked; people have free will and pay a just penalty for their deeds.",
+   "limit": "One author's answer to the persecution of John's party, argued from scripture; not a church ruling. He says that why God set things so is not for us to say in this life."
+  }
+ ]
+}

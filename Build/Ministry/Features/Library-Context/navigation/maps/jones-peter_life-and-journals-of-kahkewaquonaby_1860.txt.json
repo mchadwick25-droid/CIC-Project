@@ -1,0 +1,18 @@
+{"file":"jones-peter_life-and-journals-of-kahkewaquonaby_1860.txt","sha256":"24af1df092189f30a2b280aa2d076a0cc450f24e56f82d6ef4e0ffa328d9a152","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":150431,"covered":0.937,"families":{"chapter":{"n":14,"missing":0,"resets":0,"quality":0.95,"clean":0.71,"median_words":10186,"ok":true}},"contents_lines":[[132,467],[12099,12119],[12123,12137],[12139,12153],[12155,12169]]},"sections":[
+["preface",1,"PREFACE.",43,105,457,1,"0ac3e0145e06"],
+["contents",1,"CONTENTS.",108,1158,9050,1,"8707b9549b74"],
+["chapter1",1,"CHAPTEK L",1161,2795,11659,2,"51dac90a9145"],
+["chapter2",1,"CHAPTEK II.",2798,4225,10186,0,"d0cff281d741"],
+["chapter3",1,"CHAPTER III.",4228,5568,10003,0,"a26feb136e69"],
+["chapter4",1,"CHAPTER IV. / RRIVED at the Credit before right, and found all",5571,7244,12927,0,"03aec9414d50"],
+["chapter5",1,"CHAPTEH V. / T 8 o'clock, A. M., our lovo feast began ; it was an",7247,8731,11501,0,"f4bbb3eb8a64"],
+["chapter6",1,"CHAPTER VI,",8734,10084,10040,0,"6e57f7f72510"],
+["chapter7",1,"CHAPTEE VII.",10087,11665,12421,0,"46a9eb3d30eb"],
+["chapter8",1,"CHAPTER Vm.",11668,13136,10302,0,"45f0757a0def"],
+["chapter9",1,"CHAPTER IX.",13139,14500,9951,0,"5082ebacc4e4"],
+["chapter10",1,"CHAPTER X",14503,15579,8005,0,"d71ddb979e98"],
+["chapter11",1,"CHAPTER XL / FTER breakfast I went to Surrey Chapel and heard",15582,16943,10468,2,"ce15d264aa8c"],
+["chapter12",1,"CHAPTER XII.",16946,18076,8057,0,"7598ae4cebf6"],
+["chapter13",1,"CHAPTER XIIL",18079,19416,9882,0,"30c79267b2a7"],
+["chapter14",1,"CHAPTER XIV.",19419,20149,5486,0,"8e45973f4cdf"]
+]}

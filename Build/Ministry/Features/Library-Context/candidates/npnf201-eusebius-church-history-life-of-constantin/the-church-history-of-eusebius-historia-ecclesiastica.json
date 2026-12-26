@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf201-eusebius-church-history-life-of-constantin/the-church-history-of-eusebius-historia-ecclesiastica",
+ "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+ "title": "Eusebius, Church History",
+ "row_ids": [
+  "npnf201_eusebius-church-history-life-of-constantine--the-church-history-of-eusebius-historia-ecclesiastica-2",
+  "npnf201_eusebius-church-history-life-of-constantine--the-church-history-of-eusebius-historia-ecclesiastica-4",
+  "npnf201_eusebius-church-history-life-of-constantine--the-church-history-of-eusebius-historia-ecclesiastica",
+  "npnf201_eusebius-church-history-life-of-constantine--the-church-history-of-eusebius-historia-ecclesiastica-3"
+ ],
+ "work_lines": [
+  6864,
+  51330
+ ],
+ "in_brief": "Eusebius of Caesarea's history of the church in ten books, closing with praise of the victorious Constantine. It preserves many older documents. He chooses what to leave out, and his translator says he knew heretics only at second hand and is often careless about dates.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Eusebius, bishop of Caesarea, also called Eusebius Pamphili after his friend Pamphilus, a presbyter and martyr.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1087,
+     "words": "among the ancients as Eusebius of Cæsarea or Eusebius Pamphili"
+    },
+    {
+     "line": 1090,
+     "words": "was the intimate friend and devoted admirer of Pamphilus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "McGiffert places the finished ten books about 324, at widest late 323 to early 325. The last book praises Constantine after Licinius's defeat and does not refer to the Council of Nicaea.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4569,
+     "words": "are thus led to place the completion of the History"
+    },
+    {
+     "line": 4571,
+     "words": "323 and the early part of 325"
+    },
+    {
+     "line": 4553,
+     "words": "a eulogy of Constantine and his son Crispus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Whether the first nine books were finished years earlier is disputed. McGiffert leans to Westcott's view that they were, though some words in Book IX tell against it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4573,
+     "words": "But the question has been raised"
+    },
+    {
+     "line": 4601,
+     "words": "the whole to think that Westcott"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Eusebius sets out to record apostolic successions, church leaders and teachers, heretics, pagan attacks, the martyrs, and the misfortunes of the Jews, which he blames on their plots against Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6879,
+     "words": "is my purpose to write an account of the successions"
+    },
+    {
+     "line": 6887,
+     "words": "It is my purpose also to give"
+    },
+    {
+     "line": 6895,
+     "words": "recount the misfortunes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Eusebius presents it as a first attempt: he knows no church writer who has treated the subject, and builds his narrative from passages of earlier writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6978,
+     "words": "because I know of no ecclesiastical writer"
+    },
+    {
+     "line": 6962,
+     "words": "Having gathered therefore"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He hopes the work will be useful to those fond of historical research, and records events of his own times for posterity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6980,
+     "words": "useful to those who are fond of historical research"
+    },
+    {
+     "line": 43297,
+     "words": "to record for the information of posterity"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Book VIII turns to events of his own times; he says he saw churches thrown down and Scriptures burned with his own eyes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43432,
+     "words": "these things were fulfilled in us, when we saw with our own eyes"
+    },
+    {
+     "line": 43296,
+     "words": "we think it proper in this eighth book"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Eusebius says he will not record the clergy's quarrels or name those shaken by persecution, only what may be useful, though the chapter before condemns the bishops' strife in general terms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43442,
+     "words": "describe the sad misfortunes which finally came upon them"
+    },
+    {
+     "line": 43448,
+     "words": "Hence we shall not mention"
+    },
+    {
+     "line": 43401,
+     "words": "were excited to conflicts with one another"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "McGiffert says many early figures and many fragments are known only because this History quotes or preserves them.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4682,
+     "words": "of the materials which it furnishes"
+    },
+    {
+     "line": 4685,
+     "words": "priceless on account of the light"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "McGiffert says Eusebius seems to have known heretics only at second hand and knew little of Latin literature or the western church.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4756,
+     "words": "He seems to have taken no pains"
+    },
+    {
+     "line": 4759,
+     "words": "ignorant of Latin literature"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "McGiffert calls the chronology the most defective feature of the work, blaming careless use of sources that often contradict one another.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4980,
+     "words": "truth his chronology is the most defective feature"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "McGiffert says Eusebius sometimes failed to detect false sources, for instance the Abgar correspondence and Josephus's testimony to Christ.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4837,
+     "words": "More than once he was sadly at fault"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "His honesty was disputed. McGiffert says Gibbon's low estimate is accepted in many quarters but unjust, while admitting Eusebius wrote with an apologetic purpose and dwells more on the Church's glory than its shame.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4856,
+     "words": "estimate of his honesty is well known"
+    },
+    {
+     "line": 4859,
+     "words": "does dwell with greater fullness upon the virtues"
+    },
+    {
+     "line": 4638,
+     "words": "the apologetic purpose"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The History was written in Greek, and McGiffert says the original survives in numerous manuscripts, most adding the shorter Martyrs of Palestine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4548,
+     "words": "the original Greek of which is still extant"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "McGiffert reports an early Syriac version, preserved in great part, and a free Latin version by Rufinus of nine books, which replaced the Greek in the medieval West.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5202,
+     "words": "earliest of all is the"
+    },
+    {
+     "line": 5222,
+     "words": "The original Latin version was"
+    },
+    {
+     "line": 5232,
+     "words": "version of Rufinus had a large circulation"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is McGiffert's 1890 English translation from Heinichen's second Greek edition; his father translated Books V to VIII and the Martyrs of Palestine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 891,
+     "words": "The present translation of the Church History"
+    },
+    {
+     "line": 906,
+     "words": "the work (Bks. V.–VIII. and the Martyrs of Palestine)"
+    },
+    {
+     "line": 990,
+     "words": "April 15, 1890"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "McGiffert's prolegomena on the date and design of the History, lines 4535-4665, and Book I chapter 1, lines 6874-7012"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which New Testament books were accepted, disputed or rejected",
+   "ref": "III.25",
+   "lines": [
+    17819,
+    18337
+   ],
+   "anchor": {
+    "line": 17994,
+    "words": "Since we are dealing with this subject"
+   },
+   "speaker": "Eusebius",
+   "questions": [
+    "C5.S1a",
+    "C1.S7"
+   ],
+   "establishes": "He sorts books into accepted, disputed, rejected and heretical. James, Jude, Second Peter and two letters of John are disputed; Revelation he would accept if it seems proper, noting that some reject it.",
+   "limit": "One scholar-bishop's sorting in the early fourth century, resting on what earlier church writers used; not a council's ruling."
+  },
+  {
+   "id": "p2",
+   "label": "Papias on living witnesses, and on Mark",
+   "ref": "III.39",
+   "lines": [
+    20285,
+    20835
+   ],
+   "anchor": {
+    "line": 20359,
+    "words": "2. But Papias himself in the"
+   },
+   "speaker": "Eusebius, quoting Irenaeus, Papias and Papias's presbyter",
+   "questions": [
+    "C1.S5",
+    "C1.S7"
+   ],
+   "establishes": "Papias says he questioned the elders' followers about what the Lord's disciples said. A presbyter reports that Mark, Peter's interpreter, wrote accurately, though not in order; Papias says Matthew wrote in Hebrew.",
+   "limit": "Fragments chosen and interpreted by Eusebius, who thinks Papias of limited understanding and argues that he names two different Johns."
+  },
+  {
+   "id": "p3",
+   "label": "Blandina and the accused at Lyons",
+   "ref": "V.1",
+   "lines": [
+    27011,
+    27103
+   ],
+   "anchor": {
+    "line": 27011,
+    "words": "14. And some of our heathen"
+   },
+   "speaker": "A letter from the Christians of Vienne and Lyons, quoted by Eusebius",
+   "questions": [
+    "C9.S1",
+    "C8.S3"
+   ],
+   "establishes": "Pagan servants, fearing torture, falsely accuse the Christians of crimes. Blandina, whose earthly mistress is among the witnesses, outlasts her torturers; the deacon Sanctus will only confess he is a Christian.",
+   "limit": "The persecuted community's own account, meant to honour its witnesses. It speaks of one outbreak in Gaul.",
+   "read_with": "V.1 as a whole, lines 26788-27507"
+  },
+  {
+   "id": "p4",
+   "label": "The quarrel over when to keep Easter",
+   "ref": "V.23-24",
+   "lines": [
+    31132,
+    31668
+   ],
+   "anchor": {
+    "line": 31415,
+    "words": "Thereupon Victor, who"
+   },
+   "speaker": "Eusebius, quoting Polycrates of Ephesus and Irenaeus",
+   "questions": [
+    "C7.S6",
+    "C6.S2"
+   ],
+   "establishes": "Asian churches kept the fourteenth day. Victor of Rome tried to cut them off; other bishops, Irenaeus among them, rebuked him and urged peace despite differing customs.",
+   "limit": "Told by Eusebius with selected letters. It shows one dispute and one Roman bishop's action, not a settled rule about Rome's authority."
+  },
+  {
+   "id": "p5",
+   "label": "Cornelius on Novatus and the Roman church",
+   "ref": "VI.43",
+   "lines": [
+    38265,
+    38820
+   ],
+   "anchor": {
+    "line": 38380,
+    "words": "Cornelius informs Fabius what"
+   },
+   "speaker": "Eusebius's own narrative in sections 1-4 (the synod) and 21-22; between them Cornelius, bishop of Rome, quoted about his rival",
+   "questions": [
+    "C9.S2",
+    "C10.S4",
+    "C12.S3",
+    "C7.S1"
+   ],
+   "establishes": "A synod rejects Novatus's refusal to restore the fallen. Cornelius counts Rome's clergy and over fifteen hundred widows and needy, and holds Novatus's sickbed baptism against his ordination.",
+   "limit": "A bitterly hostile account of a rival. McGiffert, who identifies this Novatus with Novatian, urges rejecting it. The numbers are Cornelius's own."
+  },
+  {
+   "id": "p6",
+   "label": "Christians and pagans in the plague at Alexandria",
+   "ref": "VII.22",
+   "lines": [
+    41023,
+    41126
+   ],
+   "anchor": {
+    "line": 41084,
+    "words": "The most of our brethren"
+   },
+   "speaker": "Dionysius, bishop of Alexandria, in a festal letter quoted by Eusebius",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Dionysius says most of the brethren nursed the sick and buried the dead, many dying for it, while pagans abandoned their own.",
+   "limit": "A bishop praising his own people and contrasting them with outsiders. It concerns one city in one epidemic."
+  },
+  {
+   "id": "p7",
+   "label": "Bishops' charges against Paul of Samosata",
+   "ref": "VII.30",
+   "lines": [
+    41993,
+    42332
+   ],
+   "anchor": {
+    "line": 42274,
+    "words": "Therefore we have been"
+   },
+   "speaker": "The bishops' synodal letter, then Eusebius's own narrative from section 18",
+   "questions": [
+    "C6.S5",
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "The letter alleges false teaching, ill-gotten wealth, pomp and suspect dealings with women; Paul is excommunicated and replaced. Eusebius adds that Aurelian gave the building to those the bishops of Italy and Rome should name.",
+   "limit": "His accusers' letter, given in extracts, so charges about his life are their claims. McGiffert says Eusebius is mistaken in dating the council to Aurelian's reign."
+  },
+  {
+   "id": "p8",
+   "label": "The imperial decrees giving religious freedom",
+   "ref": "X.5",
+   "lines": [
+    50227,
+    50404
+   ],
+   "anchor": {
+    "line": 50280,
+    "words": "4. When I, Constantine Augustus,"
+   },
+   "speaker": "Constantine and Licinius, in a decree Eusebius gives translated from Latin",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The emperors grant Christians and all others freedom to follow their religion and order Christian meeting places and corporate property restored, with compensation available to holders.",
+   "limit": "It states what two emperors ordered and their stated hope of divine favour, not how officials carried it out."
+  }
+ ]
+}

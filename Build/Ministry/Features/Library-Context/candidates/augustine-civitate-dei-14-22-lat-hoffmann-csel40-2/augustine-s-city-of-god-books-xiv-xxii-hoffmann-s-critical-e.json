@@ -1,0 +1,525 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-civitate-dei-14-22-lat-hoffmann-csel40-2/augustine-s-city-of-god-books-xiv-xxii-hoffmann-s-critical-e",
+ "file": "augustine_civitate-dei-14-22-lat_hoffmann-csel40-2.txt",
+ "title": "Augustine, The City of God, Books XIV-XXII (Latin, Hoffmann's edition)",
+ "row_ids": [
+  "augustine_civitate-dei-14-22-lat_hoffmann-csel40-2--augustine-s-city-of-god-books-xiv-xxii-hoffmann-s-critical"
+ ],
+ "work_lines": [
+  377,
+  35634
+ ],
+ "in_brief": "Augustine's long argument about two cities, God's and this world's. This Latin volume holds the last nine of twenty-two books, in Hoffmann's 1900 edition: the end of the cities' origins, then their course, then their destined ends. He began the work when Christians were blamed for the Gothic attack on Rome. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote the work. Reviewing his writings later, he says in his own voice that he set out to write these books against those who blasphemed the true God.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12213,
+     "words": "institui, quod opus per aliquot annos me tenuit"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12216,
+     "words": "grande opus tandem uiginti duobus libris determinatum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says the whole work began after the Goths under Alaric broke into Rome, and worshippers of many gods tried to blame the disaster on the Christian religion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12158,
+     "words": "Interea Roma Gotthorum inruptione agentium sub rege"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12209,
+     "words": "nomine paganos uocamus, in Christianam religionem referre"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The held translator's preface and Bardenhewer (1924) date the work 413 to 426; Weiskotten (1919) has it begun in 412. Bardenhewer says it appeared in stages, Books XIX to XXII written last.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 863,
+     "words": "It was begun the very year of Marcellinus"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1184,
+     "words": "Jahren 413 — 426"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1233,
+     "words": "19 — 22, smd erst"
+    },
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 5477,
+     "words": "Augustine began writing the De Civitate Dei in 412"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Writing to Peter and Abraham, Augustine says he has finished three books on the two cities from the eleventh on, and has the fourth, Book XIV, in hand.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_epistulae-124-184a-lat_goldbacher-csel44.txt",
+     "line": 39923,
+     "words": "DOMINIS DILECTISSIMIS ET SANCTIS FILIIS PETRO ET"
+    },
+    {
+     "file": "augustine_epistulae-124-184a-lat_goldbacher-csel44.txt",
+     "line": 40102,
+     "words": "ceteri ab undecimo quot esse potue"
+    },
+    {
+     "file": "augustine_epistulae-124-184a-lat_goldbacher-csel44.txt",
+     "line": 40103,
+     "words": "quorum iam tres absolui, quartum in manibus habeo"
+    },
+    {
+     "file": "augustine_epistulae-124-184a-lat_goldbacher-csel44.txt",
+     "line": 40107,
+     "words": "quartus idemque totius operis quartus decimus liber"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "In Book XVIII he says nearly thirty years have passed since temples were overthrown at Carthage. In Book XXII, Stephen's memorial at Hippo is not yet two years old.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19458,
+     "words": "notissima et eminentissima Carthagine Africae Gaudentius et"
+    },
+    {
+     "line": 19461,
+     "words": "Ex quo usque ad hoc tempus per triginta ferme"
+    },
+    {
+     "line": 32359,
+     "words": "Nondum est autem biennium, ex quo aput Hipponem"
+    },
+    {
+     "line": 32329,
+     "words": "sissimum Stephanum, facta sunt in colonia Calamensi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is argued teaching: he says Books XI to XXII set out Christian belief as well as refuting others. This volume ends the two cities' origins (XIV), then their course (XV-XVIII) and ends (XIX-XXII).",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12272,
+     "words": "nostra asseruisse reprehenderet, id agit pars altera operis"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12277,
+     "words": "ergo librorum sequentium primi quattuor continent exortum"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12279,
+     "words": "secundi quattuor excursum earum sine procursum"
+    },
+    {
+     "line": 386,
+     "words": "Diximus iam superioribus libris ad humanum genus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The work opens by addressing Marcellinus. It closes asking pardon of readers who find it too short or too long, and asks the satisfied to thank God with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt",
+     "line": 1193,
+     "words": "carissime Marcelline, suscepi, magnum opus et arduum"
+    },
+    {
+     "line": 35608,
+     "words": "Yideor mihi debitum ingentis huius operis adiuuante"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is a Christian argument. Two loves made two cities: love of self, to contempt of God, made the earthly one; love of God, to contempt of self, the heavenly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3380,
+     "words": "Fecerunt itaque ciuitates duas amores duo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "In Book XVIII he uses Varro for early Greek history, and beside him Eusebius and Jerome, \"our\" chroniclers. He notes that historians disagree on when the flood of Ogygus came.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14964,
+     "words": "scriptores historiae non conuenit. Nam Varro inde exorsus"
+    },
+    {
+     "line": 14967,
+     "words": "Nostri autem qui chronica scripserunt, prius Eusebius, post Hieronymus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Augustine wrote in Latin, and this volume prints the Latin text with a Latin editorial preface and textual notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 386,
+     "words": "Diximus iam superioribus libris ad humanum genus"
+    },
+    {
+     "line": 114,
+     "words": "cum obtemperarem, adnotaui quidem locos ex S. Scriptura"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the second volume of Emanuel Hoffmann's critical edition (1900), with Books XIV to XXII. His preface is signed at Vienna in April 1900.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "LIBRI XIIII— XXII."
+    },
+    {
+     "line": 305,
+     "words": "Vindobonae m. Aprili 1900."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Hoffmann calls a tenth-century Paris manuscript the best witness from Book XVII on. He regrets that it and another manuscript fail for the last part of Book XXII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "Inter codices ex quibus solis libri inde ab XVII."
+    },
+    {
+     "line": 281,
+     "words": "Dolendum est quod utriusque codicis ope in extrema libri"
+    },
+    {
+     "line": 332,
+     "words": "g = cod. Paris, n. 12.215 sci. X, libros XVI — XXII complectens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Hoffmann disputes the earlier editor Dombart, who valued a Munich manuscript highly and followed it especially in the last books. Hoffmann thinks its special readings show a corrector's hand.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "pretio codicis p (R), quem scripturae sinceritate in libris XV"
+    },
+    {
+     "line": 203,
+     "words": "censuit, quem in ultimis libris praecipue ducem sequeretur"
+    },
+    {
+     "line": 261,
+     "words": "habeamus, ut interpolatis libris adnumerandus uideatur"
+    },
+    {
+     "line": 209,
+     "words": "sunt comparatae, ut eas correctori deberi uix dubitari possit,"
+    },
+    {
+     "line": 357,
+     "words": "P = (R Domb.) = cod. Monae. 6259"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Book XVII says Samuel was not of Aaron's sons. Augustine later corrected this: he should have said Samuel was not a priest's son.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12019,
+     "words": "tamen non erat de filiis Aaron"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12288,
+     "words": "in septimo decimo, quod dictum est de Samuhel: non erat"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 12289,
+     "words": "dicendum potius fuit: non erat filius"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text. Page heads, line numbers and variant readings break into Augustine's sentences, so check any quotation against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "no OCR error corrected"
+    },
+    {
+     "line": 906,
+     "words": "De ciuitate dei lib. XIIII."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The Library also holds Hoffmann's companion volume with Books I to XIII, and an English translation of the whole work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt",
+     "line": 3,
+     "words": "Corpus Scriptorum Ecclesiasticorum Latinorum"
+    },
+    {
+     "file": "augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt",
+     "line": 1193,
+     "words": "carissime Marcelline, suscepi, magnum opus et arduum"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 1244,
+     "words": "Preface, Explaining His Design in"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 48134,
+     "words": "discharged my obligation in writing this large work"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Noah's ark: real history and a figure of the church",
+   "ref": "Book XV, ch. 27",
+   "lines": [
+    6598,
+    6842
+   ],
+   "anchor": {
+    "line": 6605,
+    "words": "Non tamen quisquam putare debet aut frustra haec esse"
+   },
+   "speaker": "Augustine, answering doubters",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "The flood and ark both happened and point to the church. He rejects history without figures and figures without history, and answers objections about the ark's size and animals.",
+   "limit": "One interpreter's defence of one story. His physical answers rest on Origen's reckoning of the cubit and on his own views of how animals breed."
+  },
+  {
+   "id": "p2",
+   "label": "Judges, torture, and the grief of just wars",
+   "ref": "Book XIX, ch. 6-7",
+   "lines": [
+    20476,
+    20667
+   ],
+   "anchor": {
+    "line": 20480,
+    "words": "Quid ipsa iudicia hominum de hominibus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Judges cannot see consciences, so they are often forced to torture witnesses and accused, and may kill the innocent. A wise man should feel this misery, and grieve even when wars are just.",
+   "limit": "Part of an argument that social life here is full of misery. It accepts that the judge must serve; it is not a full teaching on torture or war."
+  },
+  {
+   "id": "p3",
+   "label": "Where slavery comes from, and ruling a household",
+   "ref": "Book XIX, ch. 15-16",
+   "lines": [
+    21431,
+    21578
+   ],
+   "anchor": {
+    "line": 21438,
+    "words": "Hoc naturalis ordo praescribit, ita Deus hominem condidit"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "God did not make people to rule people; slavery comes from sin. Yet he upholds it under God's judgment, urges slaves to serve faithfully, and lets household heads correct by word or blow.",
+   "limit": "One Christian writer's account of order in a household. It shows how he reasoned about slavery, not how enslaved people actually fared."
+  },
+  {
+   "id": "p4",
+   "label": "The thousand years of Revelation",
+   "ref": "Book XX, ch. 7-9",
+   "lines": [
+    23504,
+    24283
+   ],
+   "anchor": {
+    "line": 23565,
+    "words": "Nam etiam nos hoc opinati fuimus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "He rejects expecting a thousand years of bodily feasting, admits once holding a spiritual form of the view, and reads the period as running from Christ's first coming, with the church reigning now.",
+   "limit": "His reading of Revelation 20, offering two ways to understand the number. The literal readers appear only as he describes them."
+  },
+  {
+   "id": "p5",
+   "label": "Will punishment end for everyone?",
+   "ref": "Book XXI, ch. 17-18",
+   "lines": [
+    29215,
+    29411
+   ],
+   "anchor": {
+    "line": 29220,
+    "words": "Nunc iam cum misericordibus nostris agendum esse uideo"
+   },
+   "speaker": "Augustine, reporting and answering gentler views",
+   "questions": [
+    "C3.S3"
+   ],
+   "establishes": "He says the church rightly rejected Origen's hope for the devil, chiefly for its endless cycles. He reports others who think the saints' prayers will save every human from condemnation.",
+   "limit": "Much of chapter 18 states the other side's case in their words; do not quote it as Augustine's. His fuller answer comes later, in chapters 23 and 24."
+  },
+  {
+   "id": "p6",
+   "label": "Endless punishment, and prayer for the dead",
+   "ref": "Book XXI, ch. 23-24",
+   "lines": [
+    29593,
+    30048
+   ],
+   "anchor": {
+    "line": 29787,
+    "words": "Nam pro defunctis quibusdam"
+   },
+   "speaker": "Augustine, answering those who expect punishment to end",
+   "questions": [
+    "C3.S2",
+    "C3.S3",
+    "C3.S5"
+   ],
+   "establishes": "He argues eternal punishment is endless, like eternal life. The church does not pray for the unbelieving dead; prayer helps some of the reborn, neither too bad for mercy nor too good to need it.",
+   "limit": "One bishop's teaching against hopes of universal rescue. He neither affirms nor opposes the idea that endless punishments might be made lighter."
+  },
+  {
+   "id": "p7",
+   "label": "Miracles in his own day, and the martyrs",
+   "ref": "Book XXII, ch. 8-10",
+   "lines": [
+    31675,
+    32726
+   ],
+   "anchor": {
+    "line": 31723,
+    "words": "etiam nunc fiunt miracula in eius nomine"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "He argues miracles still happen, reports cases from Milan, Carthage, Hippo and elsewhere, wants written accounts read aloud, and says shrines honour martyrs while sacrifice goes to God alone.",
+   "limit": "His own observations and others' reports, gathered to support faith in the resurrection. They are testimony from a believer, not independent checks of what happened."
+  },
+  {
+   "id": "p8",
+   "label": "Will women rise as women?",
+   "ref": "Book XXII, ch. 17",
+   "lines": [
+    33204,
+    33284
+   ],
+   "anchor": {
+    "line": 33219,
+    "words": "Non est autem uitium sexus femineus"
+   },
+   "speaker": "Augustine, answering some who expect all to rise male",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Women will rise as women: their sex is no defect but their nature, God's creation as much as the man's, and Christ's words about marriage do not remove it.",
+   "limit": "It concerns bodies in the resurrection. By itself it does not settle women's standing in household or church now."
+  }
+ ]
+}

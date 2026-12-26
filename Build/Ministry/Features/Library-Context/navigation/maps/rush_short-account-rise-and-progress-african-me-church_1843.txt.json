@@ -1,0 +1,22 @@
+{"file":"rush_short-account-rise-and-progress-african-me-church_1843.txt","sha256":"d9dca148947acff1be3304018133d2cd9275b0a90ffcd566948a921f0c5baa85","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["article",6,6,666]],"evidence":{"words":24645,"covered":0.96,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":0.5,"median_words":2506,"ok":true},"article":{"n":10,"missing":1,"resets":0,"quality":0.95,"clean":0.7,"median_words":127,"ok":true}},"contents_lines":[[167,206],[171,199],[1388,1410],[3341,3389]]},"sections":[
+["contents",1,"CONTENTS.",158,227,255,1,"62fc1eb808f2"],
+["preface",1,"PREFACE.",231,322,495,1,"fdd2547f0c45"],
+["chapter1",1,"CHAPTER I. / Of the Formation and Establishment of Zicn Church.",326,483,1032,0,"8907a72a1af5"],
+["chapter2",1,"CHAPTER n. / Of the Charter and of the Articles of Agreement wUh the",487,892,2506,2,"76bdc4225fc0"],
+["chapter2/article1",2,"ARTICLE !•",594,613,120,0,"5eb2814d74a6"],
+["chapter2/article2",2,"ARTICLE II.",615,627,103,0,"b4ba639e5ca5"],
+["chapter2/article3",2,"ABTICLE ni.",629,650,142,0,"0390c4ef40bc"],
+["chapter2/article4",2,"ARTICLE IV.",652,664,109,0,"f8fb68a7d1d6"],
+["chapter2/article5",2,"ARTICLE V.",666,698,225,0,"b5acbd106451"],
+["chapter2/article7",2,"ARTICLE VII.",700,720,127,0,"71d6e8354997"],
+["chapter2/article8",2,"ABTICLE vin.",724,738,120,0,"646b7c96dab2"],
+["chapter2/article9",2,"ARTICLE IX.",740,769,245,0,"998ab6ab1a5a"],
+["chapter2/article10",2,"ARTICLE X.",771,805,302,0,"68b2d13b82f6"],
+["chapter2/article11",2,"ARTICLB XI.",807,892,419,0,"29e88ebe40c7"],
+["chapter3",1,"CHAPTER ra. / Of Leasing and Purchasing Qrwrnd, 4^.",896,1182,2252,2,"86f779b8335d"],
+["chapter4",1,"CHAPTER IV. / Entrance of the AUenites in the city of NeW' York.",1186,1263,519,0,"fe29fc732860"],
+["chapter5",1,"CHAPTER V. / Commencement of withdrawing from, our white brethren.",1267,1788,3822,0,"3215ce7ab384"],
+["chapter6",1,"CHAPTER VI.",1792,2579,5609,0,"c58a52fdc41b"],
+["chapter7",1,"CHAPTER Vn. / Of the First andfoUounng Yearly Conferences.",2583,3324,5095,0,"bd5998609ffa"],
+["chapter8",1,"CHAPTER Vllf. / Ofimr Churches in Connexian ai the present date.",3328,3869,2817,0,"2de17b1ec44c"]
+]}

@@ -1,0 +1,17 @@
+{"file":"cunningham-john_church-history-of-scotland-v1_1859.txt","sha256":"791c9ffba79591a03971fe80b672725a0cd7d5dfab641a7e74521e923553074d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",2,2,654]],"evidence":{"words":228753,"covered":0.979,"families":{"chapter":{"n":13,"missing":1,"resets":0,"quality":0.94,"clean":0.92,"median_words":16009,"ok":true}},"contents_lines":[[257,611],[263,607],[24394,24406],[24627,24641]]},"sections":[
+["preface",1,"PREFACE.",120,352,1911,1,"6b7f26b70b96"],
+["contents",1,"CONTENTS.",355,651,2713,1,"431cc4b876d1"],
+["chapter1",1,"CHAPTER I.",654,2872,19453,0,"9df61211d4f2"],
+["chapter3",1,"CHAPTER III.",2875,4060,10211,0,"7e365bbd65b4"],
+["chapter4",1,"CHAPTEK IV.",4063,5249,10142,0,"ca79f7c1c7fd"],
+["chapter5",1,".CHAPTER V.",5252,7059,15787,0,"f81f615c0326"],
+["chapter6",1,"CHAPTER YI.",7062,8934,16231,0,"acfa4463b4fe"],
+["chapter7",1,"CHAPTEE VII.",8937,10435,12666,0,"81ae87e38681"],
+["chapter8",1,"CHAPTER VIII.",10438,12398,17101,0,"79a2008d88fd"],
+["chapter9",1,"CHAPTER IX.",12401,13979,12914,0,"68a1aa01bc8c"],
+["chapter10",1,"CHAPTER X.",13982,16837,24679,0,"89a8122f4b25"],
+["chapter11",1,"CHAPTER XI.",16840,19712,25474,0,"daaf05f1a77c"],
+["chapter12",1,"CHAPTEK XII.",19715,22755,26442,0,"9812dc5c25e6"],
+["chapter13",1,"CHAPTEE XIII.",22758,24251,12489,0,"ec54b4684c07"],
+["chapter14",1,"CHAPTEE XIV.",24254,26649,20417,0,"51baf2a2f64b"]
+]}

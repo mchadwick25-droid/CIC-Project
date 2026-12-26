@@ -1,0 +1,519 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-lapsed-de-lapsis",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Lapsed (Cyprian)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-lapsed-de-lapsis-2",
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-lapsed-de-lapsis"
+ ],
+ "work_lines": [
+  43604,
+  44620
+ ],
+ "in_brief": "Written as peace returned after persecution. Cyprian honours those who stood firm, grieves over the many who sacrificed or took certificates, rejects quick readmission without penance, and calls the fallen to confession, long repentance and good works.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is printed as Cyprian's. Pontius, his deacon, speaks of him teaching penitence to the lapsed. Cyprian himself told confessors at Rome he had sent them a tract with censure and medicine for the lapsed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27888,
+     "words": "Who was there to teach penitence to the lapsed"
+    },
+    {
+     "line": 33376,
+     "words": "if you will read the tracts"
+    },
+    {
+     "line": 33379,
+     "words": "neither wanting for the lapsed, censure which"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates it to 251. Bardenhewer (1914) puts it after Cyprian's return to Carthage; Harnack (1904) and Koch (1926), while still in hiding. Benson (1897) thinks it partly a speech, published some months later.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43607,
+     "words": "[Written a.d"
+    },
+    {
+     "line": 946,
+     "words": "noch in der ersten Hälfte des Jahres 251",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt"
+    },
+    {
+     "line": 20613,
+     "words": "bereits in der allerletzten Zeit des",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 4707,
+     "words": "noch vor seiner Rückkehr verfaßt haben",
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
+    },
+    {
+     "line": 11636,
+     "words": "marks  of  an  oration",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 11638,
+     "words": "we  have  in  our  hands  the  edition  published  some",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It opens with peace restored to the Church after persecution, and welcomes back the confessors who had held firm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43635,
+     "words": "Behold, beloved brethren, peace is restored to"
+    },
+    {
+     "line": 43650,
+     "words": "We look with glad countenances upon"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It attacks a new danger: some were giving communion to the fallen before they had done penance or confessed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44021,
+     "words": "by the temerity of some, communion is relaxed to heedless"
+    },
+    {
+     "line": 44048,
+     "words": "All these warnings being scorned and"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses the \"beloved brethren\" at large, and in its later part speaks straight to the fallen, urging them to repent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43694,
+     "words": "Let none, my beloved brethren, let none"
+    },
+    {
+     "line": 44239,
+     "words": "Receive rather, and admit what we"
+    },
+    {
+     "line": 44504,
+     "words": "I beg you, brethren, acquiesce in wholesome"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A pastoral treatise: thanksgiving, grief over those who sacrificed or took certificates, warning stories, and a call to confession, long repentance and good works. A note says Cyprian had promised it once peace came.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43609,
+     "words": "Cyprian had frequently promised, that as soon as peace should be"
+    },
+    {
+     "line": 43800,
+     "words": "the greatest number of the brethren betrayed their"
+    },
+    {
+     "line": 44359,
+     "words": "their hands with abominable sacrifices"
+    },
+    {
+     "line": 44420,
+     "words": "each one should confess his own sin"
+    },
+    {
+     "line": 44557,
+     "words": "To a deep wound let there not be wanting a long and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as a shepherd wounded in his flock's wound, grieving with the fallen while refusing them an easy pardon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43727,
+     "words": "the shepherd that is chiefly wounded"
+    },
+    {
+     "line": 43995,
+     "words": "Nor do I say this in such a way as that I"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He counts withdrawal as a second step to glory. The introduction says Cyprian himself hid during this persecution and was sharply attacked for it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43701,
+     "words": "step to glory to be withdrawn by a cautious retirement"
+    },
+    {
+     "line": 27560,
+     "words": "induced Cyprian to retire into"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "This is one side of a live dispute. Those who readmitted the fallen, and the fallen themselves, speak only as the writer puts their words.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43963,
+     "words": "But (say they) subsequently tortures had"
+    },
+    {
+     "line": 44058,
+     "words": "some with deceiving words are blazoning forth"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editors doubt the punishment stories in part: one says critical readers will not accept such things; another accepts what Cyprian witnessed but suspects other stories grew.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27541,
+     "words": "circumstances were sincerely believed and honestly recorded"
+    },
+    {
+     "line": 27543,
+     "words": "The account given by Cyprian in his treatise on the"
+    },
+    {
+     "line": 44274,
+     "words": "What Cyprian testifies as of his own knowledge"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor's summary says the end warns against the Novatians. Harnack (1904) links the work to the schism of Felicissimus instead. The closing chapters attack those who promise a false safety.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43633,
+     "words": "He Warns His Readers to Avoid the Novatians"
+    },
+    {
+     "line": 20615,
+     "words": "unter  dem  Eindruck  des  Schisma  des  Felicissimus",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 44546,
+     "words": "the rashness of some a false safety"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "A note on a letter of 250 guesses the book it mentions is this treatise. The treatise is dated 251 and opens after peace, so the guess looks doubtful.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30516,
+     "words": "Probably the treatise,"
+    },
+    {
+     "line": 30489,
+     "words": "Oxford ed.: Ep. xxv."
+    },
+    {
+     "line": 43607,
+     "words": "[Written a.d"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The argument is built from scripture: Gospel sayings, Paul, Revelation and the prophets, with Moses, Daniel and others as examples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44136,
+     "words": "For Moses also besought for the sins of"
+    },
+    {
+     "line": 44182,
+     "words": "denies, neither does He confess him that confesses"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "It was written in Latin. A Latin text, transcribed from Hartel's 1868 edition, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Pax ecce, dilectissimi fratres",
+     "file": "cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt"
+    },
+    {
+     "line": 43805,
+     "words": "“Christi sacramentum.”"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Ernest Wallis's English translation in Ante-Nicene Fathers volume 5. Its notes record places where copies of the text read differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 43680,
+     "words": "read, with very uncertain authority"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The American note on ch. 27 ties the certificates to confessors pleading for the fallen. The chapter itself describes people who obeyed the edict and declared as their own what another had done.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44361,
+     "words": "[The kindly but unwise interposition of the confessors"
+    },
+    {
+     "line": 44364,
+     "words": "He says that he has done what another has actually"
+    },
+    {
+     "line": 44368,
+     "words": "in that he has obeyed his edict"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and its notes, lines 43604-44620, and the introduction to Cyprian, lines 27382-27656"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Honour for confessors, the steadfast and those who withdrew",
+   "ref": "ch. 2-3",
+   "lines": [
+    43650,
+    43710
+   ],
+   "anchor": {
+    "line": 43699,
+    "words": "It is the first title to victory to confess the Lord"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Those who confessed are praised first; withdrawing rather than denying is called a second step to glory. A day had been set for denying.",
+   "limit": "A ranking by one bishop, who the introduction says had himself withdrawn."
+  },
+  {
+   "id": "p2",
+   "label": "Why it happened: long peace and lax leaders",
+   "ref": "ch. 5-6",
+   "lines": [
+    43736,
+    43791
+   ],
+   "anchor": {
+    "line": 43741,
+    "words": "The Lord has desired His family to"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C6.S8",
+    "C14.S1"
+   ],
+   "establishes": "The writer reads the persecution as God's testing of a church grown greedy, including bishops who left their people for business and money-lending.",
+   "limit": "A preacher's indictment of his own church to explain disaster; it is not a measured count of misconduct."
+  },
+  {
+   "id": "p3",
+   "label": "How many fell: rushing to sacrifice, children, property",
+   "ref": "ch. 7-12",
+   "lines": [
+    43792,
+    43962
+   ],
+   "anchor": {
+    "line": 43800,
+    "words": "the greatest number of the brethren betrayed their"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C9.S2",
+    "C9.S1",
+    "C10.S1"
+   ],
+   "establishes": "He says most gave way at the first threat, some eagerly, taking infants; love of property held many back from fleeing.",
+   "limit": "His grieved and rhetorical account. \"The greatest number\" is his judgement, not a tally."
+  },
+  {
+   "id": "p4",
+   "label": "Those who fell under torture, and the surgeon's duty",
+   "ref": "ch. 13-14",
+   "lines": [
+    43963,
+    44015
+   ],
+   "anchor": {
+    "line": 43966,
+    "words": "He may complain"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "A plea of yielding only under torture deserves compassion; those who fell without it have no such plea, and need firm treatment.",
+   "limit": "The plea is voiced by the writer for them. It grades cases without stating a full rule."
+  },
+  {
+   "id": "p5",
+   "label": "No easy peace: only God forgives sins against God",
+   "ref": "ch. 15-21",
+   "lines": [
+    44016,
+    44220
+   ],
+   "anchor": {
+    "line": 44084,
+    "words": "The Lord alone can have mercy. He alone"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C4.S4",
+    "C7.S5",
+    "C13.S5"
+   ],
+   "establishes": "Hasty communion harms the fallen; confessors' requests cannot override the Gospel, though martyrs' merits will count with the Judge on judgment day.",
+   "limit": "One side of a dispute over authority; those granting peace are answered, not heard in their own words.",
+   "read_with": "Ch. 29 (lines 44419-44423), which speaks of remission made by the priests, and ch. 36, where God may count what martyrs or priests have done"
+  },
+  {
+   "id": "p6",
+   "label": "Punishment stories: after denial, and on receiving or handling communion",
+   "ref": "ch. 24-26",
+   "lines": [
+    44254,
+    44356
+   ],
+   "anchor": {
+    "line": 44272,
+    "words": "Learn what occurred when I myself was"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C7.S2",
+    "C13.S3"
+   ],
+   "establishes": "Stories of dumbness, seizure and a child refusing the cup after tainted food; the writer says he witnessed the child's case.",
+   "limit": "Told as warnings. They show what was believed and taught, and how communion was given, including to a small child."
+  },
+  {
+   "id": "p7",
+   "label": "Certificates, secret thoughts and confession to priests",
+   "ref": "ch. 27-29",
+   "lines": [
+    44357,
+    44437
+   ],
+   "anchor": {
+    "line": 44357,
+    "words": "Nor let those persons flatter themselves"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "Taking a certificate is also denial, though a lesser fault; people who only thought of it are praised for confessing even that to the priests.",
+   "limit": "A bishop's teaching on degrees of fault. The American note here seems to confuse these certificates with the confessors' letters."
+  },
+  {
+   "id": "p8",
+   "label": "What real repentance looks like, and its hope",
+   "ref": "ch. 30-36",
+   "lines": [
+    44438,
+    44618
+   ],
+   "anchor": {
+    "line": 44563,
+    "words": "You must pray more eagerly"
+   },
+   "speaker": "Cyprian (as the edition assigns it), as bishop to his people",
+   "questions": [
+    "C7.S5",
+    "C4.S4",
+    "C4.S7"
+   ],
+   "establishes": "Long grief, fasting, prayer and almsgiving are urged; God may pardon the penitent and even give them strength to contend again.",
+   "limit": "These lines are exhortation and hope; they should not be read as a fixed schedule of penance."
+  }
+ ]
+}

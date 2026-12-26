@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "suso-life-of-blessed-henry-suso-knox1865/suso-life-of-the-servant-knox-s-translation",
+ "file": "suso_life-of-blessed-henry-suso_knox1865.txt",
+ "title": "The Life of Blessed Henry Suso (Knox's English of the Life of the Servant)",
+ "row_ids": [
+  "suso_life-of-blessed-henry-suso_knox1865--suso-life-of-the-servant-knox-s-translation"
+ ],
+ "work_lines": [
+  49,
+  10700
+ ],
+ "in_brief": "An 1865 English translation of the Life of a German Dominican, told as the story of 'the Servitor' of Eternal Wisdom. By its own account it grew from notes a suffering woman took and from teaching he added. It reports visions and heavenly messages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Chapter I says a suffering woman drew out the Servitor's inner life by confidential questions and secretly wrote it down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "she drew from him by confidential"
+    },
+    {
+     "line": 545,
+     "words": "she wrote them down, to be a"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "He burnt part of her writing, then was stopped by a message from God. The rest stayed mostly as she wrote it, with instructions he added in her name after her death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "he burnt all of it that was"
+    },
+    {
+     "line": 556,
+     "words": "Many good instructions were also added"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Later chapters name his spiritual daughter Elizabeth Staglin, a Dominican nun at Toss, who drew from him the way he sought God and wrote it down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5345,
+     "words": "Her name was Elizabeth Staglin"
+    },
+    {
+     "line": 5381,
+     "words": "She drew from him secretly"
+    },
+    {
+     "line": 5384,
+     "words": "as has been already related"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Its Prologue presents it as an instructive life of a beginner, with examples of holy actions said to have happened just as related.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "speaks throughout in an instructive manner"
+    },
+    {
+     "line": 403,
+     "words": "truly took place just as they are related"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Prologue offers the book to anyone who longs to be good and close to God, or who bears heavy sufferings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "He then who wishes earnestly to become a"
+    },
+    {
+     "line": 507,
+     "words": "will find this book a help and comfort"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Prologue says the pages lay hidden awaiting his death, until he judged it safer for his superiors to see them while he could answer for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "locked up in secret, awaiting the Servitor"
+    },
+    {
+     "line": 440,
+     "words": "answer for its truth in all points"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Knox's Prologue is only selected passages, those relating to the Life, from a Prologue he says Suso set before a manuscript copy of his Life and writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "They contain all in it that relates to the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Knox gives Suso's birth at Ueberlingen in 1300 and death at Ulm in 1365; Bihlmeyer's 1907 edition argues for about 1295, probably Constance, and 1366.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "was born at Ueberlingen"
+    },
+    {
+     "line": 85,
+     "words": "he died at Ulm"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 5018,
+     "words": "richtiger 1366"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 5130,
+     "words": "selbst in Kofistanz geboren ist"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Bihlmeyer dates the Life's final form to 1362 or 1362-63, when Suso revised Stagel's notes. The Prologue says the pages had lain locked up for many years.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 8777,
+     "words": "auf 1362 besw. 1362/3"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 8780,
+     "words": "eigene Hund die definitive Form"
+    },
+    {
+     "line": 431,
+     "words": "lay for many years locked up"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Knox aimed at devotional reading for the devout and kept the last nine chapters on mystical theology, although he had considered leaving them out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "to provide a book of spiritual reading for the"
+    },
+    {
+     "line": 170,
+     "words": "it seemed better to include these chapters"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Knox translated Cardinal Diepenbrock's edition and reports a fourteenth-century manuscript behind its Life; that scan is damaged. Bihlmeyer says Diepenbrock worked from the two oldest prints with some manuscripts and hardly improved the text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "The following translation has been made from"
+    },
+    {
+     "line": 125,
+     "words": "edited top Caramal"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 10245,
+     "words": "Die Ausgabe ist nach den beiden"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 10250,
+     "words": "Verbesserung des TexUi"
+    },
+    {
+     "line": 127,
+     "words": "fourteenth century"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The Life was first written in German; Bihlmeyer's edition prints it in that original, while Knox gives English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 10634,
+     "words": "Es waz ein brediger in tiitsciiem lande"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 217,
+     "words": "vollständige Ansgabe des Urtextes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The book tells a Friar Preacher's inner life in the third person as 'the Servitor' of Eternal Wisdom, with visions and heavenly messages reported as events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 522,
+     "words": "There was a Friar Preacher in Germany"
+    },
+    {
+     "line": 525,
+     "words": "become and to be called a Servitor"
+    },
+    {
+     "line": 708,
+     "words": "his soul was caught up in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Bihlmeyer says some of the Life's visions may be read figuratively, as Suso himself says of those in the Little Book of Eternal Wisdom: they did not happen bodily but are a likeness.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 6065,
+     "words": "die GesicJite, die hier stehen, geschahen nicht"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 6069,
+     "words": "auch auf manche Vinione"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The book says the holy Master Eckart delivered him from about ten years of believing himself damned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3496,
+     "words": "After this terrible suffering had lasted about"
+    },
+    {
+     "line": 3499,
+     "words": "he went to the holy Master Eckart"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Prologue says Master Bartholomew, head of the Friars Preachers in Germany, approved extracts of its highest teaching; after his death he appeared in a vision and told the Servitor to share the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "Master Bartholomew, to read"
+    },
+    {
+     "line": 495,
+     "words": "aforenamed Master appeared to him"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Life was written: preface, lines 49-192; Prologue and chapter I, lines 389-594"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Life came to be written",
+   "ref": "Chapter I",
+   "lines": [
+    519,
+    591
+   ],
+   "anchor": {
+    "line": 545,
+    "words": "she wrote them down, to be a"
+   },
+   "speaker": "The book's narrator",
+   "questions": [
+    "C16.S1",
+    "C8.S1"
+   ],
+   "establishes": "The book's own account: a woman wrote down what he told her in confidence, he burnt part, spared the rest, and later added to it.",
+   "limit": "This is the book's account of itself, including a heavenly prohibition. It says most of what follows is as she wrote it, without marking which sentences are hers."
+  },
+  {
+   "id": "p2",
+   "label": "A rapture in the empty choir",
+   "ref": "Chapter III",
+   "lines": [
+    695,
+    764
+   ],
+   "anchor": {
+    "line": 708,
+    "words": "his soul was caught up in"
+   },
+   "speaker": "The narrator, quoting the Servitor",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "One early experience of God as he described it: about an hour and a half of rapture, no form or mode, then bodily anguish and lasting longing.",
+   "limit": "A single friar's reported experience, told as an example; it does not say that others should expect the same."
+  },
+  {
+   "id": "p3",
+   "label": "The sixteen years of bodily penance",
+   "ref": "Chapter XVII",
+   "lines": [
+    2174,
+    2278
+   ],
+   "anchor": {
+    "line": 2187,
+    "words": "He wore for a long time a hair shirt"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Severe self-punishment in his youth, including a nail-lined undergarment and tack-studded gloves, kept up for about sixteen years until a vision told him God no longer required it.",
+   "limit": "One man's extreme practice, narrated admiringly; elsewhere in the book he forbids his spiritual daughter to copy such austerities."
+  },
+  {
+   "id": "p4",
+   "label": "Doubt, sadness and fear of damnation",
+   "ref": "Chapter XXIII",
+   "lines": [
+    3414,
+    3505
+   ],
+   "anchor": {
+    "line": 3420,
+    "words": "impious imaginations against the faith"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C4.S4",
+    "C14.S4",
+    "C14.S8"
+   ],
+   "establishes": "Three inward trials: doubts about the faith, heavy sadness and certainty of being damned. The book says God ended the doubts and Master Eckart freed him from the fear of damnation.",
+   "limit": "A retrospective devotional account of one friar; its overlapping year counts and causes are the book's own and not a general teaching."
+  },
+  {
+   "id": "p5",
+   "label": "The mob that called him a poisoner",
+   "ref": "Chapter XXVII",
+   "lines": [
+    4093,
+    4327
+   ],
+   "anchor": {
+    "line": 4135,
+    "words": "that the scoundrel monk was"
+   },
+   "speaker": "The narrator, quoting a lay-brother companion and a mob",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "A companion's false tale of poisoned wells paid for by Jews set a crowd to kill him, until a priest rescued him.",
+   "limit": "Shows a well-poisoning rumour naming Jews as the book tells it; the story is about the friar's danger, not about what happened to Jews."
+  },
+  {
+   "id": "p6",
+   "label": "Elizabeth Staglin asks for guidance",
+   "ref": "Chapter XXXV",
+   "lines": [
+    5337,
+    5516
+   ],
+   "anchor": {
+    "line": 5345,
+    "words": "Her name was Elizabeth Staglin"
+   },
+   "speaker": "The narrator, with letters of the Servitor and Staglin",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A nun who wrote about her sisters, asked for high teaching, was steered to beginnings, and asked to be taught like a schoolchild.",
+   "limit": "Her letters reach us inside a book he revised, in a chapter that praises her. The large book about her sisters is only described here."
+  },
+  {
+   "id": "p7",
+   "label": "Do not copy the fathers' austerities",
+   "ref": "Chapter XXXVII",
+   "lines": [
+    5898,
+    5996
+   ],
+   "anchor": {
+    "line": 5922,
+    "words": "cease from all such austerities"
+   },
+   "speaker": "The Servitor, writing to his spiritual daughter",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He tells her to stop hair-shirts and nails as unsuited to her body, and advises moderation, while still honouring the austere fathers.",
+   "limit": "Advice to one sickly nun, resting partly on a view of women's weakness; it is not a rule for everyone."
+  },
+  {
+   "id": "p8",
+   "label": "A baby he would not let die",
+   "ref": "Chapter XL",
+   "lines": [
+    6474,
+    6800
+   ],
+   "anchor": {
+    "line": 6674,
+    "words": "stick a needle into its brain"
+   },
+   "speaker": "The narrator, quoting the Servitor and a woman",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Slandered with fathering a woman's child, he refused to let another woman kill or abandon the baby and undertook its costs.",
+   "limit": "A story of one man's conduct, told to show his innocence and patience; not a statement of church practice on infants."
+  }
+ ]
+}

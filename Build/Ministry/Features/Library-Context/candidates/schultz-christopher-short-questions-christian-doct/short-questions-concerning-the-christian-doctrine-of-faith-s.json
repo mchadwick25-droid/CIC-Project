@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "schultz-christopher-short-questions-christian-doct/short-questions-concerning-the-christian-doctrine-of-faith-s",
+ "file": "schultz-christopher_short-questions-christian-doctrine_rupp1863.txt",
+ "title": "Short Questions concerning the Christian Doctrine of Faith (Schultz's catechism, Rupp's English, 1863)",
+ "row_ids": [
+  "schultz-christopher_short-questions-christian-doctrine_rupp1863--short-questions-schultz"
+ ],
+ "work_lines": [
+  40,
+  6714
+ ],
+ "in_brief": "A catechism of questions and answers by Christopher Schultz for teaching the young, translated from German and printed in Pennsylvania in 1863. The held file calls it the Schwenkfelder catechism. It covers God, redemption, the Word, baptism, the Supper, the church and the last things.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Christopher Schultz, Senior, as author, and the preface is signed with that name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Christopher SchuitZ, Senior."
+    },
+    {
+     "line": 355,
+     "words": "Christopher SchuLtZ, Senior,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The held file names I. Daniel Rupp as the English translator; the translator's name on the scanned title page is garbled.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "translated from the original German by Prof. I. Daniel Rupp"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The title page says this is a translation from the original German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "TRANSLATED FROM TBI ORIGIN A L OK RM A N"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This English edition was printed at Skippackville, Pennsylvania, by J. M. Schuenemann in 1863.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "«kJppackville, Pa.,"
+    },
+    {
+     "line": 83,
+     "words": "-Printed by J. M. Schuenemann."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Kriebel's 1904 history dates the first German edition 1763 and a revised second 1784, which added a question on baptism that matches question 446 here. This English text is the 1863 printing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kriebel_schwenkfelders-in-pennsylvania_1904.txt",
+     "line": 4500,
+     "words": "issued  the  first  edition  of  his  catechism  in  1763"
+    },
+    {
+     "file": "kriebel_schwenkfelders-in-pennsylvania_1904.txt",
+     "line": 4503,
+     "words": "edition,  issued  1784,  he  answered  affirmatively"
+    },
+    {
+     "line": 4135,
+     "words": "446. Baptism, then belongs to the properly"
+    },
+    {
+     "file": "kriebel_schwenkfelders-in-pennsylvania_1904.txt",
+     "line": 8540,
+     "words": "1863.  Short  questions  concerning  the  Christian  Doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a catechism: numbered questions and answers on Christian doctrine, with scripture references offered in support of the answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 280,
+     "words": "brief Questions and Answers have been"
+    },
+    {
+     "line": 292,
+     "words": "abundantly proved by \"Holy Writ\""
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The compiler meant it as a manual for pious parents and public catechists to instruct the young.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 284,
+     "words": "so that pious parents, and public catechists,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The preface quotes an earlier teacher calling question and answer the easiest method for the unlearned, and says this compilation was made to help such Christian practice forward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "the unlearned and beginners in Christian"
+    },
+    {
+     "line": 208,
+     "words": "This method, of teaching is the' easiest,"
+    },
+    {
+     "line": 278,
+     "words": "In order, that such christian practice might"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The compiler says he made free use of other authors' work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "Free use has been made of the labors of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The held file identifies it as the Schwenkfelder catechism. It is one community's teaching for its young, written in the eighteenth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The Schwenkfelder catechism in English"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "On the Word of God, it distinguishes the living eternal Word, the Son, from the written testimony, and speaks of an inward and an outward word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3716,
+     "words": "I confess, that there is: one, only, living,"
+    },
+    {
+     "line": 3797,
+     "words": "Hence it is, that an internal"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The German original is not held, the scan has garbled words and running heads, and at least one footnote is the translator's. Check before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "neither vendored, see the dossier"
+    },
+    {
+     "line": 1907,
+     "words": "Knappf 830. (Translator.)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The contents run from God, creation and the fall through redemption, sanctification, the Word, baptism and the Supper to church, magistrates, marriage and the last things, then the Lord's Prayer and the Ten Commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "I. OF THE DIVINE BEING AND"
+    },
+    {
+     "line": 429,
+     "words": "VI. OF THE INSTITUTIONS BY"
+    },
+    {
+     "line": 440,
+     "words": "1. Of the Christian Church"
+    },
+    {
+     "line": 457,
+     "words": "2. OF THE TEN COMMANDMENTS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file also names a German edition of Skippackville, 1855, which it says Kriebel's bibliography calls the third edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "German editions Philadelphia 1763 and Skippackville 1855, the latter called the third edition in Kriebel's bibliography"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, preface and contents, lines 40-470, for where the German was written"
+  },
+  {
+   "field": "date",
+   "looked_in": "title page and preface, lines 40-358, and Kriebel's 1904 history, lines 3130-3142, 4499-4505 and 8071-8102, for the year the German catechism was composed, as distinct from printed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why teach children by question and answer",
+   "ref": "Preface",
+   "lines": [
+    104,
+    355
+   ],
+   "anchor": {
+    "line": 278,
+    "words": "In order, that such christian practice might"
+   },
+   "speaker": "Christopher Schultz, in his preface",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Quotes earlier teachers to commend catechising as the easiest method for beginners, wants children's will as well as understanding formed, and offers parents and catechists a manual.",
+   "limit": "One compiler's aim for this book. Much of the praise, and the account of early church practice, is quoted from earlier writers."
+  },
+  {
+   "id": "p2",
+   "label": "God's decree, election and who is chosen",
+   "ref": "Questions 90 to 101",
+   "lines": [
+    1301,
+    1408
+   ],
+   "anchor": {
+    "line": 1355,
+    "words": "Did not God in his election of grace choose"
+   },
+   "speaker": "The catechism's answering voice, Schultz's compilation in Rupp's English",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Teaches that God willed to redeem all mankind, and that the chosen are those God foresaw would accept grace and persevere in faith.",
+   "limit": "This catechism's answer on election, stated as teaching. It does not report the arguments of other sides."
+  },
+  {
+   "id": "p3",
+   "label": "Repentance, faith, justification and good works",
+   "ref": "Questions 217 to 251",
+   "lines": [
+    2239,
+    2512
+   ],
+   "anchor": {
+    "line": 2295,
+    "words": "What fruits does true faith produce t"
+   },
+   "speaker": "The catechism's answering voice, Schultz's compilation in Rupp's English",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Defines true faith as trusting Christ, says it bears good works as fruit, and joins imputed righteousness with new birth.",
+   "limit": "One community's catechism, in the translator's English.",
+   "read_with": "Questions 398 and 399, lines 3681-3703: good works merit nothing with God, yet he rewards them by grace."
+  },
+  {
+   "id": "p4",
+   "label": "The Word of God and the Scriptures",
+   "ref": "Questions 400 to 425",
+   "lines": [
+    3705,
+    3961
+   ],
+   "anchor": {
+    "line": 3936,
+    "words": "I maintain it to be the infallible word of"
+   },
+   "speaker": "The catechism's answering voice, Schultz's compilation in Rupp's English",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Calls the Son the living Word, holds that God teaches both inwardly and outwardly, and calls scripture the unerring rule of doctrine and life.",
+   "limit": "Read the whole set together: the high view of scripture sits beside the inward Word. Scan errors occur."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism: who receives it and what it means",
+   "ref": "Questions 434 to 460",
+   "lines": [
+    4045,
+    4256
+   ],
+   "anchor": {
+    "line": 4153,
+    "words": "Who should be baptized?"
+   },
+   "speaker": "The catechism's answering voice, Schultz's compilation in Rupp's English",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Answers that those instructed and believing should be baptised, after confessing faith, and links the washing to inward cleansing and new birth.",
+   "limit": "One community's teaching, not a report of its practice. Kriebel's 1904 history says the community did not observe the sacraments until one district began them in 1877.",
+   "read_with": "Question 407, lines 3782-3790: God can renew even infants inwardly. Kriebel, Schwenkfelders in Pennsylvania (1904), lines 4486-4566, on the non-use of the sacraments."
+  },
+  {
+   "id": "p6",
+   "label": "The Lord's Supper as food for the soul",
+   "ref": "Questions 461 to 506",
+   "lines": [
+    4259,
+    4604
+   ],
+   "anchor": {
+    "line": 4358,
+    "words": "But, perhaps, the Lord meant, in using"
+   },
+   "speaker": "The catechism's answering voice, Schultz's compilation in Rupp's English",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Teaches that Christ's glorified body truly feeds the soul through faith, rejects that the baked bread is his body, and calls for self-examination.",
+   "limit": "A distinct community reading of 'This is my body', given as teaching, not a report of practice. Kriebel's 1904 history says the community did not observe the sacraments until one district began them in 1877.",
+   "read_with": "Kriebel, Schwenkfelders in Pennsylvania (1904), lines 4486-4566, on the non-use of the sacraments."
+  },
+  {
+   "id": "p7",
+   "label": "The true church, visible and invisible",
+   "ref": "Questions 507 to 544",
+   "lines": [
+    4622,
+    4984
+   ],
+   "anchor": {
+    "line": 4774,
+    "words": "No : the church, of which we have spoken,"
+   },
+   "speaker": "The catechism's answering voice, Schultz's compilation in Rupp's English",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Holds that the church of God's chosen is seen only by God until the day of judgement, names marks of a true visible church, and explains how churches fell away.",
+   "limit": "The community's own account of church and apostasy, given in general terms."
+  },
+  {
+   "id": "p8",
+   "label": "Magistrates and conscience",
+   "ref": "Questions 545 to 552",
+   "lines": [
+    4988,
+    5068
+   ],
+   "anchor": {
+    "line": 5046,
+    "words": "No : God has reserved that prerogative"
+   },
+   "speaker": "The catechism's answering voice, Schultz's compilation in Rupp's English",
+   "questions": [
+    "C6.S7",
+    "C9.S3"
+   ],
+   "establishes": "Says rulers are ordained of God and bear the sword against wrongdoers but have no right over soul, faith and conscience. Subjects owe them tribute, and obedience in whatever does not go against God's word.",
+   "limit": "One catechism's teaching, not a report of how any government acted."
+  }
+ ]
+}

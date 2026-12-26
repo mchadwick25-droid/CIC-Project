@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "niebuhr-does-civilization-need-religion-1927/niebuhr-does-civilization-need-religion",
+ "file": "niebuhr_does-civilization-need-religion_1927.txt",
+ "title": "Does Civilization Need Religion? (Reinhold Niebuhr, 1927)",
+ "row_ids": [
+  "niebuhr_does-civilization-need-religion_1927--niebuhr-does-civilization-need-religion"
+ ],
+ "work_lines": [
+  57,
+  8068
+ ],
+ "in_brief": "Niebuhr's 1927 study asks whether religion can still serve a modern industrial civilization. He argues it can defend human personality, but must face its compromises with class, race and nation and recover ethical seriousness through detachment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Reinhold Niebuhr as author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "REINHOLD NIEBUHR"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book was copyrighted in 1927 and published in December of that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Published December, 1927."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The dedication honours his father, and his mother, who had shared with him the work of a Christian pastorate for twelve years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "WHO FOR TWELVE YEARS HAS SHARED"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is an argued study of religion's social resources and limits in modern life, in nine chapters ending in conclusions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "A Siudy in the Social Resources"
+    },
+    {
+     "line": 7349,
+     "words": "CHAPTER IX CONCLUSION"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Niebuhr writes because he sees religion in poor health in modern civilization, especially in industrial and urban centres.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "RELIGION is not in a robust state of health"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a critic with twelve years in a Christian pastorate: religion champions personality, yet Protestant Christianity is now morally weak and sanctifies one class's interests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "for religion is the champion of personality"
+    },
+    {
+     "line": 7390,
+     "words": "moral impotence of Protestant Christianity"
+    },
+    {
+     "line": 118,
+     "words": "WHO FOR TWELVE YEARS HAS SHARED"
+    },
+    {
+     "line": 7397,
+     "words": "sanctification of the peculiar interests"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He draws openly on modern thinkers, including Max Weber, Ernst Troeltsch, Alfred Whitehead and Oswald Spengler.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3844,
+     "words": "5 Both Max Weber and E. Troeltsch"
+    },
+    {
+     "line": 543,
+     "words": "1 Professor Alfred Whitehead, in his Science"
+    },
+    {
+     "line": 2034,
+     "words": "upon the multitude. Oswald Spengler"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "RELIGION is not in a robust state of health"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held file is an uncorrected scan of the 1927 Macmillan printing, with garbled headings and page furniture mixed into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "A Siudy in the Social Resources"
+    },
+    {
+     "line": 96,
+     "words": "Published December, 1927."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "His descriptions of churches, classes and nations are broad judgements made in 1927 to support an argument. Read them as his view, not as measured evidence.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2395,
+     "words": "nowhere more than in America, Protestantism"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Some wording about peoples, such as the 'fierce tribalism' of 'the Nordics', belongs to its time and needs care. He himself criticises northern Europeans' racial arrogance.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2450,
+     "words": "fierce tribalism and individualism of the"
+    },
+    {
+     "line": 2490,
+     "words": "with Nordicism, with the racial arrogance of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He holds that the needed tension between religion and its civilization always settles into some compromise, which religion tends to defend in the name of its ideal. His examples include racial pride and nationalism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2454,
+     "words": "Religion can be healthy and vital only if a"
+    },
+    {
+     "line": 2458,
+     "words": "The tendency of religion"
+    },
+    {
+     "line": 2490,
+     "words": "with Nordicism, with the racial arrogance of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "His remedy is a new asceticism: a minority movement, mainly of laypeople, detached from the greed of economic groups and the secular desires of nations, yet still working within the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7561,
+     "words": "minority movement. But the minority ought"
+    },
+    {
+     "line": 7608,
+     "words": "a layman’s movement; for it must express itself"
+    },
+    {
+     "line": 7643,
+     "words": "The new asceticism must, in short,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He argues that ethical religion needs a dualism keeping God distinct from the world. He would rather leave metaphysical loose ends than harm moral values, and answers the objection that it robs God of omnipotence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6554,
+     "words": "The only fruitful alternative to a monism"
+    },
+    {
+     "line": 7196,
+     "words": "it is better to leave the metaphysical"
+    },
+    {
+     "line": 7220,
+     "words": "It robs God of omnipotence"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title pages, dedication and contents, lines 55-190, and the conclusion, lines 7349-8068"
+  },
+  {
+   "field": "place",
+   "looked_in": "title pages and dedication, lines 55-190"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Religion pressed on two fronts",
+   "ref": "Chapter I",
+   "lines": [
+    189,
+    437
+   ],
+   "anchor": {
+    "line": 193,
+    "words": "RELIGION is not in a robust state of health"
+   },
+   "speaker": "Niebuhr",
+   "questions": [],
+   "establishes": "He argues that religion is weakened both by science's impersonal universe and by an industrial society that debases persons, and that the church mostly answers only the first.",
+   "limit": "His diagnosis of Western society in 1927; a broad argument, not measured evidence."
+  },
+  {
+   "id": "p2",
+   "label": "Liberal Christianity's self-deception",
+   "ref": "Chapter IV",
+   "lines": [
+    2250,
+    2452
+   ],
+   "anchor": {
+    "line": 2262,
+    "words": "preserving the status quo."
+   },
+   "speaker": "Niebuhr",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He says liberal Christianity claims Jesus's radical ethics while screening industrial injustice, and that Protestantism came to sanctify the interests of commercial and industrial classes.",
+   "limit": "A critique of his own time's Protestantism, drawing partly on Weber; he allows that the link with commerce may not be simple cause and effect."
+  },
+  {
+   "id": "p3",
+   "label": "Religion sanctifying race and nation",
+   "ref": "Chapter IV",
+   "lines": [
+    2454,
+    2550
+   ],
+   "anchor": {
+    "line": 2491,
+    "words": "north European peoples. The Ku Klux"
+   },
+   "speaker": "Niebuhr",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He says religion entering compromises then defends them as holy, instancing Russia under the czars, the medieval church, northern racial pride, the Ku Klux Klan, Ulster and monarchist Germany.",
+   "limit": "Examples briefly asserted to support an argument; each needs its own evidence."
+  },
+  {
+   "id": "p4",
+   "label": "What medieval Catholicism and Protestantism each compromised",
+   "ref": "Chapter V",
+   "lines": [
+    2827,
+    3110
+   ],
+   "anchor": {
+    "line": 2915,
+    "words": "Aquinas, had elaborated a theory of the just"
+   },
+   "speaker": "Niebuhr",
+   "questions": [],
+   "establishes": "He judges the medieval church lax with individual appetites but demanding on family, trade and nations, and shrewder than Protestantism about compromise. He defends monasticism from the charge of selfish flight, while faulting its withdrawal.",
+   "limit": "A modern critic's interpretation of the Middle Ages, not a source on medieval practice."
+  },
+  {
+   "id": "p5",
+   "label": "Calvinism, Lutheranism and the kingdom of God",
+   "ref": "Chapter V",
+   "lines": [
+    3823,
+    3950
+   ],
+   "anchor": {
+    "line": 3882,
+    "words": "teachings as the Semitic shell"
+   },
+   "speaker": "Niebuhr",
+   "questions": [],
+   "establishes": "He contrasts Calvinism's strict discipline within the world with Lutheran retreat into inner life, and says Jesus held both hope and doubt about the kingdom being realised in history.",
+   "limit": "His typology of traditions and his reading of the Gospels; contestable and compressed."
+  },
+  {
+   "id": "p6",
+   "label": "Love of enemies against group pride",
+   "ref": "Chapter III",
+   "lines": [
+    1938,
+    2014
+   ],
+   "anchor": {
+    "line": 1975,
+    "words": "ye love them which love you"
+   },
+   "speaker": "Niebuhr",
+   "questions": [],
+   "establishes": "Using Jesus's command to love enemies, he argues that absolute love judges partial achievements and breeds humility, while prudent morality stops at loving one's own group.",
+   "limit": "An ethical argument for religion's usefulness, resting on a Gospel text he quotes."
+  },
+  {
+   "id": "p7",
+   "label": "A new asceticism for the industrial world",
+   "ref": "Chapter IX",
+   "lines": [
+    7517,
+    7650
+   ],
+   "anchor": {
+    "line": 7553,
+    "words": "resources to become the recruiting ground"
+   },
+   "speaker": "Niebuhr",
+   "questions": [],
+   "establishes": "He calls for a minority, mainly laypeople in industry and politics, to limit greed through a disciplined life that stays in the world.",
+   "limit": "A programme he proposes and admits the church as a whole is unlikely to lead."
+  },
+  {
+   "id": "p8",
+   "label": "The church, war and nationalism",
+   "ref": "Chapter IX",
+   "lines": [
+    7651,
+    7718
+   ],
+   "anchor": {
+    "line": 7657,
+    "words": "in this direction. The lessons of the World"
+   },
+   "speaker": "Niebuhr",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He sees repentance in the church for backing nationalism, expects many peace idealists to give way in a crisis yet hopes others resist, and links nationalism to Western greed.",
+   "limit": "A forecast and judgement made in 1927, before any such crisis."
+  }
+ ]
+}

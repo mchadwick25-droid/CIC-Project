@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "ignatius-deacon-vita-tarasii-in-germanus-tarasius/ignatius-the-deacon-life-of-tarasius-of-constantinople-latin",
+ "file": "ignatius-deacon_vita-tarasii-in-germanus-tarasius-pg98-grc-lat_migne1860.txt",
+ "title": "Ignatius the Deacon's Life of Tarasius, patriarch of Constantinople (in Latin)",
+ "row_ids": [
+  "ignatius-deacon_vita-tarasii-in-germanus-tarasius-pg98-grc-lat_migne1860--ignatius-the-deacon-life-of-tarasius-of-constantinople-latin"
+ ],
+ "work_lines": [
+  117451,
+  121041
+ ],
+ "in_brief": "A life in praise of Tarasius, patriarch of Constantinople and defender of sacred images, by a writer who says Tarasius taught him. This volume prints a Latin translation of the Greek. It is admiring and partisan, and reports miracles.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names a bishop Ignatius as author of this Life of Tarasius, patriarch of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117457,
+     "words": "AUCTORE IGNATIO EPISCOPO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor identifies him by Suidas: Ignatius, a deacon and keeper of vessels of the Great Church, later metropolitan of Nicaea, who wrote lives of Tarasius and Nicephorus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116871,
+     "words": "Ignatius diaconus et vasorum"
+    },
+    {
+     "line": 116873,
+     "words": "factus Nicznz metropolitanus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The author sets out to write a life in praise of Tarasius, from what he says he saw, heard and learned by experience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117485,
+     "words": "que dignatus sum videre oculis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The author says Tarasius taught him verse metres in his youth, and that he took down Tarasius's sermons and passed them to good copyists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120916,
+     "words": "cum illius quidem deliciis me expleverim"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Life tells how Emperor Leo was killed and Michael took power, so it was written after those events, well after Tarasius's death.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 120863,
+     "words": "Leo enim adhuc imperatoriæ glorie sceptra"
+    },
+    {
+     "line": 120889,
+     "words": "scepira imperii, et eum interficit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The author says, as he closes, that he is broken by poverty of speech, old age and illness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121000,
+     "words": "et laborem dicendi inopia, senioque"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The author says someone, whom he addresses only as a servant of God, urged him against his own wishes to take on this work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121026,
+     "words": "qui me nolentem incitasti ad hoc certamen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The author speaks to believers as his readers or hearers, offering them the story of a miracle as a cup of joy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120886,
+     "words": "venimus ad vos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author writes as an admirer of Tarasius and a defender of sacred images; at one point the Life turns to argue directly with an opponent it calls heretic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120302,
+     "words": "Die mihi enim, qui inſamis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This volume prints the Life in Latin, translated from the Greek by Gentian Hervet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117460,
+     "words": "Latine reddita a Genliano Herieto"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The text comes from the Acta Sanctorum for February, whose editor divided it into chapters and numbered sections and added notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117460,
+     "words": "Act. Sanct., Febr."
+    },
+    {
+     "line": 116891,
+     "words": "Vitam eamdem damus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A bibliographical note reprinted before the text says Kollar warned that the Greek original of this Life was still unpublished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116545,
+     "words": "monet cam vitam"
+    },
+    {
+     "line": 116548,
+     "words": "Greco sermone conscriptam esse adhuc ineditam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Life shows Tarasius firm against the emperor's second marriage; the editor's notes report that the abbot Plato broke communion with him for admitting the emperor to communion.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 120020,
+     "words": "Verum sanctus Plato Sacudionis"
+    },
+    {
+     "line": 119702,
+     "words": "sinemus amplius nobiscum vestram ingredi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor's note says Tarasius was suspected among monks of ordaining for money, a charge it says Theodore the Studite denied.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118950,
+     "words": "Hie zelus magnam Tarasio peperit invidiam"
+    },
+    {
+     "line": 118955,
+     "words": "licet fateatur in suspicionem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held copy is uncorrected scanning of two columns, with long footnotes breaking into the Life; keep the notes apart from the author's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 117460,
+     "words": "Grzwco Latine reddita"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch resigns and a layman is chosen",
+   "ref": "Life of Tarasius, secs. 5-11",
+   "lines": [
+    117691,
+    118200
+   ],
+   "anchor": {
+    "line": 117937,
+    "words": "Et sic quidem se gessit Paulus"
+   },
+   "speaker": "Ignatius, with speeches he gives Paul, the emperors and Tarasius",
+   "questions": [
+    "C6.S1",
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Paul resigns, naming Tarasius. The rulers choose him, a layman in their service; he hesitates, asks for an ecumenical council, urges the people to hold the earlier councils, and is made patriarch.",
+   "limit": "An admirer's account with composed speeches. It shows how the choice was presented, not every party's view."
+  },
+  {
+   "id": "p2",
+   "label": "The council broken up, then held at Nicaea",
+   "ref": "Life of Tarasius, secs. 17-21",
+   "lines": [
+    118415,
+    118927
+   ],
+   "anchor": {
+    "line": 118461,
+    "words": "ecce quoddam examen vesparum, virorum"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C2.S8"
+   ],
+   "establishes": "Soldiers loyal to the old policy break up the council in Constantinople; the rulers dismiss them and reconvene it at Nicaea, where it approves images and anathematises opponents, and the rulers confirm it.",
+   "limit": "A partisan of the council reporting it. The editor's footnotes, mixed into these lines, are not the author's."
+  },
+  {
+   "id": "p3",
+   "label": "Feeding and clothing the poor",
+   "ref": "Life of Tarasius, secs. 14-16",
+   "lines": [
+    118285,
+    118414
+   ],
+   "anchor": {
+    "line": 118285,
+    "words": "Commiserationem autem et ditissimam"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Tarasius shares his table with the hungry, keeps lists for money grants, gives warm clothing in a hard winter, serves a meal to the poor at Easter and builds a monastery.",
+   "limit": "Praise of one patriarch in a saint's life. It does not show what other bishops did."
+  },
+  {
+   "id": "p4",
+   "label": "No payment for ordination, and a fugitive at the altar",
+   "ref": "Life of Tarasius, secs. 24-27",
+   "lines": [
+    119122,
+    119384
+   ],
+   "anchor": {
+    "line": 119135,
+    "words": "statuit, ut sacerdotum gratis"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He orders free ordinations. An official accused over money clings to the altar; Tarasius feeds him, and after soldiers seize him, threatens exclusion if they harm him. He is cleared.",
+   "limit": "Told to praise him. The editor's note records that some monks doubted how clean ordinations were."
+  },
+  {
+   "id": "p5",
+   "label": "Refusing to approve the emperor's divorce",
+   "ref": "Life of Tarasius, secs. 29-35",
+   "lines": [
+    119356,
+    119783
+   ],
+   "anchor": {
+    "line": 119548,
+    "words": "cogitavit imperator, et"
+   },
+   "speaker": "Ignatius, with speeches he gives Tarasius and the emperor",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Constantine accuses his wife of trying to poison him, to remarry. Tarasius refuses, citing the Lord's words on divorce; the emperor puts her away anyway and seeks another priest to crown the new bride.",
+   "limit": "A defence of Tarasius with long speeches. The editor's notes show that others faulted how he dealt with the emperor afterwards."
+  },
+  {
+   "id": "p6",
+   "label": "Clergy told to leave the races and the drums",
+   "ref": "Life of Tarasius, sec. 37",
+   "lines": [
+    119892,
+    119973
+   ],
+   "anchor": {
+    "line": 119898,
+    "words": "qui equorum certaminibus mirandum"
+   },
+   "speaker": "Ignatius, reporting Tarasius's teaching",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Many clergy loved horse races; Tarasius held them back, urging them to stay home with the scriptures and to prefer David's psalms to indecent songs with drums and pipes.",
+   "limit": "What one patriarch urged on his clergy, as his admirer tells it. It also shows that the habit existed."
+  },
+  {
+   "id": "p7",
+   "label": "Why pictures of the martyrs move those who see them",
+   "ref": "Life of Tarasius, secs. 39-43",
+   "lines": [
+    120004,
+    120345
+   ],
+   "anchor": {
+    "line": 120105,
+    "words": "Quis enim coloribus expressum videns"
+   },
+   "speaker": "Ignatius, setting out the praises Tarasius gave the martyrs",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "The passage argues that painted scenes of martyrs' sufferings stir tears and courage in viewers, and that honouring an image of Christ is wholly unlike honouring an image of Jupiter.",
+   "limit": "One side's case, against an opponent called a heretic. Written in the first person, yet closed as praises with which Tarasius stirred people; do not quote it as certainly either man's words."
+  },
+  {
+   "id": "p8",
+   "label": "Healings at the tomb and a dream about an emperor",
+   "ref": "Life of Tarasius, secs. 53-55",
+   "lines": [
+    120757,
+    120892
+   ],
+   "anchor": {
+    "line": 120809,
+    "words": "virili veste tegentes pudorem"
+   },
+   "speaker": "Ignatius",
+   "questions": [
+    "C13.S3",
+    "C13.S5",
+    "C13.S7"
+   ],
+   "establishes": "Healings are reported through oil from the lamp at the tomb; women, barred from the monastery, enter dressed as men. Emperor Leo dreams that Tarasius orders him struck down.",
+   "limit": "Miracle reports gathered to honour a saint. The author says he had the dream from monks of the house, whom Leo had questioned under torture."
+  }
+ ]
+}

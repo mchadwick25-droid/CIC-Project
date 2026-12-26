@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "nicephorus-callistus-historia-ecclesiastica-with-h/kallistos-and-ignatios-xanthopouloi-methodus-et-regula-for-t",
+ "file": "nicephorus-callistus_historia-ecclesiastica-with-hesychast-tracts-pg147-grc-lat_migne1865.txt",
+ "title": "Kallistos and Ignatios Xanthopouloi, Method and Rule for those who choose to live in stillness",
+ "row_ids": [
+  "nicephorus-callistus_historia-ecclesiastica-with-hesychast-tracts-pg147-grc-lat_migne1865--kallistos-and-ignatios-xanthopouloi-methodus-et-regula-for"
+ ],
+ "work_lines": [
+  28879,
+  32086
+ ],
+ "in_brief": "A rule in a hundred chapters by the monks Kallistos and Ignatios Xanthopouloi for those living in stillness, aiming to recover the grace of baptism through the commandments. This uncorrected scan lacks large parts, including the end.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names two monks, Kallistos and Ignatios Xanthopouloi, as authors of the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28907,
+     "words": "CALLISTI ET IGNATIT"
+    },
+    {
+     "line": 28911,
+     "words": "METHODUS ET REGULA CUM DEO ACCDRATISSIMA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The work calls itself an exact method and rule, carrying testimony from the saints, and divided into a hundred chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28911,
+     "words": "METHODUS ET REGULA CUM DEO ACCDRATISSIMA"
+    },
+    {
+     "line": 28917,
+     "words": "in centum. capita."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is written for those who choose to live quietly as monks, and treats their conduct, way of life and daily regimen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28914,
+     "words": "de his qui elegerunt pacifice"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The authors say a dearly loved spiritual son had often asked them for a written rule, and they now agree to supply it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29017,
+     "words": "cretsndi et secure teipsum initiau li"
+    },
+    {
+     "line": 29025,
+     "words": "fili spiritsalis ac valde dilecte"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The stated aim is a return to the full grace of the Spirit given at baptism, buried by passions, through keeping the commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29316,
+     "words": "verti ad eam, quz primum per baptisma"
+    },
+    {
+     "line": 29319,
+     "words": "cupiditatibus insepuftam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The main file gives the Greek with a Latin translation beside it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Greek with parallel or following Latin translation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca, volume 147, in an uncorrected scan text. Greek and Latin are often damaged; check quotations against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Paris: J.-P. Migne (Petit-Montrouge)"
+    },
+    {
+     "line": 9,
+     "words": "Nothing was stripped, normalised, corrected"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Migne's contents list points to a prefatory notice for these ascetic works taken from the Venice Philocalia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "monitum, ex Philoeulia sacrorum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The scan lacks large parts. For example, it breaks off in a list of counsels, at the tenth, on temptations, and resumes at the breathing method, chapter 19 in the 1893 Philokalia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30153,
+     "words": "neque dicit: « Disciplina tua subvertit"
+    },
+    {
+     "line": 30189,
+     "words": "CALLISTI ET IGNATII XANTIIOPULORUM"
+    },
+    {
+     "line": 50007,
+     "words": "Ὅτι δεῖ πρὸς Θεὸν ἐλπίζειν",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 50219,
+     "words": "Μέθοδος φυσιχὴ περὶ τῆς ἔνδον καρδίας",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan's text stops after a passage on love, and another author's chapters follow. The 1893 Philokalia prints much more of this work after that passage.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32066,
+     "words": "ἀξιύσσι ἡμᾶς ὁ Θεὸ, φθάσαι."
+    },
+    {
+     "line": 32114,
+     "words": "CAPITULA DE PRECATIONE."
+    },
+    {
+     "line": 55800,
+     "words": "ταξίαις, εὔταχτοι ὄντες",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 56206,
+     "words": "Τέλος τῶν χατὰ πλάτος πασῶν ὑποθέσεων",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "At least two stretches of the scan are printed twice, so page order and line count are no guide to how much survives here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29441,
+     "words": "servans tanquam regulam et stateram infallibilem"
+    },
+    {
+     "line": 29731,
+     "words": "servans tanquam regulam εἰ stateram infallibilem"
+    },
+    {
+     "line": 30609,
+     "words": "45. Per quinque operationes"
+    },
+    {
+     "line": 30953,
+     "words": "45. Per quinque operationes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The work argues by quoting earlier writers by name, among them Isaac, Diadochus, Hesychius and John Climacus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30036,
+     "words": "Et pium Isaac"
+    },
+    {
+     "line": 31250,
+     "words": "sauctus Diadochus"
+    },
+    {
+     "line": 31343,
+     "words": "llesychius, Christum Jesum"
+    },
+    {
+     "line": 31353,
+     "words": "Cliwacicus vero Jesuw solum dicens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The 1893 Philokalia's notice says Kallistos flourished under Andronicus II Palaeologus, and names the year 1360.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47979,
+     "words": "σιν φέρων τοὐυϑανθοπούλου",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 47982,
+     "words": "λιοστὸν τριαχοσιοστὸν ἐξηχοστὸν",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The same notice says Kallistos learned from a Saint Gregory (surname damaged), trained on Athos, was Ignatios's closest friend, and became patriarch of Constantinople.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47983,
+     "words": "ἔτος: μαθητεύσας δὲ τῷ",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 47993,
+     "words": "ὁ Αγιώτατος Π]ατριάρ",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 47999,
+     "words": "φίλτατος, ὡς μίαν ψυχὴν δοκεῖν εἶναι",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "That notice quotes Symeon of Thessalonica, who praises the two authors' book of a hundred chapters on the Jesus prayer.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48088,
+     "words": "Φησὶ δέ που περὶ τουτωνὶ τῶν δύω",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 48107,
+     "words": "ἐν ἑχατὸν Κεφαλαίοις",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's title and opening chapters, lines 28879-29107, and the 1893 Philokalia notice, file lines 47970-48110, for where the rule was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why they write, and why anyone needs a written rule",
+   "ref": "Chapters 1-3",
+   "lines": [
+    28920,
+    29107
+   ],
+   "anchor": {
+    "line": 29025,
+    "words": "fili spiritsalis ac valde dilecte"
+   },
+   "speaker": "Kallistos and Ignatios, speaking together",
+   "questions": [],
+   "establishes": "People ought to be taught by God directly but have turned aside and need one another's help. The authors answer a spiritual son's request, fearing the judgment on the servant who hid his talent.",
+   "limit": "A preface by two monks to a monastic reader. The Latin and Greek are damaged in places."
+  },
+  {
+   "id": "p2",
+   "label": "Keeping the commandments uncovers the grace of baptism",
+   "ref": "Chapters 4-8",
+   "lines": [
+    29108,
+    29431
+   ],
+   "anchor": {
+    "line": 29316,
+    "words": "verti ad eam, quz primum per baptisma"
+   },
+   "speaker": "Kallistos and Ignatios, quoting Scripture, Mark and an unnamed earlier teacher",
+   "questions": [
+    "C4.S5",
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Baptism gives grace complete. Passions and worldly care cover it, but repentance and keeping the commandments uncover it again. Every good work starts with calling on Jesus in faith.",
+   "limit": "One rule's theology of grace and effort, for monks. The scan loses most of chapter 4 and the start of chapter 5."
+  },
+  {
+   "id": "p3",
+   "label": "A way of breathing with the Jesus prayer",
+   "ref": "Chapter 19 (numbering from the 1893 Philokalia)",
+   "lines": [
+    30189,
+    30329
+   ],
+   "anchor": {
+    "line": 30212,
+    "words": "in cellula sedens tranquilla"
+   },
+   "speaker": "A quoted 'blessed Father' (the 1893 Philokalia names Nikephoros the Monk), then the authors",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The monk sits in a quiet cell, leads the mind with the breath into the heart, and repeats 'Lord Jesus Christ, Son of God, have mercy on me' without ceasing.",
+   "limit": "The method is quoted from an earlier teacher and offered to monks under this rule. The scan's lead-in is missing; the attribution comes from the other print."
+  },
+  {
+   "id": "p4",
+   "label": "A beginner's five works in the cell",
+   "ref": "Chapters 45-47 (the last cut short)",
+   "lines": [
+    30933,
+    31151
+   ],
+   "anchor": {
+    "line": 30980,
+    "words": "somni et aliorum sensibilium, intra cellu"
+   },
+   "speaker": "Kallistos and Ignatios, quoting Isaac and Maximus",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Night and day the beginner moves between prayer joined to the breath, psalms, reading, painful memory of sins with thought of judgment, and light manual work against listlessness.",
+   "limit": "A programme for beginners in stillness, not for Christians generally. The scan prints part of this stretch twice."
+  },
+  {
+   "id": "p5",
+   "label": "Witnesses for calling on Jesus without ceasing",
+   "ref": "Chapters 49-52, with gaps",
+   "lines": [
+    31160,
+    31520
+   ],
+   "anchor": {
+    "line": 31353,
+    "words": "Cliwacicus vero Jesuw solum dicens"
+   },
+   "speaker": "Kallistos and Ignatios, citing Chrysostom, Diadochus, Hesychius, Climacus, Carpathius and apostles",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The authors gather earlier sayings to show that the name of Jesus is to be joined to thought and breath continually, and trace the prayer's words to Peter, Paul and John.",
+   "limit": "A chain of chosen authorities making the authors' case; tracing the prayer to the apostles is their argument. The scan opens mid-quotation and loses text after chapter 50 begins."
+  },
+  {
+   "id": "p6",
+   "label": "Prayer not yet pure, pure prayer, and the warmth of heart",
+   "ref": "Chapters 53-55 (the last cut short)",
+   "lines": [
+    31523,
+    31760
+   ],
+   "anchor": {
+    "line": 31561,
+    "words": "ardor in corde, secumlum illud"
+   },
+   "speaker": "Kallistos and Ignatios, citing Hesychius, Climacus and others",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "Prayer disturbed by images can grow steady with effort; from steady prayer comes a warmth in the heart, then tears, peace and contemplation.",
+   "limit": "A monastic account of what these authors expect in prayer, built largely from quotations."
+  },
+  {
+   "id": "p7",
+   "label": "Love that carries a person out of himself",
+   "ref": "The chapter on love that comes just before the one on communion in the 1893 Philokalia",
+   "lines": [
+    31935,
+    32068
+   ],
+   "anchor": {
+    "line": 32034,
+    "words": "Hac spirituali ebrietate ebrii"
+   },
+   "speaker": "Isaac, quoted at length",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The love of God is described as fire and drunkenness that changes face and body, takes away fear of death, and is seen in the apostles and martyrs.",
+   "limit": "These are Isaac's words chosen by the authors, not their own; the text stops here in this scan."
+  }
+ ]
+}

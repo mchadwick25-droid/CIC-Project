@@ -1,0 +1,513 @@
+{
+ "schema_version": 1,
+ "work_key": "eucherius-lyon-de-laude-eremi-migne-pl50/de-laude-eremi-ad-hilarium-lirinensem-presbyterum-in-praise",
+ "file": "eucherius-lyon_de-laude-eremi_migne-pl50.txt",
+ "title": "In praise of the desert: Eucherius's letter to Hilary of Lerins",
+ "row_ids": [
+  "eucherius-lyon_de-laude-eremi_migne-pl50--de-laude-eremi-ad-hilarium-lirinensem-presbyterum-in-praise"
+ ],
+ "work_lines": [
+  18,
+  791
+ ],
+ "in_brief": "A Latin letter praising the desert life, written by Eucherius to Hilary, who had gone back to the desert. It gathers biblical desert stories, then praises solitude and the monks of Lerins. The held Migne scan is rough, its columns are mixed, and the ending is missing. Wotke's 1894 edition, held in another file, has the whole letter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Migne heading gives the work to Eucherius, bishop of Lyon, and the damaged opening greeting ends with the name Eucherius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "SANCTI EUCHERII LUGDUNENSIS EPISCOPI DE LAUDE EREMI"
+    },
+    {
+     "line": 28,
+     "words": "gloriosiasimo Hin Anio. EUCHERIUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The heading addresses it to Hilary, presbyter of Lerins. Eucherius calls him young in years but old in character, and says he has poured out his wealth on Christ's poor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "AD HILARIUM LIRINENSEM PRESBYTERUM"
+    },
+    {
+     "line": 57,
+     "words": "Et tu licet omnem jamdudum censum"
+    },
+    {
+     "line": 59,
+     "words": "licet annis juvenem , moribus, senem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Hilary had gone back to the desert, leaving the man he had first followed there, who had been raised to the office of bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Siquidem cum hane primum hospes ingressus es"
+    },
+    {
+     "line": 38,
+     "words": "Nunc vero cum eumdem ascitum ad pon"
+    },
+    {
+     "line": 63,
+     "words": "desertum repetieris, etiam patrem reliquisti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Eucherius says Hilary often asks him to answer his long and eloquent letters more fully, and he now does so by recalling God's grace toward the desert.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "Unde, quia me respondere copiosius"
+    },
+    {
+     "line": 81,
+     "words": "dum recolo multimodam Domini gratiam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The man Hilary had followed is evidently Honoratus, founder of Lerins. The 1613 Lerins chronicle reads the passage so, and Hilary's own sermon tells of returning to the island from Honoratus.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "Nunc vero cum eumdem ascitum ad pon"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 9142,
+     "words": "etiam patrem reliquiftimempe ipfum"
+    },
+    {
+     "file": "hilary-arles_sermo-de-vita-sancti-honorati_migne-pl50.txt",
+     "line": 1814,
+     "words": "ab insula, cui me"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "It probably falls between Honoratus becoming bishop of Arles (426, says one editor) and Hilary becoming bishop there (429, says another).",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "Nunc vero cum eumdem ascitum ad pon"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 15549,
+     "words": "Honoratus was raised to the see of Arles in 426"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43389,
+     "words": "Born about 401, bishop 429, died 449"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The heading's title of bishop is likely later than the letter: one editor makes Eucherius bishop of Lyon only from 434, and a note in Mansi's councils says neither man was yet bishop.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "LUGDUNENSIS EPISCOPI"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 15548,
+     "words": "Eucherius did not become Bishop of Lyons till"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901.txt",
+     "line": 43431,
+     "words": "Neuter enim adhuc erat epifcopus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A letter, headed as a letter or little book, written in praise of the desert: it gathers biblical examples, then praises the desert life and Lerins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "EPISTOLA SEU LIBELLUS"
+    },
+    {
+     "line": 84,
+     "words": "Eremum ergo recte incircumseriptum Dei nosiri"
+    },
+    {
+     "line": 502,
+     "words": "Quis enim enumerare beneficia eremi digne"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It is an admirer's praise. Eucherius says he has seen the holy gatherings at Lerins, calls the island his own Lerins, and asks to be remembered in prayer for his sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 718,
+     "words": "men Lirinum [Vulg. Lerinam] meam honore com"
+    },
+    {
+     "line": 764,
+     "words": "Quos ego illic, Jesu bone"
+    },
+    {
+     "line": 779,
+     "words": "Cum his, obsecro, peccatorum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A held editor reports that Cassian dedicated a part of his Conferences, XI to XVII, to Honoratus and Eucherius together.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 15547,
+     "words": "dedicated to Honoratus and Eucherius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "Magno tu quidem animo egressus dudum de"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Latina volume 50 (1846), scanned by machine without correction. Its two columns are often interleaved and many words are misread.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Patrologia Latina, vol. 50 (Paris: Migne, 1846)"
+    },
+    {
+     "line": 9,
+     "words": "OCR of Migne's two-column page layout is rougher"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The wording varies between witnesses. Migne marks other readings in square brackets; and where Migne has Hilary leave a 'father' on returning to the desert, Wotke's 1894 text has a 'brother'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "[Vulg. vastitate]"
+    },
+    {
+     "line": 63,
+     "words": "etiam patrem reliquisti"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 10229,
+     "words": "reliquisti. at qualem illum quantum"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 10245,
+     "words": "fratrem] patrem H"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held Migne file breaks off mid-word in the last section, though its header says it runs to the farewell. Wotke's edition and the 1613 Lerins chronicle, both held, give the closing words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 790,
+     "words": "Qui cum Israel in eremo commoraris, cum Jesu terram repromis"
+    },
+    {
+     "line": 9,
+     "words": "through its own closing"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 11030,
+     "words": "missionis intrabis. aale in Christo lesa domino nostro"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 36221,
+     "words": "Vale  in  Chriflo  lefu"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Wotke edited the letter from four manuscripts of the twelfth and thirteenth centuries. He traces the other printed editions to one of 1578, whose manuscript was closely related to a very faulty one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 795,
+     "words": "Ad epistulam De Laude Heremi emendandam mihi"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 10200,
+     "words": "Cod. Paris. 2182 s. XIII"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 827,
+     "words": "hic liber uitiis omnis generis abundat"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 837,
+     "words": "ceterae originem duxerunt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Faucher, a monk of Lerins, notes that Gennadius's list omits this letter. From its style and Isidore's testimony he argues that the Eucherius who wrote On Contempt of the World wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35729,
+     "words": "DIONIS ;iVS  FAVCHERIVS"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35751,
+     "words": "Gennadius  non  meminit"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35758,
+     "words": "Eucherius  Epifeopus  Lugdunenfis"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35768,
+     "words": "facere mentionem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Eucherius was writing: the whole held file, lines 1-792, and the closing lines in Wotke's edition (eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 11009-11030)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hilary goes back to the desert and leaves a loved master",
+   "ref": "sections 1-3",
+   "lines": [
+    25,
+    82
+   ],
+   "anchor": {
+    "line": 38,
+    "words": "Nunc vero cum eumdem ascitum ad pon"
+   },
+   "speaker": "Eucherius, writing to Hilary",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Eucherius says Hilary loved the man he left, yet loved solitude somewhat more, and calls that love of the desert nothing but love of God.",
+   "limit": "A friend's praise of another's choice, not Hilary's own account. The columns are interleaved and the greeting is badly damaged.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10213-10279, which has Hilary leave a \"brother\""
+  },
+  {
+   "id": "p2",
+   "label": "Desert events are figures, and also really happened",
+   "ref": "sections 15-16",
+   "lines": [
+    306,
+    353
+   ],
+   "anchor": {
+    "line": 306,
+    "words": "Et hzc quamvis in figuram nostri"
+   },
+   "speaker": "Eucherius, writing to Hilary",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Israel's desert events are handed down as figures of us, with hidden meanings, yet they keep the truth of what happened. The way to the true homeland lies through the desert.",
+   "limit": "One writer's reading, built on Paul's words about the cloud and sea, in praise of the desert. Read the columns with care.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10499-10520"
+  },
+  {
+   "id": "p3",
+   "label": "Christ sought the desert, was tempted, fed crowds and prayed there",
+   "ref": "sections 22-26",
+   "lines": [
+    330,
+    443
+   ],
+   "anchor": {
+    "line": 436,
+    "words": "Idem quoque Dominus Jesus (ut scribitur) in"
+   },
+   "speaker": "Eucherius, writing to Hilary",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Christ, though sinless, sought solitude, so sinners need it more. The devil, who won in paradise, was beaten in the desert. By praying there Christ showed where he wished us to pray.",
+   "limit": "Eucherius draws this lesson from gospel scenes to commend the desert. The lines are about where to pray. The scan mixes in lines on Israel, David and Elijah from sections 15-19.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10575-10658"
+  },
+  {
+   "id": "p4",
+   "label": "God still provides for desert dwellers",
+   "ref": "sections 29-31",
+   "lines": [
+    475,
+    515
+   ],
+   "anchor": {
+    "line": 477,
+    "words": "Nam et nunc cum eremi incolis victus divinitus"
+   },
+   "speaker": "Eucherius, writing to Hilary",
+   "questions": [
+    "C13.S3",
+    "C12.S6"
+   ],
+   "establishes": "God still cares for the desert, he says: unexpected food reaches its dwellers as manna, and water flows from pierced rock. The holy man rightly prefers the desert to kin, children and parents.",
+   "limit": "General praise in a rhetorical letter. These lines report no particular incident and offer no witness for one.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10696-10743"
+  },
+  {
+   "id": "p5",
+   "label": "Desert retreat set above the philosophers' retirement",
+   "ref": "sections 32-33",
+   "lines": [
+    517,
+    545
+   ],
+   "anchor": {
+    "line": 517,
+    "words": "Clari apud veteres szculi hujus viri"
+   },
+   "speaker": "Eucherius, writing to Hilary",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Famous men once withdrew to philosophy; Eucherius calls it far finer to withdraw to the desert for the clearest wisdom, and calls self-restraint a desert of the heart.",
+   "limit": "One writer's comparison. It praises the desert life and does not set out what he took from any philosopher.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10744-10783"
+  },
+  {
+   "id": "p6",
+   "label": "Inner law, hidden light, silence, hymns and the enemy",
+   "ref": "sections 34-39",
+   "lines": [
+    547,
+    673
+   ],
+   "anchor": {
+    "line": 640,
+    "words": "quam jocundz sunt sitientibus Deum"
+   },
+   "speaker": "Eucherius, writing to Hilary",
+   "questions": [
+    "C2.S6",
+    "C7.S4",
+    "C13.S1",
+    "C13.S4"
+   ],
+   "establishes": "Desert dwellers judge even light thoughts, and their hidden virtue still shines out. In silence the mind is stirred toward God, hymns rise, the enemy rages in vain, and angels visit.",
+   "limit": "An idealised picture in high rhetoric. It shows what Eucherius admired, not a record of a timetable or rule. The columns are interleaved.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10785-10903"
+  },
+  {
+   "id": "p7",
+   "label": "Lerins, its leaders and monks, and Hilary's return",
+   "ref": "sections 42-44",
+   "lines": [
+    705,
+    791
+   ],
+   "anchor": {
+    "line": 727,
+    "words": "sum possidentibus se exhibet"
+   },
+   "speaker": "Eucherius, writing to Hilary",
+   "questions": [
+    "C6.S9",
+    "C12.S7"
+   ],
+   "establishes": "Lerins was founded by Honoratus and is now led by Maximus; old men in separate cells have brought the Egyptian fathers to Gaul. Seeking a blessed life, the monks already live it.",
+   "limit": "An admirer's portrait, not a neutral report. The Vincentius named here is called the brother of Lupus. The scan's columns are mixed and it breaks off before the farewell.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10943-11030, including the missing farewell"
+  }
+ ]
+}

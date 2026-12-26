@@ -1,0 +1,488 @@
+{
+ "schema_version": 1,
+ "work_key": "ilarion-kiev-slovo-o-zakone-i-blagodati-chu-rus-go/ilarion-sermon-on-law-and-grace-and-confession-1844",
+ "file": "ilarion-kiev_slovo-o-zakone-i-blagodati-chu-rus_gorskii1844.txt",
+ "title": "Ilarion of Kiev, Sermon on Law and Grace, with his Confession of faith",
+ "row_ids": [
+  "ilarion-kiev_slovo-o-zakone-i-blagodati-chu-rus_gorskii1844--ilarion-sermon-on-law-and-grace-and-confession-1844"
+ ],
+ "work_lines": [
+  101,
+  4209
+ ],
+ "in_brief": "A sermon setting Christian grace against the Mosaic law, praising Vladimir for bringing Rus' to Christ, and ending in prayer. The 1844 editor argues that Ilarion, metropolitan of Kiev, wrote it. His signed confession of faith follows. The edition adds a Russian translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1844 editor argues the sermon should belong to Ilarion, metropolitan of Kiev. He points to its closing prayer, known in 1555 under Ilarion's name, its likeness to his confession, and its quality.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 706,
+     "words": "должно принадлежать Илар!ову Митрополиту"
+    },
+    {
+     "line": 694,
+     "words": "Митрополита Шларона Рус"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The confession of faith names its own author: Ilarion, monk and priest, consecrated and enthroned as metropolitan in Kiev in 6559 (1051), in Kagan Yaroslav's time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2605,
+     "words": "Азъ, милостио челов$колюбивааго Бога, мнихъ и"
+    },
+    {
+     "line": 2610,
+     "words": "Быша же си въ лёто язфню"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates the sermon to Yaroslav's lifetime. It speaks of his wife Irina, who he says died in 1050, as living, and names a gate church that Nestor puts under 1037.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "чалась 1050 г. а)"
+    },
+    {
+     "line": 206,
+     "words": "Все с1е могло быть"
+    },
+    {
+     "line": 227,
+     "words": "упоминается о создани церкви"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preacher says he writes not for the ignorant but for people richly fed on the sweetness of books, God's sons and heirs of the heavenly kingdom, not enemies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2688,
+     "words": "Мы пишемъ не для"
+    },
+    {
+     "line": 2697,
+     "words": "книжною сладостио, не для враговъ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The heading announces three things: a discourse on the law and on grace and truth, praise of Vladimir, and a prayer to God from the whole land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1136,
+     "words": "О законз Моисеомъ даннбмъ ему"
+    },
+    {
+     "line": 1146,
+     "words": "и молитва къ Богу отъ всеа земля нашеа"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preacher states his subject: the law given through Moses, and the grace and truth that came through Jesus Christ. He then honours Vladimir, by whom his people were baptised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2699,
+     "words": "Здфсь мы будемъ"
+    },
+    {
+     "line": 3302,
+     "words": "Прославимъ и мы, по силё нашей"
+    },
+    {
+     "line": 1145,
+     "words": "оть негоже крещени быхомъ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The sermon speaks as a Christian of Rus'. It gives thanks that the new faith has reached his people and sets Christians sharply above Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3134,
+     "words": "Такъ и было. Вфра благодатная распространилась"
+    },
+    {
+     "line": 3139,
+     "words": "а Тудея молчитъ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The sermon is strongly hostile to Jews: it says they are cast off and cursed, and reads Jerusalem's destruction and their scattering as God's wrath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3139,
+     "words": "а Тудея молчитъ"
+    },
+    {
+     "line": 3048,
+     "words": "пришелъ на нихъ гнЪвъ Бож!Й"
+    },
+    {
+     "line": 3087,
+     "words": "Римляне, плЪнили Черусалимъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermon is printed in Church Slavonic, followed by a Russian translation. The translation is the edition's rendering, not Ilarion's own words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1136,
+     "words": "О законз Моисеомъ даннбмъ ему"
+    },
+    {
+     "line": 2621,
+     "words": "О закон, данномъ чрезъ Моисея"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The editor printed the sermon from a Synodal Library manuscript, No. 591, on paper, probably sixteenth-century, with variant readings from three other copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "писи Сунодальной биботеки"
+    },
+    {
+     "line": 146,
+     "words": "роятно ‚ въ ХУТ в., разными почерками"
+    },
+    {
+     "line": 911,
+     "words": "водимъ разныя чтен!я"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Of four copies the editor saw, three lack the long closing address to Vladimir and prayer. He explains the cuts by their references to Yaroslav's living family.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "Шзъ четырехъ списковъ"
+    },
+    {
+     "line": 217,
+     "words": "могла быть произнесена такая молитва"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Others reused the sermon. The editor says a Volhynian chronicler borrowed its praise of Vladimir for two later princes; Cross, in 1930, says the Primary Chronicle took Biblical quotations from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "лЬтописець Волынск:й в"
+    },
+    {
+     "line": 235,
+     "words": "воспользовался, съ нЪкоторою перемфною"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5810,
+     "words": "but borrowed bodily from the Slovo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor quotes Nestor's chronicle: Ilarion was a good, bookish, fasting priest at Berestovo who dug a small cave, and Yaroslav made him metropolitan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 746,
+     "words": "въ нихъ же бу"
+    },
+    {
+     "line": 753,
+     "words": "Посемъ же вложи Богъь въ сердце Князю"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor knows very little about Ilarion himself. He notes that the chronicle does not say how long he governed, and that another metropolitan appears later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "СОвёдЬнй о самомъ Илар1онз"
+    },
+    {
+     "line": 759,
+     "words": "Вотъ все, чтб известно 0бъ Шлар!онз"
+    },
+    {
+     "line": 824,
+     "words": "Епископовъ. Долго ли"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file is uncorrected machine-read text of pre-reform Russian and Slavonic print, with many garbled letters. Check any quotation against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "ПРЕДУВЬДОИЛЕНИЕ."
+    },
+    {
+     "line": 143,
+     "words": "Въ такомъ полномъ видЪ опо находится"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Cross, in 1930, thought the sermon was apparently prompted by discussions about making Vladimir a saint, and whether his conversion came from Greek influence or his own initiative.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5802,
+     "words": "apparently inspired by contemporary discussions regarding the canon"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's foreword (lines 101-890), sermon heading, Russian translation (lines 2621-3868) and notes; the church or occasion where it was delivered"
+  },
+  {
+   "field": "language",
+   "looked_in": "editor's foreword (lines 101-890); who made the Russian translation"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Law and grace as Hagar and Sarah",
+   "ref": "Russian translation, sermon, early part",
+   "lines": [
+    2704,
+    2875
+   ],
+   "anchor": {
+    "line": 2706,
+    "words": "Образъ закона и"
+   },
+   "speaker": "The preacher (Ilarion, on the editor's argument)",
+   "questions": [
+    "C4.S1",
+    "C5.S2c",
+    "C11.S1"
+   ],
+   "establishes": "The preacher reads Hagar and Sarah, Ishmael and Isaac, as law and grace: the law came first and passes; grace frees and brings salvation to all peoples.",
+   "limit": "One sermon's figural reading, in the edition's Russian translation. It is sharply hostile to Jews and states their place only from the Christian side."
+  },
+  {
+   "id": "p2",
+   "label": "Christ as true man and true God",
+   "ref": "Russian translation, sermon",
+   "lines": [
+    2950,
+    3012
+   ],
+   "anchor": {
+    "line": 2964,
+    "words": "какъ вошелъ, единъ сый отъ Троицы"
+   },
+   "speaker": "The preacher (Ilarion, on the editor's argument)",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "A long series of paired lines: Christ acts as man and as God, from the womb to the tomb, in two natures.",
+   "limit": "A preacher's rhetorical confession of doctrine, in translation. It shows what was proclaimed, not what hearers understood."
+  },
+  {
+   "id": "p3",
+   "label": "The faith reaches Rus' and the idols give way",
+   "ref": "Russian translation, sermon",
+   "lines": [
+    3134,
+    3235
+   ],
+   "anchor": {
+    "line": 3134,
+    "words": "Вфра благодатная распространилась"
+   },
+   "speaker": "The preacher (Ilarion, on the editor's argument)",
+   "questions": [
+    "C6.S9",
+    "C11.S1"
+   ],
+   "establishes": "The preacher describes his own people's turn from idols and sacrifice to churches and the Eucharist, holding the tradition of the seven councils.",
+   "limit": "A celebration from inside the church. Its picture of pagan life is a preacher's contrast, and it curses Jews."
+  },
+  {
+   "id": "p4",
+   "label": "Vladimir's conversion and the baptism of the land",
+   "ref": "Russian translation, praise of Vladimir",
+   "lines": [
+    3289,
+    3405
+   ],
+   "anchor": {
+    "line": 3373,
+    "words": "крестились, —если кто и не по любви"
+   },
+   "speaker": "The preacher (Ilarion, on the editor's argument)",
+   "questions": [
+    "C6.S9",
+    "C7.S1",
+    "C9.S5"
+   ],
+   "establishes": "The preacher tells how Vladimir heard of the Greek faith, was baptised as Basil and ordered all baptised; some obeyed from fear of the ruler.",
+   "limit": "Praise of a ruler in the reign of his son, by the editor's dating. It is a panegyric, not a neutral account.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "Belief without seeing, and Vladimir's almsgiving",
+   "ref": "Russian translation, praise of Vladimir",
+   "lines": [
+    3407,
+    3511
+   ],
+   "anchor": {
+    "line": 3486,
+    "words": "и грьхи твоя милостынями"
+   },
+   "speaker": "The preacher (Ilarion, on the editor's argument), addressing the dead Vladimir",
+   "questions": [
+    "C4.S7",
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Vladimir is praised for believing without seeing Christ or an apostle, and for alms that the preacher links, through Daniel, to the redeeming of sins.",
+   "limit": "Praise addressed to one ruler. It shows the preacher's view of alms, not a full teaching on forgiveness.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Vladimir called to see his heirs and city",
+   "ref": "Russian translation, praise of Vladimir",
+   "lines": [
+    3566,
+    3706
+   ],
+   "anchor": {
+    "line": 3640,
+    "words": "смотри на возрастающее Х рист1анство"
+   },
+   "speaker": "The preacher (Ilarion, on the editor's argument)",
+   "questions": [
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "The preacher calls Vladimir to see Yaroslav, Saint Sophia, a city lit with icons, incense and hymns, and asks him to pray for land and son.",
+   "limit": "An idealised picture of Kiev and the ruling house, praising a living prince. It asks a dead ruler for his prayers."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer of the new flock for mercy",
+   "ref": "Russian translation, closing prayer",
+   "lines": [
+    3709,
+    3868
+   ],
+   "anchor": {
+    "line": 3717,
+    "words": "Мы бо людбе Твои, и овцы"
+   },
+   "speaker": "The preacher praying for his people (Ilarion, on the editor's argument)",
+   "questions": [
+    "C7.S3",
+    "C7.S7"
+   ],
+   "establishes": "A prayer as a flock newly gathered from idolatry: it confesses sin, asks protection from war, famine and captivity, and seeks help through Mary and the saints.",
+   "limit": "A set prayer in the first person plural. The editor finds nearly the same prayer in an old New Year service."
+  },
+  {
+   "id": "p8",
+   "label": "Ilarion's confession of faith",
+   "ref": "Russian translation, Confession",
+   "lines": [
+    3874,
+    3997
+   ],
+   "anchor": {
+    "line": 3951,
+    "words": "Върую и въ семь Соборовъ"
+   },
+   "speaker": "Ilarion, by name in the signature",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "Ilarion confesses the Trinity, Christ in two natures, seven councils, Mary as God-bearer, icons, relics and the catholic and apostolic church, then signs.",
+   "limit": "A formal statement of one man's faith; the editor thinks it was written at his consecration. The text here is the edition's translation."
+  }
+ ]
+}

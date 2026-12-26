@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "faustus-riez-de-gratia-and-collected-works-engelbr/de-gratia-libri-duo-two-books-on-grace",
+ "file": "faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+ "title": "Faustus of Riez, Two Books on the Grace of God",
+ "row_ids": [
+  "faustus-riez_de-gratia-and-collected-works_engelbrecht1891--de-gratia-libri-duo-two-books-on-grace"
+ ],
+ "work_lines": [
+  3538,
+  8084
+ ],
+ "in_brief": "A Latin treatise in two books by Faustus of Riez, written after church councils on predestination. It argues that God's grace and human effort must be held together, against Pelagius on one side and grace-alone teaching on the other. The text has gaps.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication names Faustus as writer. Gennadius, in a held English translation, lists an excellent work on God's grace by Faustus, abbot of Lerins and then bishop of Riez.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3555,
+     "words": "leoxtio papae FAUSTUS."
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43694,
+     "words": "an excellent work, On the grace of God, through which we are"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43684,
+     "words": "first abbot of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work opens with a dedicatory letter to Bishop Leontius. The 1891 editor identifies him as the bishop of Arles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3555,
+     "words": "Domino beatissimo ac reuerentissimo leoxtio papae"
+    },
+    {
+     "line": 506,
+     "words": "Arelate concilium illud habitum esse ex epistula apparet,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Faustus says Leontius's council against the error of predestination gave him its discussions to set in order. After Arles had signed, a synod at Lyons required additions because new errors were found.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3560,
+     "words": "praedestiuationis errore coiicilium suminoniiii"
+    },
+    {
+     "line": 3562,
+     "words": "conlatioiie publica doctissinie protulistis,"
+    },
+    {
+     "line": 3626,
+     "words": "in quo quideni opusculo post Areh^tensis"
+    },
+    {
+     "line": 3628,
+     "words": "synodus Lugdunensis exegit."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "A decree under Pope Gelasius's name lists Faustus's works as apocryphal. The 1891 editor argues the entry was added later, since the bishops and popes who soon opposed Faustus's teaching never mention it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 583,
+     "words": "atque locum illum in decreto Gelasii I. papae"
+    },
+    {
+     "line": 587,
+     "words": "Fausti doctrinam impugnauerunt episcopi et papae, silentio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Other letters in the volume show Faustus urging a presbyter, Lucidus, to give up views on predestination, and Lucidus later condemning them as a recent council had decreed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10952,
+     "words": "Graiidis Caritas est paruiii oauti fratris errorem per dei gra-"
+    },
+    {
+     "line": 11167,
+     "words": "iuxta praedicandi recentia statuta concilii damno"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1891 editor reckons, from the careers of the bishops present, that the Arles council met about 473, the Lyons synod soon after, and that the books could be out by 474.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "concilium Arelatense anno fere 473 habitum esse puto"
+    },
+    {
+     "line": 562,
+     "words": "publici iuris fecit, anno 474 iam editi esse poterant,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a theological treatise in two books, divided into chapters, many of which state an opposing claim and then answer it from scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3653,
+     "words": "III. Contra hoc, qiiod dicunt."
+    },
+    {
+     "line": 6179,
+     "words": "I. Ci)iitra lioc, quod impio asscnmt a Jco"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Faustus argues against two errors at once: one preaching grace alone, the other human labour alone. Joined together, he says, the two sides of scripture give the whole faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3749,
+     "words": "hoc itaque loco gemiiii iuter se conluctaiitur errores,"
+    },
+    {
+     "line": 3764,
+     "words": "si dissidentes remoueas et dicta coniuugas,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Gennadius sums up the work's teaching: God's grace always invites, goes before and helps our will, and what free will gains is grace's gift, not its own merit.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43697,
+     "words": "grace of God always invites"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43699,
+     "words": "not its own desert, but the gift of grace"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Faustus says he treated foreknowledge and predestination at some length so that hard points would be clearer to slower readers, and that he relied on the force of testimonies rather than lofty style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3620,
+     "words": "latius uteumque sermonem"
+    },
+    {
+     "line": 3622,
+     "words": "l)antur obscura absolutiora tardioribus redderentur."
+    },
+    {
+     "line": 3625,
+     "words": "uirtute eontenti absque sublimitate"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Language: lat"
+    },
+    {
+     "line": 3718,
+     "words": "QUOD PELAGIl SENSUS, QUl GRATIAM NEGAIJIT,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Engelbrecht's 1891 edition (CSEL 21) prints the two books from a single Paris manuscript of the ninth century; he says earlier editions all rest on it too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3544,
+     "words": "P -= codex Parisiiius lat. 21tJG saoc. Villi."
+    },
+    {
+     "line": 1545,
+     "words": "Quotquot exstant editiones libroruni de gratia, uno eodice"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor says that manuscript has unmarked gaps: nearly all of Book I, chapter 15, and Book II, chapter 7, among others. He prints two reports of lost passages from Maxentius, a critic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1403,
+     "words": "deest enim totuin"
+    },
+    {
+     "line": 1405,
+     "words": "capitulum VII libri posterioris integrum"
+    },
+    {
+     "line": 1408,
+     "words": "in nostro codice solis oculis dlscerni possunt,"
+    },
+    {
+     "line": 8045,
+     "words": "desumpta sunt, quae loannes Maxentius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text, with apparatus mixed into the Latin. Check any word or number against the page before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR noise typical of Latin critical editions"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor reports later attacks: Scythian monks around 520 in Constantinople, one of whom set passages beside Augustine, and seven books by Fulgentius against Faustus, now lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 590,
+     "words": "Orta enim inter monaclios Scytliicos anno fero 520"
+    },
+    {
+     "line": 611,
+     "words": "dicit et complures locos ex libris de gratia allatos cum s. Augustini"
+    },
+    {
+     "line": 622,
+     "words": "sed Fulgentius postea aduersus duos libros Fausti"
+    },
+    {
+     "line": 628,
+     "words": "qui nunc deperditi sunt."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Its orthodoxy was disputed. Words the editor traces to Maxentius say Faustus drew salvation from nature, not Christ. The editor denies he was Semipelagian and calls suspect phrases good-faith error.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 639,
+     "words": "Faustus uero iste ita liberum Christ ianum arbitrium docere"
+    },
+    {
+     "line": 664,
+     "words": "neque Semipelagianum fuisse neque a Caesario"
+    },
+    {
+     "line": 666,
+     "words": "esse, quae uero doctrinam Semipelagianani in eins operibus"
+    },
+    {
+     "line": 667,
+     "words": "olent, haec non haeretici peruicacis sed hominis bona fide"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the work was written: the prologue, lines 3548-3628, and the editor's account of its occasion and date, lines 464-578"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Faustus was asked to write",
+   "ref": "Prologue, letter to Leontius",
+   "lines": [
+    3548,
+    3628
+   ],
+   "anchor": {
+    "line": 3627,
+    "words": "concilii subscriptioneni nouis erroribus deprehensis adiei aliqua"
+   },
+   "speaker": "Faustus, writing to Leontius",
+   "questions": [
+    "C6.S3",
+    "C4.S3"
+   ],
+   "establishes": "A council condemned an error about predestination; Leontius asked Faustus to write it up; a second synod at Lyons required additions.",
+   "limit": "The author's own account of his commission. It gives one side of the dispute and does not let the opponents speak."
+  },
+  {
+   "id": "p2",
+   "label": "Two errors: grace alone and labour alone",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    3718,
+    3839
+   ],
+   "anchor": {
+    "line": 3764,
+    "words": "si dissidentes remoueas et dicta coniuugas,"
+   },
+   "speaker": "Faustus",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Faustus rejects both Pelagius, who trusts labour without grace, and preachers of grace alone, and holds that effort must be joined to God's help.",
+   "limit": "His framing of both opponents. The description of the grace-alone position is a critic's, not its holders' own."
+  },
+  {
+   "id": "p3",
+   "label": "Against Pelagius on death and infant baptism",
+   "ref": "Book I, chs. 1-2",
+   "lines": [
+    3841,
+    4093
+   ],
+   "anchor": {
+    "line": 3936,
+    "words": "itaque ut posset assererc paruulos liaptisiuo non egere,"
+   },
+   "speaker": "Faustus, restating and answering Pelagius",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Faustus holds that death entered through sin, not creation, and that even baptised parents pass on original sin by bodily descent. He says Pelagius denied inherited sin so as to claim infants need no baptism.",
+   "limit": "Pelagius's views come through an opponent. The account of how sin is passed on is Faustus's own, and he adds that he does not condemn marriage."
+  },
+  {
+   "id": "p4",
+   "label": "Free will weakened but not destroyed",
+   "ref": "Book I, ch. 8",
+   "lines": [
+    4580,
+    4677
+   ],
+   "anchor": {
+    "line": 4585,
+    "words": "humanae mentis arbitrium? adtenuata libertas eins ita gratiae"
+   },
+   "speaker": "Faustus, answering a question he puts in an opponent's mouth",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Weakened free choice needs grace more, as a long-sick person needs support; it lost vigour but did not perish. He does not make effort equal to grace, but sets grace far above it.",
+   "limit": "One bishop's teaching in a controversy. It is argument from scripture and analogy, not a church-wide definition."
+  },
+  {
+   "id": "p5",
+   "label": "Unbaptised infants, and those lost after baptism",
+   "ref": "Book I, chs. 13-14",
+   "lines": [
+    5588,
+    5700
+   ],
+   "anchor": {
+    "line": 5588,
+    "words": "sed dicis: si praedestinatio non est, cur in paruulis"
+   },
+   "speaker": "Faustus, answering objectors",
+   "questions": [
+    "C4.S2",
+    "C3.S7",
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "Asked why some infants die unbaptised, he calls the question a probing of hidden things. Baptised people who perish did believe, he says, but would not join labour to the gift of grace.",
+   "limit": "The infant question is set aside rather than solved. The chapter breaks off where the manuscript has a gap."
+  },
+  {
+   "id": "p6",
+   "label": "Christ died for all",
+   "ref": "Book I, ch. 16",
+   "lines": [
+    5727,
+    5961
+   ],
+   "anchor": {
+    "line": 5735,
+    "words": "esse, hoc omnimodis catholica detestatur ecclesia."
+   },
+   "speaker": "Faustus",
+   "questions": [
+    "C1.S3",
+    "C4.S3"
+   ],
+   "establishes": "Faustus says the Catholic church detests the claim that Christ did not take flesh and die for everyone, and compares redemption to ransoming a captive city some refuse to leave.",
+   "limit": "His account of what opponents say and of what the church holds, within this controversy."
+  },
+  {
+   "id": "p7",
+   "label": "Foreknowing is not predestining",
+   "ref": "Book II, chs. 2-3",
+   "lines": [
+    6325,
+    6522
+   ],
+   "anchor": {
+    "line": 6425,
+    "words": "Apostolus ait: quos praesciuit et praedestiuauit"
+   },
+   "speaker": "Faustus",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God's foreknowledge does not force human acts, as an eye does not cause what it sees; predestination assigns reward or judgement according to what is foreknown.",
+   "limit": "One side's argument from reason and scripture. The objections he answers are given in his own wording."
+  },
+  {
+   "id": "p8",
+   "label": "Salvation among the nations before Christ",
+   "ref": "Book II, ch. 10",
+   "lines": [
+    7394,
+    7518
+   ],
+   "anchor": {
+    "line": 7397,
+    "words": "Sed dicis naturalia bona eommeraoranda non esse,"
+   },
+   "speaker": "Faustus, answering an objector",
+   "questions": [
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "He defends God-given natural goods and a law of nature, pointing to Abraham, Job's friends and Rahab as people who came to salvation from among the gentiles.",
+   "limit": "An argument with an opponent, built on biblical figures. How far he would extend it to others is not settled by these lines.",
+   "read_with": "The next chapter, from line 7522, on gentiles knowing the one God, and Maxentius's hostile report at lines 8079-8084."
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/gesta-cum-emerito-donatista",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "The record of Augustine's meeting with the Donatist bishop Emeritus at Caesarea",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--gesta-cum-emerito-donatista"
+ ],
+ "work_lines": [
+  72034,
+  73255
+ ],
+ "in_brief": "A written record of a public meeting in the great church at Caesarea in Mauretania in 418. Augustine challenges Emeritus, the town's Donatist bishop, who says very little. The Catholic bishops' letter from before the 411 conference is read out, and Augustine presses the Donatists' own quarrel with the Maximianists.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a record of a church meeting, with named speakers and a note-taker who was writing down what was said.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72055,
+     "words": "episcopus ecclesiae catholicae dixit"
+    },
+    {
+     "line": 72201,
+     "words": "dixit notario qui excipiebat"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The record is counted among Augustine's works; most of it is his speaking. Alypius reads out a letter, and Emeritus speaks briefly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72793,
+     "words": "ecclesiastica gesta testantur, quae in meis"
+    },
+    {
+     "line": 72241,
+     "words": "Alypius episcopus ecclesiae catholicae epistulam recitauit"
+    },
+    {
+     "line": 72194,
+     "words": "Emeritus episcopus partis Donati"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The heading in Petschenig's text dates it 20 September 418. The Retractations quotes a heading with 21 September and a different second consul. Petschenig and Monceaux accept 20 September.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72046,
+     "words": "Gloriosissirais imperatoribus Honorio duodecimo"
+    },
+    {
+     "line": 72047,
+     "words": "duodecimo Kalendas Octobres Caesareae"
+    },
+    {
+     "line": 72801,
+     "words": "XI Kalendas Octolrris"
+    },
+    {
+     "line": 60780,
+     "words": "contra prima uerba Gestorum"
+    },
+    {
+     "line": 60750,
+     "words": "Anno 418 a. d. XII Kal. Octobres"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 26190,
+     "words": "20 septembre 418"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "It took place at Caesarea in Mauretania, in the exedra (an apse or hall) of the greater church, before bishops, clergy and a very large congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72047,
+     "words": "Kalendas Octobres Caesareae"
+    },
+    {
+     "line": 72052,
+     "words": "et ceteris episcopis in exedram processissent"
+    },
+    {
+     "line": 72053,
+     "words": "uniuerso clero ac frequentissima plebe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Augustine addresses lifelong Catholics, former Donatists who had joined them, and any present who still doubted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72055,
+     "words": "Fratres carissimi, qui ab"
+    },
+    {
+     "line": 72057,
+     "words": "quicumque ad catholicam ex"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Augustine later explains that need took him to Mauretania, where he met Emeritus, one of the seven who had defended the Donatists at the 411 conference.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72783,
+     "words": "Aliquanto post conlationera"
+    },
+    {
+     "line": 72787,
+     "words": "Donatistarum episcopum, uidimus, unum scilicet"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is the Catholic side's record. Augustine reports how Emeritus stayed silent; Possidius likewise says Emeritus was defeated.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 72794,
+     "words": "ubi non inueniens, quid responderet, totum"
+    },
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 2683,
+     "words": "that Emeritus was defeated"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "It follows a sermon Augustine had preached two days earlier with Emeritus in the church, which he recalls at the start.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72061,
+     "words": "quando uenit ad hanc ciuitatem"
+    },
+    {
+     "line": 72092,
+     "words": "allocutus sum dilectionem uestram"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The record is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72046,
+     "words": "Gloriosissirais imperatoribus Honorio duodecimo"
+    },
+    {
+     "line": 72781,
+     "words": "GESTA CUM EMERITO DONATISTA, LIBER UNUS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Petschenig's Latin text (CSEL 53, 1910). He knew one manuscript, from thirteenth-century Grenoble. He calls it very late and of little profit, yet follows it, and also uses the Froben printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "Vol. LIII (Pars III, MDCCCCX"
+    },
+    {
+     "line": 60764,
+     "words": "Gratianopolitanus 152"
+    },
+    {
+     "line": 60765,
+     "words": "et recentissimus est et fructus exigui"
+    },
+    {
+     "line": 60797,
+     "words": "itaque r praetuli"
+    },
+    {
+     "line": 60801,
+     "words": "editionem Frobenianam etiam ad haec"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text begins at line 72046. Lines 72811 to 73214 repeat pages 188-196 of the scan; cite the first copy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 72381,
+     "words": "episcopatum pro Christi unitate deponere"
+    },
+    {
+     "line": 72819,
+     "words": "episcopatum pro Christi unitate deponere"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The record takes in other documents: the Catholic bishops' letter to Marcellinus before the 411 conference, and the Donatist council of Bagai's sentence on the Maximianists, which the editor says Augustine quotes by memory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72235,
+     "words": "dignamini prius audire ante collationem quas litte"
+    },
+    {
+     "line": 72244,
+     "words": "tribuno et notario Marcellino"
+    },
+    {
+     "line": 72597,
+     "words": "sententiam concilii Bagaitani ex memoria recitat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Petschenig warns that the bishops' letter reads very differently here from the edition of Augustine's letters, which follows a ninth-century manuscript. He printed this manuscript's version rather than mix the two.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60787,
+     "words": "non minor est dis"
+    },
+    {
+     "line": 60790,
+     "words": "qui eam ad fidem codicis Parisiensis 1546"
+    },
+    {
+     "line": 60797,
+     "words": "itaque r praetuli"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opening: why Augustine speaks",
+   "ref": "Section 1",
+   "lines": [
+    72046,
+    72106
+   ],
+   "anchor": {
+    "line": 72063,
+    "words": "frater noster Emeritus Donatistarum adhuc"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine tells how Emeritus came to town, went with him into the church, and stayed Donatist after a sermon; he says no one living is to be despaired of.",
+   "limit": "His own account of the two days before, told to his congregation."
+  },
+  {
+   "id": "p2",
+   "label": "Emeritus is asked to speak",
+   "ref": "Sections 2-4",
+   "lines": [
+    72108,
+    72239
+   ],
+   "anchor": {
+    "line": 72195,
+    "words": "indicant si uictus sum aut uici"
+   },
+   "speaker": "Augustine and Emeritus",
+   "questions": [],
+   "establishes": "Augustine invites Emeritus to say whether power or truth defeated him in 411; Emeritus answers in a few words and then stays silent.",
+   "limit": "The record is the Catholic side's. It cannot tell us why Emeritus said little."
+  },
+  {
+   "id": "p3",
+   "label": "The Catholic bishops' offer to share or give up their sees",
+   "ref": "Sections 5-7",
+   "lines": [
+    72241,
+    72478
+   ],
+   "anchor": {
+    "line": 72262,
+    "words": "demonstrare potuerint, nullos apud eos honores"
+   },
+   "speaker": "Alypius reading the Catholic bishops' letter to Marcellinus; Augustine commenting",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The Catholic bishops wrote that if proved wrong they would give up office; if proved right, Donatist bishops could keep theirs, sharing it, or both would step down. Augustine says scarcely two objected.",
+   "limit": "A letter in all the Catholic bishops' name, sent before the 411 conference, and Augustine's memory of the debate about it."
+  },
+  {
+   "id": "p4",
+   "label": "The Maximianists taken back",
+   "ref": "Sections 8-11",
+   "lines": [
+    72479,
+    72730
+   ],
+   "anchor": {
+    "line": 72572,
+    "words": "linguam et manum praecidit"
+   },
+   "speaker": "Augustine, quoting the Donatist council of Bagai",
+   "questions": [
+    "C4.S5",
+    "C9.S5"
+   ],
+   "establishes": "Augustine says Donatists used judges against their own breakaway group, then took some back without rebaptising those they had baptised.",
+   "limit": "Augustine's hostile telling of a quarrel inside the Donatist church; the editor notes he recites the council's sentence from memory."
+  },
+  {
+   "id": "p5",
+   "label": "Closing: seek the broken branch",
+   "ref": "Section 12",
+   "lines": [
+    72731,
+    72769
+   ],
+   "anchor": {
+    "line": 72759,
+    "words": "uisceribus praediti sumus, per saepes et spinas"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "He says Catholics seek Emeritus as a shepherd seeks a lost sheep, and asks prayer for him.",
+   "limit": "A pastor's appeal at the end of a public confrontation."
+  }
+ ]
+}

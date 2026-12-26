@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "scholz-unbekannte-kirchenpolitische-streitschrifte/scholz-unbekannte-kirchenpolitische-streitschriften-teil-2-1",
+ "file": "scholz_unbekannte-kirchenpolitische-streitschriften-v2-lat_1914.txt",
+ "title": "Unknown church-political tracts from the time of Louis of Bavaria, Part 2: texts, edited by Richard Scholz",
+ "row_ids": [
+  "scholz_unbekannte-kirchenpolitische-streitschriften-v2-lat_1914--scholz-unbekannte-kirchenpolitische-streitschriften-teil-2"
+ ],
+ "work_lines": [
+  1,
+  41977
+ ],
+ "in_brief": "A 1914 edition of Latin tracts from the quarrel between the papacy and Louis of Bavaria, by writers on both sides, including William of Ockham. Many texts are cut, with German summaries by the editor standing in for Latin. Check who is speaking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Richard Scholz edited this second part, the texts, published in Rome by Loescher in 1914.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Zweiter Teil: Texte"
+    },
+    {
+     "line": 6,
+     "words": "VERLAG VON LOESCHER"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume gathers tracts by many writers, among them Sybert of Beek, Peter of Kaiserslautern, Konrad of Megenberg, Alvarus Pelagius and William of Ockham.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "Sybert von Beek, Reprobatio"
+    },
+    {
+     "line": 124,
+     "words": "Peter von Kaiserslautern"
+    },
+    {
+     "line": 190,
+     "words": "Alvarus Pelagius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Scholz says he shortened quotations, purely scholastic passages and theological discussion. Printed whole, he says, include Peter's, a large Compendium, Konrad's, and Ockham's first and last.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "Die Kürzungen, die aus innern und"
+    },
+    {
+     "line": 100,
+     "words": "Vollständig abgedruckt sind"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "In cut pieces, such as Ockham's tract against John XXII, long stretches are Scholz's German summary, not the author's Latin. Do not quote a summary as the author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22874,
+     "words": "Occam untersucht nun genau"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The title places the tracts in the time of Louis of Bavaria, 1327-1354. Scholz dates Ockham's tract against John XXII to 1335, that against Benedict XII to about 1337, the Allegations to 1338.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Ludwigs des Bayern (1327-1354)"
+    },
+    {
+     "line": 22812,
+     "words": "Contra lohannem XXII (1335)"
+    },
+    {
+     "line": 23187,
+     "words": "Tractatus contra Benedictum XII (c. 1337)"
+    },
+    {
+     "line": 23914,
+     "words": "Allegationes de potestate imperiali vom Jahre 13381"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The quarrel behind the tracts set the papal court against Louis of Bavaria. The Allegations, for one, defend a sentence Louis gave at Frankfurt against claims on imperial authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9080,
+     "words": "catholicis  contra  Ludovicum  Bavarum"
+    },
+    {
+     "line": 23921,
+     "words": "Inferius describuntur allegaciones"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writers take opposed sides. One compendium calls Louis a public persecutor of the church; Ockham says the church at Avignon holds manifest errors and heresies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9081,
+     "words": "persecutorem publicum"
+    },
+    {
+     "line": 25867,
+     "words": "quia liquido mihi constat"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Audiences differ by tract. Ockham addresses all Christ's faithful; Konrad of Megenberg sends his Lament with letters to a papal legate and a papal chaplain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25813,
+     "words": "Universis Christi fidelibus presentem"
+    },
+    {
+     "line": 10116,
+     "words": "Gloriosissimo vicechristi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "These are polemical treatises: replies to listed errors, arguments from scripture and church law, a dialogue between master and pupil, and a lament for the church in Germany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "Primo dicunt, quod omnia temporalia"
+    },
+    {
+     "line": 22610,
+     "words": "Schluß von Dialogus"
+    },
+    {
+     "line": 10116,
+     "words": "Gloriosissimo vicechristi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The tracts are in Latin; the preface, headings and editorial summaries are in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "Das Erscheinen des vorliegenden Textbandes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Each text is headed by its manuscript source, many in the Vatican and Paris. Scholz says the texts rest largely on copies made in the winter of 1908/9.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "Die Texte beruhen zum"
+    },
+    {
+     "line": 225,
+     "words": "Aus: Vat. lat. 5709"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "The Allegations stand under Ockham's section, but their opening calls them arguments approved by several masters of theology. Treat their authorship with care.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23921,
+     "words": "per plures magistros"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "This is the second part of a two-part work; its closing index covers both parts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "Register zu Teil I, und II"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Latin scan has scattered letter errors, and footnotes and page headings run into the text. Check wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "readable, with scattered letter errors"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Scholz prints an ending to Ockham's Dialogue from a Vatican manuscript that runs on, without a break, past the point where Goldast's older edition stops. It too breaks off unfinished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22613,
+     "words": "bei  Goldast,  Monarchia"
+    },
+    {
+     "line": 22797,
+     "words": "imperator  non  privabitur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Preface and contents, lines 80-220, and the headings of the passages cited here; places of writing were not established."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ockham explains why he left Avignon's obedience",
+   "ref": "On the Power of Emperors and Popes, prologue",
+   "lines": [
+    25811,
+    25920
+   ],
+   "anchor": {
+    "line": 25867,
+    "words": "quia liquido mihi constat"
+   },
+   "speaker": "William of Ockham",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He says he left the obedience of the church at Avignon and most Friars Minor because that church, with their support, holds errors and harms the faithful. Reason or scripture outweighs the crowd.",
+   "limit": "His own defence, written in a bitter quarrel; it states his charges and does not prove them."
+  },
+  {
+   "id": "p2",
+   "label": "Christ did not give Peter unlimited power",
+   "ref": "On the Power of Emperors and Popes, chs. 1-4",
+   "lines": [
+    25922,
+    26112
+   ],
+   "anchor": {
+    "line": 25924,
+    "words": "non dedit ei talem in temporalibus"
+   },
+   "speaker": "William of Ockham",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Ockham argues from scripture and church fathers that Peter's headship has fixed limits, in worldly and spiritual things, and does not regularly reach the rights of emperors and laypeople.",
+   "limit": "One side's argument against papal claims; footnotes, Latin citations and page headings run into the scanned text."
+  },
+  {
+   "id": "p3",
+   "label": "The keys are of heaven, not of earthly kingdoms",
+   "ref": "Allegations on imperial power",
+   "lines": [
+    23915,
+    24104
+   ],
+   "anchor": {
+    "line": 23940,
+    "words": "Christus promisit Petro et successoribus"
+   },
+   "speaker": "The Allegations, headed by the editor under Ockham",
+   "questions": [
+    "C6.S2",
+    "C9.S4"
+   ],
+   "establishes": "The text argues that the pope's full power is only spiritual: Christ gave Peter heaven's keys, claimed no worldly rule as a man, and by 'render to Caesar' treated Caesar as true worldly lord.",
+   "limit": "A case made to defend Louis of Bavaria; the opening speaks of approval by several masters."
+  },
+  {
+   "id": "p4",
+   "label": "Christ and the apostles were subject to the emperor",
+   "ref": "Dialogue III, tract II, book III, ch. 23, end",
+   "lines": [
+    22608,
+    22808
+   ],
+   "anchor": {
+    "line": 22682,
+    "words": "Quod apostoli et omnes alii"
+   },
+   "speaker": "The Master answering the Disciple",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The Master argues that Christ as a man, by his own choice, and the apostles were under the emperor's jurisdiction, and that becoming pope does not by divine law free a man from it.",
+   "limit": "A dialogue: the Master sets out arguments, some as what others say, and the pupil objects. It is one stage of an argument and breaks off."
+  },
+  {
+   "id": "p5",
+   "label": "A papal defender on church property",
+   "ref": "Peter of Kaiserslautern against Marsilius and the Minorites",
+   "lines": [
+    1545,
+    1700
+   ],
+   "anchor": {
+    "line": 1606,
+    "words": "Primus error istorum asserere"
+   },
+   "speaker": "Peter of Kaiserslautern",
+   "questions": [],
+   "establishes": "Against the claim that all church property is the emperor's, he calls church goods consecrated to God, citing Ambrose and Augustine, and calls seizing them sacrilege.",
+   "limit": "The papal side of the quarrel, stating opponents' claims to refute them. He notes that many hold the pope superior even in worldly things, but sets that argument aside as offensive to princes."
+  },
+  {
+   "id": "p6",
+   "label": "Konrad's diagnosis of the trouble in Germany",
+   "ref": "Konrad of Megenberg, Lament, letter to the legate",
+   "lines": [
+    10116,
+    10183
+   ],
+   "anchor": {
+    "line": 10170,
+    "words": "studiosarum personarum spretus"
+   },
+   "speaker": "Konrad of Megenberg, to Arnaldus de Virdello, the papal legate",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He names two roots of Germany's ills: sickness in the heads, with no cure until the pope and his counsellors do penance, and the neglect of learned men who go unrewarded.",
+   "limit": "One young scholar's complaint, sent with his own book to a papal legate, in heavily figured Latin."
+  }
+ ]
+}

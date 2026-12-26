@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "campbell-christian-baptist-v5-bethany1828/the-christian-baptist-published-monthly-edited-by-alexander",
+ "file": "campbell_christian-baptist-v5_bethany1828.txt",
+ "title": "The Christian Baptist, Volume V (1827-28), edited by Alexander Campbell",
+ "row_ids": [
+  "campbell_christian-baptist-v5_bethany1828--the-christian-baptist-published-monthly-edited-by-alexander"
+ ],
+ "work_lines": [
+  125,
+  18240
+ ],
+ "in_brief": "A year of Alexander Campbell's monthly paper, 1827 to 1828. Essays, letters and church accounts argue for returning to the practice of the first churches and against human creeds. Several voices appear, including opponents and Margaret Campbell's farewell to her daughters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Alexander Campbell edited the volume. The pieces signed 'Editor', such as the preface and the closing address, are taken here to be his own.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "EDITED BY ALEXANDER CAMPBELL."
+    },
+    {
+     "line": 698,
+     "words": "A polios too might water in vain. EDITOR."
+    },
+    {
+     "line": 18097,
+     "words": "We intend continuing our exertions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Many voices appear besides the editor's, including correspondents such as Spencer Clack, churches describing themselves, and Margaret Campbell. Check who is speaking before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1344,
+     "words": "We have inserted several of your essays. As an act of justice"
+    },
+    {
+     "line": 6115,
+     "words": "ing sketches were drawn up by the churches"
+    },
+    {
+     "line": 8092,
+     "words": "spoken to thenh"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume's monthly numbers run from 6 August 1827 to 7 July 1828.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 551,
+     "words": "Aug. 6, 1827."
+    },
+    {
+     "line": 17061,
+     "words": "July 7, 1828."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The held text is Volume V, printed and published by A. Campbell at the Bethany Printing-Office, Bethany, Brooke County, Virginia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "BETHANY PRINTING-OFFICE"
+    },
+    {
+     "line": 130,
+     "words": "PUBLISHED MONTHLY."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a monthly periodical mixing editorial essay series, letters and replies, reviews, accounts of churches and notices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "PUBLISHED MONTHLY."
+    },
+    {
+     "line": 704,
+     "words": "REVIEW OF DOCTOR NOEL'S CIRCULAR."
+    },
+    {
+     "line": 6112,
+     "words": "WE have promised oar readers some historical notices"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The volume is in English. Its essays also quote a 'new translation' of the New Testament and sometimes discuss Greek words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "the Christian Baptist continues to extend its circulation"
+    },
+    {
+     "line": 8427,
+     "words": "They read thus in the new translation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It is written for subscribing readers. The editor thinks more than 1,200 subscribers to this volume have not yet paid anything since it began.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18123,
+     "words": "I think there are more than 1200 subscribers"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The preface opens the volume amid opposition, and claims that no essay in the series on restoring the ancient order has been seriously objected to.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "P R K F A C E."
+    },
+    {
+     "line": 659,
+     "words": "not one of th% essays"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor argues that all Christian sects have more or less departed from the Saviour's institutions, and that those who fear and love the Lord must return to the ancient order of things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8458,
+     "words": "all christian sects are more or less apostatized"
+    },
+    {
+     "line": 8462,
+     "words": "the christian religion, they that fear"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He opposes human creeds, saying they keep corruptions and heresies in churches and lay unrighteous restraints on the mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8777,
+     "words": "my chief and almost exclusive objections to a creed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The church sketches were written by the churches themselves in answer to a New York church's request. Campbell reprints them, saying his own judgments are held back until later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6115,
+     "words": "ing sketches were drawn up by the churches"
+    },
+    {
+     "line": 6125,
+     "words": "We jeserve our own remarks"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Campbell was in open dispute with Baptists who defended creeds. He answers Spencer Clack, whose paper, the Baptist Recorder, had attacked him, and reviews Silas Noel's circular on creeds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 704,
+     "words": "REVIEW OF DOCTOR NOEL'S CIRCULAR."
+    },
+    {
+     "line": 1281,
+     "words": "if you have examined the editorial articles of the Record"
+    },
+    {
+     "line": 1352,
+     "words": "Having been for more"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Margaret Campbell is named as the editor's wife in her death notice, which says her dying address to her daughters may be printed later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6690,
+     "words": "consort of the editor of this paper"
+    },
+    {
+     "line": 6707,
+     "words": "live burriving little daughters"
+    },
+    {
+     "line": 6706,
+     "words": "Her dying address to her"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is raw scan output with garbled words, broken columns and page headers inside sentences. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "P R K F A C E."
+    },
+    {
+     "line": 8272,
+     "words": "ANCIENT GOSPEL."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Church letters printed here can be years older than the volume. Tubermore's is dated May 1819 and Glasgow's May 1818. Do not take them as reports from 1827.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6510,
+     "words": "May 10, 1818."
+    },
+    {
+     "line": 9362,
+     "words": "Tuber more, Ma^ 6, 1819."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The editor's preface: what the work is for",
+   "ref": "Preface to Vol. V",
+   "lines": [
+    565,
+    701
+   ],
+   "anchor": {
+    "line": 571,
+    "words": "the Christian Baptist continues to extend its circulation"
+   },
+   "speaker": "Alexander Campbell (editor)",
+   "questions": [],
+   "establishes": "The editor states his aim of replacing creed-based church establishments, defends his independence, and says his opponents have not answered the restoration essays.",
+   "limit": "His own account of himself and of the controversy, in a combative tone."
+  },
+  {
+   "id": "p2",
+   "label": "Creeds, division and unity",
+   "ref": "Reply to Spencer Clack",
+   "lines": [
+    1347,
+    1557
+   ],
+   "anchor": {
+    "line": 1506,
+    "words": "expired in the Council of Nice"
+   },
+   "speaker": "Alexander Campbell",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Campbell says he deplores division and wants all Christians united, but blames creeds, and the councils that made them, for the divisions and strife of his day. He names Nicaea.",
+   "limit": "One side of a live quarrel. His history of creeds is assertion, not evidence.",
+   "read_with": "Read Clack's letter before it, from line 1231."
+  },
+  {
+   "id": "p3",
+   "label": "Immersion and the forgiveness of sins",
+   "ref": "Ancient Gospel, No. I (Baptism)",
+   "lines": [
+    8272,
+    8455
+   ],
+   "anchor": {
+    "line": 8276,
+    "words": "IMMERSION in water into the name of the Father"
+   },
+   "speaker": "Alexander Campbell (editor)",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "The essay holds that immersion of a believing subject conveys remission of sins, reads it through the tabernacle laver, and calls it the bath of regeneration.",
+   "limit": "The first essay of a series; it states a view he says was new when he first put it forward."
+  },
+  {
+   "id": "p4",
+   "label": "A New York church describes its Lord's day",
+   "ref": "Church of Christ in New York, circular letter",
+   "lines": [
+    6141,
+    6340
+   ],
+   "anchor": {
+    "line": 6176,
+    "words": "on every first day of the week, rejoicing"
+   },
+   "speaker": "The church at New York, signed by elders and deacons",
+   "questions": [
+    "C7.S4",
+    "C7.S2",
+    "C6.S1"
+   ],
+   "establishes": "This congregation met each first day, broke bread, collected for poor saints, read scripture and let the brethren remark on it. Its elders usually earned their own living, with church support in need.",
+   "limit": "One church's self-description, not a rule for all. The scan garbles its date; the Glasgow church answered it in May 1818, years before this volume."
+  },
+  {
+   "id": "p5",
+   "label": "Should baptism be required for fellowship?",
+   "ref": "Church at Tubermore to the church at New York",
+   "lines": [
+    9162,
+    9363
+   ],
+   "anchor": {
+    "line": 9193,
+    "words": "it is by forbear"
+   },
+   "speaker": "The church at Tubermore",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Writing in 1819, this church objects to making baptism a term of fellowship and argues for receiving all whom Christ has received, while still seeking agreement. It also describes its own Sunday order.",
+   "limit": "One congregation's view, printed by Campbell years later. It disagrees with the New York church on this point and is not Campbell's own statement."
+  },
+  {
+   "id": "p6",
+   "label": "What should Christians sing?",
+   "ref": "A Restoration of the Ancient Order of Things, No. XXII",
+   "lines": [
+    8979,
+    9152
+   ],
+   "anchor": {
+    "line": 9132,
+    "words": "no man, patriarch, Jew, nor christian; prophet, priest, nor apostle, ever did address the Holy Spirit"
+   },
+   "speaker": "Alexander Campbell (editor)",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "He criticises hymn books that carry party opinions into worship and argues that scripture gives no example of praise or prayer addressed directly to the Holy Spirit.",
+   "limit": "The editor's argument; the hymns quoted are ones he attacks."
+  },
+  {
+   "id": "p7",
+   "label": "Who governs the church?",
+   "ref": "Letter III to R. B. Semple on church government",
+   "lines": [
+    14940,
+    15112
+   ],
+   "anchor": {
+    "line": 15011,
+    "words": "the twelve apostles reign"
+   },
+   "speaker": "Alexander Campbell",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "He holds that Christ governs through the apostles' teaching, rejects creeds, synods and by-laws for churches, and leaves matters such as buildings and meeting times open.",
+   "limit": "An argument against a Virginia Baptist leader; Semple's position appears only as quoted."
+  },
+  {
+   "id": "p8",
+   "label": "A dying mother's words to her daughters",
+   "ref": "Farewell address of Mrs. Margaret Campbell",
+   "lines": [
+    8091,
+    8270
+   ],
+   "anchor": {
+    "line": 8096,
+    "words": "IT appears to be the will of our Heavenly Father"
+   },
+   "speaker": "Margaret Campbell",
+   "questions": [
+    "C8.S1",
+    "C8.S7"
+   ],
+   "establishes": "A woman urges her daughters to read and obey scripture, honour their father, shun vain talk of dress and fashion, and love one another.",
+   "limit": "Spoken to her own children and printed by her husband; one household's piety."
+  }
+ ]
+}

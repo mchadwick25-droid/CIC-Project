@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "crespin-histoire-des-martyrs-t3-fra-benoit-lelievr/histoire-des-martyrs-persecutez-et-mis-a-mort-pour-la-verite",
+ "file": "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889.txt",
+ "title": "History of the Martyrs, tome 3 (Books VIII to XII), in the 1619 recension",
+ "row_ids": [
+  "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889--histoire-des-martyrs-tome-troisieme-livres-viii-xii",
+  "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889--histoire-des-martyrs-tome-troisieme-livres-viii-xii-3",
+  "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889--histoire-des-martyrs-tome-troisieme-livres-viii-xii-2"
+ ],
+ "work_lines": [
+  24,
+  150757
+ ],
+ "in_brief": "A French Reformed martyrology by Jean Crespin and Simon Goulart, reprinted in 1889 with editors' notes. This volume holds Books VIII to XII: notices, prisoners' letters and accounts of massacres. It takes the Reformed side, and an editor calls its later books a somewhat hasty compilation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors say Books II to IX formed Crespin's final work, while Books X to XII, like Book I, are Simon Goulart's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100412,
+     "words": "le  premier,  sont  l'œuvre  de  Simon  Goulart."
+    },
+    {
+     "line": 100415,
+     "words": "lement huit  livres  (les  livres  II  à  IX  de"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editors say Books X to XII are not in Crespin's last edition, of 1570, except for three notices in Book X. Book X first appeared in 1582, XI and XII in 1597.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100409,
+     "words": "que  les  deux  suivants,  ne  fait  pas  partie  de"
+    },
+    {
+     "line": 100410,
+     "words": "la  dernière  édition  publiée  du  vivant  de"
+    },
+    {
+     "line": 114101,
+     "words": "(i)  Ce  livre  et  le  suivant  ne  font  partie  du"
+    },
+    {
+     "line": 114102,
+     "words": "Martyrologe  qu'à  partir  de  l'édition  de  1597."
+    },
+    {
+     "line": 100421,
+     "words": "sera  possible.  Dans  ce  dixième  livre,  paru"
+    },
+    {
+     "line": 100428,
+     "words": "Trois notices seulement, celles"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The 1889 Toulouse editors, Daniel Benoit and Matthieu Lelièvre, say they corrected and completed the 1619 text from earlier editions, with footnotes dating each notice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "un  texte  correct,  qui  ne  se  borne  pas  à  reproduire  l'édition  de  i6iq  ,  mais  la  corrige  et"
+    },
+    {
+     "line": 102,
+     "words": "la  complète,  lorsque  c'est  nécessaire,  par  la  comparaison  des  éditions  antérieures.  Nous"
+    },
+    {
+     "line": 107,
+     "words": "Nos  notes  au  bas  des  pages,  complétées  par  celles  de  l'appendice,  permettront  également"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The editors say the compilers drew on letters and memoirs sent to Geneva, inserted or summarised, and borrowed much from printed books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "crites qui  ont  servi  aux  compilateurs  du  Martyrologe ,  il  n'y  a  pas  lieu  d'espérer  qu'on"
+    },
+    {
+     "line": 118,
+     "words": "puisse  jamais  les  cataloguer;  elles  se  composaient  de  lettres  et  de  mémoires  adressés  à"
+    },
+    {
+     "line": 115,
+     "words": "auxquelles  Crespin  et  Goulart  ont  fait  de  si  copieux  emprunts.  Ce  travail  n'avait  jamais"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "For the Netherlands, the editors say the notices are partly by collaborators, Guy de Brès foremost, and partly borrowed from Haemstede's martyrology and special accounts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "spéciaux  {parmi  lesquels  il  faut  citer,  en  première  ligne,  Guy  de  Brès) ,  soit  le  résultat"
+    },
+    {
+     "line": 125,
+     "words": "d'emprunts  faits  au  martyrologe  de  Van  Haemstede  ou  à  des  monographies  spéciales ,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a martyrology that joins narrative notices with prisoners' letters, records of examinations and long passages of religious controversy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8265,
+     "words": "Lettres  dudit  à  J'a  femme  Camilla"
+    },
+    {
+     "line": 94637,
+     "words": "Lettre  efcrite  à  fa  femme."
+    },
+    {
+     "line": 160,
+     "words": "dans  /'Histoire  des  Martyrs,  se  trouvaient  exclues  du  plan  de  notre  Indtx ,  et  nous"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The work writes as a Reformed witness: those executed are said to have sealed the truth of the Gospel with their blood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "ont,  par  leur  fang,"
+    },
+    {
+     "line": 267,
+     "words": "feellé  la  vérité  de"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Of Books X to XII the editor says they read as a somewhat hasty compilation; Book X mostly condenses Goulart's own memoirs of France under Charles IX.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100417,
+     "words": "Les  livres  X  à  XII  qui  vont  suivre  ont  le"
+    },
+    {
+     "line": 100418,
+     "words": "ractère d'une  compilation  un  peu  hâtive,  pour"
+    },
+    {
+     "line": 100423,
+     "words": "Goulart a le plus souvent résumé les noti"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor says the Vassy account was not written calmly, after the massacre had unleashed civil war; he thinks it truthful but allows some details and figures are debatable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30820,
+     "words": "pas  écrit  avec  le  sang-froid  des   temps"
+    },
+    {
+     "line": 30819,
+     "words": "Vassy  avait  déchaîné  la  guerre  civile     n'est"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editors added a historical index of names and reprinted the 1619 list of subjects treated at length in the twelve books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "rien  sacrifier  de  l'édition  de  1619,  nous  nous  sommes  décidé  à  publier,  à  la  suite  de"
+    },
+    {
+     "line": 164,
+     "words": "notre  Index  historique,  /'Indice  proposant  au  lecteur  les  principales  matières  qui"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Goulart opens Book XI promising some notable treatises for the instruction and consolation of the faithful. The 1889 editors hoped to help French Protestants of their day study and imitate their forebears.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114089,
+     "words": "pale de ces recueils ; item , quelques"
+    },
+    {
+     "line": 171,
+     "words": "ce  long  travad  se  trouve  dans  l'espoir  qu'il  pourra  faciliter  aux  protestants  français"
+    },
+    {
+     "line": 172,
+     "words": "d'aujourd'hui  l'étude  de  leur  glorieux  passé ,  et  exciter  che^  eux  le  désir  d'imiter  les"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The martyrology is in old French with the editors' modern French notes mixed in. The library's file header says the scan reads the old long s as f, so check exact wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR renders that typography's long s as f throughout"
+    },
+    {
+     "line": 266,
+     "words": "ont,  par  leur  fang,"
+    },
+    {
+     "line": 100412,
+     "words": "le  premier,  sont  l'œuvre  de  Simon  Goulart."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The editor says this volume completes their new edition, appearing 270 years after Goulart's last one of 1619.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "Le  volume  que  nous  livrons  aujourd'hui  au  public  complète  notre  édition  du"
+    },
+    {
+     "line": 81,
+     "words": "Martyrologe,  qui  parait  deux  cent  soixante  et  dix  ans  après  la  dernière,  publiée,  en  1619,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Crespin's own books were also enlarged after his death. The editors say, for example, that Goulart added the notices of Garsias, Egidius and Constantin Ponce to Book VIII in 1582.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "Crespin.  Les  suivantes,  sur  Garsias,  Egidius"
+    },
+    {
+     "line": 225,
+     "words": "troduites dans  le  Martyrologe  par  Goulart  en"
+    },
+    {
+     "line": 137754,
+     "words": "la  dernière  publiée  avant  la  mort  de  Crespin"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor reports that Ernest Lavisse doubted the Vassy account, finding it strongly legendary and bent on heightening the horror. The editor was not convinced by his arguments.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30810,
+     "words": "de  M.  Ernest  Lavisse,  qui  met  en  doute  son"
+    },
+    {
+     "line": 30816,
+     "words": "ments  de  M.  Lavisse  ne  nous  ont  pas  con"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the book was made and re-edited",
+   "ref": "Avertissement (1889)",
+   "lines": [
+    77,
+    188
+   ],
+   "anchor": {
+    "line": 117,
+    "words": "crites qui  ont  servi  aux  compilateurs  du  Martyrologe ,  il  n'y  a  pas  lieu  d'espérer  qu'on"
+   },
+   "speaker": "Matthieu Lelièvre, editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The editor explains the corrected text, the dating notes, the printed and manuscript sources, the collaborators and the added index.",
+   "limit": "An 1889 editor's account, sympathetic to the Huguenot heritage, not the compilers' own statement."
+  },
+  {
+   "id": "p2",
+   "label": "A prisoner writes to his betrothed",
+   "ref": "Book VIII, Jean-Louis Pascal",
+   "lines": [
+    8265,
+    8610
+   ],
+   "anchor": {
+    "line": 8265,
+    "words": "Lettres  dudit  à  J'a  femme  Camilla"
+   },
+   "speaker": "Jean-Louis Pascal, in prison at Cosenza, writing to Camilla and, in one part, to a male friend",
+   "questions": [
+    "C12.S6",
+    "C8.S4"
+   ],
+   "establishes": "He comforts Camilla, says his affection has grown, urges her to read Scripture, hear sermons, help the poor and visit the sick, and awaits transfer to Naples.",
+   "limit": "A letter printed in the martyrology; the editor supposes its documents came from the betrothed or a nephew at Geneva."
+  },
+  {
+   "id": "p3",
+   "label": "The massacre at Vassy",
+   "ref": "Book VIII, the persecution of Vassy",
+   "lines": [
+    31714,
+    32453
+   ],
+   "anchor": {
+    "line": 31929,
+    "words": "Le  Miniftre,  M.  Léonard  Morel,"
+   },
+   "speaker": "The Reformed narrator, quoting the Duke of Guise and others",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The Duke's troop attacks people at a barn sermon; the minister is wounded and seized. The account counts fifty to sixty dead, some dying weeks later, and over 250 others badly wounded, some fatally.",
+   "limit": "A partisan account, written about a year later in the editor's view. His notes record other figures and a scholar's doubts."
+  },
+  {
+   "id": "p4",
+   "label": "Guy de Brès questioned on the Supper, saints and purgatory",
+   "ref": "Book IX, Guy de Brès",
+   "lines": [
+    84737,
+    84985
+   ],
+   "anchor": {
+    "line": 84737,
+    "words": "Vn  autre  iour,  vne  grand'"
+   },
+   "speaker": "The narrator's account of Guy de Brès and his visitors",
+   "questions": [
+    "C13.S5",
+    "C3.S5",
+    "C7.S2"
+   ],
+   "establishes": "Visitors press him; he argues against transubstantiation and praying to saints, says the dead saints know nothing of our affairs, and rejects the priests' purgatory.",
+   "limit": "His side of prison disputes, drawn from his own writings; the visitors' replies are briefly reported."
+  },
+  {
+   "id": "p5",
+   "label": "A pastor's farewell to his flock",
+   "ref": "Book IX, Guy de Brès's letter",
+   "lines": [
+    85062,
+    85268
+   ],
+   "anchor": {
+    "line": 85062,
+    "words": "il  leur  manda  par  Lettres  ce  qui"
+   },
+   "speaker": "Guy de Brès, writing from prison to the faithful at Valenciennes",
+   "questions": [
+    "C10.S4",
+    "C14.S7"
+   ],
+   "establishes": "He asks them to stay firm, grieves over the many who are falling away, and asks them to care for his widow and small children, having seen other widows left without help.",
+   "limit": "One pastor's appeal to one church. The footnotes beside it quote another printing of the same letters."
+  },
+  {
+   "id": "p6",
+   "label": "Letters to a wife from a tortured prisoner",
+   "ref": "Book IX, Jean Le Grain",
+   "lines": [
+    94524,
+    94748
+   ],
+   "anchor": {
+    "line": 94637,
+    "words": "Lettre  efcrite  à  fa  femme."
+   },
+   "speaker": "The narrator, then Jean Le Grain",
+   "questions": [
+    "C8.S7",
+    "C5.S6",
+    "C12.S6"
+   ],
+   "establishes": "Le Grain is tortured at Antwerp; from custody he asks his wife to give each child a Bible and go on teaching them the fear of God, then is beheaded at Brussels.",
+   "limit": "The narrator says the notes were written in Flemish and translated as well as could be done."
+  },
+  {
+   "id": "p7",
+   "label": "The death of Admiral Coligny",
+   "ref": "Book X, Saint Bartholomew at Paris",
+   "lines": [
+    104188,
+    104477
+   ],
+   "anchor": {
+    "line": 104245,
+    "words": "SvR  ce,  l'Amiral  &  ceux  qui  efloyent"
+   },
+   "speaker": "The narrator, reporting witnesses and, in places, the killers",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Armed men break into the Admiral's lodging; he prays, sends others to escape, and is stabbed, thrown from the window and beheaded.",
+   "limit": "A Reformed account shaped to show his constancy; spoken words rest on reports, and one variant is given as what some add. The notes quote another account that names a different claimant as killer."
+  },
+  {
+   "id": "p8",
+   "label": "The destruction of the Calabrian Vaudois",
+   "ref": "Addition near the end of the work, Vaudois of Calabria",
+   "lines": [
+    131183,
+    131982
+   ],
+   "anchor": {
+    "line": 131183,
+    "words": "Massacre  des   Vavdois  de"
+   },
+   "speaker": "Goulart's history, quoting a Catholic letter from Montalto and a Catholic chronicler, then a later Vaudois account",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "Inquisitors, the viceroy and the lord of La Guardia destroy the Vaudois communities by deceit, force, torture and execution. One part denies any armed resistance; a later part says fugitives fought back in just defence.",
+   "limit": "Words calling the deaths deserved are the quoted chronicler's. The closing account was added in 1619, which the editor traces to Perrin, so the passage does not speak with one voice."
+  }
+ ]
+}

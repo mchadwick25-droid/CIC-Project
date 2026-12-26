@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "apess-william-eulogy-on-king-philip-1836/apess-eulogy-on-king-philip-1836",
+ "file": "apess-william_eulogy-on-king-philip_1836.txt",
+ "title": "Eulogy on King Philip, by William Apess (1836)",
+ "row_ids": [
+  "apess-william_eulogy-on-king-philip_1836--eulogy-on-king-philip"
+ ],
+ "work_lines": [
+  18,
+  2128
+ ],
+ "in_brief": "An 1836 printed address delivered in Boston by the Rev. William Apes, who calls himself an Indian. He praises King Philip, retells the war from the Indian side, and charges the Pilgrims and their heirs with acting against their own Christian teaching. He speaks as a church member.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the Rev. William Apes, an Indian, as the speaker, and says the printed address was published by the author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "BY  THE  REV.  WIULIAM  APES,  AN  INDIAN."
+    },
+    {
+     "line": 37,
+     "words": "PUBLISHED  BY  THE  AUTHOR."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The printed pamphlet is dated 1836, with a copyright entry of the same year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "thousand  eight  hundred  and  thirty-six,"
+    },
+    {
+     "line": 42,
+     "words": "Entered  according  to  Act  of  Congress"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The title page says the eulogy was pronounced at the Odeon, in Federal Street, Boston.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "AS  PRONOUNCED  AT  THE  ODE  ON,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Apess addresses a live audience, including ladies and gentlemen; he asks them, as white people, to weigh what Indians have suffered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1575,
+     "words": "Gentlemen \nand  ladies,  I  blush"
+    },
+    {
+     "line": 2009,
+     "words": "And  ye  fathers,  I  will  appeal  to  you  that"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says he speaks to vindicate Philip's character, for the sake of the few remaining descendants, and to melt the prejudice of those who hold Philip's land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "me  to  vindicate  the  character  of  him"
+    },
+    {
+     "line": 96,
+     "words": "exists  in  the  hearts  of  those"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a eulogy that mixes praise of Philip with dated history, argument, direct appeals to hearers and some verse, and gives the Lord's Prayer in Philip's language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1978,
+     "words": "Having  now  given  historical  facts,  and  an  exposition"
+    },
+    {
+     "line": 1964,
+     "words": "We  will  now  give  you  his  language  in  the  Lord's"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The address is in English; near its end Apess gives the Lord's Prayer in what he calls Philip's language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "I  do  not  arise  to  spread  before  you"
+    },
+    {
+     "line": 1964,
+     "words": "We  will  now  give  you  his  language  in  the  Lord's"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He speaks as one of the Indians, saying 'we poor Indians' have never found those who brought the gospel to be messengers of mercy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 613,
+     "words": "the  gospel  is  said  to  be  glad  tidings"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He argues from Christian teaching against people he calls pretended Christians, and says he and one unwelcoming host were members of one church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1566,
+     "words": "doubt  not  but  there  is  men  honorable  enough"
+    },
+    {
+     "line": 1756,
+     "words": "could  do  it  comfortably,  and  with  all  we  were  both"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He draws on earlier writers, naming Drake's history of the Indians, Dr. Mather, Roger Williams, Mrs. Rowlandson's journal and Mr. Gookin (printed 'Gooking').",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "Drake's  Hist,  of  the  Indians,  page  7.)"
+    },
+    {
+     "line": 730,
+     "words": "But  if  we  can  trust  to  Roger"
+    },
+    {
+     "line": 1507,
+     "words": "Rolandson,  although  speaking"
+    },
+    {
+     "line": 1841,
+     "words": "As  Mr.  Gooking,  in"
+    },
+    {
+     "line": 979,
+     "words": "Pious  Dr.  Mather  says,  that  Philip  was  appointed  to"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He points hearers to his own book, Indian Nullification, along with legislature and court records, as proof that Indians seldom find justice in New England's courts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 925,
+     "words": "assertion  I  will  refer  the  reader  or  hearer"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "His 1829 autobiography calls him a descendant of a principal Pequot chief and says King Philip commanded that tribe.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "apess-william_son-of-the-forest_1829.txt",
+     "line": 108,
+     "words": "pal chiefs  of  the  Pequod  Tribe"
+    },
+    {
+     "file": "apess-william_son-of-the-forest_1829.txt",
+     "line": 114,
+     "words": "manded.by  King  Philip."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Harsh words about Philip and Indians, such as 'cursed memory' and souls sent to hell, are Mather's, quoted by Apess in order to condemn them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "cursed  memory.\"  Perhaps  if  the  Dr."
+    },
+    {
+     "line": 1713,
+     "words": "is  true  that  this  language  is  sickening"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Apess gives a long speech of Philip to his chiefs, introduced with 'it appears'; treat its wording as his report, not a verified record.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1204,
+     "words": "lowing speech  to  his  chiefs"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This held text is an uncorrected scan of the 1836 Boston printing, with errata at the end. The file header notes a second edition of 1837, not used here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2126,
+     "words": "In  the  Frontispiece,  the  man  at  the  head"
+    },
+    {
+     "line": 7,
+     "words": "The item's own djvu.txt is reproduced after this header unaltered"
+    },
+    {
+     "line": 6,
+     "words": "the 1837 second edition"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The speech containing 'You see, my red children' is Apess voicing what he takes the President to mean. He introduces it with 'As if he had said', so it is not a quotation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1897,
+     "words": "As  if  he"
+    },
+    {
+     "line": 1902,
+     "words": "You  see,  my  red  children,  that  our  fathers  carried  on"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the day the address was delivered: title page, lines 18-45, the opening, lines 47-135, and the close, lines 1975-2137"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "how the spoken address became print: title page, lines 18-45, the close, lines 1975-2137, and the file header, lines 1-8"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Apess speaks, and for whom",
+   "ref": "Opening",
+   "lines": [
+    47,
+    133
+   ],
+   "anchor": {
+    "line": 94,
+    "words": "me  to  vindicate  the  character  of  him"
+   },
+   "speaker": "William Apess",
+   "questions": [],
+   "establishes": "He disclaims approval of war, sets out to vindicate Philip for his remaining descendants, and argues that Indian warfare was as just as the 'civilized' kind.",
+   "limit": "The speaker's own statement of purpose. Its comparisons of Philip with great leaders are praise, not tested history."
+  },
+  {
+   "id": "p2",
+   "label": "Days of mourning, and a challenge to Christians",
+   "ref": "On the Pilgrims' landing",
+   "lines": [
+    594,
+    652
+   ],
+   "anchor": {
+    "line": 613,
+    "words": "the  gospel  is  said  to  be  glad  tidings"
+   },
+   "speaker": "William Apess",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He calls 22 December and 4 July days of mourning, and asks Christians to answer for those destroyed, whose Saviour is the same as theirs.",
+   "limit": "One Native Christian's address of 1836. His charge that diseases were spread on purpose is asserted here, not proved."
+  },
+  {
+   "id": "p3",
+   "label": "What missionaries have done to Indians",
+   "ref": "On a western minister's report",
+   "lines": [
+    652,
+    706
+   ],
+   "anchor": {
+    "line": 683,
+    "words": "But  must  I  say,  and  shall  I  say  it,"
+   },
+   "speaker": "William Apess, answering a minister quoted from the New York Evangelist",
+   "questions": [],
+   "establishes": "He says missionaries have injured Indians more than helped them, and tells ministers to treat people of colour around them as human beings first.",
+   "limit": "The minister's lines about 'red Canaanites' are quoted to be opposed. This is Apess's judgement on the missions he knew."
+  },
+  {
+   "id": "p4",
+   "label": "Selling captives, and against slavery",
+   "ref": "Philip's son sold",
+   "lines": [
+    1554,
+    1610
+   ],
+   "anchor": {
+    "line": 1600,
+    "words": "afar  off,  even  to  the  ends  of  the  earth.  He  that  will"
+   },
+   "speaker": "William Apess",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "He condemns selling Philip's son and others into slavery and says whoever advocates slavery, minister or church member, is shameless.",
+   "limit": "His own judgement in 1836, joined to his account of events in the 1670s; the history is as he tells it."
+  },
+  {
+   "id": "p5",
+   "label": "Praying a bullet through the enemy",
+   "ref": "On Dr. Increase Mather",
+   "lines": [
+    1686,
+    1739
+   ],
+   "anchor": {
+    "line": 1713,
+    "words": "is  true  that  this  language  is  sickening"
+   },
+   "speaker": "William Apess, quoting Increase Mather",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He quotes Mather's words on praying Philip dead, and sets against them Jesus' and Stephen's prayers for those killing them.",
+   "limit": "The quoted words are Apess's report of Mather; the held pamphlet alone does not verify them."
+  },
+  {
+   "id": "p6",
+   "label": "Cold welcome from fellow Christians",
+   "ref": "His own experiences",
+   "lines": [
+    1740,
+    1781
+   ],
+   "anchor": {
+    "line": 1756,
+    "words": "could  do  it  comfortably,  and  with  all  we  were  both"
+   },
+   "speaker": "William Apess",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He tells of a church member who gave him wood but no bed, a dinner set behind the door, and a man afraid to sleep near him.",
+   "limit": "His own experiences, told to show that the Pilgrims' teaching lived on. They are three incidents, not a survey."
+  },
+  {
+   "id": "p7",
+   "label": "A massacre of praying Christian Indians",
+   "ref": "Near the close",
+   "lines": [
+    2041,
+    2093
+   ],
+   "anchor": {
+    "line": 2052,
+    "words": "which,  they  informed  the  white  savages  that  they"
+   },
+   "speaker": "William Apess, citing an unnamed historian",
+   "questions": [],
+   "establishes": "He tells of Christian Indians on the Ohio who prayed and begged each other's pardon before being killed, and says why he eyes white people warily.",
+   "limit": "He dates it '1757, or about that time' and cites only 'the historian'; check the date and numbers elsewhere."
+  },
+  {
+   "id": "p8",
+   "label": "What justice and true missions would require",
+   "ref": "Conclusion",
+   "lines": [
+    2093,
+    2122
+   ],
+   "anchor": {
+    "line": 2100,
+    "words": "citizens.  And  this  plan  ought  to  be  pursued  by"
+   },
+   "speaker": "William Apess",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He asks for one general law, and will support missions only if they aim to make Indians men as well as Christians, beginning in New England.",
+   "limit": "An appeal to a Boston audience. It sets conditions on missions; it does not reject them."
+  }
+ ]
+}

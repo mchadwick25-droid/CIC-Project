@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "cluny-recueil-des-chartes-t1-802-954-lat-fra-berna/recueil-des-chartes-de-l-abbaye-de-cluny-vol-i-802-954",
+ "file": "cluny_recueil-des-chartes-t1-802-954-lat-fra_bernard-bruel1876.txt",
+ "title": "Charters of the abbey of Cluny, volume 1 (802-954)",
+ "row_ids": [
+  "cluny_recueil-des-chartes-t1-802-954-lat-fra_bernard-bruel1876--recueil-des-chartes-de-l-abbaye-de-cluny-vol-i-802-954"
+ ],
+ "work_lines": [
+  85,
+  40874
+ ],
+ "in_brief": "Latin legal records from Cluny's archive, edited in French by Bernard and Bruel: gifts, exchanges, sales and other acts, some older than the abbey's founding in 910. They include its foundation charter. Most headings come from the editors, some passages are left garbled, and much of the archive is lost.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds legal acts of many kinds: testaments, court pleas, dowries, sales, exchanges, gifts and even a man's surrender of his own freedom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2220,
+     "words": "testaments, plaids, constitutions de dot, ventes et échanges"
+    },
+    {
+     "line": 2221,
+     "words": "acte de servitude volontaire"
+    },
+    {
+     "line": 2146,
+     "words": "donations faites à Gluny"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume runs from 802 to 954. The abbey was founded only in 910; earlier acts came to it with properties it was later given.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2214,
+     "words": "802-954, on s'étonnera peut-être"
+    },
+    {
+     "line": 2216,
+     "words": "l'abbaye n'a été fondée qu'en 910"
+    },
+    {
+     "line": 2219,
+     "words": "transmis avec les propriétés qui lui furent données plus tard"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Auguste Bernard gathered the collection. After his death in 1868 Alexandre Bruel completed, revised and published it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "les premières épreuves avaient eu à peine le temps"
+    },
+    {
+     "line": 101,
+     "words": "la mort vint interrompre"
+    },
+    {
+     "line": 62,
+     "words": "COMPLETE, REVISE ET PUBLIE"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The acts speak for many different people, such as donors and abbots, and were written out by scribes who sometimes sign their work.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8204,
+     "words": "Wilelmus ego hane auctoritatem"
+    },
+    {
+     "line": 8216,
+     "words": "Ego Oddo, laevita"
+    },
+    {
+     "line": 30573,
+     "words": "Ego Vuarnerius , jubente Bernardo, tradicione ista escripsi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "As legal records, acts such as the foundation charter announce what was done to all believers, present and future.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8086,
+     "words": "Igitur omnibus in unitate fidei viventibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Many donors give property for the good of their own souls and their relatives' souls, and some ask to be buried at Cluny.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39211,
+     "words": "pro meorum remissione peccatorum"
+    },
+    {
+     "line": 39227,
+     "words": "in loco sépulture"
+    },
+    {
+     "line": 8101,
+     "words": "salute scilicet animarum nostrarum et corporum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is the archive of an owning house: it records the abbey's rights and property, mostly from the side that gained them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2146,
+     "words": "donations faites à Gluny et aux titres de ses propriétés"
+    },
+    {
+     "line": 179,
+     "words": "les archives de l'abbaye de Cluny formaient un"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The acts are in Latin that departs far from classical forms and takes in words of the spoken tongue. The preface and notes are French.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2114,
+     "words": "leur montre à quel état de déformation"
+    },
+    {
+     "line": 2116,
+     "words": "de la langue vulgaire"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Paris, Imprimerie nationale, 1876. The editor follows originals first, then Lambert de Barive's copies, then the abbey's cartularies, keeping their faulty forms and leaving some garbled passages uncorrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "VI DCCC LXXVI"
+    },
+    {
+     "line": 2076,
+     "words": "Nous avons placé en premier lieu les originaux"
+    },
+    {
+     "line": 2087,
+     "words": "de reproduire, très-scrupuleusement, les manuscrits"
+    },
+    {
+     "line": 2091,
+     "words": "mais préférant laisser quelques passages défigurés"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says the archive reaches us only in part: many documents perished, and others were scattered after the monastery was suppressed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Il est aujourd'hui malheureusement certain que beaucoup"
+    },
+    {
+     "line": 214,
+     "words": "mais ils sont bien dispersés"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The cartulary called A, begun at Abbot Odilo's request, is dated by the editor partly to the late eleventh and partly to the early twelfth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 607,
+     "words": "Le cartulaire commencé à la demande de l'abbé Odilon"
+    },
+    {
+     "line": 609,
+     "words": "de la fin du xie siècle"
+    },
+    {
+     "line": 687,
+     "words": "du commencement du xne"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Acts already printed in the Bibliotheca Cluniacensis or the Bullarium usually appear only by title and opening words. The foundation charter is reprinted in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2035,
+     "words": "nous n'avons laissé de côté, à son exemple"
+    },
+    {
+     "line": 2038,
+     "words": "nous nous sommes contenté de donner le titre"
+    },
+    {
+     "line": 8044,
+     "words": "nous avons cru"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Most headings are new ones made by the editors, and the editor warns that cartulary copyists sometimes enlarged acts and removed rough forms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2122,
+     "words": "relief, dans les nouveaux titres"
+    },
+    {
+     "line": 2110,
+     "words": "le désir d'amplifier des actes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The preface counts, among unpublished royal acts, a forged charter in the name of Louis the Pious that it dates to the twelfth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2048,
+     "words": "un diplôme faux attribué à"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor prints the foundation charter from the original, or at least an authentic copy of its time, in the national library at Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8045,
+     "words": "cru devoir ie reproduire ici d'après l'ori"
+    },
+    {
+     "line": 8046,
+     "words": "ginal ou du moins une copie authentique"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "William's foundation charter for Cluny",
+   "ref": "No. 112, September 910 (editor's date)",
+   "lines": [
+    8018,
+    8218
+   ],
+   "anchor": {
+    "line": 8109,
+    "words": "in Clugniaco in honore sanctorum apostolorum"
+   },
+   "speaker": "Count and duke William, with his wife Ingelberga",
+   "questions": [
+    "C10.S4",
+    "C6.S1",
+    "C6.S2",
+    "C3.S5",
+    "C10.S6",
+    "C8.S3"
+   ],
+   "establishes": "William gives Cluny, its bondpeople included, for a monastery under Benedict's Rule headed by Berno, with later free elections and mercy to the poor. No prince, bishop or pope may seize its goods.",
+   "limit": "A founder's intentions in legal form, with curses on violators. It does not show how the house then lived. Footnotes cross the page."
+  },
+  {
+   "id": "p2",
+   "label": "A free man hands himself into servitude",
+   "ref": "No. 30, June 887 (editor's date)",
+   "lines": [
+    3993,
+    4034
+   ],
+   "anchor": {
+    "line": 4018,
+    "words": "corrigiam ad collum meum"
+   },
+   "speaker": "Berterius, a free man",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He declares that he acts freely, puts a strap on his own neck and gives himself to Alariad or his wife, who may sell, give or free him.",
+   "limit": "A private act older than Cluny, made to a couple, not to monks. Its formula of free consent cannot show what drove him."
+  },
+  {
+   "id": "p3",
+   "label": "A killer gives himself to Cluny",
+   "ref": "No. 669, March 945",
+   "lines": [
+    30536,
+    30575
+   ],
+   "anchor": {
+    "line": 30547,
+    "words": "interfecit servum Sancti"
+   },
+   "speaker": "Sicherius, speaking in the first person",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Having killed Egruinus, a bondman of Saints Peter and Paul, Sicherius gives himself and whatever he later gains to Cluny, to act only with the monks' consent.",
+   "limit": "One act of compensation, not a general rule. Its opening word may point to a judgment, but no hearing is described. A viscount is listed as present."
+  },
+  {
+   "id": "p4",
+   "label": "Land and a family given to atone for sacrilege",
+   "ref": "No. 330, between 927 and 942 (editor's date)",
+   "lines": [
+    16897,
+    16929
+   ],
+   "anchor": {
+    "line": 16909,
+    "words": "sacrilegio quod inreve"
+   },
+   "speaker": "A man named Israhel",
+   "questions": [
+    "C7.S5",
+    "C8.S3"
+   ],
+   "establishes": "He gives property to gain absolution from the brothers for a wrong against the place, keeps its use for a yearly rent, and also gives Andrew, Andrew's wife and children.",
+   "limit": "One donor's act. The wrong is not described in these lines. The heading is the editors'."
+  },
+  {
+   "id": "p5",
+   "label": "An enslaved mother and two sons given for a soul",
+   "ref": "No. 346, between 927 and 942 (editor's date)",
+   "lines": [
+    17286,
+    17301
+   ],
+   "anchor": {
+    "line": 17299,
+    "words": "ancillam unam, nomine Constan"
+   },
+   "speaker": "Bernard, a donor",
+   "questions": [
+    "C8.S3",
+    "C10.S2"
+   ],
+   "establishes": "Bernard gives Cluny a bondwoman, Constantia, and her two sons by Gualterius, as alms for his own and his parents' souls.",
+   "limit": "The donor's voice only. Nothing here shows what Constantia wanted or what happened to her."
+  },
+  {
+   "id": "p6",
+   "label": "A gift made in fear of judgment, with burial at Cluny",
+   "ref": "No. 864, 953",
+   "lines": [
+    39197,
+    39246
+   ],
+   "anchor": {
+    "line": 39209,
+    "words": "venturi judicii examen"
+   },
+   "speaker": "Ansbertus, a donor",
+   "questions": [
+    "C3.S5",
+    "C3.S1",
+    "C12.S5"
+   ],
+   "establishes": "Fearing judgment and the world's ruin, he gives a holding with a vineyard for his sins and for living and dead, keeps its use, and provides for joining the monks or being buried at Cluny.",
+   "limit": "One layman's charter, partly in set phrases shared by legal acts. It does not describe the funeral or the prayers."
+  },
+  {
+   "id": "p7",
+   "label": "How the editor chose and printed the texts",
+   "ref": "Preface",
+   "lines": [
+    2070,
+    2117
+   ],
+   "anchor": {
+    "line": 2076,
+    "words": "Nous avons placé en premier lieu les originaux"
+   },
+   "speaker": "Alexandre Bruel, editor, 1876",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Bruel ranks originals above copies and cartularies, keeps bad Latin and some damaged passages, and says copyists reworked acts to enlarge and smooth them.",
+   "limit": "A nineteenth-century editor's own account of his method, not a modern assessment of the edition."
+  }
+ ]
+}

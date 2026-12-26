@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "eusebius-praeparatio-evangelica-t1-libri-1-9-grc-g/praeparatio-evangelica-vi-10-the-greek-extract-from-bardesan",
+ "file": "eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt",
+ "title": "Bardesanes on fate and free will, as quoted by Eusebius (Preparation for the Gospel VI.10)",
+ "row_ids": [
+  "eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903--praeparatio-vi-10-bardesanes-grc"
+ ],
+ "work_lines": [
+  28437,
+  29185
+ ],
+ "in_brief": "Eusebius quotes at length a dialogue he ascribes to the Syrian Bardesanes, arguing against astrology that people choose how to live, though not everything is in their power. Editors of 1890 and 1907 credit a disciple. A longer Syriac form differs in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A long quotation from a dialogue, given in Greek in Eusebius's book: it argues from animal nature, human choice and the customs of many peoples that the stars do not fix human conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
+     "line": 17932,
+     "words": "and in his Dialogues with his companions it is recorded"
+    },
+    {
+     "line": 28968,
+     "words": "ἔχει. llavri ἐθνει καὶ πάσῃ ἡμέρᾳ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Eusebius presents the words as those of Bardesanes, a Syrian by birth who had pursued Chaldean learning to its height.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28445,
+     "words": "Σύρου μὲν τὸ γένος"
+    },
+    {
+     "line": 28446,
+     "words": "Βαρδησάνης ὄνομα τῷ ἀνδρί"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1890 editor says a disciple of Bardesanes certainly wrote the dialogue, not Bardesanes himself. Nöldeke, in the 1907 volume, sees no obstacle to naming the disciple Philip.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26623,
+     "words": "less certain that it was not written by Bardesanes himself"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 49581,
+     "words": "Nihil obstare puto quin credamus Philippum,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Eusebius, treating fate and free will, brings in the quotation to answer the astrologers of the Chaldean school.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
+     "line": 17926,
+     "words": "arguments of the astrologers against the Chaldean sect,"
+    },
+    {
+     "line": 28445,
+     "words": "Σύρου μὲν τὸ γένος"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The speaker says the Romans took Arabia \"yesterday\". Nöldeke places the dialogue between 196 and the end of Parthian rule in 224 or 226; the 1890 editor says probably soon after Bardesanes's death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29048,
+     "words": "Χθὲς οἱ Ῥωμαῖοι"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 49586,
+     "words": "tas Dialogi circumscribitur anno 196"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26628,
+     "words": "disciples, probably soon after his death"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Eusebius's Church History sets Bardesanes under Marcus Aurelius. The 1890 editor, following Hort, gives birth in 155 and death in 223, and calls Eusebius's dating an error.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26583,
+     "words": "Theodoret, and others, assigns the activity of Bardesanes to the reign"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26586,
+     "words": "389) he was born July 11, 155"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Here the words are Greek. Eusebius elsewhere says pupils translated Bardesanes's Syriac writings into Greek; Nau argues the Syriac text is the original, while noting Ewald held otherwise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26638,
+     "words": "very many (for he was a powerful defender of the faith), translated"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 49096,
+     "words": "syriacus primo loco ponatur"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 49054,
+     "words": "Tuxta Ewald?, textus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Gifford calls this a fragment preserved in Greek only by Eusebius. Nau says the words Eusebius quotes also appear, slightly changed, in the Clementine Recognitions and in Caesarius's Questions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
+     "line": 17970,
+     "words": "A fragment preserved in Greek only by"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 48902,
+     "words": "Ceterum verba ab Eusebio citata inserta sunt, paucis mutatis,"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 49054,
+     "words": "graece in Eusebio et latine in Recognitionibus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A Syriac work, the Book of the Laws of Countries, holds a longer form of the dialogue. It opens with Avida asking why God did not make people unable to do wrong.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 67921,
+     "words": "“Avida here,” said we to him, “was"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 48910,
+     "words": "Philippo, consecriptum et in graecum sermonem postea translatum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Greek and Syriac differ. In the English of the Syriac, Abgar acts after becoming a believer and Christians meet on the first day. The Greek says simply that King Abgar gave the order.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 68963,
+     "words": "became a believer he commanded that"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 68969,
+     "words": "name of Christ—Christians.  On one day, the first of the"
+    },
+    {
+     "line": 29106,
+     "words": "Αβγαρος ἐκέλευσε"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The speaker argues as a Christian: he counts himself among those of this persuasion, found in every nation and called by one name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29110,
+     "words": "Τί δὲ ἐροῦμεν περὶ τῆς τῶν Χριστιανῶν"
+    },
+    {
+     "line": 29113,
+     "words": "οἵτινες πολλοὶ ὄντες ἑνὶ ὀνόματι"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The freedom claimed is not total. People also serve their nativity and fleshly nature, and wealth, poverty, rule and health fall by the lot of birth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28988,
+     "words": "δουλεύει τῇ γενέσει"
+    },
+    {
+     "line": 28996,
+     "words": "κατὰ τοὺς τῆς γενέσεως αὐτοῦ κλήρους"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Eusebius says Bardesanes left Valentinus and refuted most of his teaching, yet kept some old heresy. Nau allows him the name gnostic in a broad sense, but not if it means dualism and emanations.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26653,
+     "words": "follower of Valentinus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26656,
+     "words": "Nevertheless he did not entirely wash off the filth of the old"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 49552,
+     "words": "si vero gnostici nota non inuritur nisi deliramentis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Eusebius calls these dialogues with companions. His Church History says the dialogue On Fate was addressed to Antoninus, but the 1890 editor doubts any emperor received it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
+     "line": 17932,
+     "words": "and in his Dialogues with his companions it is recorded"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26609,
+     "words": "been addressed to Antoninus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Gifford's 1903 Greek, with variant readings at the page foot. The scan's Greek is uneven, so quotations need checking against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the Greek is fair: accents and some letters are misread"
+    },
+    {
+     "line": 28481,
+     "words": "273 b 1 Βαρδισάνης O"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The quotation is an excerpt. Eusebius skips ahead with \"and afterwards he says\" and closes with \"So far the Syrian\". Nau says he copied only what could prove free choice against the stars.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28616,
+     "words": "Καὶ ἑξῆς φησί"
+    },
+    {
+     "line": 29185,
+     "words": "Τοσαῦτα καὶ ὁ Σύρος"
+    },
+    {
+     "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+     "line": 48913,
+     "words": "sed Eusebius, omissis aliis, transcripserat tantum verba"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Eusebius's introduction and the quotation, lines 28437-29185; Gifford's English, lines 17920-18370; Church History IV.30 and its note; Nau's preface near lines 48845-49600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Animals follow nature; people also choose",
+   "ref": "VI.10, opening",
+   "lines": [
+    28452,
+    28615
+   ],
+   "anchor": {
+    "line": 28602,
+    "words": "Ὅθεν ἐστὶ νοεῖν"
+   },
+   "speaker": "Bardesanes, as quoted by Eusebius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Lions, ants and bees act by their kind. People choose food, dress and conduct, so they are led partly by nature and partly by will, and praise and blame attach to choice.",
+   "limit": "One Syrian Christian teacher's argument, in dialogue form. It is not a church ruling, and the speaker leaves part of human life to nature."
+  },
+  {
+   "id": "p2",
+   "label": "Peoples whose laws defy the stars",
+   "ref": "VI.10, the Seres to the Persians",
+   "lines": [
+    28616,
+    28700
+   ],
+   "anchor": {
+    "line": 28620,
+    "words": "Νόμους ἔθεντο διαφόρους"
+   },
+   "speaker": "Bardesanes, as quoted by Eusebius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Seres and Brahmans keep from murder and images whatever the stars; Persians marry close kin even abroad. The speaker uses custom against the claim that birth stars compel.",
+   "limit": "Reports about distant peoples, told to win an argument. The passage praises or blames them in the speaker's terms; it is not reliable ethnography."
+  },
+  {
+   "id": "p3",
+   "label": "Law and custom prevail, yet birth still bears",
+   "ref": "VI.10, end of the list of customs",
+   "lines": [
+    28968,
+    28996
+   ],
+   "anchor": {
+    "line": 28973,
+    "words": "καὶ οὐκ ἀναγκάζει ἡ γένεσις"
+   },
+   "speaker": "Bardesanes, as quoted by Eusebius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Birth does not force peoples into their customs; each uses its freedom as it will, yet also serves nativity and flesh, and rich, poor, sick and ruling follow that lot.",
+   "limit": "One speaker's view, holding free will and a limited rule of birth together. He returns to the limits of freedom at the close of the quotation.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p4",
+   "label": "Laws changed by rulers, and the Jews' observance",
+   "ref": "VI.10, the seven zones answered",
+   "lines": [
+    28997,
+    29108
+   ],
+   "anchor": {
+    "line": 29053,
+    "words": "ὑμῖν. ᾿Ιουδαῖοι πάντες"
+   },
+   "speaker": "Philip raises the astrologers' theory; Bardesanes answers",
+   "questions": [
+    "C4.S3",
+    "C11.S1"
+   ],
+   "establishes": "Against rule by seven star zones he cites changed laws, Jews circumcising and keeping sabbath in every land, and Abgar's order ending self-mutilation in Osrhoene.",
+   "limit": "Jews appear as evidence in an argument about fate, described from outside. Claims that all do the same are the speaker's generalisation."
+  },
+  {
+   "id": "p5",
+   "label": "Christians in every land, and freedom's limits",
+   "ref": "VI.10, close",
+   "lines": [
+    29110,
+    29182
+   ],
+   "anchor": {
+    "line": 29144,
+    "words": "Ὥσπερ yap ὁ ἐλεύθερος ἡμῶν"
+   },
+   "speaker": "Bardesanes, as quoted by Eusebius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Christians do not take up local customs their teacher forbids, yet undergo illness, poverty and dishonour. A free person resists compulsion; nothing can withstand God's will, which lets each nature keep its freedom.",
+   "limit": "An apologist's claim about what Christians do, not a record of every believer. The Syriac form of this ending is fuller."
+  }
+ ]
+}

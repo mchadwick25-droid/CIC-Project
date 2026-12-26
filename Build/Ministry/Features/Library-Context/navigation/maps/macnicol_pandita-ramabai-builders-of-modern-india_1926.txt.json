@@ -1,0 +1,12 @@
+{"file":"macnicol_pandita-ramabai-builders-of-modern-india_1926.txt","sha256":"4a5810373aae42ddfc3b45c69cf4ef38f04edf95473a8136414d896f1018bfc5","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":47854,"covered":0.971,"families":{"bare-roman":{"n":8,"missing":0,"resets":0,"quality":0.9,"clean":0.75,"median_words":6512,"ok":true}},"contents_lines":[[193,244],[232,244]]},"sections":[
+["n1",1,"^ l / MUSSOORIE jJ",32,607,3645,2,"9bbd61e49423"],
+["n2",1,"II / WANDER YEARS: 1858-1878",611,1505,6761,0,"5f87ddfb68aa"],
+["n3",1,"Ill / BENGAL AND ASSAM: 1878-1882",1509,2366,6512,0,"c83b798b4573"],
+["n4",1,"IV / POONA, ENGLAND, AMERICA: 1882-1888",2370,3384,7681,0,"19e7571e541a"],
+["n5",1,"V / BOMBAY, POONA: 1889-1896",3388,4208,6306,0,"e3bae48f20de"],
+["n6",1,"VI / KEDGAON—FIRST STAGE: 1896-1900",4212,4949,5569,0,"aa0b29e11b07"],
+["n7",1,"VII / KEDGAON: 1900-1922",4953,5823,6587,0,"bed7f4d8d6be"],
+["n8",1,"VIII / WHAT SHE WAS AND WHAT / SHE DID",5827,6265,3408,0,"c019e7cea484"],
+["bibliography",1,"BIBLIOGRAPHY",6269,6322,204,1,"7de7e8b7c08c"],
+["index",1,"INDEX",6327,6840,1148,1,"0caae5820c95"]
+]}

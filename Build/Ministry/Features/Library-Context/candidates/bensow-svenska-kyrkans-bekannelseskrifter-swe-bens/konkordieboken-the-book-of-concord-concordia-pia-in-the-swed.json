@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "bensow-svenska-kyrkans-bekannelseskrifter-swe-bens/konkordieboken-the-book-of-concord-concordia-pia-in-the-swed",
+ "file": "bensow_svenska-kyrkans-bekannelseskrifter-swe_bensow1912.txt",
+ "title": "The Book of Concord in Swedish (Konkordieboken), in Oscar Bensow's 1912 translation",
+ "row_ids": [
+  "bensow_svenska-kyrkans-bekannelseskrifter-swe_bensow1912--konkordieboken-in-swedish"
+ ],
+ "work_lines": [
+  50,
+  30903
+ ],
+ "in_brief": "The Lutheran confessions, with the three ancient creeds, in Swedish. Oscar Bensow says he translated them afresh from the originals, independently of Broocman's older Swedish version. The texts have different authors and dates. The collection was first published in 1580.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of church confessions, with the three ancient creeds. Bensow says the Swedish church's confessional writings are this Book of Concord and the Uppsala decision of 1593.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "Svenska kyrkans bekännelseskrifter bestå af Konkordieboken och Uppsala"
+    },
+    {
+     "line": 26,
+     "words": "Det är en samling"
+    },
+    {
+     "line": 649,
+     "words": "Den apostoliska trosbekännelsen."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Bensow's history names different hands: Melanchthon for the Augsburg Confession, Apology and treatise on the pope, Luther for the Schmalkald Articles and catechisms, and several theologians for the Formula of Concord.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31263,
+     "words": "clen sålunda af Melanchton i"
+    },
+    {
+     "line": 31425,
+     "words": "Affattandet af ett dylikt uppdrogs åt Melanchton"
+    },
+    {
+     "line": 31474,
+     "words": "kurfursten af Sachsen åt Luther att utarbeta"
+    },
+    {
+     "line": 31477,
+     "words": "Då Luther för tillfället var illa sjuk"
+    },
+    {
+     "line": 31527,
+     "words": "Luthers båda katekeser"
+    },
+    {
+     "line": 31602,
+     "words": "I maj år 1576 sammankallade kurfursten August af Sachsen aderton"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bensow dates the catechisms to 1529, the reading of the Augsburg Confession to 25 June 1530, and the signing of the Schmalkald Articles to February 1537.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31529,
+     "words": "nämligen redan år 1529"
+    },
+    {
+     "line": 31286,
+     "words": "Uppläsningen ägde rum lördagen"
+    },
+    {
+     "line": 31476,
+     "words": "I februari år 1537 undertecknades denna"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bensow says the Book of Concord came out on 25 June 1580, and that this first edition gave the Formula of Concord only in German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31620,
+     "words": "den 25 juni år 1580"
+    },
+    {
+     "line": 31624,
+     "words": "I denna första upplaga af Konkordieboken upptages Konkordieformeln"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The collection's own preface says strife and false teaching followed Luther's death, and that theologians then set out to settle the disputed articles by God's word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "farliga och bekymmersamma orostider för vårt älskadetyska fädernesland"
+    },
+    {
+     "line": 233,
+     "words": "död, samt huru under detta sorgliga tillstånd"
+    },
+    {
+     "line": 309,
+     "words": "därigenom att alla de omstridda artiklar"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface is addressed by electors, princes and estates holding the Augsburg Confession to all who will read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "Vi undertecknade, den Augsburgska bekännelsen tillgifna kurfurstar,"
+    },
+    {
+     "line": 203,
+     "words": "furstar och ständer i det heliga"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These texts state one side's teaching. The preface rejects false teachings and those who stubbornly spread them, but not whole churches or simple people who err without scorning the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 485,
+     "words": "gudomliga ordets sanning, samt än mindre hela kyrkosamfund"
+    },
+    {
+     "line": 488,
+     "words": "halsstarrigt utbreda dem och bespotta sanningen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Bensow says he translated the Augsburg Confession and Apology from Latin, the catechisms and Formula from German, and the Schmalkald Articles from German except the Latin treatise on papal power.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Sålunda har Augsburgska bekännelsen öfversatts från"
+    },
+    {
+     "line": 85,
+     "words": "Schmalkaldiska artiklarna hafva öfversatts från tyska"
+    },
+    {
+     "line": 87,
+     "words": "Luthers katekeser och"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Bensow says this is a new translation from the original texts, independent of Broocman's 1730 version, which earlier Swedish editions had only lightly revised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "på öfversättningen af Konkordieboken hafva samtliga olika utgifvare"
+    },
+    {
+     "line": 75,
+     "words": "har jag från originaltexterna gjort en ny, af Broocmans"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Bensow's 1912 edition rests on J. T. Müller's edition of the Lutheran confessions. Important additions from parallel texts and some explanatory words are set in parentheses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Till grund för föreliggande öfversättning ligger I. T. Müllers"
+    },
+    {
+     "line": 90,
+     "words": "Särskildt viktiga tillägg"
+    },
+    {
+     "line": 92,
+     "words": "de inom parentes satta, förklarande orden"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Bensow says neither copy of the Augsburg Confession handed to the emperor can be found, and the Book of Concord's German text of it follows a doubtfully accurate manuscript copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31317,
+     "words": "De båda till kejsaren öfverlämnade exemplaren"
+    },
+    {
+     "line": 31345,
+     "words": "medan till grund för den tyska texten"
+    },
+    {
+     "line": 31347,
+     "words": "handskrift, som länge gällde för att"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Bensow's note says the Swedish church adopted the whole Book of Concord only through measures of 1663 and 1686.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31705,
+     "words": "helhet antogs däremot af svenska kyrkan"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Bensow writes as a committed member of this church. He rejects the view that the confessions are only scholars' quarrels and hopes study of them will strengthen faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "Vår kyrkas bekännelseskrifter bedömas fullständigt felaktigt"
+    },
+    {
+     "line": 190,
+     "words": "fördjupad kristlig kunskap och stärkt trosvisshet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The digital text runs page headers, footnote numbers and scanning errors into the body, and prints some pages twice. Check a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1048,
+     "words": "AUGSBURGSKA BEKÄNNELSEN."
+    },
+    {
+     "line": 31263,
+     "words": "clen sålunda af Melanchton i"
+    },
+    {
+     "line": 23555,
+     "words": "ELFTE ARTIKELN. Om Guds eviga förutvetande"
+    },
+    {
+     "line": 23598,
+     "words": "ELFTE ARTIKELN. Om Guds eviga förutvetande"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Bensow says the Formula of Concord differs from the other Lutheran confessions: it deals first with disagreements among Protestants, especially Lutherans, not with those between Rome and the Protestants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31582,
+     "words": "Konkordieformeln skiljer sig från de öfriga lutherska"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Bensow says the article headings in the Augsburg Confession were added later; Melanchthon's own printing and the first editions of the Book of Concord lacked them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31351,
+     "words": "Såväl i Melanchtons ursprungliga tryck"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of composition for the whole collection: preface, lines 200-645, and Bensow's history, lines 31187-31690"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Justification by grace through faith, and new obedience",
+   "ref": "Augsburg Confession, arts. 4-6",
+   "lines": [
+    1048,
+    1093
+   ],
+   "anchor": {
+    "line": 1054,
+    "words": "Jämväl läres, att människan icke kan rättfärdiggöras inför Gud genom"
+   },
+   "speaker": "The Augsburg Confession",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "People are not justified by their own powers or works but by grace for Christ's sake through faith; a ministry of word and sacraments gives the Spirit; faith should bear good works.",
+   "limit": "A short confessional statement of one side in 1530, in Bensow's Swedish from the Latin. The bracketed or numbered notes are not part of it."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism, infants and the Lord's Supper",
+   "ref": "Augsburg Confession, arts. 9-10",
+   "lines": [
+    1132,
+    1149
+   ],
+   "anchor": {
+    "line": 1136,
+    "words": "Om dopet läres, att det är till saligheten nödvändigt"
+   },
+   "speaker": "The Augsburg Confession",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C7.S2",
+    "C3.S7"
+   ],
+   "establishes": "Baptism is called necessary for salvation and infants are to be baptised; the claim that children are saved without it is rejected. Christ's body and blood are truly present and given to those who eat.",
+   "limit": "Very brief articles. Bensow's note 24 (line 31871) argues that the rejection of Anabaptists does not mean unbaptised children must be lost."
+  },
+  {
+   "id": "p3",
+   "label": "Christians in civil office, courts, war and oaths",
+   "ref": "Augsburg Confession, art. 16",
+   "lines": [
+    1228,
+    1256
+   ],
+   "anchor": {
+    "line": 1232,
+    "words": "Om de borgerliga tingen läres, att lagliga borgerliga ordningar äro"
+   },
+   "speaker": "The Augsburg Confession",
+   "questions": [
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "Christians may hold office, judge, punish by law, wage just war, serve as soldiers, own property, swear oaths and marry; they must obey rulers unless commanded to sin.",
+   "limit": "A statement of principle against the Anabaptists as the text frames them. It does not show how anyone acted."
+  },
+  {
+   "id": "p4",
+   "label": "Against calling on the saints",
+   "ref": "Apology, art. 9 (on Augsburg Confession art. 21)",
+   "lines": [
+    9888,
+    10262
+   ],
+   "anchor": {
+    "line": 9891,
+    "words": "emedan vi icke kräfva, att helgonen skola åkallas"
+   },
+   "speaker": "The Apology, which Bensow's history assigns to Melanchthon",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Saints are to be honoured by thanks, strengthened faith and imitation, but not invoked: Scripture gives no command or promise, and their merits must not replace Christ. Angels, it grants, pray for us.",
+   "limit": "Controversial writing answering opponents, whose views and practices are described by their critic."
+  },
+  {
+   "id": "p5",
+   "label": "The pope's claimed divine right, and Peter's rock",
+   "ref": "Treatise on the power and primacy of the pope",
+   "lines": [
+    14467,
+    14712
+   ],
+   "anchor": {
+    "line": 14506,
+    "words": "Vi vilja därför först ur evangelium visa, att den romerske biskopen"
+   },
+   "speaker": "A treatise issued in the name of the theologians at Schmalkalden, 1537; Bensow says Melanchthon wrote it",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "It rejects papal superiority by divine right, argues from Scripture, councils and Cyprian that congregations chose bishops, and reads the rock of Matthew 16 as Peter's confession and office.",
+   "limit": "One side's polemical reading of Scripture and early history. Its historical statements are its arguments, not verified history."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism, confession and the Supper taught simply",
+   "ref": "Luther's Small Catechism, parts IV-VI",
+   "lines": [
+    15842,
+    16196
+   ],
+   "anchor": {
+    "line": 15873,
+    "words": "Dopet är icke blott och bart vatten"
+   },
+   "speaker": "Luther's catechism, in question and answer",
+   "questions": [
+    "C4.S5",
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Household teaching: baptism works forgiveness for those who believe; confession is followed by absolution received as from God; the Supper gives forgiveness to whoever believes the words.",
+   "limit": "A short teaching text for heads of households. It shows what was to be taught, not what people understood."
+  },
+  {
+   "id": "p7",
+   "label": "God's foreknowledge and eternal election",
+   "ref": "Formula of Concord, summary, art. 11",
+   "lines": [
+    23598,
+    23772
+   ],
+   "anchor": {
+    "line": 23610,
+    "words": "Affirmativa."
+   },
+   "speaker": "The Formula of Concord",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Foreknowledge and predestination differ; election concerns God's children, is sought in Christ and the word, and God wills that all repent; hardening is people's own fault.",
+   "limit": "A Lutheran settlement written to head off dispute; it says no public quarrel on this had yet arisen among its own theologians."
+  },
+  {
+   "id": "p8",
+   "label": "Scripture as the only rule, and the confessions under it",
+   "ref": "Formula of Concord, summary rule and norm",
+   "lines": [
+    24081,
+    24262
+   ],
+   "anchor": {
+    "line": 24116,
+    "words": "källor, hvilka allena utgöra det enda tillförlitliga rättesnöre"
+   },
+   "speaker": "The Formula of Concord",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Old and New Testaments alone judge all teachers and teachings; creeds, Augsburg Confession, Apology, Schmalkald Articles and catechisms are accepted as summaries under Scripture.",
+   "limit": "A Lutheran statement of its own norm of teaching, made while Lutherans disputed among themselves."
+  }
+ ]
+}

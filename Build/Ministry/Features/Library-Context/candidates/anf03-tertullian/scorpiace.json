@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/scorpiace",
+ "file": "anf03_tertullian.xml",
+ "title": "Antidote for the Scorpion's Sting (Scorpiace)",
+ "row_ids": [
+  "anf03_tertullian--scorpiace"
+ ],
+ "work_lines": [
+  53971,
+  55282
+ ],
+ "in_brief": "A treatise printed as Tertullian's, written during persecution. It attacks Gnostics, Valentinians and others who argued against martyrdom, and argues from scripture that God commands Christians to die rather than deny him. This edition's note dates it about 205, but other notes in the volume point later.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints Scorpiace among Tertullian's works, in Thelwall's English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53981,
+     "words": "[Translated by Rev. S."
+    },
+    {
+     "line": 412,
+     "words": "works of the great founder of Latin Christianity"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The note at the head of the work in this edition says it was written about A.D. 205.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53979,
+     "words": "[Written about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The volume's introductory note reports that both Neander and Kaye classed Scorpiace among Tertullian's Montanist writings, Kaye as certainly so.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1087,
+     "words": "32. Scorpiace."
+    },
+    {
+     "line": 1133,
+     "words": "19. Scorpiace."
+    },
+    {
+     "line": 1108,
+     "words": "II. Montanist (certainly)."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says an intense heat of persecution, with some Christians already tried by fire, sword and beasts, prompted him to write an antidote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54070,
+     "words": "we are in the midst of an intense heat"
+    },
+    {
+     "line": 54081,
+     "words": "the times has prompted me to prepare by my pen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He writes against Gnostics, Valentinians and other opponents of martyrdom, who he says work on inexperienced and wavering Christians when fear is strong.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54029,
+     "words": "represented by the bush"
+    },
+    {
+     "line": 54032,
+     "words": "that many are artless and also"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He speaks to readers inside his own group, offering the work as a protective draught against teaching that endangers faith.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54082,
+     "words": "little beasts which trouble our sect"
+    },
+    {
+     "line": 54083,
+     "words": "You who read will at the same time"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a controversial treatise in fifteen chapters. It argues from the Law, the prophets, the Gospels, the letters and Acts that God commands martyrdom.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54113,
+     "words": "Let the Gospels"
+    },
+    {
+     "line": 54646,
+     "words": "show that believers are under"
+    },
+    {
+     "line": 55225,
+     "words": "Now, then, the epistles of the apostles also are"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer counts himself among the hunted, saying that they have been marked out for pursuit and are like hares hemmed in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54078,
+     "words": "We ourselves, having been appointed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "A remark that the Greek games' standing has now become clear in Africa also, with Carthage named, suggests the writer is in North Africa.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 54433,
+     "words": "has now become clear in Africa also"
+    },
+    {
+     "line": 54435,
+     "words": "Carthage, which was presented with the Pythian game"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "What is held is English. A note speaks of the terse rhetoric of the original, and the volume treats Tertullian as a Latin author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54015,
+     "words": "but the terse rhetoric of the original"
+    },
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 3 text. A bracketed note says the translation is often weakened by interpolations, some of which were moved to footnotes or dropped.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54010,
+     "words": "This translation is frequently weakened by useless"
+    },
+    {
+     "line": 376,
+     "words": "ANTE-NICENE FATHERS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Parts of chapter one are the voice of those the writer opposes, such as the plea that Christ died once so that we might not be slain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54051,
+     "words": "Once for all Christ died for us, once"
+    },
+    {
+     "line": 54057,
+     "words": "Whom will not these, and perhaps other subtle"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The writer says the Marcionites have already been shown by him that God is good, and that he contends elsewhere with the rest of heretical teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54338,
+     "words": "good,—a truth with which the Marcionites"
+    },
+    {
+     "line": 54305,
+     "words": "contending elsewhere about God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Footnote scripture references need checking: one gives Revelation for words the text takes from Leviticus, and another says Thessalonians in the text should be Philippians.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54190,
+     "words": "But in Leviticus He"
+    },
+    {
+     "line": 54192,
+     "words": "Rev. xix. 4"
+    },
+    {
+     "line": 55158,
+     "words": "Should be Philippians"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The date of about 205 sits uneasily with other notes in this volume. One puts Book I of Against Marcion in 207, and one in the introductory table has Scorpiace 5 refer to Book II.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22488,
+     "words": "[Written A.D."
+    },
+    {
+     "line": 1110,
+     "words": "11. Adv. Marc. ii."
+    },
+    {
+     "line": 54338,
+     "words": "good,—a truth with which the Marcionites"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the work and its notes, lines 53971-55282, and the volume's preface and introductory note, lines 406-1433"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The scorpion image: opponents of martyrdom in time of persecution",
+   "ref": "Chapter I",
+   "lines": [
+    53985,
+    54095
+   ],
+   "anchor": {
+    "line": 54026,
+    "words": "stirred up at a definite time"
+   },
+   "speaker": "Tertullian; lines 54042-54057 voice the opponents",
+   "questions": [
+    "C9.S2",
+    "C11.S7"
+   ],
+   "establishes": "The writer says Gnostics and Valentinians become active in persecution, voices their objections to dying for God, and describes the pressures of the moment.",
+   "limit": "A hostile account of opponents by one side. The objections are his rendering of them, not their own writings."
+  },
+  {
+   "id": "p2",
+   "label": "Martyrdom as a physician's painful cure",
+   "ref": "Chapter V",
+   "lines": [
+    54334,
+    54416
+   ],
+   "anchor": {
+    "line": 54374,
+    "words": "martyrdoms also rage furiously, but for salvation"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He argues that martyrdom is good because it opposes idolatry, and that God may heal for everlasting life by fire and sword as a surgeon heals by pain.",
+   "limit": "An argument about suffering death for refusing idolatry. It is not a treatment of sickness or suffering in general."
+  },
+  {
+   "id": "p3",
+   "label": "A second baptism in blood",
+   "ref": "Chapter VI",
+   "lines": [
+    54420,
+    54509
+   ],
+   "anchor": {
+    "line": 54491,
+    "words": "the fight of martyrdom and the baptism"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2",
+    "C3.S6",
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "God foresaw that most would be lost again after baptism, and gave martyrdom, a baptism of blood, as a last help after which nothing is reckoned against the martyr.",
+   "limit": "One writer's argument in a polemic for martyrdom. It does not set out his whole view of sin after baptism."
+  },
+  {
+   "id": "p4",
+   "label": "Confessing and denying Christ before others",
+   "ref": "Chapter IX",
+   "lines": [
+    54651,
+    54779
+   ],
+   "anchor": {
+    "line": 54732,
+    "words": "confession as well as the"
+   },
+   "speaker": "Tertullian, expounding sayings of Jesus",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He reads Jesus' warnings as binding later disciples too: calling oneself a Christian confesses Christ, and denying the name denies him. He recalls a recent struggle of this kind.",
+   "limit": "His reading of the Gospels against opponents. The recent struggle is mentioned briefly and no one is named."
+  },
+  {
+   "id": "p5",
+   "label": "Confession on earth, not before powers in heaven",
+   "ref": "Chapter X",
+   "lines": [
+    54783,
+    54938
+   ],
+   "anchor": {
+    "line": 54851,
+    "words": "though you think heaven still shut"
+   },
+   "speaker": "Tertullian, answering a view he ascribes to Valentinians",
+   "questions": [
+    "C6.S2",
+    "C11.S7",
+    "C9.S2"
+   ],
+   "establishes": "He rejects the idea that confession is made only in heaven, and says the Lord left the keys to Peter and through him to the Church, carried by each confessor.",
+   "limit": "The opposing view is reported by an opponent and mocked. The remark on the keys serves this argument about confession."
+  },
+  {
+   "id": "p6",
+   "label": "Obeying rulers, and where obedience stops",
+   "ref": "Chapter XIV",
+   "lines": [
+    55193,
+    55220
+   ],
+   "anchor": {
+    "line": 55204,
+    "words": "not on an opportunity occurring for his avoiding"
+   },
+   "speaker": "Tertullian, on Paul and Peter",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Paul's call to obey the powers concerns good living, not escaping martyrdom. Taxes go to Caesar, the person belongs to God, and a king is honoured short of divine honours.",
+   "limit": "A short exposition under persecution. It does not address office-holding or military service."
+  },
+  {
+   "id": "p7",
+   "label": "The apostles' sufferings as teaching",
+   "ref": "Chapter XV",
+   "lines": [
+    55224,
+    55282
+   ],
+   "anchor": {
+    "line": 55245,
+    "words": "We read the lives of the"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He points to Acts and to what he reads of Nero, Peter fastened to the cross and Paul beheaded at Rome, and says these deaths teach him to suffer.",
+   "limit": "A writer long after the events, using them in argument. It is not independent proof of how each apostle died."
+  }
+ ]
+}

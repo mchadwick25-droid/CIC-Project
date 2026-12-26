@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-aprilis-tomus-3-lat-palme1866/life-of-robert-of-molesme-acta-sanctorum-april-iii",
+ "file": "acta-sanctorum_aprilis-tomus-3-lat_palme1866.txt",
+ "title": "Life of Robert of Molesme (Acta Sanctorum, April III)",
+ "row_ids": [
+  "acta-sanctorum_aprilis-tomus-3-lat_palme1866--life-of-robert-of-molesme-acta-sanctorum-april-iii"
+ ],
+ "work_lines": [
+  152921,
+  156155
+ ],
+ "in_brief": "A Latin Life of Robert of Molesme, honoured as a founder of the Cistercians, by an unnamed Molesme monk about a century later, with the editors' long study. The editors warn that it sometimes strays, above all on Robert's hold over Cîteaux.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The dossier honours Robert as first abbot of Molesme and founder of the Cistercian Order. It has a study by the editors, then a Life in chapters with prologue, notes and miracle stories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152921,
+     "words": "DE SANGTO ROBERTO,"
+    },
+    {
+     "line": 152926,
+     "words": "COMMENTARIUS PRiEVIUS"
+    },
+    {
+     "line": 154218,
+     "words": "Auctore monacho Molismcnsi Anonymo sub"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Life's writer is a Molesme monk who keeps back his name. He says he flees human glory, and that a sinner's name might cheapen the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154218,
+     "words": "Auctore monacho Molismcnsi Anonymo sub"
+    },
+    {
+     "line": 154260,
+     "words": "nomen quaiso"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says Abbot Ado of Molesme ordered him to write and the brothers there asked him earnestly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154253,
+     "words": "jussio, nec non et Fratrum ejusdem loci"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors say a Molesme monk wrote this Life in the twelfth century, about a hundred years after Robert's death, under Abbot Ado.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154171,
+     "words": "seculo duodecimo, centum fere"
+    },
+    {
+     "line": 154218,
+     "words": "Auctore monacho Molismcnsi Anonymo sub"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer addresses whoever reads it, asking pardon for plain style, and speaks to 'your charity' when turning to Robert's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154260,
+     "words": "Quique igitur lector accesseris"
+    },
+    {
+     "line": 155040,
+     "words": "plenius pandere carilati"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The editors warn that the writer sometimes strays from the truth, trusting his Molesme brethren too much where rivalry with the Cistercians clouded the history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154180,
+     "words": "falendum est tamen a"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Life tells Robert's story as a saint's: a vision to his mother before his birth, signs of light at his death, and healings afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154416,
+     "words": "somnis apparuit"
+    },
+    {
+     "line": 155074,
+     "words": "Nam super habitaculum, in quo B, Roberti"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Life and the editors' study are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154218,
+     "words": "Auctore monacho Molismcnsi Anonymo sub"
+    },
+    {
+     "line": 152926,
+     "words": "COMMENTARIUS PRiEVIUS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This printing is in Palmé's 1866 reprint of the Acta Sanctorum, April volume three. The editors print the Life from a Bodeken manuscript, compared with an Utrecht copy and Surius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154221,
+     "words": "Ex MS. Bodecensi eruta a Jo. Ganians"
+    },
+    {
+     "line": 154193,
+     "words": "Nos iiiteijram invariauimqm damus"
+    },
+    {
+     "line": 3,
+     "words": "apud Victorem Palmé (title page)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The editors report that writers disagree on the year of Robert's death, and argue it was not later than 1112.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154049,
+     "words": "Dc anno obitus S. Roherti"
+    },
+    {
+     "line": 154061,
+     "words": "nnno Molismo Guidonempra"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The editors test the Life against other records, among them the Cistercian Little Exordium, and correct it in their study or warn of it in their notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154096,
+     "words": "E.rordio colliget"
+    },
+    {
+     "line": 154196,
+     "words": "jam corre^imns in hoc"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors report that, according to the Sainte-Marthe brothers, Guido, the first abbot of Molesme after Robert, also wrote a Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154170,
+     "words": "ul San-Marlltniii aiunt Gnido"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The Life says Robert kept charge of both houses and made Stephen abbot of Cîteaux. The editors reject this, saying he had no rights over the Cistercians after returning to Molesme.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 154906,
+     "words": "que monasterii Jlolismensis videlicet et Cisterciensis"
+    },
+    {
+     "line": 155016,
+     "words": "p Vtxerilne tamdiu Robertus incertum est"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Pope Honorius III, in a letter the editors print, says inquirers reported some miracles after Robert's death but gave no full assurance of those said to be done in his lifetime.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156128,
+     "words": "de liis tamen qua) in vita fecisse dicitur"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Wealth brings decline and Robert leaves",
+   "ref": "Life, ch. 2, sections 9-10",
+   "lines": [
+    154751,
+    154854
+   ],
+   "anchor": {
+    "line": 154759,
+    "words": "cceperunt spiritualibus vacuari"
+   },
+   "speaker": "The anonymous Molesme monk",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The writer says plenty emptied the brothers spiritually, some rose against Robert, and he left for Aurum, where he worked with his hands.",
+   "limit": "A Molesme monk, writing long after, blaming certain brothers; the editors question parts of this Life."
+  },
+  {
+   "id": "p2",
+   "label": "Back to Molesme, then on to Cîteaux",
+   "ref": "Life, ch. 2, sections 11-12",
+   "lines": [
+    154855,
+    154932
+   ],
+   "anchor": {
+    "line": 154867,
+    "words": "quatuor viri spiritu ibrtiores"
+   },
+   "speaker": "The anonymous Molesme monk",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Alberic, Stephen and others left Molesme; Robert joined them with twenty-two monks, then was recalled, leaving Alberic and later Stephen as abbots.",
+   "limit": "The Molesme account of Cîteaux's beginning; the editors dispute that Robert kept any authority over the Cistercians.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p3",
+   "label": "The brothers' poverty and the bishop's help",
+   "ref": "Life, ch. 2, section 8",
+   "lines": [
+    154697,
+    154750
+   ],
+   "anchor": {
+    "line": 154744,
+    "words": "cum quadriga pannis et panibus"
+   },
+   "speaker": "The anonymous Molesme monk",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "The brothers lacked bread. The bishop of Troyes visited; later, when they came barefoot to Troyes, he clothed them and sent a cart of cloth and bread.",
+   "limit": "A saint's-life memory of early poverty, meant to show God's care; not a record of accounts."
+  },
+  {
+   "id": "p4",
+   "label": "The legate Hugh permits a stricter life",
+   "ref": "Editors' study, section 2",
+   "lines": [
+    153440,
+    153525
+   ],
+   "anchor": {
+    "line": 153462,
+    "words": "Robeilo Molismeiisi Abbati"
+   },
+   "speaker": "Hugh, archbishop of Lyon, as printed by the editors",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Hugh's letter approves Robert and brothers leaving for another place to keep the Rule of Benedict more strictly.",
+   "limit": "A letter quoted within the editors' study, not part of the Life."
+  },
+  {
+   "id": "p5",
+   "label": "Signs of light at Robert's death",
+   "ref": "Life, ch. 3",
+   "lines": [
+    155032,
+    155120
+   ],
+   "anchor": {
+    "line": 155074,
+    "words": "Nam super habitaculum, in quo B, Roberti"
+   },
+   "speaker": "The anonymous Molesme monk",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "The writer tells of two bright arcs and a red cross seen over the house where Robert lay dead.",
+   "limit": "A miracle account from a later monk of Robert's house; it shows how he was honoured, not eyewitness testimony."
+  },
+  {
+   "id": "p6",
+   "label": "Bread thrown away, carts of bread arrive",
+   "ref": "Life, ch. 4, section 23",
+   "lines": [
+    155642,
+    155705
+   ],
+   "anchor": {
+    "line": 155660,
+    "words": "panes penitus"
+   },
+   "speaker": "The anonymous Molesme monk",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Two clerics beg for food, and a brother tells Robert there is no bread. Finding he had kept some back, Robert throws it into the water, then finds three cartloads of loaves brought by women.",
+   "limit": "A miracle story told to commend obedience and trust in God's provision; one writer's account."
+  },
+  {
+   "id": "p7",
+   "label": "A pope weighs the miracle reports",
+   "ref": "Process of canonization, section 31",
+   "lines": [
+    156097,
+    156150
+   ],
+   "anchor": {
+    "line": 156116,
+    "words": "cum ad id, ut aliquis habeatur, ut Sanctus in"
+   },
+   "speaker": "Pope Honorius III, to the abbot and community of Molesme",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Honorius says sainthood needs both a life of true faith working through love and clear miracles afterwards. Finding the evidence for Robert's lifetime miracles incomplete, he lets Molesme alone honour him as a saint.",
+   "limit": "One pope's letter on one case, printed by the editors apart from the Life. They add a report that full canonization followed soon after."
+  }
+ ]
+}

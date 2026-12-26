@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "manichaean-texts-traite-manicheen-retrouve-en-chin/a-manichaean-treatise-found-in-china-french-translation-seco",
+ "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913.txt",
+ "title": "A Manichaean treatise found in China: Chavannes and Pelliot's French study, second part (1913)",
+ "row_ids": [
+  "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913--chinese-manichaean-treatise-part-2-chavannes-pelliot-1913"
+ ],
+ "work_lines": [
+  4185,
+  19672
+ ],
+ "in_brief": "The second part of Chavannes and Pelliot's 1913 French study of Chinese Manichaeism. The Peking treatise itself is in the first part. This part translates another Chinese Manichaean fragment, a Taoist passage about Mani, and many Chinese historical texts, often by outsiders or opponents. The OCR loses the Chinese characters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Édouard Chavannes and Paul Pelliot wrote this study together and present it as translated and annotated by them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4187,
+     "words": "TRADUIT ET ANNOT^"
+    },
+    {
+     "line": 4191,
+     "words": "MM. ^D. CHAVANNES ET P. PELLIOT."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "It is the second part of their study. Its closing table places the translation and Chinese text of the Peking Manichaean treatise in the first part, not here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19281,
+     "words": "PREMIERE PARTIE."
+    },
+    {
+     "line": 19289,
+     "words": "Traduction du traite manich^n de Pekin"
+    },
+    {
+     "line": 19301,
+     "words": "DEUXIEME PARTIE."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "This part gathers notes on new publications, a second Chinese Manichaean fragment, a Taoist text, two Manichaean books, and many translated Chinese historical texts with long commentary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19303,
+     "words": "Nouvelles publications relatives au manicheisme"
+    },
+    {
+     "line": 19305,
+     "words": "Fragment PelHot"
+    },
+    {
+     "line": 19307,
+     "words": "Le Houa Hou king"
+    },
+    {
+     "line": 19309,
+     "words": "king et ie -Son tsi king"
+    },
+    {
+     "line": 19311,
+     "words": "Textes historiques"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "It appeared in the Journal asiatique in two instalments, January to February and March to April 1913.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4233,
+     "words": "JANVIER-FEVRIER 1913"
+    },
+    {
+     "line": 12224,
+     "words": "MARS-AVRIL 1913"
+    },
+    {
+     "line": 12196,
+     "words": "[suite ET FIN.]"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The authors say other work has brought new and valuable information since their first part, and they must say at least a few words where it touches their subject.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4196,
+     "words": "La mise en ceuvre des documents manicheens"
+    },
+    {
+     "line": 4199,
+     "words": "d’autrcs travaux ont apporte des rcnseigne"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The authors write for specialists: they judge one new article by whether it offers anything new to European orientalists.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4248,
+     "words": "rien qui soit aujourd’hui nouveau pour les"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The study is in French. It translates Chinese sources, and reprints the Paris fragment's Chinese text, checked against the original, before translating it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4470,
+     "words": "le seul fragment d’un manuscrit manich^en r^dige en"
+    },
+    {
+     "line": 4519,
+     "words": "sons ici le tcxte, qui a 4te revu sur Toriginal"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The authors report only one other Chinese Manichaean manuscript fragment besides the Peking one, brought to Paris by one of them; it begins mid-sentence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4469,
+     "words": "En dehors du manuscrit de la Bibiioth^jque nationaie de"
+    },
+    {
+     "line": 4564,
+     "words": "Le debut de ia phrase manque"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Many witnesses translated here stand outside or against the religion, among them a Buddhist chronicler and a report urging the government to suppress it. Their descriptions are not Manichaeans speaking.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17683,
+     "words": "ies chroaiques bouddhiques ant^rieuresa celle de Tche-p’an"
+    },
+    {
+     "line": 14090,
+     "words": "le compilateur du Fo tsou fong Id avait"
+    },
+    {
+     "line": 16212,
+     "words": "gens d^voyfe pratiquant des- doctrines de sorcellerie"
+    },
+    {
+     "line": 16569,
+     "words": "mander au Gouvernement imperial d’ordonaer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The authors compare their material with recent publications, including Turkish Manichaean texts edited by Le Coq and studies by Salemann, Kugener and Cumont.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4211,
+     "words": "Turkische Manichaica aus Chotscho"
+    },
+    {
+     "line": 4215,
+     "words": "G. Salbmann, Manichaica, III-IV"
+    },
+    {
+     "line": 4218,
+     "words": "Recherches sur le rnanicheisme"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "On when the Chinese versions were made and how the Peking treatise was put together, the authors call their suggestions hypotheses, not established results.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6039,
+     "words": "Ce ne sont pas la des r^ultats acquis, mais des"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "They judge that the Manichaeism led by clergy from abroad seems to have succumbed to the 843 ban. A Chinese Manichaeism, taking on some Taoist or Buddhist outward features, lasted into the fourteenth century.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14187,
+     "words": "le manich^isme veritable, celui qui pouvait faire"
+    },
+    {
+     "line": 14190,
+     "words": "succomb^ sous T^dit proscripteur de Wou-tsong en 843"
+    },
+    {
+     "line": 17812,
+     "words": "en prenant au Fou-kien, au Tcho-kiang"
+    },
+    {
+     "line": 17857,
+     "words": "Au xiY® Steele, plus tard peut-^re"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This file is an unaltered machine reading of the whole journal volume. French is fair but damaged in places; the Chinese characters are lost. Other articles also separate the two instalments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Chinese characters are lost"
+    },
+    {
+     "line": 9,
+     "words": "The rest of the volume holds unrelated papers"
+    },
+    {
+     "line": 9169,
+     "words": "Le mot maghribin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The authors say the Paris fragment's careful handwriting appears to be of the eighth century, and its style is more literary than the Peking manuscript's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4505,
+     "words": "riture soignee qui parait 4tre"
+    },
+    {
+     "line": 4506,
+     "words": "le style est plus litteraire que ceiui du manuscrit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Closing notes revise the Peking treatise's date: its last part may be a translation from about 700, judged by one unusual character. The first part had proposed about 900 for the translation.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17979,
+     "words": "Ainsi ce serai t une"
+    },
+    {
+     "line": 17980,
+     "words": "traduction des environs de Tan 700"
+    },
+    {
+     "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt1-in-journal-asiatique-10-18-fra_chavannes-pelliot1911.txt",
+     "line": 25559,
+     "words": "la date approximative de 900 A. D., et de"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The authors say they reviewed every document known to them, but do not think the subject exhausted. They expect further Chinese texts they missed to be found.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17679,
+     "words": "en revue tous les documents connus de nous"
+    },
+    {
+     "line": 17685,
+     "words": "a reeueilUr plusieurs textes qui nous ont"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title and opening, lines 4185-4260, and the closing table, lines 19278-19440"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rules for joining: two principles and three moments",
+   "ref": "Paris fragment, section VI (pp. 114-116)",
+   "lines": [
+    4927,
+    5037
+   ],
+   "anchor": {
+    "line": 4930,
+    "words": "Celui qui demande a entrer en religion doit savoir que les"
+   },
+   "speaker": "A Chinese Manichaean manual, in the authors' French translation, with their notes",
+   "questions": [
+    "C7.S1",
+    "C2.S7",
+    "C11.S7"
+   ],
+   "establishes": "What this manual required of someone entering: to know light and darkness as two wholly separate natures, and to understand three moments, before they mixed, while they are mixed, and after they part again.",
+   "limit": "A rule in one fragmentary Chinese manual, read through a 1913 translation. It breaks off just after naming four bodies of the Law. Footnotes are the translators'."
+  },
+  {
+   "id": "p2",
+   "label": "The monastery: five halls, three leaders, food and alms",
+   "ref": "Paris fragment, on monastery buildings (pp. 108-114)",
+   "lines": [
+    4597,
+    4925
+   ],
+   "anchor": {
+    "line": 4752,
+    "words": "elever s^parement des habitations particulieres des cuisines"
+   },
+   "speaker": "A Chinese Manichaean manual, in French translation, heavily interrupted by the authors' notes",
+   "questions": [
+    "C6.S1",
+    "C12.S1"
+   ],
+   "establishes": "The manual's rules: named halls, common life, no separate dwellings, meatless daily fare, alms or begging, no slaves or domestic animals, and three leading elect in each temple.",
+   "limit": "Rules for how a monastery should run, not evidence that any house did so. Much of the page space is the translators' commentary, including their links to other sources."
+  },
+  {
+   "id": "p3",
+   "label": "A Taoist text makes Mani an incarnation of Lao-tseu",
+   "ref": "Houa hou king, chapter 1 (pp. 119-123)",
+   "lines": [
+    5222,
+    5420
+   ],
+   "anchor": {
+    "line": 5321,
+    "words": "le royaume de Sou-iin^^^, je descendrai naitre dans le palais"
+   },
+   "speaker": "Lao-tseu, speaking as a character in a Taoist work, announcing future avatars",
+   "questions": [],
+   "establishes": "How this Taoist text presents Mo-mo-ni (Mar Mani) as Lao-tseu born as a prince, teaching the two principles and three moments.",
+   "limit": "A Taoist story about Mani, not a Manichaean or historical account. The authors call its chronology and staging absurd."
+  },
+  {
+   "id": "p4",
+   "label": "The Chinese edict of 732",
+   "ref": "Texts V and VI (pp. 154-155)",
+   "lines": [
+    6873,
+    6932
+   ],
+   "anchor": {
+    "line": 6881,
+    "words": "doctrine de Mo-mo-ni (Mar Mani) est foncierement une cro"
+   },
+   "speaker": "An imperial order as quoted by later Chinese compilers",
+   "questions": [],
+   "establishes": "The order calls Mani's doctrine a perverse belief falsely taking the name of Buddhism, forbids it, but lets western foreigners practise it themselves.",
+   "limit": "Official, hostile wording preserved in later compilations; the first is dated by the authors to 766-801. It shows policy, not what Manichaeans believed or how strictly it was applied."
+  },
+  {
+   "id": "p5",
+   "label": "The Uighur ruler adopts the religion",
+   "ref": "Karabalgasun inscription, Text IX (pp. 190-199)",
+   "lines": [
+    8643,
+    9153
+   ],
+   "anchor": {
+    "line": 8671,
+    "words": "emmena quatre religieux, dont"
+   },
+   "speaker": "A Uighur royal inscription praising the ruler, translated with gaps, with the authors' commentary",
+   "questions": [],
+   "establishes": "The inscription says the Uighur qaghan took four Manichaean religious into his kingdom. Officials repent past errors. An edict calls for carved and painted demon images to be burned and the religion of Light received.",
+   "limit": "A monument praising the Uighur court, with many gaps. The authors place his meeting with the religious at Lo-yang and mostly reject Schlegel's guesses for the gaps. The scan is damaged."
+  },
+  {
+   "id": "p6",
+   "label": "The suppression of 843",
+   "ref": "Texts XXXI to XXXIV (pp. 295-301)",
+   "lines": [
+    13804,
+    14135
+   ],
+   "anchor": {
+    "line": 14093,
+    "words": "un ^dit ordonna de supprimer dans"
+   },
+   "speaker": "Tang official texts, a later Buddhist chronicle, and the authors",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Orders to inventory and confiscate temple property, burn books and images, and a later report that seventy Manichaean nuns died at the capital.",
+   "limit": "The deaths come from a thirteenth-century chronicle; the authors say no contemporary text records what happened to the religious and suspect its last sentence is corrupt."
+  },
+  {
+   "id": "p7",
+   "label": "A twelfth-century description of Manichaeans in Fujian",
+   "ref": "Text XLVI, Hong Mai as quoted by Tche-p'an (pp. 331-339)",
+   "lines": [
+    15537,
+    15966
+   ],
+   "anchor": {
+    "line": 15649,
+    "words": "Ils s’intitulent Association de la religion de la Lu"
+   },
+   "speaker": "Hong Mai, a Chinese writer, quoted by a Buddhist chronicler",
+   "questions": [],
+   "establishes": "Reported dress, the name Religion of Light, a white Buddha called Mo-mo-ni, books on two principles and three moments, one meal a day, seven daily prayers, and burying the dead naked.",
+   "limit": "An outsider's report, at second hand. The authors find parts very obscure, the dress translation provisional, the midday meal probably wrong, and the sutra quotation perhaps a misunderstanding."
+  },
+  {
+   "id": "p8",
+   "label": "Lu You's report urging action against the religion",
+   "ref": "Text XLVIII (pp. 344-351)",
+   "lines": [
+    16200,
+    16600
+   ],
+   "anchor": {
+    "line": 16361,
+    "words": "breuses, c’est la religion de la Lumi^re qni I’emporte"
+   },
+   "speaker": "Lu You, a Song writer, reporting to the government against these groups",
+   "questions": [],
+   "establishes": "An opponent's claim that the religion of Light led among suspect groups, drew officials and soldiers, had printed books and images, and should be suppressed.",
+   "limit": "Polemic meant to get people punished; its charges of sorcery, urine washing and revolt are accusations. The authors doubt that some group names here mean Manichaeans."
+  }
+ ]
+}

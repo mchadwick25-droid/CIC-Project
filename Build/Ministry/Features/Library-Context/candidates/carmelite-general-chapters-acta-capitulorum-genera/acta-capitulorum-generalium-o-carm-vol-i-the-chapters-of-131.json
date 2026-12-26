@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "carmelite-general-chapters-acta-capitulorum-genera/acta-capitulorum-generalium-o-carm-vol-i-the-chapters-of-131",
+ "file": "carmelite-general-chapters_acta-capitulorum-generalium-v1-1318-1593-lat_wessels1912.txt",
+ "title": "Acts of the Carmelite general chapters, volume I, the chapters before 1524",
+ "row_ids": [
+  "carmelite-general-chapters_acta-capitulorum-generalium-v1-1318-1593-lat_wessels1912--acta-capitulorum-generalium-o-carm-vol-i-the-chapters-of-1318-to-1513"
+ ],
+ "work_lines": [
+  19,
+  18370
+ ],
+ "in_brief": "Latin acts of the Carmelite friars' general chapters, edited by Gabriel Wessels in 1912 mainly from the order's official book. This part runs from a 1287 decree and the 1318 chapter to 1517. It records elections, taxes, studies, worship and discipline. Decrees show what was ordered, not always how friars lived.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The acts speak for the order's general chapters. The prior general and the definitors, delegates of the provinces, issue ordinances in their own names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2340,
+     "words": "Nos fr. Johannes Prior Generalis Ordinis fratrum"
+    },
+    {
+     "line": 9558,
+     "words": "Haec est Tabula ordinationum, et Constitutionum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This part runs from the chapter of 1318 to that of 1517, with a Montpellier decree of 1287 printed first. The 1524 chapter follows it in the volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "Acta sunt haec apud Montempessulanum"
+    },
+    {
+     "line": 17979,
+     "words": "Anno Domini 15 17."
+    },
+    {
+     "line": 18373,
+     "words": "Acta Capituli Generalis celebrati in Conventu Venetia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The chapters met in changing houses of the order, among them Trier in 1362, Paris in 1456, Brussels in 1462 and Rome in 1492.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "generalis Treveris celebrati anno Do"
+    },
+    {
+     "line": 11628,
+     "words": "Sequuntur Acta Capituli Generalis Parisiis celebrati"
+    },
+    {
+     "line": 12035,
+     "words": "CELEBRATI BRUXELLAE"
+    },
+    {
+     "line": 15054,
+     "words": "Roma in Conventu Sancti Martini in Montibus celebrati"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The acts are in Latin. In 1456 the chapter ordered the Rule and Constitutions to be read often and explained in the common tongue so that all could understand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11945,
+     "words": "interpretari in vulgari"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The entries are working legislation: ordinances on worship and conduct, officers and provincials appointed, taxes on the provinces, students assigned to study houses, and discipline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 655,
+     "words": "Taxacio ordinis"
+    },
+    {
+     "line": 756,
+     "words": "Isti fuerunt in priores provinciales"
+    },
+    {
+     "line": 2663,
+     "words": "Item Rubrica 5. de Silentio"
+    },
+    {
+     "line": 6176,
+     "words": "omni anno 18 Kalend."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The acts were meant for the order itself. The 1912 editor says the brothers took care that each province received the acts of every chapter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "curae fratribus congregatis erat, ut cuique Provinciae acta"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The acts come out of recurring general chapters. Several fix when or where the next should meet, as in 1399 and at the chapter recorded just before 1492, both six years ahead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15044,
+     "words": "Capitulum Generale hinc ad sex annos in"
+    },
+    {
+     "line": 6218,
+     "words": "Ordinaverunt sequens Generalc Capitulum hinc ad sex an"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the governing body's view of the order: what it ordered, taxed and punished. It does not by itself show how friars actually lived.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "saepissime Decreta in Capitulis facta non denotare"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor warns that decrees often do not reflect the order's general state, being frequently proposed by an influential member to meet one particular case.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "saepissime Decreta in Capitulis facta non denotare"
+    },
+    {
+     "line": 118,
+     "words": "ex propositione alicujus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Gabriel Wessels edited this first volume from the order's official book and printed it at Rome in 1912, with notes drawn chiefly from Benedict Zimmerman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "CUM NOTIS PRAEciPUE A R. p. BENEDICTO ZIMMERMAN"
+    },
+    {
+     "line": 37,
+     "words": "EDIDIT EX LIBRO ORDINIS OFFICIALI"
+    },
+    {
+     "line": 52,
+     "words": "VTA SFOKZA PALI.AVTCINI, lO I9I2"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The official book was begun in 1362; earlier chapters' acts were copied into it from an older book. The editor says few decrees are recorded before then.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "Usque ad annum 1362 quo hic Tomus incoeptus est"
+    },
+    {
+     "line": 643,
+     "words": "Ordinavimus autem quod primo ponerentur in isto"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The 1287 decree is not from that book. The editor prints it from an archive copy, certified in 1687, whose text he calls carelessly written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "Textum damus, prout invenimus, negligenter exaratum"
+    },
+    {
+     "line": 525,
+     "words": "Concordat cum exemplari authentico quod penes me est"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The order divided in the papal schism. The editor notes that a Tarbes chapter cited in 1420 was of the Clementine party, and that he had found nothing yet of that party's chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8257,
+     "words": "Item confirmainus omnes Constitutiones factas in Capitulo"
+    },
+    {
+     "line": 8291,
+     "words": "Fuit Capitulum Gen. partis Clementinae"
+    },
+    {
+     "line": 8301,
+     "words": "De Capituhs Gen. partis Clementistae nihil adhuc inveni"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor reports that only five leaves now stand before the 1362 acts and that six others were cut out. Another hand then copied the earlier chapters into the five.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "6 alia fuerunt excisa"
+    },
+    {
+     "line": 666,
+     "words": "sed postea ahus sequentia Capituhi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Names in the official book can be wrong. The editor calls one evidently corrupt, and says of another that the scribe misread it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11908,
+     "words": "Pro isto nomine evidenter corrupto"
+    },
+    {
+     "line": 12347,
+     "words": "Male legit scriba nomen istius religiosi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Changing the striped cloak for a white one",
+   "ref": "Montpellier chapter, 1287",
+   "lines": [
+    200,
+    465
+   ],
+   "anchor": {
+    "line": 361,
+    "words": "quod deinceps Clamides seu"
+   },
+   "speaker": "Prior general Peter de Amiliano and the definitors",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "The leaders say the many-coloured cloaks drew mockery, got friars taken for laymen, put off recruits and exposed able students to insult. The chapter replaces them with white cappas and denies changing the regular habit.",
+   "limit": "The leaders' own reasons for their decree, from a late copy the editor calls carelessly written."
+  },
+  {
+   "id": "p2",
+   "label": "Electing a general and sharing the order's costs",
+   "ref": "Chapter of 1318",
+   "lines": [
+    630,
+    795
+   ],
+   "anchor": {
+    "line": 749,
+    "words": "viginti et sex fratres elegerunt Guidonem"
+   },
+   "speaker": "The acts of the chapter of 1318",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Provinces are taxed for listed costs, such as officers' clothing and the Paris master. Twenty-six of thirty-five electors first chose Guido as general; the rest then agreed.",
+   "limit": "An official record, copied into the book after 1362. It gives the assessments, not what was paid."
+  },
+  {
+   "id": "p3",
+   "label": "House rules on songs, preaching, dress and study",
+   "ref": "Chapter of 1362, ordinances by rubric",
+   "lines": [
+    2645,
+    2721
+   ],
+   "anchor": {
+    "line": 2663,
+    "words": "Item Rubrica 5. de Silentio"
+   },
+   "speaker": "The chapter of 1362",
+   "questions": [
+    "C7.S4",
+    "C12.S1"
+   ],
+   "establishes": "Forbids secular songs and dancing, unsupported prophecies and pulpit quarrels, orders eloquent Latin-knowing friars to practise sermons, and expels brawling students from study.",
+   "limit": "Rules with penalties. A ban suggests the chapter saw a risk; it does not show how common the fault was."
+  },
+  {
+   "id": "p4",
+   "label": "A new general after a pope deposes the old one",
+   "ref": "Verona chapter, 1381",
+   "lines": [
+    4099,
+    4135
+   ],
+   "anchor": {
+    "line": 4103,
+    "words": "per Sanctissimum Dominum nostrum D.um Urbanum"
+   },
+   "speaker": "The acts of the Verona chapter, with the 1912 editor's notes",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "After Urban VI deposed Bernard Olerius as general, the chapter unanimously elected Michael of Bologna. The editor notes that those holding to Clement VII stood apart.",
+   "limit": "The record of one side in the schism. The editor notes that friars from other provinces were named to fill the places of provinces loyal to Clement."
+  },
+  {
+   "id": "p5",
+   "label": "Observing the mitigated Rule and curbing wandering",
+   "ref": "Paris chapter, 1456",
+   "lines": [
+    11938,
+    12020
+   ],
+   "anchor": {
+    "line": 11940,
+    "words": "In primis sequentes ordinationem Capituli Romani"
+   },
+   "speaker": "The Paris chapter of 1456",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Priors must enforce the Rule as mitigated by Eugenius and explain it in the vernacular. Observant friars may elect a prior. Friars may not range outside their limits publicising indulgences.",
+   "limit": "Orders of one chapter, with stated exceptions for a crusade or a house of the order."
+  },
+  {
+   "id": "p6",
+   "label": "Reform resisted, and not forced on a majority",
+   "ref": "Brussels chapter, 1462",
+   "lines": [
+    12340,
+    12420
+   ],
+   "anchor": {
+    "line": 12407,
+    "words": "nuUus Conventus in Ordine com"
+   },
+   "speaker": "The Brussels chapter of 1462, with the editor's notes",
+   "questions": [],
+   "establishes": "Named friars are excommunicated for rebellion and contumacy; the editor says they opposed reform at Cologne. No house is to be forced into strict observance against its majority or sounder part.",
+   "limit": "The exception allows force with consent of the province or definitors. The Cologne link is the editor's note."
+  },
+  {
+   "id": "p7",
+   "label": "Reciting the office and disciplining offenders",
+   "ref": "Chapter of 1469",
+   "lines": [
+    12565,
+    12665
+   ],
+   "anchor": {
+    "line": 12600,
+    "words": "ad corrigendos, puniendos, et iuxta Ordinis instituta plectendos"
+   },
+   "speaker": "The chapter of 1469",
+   "questions": [],
+   "establishes": "Orders the clearing away of bad customs in many houses, punishment of insolent, quarrelsome, apostate and drunken friars, prison for named conspirators, and work or study for all friars.",
+   "limit": "The chapter's own complaint and remedy. It gives no count of offenders."
+  },
+  {
+   "id": "p8",
+   "label": "Preaching by students, saints' feasts and Albert's cause",
+   "ref": "Chapter of 1399",
+   "lines": [
+    6113,
+    6200
+   ],
+   "anchor": {
+    "line": 6171,
+    "words": "D.no N.ro Papae pro Canonizatione"
+   },
+   "speaker": "The chapter of 1399",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Students must first preach to the people for a year before advancing to theology study for the lectorate. The chapter asks the pope to canonise Albert of Trapani and orders a yearly feast of Elisha.",
+   "limit": "Shows what the chapter petitioned and ordered, not whether the petition succeeded."
+  }
+ ]
+}

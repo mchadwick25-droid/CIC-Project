@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/dialogues-eranistes",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Theodoret's three Dialogues, called Eranistes (the Beggar) or Polymorphus",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--dialogues-eranistes",
+  "npnf203_theodoret-jerome-gennadius-rufinus--dialogues-eranistes-2"
+ ],
+ "work_lines": [
+  18509,
+  28734
+ ],
+ "in_brief": "Theodoret, bishop of Cyrus, stages three debates between Orthodoxos and Eranistes about Christ. Orthodoxos argues that God the Word did not change, that godhead and manhood are not confused, and that the godhead cannot suffer. Scripture, reasoning and long quotations from earlier teachers carry the case.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work names Theodoretus, bishop of Cyrus, as its author, and the writer of the prologue calls it his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18527,
+     "words": "of the Blessed Theodoretus, Bishop of"
+    },
+    {
+     "line": 18567,
+     "words": "I call my work “Eranistes,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The date is given variously. This edition reports a supposed date shortly after Cyril's death in 444. Lietzmann (1904), following Garnier, says about 446; Duchesne (1910) says 447.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4196,
+     "words": "preserved. They are supposed to have been written shortly after the"
+    },
+    {
+     "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+     "line": 4619,
+     "words": "nung etwa 446 verfassten Eranistes"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 14786,
+     "words": "En 447, Théodoret publia son"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a controversial work in dialogue form: three debates, on God the Word's unchanging nature, the union without confusion, and the impassible godhead, then short formal proofs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18624,
+     "words": "the truth to the test. For clearness’ sake I will divide my book"
+    },
+    {
+     "line": 18629,
+     "words": "impassibility of the divinity of our saviour. After these three"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Theodoret says many in his day, seeking fame through new teaching, patch together doctrines from several heresies. He writes to cure them if he can and to warn everyone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18558,
+     "words": "For through eagerness to pose as champions of new doctrines they pick"
+    },
+    {
+     "line": 18562,
+     "words": "Now I will endeavour briefly to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He wants the book to be easy to read and use, even for the illiterate, and asks readers to lay aside preconceived opinion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18611,
+     "words": "contrary, wish the reading of what I write"
+    },
+    {
+     "line": 18622,
+     "words": "I beg that all those into whose"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is one side's case. Orthodoxos argues for what Theodoret calls the apostles' teaching; the opponent's lines are written by Theodoret too, under the invented name Eranistes, the Beggar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18614,
+     "words": "are plainly shown by their names in the margin, so the disputant who"
+    },
+    {
+     "line": 18617,
+     "words": "man who is fed by the charity of many we commonly call"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Who is attacked is disputed. This edition says the Eutychian position and the party Dioscorus protected; Duchesne says Eutyches, unnamed. The editor of Marius Mercator argues that the opponent is really Cyril.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4194,
+     "words": "Eutychian position, and the quotations in them are in several cases"
+    },
+    {
+     "line": 4198,
+     "words": "Theodoret’s own orthodoxy, and to expose the errors of the party"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 14787,
+     "words": "diant), dialogue célèbre où il entreprend, sans nommer"
+    },
+    {
+     "file": "marius-mercator_opera-omnia-lat_migne-pl48.txt",
+     "line": 82162,
+     "words": "non obscure pateat"
+    },
+    {
+     "file": "marius-mercator_opera-omnia-lat_migne-pl48.txt",
+     "line": 76300,
+     "words": "pauci advertunt esse"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The edition judges that Theodoret wrongly identified Cyril with the confusion of natures that the Dialogues attack. It also says Cyril wrongly thought Theodoret taught two Christs.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4455,
+     "words": "would have given. There can be none as to that of Theodoret. But on the"
+    },
+    {
+     "line": 4458,
+     "words": "erroneously identified Cyril with the confusion of the substance and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Besides Scripture, the Dialogues lay out quotations from earlier teachers, such as Ignatius and Irenaeus, and even from Apollinarius, whose teaching Orthodoxos opposes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23246,
+     "words": "Testimony of the holy Ignatius,"
+    },
+    {
+     "line": 23282,
+     "words": "Testimony of Irenæus,"
+    },
+    {
+     "line": 21007,
+     "words": "adduce one of your own beautiful heresy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says some of the quotations in the Dialogues are valuable because they preserve parts of earlier Fathers' writings not preserved elsewhere.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4194,
+     "words": "Eutychian position, and the quotations in them are in several cases"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Theodoret's text is Greek; an endnote compares his Greek wording of a quotation from Hilary with the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24468,
+     "words": "The Greek of Theodoret differs considerably from the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Blomfield Jackson's English translation with notes in the Nicene and Post-Nicene Fathers, made from the text in Migne's Patrologia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 758,
+     "words": "The following translation has been made from the edition published in"
+    },
+    {
+     "line": 744,
+     "words": "The rev. Blomfield Jackson,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Theodoret explains the name as \"Beggar\", one fed by many people's charity, and says such men patch doctrines together. The editor thinks this second idea, a picker-up of scraps of heresy, is the real sense.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18617,
+     "words": "man who is fed by the charity of many we commonly call"
+    },
+    {
+     "line": 18568,
+     "words": "for, after getting together from many unhappy"
+    },
+    {
+     "line": 18522,
+     "words": "The idea of"
+    },
+    {
+     "line": 18523,
+     "words": "Theodoretus seems rather that his worse character is a picker up of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the prologue, lines 18532-18632, and the editor's account of the controversial works, lines 4188-4199"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Theodoret wrote, and the name Eranistes",
+   "ref": "Prologue",
+   "lines": [
+    18532,
+    18632
+   ],
+   "anchor": {
+    "line": 18567,
+    "words": "I call my work “Eranistes,"
+   },
+   "speaker": "Theodoret in his own voice",
+   "questions": [],
+   "establishes": "He traces the teaching he opposes to older heresies, explains the dialogue form and the names, and states the three points he will defend.",
+   "limit": "A controversialist's own framing. His account of where opponents got their ideas is polemic, not their self-description."
+  },
+  {
+   "id": "p2",
+   "label": "Substance and person in the Trinity",
+   "ref": "Dialogue I, near the start",
+   "lines": [
+    18674,
+    18766
+   ],
+   "anchor": {
+    "line": 18743,
+    "words": "As then the name man is common to human nature"
+   },
+   "speaker": "Orthodoxos, with Eranistes agreeing",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Substance names what Father, Son and Holy Ghost share, as \"man\" is common to humanity; hypostasis names each one, with names proper to each.",
+   "limit": "Theodoret's scripted explanation, citing the Fathers. Eranistes' agreement is written by the same author."
+  },
+  {
+   "id": "p3",
+   "label": "Christ took a whole human being, with a reasonable soul",
+   "ref": "Dialogue II, near the start",
+   "lines": [
+    21115,
+    21191
+   ],
+   "anchor": {
+    "line": 21137,
+    "words": "Scripture on the contrary knows only one, not two souls"
+   },
+   "speaker": "Orthodoxos, against Apollinarius",
+   "questions": [],
+   "establishes": "The Word took body and reasonable soul, a complete human nature, so as to renew the divine image lost by the whole first man.",
+   "limit": "Theodoret's case against Apollinarius as he reports him. It is not Apollinarius speaking for himself."
+  },
+  {
+   "id": "p4",
+   "label": "Why bread and wine are called body and blood",
+   "ref": "Dialogue I",
+   "lines": [
+    19337,
+    19460
+   ],
+   "anchor": {
+    "line": 19436,
+    "words": "variation of the names, to believe the change wrought of grace"
+   },
+   "speaker": "Orthodoxos",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ gave the symbols the names of his body and blood, not because he changed their nature but because he added grace to it.",
+   "limit": "One bishop's explanation, made inside an argument about Christ. A translator's note on its Reformation use is later history."
+  },
+  {
+   "id": "p5",
+   "label": "The risen body and the consecrated symbols",
+   "ref": "Dialogue II",
+   "lines": [
+    23099,
+    23233
+   ],
+   "anchor": {
+    "line": 23211,
+    "words": "You are caught in the net you have woven yourself"
+   },
+   "speaker": "Orthodoxos, answering Eranistes",
+   "questions": [
+    "C7.S2",
+    "C3.S6"
+   ],
+   "establishes": "The risen Lord's body stays a body, as saints' bodies will. Orthodoxos calls the consecrated symbols Christ's body and blood, of which he believes he partakes; yet the symbols keep their substance and are worshipped.",
+   "limit": "Theodoret's position in dispute. Eranistes states a rival view that the symbols are changed, as a comparison for Christ's body.",
+   "read_with": "Lines 19350-19460 on the names of the symbols."
+  },
+  {
+   "id": "p6",
+   "label": "Earlier teachers as witnesses, even an opponent's",
+   "ref": "End of Dialogue I",
+   "lines": [
+    20986,
+    21081
+   ],
+   "anchor": {
+    "line": 20997,
+    "words": "They are successors of the divine apostles"
+   },
+   "speaker": "Orthodoxos and Eranistes",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Eranistes finds the Fathers in harmony yet notes real differences. Orthodoxos calls them successors of the apostles, wrong to revile, then quotes Apollinarius to show even he denied the Word changed.",
+   "limit": "How one side used authority in this quarrel. The quotations are as Theodoret presents them."
+  },
+  {
+   "id": "p7",
+   "label": "Who suffered on the cross?",
+   "ref": "Dialogue III, opening",
+   "lines": [
+    25070,
+    25131
+   ],
+   "anchor": {
+    "line": 25101,
+    "words": "Incarnate Son of the living God."
+   },
+   "speaker": "Orthodoxos and Eranistes",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Orthodoxos holds that the incarnate Son suffered, yet the passion is not to be applied to the godhead, since what is immortal by nature does not die.",
+   "limit": "The opening of a long argument, not its whole answer. It states one side of a live quarrel."
+  },
+  {
+   "id": "p8",
+   "label": "Reading the creed: the divine nature does not suffer",
+   "ref": "Dialogue III",
+   "lines": [
+    27021,
+    27104
+   ],
+   "anchor": {
+    "line": 27081,
+    "words": "The acknowledgment on the part of the most excellent Fathers that the"
+   },
+   "speaker": "Orthodoxos, answering Eranistes",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Eranistes objects that the Nicene creed says the Only-begotten himself suffered. Orthodoxos applies its godhead phrases to the Godhead and the passion to the flesh, citing its closing curse on calling the Son changeable.",
+   "limit": "Theodoret's interpretation of the creed. The objection too is his writing, put in his opponent's mouth."
+  }
+ ]
+}

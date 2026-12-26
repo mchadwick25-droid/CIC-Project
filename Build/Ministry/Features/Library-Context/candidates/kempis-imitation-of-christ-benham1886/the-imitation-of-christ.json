@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-imitation-of-christ-benham1886/the-imitation-of-christ",
+ "file": "kempis_imitation-of-christ_benham1886.txt",
+ "title": "The Imitation of Christ (translated by William Benham, 1886)",
+ "row_ids": [
+  "kempis_imitation-of-christ_benham1886--the-imitation-of-christ"
+ ],
+ "work_lines": [
+  58,
+  13264
+ ],
+ "in_brief": "The Imitation of Christ in William Benham's 1886 English: four books on the spiritual life, the inner life, inward consolation and the Sacrament. Benham denies Thomas a Kempis wrote it; another held editor affirms it. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A devotional treatise in four books: admonitions for the spiritual life, on the inner life, on inward consolation, and on the Sacrament of the Altar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "Admonitions  Profitable  for  the  Spiritual  Life"
+    },
+    {
+     "line": 223,
+     "words": "Admonitions  Concerning  the  Inner  Life"
+    },
+    {
+     "line": 256,
+     "words": "On  Inward  Consolation"
+    },
+    {
+     "line": 426,
+     "words": "Of  the  Sacrament  of  the  Altar"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Books III and IV speak partly as dialogue between Christ and the soul. Book IV marks the speakers with headings: The Voice of Christ, of the Disciple, and of the Beloved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10408,
+     "words": "Son, so far as thou art able to go out"
+    },
+    {
+     "line": 10959,
+     "words": "The  Voice  of  Christ"
+    },
+    {
+     "line": 10982,
+     "words": "The  Voice  of  the  Disciple"
+    },
+    {
+     "line": 13152,
+     "words": "The  Voice  of  the  Beloved"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator, Benham, rejects Thomas a Kempis as author, saying he only copied the work. He favours John Gersen, an abbot of Vercelli, but admits the ground beyond that is uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "There  seems  no  doubt  that  this"
+    },
+    {
+     "line": 520,
+     "words": "erroneous  notion  that  he  was  its  author"
+    },
+    {
+     "line": 628,
+     "words": "there  seems  strong  reason  for  accepting  the  belief  that  the"
+    },
+    {
+     "line": 636,
+     "words": "becomes  somewhat  uncertain"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Another held editor, Ingram, was convinced Thomas was the author and called Gersen apparently an imaginary person. The held editors disagree.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893.txt",
+     "line": 1185,
+     "words": "I  am  convinced  that,  in  the  words  of  Hirsche"
+    },
+    {
+     "file": "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893.txt",
+     "line": 1184,
+     "words": "in  that  of  Gersen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Benham holds the book already existed in the thirteenth century, on the strength of a family diary and manuscripts. Ingram, who credits Thomas, cites Thomas's autograph of 1441.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "We  may  now,  I  cannot  but  think,  take  it  as  proved  that  this"
+    },
+    {
+     "file": "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893.txt",
+     "line": 1193,
+     "words": "autograph  of  1441"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Book I speaks in places to people under religious discipline, of dwelling in a religious community and of having renounced the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2239,
+     "words": "dwell  in  a  religious"
+    },
+    {
+     "line": 3312,
+     "words": "why  thou  hast  renounced"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Benham finds that the book in places shows itself the work of a monk, yet ignores outward ceremonies apart from frequent Communion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 666,
+     "words": "stands  second.  For  though  the  book  in  certain  parts  speaks  for"
+    },
+    {
+     "line": 677,
+     "words": "outward  ceremonies"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Benham links the author to Luther by race and says the book anticipates his theology. Treat that as an 1886 translator's judgement.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 683,
+     "words": "so  does  his  book  anticipate  the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Benham reports Dean Milman's charge that the book leaves out love of others. He grants it omits the social side but denies it shuts that side out.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 690,
+     "words": "Milman  stands"
+    },
+    {
+     "line": 730,
+     "words": "No  doubt  this"
+    },
+    {
+     "line": 732,
+     "words": "aspect,  and  is  not  incompatible  with  it"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work was written in Latin; this is Benham's nineteenth-century English of it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893.txt",
+     "line": 1226,
+     "words": "No  one  endowed  with  a  tnlerable  ear  can  ever  have  read  the  Latin"
+    },
+    {
+     "line": 74,
+     "words": "BY  W.    BENHAM,    B.D."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Published in London by John C. Nimmo in 1886, with etchings, Benham's preface and readings from the book arranged for Sundays of the church year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "London: John C. Nimmo, 1886"
+    },
+    {
+     "line": 771,
+     "words": "READINGS  FROM  THE"
+    },
+    {
+     "line": 774,
+     "words": "ARRANGED  FOR  EACH  SUNDAY  OF  THE  CHRISTIAN  YEAR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Arthur, translator of Thomas's Lives of the New Devotion founders, notes that several passages in the Imitation closely parallel sentences in those Lives.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_founders-of-the-new-devotion_arthur1905.txt",
+     "line": 1624,
+     "words": "the  latter  work  are  closely  parallel  to  sentences"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan. Page numbers, margin references to scripture and footnotes break into the running text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Body text unaltered including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Others credited John Gerson, chancellor of Paris; Benham rejects this. Arthur reports a manuscript of Book I, seemingly of about 1423, that assigns the work to a Carthusian monk.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "The work has also been attributed to John Gerson"
+    },
+    {
+     "line": 541,
+     "words": "external evidence is equally conclusive against him"
+    },
+    {
+     "file": "kempis_founders-of-the-new-devotion_arthur1905.txt",
+     "line": 1521,
+     "words": "the present writer has seen a MS."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Ingram says the book on the Sacrament stands third in the autograph of 1441, not fourth as here, so book numbers can differ between editions.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893.txt",
+     "line": 175,
+     "words": "wliich is third in order in the autograph of 1441"
+    },
+    {
+     "line": 425,
+     "words": "BOOK IV. Of the Sacrament of the Altar"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "why the book was written: Benham's preface, lines 484-770, and Ingram's preface, lines 160-1320 of the held 1893 edition"
+  },
+  {
+   "field": "place",
+   "looked_in": "Benham's preface, lines 484-770"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p2",
+   "label": "How to read Holy Scripture",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    1465,
+    1504
+   ],
+   "anchor": {
+    "line": 1469,
+    "words": "must  look  for  in  Holy"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Read scripture for truth and profit, in the spirit it was written, humbly and simply, without asking who said a thing.",
+   "limit": "One book's advice on devotional reading, not a theory of interpretation."
+  },
+  {
+   "id": "p3",
+   "label": "Judgement, and cleansing the soul now",
+   "ref": "Book I, ch. 24",
+   "lines": [
+    3126,
+    3303
+   ],
+   "anchor": {
+    "line": 3137,
+    "words": "gifts,  nor  accepteth"
+   },
+   "speaker": "The author, addressing a sinner",
+   "questions": [
+    "C3.S1",
+    "C3.S5"
+   ],
+   "establishes": "Judgement is strict; wrongs borne patiently cleanse the soul now, better than purging sins hereafter; each sin will meet its own punishment in hell.",
+   "limit": "A warning meant to move the reader, in vivid images, not a defined doctrine of purgatory or hell."
+  },
+  {
+   "id": "p4",
+   "label": "A man anxious whether he would persevere",
+   "ref": "Book I, ch. 25, section 2",
+   "lines": [
+    3342,
+    3371
+   ],
+   "anchor": {
+    "line": 3342,
+    "words": "A  certain  man  being  in  anxiety  of"
+   },
+   "speaker": "The author, telling an example",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "A man asking to know if he would persevere is told to do now what he would do then; comforted, he stops searching the future.",
+   "limit": "A short moral example, not a doctrine of assurance or election."
+  },
+  {
+   "id": "p5",
+   "label": "The royal way of the Cross",
+   "ref": "Book II, ch. 12",
+   "lines": [
+    4595,
+    4918
+   ],
+   "anchor": {
+    "line": 4622,
+    "words": "Why  fearest  thou"
+   },
+   "speaker": "The author, addressing the reader",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Suffering cannot be escaped; God means the reader to learn to suffer without consolation and grow humbler; borne willingly, the cross carries the bearer.",
+   "limit": "Counsel on bearing one's own troubles, not an argument about where evil comes from."
+  },
+  {
+   "id": "p6",
+   "label": "When comfort is withdrawn",
+   "ref": "Book II, ch. 9",
+   "lines": [
+    4212,
+    4387
+   ],
+   "anchor": {
+    "line": 4214,
+    "words": "Of  the  lack  of  all  comfort"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "Even very godly people feel God's favour withdrawn at times; one should not despair but wait humbly and patiently, as saints and prophets did.",
+   "limit": "Counsel for a devout reader's dry spells, from one author's experience; not advice on illness of mind."
+  },
+  {
+   "id": "p7",
+   "label": "Nature, grace and the fall",
+   "ref": "Book III, ch. 55",
+   "lines": [
+    10251,
+    10402
+   ],
+   "anchor": {
+    "line": 10288,
+    "words": "For  being  fallen  through  the  first  man"
+   },
+   "speaker": "A prayer to God in the first person",
+   "questions": [
+    "C4.S1",
+    "C4.S2"
+   ],
+   "establishes": "Through Adam human nature is corrupted and drawn to evil, keeping only a spark of reason; without grace and love no gift or virtue avails.",
+   "limit": "A prayer, not a treatise. Its picture of Adam's stain descending on all people is devotional, not a worked-out doctrine."
+  },
+  {
+   "id": "p1",
+   "label": "Christ given in bread and wine",
+   "ref": "Book IV, ch. 2",
+   "lines": [
+    11266,
+    11412
+   ],
+   "anchor": {
+    "line": 11368,
+    "words": "A thing wonderful, and worthy of"
+   },
+   "speaker": "The Disciple, praying to Christ",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ, very God and very man, is said to give himself wholly in a little bread and wine; the disciple asks to be kept pure in heart and body and to receive very often.",
+   "limit": "A prayer of devotion, not an argued doctrine. Words in brackets are marked as suitable only for a priest."
+  },
+  {
+   "id": "p8",
+   "label": "Do not search curiously into the Sacrament",
+   "ref": "Book IV, ch. 18",
+   "lines": [
+    13145,
+    13263
+   ],
+   "anchor": {
+    "line": 13161,
+    "words": "heed  of  curious  and"
+   },
+   "speaker": "The Beloved, speaking to the disciple",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "Humble faith is asked rather than probing the Sacrament; doubts cast by the devil are not to be debated; reason follows faith.",
+   "limit": "It urges a stance toward doubt about the Sacrament, in one devotional book's voice."
+  }
+ ]
+}

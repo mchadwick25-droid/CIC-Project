@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-protevangelium-of-james",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Protevangelium of James (the birth and childhood of Mary and the birth of Jesus)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-protevangelium-of-james"
+ ],
+ "work_lines": [
+  36594,
+  37185
+ ],
+ "in_brief": "A story of Mary's birth, her upbringing in the temple, her care by Joseph and the birth of Jesus. Its narrator calls himself James. The edition translates Tischendorf's Greek text. Its translator says the traditions were old but cannot prove the book's present form so early.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrative that follows Joachim and Anna, Mary's birth and temple childhood, Joseph, the birth of Jesus, Herod's killings and the murder of Zacharias.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36612,
+     "words": "the twelve tribes of Israel was Joachim"
+    },
+    {
+     "line": 36752,
+     "words": "And Joachim brought the"
+    },
+    {
+     "line": 36982,
+     "words": "And there was an order from the Emperor"
+    },
+    {
+     "line": 37133,
+     "words": "And Zacharias was murdered"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The narrator names himself James and says he wrote the history in Jerusalem, having withdrawn to the wilderness during a commotion when Herod died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37167,
+     "words": "And I James that wrote this history in Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator says this James is usually taken to be James the Less, the Lord's brother, but that the book's titles vary very much.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35963,
+     "words": "The James is"
+    },
+    {
+     "line": 35964,
+     "words": "usually referred to St. James the Less"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator finds abundant evidence for many of these gospel traditions in the second century, but says none of the books can be shown to have existed then in present form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35951,
+     "words": "There is abundant evidence of the existence of many of"
+    },
+    {
+     "line": 35953,
+     "words": "that any of the books were then in existence in their present"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "He reports that most authorities assign this book, with four other apocryphal gospels, to the first four Christian centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35954,
+     "words": "The greater number of the authorities on the subject"
+    },
+    {
+     "line": 35955,
+     "words": "seem to agree in assigning to the first four centuries"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Origen says some base Joseph's earlier marriage on the Gospel of Peter or \"The Book of James\". A note there points to this work, chapter 9; this volume's translator doubts that Origen meant it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 30604,
+     "words": "or “The Book of James,”"
+    },
+    {
+     "line": 35969,
+     "words": "end of the second century, mentions a book of James"
+    },
+    {
+     "line": 35970,
+     "words": "means clear that he refers to the book in question"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The translator says church writers allude often to statements in this book from the end of the fourth century on.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35972,
+     "words": "from the end of the fourth century down"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Tischendorf used seventeen manuscripts, one from the ninth century. The translator calls the Greek good of its kind and free from errors and corruptions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35975,
+     "words": "For his edition Tischendorf made use of seventeen"
+    },
+    {
+     "line": 35977,
+     "words": "The Greek is good of the kind, and free from errors"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The text translated here is Greek, and the translator passes judgment on the quality of that Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35942,
+     "words": "consists of twenty-two separate documents, of which ten are written in"
+    },
+    {
+     "line": 35977,
+     "words": "The Greek is good of the kind"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Alexander Walker's translation follows Tischendorf's critical edition. The American introduction says variant readings and manuscript evidence could not be given in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 35831,
+     "words": "It was found impossible to introduce the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "A note says the printed title comes from an eleventh-century Paris manuscript, that at least seventeen other forms of it exist, and that ancient writers named the book variously.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36601,
+     "words": "[This title is"
+    },
+    {
+     "line": 36603,
+     "words": "At least seventeen other forms exist"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The story stresses Mary's purity: angels feed her in the temple, and a woman who doubts the virgin birth is struck and then healed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36798,
+     "words": "Mary was in the temple of the Lord as if she were a dove"
+    },
+    {
+     "line": 37063,
+     "words": "Woe is me for mine iniquity and mine unbelief"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The narrator changes without warning: in the middle of the birth story Joseph speaks in the first person, and at the end James does.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37019,
+     "words": "And I Joseph was walking, and was not walking"
+    },
+    {
+     "line": 37167,
+     "words": "And I James that wrote this history"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A note says the decree of Gelasius of 495 condemns it as an apocryphal gospel under the name of James the Less.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36604,
+     "words": "In the decree of Gelasius"
+    },
+    {
+     "line": 36605,
+     "words": "he condemns it as Evangelium"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Professor Riddle, introducing these apocryphal writings, says none ever gained general recognition among Christians, though some were recognised locally and many sacred legends and church traditions can be traced to them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    },
+    {
+     "line": 35890,
+     "words": "The sacred legends, the ecclesiastical"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "translator's and American introductions, lines 35820-35974; the book, lines 36594-37185"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the same introductions and the whole book"
+  },
+  {
+   "field": "place",
+   "looked_in": "the same introductions; the book names Jerusalem as where James wrote (line 37167), which the introductions do not test"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Anna's lament and the angel's promise",
+   "ref": "Chapters 1-4",
+   "lines": [
+    36611,
+    36716
+   ],
+   "anchor": {
+    "line": 36694,
+    "words": "And, behold, an angel of the Lord stood"
+   },
+   "speaker": "The narrator, with Joachim, Anna and an angel speaking",
+   "questions": [],
+   "establishes": "The book presents childlessness as public shame, and Mary's birth as God's answer to prayer, with Anna vowing the child to God.",
+   "limit": "A story about Mary's parents told under an apostolic name; it is not evidence that these events happened."
+  },
+  {
+   "id": "p2",
+   "label": "Mary dedicated and raised in the temple",
+   "ref": "Chapters 6-8",
+   "lines": [
+    36737,
+    36816
+   ],
+   "anchor": {
+    "line": 36798,
+    "words": "Mary was in the temple of the Lord as if she were a dove"
+   },
+   "speaker": "The narrator, with Mary's parents, priests and an angel speaking",
+   "questions": [],
+   "establishes": "The book has Mary kept from anything unclean, brought to the temple at three and fed by an angel; when she is twelve, a widower is to be chosen for her by a sign.",
+   "limit": "Story, not a record of temple practice. The manuscripts differ on her ages."
+  },
+  {
+   "id": "p3",
+   "label": "Joseph takes Mary by lot",
+   "ref": "Chapter 9",
+   "lines": [
+    36817,
+    36837
+   ],
+   "anchor": {
+    "line": 36824,
+    "words": "Thou hast been chosen by lot"
+   },
+   "speaker": "The narrator, with the priest and Joseph speaking",
+   "questions": [],
+   "establishes": "Here Joseph is an old man with children who accepts Mary under threat, as keeper of the Lord's virgin.",
+   "limit": "One book's account of Joseph; it shows that this view of him was told, not that it is historical."
+  },
+  {
+   "id": "p4",
+   "label": "The annunciation, Joseph's doubt and the ordeal",
+   "ref": "Chapters 11-16",
+   "lines": [
+    36858,
+    36981
+   ],
+   "anchor": {
+    "line": 36934,
+    "words": "behold, an angel of the Lord appears to"
+   },
+   "speaker": "The narrator, with angels, Mary, Joseph and priests speaking",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The book tells the virgin conception through the annunciation, Joseph's dream and a water ordeal that clears both Mary and Joseph.",
+   "limit": "A narrative defence of the virgin conception in story form, not a doctrinal argument; the ordeal scene is this book's telling."
+  },
+  {
+   "id": "p5",
+   "label": "The birth in the cave and Salome's test",
+   "ref": "Chapters 17-20",
+   "lines": [
+    36982,
+    37078
+   ],
+   "anchor": {
+    "line": 37056,
+    "words": "a virgin has brought forth"
+   },
+   "speaker": "The narrator, then Joseph in the first person, then the narrator",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The book places the birth in a cave filled with light and claims Mary remained physically a virgin, tested by Salome.",
+   "limit": "One apocryphal book's claim. It shows what was being told about the birth, not what all Christians held."
+  },
+  {
+   "id": "p6",
+   "label": "Herod, Zacharias and the closing signature",
+   "ref": "Chapters 22-25",
+   "lines": [
+    37106,
+    37185
+   ],
+   "anchor": {
+    "line": 37167,
+    "words": "And I James that wrote this history in Jerusalem"
+   },
+   "speaker": "The narrator, with officers, Zacharias and priests speaking; then James signs",
+   "questions": [],
+   "establishes": "The book joins the killing of the children to the murder of Zacharias in the temple, and ends with James claiming authorship.",
+   "limit": "The signature is the book's own claim; the edition's introductions treat apocryphal apostolic names with suspicion."
+  }
+ ]
+}

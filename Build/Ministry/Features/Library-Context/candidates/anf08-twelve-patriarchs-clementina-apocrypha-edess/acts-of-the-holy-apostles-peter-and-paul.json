@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-the-holy-apostles-peter-and-paul",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of the Holy Apostles Peter and Paul",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-the-holy-apostles-peter-and-paul"
+ ],
+ "work_lines": [
+  46840,
+  47698
+ ],
+ "in_brief": "A story of Paul's journey to Rome, the two apostles' contest with Simon the magician before Nero, and their deaths. McGiffert reports Lipsius' view that it took its present form in the fifth century. Some Greek manuscripts add a story of a woman named Perpetua.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrative with speeches and debate: Paul's journey to Italy, disputes in Rome, contests of miracles with Simon before Nero, and the deaths of both apostles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46852,
+     "words": "that he came to Italy; and it was heard of by the Jews"
+    },
+    {
+     "line": 47138,
+     "words": "having come in to"
+    },
+    {
+     "line": 47626,
+     "words": "And the consummation of the holy glorious Apostles Peter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "McGiffert reports Lipsius' view that these Acts took their present form in the fifth century.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14476,
+     "words": "this work, too, was used in the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14478,
+     "words": "assumed their present form in the fifth"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator holds that some portions are of early date, since Origen and others refer to the story in which Peter meets the Lord on leaving Rome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36228,
+     "words": "Some portions at least of the book are of an early"
+    },
+    {
+     "line": 36229,
+     "words": "story, p. 485, is referred to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "McGiffert reports, following Lipsius, that heretical Acts of Peter and of Paul were used in composing these Catholic Acts.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14476,
+     "words": "this work, too, was used in the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The narrative inserts a letter given as Pilate's report to the emperor Claudius; the editor notes that another translation of it stands in the Latin Gospel of Nicodemus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47165,
+     "words": "they were to the following effect"
+    },
+    {
+     "line": 47166,
+     "words": "translation of this letter, see Latin Gospel of Nicodemus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "An unnamed narrator sides with the apostles, who present themselves as agreed with each other: Paul says what Peter has spoken he has spoken too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47383,
+     "words": "Those things which thou hast heard from Peter"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The translator says Thilo first published the whole book in 1837-38, and Tischendorf collated six manuscripts, the oldest of the end of the ninth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36220,
+     "words": "This book was first published in a complete form by"
+    },
+    {
+     "line": 36225,
+     "words": "Tischendorf collated six"
+    },
+    {
+     "line": 36226,
+     "words": "the oldest of the end of the ninth"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The story of Perpetua is in three of the Greek manuscripts but not in the Latin versions, and is printed after the end of the book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47552,
+     "words": "episode of Perpetua, contained in three of the Greek"
+    },
+    {
+     "line": 47637,
+     "words": "The Story of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The English follows a Greek text, with readings from a Latin version and variant manuscripts noted at the foot of the page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47149,
+     "words": "The Latin translation"
+    },
+    {
+     "line": 47535,
+     "words": "artichokes, for which I have read"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Alexander Walker's English in the Ante-Nicene Fathers, from Tischendorf's critical edition. In one place the translator corrects the text, reading clubs where it has artichokes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 47536,
+     "words": "for which I have read"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The story repeatedly casts Jews as enemies of the apostles, bringing presents to Nero to keep Paul from Rome, and its Pilate letter lays Jesus' death on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46867,
+     "words": "a few presents, and having carried them with them"
+    },
+    {
+     "line": 47171,
+     "words": "the Jews through envy have inflicted on themselves"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "McGiffert reports that Lipsius regards these Acts as a Catholic adaptation of a work that was originally Ebionite.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14517,
+     "words": "Lipsius, however, regards those"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14518,
+     "words": "as a Catholic adaptation of a work originally Ebionitic"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the translator's notice, lines 36219-36231, and the opening and ending of the work"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36219-36231, and the opening and ending of the work"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the translator's notice, lines 36219-36231, and the opening and ending of the work"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jewish and Gentile believers quarrel, Paul and Peter preach",
+   "ref": "arrival in Rome",
+   "lines": [
+    47033,
+    47101
+   ],
+   "anchor": {
+    "line": 47054,
+    "words": "While they were contending in these and such-like"
+   },
+   "speaker": "the narrator, with both groups, Paul and Peter",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jewish and Gentile believers trade reproaches; Paul says there is no respect of persons with God; Peter argues from the psalms, and many believe.",
+   "limit": "Speeches inside a later story. They show this writer's picture of the quarrel, not a record of the Roman church."
+  },
+  {
+   "id": "p2",
+   "label": "Simon's signs against Peter's healings",
+   "ref": "before the trial",
+   "lines": [
+    47102,
+    47128
+   ],
+   "anchor": {
+    "line": 47108,
+    "words": "Peter healed the sick by a word"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C13.S3",
+    "C13.S6"
+   ],
+   "establishes": "Simon's moving statues and flight are set against Peter's healings, casting out of demons and raising the dead; each side calls the other a magician.",
+   "limit": "The story decides which wonders are true. It shows one writer's test, not a general rule."
+  },
+  {
+   "id": "p3",
+   "label": "Paul sums up what he has taught",
+   "ref": "Paul before Nero",
+   "lines": [
+    47307,
+    47354
+   ],
+   "anchor": {
+    "line": 47345,
+    "words": "wives to love their own husbands"
+   },
+   "speaker": "Paul, a character, answering Nero",
+   "questions": [
+    "C8.S2",
+    "C8.S3",
+    "C10.S1",
+    "C8.S7"
+   ],
+   "establishes": "Paul lists duties for rich and poor, parents and children, wives and husbands, masters and slaves, and says he received the teaching from Christ.",
+   "limit": "A summary put in Paul's mouth, built largely from phrases of the letters. Not independent evidence for Paul."
+  },
+  {
+   "id": "p4",
+   "label": "Simon falls, and Nero passes sentence",
+   "ref": "the contest at the tower",
+   "lines": [
+    47496,
+    47548
+   ],
+   "anchor": {
+    "line": 47512,
+    "words": "And Peter, looking stedfastly against Simon"
+   },
+   "speaker": "the narrator, with Simon, Peter, Paul, Nero and Agrippa",
+   "questions": [
+    "C13.S3",
+    "C13.S6"
+   ],
+   "establishes": "Peter commands the angels of Satan to drop Simon, who falls and dies; Nero orders the apostles executed, Paul by beheading and Peter by the cross.",
+   "limit": "Legend. The contest with Simon is not a historical record of how or why the apostles died."
+  },
+  {
+   "id": "p5",
+   "label": "The deaths of Paul and Peter and their burial",
+   "ref": "ending",
+   "lines": [
+    47549,
+    47628
+   ],
+   "anchor": {
+    "line": 47570,
+    "words": "I am going to Rome to be crucified"
+   },
+   "speaker": "the narrator, with Peter",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "Peter asks to be crucified head downward and tells of meeting the Lord on leaving. Men from the East try to take the relics; the saints are later laid in a built place.",
+   "limit": "The story's account of martyrdom and graves. A later writer's witness to what was told and honoured, not proof of the events."
+  },
+  {
+   "id": "p6",
+   "label": "Perpetua and the handkerchief",
+   "ref": "appended story",
+   "lines": [
+    47637,
+    47694
+   ],
+   "anchor": {
+    "line": 47657,
+    "words": "restored to the woman"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Perpetua, who has one eye, gives Paul her handkerchief on the way to his execution. It comes back with drops of blood and her eye is healed. Nero later has her and three soldiers killed.",
+   "limit": "A story found in three of the Greek manuscripts and not in the Latin versions. It shows what was told, not what happened."
+  }
+ ]
+}

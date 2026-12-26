@@ -1,0 +1,531 @@
+{
+ "schema_version": 1,
+ "work_key": "cyril-alexandria-five-tomes-against-nestorius-scho/five-tomes-against-nestorius-scholia-on-the-incarnation-chri",
+ "file": "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881.txt",
+ "title": "Cyril of Alexandria against Nestorius: Five Books, Scholia on the Incarnation, Christ is One, and fragments",
+ "row_ids": [
+  "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881--five-tomes-cyrilline"
+ ],
+ "work_lines": [
+  92,
+  26506
+ ],
+ "in_brief": "Cyril of Alexandria's main writings against Nestorius, in Victorian English. He argues that the one born of Mary and crucified is God the Word made flesh. Nestorius appears in extracts Cyril chose in order to answer him, and Nestorius complained that Cyril cut and altered his sermons.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds Cyril's five books against Nestorius, his Scholia on the Incarnation, the dialogue Christ is One, and fragments against Diodore, Theodore and the Synousiasts (Apollinarians).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "FIVE TOMES AGAINST NESTORIUS:"
+    },
+    {
+     "line": 4427,
+     "words": "THE SCHOLIA."
+    },
+    {
+     "line": 4434,
+     "words": "FRAGMENTS OF TREATISE"
+    },
+    {
+     "line": 4345,
+     "words": "S. Cyril wrote the three books against"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The works are Cyril's, archbishop of Alexandria. The file's header names P. E. Pusey as translator; his father, signing E. B. P., completed the preface he left unfinished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Cyril of Alexandria (d. 444); P. E. Pusey (trans.)"
+    },
+    {
+     "line": 1385,
+     "words": "[My son had had these fragments of a preface to the"
+    },
+    {
+     "line": 4398,
+     "words": "Christmas Eve, 1881."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The 1881 preface says some of Nestorius's sermons reached Egypt in 429 and disturbed monks who read them, so Cyril wrote to the monks; his letter reached Constantinople and vexed Nestorius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "the course of the year 429, however, even Egypt"
+    },
+    {
+     "line": 628,
+     "words": "Some of Nestorius' sermons"
+    },
+    {
+     "line": 639,
+     "words": "vexed ^ Nestorius."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Cyril says he wrote because he met a book, compiled by someone, of orderly homilies full of what he calls blasphemies, and had to fight on behalf of its readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4653,
+     "words": "And this I say having met with a certain book compiled"
+    },
+    {
+     "line": 4671,
+     "words": "multitude of blasphemies has been heaped into this book"
+    },
+    {
+     "line": 4677,
+     "words": "in behalf of its readers, that they may not take harm thence,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In the first of the five books Cyril writes for the good of his flock and for readers of the homilies, so that they may learn how to answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4649,
+     "words": "wliicli is for the good of our flock"
+    },
+    {
+     "line": 4677,
+     "words": "in behalf of its readers, that they may not take harm thence,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The preface reports an inference that the five books came before the Council of Ephesus, since Nestorius is not named in them. The held print nonetheless heads quotations 'Nestorius'.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4225,
+     "words": "truth, and left him no choice"
+    },
+    {
+     "line": 4226,
+     "words": "named in it. Hence it has been inferred that the"
+    },
+    {
+     "line": 4839,
+     "words": "Nestorius. „1 often (he says) asked them"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor says Christ is One was written after Nestorius's condemnation and by 441, and the books against Diodore, Theodore and the Synousiasts at a later period, after Nestorius's writings were proscribed.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4330,
+     "words": "since he is refuted by name in it."
+    },
+    {
+     "line": 4331,
+     "words": "ever, have been written not later than A. D. 441,"
+    },
+    {
+     "line": 4346,
+     "words": "that against the Synousiastse or Apollinarians at a later period,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The preface places the Scholia 'probably' shortly before Cyril's first surviving letter to Nestorius, and says the closing sections may date from the very beginning of the controversy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 893,
+     "words": "Much about this time S. Cyril probably wrote his"
+    },
+    {
+     "line": 900,
+     "words": "written at the very beginning of the controversy"
+    },
+    {
+     "line": 905,
+     "words": "Soon after this S. Cyril wrote his first extant"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is one side of a fight. Cyril calls his work a contradiction of Nestorius's blasphemies; the editor calls Cyril his early benefactor and defends him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4472,
+     "words": "FIVE-BOOK CONTRADICTION OF THE BLASPHEMIES OF NESTORIUS"
+    },
+    {
+     "line": 4367,
+     "words": "S. Cyril was my own early teacher"
+    },
+    {
+     "line": 4393,
+     "words": "of my early Benefactor, S. Cyril, thanks be for"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Nestorius is heard here in pieces Cyril chose. The preface prints his charge that Cyril cut and altered sermon extracts sent to Celestine of Rome; its editor finds one such passage in Book II.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "him to Celestine of"
+    },
+    {
+     "line": 750,
+     "words": "compiled writings, interweaving extracts of my"
+    },
+    {
+     "line": 751,
+     "words": "sermons, in order that the slander put on me by the"
+    },
+    {
+     "line": 818,
+     "words": "The passage occurs, just as Nestorius accused S. Cyril of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is volume 47 of the Oxford Library of Fathers, 1881, in English. The held file is uncorrected scan text, with page headings, footnotes and margin notes mixed into the sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "A Library of Fathers of the Holy Catholic Church, vol. 47"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1881"
+    },
+    {
+     "line": 7,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Notes name one Greek manuscript behind the five books and one behind Christ is One. In the Scholia the translator also works from the Latin and Syriac versions, and some fragments come from Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4593,
+     "words": "error of the single Manuscript which"
+    },
+    {
+     "line": 20771,
+     "words": "been omitted by the one Greek MS."
+    },
+    {
+     "line": 16607,
+     "words": "This title I have introduced from"
+    },
+    {
+     "line": 23647,
+     "words": "The first fragment has been preser-"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The preface says the Scholia also survive in Marius Mercator's Latin and in Syriac, and that the fragments were gathered from council acts and later writers who quoted them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4272,
+     "words": "It was translated into Latin by S. Cyril's"
+    },
+    {
+     "line": 4274,
+     "words": "a Syriac translation, from which my son, here and"
+    },
+    {
+     "line": 4351,
+     "words": "The fragments have been collected with"
+    },
+    {
+     "line": 4354,
+     "words": "for the 5th General Council"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The preface gives in full the twelve anathemas appended to Cyril's last letter to Nestorius, and says several eastern bishops read them as Apollinarian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "The 12 Chapters, appended to his last letter to"
+    },
+    {
+     "line": 280,
+     "words": "1. If any one confess not, that Emmanuel is in truth"
+    },
+    {
+     "line": 412,
+     "words": "believed Nestorius to be orthodox, pronounced"
+    },
+    {
+     "line": 421,
+     "words": "with the conviction that they were Apollinarian,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Cyril's case is that there is one Christ, not two sons: God the Word himself became man, was born of Mary after the flesh, and suffered for us in the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4798,
+     "words": "Therefore do we say that He was born"
+    },
+    {
+     "line": 14358,
+     "words": "For we confess One Christ"
+    },
+    {
+     "line": 14360,
+     "words": "made man for our sakes and suffering for us in the flesh,"
+    },
+    {
+     "line": 4812,
+     "words": "and sunder, dividing into two several sons, the One Lord"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Nestorius's own later defence is held separately, in English from Syriac. There he says Cyril hid what he had confessed and accused him of teaching that Christ is only man.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+     "line": 1,
+     "words": "newly translated from the Syriac"
+    },
+    {
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+     "line": 11243,
+     "words": "he further made use of this against me, as one"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface, lines 100-1400 and 4150-4398, and the openings of the five books, the Scholia and Christ is One"
+  },
+  {
+   "field": "audience",
+   "looked_in": "for the Scholia, Christ is One and the fragments: the preface, lines 4230-4360, and their openings at lines 15241, 18079 and 23117"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Cyril calls Mary Mother of God",
+   "ref": "Five Tomes, Book I",
+   "lines": [
+    4803,
+    5020
+   ],
+   "anchor": {
+    "line": 4810,
+    "words": "the word Mother of God, which the"
+   },
+   "speaker": "Cyril, quoting Nestorius and answering him",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Cyril says the Word did not begin from Mary, yet took flesh of her as his own, so she bore God made flesh; dividing him into two sons is wrong.",
+   "limit": "Cyril's argument against one opponent. The Nestorius lines are extracts Cyril chose; the scan is rough and notes break into the text."
+  },
+  {
+   "id": "p2",
+   "label": "'Only let him not make the Virgin a goddess'",
+   "ref": "Five Tomes, Book I",
+   "lines": [
+    6816,
+    6836
+   ],
+   "anchor": {
+    "line": 6830,
+    "words": "God, have never at all deified any one of those that are"
+   },
+   "speaker": "Cyril, after quoting Nestorius",
+   "questions": [],
+   "establishes": "Nestorius is quoted as allowing the title to simple people if Mary is not made a goddess. Cyril answers that those who use it never deified a creature and know she was woman as we.",
+   "limit": "Cyril speaking for his own side in a dispute over her title. It concerns what she is called and what she was, not whether or how people prayed to her."
+  },
+  {
+   "id": "p3",
+   "label": "The charge of cannibalism",
+   "ref": "Five Tomes, Book IV",
+   "lines": [
+    12853,
+    12924
+   ],
+   "anchor": {
+    "line": 12879,
+    "words": "And how is the thing not plain cannibalism"
+   },
+   "speaker": "Cyril, quoting Nestorius and answering him",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Cyril argues that the flesh eaten gives life only because it is the Word's very own; if it were a mere man's, eating it would be cannibalism and useless.",
+   "limit": "A polemical argument about the meal. It states Cyril's teaching, not how every church explained it."
+  },
+  {
+   "id": "p4",
+   "label": "What the meal gives and what lies on the holy tables",
+   "ref": "Five Tomes, Book IV",
+   "lines": [
+    13044,
+    13500
+   ],
+   "anchor": {
+    "line": 13484,
+    "words": "lieth upon the holy Tables of the Churches"
+   },
+   "speaker": "Cyril, quoting Nestorius and answering him",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Cyril says partakers eat the Word's life-giving flesh, not the Godhead, are bound into one body, and share an unbloody sacrifice greater than the Law's worship.",
+   "limit": "Cyril's side of the dispute. Long notes citing his other works are mixed into the pages."
+  },
+  {
+   "id": "p5",
+   "label": "How the Son could suffer: iron in the fire",
+   "ref": "Christ is One",
+   "lines": [
+    22871,
+    22950
+   ],
+   "anchor": {
+    "line": 22939,
+    "words": "as iron or other such matter in"
+   },
+   "speaker": "A dialogue: B raises the objection, A answers",
+   "questions": [
+    "C1.S2",
+    "C1.S3"
+   ],
+   "establishes": "The Word saved by suffering in his own flesh and rising, while his Godhead did not suffer, as fire is not harmed when the heated iron is struck.",
+   "limit": "A written dialogue, with the objections put by one speaker for the other to answer. The writer calls the comparison feeble."
+  },
+  {
+   "id": "p6",
+   "label": "Soul and body, and the live coal",
+   "ref": "Scholia, sections 8 and 9",
+   "lines": [
+    15606,
+    15756
+   ],
+   "anchor": {
+    "line": 15732,
+    "words": "and in his hand a Hue coal which he took"
+   },
+   "speaker": "Cyril",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The union is beyond understanding. Soul with body, and fire in wood, are offered as partial pictures: the Word made his body's hunger, weariness and suffering his own, yet did not suffer as God.",
+   "limit": "Illustrations, not a full account; Cyril says his words on the soul and body fall short of the truth."
+  },
+  {
+   "id": "p7",
+   "label": "Why Christ is called anointed",
+   "ref": "Scholia, section 1",
+   "lines": [
+    15247,
+    15313
+   ],
+   "anchor": {
+    "line": 15303,
+    "words": "The Son therefore has been anointed like us in human"
+   },
+   "speaker": "Cyril",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Through Adam's transgression sin reigned and the Holy Spirit left human nature; the Word became man so that the Spirit might remain in it and pass to us.",
+   "limit": "A short exposition of one title. It speaks of sin reigning and the Spirit leaving; it should not be stretched into a full doctrine of inherited guilt."
+  },
+  {
+   "id": "p8",
+   "label": "Nestorius says his sermons were cut and pieced",
+   "ref": "Preface to the volume",
+   "lines": [
+    720,
+    892
+   ],
+   "anchor": {
+    "line": 750,
+    "words": "compiled writings, interweaving extracts of my"
+   },
+   "speaker": "Nestorius, in a letter quoted by the editor, with the editor's note quoting Celestine",
+   "questions": [],
+   "establishes": "Nestorius accuses Cyril of swaying Celestine of Rome with altered extracts, and quotes one passage at length to show what was left out. The note quotes Celestine saying Nestorius's own letters convinced him.",
+   "limit": "The accused man's complaint, printed by an editor hostile to him. The editor says he cannot explain the cut passage, but holds that the sermon still shows Nestorius taught a separate man."
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "langlois-collection-historiens-armenie-tome2-fra-1/koriun-life-of-mesrop-mashtots-french",
+ "file": "langlois_collection-historiens-armenie-tome2-fra_1869.txt",
+ "title": "Koriun's Life of Mashtots (Mesrob), in French",
+ "row_ids": [
+  "langlois_collection-historiens-armenie-tome2-fra_1869--koriun-life-of-mashtots"
+ ],
+ "work_lines": [
+  2716,
+  4401
+ ],
+ "in_brief": "A disciple's life of Mashtots, linked with the Armenian alphabet, in Emine's French of 1869. It touches on his court service and dwells on his religious life, teaching and the letters, then the deaths of Sahag and Mashtots. The writer is devoted to his masters and says he saw what he reports.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1869 volume names Gorioun (Koriun) as author of a History of Mesrob and places him among the second generation of Armenian translators.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2763,
+     "words": "on possède une Histoire de saint"
+    },
+    {
+     "line": 2249,
+     "words": "tous à l'école des seconds traducteurs"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Lazar of Parp, a later historian in the same volume, cites this life as written by Koriun, a disciple of Mashtots.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36215,
+     "words": "lèbre Goriouui disciple du bienheureux"
+    },
+    {
+     "line": 36216,
+     "words": "thotz , en lisant sa Biographie"
+    },
+    {
+     "line": 36219,
+     "words": "histoire a été écrite véridiquement par le célèbre"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The writer says he reports men and spiritual deeds he saw with his own eyes, and that he served these teachers. He writes as their devoted follower.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4340,
+     "words": "même vus de nos yeux, et des actes spirituels des"
+    },
+    {
+     "line": 4370,
+     "words": "témoins attentif de leurs prédications"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a life told as an example: it records chiefly actions that could encourage the masters' spiritual children and those who want to teach their nation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4396,
+     "words": "pouvaient servir de modèle d'exhortation"
+    },
+    {
+     "line": 4397,
+     "words": "enfants spirituels, et à ceux qui veulent enseigner"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer expects readers who will learn these men's merit, and aims at their spiritual children and at teachers of their own nation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4379,
+     "words": "ceux qui liront ce livre"
+    },
+    {
+     "line": 4397,
+     "words": "enfants spirituels, et à ceux qui veulent enseigner"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The 1869 introduction says Patriarch Joseph asked Koriun to write. Lazar of Parp says King Vramshapuh pressed him to do it. The two accounts disagree.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2764,
+     "words": "rédigea à la prière du patriarche"
+    },
+    {
+     "line": 36220,
+     "words": "Gorioun, qui en avait été chargé sur les ins"
+    },
+    {
+     "line": 36221,
+     "words": "tantes prières du roi d'Arménie Vramschaponh"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The work tells of Mashtots's death, a church built three months later, and its builder's death, so it was finished after these events.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4306,
+     "words": "Trois mois après, le pieux Vahan Amadouni"
+    },
+    {
+     "line": 4328,
+     "words": "Le bienfaiteur Vahan mourut tout à coup"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The introduction treats the work as an Armenian one: it was first printed at Venice in 1833 in a collection of Armenian classics, with a better edition in 1854.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2856,
+     "words": "L'histoire de Mesrob par Gorioun a été pu"
+    },
+    {
+     "line": 2859,
+     "words": "siques arméniens"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is J.-R. Emine's French translation, presented as the first in French and made from the 1854 Venice text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2720,
+     "words": "TRADUITE POUR LA PREMIERE FOIS EN FRANÇAIS"
+    },
+    {
+     "line": 2864,
+     "words": "C'est sur ce nouveau texte qu'a été"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The 1869 introduction says the style is often obscure and blames copyists, who cut passages and sometimes left the sense impossible to grasp.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2825,
+     "words": "sur les copistes, qui, en diff"
+    },
+    {
+     "line": 2829,
+     "words": "sée de l'auteur tellement obscure"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The introduction finds the work very like Agathangelos and Faustus in form and style, with considerable borrowing from the history by King Tiridates's secretary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2836,
+     "words": "gathange et de Faustus de Byzance, mais surtout"
+    },
+    {
+     "line": 2838,
+     "words": "quelle l'auteur a filit des emprunts"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The Life passes briefly over Mashtots's service at the royal court and dwells on his religious life, teaching and the fruits of the alphabet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3443,
+     "words": "et vint à la cour des monarques arsacides"
+    },
+    {
+     "line": 3452,
+     "words": "Il embrassa ensuite le service de Dieu"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Here Mashtots dies on 18 Mehegan, in the tenth month after Sahag. Lazar of Parp gives 13 Mehegan and six months after.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4213,
+     "words": "La même année, le dixième mois après"
+    },
+    {
+     "line": 4214,
+     "words": "le dix-huitième jour"
+    },
+    {
+     "line": 37874,
+     "words": "Dans la même année, six» mois après la mort"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Notes in the 1869 volume put Mashtots's death in 441 and make Joseph, said to have asked for this work, patriarch from 441 to 452.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3476,
+     "words": "361 de notre ère et mourut le 13"
+    },
+    {
+     "line": 2790,
+     "words": "occupa le siège pontifical de Pan 441"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Because the Life borrows so much from Agathangelos, some critics thought Koriun may have translated that history into Armenian. The introduction calls the question far from settled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2848,
+     "words": "quelques critiques ont-ils émis"
+    },
+    {
+     "line": 2851,
+     "words": "est loin d'être tranchée"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 2740-3426; opening and close of the Life, lines 3427-3440 and 4334-4401"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Armenian letters were found",
+   "ref": "Life of Mesrob, the search for an alphabet",
+   "lines": [
+    3518,
+    3633
+   ],
+   "anchor": {
+    "line": 3518,
+    "words": "Cependant, comme il n'y avait pas de carac"
+   },
+   "speaker": "The author of the Life, narrating.",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "The Life says preaching was hard without Armenian letters; after searching and prayer Mashtots saw the letters in his heart and shaped them with the hermit Rufinus.",
+   "limit": "An admiring disciple's account of a revelation. Here the Syrian bishop Daniel only promises to show him letters; Lazar tells the search with other details."
+  },
+  {
+   "id": "p2",
+   "label": "Translation, schools, and neighbouring peoples",
+   "ref": "Life of Mesrob, after the invention",
+   "lines": [
+    3634,
+    3694
+   ],
+   "anchor": {
+    "line": 3635,
+    "words": "en commençant judicieusement par les Proveri"
+   },
+   "speaker": "The author of the Life, narrating.",
+   "questions": [
+    "C5.S6b",
+    "C12.S3"
+   ],
+   "establishes": "Translation began with Proverbs. Schools for children were opened on the patriarch's and king's order, and Mashtots gave or renewed alphabets for Georgians and Albanians.",
+   "limit": "The claim of schools in every province and village is the writer's own broad statement, not a count."
+  },
+  {
+   "id": "p3",
+   "label": "Action against the Borborites",
+   "ref": "Life of Mesrob, the Borborite sect",
+   "lines": [
+    3772,
+    3787
+   ],
+   "anchor": {
+    "line": 3779,
+    "words": "Après cela , Mesrob entreprit de combattre"
+   },
+   "speaker": "The author of the Life, narrating with approval.",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The Life praises Mashtots's campaign against the Borborites: the obstinate were imprisoned, chained, tormented, burned and driven from the country in disgrace.",
+   "limit": "Told by an admirer, of the part of Armenia under the Roman emperor. The French uses an impersonal 'they' for the punishers; the lines give no numbers."
+  },
+  {
+   "id": "p4",
+   "label": "Plain teaching for simple hearers",
+   "ref": "Life of Mesrob, discourses and preaching",
+   "lines": [
+    3910,
+    3952
+   ],
+   "anchor": {
+    "line": 3910,
+    "words": "Ensuite, après cet enseignement lumineux"
+   },
+   "speaker": "The author of the Life, narrating.",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The Life says Mashtots wrote easy discourses with everyday examples about the future life, preached to rulers and people, freed captives and tore up unjust contracts.",
+   "limit": "Praise in general terms; the discourses themselves are not given here."
+  },
+  {
+   "id": "p5",
+   "label": "His ascetic way and his monks",
+   "ref": "Life of Mesrob, his manner of life",
+   "lines": [
+    3954,
+    4005
+   ],
+   "anchor": {
+    "line": 3972,
+    "words": "religieux dans les plaines et les montagnes"
+   },
+   "speaker": "The author of the Life, narrating.",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The Life describes monks settled in caves and on rocks, and Mashtots's fasting, vigils, tears, herb diet and withdrawal from glory.",
+   "limit": "An idealised portrait of one teacher by his follower."
+  },
+  {
+   "id": "p6",
+   "label": "Keeping out Theodore's books",
+   "ref": "Life of Mesrob, the heretic Theodore",
+   "lines": [
+    4098,
+    4110
+   ],
+   "anchor": {
+    "line": 4104,
+    "words": "perverse hérésie. A cause de cela"
+   },
+   "speaker": "The author of the Life, narrating.",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The Life says a man called Theodore, shut out of the council of Ephesus, brought heretical books; warned by letters from the council, Sahag and Mashtots drove him out.",
+   "limit": "The words 'of Mopsuestia' and 'and his followers' are in the translator's brackets. This is one side's account."
+  },
+  {
+   "id": "p7",
+   "label": "Death, sign of the cross, burial and shrine",
+   "ref": "Life of Mesrob, death of Mashtots",
+   "lines": [
+    4244,
+    4317
+   ],
+   "anchor": {
+    "line": 4252,
+    "words": "une vision merveilleuse, le signe de"
+   },
+   "speaker": "The author of the Life, narrating.",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "The Life tells of a shining cross at Mashtots's death, a procession with candles and incense to Oshakan, and relics placed under an altar with daily service.",
+   "limit": "A devotional account of a wonder, told by a follower."
+  },
+  {
+   "id": "p8",
+   "label": "Why and how the author wrote",
+   "ref": "Life of Mesrob, closing words",
+   "lines": [
+    4334,
+    4401
+   ],
+   "anchor": {
+    "line": 4336,
+    "words": "et Mesrob), nous achèverons notre discours"
+   },
+   "speaker": "The author of the Life, speaking for himself.",
+   "questions": [],
+   "establishes": "The writer says he saw what he tells, invented nothing, left much out, and chose deeds that could serve as examples.",
+   "limit": "His own statement about his method. It shows his aim and choice of material, not independent proof."
+  }
+ ]
+}

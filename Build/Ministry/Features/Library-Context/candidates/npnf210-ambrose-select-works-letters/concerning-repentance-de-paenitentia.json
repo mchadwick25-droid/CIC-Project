@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/concerning-repentance-de-paenitentia",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On Repentance, two books against the Novatians (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--concerning-repentance-de-paenitentia",
+  "npnf210_ambrose--concerning-repentance-de-paenitentia-2"
+ ],
+ "work_lines": [
+  33355,
+  36358
+ ],
+ "in_brief": "Two books by Ambrose arguing against the Novatians that the Church may restore those guilty of grave sins. They urge sinners to repent without delay. The Novatians are heard only through their opponent.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The introduction gives these books to Ambrose. It says a few have doubted this, probably on doctrinal grounds. Augustine quotes the work as Ambrose's writing against the Novatians.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33407,
+     "words": "Some few persons, probably on doctrinal grounds"
+    },
+    {
+     "line": 33409,
+     "words": "by St. Augustine, and there has never been any real doubt"
+    },
+    {
+     "line": 12268,
+     "words": "writing against the Novatians, he says",
+     "file": "npnf105_augustine-anti-pelagian-writings.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction says the work is older than Ambrose's exposition of Psalm 37, which refers to it, and that the Benedictine editors are possibly right to date it about 384.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33402,
+     "words": "been somewhat before the exposition of"
+    },
+    {
+     "line": 33404,
+     "words": "Possibly the Benedictine Editors are right in assigning it to about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Two books of argument and exhortation on repentance. They defend the Church's power to forgive grave sins and go on to urge sinners to do penance without delay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33545,
+     "words": "Each is allowed to the Church, neither"
+    },
+    {
+     "line": 34941,
+     "words": "For repentance must be taken in hand not"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The work answers the Novatians, who refused restored communion to some sinners. The introduction thinks Ambrose had in mind a recent Novatian publication, now unknown.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33367,
+     "words": "These two books were written"
+    },
+    {
+     "line": 33388,
+     "words": "St. Ambrose, in writing against the Novatians, seems to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "This is a polemic from the side that restored penitents. Novatian views appear here as Ambrose reports them in order to answer them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33503,
+     "words": "But they say"
+    },
+    {
+     "line": 33521,
+     "words": "They affirm that they are showing great"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The books speak at times straight to the Novatians, urging those who have separated to return to the Church, and then turn to urge repentance on those who have fallen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35283,
+     "words": "Return, then, to the Church, those of"
+    },
+    {
+     "line": 35309,
+     "words": "But if they be not converted, do you at"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Ambrose speaks of himself in the work: he was called to the priesthood from the law courts and public administration, and says he had not thought himself worthy to be called a bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35807,
+     "words": "been called to the priesthood from the tumult and"
+    },
+    {
+     "line": 35868,
+     "words": "knew that I was not worthy to be called a bishop"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was written in Latin. A note on the translation says the Latin word penitentia covers both repentance and penance.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36344,
+     "words": "As the word penitentia includes not"
+    },
+    {
+     "line": 36348,
+     "words": "translation of the De Penitentia to vary the English terms"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The translator writes sometimes 'repentance' and sometimes 'penance' for one Latin word, so the two English words do not by themselves mark a difference in the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36346,
+     "words": "penalty inflicted by authority, and is used in such phrases as"
+    },
+    {
+     "line": 36349,
+     "words": "to use sometimes repentance, sometimes penance"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the English translation by H. de Romestin, with two assistants, in the second series of the Nicene and Post-Nicene Fathers, volume 10.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "The Rev. H. De Romestin"
+    },
+    {
+     "line": 287,
+     "words": "Ambrose: Select Works and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The edition's notes warn that Ambrose sometimes takes scripture words out of their context or original meaning to serve his argument.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36141,
+     "words": "We have here an instance of a"
+    },
+    {
+     "line": 36259,
+     "words": "passage is another instance of the way in which St. Ambrose"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "A note reports controversy over one sentence in Book II that contrasts confessing to God and to a man: whether 'a man' means a bishop or priest.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36058,
+     "words": "A good deal"
+    },
+    {
+     "line": 36060,
+     "words": "to contrast confession to God and to a man"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The edition's closing note says the early rule of one formal penance seems to have been kept as a matter of discipline, not from doubt that forgiveness was possible.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36336,
+     "words": "And this rule seems to have been maintained as regards the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Church's power to bind and to loose",
+   "ref": "Book I, ch. 2",
+   "lines": [
+    33489,
+    33579
+   ],
+   "anchor": {
+    "line": 33532,
+    "words": "The Church holds fast its obedience on"
+   },
+   "speaker": "Ambrose, answering the Novatians",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Ambrose argues that whoever may bind may also loose, and that this power, given with the Holy Spirit, belongs to priests of the Church and not to heretics.",
+   "limit": "One side of a dispute. The Novatian reasons are given in his wording, chosen in order to refute them."
+  },
+  {
+   "id": "p2",
+   "label": "Those who denied Christ under torture",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    33675,
+    33754
+   ],
+   "anchor": {
+    "line": 33726,
+    "words": "Is the case the same with him who denies"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "Ambrose distinguishes denying Christ freely from denying under torture, and argues that those who gave way for a moment are not left without forgiveness.",
+   "limit": "His argument from scripture against the Novatians; it does not report how any particular lapsed person was treated."
+  },
+  {
+   "id": "p3",
+   "label": "Penitents who weep for restoration",
+   "ref": "Book I, ch. 16",
+   "lines": [
+    34783,
+    34840
+   ],
+   "anchor": {
+    "line": 34835,
+    "words": "known penitents whose countenance was furrowed with tears"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Ambrose would have a penitent seek pardon with the tears of all the people, even if communion is put off, and describes penitents he has known.",
+   "limit": "His ideal and his own observation; it does not show how common such penance was."
+  },
+  {
+   "id": "p4",
+   "label": "Hebrews 6 and the one baptism",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    34985,
+    35105
+   ],
+   "anchor": {
+    "line": 35028,
+    "words": "And that the writer was speaking of"
+   },
+   "speaker": "Ambrose, answering the Novatians' use of Hebrews",
+   "questions": [
+    "C4.S5",
+    "C4.S4"
+   ],
+   "establishes": "Ambrose reads 'impossible to renew unto repentance' as ruling out a second baptism, not forgiveness through penance.",
+   "limit": "His reading of a disputed text; he also offers a second answer, that God can do what is impossible for people."
+  },
+  {
+   "id": "p5",
+   "label": "The sin against the Holy Spirit",
+   "ref": "Book II, ch. 4",
+   "lines": [
+    35193,
+    35324
+   ],
+   "anchor": {
+    "line": 35256,
+    "words": "The Lord then replies to the blasphemy of the"
+   },
+   "speaker": "Ambrose, addressing the Novatians",
+   "questions": [
+    "C4.S8"
+   ],
+   "establishes": "Ambrose ties the unforgiven blasphemy to calling Christ's power devilish and to dividing the Church, yet calls those who separated to return and be forgiven.",
+   "limit": "A polemical reading that turns the text on heretics and schismatics. The same lines speak harshly of the Jews who accused Jesus."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop asks to mourn with sinners",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    35779,
+    35940
+   ],
+   "anchor": {
+    "line": 35874,
+    "words": "know how with inmost affection to mourn with those who sin"
+   },
+   "speaker": "Ambrose, praying in his own person",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Ambrose says more has been forgiven him than the woman who washed Jesus' feet. He asks to grieve with the fallen, not rebuke them proudly, and tells readers to weigh their own faults first.",
+   "limit": "A prayer and an exhortation; it is not evidence of how he or other clergy behaved."
+  },
+  {
+   "id": "p7",
+   "label": "Public penance, done once",
+   "ref": "Book II, ch. 10",
+   "lines": [
+    36044,
+    36150
+   ],
+   "anchor": {
+    "line": 36111,
+    "words": "Deservedly are they blamed who think that they"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Ambrose urges sinners past shame to seek the congregation's prayers. He holds that outward penance for graver sins is done once, and describes the changed life it asks.",
+   "limit": "He sets out what penance ought to be, and says he has more easily found people who kept their innocence than people who repented fittingly."
+  }
+ ]
+}

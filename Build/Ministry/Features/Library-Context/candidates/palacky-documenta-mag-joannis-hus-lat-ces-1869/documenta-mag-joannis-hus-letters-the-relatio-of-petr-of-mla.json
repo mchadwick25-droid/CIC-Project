@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "palacky-documenta-mag-joannis-hus-lat-ces-1869/documenta-mag-joannis-hus-letters-the-relatio-of-petr-of-mla",
+ "file": "palacky_documenta-mag-joannis-hus-lat-ces_1869.txt",
+ "title": "Documents on John Hus: his letters, the accusations, Mladoňovice's account of Constance, and Bohemian disputes",
+ "row_ids": [
+  "palacky_documenta-mag-joannis-hus-lat-ces_1869--documenta-mag-joannis-hus-letters-the-relatio-of-petr-of"
+ ],
+ "work_lines": [
+  160,
+  43842
+ ],
+ "in_brief": "Palacký's 1869 collection of sources on John Hus: letters, accusations and answers, an eyewitness follower's account of the Constance case, and Bohemian documents. Latin and Czech, gathered to support a fairer judgement of Hus. The scan text is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A source collection in four parts: Hus's letters, accusations with his answers, Petr of Mladoňovice's account of the Constance case, and documents on Bohemian religious disputes. Shorter additions follow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 820,
+     "words": "EPISTOLAE M JOANNIS HUS,"
+    },
+    {
+     "line": 8650,
+     "words": "ACCUSATIONES M. JOANNIS HUS"
+    },
+    {
+     "line": 13032,
+     "words": "RELATIO DE MAG. JOANNIS HUS CAUSA"
+    },
+    {
+     "line": 17446,
+     "words": "DO CUMENTA CONTROVERSIAS DE RELIGIONE"
+    },
+    {
+     "line": 37178,
+     "words": "Additamenta."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writers are many: Hus, his accusers, Petr of Mladoňovice, Bohemian nobles and others. František Palacký collected and edited the pieces, copying most of them from manuscripts himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "longe maximam partem eorum, quae hac editione contineantur"
+    },
+    {
+     "line": 8667,
+     "words": "Ruerimonia cleri archiepiscopo Pragensi contra M. Joan. Hus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Palacký says Mladoňovice was scribe or secretary to John of Chlum in 1414 and 1415, a friend of Hus and witness of his execution.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 372,
+     "words": "Joannes de Chlum et"
+    },
+    {
+     "line": 396,
+     "words": "familiaris ejusque supplicii testis fuisset"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The account of Hus's death ends with its writer saying he tells what he learned from things seen and heard, to keep alive the memory of the steadfast Master Hus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17432,
+     "words": "quem tam ex visis quamque auditis"
+    },
+    {
+     "line": 17434,
+     "words": "pro futura dicti magistri"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Palacký hoped the book would overturn prejudiced opinions about the cause of Hus and his companions. He chose documents to give a basis for a just judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 768,
+     "words": "evertendas opiniones praejudicatas de Hussi"
+    },
+    {
+     "line": 267,
+     "words": "Nihil aliud enim principio spectabam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The book was printed at Prague in 1869. It aims to cover the case of Hus and his followers up to 1418; Palacký stopped there because a new phase began in 1419.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publisher: Pragae: sumptibus Friderici Tempsky, 1869"
+    },
+    {
+     "line": 299,
+     "words": "usque ad annum 1418. Hune vero finem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Palacký made the book for historians at home and abroad, and so wanted Czech documents accompanied by a Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "Quoniam hunc librum in usum non solum popularium"
+    },
+    {
+     "line": 317,
+     "words": "translationem latinam quam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Palacký says Höfler's earlier edition of Hussite sources was faulty and disordered, so he undertook to publish the main documents on Hus himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "monumenta perquam mendose ediderit"
+    },
+    {
+     "line": 259,
+     "words": "professus sum, velle me ipsum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The documents are in Latin and Czech. Palacký prints a Latin translation by Joannes Kvíčala with Czech pieces, and says he gave the Czech words an emended spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "Joannes Kvíčala, literarum antiquarum"
+    },
+    {
+     "line": 352,
+     "words": "emendatam verborum, inprimis bohemicorum"
+    },
+    {
+     "line": 12,
+     "words": "Language: lat (mixed: Latin documents and Hus's Czech letters"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Palacký reports that the fullest text of Mladoňovice's account, still not quite whole, is one manuscript apparently of 1417. Its careless scribe sometimes left out words and whole sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "qui anno 1417 scriptus esse videtur"
+    },
+    {
+     "line": 470,
+     "words": "prorsus integrum ad nostram aetatem pervenit"
+    },
+    {
+     "line": 471,
+     "words": "homo rudis, inscitus, negligens"
+    },
+    {
+     "line": 477,
+     "words": "vel totas enuntiationes omisit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The five-part arrangement of Mladoňovice's account is Palacký's, not the author's; Palacký says the manuscript order was confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "tionis quinquepartita dispositio"
+    },
+    {
+     "line": 710,
+     "words": "non a scriptore ipso profecta est"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Palacký suspects letter 92, advice to a priest found in no manuscript, is invented or altered: it urges the cup for communicants, a cause he thinks Hus had not taken up before 1415.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8614,
+     "words": "Haec epistola, carens nota temporis"
+    },
+    {
+     "line": 8618,
+     "words": "aut omnino confictam, aut certe interpoletam esse"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Palacký says no letter survives from Hus's time at Gottlieben, 24 March to the end of May 1415. Letters from his first Constance prison he had only from early printed books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 672,
+     "words": "ne unam quidem epistolam superesse"
+    },
+    {
+     "line": 686,
+     "words": "exemplaria exstant"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Palacký says Hus's followers in Bohemia kept the yearly day of his death as a feast, and a summary of Mladoňovice's account used to be read in their churches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "in ecclesiis eorum ad memoriam sancti Joannis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Palacký's Prague edition of 1869, with his own Latin prefaces, summaries and notes. The held file is uncorrected scan text, errors included.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publisher: Pragae: sumptibus Friderici Tempsky, 1869"
+    },
+    {
+     "line": 12,
+     "words": "with Palacký's Latin prefaces and"
+    },
+    {
+     "line": 18,
+     "words": "Provenance note: Body unaltered, including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The additions include a Czech catechism with no author named in the manuscript. Palacký attributes it to Hus from its style and its definition of the church.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "quamquam ejus auctor non nominatur"
+    },
+    {
+     "line": 617,
+     "words": "quin ab ipso M. Joanne Hus sit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 158-815"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clergy complain that Hus preached against charging for sacraments",
+   "ref": "Part II, articles of 1408, no. 1",
+   "lines": [
+    8647,
+    8724
+   ],
+   "anchor": {
+    "line": 8703,
+    "words": "quod quicunque exigeret a"
+   },
+   "speaker": "Clergy of Prague, complaining to their archbishop",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The clergy allege Hus preached that whoever demanded payment from parishioners, especially the poor, for confession and sacraments was a heretic.",
+   "limit": "An accusation by opponents, not Hus's own words; his answer follows. It shows what was alleged in Prague in this dispute."
+  },
+  {
+   "id": "p2",
+   "label": "Hus tells Praguers what abjuring would mean",
+   "ref": "Part I, letter 16, November 1412",
+   "lines": [
+    2464,
+    2558
+   ],
+   "anchor": {
+    "line": 2557,
+    "words": "ejurare esse rei, cui credatur, renunciare"
+   },
+   "speaker": "Hus, writing from exile to people of Prague (Czech with Latin translation)",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He argues that anyone abjuring at opponents' demand either renounces true faith or admits having held heresy, and urges them to resist and keep Bethlehem chapel standing.",
+   "limit": "One preacher's counsel to his supporters during his exile. The Latin is the edition's translation; check the Czech against the page image."
+  },
+  {
+   "id": "p3",
+   "label": "Hus describes being shouted down before the council",
+   "ref": "Part I, letter 65",
+   "lines": [
+    6310,
+    6397
+   ],
+   "anchor": {
+    "line": 6368,
+    "words": "Quantus autem clamor"
+   },
+   "speaker": "Hus, writing from prison to friends",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Hus says he offered to accept correction if shown wrong, was shouted down, and was told to revoke the extracted articles and abjure what witnesses had alleged.",
+   "limit": "Hus's own account of his hearings, written to clear his name. It is not the council's record. The date 7 June 1415 is the editor's."
+  },
+  {
+   "id": "p4",
+   "label": "Hus urges Gallus not to resist the cup for lay people",
+   "ref": "Part I, letter 80, 21 June 1415",
+   "lines": [
+    7456,
+    7494
+   ],
+   "anchor": {
+    "line": 7473,
+    "words": "solum consuetudo, quae aestimo ex negligentia inolevit"
+   },
+   "speaker": "Hus, writing to Gallus, preacher in Bethlehem chapel",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Hus says Christ and Paul instituted the cup, only custom stands against it, and the council has condemned lay communion from it as error.",
+   "limit": "One prisoner's advice in the last weeks of his life. It does not show how far Bohemians practised the cup."
+  },
+  {
+   "id": "p5",
+   "label": "Hus's last letter to the University of Prague",
+   "ref": "Part I, letter 87, 27 June 1415",
+   "lines": [
+    8218,
+    8286
+   ],
+   "anchor": {
+    "line": 8252,
+    "words": "nullum articulum revocavi, nec abjuravi"
+   },
+   "speaker": "Hus, writing from prison to the university's masters and students",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He says he recanted and abjured nothing, refused to call all the articles false unless Scripture showed it, and detests any false sense they might carry.",
+   "limit": "Hus's own statement on the eve of expected death. The council's judgement of the articles is a different view."
+  },
+  {
+   "id": "p6",
+   "label": "Hus is degraded and burned",
+   "ref": "Part III, Relatio, part five",
+   "lines": [
+    17086,
+    17423
+   ],
+   "anchor": {
+    "line": 17252,
+    "words": "Ecce isti episcopi hortantur me ad hoc"
+   },
+   "speaker": "Petr of Mladoňovice narrating, quoting Hus and officials",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The account tells of the sentence, the removal of priestly vestments, the paper crown with devils, the final refusal to recant, and the burning and disposal of ashes.",
+   "limit": "Told by a devoted follower who says he saw and heard it. Speeches and gestures are as he reports them."
+  },
+  {
+   "id": "p7",
+   "label": "Bohemian and Moravian nobles protest to the council",
+   "ref": "Part IV, no. 85, 2 September 1415",
+   "lines": [
+    30055,
+    30280
+   ],
+   "anchor": {
+    "line": 30165,
+    "words": "quod numquam audivimus, nec"
+   },
+   "speaker": "Barons and nobles of Bohemia and Moravia, addressing the whole council",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The nobles declare Hus a good and Catholic man, say the council condemned him unconvicted on enemies' accusations, and pledge to defend preachers of Christ's law even to bloodshed.",
+   "limit": "Lay nobles defending their kingdom's good name. Palacký says eight such letters went to the council, with 452 seals in all."
+  }
+ ]
+}

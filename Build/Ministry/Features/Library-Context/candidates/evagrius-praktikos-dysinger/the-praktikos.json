@@ -1,0 +1,511 @@
+{
+ "schema_version": 1,
+ "work_key": "evagrius-praktikos-dysinger/the-praktikos",
+ "file": "evagrius_praktikos_dysinger.txt",
+ "title": "The Praktikos: Evagrius on the ascetic life, in one hundred chapters",
+ "row_ids": [
+  "evagrius_praktikos_dysinger--the-praktikos"
+ ],
+ "work_lines": [
+  127,
+  580
+ ],
+ "in_brief": "Evagrius Ponticus's guide to the monk's ascetic struggle, written for one Anatolius: a prologue on the monastic habit, one hundred short chapters on eight tempting thoughts, their remedies and passionlessness, and an epilogue. This is Luke Dysinger's modern English translation, under an open licence that requires credit.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is by Evagrius Ponticus. The church historian Socrates lists among his books The Monk, or On Active Virtue, and quotes a run of the monks' sayings near its end, naming the book Practice.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "by the same [Evagrius] Treatise on the Praktiké"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 13534,
+     "words": "one of which is entitled <i>The Monk,</i> or, <i>On Active"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 13557,
+     "words": "It becomes us to enquire into the habits of the pious"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 13628,
+     "words": "Thus wrote Evagrius in"
+    },
+    {
+     "line": 545,
+     "words": "interrogate the paths of the monks who have travelled rightly before us"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Palladius, who counts himself in Evagrius's circle, says Evagrius came from Ibora in Pontus, served as deacon in Constantinople, then became a monk in Egypt and died at fifty-four.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 423,
+     "words": "I confessed that I belonged to Evagrius' society"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 457,
+     "words": "He came of a Pontic family and belonged to the city of Ibora"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 455,
+     "words": "died in the desert at the age of fifty-four"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The prologue answers one Anatolius, who asked for an explanation of the Egyptian monks' habit. Evagrius then adds an account of the ascetic's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "demanding that I explain to you the symbolic habit of the Egyptian monks"
+    },
+    {
+     "line": 165,
+     "words": "But concerning the life of the ascetic and the knower I now propose to describe in detail"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Anatolius, but Evagrius says he has veiled some things, which will be clear to those who have set out on the same quest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 578,
+     "words": "Let that suffice now, my dear Anatolius"
+    },
+    {
+     "line": 166,
+     "words": "And some things I have concealed and shadowed over"
+    },
+    {
+     "line": 167,
+     "words": "clear to those who have embarked on the same quest"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A prologue, one hundred short numbered chapters on ascetic practice, and an epilogue. The chapters mix analysis of tempting thoughts, advice, definitions and sayings of monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "I have compactly divided ascetical matters into a hundred chapters"
+    },
+    {
+     "line": 188,
+     "words": "There are eight generic [tempting-] thoughts"
+    },
+    {
+     "line": 545,
+     "words": "IT is necessary also to interrogate the paths of the monks"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Evagrius writes as a monk passing on what he has seen, heard and been taught by elders to tell others. Demons, prayer and passionlessness are seen from inside the ascetic life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "what I have also been taught by [the elders] to say to others"
+    },
+    {
+     "line": 371,
+     "words": "monks for the most part they attack by means of thoughts"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "The prologue says Anatolius wrote to Evagrius in Scetis. Palladius says Evagrius lived two years in Nitria and then fourteen at the place called Cellia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "Since you recently wrote to me in Scetis from the Holy Mountain"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 459,
+     "words": "So he lived fourteen years in the place they call Cellia"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "It was apparently written during Evagrius's years in the Egyptian desert. Palladius places these after the great synod of Constantinople, which his translator dates 381; the translator puts Evagrius's death in 399 or 400.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "Since you recently wrote to me in Scetis"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 457,
+     "words": "Then at the great synod of Constantinople"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 1159,
+     "words": "260. 5 A.D. 381."
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 1177,
+     "words": "at Cellia in 399 or 400"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is translated from Greek. The translator's square brackets mark words supplied in English that are not in the Greek, and glosses of technical terms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "words supplied in English that are not in the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Luke Dysinger's English translation from the online Guide to Evagrius Ponticus, 2026 edition. It is under a CC BY 4.0 licence, so quotations must credit translator and Guide.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "English translation by Luke Dysinger, O.S.B."
+    },
+    {
+     "line": 3,
+     "words": "edited by Joel Kalvesmaki, 2026 edition"
+    },
+    {
+     "line": 5,
+     "words": "attribution to Luke Dysinger and the Guide to Evagrius Ponticus must travel"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The prologue pairs these hundred chapters with fifty, plus six hundred, on matters of knowledge. These appear to be The Gnostic and the Six Hundred Prognostic Problems that Socrates lists.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "and matters of knowledge into fifty, plus six hundred"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 13541,
+     "words": "divided into fifty chapters"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 13544,
+     "words": "He wrote moreover <i>Six Hundred"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The 1918 translator of Palladius says only fragments of Evagrius's many works remain in Greek and Latin, suppressed for their Origenist tendency, with much material in Syriac and Armenian. He means the works overall.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 1149,
+     "words": "only fragments remain in Greek and Latin, having been suppressed for their Origenistic tendency"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 1149,
+     "words": "considerable amount of material in Syriac and Armenian"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Gennadius says he restored an earlier, time-damaged Latin translation of Evagrius's hundred chapters for anchorites, partly retranslating it. That book appears to be this work.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42338,
+     "words": "<i>One hundred sentiments</i> for those living simply as anchorites"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42342,
+     "words": "by emendation, so as to represent the true meaning of the author"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Jerome, writing in 415, attacked a widely read book of Evagrius's maxims on impassivity, saying that state makes the mind a stone or a God. That he means this very book is likely, not certain.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 27657,
+     "words": "The date of the letter is"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 27824,
+     "words": "published a book of maxims on apathy"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 27826,
+     "words": "becomes either a stone or a God"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held English has visible slips, such as 'asctical' and 'The The', and chapter 14 repeats its closing sentence. Check against a Greek edition before quoting closely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "consisting of asctical practice"
+    },
+    {
+     "line": 327,
+     "words": "The The passions of the soul derive from men"
+    },
+    {
+     "line": 245,
+     "words": "This demon is followed by anger and sadness and the final evil"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "It draws on Scripture and on monks' sayings, among them Antony's and Macarius's. It cites 'our holy teacher' and 'our wise teacher'; the epilogue credits 'the righteous Gregory who planted me'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "Our holy teacher, who was very experienced"
+    },
+    {
+     "line": 521,
+     "words": "according to our wise teacher"
+    },
+    {
+     "line": 549,
+     "words": "Unto the just Anthony came one of the wise men"
+    },
+    {
+     "line": 555,
+     "words": "I once visited the holy father Macarius"
+    },
+    {
+     "line": 580,
+     "words": "intercession of the righteous Gregory who planted me"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year of composition: the file header and the whole work, lines 1-579; Socrates IV.23; Gennadius ch. 11; Palladius ch. 38 and its notes"
+  },
+  {
+   "field": "edition",
+   "looked_in": "which Greek text the translation follows: file header and vendoring notes, lines 1-126"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The monk's habit explained, and the ladder to love",
+   "ref": "Prologue 1-9",
+   "lines": [
+    127,
+    167
+   ],
+   "anchor": {
+    "line": 160,
+    "words": "Faith, o [my] child is steadied by the fear of God"
+   },
+   "speaker": "Evagrius to Anatolius; prologue 8 quotes what the fathers say",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Garments carry meanings: the hood grace, the belt chastity, the sheepskin mastery of passion. The fathers' charge runs from faith and fear of God through continence, patience and hope to passionlessness, love and knowledge.",
+   "limit": "Evagrius's symbolic reading of Egyptian monastic dress, as he says he learned it from the fathers; it is not evidence of what other Christians wore."
+  },
+  {
+   "id": "p2",
+   "label": "The eight tempting thoughts",
+   "ref": "Chapters 6-14",
+   "lines": [
+    185,
+    245
+   ],
+   "anchor": {
+    "line": 188,
+    "words": "There are eight generic [tempting-] thoughts"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C13.S1",
+    "C14.S8"
+   ],
+   "establishes": "Names gluttony, sexual immorality, love of money, sadness, anger, acedia, vainglory and pride, and describes how each works. Whether they trouble us is not ours to decide; whether they linger is.",
+   "limit": "One monk's analysis for monks living an ascetic life. Its language of demons and thoughts is not a medical account of depression."
+  },
+  {
+   "id": "p3",
+   "label": "When listlessness strikes: stay, hope, keep measure",
+   "ref": "Chapters 27-29",
+   "lines": [
+    300,
+    309
+   ],
+   "anchor": {
+    "line": 305,
+    "words": "At the time of temptation we should not abandon our cell"
+   },
+   "speaker": "Evagrius; chapter 29 quotes 'our holy teacher'",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Let one half of the soul encourage the other, with a psalm of hope; stay in the cell; be ready to die tomorrow, yet use the body as if keeping it many years.",
+   "limit": "Advice to monks fighting listlessness in their cells, one part of it a teacher's saying. It is not medical or crisis guidance."
+  },
+  {
+   "id": "p4",
+   "label": "Remedies for desire and anger, in due measure",
+   "ref": "Chapters 15-26",
+   "lines": [
+    246,
+    299
+   ],
+   "anchor": {
+    "line": 261,
+    "words": "But all these practices are to be engaged in at proper times"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Reading, vigils and prayer, hunger and toil, psalms and mercy answer different disturbances, but excess or bad timing does harm. Plain fare and gifts have their uses.",
+   "limit": "One teacher's practical counsel within a desert discipline, addressed to monks. It is not a church's rule on fasting."
+  },
+  {
+   "id": "p5",
+   "label": "Thoughts as the monk's battleground, and unceasing prayer",
+   "ref": "Chapters 46-50",
+   "lines": [
+    364,
+    381
+   ],
+   "anchor": {
+    "line": 374,
+    "words": "We are not commanded to work the whole time"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C7.S3",
+    "C13.S1"
+   ],
+   "establishes": "Blasphemous imaginings should not stop prayer; the Lord knows the heart. Demons fight monks mostly through thoughts. Work, vigil and fasting have limits; prayer is to be ceaseless.",
+   "limit": "His account of the desert monk's inner life; the contrast with 'worldly people' is his own."
+  },
+  {
+   "id": "p6",
+   "label": "Signs of passionlessness and undistracted prayer",
+   "ref": "Chapters 63-70",
+   "lines": [
+    437,
+    461
+   ],
+   "anchor": {
+    "line": 452,
+    "words": "The soul possesses apatheia not when it is unmoved by matters"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Passionlessness means remaining undisturbed by memories, calm even in sleep. Prayer without distraction is great; singing psalms without distraction greater still.",
+   "limit": "An ideal stated in compressed maxims; it does not show how many reached it. Jerome attacked Evagrius's teaching on this state in 415."
+  },
+  {
+   "id": "p7",
+   "label": "Sayings of holy monks",
+   "ref": "Chapters 91-99",
+   "lines": [
+    542,
+    572
+   ],
+   "anchor": {
+    "line": 564,
+    "words": "One of the brethren possessed just a copy of the gospels"
+   },
+   "speaker": "Evagrius reporting monks, including Antony and Macarius; several are unnamed",
+   "questions": [
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "Stories and sayings on diet, mercy, books, resentment, thirst, not eating with women, and giving: one brother, owning only a copy of the gospels, sells it to feed the hungry.",
+   "limit": "Told as examples to imitate, at Evagrius's choosing. Palladius gives the saying in chapter 95, on a father's death, as Evagrius's own."
+  }
+ ]
+}

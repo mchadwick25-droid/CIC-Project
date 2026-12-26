@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "boverius-annales-minorum-capucinorum-t1-lat-landry/boverius-annales-minorum-capucinorum-tome-i-1632",
+ "file": "boverius_annales-minorum-capucinorum-t1-lat_landry1632.txt",
+ "title": "Boverius, Annals of the Capuchin Friars Minor, volume 1 (Latin, 1632)",
+ "row_ids": [
+  "boverius_annales-minorum-capucinorum-t1-lat_landry1632--boverius-annales-minorum-capucinorum-tome-i-1632"
+ ],
+ "work_lines": [
+  30,
+  116658
+ ],
+ "in_brief": "A Latin history of the Capuchin reform, year by year, by the friar Zacharias Boverius, licensed at Lyon in 1632. It is full of visions and miracles, for which the author asks only ordinary human belief, and it favours friars marked by such signs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Annals are by Zacharias Boverius of Saluzzo, a Capuchin theologian, as the order's approval of the volume states.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16644,
+     "words": "Zacharia  Boverio  Salucienli  noftri  Ordinis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "An official order history arranged year by year: he says he joined the old name Annals with History so as to cover both past and recent events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1524,
+     "words": "Annalium  enim  nomen"
+    },
+    {
+     "line": 1540,
+     "words": "Hiftorixadnc^endos  curauimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume carries Roman approvals of 1631 and a Lyon licence dated February 1632. An earlier approval, by three Capuchin theologians at Naples, has a date damaged in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16666,
+     "words": "4.  lulij  i6$i"
+    },
+    {
+     "line": 16688,
+     "words": "Lugduni  V.Kal.Mariias"
+    },
+    {
+     "line": 16628,
+     "words": "proprio  chirographo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says the order of the general John Mary of Noto, then of the vicar general Jerome of Narni, drew it from him, as did requests from notable people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1795,
+     "words": "Admodum  R.Pdoannis  Marix  a  Noto"
+    },
+    {
+     "line": 1797,
+     "words": "Hieronymi  Narnienlis  Generalis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "A Capuchin writes his own order's story, to keep its deeds from oblivion and to move readers to virtue.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1793,
+     "words": "captandx  amor , non  honoris"
+    },
+    {
+     "line": 1735,
+     "words": "me  ad  hofce  Annales  conferibendos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says he used only what older friars near the origins handed down or serious men confirmed by oath, and lists his authors and manuscripts at the front.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1559,
+     "words": "tantummodo,  qu-t  vel  ab  antiquis  Patribus"
+    },
+    {
+     "line": 1627,
+     "words": "Indicem  Audorum,  ac  Masaulcripro."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "He asks that reported miracles and revelations receive only ordinary human belief, not as though the Apostolic See had examined and approved them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1861,
+     "words": "haud  ita  legentibus  crc-|"
+    },
+    {
+     "line": 1862,
+     "words": "Apollolica  Sede  iam  examinata"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He says that when he calls men holy or blessed he does not mean they have been canonised or beatified by the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1885,
+     "words": "Ecclcfiaflicx  Canoniz3donis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "He admits some years may be slightly wrong, because manuscripts are faulty and scarce, and says many early friars' deeds are lost because they were kept quiet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1568,
+     "words": "feriptorum  vicia,  ac  inopiam"
+    },
+    {
+     "line": 1597,
+     "words": "innumeri  fere  fandiorum  hominum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A decree of the Congregation of the Index, printed at the front, lets the Capuchins reprint the Annals, but only with corrections and added declarations. Its date is damaged in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "Iterum  imprimere,  ac  m lucem"
+    },
+    {
+     "line": 45,
+     "words": "adhibita  tamen  correfhonc"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin; a French translation by Antoine Caluze, printed in 1675, is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "file": "boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675.txt",
+     "line": 2,
+     "words": "translated by Antoine Caluze"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is rough: letters are badly misread and some pages repeat and fall out of order, so wording and page sequence need checking against images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28626,
+     "words": "primum  Religionis  Capitulum"
+    },
+    {
+     "line": 29822,
+     "words": "primum  Religionis  Capitulum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The work addresses a reader, offering examples of virtue for readers to imitate, including friars who keep their rule carelessly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1762,
+     "words": "inter  RcligioTorumclauflraalij"
+    },
+    {
+     "line": 1786,
+     "words": "diosc  imitari"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the first volume, printed at Lyon for Claude Landry in 1632. The library's note says a list of corrections follows the Index decree, so this copy may be a corrected issue.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Lyon: at the cost of Claude Landry"
+    },
+    {
+     "line": 8,
+     "words": "this copy may therefore be a corrected issue"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "To keep the volume from growing too large, he says, he left out virtuous friars without divine signs, visions or revelations. He kept those whom God had marked in such ways or glorified after death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1603,
+     "words": "virtute  priftantcs,  nullis"
+    },
+    {
+     "line": 1606,
+     "words": "vel  diuinis  hifcc"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Boverius disputes a recent writer on the Recollects who, he says, seemed to class Matteo da Bascio among apostates. He argues that Matteo lawfully appealed to the Pope.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19893,
+     "words": "nuper  de  Origine"
+    },
+    {
+     "line": 19895,
+     "words": "vt  inter  Apodatas"
+    },
+    {
+     "line": 19954,
+     "words": "legitimum  ad  Pontificem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 1347-1900; approvals, lines 16618-16700"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the author says he accepted and how to read him",
+   "ref": "Preface to the Reader, on method",
+   "lines": [
+    1540,
+    1896
+   ],
+   "anchor": {
+    "line": 1861,
+    "words": "haud  ita  legentibus  crc-|"
+   },
+   "speaker": "Boverius, addressing the reader",
+   "questions": [
+    "C16.S1",
+    "C16.S2"
+   ],
+   "establishes": "He claims to report only tested, handed-down or sworn material, omits much, admits uncertain dates, and submits everything to the Roman Church's judgement.",
+   "limit": "A writer's own statement of method; it does not show how carefully each story was in fact checked."
+  },
+  {
+   "id": "p2",
+   "label": "Matteo da Bascio, plague nursing, the old habit and the Pope",
+   "ref": "Annals, the beginnings of the reform",
+   "lines": [
+    19549,
+    20477
+   ],
+   "anchor": {
+    "line": 19656,
+    "words": "Mecum  ne  ludis,  ( ait  Matthxus )"
+   },
+   "speaker": "Boverius, narrating as a Capuchin",
+   "questions": [
+    "C6.S9",
+    "C10.S4"
+   ],
+   "establishes": "Matteo nurses plague victims at Camerino and clothes a beggar. After visions about Francis's older habit, he wins Pope Clement VII's spoken leave to wear it, live as a hermit and preach.",
+   "limit": "A devotional account of the order's origin, with visions, an angel guide and direct speech, by a Capuchin writing about a century later. It also defends Matteo against a charge of apostasy."
+  },
+  {
+   "id": "p3",
+   "label": "The first chapter's exhortation to deep poverty",
+   "ref": "Annals, the first chapter at Albacina",
+   "lines": [
+    28626,
+    28770
+   ],
+   "anchor": {
+    "line": 28626,
+    "words": "primum  Religionis  Capitulum"
+   },
+   "speaker": "Boverius, giving a speech of Ludovico of Fossombrone",
+   "questions": [
+    "C10.S7",
+    "C6.S1"
+   ],
+   "establishes": "About a dozen friars meet; Ludovico urges prayer and total poverty. They eat begged scraps and fruit from local country people, pray through the night, and gather to elect a vicar general.",
+   "limit": "One small founding meeting, told with admiration. Boverius gives Ludovico's speech in his own Latin; scan pages here repeat and are out of order."
+  },
+  {
+   "id": "p4",
+   "label": "A general chapter forced on a reluctant leader",
+   "ref": "Annals, the chapter held at Rome",
+   "lines": [
+    37396,
+    37757
+   ],
+   "anchor": {
+    "line": 37463,
+    "words": "ftatim  ad  Pontificem  aduolat"
+   },
+   "speaker": "Boverius, narrating as a Capuchin",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "Ludovico delays calling a chapter. Vittoria Colonna, approached by Ochino, takes it to the Pope, who orders it. Bernardino of Asti is elected, and Ludovico, passed over, refuses him honour and storms at the friars.",
+   "limit": "A narrative that judges Ludovico and Ochino in hindsight; the motives it gives them are the author's reading."
+  },
+  {
+   "id": "p5",
+   "label": "Ochino preaches contested doctrine at Venice",
+   "ref": "Annals, the year of Ochino's fall",
+   "lines": [
+    46546,
+    46731
+   ],
+   "anchor": {
+    "line": 46579,
+    "words": "xdes  dcuorcc.  Hoc  pafto  Ochinus"
+   },
+   "speaker": "Boverius, narrating as a Capuchin",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Ochino preaches propositions judged heretical in Venice. He explains them in a Catholic sense, is later suspended by the papal nuncio, then restored after three days. At Verona he teaches preachers from Paul's letters.",
+   "limit": "A hostile account by his former order; it shows how the order judged him, not his own reasons."
+  },
+  {
+   "id": "p6",
+   "label": "Ochino's flight to Geneva",
+   "ref": "Annals, Ochino leaves for the heretics",
+   "lines": [
+    46733,
+    47431
+   ],
+   "anchor": {
+    "line": 46793,
+    "words": "Gcncuam  eundum  elt"
+   },
+   "speaker": "Boverius, narrating as a Capuchin",
+   "questions": [
+    "C6.S8",
+    "C14.S7"
+   ],
+   "establishes": "Summoned to Rome, Ochino is urged by Peter Martyr to flee. He crosses the Alps in lay dress; his companion Mariano rebukes him and turns back. The order mourns and searches itself for heresy.",
+   "limit": "The speeches and thoughts are the author's telling, and visions said to foretell the fall fill much of it. He notes that some thought Ochino went to Germany, but prefers Geneva."
+  }
+ ]
+}

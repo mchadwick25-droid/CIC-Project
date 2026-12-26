@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "john-chrysostom-opera-pg47-palladius-dialogus-grc/early-treatises-to-theodore-on-the-priesthood-on-compunction",
+ "file": "john-chrysostom_opera-pg47-palladius-dialogus-grc-lat_migne1863.txt",
+ "title": "John Chrysostom's early ascetic treatises: To Theodore, on monastic life, on compunction and others (Greek)",
+ "row_ids": [
+  "john-chrysostom_opera-pg47-palladius-dialogus-grc-lat_migne1863--early-treatises-pg-47-greek"
+ ],
+ "work_lines": [
+  31819,
+  68788
+ ],
+ "in_brief": "John Chrysostom's early Greek writings on the ascetic life: two to Theodore, a defence of monks, a comparison of king and monk, pieces on compunction, to Stagirius, and against unmarried cohabitation. Despite this work's label, On the Priesthood was not found among its headings. Dates are older editors' views.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The treatises are exhortations and arguments on the ascetic life: to Theodore, against opponents of monasticism, comparing king and monk, on compunction, to Stagirius, and against unmarried cohabitation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31834,
+     "words": "ΛΟΓῸΣ ΠΑΡΑΙΝΕΈΤΙΚΟΣ ΕΙΣ ΘΕΟΔΩ͂ΡΟΝ"
+    },
+    {
+     "line": 38289,
+     "words": "ΠΡΟΣ ΤΟΥ͂Σ ΠΟΛΕΜΟΥ͂ΝΤΑΣ"
+    },
+    {
+     "line": 48134,
+     "words": "ΣΥΤΚΡΙΣΙΣ ΒΑΣΙΛΙΚΗ͂Σ"
+    },
+    {
+     "line": 48890,
+     "words": "ΠΕΡῚ ΚΑΤΑΝΥΞΕΩΣ"
+    },
+    {
+     "line": 53559,
+     "words": "ΠΡΟΣ ΣΤΑΓΕΙ͂ΡΙΟΝ"
+    },
+    {
+     "line": 63526,
+     "words": "ΠΡῸΣ ΤΟΥ͂Σ ΕΧΟΝΤᾺΣ ΠΑΡΘΕΝΟΥ͂Σ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The section's title page gives these as works of John Chrysostom, archbishop of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31828,
+     "words": "ΤΟΥ ΧΡΥΣΟΣΤΟΜΟΥ͂"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "On the Priesthood, named in this work's label, was not found among the headings here; the last treatise ends Migne's first volume. A held English volume translates it separately.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 66122,
+     "words": "ΠΕΡῚ ΤΟΥ ΤᾺΣ ΚΑΝΟΝΙ͂ΚΑΣ"
+    },
+    {
+     "line": 68788,
+     "words": "ΤΕΛΟΣ ΤΟΥ͂ ΠΡΩΤΟΥ͂ ΤΟΜΟΥ͂"
+    },
+    {
+     "line": 2278,
+     "words": "treatise concerning the christian",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Schaff dates Chrysostom's earliest writings praising monasticism and celibacy to 374-381, and puts the consolation to Stagirius in his Antioch ministry.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "from 374 to 381",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 1282,
+     "words": "consolatory Epistle to the despondent Stagirius",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Stephens calls the two letters to Theodore the earliest of Chrysostom's surviving works. Schaff says the second is milder and was written before the first.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6823,
+     "words": "These two letters, which are the earliest of",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 947,
+     "words": "The second letter is",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 948,
+     "words": "milder than the first, and was written earlier",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Stephens takes both letters to be addressed to Theodore, later bishop of Mopsuestia. He reports Tillemont, and Schaff reports Neander, as holding that only the second was.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6867,
+     "words": "Tillemont was of opinion that of the two letters of",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 949,
+     "words": "conjectures that the second",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The second letter grieves that Theodore has struck himself from the roll of the brothers and broken his covenant with Christ; it urges him back.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36787,
+     "words": "τοῦ χαταλόγου τῶν ἀδελφῶν"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Against the opponents opens with a visitor's report that people calling themselves Christians, many of them already baptised, beat and drag monks and boast of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38438,
+     "words": "εὐσεδεῖς τε εἶναι βούλονται"
+    },
+    {
+     "line": 38520,
+     "words": "τῶν εἰς τοὺς ἁγίους ἄνδρας"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Schaff ties those three books to Valens's decree of 373. In the work's opening, though, Chrysostom says he trusts the rulers wish otherwise and that they live in piety.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1123,
+     "words": "a decree of the Arian Emperor Valens in 373",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 38435,
+     "words": "τῶν βασιλέων ἐν εὑσεδείᾳ ζώντων"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The work to Stagirius answers an ascetic troubled by what Chrysostom calls a demon and deep despondency; illness keeps Chrysostom from visiting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53559,
+     "words": "ΑΣΚΉΤΗΝ ΔΑΙΜΟΝΩΝΤΑ"
+    },
+    {
+     "line": 53581,
+     "words": "ἐπειδὴ δὲ ἡ τοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Chrysostom writes as an advocate of the ascetic life. In the last treatise he says virginity, set beside marriage, always held first place, and laments that it is now dishonoured.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66128,
+     "words": "παρθενία χαθύῤθρισται"
+    },
+    {
+     "line": 66136,
+     "words": "τὰ πρωτεῖα εἶχε"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The treatises are in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca 47, after Montfaucon's edition. The scan's Latin is unusable and its Greek confuses kappa and chi; check quotations against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "after the Maurist edition of Bernard de Montfaucon"
+    },
+    {
+     "line": 6,
+     "words": "Greek column recovered"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "An English translation of both letters to Theodore, by W. R. W. Stephens, is held in the same volume that translates On the Priesthood.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6812,
+     "words": "rev. w. r. w. stephens",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 2278,
+     "words": "treatise concerning the christian",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of writing in these Greek treatises: the openings read, lines 31819-31960, 38289-38560, 53556-53710; Schaff's chapters on 374-398"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "manuscript history of the Greek: the header, lines 1-11, and the footnotes near the passages read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Do not despair, however far you have fallen",
+   "ref": "To Theodore, first letter, chs. 3-4",
+   "lines": [
+    32355,
+    32439
+   ],
+   "anchor": {
+    "line": 32380,
+    "words": "γὰρ πάθος ἦν ἡ ὀργὴ τοῦ Θεοῦ"
+   },
+   "speaker": "John Chrysostom",
+   "questions": [
+    "C4.S4",
+    "C2.S2"
+   ],
+   "establishes": "Despair is the devil's aim; God's anger is not a passion, and his punishments come from care, to draw sinners back and heal them.",
+   "limit": "An appeal to one person who had fallen away, meant to bring him back; the argument is Chrysostom's own."
+  },
+  {
+   "id": "p2",
+   "label": "Marriage is lawful, but not for one vowed to Christ",
+   "ref": "To Theodore, second letter",
+   "lines": [
+    37325,
+    37360
+   ],
+   "anchor": {
+    "line": 37341,
+    "words": "Δίχαιος ὁ γάμος, σύμφημι"
+   },
+   "speaker": "John Chrysostom",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He grants that marriage is honourable but says that for one joined to the heavenly bridegroom it would be adultery.",
+   "limit": "Spoken to a man who had made an ascetic commitment; it is not a ruling on marriage for Christians in general."
+  },
+  {
+   "id": "p3",
+   "label": "Christians who persecute monks",
+   "ref": "Against the opponents of monastic life, book 1",
+   "lines": [
+    38400,
+    38549
+   ],
+   "anchor": {
+    "line": 38438,
+    "words": "εὐσεδεῖς τε εἶναι βούλονται"
+   },
+   "speaker": "Chrysostom in dialogue with an unnamed visitor",
+   "questions": [],
+   "establishes": "A visitor reports that people who call themselves Christians beat monks, bring them before judges and into prison, and laugh about it, while pagans mock both sides.",
+   "limit": "A reported scene framing a defence of monks; it shows that asceticism drew hostility, told by its advocate."
+  },
+  {
+   "id": "p4",
+   "label": "Christ's commands on anger, insult and slaves",
+   "ref": "To Demetrius on compunction, book 1",
+   "lines": [
+    49229,
+    49475
+   ],
+   "anchor": {
+    "line": 49364,
+    "words": "ἀδελφὸς γὰρ χαὶ οὗτός ἐστι"
+   },
+   "speaker": "John Chrysostom",
+   "questions": [
+    "C4.S1",
+    "C8.S3",
+    "C14.S5"
+   ],
+   "establishes": "He says believers, himself included, break Christ's words on anger and insult, that a household slave is also a brother, and that the greeting before the offering is mostly given with lips only.",
+   "limit": "A moral rebuke to believers. Its point on slaves concerns anger towards them; it is one preacher's view of conduct around him."
+  },
+  {
+   "id": "p5",
+   "label": "Stagirius's affliction and despair",
+   "ref": "To Stagirius, book 1, ch. 1",
+   "lines": [
+    53565,
+    53709
+   ],
+   "anchor": {
+    "line": 53660,
+    "words": "καὶ ἐπὶ βρόχον ὁρμῆσαι ἐλθεῖν"
+   },
+   "speaker": "John Chrysostom, reporting Stagirius's complaints and a friend's account",
+   "questions": [
+    "C13.S2",
+    "C14.S8"
+   ],
+   "establishes": "Seizures began after Stagirius took up the ascetic life; despondency nearly drove him to take his life; Chrysostom offers reasoning as help against it.",
+   "limit": "An ancient reading of the illness as demonic; not medical guidance. It mentions suicidal impulses, so handle with care."
+  },
+  {
+   "id": "p6",
+   "label": "Men and unmarried women sharing a house",
+   "ref": "Against those who keep virgins in their homes, ch. 1",
+   "lines": [
+    63526,
+    63625
+   ],
+   "anchor": {
+    "line": 63539,
+    "words": "τρίτος ἐπενοήθη τρόπος χαινός"
+   },
+   "speaker": "John Chrysostom",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He describes men who keep unmarried women at home without marriage or, they say, sex, and suspects that pleasure is the motive.",
+   "limit": "A critic's account of the practice and its motives; those criticised are not heard here."
+  }
+ ]
+}

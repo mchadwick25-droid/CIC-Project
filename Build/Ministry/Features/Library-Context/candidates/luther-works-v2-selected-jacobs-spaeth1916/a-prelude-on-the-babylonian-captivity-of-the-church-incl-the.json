@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v2-selected-jacobs-spaeth1916/a-prelude-on-the-babylonian-captivity-of-the-church-incl-the",
+ "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+ "title": "Luther, A Prelude on the Babylonian Captivity of the Church (1520)",
+ "row_ids": [
+  "luther_works-v2-selected_jacobs-spaeth1916--a-prelude-on-the-babylonian-captivity-of-the-church-incl-the"
+ ],
+ "work_lines": [
+  6470,
+  10426
+ ],
+ "in_brief": "Luther's Latin treatise of 1520 on the sacraments, written against Rome and given here in English. It defends the cup for lay people, rejects the mass as a sacrifice and ends with two sacraments, baptism and the bread. Its marriage section needs care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is Luther's own: it opens as a letter from Martin Luther, Augustinian, to his friend Herman Tulich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6477,
+     "words": "Martin Luther, Augustinian,"
+    },
+    {
+     "line": 6481,
+     "words": "Herman Tulich"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The work is of 1520. The 1916 editor reports that Luther, writing on 3 October, announced its publication for Saturday 6 October.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6417,
+     "words": "the same letter to Spalatin, of October 3d"
+    },
+    {
+     "line": 6420,
+     "words": "for the following Saturday--October 6th."
+    },
+    {
+     "line": 61,
+     "words": "THE BABYLONIAN CAPTIVITY OF THE CHURCH (1520)."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Luther wrote it in Latin, which the editor contrasts with the German of the address to the nobility, written for the nation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6424,
+     "words": "written in the language of the people"
+    },
+    {
+     "line": 6425,
+     "words": "theological treatise, is composed in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Luther dedicates it to Tulich and, at the end, offers it to all pious souls. A footnote says it was not written for the general public.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10394,
+     "words": "Herewith I conclude this prelude"
+    },
+    {
+     "line": 10890,
+     "words": "Luther wrote the treatise in Latin, and not for the general public."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor names two attacks, by Alveld of Leipzig and an Italian friar, as its immediate occasion, though it is not a direct reply to either.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6371,
+     "words": "These two treatises may be regarded as the immediate occasion"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a theological treatise that examines the Church's whole sacramental system; Luther calls it a prelude on the captivity of the Roman Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6389,
+     "words": "Thus the _Prelude_ grows under his hand"
+    },
+    {
+     "line": 6667,
+     "words": "prelude on the captivity of the Roman Church"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues Luther's side in open conflict with Rome: he charges that the Roman curia has held the sacraments in captivity and taken away the Church's liberty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6697,
+     "words": "subjected to a miserable captivity by the Roman"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He begins by denying seven sacraments and holding for the present to three. By the end only baptism and the bread remain, strictly speaking; penance is a return to baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6695,
+     "words": "At the outset I must deny that there are seven sacraments"
+    },
+    {
+     "line": 10361,
+     "words": "Hence there are, strictly speaking,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editor says it gathers up Luther's earlier writing on the sacraments, taking over passages, often whole pages, from works such as the treatise on the Blessed Sacrament.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6399,
+     "words": "It sums up and carries forward all of his previous"
+    },
+    {
+     "line": 6402,
+     "words": "Passage after passage, often whole pages"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The English is A. T. W. Steinhaeuser's, made from the Latin text in Clemen's student edition and printed complete, in the 1916 Holman volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6439,
+     "words": "The translation which follows is based on the Latin text"
+    },
+    {
+     "line": 6465,
+     "words": "ALBERT T. W. STEINHAEUSER."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says a German translation by the Franciscan Thomas Murner appeared the next year; Luther accused him of making it to bring him into disrepute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6429,
+     "words": "A translation into German appeared in the following year"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor says Henry VIII answered it in 1521 with a defence of the seven sacraments, for which the pope gave him the title Defender of the Faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6435,
+     "words": "adversus Mart. Lutherum_ (1521)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The marriage section advises a wife with an impotent husband toward divorce or a secret union. The editor reads it as advice to confessors and judges it in error.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9646,
+     "words": "Now suppose I had counseled her to demand"
+    },
+    {
+     "line": 10887,
+     "words": "is in the nature of advice to confessors"
+    },
+    {
+     "line": 10898,
+     "words": "grew out of an unhistorical interpretation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Luther names three captivities of the Lord's Supper: withholding the cup from lay people, requiring belief in transubstantiation, and treating the mass as a good work and a sacrifice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6973,
+     "words": "The first captivity of this sacrament, therefore, concerns its"
+    },
+    {
+     "line": 7014,
+     "words": "The second captivity of this sacrament is less grievous"
+    },
+    {
+     "line": 7228,
+     "words": "The third captivity of this sacrament is that most wicked abuse"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The language is fierce. Luther calls the papacy the kingdom of Babylon, and of Antichrist too unless it ends its laws and traditions. He mocks his opponents, whose views stand here as he retells them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6508,
+     "words": "I now know of a certainty that the papacy is the kingdom"
+    },
+    {
+     "line": 8577,
+     "words": "the papacy is of a truth the kingdom of"
+    },
+    {
+     "line": 6528,
+     "words": "But the Leipzig man, as becomes a fierce"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The translator moved one paragraph, whose proper place he says is not found even in the Weimar edition, into a footnote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6461,
+     "words": "The homeless paragraph on page 260"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction and the opening and close of the treatise, lines 6329-6500 and 10340-10426"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Both bread and cup belong to the laity",
+   "ref": "The Sacrament of the Bread, end of the first captivity",
+   "lines": [
+    6963,
+    7010
+   ],
+   "anchor": {
+    "line": 6963,
+    "words": "I conclude, then, that it is wicked and despotic"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He calls refusing the cup to lay people tyranny, yet does not want it seized by force; consciences should endure while not approving it.",
+   "limit": "Luther's conclusion in 1520, after a long argument from the Gospels and Paul earlier in the section. He had earlier left the matter to a council."
+  },
+  {
+   "id": "p2",
+   "label": "Real bread and Christ's real body together",
+   "ref": "The second captivity: transubstantiation",
+   "lines": [
+    7014,
+    7224
+   ],
+   "anchor": {
+    "line": 7032,
+    "words": "namely, that it is real bread and real wine"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He holds that Christ's real body and blood are present in real bread and wine, rejects transubstantiation as required belief, and lets others hold it.",
+   "limit": "Luther's own view and his argument against scholastic opinion; the scholastic position is given here only as he reports it."
+  },
+  {
+   "id": "p3",
+   "label": "The mass is a promise, received by faith",
+   "ref": "The third captivity: the testament",
+   "lines": [
+    7292,
+    7357
+   ],
+   "anchor": {
+    "line": 7321,
+    "words": "what we call the mass is the promise"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2",
+    "C4.S1"
+   ],
+   "establishes": "He calls the mass Christ's testament, a promise of forgiveness confirmed by his death, approached with faith alone and not with works or merit.",
+   "limit": "Luther's case against the mass as sacrifice; it is his account of the sacrament, not of what worshippers then believed."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism never loses its power",
+   "ref": "The Sacrament of Baptism, the sign",
+   "lines": [
+    8428,
+    8472
+   ],
+   "anchor": {
+    "line": 8447,
+    "words": "Never does baptism"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "Baptism signifies lifelong dying and rising; after sin one returns to it, and it loses power only if one despairs and refuses to return.",
+   "limit": "His teaching in 1520 on returning after sin; it assumes a reader already baptised."
+  },
+  {
+   "id": "p5",
+   "label": "Why infants are baptised",
+   "ref": "The Sacrament of Baptism, infant baptism",
+   "lines": [
+    8602,
+    8636
+   ],
+   "anchor": {
+    "line": 8608,
+    "words": "Infants are aided by the faith of others"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "To the objection that infants cannot believe, he answers that the faith of those who bring them helps, and that the infant is renewed by inpoured faith through the Church's prayer.",
+   "limit": "His answer in this work only; he also leaves the case of a child not yet fully born undecided."
+  },
+  {
+   "id": "p6",
+   "label": "Private confession kept, reserved cases rejected",
+   "ref": "The Sacrament of Penance, confession",
+   "lines": [
+    9042,
+    9076
+   ],
+   "anchor": {
+    "line": 9046,
+    "words": "Of private confession, which is now observed"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He favours private confession to a brother as comfort for troubled consciences, though not provable from Scripture, and attacks popes reserving sins to themselves.",
+   "limit": "Polemical; the charges against popes and priests are his accusations."
+  },
+  {
+   "id": "p7",
+   "label": "All Christians are priests; ministers are chosen",
+   "ref": "Ordination",
+   "lines": [
+    9933,
+    10110
+   ],
+   "anchor": {
+    "line": 9941,
+    "words": "Therefore we are all priests"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "All Christians are priests; ministers are chosen from among them, and may be deposed. None may use the shared power without the community's consent or a superior's call. He also attacks required celibacy.",
+   "limit": "An argument against ordination as a sacrament. The charges against popes, bishops and priests are his own."
+  },
+  {
+   "id": "p8",
+   "label": "Divorce and remarriage left undecided",
+   "ref": "Marriage, divorce",
+   "lines": [
+    9700,
+    9749
+   ],
+   "anchor": {
+    "line": 9700,
+    "words": "As to divorce, it is still a moot question"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He detests divorce, even preferring bigamy, grants that Christ permits it for fornication, leans toward allowing remarriage then and after desertion, and says he decides nothing.",
+   "limit": "Tentative and personal; he expressly leaves the question to others."
+  }
+ ]
+}

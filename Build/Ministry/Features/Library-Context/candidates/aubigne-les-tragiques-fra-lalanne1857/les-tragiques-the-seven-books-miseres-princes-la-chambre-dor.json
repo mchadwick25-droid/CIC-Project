@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "aubigne-les-tragiques-fra-lalanne1857/les-tragiques-the-seven-books-miseres-princes-la-chambre-dor",
+ "file": "aubigne_les-tragiques-fra_lalanne1857.txt",
+ "title": "Les Tragiques: d'Aubigné's poem in seven books on the wars and persecutions in France",
+ "row_ids": [
+  "aubigne_les-tragiques-fra_lalanne1857--les-tragiques"
+ ],
+ "work_lines": [
+  1521,
+  18412
+ ],
+ "in_brief": "A long French poem in seven books by d'Aubigné, who fought in France's civil wars, on the kingdom's miseries, its courts, martyrs, massacres of Calvinists and God's judgment. A foreword says it was drafted in 1577; it was printed in 1616 without his name. It is openly partisan verse.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Lalanne says d'Aubigné published the poem in 1616 without his name, with a foreword in which a supposed servant says he stole the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "roître  les  Tragiques,  sans  y  mettre  son  nom"
+    },
+    {
+     "line": 398,
+     "words": "Epistre  où  il  fait  parler  un  sien  serviteur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The foreword says the work was made in the wars of 1577 at Castel-Jaloux, where the wounded author drafted it as a testament, then polished and filled it out later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1603,
+     "words": "Il  y  a  trente-six  ans  et  plus"
+    },
+    {
+     "line": 1608,
+     "words": "il  traça  comme  pour  testament"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Lalanne accepts an early date only for the first two books and part of the third. He argues the later books came after 1598, and notes much later events, such as Elizabeth's death in 1603.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "prendre  au  pied  de  la  lettre.  J'admets  très  bien"
+    },
+    {
+     "line": 94,
+     "words": "sont  rapportées  une  foule  de  particularités  historiques"
+    },
+    {
+     "line": 105,
+     "words": "poème,  où  l'on  trouve  du  reste  d'assez  fréquentes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The foreword says writings from far and near, notably from an old pastor of Angrogne, urged the author on. One asked for books that stir, not books that teach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1539,
+     "words": "et  quelqu'un  en  ces  termes"
+    },
+    {
+     "line": 1540,
+     "words": "ennuiez  de  livres  qui  enseignent"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The opening verse address sends the book to please good readers and few of them, expecting others to condemn it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2174,
+     "words": "Mais  c'est  ton  but  invariable"
+    },
+    {
+     "line": 2175,
+     "words": "De  plaire  aux  bons  et  plaire  à  peu"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The foreword describes seven books with separate titles, linked as effects to causes, in styles ranging from plain tragic narration to satire and a higher poetic manner.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1787,
+     "words": "La  matière  de  l'œuvre  a  pour  sept  livres"
+    },
+    {
+     "line": 1815,
+     "words": "Le  cinquiesme,  sous  le  nom"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The foreword grants that the last two books may be blamed for partisan passion, and says this kind of writing aims to move readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1861,
+     "words": "qui  est  le  Jugement,  d'un  style  eslevé"
+    },
+    {
+     "line": 1863,
+     "words": "ne(2);  mais  ce  genre  d'escrire  a  pour  but"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Lalanne warns that the book of Vengeances should not be read for historical truth, which he says is too often sacrificed to party hatred.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1202,
+     "words": "Je  n'ai  pas  besoin  de  dire  qu'il  ne  faut  pas  y"
+    },
+    {
+     "line": 1203,
+     "words": "chercher  la  vérité  histo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Lalanne says d'Aubigné began his Histoire universelle about 1598 and often follows it step by step in the poem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "que  vers  cette  époque  il  commença  VHisioire"
+    },
+    {
+     "line": 104,
+     "words": "universelle,  qu'il  suit  souvent  pas  à  pas"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The poem is in French. The foreword defends old native words, citing Ronsard; Lalanne also notes Gascon, Poitevin, Hebrew and Latin or Greek words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1739,
+     "words": "des  vocables  qui  sont  françois  naturels"
+    },
+    {
+     "line": 1459,
+     "words": "des  mots  gascons  ou  poitevins"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Lalanne (1857) built the text from the 1616 and undated editions, put later additions in square brackets, and printed hand-filled blanks in italics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1403,
+     "words": "J'ai  établi  le  texte  au  moyen  de  l'édition"
+    },
+    {
+     "line": 1412,
+     "words": "par  d'Aubigné  dans  la  réimpression"
+    },
+    {
+     "line": 1422,
+     "words": "Le  lecteur  les  distinguera  facilement"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Lalanne says a second, undated edition followed a few years after 1616, now owned by d'Aubigné on its title page, with about four hundred more lines spread through the seven books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 458,
+     "words": "et  environ  quatre  cents  vers  intercalés  çà  et  là"
+    },
+    {
+     "line": 451,
+     "words": "depuis  avouez  et  enrichis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The foreword says Henry IV, then king of Navarre, had read all the Tragiques several times. Lalanne says this can apply only to part of it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1954,
+     "words": "Ce  Prince,  qui  avoit  desjà  leu"
+    },
+    {
+     "line": 1979,
+     "words": "Ceci  ne  peut  s'entendre  que  d'une  partie"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Lalanne finds the historical tableaux in Les Fers often incoherent and obscure, with speaker changes hard to follow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1151,
+     "words": "Cette  suite  de  récits,  où  le  poète"
+    },
+    {
+     "line": 1154,
+     "words": "et  d'obscurités.  On  ne  sait  pas  toujours"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Lalanne calls Les Feux a true martyrology, with speeches and professions of faith, and says the last book gathers the poet's fiercest attacks on tyrants, the papacy, persecutors and apostates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1086,
+     "words": "C'est  un  véritable"
+    },
+    {
+     "line": 1238,
+     "words": "ses  plus  violentes  invectives"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Lalanne says d'Aubigné drew by the handful on the Apologie pour Hérodote, a pamphlet he describes as full of absurd rumours and slanders.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1476,
+     "words": "logie  pour  Hérodote,  ce  virulent  pamphlet  où  ont"
+    },
+    {
+     "line": 1478,
+     "words": "et  où  d'Aubigné  a  puisé  à  pleines  mains"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Lalanne's Notice, lines 59-650, and the foreword and verse preface, lines 1521-2240, for where the finished poem was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the poem was drafted, urged into print and arranged",
+   "ref": "Aux lecteurs",
+   "lines": [
+    1596,
+    1866
+   ],
+   "anchor": {
+    "line": 1603,
+    "words": "Il  y  a  trente-six  ans  et  plus"
+   },
+   "speaker": "A supposed servant of the author, the foreword's persona.",
+   "questions": [],
+   "establishes": "The stated history of composition, the reasons for publishing, and the plan and style of the seven books.",
+   "limit": "A literary persona speaks, so it is the author's own presentation, not an outside witness. Footnotes are Lalanne's."
+  },
+  {
+   "id": "p2",
+   "label": "The choice of martyrs to portray",
+   "ref": "Les Feux, opening",
+   "lines": [
+    9480,
+    9560
+   ],
+   "anchor": {
+    "line": 9513,
+    "words": "Condui  mon  œuvre,  o  Dieu,  à  ton  nom"
+   },
+   "speaker": "The poet, in dialogue with his own conscience.",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He asks God's help to set up martyrs of every sex, rank and age as examples, and admits choosing only some.",
+   "limit": "Poetic self-defence. It shows the aim of commemoration and its selection, not any one martyr's history."
+  },
+  {
+   "id": "p3",
+   "label": "Women buried alive and the last words of Du Bourg",
+   "ref": "Les Feux",
+   "lines": [
+    10336,
+    10461
+   ],
+   "anchor": {
+    "line": 10448,
+    "words": "Du-Bourg,  prés  de  la  mort"
+   },
+   "speaker": "The poet, quoting a woman condemned and Anne Du Bourg.",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "How the poem pictures women buried alive and Du Bourg's end: he denounces his judges, wavers, is steadied by a condemned woman's words, and prays not to be abandoned.",
+   "limit": "Speeches are shaped in verse by a partisan poet, well after Du Bourg's execution, which Lalanne dates to 1559."
+  },
+  {
+   "id": "p4",
+   "label": "Montalcino's scaffold speech: Christ alone, Scripture alone",
+   "ref": "Les Feux",
+   "lines": [
+    10497,
+    10608
+   ],
+   "anchor": {
+    "line": 10546,
+    "words": "Des  contraires  raisons,  SEUL,  seule  et  seulement"
+   },
+   "speaker": "Montalchine (Jean Molle), as d'Aubigné voices him.",
+   "questions": [
+    "C7.S2",
+    "C4.S1",
+    "C7.S7",
+    "C5.S1d",
+    "C3.S5"
+   ],
+   "establishes": "A compact contrast of Reformed and Roman teaching on mass, saints, justification, indulgences, Scripture, purgatory, the pope and prayer in one's own tongue.",
+   "limit": "A poet's speech for a martyr, not a transcript. The Roman side is stated by an opponent. Bracketed lines were added in the later edition."
+  },
+  {
+   "id": "p5",
+   "label": "The refugees from Montargis and the pastor's words",
+   "ref": "Les Fers",
+   "lines": [
+    12485,
+    12565
+   ],
+   "anchor": {
+    "line": 12514,
+    "words": "Voici  femmes,  vieillards  et  enfans  qui  n'ont  armes"
+   },
+   "speaker": "The poet, quoting the pastor Beaumont.",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Families expelled from Renée of Ferrara's refuge, a pastor urging them to give themselves to God, and horsemen who turn out to be rescuers.",
+   "limit": "One episode as the poem tells it, in heightened verse; not a checked historical account."
+  },
+  {
+   "id": "p6",
+   "label": "Why God let the massacre fall on his church",
+   "ref": "Les Fers",
+   "lines": [
+    12900,
+    12979
+   ],
+   "anchor": {
+    "line": 12916,
+    "words": "Venez  voir  comme  Dieu  chastia  son  Eglise"
+   },
+   "speaker": "Coligny in the poet's vision, showing heavenly pictures of the Saint Bartholomew massacre.",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The massacre read as God chastening a church that had built its peace on the king's promise, yet saving grains to sow it again.",
+   "limit": "A visionary speech the poet puts in a dead leader's mouth: one Huguenot interpretation in verse."
+  },
+  {
+   "id": "p7",
+   "label": "The last judgment: the welcome and the curse",
+   "ref": "Jugement",
+   "lines": [
+    17709,
+    17751
+   ],
+   "anchor": {
+    "line": 17719,
+    "words": "Vous  qui  m'avez  vestu  au  temps  de  la  froidure"
+   },
+   "speaker": "The divine judge, who speaks as Christ to those who clothed and fed him, in the poet's scene.",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "The elect are welcomed for feeding and clothing Christ with their sins blotted out; the others are sent to eternal torment.",
+   "limit": "Poetic picture of judgment in a partisan poem, not a formal statement of doctrine."
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "schema_version": 1,
+ "work_key": "libri-symbolici-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin-kimmel-1843",
+ "file": "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843.txt",
+ "title": "Confession of faith of Cyril Lucaris, Patriarch of Constantinople (Greek and Latin)",
+ "row_ids": [
+  "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843--confession-of-cyril-lucaris-greek-with-latin-kimmel-1843"
+ ],
+ "work_lines": [
+  6386,
+  8812
+ ],
+ "in_brief": "Eighteen short articles and four answers issued in Cyril Lucaris's name as the faith of the Eastern church. They put Scripture above the church, teach predestination and justification by faith, and reject purgatory. Kimmel, the editor, calls it Calvinist and says Greeks were appalled. Whether Cyril wrote it was disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The confession presents itself as given by Cyril, Patriarch of Constantinople, in the name of all Christians of the Eastern, Greek church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6451,
+     "words": "Cyrillus patriarcha Constantinopolitanus"
+    },
+    {
+     "line": 6457,
+     "words": "de Articulis Orthodoxae fidei"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The editor Kimmel reports that Roman Catholic critics denied it was Cyril's, saying he could not write Latin; he holds that the Greek edition of 1633 ended the doubts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2407,
+     "words": "veram quidem clamabant confessionem esse Cyrilli"
+    },
+    {
+     "line": 2415,
+     "words": "est Cyrilli confessio Genevae 1633"
+    },
+    {
+     "line": 2416,
+     "words": "de auctore dubitationes sublatae sunt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text printed here is dated at Constantinople in January 1631.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8758,
+     "words": "μηνὶ ἰανουαρίῳ αχλα"
+    },
+    {
+     "line": 8798,
+     "words": "Datum — Constantinopoli mense Januario"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Kimmel says the confession came out in 1629, dedicated to the Dutch ambassador Cornelius de Haga, was printed in Latin at Geneva that year, and in Greek in 1633.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2402,
+     "words": "jam in lucem edidit anno 1629"
+    },
+    {
+     "line": 2414,
+     "words": "Graece edita"
+    },
+    {
+     "line": 2415,
+     "words": "est Cyrilli confessio Genevae 1633"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The text says it was first written in Latin and then put word for word into Greek, as it stands in the Latin original.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8158,
+     "words": "anobis Latine primo conscriptam"
+    },
+    {
+     "line": 8162,
+     "words": "de verbo ad verbum"
+    },
+    {
+     "line": 8166,
+     "words": "betur exemplari etarchetypo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is addressed to those who ask what the Eastern church believes about the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6452,
+     "words": "stantinopolitanus, sciscitantantibus intelligere"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The four appended answers were added because some Orthodox had asked for the author's view on particular points.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8200,
+     "words": "Quapropter quum Orthodoxi"
+    },
+    {
+     "line": 8207,
+     "words": "nos impraesentiarum interrogarint"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a confession of faith in eighteen short chapters, each with Scripture references, followed by four questions and answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6389,
+     "words": "Ανατολικὴ Ομολογια"
+    },
+    {
+     "line": 8281,
+     "words": "Interrogatio prima."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Cyril gives it as the faith of the whole Eastern church. Kimmel answers that this was pretence: the teaching is plainly Calvinist, and Cyril meant to bring it in gradually.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2460,
+     "words": "Calviniana redolet dogmata"
+    },
+    {
+     "line": 2461,
+     "words": "sensim Cyrillus in suam ecclesiam"
+    },
+    {
+     "line": 2499,
+     "words": "Simwulavit igitur, haec dogmata omnium"
+    },
+    {
+     "line": 6458,
+     "words": "nomine omnium Christianorum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Kimmel says the Greeks were appalled at a confession full of Calvinist teaching. A Constantinople synod's decree, printed in this volume, anathematises Cyril; a second synod met against him at Iași in May 1642.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2741,
+     "words": "quani prüáximis temiporibus &cceperant Graeei cónféssionem"
+    },
+    {
+     "line": 48679,
+     "words": "Decretum synodi"
+    },
+    {
+     "line": 48888,
+     "words": "Cyrillo cognomento"
+    },
+    {
+     "line": 2782,
+     "words": "cur altera in Cyrillum Lucarium synodus"
+    },
+    {
+     "line": 2784,
+     "words": "Jasii celebrata sit, mens. Maj. 1042"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Kimmel relates that Jesuit enemies accused Cyril of treason, the Sultan ordered his death, and soldiers strangled him in June 1638.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2635,
+     "words": "ferentes Cyrillum laesae majestatis reum"
+    },
+    {
+     "line": 2638,
+     "words": "Patriarcham jussit"
+    },
+    {
+     "line": 2640,
+     "words": "Cyrillus die XXVI. Jun. 1038"
+    },
+    {
+     "line": 2645,
+     "words": "laqueo suffocatus est"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "On the canon it follows the Synod of Laodicea and calls the other books Apocrypha, lacking the same authority from the Holy Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8547,
+     "words": "quem Laodicensis Synodus"
+    },
+    {
+     "line": 8555,
+     "words": "Atii, quos Apocrsphos appellamus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Kimmel's text of 1843 follows the edition of 1645, with variant readings from French books on Cyril and from Hottinger.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2443,
+     "words": "Hojus editionis textum ego reddidi"
+    },
+    {
+     "line": 2452,
+     "words": "depromsi ex Hottingeri libro"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan sets Greek and Latin columns one after another and has misread letters in both; check wording against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2640,
+     "words": "Cyrillus die XXVI. Jun. 1038"
+    },
+    {
+     "line": 9,
+     "words": "Greek polytonic and readable"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Kimmel reports that the Synod of Jerusalem in 1672 denied Cyril was ever a Calvinist, and said he swore the confession was not his work and publicly taught the contrary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3914,
+     "words": "primum Cyrillum nunquam ad Calvinistarum"
+    },
+    {
+     "line": 3929,
+     "words": "etiamsi Cyrillus nec confessionem"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "It teaches that Scripture stands above the church, that God chose and rejected people before the world began, that faith justifies, that there are two sacraments, and that purgatory is not to be accepted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6588,
+     "words": "pterea ejus autoritatem esse"
+    },
+    {
+     "line": 6669,
+     "words": "Credimus Detm Optim."
+    },
+    {
+     "line": 7422,
+     "words": "Credimus hominem"
+    },
+    {
+     "line": 7660,
+     "words": "lio, et ipsa esse duo"
+    },
+    {
+     "line": 8075,
+     "words": "patet, commentum de"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture above the church",
+   "ref": "Chapter II",
+   "lines": [
+    6538,
+    6624
+   ],
+   "anchor": {
+    "line": 6589,
+    "words": "superiorem Ecclesiae"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Scripture is given by God and has higher authority than the church, because Scripture cannot err while human voices can.",
+   "limit": "One confession's statement. Synods at Constantinople and Iași were held against Cyril, so it is not settled Orthodox teaching."
+  },
+  {
+   "id": "p2",
+   "label": "God's choice and rejection before the world",
+   "ref": "Chapter III",
+   "lines": [
+    6627,
+    6720
+   ],
+   "anchor": {
+    "line": 6671,
+    "words": "suos Electos ad gloriam"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God chose the elect to glory without regard to their works and rejected others, traced to his will, or, seen as his ordered rule, to his justice.",
+   "limit": "Cyril's article; the editor names it as a mark of Calvinist teaching."
+  },
+  {
+   "id": "p3",
+   "label": "The church, its one head, and its capacity to err",
+   "ref": "Chapters X-XII",
+   "lines": [
+    7109,
+    7371
+   ],
+   "anchor": {
+    "line": 7152,
+    "words": "cujus Ecclesiae caput"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Christ alone is head of the whole church, since no mortal can be; local heads are so called only loosely; its members are the elect; the church on earth can err.",
+   "limit": "A confession's short definition. They bear on the papacy only by denying the church any mortal head. Greek synods were held against Cyril."
+  },
+  {
+   "id": "p4",
+   "label": "Justified by faith; free will dead without grace",
+   "ref": "Chapters XIII-XIV",
+   "lines": [
+    7377,
+    7603
+   ],
+   "anchor": {
+    "line": 7422,
+    "words": "Credimus hominem justificari"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "People are justified through faith, which lays hold of Christ's righteousness, not by works, though works matter; unrenewed free will is dead.",
+   "limit": "Cyril's statement only; the editor links these articles to Protestant teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Two sacraments, baptism and the Eucharist",
+   "ref": "Chapters XV-XVII",
+   "lines": [
+    7605,
+    7987
+   ],
+   "anchor": {
+    "line": 7880,
+    "words": "ta docet iranssubstantiatio"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C4.S5"
+   ],
+   "establishes": "There are two sacraments; baptism washes away original and actual sin; Christ is truly present in the Supper, received by faith, not by transubstantiation.",
+   "limit": "One confession's teaching on the sacraments; weigh it beside the other Eastern confessions printed in this volume."
+  },
+  {
+   "id": "p6",
+   "label": "The dead go at once to bliss or damnation",
+   "ref": "Chapter XVIII",
+   "lines": [
+    7950,
+    8096
+   ],
+   "anchor": {
+    "line": 8075,
+    "words": "patet, commentum de Purgatorio"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls go immediately to Christ or to hell and are judged as found at death; no repentance after death, and purgatory is rejected.",
+   "limit": "Cyril's teaching; it does not speak for all Greek practice toward the dead."
+  },
+  {
+   "id": "p7",
+   "label": "Should every Christian read the Bible?",
+   "ref": "Questions 1-2",
+   "lines": [
+    8238,
+    8451
+   ],
+   "anchor": {
+    "line": 8306,
+    "words": "nulli Christiano prohibitum"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C5.S6b",
+    "C5.S2a"
+   ],
+   "establishes": "Every Christian may hear and read Scripture; its hard places exist, but its teaching of faith is clear to those the Spirit has renewed.",
+   "limit": "An answer about what Christians may and should do; it is not evidence of how many could in fact read."
+  },
+  {
+   "id": "p8",
+   "label": "The canon, and pictures without veneration",
+   "ref": "Questions 3-4",
+   "lines": [
+    8457,
+    8802
+   ],
+   "anchor": {
+    "line": 8707,
+    "words": "bare,.jmo vero effigies"
+   },
+   "speaker": "The confession in Cyril Lucaris's name, claiming to speak for all Eastern Christians",
+   "questions": [
+    "C5.S1a",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "The canon follows Laodicea; painting and pictures of Christ and the saints may be kept, but their worship and veneration are rejected as forbidden by Scripture.",
+   "limit": "Cyril's own position against veneration; it is not evidence of what ordinary Greek Christians did with icons."
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "innocent-iii-opera-with-gesta-innocentii-pl214-lat/innocent-iii-gesta-innocentii-iii-and-registers-including-bo",
+ "file": "innocent-iii_opera-with-gesta-innocentii-pl214-lat_migne1853.txt",
+ "title": "Innocent III: the Deeds of Pope Innocent III and early books of his register (Patrologia Latina 214)",
+ "row_ids": [
+  "innocent-iii_opera-with-gesta-innocentii-pl214-lat_migne1853--innocent-iii-gesta-innocentii-iii-and-registers-including-books"
+ ],
+ "work_lines": [
+  600,
+  108747
+ ],
+ "in_brief": "Migne's Latin volume holds an unnamed contemporary's account of Innocent III's deeds and letters from his register for Books I, II, III and V. Book III is incomplete and Book IV is lacking. The register includes letters sent to the pope. The scan mixes columns and notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the volume as the works of Innocent III, pope of Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 450,
+     "words": "INNOCENTIDS 111 /PONTlFEX ROMANCS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The account of Innocent's deeds (Gesta) is by an unnamed writer, whom the edition calls a contemporary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1078,
+     "words": "AB AUCTORK ANONYMO , SED CO-KTANEO"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The Gesta praises Innocent as learned, firm, generous in alms, a defender of the faith and a conqueror of heresy, though it allows that he was somewhat quick to anger.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1188,
+     "words": "fidei defensor, et haeresis expugna"
+    },
+    {
+     "line": 1191,
+     "words": "tamen aliquantulum indignantis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "An editor's note says the Gesta's author is believed to have gone no further than the eleventh or twelfth year of the pontificate and to have left the work unfinished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15754,
+     "words": "non uitra undecimumvelduodecimimi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The register letters are arranged by year of the pontificate: Book I is year one, 1198, and Book V is year five, 1202.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18384,
+     "words": "PONTIFICATUS ANNO I, CHRISTI 1198"
+    },
+    {
+     "line": 89424,
+     "words": "PONTIFICATUS ANNO V, CHRISTI"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Baluze's preface says Innocent, following earlier popes, set out to enter in his register his own letters and also letters to him on major matters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "statuit pro moreillorum qui ante eum"
+    },
+    {
+     "line": 616,
+     "words": "epistolas siias, sed etiam eas quae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Book III is defective; Baluze partly made up the loss from an early collection of Innocent's decisions, which this printing moves after the register.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 698,
+     "words": "Tertii defectum quodammodo supplevimus"
+    },
+    {
+     "line": 83394,
+     "words": "conciiinatam, quam ad supplendum bujus libri"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Book IV is not here: the edition notes that it is wanting. Baluze says he had part of Book V, previously lacking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89473,
+     "words": "Desideralur huc usaue liber quartus"
+    },
+    {
+     "line": 696,
+     "words": "Pa^rtem tamen libri quinti"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Letters on the disputed German empire were gathered by Innocent into a separate register. This printing places it at the end of the registers, outside this volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 763,
+     "words": "constitult peculiarem istius magni negotii"
+    },
+    {
+     "line": 108749,
+     "words": "nos ad ealeem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Migne's 1855 printing, volume 214. It joins Baluze's register to letters later published by Bréquigny and La Porte du Theil, and gives the Gesta from a Vallicellian manuscript in a fuller form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 453,
+     "words": "EXCUDEBATUR ET VENIT APUD J.-P."
+    },
+    {
+     "line": 947,
+     "words": "d^apr^s un manuscrit de la bibliolh^que"
+    },
+    {
+     "line": 488,
+     "words": "dUORCJM PRIOBBS TRBS RE6SSTORU1I"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Baluze warns that the register's compilers were careless: letters are omitted, misplaced or repeated, and dates and places are often missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 624,
+     "words": "explicanda suut ista"
+    },
+    {
+     "line": 631,
+     "words": "quod plerasque omiserunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan runs two columns and editors' notes into one another, so sentences are often broken. Check any quotation against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15696,
+     "words": "Secundum, Sic in codice ValHcellano"
+    },
+    {
+     "line": 12774,
+     "words": "cam praviutero"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Gesta and the letters are in Latin, with later prefaces and notes in Latin and French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1176,
+     "words": "Innofentius terttus papa"
+    },
+    {
+     "line": 809,
+     "words": "La collection g^n^rale des"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The letters go to many readers, among them the king of France, religious houses, bishops and lay Christians of a diocese.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18474,
+     "words": "REGI FaANCORUM"
+    },
+    {
+     "line": 70220,
+     "words": "UlflVERSIS CDRISTI FtDELIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The volume joins two kinds of writing: a narrative of the pope's life and deeds, and a register of letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1173,
+     "words": "GESTA INNOCENTII PP. III"
+    },
+    {
+     "line": 18381,
+     "words": "REGESTORUM SIVE EPISTOLARUM"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Bréquigny and La Porte du Theil say they published books missing from Baluze's edition from the Conti family's copy of the Vatican registers. Their Book III has only 57 letters; Book V seems incomplete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 858,
+     "words": "profit^ de la circonstance pour tirer des archives"
+    },
+    {
+     "line": 871,
+     "words": "compos^ qiie de 57 lettres"
+    },
+    {
+     "line": 878,
+     "words": "n*dtre pas complet"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the Gesta's heading and editor's notice, lines 1076-1162, and its opening, lines 1171-1362, for why the Gesta was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who Innocent was and how he was chosen",
+   "ref": "Gesta, sections 1-7",
+   "lines": [
+    1171,
+    1362
+   ],
+   "anchor": {
+    "line": 1324,
+    "words": "Cum autem celebraretur electio"
+   },
+   "speaker": "The unnamed author of the Gesta",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "It describes his family, studies, character and rise, then his election, with a sign of doves, and the delay until his ordination as priest.",
+   "limit": "An admiring account. The signs and virtues are the author's presentation; footnotes by editors are mixed into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "The pope announces his own election",
+   "ref": "Register Book I, letter 1",
+   "lines": [
+    18382,
+    18471
+   ],
+   "anchor": {
+    "line": 18427,
+    "words": "Cumqne missarum solemnibus"
+   },
+   "speaker": "Innocent III, writing as newly elected pope",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "After Celestine's burial the cardinals met, held mass and agreed on him. He says he first refused, then gave way, and asks for prayers.",
+   "limit": "The pope's own formal account of his election and of his reluctance."
+  },
+  {
+   "id": "p3",
+   "label": "Feeding Rome in a famine",
+   "ref": "Gesta, sections 143-144",
+   "lines": [
+    15690,
+    15977
+   ],
+   "anchor": {
+    "line": 15692,
+    "words": "Nam, valida cum famis"
+   },
+   "speaker": "The unnamed author of the Gesta",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "It reports daily bread for thousands, discreet money for the ashamed poor, other alms, foot-washing on Saturdays and a hospital built for the sick and poor.",
+   "limit": "A partisan account praising the pope's charity. Long editorial notes interrupt it; the figures are the author's."
+  },
+  {
+   "id": "p4",
+   "label": "Moving against the Patarenes in Viterbo",
+   "ref": "Gesta, section 123",
+   "lines": [
+    12772,
+    12838
+   ],
+   "anchor": {
+    "line": 12778,
+    "words": "Patareni vero, cognito ejut adventu"
+   },
+   "speaker": "The unnamed author of the Gesta",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "In the tenth year the pope went to Viterbo against the Patarenes. They fled; he had their supporters listed, bound them to obey by oaths and pledges, and had houses that received them demolished.",
+   "limit": "Told by an admirer, not by those accused. The columns are out of order: the section opens near the end of these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Lay people reading Scripture in Metz",
+   "ref": "Register Book II, letter 141",
+   "lines": [
+    70218,
+    70499
+   ],
+   "anchor": {
+    "line": 70274,
+    "words": "modica tracta quodammodo desiderio Scripturarum"
+   },
+   "speaker": "Innocent III to the Christians of the Metz diocese",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "At Metz many lay men and women had Gospels, Paul's letters and Psalms put into French. He praises the wish to understand Scripture but faults secret meetings, unauthorised preaching and scorn for simple priests.",
+   "limit": "One ruling on one case, resting on a bishop's report. The pope says the desire to know Scripture is not itself blameworthy.",
+   "read_with": "Book II, letter 142, to the bishop and chapter of Metz, on inquiring further"
+  },
+  {
+   "id": "p6",
+   "label": "Protection for the Jews, with a condition",
+   "ref": "Register Book II, letter 302",
+   "lines": [
+    82946,
+    83046
+   ],
+   "anchor": {
+    "line": 82992,
+    "words": "cnim ut nullus Christianus invitos"
+   },
+   "speaker": "Innocent III, confirming earlier popes' protection",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He calls Jewish unbelief blameworthy yet forbids forced baptism, violence, theft, disturbing their festivals and violating cemeteries. Protection covers only those not plotting against Christian faith.",
+   "limit": "A legal grant showing what the pope ordered, not how Jews were treated. Contempt stands beside protection. Lines of another letter are mixed in."
+  },
+  {
+   "id": "p7",
+   "label": "Sun and moon: pontifical and royal power",
+   "ref": "Register Book I, letter 401",
+   "lines": [
+    46175,
+    46272
+   ],
+   "anchor": {
+    "line": 46184,
+    "words": "Sicut universitatis conditor Deus"
+   },
+   "speaker": "Innocent III to the rectors of Tuscany and the Duchy",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "As the moon takes light from the sun, royal power takes its splendour from pontifical authority. He also claims special care for Italy.",
+   "limit": "The pope's own claim in a political letter to local rulers; others are not heard here. Another letter's lines are interleaved."
+  }
+ ]
+}

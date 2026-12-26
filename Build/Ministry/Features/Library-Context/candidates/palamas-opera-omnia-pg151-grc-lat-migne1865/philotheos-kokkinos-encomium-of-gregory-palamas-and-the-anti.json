@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-opera-omnia-pg151-grc-lat-migne1865/philotheos-kokkinos-encomium-of-gregory-palamas-and-the-anti",
+ "file": "palamas_opera-omnia-pg151-grc-lat_migne1865.txt",
+ "title": "Philotheos Kokkinos, Encomium of Gregory Palamas and refutations of Gregoras (Greek, Migne 151)",
+ "row_ids": [
+  "palamas_opera-omnia-pg151-grc-lat_migne1865--philotheos-kokkinos-encomium-of-gregory-palamas-and-the"
+ ],
+ "work_lines": [
+  12779,
+  26478
+ ],
+ "in_brief": "Patriarch Philotheos praises Gregory Palamas, tells his life and miracles, and answers Gregoras's attack on a church council's ruling. He writes as Palamas's firm supporter. The held scan is Greek only and badly incomplete. The three synodal tomes stand between the two parts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The encomium's title and the contents list give these works to Philotheos, patriarch of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12801,
+     "words": "ΠΑΤΡΙΑΡΧΟΥ͂ KYPOY"
+    },
+    {
+     "line": 265,
+     "words": "Pailothei Cpolitani patriarche Encomium"
+    },
+    {
+     "line": 313,
+     "words": "Philothei Cpolitani patriarche contra Gregoram"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The first work is a speech of praise that includes a partial account of Palamas's miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12816,
+     "words": "καί τινων ἀξὸ μέρους ἱστορία θαυμάτων"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The contents list then gives twelve books against Gregoras. The scan also has two further discourses answering people of Akindynos's party.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "goram antirrhetici libri XII"
+    },
+    {
+     "line": 24872,
+     "words": "τοῦ ᾿Αχινδύνου ὧν ὁ μὲν πρῶτός ἐστι περὶ ῥήσεώς"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Philotheos writes as a partisan of Palamas: he treats Barlaam and Akindynos as rightly condemned and accuses Gregoras of taking over their error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15948,
+     "words": "τῶν παλαιῶν ἐχείνων αἱρέσεων"
+    },
+    {
+     "line": 15961,
+     "words": "καὶ ὑμεῖς τὴν ἐχείνων χαχῶς διαδεξάμενοι καχοδοξίαν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The refutations answer Gregoras's attack on a synod and its official statement. Philotheos quotes Gregoras in order to answer him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15940,
+     "words": "συνήχθημεν ὅλως ἐν βασιλείοις"
+    },
+    {
+     "line": 16830,
+     "words": "διαστρέψας) καχῶς προήνεγχε"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Gregoras's work is a dialogue with a companion called Agathangelos, whom Philotheos calls made up. Words in that dialogue are Gregoras's side, not Philotheos's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21264,
+     "words": "ὁ πλαστὸς ἐχεῖνος ὁμιλητὴς"
+    },
+    {
+     "line": 15929,
+     "words": "ὁ τοῦ Γρηγορᾶ ᾿Αγαθάγγελος"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The two discourses after the refutations, and their epilogue, speak to a friend for whose sake, the writer says, he took up this struggle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24878,
+     "words": "φῇων ἀνδρῶν εὐγενέστατε"
+    },
+    {
+     "line": 26436,
+     "words": "ὦ φίλε xat, τὸ γλυχύ μοι"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Philotheos wrote a Life of Palamas before the synod against Prochoros ended. An 1857 prolegomenon quotes his speech there, naming that Life; the synod's tome is dated 6876, that is 1368.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
+     "line": 523,
+     "words": "πρὸς τὴν ἱερὰν ἔλεξε σύνοδον"
+    },
+    {
+     "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
+     "line": 550,
+     "words": "ὅσα ὁ παρ᾽ ἐμοῦ συγγραφεὶς"
+    },
+    {
+     "line": 15319,
+     "words": "ἐξαχισχιλιοστῷ ὀχταχοσιοστῷ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The refutations were written after the synod and official statement that Gregoras attacked, and after Barlaam and Akindynos had been condemned.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15940,
+     "words": "συνήχθημεν ὅλως ἐν βασιλείοις"
+    },
+    {
+     "line": 15955,
+     "words": "ἐξηλέγχθησάν τε xol"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Migne prints this material in Greek only, on the ground that it is not part of what he counts as orthodox tradition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12793,
+     "words": "Ea tamen Greece tantum exhibemus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Migne's editor calls the Palamites' teaching a heresy and says he had first meant to leave these documents out. His is a Catholic editor's judgement of 1865.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12782,
+     "words": "Sequentia monumenta (1), que ad Gregorii Palame"
+    },
+    {
+     "line": 12785,
+     "words": "tarum heresis, jam inde"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The editor took the encomium from the first edition of Palamas's homilies, printed at Jerusalem in 1857.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12832,
+     "words": "Ex editione Hieroeolymitans principe anni 1857"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The contents list says Boivin treated the refutations as unpublished, not knowing the Jassy edition of 1698 that Migne uses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "Ti sunt quos"
+    },
+    {
+     "line": 317,
+     "words": "editionem enim Giassensem anni 1098"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The encomium breaks off mid-sentence, with under a quarter of the Greek in the 1857 Jerusalem copy. The tomes follow at once, without the panegyric by Neilos that the contents list names.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14250,
+     "words": "μεγίστας καὶ χοινά; τινας ἀναμείναντες ψήφους"
+    },
+    {
+     "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
+     "line": 9282,
+     "words": "δριμεῖά τις ὀδύνη προσγίνεται"
+    },
+    {
+     "line": 269,
+     "words": "Nili item Cpolitani patriarche"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The start of the refutations seems to be missing where the page numbers jump, and the closing epilogue breaks off before the next author's notice.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15720,
+     "words": "TOMUS SYNODICUS III. 740"
+    },
+    {
+     "line": 15914,
+     "words": "Ὁ φοιτητὴς ᾿Αγαθάγγελος"
+    },
+    {
+     "line": 26473,
+     "words": "ANNO DOMINI MCCCL"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "For Palamas's inner life the encomium relays what Palamas told a later companion, Dorotheos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13085,
+     "words": "γωνιστῇ Δωροθέῳ, μετὰ πολυετῇ τινα χρόνον"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the encomium's title, lines 12795-12830, and the ends of the refutations, lines 26400-26478"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Palamas's father, a widow's money and affection for children",
+   "ref": "Encomium",
+   "lines": [
+    12887,
+    12970
+   ],
+   "anchor": {
+    "line": 12921,
+    "words": "τίνῳ τοιγαροῦν τῶν τοῦ βασιλέως υἱῶν"
+   },
+   "speaker": "Philotheos narrating, with the father's words",
+   "questions": [
+    "C8.S7",
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "The father wins back a widow's money from an emperor's son, holds back from caressing his little ones lest losing them make him ungrateful to God, and gives thanks when one dies.",
+   "limit": "An admiring life told by a supporter; the father's conduct is held up as holy and is not evidence of usual family life."
+  },
+  {
+   "id": "p2",
+   "label": "Barlaam's quarrel over philosophy and prayer, and Palamas's answer",
+   "ref": "Encomium",
+   "lines": [
+    13590,
+    13811
+   ],
+   "anchor": {
+    "line": 13786,
+    "words": "Ἑννέα μὲν οὖν οἱ πάντες"
+   },
+   "speaker": "Philotheos, quoting Barlaam and Palamas",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Barlaam comes from Calabria, calls Aristotle and Plato divine, and attacks the monks' prayer. Palamas tells him to keep to the outside learning he knows, then writes nine treatises in three sets.",
+   "limit": "The winning side's account; the speeches are Philotheos's telling. Page breaks in this scan may leave gaps."
+  },
+  {
+   "id": "p3",
+   "label": "A year as a captive, then ransom",
+   "ref": "Encomium",
+   "lines": [
+    13812,
+    13842
+   ],
+   "anchor": {
+    "line": 13812,
+    "words": "Ἑνιαυτὸς ὅλος ἤνυστο"
+   },
+   "speaker": "Philotheos narrating",
+   "questions": [],
+   "establishes": "Palamas spends a year in captivity encouraging believers and disputing, then is ransomed by Triballians or Dalmatians from the west.",
+   "limit": "A supporter's account that reads the release as God's work."
+  },
+  {
+   "id": "p4",
+   "label": "A woman healed, and local veneration before any synod",
+   "ref": "Encomium, miracles",
+   "lines": [
+    14150,
+    14253
+   ],
+   "anchor": {
+    "line": 14245,
+    "words": "εἰχόνα τε ἱερὰν ἱπτῶσι"
+   },
+   "speaker": "Philotheos narrating",
+   "questions": [
+    "C13.S3",
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "A long bedridden woman has the priests pray over oil and then call on Palamas, and she rises. Devout leaders there paint his image and keep his feast without waiting for synods.",
+   "limit": "Philotheos's report of a healing, told to show sanctity. The held scan breaks off here."
+  },
+  {
+   "id": "p5",
+   "label": "Philotheos defends the synod's record against Gregoras",
+   "ref": "Refutations",
+   "lines": [
+    15914,
+    16040
+   ],
+   "anchor": {
+    "line": 15940,
+    "words": "συνήχθημεν ὅλως ἐν βασιλείοις"
+   },
+   "speaker": "Philotheos, addressing Gregoras and his party",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "He says both sides met in the palace in a great synod, Gospels in their midst, emperor and patriarch presiding, and that witnesses would refute a false report.",
+   "limit": "One participant side's polemic about a disputed meeting. Gregoras's complaints appear through Philotheos."
+  },
+  {
+   "id": "p6",
+   "label": "Essence and energy of God: the fourth refutation",
+   "ref": "Against Gregoras, fourth discourse",
+   "lines": [
+    16824,
+    16900
+   ],
+   "anchor": {
+    "line": 16830,
+    "words": "διαστρέψας) καχῶς προήνεγχε"
+   },
+   "speaker": "Philotheos answering Gregoras",
+   "questions": [],
+   "establishes": "He sets out to show that God's essence and energy differ and to explain sayings of Cyril and John, and accuses Gregoras of cutting and twisting them.",
+   "limit": "A technical polemic; only its opening is marked here. Gregoras's own argument is reported in order to be refuted."
+  },
+  {
+   "id": "p7",
+   "label": "The Transfiguration light summed up",
+   "ref": "Epilogue after the two discourses",
+   "lines": [
+    26395,
+    26478
+   ],
+   "anchor": {
+    "line": 26454,
+    "words": "τοὺς ἁγίους xal θεατὰς ἅμα καὶ χοινωνοὺς"
+   },
+   "speaker": "Philotheos, quoting earlier church teachers and then summing up",
+   "questions": [
+    "C2.S6",
+    "C3.S6"
+   ],
+   "establishes": "The light was God's kingdom and natural glory, uncreated and inseparable from his essence, seen by the apostles and to be shared by the saints.",
+   "limit": "A closing summary of one side's teaching; the scan breaks off mid-sentence."
+  }
+ ]
+}

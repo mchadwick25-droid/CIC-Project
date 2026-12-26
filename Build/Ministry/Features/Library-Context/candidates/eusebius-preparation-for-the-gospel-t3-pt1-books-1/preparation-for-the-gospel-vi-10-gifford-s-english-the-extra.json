@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "eusebius-preparation-for-the-gospel-t3-pt1-books-1/preparation-for-the-gospel-vi-10-gifford-s-english-the-extra",
+ "file": "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
+ "title": "Preparation for the Gospel VI.10: Eusebius's extract from Bardesanes on fate (Gifford's English)",
+ "row_ids": [
+  "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903--preparation-vi-10-bardesanes"
+ ],
+ "work_lines": [
+  17926,
+  18365
+ ],
+ "in_brief": "Eusebius quotes a dialogue in which Bardesanes speaks, to answer the astrologers: people choose their laws and conduct whatever their birth stars, though fate keeps some place. Later scholars thought a pupil wrote it, and disagreed on whether it is Bardesanes' own work On Fate. This is Gifford's English of 1903.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Eusebius gives these as Bardesanes' own words, recorded in his dialogues with companions. Inside the extract a first-person speaker addresses Bardesanes, who answers him as Philip.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17932,
+     "words": "in his Dialogues with his companions it is recorded"
+    },
+    {
+     "line": 18262,
+     "words": "These arguments, O Bardesanes, said I"
+    },
+    {
+     "line": 18270,
+     "words": "He replied: This answer of theirs, O Philip"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Gifford's footnote names the work as Bardesanes, On Fate. An 1890 note says a disciple wrote it, not Bardesanes; Harnack in 1904 thought a pupil, very probably Philip, the first-person speaker.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17970,
+     "words": "Bardesanes, On Fate, A fragment preserved in Greek only by"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26623,
+     "words": "less certain that it was not written by Bardesanes himself"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7715,
+     "words": "sondern als ein solches eines seiner Schüler"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7716,
+     "words": "sehr wahrscheinlich eines Philippus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Eusebius quotes it in Book VI to answer the astrologers, after quoting philosophers against fate. He presents the witness as a Syrian deeply learned in Chaldean science.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17907,
+     "words": "utterances of the philosophers which we"
+    },
+    {
+     "line": 17926,
+     "words": "arguments of the astrologers against the Chaldean sect"
+    },
+    {
+     "line": 17929,
+     "words": "subject I shall present to you from one who is by birth"
+    },
+    {
+     "line": 17931,
+     "words": "point of Chaldean science. The man's name is Bardesanes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is an extract from a dialogue, mostly a teaching speech by Bardesanes. He argues that animals follow nature, but people set their laws and conduct by free will, whatever their birth stars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17932,
+     "words": "in his Dialogues with his companions"
+    },
+    {
+     "line": 18024,
+     "words": "Whence we may understand that man is not altogether led"
+    },
+    {
+     "line": 18241,
+     "words": "There are men born in every nation, every day"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Eusebius dedicates the whole Preparation to Theodotus, a bishop, and says he means to show what Christianity is to those who do not know what it means.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1382,
+     "words": "the Demonstration of the Gospel, I purpose to show the"
+    },
+    {
+     "line": 1385,
+     "words": "thee, Theodotus, most excellent of Bishops"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Gifford, the 1903 translator, judges that Eusebius began the Preparation about the year 312 and finished it a few years later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "wrong in saying that it was begun about the year 312"
+    },
+    {
+     "line": 484,
+     "words": "but not finished till a few years afterwards"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Harnack in 1904 put the dialogue's writing after Bardesanes' death, no earlier than the second quarter of the third century (the scan garbles the century). The 1890 note says probably soon after his death.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7735,
+     "words": "Es  ist  gewiß  nicht  vor"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7737,
+     "words": "2.  Viertel  des"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26628,
+     "words": "probably soon after his death"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The speaker talks as a Christian: \"we who hold those opinions\" have arisen in every region and are called by one name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18335,
+     "words": "And what shall we say concerning the sect of the Christians"
+    },
+    {
+     "line": 18337,
+     "words": "For we who hold those opinions have arisen in multitudes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "His defence of freedom leaves room for fate and nature. Each person uses freedom, yet is also a slave of birth-stars and fleshly nature; wealth, rank and health follow one's nativity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18253,
+     "words": "But as I said before, each"
+    },
+    {
+     "line": 18256,
+     "words": "is also a slave of his nativity"
+    },
+    {
+     "line": 18259,
+     "words": "there are rich and poor, rulers and ruled"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Eusebius's Church History credits Bardesanes with a dialogue On Fate. The 1890 note says this is undoubtedly that work; Harnack in 1904 calls identifying the two a stubborn, quite unfounded prejudice.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26642,
+     "words": "most able dialogue On Fate"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26621,
+     "words": "This is undoubtedly the work"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7662,
+     "words": "Das  hartnäckige,  aber  ganz"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "In his Church History Eusebius says Bardesanes first followed Valentinus, then rejected and largely refuted that teaching, but did not wholly wash off the old heresy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26652,
+     "words": "He indeed was at first a"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26656,
+     "words": "Nevertheless he did not entirely wash off the filth of the old"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Edwin Hamilton Gifford's English of 1903, issued with his revised Greek text. His footnote calls the piece a fragment of On Fate preserved in Greek only by Eusebius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1264,
+     "words": "me to add to the English translation"
+    },
+    {
+     "line": 17970,
+     "words": "Bardesanes, On Fate, A fragment preserved in Greek only by"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Eusebius quotes it in Greek. His Church History says pupils translated Bardesanes' Syriac works into Greek; Harnack in 1904 doubted that this dialogue was first written in Syriac.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26639,
+     "words": "these productions from the Syriac into Greek"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7727,
+     "words": "schwerlich ursprüng"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7728,
+     "words": "griechisch ist das Werk gedacht"
+    },
+    {
+     "file": "eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt",
+     "line": 28446,
+     "words": "Βαρδησάνης ὄνομα τῷ ἀνδρί"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gifford points readers to the Clementine Recognitions for parallels. Harnack reports that the Eusebius and Recognitions extracts are closely related and share features against the Syriac book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18040,
+     "words": "Compare Clementine Recognitions"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7722,
+     "words": "daß  das  Exzerpt  bei  Eusebius"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7724,
+     "words": "syrischen  Buche  gemeinsam  haben"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "This is not the whole dialogue. \"And afterwards he says\" marks a break. The fuller Syriac Book of the Laws of Countries, held in English, discusses the astrologers' fate between the matching sections.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18033,
+     "words": "And afterwards he says"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 68397,
+     "words": "Fate, as the astrologers say"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26618,
+     "words": "A fragment of this"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7665,
+     "words": "große  Bruchstücke  mitgeteilt  hat"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan breaks the margin's speaker name and the page letters into the running English, often garbled. Check the page image before quoting exactly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17940,
+     "words": "eats, drinks, and sleeps, grows SANFS"
+    },
+    {
+     "line": 18047,
+     "words": "to what I know and remember, beginning"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Gifford's introduction, sections on date and occasion (lines 396-581), the start of Book I (lines 1378-1399) and the extract (lines 17926-18365)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Animals follow nature; people also choose",
+   "ref": "Preparation VI.10, first piece",
+   "lines": [
+    17939,
+    18030
+   ],
+   "anchor": {
+    "line": 18024,
+    "words": "Whence we may understand that man is not altogether led"
+   },
+   "speaker": "Bardesanes, as quoted by Eusebius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Animals of a kind behave alike by nature; people differ in food, customs and conduct by their own will. Praise and blame attach to what depends on will, not on nature.",
+   "limit": "One teacher's argument in a dialogue, chosen by Eusebius against astrology. It weighs nature against will as causes of conduct."
+  },
+  {
+   "id": "p2",
+   "label": "Peoples' customs against the stars",
+   "ref": "Preparation VI.10, on the laws of countries",
+   "lines": [
+    18033,
+    18260
+   ],
+   "anchor": {
+    "line": 18241,
+    "words": "There are men born in every nation, every day"
+   },
+   "speaker": "Bardesanes, as quoted by Eusebius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Peoples keep their own laws on killing, food, sex, marriage and burial whatever their birth stars. Yet riches, rule and health still fall to each by his nativity.",
+   "limit": "Claims about distant peoples used to win an argument; several are sweeping. They are one speaker's reports, not evidence of what those peoples did."
+  },
+  {
+   "id": "p3",
+   "label": "Jews and Christians keep their law everywhere",
+   "ref": "Preparation VI.10, end of the extract",
+   "lines": [
+    18262,
+    18365
+   ],
+   "anchor": {
+    "line": 18341,
+    "words": "And neither in Parthia do the Christians"
+   },
+   "speaker": "Philip raises an objection; Bardesanes answers, as quoted by Eusebius",
+   "questions": [
+    "C4.S3",
+    "C11.S1"
+   ],
+   "establishes": "Rulers change laws; Jews circumcise and keep the seventh day wherever they live; Christians refuse practices their teacher forbids, yet undergo sickness, poverty and disgrace. God in kindness leaves each nature its freedom of will.",
+   "limit": "A Christian speaker's claims, made against astrology; on Jews he mentions their customs only to prove his point. Where Gifford has \"form unnatural unions\", the Greek speaks of corrupting marriages."
+  }
+ ]
+}

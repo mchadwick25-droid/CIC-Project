@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "beauduin-liturgy-the-life-of-the-church-michel1926/beauduin-liturgy-the-life-of-the-church-michel-1926",
+ "file": "beauduin_liturgy-the-life-of-the-church_michel1926.txt",
+ "title": "Beauduin, Liturgy the Life of the Church (English by Virgil Michel, 1926)",
+ "row_ids": [
+  "beauduin_liturgy-the-life-of-the-church_michel1926--beauduin-liturgy-the-life-of-the-church-michel-1926"
+ ],
+ "work_lines": [
+  61,
+  4232
+ ],
+ "in_brief": "A Benedictine's case for the Liturgical Movement, written for Belgian Catholics: the Church's liturgy is the primary source of Christian life, and lay people should take an active part. The 1926 English version may adapt the French for American readers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is Lambert Beauduin's book on the liturgy, translated from the French by his fellow Benedictine Virgil Michel, with a preface by Abbot Alcuin Deutsch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "Translated  from  the  French  of"
+    },
+    {
+     "line": 37,
+     "words": "Virgil  Michel,  O.S.B."
+    },
+    {
+     "line": 183,
+     "words": "+  Alcuin  Deutsch"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The English was printed in 1926; its imprimatur is dated February 1926.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1926 (title page"
+    },
+    {
+     "line": 68,
+     "words": "Feb.  5,  192.6."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The French original came out before 1926, and one passage calls March 1914 recent, which suggests writing about then. The mention of Pius X's successors may be a later touch.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 938,
+     "words": "Recently  (March  z8,  1914)"
+    },
+    {
+     "line": 732,
+     "words": "tinued  by  his  successors  in  the  chair  of  Peter"
+    },
+    {
+     "line": 735,
+     "words": "since  the  first  appearance  of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Beauduin says he wrote for Catholic clergy and laity alike. The translator says the original was written for Belgian Catholics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "for  Catholic  clergy  and  laity  alike"
+    },
+    {
+     "line": 206,
+     "words": "The  original  work  was  written  for  the  Belgian"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface and text tie the movement to Pius X's motu proprio of November 1903 calling for active participation in the mysteries and public prayer of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "Motu  Proprio  of  November  2.2.,  1903"
+    },
+    {
+     "line": 97,
+     "words": "active  participation  in  the  most  holy  mysteries"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Deutsch calls it a sort of manual setting out the scope and organization of the Liturgical Movement; he warns that it is not easy to read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "manual  setting  forth  the  true  scope"
+    },
+    {
+     "line": 170,
+     "words": "easy  to  read"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues from a Roman Catholic, hierarchical view: the liturgy is the priestly action of the visible hierarchy and the primary source of Christian life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 354,
+     "words": "in  a  word,  the  liturgy"
+    },
+    {
+     "line": 572,
+     "words": "of  our  holy  mother,  the  Roman  Catholic  Church"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The translator says the French title literally means the piety of the Church; piety was sometimes kept and elsewhere rendered prayer, soul or life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "literally  means  the  piety  of  the  Church"
+    },
+    {
+     "line": 216,
+     "words": "translated  by  prayer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "It was issued at Collegeville as series 1, number 1 of the Popular Liturgical Library.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "POPULAR  LITURGICAL  LIBRARY"
+    },
+    {
+     "line": 26,
+     "words": "Series  i  No.  i"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A translator's footnote says the chapter on liturgy and prayer first appeared in a Belgian liturgical periodical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3409,
+     "words": "chapter  first  appeared  in  a  Belgian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Beauduin says the Catholic Congress of Malines in September 1909, under Cardinal Mercier's impulse, was used to create a liturgical movement, and that Belgium's Benedictine abbeys became centres of its work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2059,
+     "words": "Catholic  Congress  of  Malines"
+    },
+    {
+     "line": 2077,
+     "words": "Benedictine  abbeys  of  Belgium  became  centers"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The author allowed changes to suit the United States, so passages about \"this country\" or American citizenship may not stand in the French. Notes marked \"Tr.\" are the translator's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "mission  for  whatever  changes  or  omissions"
+    },
+    {
+     "line": 1998,
+     "words": "in  this  country  who  assemble  every  Sunday"
+    },
+    {
+     "line": 1405,
+     "words": "In  order  to  become  established  in  the  United  States"
+    },
+    {
+     "line": 737,
+     "words": "again  not  least  owing  to  the  zealous  efforts  of  the  author"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Abbot Deutsch's preface traces the movement further back, to Prosper Gueranger of Solesmes, who died in 1875, and the Benedictine houses he inspired.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "The  movement  itself  is  several  decades  older"
+    },
+    {
+     "line": 102,
+     "words": "Dom  Prosper  Gueranger  (died  Jan.  30,  1875)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The review Orate Fratres, summarising a Belgian review in its first volume, 1926-1927, says Beauduin himself, a monk of Mont-César at Louvain, addressed the 1909 Malines congress on ignorance of the liturgy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "orate-fratres_v1-1926-1927.txt",
+     "line": 13164,
+     "words": "Dom Lambert Beauduin, monk of Mont-César, Louvain, in a forceful"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and translator's note, lines 81-222"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The liturgy as the source of the supernatural life",
+   "ref": "Part One, ch. I",
+   "lines": [
+    291,
+    580
+   ],
+   "anchor": {
+    "line": 295,
+    "words": "The  superabundant  source"
+   },
+   "speaker": "Lambert Beauduin",
+   "questions": [],
+   "establishes": "Christian life flows from Christ through the hierarchy's priestly acts, centred on the Eucharistic sacrifice, so the faithful should take part actively and often.",
+   "limit": "A theological case by a promoter of the movement, within Catholic teaching."
+  },
+  {
+   "id": "p2",
+   "label": "What has been lost",
+   "ref": "Part One, ch. II",
+   "lines": [
+    581,
+    743
+   ],
+   "anchor": {
+    "line": 591,
+    "words": "ignorance  or  apathy"
+   },
+   "speaker": "Lambert Beauduin",
+   "questions": [],
+   "establishes": "Beauduin judges the faithful largely ignorant or apathetic about worship and seeks active, understanding participation, not only art or ceremony.",
+   "limit": "His own diagnosis of his time; he calls the matter too evident to need proof."
+  },
+  {
+   "id": "p3",
+   "label": "Individualism and the loss of common prayer",
+   "ref": "Part One, ch. III",
+   "lines": [
+    757,
+    886
+   ],
+   "anchor": {
+    "line": 795,
+    "words": "Religious  individualism"
+   },
+   "speaker": "Lambert Beauduin",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "A Catholic is by definition a member of a visible body, and parish liturgy has grown cold where people no longer pray together.",
+   "limit": "A reformer's general judgement on church life in his day, not a survey."
+  },
+  {
+   "id": "p4",
+   "label": "Malines and the programme of the movement",
+   "ref": "Part One, ch. V",
+   "lines": [
+    1982,
+    2244
+   ],
+   "anchor": {
+    "line": 2059,
+    "words": "Catholic  Congress  of  Malines"
+   },
+   "speaker": "Lambert Beauduin",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He traces the movement from Pius X to Malines and lists aims: participation in Mass, sung High Mass, Sunday Vespers and Compline, the seasons, study, arts and popular publications.",
+   "limit": "The programme is stated by a participant and in an adapted English version; it shows aims, not results."
+  },
+  {
+   "id": "p5",
+   "label": "The Mass as sacrifice and the Christian's self-offering",
+   "ref": "Part Two, ch. VI",
+   "lines": [
+    2434,
+    2538
+   ],
+   "anchor": {
+    "line": 2450,
+    "words": "is  no  greater  evil"
+   },
+   "speaker": "Lambert Beauduin",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Beauduin sees no greater evil in modern piety than losing the sense of Eucharistic sacrifice. He faults short, plain low Masses, lavish benedictions and overloaded altars, which reduce the Eucharist to presence or meal.",
+   "limit": "One author's judgement, labelled by him as opinion."
+  },
+  {
+   "id": "p6",
+   "label": "Liturgical prayer and private prayer",
+   "ref": "Part Two, ch. VII",
+   "lines": [
+    3156,
+    3450
+   ],
+   "anchor": {
+    "line": 3220,
+    "words": "favors  mental  prayer"
+   },
+   "speaker": "Lambert Beauduin, quoting Festugiere at length on the Office (lines 3169-3218)",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Beauduin argues that liturgical prayer feeds meditation and contemplation and guards against routine. Festugiere, whom he quotes, warns against splitting social from individual prayer.",
+   "limit": "An argument for the movement that answers objections; it does not report how people prayed."
+  }
+ ]
+}

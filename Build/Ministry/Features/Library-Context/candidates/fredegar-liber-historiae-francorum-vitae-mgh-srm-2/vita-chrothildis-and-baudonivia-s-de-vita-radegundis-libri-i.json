@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2/vita-chrothildis-and-baudonivia-s-de-vita-radegundis-libri-i",
+ "file": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+ "title": "The Life of Chrothild and Baudonivia's second book of the Life of Radegund",
+ "row_ids": [
+  "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888--lives-chrothildis-radegundis"
+ ],
+ "work_lines": [
+  27087,
+  30728
+ ],
+ "in_brief": "Two Latin lives of Frankish queens. Chrothild's is anonymous, late and largely copied from an older history. Baudonivia, a nun of Radegund's own house, wrote soon after 600 to add to Fortunatus's Life what he had left out.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are two saints' lives of queens: an anonymous Life of Chrothild, and the second book of Radegund's Life, by a nun.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27096,
+     "words": "Vita Chrothildis vix ante saeculum decimum composita est"
+    },
+    {
+     "line": 29467,
+     "words": "UNA EX SANCTIS MONIALIBUS lUGITER CUM EA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Life of Chrothild names no author. Krusch suggests the writer was perhaps attached to the church of Rouen.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27094,
+     "words": "Erat forte ecclesiae Rotomagensi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Krusch dates the Life of Chrothild hardly before the tenth century, and certainly after Hincmar. It is no witness from her own age.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27096,
+     "words": "Vita Chrothildis vix ante saeculum decimum composita est"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Krusch says the Life of Chrothild takes nearly everything from chapters 11 to 27 of the Liber historiae Francorum, with very little from Gregory and almost nothing new.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27089,
+     "words": "fere totam ex Lihro hist."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Krusch calls the Life of Chrothild almost useless. He singles out its two flasks of oil and chrism brought to Clovis's baptism as an invention built on Hincmar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27098,
+     "words": "huic fabidatori minime suffecit"
+    },
+    {
+     "line": 27150,
+     "words": "Vila cum fere inutilis sif"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The prologue names Baudonivia as writer of this second book. She says Abbess Dedimia and the community laid on her the task of writing Radegund's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29435,
+     "words": "MIAE-' ABBATISSAE VEL OMNI CONGREGATIONI"
+    },
+    {
+     "line": 29439,
+     "words": "Iniungitis mihi opus agere"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Krusch holds that Baudonivia wrote after 600, and not long after. Radegund had died in 587.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28186,
+     "words": "Haec Radegundis Vita post annum 600"
+    },
+    {
+     "line": 28171,
+     "words": "die 13. Augusti a. 587. eam obiisse"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Baudonivia says she will not repeat Bishop Fortunatus's Life but record what he passed over to avoid length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29493,
+     "words": "Non ea quae vir apostolicus Fortunatus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "She writes to Abbess Dedimia and the whole community of Radegund, and speaks of bringing the praise of that life to the ears of their flock.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29433,
+     "words": "DOMXNABUS\" SANCTIS MERITORUM GRATIA"
+    },
+    {
+     "line": 29452,
+     "words": "auribus eius gloriosae vitae praeconia"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Baudonivia says Radegund brought her up from the cradle as her own household servant, and she claims to speak of what was heard and seen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29449,
+     "words": "ab ipsis cunabulis ante"
+    },
+    {
+     "line": 29665,
+     "words": "quod audivimus dicimus et quod vidimus testamur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The Life of Chrothild presents her as a holy queen and widow, mother of emperors and ancestress of the Frankish kings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27542,
+     "words": "Romanorum imperatorum matris"
+    },
+    {
+     "line": 27169,
+     "words": "De quarum collegio extitit beata"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Krusch says Baudonivia, a rough writer, borrowed from saints' lives she had read. He says her opening letter is almost all Fortunatus's wording, and four chapters draw on the Life of Caesarius of Arles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28219,
+     "words": "Stilo mulier admodum rudi iititur"
+    },
+    {
+     "line": 28221,
+     "words": "fere totam ex verbis Fortunati"
+    },
+    {
+     "line": 28222,
+     "words": "Praeterea Vitam S. Caesarii"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Both works are in Latin. Krusch finds Baudonivia's very unpolished, full of broken constructions and non-classical words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Language: lat"
+    },
+    {
+     "line": 28219,
+     "words": "Stilo mulier admodum rudi iititur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "In Krusch's 1888 edition the two works are apart: the Life of Chlodovald and Fortunatus's first book on Radegund stand between them and are not part of this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27553,
+     "words": "VITA SANCTI CHLODOVALDL"
+    },
+    {
+     "line": 28175,
+     "words": "Radegundis vitam primus scripsit Fortunatus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "for the Life of Chrothild: Krusch's preface, lines 27089-27151, and the Life's opening and ending, lines 27158-27175 and 27520-27550; only a general mention of posterity was found"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "for the Life of Chrothild: the same preface and opening, lines 27089-27175"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Virgins, widows and wives ranked in heaven",
+   "ref": "Life of Chrothild, ch. 1",
+   "lines": [
+    27158,
+    27173
+   ],
+   "anchor": {
+    "line": 27167,
+    "words": "quae quamquam centesimum fructum non repor-"
+   },
+   "speaker": "The anonymous author of Chrothild's Life",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The author places virgins highest, with the hundredfold fruit, then widows and faithful wives with sixtyfold and thirtyfold, all rewarded, and puts Chrothild among the latter.",
+   "limit": "A writer of the tenth century or later in the editor's view, not evidence for Chrothild's own time."
+  },
+  {
+   "id": "p2",
+   "label": "The widowed queen's austerity, gifts and monasteries",
+   "ref": "Life of Chrothild, ch. 11",
+   "lines": [
+    27420,
+    27437
+   ],
+   "anchor": {
+    "line": 27429,
+    "words": "Nam que antea regio more preciosis"
+   },
+   "speaker": "The anonymous author of Chrothild's Life",
+   "questions": [
+    "C10.S2",
+    "C7.S5"
+   ],
+   "establishes": "Her sufferings count as a bloodless martyrdom; she fasts on bread, pulse and water, gives heavily in alms and founds monasteries.",
+   "limit": "An idealised portrait written centuries later; it shows the model of holy queenship, not a record of her diet or gifts."
+  },
+  {
+   "id": "p3",
+   "label": "Radegund has a Frankish shrine burned",
+   "ref": "Baudonivia, chs. 1-2",
+   "lines": [
+    29617,
+    29675
+   ],
+   "anchor": {
+    "line": 29669,
+    "words": "fanum coli, iussit"
+   },
+   "speaker": "Baudonivia, a nun of Radegund's community",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "While still queen she orders her servants to burn a shrine the Franks honoured, and will not ride on, despite an armed crowd, until it is burned; as she prays, the people make peace.",
+   "limit": "A hagiographer's account praising the act. It gives no voice to those who honoured the shrine beyond their resistance."
+  },
+  {
+   "id": "p4",
+   "label": "Radegund resists the king's wish to take her back",
+   "ref": "Baudonivia, chs. 4-7",
+   "lines": [
+    29687,
+    29829
+   ],
+   "anchor": {
+    "line": 29805,
+    "words": "Quo cognito, beata Radegundis sacramentales"
+   },
+   "speaker": "Baudonivia",
+   "questions": [
+    "C8.S4",
+    "C8.S1"
+   ],
+   "establishes": "Fearing the king wants her back, she fasts, consults a recluse, builds her Poitiers monastery with the king's own order, and writes to Bishop Germanus; the king asks her pardon.",
+   "limit": "Told to show God keeping her for the religious life. The king's side comes only through this account."
+  },
+  {
+   "id": "p5",
+   "label": "Life in the community and letters for peace",
+   "ref": "Baudonivia, chs. 8-10",
+   "lines": [
+    29830,
+    30039
+   ],
+   "anchor": {
+    "line": 29987,
+    "words": "de salute patriae curiosa"
+   },
+   "speaker": "Baudonivia",
+   "questions": [
+    "C8.S1",
+    "C10.S4",
+    "C7.S3"
+   ],
+   "establishes": "Radegund serves travellers, washes feet, keeps reading and psalms going, teaches her nuns, and writes to warring kings and nobles for peace.",
+   "limit": "One community's memory of its founder, shaped as an example; not a rule of how all convents lived. The editor says parts of chapters 8 and 9 are copied from the Life of Caesarius."
+  },
+  {
+   "id": "p6",
+   "label": "The relic of the Cross comes to Poitiers",
+   "ref": "Baudonivia, ch. 16",
+   "lines": [
+    30198,
+    30327
+   ],
+   "anchor": {
+    "line": 30260,
+    "words": "tribulationibus subiaceret"
+   },
+   "speaker": "Baudonivia",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "With King Sigibert's leave she obtains wood of the Cross from the emperor; its reception is obstructed, she appeals again, and it is installed with honour.",
+   "limit": "The editor, citing Gregory, says the local bishop refused it. Baudonivia blames the devil's agents and likens their conduct to that of Jews."
+  },
+  {
+   "id": "p7",
+   "label": "Radegund's death and burial mourned by her nuns",
+   "ref": "Baudonivia, chs. 21-24",
+   "lines": [
+    30507,
+    30590
+   ],
+   "anchor": {
+    "line": 30536,
+    "words": "Quando eius sancta anima de hoc saeculo"
+   },
+   "speaker": "Baudonivia, speaking for the mourning community",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The nuns weep around her bed and lament their loss; masons hear angels; with the local bishop absent, Gregory of Tours buries her; the nuns, bound to stay inside, mourn from the wall.",
+   "limit": "A mourning account by a member of the house, with miraculous details; it shows how her community grieved and remembered."
+  }
+ ]
+}

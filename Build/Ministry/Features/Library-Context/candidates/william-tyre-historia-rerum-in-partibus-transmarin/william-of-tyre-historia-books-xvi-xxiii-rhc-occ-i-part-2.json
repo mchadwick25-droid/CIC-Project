@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "william-tyre-historia-rerum-in-partibus-transmarin/william-of-tyre-historia-books-xvi-xxiii-rhc-occ-i-part-2",
+ "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v2-lat-fra_rhc1844.txt",
+ "title": "William of Tyre's history of the kingdom beyond the sea, books XVI-XXIII",
+ "row_ids": [
+  "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v2-lat-fra_rhc1844--william-of-tyre-historia-books-xvi-xxiii-rhc-occ-i-part-2"
+ ],
+ "work_lines": [
+  196,
+  30828
+ ],
+ "in_brief": "The second half of William of Tyre's Latin history, books XVI to XXIII, with an Old French version. He says it rests partly on his own sight, partly on people who were there. He was royal chancellor and archbishop. The text breaks off early in book XXIII.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself as William, archbishop of Tyre. He says clergy and people agreed on him after the see stood vacant seven months, the king assented, and he was consecrated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24903,
+     "words": "ego Willermus 7 Tyrensis archiepiscopus"
+    },
+    {
+     "line": 22891,
+     "words": "septem vacasset mensibus continuis"
+    },
+    {
+     "line": 22895,
+     "words": "munus consecrationis, sexto idus junii, auctore Domino, suscepimus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "William says King Amalric gave him his son Baldwin, about nine, to teach. Later, when Baldwin was king, he made William chancellor on his princes' advice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21781,
+     "words": "nobis erudiendum tradidit et liberalibus"
+    },
+    {
+     "line": 21957,
+     "words": "Hujus domini Balduini anno primo"
+    },
+    {
+     "line": 22317,
+     "words": "regni cancellarius , ex hac luce"
+    },
+    {
+     "line": 22319,
+     "words": "vocavit officium, et cancellarii nobis tradidit dignitatem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The 1844 editors, in the first volume, say William sometimes repeats himself needlessly, touches some things too lightly, and does not keep faithfully to the order of dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1031,
+     "words": "temporumque  rationi  non  fideliter",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "William says he left in 1178 for the general council at the Lateran, held the following March, and compiled its decrees and bishops' names for the Tyre archive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24900,
+     "words": "Anno ab incarnatione Domini MCLXXVIII"
+    },
+    {
+     "line": 24902,
+     "words": "universum Latinorum orbem Romae synodus generalis"
+    },
+    {
+     "line": 25043,
+     "words": "derat, relegat scriptum quod nos ad preces sanctorum patrum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "William says the earlier books came only from others' reports; from book XVI on he writes partly from his own sight, partly from the reports of people who were present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "Quae de prœsenti hactenus contexuimus historia"
+    },
+    {
+     "line": 306,
+     "words": "Quae autem sequuntur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In book XXIII he says he had meant to stop, sick at the kingdom's misfortunes, but people who wanted the whole story told urged him on, citing Livy and Josephus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30691,
+     "words": "Proposueramus , sinistrorum taedio casuum"
+    },
+    {
+     "line": 30714,
+     "words": "proponentes historiographorum disertissimos , Titum Livium"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He blames the kingdom's defeats on its own sins and the loss of God's favour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30708,
+     "words": "nostris id merentibus peccatis"
+    },
+    {
+     "line": 30710,
+     "words": "destituti gratia, deteriorem calculum reportamus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A history divided into books and chapters. William says writers of annals must record what the times bring, not what they would wish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30720,
+     "words": "Annalium enim conscriptores non"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The first volume's prologue speaks of 1184 as the present year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3997,
+     "words": "in  hune  annum ,  qui  est  nobis  ab  Incarnatione  Domini  mclxxxïv",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Book XXIII breaks off after its first chapter. Book XIX chapter 12 has only its heading; the editors note its text missing in manuscripts A, B and C and Bongars's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30754,
+     "words": "CAPITULUM I."
+    },
+    {
+     "line": 30828,
+     "words": "HIC DEFICIT LIBER"
+    },
+    {
+     "line": 14391,
+     "words": "Describitur compositoris hujus historiae in patriam reditus"
+    },
+    {
+     "line": 14393,
+     "words": "Desideratar hajus capitaU contextes in A. B. C. E."
+    },
+    {
+     "line": 1120,
+     "words": "Bongarsii  editionem  signavimus",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The prologue in the first volume greets the venerable brothers in Christ whom the work may reach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3896,
+     "words": "VENERABILIBUS   IN    CHRISTO    FRÀTRIBUS,    AD  QUOS",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "William's text is Latin. The Old French beneath it speaks of the archbishop as the one who put this history into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22920,
+     "words": "[cil qui ce livre mist en latin]"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is volume one, second part, of the French Academy's collection of western crusade historians, printed at Paris in 1844.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "TOME PREMIER"
+    },
+    {
+     "line": 176,
+     "words": "M DCCC XLIV"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In this scan a general index follows the history, and after it book XVII appears a second time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33022,
+     "words": "INDEX GENERALIS"
+    },
+    {
+     "line": 42920,
+     "words": "INCIPIT LIBER SEPTIMUSDECIMUS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1844 editors, in the first volume, warn that the French version imitates William freely and adds the translator's own feelings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1373,
+     "words": "vere  repraesentat ,  quam  libère  imitatur",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editors cite a continuator's report that William was poisoned in Italy, date his death no earlier than 1184, and reject another account of his later life.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1014,
+     "words": "veneno  exstinctus  est",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    },
+    {
+     "line": 1015,
+     "words": "nec  fidem  adhibendam  esse",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "book XXI lines 22300-22960, book XXIII preface lines 30683-30753"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How his sources change from book XVI",
+   "ref": "Book XVI, ch. 1",
+   "lines": [
+    297,
+    330
+   ],
+   "anchor": {
+    "line": 303,
+    "words": "Quae de prœsenti hactenus contexuimus historia"
+   },
+   "speaker": "William of Tyre, in his own name",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "William separates what he gathered from others' memories from what follows, which he saw himself or had from people present, and says recent things are better remembered.",
+   "limit": "His own statement about his method. It does not mark which later details are eyewitness."
+  },
+  {
+   "id": "p2",
+   "label": "The Hospitallers against the patriarch and bishops",
+   "ref": "Book XVIII, ch. 3",
+   "lines": [
+    8291,
+    8439
+   ],
+   "anchor": {
+    "line": 8303,
+    "words": "Raimundus enim magister domus"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "William accuses the Hospital of receiving excommunicates, ringing bells over interdicts to draw offerings, refusing tithes, drowning the patriarch's preaching and shooting arrows into the Sepulchre church.",
+   "limit": "A bishop's side of a quarrel with an order exempted by Rome. He says he saw the arrows, and does not condemn every member.",
+   "read_with": "Book XVIII, ch. 4, on the order's origin"
+  },
+  {
+   "id": "p3",
+   "label": "A tutor notices the young prince's leprosy",
+   "ref": "Book XXI, ch. 1",
+   "lines": [
+    21760,
+    21873
+   ],
+   "anchor": {
+    "line": 21781,
+    "words": "nobis erudiendum tradidit et liberalibus"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "While teaching Baldwin, William learns the boy feels nothing when playmates scratch his arm. Treatments fail, and the illness later shows itself as what he calls elephantine disease; the French heading calls him a leper.",
+   "limit": "Eyewitness account of one royal child. It does not show how lepers in general were treated."
+  },
+  {
+   "id": "p4",
+   "label": "How William became archbishop of Tyre",
+   "ref": "Book XXI, ch. 9",
+   "lines": [
+    22882,
+    22896
+   ],
+   "anchor": {
+    "line": 22895,
+    "words": "munus consecrationis, sexto idus junii"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The see having stood empty seven months, William is called by the agreed wish of clergy and people, with the king's customary assent, and consecrated by the patriarch.",
+   "limit": "One election, told briefly by the man chosen. It is too short to show how the agreement was reached."
+  },
+  {
+   "id": "p5",
+   "label": "The Maronites join the Latin church",
+   "ref": "Book XXII, ch. 8",
+   "lines": [
+    26911,
+    26979
+   ],
+   "anchor": {
+    "line": 26911,
+    "words": "natioquaedam Syriorum"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "William says Maronites of Lebanon, reportedly over forty thousand, after nearly five hundred years apart, gave up what he calls the error of one will in Christ and accepted Rome's teaching with their patriarch.",
+   "limit": "A Latin bishop's view of another community, using his words for their belief. It gives no Maronite account."
+  },
+  {
+   "id": "p6",
+   "label": "Latins killed at Constantinople in 1182, and the reprisals",
+   "ref": "Book XXII, ch. 10-13",
+   "lines": [
+    27109,
+    27628
+   ],
+   "anchor": {
+    "line": 27526,
+    "words": "Verum non omnino tantum et a seculis inauditum"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "William tells of Greeks under Andronicus burning, killing and selling Latins, clergy and sick included, then of escaped Latins killing Greek coast-dwellers and monks and looting.",
+   "limit": "Strongly hostile to the Greeks, from the Latin side. The number sold is reported. He notes that some Latins refused the reprisals."
+  },
+  {
+   "id": "p7",
+   "label": "Writing amid the kingdom's ruin",
+   "ref": "Book XXIII, preface",
+   "lines": [
+    30683,
+    30753
+   ],
+   "anchor": {
+    "line": 30691,
+    "words": "Proposueramus , sinistrorum taedio casuum"
+   },
+   "speaker": "William of Tyre",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "William laments that there is nothing left to praise, says their sins have brought defeat, and explains why he will still record bad fortune as well as good.",
+   "limit": "One churchman reading his own kingdom's troubles. It is a preface in a learned style, not a general teaching on suffering."
+  }
+ ]
+}

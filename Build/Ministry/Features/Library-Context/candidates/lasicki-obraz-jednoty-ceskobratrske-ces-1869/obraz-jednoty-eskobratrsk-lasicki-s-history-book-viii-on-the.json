@@ -1,0 +1,374 @@
+{
+ "schema_version": 1,
+ "work_key": "lasicki-obraz-jednoty-ceskobratrske-ces-1869/obraz-jednoty-eskobratrsk-lasicki-s-history-book-viii-on-the",
+ "file": "lasicki_obraz-jednoty-ceskobratrske-ces_1869.txt",
+ "title": "A Picture of the Unity of Brethren: Lasicki's history, Book VIII, on their customs and order",
+ "row_ids": [
+  "lasicki_obraz-jednoty-ceskobratrske-ces_1869--obraz-jednoty-eskobratrsk-lasicki-s-history-book-viii-on-the",
+  "lasicki_obraz-jednoty-ceskobratrske-ces_1869--obraz-jednoty-eskobratrsk-lasicki-s-history-book-viii-on-the-2",
+  "lasicki_obraz-jednoty-ceskobratrske-ces_1869--obraz-jednoty-eskobratrsk-lasicki-s-history-book-viii-on-the-3"
+ ],
+ "work_lines": [
+  32,
+  13135
+ ],
+ "in_brief": "A Polish nobleman's admiring account of how the Unity of Brethren ran its ministry, worship and discipline. Comenius published it with a preface calling the scattered Unity to repent. This is an 1869 Czech edition of one book from a larger history.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is Jan Lasicki's history of the Czech Brethren, Book VIII, on their customs and orders, issued separately by Comenius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "Jana Lasitského"
+    },
+    {
+     "line": 44,
+     "words": "jenž jest o obyčejích a řádech"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Comenius says Lasicki was a Polish nobleman of the evangelical religion and Helvetic confession; the 1869 preface adds that after long study he accepted the Brethren's confession.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 776,
+     "words": "náboženství pak evanjelického a konfesí"
+    },
+    {
+     "line": 316,
+     "words": "dlouhém zkoumání vyznání Bratří Českých"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Lasicki writes as an admirer who says he reports openly what he saw, without flattering the Brethren, and means to stop slanderers' mouths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1025,
+     "words": "V pravdě tak jest; nelahodím"
+    },
+    {
+     "line": 980,
+     "words": "pro zacpání úst těm, kteříž nevinným"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Comenius says Lasicki gathered his material between about 1570 and 1580 and sent the eight books to the Unity's elders around 1585.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 763,
+     "words": "věci když okolo léta 1570 až do 1580 sebral"
+    },
+    {
+     "line": 807,
+     "words": "okolo léta 1585 starším"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Comenius's preface to this book is dated 23 October 1649.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 957,
+     "words": "Psáno 23. měsíce října léta 1649"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The title page says Comenius issued it at Leszno in 1649; the 1869 preface says he issued it in Latin and Czech at Amsterdam in 1660.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "obzvláštně vydána v Lesně Polském"
+    },
+    {
+     "line": 363,
+     "words": "v Amsterodamu r 1660"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Comenius addresses the faithful remnant of the Brethren, scattered for more than twenty years because they held to the truth they knew, and calls them to repent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "Věrným ostatkům věrných Čechů z Jednoty"
+    },
+    {
+     "line": 953,
+     "words": "padl a čiň pokání"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Comenius says he found the manuscript and published this part as a mirror, so that the exiled Brethren could see how far they had strayed from their forebears.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 769,
+     "words": "za zrcadlo k snadněj"
+    },
+    {
+     "line": 766,
+     "words": "nebo v bibliotéce rukou psaná"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a description of church order in thirty-three chapters: ministry, daily life, teaching, baptism, worship, synods, incomes, discipline and the Lord's supper. Comenius added the verse numbers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 943,
+     "words": "knihu svou osmou na kapi"
+    },
+    {
+     "line": 945,
+     "words": "rozdělení ode mne přidáno jest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Lasicki wrote in Latin. Comenius had it printed in Latin and in Czech so that readers without Latin could understand; this edition is Czech.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 937,
+     "words": "latině i česky. Latině, poněvadž Lasicius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1869 preface says this Prague edition reprints the Czech one issued at Halle in 1765 by Jiřík Urban, with some foreign words glossed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 365,
+     "words": "Přítomné vydání jest otisk onoho"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The volume also holds Comenius's preface, titles and extracts of Lasicki's first seven books, and his closing address. Those are not Book VIII.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7584,
+     "words": "zdržující v sobě předcházejících sedmi"
+    },
+    {
+     "line": 10821,
+     "words": "Zavírka Komeniusova"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Comenius says that when publication was delayed, Lasicki sent Karel of Žerotín a better copy. It lay in his library until 1628, when he left the country, and was found at Wrocław.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 811,
+     "words": "prodlévá, poslal spravenější ještě exemplář"
+    },
+    {
+     "line": 819,
+     "words": "ve tmě chována byla až do léta 1628"
+    },
+    {
+     "line": 822,
+     "words": "(při rozkládání bibliotéky ve Vratislavi nalezenou)"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Comenius on why the Unity was broken",
+   "ref": "Comenius's preface, sections 1-18",
+   "lines": [
+    398,
+    720
+   ],
+   "anchor": {
+    "line": 453,
+    "words": "vypuzeni jsme do ciziny"
+   },
+   "speaker": "Comenius, to the scattered Brethren",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Comenius laments lost churches, books and homeland after thirty years of war, and reads the continuing suffering as God's correction of the Brethren's own unrepented coldness.",
+   "limit": "One leader's reading of his church's disaster, written in 1649, decades after Lasicki wrote; it is not part of Lasicki's account."
+  },
+  {
+   "id": "p2",
+   "label": "Four bishops of equal power",
+   "ref": "Chapter III",
+   "lines": [
+    1316,
+    1642
+   ],
+   "anchor": {
+    "line": 1436,
+    "words": "ale čtyřem biskupům"
+   },
+   "speaker": "Lasicki",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He sets out the ranks from bishop to acolyte, says government rests with four equal bishops and not one, and lists a bishop's duties of visiting, teaching and ordaining.",
+   "limit": "An admirer's account of how the order was meant to work; it does not show how well every bishop kept it."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism, infants and receiving the young",
+   "ref": "Chapter XII",
+   "lines": [
+    3371,
+    3644
+   ],
+   "anchor": {
+    "line": 3475,
+    "words": "Polévají Bratří při křtu dítek"
+   },
+   "speaker": "Lasicki",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C3.S7",
+    "C8.S7"
+   ],
+   "establishes": "Infants of Christian parents are baptised by pouring; those who die unbaptised are not held damned; about age twelve the young confess their faith, have hands laid on them and come to the supper.",
+   "limit": "The Brethren's practice and reasons as a sympathetic writer gives them, partly so that nobody should think they side with the Anabaptists."
+  },
+  {
+   "id": "p4",
+   "label": "What ministers lived on",
+   "ref": "Chapter XVII",
+   "lines": [
+    4331,
+    4564
+   ],
+   "anchor": {
+    "line": 4458,
+    "words": "Nemají pak žádných jiných důchodů"
+   },
+   "speaker": "Lasicki",
+   "questions": [
+    "C10.S6",
+    "C10.S2"
+   ],
+   "establishes": "Ministers, especially in Bohemia and Moravia, had no fixed revenues beyond free gifts and their households' work; quarterly and voluntary collections served church needs and the poor. Some nobles gave meanly.",
+   "limit": "Praise of the ministers' restraint comes from a friendly observer; the chapter also opens with schooling and learning."
+  },
+  {
+   "id": "p5",
+   "label": "Lay judges and elder sisters",
+   "ref": "Chapters XXII-XXIII",
+   "lines": [
+    5325,
+    5673
+   ],
+   "anchor": {
+    "line": 5399,
+    "words": "bývají voleni ze všeho"
+   },
+   "speaker": "Lasicki",
+   "questions": [
+    "C6.S1",
+    "C8.S2",
+    "C6.S7"
+   ],
+   "establishes": "Elders chosen by all the people watch over households and settle quarrels; elder sisters care for women without judging. The church obeys civil rulers only up to the altar.",
+   "limit": "An ideal description by a supporter. It gives women a care role; these lines expressly say they hold no courts."
+  },
+  {
+   "id": "p6",
+   "label": "How a member was put out",
+   "ref": "Chapter XXIV",
+   "lines": [
+    5674,
+    5843
+   ],
+   "anchor": {
+    "line": 5783,
+    "words": "bývá celá církev"
+   },
+   "speaker": "Lasicki",
+   "questions": [
+    "C7.S5",
+    "C6.S3"
+   ],
+   "establishes": "An unrepentant sinner is warned, then excluded before the congregation, which prays for him; the minister does not act alone, and graver matters go to the whole church.",
+   "limit": "The rule as described, with its biblical defence; it is not a record of particular cases."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's supper among the Brethren",
+   "ref": "Chapter XXXII",
+   "lines": [
+    7191,
+    7483
+   ],
+   "anchor": {
+    "line": 7352,
+    "words": "lid před stolem Páně klečící"
+   },
+   "speaker": "Lasicki",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Confession and absolution precede; bread and wine are called Christ's true body and blood without change of substance, received by faith, kneeling, with worship directed to God and not the sacrament.",
+   "limit": "One writer's account of Brethren rite and teaching, with arguments against sitting at the table aimed at other Christians of his day."
+  }
+ ]
+}

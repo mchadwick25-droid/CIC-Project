@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "eusebius-werke-bd1-vita-constantini-oratio-ad-sanc/eusebius-vita-constantini-oratio-ad-sanctos-and-laus-constan",
+ "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+ "title": "Eusebius: Life of Constantine, Oration to the Saints and Anniversary Speech (Greek, Heikel 1902)",
+ "row_ids": [
+  "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902--vita-constantini-greek"
+ ],
+ "work_lines": [
+  5884,
+  22285
+ ],
+ "in_brief": "Greek texts edited by Heikel in 1902: Eusebius's admiring Life of Constantine, a speech handed down under the emperor's name, and Eusebius's thirtieth-anniversary praise of him. The Life selects what shows the emperor's piety. Whether the Oration is genuine is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "date",
+   "statement": "The Life was written after Constantine's death: it speaks of the death and of his sons now ruling as Augusti.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6199,
+     "words": "αὐγουστοι σεβαστοὶ βασιλεῖς τοῖς τοῦ πατρὸς"
+    },
+    {
+     "line": 6202,
+     "words": "τὴν τοῦ βίου τελευτήν"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Heikel, the 1902 editor, takes the Life and the anniversary speech as Eusebius's works of old age, from 335 and after 337.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1347,
+     "words": "in hohem Alter (335 und nach 337)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Heikel judges the Oration to the Saints a later forgery, not by Constantine or Eusebius. He reports others who disagree, including Seeck, who saw no internal ground against it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5417,
+     "words": "Wenn also die Rede weder von Constantin"
+    },
+    {
+     "line": 5064,
+     "words": "keine inneren Gründe gegen die Echtheit"
+    },
+    {
+     "line": 5040,
+     "words": "sondern Eusebius als Verfasser zu betrachten"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Eusebius says God let him see, know and converse with Constantine, and that the emperor later told him the vision story under oath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6537,
+     "words": "γνῶσιν αὐτοῦ καὶ ὁμιλίαν ἐλϑεῖν κατηξίωσεν"
+    },
+    {
+     "line": 7125,
+     "words": "ὕρχοις τε πιστωσαμένου τὸν λόγον"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Heikel reads the Life as praise of an emperor, shaped by the rules of rhetoric for royal speeches, and only in a certain respect also a biography.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2574,
+     "words": "nicht eine Biographie des"
+    },
+    {
+     "line": 2584,
+     "words": "Lobpreisung des Kaisers sein"
+    },
+    {
+     "line": 2782,
+     "words": "Er wollte in gewisser"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author says he will leave aside most wars, triumphs and laws, and tell only what bears on a life pleasing to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6562,
+     "words": "τοῦ τῆς προχειμένης ἡμῖν πραγματείας σκοποῦ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Heikel says Eusebius keeps silent on Constantine's weaknesses and crimes and overstates his merits, yet many facts he reports are confirmed by other evidence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2600,
+     "words": "Constantin verschweigt, andererseits"
+    },
+    {
+     "line": 2800,
+     "words": "Codex Theodosianus, durch Münzen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Heikel finds likenesses to Eusebius's Church History at sixteen places in the Life, seldom word for word. The Life also inserts letters and edicts issued in Constantine's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1367,
+     "words": "an 16 verschiedenen Stellen"
+    },
+    {
+     "line": 1378,
+     "words": "selten wörtliche sind"
+    },
+    {
+     "line": 3662,
+     "words": "eingefügte Schreiben des Kaisers"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Whether the inserted imperial documents are genuine was disputed: Heikel defends them, and he reports scholars who called them forged or doubtful.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5401,
+     "words": "wovon ich überzeugt bin"
+    },
+    {
+     "line": 3735,
+     "words": "zu einem Zweifel berechtigen"
+    },
+    {
+     "line": 3805,
+     "words": "die Urkunden fast alle gefälscht"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Heikel holds that the chapter headings cannot be Eusebius's, because they speak of him in the third person.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5594,
+     "words": "nieht von Eusebius herrühren kónnen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The works are in Greek here. Eusebius says Constantine composed his speeches in Latin and interpreters put them into Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14265,
+     "words": "Poueie μὲν οὖν γλώττῃ τὴν τῶν λόγων συγγραφὴν"
+    },
+    {
+     "line": 14266,
+     "words": "μετέβαλλον δ᾽ αὐτὴν Ἑλλάδι"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Heikel reports larger gaps shared by all manuscripts of the Life. In them the Oration to the Saints follows it, and the best calls it a fifth book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "gróssere Lücken"
+    },
+    {
+     "line": 4998,
+     "words": "ausdrücklich als 5. Buch"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The anniversary speech marks Constantine's thirtieth year of rule. Heikel holds chapters I–X, which some manuscripts keep alone, were delivered in the Constantinople palace and XI–XVIII added as a further treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5652,
+     "words": "finden wir nur die Capitel I—X"
+    },
+    {
+     "line": 5661,
+     "words": "Constantinopel vorgetragen hat"
+    },
+    {
+     "line": 5697,
+     "words": "eigentlich eine neue Schrift anhebt"
+    },
+    {
+     "line": 14705,
+     "words": "τὸν τριακονταετηρικὸν αὐτῷ συζευγνύντες"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The author says he should proclaim these good deeds to all whom imitation of noble things stirs to love of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6539,
+     "words": "ἅπασιν, οἷς ἡ τῶν καλῶν"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Heikel dates the Oration after the Life and, arguing from the last strophe of its Sibylline acrostic, probably after the first half of the fifth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5567,
+     "words": "STAYPOZ-Strophe"
+    },
+    {
+     "line": 5570,
+     "words": "nach der ersten Hälfte des 5. Jahrhunderts"
+    },
+    {
+     "line": 5064,
+     "words": "keine inneren Gründe gegen die Echtheit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is Heikel's 1902 Greek edition with German introduction. He says he was first to collate the manuscript V. The held file is unaltered scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "unbeachtet blieb und von mir zum"
+    },
+    {
+     "line": 8,
+     "words": "Extracted unaltered"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of writing for the Life and the Oration: Heikel's introduction, lines 334-600, 2470-2900 and 4981-5640, and the Life's opening, lines 6180-6600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The sign of the cross in the sky and the new standard",
+   "ref": "Life of Constantine I.27–32",
+   "lines": [
+    7053,
+    7236
+   ],
+   "anchor": {
+    "line": 7121,
+    "words": "ϑεοσημία τις ἐπιφαίνεται"
+   },
+   "speaker": "Eusebius, reporting what he says Constantine told him",
+   "questions": [
+    "C9.S3",
+    "C13.S3"
+   ],
+   "establishes": "Constantine prays, sees a cross of light with words of victory, dreams of Christ, has a standard made, and asks Christian teachers what it means.",
+   "limit": "Told long after the event, on the emperor's sworn word as Eusebius gives it. Eusebius himself says it would be hard to accept if anyone else told it."
+  },
+  {
+   "id": "p2",
+   "label": "The gathering at Nicaea and the emperor among the bishops",
+   "ref": "Life of Constantine III.6–16",
+   "lines": [
+    10978,
+    11298
+   ],
+   "anchor": {
+    "line": 11228,
+    "words": "εἰπὼν Ῥωμαίᾳ γλώττῃ, ὑφερμηνεύοντος"
+   },
+   "speaker": "Eusebius narrating, with a speech he gives to Constantine",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Bishops travel at imperial expense; Constantine urges peace, hears accusations, talks gently in Greek and brings agreement on faith and Easter, then feasts them.",
+   "limit": "An admiring account; the debate and agreement are told in Eusebius's own summary. The bishop count printed here, over 250, differs in one manuscript, which has 318."
+  },
+  {
+   "id": "p3",
+   "label": "Constantine's letter on keeping Easter on one day",
+   "ref": "Life of Constantine III.17–20",
+   "lines": [
+    11299,
+    11482
+   ],
+   "anchor": {
+    "line": 11343,
+    "words": "ἁγιωτάτην ἐκείνην ἑορτὴν τῇ τῶν"
+   },
+   "speaker": "Constantine's letter to the churches, as Eusebius quotes it",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "The letter reports a common decision to keep Easter on one day everywhere, rejects following Jewish reckoning in bitterly hostile language about Jews, and lists regions already agreed.",
+   "limit": "The emperor's argument in a letter Eusebius inserts. Its claims about which regions agreed, and its words about Jews, are its own."
+  },
+  {
+   "id": "p4",
+   "label": "Temples stripped, images displayed and shrines destroyed",
+   "ref": "Life of Constantine III.54–57",
+   "lines": [
+    12376,
+    12591
+   ],
+   "anchor": {
+    "line": 12430,
+    "words": "εἷς δὲ μόνος αὐτῷ καὶ δεύτερος"
+   },
+   "speaker": "Eusebius narrating",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Temple doors, roofs, bronzes and precious metal are removed by imperial order; soldiers destroy a shrine of Aphrodite on Lebanon and a healing shrine in Cilicia.",
+   "limit": "Praise from a supporter of these acts. His account of pagans laughing at their gods or turning Christian is his own reading."
+  },
+  {
+   "id": "p5",
+   "label": "The edict against named heretical groups",
+   "ref": "Life of Constantine III.63–66",
+   "lines": [
+    12984,
+    13185
+   ],
+   "anchor": {
+    "line": 13099,
+    "words": "μή τις ὑμῶν συνάγειν"
+   },
+   "speaker": "Eusebius narrating, and Constantine's letter to heretics as he quotes it",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Novatians, Valentinians, Marcionites, Paulians and Phrygians are forbidden to meet; prayer houses go to the catholic church; books are searched; some return.",
+   "limit": "An order and a supporter's account of its success. The groups are described here by their opponents."
+  },
+  {
+   "id": "p6",
+   "label": "Constantine's baptism and death",
+   "ref": "Life of Constantine IV.61–64",
+   "lines": [
+    15059,
+    15182
+   ],
+   "anchor": {
+    "line": 15114,
+    "words": "Χριστοῦ μυστηρίοις"
+   },
+   "speaker": "Eusebius narrating, with words he gives to Constantine",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Near death, outside Nicomedia, Constantine asks bishops for baptism, trusting it to wash away sins; he had hoped for it in the Jordan. Robed in shining garments, he gives up purple and dies at Pentecost.",
+   "limit": "One emperor's late baptism, told to honour him. The speech given to him is as Eusebius reports it."
+  },
+  {
+   "id": "p7",
+   "label": "One God and one emperor as his image",
+   "ref": "Anniversary speech, end of chapter I to chapter III",
+   "lines": [
+    18457,
+    18746
+   ],
+   "anchor": {
+    "line": 18663,
+    "words": "οναρχία δὲ τῆς πάντων ὑπέρχειται"
+   },
+   "speaker": "Eusebius, addressing the thirtieth-anniversary celebration",
+   "questions": [
+    "C9.S3",
+    "C6.S7"
+   ],
+   "establishes": "The emperor rules as an image and imitator of the heavenly kingdom under God's Word, and calls all people to know God. Monarchy is ranked above rule by many, as one God over all.",
+   "limit": "A court speech of praise by one bishop. It shows how he framed the emperor's rule, not what churches generally taught."
+  },
+  {
+   "id": "p8",
+   "label": "The Sibyl's acrostic and Virgil read as prophecy of Christ",
+   "ref": "Oration to the Saints, chapters XVIII–XIX",
+   "lines": [
+    17274,
+    17574
+   ],
+   "anchor": {
+    "line": 17455,
+    "words": "γὰρ Κικέρωνα ἐντετυχηχότα τῷ ποιήματι"
+   },
+   "speaker": "The orator of a speech handed down under Constantine's name",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "The speaker offers Sibylline verses spelling a confession of Christ, answers the charge that a Christian forged them, and reads Virgil as a veiled witness.",
+   "limit": "The speech's own argument; its authorship is disputed. The Greek verses and quotations here are in damaged scan text."
+  }
+ ]
+}

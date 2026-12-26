@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "laurentius-de-brezova-historia-hussitica-lat-ces-g/laurentii-de-brzezowa-historia-hussitica-with-pulkava-the-un",
+ "file": "laurentius-de-brezova_historia-hussitica-lat-ces_goll1893.txt",
+ "title": "Lawrence of Březová's Hussite Chronicle, with the other chronicles in Goll's 1893 volume",
+ "row_ids": [
+  "laurentius-de-brezova_historia-hussitica-lat-ces_goll1893--laurentii-de-brzezowa-historia-hussitica-with-pulkava-the"
+ ],
+ "work_lines": [
+  116,
+  71268
+ ],
+ "in_brief": "A Prague master's unfinished Latin chronicle of the Hussite upheaval from 1414, written from the moderate side against Tábor. The volume also prints other chronicles and his poem on the 1431 victory near Domažlice. The scan needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Latin chronicle of Bohemia's Hussite upheaval. The editor says it runs from 1414 to 1421 and was left unfinished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1575,
+     "words": "Jeho latinským jazykem složená Kronika od"
+    },
+    {
+     "line": 2366,
+     "words": "Nedokončená kronika Vamnce"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The author is Vavřinec (Laurence) of Březová, a Prague master of arts, entered in the university's records in 1393 and 1394.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1246,
+     "words": "nejznamenitější český dějepisec"
+    },
+    {
+     "line": 1248,
+     "words": "pražské university zapsán jest k r. 1393"
+    },
+    {
+     "line": 1643,
+     "words": "Laurencium de Brcjsina, arcium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The author says he records what he truly saw and heard. The editor finds that for Hus and Jerome he also used Peter of Mladenovice's writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35604,
+     "words": "ea. que íidelibus ociilis et auribus"
+    },
+    {
+     "line": 2123,
+     "words": "spisy Petra z Mladenovic"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "When it was written is unsettled. Goll reports Bezold's 1434 to 1436 and Palacký's start no earlier than 1437 or 1438, finds neither convincing, and thinks it was written in stages.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1883,
+     "words": "Palacký (Wiirdigung 206) přidal"
+    },
+    {
+     "line": 1913,
+     "words": "Dle Bezolda 8lož€iia byla kronika"
+    },
+    {
+     "line": 1926,
+     "words": "Bezoldovy  neuspokojují"
+    },
+    {
+     "line": 1948,
+     "words": "svého  díla  ani  rázem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editor lists manuscripts in Wrocław, Prague and Wolfenbüttel, the Wrocław copy of 1467 being oldest, and argues for three versions of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1578,
+     "words": "Rukopis městské knihovny ve Vratislavi"
+    },
+    {
+     "line": 2292,
+     "words": "že máme rozeznávati trojí"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue says he writes so that later generations of Bohemians will know of this disaster and will keep the true faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35599,
+     "words": "ne bohemiťi geueris aflfutura posteritas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The prologue gives as its occasion the calamity then wasting the once famous kingdom of Bohemia through internal strife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35594,
+     "words": "celebris regni Bohemie tam maltiplicem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Goll places him among the moderate defenders of the chalice, firmly against Tábor and other radicals. He calls the picture of the Táborites often unfavourable and one-sided.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2227,
+     "words": "že Vavřinec z Březové náležel K straně"
+    },
+    {
+     "line": 2234,
+     "words": "Táborské líčí Vavřinec často nepříznivé"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Goll says no source equals it from King Václav's death to 1421, but finds it sometimes incomplete, often too fixed on the Prague army in campaigns, and patchy on Žižka. Its dates are mostly right.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2172,
+     "words": "nemáme  žádného  pramenei  který  by  se  kronice"
+    },
+    {
+     "line": 2176,
+     "words": "Často jednostranué pozornost vénuje vojsku pražskému"
+    },
+    {
+     "line": 2186,
+     "words": "Data, která kronika Vavřince"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The chronicle is in Latin. This volume prints an old Czech translation alongside, opening with a different preface, which Goll takes to be the author's own earlier one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35593,
+     "words": "michi contemplanti fausti olim ac"
+    },
+    {
+     "line": 35617,
+     "words": "svaté svrchované a nerozdílné"
+    },
+    {
+     "line": 35655,
+     "words": "Jest to překlad té předmluvy"
+    },
+    {
+     "line": 1941,
+     "words": "první  předmluva  jest  starší"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Jaroslav Goll's edition of the chronicle, in volume V of the Prague series Fontes rerum Bohemicarum, 1893. Höfler had printed the full text in 1856.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2254,
+     "words": "Úplný text od r. 1414 do konce vydal"
+    },
+    {
+     "line": 154,
+     "words": "VYDAL JAROSLAV OOLL"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The volume also prints a University of Prague chronicle. Goll calls it a compilation that from May 1420 mostly reworks or copies Vavřinec, so there it is not independent support.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2668,
+     "words": "naSeho vydání se povaha kompilace méiií"
+    },
+    {
+     "line": 2676,
+     "words": "Od  6  července  1420"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume also prints Bartošek of Drahonice's chronicle of 1419 to 1443. Goll describes its author as a Catholic, loyal to Sigismund, mainly interested in warfare.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2685,
+     "words": "O skladateli kro!iiky 1419"
+    },
+    {
+     "line": 2755,
+     "words": "oddán, patrno všude"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The volume also prints Vavřinec's Latin poem on the Hussite victory near Domažlice in 1431, which the editor reads as a defence of the Hussite movement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1468,
+     "words": "o vtíézjítvi u Domaílic"
+    },
+    {
+     "line": 1530,
+     "words": "Píseň Vavřincova jest nejspíše výrazem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with letter errors, manuscript variants and Latin and Czech pages interleaved. Check every quotation against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "Body unaltered, including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The volume opens with Pulkava's Bohemian chronicle, edited by Emler and Gebauer. Its introduction says it was made under Charles IV, ends at 1330 and has quite doubtful value as history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "kronika  česká  Přibíka  Pulkavy"
+    },
+    {
+     "line": 291,
+     "words": "do  roku  1330"
+    },
+    {
+     "line": 329,
+     "words": "pochybné  ceny"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's introduction on the author (lines 1244-2300) and the prologue (lines 35593-35610), for where the chronicle was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue and the start of communion in both kinds",
+   "ref": "Chronicle, prologue and year 1414",
+   "lines": [
+    35593,
+    35705
+   ],
+   "anchor": {
+    "line": 35609,
+    "words": "ac divinissima communio eukari"
+   },
+   "speaker": "Vavřinec of Březová as chronicler",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Jacobellus of Mies and others began giving the people bread and wine in Prague churches; it spread despite threats from king, archbishop and others.",
+   "limit": "The chronicler's account, from a supporter of the chalice. The Wrocław manuscript opens the entry differently, saying the truth was first revealed to Peter of Dresden. Czech lines of the parallel translation are interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "Crowds on the hill they named Tabor",
+   "ref": "Year 1419",
+   "lines": [
+    37083,
+    37174
+   ],
+   "anchor": {
+    "line": 37158,
+    "words": "qua et eciam parvulorura ad prefatum moutem"
+   },
+   "speaker": "Vavřinec of Březová as chronicler",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Priests and people gathered on a hill near Bechyně for communion in both kinds; on St Mary Magdalene's day more than forty thousand, the chronicle says.",
+   "limit": "The crowd figure is the chronicle's own. This account of the early gatherings does not stand for his view of later Tábor."
+  },
+  {
+   "id": "p3",
+   "label": "A Prague man burned at Wrocław",
+   "ref": "Year 1420",
+   "lines": [
+    38508,
+    38612
+   ],
+   "anchor": {
+    "line": 38511,
+    "words": "Johaniiťs de Praga dictns Krása"
+   },
+   "speaker": "Vavřinec of Březová as chronicler",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Jan Krása refused to approve articles upholding the Council of Constance and condemning the chalice, was sentenced by a papal legate and others, and was burned.",
+   "limit": "Told as a martyr's death by a partisan of the chalice, not a neutral trial record. The Czech column beside it tells the story from another source, as the editor notes."
+  },
+  {
+   "id": "p4",
+   "label": "The Four Articles of Prague",
+   "ref": "Year 1420, the Praguers' declaration",
+   "lines": [
+    41959,
+    42429
+   ],
+   "anchor": {
+    "line": 41983,
+    "words": "quod verbum dei per regmim"
+   },
+   "speaker": "The mayor, councillors and community of Prague, quoted by the chronicler",
+   "questions": [
+    "C7.S2",
+    "C10.S6"
+   ],
+   "establishes": "The city declares for free preaching, communion in both kinds, an end to clergy rule over wealth, and punishment of public mortal sins, with proofs from scripture and authorities.",
+   "limit": "A manifesto of the Prague party: demands, not what was achieved. The copies date it after 1420 (apparently 1421, but the scan is unclear), so Goll thinks this is not its first form."
+  },
+  {
+   "id": "p5",
+   "label": "Sisters who refused the sacrament from vested priests",
+   "ref": "Year 1420, quarrels over Mass",
+   "lines": [
+    43578,
+    43784
+   ],
+   "anchor": {
+    "line": 43711,
+    "words": "dam nostre sorores Pragenses, que begute"
+   },
+   "speaker": "Vavřinec of Březová as chronicler",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Táborite priests rejected rich vestments and said the consecration aloud in the common tongue; some Prague beguines refused communion from vested priests; the masters defended church rites.",
+   "limit": "Seen through a chronicler who calls the Táborite practice the start of all evil. The women do not speak for themselves."
+  },
+  {
+   "id": "p6",
+   "label": "Destroying books, vessels and altars",
+   "ref": "Year 1420",
+   "lines": [
+    43785,
+    43827
+   ],
+   "anchor": {
+    "line": 43792,
+    "words": "ses omnia ecclesie clenodia et oniamenta"
+   },
+   "speaker": "Vavřinec of Březová as chronicler",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He reports Táborite priests urging the destruction of church ornaments, people cutting or burning service books, selling silver, throwing relics aside and breaking churches and altars.",
+   "limit": "A hostile witness to Tábor describing its conduct. He reports their reason, that churches and altars had been consecrated for money and in honour of saints, but only in his own telling."
+  },
+  {
+   "id": "p7",
+   "label": "Articles on the coming vengeance of Christ",
+   "ref": "Year 1420, the Táborite articles",
+   "lines": [
+    44324,
+    44460
+   ],
+   "anchor": {
+    "line": 44333,
+    "words": "qiiidam iuvenis presbiter de Monivia"
+   },
+   "speaker": "The chronicler, listing teachings he attributes to Táborite priests",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He attributes to Martin Loquis and others teaching that Christ would soon come in vengeance, the faithful must take up the sword, and flee to the mountains.",
+   "limit": "A list made by an opponent in order to condemn it. Do not read it as the whole teaching of Tábor."
+  }
+ ]
+}

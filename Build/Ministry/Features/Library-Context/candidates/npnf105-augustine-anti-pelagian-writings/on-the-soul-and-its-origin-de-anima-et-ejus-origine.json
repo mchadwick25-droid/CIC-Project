@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On the Soul and its Origin (four books answering Vincentius Victor)",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-the-soul-and-its-origin-de-anima-et-ejus-origine"
+ ],
+ "work_lines": [
+  14166,
+  15993
+ ],
+ "in_brief": "Four books from about 419 or 420 in which Augustine answers a young man, Vincentius Victor, who attacked his uncertainty about the soul's origin. Augustine defends that caution, insists the soul is not a body, and rejects Victor's promises to infants who die unbaptized.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's later review of his works says he answered Vincentius Victor's two books with four of his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14187,
+     "words": "Having read these books, I replied in four others"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading and the printed Advertisement, a preface from the Benedictine edition, place the four books at the end of 419 or early 420.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14241,
+     "words": "written towards the end of 419"
+    },
+    {
+     "line": 14213,
+     "words": "to the commencement of the year 420"
+    },
+    {
+     "line": 2114,
+     "words": "from the Benedictine edition"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "One book is addressed to the monk Renatus, one to the presbyter Peter, and two to Victor himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14187,
+     "words": "one addressed to the monk Renatus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Victor had written against Augustine's admitted uncertainty about where each soul comes from, and against his certainty that the soul is spirit, not body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14186,
+     "words": "I had confessed that I knew not whether they are propagated"
+    },
+    {
+     "line": 14187,
+     "words": "In opposition to these opinions of mine"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Augustine writes that Victor was young and had, as he was informed, lately become a catholic after belonging to the Rogatists, a branch of the Donatists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14274,
+     "words": "he has lately become a catholic"
+    },
+    {
+     "line": 14282,
+     "words": "especially as he is said to be young"
+    },
+    {
+     "line": 14198,
+     "words": "which split off from the Donatist schism"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are four works of controversy. Augustine says the one to Peter is as long as a book but is really a letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14187,
+     "words": "is yet only a letter"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine writes as the person criticised. He defends his caution, sets out Victor's errors and treats him gently as someone still to be taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14188,
+     "words": "I defended my hesitancy on the point of the origin"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Augustine leaves open whether souls descend from the first man's soul or are given to each person separately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14186,
+     "words": "or whether they are severally assigned to each person"
+    },
+    {
+     "line": 14890,
+     "words": "a point which still requires proof"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Victor should not simply be called a Pelagian here: Augustine says Victor accepts that infants carry original sin, yet promises the unbaptized the kingdom, which Augustine rejects and says even Pelagians did not.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14372,
+     "words": "although he acknowledges that infants are"
+    },
+    {
+     "line": 14373,
+     "words": "This even the Pelagians had not the boldness to do"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Victor's words survive in these books as Augustine copies them out in order to answer them, so his case is read through his opponent's selection.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14985,
+     "words": "These words have I copied"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The printed preface says Victor's books held some Pelagian notions and worse. Warfield reports the same as what Augustine insists. It is the critics' verdict, not Victor's description of himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14203,
+     "words": "containing some conceits of the Pelagian heretics"
+    },
+    {
+     "line": 1511,
+     "words": "on assumptions that were partly Pelagian and partly worse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work has a Latin title, and Warfield says the translation was compared with the Latin; we take Latin as its original language.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2112,
+     "words": "De Animâ et ejus origine, contra Vincentium Victorem"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Peter Holmes's translation, revised for the 1887 American volume with Benjamin Warfield; the contents mark other treatises as Wallis's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "the others by Dr. Holmes"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Augustine's review, in its Latin text, calls Peter a Spanish presbyter and says Victor found the little work with him in Mauritania Caesariensis. The English translation here leaves out \"Spanish\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13115,
+     "words": "apud Hispanum quendam presbyterum"
+    },
+    {
+     "line": 14186,
+     "words": "a certain presbyter called Peter, in Mauritania"
+    },
+    {
+     "line": 14203,
+     "words": "a presbyter of Spain, against Augustin on this subject"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The Latin of Augustine's later review says he received from Victor writings of his correction. This translation says he accepted Victor's account of his conduct. Holmes's preface says Victor abjured all his errors.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13167,
+     "words": "tionis eius accepi"
+    },
+    {
+     "line": 14188,
+     "words": "I accepted the account of his conduct which"
+    },
+    {
+     "line": 2135,
+     "words": "Victor in time abjured all his errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Martyrdom in place of baptism, and no middle place",
+   "ref": "Book I, ch. 10-11",
+   "lines": [
+    14346,
+    14374
+   ],
+   "anchor": {
+    "line": 14365,
+    "words": "the thief, who was no follower of the Lord"
+   },
+   "speaker": "Augustine, quoting Victor",
+   "questions": [
+    "C4.S5",
+    "C3.S7",
+    "C4.S2"
+   ],
+   "establishes": "Augustine holds that only baptism or death for Christ makes someone a member of Christ, and rejects a middle place of rest for unbaptized infants.",
+   "limit": "His answer to Victor. His reading of the crucified thief includes possibilities he says nobody can prove."
+  },
+  {
+   "id": "p2",
+   "label": "Dinocrates and Perpetua's prayers",
+   "ref": "Book I, ch. 12",
+   "lines": [
+    14375,
+    14382
+   ],
+   "anchor": {
+    "line": 14379,
+    "words": "there is no record in the canonical Scripture"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S5",
+    "C3.S7"
+   ],
+   "establishes": "Victor's side cited the boy Dinocrates, freed by his sister Perpetua's prayers. Augustine answers that the account does not say he died unbaptized, and he may have fallen away after baptism.",
+   "limit": "Augustine's suggestion about the boy is only a possibility. The martyr account is not scripture, as he notes."
+  },
+  {
+   "id": "p3",
+   "label": "May the eucharist be offered for the unbaptized dead?",
+   "ref": "Book I, ch. 13",
+   "lines": [
+    14383,
+    14398
+   ],
+   "anchor": {
+    "line": 14387,
+    "words": "may be offered for unbaptized persons of every age"
+   },
+   "speaker": "Augustine, answering Victor",
+   "questions": [
+    "C3.S7",
+    "C3.S5",
+    "C4.S2"
+   ],
+   "establishes": "Augustine will not allow the sacrifice of Christ's body and blood to be offered for the unbaptized, and presses Victor on infants no one could ever help.",
+   "limit": "One side of a dispute. It shows that offering for unbaptized dead was proposed, not how widely it was done.",
+   "read_with": "Book I, ch. 14"
+  },
+  {
+   "id": "p4",
+   "label": "What anyone holding a new soul for each birth must avoid",
+   "ref": "Book I, ch. 33-34",
+   "lines": [
+    14716,
+    14732
+   ],
+   "anchor": {
+    "line": 14728,
+    "words": "each of the four points which I have already mentioned"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "Augustine would welcome proof that God makes each soul fresh, but bars four errors: souls made sinful by another's original sin, heaven for infants who die unbaptized, sins before birth, and punishment for foreseen sins.",
+   "limit": "One bishop's terms for this dispute. He does not decide here where souls come from, and he also warns against the Pelagian claim that infants have no original sin."
+  },
+  {
+   "id": "p5",
+   "label": "Obstinacy makes the heretic",
+   "ref": "Book III, ch. 22-23",
+   "lines": [
+    15374,
+    15393
+   ],
+   "anchor": {
+    "line": 15387,
+    "words": "these eleven propositions"
+   },
+   "speaker": "Augustine, to Victor, quoting Victor's opinions",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Augustine lists eleven errors, yet says holding them in ignorance, with readiness to be corrected, does not put Victor outside the catholic faith.",
+   "limit": "His wording of Victor's opinions is a summary. The patience shown is toward one who had offered to be corrected."
+  },
+  {
+   "id": "p6",
+   "label": "Better not to know than to teach error",
+   "ref": "Book IV, ch. 16",
+   "lines": [
+    15620,
+    15632
+   ],
+   "anchor": {
+    "line": 15624,
+    "words": "I am more prepared to vindicate God’s righteous will"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "Augustine prefers ignorance about the soul's origin to error, and holds that the unbaptized, infants included, are condemned, while God predestines some to life and others to death.",
+   "limit": "A firm statement of his own view during controversy; he separates it from the open question of the soul."
+  },
+  {
+   "id": "p7",
+   "label": "Abraham's bosom and bodily forms in dreams",
+   "ref": "Book IV, ch. 24-26",
+   "lines": [
+    15745,
+    15780
+   ],
+   "anchor": {
+    "line": 15750,
+    "words": "that remote and separate abode of rest and peace"
+   },
+   "speaker": "Augustine, answering Victor",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Augustine reads Abraham's bosom as a place of rest, not a body, and argues that dreams, including Perpetua's, show a soul can appear bodily without being one.",
+   "limit": "A philosophical argument about the soul's nature. It does not describe the whole state of the dead."
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "ephraim-prose-refutations-mitchell1912-1921/against-bardaisan-a-discourse-against-bardaisan",
+ "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+ "title": "Ephraim's verse discourse against Bardaisan",
+ "row_ids": [
+  "ephraim_prose-refutations_mitchell1912-1921--against-bardaisan-a-discourse-against-bardaisan-2",
+  "ephraim_prose-refutations_mitchell1912-1921--against-bardaisan-a-discourse-against-bardaisan"
+ ],
+ "work_lines": [
+  1935,
+  2134
+ ],
+ "in_brief": "A verse argument by Ephraim against Bardaisan on death, the body and resurrection. Bardaisan is heard only as Ephraim quotes and answers him. Many stanzas are lost or broken.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The piece stands among writings that Burkitt, completing the 1921 edition, holds all to be Ephraim's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2592,
+     "words": "though |cxii they are all by S. Ephraim"
+    },
+    {
+     "line": 2594,
+     "words": "succeeded by a metrical discourse against Bardaisan"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is an argument in verse, in numbered stanzas; the editors describe the usual stanza as eight lines of seven syllables.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2154,
+     "words": "The general metrical scheme of this piece is a stanza of eight lines"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Ephraim says Bardaisan has done real harm, and that untrained people who heard him have lost what their lives were worth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2024,
+     "words": "that inexperienced folk who have heard have suffered loss"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Ephraim answers one argument so that 'ignorant folk' may not go astray. His 'thou' is sometimes a listener he teaches and sometimes an opponent who might hinder the inexperienced.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2026,
+     "words": "And that ignorant folk may not go astray"
+    },
+    {
+     "line": 1958,
+     "words": "of our Lord that thou mayest know, if they are like"
+    },
+    {
+     "line": 2028,
+     "words": "an opportunity for thee to hinder the inexperienced"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Bardaisan is heard only as Ephraim reports and quotes him, in order to answer him, chiefly on death and the body's resurrection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2100,
+     "words": "Bardaisan insists that if so be"
+    },
+    {
+     "line": 2106,
+     "words": "According to the doctrine of Bardaisan"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The edition's table, following the Edessa chronicle, puts Ephraim's death on 9 June 373. If the work is his, it is no later than that.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2579,
+     "words": "S. EPHRAIM died"
+    },
+    {
+     "line": 2581,
+     "words": "these statements are taken from the Chronicon Edessenum"
+    },
+    {
+     "line": 2706,
+     "words": "Ephraim died in 373, so that his Refutations appeared"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Ephraim wrote in Syriac; the held text is an English translation from the Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2706,
+     "words": "that he writes in Syriac. He is only a little later"
+    },
+    {
+     "line": 1308,
+     "words": "Professor Bevan and I have therefore completed the text and the translation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The translation was begun by C. W. Mitchell and completed, after his death in 1917, by A. A. Bevan and F. C. Burkitt, and published in 1921.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1308,
+     "words": "Professor Bevan and I have therefore completed the text and the translation"
+    },
+    {
+     "line": 1308,
+     "words": "After Mr. Mitchell's death at the Front (3rd May, 1917)"
+    },
+    {
+     "line": 11,
+     "words": "Other Writings\" (1921)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Besides the washed manuscript, parts survive in the later writing on it and in other manuscripts; these copies help fill what is illegible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2166,
+     "words": "Stanzas xxxi-xlii are preserved also in the upper writing"
+    },
+    {
+     "line": 2598,
+     "words": "so that the extracts make a considerable addition to our knowledge"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Many stanzas are lost or broken, above all from XVII to XXX and from LXIV to LXX. Asterisks and dots mark gaps; bracketed italics are conjecture or paraphrase.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2144,
+     "words": "Words in italics inside square brackets are to be regarded as conjectural"
+    },
+    {
+     "line": 2000,
+     "words": "XXIX.        *       *       *"
+    },
+    {
+     "line": 2138,
+     "words": "Short lacunae are indicated in the translation by dots"
+    },
+    {
+     "line": 2074,
+     "words": "LXVII.         *       *"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Burkitt says these tracts add much to knowledge of Bardaisan's system, though the information is scattered and piecemeal.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2652,
+     "words": "but they do add greatly to our knowledge of Bardaisan's system"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Stanzas quote sayings given as Bardaisan's, among them his reading of Christ's words that whoever keeps his word will not taste death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2102,
+     "words": "He [finis]hes his word with another"
+    },
+    {
+     "line": 2108,
+     "words": "\"Therefore,\" he says, \"our Lord taught us"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Burkitt relies on these stanzas for his account that Bardaisan did not believe in the resurrection of the body and held that Christ raises only souls.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2664,
+     "words": "Bardaisan did not believe in the resurrection of the body"
+    },
+    {
+     "line": 2664,
+     "words": "Our Lord only raises Souls (XCI)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Burkitt judges Ephraim unsympathetic but not unfair to opponents, while warning that the surviving Catholic writer is both judge and advocate.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2612,
+     "words": "though he is unsympathetic he is not unfair"
+    },
+    {
+     "line": 2608,
+     "words": "is both judge and advocate"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the discourse and its notes, lines 1935-2216, Burkitt's Introductory Essay, lines 2585-2952, and the Vol. II preface, lines 1307-1349"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The body, Adam's sin and Christ's real flesh",
+   "ref": "Stanzas I-XVI",
+   "lines": [
+    1940,
+    1970
+   ],
+   "anchor": {
+    "line": 1966,
+    "words": "He gave His Body to the touch of the hand"
+   },
+   "speaker": "Ephraim, opening with Bardaisan's position",
+   "questions": [
+    "C3.S6",
+    "C1.S6",
+    "C1.S4",
+    "C11.S7"
+   ],
+   "establishes": "Against Bardaisan's view that the body would return to dust even without Adam's sin, Ephraim argues that Christ truly put on a body, died, and was raised in it.",
+   "limit": "Argument in verse from one side, with some broken stanzas. It rests on the Gospel accounts, including Thomas's touch."
+  },
+  {
+   "id": "p2",
+   "label": "Adam, Abel and two ways of death",
+   "ref": "Stanzas XXXI-XLII",
+   "lines": [
+    2006,
+    2028
+   ],
+   "anchor": {
+    "line": 2014,
+    "words": "Free-will is not constrained"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Ephraim separates death decreed by God's justice from killing by human free will, saying God foresees a killing without being to blame for it.",
+   "limit": "An answer to one Bardaisanite comparison about who died first. Ephraim himself says these things are hard to explain."
+  },
+  {
+   "id": "p3",
+   "label": "The second Adam and the resurrection of the dead",
+   "ref": "Stanzas LXXI-LXXVIII",
+   "lines": [
+    2086,
+    2098
+   ],
+   "anchor": {
+    "line": 2094,
+    "words": "Death spread from one on all"
+   },
+   "speaker": "Ephraim, quoting and answering Bardaisan's objection",
+   "questions": [
+    "C3.S6",
+    "C1.S4"
+   ],
+   "establishes": "As Adam's death spread to all, so Christ's resurrection works for all; not everything is raised at once, and the raised body was the one that died.",
+   "limit": "Poetic argument with damaged lines. It uses a scheme of a first and a last 'Thousand' that the lines do not explain."
+  },
+  {
+   "id": "p4",
+   "label": "Bardaisan on souls at the crossing-place",
+   "ref": "Stanzas LXXIX-LXXXVII",
+   "lines": [
+    2100,
+    2114
+   ],
+   "anchor": {
+    "line": 2108,
+    "words": "hindered at the Crossing-place"
+   },
+   "speaker": "Ephraim, quoting Bardaisan at length",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C11.S7"
+   ],
+   "establishes": "Ephraim reports that for Bardaisan Adam's death stopped souls crossing over and Christ led them into the Kingdom; Ephraim answers with Lazarus and the body.",
+   "limit": "Bardaisan's teaching as quoted by his opponent, who says Bardaisan confuses the words. One line could not be translated, and part of stanza LXXXI is lost."
+  },
+  {
+   "id": "p5",
+   "label": "Christ the example, and the raising of bodies",
+   "ref": "Stanzas LXXXVIII-XCVI",
+   "lines": [
+    2116,
+    2132
+   ],
+   "anchor": {
+    "line": 2116,
+    "words": "and a likeness He impressed"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C3.S6",
+    "C1.S3"
+   ],
+   "establishes": "Christ's body is pictured as an example of one who suffered, was raised and glorified; his life spreads like leaven among the dead. It closes in thanksgiving.",
+   "limit": "Poetry of one teacher. It promises further discussion for another day."
+  },
+  {
+   "id": "p6",
+   "label": "Can a Maker arrange what he did not make?",
+   "ref": "Stanzas XLVIII-LIV",
+   "lines": [
+    2041,
+    2053
+   ],
+   "anchor": {
+    "line": 2053,
+    "words": "for He did not create the existence"
+   },
+   "speaker": "Ephraim, reporting and answering Bardaisan",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim reports that Bardaisan ranked Light, Wind, Fire and Water as lighter or heavier Entities, and argues that a Creator who did not make such things could neither arrange nor destroy them.",
+   "limit": "Ephraim's report and argument, with some damaged lines. It is one point against Bardaisan's scheme, not a full account of it."
+  }
+ ]
+}

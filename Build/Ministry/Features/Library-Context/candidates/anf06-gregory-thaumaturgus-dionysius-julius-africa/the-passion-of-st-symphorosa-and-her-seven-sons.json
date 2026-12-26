@@ -1,0 +1,304 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-passion-of-st-symphorosa-and-her-seven-sons",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "The martyrdom of Symphorosa and her seven sons",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-passion-of-st-symphorosa-and-her-seven-sons"
+ ],
+ "work_lines": [
+  14439,
+  14576
+ ],
+ "in_brief": "A short Christian story of a widow and her seven sons put to death under Hadrian. Manuscripts name Julius Africanus as author, but the edition's own notes leave this in doubt. Harnack counted her husband's story among forgeries. It tells the events wholly from the martyrs' side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The manuscripts ascribe the account to Julius Africanus, but the translator's notice on Africanus says no ancient writer speaks of him as its author.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12935,
+     "words": "The Acts of Symphorosa and her Seven"
+    },
+    {
+     "line": 12937,
+     "words": "but no ancient writer speaks of him as the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Ruinart would not positively assert that Africanus wrote it, yet saw no ground to doubt its genuineness; he suggests it may have stood in Africanus's lost Chronography.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14452,
+     "words": "may perhaps have been inserted in his"
+    },
+    {
+     "line": 14457,
+     "words": "As that work, however, is lost"
+    },
+    {
+     "line": 14458,
+     "words": "I would not venture positively to assert"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Ruinart places Symphorosa's death under Hadrian, about the year 120. This dates the event in the story, not the writing of the account.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14470,
+     "words": "which last thing was done by Hadrian"
+    },
+    {
+     "line": 14472,
+     "words": "about the year of Christ 120"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A short martyr account: exchanges between the Emperor Hadrian and Symphorosa, then the deaths of the mother and her seven sons, their burial and their feast day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14489,
+     "words": "When Adrian had built a palace"
+    },
+    {
+     "line": 14570,
+     "words": "The natal day, moreover, of the holy martyrs"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It tells events wholly on the martyrs' side: Symphorosa and her sons are blessed and holy, and the gods answering Hadrian are demons in idols.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14491,
+     "words": "responses by sacrifices to idols, and to the demons"
+    },
+    {
+     "line": 14570,
+     "words": "of the holy martyrs of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Ruinart explains the death as arising when Hadrian's palace at Tibur was to be purified and the priests accused Symphorosa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14464,
+     "words": "the vicinity of that most famous palace"
+    },
+    {
+     "line": 14468,
+     "words": "seized this opportunity for accusing Symphorosa"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Ruinart printed it from three earlier editions, compared with two Colbert manuscripts and one at the Sorbonne. The manuscripts differ; two insert a passage on Hadrian's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14460,
+     "words": "We print it, moreover, from the editions of"
+    },
+    {
+     "line": 14524,
+     "words": "response, along with the next interrogation"
+    },
+    {
+     "line": 14563,
+     "words": "In one of the Colbert codices, and in another from the Sorbonne"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English follows Ruinart's text in the Ante-Nicene Fathers, volume 6. The American editor could not make out clearly who translated the Africanus section, and inferred Roberts and Donaldson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14447,
+     "words": "The text is given from the edition of"
+    },
+    {
+     "line": 12891,
+     "words": "It does not clearly appear, from the Edinburgh edition"
+    },
+    {
+     "line": 14639,
+     "words": "I am unable to make out very clearly who is the translator"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Feast days differ among the old lists: Ruinart reports 18 July, 21 July and 21 June, while the account itself names 18 July.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14476,
+     "words": "they assign different days for it"
+    },
+    {
+     "line": 14572,
+     "words": "is held on the 18th"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Ruinart reports remains of an old church on the Tiburtine road, still called To the Seven Brothers, dedicated to God under their name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14479,
+     "words": "In the Tiburtine road there still exists the rubbish"
+    },
+    {
+     "line": 14481,
+     "words": "and which still retains the title"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Ruinart's edition, which the English follows, prints the account in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 7509,
+     "words": "Cum fabricasset Hadrianus palatium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Harnack, in 1906, named Getulius, Symphorosa's husband, and his brother Amantius among examples of forgery in stories of soldier martyrs.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 2436,
+     "words": "Fälschungen  sind  außerdem  gerade"
+    },
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 2438,
+     "words": "den  Gemahl  der  Symphorosa"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Ruinart's preface and the account, lines 14447-14576; Africanus notice, lines 12895-12940"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Ruinart's preface and the account, lines 14447-14576"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hadrian's sacrifices and Symphorosa's first answer",
+   "ref": "Passion, sec. 1",
+   "lines": [
+    14489,
+    14516
+   ],
+   "anchor": {
+    "line": 14494,
+    "words": "The widow Symphorosa, with her seven sons,"
+   },
+   "speaker": "The narrator, with speeches of oracles, Symphorosa and Hadrian",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The account has the demons name the widow, Hadrian urge sacrifice, and Symphorosa recall her husband and his brother, martyred tribunes.",
+   "limit": "A martyr account of disputed authorship; the dialogue is as the story gives it, not a court record. Harnack counted the two tribunes among forged soldier martyrs."
+  },
+  {
+   "id": "p2",
+   "label": "The mother refuses and dies",
+   "ref": "Passion, sec. 2",
+   "lines": [
+    14517,
+    14543
+   ],
+   "anchor": {
+    "line": 14521,
+    "words": "And whence is this great good to me"
+   },
+   "speaker": "The narrator, with the words of Hadrian and Symphorosa",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Symphorosa welcomes being offered to God with her sons, is beaten, hung by the hair and drowned in the river; her brother buries her.",
+   "limit": "The words and torments are the story's own; it shows how a martyr's courage was told.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "The seven sons, their burial and feast",
+   "ref": "Passion, secs. 3 and 4",
+   "lines": [
+    14544,
+    14576
+   ],
+   "anchor": {
+    "line": 14567,
+    "words": "ceased for a year and a half"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S1",
+    "C13.S5"
+   ],
+   "establishes": "Each son is killed differently; the bodies are thrown into a pit, later honoured in tombs, and kept in memory on 18 July.",
+   "limit": "The deaths, burial site and feast are as this account of disputed authorship gives them; old martyr lists, Ruinart notes, give different feast days."
+  }
+ ]
+}

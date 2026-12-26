@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "ephraim-prose-refutations-mitchell1912-1921/discourses-to-hypatius-five-discourses-against-the-false-tea",
+ "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+ "title": "Five discourses to Hypatius against false teachings (Ephraim)",
+ "row_ids": [
+  "ephraim_prose-refutations_mitchell1912-1921--discourses-to-hypatius-five-discourses-against-the-false-2",
+  "ephraim_prose-refutations_mitchell1912-1921--discourses-to-hypatius-five-discourses-against-the-false"
+ ],
+ "work_lines": [
+  214,
+  1207
+ ],
+ "in_brief": "Five Syriac discourses by Ephraim, beginning as a letter to Hypatius, that refute Mani, Marcion and Bardaisan. Their translator says the main attack is on Mani's teaching. Most of the text rests on one manuscript and has gaps. A later editor warns that Ephraim argues piecemeal against his opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Burkitt showed, as Mitchell reports, that the five discourses are arranged so that their opening letters spell out the five Syriac letters of Ephraim's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "arranged acrostically in the order of the five letters of the author's name"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The first discourse opens as a letter from Ephraim to Hypatius, whom he calls his brother in our Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "to Hypatius my brother in our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Hypatius had prompted Ephraim to visit him. Ephraim explains that he writes a letter instead, though he would rather have talked face to face.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "I had wished that there might pass between us a discourse from mouth to ear"
+    },
+    {
+     "line": 241,
+     "words": "in that thou didst stir up our littleness to approach you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "In the first discourse Ephraim says he is speaking to friends, not struggling with enemies, and that a contest will follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "we have not been called at present to struggle with enemies, but to speak with friends"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The work is a set of five discourses refuting false teachings. It begins in letter form and argues point by point against opponents' doctrines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "Behold, I am writing willingly"
+    },
+    {
+     "line": 406,
+     "words": "LOOK1 at this Teaching intelligently how it is destroyed by itself"
+    },
+    {
+     "line": 1207,
+     "words": "THE END OF WRITING THE FIVE DISCOURSES TO HYPATIUS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Ephraim writes as one of the 'Sons of the Church' against the teachings of Mani, Marcion and Bardaisan, which he treats as error and blasphemy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1049,
+     "words": "to us, who are Sons of the Church"
+    },
+    {
+     "line": 584,
+     "words": "one more refutation against the three of them"
+    },
+    {
+     "line": 1205,
+     "words": "they blaspheme against God, although He is their Maker"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Burkitt warns that Ephraim argues piecemeal, rarely quoting or setting out an opponent's system as a whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2606,
+     "words": "It is all piecemeal work. No effort is made to understand"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Burkitt's judgement, so far as he knows, is that Ephraim, though unsympathetic, is not unfair and does not seem to misrepresent or misquote his opponents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2612,
+     "words": "though he is unsympathetic he is not unfair"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Burkitt puts Ephraim's death in 373 and so places these refutations less than a century after Mani's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2706,
+     "words": "Ephraim died in 373, so that his Refutations appeared less than a century after Mani's own death"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Two manuscripts preserve the first discourse. The text of the second to fifth, apart from stray extracts, rests on one manuscript, mostly a palimpsest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "have preserved the First Discourse"
+    },
+    {
+     "line": 92,
+     "words": "is really derived from a single manuscript"
+    },
+    {
+     "line": 2596,
+     "words": "a long quotation from Book IV and a short quotation from Book V"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The recovered text has gaps. Dots and asterisks mark them, and italics in brackets mark the translator's guesses or summaries of badly damaged passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 384,
+     "words": "Short lacunae are indicated in the translation by dots"
+    },
+    {
+     "line": 392,
+     "words": "italics indicate an attempt to summarise the argument"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Mitchell calls the English of his 1912 volume a literal translation and says he added its marginal summaries for clearness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "I have tried to make a literal translation"
+    },
+    {
+     "line": 62,
+     "words": "have introduced marginal summaries"
+    },
+    {
+     "line": 10,
+     "words": "(1912); Volume II, \"The Discourse Called"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The original is Syriac. The 1912 volume printed the Syriac of the second to fifth discourses and refers readers to Overbeck for the first. The held file leaves the Syriac out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "SYRIAC TEXT OF DISCOURSES II-V"
+    },
+    {
+     "line": 400,
+     "words": "For the Syriac text, see Over beck"
+    },
+    {
+     "line": 1209,
+     "words": "Syriac text omitted"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Ephraim reports what Mani's disciples say and gives words as Mani's own, for instance that he wrote his teaching in books and pictured it in colours.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 963,
+     "words": "as some of his disciples say"
+    },
+    {
+     "line": 963,
+     "words": "I have written them in books and pictured them in colours"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Mitchell, the translator, says that throughout these discourses Ephraim directs his main attack against the teaching of Manichaeism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "directs his main attack against the teaching of Manichaeism"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Burkitt says Ephraim and his branch of the church habitually used the Diatessaron rather than the four separate Gospels.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2630,
+     "words": "habitually used the Diatessaron, not the four separate Gospels"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface and introductory notes (lines 45-212), the opening of the first discourse (223-300) and the end of the fifth (1185-1207)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Simple faith against deep investigation",
+   "ref": "Discourse 1",
+   "lines": [
+    267,
+    278
+   ],
+   "anchor": {
+    "line": 268,
+    "words": "right for us to cultivate Ignorance, or deep Investigation"
+   },
+   "speaker": "Ephraim, writing to Hypatius",
+   "questions": [],
+   "establishes": "Ephraim urges a middle way between ignorance and deep investigation. Human knowledge cannot know everything, God's knowledge is complete, and simplicity should outweigh wrangling logic.",
+   "limit": "One writer's counsel at the start of a controversy. He does not reject knowledge as such, and he goes on to argue at length himself."
+  },
+  {
+   "id": "p2",
+   "label": "Freewill, the two minds, and where evil lies",
+   "ref": "Discourse 1",
+   "lines": [
+    282,
+    299
+   ],
+   "anchor": {
+    "line": 283,
+    "words": "if Necessity makes us wish, we have no power of Choice"
+   },
+   "speaker": "Ephraim, writing to Hypatius",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "The will is one yet can want opposite things. If necessity makes us wish, there is no free choice, and an evil will is the root of evil things.",
+   "limit": "Ephraim's philosophical argument, aimed at teachings that bind human nature. He admits he cannot explain how the one will holds two opinions."
+  },
+  {
+   "id": "p3",
+   "label": "Against Marcion's Stranger and his heavens",
+   "ref": "Discourse 3",
+   "lines": [
+    581,
+    597
+   ],
+   "anchor": {
+    "line": 584,
+    "words": "that a heaven is found also beneath the Stranger"
+   },
+   "speaker": "Ephraim, writing to Hypatius",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim presses Marcion's picture of a Stranger with his own heavens, asking who holds them up and why the Maker could not reach them.",
+   "limit": "A refutation by the opponent's critic. Marcion's ideas appear only as Ephraim states them, and the translation shows gaps here."
+  },
+  {
+   "id": "p4",
+   "label": "The body as God's temple",
+   "ref": "Discourse 4",
+   "lines": [
+    919,
+    927
+   ],
+   "anchor": {
+    "line": 927,
+    "words": "your Bodies are temples of God"
+   },
+   "speaker": "Ephraim, writing to Hypatius",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Against Mani and Bardaisan, Ephraim argues from the Apostle's words that God designed the body, not Mani's Sons of the Darkness or Bardaisan's Governors.",
+   "limit": "A polemical use of one Pauline passage. The account of Mani's and Bardaisan's teaching about the body's making is Ephraim's report."
+  },
+  {
+   "id": "p5",
+   "label": "Mani's paintings, holy women and sun worship",
+   "ref": "Discourse 5",
+   "lines": [
+    957,
+    972
+   ],
+   "anchor": {
+    "line": 963,
+    "words": "So also Mani painted in colours on a scroll"
+   },
+   "speaker": "Ephraim, writing to Hypatius",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim reads Ezekiel's vision against Manichaeans: Mani's painted scroll, idle 'Righteous' women, and worship of sun and moon.",
+   "limit": "Hostile description by an opponent, shaped to fit Ezekiel. The mockery of the women and worship is not a neutral account of Manichaean practice."
+  },
+  {
+   "id": "p6",
+   "label": "Body and soul as partners",
+   "ref": "Discourse 5",
+   "lines": [
+    1047,
+    1053
+   ],
+   "anchor": {
+    "line": 1049,
+    "words": "the Body is akin to all the beauties of the Soul"
+   },
+   "speaker": "Ephraim, writing to Hypatius",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim states the Church's teaching as he holds it: the body is the soul's partner in learning, teaching, gain, loss and crown.",
+   "limit": "One writer speaking for the 'Sons of the Church' against a dualist view. The end of the passage is broken by gaps."
+  },
+  {
+   "id": "p7",
+   "label": "Closing verdict on the rivals and the Jews",
+   "ref": "Discourse 5",
+   "lines": [
+    1203,
+    1207
+   ],
+   "anchor": {
+    "line": 1205,
+    "words": "their fast is like our fast, but their faith is not like our Faith"
+   },
+   "speaker": "Ephraim, writing to Hypatius",
+   "questions": [
+    "C11.S7",
+    "C11.S1"
+   ],
+   "establishes": "Ephraim says the rivals' works look like those of his own side but their words betray them, and he links praying with each group to Satan, demons or Barabbas.",
+   "limit": "Harsh polemic. The lines on Jews and others are Ephraim's own rhetoric. The translator marks the names of the Marcionites and Bardaisan's followers as doubtful, and there are gaps."
+  }
+ ]
+}

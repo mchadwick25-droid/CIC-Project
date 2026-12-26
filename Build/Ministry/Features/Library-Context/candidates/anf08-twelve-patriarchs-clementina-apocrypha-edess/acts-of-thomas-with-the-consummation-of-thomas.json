@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/acts-of-thomas-with-the-consummation-of-thomas",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Acts of Thomas, with the Consummation of Thomas",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--acts-of-thomas-with-the-consummation-of-thomas"
+ ],
+ "work_lines": [
+  51732,
+  53298
+ ],
+ "in_brief": "Stories of the apostle Thomas in India: sold as a carpenter, he preaches, seals converts with oil, urges abstinence from sex and dies by the spear. The English is from Greek, but Connolly in 1909 calls it generally recognised as first written in Syriac. Its translator thinks the substance very ancient and once prized by heretics; Germann in 1877 calls it Manichaean.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A sequence of episodes with hymns, prayers and miracles: the lot for India, a royal wedding, a palace built in heaven, a serpent, demons, a tour of punishments and Thomas's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51749,
+     "words": "By lot, then, India fell to Judas Thomas"
+    },
+    {
+     "line": 52415,
+     "words": "And the apostle went forth to go where the Lord had"
+    },
+    {
+     "line": 53247,
+     "words": "And the four"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator reports that Photius ascribes this work, like many other apocryphal Acts, to Leucius Charinus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36359,
+     "words": "Photius attributes the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator says the substance is of great antiquity, and that Augustine refers to the book in three passages in something very like its present form.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36347,
+     "words": "The substance of this book is of great"
+    },
+    {
+     "line": 36355,
+     "words": "Augustine in three passages"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The translator says the English is made from a Greek recension of five manuscripts, the oldest of the tenth century, and that Pseudo-Abdias revised the book, rejecting its more heretical parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36363,
+     "words": "The text from which the"
+    },
+    {
+     "line": 36357,
+     "words": "Two centuries later, Pseudo-Abdias"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The English is from Greek. Connolly in 1909 calls the Acts generally recognised as first composed in Syriac, though he gives no assurance that the question is finally settled.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 36362,
+     "words": "The Greek text was first edited, with copious"
+    },
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2516,
+     "words": "Acts of Judas Thomas are now generally recognised to have been"
+    },
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2519,
+     "words": "any assurance that the question has been finally laid at rest"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The Consummation is printed separately but is properly part of the same book; Tischendorf's text of it comes from an eleventh-century manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36365,
+     "words": "Consummation of Thomas"
+    },
+    {
+     "line": 36369,
+     "words": "The text, edited by Tischendorf for the first"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Germann, writing in 1877, holds these Acts to be a Manichaean fabrication, yet denies that the Manichaeans invented the whole journey to India, noting that King Gundaphorus was real.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+     "line": 5501,
+     "words": "Auch wir halten die Acta St. Thomae für ein unzweifelhaft"
+    },
+    {
+     "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+     "line": 5496,
+     "words": "Gundaphorus ein wirklicher indiſch"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Panjikaran (1912) says one must be careful about believing the events in these Acts, yet sees no historical improbability in Thomas going to the king's court.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "panjikaran_syrian-church-in-malabar_1912.txt",
+     "line": 403,
+     "words": "be on our guard in pinning our belief"
+    },
+    {
+     "file": "panjikaran_syrian-church-in-malabar_1912.txt",
+     "line": 405,
+     "words": "no historical improbability in the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The book treats sexual intercourse, even in marriage, as filthy, and praises couples who refrain; Christ himself, in Thomas's likeness, teaches this to a bridal pair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51950,
+     "words": "and having the appearance of Judas"
+    },
+    {
+     "line": 51959,
+     "words": "that if you refrain"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The manuscripts differ widely. Footnotes report that some omit or shorten prayers and speeches, and one gives a shorter account of the king's baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51944,
+     "words": "either omit the prayer altogether,"
+    },
+    {
+     "line": 52302,
+     "words": "ms. for this whole section has"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translator says the book's main heresy in its original form was baptism with oil only, not water; a footnote says the Manichaeans' practice was said to rest on a passage here.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36350,
+     "words": "which it contained was that the Apostle Thomas baptized"
+    },
+    {
+     "line": 52313,
+     "words": "The practice of baptizing with oil instead"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Alexander Walker's English in the Ante-Nicene Fathers, made as literally as possible; footnotes give variant readings, and one adds a Bodleian account of the martyrdom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35932,
+     "words": "has been to give a rendering of the original as literal as possible"
+    },
+    {
+     "line": 53039,
+     "words": "following translation of a ms."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Duchesne in 1907 says the legend was written at Edessa in Syriac, and that it seems to come from the circle of Bardesanes. Burkitt later judged any link with Bardesanes improbable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18601,
+     "words": "c'est à Edesse et en syriaque que sa légende a été écrite"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18608,
+     "words": "que l'on peut attendre du milieu bardesanite"
+    },
+    {
+     "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+     "line": 2692,
+     "words": "any connexion of Bardaisan with any part of the 'Acts of Thomas' improbable"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Duchesne places the Acts of Thomas among apostle romances that seem to have been in circulation from the first years of the third century.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18542,
+     "words": "des Actes de Jean, de Pierre, d'André et de Thomas"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 18543,
+     "words": "qui paraissent avoir été en circulation dès les premiè"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Greek and Syriac differ on the king's baptism. In the Syriac, as Connolly summarises it, Thomas pours oil and then baptises; he notes that the Greek has no mention of water.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2463,
+     "words": "He pours oil upon their heads"
+    },
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 2492,
+     "words": "In these two cases the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The opening speaks as one of the apostles, saying \"we the apostles were all in Jerusalem\", before the story turns to Thomas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51739,
+     "words": "At that time we the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36346-36364, and the opening and ending of the work"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the translator's notice, lines 36346-36364, and the opening and ending of the work"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The lot for India and Thomas sold as a slave",
+   "ref": "opening",
+   "lines": [
+    51739,
+    51796
+   ],
+   "anchor": {
+    "line": 51769,
+    "words": "Jesus, the son of"
+   },
+   "speaker": "the narrator, with Thomas and Jesus",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Thomas refuses to go to India; Jesus sells him as a carpenter to a merchant of King Gundaphoros, and Thomas then consents.",
+   "limit": "The founding story as this book tells it. It is not by itself evidence that Thomas reached India."
+  },
+  {
+   "id": "p2",
+   "label": "Christ urges a bridal pair to abstain",
+   "ref": "the wedding",
+   "lines": [
+    51946,
+    52007
+   ],
+   "anchor": {
+    "line": 51958,
+    "words": "Keep in mind, my children"
+   },
+   "speaker": "the Lord, in Thomas's likeness, then the bride and bridegroom",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The couple are told to abstain from intercourse and the cares of children; they do, and the bride speaks of a true Husband.",
+   "limit": "One book's ascetic teaching, put in Christ's mouth. It does not show what Christians in general held about marriage."
+  },
+  {
+   "id": "p3",
+   "label": "The palace built in heaven with alms",
+   "ref": "before King Gundaphoros",
+   "lines": [
+    52110,
+    52256
+   ],
+   "anchor": {
+    "line": 52112,
+    "words": "And he taking it, dispenses it all"
+   },
+   "speaker": "the narrator, with Thomas, the king and his brother Gad",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C3.S6"
+   ],
+   "establishes": "Thomas gives the king's building money to the poor. The king's brother dies, sees the palace this has built in heaven, and returns to life; both then seek faith.",
+   "limit": "A teaching tale about giving, told within a legend. The palace that can be seen, asked for and sold is the story's picture."
+  },
+  {
+   "id": "p4",
+   "label": "Sealing with oil and the Eucharist",
+   "ref": "the king's baptism",
+   "lines": [
+    52284,
+    52348
+   ],
+   "anchor": {
+    "line": 52299,
+    "words": "order that through the oil they might"
+   },
+   "speaker": "the narrator, with the king, Gad and Thomas",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "The king and his brother are sealed with oil and a prayer to the Spirit, using mother-language, then share bread of the thanksgiving.",
+   "limit": "The manuscripts differ here, and one footnoted version speaks of baptising as well as sealing. It is one text's rite, not a general one.",
+   "read_with": "Connolly's summary of the Syriac form, in the introduction to Narsai's Liturgical Homilies (1909), where baptism follows the oil."
+  },
+  {
+   "id": "p5",
+   "label": "A woman tormented by a demon is freed",
+   "ref": "the demon in the woman",
+   "lines": [
+    52633,
+    52728
+   ],
+   "anchor": {
+    "line": 52669,
+    "words": "and drive away from me the demon"
+   },
+   "speaker": "the woman, the apostle and the demon",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "A demon who has abused a woman for five years is confronted by Thomas, complains, and vanishes in fire and smoke.",
+   "limit": "A story scene involving sexual abuse, told as demonic. It does not show how any church practised exorcism."
+  },
+  {
+   "id": "p6",
+   "label": "A raised woman describes places of punishment",
+   "ref": "the young man and the maiden",
+   "lines": [
+    52892,
+    52976
+   ],
+   "anchor": {
+    "line": 52895,
+    "words": "A certain man received me"
+   },
+   "speaker": "the raised woman, a character, then Thomas",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "She describes punishments for adultery, slander, shamelessness, theft and neglect, with souls held in turn; Thomas calls the hearers to repent.",
+   "limit": "A vision inside this story, used to urge repentance. Her guide speaks of punishments completed and followed by others; Thomas warns of everlasting punishment. The passage does not reconcile them."
+  },
+  {
+   "id": "p7",
+   "label": "Thomas's death and the relics",
+   "ref": "Consummation",
+   "lines": [
+    53192,
+    53294
+   ],
+   "anchor": {
+    "line": 53274,
+    "words": "body, and touch my son with it"
+   },
+   "speaker": "the narrator, with Thomas and King Misdeus",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Soldiers spear Thomas; he appears to disciples; later the king heals his son with dust from the grave, the bones having been taken west.",
+   "limit": "A martyrdom legend. A footnote's claim that the bones went to Edessa is Pseudo-Abdias' reading, not this text."
+  }
+ ]
+}

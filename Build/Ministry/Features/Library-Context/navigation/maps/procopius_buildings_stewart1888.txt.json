@@ -1,0 +1,12 @@
+{"file":"procopius_buildings_stewart1888.txt","sha256":"5fafb02accc7beed5003ef4d5de0f6edc6849a932feb0cbb2cadc68a7773fdf3","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":55530,"covered":0.78,"families":{"book":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":9144,"ok":true}},"contents_lines":[[82,87],[88,89],[273,299]]},"sections":[
+["contents",1,"CONTENTS.",76,90,23,1,"91e9fd92d304"],
+["preface",1,"PREFACE.",95,316,1540,1,"038d1def5261"],
+["introduction",1,"INTRODUCTION.",321,390,802,1,"df2d4878c238"],
+["book1",1,"BOOK I.",395,1254,9908,0,"f6808b30fd4f"],
+["book2",1,"BOOK II.",1259,2086,9304,0,"f75c5c81bdae"],
+["book3",1,"BOOK III.",2091,2538,4996,0,"1451014e68f3"],
+["book4",1,"BOOK IV.",2543,3945,9144,0,"70ac3811a073"],
+["book5",1,"BOOK V.",3950,4445,5469,0,"dfd45ff4fa9a"],
+["book6",1,"BOOK VI.",4450,4895,4492,0,"d79a47a7fea3"],
+["index",1,"INDEX.",4900,7011,9736,1,"371c4cc53a5e"]
+]}

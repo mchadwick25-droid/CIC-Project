@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "will-acta-et-scripta-de-controversiis-ecclesiae-gr/acta-et-scripta-de-controversiis-saec-xi-will-1861-the-latin",
+ "file": "will_acta-et-scripta-de-controversiis-ecclesiae-graecae-et-latinae-saec-xi-grc-lat_1861.txt",
+ "title": "Documents of the eleventh-century quarrel between Rome and Constantinople: the Latin side (Will's edition)",
+ "row_ids": [
+  "will_acta-et-scripta-de-controversiis-ecclesiae-graecae-et-latinae-saec-xi-grc-lat_1861--acta-et-scripta-de-controversiis-saec-xi-will-1861-the-latin"
+ ],
+ "work_lines": [
+  5236,
+  16726
+ ],
+ "in_brief": "Latin papal letters, Cardinal Humbert's writings and the legates' 1054 excommunication, printed by Will with Greek documents among them. They argue Rome's case against Constantinople, often fiercely. Read their accusations as accusations, and check the damaged scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Latin side of Will's collection holds letters in Pope Leo IX's name, Cardinal Humbert's dialogue and reply, an account of the legation, and two excommunications.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1531,
+     "words": "Leonis IX epistola ad Michaelem Cerularium"
+    },
+    {
+     "line": 1534,
+     "words": "Humberti cardinalis dialogus"
+    },
+    {
+     "line": 1539,
+     "words": "Excommunicatio, qua feriuntur Michael Cerularius"
+    },
+    {
+     "line": 1538,
+     "words": "Humberti brev. et succ. commemoratio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The main excommunication speaks in the names of Humbert, cardinal bishop, Peter, archbishop of Amalfi, and Frederick, deacon and chancellor, the Roman legates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14969,
+     "words": "Humbertus, Dei gratia cardinalis epi-"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Who wrote the reply to Nicetas is disputed. Will reports that some give it to the chancellor Frederick, following Wibert; Will argues it is Humbert's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13142,
+     "words": "De auctore hujus libelli etiam nunc diverse sentiunt"
+    },
+    {
+     "line": 13149,
+     "words": "Ut jam supra ostendimus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Will dates Leo's first letter to Michael and Leo of Ochrid to 1053. He argues the legates left only in 1054, against a French literary history that has them leave late in 1053.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5269,
+     "words": "datum etiam ad a. 1053"
+    },
+    {
+     "line": 4114,
+     "words": "legatos Romanos anno demum 1054"
+    },
+    {
+     "line": 4105,
+     "words": "legationem exeunte anno 1053"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Will's account: in 1053 Leo of Ochrid wrote against Latin practice, urged on by Michael Cerularius, who had Latin churches in the East closed; Leo IX answered.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4052,
+     "words": "instigante Michaéle Caerulario, patriarcha Constantinopolitano"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The pieces address Michael Cerularius, Leo of Ochrid, the emperor Constantine Monomachus, the monk Nicetas and Peter of Antioch; the longer excommunication addresses all sons of the Catholic church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7557,
+     "words": "Leo episcopus, servus servorum Dei"
+    },
+    {
+     "line": 7932,
+     "words": "Leo episcopus, servus servorum Dei"
+    },
+    {
+     "line": 16340,
+     "words": "EPISTOLA AD PETRUM EPISCOPUM ANTIOCHENUM"
+    },
+    {
+     "line": 14972,
+     "words": "omnibus catholicae ec-"
+    },
+    {
+     "line": 14752,
+     "words": "Tu vero, miserrime Niceta"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are Roman texts. They argue for Rome's first place and treat the Constantinople party's objections as arrogance and heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14975,
+     "words": "prima et apostolica sedes"
+    },
+    {
+     "line": 8047,
+     "words": "qua te universalem patriarcham jactas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Leo's first letter quotes at length a grant of power to the pope that it attributes to the emperor Constantine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6016,
+     "words": "Silvestrum non solum imperiali potestate"
+    },
+    {
+     "line": 6119,
+     "words": "princeps in jam dicto privilegio"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Will says that the Constantine grant Leo quotes is spurious, and that this was recognised only in the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6160,
+     "words": "has literas spurias esse demum saeculo XV"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The sentence's list of Greek errors is the legates' accusation against opponents, matching them to old heresies. It is not a neutral description of Eastern practice.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14975,
+     "words": "sed insuper ad episcopatum promovent; sicut"
+    },
+    {
+     "line": 15029,
+     "words": "Michaél abusivus patriarcha neophytus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Will rates the legates' account careful and truthful even where Michael Cerularius reports things differently. That is the 1861 editor's judgment.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14788,
+     "words": "omnibus enim partibus hoc scriptum diligentiam et veritatem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The pieces on the Latin side are printed in Latin. The legates' account says their writings against the Greeks were put into Greek by the emperor's order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14820,
+     "words": "imperatoris in Graecum fuere translata"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "For Humbert's dialogue Will followed Baronius's printing from a Vatican manuscript, correcting it from Canisius's edition where it seemed corrupt or defective.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8328,
+     "words": "editus est et eodice Vaticano a Baronio"
+    },
+    {
+     "line": 8328,
+     "words": "Hic dialogus editus est"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Cornelius Will edited the collection, printed by Elwert at Leipzig and Marburg in 1861, with variant readings and notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1204,
+     "words": "EX PROBATISSIMIS LIBRIS"
+    },
+    {
+     "line": 3,
+     "words": "N. G. Elwert, MDCCCLXI"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The machine-read text is only fair: two-column pages, footnotes and Greek are often mixed or garbled. Check wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The legates' account says they laid the sentence on Hagia Sophia's altar on XVII Kal. Augusti. Will reckons this as 16 July.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14825,
+     "words": "praefati nuntii XVII Kal"
+    },
+    {
+     "line": 16295,
+     "words": "i. e. XVI. die mensisJulii"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "For where each letter was written: the letters' headings, Will's notes to them and prolegomena lines 4040-4140"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peter's see and its claim to teach",
+   "ref": "Leo IX to Michael and Leo of Ochrid, around chapters V-VII",
+   "lines": [
+    5545,
+    5668
+   ],
+   "anchor": {
+    "line": 5581,
+    "words": "tu es Petrus, et super"
+   },
+   "speaker": "Letter in Pope Leo IX's name",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The letter argues that Christ built the church on himself and on Peter, and prayed that Peter's faith, held at Rome, would not fail.",
+   "limit": "One side's claim for Rome, in a polemical letter. The page is in two columns and the scan interleaves them."
+  },
+  {
+   "id": "p2",
+   "label": "The grant attributed to Constantine",
+   "ref": "Leo IX to Michael and Leo of Ochrid",
+   "lines": [
+    5990,
+    6345
+   ],
+   "anchor": {
+    "line": 6015,
+    "words": "apostolo in Romana sede pontifices"
+   },
+   "speaker": "Letter in Pope Leo IX's name, quoting a document",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The letter says Constantine gave the popes imperial dignity and primacy over Alexandria, Antioch, Jerusalem, Constantinople and all churches.",
+   "limit": "The quoted grant is spurious, as the editor notes. It shows what the letter appealed to, not what Constantine did."
+  },
+  {
+   "id": "p3",
+   "label": "Against the title 'universal patriarch'",
+   "ref": "Leo IX to Michael Cerularius",
+   "lines": [
+    7921,
+    8100
+   ],
+   "anchor": {
+    "line": 8047,
+    "words": "qua te universalem patriarcham jactas"
+   },
+   "speaker": "Letter in Pope Leo IX's name",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The letter rebukes Michael for trying to subject Alexandria and Antioch and for calling himself universal patriarch.",
+   "limit": "The charges rest partly on rumour the letter itself mentions. Michael's own letter to Leo is lost, Will says."
+  },
+  {
+   "id": "p4",
+   "label": "Leo to Peter of Antioch on Rome and Antioch",
+   "ref": "Leo IX to Peter of Antioch",
+   "lines": [
+    16336,
+    16520
+   ],
+   "anchor": {
+    "line": 16403,
+    "words": "electione cleri et populi"
+   },
+   "speaker": "Letter in Pope Leo IX's name",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "The letter welcomes Peter's report of election by clergy and people, sets Rome as head over all churches, and urges him to defend Antioch's third place.",
+   "limit": "A courteous letter from Rome's side. It shows how Rome described its own authority and Antioch's standing, not how Antioch received it."
+  },
+  {
+   "id": "p5",
+   "label": "Opening of the dialogue: unleavened bread and the Sabbath",
+   "ref": "Humbert, Dialogue, chapters I-VI",
+   "lines": [
+    8316,
+    8855
+   ],
+   "anchor": {
+    "line": 8403,
+    "words": "de azymis et sabbatis"
+   },
+   "speaker": "Humbert, with the opponent's words set as a second speaker",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Humbert denies that Latins share with Jews by unleavened bread and the Sabbath. Latins, he says, work and fast on Saturday and rejoice on Sunday; it is the Greeks who keep Saturday like Jews.",
+   "limit": "The 'Constantinopolitan' speaker's lines are quoted to be refuted, within Humbert's own dialogue. What he says of Greek and Jewish practice is a polemicist's account."
+  },
+  {
+   "id": "p6",
+   "label": "Married clergy: the Roman rule against Nicetas",
+   "ref": "Humbert, reply to Nicetas, chapters XXV-XXXIII",
+   "lines": [
+    14372,
+    14762
+   ],
+   "anchor": {
+    "line": 14378,
+    "words": "verse defendi adulteria potius"
+   },
+   "speaker": "Humbert (Will's attribution), answering Nicetas",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The reply says Roman subdeacons and higher clergy must vow continence, keeping but not sleeping with wives, while lower clerics may marry.",
+   "limit": "A heated polemic. Its account of Greek practice and of Nicetas is an opponent's, and its insults are not evidence."
+  },
+  {
+   "id": "p7",
+   "label": "The legates' account: the sentence laid on the altar",
+   "ref": "Brief account of the legation",
+   "lines": [
+    14769,
+    14962
+   ],
+   "anchor": {
+    "line": 14875,
+    "words": "chartam. excommunicationis super"
+   },
+   "speaker": "The legates' account (Humbert's, in Will's view)",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "The legates say Nicetas's tract was burned at the emperor's order; Michael refused to meet them, so they laid the excommunication on Hagia Sophia's altar. The emperor later forbade a council without him.",
+   "limit": "The legates' own version of their conduct. Michael and his synod gave a different one."
+  },
+  {
+   "id": "p8",
+   "label": "The two sentences of excommunication",
+   "ref": "Excommunicatio and Alia excommunicatio",
+   "lines": [
+    14962,
+    15086
+   ],
+   "anchor": {
+    "line": 15058,
+    "words": "Quicunque fidei sanctae Romanae"
+   },
+   "speaker": "The Roman legates",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The legates condemn Michael, Leo of Ochrid and their followers unless they repent; a second formula anathematizes whoever persists in opposing Rome's faith and sacrifice.",
+   "limit": "The legates' own sentence. The longer one calls the city orthodox as regards the empire's pillars and its honoured citizens, while condemning Michael and those who follow him."
+  }
+ ]
+}

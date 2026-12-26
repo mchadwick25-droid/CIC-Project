@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "allen-william-true-sincere-and-modest-defence-v1-1/a-true-sincere-and-modest-defence-of-english-catholics-1584",
+ "file": "allen-william_true-sincere-and-modest-defence-v1_1914.txt",
+ "title": "Allen's Defence of English Catholics (1584), Volume I",
+ "row_ids": [
+  "allen-william_true-sincere-and-modest-defence-v1_1914--a-true-sincere-and-modest-defence-of-english-catholics-1584-vol-i-pref",
+  "allen-william_true-sincere-and-modest-defence-v1_1914--a-true-sincere-and-modest-defence-of-english-catholics-1584-vol-i-pref-2"
+ ],
+ "work_lines": [
+  363,
+  4516
+ ],
+ "in_brief": "William Allen answers an anonymous pamphlet defending England's treatment of Catholics, arguing that they die for religion, not treason. He lists cases, tortures and questions put to prisoners. He also defends Queen Mary's burning of Protestants and the Church's power to judge and depose princes. This volume holds a preface and four chapters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This 1914 reprint gives the work to William Allen. Its editor says the 1584 original it follows bears no author's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "BY WILLIAM ALLEN"
+    },
+    {
+     "line": 290,
+     "words": "THE text from which this edition is reprinted bears"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1914 editor says the original bears no date but appeared in 1584. Cardinal Bourne's preface says Allen wrote the treatise at Rheims in that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "Rheims, and it was there that, in 1584, he wrote"
+    },
+    {
+     "line": 290,
+     "words": "THE text from which this edition is reprinted bears"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Allen answers a pamphlet, 'The Execution of Justice', which defended England's proceedings against Catholics and accused those at home and abroad.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "late pamphlet, entitled \" The Execution"
+    },
+    {
+     "line": 403,
+     "words": "of the said book) our 'more particular"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Bourne says the pamphlet Allen answers appeared anonymously but is known to be by William Cecil, Lord Burghley, Elizabeth's principal minister.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "The tract was issued anonymously, but"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Allen asks a hearing from the whole Church and Christian world and from rulers at home and elsewhere, and trusts readers, Catholic or Protestant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "which audience we crave with tears of the"
+    },
+    {
+     "line": 482,
+     "words": "we trust in the reader's equity, be he"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He speaks as one side of the quarrel, for Catholic brethren dead and alive, at home and in banishment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "in the behalf of our Catholic brethren"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an apology. Allen names ancient apologies by Justin, Tertullian, Athanasius, Hilary and others as his model of modest writing to persecuting princes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "We have in this case examples enough of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "His stated aims include honouring martyrs, seeking the sympathy and prayers of Catholics abroad, and clearing the dead and their fellows of treason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 546,
+     "words": "Secondly, we set forth these things for the"
+    },
+    {
+     "line": 556,
+     "words": "Thirdly, we do it to communicate our"
+    },
+    {
+     "line": 570,
+     "words": "Finally, we are forced to publish these things"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "This first volume has a preface and four chapters: religion punished as treason, Campion's innocence, the complaint of persecution, and answers about Pius V's bull.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "THAT MANY PRIESTS AND OTHER CATHOLICS IN"
+    },
+    {
+     "line": 330,
+     "words": "THAT FATHER CAMPION AND THE REST OF THE"
+    },
+    {
+     "line": 2111,
+     "words": "That we now have great cause to complain of"
+    },
+    {
+     "line": 3168,
+     "words": "That our priests and Catholic brethren have behaved"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The 1914 editor modernised the spelling, changed some punctuation and left out the marginal notes and headings. He warns that printing and author's manuscript differ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "original edition which appeared in 1584. It has"
+    },
+    {
+     "line": 295,
+     "words": "is well known that the printed version by no means"
+    },
+    {
+     "line": 300,
+     "words": "The marginal notes and headings have"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The reprint is Allen's English prose with some Latin quotations, taken from the 1584 printing with modernised spelling.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "tion; but this has been sparingly done, lest the"
+    },
+    {
+     "line": 683,
+     "words": "we will say with our Saviour : De bono opere"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Allen defends Queen Mary's burning of Protestants as commendable and lawful, while calling Elizabeth's punishment of Catholics unjust and impious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2133,
+     "words": "and such other circumstances ; whereby we"
+    },
+    {
+     "line": 2175,
+     "words": "On the other side, Queen Mary against the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Allen holds that a prince who leaves the faith may be resisted and deposed, once the Church has judged, and denies that this opinion is treason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4357,
+     "words": "kings do reign. Catholics therefore (as you see)"
+    },
+    {
+     "line": 3741,
+     "words": "This is the only"
+    },
+    {
+     "line": 4480,
+     "words": "ants agreeing that princes may for some causes, and"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Allen says only Sanders and Bristow broke the moderation others kept about the bull of excommunication; he will neither defend nor reprove them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3408,
+     "words": "persons of our nation, two only learned men of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Cardinal Bourne's preface, dated November 1913, is not Allen's. It uses the book to argue against the claim, made in his own day, that the Church of England continues the earlier Catholic Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "day, is the light thrown upon the"
+    },
+    {
+     "line": 280,
+     "words": "FRANCIS CARDINAL BOURNE"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Chapter I names Catholics put to death under new statutes and tells how prisoners were racked and questioned about Masses, confessions and books, to show they suffered for religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 736,
+     "words": "And herein to deal particularly and plainly, we"
+    },
+    {
+     "line": 1097,
+     "words": "And the place serveth here to say somewhat of"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Allen answers, and how he means to write",
+   "ref": "Preface to the Reader",
+   "lines": [
+    363,
+    694
+   ],
+   "anchor": {
+    "line": 546,
+    "words": "Secondly, we set forth these things for the"
+   },
+   "speaker": "Allen",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "What Catholics were accused of, as Allen answers it, and his stated aims: England's honour, the memory of the martyrs, an appeal to Catholics abroad, and a defence against the treason charge.",
+   "limit": "A party to the quarrel describing his own motives; his promise of modesty is followed by sharp language about opponents."
+  },
+  {
+   "id": "p2",
+   "label": "Named Catholics put to death under new statutes",
+   "ref": "Chapter I",
+   "lines": [
+    722,
+    861
+   ],
+   "anchor": {
+    "line": 725,
+    "words": "demned and executed, for mere matter of Religion,"
+   },
+   "speaker": "Allen",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "Allen's list of cases, from Mayne and Sherwood to priests at York, with the act each was condemned for, to show religion was made treason.",
+   "limit": "An advocate's account of the trials, not the court records; the government's case appears only as Allen reports it to refute it."
+  },
+  {
+   "id": "p3",
+   "label": "The Queen's title over the Church and the oath",
+   "ref": "Chapter I",
+   "lines": [
+    863,
+    1082
+   ],
+   "anchor": {
+    "line": 932,
+    "words": "For which cause, and for that they had an"
+   },
+   "speaker": "Allen, quoting John Body and words spoken to Body and Slade at their deaths",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Slade and Body die refusing the royal supremacy; Allen then argues that 'Supreme Governor' claims the same power as 'Supreme Head' and confuses king with priest.",
+   "limit": "A Catholic reading of the title and oath; the words at the executions come from a printed pamphlet as Allen quotes it."
+  },
+  {
+   "id": "p4",
+   "label": "What prisoners were racked to disclose",
+   "ref": "Chapter I",
+   "lines": [
+    1097,
+    1370
+   ],
+   "anchor": {
+    "line": 1098,
+    "words": "the cause also of their racking of Catholics, which"
+   },
+   "speaker": "Allen, quoting the libel and Thomas Cottam",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Allen lists what he says prisoners were asked under torture: about Masses, confessions, books and those who sheltered priests. He describes what named prisoners suffered, to deny that torture touched only treason.",
+   "limit": "Catholic testimony gathered by an advocate abroad; it answers the government's denial and gives that side only as quoted."
+  },
+  {
+   "id": "p5",
+   "label": "Why Mary's burnings differ from Elizabeth's executions",
+   "ref": "Chapter III",
+   "lines": [
+    2118,
+    2243
+   ],
+   "anchor": {
+    "line": 2175,
+    "words": "On the other side, Queen Mary against the"
+   },
+   "speaker": "Allen",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Allen argues that Mary applied ancient laws against heretics, while Catholics suffer for their forefathers' faith. He adds that people raised as Protestants may be forced back to the Catholic Church.",
+   "limit": "One Catholic leader's justification of putting heretics to death; it shows how he argued it, not that Protestants or all Catholics agreed."
+  },
+  {
+   "id": "p6",
+   "label": "The questions put to Catholics about the bull",
+   "ref": "Chapter IV",
+   "lines": [
+    3256,
+    3333
+   ],
+   "anchor": {
+    "line": 3279,
+    "words": "Whether the Bull of Pius V. against the Queen's"
+   },
+   "speaker": "Allen, setting out the examiners' questions",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The six questions on the bull, the Queen's lawfulness, papal deposing power and invasion, and Allen's complaint that men die for inward opinions.",
+   "limit": "The questions as Allen reports them 'in effect'; the complaint about them is his."
+  },
+  {
+   "id": "p7",
+   "label": "How the accused priests answered",
+   "ref": "Chapter IV",
+   "lines": [
+    3594,
+    3700
+   ],
+   "anchor": {
+    "line": 3596,
+    "words": "show of honesty, fidelity, and innocency. One (as"
+   },
+   "speaker": "Allen, summarising the prisoners' answers",
+   "questions": [],
+   "establishes": "Answers ranged from declining as a matter for the schools, to saying a Pope may err in fact, to promising prayer for peace if war came.",
+   "limit": "Allen's summary, chosen to show the prisoners' loyalty; most speakers are not named."
+  },
+  {
+   "id": "p8",
+   "label": "May a prince be resisted for religion?",
+   "ref": "Chapter IV, end of the volume",
+   "lines": [
+    4322,
+    4495
+   ],
+   "anchor": {
+    "line": 4357,
+    "words": "kings do reign. Catholics therefore (as you see)"
+   },
+   "speaker": "Allen, quoting Aquinas, Toledo and the Lateran council",
+   "questions": [
+    "C6.S2",
+    "C9.S6"
+   ],
+   "establishes": "Allen says Catholics agree with Protestants that princes may be deposed for religion, but leave the judgment to the Church and Pope, and cites authorities.",
+   "limit": "Allen's case for a disputed power, at the end of this volume; it should be read beside his claims of the Catholics' obedience."
+  }
+ ]
+}

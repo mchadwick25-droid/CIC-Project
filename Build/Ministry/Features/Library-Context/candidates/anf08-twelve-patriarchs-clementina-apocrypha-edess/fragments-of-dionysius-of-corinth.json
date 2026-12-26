@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-dionysius-of-corinth",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragments of the letters of Dionysius of Corinth",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-dionysius-of-corinth"
+ ],
+ "work_lines": [
+  71716,
+  71788
+ ],
+ "in_brief": "Four extracts from the letters of Dionysius, bishop of Corinth, kept by Eusebius. They praise the Roman church's generosity, mention reading Clement's letter, link Peter and Paul to Rome and Corinth, and complain that his letters were tampered with.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Dionysius was bishop of Corinth and wrote letters to several churches, among them Sparta, Athens, Nicomedia and Rome.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40057,
+     "words": "bishop of the church of Corinth"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40061,
+     "words": "Lacedæmonians, another To the Athenians"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American editor gives about 170; McGiffert notes that Soter, to whom the Roman letter was addressed, was bishop from about 167 to 175.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71718,
+     "words": "170.] Eusebius is almost"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24945,
+     "words": "Soter was bishop from about 167 to 175"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The fragments are headed as from a letter to the Roman church; Eusebius says it was addressed to Soter, its bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71744,
+     "words": "Fragments from a Letter to the Roman"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25082,
+     "words": "There is extant also another"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The letter answers a letter from Rome, read on the Lord's day, and praises Rome's continued gifts to churches in need.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71765,
+     "words": "We passed this holy Lord’s day, in which we read"
+    },
+    {
+     "line": 71756,
+     "words": "the resources which ye have sent from the beginning"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are extracts from church letters that Eusebius calls catholic epistles.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24962,
+     "words": "in the catholic epistles which he"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The fragments survive because Eusebius quoted them; McGiffert says none of the letters is extant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71719,
+     "words": "is almost diffuse in what he tells us"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24925,
+     "words": "None of these epistles are now"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The headnote cites Eusebius book 4, chapter 24; in the Eusebius translation held here the chapter is 23, and the third extract's matter appears in book 2.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71720,
+     "words": "cap. 24, from which these Fragments are collected."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24924,
+     "words": "and the Epistles which he wrote."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14078,
+     "words": "And that they both suffered"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The third extract is uncertain in wording: this translation says both apostles \"went\" to Corinth, noting that manuscripts read \"planted\", and calls the text corrupt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71773,
+     "words": "that of the Romans and that of the Corinthians"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14084,
+     "words": "For both of them planted and likewise taught us"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "McGiffert holds that Dionysius is almost certainly wrong about Peter working in Corinth, and that Paul alone founded that church.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14085,
+     "words": "Whatever may be the truth of Dionysius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Eusebius reports that Pinytus of Cnossus, urged by Dionysius not to impose a heavy rule of chastity, replied asking him for more solid teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25055,
+     "words": "Among these is inserted also"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25072,
+     "words": "Pinytus, replying to this"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He writes as a church leader warning against heretics: Eusebius says he attacked Marcion and told Crete to guard against heretical errors.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25005,
+     "words": "in which he attacks the heresy of Marcion"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25016,
+     "words": "warns them to be on their guard"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The English here is Pratten's translation from the collection called Remains of the Second and Third Centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69915,
+     "words": "[Translated by the Rev. B. P."
+    },
+    {
+     "line": 69929,
+     "words": "Fragments of the Second and Third Centuries are grouped"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Eusebius says Dionysius told churches in Pontus to receive back those who return after any fall. McGiffert notes that Harnack doubts this report, and himself calls the doubt unwarranted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25033,
+     "words": "commands them to receive those who"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25044,
+     "words": "throws doubt upon the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "McGiffert sees in the complaint about corrupting the Lord's writings a probable, though not exclusive, reference to Marcion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25127,
+     "words": "probable, though not exclusive, reference to Marcion"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "lines 71716-71788 and npnf201 lines 24958-25139"
+  },
+  {
+   "field": "place",
+   "looked_in": "lines 71716-71788; npnf201 lines 24958-25139, which give his see but do not say where each letter was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rome's gifts to poorer churches",
+   "ref": "Letter to the Romans, fragment I",
+   "lines": [
+    71744,
+    71760
+   ],
+   "anchor": {
+    "line": 71749,
+    "words": "ways, and to send resources to many churches"
+   },
+   "speaker": "Dionysius, writing to the Roman church",
+   "questions": [
+    "C10.S4",
+    "C6.S2"
+   ],
+   "establishes": "A Corinthian bishop praises Rome's custom of sending help to many churches and to brethren in the mines, which bishop Soter increased.",
+   "limit": "One grateful recipient's praise; it shows a practice of giving, not Roman authority over other churches."
+  },
+  {
+   "id": "p2",
+   "label": "Reading Clement's letter on the Lord's day",
+   "ref": "Fragment II",
+   "lines": [
+    71761,
+    71768
+   ],
+   "anchor": {
+    "line": 71765,
+    "words": "We passed this holy Lord’s day, in which we read"
+   },
+   "speaker": "Dionysius, writing to the Roman church",
+   "questions": [
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "In Corinth a letter from Rome was read on the Lord's day and would be read again, as was the earlier one written through Clement.",
+   "limit": "It shows repeated reading for admonition in one church; it does not call either letter scripture."
+  },
+  {
+   "id": "p3",
+   "label": "Peter and Paul at Corinth and Rome",
+   "ref": "Fragment III",
+   "lines": [
+    71769,
+    71777
+   ],
+   "anchor": {
+    "line": 71772,
+    "words": "that were planted by Peter and Paul"
+   },
+   "speaker": "Dionysius, writing to the Roman church",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "By about 170 one bishop of Corinth says Peter and Paul planted the churches of Rome and Corinth, taught in both places, and suffered martyrdom at the same time.",
+   "limit": "One bishop's report of earlier events. The translator calls the text corrupt, and McGiffert rejects the claim that Peter worked in Corinth."
+  },
+  {
+   "id": "p4",
+   "label": "His letters tampered with",
+   "ref": "Fragment IV",
+   "lines": [
+    71778,
+    71787
+   ],
+   "anchor": {
+    "line": 71783,
+    "words": "to write. And these letters the apostles of the devil"
+   },
+   "speaker": "Dionysius",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Dionysius complains that people he calls apostles of the devil cut and added to his letters, and says it is no wonder some also tried to corrupt the Lord's writings.",
+   "limit": "His own complaint; it does not name who altered them or show the altered copies."
+  },
+  {
+   "id": "p5",
+   "label": "What else his letters covered",
+   "ref": "American editor's headnote",
+   "lines": [
+    71718,
+    71743
+   ],
+   "anchor": {
+    "line": 71736,
+    "words": "rules regarding marriage, its purity and sanctity."
+   },
+   "speaker": "The American editor, summarising Eusebius",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "The other letters, as summarised, dealt with Marcion, heresy, marriage and purity, and tenderness to penitent lapsers and backsliders.",
+   "limit": "A later editor's summary of Eusebius's summary, not Dionysius's words."
+  }
+ ]
+}

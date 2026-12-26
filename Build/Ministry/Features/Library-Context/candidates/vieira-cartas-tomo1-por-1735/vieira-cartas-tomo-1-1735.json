@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "vieira-cartas-tomo1-por-1735/vieira-cartas-tomo-1-1735",
+ "file": "vieira_cartas-tomo1-por_1735.txt",
+ "title": "Letters of António Vieira, volume one (Lisbon, 1735)",
+ "row_ids": [
+  "vieira_cartas-tomo1-por_1735--vieira-cartas-tomo-1"
+ ],
+ "work_lines": [
+  156,
+  16411
+ ],
+ "in_brief": "Letters by the Jesuit António Vieira, dated 1647 to 1674, to the king, the prince, ministers and noblemen. Some report on Maranhão and the enslaving of Indians; others are from Coimbra and Rome. The prologue says a few letters were held back, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters of António Vieira, a Jesuit. The 1735 editors print his name on the title page, and letters close with his signature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "P. ANTÓNIO VIEYRA da Companhia de JESU"
+    },
+    {
+     "line": 934,
+     "words": "António Vieyra."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's letters run from one dated at Dover, September 1647, to one dated at Rome, June 1674. Several printed dates are damaged in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 930,
+     "words": "Douvres 30, de Setembro de 1647."
+    },
+    {
+     "line": 16402,
+     "words": "Roma 3. de Junho de tá74'"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "In a December letter, placed among those of the 1660s, Vieira calls Coimbra a second prison, to which he had been sent for faults he says he does not know.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5079,
+     "words": "com os rigores defte fegundo cárcere de"
+    },
+    {
+     "line": 5081,
+     "words": "por que culpas."
+    },
+    {
+     "line": 5121,
+     "words": "d£^ Dezembro^ de"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Recipients in this volume include the king, the prince, court ministers, Rodrigo de Menezes and the Marquês de Gouvea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 887,
+     "words": "A certo Miniftro da Corte"
+    },
+    {
+     "line": 1897,
+     "words": "CARTA IX. A ElRey"
+    },
+    {
+     "line": 1310,
+     "words": "Ao Príncipe 2). Theodq^oi"
+    },
+    {
+     "line": 5394,
+     "words": "CARTA XXIII. AT>^ Rodrigo de Menezes."
+    },
+    {
+     "line": 4930,
+     "words": "CARTA XIX. Ao Marquês de Gouvea."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The long letter of 1653 from Maranhão says the king charged Vieira with converting the unbaptised peoples there, so he must report the spiritual neglect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1904,
+     "words": "COMO V. Mageftade foy fervido"
+    },
+    {
+     "line": 1909,
+     "words": "obrigação , e à da conciencia,"
+    },
+    {
+     "line": 2425,
+     "words": "nhão 20. de Mayo de 1653."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The 1735 prologue wants letters in the middle style, natural and neither lofty nor low, and, setting aside sacred letters and the Fathers', ranks Vieira's as the best surviving from the most learned writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "por iíío he o eftilo chamado médio"
+    },
+    {
+     "line": 216,
+     "words": "as fagradas , que a fé"
+    },
+    {
+     "line": 222,
+     "words": "nio Vieyra as melhores entre"
+    },
+    {
+     "line": 223,
+     "words": "mais eruditos, porque"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Besides long reports to the king on Maranhão and the captivity of Indians, the volume holds shorter letters with news of war and courts, and of Vieira's own health.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1897,
+     "words": "CARTA IX. A ElRey"
+    },
+    {
+     "line": 4950,
+     "words": "Na mefma carta vem o paragrafo"
+    },
+    {
+     "line": 2076,
+     "words": "dios. Os que vivem emcaza dos"
+    },
+    {
+     "line": 5066,
+     "words": "como tenho dito a V. Se"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Vieira writes as a party to the quarrels he reports: a missionary naming those who obstruct the Jesuits, while saying he writes without passion or hatred.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2647,
+     "words": "<lo o que digo , Senhor , he fem payxaÕ , nem"
+    },
+    {
+     "line": 4160,
+     "words": "ficadas encorremos no ódio , e períegUH"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters are in Portuguese. This scan reads the old long s as f, so \"deste\", for example, appears as \"defte\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1917,
+     "words": "Os moradores defte novo mundo"
+    },
+    {
+     "line": 2482,
+     "words": "confeífey huma pobre mulher"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is volume one, printed at Lisbon in 1735. Its prologue says the Count of Ericeira began the collection and that more volumes are to follow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "TOMO PRIMEIRO."
+    },
+    {
+     "line": 80,
+     "words": "LISBOA OCCIDENTAL,"
+    },
+    {
+     "line": 82,
+     "words": "Congregação do Oratório. M.DCC.XXXV,"
+    },
+    {
+     "line": 163,
+     "words": "A efte primeiro volume"
+    },
+    {
+     "line": 176,
+     "words": "ticipar ao Conde da Ericeira , que principiou"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The prologue says the letters were faithfully copied from the originals. Few were left out, and fewer passages, only where their secrets were still sensitive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "António Vieyra, quefielrríente fe"
+    },
+    {
+     "line": 289,
+     "words": "admiráveis producções. Poucas faõ as cartas,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The prologue says letters are grouped by correspondent, in date order within each group. The volume as a whole is not in strict date order or sorted by subject.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "tâspela ordem rigorofaj e Chronologka, em"
+    },
+    {
+     "line": 273,
+     "words": "vaõ feparadas , fe percebem melhor ,"
+    },
+    {
+     "line": 275,
+     "words": "bém as naõ dividi por matérias ,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The prologue ranks Vieira beside or above Cicero. That is the editors' admiring view and no test of what the letters report.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "Padre António Vieyra a Marco Tullio na"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Running page headings and many misread letters break the sense in places. Check quotations against page images, especially dates and names.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3969,
+     "words": "fe cSTiliiidades, Quando .im^FW"
+    },
+    {
+     "line": 16404,
+     "words": "3. de Junho de tá74'"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The Count of Ericeira dedicated the volume to Cardinal Nuno da Cunha, the Inquisitor General. It also prints the Holy Office's licences, so it reached print through official review.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "Inquifidor Geral"
+    },
+    {
+     "line": 147,
+     "words": "Conde de Ericeyra"
+    },
+    {
+     "line": 339,
+     "words": "do Santo OlEcio."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Maranhão without priests; Indians baptised without understanding",
+   "ref": "Letter IX, to the king, 1653, first part",
+   "lines": [
+    1897,
+    2072
+   ],
+   "anchor": {
+    "line": 2023,
+    "words": "e baptifmo de Ghriílãos , muitos o receberão fem"
+   },
+   "speaker": "Vieira, writing to the king",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Vieira reports settlers lacking priests and sacraments, and many Indians dying unbaptised or baptised without knowing what they received; he asks for religious who learn the language.",
+   "limit": "A missionary's case to the crown for more priests. It is his view of conditions, not a count of them."
+  },
+  {
+   "id": "p2",
+   "label": "Unjust captivity of Indians and his proposed remedies",
+   "ref": "Letter IX, to the king, 1653, second part",
+   "lines": [
+    2073,
+    2431
+   ],
+   "anchor": {
+    "line": 2076,
+    "words": "dios. Os que vivem emcaza dos"
+   },
+   "speaker": "Vieira, writing to the king",
+   "questions": [
+    "C8.S3",
+    "C4.S6"
+   ],
+   "establishes": "Vieira condemns wrongful enslavement, forced tobacco labour and violence, and proposes examining each captivity. The free should go free, the lawfully captive remain. He says untaught souls there are going to hell.",
+   "limit": "He attacks unjust captivity while accepting some captivity as lawful. It does not show him rejecting slavery as such."
+  },
+  {
+   "id": "p3",
+   "label": "One governor or two; forced tobacco work; a mother's grief",
+   "ref": "Letter X, to the king",
+   "lines": [
+    2439,
+    2692
+   ],
+   "anchor": {
+    "line": 2482,
+    "words": "tas confeífey huma pobre mulher das que"
+   },
+   "speaker": "Vieira, answering the king's question",
+   "questions": [
+    "C8.S3",
+    "C10.S4"
+   ],
+   "establishes": "Vieira says one thief governing is a lesser evil than two, describes Indians forced into tobacco work, and reports a poor woman, a settler from the islands, who lost five children to hunger and neglect.",
+   "limit": "Advocacy with vivid cases. The officials' names are printed as \"N.\", and they do not answer here."
+  },
+  {
+   "id": "p4",
+   "label": "Freed or enslaved: brothers brought down by different hands",
+   "ref": "Letter XIV, to the king, from Pará",
+   "lines": [
+    3882,
+    4166
+   ],
+   "anchor": {
+    "line": 4023,
+    "words": "ro. Haverá oito annos que fe fez huma ea4"
+   },
+   "speaker": "Vieira, reporting to the king",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Vieira says kin of the newly arrived Indians had earlier been taken as slaves by soldiers and another religious, and that Jesuits were hated for defending Indian freedom.",
+   "limit": "Vieira's account of his own order's work, favourable to it. He leaves the other religious's order unnamed, and that man's side is not given here. Lines 3967-3996 are badly damaged in this scan."
+  },
+  {
+   "id": "p5",
+   "label": "Near death, and a second confinement at Coimbra",
+   "ref": "Letter from Coimbra to a correspondent addressed as Senhoria",
+   "lines": [
+    5046,
+    5125
+   ],
+   "anchor": {
+    "line": 5079,
+    "words": "com os rigores defte fegundo cárcere de"
+   },
+   "speaker": "Vieira",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Vieira says he was three times at death's door that year, blames the air, and calls Coimbra a second imprisonment for faults unknown to him.",
+   "limit": "A private letter's account of his health and situation. It does not give the charges or the proceedings."
+  },
+  {
+   "id": "p6",
+   "label": "Reading war news in the light of prophecies",
+   "ref": "Letter XIX, to the Marquês de Gouvea, Coimbra, December 1663",
+   "lines": [
+    4930,
+    5010
+   ],
+   "anchor": {
+    "line": 4990,
+    "words": "ma defconfiança. Tudo fe vay encaminhan*"
+   },
+   "speaker": "Vieira",
+   "questions": [],
+   "establishes": "Vieira passes on rumours from Algiers, Rome and the Turkish war, and says all is moving toward Christendom's chastisement, which prophecies place just before the hoped-for happiness.",
+   "limit": "One letter of rumour and expectation. The news it relays is second-hand. The Algiers prophecy is in a Porto letter he quotes; the reading about Christendom's chastisement is his own."
+  }
+ ]
+}

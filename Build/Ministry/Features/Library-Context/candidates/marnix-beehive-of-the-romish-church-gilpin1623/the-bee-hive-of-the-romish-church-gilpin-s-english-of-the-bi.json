@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "marnix-beehive-of-the-romish-church-gilpin1623/the-bee-hive-of-the-romish-church-gilpin-s-english-of-the-bi",
+ "file": "marnix_beehive-of-the-romish-church_gilpin1623.txt",
+ "title": "The Bee Hive of the Romish Church, the English version of Marnix's satire (1623 printing)",
+ "row_ids": [
+  "marnix_beehive-of-the-romish-church_gilpin1623--the-bee-hive-of-the-romish-church-gilpin-s-english-of-the",
+  "marnix_beehive-of-the-romish-church_gilpin1623--the-bee-hive-of-the-romish-church-gilpin-s-english-of-the-3",
+  "marnix_beehive-of-the-romish-church_gilpin1623--the-bee-hive-of-the-romish-church-gilpin-s-english-of-the-2"
+ ],
+ "work_lines": [
+  10,
+  40514
+ ],
+ "in_brief": "An English version, in a 1623 London printing, of a Dutch satire that pretends to defend the Roman church in order to mock it. It comments on a letter by Gentian Hervet and ends with an allegory of bees. The scan is rough, so check wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A satire that pretends to defend Rome. The 1858 editor of the Dutch original says the author takes that guise while laying bare what he holds to be its shames and absurdities.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 411,
+     "words": "Terwijl hij den schijn"
+    },
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 412,
+     "words": "neemt den roomschen godsdienst"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The speaking voice is a mask: Isaac Rabbotenu of Louvain, a Franciscan brother and licentiate in 'Popish laws'. His praise of Rome is irony, as the 1858 editor's account shows.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 411,
+     "words": "Terwijl hij den schijn"
+    },
+    {
+     "line": 371,
+     "words": "by Isaac Rabbotenu of"
+    },
+    {
+     "line": 699,
+     "words": "mee poore and vnworthie brother of 8."
+    },
+    {
+     "line": 421,
+     "words": "think vpon thenoble,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The held title page names George Gilpin the Elder as English translator; its author line is badly scanned. The 1858 editor names Marnix as author of the Dutch satire.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "Translated into English by George"
+    },
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 411,
+     "words": "Terwijl hij den schijn"
+    },
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 405,
+     "words": "tegen de aanvalleri der Hervormden verdedigde. Marnix ziet in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The dedication to Philip Sidney is signed John Stell, not Gilpin. Stell says the book was translated and printed at his own cost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "booke, translated and printed at my"
+    },
+    {
+     "line": 241,
+     "words": "at commundement, lohn Stell."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The mock dedication to Bishop Sonnius is dated 5 January 1569, the eve of Epiphany; the Dutch text carries the same date.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 940,
+     "words": "King ines, in amo 1569."
+    },
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 1175,
+     "words": "Datum in onse Muscbo, den vijfden Januarij"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This printing is London, John Dawson, 1623. The 1858 editor records the first Dutch edition in 1569.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "Printed by John Dam son. 1623."
+    },
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 506,
+     "words": "De eerste Bijenkorf verscheen in het jaar 1569"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "An English translation. Stell's note to the reader says the book was then in no other tongue but Dutch and English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "Dutch and English, it would increase chol."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The satire takes the form of a commentary on a letter by Doctor Gentian Hervet to those fallen from the Catholic faith, divided into six points.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "pistle of Master Gentian Hara et now"
+    },
+    {
+     "line": 987,
+     "words": "Gentian Haruertys dinided into fox"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Within the fiction, the speaker says Hervet's short letter, issued at Antwerp in French and Flemish and much valued, moved him to expound it at length with proofs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 710,
+     "words": "a smal booke (ct forth in French"
+    },
+    {
+     "line": 742,
+     "words": "ther none or very few prooses our of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Stell offers the English to the Christian reader under Sidney's patronage. Inside the satire the speaker dedicates it to Franciscus Sonnius, bishop of 's-Hertogenbosch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "Io che Reader."
+    },
+    {
+     "line": 199,
+     "words": "booke therefore (right Worshiptul)"
+    },
+    {
+     "line": 397,
+     "words": "holy, profound, and learned"
+    },
+    {
+     "line": 404,
+     "words": "of Shertoghenbosch, health and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "The speaker explains the title: as a bee gathers honey from many flowers, Rome picks from Scripture, councils and decrees whatever best serves her purpose.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 786,
+     "words": "med x, The Bee hue of the Renaish Church,"
+    },
+    {
+     "line": 790,
+     "words": "uerse: So doth not the church of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "After the commentary comes a second part describing the hive, the bees, the honey and the comb, an extended picture of the Roman clergy and their head.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39396,
+     "words": "Nom followeth further"
+    },
+    {
+     "line": 39400,
+     "words": "the Bee hine, and the description of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The 1623 print carries index tables gathered by Abraham Fleming.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4016,
+     "words": "Gathered by Abraham Fleming."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held English is rough black-letter scan text with lost lines and garbled letters. Locate passages here, then check the page image and the Dutch text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "frequent letter substitutions in the black letter"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The 1858 editor says Hervet's letter defended Catholic religion against the Reformed, and that Marnix saw in it the material for demolishing that religion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 405,
+     "words": "tegen de aanvalleri der Hervormden verdedigde. Marnix ziet in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The file header reports that Gilpin's translation was first printed in 1579, and calls this 1623 book a reprint.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Gilpin's translation was first printed in 1579; this is the 1623 reprint"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the satire or the translation was written: title page, dedications and mock dedication, lines 10-950, and the last lines of the file"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A publisher presents the book to Philip Sidney",
+   "ref": "Dedication and note to the reader",
+   "lines": [
+    67,
+    310
+   ],
+   "anchor": {
+    "line": 221,
+    "words": "booke, translated and printed at my"
+   },
+   "speaker": "John Stell",
+   "questions": [],
+   "establishes": "Stell praises the unnamed author, says the book lays Rome's secrets so open that even babes may see them, and asks Sidney's protection; a second note warns readers not to misuse it.",
+   "limit": "A sponsor's recommendation, in earnest and not in the satire's voice. The scan is heavily damaged in the second note."
+  },
+  {
+   "id": "p2",
+   "label": "Mock dedication praising the bishop's inquisition",
+   "ref": "Letter to Franciscus Sonnius",
+   "lines": [
+    394,
+    950
+   ],
+   "anchor": {
+    "line": 667,
+    "words": "blood of those new Euangelistes; In"
+   },
+   "speaker": "The mask Isaac Rabbotenu, ironically",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Under cover of thanks, lists new bishops, inquisitors, gallows, bloodshed and Spaniards brought into the Low Countries, then presents the book as a commentary.",
+   "limit": "Satire. A hostile party tells the events ironically and heatedly; it is no neutral record of the persecution."
+  },
+  {
+   "id": "p3",
+   "label": "Proving that Lutherans and Huguenots ought to be burnt",
+   "ref": "First book, first chapter",
+   "lines": [
+    8370,
+    9130
+   ],
+   "anchor": {
+    "line": 8393,
+    "words": "Wherein is plainly declared that the"
+   },
+   "speaker": "The mock Catholic speaker",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The heading grants that by Scripture they show themselves God's church, yet says they must burn. The chapter argues from their not believing all Rome believes, and lists earlier opponents condemned.",
+   "limit": "Irony throughout: the Catholic case is framed to discredit itself. Do not quote it as a Catholic author's argument."
+  },
+  {
+   "id": "p4",
+   "label": "A church not held within the bounds of Scripture",
+   "ref": "First book, second chapter",
+   "lines": [
+    9134,
+    9519
+   ],
+   "anchor": {
+    "line": 9134,
+    "words": "Koss The second Chapter:"
+   },
+   "speaker": "The mock Catholic speaker",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Claims for Rome, against those who hold to Scripture, power to add to it, take from it and change it, citing the removal of the image commandment.",
+   "limit": "A polemicist's version of the Catholic position, made extreme on purpose. It shows what a Reformed writer attacked."
+  },
+  {
+   "id": "p5",
+   "label": "Purgatory proved from Scripture, in mockery",
+   "ref": "On purgatory",
+   "lines": [
+    21743,
+    21949
+   ],
+   "anchor": {
+    "line": 21790,
+    "words": "tozy: And although out of this it would"
+   },
+   "speaker": "The mock Catholic speaker",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Reads Paul on testing by fire as purgatory, sets aside the Protestant reading as merely literal, and adds further strained proofs.",
+   "limit": "Satirical caricature of the proofs. The scan breaks words often; the chapter runs on beyond these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Images, saints and the charge of idolatry",
+   "ref": "On images",
+   "lines": [
+    29965,
+    30200
+   ],
+   "anchor": {
+    "line": 30077,
+    "words": "ies of the holy churth of Roms"
+   },
+   "speaker": "The mock Catholic speaker, reporting Protestant charges",
+   "questions": [
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "States the charge that Catholics adore images as pagans did, then answers it absurdly, including a tale of a crucifix that spoke to Thomas Aquinas.",
+   "limit": "A Reformed satirist's picture of Catholic devotion. It is no fair statement of what Catholics taught or did."
+  },
+  {
+   "id": "p7",
+   "label": "The bees and their king called Papa",
+   "ref": "Second part, on the bees",
+   "lines": [
+    39800,
+    39906
+   ],
+   "anchor": {
+    "line": 39817,
+    "words": "a king, whom they call Papa, as if one"
+   },
+   "speaker": "The satirist, describing the hive",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Pictures priests as bees and the pope as their king, with a triple crown, a swarm of attendants, and schisms when rival kings arise.",
+   "limit": "Allegory and ridicule, shaped to mock. It is not an account of how the papacy was chosen or governed."
+  }
+ ]
+}

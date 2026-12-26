@@ -1,0 +1,18 @@
+{"file":"carlini_fra-michelino-e-la-sua-eresia-ita-lat_1912.txt","sha256":"1f510d440fc5985e17269c1c5751a30d739363560486e47983abfced851b021f","extractor":"1.0","language":["ita","lat","fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":91230,"covered":0.768,"families":{"heading":{"n":13,"missing":3,"resets":0,"quality":1.0,"clean":1.0,"median_words":4253,"ok":true}},"contents_lines":[[2159,2289],[13219,13238],[13223,13239]]},"sections":[
+["preface",1,"PREFAZIONE",244,789,3600,1,"b1b53e23136d"],
+["introduction",1,"INTRODUZIONE",792,3201,16090,1,"7703b3d61db2"],
+["iii-fra-michelino-eletto-ministro",1,"III. / FRA MICHELINO / ELETTO MINISTRO GENERALE / LE SUE COSTITUZIONI ©",3204,3809,4253,0,"7e9f7fe94c34"],
+["iu-la-rouina-del-partito",1,"IV. / LA ROVINA DEL PARTITO SPIRITUALE ®©",3812,4266,3050,0,"536f952bb2fd"],
+["la-sentenza-perugina",1,"V. / LA SENTENZA PERUGINA ©",4269,4790,3800,0,"0f6d548b6719"],
+["ui-giouanni-xxii-ludouico-il",1,"VI. / GIOVANNI XXII E LUDOVICO IL BAVARO ©",4793,6650,12593,0,"b451a5e0e944"],
+["ix-la-riuolta-fallita",1,"IX. / LA RIVOLTA FALLITA ©",6653,7185,3717,0,"409435145377"],
+["fra-michelino-la-corte-del",1,"X. / FRA MICHELINO / E LA CORTE DEL RE DI NAPOLI \"",7188,8380,8351,0,"dd46f32774c2"],
+["xii-ultima-protesta",1,"XII. / L'ULTIMA PROTESTA ©",8383,8727,2300,0,"66852d7ec8b7"],
+["xii-una-falsa-ritrattazione-attribuita",1,"XII. / UNA FALSA RITRATTAZIONE / ATTRIBUITA A FRA MICHELINO ©",8730,9182,2997,0,"120f6665e3b8"],
+["xiu-michelisti",1,"XIV. / I MICHELISTI ©",9185,9798,4191,0,"7b0bc8e6eb3f"],
+["xu-pouerta-minoritica-fe-pouerta",1,"XV. / POVERTÀ MINORITICA / FE POVERTÀ EVANGELICA",9801,10410,4496,0,"096a471445df"],
+["xui-dottrine-politiche-teologiche",1,"XVI. / DOTTRINE POLITICHE E TEOLOGICHE",10413,11491,7238,0,"c83b9c1fa99d"],
+["xuiii-sua-importanza",1,"XVIII. / SUA IMPORTANZA ©",11494,12226,4971,0,"63114dbe40cc"],
+["appendice-digitized-by-google",1,"APPENDICE / Digitized by Google",12229,13202,8134,0,"dd10451bb8bb"],
+["contents",1,"INDICE",13205,13264,256,1,"a043deac0a2f"]
+]}

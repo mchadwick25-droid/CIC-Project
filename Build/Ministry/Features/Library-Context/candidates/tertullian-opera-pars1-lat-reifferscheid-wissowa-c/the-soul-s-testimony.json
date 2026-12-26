@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/the-soul-s-testimony",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "The Soul's Testimony (Tertullian, De Testimonio Animae)",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--the-soul-s-testimony"
+ ],
+ "work_lines": [
+  8012,
+  8510
+ ],
+ "in_brief": "A short Latin appeal by Tertullian that calls the ordinary, untaught human soul as a witness. Everyday sayings about God, demons and the dead, he argues, show that nature already knows what Christians teach, so every soul stands both accused and a witness to the truth.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Tertullian's, and his On the Flesh of Christ, chapter 12, refers to a short treatise 'which we have written' on the testimony of the soul.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8105,
+     "words": "Quinti Septimi Florentis Tertulliani"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 45627,
+     "words": "reflections are more fully pursued in a short treatise which we have"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Since On the Flesh of Christ refers back to it, it was written before that work.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 45627,
+     "words": "reflections are more fully pursued in a short treatise which we have"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17057,
+     "words": "and the latter preceded the essay on the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Editors of the Ante-Nicene Fathers place it after his Apology, one saying it refers to that work. Kaye's list put it among works whose dating is uncertain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 14732,
+     "words": "As it refers to the Apology, we"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17056,
+     "words": "Now, Tertullian’s <i>Apology</i> preceded"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1153,
+     "words": "IV. <i>Works respecting which nothing certain can"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1182,
+     "words": "36. De Testimonio Animæ."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "His Apology, chapter 17, makes the same point briefly: the soul's common exclamations about God bear witness, and he calls it a soul by nature Christian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 2681,
+     "words": "noble testimony of the soul by nature"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "He says some Christians had already gathered support from pagan philosophers and poets, but that unbelievers ignore even their own teachers when these agree with Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8020,
+     "words": "nonnulli quidem, quibus de pristina litteraLtura"
+    },
+    {
+     "line": 8028,
+     "words": "quidem magistris alias probatissimis atque lectissimis fidem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Because outsiders trust neither their own authors on these points nor Christian books, he says he is calling a new witness, the soul itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8061,
+     "words": "nuant homines, ad quas nemo uenit nisi iam Christianus,"
+    },
+    {
+     "line": 8062,
+     "words": "nouum testimonium aduoco,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a short argument for the faith, cast as a direct address to the soul, which is summoned to give evidence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8064,
+     "words": "consiste in medio,"
+    },
+    {
+     "line": 8081,
+     "words": "a te test^moniun^ flagitant Christiani,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Though it speaks to the soul, it closes by urging a person who is afraid to become a Christian to consult that soul, which suggests non-Christian readers are in view.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8457,
+     "words": "cum enim times fieri"
+    },
+    {
+     "line": 8450,
+     "words": "6. Crede itaque tuis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "A Christian reads pagans' everyday speech as evidence for his faith. The sayings and their meaning come to us through his argument.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8081,
+     "words": "a te test^moniun^ flagitant Christiani,"
+    },
+    {
+     "line": 8492,
+     "words": "omnis anima suo iure proclamat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is written in Latin, and argues that the soul's witness is not confined to Latin or Greek speakers but is shared by all peoples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 8466,
+     "words": "si huic linguae soli aut Graecae"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The Latin is Reifferscheid and Wissowa's 1890 critical edition. An English translation by Thelwall is held in the Ante-Nicene Fathers volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "vol. XX: Q. Sept. Florent. Tertulliani Opera"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 14723,
+     "words": "<h3>The Soul's Testimony</h3>"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 14738,
+     "words": "[Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors list two witnesses for it: the ninth-century Paris manuscript called the Agobardinus and Gagny's printed edition of 1545. They bracket letters no longer readable in the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 547,
+     "words": "IV. De testimonio animae (AB)"
+    },
+    {
+     "line": 489,
+     "words": "A = Parisin. 1622 saec. IX siue Agobardinus."
+    },
+    {
+     "line": 494,
+     "words": "B = editio Ioannis Gangnei Parisina"
+    },
+    {
+     "line": 526,
+     "words": "uncinis textui interpositis includuntur eae litterae, quae in A iam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held Latin is uncorrected scan text with critical notes mixed in. Some words are broken or carry stray letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He calls the simple, unschooled soul, not one trained in schools and libraries. Its everyday words about God, demons and the dead are his evidence, and it ends as both guilty and a witness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8074,
+     "words": "te simplicem et rudem et impolitam"
+    },
+    {
+     "line": 8121,
+     "words": "deus bonus, deus benefacit tua uox est."
+    },
+    {
+     "line": 8493,
+     "words": "merito igitur omnis anima"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Neander and the Ante-Nicene editor place it before Tertullian's turn to Montanism. Kaye, in the list printed in the same volume, puts it among works about which nothing certain can be said.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1071,
+     "words": "13. De Testimonio Animæ."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 14730,
+     "words": "It was written in Orthodoxy"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1182,
+     "words": "36. De Testimonio Animæ."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin text, chapters 1-6, lines 8012-8510, the CSEL preface, lines 93-500, and the Ante-Nicene headnote, lines 14722-14745"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The untaught soul called as witness to God and demons",
+   "ref": "chapters 1-3",
+   "lines": [
+    8012,
+    8225
+   ],
+   "anchor": {
+    "line": 8121,
+    "words": "deus bonus, deus benefacit tua uox est."
+   },
+   "speaker": "Tertullian, addressing the soul and quoting everyday speech",
+   "questions": [
+    "C2.S1",
+    "C2.S6",
+    "C2.S2",
+    "C13.S1",
+    "C11.S3"
+   ],
+   "establishes": "Setting aside philosophers and poets, whom opponents ignore when they agree with Christians, he argues that phrases like 'God sees all' show the soul knows one good God; curses show it knows demons.",
+   "limit": "His interpretation of popular sayings, with his own teaching on the devil. It shows how one Christian argued, not what those speakers meant."
+  },
+  {
+   "id": "p2",
+   "label": "Speech about the dead, and judgement and resurrection",
+   "ref": "chapter 4",
+   "lines": [
+    8227,
+    8342
+   ],
+   "anchor": {
+    "line": 8230,
+    "words": "manere post uitae dispunctionem et, expectare diem iudicii"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S6"
+   ],
+   "establishes": "He states that the dead await judgement, then torment or refreshment, both without end, in restored bodies; he argues funeral speech and fear of death betray some awareness of this.",
+   "limit": "A statement of one writer's teaching, supported by his reading of pagan funeral customs and sayings."
+  },
+  {
+   "id": "p3",
+   "label": "Nature's witness, older than any book",
+   "ref": "chapters 5-6",
+   "lines": [
+    8343,
+    8510
+   ],
+   "anchor": {
+    "line": 8385,
+    "words": "corroboratum taliter sermocinandi, certe prior anima"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He argues the soul spoke these things before there was literature, that nature teaches and God teaches nature, so every soul is both guilty and a witness.",
+   "limit": "An argument for his case, resting also on his claim that the scriptures are older than pagan writings."
+  }
+ ]
+}

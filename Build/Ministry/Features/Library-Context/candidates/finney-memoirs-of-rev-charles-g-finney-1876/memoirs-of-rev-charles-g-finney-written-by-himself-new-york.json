@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "finney-memoirs-of-rev-charles-g-finney-1876/memoirs-of-rev-charles-g-finney-written-by-himself-new-york",
+ "file": "finney_memoirs-of-rev-charles-g-finney_1876.txt",
+ "title": "Charles G. Finney's Memoirs (1876)",
+ "row_ids": [
+  "finney_memoirs-of-rev-charles-g-finney_1876--memoirs-of-rev-charles-g-finney-written-by-himself-new-york"
+ ],
+ "work_lines": [
+  30,
+  20102
+ ],
+ "in_brief": "Finney, writing in old age from memory, tells of his conversion, the revivals he led, the doctrines and methods he used, and the opposition they met. It was printed in 1876, after his death. It is one participant's account and defence.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is Finney's own first-person narrative; a preface signed J. H. F. at Oberlin College says it is given essentially as found, with occasional omissions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "WRITTEN    BY    HIMSELF."
+    },
+    {
+     "line": 55,
+     "words": "present  it  essentially  as  we  find  it."
+    },
+    {
+     "line": 62,
+     "words": "The  only  changes  that  seemed  allowable,  were  occasional"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Finney says he is writing in 1867-68, aged seventy-five; the scan garbles the first year, and the closing note says the narrative was completed at the start of 1868.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 602,
+     "words": "seventy -five  years  old."
+    },
+    {
+     "line": 20056,
+     "words": "The  narrative,  completed  with"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It was printed in New York in 1876. The closing note, written by another hand, records that Finney died on 10 August 1875.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "A.    S.    BARNES    &    COMPANY,  1876."
+    },
+    {
+     "line": 20095,
+     "words": "he  died,  August  10th,  1875"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Finney left the manuscript with his family, undecided about publishing it; after friends urged publication, his children gave it to Oberlin College to print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "He  left  the  manuscript  at  the  disposal  of  his"
+    },
+    {
+     "line": 51,
+     "words": "children,  yielding  to  the  general  demand,  have  presented"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Friends and Oberlin's trustees urged him to write, arguing that the revivals from 1821 had been misrepresented; he sets out the doctrines, measures and results.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "Of  late  the  trustees  of  Oberlin  College  have  laid  the"
+    },
+    {
+     "line": 550,
+     "words": "occurred  in  central  New  York  and  elsewhere,  from  1821"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "He calls it an outline of the revivals and his part in them, not an autobiography; he gives his own life only as far as that needs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 575,
+     "words": "I  shall  only  sketch  such  an  outline"
+    },
+    {
+     "line": 622,
+     "words": "I  am  not  about  to  write  an  autobio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as one of many promoters of the revivals, aware that some in the church call him an innovator in doctrine and method, and he defends both.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "but  only  as  one  of  the  many  ministers"
+    },
+    {
+     "line": 517,
+     "words": "church  I  have  been  considered  an  innovator,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He kept no diary and relies on memory, and says his recollection has often differed from that of others who were present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "I  have  kept  no  diary,"
+    },
+    {
+     "line": 589,
+     "words": "own  remembrance  of  facts  differs"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The preface warns that some statements may seem inadequate, giving only a partial view, and that omissions include some references judged too distinctly personal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "references  that  might  seem  too  distinctly"
+    },
+    {
+     "line": 81,
+     "words": "may  seem  inadequate,  as  involving  only  a  partial  view"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "He writes so that the church hereafter may partly judge the power and purity of the revivals and understand them better.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 584,
+     "words": "enable  the  church  hereafter,"
+    },
+    {
+     "line": 548,
+     "words": "that  a  better  understanding  should  exist  in  the  church"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 497,
+     "words": "IT  has  pleased  G-od  in  some  measure"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1876 printing by A. S. Barnes, copyright the Trustees of Oberlin College, adds a preface and a closing account by others; the scan carries some misread letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "A.    S.    BARNES    &    COMPANY,"
+    },
+    {
+     "line": 31,
+     "words": "THE    TRUSTEES    OF    OBEKLIN    COLLEGE."
+    },
+    {
+     "line": 20054,
+     "words": "who  have  read  the  preceding  pages"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "On the 1827 New Lebanon convention, Nettleton read complaints about practices he had been informed of; Finney says he answered that none concerning himself was true. This is Finney's account.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9304,
+     "words": "tion  on  a  certain  day,  I  think  in  July,  1827"
+    },
+    {
+     "line": 9534,
+     "words": "not  one  of  those  facts  mentioned"
+    },
+    {
+     "line": 9519,
+     "words": "which  he  had  been  informed,  were  practiced"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The closing note says the narrative shows him chiefly as an evangelist and preacher; his work as a theologian and teacher is less conspicuous in it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20098,
+     "words": "The  foregoing  narrative  gives  him  chiefly"
+    },
+    {
+     "line": 20101,
+     "words": "His  work  as  a"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the memoirs were written: the preface, lines 40-90, Finney's opening, lines 492-600, and the closing note, lines 20040-20102"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "His conversion in the street, woods and office, in his telling",
+   "ref": "Chapter II",
+   "lines": [
+    1030,
+    1456
+   ],
+   "anchor": {
+    "line": 1084,
+    "words": "to  God  before  I  ever  come  down  again."
+   },
+   "speaker": "Finney narrating",
+   "questions": [
+    "C4.S1",
+    "C2.S6"
+   ],
+   "establishes": "He recounts seeing salvation as something to accept, not earn; praying in the woods until he took God at his word; then a vision of Christ and a 'mighty baptism of the Holy Ghost'.",
+   "limit": "One man's remembered experience, written decades later. He says he afterwards understood the meeting with Christ as a mental state. It does not set a pattern all converts shared."
+  },
+  {
+   "id": "p2",
+   "label": "Why he introduced the anxious seat at Rochester",
+   "ref": "Chapter XXI, Revival in Rochester",
+   "lines": [
+    12562,
+    12634
+   ],
+   "anchor": {
+    "line": 12593,
+    "words": "At  Rochester,  if  I  recollect  right,"
+   },
+   "speaker": "Finney narrating",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He says standing was not enough, so he asked convicted people to come forward to vacated seats for prayer, and reports many responding, especially from the higher classes.",
+   "limit": "His own rationale and report of results. He allows rare earlier uses, and 'if I recollect right' marks his memory of when it began as uncertain."
+  },
+  {
+   "id": "p3",
+   "label": "A debate on women taking part in meetings",
+   "ref": "Chapter XVI, New Lebanon convention",
+   "lines": [
+    9476,
+    9495
+   ],
+   "anchor": {
+    "line": 9477,
+    "words": "taking  any  part  in  social  meetings."
+   },
+   "speaker": "Finney, reporting Beecher's objection and Beman's reply",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Finney reports Beecher arguing that women's part in social meetings was unscriptural, and Beman replying that the apostle only required veils when women prayed.",
+   "limit": "Finney's side of a dispute, and he judges Beman's reply conclusive. Beecher's own argument is only summarised."
+  },
+  {
+   "id": "p4",
+   "label": "Oberlin, fugitive slaves and hostile neighbours",
+   "ref": "Chapter XXV",
+   "lines": [
+    15004,
+    15068
+   ],
+   "anchor": {
+    "line": 15018,
+    "words": "courage  marriage  between  colored  and  white  students,"
+   },
+   "speaker": "Finney narrating",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says Oberlin was accused of promoting mixed marriage, feared a mob, and became a stop on the underground railroad, where slave-catchers found no sympathy.",
+   "limit": "An Oberlin leader's view of his own community. The change in local feeling is his judgement."
+  },
+  {
+   "id": "p5",
+   "label": "Terms for going to Oberlin: colored students admitted",
+   "ref": "Chapter XXIII",
+   "lines": [
+    14404,
+    14494
+   ],
+   "anchor": {
+    "line": 14462,
+    "words": "that  we  should  be  allowed  to  receive  colored"
+   },
+   "speaker": "Finney narrating",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "After Lane Seminary's trustees barred students from discussing slavery, he says he would go to Oberlin only if its faculty ran the school and colored people were received on the same terms as white.",
+   "limit": "His account of his own conditions; the Oberlin trustees' struggle over them is told briefly and from outside their meeting."
+  },
+  {
+   "id": "p6",
+   "label": "Disagreement with his pastor over original sin and ability",
+   "ref": "Chapter IV",
+   "lines": [
+    2862,
+    3019
+   ],
+   "anchor": {
+    "line": 2967,
+    "words": "I  have  not  caricatured  these  positions"
+   },
+   "speaker": "Finney, restating and rejecting his pastor Gale's views",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Finney rejects imputation, of Adam's guilt or Christ's obedience, and a sinful nature that leaves hearers unable to repent, finding neither taught in the Bible.",
+   "limit": "His report of an opponent's position, stated in order to refute it, with one inference he says is his own. He adds that Gale later changed his views."
+  },
+  {
+   "id": "p7",
+   "label": "A judge's advice on preaching so people understand",
+   "ref": "Chapter VII, Remarks upon Ministerial Education",
+   "lines": [
+    3998,
+    4066
+   ],
+   "anchor": {
+    "line": 4006,
+    "words": "ISTow  I  am  an  old  man,,"
+   },
+   "speaker": "Finney, quoting a supreme court judge's remarks",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Through a judge's words Finney urges preaching in plain language, with repetition and illustrations from common life, as lawyers do with a jury.",
+   "limit": "Finney gives the judge's remarks in substance, not exact words. It is advice from one revivalist, not evidence of how most preachers preached."
+  }
+ ]
+}

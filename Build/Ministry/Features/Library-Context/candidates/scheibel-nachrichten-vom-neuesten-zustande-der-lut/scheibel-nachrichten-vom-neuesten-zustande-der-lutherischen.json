@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "scheibel-nachrichten-vom-neuesten-zustande-der-lut/scheibel-nachrichten-vom-neuesten-zustande-der-lutherischen",
+ "file": "scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833.txt",
+ "title": "Scheibel's news of the Lutheran church in Silesia, 1832-1833, with original letters",
+ "row_ids": [
+  "scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833--scheibel-nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-1833"
+ ],
+ "work_lines": [
+  21,
+  3046
+ ],
+ "in_brief": "A Lutheran pastor removed from office reports from Dresden on Silesian Lutherans who refused the Prussian church Union. He prints letters from villagers about house worship, fines, seized goods and official hearings, then news of pressure on pastors and a petition to the king.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Dr. J. G. Scheibel. He writes as the Breslau Lutheran congregation's former pastor, saying that office was taken from him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Dr. J. G. Scheibel."
+    },
+    {
+     "line": 155,
+     "words": "das ganze Lehr⸗ und Seelſorger⸗Amt bei meiner Gemeine."
+    },
+    {
+     "line": 156,
+     "words": "nahm — dieß Alles that (was nicht genug geſagt. wer⸗"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Much of the book is by other hands: letters from lay Lutherans in several villages, an August 1832 petition from the Breslau congregation's representatives, and a minister's reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "Briefe uͤber die Verfolgung in Deutmannsdorf."
+    },
+    {
+     "line": 1229,
+     "words": "Briefe aus der Zuͤllichauer Gegend."
+    },
+    {
+     "line": 2816,
+     "words": "Allerunterthaͤnigſte Erklaͤrung"
+    },
+    {
+     "line": 2973,
+     "words": "Antwort des Miniſters."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface is dated at Dresden on 13 June 1833. A supplement added during printing carries news to 21 September and, in a last note, to mid-October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "Dresden, den 13. Juni 1833. | u"
+    },
+    {
+     "line": 2787,
+     "words": "So weit bis jetzt (21. September) die Nachrichten aus"
+    },
+    {
+     "line": 2795,
+     "words": "(bis Mitte Oct.) zeigen ſich im Poſenſchen, um Schwiebuß,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Scheibel says he writes because opponents were spreading distorted rumours and public worship was still forbidden, so the public should be told openly how things stood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "Je mehr davon entſtellende Gerüchte durch die Gegner"
+    },
+    {
+     "line": 85,
+     "words": "herumgetragen werden, und bei fortdauerndem Verbot"
+    },
+    {
+     "line": 89,
+     "words": "dem Publikum weiter zu erzählen: wie es ſich mit der"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses the reading public and plans to continue these sheets until he can issue a journal of and for the Lutheran church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "dem Publikum weiter zu erzählen: wie es ſich mit der"
+    },
+    {
+     "line": 109,
+     "words": "terialien geben. Gegenwärtige Blätter ſollen alſo fort⸗"
+    },
+    {
+     "line": 112,
+     "words": "die ſchon verſprochene Zeitſchrift von und für die lu—"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It continues his history of the Breslau congregation: a report on the present state and fortunes of the Silesian Lutherans, with original letters and documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "vom April 1832 bis Juni 1833."
+    },
+    {
+     "line": 42,
+     "words": "Geſchichte der lutheriſchen Gemeine"
+    },
+    {
+     "line": 370,
+     "words": "So viel über den jetzigen Zuſtand der"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is a partisan account by a party to the quarrel. He blames the Union's promoters and denies the charge that he led others into separation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "nahm — dieß Alles that (was nicht genug geſagt. wer⸗"
+    },
+    {
+     "line": 333,
+     "words": "verführt hätte! Es wird bald öffentlich bekannt werden,"
+    },
+    {
+     "line": 334,
+     "words": "wie man mich aufſuchte, mich frug, nicht ich verführte"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says new Lutheran life arose in Silesia after he left, without his presence, and his supplement rests on news received by letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "ſien verlaſſen habe, alſo ohne meine perſoͤnliche Gegen⸗"
+    },
+    {
+     "line": 83,
+     "words": "wart, im Vaterlande in reges, neues Leben getreten."
+    },
+    {
+     "line": 2557,
+     "words": "briefliche Nachrichten, die wir noch eilen, den Leſern"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "He concedes errors among some scattered believers, especially end-time hopes around Züllichau drawn from reading Bengel, and says others there do not share them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "Züllichauer Gegend gezeigt, wo durch irrige Lectüre"
+    },
+    {
+     "line": 291,
+     "words": "her kennen lernten, allerlei chiliaſtiſche Hoffnungen"
+    },
+    {
+     "line": 299,
+     "words": "Norm und träumte nun von chiliaſtiſchen Hoffnungen für's"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He sends readers to his Breslau congregation history, Huschke's opinion on the court liturgy, and his own writings on the Union for the doctrine and background.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "der lutheriſchen Gemeine in Breslau (Nürnberg 183,"
+    },
+    {
+     "line": 77,
+     "words": "genwärtigen Kirchen» Angelegenheiten enthalten Freund"
+    },
+    {
+     "line": 79,
+     "words": "und meine ſchriftl. Belehrungen über Union, Dresden"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: deu"
+    },
+    {
+     "line": 89,
+     "words": "dem Publikum weiter zu erzählen: wie es ſich mit der"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "It was published at Nuremberg in 1833. The held file is a scan from a Munich copy with only the library's catalogue block removed, printed in old type that the scan sometimes misreads.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Nürnberg: in Kommission der J. P. Raw'schen Buchhandlung (title page, host lines 44-45)"
+    },
+    {
+     "line": 8,
+     "words": "Provenance note: The item's own text file is reproduced after this header unaltered but for one strip at the end: host lines 3040-3057 (18 lines), the Munich digital-library catalogue block (logo, author, title, place, shelfmark, urn), added by the digitiser, not part of the book. There is no preamble at the head. A host line number plus 12 gives this file's line number. Rights basis: public domain by date. No notice against reproduction."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The village letters give the Lutheran side. The volume also prints official voices, among them a Züllichau court judgment of December 1831 and the minister's reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "Briefe uͤber die Verfolgung in Deutmannsdorf."
+    },
+    {
+     "line": 1979,
+     "words": "kennt das Königl. Gerichte: Amt den Acten gemäß für"
+    },
+    {
+     "line": 2973,
+     "words": "Antwort des Miniſters."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Writers from the Züllichau district tell of fines, seized goods and banned house meetings. One says these accounts are sent so that the brothers addressed can frame a report to the government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1357,
+     "words": "gänzlich unterſagt, ſo wie fie uns treffen"
+    },
+    {
+     "line": 1362,
+     "words": "den Bericht an die Regierung recht gut einrichten"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Scheibel's supplement reports, from letters, that General Superintendent Ribbeck put pressure on two Lutheran pastors who had not accepted the new service book, Kellner at Hönigern and Hirschfeld at Freystadt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2573,
+     "words": "Paſtor Kellner in Hönigern wurde zum Generals"
+    },
+    {
+     "line": 2636,
+     "words": "Der dritte, Paſtor Hirſchfeld, iſt der"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "whether the writers of the village letters meant them for print: the letters' openings and closings, lines 544-2440"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he publishes, from Dresden",
+   "ref": "Preface",
+   "lines": [
+    66,
+    121
+   ],
+   "anchor": {
+    "line": 88,
+    "words": "deſto nothwendiger iſt es, offen und wahrheitsliebend"
+   },
+   "speaker": "Scheibel",
+   "questions": [],
+   "establishes": "He explains the continuation: rumours, the continuing ban, and his new work in Dresden.",
+   "limit": "His own statement of purpose."
+  },
+  {
+   "id": "p2",
+   "label": "Worship and sacraments in the home without pastors",
+   "ref": "Report, opening",
+   "lines": [
+    130,
+    311
+   ],
+   "anchor": {
+    "line": 230,
+    "words": "in den Häuſern Erbauungsſtunden gehalten wer"
+   },
+   "speaker": "Scheibel",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Scattered Lutherans without pastors hold house devotions; in need a house father gives the sacraments to his own, while ordained teachers' rights are guarded.",
+   "limit": "Scheibel's defence of the practice. He admits that errors arose, and blames those who left the congregations without pastors."
+  },
+  {
+   "id": "p3",
+   "label": "A village meeting turns violent",
+   "ref": "Letter of 3 May 1833 on the persecution at Deutmannsdorf",
+   "lines": [
+    544,
+    612
+   ],
+   "anchor": {
+    "line": 580,
+    "words": "und gerufen: „Vor mit den heiligen Rackern,“ — „Treibt"
+   },
+   "speaker": "A Lutheran writer, reporting what he heard",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "At Deutmannsdorf those refusing the Union were mocked, dragged down and beaten when called to sign.",
+   "limit": "One side's report; part of it rests on what Kühn, mayor of neighbouring Hartliebsdorf, told the writer."
+  },
+  {
+   "id": "p4",
+   "label": "A village mayor examined about the Lord's Supper",
+   "ref": "Same letter, the commission of 23 April",
+   "lines": [
+    690,
+    882
+   ],
+   "anchor": {
+    "line": 762,
+    "words": "an die weſentliche Gegenwart Chriſti. Darauf haben ſie"
+   },
+   "speaker": "The letter writer retelling the hearing of Kühn and others",
+   "questions": [
+    "C7.S2",
+    "C6.S7"
+   ],
+   "establishes": "Commissioners urge the Union and the king's wish; Kühn holds to Christ's real presence and will not join, and others follow.",
+   "limit": "Retold from the examined persons, not an official protocol."
+  },
+  {
+   "id": "p5",
+   "label": "A young man answers the commissioners",
+   "ref": "Second letter, hearing of Beyer",
+   "lines": [
+    1116,
+    1227
+   ],
+   "anchor": {
+    "line": 1209,
+    "words": "Kind zu taufen und kein Lutheriſcher Geiſtlicher dürfte tau⸗"
+   },
+   "speaker": "Beyer, a Lutheran layman, recounting his own examination",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He says he would baptize his own child if no Lutheran pastor were allowed to, and that the state had put him in that position.",
+   "limit": "His own recollection of the exchange."
+  },
+  {
+   "id": "p6",
+   "label": "Goods seized for meeting to pray",
+   "ref": "Letters from the Züllichau district",
+   "lines": [
+    1289,
+    1400
+   ],
+   "anchor": {
+    "line": 1325,
+    "words": "keine Strafe geben; da ich dieſe nicht gab, ſo ſchickte der"
+   },
+   "speaker": "Samuel Thiele and other villagers",
+   "questions": [
+    "C9.S5",
+    "C12.S6"
+   ],
+   "establishes": "Writers report fines and seizures of grain and money for holding house devotions, and one refusal to take communion with altered wafers.",
+   "limit": "Each letter gives its writer's own village; sums are as they state them."
+  },
+  {
+   "id": "p7",
+   "label": "A child taken and baptized under the new liturgy",
+   "ref": "Letter from Langmeil, 17 March (year scanned as 1883)",
+   "lines": [
+    1753,
+    1782
+   ],
+   "anchor": {
+    "line": 1755,
+    "words": "lutheriſchen Catechismus taufen, und was er verlangte,"
+   },
+   "speaker": "Gottfried Geländer",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The writer says officials seized an infant from its mother and had it baptized under the new liturgy after the father had asked for baptism by the Lutheran catechism and none was given.",
+   "limit": "A single letter's report, from one side. The scanned year is plainly a misreading; other letters in the group are dated March 1833."
+  },
+  {
+   "id": "p8",
+   "label": "The Breslau petition and the minister's answer",
+   "ref": "End of supplement",
+   "lines": [
+    2809,
+    3045
+   ],
+   "anchor": {
+    "line": 2939,
+    "words": "oder, wenn ſie unerträglich werden ſollten, auswandern"
+   },
+   "speaker": "The Breslau representatives, then Minister Altenstein",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The petitioners would suffer or emigrate rather than give up their confession, while remaining loyal subjects. The minister says they may stay Lutheran, but are rightly expected to join the regulated public worship.",
+   "limit": "Two formal statements of opposed positions, August and September 1832."
+  }
+ ]
+}

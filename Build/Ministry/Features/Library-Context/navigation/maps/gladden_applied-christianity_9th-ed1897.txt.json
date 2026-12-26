@@ -1,0 +1,12 @@
+{"file":"gladden_applied-christianity_9th-ed1897.txt","sha256":"b3fad9a74423c6f15e365aa7a2921865e2a61f2ba0e796c69ff5bb4afccfae78","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":76264,"covered":0.997,"families":{"heading":{"n":9,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":8759,"ok":true}},"contents_lines":[[79,110],[6120,6159],[7354,7374],[8797,8814],[9696,9707]]},"sections":[
+["contents",1,"CONTENTS.",92,113,63,1,"b0a651d5ed09"],
+["christianity-and-wealth",1,"CHRISTIANITY AND WEALTH.",116,1354,8759,0,"d42a02911527"],
+["is-labor-commodity",1,"IS LABOR A COMMODITY?",1357,1862,3672,0,"682fb801792e"],
+["the-strength-and-weakness-of",1,"THE STRENGTH AND WEAKNESS OF / SOCIALISM.",1865,3566,11723,0,"fa3969880451"],
+["is-it-peace-or-war",1,"IS IT PEACE OR WAR?",3569,5072,10853,0,"606a21461a6d"],
+["the-wage-workers-and-the",1,"THE WAGE-WORKERS AND THE / CHURCHES.",5075,6230,8224,0,"d507ed586052"],
+["three-dangers",1,"THREE DANGERS.",6233,7241,6921,0,"d72c9eed0294"],
+["christianity-and-social-science",1,"CHRISTIANITY AND SOCIAL SCIENCE.",7244,8517,9015,0,"b9994421c6a4"],
+["christianity-and-popular-amusements",1,"CHRISTIANITY AND POPULAR / AMUSEMENTS.",8520,9721,8280,0,"5c5c3833b3d5"],
+["christianity-and-popular-education",1,"CHRISTIANITY AND POPULAR / EDUCATION,",9724,10990,8621,0,"09993bdba134"]
+]}

@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "anglo-saxon-chronicle-newly-translated-gomme1909/the-anglo-saxon-chronicle-english-gomme-1909",
+ "file": "anglo-saxon-chronicle_newly-translated_gomme1909.txt",
+ "title": "The Anglo-Saxon Chronicle in English (translated by E. E. C. Gomme, 1909)",
+ "row_ids": [
+  "anglo-saxon-chronicle_newly-translated_gomme1909--the-anglo-saxon-chronicle-english-gomme-1909"
+ ],
+ "work_lines": [
+  987,
+  14202
+ ],
+ "in_brief": "Year-by-year annals of English affairs, translated by Gomme mainly from the Parker manuscript with extracts from others. Many hands wrote them, with later insertions in the earlier part. Gomme says the bare early annals cannot be trusted for exact dates. The Peterborough copy runs to 1154.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Gomme presents the Chronicle as various chronicles, gathered under one title, in seven manuscripts, giving annals year by year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "contained in seven manuscripts"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Gomme says the Parker manuscript is in thirteen or fourteen hands, with later insertions in the earlier part. Entries from 892, to an end year garbled in this scan, are probably contemporary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "is written in thirteen or fourteen distinct hands"
+    },
+    {
+     "line": 119,
+     "words": "entries are probably contemporary."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Gomme thinks the account of Alfred's wars to 892 is probably by the king himself, though he says no definite judgement can be given.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "wars down to the year 892 is probably from the pen"
+    },
+    {
+     "line": 246,
+     "words": "no definite judgement can be given"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Gomme's view is that Alfred gathered scanty earlier records, added a history of his century, had copies sent to religious houses, and arranged for continuation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "Alfred collected such scanty records together and"
+    },
+    {
+     "line": 276,
+     "words": "orders were distributed among the different religious"
+    },
+    {
+     "line": 289,
+     "words": "an official, or officials, to continue the work"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Gomme suggests the national compilation was possibly made at Winchester. The Laud book is in its present form a Peterborough chronicle.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "It was possibly at Winchester, the capital of the"
+    },
+    {
+     "line": 367,
+     "words": "is a Peterborough Chronicle"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Gomme thinks the Laud book's source was at St Augustine's, Canterbury, until 1121, then copied afresh at Peterborough with local entries added.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 373,
+     "words": "St. Augustin's Monastery, Canterbury, until 1121"
+    },
+    {
+     "line": 375,
+     "words": "There a fresh transcription was made"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The manuscripts date from different times. The Laud copy was written at various dates from 1121 to 1154 and alone continues to 1154.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "transcribed at various dates from 1121 to 11 54."
+    },
+    {
+     "line": 365,
+     "words": "D ends incompletely at 1079, E alone"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Gomme says the bare early annals cannot be trusted for exact chronology, and quotes Plummer that dates from about 750 to 850 run two or three years behind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "cannot even be trusted"
+    },
+    {
+     "line": 294,
+     "words": "there is a chronological dis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Gomme notes that manuscript C is strongly hostile to the Godwin family, while E gives the opposite side, D more moderately. Read political entries with the copy in view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "its strongly anti-Godwinist tone"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The writer of the notice on William I addresses anyone who wishes to know what kind of man the king was, saying he had seen him and lived at his court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11557,
+     "words": "If anyone wishes to know what kind of man he was"
+    },
+    {
+     "line": 11560,
+     "words": "we who have looked on him"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Gomme translates from Anglo-Saxon; one manuscript, F, has entries both in Anglo-Saxon and in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "entries are made both in Anglo-Saxon and in Latin."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Gomme's 1909 translation follows the Parker manuscript, adding extracts from others, with each annal marked by its source; Plummer's edition is its basis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "The Parker MS. is the text which I"
+    },
+    {
+     "line": 409,
+     "words": "judged it necessary to indicate the source from"
+    },
+    {
+     "line": 410,
+     "words": "Mr. Plummer's critical"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Gomme says he translated word for word in the most literal way, aiming to keep spirit, sense and historical truth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 418,
+     "words": "I have translated word for word in the most literal"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Gomme says a copy sent north took in Northumbrian annals and fuller extracts from Bede, and that manuscripts D and E drew on such a copy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "of Northumbrian annals extending at least from 733"
+    },
+    {
+     "line": 281,
+     "words": "were made from Bede."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "a readership intended for the Chronicle as a whole: Gomme's introduction, lines 70-986"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Columba and the Picts, and Iona's abbot",
+   "ref": "Annal 565 (Parker MS, later hand)",
+   "lines": [
+    1814,
+    1894
+   ],
+   "anchor": {
+    "line": 1816,
+    "words": "days Gregory sent us baptism"
+   },
+   "speaker": "A later hand in the Parker manuscript",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Columba converts the northern Picts and builds a monastery on Iona; the southern Picts had been baptised earlier by Ninias; Iona's abbot, not a bishop, stands over the Scottish bishops.",
+   "limit": "Gomme's note says this entry was added by a later hand. The first entry said only that Columba came from the Scots to teach the Picts and built a monastery on Iona."
+  },
+  {
+   "id": "p2",
+   "label": "A king forsakes baptism and Laurence nearly leaves",
+   "ref": "Annal 616",
+   "lines": [
+    2002,
+    2039
+   ],
+   "anchor": {
+    "line": 2022,
+    "words": "sook his baptismal vow and lived in heathen custom"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Eadbald returns to heathen custom; Laurence means to leave, is scourged at night by the apostle Peter and stays, and the king is converted and baptised.",
+   "limit": "A miracle story recorded in a much later copy; it shows how the story was told."
+  },
+  {
+   "id": "p3",
+   "label": "A Danish king receives baptism after defeat",
+   "ref": "Annal 878",
+   "lines": [
+    4515,
+    4575
+   ],
+   "anchor": {
+    "line": 4556,
+    "words": "that their king would receive baptism"
+   },
+   "speaker": "The annalist",
+   "questions": [],
+   "establishes": "After Alfred's victory the Danes give hostages and oaths and promise their king will be baptised; Guthrum comes with thirty men and Alfred receives him as godson.",
+   "limit": "The account of the winning side. It does not report what the Danes themselves believed."
+  },
+  {
+   "id": "p4",
+   "label": "Three Irishmen in a boat without oars",
+   "ref": "Annal 891",
+   "lines": [
+    4744,
+    4779
+   ],
+   "anchor": {
+    "line": 4753,
+    "words": "would for love of God be in a state of pilgrimage"
+   },
+   "speaker": "The annalist",
+   "questions": [],
+   "establishes": "Three men leave Ireland secretly in a boat without oars, wishing to be pilgrims for love of God, reach Cornwall and go to King Alfred.",
+   "limit": "A short annal about three named travellers, not a description of a wider practice."
+  },
+  {
+   "id": "p5",
+   "label": "Armed men attack the monks at Glastonbury",
+   "ref": "Annal 1083",
+   "lines": [
+    11302,
+    11349
+   ],
+   "anchor": {
+    "line": 11320,
+    "words": "towards the altar where the monks were"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "The abbot treats the monks ill and brings armed laymen; the church is broken into and monks are shot at the altar, three killed and eighteen wounded.",
+   "limit": "One account, siding with the monks. The abbot's case is not given in this entry."
+  },
+  {
+   "id": "p6",
+   "label": "A man who knew the court weighs William I",
+   "ref": "Annal 1087",
+   "lines": [
+    11557,
+    11664
+   ],
+   "anchor": {
+    "line": 11557,
+    "words": "If anyone wishes to know what kind of man he was"
+   },
+   "speaker": "A writer who says he had looked on the king and lived at his court",
+   "questions": [],
+   "establishes": "He sets wisdom, church building, monks and good peace beside sternness, imprisonments, heavy taking of money and forest laws, and prays for the king's soul.",
+   "limit": "A single observer's judgement, with moral aim: the writer says good men should follow the good and flee the evil."
+  },
+  {
+   "id": "p7",
+   "label": "Castles, torture and famine under Stephen",
+   "ref": "Annal 1137",
+   "lines": [
+    13893,
+    14005
+   ],
+   "anchor": {
+    "line": 13974,
+    "words": "openly that Christ and his saints were asleep"
+   },
+   "speaker": "The Peterborough continuator",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Oath-breaking lords build castles, torture for money and waste the land; people said openly that Christ and his saints slept, and the writer says they suffered for their sins.",
+   "limit": "A lament written after the reign's nineteen winters, in one church house's copy. Its sweeping words are not counts."
+  },
+  {
+   "id": "p8",
+   "label": "The accusation against the Jews of Norwich",
+   "ref": "Annal 1137",
+   "lines": [
+    14006,
+    14024
+   ],
+   "anchor": {
+    "line": 14012,
+    "words": "In his time the Jews of Nor"
+   },
+   "speaker": "The Peterborough continuator",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The writer says Norwich Jews bought a Christian child, tortured and hanged him, and that monks buried him, where he worked miracles as St William.",
+   "limit": "An accusation stated as fact with no witness named here. It shows what was said against Jews, not that it happened."
+  }
+ ]
+}

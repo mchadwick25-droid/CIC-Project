@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-homiliae-41-grc-jerusalem1857/philotheos-kokkinos-and-neilos-of-constantinople-panegyrics",
+ "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
+ "title": "Two speeches in praise of Gregory Palamas, by Philotheos Kokkinos and Neilos (Greek, Jerusalem 1857)",
+ "row_ids": [
+  "palamas_homiliae-41-grc_jerusalem1857--philotheos-kokkinos-and-neilos-of-constantinople-panegyrics"
+ ],
+ "work_lines": [
+  1282,
+  11527
+ ],
+ "in_brief": "Greek speeches praising Gregory Palamas by two patriarchs of Constantinople, printed in 1857 before his homilies. Philotheos tells his life and reported miracles; Neilos gives a shorter praise. Both are admirers and partisans.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Two speeches in honour of Gregory Palamas, by Philotheos and by Neilos, each headed as patriarch of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "πραγμάτων συντέταχε Φιλόθεος ὁ ἐν"
+    },
+    {
+     "line": 9910,
+     "words": "TOY ΠΑΝΑΓΙΩΤΑΤΟΥ ΠΑΤΡΙΆΡΧΟΥ KONETANTINOYNOAENS"
+    },
+    {
+     "line": 1286,
+     "words": "OIKOTMENIKOY ΠΑΤΡΙΆΡΧΟΥ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Both are encomia, speeches of praise. Philotheos's tells Palamas's life, struggles and reported miracles at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1300,
+     "words": "AOVTOX EPKOMIASTIKOS"
+    },
+    {
+     "line": 9100,
+     "words": "δὲ χατὰ τὴν τοῦ μεγάλου σορὸν"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Philotheos says he writes out of friendship alone, not for display, and ranks himself second to none among Palamas's friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1379,
+     "words": "ἐπιδείξεως χάριν, ἀλλὰ φιλίας μόνης"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Philotheos says nearly all his hearers can judge his words against the facts, so he fears saying too little more than exaggerating.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1388,
+     "words": "χάθηνται σχεδὸν πάντες τῶν λεγομένων"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Neilos says those who had already written on Palamas, set over the great Church, urged or rather ordered him to speak. He calls his speech a contribution owed to a common father and teacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9965,
+     "words": "ἀλλ᾽ αὐτοῖς ἐχείνοις τοῖς φθάσασι"
+    },
+    {
+     "line": 9966,
+     "words": "ἀληθέστερον εἰπεῖν, χαὶ προστε"
+    },
+    {
+     "line": 10051,
+     "words": "ἔρανόν τινα ἀναγχαῖον"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Neilos says Palamas's deeds have already been set down in an earlier work open to readers, so he passes over many particular stories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10048,
+     "words": "Οὐ μὴν, ἀλλ᾽ ἐπειδὴ πάντ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The 1857 editor says Neilos held the patriarchal throne of Constantinople a little after Philotheos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 629,
+     "words": "τοῦ μικρῷ ὕστερον μετὰ τὸν"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The editor dates the church-wide feast of Palamas to 1368, six years after his death (the file's header says 1359). He quotes Philotheos telling the synod he had already written the life.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "ἐν ἔτει σωτηρίῳ"
+    },
+    {
+     "line": 550,
+     "words": "ὅσα ὁ παρ᾽ ἐμοῦ"
+    },
+    {
+     "line": 2,
+     "words": "Gregory Palamas (c. 1296-1359)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Philotheos is a partisan: he presents Barlaam as deceiving simple monks in order to attack their prayer and their teachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3967,
+     "words": "τοῖς ἁπλους έροις δολερῶς προσιὼν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says Athanasius of Paros earlier issued Philotheos's life recast in popular speech, and with it Neilos's encomium. Nikodemos the Hagiorite issued the life after him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "Πάλαι τοῦτον ἐξέδωκεν εἷς χυδχῖον"
+    },
+    {
+     "line": 264,
+     "words": "Νικόδημος ὁ ἀγιορείτης"
+    },
+    {
+     "line": 590,
+     "words": "ὅπου συνεξέδωκε καὶ τὸ"
+    },
+    {
+     "line": 629,
+     "words": "εἰς αὑτὸν ἐγκώμιον τοῦ ἱερωτάτου Νείλου"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Both speeches are printed in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10142,
+     "words": "ΝΕΙΛΟΥ ΠΑΤΡΙΑΡΧΟΥ ἘΓΚΏΜΙΟΝ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This printing is the Jerusalem volume of 1857, from the Holy Sepulchre press, where both speeches stand before the homilies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Press of the Holy Sepulchre"
+    },
+    {
+     "line": 99,
+     "words": "ΦΙΛΟΘΕΟΥ͂ Ml NEIAOY"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Both are praise from admirers, with miracle reports and attacks on opponents. Check any event against other evidence before stating it as fact.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1379,
+     "words": "ἐπιδείξεως χάριν, ἀλλὰ φιλίας μόνης"
+    },
+    {
+     "line": 10026,
+     "words": "τοῦ ἡμετέρου φίλτρου"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "In a speech the editor quotes, Philotheos says he asked the church steward at Thessalonica to look into Palamas's miracles. The steward questioned those healed and sent him written reports.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "ἀπιστοῦντας αὐτοῖς, ἐμήνυσα τῷ"
+    },
+    {
+     "line": 563,
+     "words": "πρὶν ἢ τοὺς ἰαθέντας αὐτοὺς"
+    },
+    {
+     "line": 566,
+     "words": "οὕτως ἔγραψε πρός με"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each speech was given: the prolegomena, lines 137-1268, and the opening and close of both speeches"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Palamas's parents bring their children to monks",
+   "ref": "Philotheos, early life",
+   "lines": [
+    1654,
+    1735
+   ],
+   "anchor": {
+    "line": 1668,
+    "words": "πῶνται χαὶ πλάττωνται τὰς ψυχάς"
+   },
+   "speaker": "Philotheos narrating",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He says the parents heard monks and spiritual teachers daily and brought even children just learning to speak, so holy words would shape them early. A visit with a wondrous catch of fish follows.",
+   "limit": "An admiring account of one noble household, told to praise its son. It is not a picture of ordinary families."
+  },
+  {
+   "id": "p2",
+   "label": "Must everyone pray without ceasing?",
+   "ref": "Philotheos, life on the mountain",
+   "lines": [
+    3035,
+    3122
+   ],
+   "anchor": {
+    "line": 3050,
+    "words": "᾿Αδιαλείπτως προσεύχεσθε"
+   },
+   "speaker": "Philotheos narrating, reporting Palamas and the old monk Job",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Palamas teaches that monks and laypeople, men, women and children alike should pray unceasingly; old Job objects, and an angel is said to correct him.",
+   "limit": "Told by an admirer. It shows the teaching Philotheos approved, with a vision as its proof."
+  },
+  {
+   "id": "p3",
+   "label": "Barlaam approaches the monks",
+   "ref": "Philotheos, the controversy",
+   "lines": [
+    3962,
+    4085
+   ],
+   "anchor": {
+    "line": 3985,
+    "words": "φεῦ ! τοὺς ἰδίας μυςαγωγὸὺς"
+   },
+   "speaker": "Philotheos narrating",
+   "questions": [],
+   "establishes": "He says Barlaam posed as a humble learner, then attacked the monks' teaching of inner prayer and called their teachers heretics. The monks met and called Palamas from Athos to answer him.",
+   "limit": "Barlaam is seen here only through an admirer of his opponent, who credits him with bad motives from the start."
+  },
+  {
+   "id": "p4",
+   "label": "A nun is healed after touching his vestment",
+   "ref": "Philotheos, miracles",
+   "lines": [
+    7162,
+    7278
+   ],
+   "anchor": {
+    "line": 7171,
+    "words": "Ev τούτῳ μοναχὴ τις"
+   },
+   "speaker": "Philotheos narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "A nun who had lost the sight of an eye secretly touches Palamas's vestment to it at the liturgy. She sleeps, and the day after sees clearly, as Philotheos tells it.",
+   "limit": "A healing reported by an admirer. It shows what was told and believed, not what can be confirmed."
+  },
+  {
+   "id": "p5",
+   "label": "Palamas taken captive into Asia",
+   "ref": "Philotheos, captivity",
+   "lines": [
+    7318,
+    7445
+   ],
+   "anchor": {
+    "line": 7327,
+    "words": "αὐτὸν θαυμαςῶς ἀποατέλλει"
+   },
+   "speaker": "Philotheos narrating",
+   "questions": [],
+   "establishes": "He presents a year's captivity as God sending Palamas to preach, mediate and strengthen captives, until ransom from the west frees him.",
+   "limit": "A providential reading by an admirer, who calls the captors by an old Persian name and barbarians. Where he introduces Palamas's own letter, the scan shows only dots."
+  },
+  {
+   "id": "p6",
+   "label": "A friend is healed at the tomb",
+   "ref": "Philotheos, miracles",
+   "lines": [
+    9041,
+    9229
+   ],
+   "anchor": {
+    "line": 9100,
+    "words": "δὲ χατὰ τὴν τοῦ μεγάλου σορὸν"
+   },
+   "speaker": "Philotheos narrating, quoting the healed man and a foreign monk",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "A friend with growths on his hand prays at the tomb; a monk scolds his playful manner; he wakes healed and the monk praises God.",
+   "limit": "A story of veneration told in praise of Palamas. It does not show how the church judged such reports."
+  },
+  {
+   "id": "p7",
+   "label": "The city mourns and buries its shepherd",
+   "ref": "Neilos, death of Palamas",
+   "lines": [
+    11467,
+    11499
+   ],
+   "anchor": {
+    "line": 11489,
+    "words": "Ἐπεὶ δὲ ἔδει χαὶ τὸν"
+   },
+   "speaker": "Neilos narrating",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "He describes men and women of every age weeping, a burial with lamps, perfumes and hymns, and the coffin as a free place of healing.",
+   "limit": "A patriarch's praise written after the events. The crowd's feelings are his own telling."
+  }
+ ]
+}

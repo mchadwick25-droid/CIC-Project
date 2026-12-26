@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "benedict-rule-of-st-benedict-lat-eng-hunter-blair1/the-rule-of-saint-benedict-latin-with-english-hunter-blair",
+ "file": "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907.txt",
+ "title": "The Rule of Saint Benedict (Latin with Hunter Blair's English)",
+ "row_ids": [
+  "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907--rule-latin-english"
+ ],
+ "work_lines": [
+  855,
+  10456
+ ],
+ "in_brief": "A rule for monks living together under an abbot, given in Latin with English on alternating pages. It covers prayer, work, property, discipline, guests and leadership. The editor's preface credits it to Benedict at Monte Cassino. The edition is devotional rather than critical, and the scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor credits the Rule to Benedict. Gasquet knew of no serious doubt that the text is substantially its author's. Gregory the Great's Dialogues say Benedict wrote a rule for his monks.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "passed away since the founder and"
+    },
+    {
+     "line": 139,
+     "words": "Europe, the Rule of St. Benedict possesses"
+    },
+    {
+     "line": 134,
+     "words": "sensus of Christian centuries has stamped with the"
+    },
+    {
+     "file": "benedict_rule-of-saint-benedict_gasquet1925.txt",
+     "line": 569,
+     "words": "There appears never to have been any serious"
+    },
+    {
+     "file": "gregory-great_dialogues_gardner1911.txt",
+     "line": 5567,
+     "words": "rule  for  his  monks,  both  excellent  for  discretion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A footnote to the preface gives about 535 for the Rule. Gasquet, another editor held here, has Benedict finally compile it on moving to Monte Cassino, about 528.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "About 535 a. d."
+    },
+    {
+     "file": "benedict_rule-of-saint-benedict_gasquet1925.txt",
+     "line": 199,
+     "words": "monastic code, which he compiled finally when, about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The editor's preface says Benedict gave the Rule from Monte Cassino. Gasquet agrees that he completed it on moving there, but thinks he probably planned it at Subiaco.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "the world, from the solitude of Monte"
+    },
+    {
+     "file": "benedict_rule-of-saint-benedict_gasquet1925.txt",
+     "line": 198,
+     "words": "probably, that he conceived the lines of his celebrated"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Rule sets aside other kinds of monks and legislates for Cenobites, monks who live in monasteries under a rule or an abbot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1415,
+     "words": "are the Cenobites : that is those in"
+    },
+    {
+     "line": 1522,
+     "words": "help of God, to lay down a rule for the Cenobites"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a monastic code: a Prologue and seventy-three chapters on such matters as the abbot, the Divine Office, discipline, property, work, guests and admission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "Of the several kinds of Monks and their way of life"
+    },
+    {
+     "line": 10364,
+     "words": "CHAPTER LXXII I."
+    },
+    {
+     "line": 1323,
+     "words": "school of the Lord's service, in the setting"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The last chapter says the Rule was written so that monks keeping it may show some goodness of life and a beginning of holiness; the Latin has \"initium conversationis\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10379,
+     "words": "E have written this Rule, in order"
+    },
+    {
+     "line": 10385,
+     "words": "some degree of goodness of life"
+    },
+    {
+     "line": 10316,
+     "words": "initium conversationis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The closing chapter calls this a least Rule for beginners and points further to Scripture, the Fathers' writings, their Conferences, Institutes and Lives, and Basil's Rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10446,
+     "words": "Lives , and the Rule of our holy Father Basil"
+    },
+    {
+     "line": 10453,
+     "words": "least of Rules which we have written for beginners"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The editor calls the Rule of the Master largely an amplification of Benedict's, dating it with Mabillon to the seventh century. Our catalogue note reverses this: the Master's rule is older, and Benedict's reworks it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10886,
+     "words": "the Regula Magistri , which was written, according"
+    },
+    {
+     "line": 10889,
+     "words": "i fleation of the Rule of St. Benedict"
+    },
+    {
+     "file": "regula-magistri-cresconius-pl88-lat_migne1862.txt",
+     "line": 18,
+     "words": "The Rule of the Master is the older rule that Benedict's Rule reworks"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume gives the Latin with an English version; the preface says the translator aimed to render faithfully and keep the simplicity of style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "faithfully rendering the original text"
+    },
+    {
+     "line": 169,
+     "words": "as far as possible the simplicity of style"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says the Latin follows a text first printed in 1659 from old Monte Cassino manuscripts, collated with a thirteenth-century manuscript of the Rule with Bernard of Monte Cassino's commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "The Latin text adopted, which will be found to"
+    },
+    {
+     "line": 181,
+     "words": "Casinensis ) has been carefully collated throughout"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "A note to the second edition says text, translation and notes were revised, the book is devotional rather than critical, and the few marginal Latin variants were dropped. The preface still mentions them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "As the scope of this little book is devotional rather"
+    },
+    {
+     "line": 255,
+     "words": "reprint the few variations in the Latin text which"
+    },
+    {
+     "line": 185,
+     "words": "Variations of any special interest are noted in the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The preface, dated 1886 from St Benedict's Abbey, Fort Augustus, calls Benedict our dear Holy Father: the editing comes from within the Benedictine family.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "blessing of our dear Holy Father Saint"
+    },
+    {
+     "line": 231,
+     "words": "St. Benedict’s Abbey"
+    },
+    {
+     "line": 235,
+     "words": "Solemnity of our most Holy Father"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is uncorrected: Latin and English pages alternate, reading-calendar dates break into lines, and words are misread. Check any Latin wording against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "Domiqo Christo vero Regi"
+    },
+    {
+     "line": 1244,
+     "words": "schola servitu; in qua institutione nihil"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The Rule speaks as a master and loving father to anyone who gives up his own will to fight for Christ under obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 919,
+     "words": "EARKEN, O my son, to the pre-"
+    },
+    {
+     "line": 929,
+     "words": "thee, therefore, my words are now addressed"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Gasquet says what was believed to be Benedict's own copy perished in a fire at Teano. The oldest manuscript he knew was Hatton MS. 42, written in England in the seventh or eighth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "benedict_rule-of-saint-benedict_gasquet1925.txt",
+     "line": 584,
+     "words": "original autograph of St. Benedict"
+    },
+    {
+     "file": "benedict_rule-of-saint-benedict_gasquet1925.txt",
+     "line": 590,
+     "words": "Hatton MS. 42, written in England"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A school for the Lord's service",
+   "ref": "Prologue (Latin and English)",
+   "lines": [
+    855,
+    1337
+   ],
+   "anchor": {
+    "line": 1322,
+    "words": "We have, therefore, to establish a"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The Prologue calls for obedience and good deeds, credits the good in monks to the Lord, and tells them to ask grace for what nature cannot do.",
+   "limit": "Spoken to someone taking up monastic obedience; it is an exhortation, not a worked-out teaching on grace and works."
+  },
+  {
+   "id": "p2",
+   "label": "What kind of man the abbot ought to be",
+   "ref": "Chapter II",
+   "lines": [
+    1478,
+    1980
+   ],
+   "anchor": {
+    "line": 1706,
+    "words": "Let him make no distinction of persons in"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C6.S1",
+    "C8.S3"
+   ],
+   "establishes": "The abbot holds Christ's place, teaches by deed and word, answers for every soul, and is not to rank the freeborn above the former slave without reasonable cause.",
+   "limit": "Governs one monastery. The lines on slave and free concern rank among its monks, not slavery outside. They also order bodily stripes for the froward and disobedient.",
+   "read_with": "Chapter LXIV on the election of the abbot."
+  },
+  {
+   "id": "p3",
+   "label": "Saying the Office and praying",
+   "ref": "Chapters XIX-XX",
+   "lines": [
+    4774,
+    4930
+   ],
+   "anchor": {
+    "line": 4924,
+    "words": "our much speaking, but for our purity of heart"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Monks are told to recall God's presence, above all at the Office, so that mind and voice agree. Prayer should be humble, pure and short unless grace prolongs it; prayer in common is always short.",
+   "limit": "Directions for monks at the Office and common prayer, not an account of how all Christians prayed."
+  },
+  {
+   "id": "p4",
+   "label": "The offending brother and the one who leaves",
+   "ref": "Chapters XXVII-XXIX",
+   "lines": [
+    5375,
+    5640
+   ],
+   "anchor": {
+    "line": 5635,
+    "words": "entirely the fault for which he went away"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "The abbot seeks the straying like a shepherd; the incorrigible may be put out. One who leaves or is cast out may return to the lowest place, promising amendment, up to a third time.",
+   "limit": "A monastery's discipline, including stripes and expulsion. It concerns leaving a monastery, not leaving the church."
+  },
+  {
+   "id": "p5",
+   "label": "Nothing of one's own",
+   "ref": "Chapters XXXIII-XXXIV",
+   "lines": [
+    5882,
+    6104
+   ],
+   "anchor": {
+    "line": 6016,
+    "words": "things be common to all, as it is written"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Monks may keep nothing as their own, only what the abbot gives or permits. All things are to be common, citing Acts, and each receives according to need, with thought for infirmity.",
+   "limit": "A rule for monks who have given up control of body and will; these lines speak only of life inside a monastery."
+  },
+  {
+   "id": "p6",
+   "label": "Daily work, reading and Lent",
+   "ref": "Chapters XLVIII-XLIX",
+   "lines": [
+    7353,
+    7695
+   ],
+   "anchor": {
+    "line": 7415,
+    "words": "DLENESS is an enemy to the"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C12.S1",
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "The day is divided between manual labour and holy reading by season. In Lent monks receive a book to read through, and are urged to add private prayer and abstinence, with the abbot's approval.",
+   "limit": "A monastic timetable as prescribed; it is not evidence of lay life, or of how closely houses kept it."
+  },
+  {
+   "id": "p7",
+   "label": "Receiving guests",
+   "ref": "Chapter LIII",
+   "lines": [
+    7795,
+    8030
+   ],
+   "anchor": {
+    "line": 7852,
+    "words": "ET all guests that come be re-"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Guests are to be received like Christ, with prayer and foot-washing, and special care for the poor and strangers.",
+   "limit": "A prescription for monastic hospitality. Monks may not converse with guests unless told to."
+  },
+  {
+   "id": "p8",
+   "label": "Choosing the abbot",
+   "ref": "Chapter LXIV",
+   "lines": [
+    9326,
+    9575
+   ],
+   "anchor": {
+    "line": 9402,
+    "words": "that he be made Abbot whom all the"
+   },
+   "speaker": "the author of the Rule",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The whole community, or even a small part with sounder judgement, elects the abbot for life and wisdom, not seniority. If it chooses one who accepts its vices, bishop, abbots or neighbouring Christians must intervene.",
+   "limit": "About a monastery's abbot, not the choice of bishops. It is what the Rule orders, not a record of any election."
+  }
+ ]
+}

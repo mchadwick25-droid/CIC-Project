@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "capitulatio-de-partibus-saxoniae-pertz1881/capitularia-i-the-merovingian-section-clovis-s-letter-to-the",
+ "file": "capitulatio-de-partibus-saxoniae_pertz1881.txt",
+ "title": "Laws and a letter of the Merovingian Frankish kings (Capitularies, volume 1, first section)",
+ "row_ids": [
+  "capitulatio-de-partibus-saxoniae_pertz1881--clovis-letter-and-merovingian-legislation"
+ ],
+ "work_lines": [
+  614,
+  2193
+ ],
+ "in_brief": "Latin texts of Frankish kings from Clovis to Chlothar II: a letter to bishops, precepts, decrees, edicts and pacts. Earlier scholars disagreed over which kings issued two of them. Some texts are corrupt or damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Merovingian section gathers nine items dated 507 to 628: a letter of Clovis, royal precepts, decrees and edicts, and pacts between rulers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "CAPITULARIA MEROWINGICA."
+    },
+    {
+     "line": 154,
+     "words": "Chlodowici regis ad episcopos epistola"
+    },
+    {
+     "line": 170,
+     "words": "Chlotharii II. edictum. 614"
+    },
+    {
+     "line": 168,
+     "words": "Chlotharii II. praeceptio. 584"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The texts speak in the names of different Frankish rulers. Some say they were settled with leading men or with bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 639,
+     "words": "apostolica sede dignissimis episcopis"
+    },
+    {
+     "line": 1559,
+     "words": "una cum nostris optimatibus"
+    },
+    {
+     "line": 2159,
+     "words": "quem cum ponteficibus vel tam magnis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Readers differ: Clovis writes to bishops, Childebert I sends a charter to all places, and Guntram addresses bishops, priests and judges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 639,
+     "words": "apostolica sede dignissimis episcopis"
+    },
+    {
+     "line": 702,
+     "words": "hanc cartam generaliter per omnia loca decrevimus emittendara"
+    },
+    {
+     "line": 1312,
+     "words": "rex Francorum omnibus pontificibus ac universis sacerdotibus et"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor dates Clovis's letter 507 to 511, after the war against the Goths. He leaves open whether it belongs with the first council of Orleans.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 621,
+     "words": "507 — 511."
+    },
+    {
+     "line": 635,
+     "words": "Epistola post expeditionem Gothicam (507) data apparet"
+    },
+    {
+     "line": 637,
+     "words": "in incerto relinquendum esse duco"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor gives Childebert I's precept only his reign, 511 to 558. He says he does not know on what ground earlier editors placed it about 554.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 686,
+     "words": "2. CHILDEBERTI I. REGIS PRAECEPTUM."
+    },
+    {
+     "line": 693,
+     "words": "Sinnondus eumque secuti editores omnes recentiores epistolam circa annum 554"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Who made the pact of Childebert and Chlothar is disputed. The editor gives it to the first kings of those names; others gave it to the second.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 793,
+     "words": "Utrum Childeberto primo et Chlothario primo an secundis hoc pactum tribuendtim"
+    },
+    {
+     "line": 796,
+     "words": "Nam quod Pardessus aliique Childebertum et Chlotharium"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The precept on Roman law could be taken as Chlothar I's or Chlothar II's. The editor follows those who argue for the second.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1785,
+     "words": "Jfl ontesquiea , esprit des lois XXXI, 2."
+    },
+    {
+     "line": 1789,
+     "words": "Huic sentenfiae adstijmlati sunt Eichhom"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Guntram's edict of 585 says its contents were settled at a synod at Macon. The editor says it confirms that synod's Sunday canon but passes over other weighty canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1396,
+     "words": "quia in sancta synodo Matisconensi haec omnia, sicut nostis, studuimus definire"
+    },
+    {
+     "line": 1305,
+     "words": "Ad honc Matisconensem synodum sequens Gunfchramni regis edictuin"
+    },
+    {
+     "line": 1307,
+     "words": "aliorum vero canonum qui maximi momenti sunt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The editor says Chlothar II, having gained the whole Frankish kingdom, held a council of bishops at Paris in 614, then issued his edict with lay nobles also present.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1921,
+     "words": "cum universo Franconim regno potitus esset"
+    },
+    {
+     "line": 1926,
+     "words": "odali concilio finito optimatibus saecidarihus eiiam adhibitis Chlotharii regis edictum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "In his edict Guntram speaks as a Christian king: God is appeased when justice is kept, crimes bring death by disease and sword, and bishops who stay silent share the people's guilt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1315,
+     "words": "Per hoc supernae maiestatis auctorem"
+    },
+    {
+     "line": 1325,
+     "words": "coelesti per diversas secuH tempestates homines ac pecora aut morbo consumi"
+    },
+    {
+     "line": 1339,
+     "words": "reUquorura peccatis vos oranino credimus esse participes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The texts are in Latin. The editor warns that Chilperic's edict and the pact of Childebert and Chlothar are badly corrupted in the manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 814,
+     "words": "Pacti fextus in codicibus omnibv"
+    },
+    {
+     "line": 1114,
+     "words": "admodum obscurum et maxime in codice corruptum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The survival is uneven. Childebert I's precept and Chlothar II's edict each rest on a single manuscript; the pact of 587 comes through Gregory of Tours.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 690,
+     "words": "Jrlutiium exstat in unico codice"
+    },
+    {
+     "line": 1936,
+     "words": "Traditur hoc Chlotharii H. edictum in unico codice"
+    },
+    {
+     "line": 1412,
+     "words": "Mraditur in Gregorii Turonensis historia Francoruia"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Parts are lost. Childebert I's precept breaks off where a leaf is gone. Damp and staining have left the 614 edict uncertain in many places, with several chapters almost wholly lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 728,
+     "words": "f) Desinil iki constitutio in uuico codice"
+    },
+    {
+     "line": 1941,
+     "words": "Xam codex humiditate et tinctura"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The scan's title page names Alfred Boretius as editor of this first volume, and his preface is dated 1883. The file's own header gives 1881.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "ALIKEDVS BORETIVS."
+    },
+    {
+     "line": 147,
+     "words": "ALFREDUS BOEKTIUS."
+    },
+    {
+     "line": 145,
+     "words": "MDCCCLXXXIII"
+    },
+    {
+     "line": 8,
+     "words": "Print Basis: Hannover: MGH, Leges I, 1881"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file is raw scan text in which footnotes and variant readings break into the Latin. Check names, numbers and wording against the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "NOTE ON THIS TRANSCRIPTION: the source is a raw OCR (djvu) text layer from"
+    },
+    {
+     "line": 27,
+     "words": "word, spelling, or punctuation has been altered. OCR misreads may remain"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In the 614 edict the editor put letters he could not read for certain in italics and left gaps for lost ones. This plain-text scan does not mark the italics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1948,
+     "words": "litteris obliquis imprimi curavi"
+    },
+    {
+     "line": 1949,
+     "words": "lacunis vacuis relictis indicavi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of issue for the whole collection: the contents list and the Merovingian section, lines 150-170 and 614-2193; some items name their own place"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clovis on church people and captives after the Gothic war",
+   "ref": "Capitularia no. 1, letter to the bishops",
+   "lines": [
+    617,
+    683
+   ],
+   "anchor": {
+    "line": 646,
+    "words": "In primo quoque de ministerio ecclesiarum omnium praecepimus"
+   },
+   "speaker": "King Clovis, writing to bishops",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Clovis says he ordered his army to spare churches, devoted women, clergy, their children and church slaves; any seized must be freed. Bishops may vouch by sealed, sworn letter for people taken under his peace.",
+   "limit": "The king's own account of an order he gave. It does not show how the army behaved. Lay captives taken outside his peace are treated separately from those taken within it."
+  },
+  {
+   "id": "p2",
+   "label": "Childebert I orders idols thrown down and rowdy vigils stopped",
+   "ref": "Capitularia no. 2",
+   "lines": [
+    686,
+    745
+   ],
+   "anchor": {
+    "line": 698,
+    "words": "Tedimus hoc , Deo propitio"
+   },
+   "speaker": "King Childebert I",
+   "questions": [
+    "C9.S5",
+    "C11.S2",
+    "C12.S1"
+   ],
+   "establishes": "The king orders idols removed from private land, summons those who refuse or obstruct priests destroying them, and bans drunken night vigils and dancing women on holy days, with a hundred lashes for the unfree.",
+   "limit": "A royal order, not proof of enforcement. The word taken as dancing women is unusual. The text breaks off at the penalty for free persons."
+  },
+  {
+   "id": "p3",
+   "label": "Church sanctuary for thieves and runaway slaves",
+   "ref": "Capitularia no. 3, pact, chapters 14 and 15",
+   "lines": [
+    964,
+    1032
+   ],
+   "anchor": {
+    "line": 967,
+    "words": "14. Nullus latronem"
+   },
+   "speaker": "King Chlothar's part of the kings' pact; chapter 9 onward is headed as his decree",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "No one may drag a thief or other guilty person from a church forecourt, which is given bounds; a slave who flees to church is handed back pardoned when his master comes.",
+   "limit": "A legal rule whose text the editor calls very corrupt; part of chapter 15 rests on one manuscript. Which Chlothar is disputed. It does not show what happened to returned slaves."
+  },
+  {
+   "id": "p4",
+   "label": "Guntram charges bishops and judges, and bans Sunday work",
+   "ref": "Capitularia no. 5, edict of 585",
+   "lines": [
+    1287,
+    1404
+   ],
+   "anchor": {
+    "line": 1345,
+    "words": "Idcirco buius decreti ac definitionis generahs"
+   },
+   "speaker": "King Guntram",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Work and lawsuits stop on Sundays and feasts, apart from preparing food; bishops must preach and correct; where preaching fails, judges are to punish; clergy offences are to be cut back more sharply.",
+   "limit": "One king's edict for his own realm, stating his aims and his theology. It does not show how people kept Sunday."
+  },
+  {
+   "id": "p5",
+   "label": "Childebert II on incest, abduction, killing and Sunday work",
+   "ref": "Capitularia no. 7, decree of 596",
+   "lines": [
+    1555,
+    1729
+   ],
+   "anchor": {
+    "line": 1568,
+    "words": "In' sequenti hoc convenit nua cum leodos nostros"
+   },
+   "speaker": "King Childebert II with his nobles",
+   "questions": [
+    "C8.S4",
+    "C7.S6"
+   ],
+   "establishes": "Bishops are to correct past forbidden unions. Abductors face death; a consenting couple is exiled after fleeing to a church, killed if caught outside. Killing without cause brings death. Sunday work is punished by status.",
+   "limit": "Penalties as decreed for one kingdom. The scan is rough and the manuscripts vary; check sums and dates against the page."
+  },
+  {
+   "id": "p6",
+   "label": "Chlothar II protects widows, nuns and church property",
+   "ref": "Capitularia no. 8, precept",
+   "lines": [
+    1781,
+    1883
+   ],
+   "anchor": {
+    "line": 1852,
+    "words": "per auctoritatem nostram matrimunium viduae vel puellae"
+   },
+   "speaker": "A King Chlothar; the editor argues for the second",
+   "questions": [
+    "C8.S4",
+    "C10.S6"
+   ],
+   "establishes": "Royal authority may not be used to marry a widow or girl against her will; nuns may not be married; gifts of the dead to churches stand; certain dues are remitted to churches.",
+   "limit": "Which Chlothar issued it is debated. The closing sentence is in only one of the two manuscripts, and the editor thinks it may be invented. These are royal rules, not evidence that officials obeyed."
+  },
+  {
+   "id": "p7",
+   "label": "How a bishop is to be chosen, and clergy judged",
+   "ref": "Capitularia no. 9, edict of 614, chapters 1 to 6",
+   "lines": [
+    1917,
+    2038
+   ],
+   "anchor": {
+    "line": 1972,
+    "words": "definitionis nostrae est, ut canonum statuta in omnibus consen"
+   },
+   "speaker": "King Chlothar II, after a council of bishops",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Clergy and people elect a bishop; the metropolitan ordains, if worthy, on the ruler's order. No living bishop chooses his successor, but another replaces him if he cannot govern. Judges' power over clergy is limited.",
+   "limit": "A royal version of church rules. The editor's footnote quotes the council's own canon on election, which should be compared before treating the edict as the bishops' wording."
+  },
+  {
+   "id": "p8",
+   "label": "The 614 edict on Jews, nuns and widows",
+   "ref": "Capitularia no. 9, edict of 614, chapters 10 and 18",
+   "lines": [
+    2041,
+    2190
+   ],
+   "anchor": {
+    "line": 2054,
+    "words": "ludaei^ super christianus actionisio publicas agere non debeant"
+   },
+   "speaker": "King Chlothar II",
+   "questions": [
+    "C11.S1",
+    "C8.S4"
+   ],
+   "establishes": "Jews may not hold public office over Christians. Taking or marrying women vowed to God is punished by death, even with a royal order; if she consents and they marry in church, both face exile.",
+   "limit": "One royal edict in a damaged manuscript; the second sentence on Jews has gaps. Footnotes quote the council's own canons on both points. It does not show how either rule was applied."
+  }
+ ]
+}

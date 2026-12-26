@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-corpus-apologetar/fragments-of-aristo-of-pella",
+ "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+ "title": "Remains of Aristo of Pella's debate between Jason and Papiscus (Otto's edition)",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872--fragments-of-aristo-of-pella"
+ ],
+ "work_lines": [
+  18145,
+  18816
+ ],
+ "in_brief": "Otto gathers what others report of a lost Greek dialogue in which a Christian argues with a Jew from the Jewish Scriptures about Christ. He gives it to Aristo of Pella. The pieces are short, and whether Aristo wrote it rests on late testimony.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Otto gives the debate of Jason and Papiscus to Aristo of Pella on the witness of Maximus the Confessor, who died in 662.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18160,
+     "words": "pora floruit, literis consignavit"
+    },
+    {
+     "line": 18162,
+     "words": "id quod Maximus abbas et confessor"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Maximus, as printed, also says Clement of Alexandria credited Luke with it. Otto finds this hard to square with its date; Grabe's emendation makes Luke only mention Jason.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18211,
+     "words": "Hanc tamen Disputationem, si illum Maximum"
+    },
+    {
+     "line": 18218,
+     "words": "Itaque Grabio videtur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Otto says Aristo came from Pella in Peraea and seems to have been a Christian of Jewish birth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18155,
+     "words": "fuit, ex Pella Peraeae oppido"
+    },
+    {
+     "line": 18158,
+     "words": "Hic autem ex Judaeo, ut videtur, Christianus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Otto judges it was written between about 136 and 160: after events Eusebius dates under Hadrian, and before the critic Celsus mentioned it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18207,
+     "words": "Itaque Asalekıv"
+    },
+    {
+     "line": 18201,
+     "words": "hanc Disputationem esse editam, inde licet colligere"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It was a dialogue: a Christian disputes with a Jew from the Jewish Scriptures and argues that the prophecies about the Christ fit Jesus. Origen describes it so.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18241,
+     "words": "si quis hunc libellum aequiore"
+    },
+    {
+     "line": 18243,
+     "words": "in quo scilicet Christianus inducitur cum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Origen says the Jewish speaker holds his side vigorously, yet the book is a Christian case. The Latin translator presents Papiscus as won over.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18246,
+     "words": "quamvis strenue satisque iudaice contradicat adversarius"
+    },
+    {
+     "line": 18479,
+     "words": "Qua Papiscus ad intellectum verilatis admissus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Celsus, the critic Origen answers, scorned the book, and Origen defended it in his reply to him.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18236,
+     "words": "Eandem Disputstionem Origenes novit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The Latin translator's preface names the speakers as a Hebrew Christian, Jason, and an Alexandrian Jew, Papiscus. Otto says they may be invented characters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18283,
+     "words": "Personas inter se disputantes quod attinet"
+    },
+    {
+     "line": 18286,
+     "words": "Forsitan fictae fuerunt personae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The Greek text and an old Latin translation are both lost. The translator's preface survives among works ascribed to Cyprian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18301,
+     "words": "Iamdudum periit operis Aristoniani"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Jerome says the debate was written in Greek.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18542,
+     "words": "Memini me in Altercatione Iasonis et Papisci, quae graeco"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "As printed, Eusebius cites Aristo on Hadrian's ban on Jews near Jerusalem without a book title. Grabe, Routh and Otto differ over how much of the passage is Aristo's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18591,
+     "words": "Fragmentum I. 1. Τὸ πᾶν ἔθνος"
+    },
+    {
+     "line": 18616,
+     "words": "Edicti verba sunt Aristonis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Jerome says the debate, among others, claimed that the Hebrew of Genesis 1:1 reads 'In the Son God made heaven and earth', which he calls false. Grabe suspects Jerome's memory or haste.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18555,
+     "words": "In filio fecit deus"
+    },
+    {
+     "line": 18726,
+     "words": "memoriae defectu aut nimia"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Otto's 1872 Jena volume prints the testimonies with Latin versions and his commentary. The scanned Greek has errors and needs checking against the page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Jena: in libraria Maukii"
+    },
+    {
+     "line": 9,
+     "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Otto takes Origen's reply to show the book's purpose: to argue from the Jewish Scriptures that the prophecies about the Christ belong to Jesus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18240,
+     "words": "ita respondet ut quo consilio"
+    },
+    {
+     "line": 18244,
+     "words": "atque ex ipsis Iudaeorum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Paschal Chronicle, as commonly printed, says Apelles and Aristo gave Hadrian an apology. Otto thinks the text once named Aristo alone, and that its author rashly inferred the apology from Eusebius's citation of him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18329,
+     "words": "Aliud insuper opus Aristo edidisse fertur"
+    },
+    {
+     "line": 18348,
+     "words": "temere oollegit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Otto's Aristo section, lines 18145-18816: Pella is given as his home, not as where the debate was written or set"
+  },
+  {
+   "field": "audience",
+   "looked_in": "Otto's Aristo section, lines 18145-18816"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Origen describes the debate and defends it",
+   "ref": "Origen, Against Celsus 4.52, in Otto's introduction",
+   "lines": [
+    18236,
+    18258
+   ],
+   "anchor": {
+    "line": 18243,
+    "words": "in quo scilicet Christianus inducitur cum"
+   },
+   "speaker": "Origen, quoted by Otto; he first quotes Celsus's scorn",
+   "questions": [
+    "C5.S2c",
+    "C5.S2d",
+    "C11.S1"
+   ],
+   "establishes": "Origen's account: a Christian argues from the Jewish Scriptures that prophecies about the Christ fit Jesus, while the Jewish speaker answers in character.",
+   "limit": "One Christian reader's description, written to answer an attack on the book. The Latin is a free version; Origen's Greek follows it in a rough scan."
+  },
+  {
+   "id": "p2",
+   "label": "The Latin translator: Papiscus comes to believe",
+   "ref": "Preface to the lost Latin version",
+   "lines": [
+    18468,
+    18488
+   ],
+   "anchor": {
+    "line": 18479,
+    "words": "Qua Papiscus ad intellectum verilatis admissus"
+   },
+   "speaker": "Celsus, the Christian translator (not the critic Origen answers)",
+   "questions": [
+    "C7.S1",
+    "C11.S1"
+   ],
+   "establishes": "The translator says Jason's teaching overcame Papiscus's resistance; Papiscus believed Jesus Christ to be the Son of God and asked for the seal.",
+   "limit": "A translator's summary, not Aristo's words. It speaks of Jewish hardness of heart from the Christian side only.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Hadrian bars the Jews from Jerusalem",
+   "ref": "Fragment I (Eusebius, Church History 4.6.3)",
+   "lines": [
+    18491,
+    18536
+   ],
+   "anchor": {
+    "line": 18494,
+    "words": "Universa (ludaeorum) gens ex"
+   },
+   "speaker": "Eusebius, citing Aristo of Pella",
+   "questions": [],
+   "establishes": "The report that Hadrian's law barred the whole Jewish people from the country around Jerusalem, even from seeing it from afar.",
+   "limit": "Eusebius's sentence citing Aristo. Which words are Aristo's is disputed, and no book title is given here."
+  },
+  {
+   "id": "p4",
+   "label": "Two readings Jerome found in the debate",
+   "ref": "Fragments II and III (Jerome)",
+   "lines": [
+    18538,
+    18557
+   ],
+   "anchor": {
+    "line": 18555,
+    "words": "In filio fecit deus"
+   },
+   "speaker": "Jerome, citing the debate of Jason and Papiscus",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Jerome reports finding there 'the curse of God is he who is hanged', and says the debate, among others, claimed that the Hebrew of Genesis 1:1 has 'In the Son'.",
+   "limit": "Brief citations by a later writer, who rejects the Genesis claim. Otto gives the 'curse' text to Papiscus as an objection; these lines name no speaker."
+  },
+  {
+   "id": "p5",
+   "label": "Seven heavens, and who wrote the debate",
+   "ref": "Fragment IV (Maximus, scholia on Dionysius)",
+   "lines": [
+    18566,
+    18580
+   ],
+   "anchor": {
+    "line": 18576,
+    "words": "Legi hoo, septem coelos,"
+   },
+   "speaker": "Maximus the Confessor",
+   "questions": [],
+   "establishes": "Maximus says he read of seven heavens in the debate of Papiscus and Jason written by Aristo of Pella.",
+   "limit": "A seventh-century witness. It gives a phrase only, without the argument around it."
+  }
+ ]
+}

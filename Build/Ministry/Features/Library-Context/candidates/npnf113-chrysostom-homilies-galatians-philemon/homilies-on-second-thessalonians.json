@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-second-thessalonians",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "Chrysostom's homilies on the Second Letter to the Thessalonians",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-second-thessalonians"
+ ],
+ "work_lines": [
+  37246,
+  39258
+ ],
+ "in_brief": "Five sermons by John Chrysostom on 2 Thessalonians. They discuss Antichrist and the end, hell, hearing Scripture in church, tradition, the preacher's need of prayer, work and alms. An editor of 1843 places them at Constantinople.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition attributes these homilies to John Chrysostom, under the heading archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37252,
+     "words": "homilies of St. John"
+    },
+    {
+     "line": 37260,
+     "words": "second epistle of St. paul the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Five homilies on 2 Thessalonians. The first is an argument, or introduction; the others explain verses and then turn to moral appeal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37273,
+     "words": "Having said in his former Epistle that"
+    },
+    {
+     "line": 37935,
+     "words": "2 Thessalonians i. 9, 10"
+    },
+    {
+     "line": 38748,
+     "words": "2 Thessalonians iii. 3–5"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The 1843 preface places these homilies at Constantinople, citing the fourth as showing that the preacher presided in the church there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18743,
+     "words": "It consists entirely of Homilies"
+    },
+    {
+     "line": 18751,
+     "words": "Hom. viii. on 1 Thessalonians, and Hom. iv. on 2"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "In the fourth homily the preacher speaks as one who presides over many people and has the care of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38700,
+     "words": "so with us who preside over so many people."
+    },
+    {
+     "line": 38694,
+     "words": "needs happen that he who has the care of so many things should be"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Another held edition dates Chrysostom's time as bishop of Constantinople to 398 to 404. If the series was preached there, it falls within those years.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 752,
+     "words": "Constantinople, 398–404. (5) His exile to his death,",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 18743,
+     "words": "It consists entirely of Homilies"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He addresses a congregation that includes rich men and women, and people with wives, children and slaves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38208,
+     "words": "has a rich man entered here, or also a rich woman?"
+    },
+    {
+     "line": 38696,
+     "words": "having a house, and presiding over wife and children, and slaves,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "His Argument says Paul wrote because deceivers claimed Christ's coming and judgment were at hand, some even forging letters in Paul's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37302,
+     "words": "Accordingly these men"
+    },
+    {
+     "line": 37309,
+     "words": "worse than all, some attempted merely to report words as if they were"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He reads the letter as Paul's, and as useful to his own hearers, not only to the Thessalonians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37353,
+     "words": "The Thessalonians indeed were"
+    },
+    {
+     "line": 37742,
+     "words": "All this was said to them, but"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "He asks his hearers whether the Scriptures are in Hebrew, Latin or a foreign tongue, and answers that they are in Greek. The homilies are read here in English, conformed to a Greek text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38271,
+     "words": "For are they spoken in Hebrew? Are"
+    },
+    {
+     "line": 546,
+     "words": "Accordingly the whole of this portion"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Oxford translation, credited for this part to James Tweed, revised with added notes by John A. Broadus. Square-bracketed notes are the American editor's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18806,
+     "words": "and for the rest of the volume, to the Rev. James Tweed"
+    },
+    {
+     "line": 18725,
+     "words": "The Oxford Translation Revised,"
+    },
+    {
+     "line": 608,
+     "words": "The foot-notes in square"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The American editor followed Field's Greek text. He says the smoothed, altered text departs less freely in 2 Thessalonians than in some other series, such as Philippians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "Colossians before he saw clearly that the Verona text as rewrought by"
+    },
+    {
+     "line": 577,
+     "words": "family likeness, and doubtless came from the same early critical"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The American editor judges the Constantinople sermons were often less carefully prepared, and seem generally to have been left to shorthand reporters and to editors who published them during his banishment or after his death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "his earlier careful preparation, and seem to have been generally"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the year of preaching: volume preface, lines 18735-18820, and the five homilies, lines 37246-39258"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "False alarms about the end, and tales of Antichrist",
+   "ref": "Homily 1, Argument",
+   "lines": [
+    37269,
+    37369
+   ],
+   "anchor": {
+    "line": 37357,
+    "words": "And have you not often heard, when you were children"
+   },
+   "speaker": "Chrysostom, introducing the letter",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Deceivers said judgment was at hand. He tells hearers to drop childhood stories about Antichrist and keep to what Paul says of him.",
+   "limit": "A preacher's reconstruction of why Paul wrote, partly offered as conjecture. The childhood tales are reported in passing."
+  },
+  {
+   "id": "p2",
+   "label": "Keep talking about hell",
+   "ref": "Homily 2, moral",
+   "lines": [
+    37765,
+    37927
+   ],
+   "anchor": {
+    "line": 37800,
+    "words": "Let us not remember the kingdom"
+   },
+   "speaker": "Chrysostom, exhorting",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He urges constant talk of hell, even at meals and to children, saying fear restrains sin more than the promise of the kingdom does.",
+   "limit": "Pastoral exhortation in one sermon. Shortly before, he also speaks of virtue sought for Christ's sake alone, without fear."
+  },
+  {
+   "id": "p3",
+   "label": "Hell is not temporary",
+   "ref": "Homily 3, 2 Thessalonians 1:9",
+   "lines": [
+    37933,
+    37961
+   ],
+   "anchor": {
+    "line": 37951,
+    "words": "But that it is not temporary, hear Paul now saying"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C3.S2",
+    "C3.S1"
+   ],
+   "establishes": "Against many who held hell milder and temporary, he answers from Paul's words 'eternal destruction' that it is everlasting and far more terrible than threatened.",
+   "limit": "A brief answer; he says he will not argue the point fully here. The other view is only reported."
+  },
+  {
+   "id": "p4",
+   "label": "How to hear Scripture read in church",
+   "ref": "Homily 3, moral",
+   "lines": [
+    38202,
+    38313
+   ],
+   "anchor": {
+    "line": 38238,
+    "words": "For when the Reader standing up says,"
+   },
+   "speaker": "Chrysostom, rebuking and answering hearers",
+   "questions": [
+    "C7.S4",
+    "C5.S6",
+    "C5.S2"
+   ],
+   "establishes": "A Reader reads and a Deacon calls for silence; God speaks through the reading. He says the necessary things in Scripture are plain and in the hearers' Greek.",
+   "limit": "A rebuke aimed at inattentive and showy hearers. It shows one church's reading as its preacher wished it to be heard."
+  },
+  {
+   "id": "p5",
+   "label": "What holds back Antichrist",
+   "ref": "Homily 4, 2 Thessalonians 2:6-10",
+   "lines": [
+    38332,
+    38389
+   ],
+   "anchor": {
+    "line": 38351,
+    "words": "of lawlessness doth already work."
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C3.S8",
+    "C9.S3",
+    "C2.S4"
+   ],
+   "establishes": "He takes the restraining power to be the Roman empire rather than the Spirit, whose gifts he says have long ceased, and sees Nero as a type of Antichrist.",
+   "limit": "His preference among views he reports. The remark on spiritual gifts is made in passing, inside an argument about prophecy of the end."
+  },
+  {
+   "id": "p6",
+   "label": "Unwritten tradition is also to be believed",
+   "ref": "Homily 4, 2 Thessalonians 2:15",
+   "lines": [
+    38494,
+    38503
+   ],
+   "anchor": {
+    "line": 38498,
+    "words": "Hence it is manifest, that they"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "From Paul's words he concludes that the apostles handed on much unwritten, and that the church's tradition is as worthy of belief as what was written.",
+   "limit": "A short comment on one verse. It does not say which unwritten teachings he has in mind."
+  },
+  {
+   "id": "p7",
+   "label": "A preacher asks his people to pray for him",
+   "ref": "Homily 4, on 2 Thessalonians 3:1-2 and after",
+   "lines": [
+    38573,
+    38739
+   ],
+   "anchor": {
+    "line": 38675,
+    "words": "If any one accuses, or is"
+   },
+   "speaker": "Chrysostom, speaking of himself to his congregation",
+   "questions": [
+    "C7.S3",
+    "C6.S8"
+   ],
+   "establishes": "He asks for their prayers, invites anyone offended to bring the charge and hear his defence, admits errors, and says ruler and people share one table equally.",
+   "limit": "His own account of his office and hopes. It does not show how the congregation regarded him."
+  },
+  {
+   "id": "p8",
+   "label": "Work, idleness and how to treat beggars",
+   "ref": "Homily 5, 2 Thessalonians 3:8-15",
+   "lines": [
+    38862,
+    39004
+   ],
+   "anchor": {
+    "line": 38896,
+    "words": "But alms are given to those only"
+   },
+   "speaker": "Chrysostom, expounding and exhorting",
+   "questions": [
+    "C10.S4",
+    "C10.S7",
+    "C10.S2"
+   ],
+   "establishes": "Alms are for those unable to support themselves, and for teachers. The idle are to be corrected but not left to starve, and beggars never insulted.",
+   "limit": "Preaching on what ought to be done. His complaint that people insult those who beg shows practice he wished to change; he says he means the faithful poor, not impudent beggars."
+  }
+ ]
+}

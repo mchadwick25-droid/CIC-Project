@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-lying-de-mendacio",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On Lying (Augustine)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-lying-de-mendacio"
+ ],
+ "work_lines": [
+  36976,
+  38833
+ ],
+ "in_brief": "An early inquiry by Augustine into what a lie is and whether one may ever be told, arguing both sides at length. It concludes that no one should ever lie, though lies differ in gravity. Augustine later said it was obscure and he had meant to withdraw it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, reviewing his works, says he wrote a book on lying, which takes pains to understand but is useful for the mind and more for morals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37006,
+     "words": "I have also written a Book on Lying"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Retractations extract comes from the last chapter of Book I. The edition's note says that book holds the works Augustine wrote before he was bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37004,
+     "words": "Book I. last Chapter"
+    },
+    {
+     "line": 36997,
+     "words": "contains those which he wrote before he was Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "An editor's note, from the Benedictine edition, says the book appears from that place to have been written about AD 395.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36996,
+     "words": "to have been written about"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Some editions address the book to Consentius, but the manuscripts do not. The editor thinks the manuscripts probably right.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36998,
+     "words": "Some editions represent it as addressed to Consentius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Augustine opens by saying the question of lying often arises in daily business and troubles people, who may wrongly call something a lie or approve a kind one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37030,
+     "words": "There is a great question about Lying"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an inquiry that argues the question for and against, unlike his later book Against Lying, which he calls an open assault.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37021,
+     "words": "is taken up with the discussion of the question for and against"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Augustine says he meant to remove the book as obscure and had not sent it abroad, but on finding it still existed he ordered it to remain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37010,
+     "words": "This also I was minded to remove from my works"
+    },
+    {
+     "line": 37017,
+     "words": "I have ordered that it should remain"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He later wrote Against Lying. The editor's note says that book answered Consentius's questions about the Priscillianists many years afterwards.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37000,
+     "words": "his other work on the subject was written in answer to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author searches alongside other seekers and asks readers to withhold fault-finding until they have read the whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37035,
+     "words": "by seeking with them that seek"
+    },
+    {
+     "line": 37050,
+     "words": "find no fault until thou have read the whole"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Augustine wrote in Latin: the Retractations extract quotes the book's opening words in Latin, and the text refers to the Latin tongue.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 37023,
+     "words": "This book begins thus"
+    },
+    {
+     "line": 38713,
+     "words": "For faith hath its name in the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held English is H. Browne's translation in volume 3 of the first Nicene and Post-Nicene Fathers series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36986,
+     "words": "Translated by Rev. H. Browne"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "In section 16 Augustine calls it a great question whether a man, even consenting, may be falsely charged with lust to shield another. His conclusion in section 42 forbids every kind of lie.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37795,
+     "words": "of foul lusts, in order that lust may be averted"
+    },
+    {
+     "line": 38752,
+     "words": "that we must never at all tell a lie"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Long stretches weigh the case for and against lying. Section 15 ends by saying one who lies to avoid bodily defilement does not sin, which the conclusion overturns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37241,
+     "words": "They who think it is, advance testimonies"
+    },
+    {
+     "line": 37601,
+     "words": "Thus has the question been on both sides considered"
+    },
+    {
+     "line": 37760,
+     "words": "Whoever therefore,"
+    },
+    {
+     "line": 38792,
+     "words": "eighth sort must there be lying"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "His conclusion is that scripture means we must never lie at all. Yet the eight kinds of lie he lists differ in gravity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38752,
+     "words": "that we must never at all tell a lie"
+    },
+    {
+     "line": 38795,
+     "words": "however, a man sins less when he tells"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Augustine rejects readers who say Paul pretended to keep Jewish rites, or lied in Galatians about Peter. On the first point an editor's note cites a letter of Jerome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37333,
+     "words": "For it was not, as some suppose"
+    },
+    {
+     "line": 37333,
+     "words": "S. Jerome Ep. inter"
+    },
+    {
+     "line": 38811,
+     "words": "they pronounce to have been used by the Apostle Paul"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notes and Retractations extract, lines 36995-37024, the opening and the ending, lines 38750-38831"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What counts as a lie",
+   "ref": "sections 3-4",
+   "lines": [
+    37073,
+    37222
+   ],
+   "anchor": {
+    "line": 37088,
+    "words": "that man lies, who has one thing in his mind"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine judges lying by the speaker's mind: saying what one believes, even if false, is not lying; the fault is the will to deceive.",
+   "limit": "He leaves some definitional puzzles standing in section 4 and offers a safe course, not a single settled definition."
+  },
+  {
+   "id": "p2",
+   "label": "The case for useful lies, and against",
+   "ref": "sections 5-6",
+   "lines": [
+    37227,
+    37286
+   ],
+   "anchor": {
+    "line": 37227,
+    "words": "whether a lie be at some times useful"
+   },
+   "speaker": "Augustine, setting out both sides",
+   "questions": [],
+   "establishes": "The case for lies cites Sarah, Jacob and the midwives and saving a life; the other side cites the Decalogue and further texts.",
+   "limit": "These are two positions being laid out. Neither paragraph alone is Augustine's conclusion."
+  },
+  {
+   "id": "p3",
+   "label": "Old Testament examples, and Peter and Paul",
+   "ref": "sections 7-8",
+   "lines": [
+    37291,
+    37411
+   ],
+   "anchor": {
+    "line": 37294,
+    "words": "possibly be taken figuratively, although it really did take place"
+   },
+   "speaker": "Augustine, partly reporting those who reject lying",
+   "questions": [
+    "C5.S2b",
+    "C11.S1"
+   ],
+   "establishes": "Old Testament cases may be read figuratively or as progress toward good; Peter's pretence was corrected, while Paul kept Jewish observances freely, not deceitfully.",
+   "limit": "Section 7 is framed as what others say. It is an argument about scripture, not a history of Peter and Paul."
+  },
+  {
+   "id": "p4",
+   "label": "No lie in religious teaching; concealing is allowed",
+   "ref": "section 17",
+   "lines": [
+    37805,
+    37829
+   ],
+   "anchor": {
+    "line": 37827,
+    "words": "but to tell a lie is never lawful"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine says religious teaching must be free of all lies, though a teacher may hold back at a fitting time what seems fit to conceal.",
+   "limit": "His rule for those who preach or narrate religious things. It distinguishes silence from falsehood."
+  },
+  {
+   "id": "p5",
+   "label": "Bishop Firmus would neither lie nor betray",
+   "ref": "sections 22-23",
+   "lines": [
+    37966,
+    38053
+   ],
+   "anchor": {
+    "line": 38021,
+    "words": "Firmus by name, and even more firm"
+   },
+   "speaker": "Augustine, with an objector's replies",
+   "questions": [],
+   "establishes": "Augustine praises Firmus of Thagaste, who under torture would neither lie nor give up a man he hid, and then won that man's pardon.",
+   "limit": "One story Augustine tells to commend conduct. He places it under an emperor who was not yet Christian; the man sought is described only as taking refuge with him."
+  },
+  {
+   "id": "p6",
+   "label": "Reading commands through what the saints did",
+   "ref": "sections 26-30",
+   "lines": [
+    38144,
+    38271
+   ],
+   "anchor": {
+    "line": 38154,
+    "words": "by the actions of the just it may be understood"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Augustine holds that the deeds of New Testament saints show how commands such as turning the cheek, swearing and taking no thought are meant.",
+   "limit": "One interpreter's method, used here to test whether the ban on lying admits exceptions."
+  },
+  {
+   "id": "p7",
+   "label": "Eight kinds of lie",
+   "ref": "section 25",
+   "lines": [
+    38093,
+    38139
+   ],
+   "anchor": {
+    "line": 38094,
+    "words": "that capital lie and far to be fled from"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine ranks lies from the worst, in religious teaching, down to one that harms nobody and protects someone's body from defilement.",
+   "limit": "The list is a stage in the argument; section 42 restates it with his verdict on each."
+  },
+  {
+   "id": "p8",
+   "label": "The verdict: never lie, though sins differ",
+   "ref": "sections 42-43",
+   "lines": [
+    38750,
+    38831
+   ],
+   "anchor": {
+    "line": 38752,
+    "words": "that we must never at all tell a lie"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine concludes that all eight kinds are to be avoided, that they differ in weight, and that Paul told no lie in Galatians.",
+   "limit": "Read with sections 38-41: section 41 first admits a lie for bodily purity, then argues for preferring perfect truth even to that."
+  }
+ ]
+}

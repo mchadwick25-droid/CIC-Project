@@ -1,0 +1,12 @@
+{"file":"hardy_life-and-letters-of-joseph-hardy-neesima_1891.txt","sha256":"3e2c0c2e3c2f218ef7377ee5f9c38d74b69118f0956bf519b57cd8015f47ff89","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":109791,"covered":0.99,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":0.98,"clean":0.71,"median_words":15573,"ok":true}},"contents_lines":[[132,174],[2303,2416]]},"sections":[
+["preface",1,"PREFACE.",75,120,348,1,"58ff82e01791"],
+["contents",1,"CONTENTS.",123,186,291,1,"c518cbff73f8"],
+["chapter1",1,"CHAPTER I.",189,2025,15223,0,"6b321339b81a"],
+["chapter2",1,"CHAPTER H. / SCHOOL AND COLLEGE DAYS.",2028,4065,15924,2,"1f8380e995d3"],
+["chapter3",1,"CHAPTER IH. / SEMINARY COURSE AT ANDOVER.",4068,5683,12813,0,"5cd6e4b360ec"],
+["chapter4",1,"CHAPTER IV. / FIBST VISIT TO EUROPE. / TO MB. HARDY. / STEAMSHIP AIXJERIA, May 20, 1872.",5686,7265,12276,0,"8a77b851b019"],
+["chapter5",1,"CHAPTER V. / MISSIONARY WORK IN JAPAN.",7268,9792,19810,0,"609f188db8d7"],
+["chapter6",1,"CHAPTEE VI. / SECOND VISIT TO EUROPE AND AMERICA.",9795,11946,16828,0,"75decf403f2a"],
+["chapter7",1,"CHAPTER VII. / LAST YEARS AND DEATH.",11949,13962,15862,0,"a7fd89ec14a8"],
+["appendix",1,"APPENDIX.",13965,14018,320,1,"35c26ecf9ccf"]
+]}

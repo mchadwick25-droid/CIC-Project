@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "chronicle-of-seert-histoire-nestorienne-premiere-p/chronicle-of-seert-histoire-nestorienne-first-part-fascicle",
+ "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+ "title": "Chronicle of Seert (Nestorian History), Part One, second fascicle",
+ "row_ids": [
+  "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910--chronicle-of-seert-first-part-fasc-2"
+ ],
+ "work_lines": [
+  10710,
+  17363
+ ],
+ "in_brief": "A late Arabic church history by an unknown compiler, read here in French. This part tells of martyrs, teachers, rulers and heads of the church in Persia, into the 420s. It summarises older accounts, legends included, from an East Syrian viewpoint, so it shows what that church later remembered.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Addai Scher, introducing the first fascicle of this same work in 1908, says its author is unknown to us.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12095,
+     "words": "L'auteur de l'ouvrage nous est inconnu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Scher holds it certain that the compiler wrote after the ninth century; he notes the work cites the patriarch Isho barnun, who died in 828.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12095,
+     "words": "il est postérieur au"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12166,
+     "words": "il est du moins certain que notre"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Scher suggests the compiler perhaps lived in the first half of the thirteenth century, from a remark about \"our days\" in the second volume, but warns the remark may be a copyist's.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12141,
+     "words": "peut-être même a-t-il appartenu à la première moitié du"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12161,
+     "words": "Toutefois la susdite phrase pourrait être du copiste"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Scher sent the Arabic text untranslated in 1906; Pierre Dib put this fascicle into French and delivered his translation in May 1908.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10733,
+     "words": "Le  texte  arabe  nous  a  ete  adresse  sans  traduction"
+    },
+    {
+     "line": 10741,
+     "words": "sa  traduction  en  mai  1908"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "In this scan the French survives with most accents dropped and with misreadings; the Arabic column was not recovered. Check any exact wording or name against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the Arabic, Armenian and Syriac text columns are not recovered"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The fascicle holds chapters XXXI to LXXVI: lives of martyrs, monks, teachers and catholicoi (heads of the church in Persia), with chapters on Roman and Persian rulers, reaching into the 420s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17265,
+     "words": "XXXI.  —  Histoire  de  Barba'smin"
+    },
+    {
+     "line": 17360,
+     "words": "Ilistoire  de  'Aqbalaha"
+    },
+    {
+     "line": 16155,
+     "words": "La  troisieme  annee  de  Bahram"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Nau's preface says the compiler summarises different, even contradictory, authors without recasting them into a new account.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10753,
+     "words": "resumer  les  auteurs  differents  ou  meme"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Nau says many chapters summarise acts of martyrs and saints, and that chapter LXIV comes from the Sayings of the Desert Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10799,
+     "words": "Un  bon  nombre  de  chapitres  sont  resumes  des  Actes  des  martyrs"
+    },
+    {
+     "line": 10802,
+     "words": "provient  des  Apophthegmata  Patrum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Nau judges that this work seems to be a direct or indirect source of the catholicos notices in the later histories of 'Amr and Sliba.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10765,
+     "words": "II  semble  <lu  moins  que  le  present  ouvrage  est  la  source  mediate"
+    },
+    {
+     "line": 10793,
+     "words": "la  source  immediate  ou  mediate"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Scher reports leaves lost between the two surviving volumes, which he says must have covered 422 to 484; Ma'na is the last patriarch named in the first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12107,
+     "words": "les feuilles qui manquent à la fin du premier volume"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12128,
+     "words": "le dernier patriarche qui soit mentionné"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The work speaks from the East Syrian church's side: it honours Theodore of Mopsuestia, \"interpreter of the divine books\", as the model of perfection, admirable and without rival.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 13836,
+     "words": "Histoire  de  Mar  Theodore,  l'interprete  des  livres  divins"
+    },
+    {
+     "line": 13866,
+     "words": "Cet  homme  admirable  etsans  rival"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "It says the younger Theodosius stayed orthodox while his mother lived, then was turned from his faith; Scher reads this as alluding to the condemnation of Nestorius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15873,
+     "words": "sa  mere,  il  demeura  orthodoxe"
+    },
+    {
+     "line": 15889,
+     "words": "L'auteur   fait  allusion  a  la  condamnation  de  Nestorius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Scher warns that the compiler gathers documents of uneven authenticity, sometimes contradictory, without saying which is certain or likely, and repeats many legends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12171,
+     "words": "recueille des documents plus ou moins authentiques"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The chronicle puts Isaac's synod at Christmas in Yazdgerd's eleventh year; Scher's note says the synod's own acts give the feast of Epiphany.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15516,
+     "words": "a  Noel2,  quarante  metropolitains"
+    },
+    {
+     "line": 15521,
+     "words": "Les  actes  du  Synode"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Scher says the opening part survives in a single manuscript at Mosul, with many leaves of it at Seert. He put its misbound quires back in order and numbered the chapters himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12029,
+     "words": "nuscrit unique, conservé à la bibliothèque"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12073,
+     "words": "C’est nous qui avons numéroté les chapitres"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 12093,
+     "words": "renverser, dans cette édition, l’ordre des cahiers"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The last chapter, on Aqbalaha, bishop of Beit Garmai, breaks off in mid-sentence as persecution resumes; the edition's note marks a gap in the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16232,
+     "words": "II  ne  restait  des  archeveques"
+    },
+    {
+     "line": 16237,
+     "words": "presente  ici  une  lacune"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Nau's preface, lines 10730-10805; Scher's introduction in the PO 4 volume, lines 12025-12180"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Nau's preface, lines 10730-10805; Scher's introduction in the PO 4 volume, lines 12025-12180"
+  },
+  {
+   "field": "place",
+   "looked_in": "Nau's preface, lines 10730-10805; Scher's introduction in the PO 4 volume, lines 12025-12180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Barbasemin ordains in secret and is executed under Shapur",
+   "ref": "Ch. XXXI",
+   "lines": [
+    10822,
+    10987
+   ],
+   "anchor": {
+    "line": 10828,
+    "words": "les  Peres  1'ordonnerent  en  secret"
+   },
+   "speaker": "The compiler, narrating (French translation by Dib)",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "A later East Syrian account of a catholicos serving in hiding, arrested, refusing to worship the sun for release and office, and beheaded. Thirteen others die as martyrs with him.",
+   "limit": "Written centuries later. The figure of over 230,000 beheaded is introduced by 'it is said'; the editors' notes dispute the reign length and the length of the vacancy."
+  },
+  {
+   "id": "p2",
+   "label": "Arcadius's letter, Marutha, and the synod under Isaac",
+   "ref": "Ch. LXVI",
+   "lines": [
+    15454,
+    15549
+   ],
+   "anchor": {
+    "line": 15508,
+    "words": "profita  de  la  presence  de  Marouta"
+   },
+   "speaker": "The compiler, narrating (French translation by Dib)",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "The chronicle's account: a Roman emperor's letter ends persecution; the Persian king has bishops gathered at Seleucia, where forty of them accept the western fathers' letter and twenty-two canons.",
+   "limit": "A late compilation's memory, not the synod's acts. Its date differs from the acts, as Scher's note says. The page includes unrecovered Arabic."
+  },
+  {
+   "id": "p3",
+   "label": "Ahai gathers the memory of the martyrs",
+   "ref": "Ch. LXIX",
+   "lines": [
+    15784,
+    15834
+   ],
+   "anchor": {
+    "line": 15823,
+    "words": "demanda  ou  se  trouvaient  les  tombeaux  des  martyrs"
+   },
+   "speaker": "The compiler, narrating (French translation by Dib)",
+   "questions": [
+    "C16.S1",
+    "C13.S6"
+   ],
+   "establishes": "Says catholicos Ahai, sent by the king to the province of Persia, recorded traditions about Shapur's martyrs and collected eastern martyr accounts; he asked the Fathers to burn houses tainted with sorcery.",
+   "limit": "It reports that Ahai wrote; it does not give his text. The gathering happened after the persecution it describes. Part of the page is unrecovered Arabic."
+  },
+  {
+   "id": "p4",
+   "label": "Jahbalaha, the embassy to Theodosius, and renewed persecution",
+   "ref": "Ch. LXXI",
+   "lines": [
+    15877,
+    15966
+   ],
+   "anchor": {
+    "line": 15927,
+    "words": "Mais  Jazdgerd"
+   },
+   "speaker": "The compiler, narrating (French translation by Dib)",
+   "questions": [
+    "C6.S7",
+    "C9.S1"
+   ],
+   "establishes": "The king has Jahbalaha named catholicos and sends him to the Roman court. Persecution follows, stops when Jahbalaha's prayer heals him, and resumes after Jahbalaha's death. A priest's destruction of a fire temple is blamed.",
+   "limit": "A late church account with a healing story. It gives the causes as the chronicle tells them; no Persian source is shown here.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "Narsai answers the king: Caesar's power and religion",
+   "ref": "Ch. LXXII",
+   "lines": [
+    15968,
+    16061
+   ],
+   "anchor": {
+    "line": 16010,
+    "words": "Narsai,  repondit  alors  pour  le"
+   },
+   "speaker": "The compiler; King Yazdgerd and the priest Narsai speak within it",
+   "questions": [
+    "C6.S7",
+    "C9.S4",
+    "C9.S2",
+    "C6.S1"
+   ],
+   "establishes": "Money offered to a commander helps secure Mana's election. The king claims to do as he wills; Narsai replies that Caesar may levy taxes and kill enemies but not force religion. Narsai is beheaded.",
+   "limit": "The speeches come from a compilation written centuries later and cannot be taken as exact words. The page has unrecovered Arabic in the middle.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Yazdgerd's death and Bahram's persecution",
+   "ref": "Ch. LXXIV",
+   "lines": [
+    16108,
+    16152
+   ],
+   "anchor": {
+    "line": 16112,
+    "words": "Les  mages  detestaient  Jazdgerd"
+   },
+   "speaker": "The compiler, narrating (French translation by Dib)",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The chronicle's picture: Yazdgerd curbed the magi, favoured Christians and let them build churches; after his death his son Bahram destroyed churches, threw martyrs' bones into water and imprisoned Christians.",
+   "limit": "It links the king's fatal illness to a demon seizing him after Jahbalaha died and Mana was exiled: a much later compiler's religious reading. Elsewhere the chronicle has Yazdgerd himself destroying churches.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p7",
+   "label": "James the Cut-up: apostasy, return and death",
+   "ref": "Ch. LXXV",
+   "lines": [
+    16153,
+    16217
+   ],
+   "anchor": {
+    "line": 16188,
+    "words": "Jacques  lut  la  lettre,  se  repentit"
+   },
+   "speaker": "The compiler; James and King Bahram speak within it",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "A courtier who had left Christianity for royal favour repents after a letter from his mother and wife, confesses openly and is dismembered and beheaded.",
+   "limit": "A martyr story retold late; the editors' notes give differing years for his death. Its speeches are not a transcript."
+  }
+ ]
+}

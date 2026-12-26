@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "paulus-emeritanus-braulio-sisebut-pl80-lat-migne18/paulus-emeritanus-vitas-patrum-emeretensium-latin",
+ "file": "paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863.txt",
+ "title": "Lives of the Fathers of Mérida (Latin), by the deacon Paul",
+ "row_ids": [
+  "paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863--paulus-merida-fathers"
+ ],
+ "work_lines": [
+  8606,
+  12682
+ ],
+ "in_brief": "A deacon's Latin book of holy people and bishops of Mérida, told as miracle stories on the model of Gregory's Dialogues. It takes the catholic side against the Arians. Its date is disputed, and this scan mixes the editor's notes into the text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition heads the book as Paul the deacon of Emerita on the life of the Fathers of Emerita, and the writer calls himself a deacon (Levite).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8773,
+     "words": "PAULI EMERITANI DIACONI"
+    },
+    {
+     "line": 9213,
+     "words": "Levita Christi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The preface takes Pope Gregory's Dialogues as its pattern and offers miracle accounts from the city of Emerita in modern times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8825,
+     "words": "Romane presul. urbis Gregorius"
+    },
+    {
+     "line": 8924,
+     "words": "ea modernis temporibus in i Emeriteusi urbe"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer wants no one to think such miracles happened only in former times and doubt them, since the Lord still works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8920,
+     "words": "quod priscis jam temporibus gesta esse videantur"
+    },
+    {
+     "line": 8923,
+     "words": "hactewus operari"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The writer says love of Christ and of holy Eulalia drove him to write, and that what he set out is true.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12674,
+     "words": "more Christi et dilectione sanctissim:e Eulalize"
+    },
+    {
+     "line": 12675,
+     "words": "ut scriberem, manifesta retulisse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer sides with the catholic bishops against the Arians, and calls King Leovigild most savage and cruel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10798,
+     "words": "Unde accidit ut hzc opinio ssvissimi"
+    },
+    {
+     "line": 10799,
+     "words": "Leovigildi regis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The writer addresses those who will read or hear the book, and asks fastidious readers to read it before they despise it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8923,
+     "words": "omnium legentium vel. audientium"
+    },
+    {
+     "line": 12670,
+     "words": "ut legant prius hujus codicis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "For his opening story the writer says he heard it from the person concerned; for older deeds he says they reached him through the report of many.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8925,
+     "words": "que ipsi eo referente auribus nostris audiviuus"
+    },
+    {
+     "line": 9838,
+     "words": "sicuti relatu multorum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The book runs from a dying boy's vision and a monk's conversion, through an abbot and the bishops Paul, Fidelis and Masona, to Innocentius and Renovatus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8996,
+     "words": "Augustus puer, minister"
+    },
+    {
+     "line": 9843,
+     "words": "de Orientis partibus"
+    },
+    {
+     "line": 12496,
+     "words": "Innocentius nomiue"
+    },
+    {
+     "line": 12556,
+     "words": "Quo etiam defuncto"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The closing chapter already reports Renovatus's long rule as bishop of Emerita and his death, so that chapter was written after he died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12580,
+     "words": "cum per plurimos annos irreprehensibiliter rexisse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Migne heads the section with the year 610. The older editor's note argues instead that Paul died around the time of bishop Stephen, Renovatus's successor.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8606,
+     "words": "ANNO DOMINI DCX."
+    },
+    {
+     "line": 12685,
+     "words": "lum cirea h:ec tempora. obiisse"
+    },
+    {
+     "line": 12688,
+     "words": "Stephano Renovati successore"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The notice printed by Migne says Moreno de Vargas first published the book, and Tamayo de Vargas later collated old manuscripts and added his own notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8621,
+     "words": "primus edidit Barnabas Moreno de Vargas"
+    },
+    {
+     "line": 8624,
+     "words": "D. Thomas Tamaius de Vargas"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor lists the copies he used, eight in all, some in Gothic script and some in Latin script.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8738,
+     "words": "EXEMPLARIA PAULI AB EDITORE COLLECTA"
+    },
+    {
+     "line": 8628,
+     "words": "scilicet exempla is ad manus habuit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor's note says the preface heading and chapter division are missing in the manuscripts, though two recent copies list chapters. He thinks an early copyist added them, and he kept them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8900,
+     "words": "ln Mss. hzec praefationis et capitum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Language: lat"
+    },
+    {
+     "line": 8819,
+     "words": "Virorum orthodoxorum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This is uncorrected scan text: editor's footnotes run among the Life's own columns, and a running head reading Appendix falls before the Life has ended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12624,
+     "words": "AD PAULI EMERITANI VITAS PATRUM APPENDIX. 164"
+    },
+    {
+     "line": 12680,
+     "words": "seculorum. Amen."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Whole phrases about Masona and the Arian bishop Sunna also stand in King Sisebut's Life of Desiderius, in the same volume. One writer may have drawn on the other; which is not settled here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10788,
+     "words": "non illum cunctis inimica elatio"
+    },
+    {
+     "line": 30407,
+     "words": "inimica elatio virtutibus extulit"
+    },
+    {
+     "line": 10892,
+     "words": "cujus erat frons torva, truces oculi"
+    },
+    {
+     "line": 30773,
+     "words": "erat frons torva, truces oculi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: why tell miracles from Emerita",
+   "ref": "Preface",
+   "lines": [
+    8813,
+    8991
+   ],
+   "anchor": {
+    "line": 8819,
+    "words": "Virorum orthodoxorum"
+   },
+   "speaker": "the writer",
+   "questions": [
+    "C13.S3",
+    "C16.S1"
+   ],
+   "establishes": "How this writer defends his miracle accounts: Gregory's example, God still at work, and his claim not to draw on invented tales.",
+   "limit": "It is the author's own claim for his book, not proof of the events. The editor's footnotes are mixed into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "A dying boy's vision of a garden, a feast and a lord",
+   "ref": "Chapter 1",
+   "lines": [
+    8992,
+    9330
+   ],
+   "anchor": {
+    "line": 9075,
+    "words": "Fui in loco"
+   },
+   "speaker": "the writer, reporting the boy Augustus",
+   "questions": [
+    "C3.S6",
+    "C7.S5"
+   ],
+   "establishes": "A story of a boy who tells of a flowering place, a banquet of white-clad people and a lord's promise of care, then asks for penance and dies.",
+   "limit": "One vision as this deacon retells it in his own words; it is not a general teaching on what follows death."
+  },
+  {
+   "id": "p3",
+   "label": "A greedy monk shamed by schoolboys turns to penance",
+   "ref": "Chapter 2",
+   "lines": [
+    9331,
+    9662
+   ],
+   "anchor": {
+    "line": 9338,
+    "words": "Fuerunt plerique idonei viri"
+   },
+   "speaker": "the writer",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A monastery story: warnings and punishment fail, children's rebuke moves a drunken monk, he receives viaticum, satisfies by confession and tears, and dies forgiven.",
+   "limit": "A miracle tale told as an example; full penance is delayed by the abbot, and the lines do not give a general rule."
+  },
+  {
+   "id": "p4",
+   "label": "Bishop Paul, a doctor, operates to save a woman",
+   "ref": "Chapter 4",
+   "lines": [
+    9824,
+    10030
+   ],
+   "anchor": {
+    "line": 9915,
+    "words": "Mihi quod hortaris"
+   },
+   "speaker": "the writer, with speeches by Paul and the husband",
+   "questions": [
+    "C12.S4",
+    "C10.S6"
+   ],
+   "establishes": "A bishop trained as a physician hesitates because a priest's hands serve the altar, prays, cuts out a dead child to save the mother, and receives great gifts.",
+   "limit": "Hagiography about one bishop; the writer says such stories reached him by report. He adds that Paul first refused the gift and ordered it spent more on the needy than himself."
+  },
+  {
+   "id": "p5",
+   "label": "Bishop Fidelis before death: alms, captives, debts",
+   "ref": "Chapter 8",
+   "lines": [
+    10410,
+    10591
+   ],
+   "anchor": {
+    "line": 10549,
+    "words": "multis captivis et egenis"
+   },
+   "speaker": "the writer",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "At his death Fidelis weeps over his sins, gives to captives and the needy, and returns bonds to release many debts.",
+   "limit": "One bishop's deathbed as told by an admirer, wrapped in a vision story about a widow's bond."
+  },
+  {
+   "id": "p6",
+   "label": "Masona's hospital and loan fund",
+   "ref": "Chapter 9",
+   "lines": [
+    10592,
+    10830
+   ],
+   "anchor": {
+    "line": 10715,
+    "words": "deinde xenodochium fabricavit"
+   },
+   "speaker": "the writer",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Masona founded a house for travellers and the sick, had doctors bring in slave or free, Christian or Jew, assigned it half of the gifts reaching the bishop's house, and funded loans.",
+   "limit": "Praise of the bishop in a saint's life; it describes what was ordered, not how long it lasted."
+  },
+  {
+   "id": "p7",
+   "label": "Masona defies King Leovigild over faith and a relic",
+   "ref": "Chapters 10-12",
+   "lines": [
+    10798,
+    11325
+   ],
+   "anchor": {
+    "line": 11267,
+    "words": "relegari jubemus"
+   },
+   "speaker": "the writer, with speeches by Masona and Leovigild",
+   "questions": [
+    "C6.S7",
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "An Arian king presses a catholic bishop by gifts, threats and a demand for Eulalia's tunic; the bishop refuses and is sent into exile.",
+   "limit": "A partisan account of an Arian king by a catholic deacon; the speeches are his telling."
+  },
+  {
+   "id": "p8",
+   "label": "After the plot: how the Arian bishop and nobles were punished",
+   "ref": "Chapter 18",
+   "lines": [
+    11923,
+    12199
+   ],
+   "anchor": {
+    "line": 12051,
+    "words": "Sunnam vero pseudoepiscopum exhortarentur"
+   },
+   "speaker": "the writer, reporting King Reccared's sentence",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "A catholic king ordered plotters stripped of property and exiled. The Arian bishop was offered conversion, refused and was expelled. Another man was bound to serve Eulalia's church, but Masona soon freed him.",
+   "limit": "One plot's punishment, as a catholic writer tells it; the plotters are accused of planning murder."
+  }
+ ]
+}

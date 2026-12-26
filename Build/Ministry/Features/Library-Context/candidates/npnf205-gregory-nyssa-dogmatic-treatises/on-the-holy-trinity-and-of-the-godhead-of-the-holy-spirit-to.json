@@ -1,0 +1,286 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/on-the-holy-trinity-and-of-the-godhead-of-the-holy-spirit-to",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "On the Holy Trinity, and the Godhead of the Holy Spirit, to Eustathius",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--on-the-holy-trinity-and-of-the-godhead-of-the-holy-spirit-to",
+  "npnf205_gregory-nyssa-dogmatic-treatises--on-the-holy-trinity-and-of-the-godhead-of-the-holy-spirit-to-2"
+ ],
+ "work_lines": [
+  28936,
+  29314
+ ],
+ "in_brief": "A short reply to Eustathius, a physician, defending one Godhead of Father, Son and Holy Spirit against charges of teaching three Gods and novelty. Old editors disagree whether Gregory of Nyssa or his brother Basil wrote it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A written reply to slanders, addressed to Eustathius. The writer says Eustathius urged him to refute the slanderers and not stay silent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28940,
+     "words": "To Eustathius [1278] ."
+    },
+    {
+     "line": 28962,
+     "words": "But you did well in"
+    },
+    {
+     "line": 28963,
+     "words": "urging me not to betray the truth, but to refute the slanderers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The opening praises Eustathius as one who practises medicine and cares for troubles of the mind as well as the body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28944,
+     "words": "All you who study medicine have"
+    },
+    {
+     "line": 28952,
+     "words": "to men's bodies, but take thought also for the cure of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Disputed. The Gregory volume's editor thinks it more probably Gregory's; the editor of Basil's letters, where it appears as Letter 189, thinks it more probably Basil's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2452,
+     "words": "[44] It appears on the whole more probable that the treatise is the"
+    },
+    {
+     "line": 2453,
+     "words": "work of S. Gregory; but it is found, in a slightly different shape,"
+    },
+    {
+     "line": 35390,
+     "words": "but is more probably to be attributed",
+     "file": "npnf208_basil-letters-select-works.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Gregory volume's date table puts it in 380. The editor of Basil's letters places it in 374 or early 375.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 423,
+     "words": "On the Holy Trinity."
+    },
+    {
+     "line": 419,
+     "words": "380. On the Soul and the Resurrection."
+    },
+    {
+     "line": 35385,
+     "words": "Placed in 374",
+     "file": "npnf208_basil-letters-select-works.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The text is found both among Gregory's works and Basil's letters. The Basil version ends earlier and lacks some parts that Gregory's manuscripts carry.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29244,
+     "words": "The greater part of this treatise is found also among the"
+    },
+    {
+     "line": 29248,
+     "words": "those parts which appear to be found only in the mss. of Gregory make"
+    },
+    {
+     "line": 29305,
+     "words": "[1295] The treatise, as it appears in S. Basil's works, ends here."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer says enemies with a causeless hatred keep changing their charges: first that his side preaches three Gods, then Sabellius's error, then innovation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28982,
+     "words": "They charge us with preaching three Gods"
+    },
+    {
+     "line": 28988,
+     "words": "they find Sabellius a handy weapon against us"
+    },
+    {
+     "line": 28992,
+     "words": "Now they charge us with innovation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a party under attack. He rejects anyone who says there are three Gods, and he rejects the Sabellian heresy too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28986,
+     "words": "that we anathematize any man who says that there are three Gods"
+    },
+    {
+     "line": 28991,
+     "words": "abhor this form of heresy just as much as Judaism"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The opponents he answers grant Godhead to the Father and the Son but will not include the Spirit in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29036,
+     "words": "but the Spirit, Who is reckoned with the Father"
+    },
+    {
+     "line": 29037,
+     "words": "and the Son, they cannot include in their conception of Godhead"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume gives the work in English. Its notes compare Greek readings between the editions of Gregory and of Basil.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29252,
+     "words": "[1279] Reading homologountas with Oehler."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "It is read here in the Nicene and Post-Nicene Fathers, second series, volume 5, translated by William Moore and Henry Austin Wilson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Translated, with prolegomena, notes, and indices,"
+    },
+    {
+     "line": 107,
+     "words": "Henry Austin Wilson, M.A.,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor's note reports, from the Benedictine edition of Basil, that a marginal note in one manuscript gives this letter to Gregory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29246,
+     "words": "The Benedictine edition of S. Basil notes that in one ms. a"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 28938-29314, and its note 1278"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charges, and Scripture as umpire",
+   "ref": "Opening of the reply",
+   "lines": [
+    28966,
+    29042
+   ],
+   "anchor": {
+    "line": 28982,
+    "words": "They charge us with preaching three Gods"
+   },
+   "speaker": "The writer, reporting his opponents' charges",
+   "questions": [
+    "C2.S3",
+    "C6.S4"
+   ],
+   "establishes": "Lays out the charges of three Gods and of novelty, and asks that inspired Scripture, not either side's custom, decide.",
+   "limit": "The opponents are heard only through the writer who is answering them.",
+   "read_with": "The editors disagree whether Gregory or Basil wrote this."
+  },
+  {
+   "id": "p2",
+   "label": "One Godhead, shown by one working",
+   "ref": "The argument from operations",
+   "lines": [
+    29106,
+    29204
+   ],
+   "anchor": {
+    "line": 29116,
+    "words": "absolutely necessary for us to be guided to the investigation of the Divine nature"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "Argues that God's nature is beyond us, so we reason from what God does; Father, Son and Spirit work as one, so their nature is one.",
+   "limit": "A theological argument within a dispute, reasoning from God's actions, not from sight of God's nature."
+  },
+  {
+   "id": "p3",
+   "label": "The Spirit as the anointing of the King",
+   "ref": "Closing argument, on dignity",
+   "lines": [
+    29205,
+    29242
+   ],
+   "anchor": {
+    "line": 29215,
+    "words": "Holy Spirit is the unction of"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Grants for argument that Godhead names rank, and argues the Spirit shares it, being the anointing by which the Son is King.",
+   "limit": "An answer to one reading of the word Godhead; this part falls after the point where the Basil version ends."
+  }
+ ]
+}

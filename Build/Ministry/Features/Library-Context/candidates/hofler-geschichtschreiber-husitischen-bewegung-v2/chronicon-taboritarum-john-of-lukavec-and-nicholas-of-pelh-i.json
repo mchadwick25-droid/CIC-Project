@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "hofler-geschichtschreiber-husitischen-bewegung-v2/chronicon-taboritarum-john-of-lukavec-and-nicholas-of-pelh-i",
+ "file": "hofler_geschichtschreiber-husitischen-bewegung-v2-lat_1865.txt",
+ "title": "The Taborite Chronicle and the Taborite priests' replies",
+ "row_ids": [
+  "hofler_geschichtschreiber-husitischen-bewegung-v2-lat_1865--chronicon-taboritarum-john-of-lukavec-and-nicholas-of"
+ ],
+ "work_lines": [
+  25287,
+  41598
+ ],
+ "in_brief": "A Latin history of the Taborite priests' quarrel with the Prague masters, with their written statements, charges and answers copied in. Its main part closes with the date 1442, and a third part carries on to 1444. It speaks for the Taborite side and is printed in Höfler's second volume.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor heads the work as the Taborite Chronicle of John of Lukavec and Nicholas of Pelhřimov.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25289,
+     "words": "Joaimis  de  Lukaveez  et  Nicolai  de  Pelhrzimovr"
+    },
+    {
+     "line": 25290,
+     "words": "Chronieon  Taboritarum."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A manuscript contents list in the appendix notes, beside its entry for the last part, that the priest Nicholas of Pelhřimov, called bishop, wrote and finished this chronicle in 1442.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41691,
+     "words": "Hanc  Chronicam  sacerdos  Nicolaus"
+    },
+    {
+     "line": 41692,
+     "words": "dictus  episc.  de  Pelhrzimow  conscripsit  et  finivit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The closing note of the second part says the chronicle runs to Emperor Sigismund's death and was finished on 28 February 1442. A third part continues with later events, including a Prague synod of 1444.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37374,
+     "words": "Explicit  Chronica  causam  sacerdotum"
+    },
+    {
+     "line": 37377,
+     "words": "Quae  est  finita  anno  Domini"
+    },
+    {
+     "line": 37388,
+     "words": "Pars  tertia."
+    },
+    {
+     "line": 38449,
+     "words": "Pragae  anno  Domini  MCCCCXLIV  celebrata"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A treatise inside it, marked as the first, closes as finished on the Thursday before Christmas 1435.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35934,
+     "words": "Finitum  est  hoc  opus  ad  honorem  Dei"
+    },
+    {
+     "line": 35936,
+     "words": "domini  MCCCCXXXV."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a narrative of the dispute between Taborite priests and Prague masters, with their written statements, charges, answers and hearings copied in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37374,
+     "words": "Explicit  Chronica  causam  sacerdotum"
+    },
+    {
+     "line": 25949,
+     "words": "Scriptum  primum,  quod  sacerdotes  Thaborienses  in  causa  eorum,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer sets out to show the Taborite priests' case against certain Prague masters, affirms he reports nothing false, and lets readers judge the masters' attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25373,
+     "words": "nihil  mendacii,  nihil  nugarum"
+    },
+    {
+     "line": 25374,
+     "words": "verum  est,  enarrat,  per  quae  quilibet  causam  sacerdotum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The writer addresses those who will read the history or hear it read, and asks forgiveness for its plain style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25353,
+     "words": "qui  hanc  subscriptam  historiam  legerint"
+    },
+    {
+     "line": 25356,
+     "words": "haec  sua  displiceret  editio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "In 1421 barons and captains ordered both sides, Taborite priests and Prague masters, to file their positions in writing at the Prague town hall within a month.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25933,
+     "words": "MCDXXI  post  multam  habitam  concertationem"
+    },
+    {
+     "line": 25939,
+     "words": "ultimo  fuit  per  praefatos  Barones  et  capitaneos"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The writer says he recorded these dealings between the Prague masters and the Taborite priests so that later people would not forget them and truth might show through the disputes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37366,
+     "words": "memoriae  commendavi"
+    },
+    {
+     "line": 37370,
+     "words": "ut  veritas  ex  controver"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The text is in Latin. The writer calls his prose plain and unpolished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25356,
+     "words": "forsitan,  quia  pedestri"
+    },
+    {
+     "line": 25290,
+     "words": "Chronieon  Taboritarum."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Höfler's Latin edition, item XXIV of his second volume. He left his introduction, corrections and index to a third volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "III.  Band  derselben"
+    },
+    {
+     "line": 25290,
+     "words": "Chronieon  Taboritarum."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The appendix lists the contents of a manuscript of the chronicle at Zittau, of 318 leaves. A footnote marks where the Taborite confession ends in a Rotterdam printing of 1616.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41606,
+     "words": "NS.  bibi.  seo.  Zittav.  B,  10."
+    },
+    {
+     "line": 35939,
+     "words": "Roterdai».  1616,  p.  503."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Under his heading the editor prints a manuscript shelfmark, which the damaged scan gives as \"Cod. Musti 4/C,3Z.\"",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25293,
+     "words": "Cod.  Musti  4/C,3Z."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uncorrected and the editor's footnotes run into the text, including extracts from a hostile tract that calls the second article, as it reads it, heretical. Check speaker and wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the OCR text follows unchanged apart from this header"
+    },
+    {
+     "line": 25546,
+     "words": "Vehemeutcr  prafiumitor  quod  lub  talo  articulo"
+    },
+    {
+     "line": 25544,
+     "words": "Ad  tecaodum :"
+    },
+    {
+     "line": 25556,
+     "words": "Qui articulus ad istum senium est haereticus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the chronicle was written: editor's heading and prologue, lines 25287-25382, and closing notes, lines 37355-37390"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The mountain gathering of 1419 and five articles",
+   "ref": "Part I, ch. 1",
+   "lines": [
+    25391,
+    25498
+   ],
+   "anchor": {
+    "line": 25445,
+    "words": "Primo  quod  sacerdotes  evangelii  non  debent  possidere"
+   },
+   "speaker": "The Taborite chronicler, reporting what priests preached",
+   "questions": [
+    "C10.S6",
+    "C10.S2",
+    "C7.S2"
+   ],
+   "establishes": "Crowds gather for mountain preaching and communion, children included. Priests preach that clergy hold no lands or rents by civil title, receive support, not owed tithes, and gospel law suffices; war was not then intended.",
+   "limit": "A Taborite account written up later. It reports what was preached, not what every hearer held."
+  },
+  {
+   "id": "p2",
+   "label": "Four articles and why the people took up war",
+   "ref": "Part I, ch. 1",
+   "lines": [
+    25500,
+    25619
+   ],
+   "anchor": {
+    "line": 25523,
+    "words": "Primo  ut  rerbum  Dei  a sacerdotibus  domini"
+   },
+   "speaker": "The Taborite chronicler",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "It states the four articles: free preaching, punishment of mortal sins, communion in both kinds, clergy giving up secular lordship. War, it says, was taken up from necessity to defend them, though often disorderly.",
+   "limit": "The participants' own justification. A hostile tract sits in the footnotes on these pages; do not read it as the chronicle."
+  },
+  {
+   "id": "p3",
+   "label": "Taborite priests on scripture, bloodshed and war",
+   "ref": "Part I, ch. 2",
+   "lines": [
+    25636,
+    25885
+   ],
+   "anchor": {
+    "line": 25702,
+    "words": "Tertio  praefati  sacerdotes  videntes  plures  excedere  in  avaritia"
+   },
+   "speaker": "Taborite priests meeting in synods, as reported",
+   "questions": [
+    "C9.S4",
+    "C5.S2a"
+   ],
+   "establishes": "Priests rule that scripture be expounded carefully and no priest kill or fight. War needs just cause and lawful authority or, failing that, people moved by God's Spirit. They also restrict executions, rents and plunder.",
+   "limit": "Rulings aimed at abuses in Taborite communities; their own preface shows the abuses were happening."
+  },
+  {
+   "id": "p4",
+   "label": "Telling apart ordinary, sacramental and living bread",
+   "ref": "Part I, ch. 2, ninth article",
+   "lines": [
+    25886,
+    25927
+   ],
+   "anchor": {
+    "line": 25886,
+    "words": "multos  circa  materiam  eucharistiae  benedictae  deficere"
+   },
+   "speaker": "Taborite priests, as reported",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They distinguish common, sacramental and heavenly bread, warn against worshipping the sacramental bread as Christ's body materially, and urge frequent, reverent reception.",
+   "limit": "One party's teaching, as its own chronicle reports it. The same lines warn against giving people cause to belittle or blaspheme the sacrament."
+  },
+  {
+   "id": "p5",
+   "label": "Seven charges against the Taborite priests",
+   "ref": "Part I, ch. 21, 1431",
+   "lines": [
+    31071,
+    31147
+   ],
+   "anchor": {
+    "line": 31108,
+    "words": "Thaboriensibus  objecit.  Quarum  prima  erat  ista"
+   },
+   "speaker": "Jan Rokycana's charges, reported by the Taborite side",
+   "questions": [],
+   "establishes": "Rokycana charges them over sacraments and rites, prayers for the dead, invoking the Virgin and saints, fasting, war, secular rule and the mass rite.",
+   "limit": "These are an opponent's accusations. The priests' answers follow and must be read before saying what they held."
+  },
+  {
+   "id": "p6",
+   "label": "Why mass is said without customary vestments",
+   "ref": "Priests' answers, on the mass rite",
+   "lines": [
+    31862,
+    32007
+   ],
+   "anchor": {
+    "line": 31962,
+    "words": "Ornamenta  etiam  usitata  ex  consvetudine"
+   },
+   "speaker": "Taborite priests, answering",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "They say they laid aside vestments and the Roman rite as later additions, keeping what belongs to the substance, with moderate singing, vernacular, scripture reading and preaching.",
+   "limit": "Their defence of their practice. The history of the mass they give, from a bare apostolic rite to later papal additions, is part of their argument."
+  },
+  {
+   "id": "p7",
+   "label": "Purgatory not provable from scripture",
+   "ref": "Priests' answers, on purgatory",
+   "lines": [
+    32009,
+    32614
+   ],
+   "anchor": {
+    "line": 32009,
+    "words": "Jam  restat  circa  alium  punctum  videlicet  purgatorium"
+   },
+   "speaker": "Taborite priests, answering Prague masters",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "They hold the saved are cleansed, list scriptural ways of cleansing in this life, and will not teach a purgatory as an article of faith or urge offerings for souls there.",
+   "limit": "Their argument against the masters. They allow later cleansing, by the fire of the last judgement or as God ordains, and say they would gladly hear proof of purgatory from scripture."
+  }
+ ]
+}

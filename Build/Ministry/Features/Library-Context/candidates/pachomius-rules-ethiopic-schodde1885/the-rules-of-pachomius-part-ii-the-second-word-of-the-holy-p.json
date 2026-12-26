@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-part-ii-the-second-word-of-the-holy-p",
+ "file": "pachomius_rules-ethiopic_schodde1885.txt",
+ "title": "The Rules of Pachomius, Part II: the second ordinance (Ethiopic version)",
+ "row_ids": [
+  "pachomius_rules-ethiopic_schodde1885--the-rules-of-pachomius-part-ii-the-second-word-of-the-holy"
+ ],
+ "work_lines": [
+  186,
+  206
+ ],
+ "in_brief": "A practical list of rules under Pachomius' name about prayer, meals, the sick, newcomers, possessions and conduct between monks. It ends with an account of his sister and a women's house. Schodde reports a Greek text and a Latin translation for it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading presents this part as an ordinance and command of the holy Abba Pachomius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "An ordinance and command of the holy Abba Pachomius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schodde holds the three parts to differ in origin and date. His words about closeness to Pachomius' own days and pen are about the first part.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "which are undoubtedly different in origin and date"
+    },
+    {
+     "line": 162,
+     "words": "The first part is, as we have seen, the same as the Greek form"
+    },
+    {
+     "line": 162,
+     "words": "if not verbatim from his pen, are yet authentic enough"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Short, practical commands on prayer, meals, the sick, newcomers, possessions and conduct between monks, some with a rebuke, judgment or penance attached.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "let him be rebuked before the altar"
+    },
+    {
+     "line": 194,
+     "words": "who is sick, asking what is desired"
+    },
+    {
+     "line": 196,
+     "words": "any one who comes out of the world"
+    },
+    {
+     "line": 196,
+     "words": "no one shall at all accumulate anything whatever"
+    },
+    {
+     "line": 200,
+     "words": "Let no one converse with his neighbor in the dark"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The commands address a monk directly and govern brethren living under a prior.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "When thou hearest that they call thee to the psalm-singing"
+    },
+    {
+     "line": 194,
+     "words": "Let the prior do the will of the brother who is sick"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The rules set the prior over daily conduct: a monk may not go out, cut hair, take from a brother or start work without the prior's knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "And let no one go anywhere without the knowledge of the prior"
+    },
+    {
+     "line": 204,
+     "words": "And no one shall cut his hair without the knowledge of the prior"
+    },
+    {
+     "line": 204,
+     "words": "And no one shall take anything whatever from his brother without the knowledge"
+    },
+    {
+     "line": 204,
+     "words": "And no one shall enter upon an act to undertake a work"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The commands end with a promise of the Eternal Kingdom. After words naming 'the second word of the holy Pachomius', a third-person account tells of his sister and the women who gathered at her urging.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "so that they inherit the Eternal Kingdom"
+    },
+    {
+     "line": 206,
+     "words": "the second word of the holy Pachomius. And his sister in the flesh"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Schodde reports, on Dillmann's word, a Greek original in a Florentine manuscript, not then printed, and a Latin translation in the Acta Sanctorum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "The original Greek of the second part has not yet been printed"
+    },
+    {
+     "line": 162,
+     "words": "of which a Latin translation has appeared in the Acta Sanctorum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English is Schodde's 1885 translation from Dillmann's Ethiopic; he presents these as the first English version of the Ethiopic rules.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "The Ethiopic versions of the rules of Pachomius"
+    },
+    {
+     "line": 158,
+     "words": "which are here for the first time presented in an English dress"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "This part counts one hundred and eighty women and three hundred and forty men; the report in Part I gives the women's cloister four hundred.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "reached the number of one hundred and eighty"
+    },
+    {
+     "line": 184,
+     "words": "to the number of four hundred"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan's order is broken: 'And let no one go outside of the' stands alone, and its ending, about the cloister and the prior, comes two sentences into the next paragraph.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "And let no one go outside of the"
+    },
+    {
+     "line": 200,
+     "words": "cloister without the knowledge of the prior"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Dillmann published the Ethiopic in 1866 from a manuscript owned by d'Abbadi, compared with a copy in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "were published by Prof. Dillmann, in his Chrestomathia Aethiopica, 1866"
+    },
+    {
+     "line": 162,
+     "words": "compared with a copy in the British Museum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Schodde's introduction, lines 158-164, and Part II, lines 186-206, for when this part was composed"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the introduction, lines 136-164, and Part II, lines 186-206, for what prompted these commands"
+  },
+  {
+   "field": "place",
+   "looked_in": "Part II, lines 186-206, for where the rules were drawn up"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Psalm-singing and prayer discipline",
+   "ref": "Part II, opening",
+   "lines": [
+    188,
+    192
+   ],
+   "anchor": {
+    "line": 188,
+    "words": "arise quickly; and while thou goest, read"
+   },
+   "speaker": "The ordinance, under Pachomius' name",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Monks hurry to psalm-singing while reading or praying. Talk, laughter or a missed prayer brings rebuke, and three missed at night bring judgment. They go over Gospel passages walking home.",
+   "limit": "Commands of uncertain date; they show what was required, not how well it was kept."
+  },
+  {
+   "id": "p2",
+   "label": "Silence at table and care of the sick",
+   "ref": "Part II",
+   "lines": [
+    194,
+    194
+   ],
+   "anchor": {
+    "line": 194,
+    "words": "Let the prior do the will of the brother who is sick"
+   },
+   "speaker": "The ordinance",
+   "questions": [
+    "C12.S1",
+    "C12.S4"
+   ],
+   "establishes": "Meals are quiet and watched; the prior is to meet a sick brother's wishes, and sick food, with wine, is kept separate and not abundant.",
+   "limit": "Commands from one rule about table and sick food; they show what was required, not how the sick fared."
+  },
+  {
+   "id": "p3",
+   "label": "Receiving a newcomer; what a monk owns",
+   "ref": "Part II",
+   "lines": [
+    196,
+    196
+   ],
+   "anchor": {
+    "line": 196,
+    "words": "any one who comes out of the world"
+   },
+   "speaker": "The ordinance",
+   "questions": [
+    "C7.S1",
+    "C10.S3",
+    "C12.S2"
+   ],
+   "establishes": "A newcomer learns the Gospel prayer and psalms, is tried in the vestibule, then hands over worldly clothes and goods. Monks may accumulate only listed clothing and what superiors give them.",
+   "limit": "A rule for entering a monastery, not for joining the church at large; it shows what was ordered, not what was done."
+  },
+  {
+   "id": "p4",
+   "label": "Conduct between brothers",
+   "ref": "Part II",
+   "lines": [
+    198,
+    204
+   ],
+   "anchor": {
+    "line": 200,
+    "words": "Let no one converse with his neighbor in the dark"
+   },
+   "speaker": "The ordinance",
+   "questions": [
+    "C12.S1",
+    "C12.S5"
+   ],
+   "establishes": "Limits on talk, touch and washing; work and haircuts only with the prior's knowledge; visits to the women's cloister restricted; the brethren accompany their dead.",
+   "limit": "Prohibitions, some damaged or obscure in this scan; they do not show how often any was broken."
+  },
+  {
+   "id": "p5",
+   "label": "Pachomius' sister and the women's house",
+   "ref": "Part II, end",
+   "lines": [
+    206,
+    206
+   ],
+   "anchor": {
+    "line": 206,
+    "words": "And his sister in the flesh loved monasticism"
+   },
+   "speaker": "The narrator of Part II",
+   "questions": [
+    "C8.S1",
+    "C12.S5"
+   ],
+   "establishes": "Pachomius cuts his sister's hair and gives her a dwelling across the river; virgins and widows join, only the ordained and chosen cross, and brethren bury their dead.",
+   "limit": "A third-person account about the women, not their own words."
+  }
+ ]
+}

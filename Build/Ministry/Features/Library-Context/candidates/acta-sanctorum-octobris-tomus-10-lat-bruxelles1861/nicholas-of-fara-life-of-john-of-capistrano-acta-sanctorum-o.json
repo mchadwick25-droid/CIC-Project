@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-octobris-tomus-10-lat-bruxelles1861/nicholas-of-fara-life-of-john-of-capistrano-acta-sanctorum-o",
+ "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+ "title": "Nicholas of Fara's Life of John of Capistrano",
+ "row_ids": [
+  "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861--nicholas-of-fara-life-of-john-of-capistrano-acta-sanctorum-october-x"
+ ],
+ "work_lines": [
+  86865,
+  95750
+ ],
+ "in_brief": "A Latin saint's Life of the friar John of Capistrano by his companion Nicholas of Fara. It praises his preaching, his fight against those he calls heretics, the defence of Belgrade and miracles. It tells accusations against Jews as fact.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life's title names Brother Nicholas of Fara, John's companion, as its author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86875,
+     "words": "laum de Fara socium ejusdem"
+    },
+    {
+     "line": 95738,
+     "words": "quam comes quondam tui itineris"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Nicholas writes as a devoted follower who sometimes says what he saw himself, such as the scars John made burning his own flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88601,
+     "words": "Vidi et ego"
+    },
+    {
+     "line": 95738,
+     "words": "quam comes quondam tui itineris"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "He calls Pius II the present pope and writes of events five years after John's death. With the editors' dates (death 1456, Pius's reign 1458-1464), he probably wrote between about 1461 and 1464.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 88968,
+     "words": "Pius insuper modernus"
+    },
+    {
+     "line": 91192,
+     "words": "Post quinquennium a dormitione"
+    },
+    {
+     "line": 92540,
+     "words": "mortuo Calizto III successit xx Augusti 1458"
+    },
+    {
+     "line": 93744,
+     "words": "annum Sancti emortualem 4456 statuunt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "While writing, he says plague was still killing people that year in this province of Abruzzo, which suggests he wrote there.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 91202,
+     "words": "nune, dum haec scribuntur"
+    },
+    {
+     "line": 91204,
+     "words": "Aprutina provincia medietas populi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "For John's death Nicholas says he largely follows the account of Brother Jerome of Udine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93947,
+     "words": "fratrem Hieronymum Utinensem, cujus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Many miracles after John's death he takes from a register of the citizens of Vilak, where relatives' sworn statements had been carefully examined.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94098,
+     "words": "ex registro civium Vuilak"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's Life: conversion, virtues, preaching, action against those he calls heretics, journeys, the defence of Belgrade against the Turks, death and many miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86865,
+     "words": "VITA CLARISSIMI VIRI"
+    },
+    {
+     "line": 95747,
+     "words": "Explicit vita Beati Joannis de Capistrano"
+    },
+    {
+     "line": 88685,
+     "words": "hzreticorum triginta sex loca combussit"
+    },
+    {
+     "line": 93523,
+     "words": "de Turcis, auctore divo Joanne"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Nicholas speaks of his readers, and closes by offering the praise to John himself, asking for John's protection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95736,
+     "words": "vitam reddidisse. Accipe itaque"
+    },
+    {
+     "line": 95742,
+     "words": "Et benigno presidio in"
+    },
+    {
+     "line": 95615,
+     "words": "ne fastidium legentibus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "He says he composed it in memory of John's deeds, and he also answers people who spoke against John's holiness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95739,
+     "words": "in tuorum przclarissimorum gestorum"
+    },
+    {
+     "line": 95618,
+     "words": "142 Et ut Joannis nostri xmuli"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors printed it from a manuscript of the Aracoeli house, and say they divided it into chapters differently from the manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86878,
+     "words": "Ex ms. 4racolitano"
+    },
+    {
+     "line": 87484,
+     "words": "alio modo distribuimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Latin printed in Acta Sanctorum, October volume ten, Brussels 1861; the held file is uncorrected scan text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Acta Sanctorum Octobris, tomus X"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The Life is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 86865,
+     "words": "VITA CLARISSIMI VIRI"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editors name Nicholas, Christopher of Varese, Jerome of Udine and Peter of Sopron as companions who wrote about John. They call Christopher's Life better ordered, but keep Nicholas's for what Christopher lacks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55122,
+     "words": "socii individui sunt Nicolaus Tellus de Fara"
+    },
+    {
+     "line": 55146,
+     "words": "nostri biographus , ordinatiorem meo judicio"
+    },
+    {
+     "line": 55243,
+     "words": "etiam quartus S. Capistrani socius"
+    },
+    {
+     "line": 55216,
+     "words": "quum hie varia habeat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The printed text dates John's death to 23 October 1457; the editors call that a mistake, since other biographers give 1456.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 93939,
+     "words": "que vigesima tertia Octobris 1457"
+    },
+    {
+     "line": 93739,
+     "words": "tertia Octobris 1457. Mendosam esse lectionem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editors say Nicholas sometimes exaggerated the size of John's audiences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92741,
+     "words": "quem. exaggerasse putamus"
+    },
+    {
+     "line": 90162,
+     "words": "De exaggerato nonnumquam auditorum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "He tells as fact a host-abuse charge against Breslau's Jews, affirmed by some under torture. On John's advice, he says, the king ordered burnings, exile and baptism of children under seven.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92362,
+     "words": "ad torturam positi fuissent"
+    },
+    {
+     "line": 92405,
+     "words": "Ladislaum, regem Ungarorum et Bohemorum"
+    },
+    {
+     "line": 92412,
+     "words": "exilium destinarentur. Combusti itaque"
+    },
+    {
+     "line": 92407,
+     "words": "ut omnes filii judzeorum"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Vision in prison and turn to the friars",
+   "ref": "Life, chapter 1",
+   "lines": [
+    87107,
+    87309
+   ],
+   "anchor": {
+    "line": 87133,
+    "words": "apparuit in aere vir quidam"
+   },
+   "speaker": "Nicholas narrating, with words of the apparition and of John",
+   "questions": [],
+   "establishes": "John, a trained lawyer and official, is captured near Perugia, escapes and is recaptured. In prison he sees a man in Franciscan dress, resists, then vows the friars' rule.",
+   "limit": "A conversion story told by a devoted companion long after the events, in the manner of a saint's Life."
+  },
+  {
+   "id": "p2",
+   "label": "Inquisitor against heretics and preacher to outsiders",
+   "ref": "Life, chapter 3",
+   "lines": [
+    88679,
+    88781
+   ],
+   "anchor": {
+    "line": 88685,
+    "words": "triginta sex loca combussit"
+   },
+   "speaker": "Nicholas, listing witnesses to John's obedience",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "He praises John for burning thirty-six places of the Fraticelli, having relapsed members burned, and bringing Hussites, Jews and others into the Roman church.",
+   "limit": "Praise from John's own side, in his words about opponents. The numbers are unchecked."
+  },
+  {
+   "id": "p3",
+   "label": "Huge crowds at John's preaching in Italy",
+   "ref": "Life, chapter 4",
+   "lines": [
+    89827,
+    89923
+   ],
+   "anchor": {
+    "line": 89889,
+    "words": "centum et viginti sex millia"
+   },
+   "speaker": "Nicholas narrating, saying he saw the Brescia crowd",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Crowds press to touch him, cut pieces from his clothes and fill fields; Nicholas puts one Brescia sermon at 126,000 hearers.",
+   "limit": "The editors say his crowd figures are sometimes exaggerated. It shows popular devotion as his follower saw it."
+  },
+  {
+   "id": "p4",
+   "label": "Preaching tour in Germany and burning of games",
+   "ref": "Life, chapter 7",
+   "lines": [
+    92114,
+    92228
+   ],
+   "anchor": {
+    "line": 92220,
+    "words": "Nam cum vidissem, Norimbergae"
+   },
+   "speaker": "Nicholas, at points speaking as a witness",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "John preaches in Latin with an interpreter, visits the sick, and has gaming boards, dice and painted winter vehicles burned, as Nicholas saw at Nuremberg.",
+   "limit": "A companion's celebration of the tour. Crowd numbers and healings are his claims."
+  },
+  {
+   "id": "p5",
+   "label": "The Breslau Jews accused and burned",
+   "ref": "Life, chapter 7",
+   "lines": [
+    92333,
+    92420
+   ],
+   "anchor": {
+    "line": 92344,
+    "words": "Rusticus quidam fuit"
+   },
+   "speaker": "Nicholas, repeating accusers and a woman's testimony",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Nicholas tells a host-abuse charge, torture of accused Jews and a child-murder story. Then, by the king's order on John's advice, forty-one are burned, others exiled, and children under seven baptised.",
+   "limit": "The accusations are presented as true by John's admirer and are not evidence of what Jews did. The punishments are what he reports."
+  },
+  {
+   "id": "p6",
+   "label": "Crusaders defend Belgrade against the Turks",
+   "ref": "Life, chapter 8",
+   "lines": [
+    93145,
+    93540
+   ],
+   "anchor": {
+    "line": 93436,
+    "words": "fortissima enim czde percussi"
+   },
+   "speaker": "Nicholas narrating, with speeches of John and the Hungarian commander",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "John urges confession and communion before battle, has fighters cry the name of Jesus, leads them across the river, and the Turks flee.",
+   "limit": "Nicholas credits the victory to God and to John, and to no other man. Speeches and casualty figures are his telling."
+  },
+  {
+   "id": "p7",
+   "label": "John's death and the keeping of his body",
+   "ref": "Life, chapter 9",
+   "lines": [
+    93838,
+    94061
+   ],
+   "anchor": {
+    "line": 93924,
+    "words": "Et postremo stipendia vitz"
+   },
+   "speaker": "Nicholas, largely following Jerome of Udine",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Feverish for weeks, John receives last rites on the floor, asks the saints to pray, and dies; his body is guarded in an iron-bound chest.",
+   "limit": "An idealised death account. It shows how friars honoured a man they held holy."
+  },
+  {
+   "id": "p8",
+   "label": "A woman freed from a demon at the tomb",
+   "ref": "Life, chapter 11",
+   "lines": [
+    95317,
+    95355
+   ],
+   "anchor": {
+    "line": 95342,
+    "words": "nolo, nolo ire"
+   },
+   "speaker": "Nicholas narrating, with cries attributed to the possessed woman",
+   "questions": [
+    "C13.S2",
+    "C13.S5"
+   ],
+   "establishes": "Nicholas reports that a woman, troubled a year by a demon, cried out on the way to John's tomb and declared herself freed.",
+   "limit": "A miracle report collected to show John's power after death; one case, not independently examined here."
+  }
+ ]
+}

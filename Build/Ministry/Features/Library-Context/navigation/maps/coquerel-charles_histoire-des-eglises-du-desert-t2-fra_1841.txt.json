@@ -1,0 +1,19 @@
+{"file":"coquerel-charles_histoire-des-eglises-du-desert-t2-fra_1841.txt","sha256":"7e88ed8a66c5edc1382d48aa69b019c5681d1e56d1d64ba02b570af2d76cc1c8","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":192751,"covered":0.983,"families":{"chapter":{"n":16,"missing":0,"resets":1,"quality":0.99,"clean":0.81,"median_words":10433,"ok":true}},"contents_lines":[[25495,25539],[25554,25586]]},"sections":[
+["chapter1",1,"CHAPITRE I.",82,1384,10005,0,"6b768fbb5abf"],
+["chapter2",1,"CHAPITRE II.",1387,2617,9357,0,"8f822508237a"],
+["chapter3",1,"CHAPITRE III.",2620,4146,11945,0,"78a4991a8131"],
+["chapter4",1,"CHAPITRE lY.",4149,5631,10867,0,"9fe961636f98"],
+["chapter5",1,"CHAPITJRE V.",5634,6648,7618,0,"47e55cb13539"],
+["chapter6",1,"CHAPITRE VI.",6651,8099,10660,0,"5a1189548e20"],
+["chapter7",1,"CHAPITRE VII.",8102,9147,7994,0,"59f707f4bf4a"],
+["chapter8",1,"CHAPITRE VIII.",9150,10874,13076,0,"ac4685c44396"],
+["chapter1~2",1,"CHAPITRE I. / Procès et martyre du pasteur François Rochette.",10877,12356,11322,0,"d2d127208f68"],
+["chapter2~2",1,"CHAPITRE IL / Jean Calas.",12359,13893,11960,0,"19ed5ba1e178"],
+["chapter3~2",1,"CHAPITRE III.",13896,15196,9966,0,"611a737228c5"],
+["chapter4~2",1,"CHAPITRE IV.",15199,16476,9860,0,"e4b753d1fa79"],
+["chapter5~2",1,"CHAPITRE V. / Les galériens du désert.— Les captives de la tour de Constance.",16478,18015,12012,0,"beacf9352a6a"],
+["chapter6~2",1,"CHAPITRE VI.",18018,19326,10190,0,"2f602b736911"],
+["chapter7~2",1,"CHAPITRE VIL",19329,20665,10433,0,"eb8bca5c85c3"],
+["chapter8~2",1,"CHAPITRE VIII. / Les dernières persécutions. — L'Édit de Louis XVL",20667,25486,32254,0,"bc549837710a"],
+["contents",1,"TABLE DES CHAPITRES.",25489,25972,3125,1,"5d53e43265c2"]
+]}

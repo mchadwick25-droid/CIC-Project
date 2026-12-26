@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "dunstan-memorials-of-saint-dunstan-rolls-series-63/memorials-of-st-dunstan-stubbs-1874-the-life-by-b-and-the-le",
+ "file": "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874.txt",
+ "title": "Memorials of St Dunstan: the first Life, by B., and the letters (Stubbs's edition, 1874)",
+ "row_ids": [
+  "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874--memorials-of-st-dunstan-stubbs-1874-the-life-by-b-and-the"
+ ],
+ "work_lines": [
+  8056,
+  37795
+ ],
+ "in_brief": "A Latin Life of Archbishop Dunstan by a writer signing himself B., with letters and documents of his age, edited by Stubbs in 1874. B. admires his subject and says he draws on what he saw or heard and on Dunstan's pupils. Stubbs dates the Life about 1000. Most of the letters come from a badly damaged manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work covered here is the first Life of Dunstan, a saint's life by a writer signing himself B., and the volume's gathering of letters and documents connected with Dunstan and his age.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8066,
+     "words": "SANCTI  DUNSTANI  VITA"
+    },
+    {
+     "line": 8071,
+     "words": "Incipit  prologus  de  vita"
+    },
+    {
+     "line": 33256,
+     "words": "letters  and  other  documents  connected"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Life's author calls himself B., the least of priests and a lowly native Saxon. He addresses an archbishop, spelled Albric, whom the editor identifies as Aelfric.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8085,
+     "words": "vilisque  Saxonum  indigena"
+    },
+    {
+     "line": 8112,
+     "words": "Elfric,  archbishop  of  Canter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Stubbs doubts the long-accepted guess that B. was Byrhtferth of Ramsey. He suggests instead, tentatively, a foreign scholar trained at Liege, linking him with a letter signed B.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1150,
+     "words": "Mabillons  conjecture"
+    },
+    {
+     "line": 1316,
+     "words": "venture  to  suggest  another  theory"
+    },
+    {
+     "line": 1432,
+     "words": "was  a  foreigner,  a  pupil  of  the  school"
+    },
+    {
+     "line": 35565,
+     "words": "omnium  faex  Chris"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Stubbs dates the Life to about the year 1000. He notes Dunstan died in 988 and that the Life is dedicated to Aelfric, archbishop until 1006.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "Duustan  died  in  988"
+    },
+    {
+     "line": 508,
+     "words": "approximately  stated  as  the  year  1000"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "B. says he learned things from Dunstan himself, by seeing or hearing, or from Dunstan's pupils. Stubbs says he knew Dunstan personally.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8217,
+     "words": "nisi  forte  quae  vel  videndo  vel  audiendo"
+    },
+    {
+     "line": 8219,
+     "words": "alumnis,  quos  a  tenella  juventutis"
+    },
+    {
+     "line": 509,
+     "words": "qualified  for  the  task  he  undertook"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Stubbs observes that the Life shows no strong bias toward monastic institutions and says scarcely anything of the monastic reform in which Dunstan took part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 517,
+     "words": "is  not  marked  by  any  strong  bias  towards  monastic"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "B. asks the archbishop to correct his faults of spelling and grammar, and invites discerning readers of both orders and both sexes to do the same.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8147,
+     "words": "normam  compositoris  vitio  usurpatum"
+    },
+    {
+     "line": 8150,
+     "words": "utriusque  ordinis  in  utroque  sexu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The prologue presents the book as B.'s attempt, offered to the archbishop, to set down the merits of Dunstan's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8094,
+     "words": "merita  monimenta  protelare  conarer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Stubbs says the early Lives have no great literary merit and take little trouble over dates, and that saints' lives were written to arouse devotion more than to add knowledge of events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 454,
+     "words": "has  troubled  himseli  much  with  dates"
+    },
+    {
+     "line": 309,
+     "words": "were  not  written  for  the  purpose  of  adding"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Life tells visions and devilish apparitions as fact. It also calls Dunstan the first abbot of the English nation, a claim Stubbs finds strange since Glastonbury had earlier abbots.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9841,
+     "words": "in  ursina  specie"
+    },
+    {
+     "line": 9780,
+     "words": "primus  abbas  Anglicse  nationis"
+    },
+    {
+     "line": 1077,
+     "words": "first  abbot  of  the  English  nation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Life and the letters are in Latin. A king's promise at his hallowing, printed among the documents, is in Old English with a translation. Stubbs's introduction is English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8075,
+     "words": "Perprudenti  domino  archonti"
+    },
+    {
+     "line": 33310,
+     "words": "This  gewrit  is  gewriten"
+    },
+    {
+     "line": 33329,
+     "words": "This  writing  is  written,  letter  by  letter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Stubbs edited the volume for the Rolls Series (1874). His text of this Life follows an Arras manuscript with a Cotton manuscript collated; a St Gall manuscript supplies the ending.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8106,
+     "words": "The  text  is  from  the  Arras  MS."
+    },
+    {
+     "line": 11656,
+     "words": "Here  the  Arras  MS.  ends"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Stubbs says most of the letters come from a Cotton manuscript badly damaged by fire and water, so gaps remain and some line endings are uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33582,
+     "words": "been  terribly  damaged"
+    },
+    {
+     "line": 3417,
+     "words": "It  has  nearly  perished  by  fire  and  water"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Stubbs finds evidence that Adelard, author of the second Life, had B.'s book before him, though Adelard added many traditions of his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1894,
+     "words": "had  that  book  before  him"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The collection includes letters written to Dunstan, among them one from a Count Arnulf of Flanders seeking continued friendship and help with the English king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33555,
+     "words": "Epistola  Arnulfi  ad  Dunstanum"
+    },
+    {
+     "line": 33667,
+     "words": "obnixius  oro  ut  amicitias  inter  me  et"
+    },
+    {
+     "line": 33598,
+     "words": "niled  Flanders  from  the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Between B.'s Life and the letters the volume prints later Lives by Adelard, Osbern, Eadmer, William of Malmesbury and Capgrave. Check which Life a line belongs to before citing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "Adelardi  ad"
+    },
+    {
+     "line": 163,
+     "words": "Auctore  Osberno"
+    },
+    {
+     "line": 167,
+     "words": "Auctore  Eadmero"
+    },
+    {
+     "line": 168,
+     "words": "Auctore  Willelmo"
+    },
+    {
+     "line": 173,
+     "words": "Dunstani  a  J.  Capgravio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Stubbs's introduction on B., lines 450-620 and 1100-1480, and the Life's prologue, lines 8070-8200"
+  },
+  {
+   "field": "date",
+   "looked_in": "single dates for the letters collection as a whole: headings and notes, lines 33256-33360, and introduction, lines 3376-3480"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A king makes Dunstan abbot of Glastonbury",
+   "ref": "Life of Dunstan by B., chapters 14-15",
+   "lines": [
+    9650,
+    9831
+   ],
+   "anchor": {
+    "line": 9763,
+    "words": "precibus  impletis  tersisque"
+   },
+   "speaker": "B., the narrator, including King Edmund's words",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "After a narrow escape while hunting, the king seats Dunstan in the abbot's chair; Dunstan follows Benedict's rule, builds, and teaches disciples who later lead churches.",
+   "limit": "An admirer's account with a providential frame. It shows one appointment made by royal act, not a general rule."
+  },
+  {
+   "id": "p2",
+   "label": "Dunstan hauls back the young king and is exiled",
+   "ref": "Life of Dunstan by B., chapters 21-23",
+   "lines": [
+    10244,
+    10474
+   ],
+   "anchor": {
+    "line": 10257,
+    "words": "linquens  Iseta  convivia"
+   },
+   "speaker": "B., the narrator",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Sent by the nobles, Dunstan and a bishop bring King Eadwig back from two women to his coronation feast. Seizure of Dunstan's property and exile overseas follow, with some of his own pupils conspiring.",
+   "limit": "A hostile portrait of the king and the women by Dunstan's admirer; one woman's retort and the king's anger reach us only in his telling."
+  },
+  {
+   "id": "p3",
+   "label": "Return, bishoprics and Canterbury",
+   "ref": "Life of Dunstan by B., chapters 24-26",
+   "lines": [
+    10476,
+    10686
+   ],
+   "anchor": {
+    "line": 10559,
+    "words": "ordinatus  est  Dunstanus  ad  episcopum"
+   },
+   "speaker": "B., the narrator",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Under Edgar, Dunstan is chosen bishop at a great council, given Worcester and London by the king, and set over Canterbury with the counsel of the wise.",
+   "limit": "One man's career at court as his admirer tells it; the same pages describe another archbishop sent back to his old see."
+  },
+  {
+   "id": "p4",
+   "label": "A bishop's daily round",
+   "ref": "Life of Dunstan by B., chapter 37",
+   "lines": [
+    11456,
+    11555
+   ],
+   "anchor": {
+    "line": 11479,
+    "words": "viduis,  orphanis,  peregrinis"
+   },
+   "speaker": "B., the narrator",
+   "questions": [
+    "C7.S3",
+    "C10.S4",
+    "C6.S1"
+   ],
+   "establishes": "Prayer and psalms by night, correcting books, judging disputes, reconciling quarrels, helping widows, orphans and strangers, separating unlawful marriages and teaching men and women.",
+   "limit": "An idealising summary of one archbishop by a writer who venerates him."
+  },
+  {
+   "id": "p5",
+   "label": "Last sermons on Ascension Day and death",
+   "ref": "Life of Dunstan by B., chapter 38",
+   "lines": [
+    11556,
+    11708
+   ],
+   "anchor": {
+    "line": 11637,
+    "words": "Agnus  Dei  Qui"
+   },
+   "speaker": "B., writing as one who sang with the congregation",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "On Ascension Day Dunstan celebrates Mass, preaches three times at set points in the service, blesses the people and then falls ill; he dies soon after.",
+   "limit": "A pious deathbed narrative. The footnotes show a change of manuscript near the end, and another manuscript adds a miracle there."
+  },
+  {
+   "id": "p6",
+   "label": "The promise given to a king at his hallowing",
+   "ref": "Letters and documents, no. II",
+   "lines": [
+    33300,
+    33352
+   ],
+   "anchor": {
+    "line": 33316,
+    "words": "Ic  threo  thing  behate"
+   },
+   "speaker": "The king's promise, as delivered by Archbishop Dunstan according to the document's heading",
+   "questions": [],
+   "establishes": "The king promises true peace for God's church and people, a ban on robbery and wrongdoing, and justice and mercy in all judgements.",
+   "limit": "A short formula given with Stubbs's translation; the document itself calls the king only 'our lord'."
+  },
+  {
+   "id": "p7",
+   "label": "A prelate thanks Dunstan and urges almsgiving",
+   "ref": "Letters and documents, no. X",
+   "lines": [
+    34401,
+    34505
+   ],
+   "anchor": {
+    "line": 34476,
+    "words": "mens  in  Deo"
+   },
+   "speaker": "An unnamed writer to Archbishop Dunstan, partly in verse",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Amid lavish praise the writer urges Dunstan not to forget himself in worldly business: feed the soul with alms and prayer, since kindness to the poor is rewarded eternally.",
+   "limit": "One correspondent's counsel and compliments; Stubbs judges him a high-ranking prelate, hardly the pope himself."
+  },
+  {
+   "id": "p8",
+   "label": "The devil comes as a bear, a dog and a fox",
+   "ref": "Life of Dunstan by B., chapters 16-17",
+   "lines": [
+    9833,
+    9959
+   ],
+   "anchor": {
+    "line": 9841,
+    "words": "in  ursina  specie"
+   },
+   "speaker": "B., the narrator, including Dunstan's words to the devil",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "B. tells how the devil tried to frighten Dunstan from night prayer in animal shapes. Dunstan keeps on with his psalms, makes the sign of the cross and strikes out with his staff.",
+   "limit": "An admirer's story told as fact. In the second scene B. says Dunstan was half asleep, and leaves open whether the devil or long watching brought on the sleep."
+  }
+ ]
+}

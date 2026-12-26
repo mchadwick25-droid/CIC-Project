@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "olevian-exposition-of-the-symbole-of-the-apostles/olevian-an-exposition-of-the-symbole-of-the-apostles-english",
+ "file": "olevian_exposition-of-the-symbole-of-the-apostles_fielde1581.txt",
+ "title": "Caspar Olevian, An Exposition of the Apostles' Creed (English translation by John Fielde)",
+ "row_ids": [
+  "olevian_exposition-of-the-symbole-of-the-apostles_fielde1581--olevian-an-exposition-of-the-symbole-of-the-apostles-english"
+ ],
+ "work_lines": [
+  10,
+  12955
+ ],
+ "in_brief": "Caspar Olevian's explanation of the Apostles' Creed, drawn from his catechism sermons at Heidelberg and put from Latin into English by John Fielde. It teaches a free covenant of grace, and the translator's dedication attacks Rome. The scan's text is badly damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the work was gathered from the catechising sermons of Gaspar Olevian of Trier and translated from Latin into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "GATHERED oOVT OF THE"
+    },
+    {
+     "line": 31,
+     "words": "And now tranſlatedour of the Latine."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "John Fielde signs the English dedication and speaks of his labour in translating the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1523,
+     "words": "eraſlating this excellent"
+    },
+    {
+     "line": 1540,
+     "words": "ſruant cuer to commaund,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Olevian calls it a short treatise lately drawn out of catechism sermons of former years, expounding the articles of the Creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1708,
+     "words": "reatiſe lately drawne out of"
+    },
+    {
+     "line": 2079,
+     "words": "cAn Exp oſtion of a"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Olevian gives two reasons for publishing: to stir studious youth toward the ministry, and to testify to the teaching against a storm raised against his church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1582,
+     "words": "Here are two ſpecial cauſe."
+    },
+    {
+     "line": 1637,
+     "words": "An other cauſe was,that it might be a teſt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Olevian addresses the book to Elector Palatine Frederick and to Christian youth; Fielde dedicates the English version to Ambrose, Earl of Warwick.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1571,
+     "words": "Friderike Countie Palatine by the"
+    },
+    {
+     "line": 1810,
+     "words": "Tothe youth addiffed to"
+    },
+    {
+     "line": 108,
+     "words": "and my very good Lord, AmbroſeEarle"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Olevian's preface to the Elector is dated at Heidelberg on 19 March. The year is too damaged in this scan to read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1781,
+     "words": "Gwen at Heydels"
+    },
+    {
+     "line": 1783,
+     "words": "9.dayof:March"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Olevian writes as a minister at Heidelberg who says he had taught these grounds publicly to that church for fifteen years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1697,
+     "words": "publiquely you heaye now hard theſe fiften"
+    },
+    {
+     "line": 1699,
+     "words": "Ribat I ſhould deliner here unto bus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Fielde's dedication is fiercely anti-Roman, calling papists traitors and enemies. Its words are the translator's, not Olevian's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "ranke papiſts to be right traitors"
+    },
+    {
+     "line": 920,
+     "words": "greateſt ſchiſmatiques and heretiques"
+    },
+    {
+     "line": 538,
+     "words": "theſe enemies of God and of the com"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The English is a translation from a Latin work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "And now tranſlatedour of the Latine."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The title page places the printing at London. The year and printer cannot be read in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "AT LONDON $,0Y rather of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scanned text is badly damaged in many places, with noise and misread letters, so wording should be checked against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "$,0Y rather of the FL tis"
+    },
+    {
+     "line": 1785,
+     "words": "11 Corned D; 1 57:65"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Olevian says he had shared this material with learned men years before and delayed publishing, fearing its plain style would not satisfy many.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1624,
+     "words": "principal cauſe of the publiſhing hereof"
+    },
+    {
+     "line": 1629,
+     "words": "I feared leaſt this ſimplicitie of teaching"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The printed year of this English version cannot be read in the scan. The year 1581 comes from the archive's catalogue record, as this file's notes say.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1581 (the host record's year; no year is readable in the OCR)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Olevian presents the articles of the Creed as the heads of a covenant between God and believers, free and undeserved, and received only by faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2626,
+     "words": "knowe that the articles of our faith , containe"
+    },
+    {
+     "line": 2643,
+     "words": "is free and vadelerned"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a readable year for the English printing: title page, lines 10-60, and Fielde's dedication, lines 105-1545; the closing page, lines 12940-12960"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two kingdoms, and who belongs to each",
+   "ref": "Opening, before the Creed",
+   "lines": [
+    2086,
+    2147
+   ],
+   "anchor": {
+    "line": 2095,
+    "words": "ſpiritual] kingdomes"
+   },
+   "speaker": "Olevian",
+   "questions": [
+    "C11.S5",
+    "C3.S7"
+   ],
+   "establishes": "Everyone lives in the kingdom of Christ or of darkness. Christ's holds baptised, repentant believers and their children, unless these later reject it; Turks, Jews and baptised unbelievers stand in the other.",
+   "limit": "One preacher's teaching, stated sharply: a doctrine about who belongs to Christ, not a report of dealings with anyone. The scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "A covenant that is wholly free",
+   "ref": "The covenant of reconciliation",
+   "lines": [
+    2624,
+    2737
+   ],
+   "anchor": {
+    "line": 2643,
+    "words": "is free and vadelerned"
+   },
+   "speaker": "Olevian",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "God's covenant is free and undeserved, resting on no worthiness or merit, received by faith alone, which is itself God's work; its aims are God's glory and peace of conscience.",
+   "limit": "Olevian's doctrine as he teaches it. The articles of the Creed are presented as the heads of this covenant."
+  },
+  {
+   "id": "p3",
+   "label": "Persecution under God's providence",
+   "ref": "On providence, second fruit",
+   "lines": [
+    5420,
+    5520
+   ],
+   "anchor": {
+    "line": 5486,
+    "words": "tcouſnes ſake,doth bring foorth patience"
+   },
+   "speaker": "Olevian",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Affliction comes from God as a father and works for good; persecutors cannot do more than God has decreed, and this should produce patience.",
+   "limit": "Pastoral teaching to the faithful, strongly predestinarian: he says God not only permits enemies' acts but works them."
+  },
+  {
+   "id": "p4",
+   "label": "What 'he descended into hell' means",
+   "ref": "Article on the descent into hell",
+   "lines": [
+    8406,
+    8839
+   ],
+   "anchor": {
+    "line": 8545,
+    "words": "Chriſt into hell , is the loweſt and extrea+"
+   },
+   "speaker": "Olevian",
+   "questions": [
+    "C1.S3",
+    "C3.S5"
+   ],
+   "establishes": "He rejects a limbo of the fathers, purgatory, and new torments among the damned. The descent means Christ's sorrows of soul under God's curse and his state under death in burial.",
+   "limit": "His own reading against other interpretations. The text is damaged; the passage about others' views should not be read as his."
+  },
+  {
+   "id": "p5",
+   "label": "Why the coming judge need not terrify",
+   "ref": "Article on Christ's coming to judge",
+   "lines": [
+    11376,
+    11603
+   ],
+   "anchor": {
+    "line": 11427,
+    "words": "why the comming of Chriſt is not ſo feare"
+   },
+   "speaker": "Olevian",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Christ will come bodily to judge all, freeing the godly and condemning the wicked; believers need not fear, resting on Christ alone, not their works, while watching and bearing fruit.",
+   "limit": "Olevian's doctrine of the last judgment, preached as comfort to believers. It shows teaching, not how hearers felt."
+  },
+  {
+   "id": "p6",
+   "label": "The communion of saints and the visible church",
+   "ref": "Article on the communion of saints",
+   "lines": [
+    12096,
+    12182
+   ],
+   "anchor": {
+    "line": 12117,
+    "words": "Concerning that fame outward vnion we muſt"
+   },
+   "speaker": "Olevian",
+   "questions": [
+    "C6.S4",
+    "C14.S7"
+   ],
+   "establishes": "The truth of prophetic and apostolic teaching marks the visible church. Those professing it share word, prayer and sacraments, and must join a visible assembly, not separate from it. An inward union joins the elect.",
+   "limit": "One preacher's view of the church's marks. Fielde's dedication separately attacks Rome; this passage states only the marks."
+  },
+  {
+   "id": "p7",
+   "label": "Everlasting life, and what the hope of it does",
+   "ref": "Article on the life everlasting",
+   "lines": [
+    12684,
+    12955
+   ],
+   "anchor": {
+    "line": 12940,
+    "words": "that is ta. ſay, that we belecue that the."
+   },
+   "speaker": "Olevian",
+   "questions": [
+    "C4.S4",
+    "C3.S6"
+   ],
+   "establishes": "Everlasting life is happiness of soul and body, beyond present understanding, full after the resurrection. Believing in it loosens the heart from earth, gives patience, and assures believers that God will keep them from falling.",
+   "limit": "The closing article of the exposition: doctrine, not any believer's experience. A word is lost where the text speaks of falling from grace."
+  }
+ ]
+}

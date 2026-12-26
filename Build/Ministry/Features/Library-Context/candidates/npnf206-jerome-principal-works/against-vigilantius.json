@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/against-vigilantius",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Against Vigilantius",
+ "row_ids": [
+  "npnf206_jerome-principal-works--against-vigilantius"
+ ],
+ "work_lines": [
+  39844,
+  40425
+ ],
+ "in_brief": "Jerome's sharp reply to Vigilantius, dated 406 by the edition's table of works and 409 by another note in the edition. Vigilantius objected to honouring relics, night vigils, sending alms to Jerusalem and high praise of virginity. The work is heavy with insult, and Vigilantius is heard only through Jerome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome answers in the first person. He says he is dictating the treatise, and that two presbyters, Riparius and Desiderius, sent him the books of Vigilantius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39967,
+     "words": "This little treatise, which I now dictate, is due to the reverend presbyters"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's table of works dates it to 406, the year its introduction says Jerome received Vigilantius's book. The introduction to Against Jovinianus gives 409.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39891,
+     "words": "in detail if the work of Vigilantius were sent to him. In 406 he"
+    },
+    {
+     "line": 1865,
+     "words": "against Jovinian, Bethlehem, 393; against Vigilantius,"
+    },
+    {
+     "line": 33904,
+     "words": "that he had died before 409, the date of that work"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The edition's table of Jerome's works says he wrote the book against Vigilantius at Bethlehem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1865,
+     "words": "against Vigilantius, Bethlehem, 406."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jerome says presbyters wrote that their parishes were defiled by being near Vigilantius, sent his books by Sisinnius, and reported that some people agreed with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39969,
+     "words": "Riparius and Desiderius, who write that their parishes have been"
+    },
+    {
+     "line": 39972,
+     "words": "that some persons are found who"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Jerome calls it a single night's dictated labour, written in haste because Sisinnius was leaving for Egypt. It is a point-by-point attack on an opponent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40412,
+     "words": "At the request of the reverend presbyters, as I have"
+    },
+    {
+     "line": 39962,
+     "words": "But it is now time for us to adduce his own words"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Jerome answers the presbyters' request and addresses Vigilantius directly. He says he writes for the sake of laymen and poor women.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39975,
+     "words": "the sake of laymen, and poor women, laden with sins"
+    },
+    {
+     "line": 39968,
+     "words": "is due to the reverend presbyters"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor Fremantle judges that Jerome here takes current Christian opinion for granted and supports it with arguments that are sometimes of the most frivolous kind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2257,
+     "words": "Vigilantius, and Rufinus, his method is take for"
+    },
+    {
+     "line": 2261,
+     "words": "sometimes of the most frivolous"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The work is full of insult: Jerome renames his opponent Dormitantius and mocks him as a tavern-keeper. The introduction agrees that it has less reason and more abuse than anything else Jerome wrote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39893,
+     "words": "been truly said that this treatise has less of reason"
+    },
+    {
+     "line": 39906,
+     "words": "or, more correctly, Dormitantius"
+    },
+    {
+     "line": 39919,
+     "words": "And now this tavern-keeper of Calagurris"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Fremantle says the writings of Vigilantius that Jerome answers have not survived. His views here come through his opponent's quotations and summaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1594,
+     "words": "To this his letter is a reply. The anti-ascetic writings of Vigilantius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Jerome links Vigilantius to Jovinian, whose mind he says has risen again in him. He also says he had answered him briefly on vigils in a letter to Riparius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39912,
+     "words": "so in this fellow the corrupt mind of Jovinianus has"
+    },
+    {
+     "line": 40198,
+     "words": "reply in another letter"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Jerome's earlier letter to Riparius complains that the bishop where Vigilantius is said to be presbyter goes along with his preaching. The introduction names Exsuperius of Toulouse; the letter's note says \"probably\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22301,
+     "words": "in whose diocese he is said to be"
+    },
+    {
+     "line": 39887,
+     "words": "The bishop of the diocese, Exsuperius of Toulouse, was"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Fremantle discusses Jerome as a writer of notably pure Latin, so the English here is a translation of a Latin author.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2083,
+     "words": "His Latinity is"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Fremantle's preface says G. Lewis and W. G. Martley drafted the translation and added most notes, and that he revised every part and wrote the Prolegomena.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The introduction lists what Vigilantius opposed: reverence for relics and prayers to the dead; vigils, tapers and alleged miracles; sending alms to Jerusalem and the monks' vow of poverty; and exaggerated esteem for virginity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39877,
+     "words": "The points against which he"
+    },
+    {
+     "line": 39883,
+     "words": "the sending of alms to Jerusalem, which, Vigilantius urged"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Married clergy: bishops who will ordain only married deacons",
+   "ref": "Against Vigilantius 2",
+   "lines": [
+    39936,
+    39960
+   ],
+   "anchor": {
+    "line": 39946,
+    "words": "Egyptian Churches and those belonging to the Apostolic Seat"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Jerome says bishops reported to side with Vigilantius ordain only married men as deacons, while churches of the East, Egypt and the Apostolic See accept virgins, the continent, or husbands who give up marital relations.",
+   "limit": "A hostile account by one side. It shows Jerome's claim about practice in various churches, not a survey of them or the bishops' own reasons."
+  },
+  {
+   "id": "p2",
+   "label": "Relics: honouring martyrs' remains or worshipping them",
+   "ref": "Against Vigilantius 4-5",
+   "lines": [
+    39981,
+    40051
+   ],
+   "anchor": {
+    "line": 40012,
+    "words": "Madman, who in the world ever adored the martyrs?"
+   },
+   "speaker": "Jerome, quoting Vigilantius's objections",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Vigilantius calls kissing wrapped dust and lighting tapers near-heathen. Jerome denies anyone adores martyrs and cites emperors, bishops and crowds honouring translated relics.",
+   "limit": "Polemic. The words of Vigilantius are those Jerome chose to quote. Jerome's account of relic processions is offered as argument for his side."
+  },
+  {
+   "id": "p3",
+   "label": "Do the martyrs pray for the living after death?",
+   "ref": "Against Vigilantius 6",
+   "lines": [
+    40052,
+    40117
+   ],
+   "anchor": {
+    "line": 40069,
+    "words": "You say, in your pamphlet, that so long as we are alive we can pray for"
+   },
+   "speaker": "Jerome, reporting Vigilantius",
+   "questions": [
+    "C13.S5",
+    "C3.S5",
+    "C5.S1a"
+   ],
+   "establishes": "Jerome reports Vigilantius's view that martyrs' souls stay in Abraham's bosom, a place of refreshment or under God's altar. Jerome answers that they are with Christ and can pray for others more than before.",
+   "limit": "Jerome's argument against a reported position. It concerns the prayers of saints for others and should not be read as a general account of prayers for the dead."
+  },
+  {
+   "id": "p4",
+   "label": "Tapers and the charge of idolatry",
+   "ref": "Against Vigilantius 7",
+   "lines": [
+    40118,
+    40152
+   ],
+   "anchor": {
+    "line": 40118,
+    "words": "As to the question of tapers, however, we do not"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "Jerome denies lighting tapers by day, allows that some simple laymen or religious women light them for martyrs, and says Eastern churches light candles when the Gospel is read.",
+   "limit": "One defender's account. His denial and his concession belong together; neither shows how widespread the practice was."
+  },
+  {
+   "id": "p5",
+   "label": "Night vigils at the martyrs' churches and their abuses",
+   "ref": "Against Vigilantius 9",
+   "lines": [
+    40196,
+    40222
+   ],
+   "anchor": {
+    "line": 40205,
+    "words": "not, however, impute to pious men the faults and errors of youths and"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Jerome defends vigils while granting that youths and what he calls 'worthless women' are often caught misbehaving at night, even at Easter; he says the fault of a few does not condemn the practice.",
+   "limit": "A defence in controversy. It is evidence that abuses were alleged and partly admitted, not a measure of how common they were."
+  },
+  {
+   "id": "p6",
+   "label": "Miracles and demons at the martyrs' churches",
+   "ref": "Against Vigilantius 10",
+   "lines": [
+    40223,
+    40258
+   ],
+   "anchor": {
+    "line": 40224,
+    "words": "letters of the reverend presbyters; I will adduce a few points from the"
+   },
+   "speaker": "Jerome, answering Vigilantius",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Vigilantius argues signs at martyrs' churches serve only unbelievers. Jerome replies that their power is the point, and that unclean spirits are tormented by the relics.",
+   "limit": "A claim by a partisan about miracles, made against doubt. It does not report a particular healing or exorcism."
+  },
+  {
+   "id": "p7",
+   "label": "Alms for Jerusalem and whether to give everything away",
+   "ref": "Against Vigilantius 13-14",
+   "lines": [
+    40289,
+    40361
+   ],
+   "anchor": {
+    "line": 40332,
+    "words": "country, and that there will never be wanting poor who ought to be"
+   },
+   "speaker": "Jerome, answering Vigilantius",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Jerome defends sending money to Jerusalem's poor saints, grants alms to all, even Jews and Samaritans if means allow, and ranks selling everything above giving from income.",
+   "limit": "Jerome lives in the region that receives the gifts and expects the charge of pleading his own cause. It is his view in a quarrel."
+  },
+  {
+   "id": "p8",
+   "label": "Why a monk flees to the desert",
+   "ref": "Against Vigilantius 15-16",
+   "lines": [
+    40362,
+    40411
+   ],
+   "anchor": {
+    "line": 40376,
+    "words": "The prison would be empty. But,"
+   },
+   "speaker": "Jerome, voicing objections and replying",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Jerome says a monk's work is to mourn, not to teach, and that he withdraws from women and cities because he knows his weakness and would rather flee than risk falling.",
+   "limit": "One monk's ideal stated in controversy. The objections he answers are in words Jerome gives his opponent."
+  }
+ ]
+}

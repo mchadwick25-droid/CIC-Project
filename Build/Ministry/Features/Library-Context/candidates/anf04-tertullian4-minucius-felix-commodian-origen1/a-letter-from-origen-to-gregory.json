@@ -1,0 +1,389 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/a-letter-from-origen-to-gregory",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Origen's letter to Gregory on using Greek learning for the Scriptures",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--a-letter-from-origen-to-gregory"
+ ],
+ "work_lines": [
+  35734,
+  35866
+ ],
+ "in_brief": "Origen urges his pupil Gregory to give his ability to Christianity and to take from Greek learning what helps explain Scripture. He reads the spoiling of the Egyptians as a figure for this, warns that such learning can breed heresy, and presses reading and prayer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter greets Gregory in Origen's name, calling him 'venerable son'. The volume's note identifies Gregory as the Wonder-worker, later bishop of Neo-Caesarea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35744,
+     "words": "my most excellent sir, and venerable son Gregory, from Origen."
+    },
+    {
+     "line": 35738,
+     "words": "Origen to Gregory."
+    },
+    {
+     "line": 35739,
+     "words": "the Wonder-worker, (Thaumaturgus) was afterwards bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's editor dates it about 230. The volume 6 editor says Gregory's farewell speech, about 238, called it forth. The volume 9 introduction, citing Dräseke, says about 235, before the speech.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35846,
+     "words": "Gregory was unbaptized when Origen"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 764,
+     "words": "valedictory, doubtless called forth that letter."
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 2297,
+     "words": "a.d. 238.] Gallandi,"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20194,
+     "words": "was written about 235, when Origen"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20200,
+     "words": "Gregory at Cæsarea about 239"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is written to one man, whom Origen calls son and who might, he says, have become a Roman lawyer or a Greek philosopher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35748,
+     "words": "good parts might make of you a finished Roman lawyer or a Greek"
+    },
+    {
+     "line": 35749,
+     "words": "philosopher, so to speak"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Origen wants Gregory to devote his powers to Christianity. He asks him to take from Greek philosophy a preparation for it, and from geometry and astronomy help in explaining Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35750,
+     "words": "reputation.  But I am anxious that you should devote all the"
+    },
+    {
+     "line": 35752,
+     "words": "I wish to ask you to extract from the philosophy of"
+    },
+    {
+     "line": 35754,
+     "words": "Christianity, and from geometry and astronomy what will serve to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short letter of fatherly counsel. The volume's Life of Origen questions, from its brevity, whether it is more than a fragment. The Eusebius volume's note counts it preserved entire.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35830,
+     "words": "love to you has made me thus bold"
+    },
+    {
+     "line": 22023,
+     "words": "philosophy in the explanation of Scripture, although, from the"
+    },
+    {
+     "line": 22025,
+     "words": "a fragment of the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37211,
+     "words": "Only two epistles are"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Origen values Greek learning as a help to Christianity, but says from experience that not many take only what is useful, and that others produce heretical notions from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35802,
+     "words": "tell you from my experience, that not many take from Egypt only the"
+    },
+    {
+     "line": 35804,
+     "words": "Idumæan has many brethren."
+    },
+    {
+     "line": 35805,
+     "words": "Greek studies, produce heretical notions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The letter also stands as chapter XIII of the Philocalia, extracts from Origen. The volume's Life credits that collection to Basil and Gregory of Nazianzus; the volume 9 introduction, to Basil and Gregory of Nyssa.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 148,
+     "words": "The letter to Gregory."
+    },
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 149,
+     "words": "1. Greeting in God, from Origen"
+    },
+    {
+     "line": 22030,
+     "words": "from the writings of Origen"
+    },
+    {
+     "line": 22031,
+     "words": "passages of Scripture, and executed by Basil the Great and"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20186,
+     "words": "or collection of extracts from Origen’s works drawn up by Gregory"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20187,
+     "words": "of Nyssa and Basil of Cæsarea"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This English is headed as Crombie's. Two other versions are held. Where Crombie calls geometry and the rest 'fellow-helpers' to philosophy, Lewis's 1911 Philocalia has 'handmaidens' and volume 9 has 'ancillary'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21332,
+     "words": "Translated by the Rev. Frederick"
+    },
+    {
+     "line": 35757,
+     "words": "as fellow-helpers to philosophy"
+    },
+    {
+     "file": "origen_philocalia_lewis1911.txt",
+     "line": 149,
+     "words": "they are the handmaidens of philosophy"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20221,
+     "words": "astronomy as being ancillary to philosophy"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The volume 6 translator says the letter followed Gregory home to Neo-Caesarea after some five years under Origen. The volume 9 introduction judges from the letter's tenor that he had gone to Egypt.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 812,
+     "words": "some five years with the great Alexandrian, he returned to his native"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 813,
+     "words": "city. Soon, however, a letter followed him to Neo-Cæsareia,"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20196,
+     "words": "under Maximinus Thrax to Cappadocia; while Gregory, to judge from the"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20197,
+     "words": "tenor of this Epistle, had gone to Egypt."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The letter rests on an allegory of Exodus, the Israelites taking Egyptian gold for God's service, and on the story of Hadad going down to Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35760,
+     "words": "shadowed forth in what is written in Exodus"
+    },
+    {
+     "line": 35763,
+     "words": "order that, by spoiling the Egyptians"
+    },
+    {
+     "line": 35803,
+     "words": "useful, and go away and use it for the service of God; while Ader the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editorial note says Origen here evidently confuses Hadad the Edomite with Jeroboam, who set up the golden calves.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35790,
+     "words": "Ader Origen evidently"
+    },
+    {
+     "line": 35791,
+     "words": "confounds Hadad the Edomite"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He urges Gregory to read the Scriptures with care and faith, and calls prayer indispensable to knowing the things of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35815,
+     "words": "Do you then, my son, diligently apply"
+    },
+    {
+     "line": 35825,
+     "words": "for prayer is of all things"
+    },
+    {
+     "line": 35826,
+     "words": "indispensable to the knowledge of the things of God."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The volume's editor calls the letter doubtless genuine and says it had very great consequences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35842,
+     "words": "This golden letter"
+    },
+    {
+     "line": 35843,
+     "words": "doubtless genuine, was attended with very great consequences"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The volume 9 introduction, citing Dräseke, has Origen in Cappadocia when he wrote, having fled there from persecution under Maximinus Thrax.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20195,
+     "words": "pupil at Cæsarea for some years, had fled before the persecution"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20196,
+     "words": "under Maximinus Thrax to Cappadocia"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the letter and elucidation, lines 35736-35851; the Life of Origen, lines 22000-22045; the Philocalia chapter XIII, lines 148-151"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Spoiling the Egyptians: Greek learning put to God's use",
+   "ref": "Letter to Gregory, sections 1-2",
+   "lines": [
+    35743,
+    35814
+   ],
+   "anchor": {
+    "line": 35759,
+    "words": "Perhaps something of this kind is"
+   },
+   "speaker": "Origen, writing to Gregory",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Origen encourages taking from Greek studies what serves Christianity, using the Egyptian gold as a figure, and warns that such study can breed heresy.",
+   "limit": "One teacher's advice to one gifted pupil. It does not show what ordinary believers or all teachers thought about philosophy."
+  },
+  {
+   "id": "p2",
+   "label": "Read the Scriptures diligently, and pray to understand them",
+   "ref": "Letter to Gregory, section 3",
+   "lines": [
+    35815,
+    35835
+   ],
+   "anchor": {
+    "line": 35815,
+    "words": "Do you then, my son, diligently apply"
+   },
+   "speaker": "Origen, writing to Gregory",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Origen tells Gregory to study Scripture with care and faith, to seek its meaning, and to treat prayer as indispensable to understanding it.",
+   "limit": "Personal counsel to a student, about prayer for understanding Scripture. It gives no form of prayer and no detailed method of interpretation."
+  }
+ ]
+}

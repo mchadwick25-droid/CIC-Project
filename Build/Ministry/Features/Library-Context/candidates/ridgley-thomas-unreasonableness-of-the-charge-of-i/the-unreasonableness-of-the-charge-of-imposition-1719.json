@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "ridgley-thomas-unreasonableness-of-the-charge-of-i/the-unreasonableness-of-the-charge-of-imposition-1719",
+ "file": "ridgley-thomas_unreasonableness-of-the-charge-of-imposition_1719.txt",
+ "title": "The Unreasonableness of the Charge of Imposition (1719)",
+ "row_ids": [
+  "ridgley-thomas_unreasonableness-of-the-charge-of-imposition_1719--the-unreasonableness-of-the-charge-of-imposition-1719"
+ ],
+ "work_lines": [
+  12,
+  2716
+ ],
+ "in_brief": "A 1719 pamphlet by Thomas Ridgley, one of the London Dissenters charged with imposing for professing faith in the Trinity. He argues that declaring one's faith, even by vote and subscription, is not imposing a creed. It gives one side of the quarrel, and the held scan text is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Thomas Ridgley. He writes as one of those charged with imposing for professing faith in the Trinity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "By THOMAS R1DGLEY."
+    },
+    {
+     "line": 107,
+     "words": "There is at this Day a Charge of this Nature"
+    },
+    {
+     "line": 166,
+     "words": "profeſſing our Faith in the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1719 (MDCCXIX).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "MDCCXIX, (Price"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Critics charged imposition because ministers in an assembly subscribed the Church of England's first Article and two Assembly's Catechism answers on the Trinity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "The whole Foundation of this heavy Charge"
+    },
+    {
+     "line": 168,
+     "words": "ſubſcribing the firſt Article of the Church of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A majority vote kept a Trinitarian declaration out of a paper, Advices for Peace. Ridgley says this deepened suspicion of Arianism and made a public declaration necessary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2199,
+     "words": "Tus was the Poſture of Affairs, when a"
+    },
+    {
+     "line": 2223,
+     "words": "Refuſal by a Majority of Votes to inſert in them a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A controversial defence in pamphlet form. It first grants that past ages saw unjust impositions, then argues that the subscribers' action was not one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "ſhall firſt concede, that there have been many"
+    },
+    {
+     "line": 1780,
+     "words": "deſign at preſent is to vindicate the Action it ſelf"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Ridgley leaves judgment to the world, submitting his reasoning to readers who stand furthest from the quarrel and judge without prejudice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "from it, I leave the World to Judge ſubmitring"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side's account. Ridgley reports that opponents compared his side to an Inquisition and called them Papists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "have carried the Matter yet further, and charg'd"
+    },
+    {
+     "line": 137,
+     "words": "ment us with, is miſapplied, they take care to"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Ridgley says no charge of Arianism against non-subscribers was intended. This is his own account of his side's aim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1960,
+     "words": "in. And that no ſuch Charge was deſign'd by us"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He counts himself among those who refused to sign the Advices, and sends readers to the Authentic Account and its answer for both sides' reasons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2206,
+     "words": "for ſigning them, or ours for refuſing, are juſt"
+    },
+    {
+     "line": 2207,
+     "words": "will be able to judge who have read the Authentic"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the ancient councils his footnotes cite earlier historians, among them Du Pin's church history and the history of Socrates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 442,
+     "words": "Vid. Ds Pin's Ecel. Hiſt, Cent, 3."
+    },
+    {
+     "line": 835,
+     "words": "Soc. Hiſt, Eccl, Lib, 2 C. 30"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "from it, I leave the World to Judge ſubmitring"
+    },
+    {
+     "line": 188,
+     "words": "fince we read much of Creed-making and Synods"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is of the London printing for John Clark, at the Bible and Crown in the Poultry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Printed for Jo N CLARk, at the Bible and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with many garbled words and stray characters. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "By THOMAS R1DGLEY."
+    },
+    {
+     "line": 695,
+     "words": "racter of Creed=Makers to themſelres; and they"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "His history of fourth-century councils serves his argument. He judges both sides guilty of imposing, the Arians most in that period, and says worse followed under later bishops of Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 898,
+     "words": "both Sides have been criminal as to the Matter of"
+    },
+    {
+     "line": 903,
+     "words": "And when in after Ages the Biſhop of Rome had"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The held scan loses the text after page 41, where only stray marks stand. It resumes mid-sentence, comparing Arius with some modern writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2278,
+     "words": "that they are of infalible Verity. But ſince a"
+    },
+    {
+     "line": 2349,
+     "words": "ſo free and open in declaring whether they believe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Ridgley argues that some modern writers come close to Arius while disowning his name, so merely denying Arianism was not a clear enough declaration.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2399,
+     "words": "if we confider Arius's Sen ſe of thoſe"
+    },
+    {
+     "line": 2616,
+     "words": "that it may appear we had good Reaſon to declare"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, lines 12-65, and the opening, lines 82-232"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charge and the plan of the reply",
+   "ref": "Opening pages",
+   "lines": [
+    82,
+    232
+   ],
+   "anchor": {
+    "line": 165,
+    "words": "The whole Foundation of this heavy Charge"
+   },
+   "speaker": "Ridgley, in his own voice",
+   "questions": [],
+   "establishes": "States the accusation of imposition and persecution, what the subscribers did, and the order of his answer.",
+   "limit": "A defender's statement of the charge; the opponents' own wording and reasons must be sought in their writings."
+  },
+  {
+   "id": "p2",
+   "label": "Nicaea and the councils that followed",
+   "ref": "pp. 9-14",
+   "lines": [
+    427,
+    697
+   ],
+   "anchor": {
+    "line": 451,
+    "words": "Arxins firſt began to propagate his Opinions"
+   },
+   "speaker": "Ridgley, narrating church history",
+   "questions": [
+    "C2.S5",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "His account of Nicaea: the emperor's management, the creed, then banishments and anathemas by each side in turn.",
+   "limit": "A 1719 controversialist's reading of earlier historians, shaped to his argument; not a source for the fourth century itself."
+  },
+  {
+   "id": "p3",
+   "label": "Advice on faith without rule over consciences",
+   "ref": "pp. 18-21",
+   "lines": [
+    921,
+    1045
+   ],
+   "anchor": {
+    "line": 949,
+    "words": "Angle Member of it. Advice may be given in "
+   },
+   "speaker": "Ridgley",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Holds that ministers meeting together may declare and recommend their faith, but not impose it by claimed infallibility or by penalties.",
+   "limit": "One subscribing minister's theory of synods and creeds, written to defend his side's action."
+  },
+  {
+   "id": "p4",
+   "label": "Professions of faith for members and ministers",
+   "ref": "pp. 22-26",
+   "lines": [
+    1150,
+    1345
+   ],
+   "anchor": {
+    "line": 1189,
+    "words": "Ir vill therefore follow from hence, that it"
+   },
+   "speaker": "Ridgley",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Argues a church may require a profession of faith for communion, and may dismiss a minister who turns from the faith.",
+   "limit": "His argument about Dissenting churches' rights. He says his case for asking members to satisfy the church again concerns its rights, not its frequent practice."
+  },
+  {
+   "id": "p5",
+   "label": "Words beyond Scripture and deductions from it",
+   "ref": "pp. 31-33",
+   "lines": [
+    1700,
+    1781
+   ],
+   "anchor": {
+    "line": 1771,
+    "words": "than Impoſition. I ſpeak not of Conſequences drawn"
+   },
+   "speaker": "Ridgley",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Answers that declaring faith in words deduced from Scripture does not set his own reasoning beside Scripture; only conclusions truly drawn from it, he adds, carry Scripture's authority.",
+   "limit": "He defends the act of subscribing here and expressly leaves the proof of the doctrine aside."
+  },
+  {
+   "id": "p6",
+   "label": "Why the London subscribers thought a declaration necessary",
+   "ref": "pp. 39-41",
+   "lines": [
+    2167,
+    2268
+   ],
+   "anchor": {
+    "line": 2223,
+    "words": "Refuſal by a Majority of Votes to inſert in them a"
+   },
+   "speaker": "Ridgley, for the subscribing side",
+   "questions": [],
+   "establishes": "Gives his sequence of events: reports about Dissenters, the Advices for Peace, the refused insertion and the public declaration.",
+   "limit": "A participant's account from one side of a divided body, which also defends his side against blame."
+  },
+  {
+   "id": "p7",
+   "label": "Why disowning Arius was not enough",
+   "ref": "pp. 44-48",
+   "lines": [
+    2349,
+    2656
+   ],
+   "anchor": {
+    "line": 2616,
+    "words": "that it may appear we had good Reaſon to declare"
+   },
+   "speaker": "Ridgley, for the subscribing side",
+   "questions": [],
+   "establishes": "Compares modern writers' views of the Son and Spirit with those of Arius and Eusebius, and concludes that a declaration in fuller words was justified.",
+   "limit": "An opponent's summary of people he calls \"Modern Writers\", and a 1719 reading of Arius. The scan is rough, and the pages just before are lost."
+  }
+ ]
+}

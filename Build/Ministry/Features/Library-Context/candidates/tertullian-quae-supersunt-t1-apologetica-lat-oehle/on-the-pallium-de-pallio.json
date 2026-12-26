@@ -1,0 +1,313 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/on-the-pallium-de-pallio",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "On the Pallium (De pallio)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--on-the-pallium-de-pallio"
+ ],
+ "work_lines": [
+  80547,
+  85790
+ ],
+ "in_brief": "A Latin address to the men of Carthage defending the pallium, a cloak, against those who criticise the change from the toga. It argues that change belongs to all nature, lets the cloak speak for itself, and ends by honouring it as now a Christian's garment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler prints it as Tertullian's, with a long note calling it a defence of the pallium to the Carthaginians.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 80554,
+     "words": "DE PALLIO.] Tertolliant de Pallio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It opens by addressing the men of Carthage, leaders of Africa, and rejoicing that times are prosperous for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80547,
+     "words": "Principes semper Africae"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Its address to the men of Carthage suggests it was spoken or written for that city.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 80547,
+     "words": "Cartbaginienses, vetustateno-"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says the Carthaginians have leisure and pleasure for criticising dress, and answers their objection to his going from toga to pallium.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80649,
+     "words": "ita yacat ac iuvat, habitus denotare"
+    },
+    {
+     "line": 84404,
+     "words": "ita 'a toga adpailiiUD"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a defence of a garment; near the end the cloak itself speaks and answers for its way of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85038,
+     "words": "capo, miUa praetoria"
+    },
+    {
+     "line": 85772,
+     "words": "disciplinae commercium confero"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It closes by telling the pallium to rejoice, since a better philosophy now honours it now that it has begun to clothe a Christian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85772,
+     "words": "disciplinae commercium confero. Gaude paUinm"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The work speaks of the threefold power of the present empire and of God favouring many Augusti at once.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81977,
+     "words": "triplex wtiis! Deo ioi Angaaiia"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "A note Oehler prints judges it written towards the end of Severus's reign, or after he had ruled a long time. It takes the several Augusti to be Severus and his two sons.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 80606,
+     "words": "Baec apparet scripsisse Tertullianom"
+    },
+    {
+     "line": 80588,
+     "words": "cam iam Semos Aogoslos com"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The English edition held here reports Neander's date of about 208.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "Written, according to",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Whether the change of dress came at conversion or later is disputed; the printed note argues it came when the writer became a presbyter.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 80666,
+     "words": "sit oecesse est, Tertuilianum a toga"
+    },
+    {
+     "line": 80668,
+     "words": "factas est, non qoando Cbristianos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80547,
+     "words": "Principes semper Africae"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text here is Oehler's Latin of 1853, scanned by machine, with much commentary by earlier scholars mixed into the pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is badly garbled in places and commentary crowds the text; check any wording against a clean edition before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 85772,
+     "words": "disciplinae commercium confero"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Salmasius, in the note Oehler prints, rests his case that the pallium marked a presbyter on the reading 'sacerdos' in chapter 4. He reports that the earlier editor Gelenius printed 'sacer habitus' instead.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 80696,
+     "words": "Mcerdos suggestus"
+    },
+    {
+     "line": 80701,
+     "words": "mus Gelenint pro"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The writer defends his change of dress by arguing that change is the regular duty of all nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81291,
+     "words": "naturae tolius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Carthage, its old dress and the Roman toga",
+   "ref": "ch. 1",
+   "lines": [
+    80547,
+    81296
+   ],
+   "anchor": {
+    "line": 81285,
+    "words": "Carthaginienses ut novum extraneum ingeniumP"
+   },
+   "speaker": "Tertullian, to the men of Carthage",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He recalls the older Carthaginian tunic and cloak and the coming of the Roman toga, to show that the cloak they now mock was once their own.",
+   "limit": "A rhetorical history told to make his point; commentary and notes crowd the Latin."
+  },
+  {
+   "id": "p2",
+   "label": "The cloak above priestly dress",
+   "ref": "ch. 4",
+   "lines": [
+    84269,
+    84280
+   ],
+   "anchor": {
+    "line": 84277,
+    "words": "augusta yestis, superque omnes apicea"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He says that when the cloak clothes a wisdom that rejects superstition, it stands above the robes and headgear of gods and priests, and should be revered.",
+   "limit": "A rhetorical claim for one garment; it does not show Christians generally wore it."
+  },
+  {
+   "id": "p3",
+   "label": "The cloak's withdrawal from public life",
+   "ref": "ch. 5",
+   "lines": [
+    85029,
+    85175
+   ],
+   "anchor": {
+    "line": 85038,
+    "words": "capo, miUa praetoria"
+   },
+   "speaker": "The pallium, speaking for its wearer",
+   "questions": [],
+   "establishes": "The cloak says it owes nothing to forum or senate, is no judge, soldier or king, and has withdrawn from the people to mind itself, yet claims to help public life by moral teaching.",
+   "limit": "A personified garment's defence of the philosopher's quiet life; it should not be read as a Christian rule on public office."
+  },
+  {
+   "id": "p4",
+   "label": "The cloak of learned men, now of a Christian",
+   "ref": "ch. 6",
+   "lines": [
+    85519,
+    85775
+   ],
+   "anchor": {
+    "line": 85648,
+    "words": "grammaticus et rbetor et"
+   },
+   "speaker": "The pallium, then the writer",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "The cloak says it clothes teachers, doctors and poets, and the writer adds that a better philosophy now honours it since it clothes a Christian.",
+   "limit": "A playful closing defence; the scan is rough and notes break into the text."
+  }
+ ]
+}

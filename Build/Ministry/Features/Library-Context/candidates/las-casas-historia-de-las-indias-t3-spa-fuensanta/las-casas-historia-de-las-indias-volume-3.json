@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "las-casas-historia-de-las-indias-t3-spa-fuensanta/las-casas-historia-de-las-indias-volume-3",
+ "file": "las-casas_historia-de-las-indias-t3-spa_fuensanta-sancho-rayon1875.txt",
+ "title": "Las Casas, History of the Indies, volume 3 (Spanish, printed 1875)",
+ "row_ids": [
+  "las-casas_historia-de-las-indias-t3-spa_fuensanta-sancho-rayon1875--las-casas-historia-de-las-indias-volume-3"
+ ],
+ "work_lines": [
+  159,
+  19142
+ ],
+ "in_brief": "Volume three of Las Casas's Spanish history holds the whole of Book II, on the years 1501 to 1510, and the opening chapters of Book III. It tells of the sharing out of the Indians among Spaniards, massacres, and the Dominican friars' preaching against it, partly from what the author saw.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The history is by Bartolomé de las Casas; the heading of Book III names the writer as the Bishop of Chiapa, of the Order of Saint Dominic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13901,
+     "words": "Comienza el libro tercero de la Historia general de las Indias"
+    },
+    {
+     "line": 13902,
+     "words": "escripta por el Obispo de Chiapa"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a history arranged by spans of years. The author's summary gives Book II the years 1501 to 1510. Book III is to cover 1511 to 1520; only its first twenty-four chapters are here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "El libro II conterná la historia de diez años"
+    },
+    {
+     "line": 13918,
+     "words": "de 511 hasta el de 20 acaeció"
+    },
+    {
+     "line": 117,
+     "words": "En los veinticuatro capítulos del libro III"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1875 editors say he began the History in 1552 and finished its three parts in 1561.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Empezóla en 1552",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 84,
+     "words": "concluyéndola en 1561",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The dates are disputed. The editors reject the common opinion that he began in 1527, taking that year to mean earlier notes, and also Harrisse's view that he finished in 1559.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1616,
+     "words": "hasta el año de 1527, que yo comencé á escribirlas",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 103,
+     "words": "sino á los apuntes y notas",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 144,
+     "words": "que Fr, Bartolomé acabó su «Historia» en 1559",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In a note of 1559 he left the History to the college of San Gregorio, asking that no layman be given it to read for forty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 330,
+     "words": "á ningun seglar la den",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 332,
+     "words": "del, la lea por tiempo de cuarenta años",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 344,
+     "words": "Fecha por Noviembre de 1559",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He condemns the conquests and the sharing out of the Indians as the source of the ruin of the peoples of the Indies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "conquistas y el repartimiento de los indios, dos cosas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes partly as a participant: he says he saw some events with his own eyes, and that he was given one of the Indians condemned to slavery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4113,
+     "words": "Todo esto yo lo vide, con mis ojos corporales mortales"
+    },
+    {
+     "line": 2439,
+     "words": "é yo tuve uno dellos que me lo dieron"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: spa"
+    },
+    {
+     "line": 14316,
+     "words": "comenzaron á juntar el derecho con el hecho"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is volume III of the edition by the Marqués de la Fuensanta del Valle and José Sancho Rayón (Madrid 1875), offered as the first printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "AHORA POR PRIMERA VEZ DADA Á LUZ"
+    },
+    {
+     "line": 52,
+     "words": "EL MARQUÉS DE LA FUENSANTA DEL VALLE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "For Books I and II the editors printed from a transcript of a modern copy in the Biblioteca Nacional, checking the proofs against the Academy's original, which has corrections in the author's hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "cenes adiciones y correcciones de puño y letra",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 218,
+     "words": "tan, esmerada , que, habiendo sacado de ella la que",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 225,
+     "words": "bas con el original de la Academia",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He refers readers to his Apologética Historia, which he says treats Española's land and people in detail and Cuba's in general.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18380,
+     "words": "explicámoslo en nuestra Historia Apologética"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "On Cuba he draws on others' reports, including Anciso's and Peter Martyr's, and disputes some things Peter Martyr and Oviedo say.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19061,
+     "words": "claro ser falso lo que refiere alli Pedro Mártir"
+    },
+    {
+     "line": 19110,
+     "words": "Oviedo dice muchas cosas, como suele"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan with page headings and garbled spots, so names, figures and quotations should be checked against the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the Spanish is clean to fair"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors say the Biblioteca Nacional's manuscript of Book III has no notes in his hand. From its script, period, paper and leaf numbers they believe it belongs with the Academy's two volumes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "cuanto á la tercera parte, aunque sin notas autó",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 230,
+     "words": "es la hermana y compañera de las dos",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "In the prologue to the whole History he gives his reasons for writing, among them God's glory, the good of the Indian peoples, and freeing Spain from the error of thinking them less than human.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1500,
+     "words": "cipal por la honra y gloria de Dios",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 1503,
+     "words": "Lo segundo, por la utilidad comun",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 1541,
+     "words": "sexto , por librar mi nacion española del error",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "He warns that he wrote with many interruptions over many years, so that some matters may stand in one place that belonged in another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13920,
+     "words": "muchas interpolaciones y pasaron muchos años"
+    },
+    {
+     "line": 13927,
+     "words": "trocar, poniendo en un lugar lo que debiera poner en otro"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "volume III's opening and volume I's editors' foreword, lines 72-260, for where the History was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The massacre at Xaraguá",
+   "ref": "Book II, ch. 9",
+   "lines": [
+    2285,
+    2468
+   ],
+   "anchor": {
+    "line": 2410,
+    "words": "satélites sus espadas"
+   },
+   "speaker": "Las Casas, narrating",
+   "questions": [
+    "C9.S6",
+    "C8.S3"
+   ],
+   "establishes": "Governor Ovando's men seize the lords who came to welcome him, burn them in a house and kill many others; Queen Anacaona is hanged; Las Casas says he received one captive as a slave.",
+   "limit": "One narrator's account, written to condemn the deed. The numbers given are his. He reports the official reason, a planned rising, in order to reject it."
+  },
+  {
+   "id": "p2",
+   "label": "Labour, hunger and token pay",
+   "ref": "Book II, ch. 14",
+   "lines": [
+    3315,
+    3494
+   ],
+   "anchor": {
+    "line": 3365,
+    "words": "estaban los indios debajo la mesa"
+   },
+   "speaker": "Las Casas, narrating",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He describes months in the gold mines, families left without care, scant food, work on feast days and a wage that bought almost nothing, despite the queen's orders that they be treated as free.",
+   "limit": "His indictment of one governor's rule on Española; the figures are his own."
+  },
+  {
+   "id": "p3",
+   "label": "The friars decide to preach",
+   "ref": "Book III, ch. 3",
+   "lines": [
+    14286,
+    14435
+   ],
+   "anchor": {
+    "line": 14316,
+    "words": "comenzaron á juntar el derecho"
+   },
+   "speaker": "Las Casas, narrating; the friars' words as he gives them",
+   "questions": [
+    "C9.S6",
+    "C8.S3"
+   ],
+   "establishes": "The Dominicans weigh the Indians' treatment, ask whether these are not people owed charity and justice, hear a killer's testimony, and agree a sermon they all sign.",
+   "limit": "Told years later by a sympathiser; the friars' questions are given in his wording."
+  },
+  {
+   "id": "p4",
+   "label": "Montesino's first sermon",
+   "ref": "Book III, ch. 4",
+   "lines": [
+    14441,
+    14508
+   ],
+   "anchor": {
+    "line": 14468,
+    "words": "«Esta voz, dijo él, que todos"
+   },
+   "speaker": "Las Casas, narrating; Montesino's sermon as he reports it",
+   "questions": [
+    "C9.S6",
+    "C8.S3"
+   ],
+   "establishes": "Montesino tells the Spaniards they are in mortal sin for their cruelty, asks by what right they hold the Indians, and asks whether these are not human beings.",
+   "limit": "A sermon as reported by Las Casas, not a surviving sermon text; he says he later understood no hearer was converted.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Officials protest and the friar preaches again",
+   "ref": "Book III, chs. 4-5",
+   "lines": [
+    14510,
+    14680
+   ],
+   "anchor": {
+    "line": 14665,
+    "words": "á hombre dellos no confesarian"
+   },
+   "speaker": "Las Casas, narrating; the Admiral, the friars' superior and Montesino",
+   "questions": [
+    "C9.S6",
+    "C7.S5"
+   ],
+   "establishes": "The colony's leaders demand a retraction; the superior says the sermon was agreed by all; Montesino preaches it again and says they will not hear the holders' confessions.",
+   "limit": "One sympathetic account of a confrontation; it shows these friars' stand, not the whole church's.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Answering a theologian on servitude",
+   "ref": "Book III, ch. 11",
+   "lines": [
+    15886,
+    16062
+   ],
+   "anchor": {
+    "line": 15932,
+    "words": "que tanto entendimiento y capacidad"
+   },
+   "speaker": "Las Casas, arguing against fray Bernardo de Mesa",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "Against Mesa's view, he argues the islanders had understanding, rulers and order, that their own kings kept rightful lordship, and that they should not be forced into personal service or divided among Spaniards.",
+   "limit": "An argument in his own voice. He still grants the king of Castile a universal lordship given by the Apostolic See for conversion."
+  },
+  {
+   "id": "p7",
+   "label": "Hatuey names gold as the Christians' lord",
+   "ref": "Book III, ch. 21",
+   "lines": [
+    18250,
+    18362
+   ],
+   "anchor": {
+    "line": 18326,
+    "words": "con oro, y dice: «Veis aquí su Señor"
+   },
+   "speaker": "Las Casas, narrating; the chief Hatuey's speech as he gives it",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Hatuey, who fled Española for Cuba, tells his people that the Spaniards persecute them for gold, the lord they serve. They dance before a basket of it, then throw it in the river.",
+   "limit": "Not an eyewitness report: Las Casas says the Indians told of it later. The speech is in his wording."
+  },
+  {
+   "id": "p8",
+   "label": "A Cuban chief's devotion to Mary",
+   "ref": "Book III, ch. 24",
+   "lines": [
+    18921,
+    19052
+   ],
+   "anchor": {
+    "line": 18988,
+    "words": "en la iglesia y se hincaban de rodillas"
+   },
+   "speaker": "Las Casas, relating what Anciso reported",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "A sailor left behind sick teaches a chief and his people to honour an image of Mary and say the Hail Mary; they build a church, set out food for her, and make songs.",
+   "limit": "Second-hand, from Anciso and Peter Martyr as Las Casas gives them; it shows little of what the people themselves understood."
+  }
+ ]
+}

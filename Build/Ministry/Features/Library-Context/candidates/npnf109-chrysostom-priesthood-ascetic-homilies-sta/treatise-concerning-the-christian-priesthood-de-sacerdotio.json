@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/treatise-concerning-the-christian-priesthood-de-sacerdotio",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "On the Priesthood (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--treatise-concerning-the-christian-priesthood-de-sacerdotio"
+ ],
+ "work_lines": [
+  2270,
+  6797
+ ],
+ "in_brief": "A dialogue in six books in which John Chrysostom explains to his friend Basil why he hid from ordination and let Basil be taken. It then sets out the duties and dangers of the ministry. Later editors criticised its defence of deceit, and its date is uncertain.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is John Chrysostom's. Jerome, calling him a presbyter of Antioch, says that of John's writings he has read only On the priesthood.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41723,
+     "words": "presbyter of the church at Antioch"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41725,
+     "words": "I have only read his On the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a dialogue in six books between Chrysostom and his friend Basil. He defends deceiving Basil into ordination, then sets out the duties and dangers of the ministry.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1032,
+     "words": "Platonic dialogue between Chrysostom and Basil"
+    },
+    {
+     "line": 1034,
+     "words": "towards his friend, and the advantages of timely fraud"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The narrator says a report that both friends were to be made bishops led him to hide. Basil was seized, and the book answers Basil's reproach and public criticism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2639,
+     "words": "us disturbed by a report suddenly reaching us"
+    },
+    {
+     "line": 2667,
+     "words": "when one who was to ordain us arrived"
+    },
+    {
+     "line": 2706,
+     "words": "saying that you have declined this ministry"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Its date is unsettled. The Prolegomena editor puts it probably before John's ordination (375-381) or during his time as deacon (381-386). Socrates and the 1921 translator of Palladius put it in his diaconate.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1029,
+     "words": "which he wrote probably"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17214,
+     "words": "conferred on him the rank of deacon"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 3433,
+     "words": "On the Priesthood and On Virginity during his diaconate"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Socrates tells of its writing within John's years of service in the church at Antioch, as deacon under Meletius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17212,
+     "words": "church at Antioch. While he continued"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17214,
+     "words": "he produced his work On"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "In form it is a private defence made to Basil, who asks how to answer their critics. Chrysostom adds that it should also help people carry out the office well.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2756,
+     "words": "Tell me, then, whether there is any fair excuse"
+    },
+    {
+     "line": 4451,
+     "words": "they will also prove of no small help"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It gives one man's view of the ministry, written as his reasons for fleeing it. He calls his own soul too weak for the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3902,
+     "words": "own soul, how feeble and puny it is"
+    },
+    {
+     "line": 4789,
+     "words": "I did not make this escape under the influence of pride"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The translator notes that Chrysostom speaks of the priesthood generally, so it is not always easy to tell which of the two highest orders of ministry a passage means.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2472,
+     "words": "that he is speaking of the priesthood"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Basil's words are part of the composed dialogue. The translator says nothing is known of Basil beyond this treatise, and that his identification with a bishop of Raphanea is conjecture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2486,
+     "words": "Nothing in fact is known about him beyond what is"
+    },
+    {
+     "line": 2487,
+     "words": "conjecturally identified"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The first book's defence of deceit for a good end is condemned by the Prolegomena editor, and the translator says its arguments savour of casuistry.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 987,
+     "words": "conduct, which every sound Christian conscience must condemn"
+    },
+    {
+     "line": 2450,
+     "words": "His arguments indeed savor somewhat unpleasantly of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work was written in Greek; its Greek title is given as peri hierosynes, and editions of the Greek text are listed.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 566,
+     "words": "περί ἱερωσύνης"
+    },
+    {
+     "line": 567,
+     "words": "was separately edited by Erasmus in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is W. R. W. Stephens's English translation, with his introduction and notes, in volume 9 of the first Nicene and Post-Nicene Fathers series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2281,
+     "words": "translated with introduction and"
+    },
+    {
+     "line": 2284,
+     "words": "rev. w. r. w. stephens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Who Basil was is disputed. Socrates makes him the Basil who became bishop of Caesarea in Cappadocia; the translator calls that a confusion, since that Basil was fifteen years older.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17191,
+     "words": "Now John was then living on the"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17204,
+     "words": "but afterwards ordained"
+    },
+    {
+     "line": 2483,
+     "words": "friend Basil has been confused by some"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Manuscripts differ on the office named in the report about the two friends. The translator says most read the episcopate, but four read the priesthood, which the editor Bengel preferred.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2642,
+     "words": "is the reading of most"
+    },
+    {
+     "line": 2643,
+     "words": "which Bengel adopts"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "translator's introduction, lines 2291-2489, Prolegomena, lines 965-1064, and the dialogue's opening and ending, for the readers it was written for"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Priests, baptism, the eucharist and forgiving sins",
+   "ref": "Book III, chs. 4-6",
+   "lines": [
+    3600,
+    3836
+   ],
+   "anchor": {
+    "line": 3704,
+    "words": "priest, not bringing down fire from Heaven"
+   },
+   "speaker": "Chrysostom in the dialogue, explaining why the office is so great",
+   "questions": [
+    "C7.S2",
+    "C4.S5",
+    "C6.S1"
+   ],
+   "establishes": "Priests celebrate the eucharist and give new birth by baptism; what they bind or loose God ratifies; salvation, he says, is not had without these rites.",
+   "limit": "A heightened argument for why he fled the office. The translator's notes on the eucharist read it beside other works of Chrysostom."
+  },
+  {
+   "id": "p2",
+   "label": "Persuasion, not force, for those who sin or stray",
+   "ref": "Book II, chs. 3-4",
+   "lines": [
+    3149,
+    3251
+   ],
+   "anchor": {
+    "line": 3166,
+    "words": "Christians above all men are not permitted forcibly"
+   },
+   "speaker": "Chrysostom in the dialogue",
+   "questions": [
+    "C9.S5",
+    "C6.S1"
+   ],
+   "establishes": "A pastor may not correct sinners by force; wanderers from the faith must be led back by persuasion, and penalties fitted to the person.",
+   "limit": "One writer on a pastor's dealings with his flock. He contrasts secular judges, who do restrain wrongdoers by force."
+  },
+  {
+   "id": "p3",
+   "label": "Vices around the office, and women's influence on it",
+   "ref": "Book III, chs. 9-10",
+   "lines": [
+    3907,
+    3986
+   ],
+   "anchor": {
+    "line": 3936,
+    "words": "excluded women from the ministry"
+   },
+   "speaker": "Chrysostom in the dialogue",
+   "questions": [
+    "C8.S2",
+    "C6.S8"
+   ],
+   "establishes": "He says divine law excludes women from ministry, yet women, acting through others, gain power to appoint or eject priests; ambition and flattery beset clergy.",
+   "limit": "A hostile complaint from one man. He adds that many clergy are free of these faults. It gives no woman's own account."
+  },
+  {
+   "id": "p4",
+   "label": "How elections to church office went wrong",
+   "ref": "Book III, ch. 15",
+   "lines": [
+    4266,
+    4431
+   ],
+   "anchor": {
+    "line": 4288,
+    "words": "of one mind with each other"
+   },
+   "speaker": "Chrysostom in the dialogue",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Electors split into parties and backed candidates for family, wealth or friendship, and good candidates were struck off.",
+   "limit": "A critic's picture to justify his flight, not a record of any one election. The translator notes the electors' make-up is uncertain."
+  },
+  {
+   "id": "p5",
+   "label": "Widows, the church roll, money and consecrated virgins",
+   "ref": "Book III, chs. 16-17",
+   "lines": [
+    4463,
+    4698
+   ],
+   "anchor": {
+    "line": 4480,
+    "words": "caused by putting them on the list without due discrimination"
+   },
+   "speaker": "Chrysostom in the dialogue",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The church kept a roll of widows it supported. Overseers of widows, strangers and the sick need patience and skill with money, he says; answering for virgins falls to the bishop.",
+   "limit": "A supervisor's view, severe on some widows and virgins. It shows what he thought their overseers owed them, not how they saw their lives."
+  },
+  {
+   "id": "p6",
+   "label": "Answering rival teachings, and stating the Trinity",
+   "ref": "Book IV, ch. 4",
+   "lines": [
+    5254,
+    5353
+   ],
+   "anchor": {
+    "line": 5348,
+    "words": "is all one, while we add thereunto a Trinity"
+   },
+   "speaker": "Chrysostom in the dialogue",
+   "questions": [
+    "C2.S3",
+    "C11.S7",
+    "C11.S1"
+   ],
+   "establishes": "A pastor must answer Manichees, Marcion, Jews, Sabellius and Arius; on the Law and the Trinity he must hold a middle way.",
+   "limit": "Rivals are described by an opponent in order to be refuted. His statements about Jews and their Law are polemic."
+  },
+  {
+   "id": "p7",
+   "label": "Preaching to crowds who applaud and take sides",
+   "ref": "Book V, chs. 1-4",
+   "lines": [
+    5663,
+    5788
+   ],
+   "anchor": {
+    "line": 5688,
+    "words": "For the public are accustomed to listen not for profit"
+   },
+   "speaker": "Chrysostom in the dialogue",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Listeners treated preachers like performers, formed parties around them and applauded; a preacher needs both skill and indifference to praise.",
+   "limit": "One preacher's complaint and counsel. The translator's note that Chrysostom's own sermons were applauded comes from outside this dialogue."
+  },
+  {
+   "id": "p8",
+   "label": "Prayer for living and dead; angels at the altar",
+   "ref": "Book VI, ch. 4",
+   "lines": [
+    6120,
+    6182
+   ],
+   "anchor": {
+    "line": 6126,
+    "words": "would be merciful to the sins of all, not only of the living"
+   },
+   "speaker": "Chrysostom in the dialogue, including stories he says he heard",
+   "questions": [
+    "C3.S5",
+    "C7.S2",
+    "C13.S4"
+   ],
+   "establishes": "The priest prays for living and departed and offers the sacrifice; Chrysostom believes a report that angels surround the altar then.",
+   "limit": "The angel visions are reports he had from others. The translator says prayer for the departed did not imply the later Roman doctrine of purgatory."
+  }
+ ]
+}

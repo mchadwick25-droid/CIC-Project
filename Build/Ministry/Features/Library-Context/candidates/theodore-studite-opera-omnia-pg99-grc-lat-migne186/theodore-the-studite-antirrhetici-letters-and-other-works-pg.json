@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "theodore-studite-opera-omnia-pg99-grc-lat-migne186/theodore-the-studite-antirrhetici-letters-and-other-works-pg",
+ "file": "theodore-studite_opera-omnia-pg99-grc-lat_migne1860.txt",
+ "title": "Theodore the Studite: treatises on images, letters and other works",
+ "row_ids": [
+  "theodore-studite_opera-omnia-pg99-grc-lat_migne1860--theodore-the-studite-antirrhetici-letters-and-other-works-pg"
+ ],
+ "work_lines": [
+  27042,
+  155733
+ ],
+ "in_brief": "Theodore's own writings in one Migne volume: arguments for venerating Christ's image, letters from his exiles, teaching for monks, orations and a testament. Not every piece printed here is his, and the letters are incomplete.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers treatises against iconoclasts, letters, catechetical sermons, festal and praise orations, monastic rules, verses and a testament.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "Antirrhetici tres adversus Iconomachos"
+    },
+    {
+     "line": 261,
+     "words": "Sermones catechetici, Latine"
+    },
+    {
+     "line": 292,
+     "words": "Epistolarum ſibri duo"
+    },
+    {
+     "line": 317,
+     "words": "S. Theodori Testamentum, ex Sirmond"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The works are printed as Theodore's, but not all the volume is his: it includes Lives of him, Naucratius's letter on his death, and others' editorial matter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "Naucratii conſessoris Encyclica de obitu"
+    },
+    {
+     "line": 18768,
+     "words": "diser te inscribitur Michaeli monacho"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Studite Constitutions printed here speak as later monks recording the tradition received from 'our great Father' Theodore, so their wording is not his.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 144911,
+     "words": "una est ex omnibus nostra quoque"
+    },
+    {
+     "line": 144912,
+     "words": "quam accepimus a magno Patre"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The posthumous Sirmond preface reports that Baronius and others suspected a letter to the monk Arsenius, critical of Nicaea II, was forged against Theodore.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4601,
+     "words": "Stola ad Arsenium monachum"
+    },
+    {
+     "line": 4701,
+     "words": "Epistolam hane confictam esse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "A catalogue note reports one manuscript with 548 letters, barely half of which Sirmond printed, so these two books of letters are far from complete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 594,
+     "words": "codice sunt epistolæ quingentz quadraginta octo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Migne's volume reprints earlier editions, among them Sirmond's treatises, letters and Testament, Livineius's catecheses and pieces from Angelo Mai.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "ex editione Jacobi Sirmondi"
+    },
+    {
+     "line": 261,
+     "words": "cx editione Joannis Livinzii"
+    },
+    {
+     "line": 270,
+     "words": "ex Bibliotheca Ang. Mai"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Theodore's treatises and letters are printed in Greek with Latin; the short catecheses appear here in Latin translation only. The scan's Greek is often garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "Sermones catechetici, Latine"
+    },
+    {
+     "line": 8,
+     "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The first treatise says it is time to speak, not stay silent, because a heresy is assailing the truth and disturbing weaker souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27066,
+     "words": "Tempus est ut loquatur, et non"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Audiences vary by piece: the first treatise offers its arguments to any willing to listen; letters address the pope, bishops, officials, monks and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27129,
+     "words": "bere aures velint"
+    },
+    {
+     "line": 96894,
+     "words": "Paschali pape Rome"
+    },
+    {
+     "line": 118997,
+     "words": "Leoni sacellario"
+    },
+    {
+     "line": 124231,
+     "words": "Theophilo Ephesi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Theodore writes as a partisan defender of venerating Christ's image. In the Antirrhetici the lines marked HAR. voice the opposing side, not his view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27210,
+     "words": "II. HAR. Non una sane"
+    },
+    {
+     "line": 27225,
+     "words": "Quod incomprehensus Sit Deus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The letter collection is arranged by exile: the first book draws on the first and second exiles, the second book on the third.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76301,
+     "words": "IN PRIMO ET SECUNDO EXSILIO"
+    },
+    {
+     "line": 93691,
+     "words": "collectio tertii exsilii"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "The printed Latin places the first letter in the collection, to Plato, at Thessalonica in exile; the city's name stands there in the editor's brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76371,
+     "words": "tandem præter spem nostram huc [Thessalonicam]"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Theodore's Testament tells his successor to keep the laws of the holy Fathers, above all those of Basil the Great.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155289,
+     "words": "Patrum , præcipue ante omnes divini magnique"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is raw two-column scan text: Greek and Latin columns interleave and page heads and notes break into the running text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Extracted unaltered: the item's own djvu.txt is reproduced whole"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "A notice reprinted in the volume puts Theodore's birth in 759 and his death in 826, which bounds the works that are truly his.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 354,
+     "words": "in eadem urbe est a. C. 759"
+    },
+    {
+     "line": 367,
+     "words": "Sancti Tryphonis obiit a. 826"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The volume prints a hymn for the restoration of images among Theodore's works, but its own notice reports Baronius's judgement that it was written years after his death.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "Canon epinicius in erectione SS. imaginum"
+    },
+    {
+     "line": 679,
+     "words": "Sed monet doctissimus cardinalis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date of writing for the three Antirrhetici: opening of the first, lines 27042-27135; contents list, lines 228-320"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A dialogue on whether Christ can be depicted",
+   "ref": "Antirrheticus I, opening, chs. I-IV",
+   "lines": [
+    27059,
+    27529
+   ],
+   "anchor": {
+    "line": 27225,
+    "words": "Quod incomprehensus Sit Deus"
+   },
+   "speaker": "Theodore, with an opponent's voice marked HAR.",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Theodore argues that the incomprehensible Son truly took flesh and so can be circumscribed and depicted, answering the charge that images bring idol worship into the church.",
+   "limit": "A polemical dialogue composed by one side. The objections are his wording of opponents' case, not their own statement."
+  },
+  {
+   "id": "p2",
+   "label": "The emperor may not judge doctrine; five patriarchs do",
+   "ref": "Letters II, 129, to Leo the sacellarius",
+   "lines": [
+    118995,
+    119341
+   ],
+   "anchor": {
+    "line": 119256,
+    "words": "de quibus judicandi penes"
+   },
+   "speaker": "Theodore, writing to an official",
+   "questions": [
+    "C6.S7",
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Secular cases belong to the emperor, divine doctrine to the apostles' successors, listed as five sees with Rome first. Reunion needs the five to agree; failing that, both sides should send to Rome.",
+   "limit": "One abbot's argument in a live dispute, pressed on an official. It states what he holds should happen, not settled practice."
+  },
+  {
+   "id": "p3",
+   "label": "Heretics are to be taught, not killed",
+   "ref": "Letters II, 155, to Theophilus of Ephesus",
+   "lines": [
+    124231,
+    124599
+   ],
+   "anchor": {
+    "line": 124297,
+    "words": "Dominus in Evangeliis vetuit"
+   },
+   "speaker": "Theodore, answering a bishop's letter",
+   "questions": [
+    "C9.S5",
+    "C6.S5",
+    "C9.S4"
+   ],
+   "establishes": "Citing the parable of the weeds and Chrysostom, Theodore rejects executing Manichaeans, though he urges war against Scythians and Arabs and leaves murderers to Roman law.",
+   "limit": "His own judgement, against others who disagreed. It does not show what rulers did, and it is not a rejection of all force."
+  },
+  {
+   "id": "p4",
+   "label": "Abbots appeal to Pope Paschal for help",
+   "ref": "Letters II, 12",
+   "lines": [
+    96894,
+    97124
+   ],
+   "anchor": {
+    "line": 96951,
+    "words": "lemerarium sit, ista seribere. Audi, apostolicum"
+   },
+   "speaker": "Five abbots, Theodore among them, writing to the pope",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The writers call the pope keeper of the keys and rock of the faith, describe persecution over images, and ask him to condemn by synod those responsible.",
+   "limit": "A joint petition from persecuted monks, in the high language of appeal. It is not Theodore alone, nor the whole eastern church."
+  },
+  {
+   "id": "p5",
+   "label": "What to do after a man has hanged himself",
+   "ref": "Letters II, 153, to Laurentius (the scan misprints the number as XLII)",
+   "lines": [
+    123658,
+    123906
+   ],
+   "anchor": {
+    "line": 123664,
+    "words": "Ne fiat oblatio et res sacra"
+   },
+   "speaker": "Theodore, answering a question",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "No eucharistic offering is made for him, only alms; the grieving family are not shunned but consoled, keeping forty days without meat or communion.",
+   "limit": "Advice on one case. If relatives approve the act, he says they are rightly avoided, though first they should be taught."
+  },
+  {
+   "id": "p6",
+   "label": "Theodore's confession of faith, images and relics",
+   "ref": "Testament, section II",
+   "lines": [
+    154796,
+    155110
+   ],
+   "anchor": {
+    "line": 154944,
+    "words": "imagines Domini nostri Jesu Christi, Deiparæ"
+   },
+   "speaker": "Theodore, in his own Testament",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "He confesses Trinity and incarnation, accepts the second Nicene council, venerates images and relics, asks the saints' intercession and receives Scripture and the Fathers.",
+   "limit": "A dying abbot's profession for his monks. It states one man's and one community's faith, shaped by the dispute."
+  },
+  {
+   "id": "p7",
+   "label": "Rules for the next abbot, including no slaves",
+   "ref": "Testament, on the superior",
+   "lines": [
+    155111,
+    155420
+   ],
+   "anchor": {
+    "line": 155225,
+    "words": "Non possidebis servum, nec tuos"
+   },
+   "speaker": "Theodore, addressing his successor",
+   "questions": [
+    "C8.S3",
+    "C10.S3",
+    "C6.S1"
+   ],
+   "establishes": "Theodore names a superior, then one the brothers agree on. The abbot is to own nothing, keep goods common, and hold no slave, since a human being is made in God's image.",
+   "limit": "A rule for monks: the same line says slaveholding, like marriage, is allowed to people in the world. It is not a general abolition."
+  }
+ ]
+}

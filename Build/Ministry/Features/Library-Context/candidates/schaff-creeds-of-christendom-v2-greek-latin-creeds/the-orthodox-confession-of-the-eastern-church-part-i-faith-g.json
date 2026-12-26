@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "schaff-creeds-of-christendom-v2-greek-latin-creeds/the-orthodox-confession-of-the-eastern-church-part-i-faith-g",
+ "file": "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt",
+ "title": "The Orthodox Confession of the Eastern Church, Part I: Faith (Mogila), in Greek and Latin",
+ "row_ids": [
+  "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878--the-orthodox-confession-of-the-eastern-church-part-i-faith-2",
+  "schaff_creeds-of-christendom-v2-greek-latin-creeds_1878--the-orthodox-confession-of-the-eastern-church-part-i-faith"
+ ],
+ "work_lines": [
+  23899,
+  34488
+ ],
+ "in_brief": "A seventeenth-century Orthodox catechism linked with Peter Mogila of Kiev, printed by Schaff in Greek and Latin, Part I on faith only. Editors disagree about who wrote it. Schaff says it sets out Eastern teaching as distinct from both Latin and Protestant churches.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A question-and-answer statement of faith. Its plan follows faith, hope and love; Schaff prints only the first part, on faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24051,
+     "words": "In  tribus  liisce  virtutibus"
+    },
+    {
+     "line": 23907,
+     "words": "We  print  the  introduction  and  doctrinal  part  in  full"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schaff, the 1878 editor, says Peter Mogila, Metropolitan of Kiev, drew it up, or that it was drawn up under his direction.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23903,
+     "words": "was  drawn  up  by  Peter  Mogilas"
+    },
+    {
+     "line": 23904,
+     "words": "or  under  his  direction"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1898 editor of an English version says Mogila revised rather than wrote it, and that its author is said to have been Isaias Kozlovsky, a Kiev abbot.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 157,
+     "words": "For  this  purpose  he  prepared,"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 160,
+     "words": "Isaias  Trophimovitch  Koslovsky"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Schaff says it was revised and adopted at a synod in Jassy in 1643, signed by the Eastern patriarchs, and approved again at Jerusalem in 1672.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23904,
+     "words": "and  was  revised  and  adopted  by  the"
+    },
+    {
+     "line": 23905,
+     "words": "signed  by  the  Eastern  Patriarchs"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Kimmel, the 1850 editor, says the work was begun at Kiev and corrected in Moldavia, where delegates from Constantinople and from the Russians examined it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+     "line": 2788,
+     "words": "viae inchoatum et in Moldavia emendatum"
+    },
+    {
+     "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+     "line": 2776,
+     "words": "ut in eamdem Moldaviam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Kimmel says it is not known how much the delegates in Moldavia changed the draft laid before them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+     "line": 2823,
+     "words": "Quantum vero legati illi in breviario"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "A commendatory letter of Patriarch Nectarius of Jerusalem says Mogila found his flock confused by new opinions and set out to restore the old teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 244,
+     "words": "found  his  Flock  confused  and  infected"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 245,
+     "words": "Opinions  of  Sectaries  entirely  contrary"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Schaff says it sets out the Eastern Church's faith as distinct from both the Latin and the Protestant churches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23906,
+     "words": "It  sets  forth  the  faith  of  the  Eastern  Church  in  distinction"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The 1898 editor reports that Anglican and Protestant writers have called it tainted with Latin Catholic teaching; he rejects the charge.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 165,
+     "words": "Anglican  and  Protestant  divines  generally"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 168,
+     "words": "Latinism.  But  they  forgot"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Nectarius's letter says its plain style suits unlearned people as well as the learned.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 349,
+     "words": "thereby,  it  is  not  only  fitted  for  the  learned"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Schaff prints a modern Greek text beside Panagiota's semi-official Latin, first published, he says, at Amsterdam; the scan garbles the year as 1062. Nectarius's letter about a Greek and Latin printing is dated 1662.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23912,
+     "words": "The  modern  Greek  text,  with  the  semi-olHcial  Latin  translation  of  Panagiota"
+    },
+    {
+     "line": 23913,
+     "words": "sterdam,  1062"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 339,
+     "words": "at  his  own  Expense  in  our  and  the  Latin  Languages"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 360,
+     "words": "Day  of  November  cioioclxii"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Schaff's 1878 text reprints Kimmel's. It leaves out Parts II and III, on the Lord's Prayer, the Beatitudes and the Commandments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23913,
+     "words": "It  is  here  reprinted  from  Ki.mmel"
+    },
+    {
+     "line": 23908,
+     "words": "which  contain  an  exposition  of  the  Lord's"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held copy is uncorrected scan text. The Greek and Latin columns are interleaved and the Greek has accent errors, so wording should be checked against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23916,
+     "words": "Orthodoxa Confessio Fidei"
+    },
+    {
+     "line": 8,
+     "words": "the Greek is a second witness for wording until checked"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The 1898 editor says the catechism was prepared, or rather revised, at a provincial synod in 1640, then examined at Jassy and approved by the four patriarchs in 1643.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 158,
+     "words": "or  rather  revised,  in  a  provincial  synod  (1640)"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 162,
+     "words": "and  in  1643  the  four  Patriarchs"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Patriarch Parthenius's letter of approval covers only the Greek. He says he had not read the Latin translation printed opposite it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 386,
+     "words": "But  not  having"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 388,
+     "words": "we  do  only  confirm  that,  which  is  written  in  our"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Kimmel says Smith and others blamed a reviser, Meletius Syrigus, for Roman leanings. He answers that it attacks often-disputed Roman teachings, though opposing Calvinism pushed its authors away from Reformed views on some points.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+     "line": 2922,
+     "words": "omnem in hunc Meletium"
+    },
+    {
+     "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+     "line": 2933,
+     "words": "dogmata, de quibus con"
+    },
+    {
+     "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+     "line": 2948,
+     "words": "quasi imprudentes ac fere invito animo"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Right faith and good works, and where the articles come from",
+   "ref": "Part I, Questions I-IV",
+   "lines": [
+    23916,
+    24306
+   ],
+   "anchor": {
+    "line": 23957,
+    "words": "Rectam fidcm et bona opera"
+   },
+   "speaker": "The confession's own answers",
+   "questions": [
+    "C4.S1",
+    "C6.S4"
+   ],
+   "establishes": "Eternal life requires right faith and good works, with faith first. The articles of faith come partly from Scripture, partly from church tradition and councils.",
+   "limit": "A seventeenth-century Orthodox catechism's answer; it states the position and cites texts, without setting out opposing views here."
+  },
+  {
+   "id": "p2",
+   "label": "Foreknowledge, predestination and free choice",
+   "ref": "Part I, Questions XXVI-XXVII",
+   "lines": [
+    26411,
+    26622
+   ],
+   "anchor": {
+    "line": 26446,
+    "words": "bonas duntaxat prjEdestinavit"
+   },
+   "speaker": "The confession's own answers",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "God foreknows all, but predestines only good beyond our power; good within our power he foreknows and works with. Each, despite original sin's damage, remains free to be good or wicked; grace helps without forcing.",
+   "limit": "The confession's summary position, supported by John of Damascus and Basil; it is not a full treatment of the disputes."
+  },
+  {
+   "id": "p3",
+   "label": "The state of the dead, prayers for them, and no purgatory",
+   "ref": "Part I, Questions LXIII-LXVIII",
+   "lines": [
+    29445,
+    30042
+   ],
+   "anchor": {
+    "line": 29771,
+    "words": "Nihil usquam de eo in"
+   },
+   "speaker": "The confession's own answers",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "There is no middle class and no purgatorial fire. The dead cannot repent, but church prayers, liturgy and alms free many sinners from Hades. Full reward or punishment waits for the last judgment.",
+   "limit": "Question LXIII says those dying in God's disfavour will suffer eternal torments after the judgment; read it with these answers."
+  },
+  {
+   "id": "p4",
+   "label": "The Holy Spirit proceeds from the Father alone",
+   "ref": "Part I, Questions LXX-LXXI",
+   "lines": [
+    30056,
+    30311
+   ],
+   "anchor": {
+    "line": 30205,
+    "words": "solo Patre, velut fönte ac origiiio"
+   },
+   "speaker": "The confession's own answers",
+   "questions": [
+    "C2.S5",
+    "C2.S4"
+   ],
+   "establishes": "The Spirit is God, of one substance with Father and Son, and proceeds from the Father alone; the added words 'and the Son' are rejected.",
+   "limit": "One side of the East-West dispute, argued from John's Gospel, church fathers and an account of Pope Leo III."
+  },
+  {
+   "id": "p5",
+   "label": "One Church, its mother in Jerusalem, and its one foundation",
+   "ref": "Part I, Questions LXXXII-LXXXVI",
+   "lines": [
+    30988,
+    31409
+   ],
+   "anchor": {
+    "line": 31180,
+    "words": "mater et princeps"
+   },
+   "speaker": "The confession's own answers",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "The Church is one; Jerusalem is its mother, though emperors later gave first honour to Old and New Rome. Christ alone is foundation and head. Ecumenical councils may judge patriarchs, popes and bishops.",
+   "limit": "The Eastern side's own statement of its position. It lists Rome among the particular churches and calls bishops heads only in their own provinces."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism, by threefold immersion, and what it does",
+   "ref": "Part I, Questions CII-CIII",
+   "lines": [
+    32353,
+    32593
+   ],
+   "anchor": {
+    "line": 32372,
+    "words": "tenia in aquain immersione"
+   },
+   "speaker": "The confession's own answers",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism, by triple immersion, removes original and actual sins. It is not repeated if the baptiser believed rightly in the Trinity and said the set words. In necessity anyone may baptise; infants have sponsors.",
+   "limit": "What the confession prescribes, not a record of how baptisms were carried out."
+  },
+  {
+   "id": "p7",
+   "label": "The Eucharist: change of bread and wine, both kinds, for living and dead",
+   "ref": "Part I, Questions CVI-CVII",
+   "lines": [
+    32785,
+    33204
+   ],
+   "anchor": {
+    "line": 32934,
+    "words": "Transsubstantiatio peragitur"
+   },
+   "speaker": "The confession's own answers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Only a priest may celebrate. At the invocation of the Spirit, bread and wine become Christ's body and blood; both kinds are given, after confession and fasting.",
+   "limit": "A doctrinal statement using the term transubstantiation; the Greek and Latin should be compared before quoting wording."
+  }
+ ]
+}

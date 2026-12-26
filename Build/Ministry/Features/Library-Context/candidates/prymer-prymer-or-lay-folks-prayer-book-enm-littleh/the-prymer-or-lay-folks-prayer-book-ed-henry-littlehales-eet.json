@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "prymer-prymer-or-lay-folks-prayer-book-enm-littleh/the-prymer-or-lay-folks-prayer-book-ed-henry-littlehales-eet",
+ "file": "prymer_prymer-or-lay-folks-prayer-book-enm_littlehales1895.txt",
+ "title": "The Prymer or Lay Folks' Prayer Book, edited by Henry Littlehales",
+ "row_ids": [
+  "prymer_prymer-or-lay-folks-prayer-book-enm_littlehales1895--the-prymer-or-lay-folks-prayer-book-ed-henry-littlehales-eets-os-105-and-109"
+ ],
+ "work_lines": [
+  84,
+  12227
+ ],
+ "in_brief": "An English prayer book for lay people, with Latin headings, printed from a manuscript dated in the edition to about 1420 to 1430. It holds the Hours of the Virgin, psalms, a litany and prayers for the dead. The introduction traces its parts to the Church's services.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "date",
+   "statement": "The editor reports Mr. Warner's view that the manuscript printed here dates from about 1420 to 1430.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "Mr. Warner considers the date of the MS. from which"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Edmund Bishop holds that the Prymer in English first appears in the fourteenth century, possibly in its second half rather than its first.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7956,
+     "words": "to add words of explanation why the Pnjmer in English makes its"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a layfolk's prayer book: Hours of the Virgin, seven penitential and fifteen gradual psalms, litany, Office for the Dead and Commendations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7972,
+     "words": "FROM the fact that almost all mediaeval prayer-books in MS. or"
+    },
+    {
+     "line": 6447,
+     "words": "What was the relation of this favourite layfolks' prayer-book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Its devotions are translated from parts of the Church's Latin service books, the Breviary and Manual, the editor says.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8319,
+     "words": "To this we may reply, that the book is a translation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Bishop holds that they began as extra devotions for monks, spread to secular clergy, and by the fourteenth century were treated as part of the daily office.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7882,
+     "words": "The answer is that the Prymer consisted of those"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Bishop explains the book by lay people's wish to imitate the clergy and by the Breviary being too intricate for common use.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7907,
+     "words": "There is a constant desire in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The editor finds it was used by lay people in church and at home, and cites bequests of copies from 1323 and 1459.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8319,
+     "words": "To this we may reply, that the book is a translation"
+    },
+    {
+     "line": 8297,
+     "words": "Gibbons' s Early Lincoln Wills, under date 1323"
+    },
+    {
+     "line": 8383,
+     "words": "meum Primerium quo cotidie utor"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This copy is in Middle English with Latin headings. The editor says the Prymer is met with in Latin, in English and in both.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "Domine, labia mea aperies"
+    },
+    {
+     "line": 7979,
+     "words": "The book is met with in Latin, in English"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Littlehales printed Cambridge University Library MS Dd. 11. 82 for the Early English Text Society: the text in 1895, the introduction in 1897.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "FROM THE MS. Dd. 11, 82, ab. 1420-30 A.D."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1895-1897"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "He chose this copy because it holds only the essential contents and he judged its text good. Contractions are expanded in italics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "been selected partly because, unlike many prymers"
+    },
+    {
+     "line": 195,
+     "words": "all contractions have been expanded in italics"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor places this text among English versions with fewer memorials and a distinctly shorter litany than the Latin ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8040,
+     "words": "IV. English versions, following in the main"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The prayers speak as the worshippers themselves, asking Mary and the saints to pray for them and asking rest for the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3270,
+     "words": "Seynt Marie, preie for us"
+    },
+    {
+     "line": 2595,
+     "words": "Oracio: Fidelium deus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Littlehales says he slightly altered the manuscript's reading in the Canticle of the Last Judgment, shows the original, and calls his change not wholly satisfactory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "In the Canticle of the Last Judgment"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan garbles the letter thorn, reading it as f, as p or as broken signs, so quotations must be checked against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The OCR reads the thorn as f throughout"
+    },
+    {
+     "line": 2505,
+     "words": "sette J)i passiouw"
+    },
+    {
+     "line": 2597,
+     "words": "fat art maker"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The introduction reports a dispute over the book's origin. Henry Bradshaw traced its Hours of the Virgin to a special Advent service; Bishop calls his account wrong in nearly every detail.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6410,
+     "words": "special commemorative service to be used during Advent"
+    },
+    {
+     "line": 7951,
+     "words": "to be wrongly conceived in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Littlehales says even prymers that claim the Use of Sarum vary slightly, and on purpose. He thinks a critical text almost certainly cannot be made by comparing copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "abandon the idea once entertained, that a critical text"
+    },
+    {
+     "line": 224,
+     "words": "being  clearly  intentional"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title pages, preface and contents, lines 1-375, and Bishop's essay and the historical notes, lines 6391-8100; no translator or compiler was found named"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prayers at the end of Compline",
+   "ref": "Hours of the Virgin, Compline and concluding devotions",
+   "lines": [
+    2485,
+    2614
+   ],
+   "anchor": {
+    "line": 2505,
+    "words": "LOrd iliesu crist, goddis sone of heuene"
+   },
+   "speaker": "The worshipper",
+   "questions": [
+    "C7.S7",
+    "C1.S3",
+    "C3.S5"
+   ],
+   "establishes": "Sets Christ's passion between his judgment and our souls, hails Mary as mother of mercy, and asks forgiveness and rest for the faithful dead.",
+   "limit": "Set prayers of one book. They show what was to be said, not how any person understood or used them."
+  },
+  {
+   "id": "p2",
+   "label": "The litany",
+   "ref": "IV, The Litany",
+   "lines": [
+    3243,
+    3596
+   ],
+   "anchor": {
+    "line": 3270,
+    "words": "Seynt Marie, preie for us"
+   },
+   "speaker": "The worshipper",
+   "questions": [
+    "C7.S7",
+    "C13.S5",
+    "C7.S3"
+   ],
+   "establishes": "Calls on Mary, angels, apostles, martyrs and virgins to pray for us, then asks deliverance from evils and prays for church, kings, bishops and all Christians.",
+   "limit": "A liturgical form. This is the shorter litany of this English class, so other prymers may list more."
+  },
+  {
+   "id": "p3",
+   "label": "Readings from Job and the dread day",
+   "ref": "Office for the Dead, Matins, third nocturn",
+   "lines": [
+    4696,
+    4825
+   ],
+   "anchor": {
+    "line": 4774,
+    "words": "Lord, delyuere fou me fro endeles deef"
+   },
+   "speaker": "Job, then the worshipper",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "Lessons from Job on death and on seeing God in the flesh, then a plea to be delivered from endless death when the Lord comes to judge by fire.",
+   "limit": "The words of Job are Scripture in English. The closing chant is the altered canticle the editor mentions.",
+   "read_with": "c13"
+  },
+  {
+   "id": "p4",
+   "label": "Prayers for the dead",
+   "ref": "Office for the Dead, end of Lauds",
+   "lines": [
+    5327,
+    5376
+   ],
+   "anchor": {
+    "line": 5370,
+    "words": "ffor a soule in mynde dai"
+   },
+   "speaker": "The worshipper",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "Prayers that the souls of the departed be set in peace and light, for father and mother, for a body present, and on a yearly day of remembrance.",
+   "limit": "Set forms. They show the practice the book assumes. These lines ask for rest and light; they do not set out a doctrine of purgatory."
+  },
+  {
+   "id": "p5",
+   "label": "How the book was used",
+   "ref": "Part II, Some Historical Notes",
+   "lines": [
+    8292,
+    8400
+   ],
+   "anchor": {
+    "line": 8319,
+    "words": "To this we may reply, that the book is a translation"
+   },
+   "speaker": "Littlehales",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The editor gives early mentions and wills, and argues that the book was used by lay people both in church and at home.",
+   "limit": "His examples range from 1323 to after the Reformation, so not every one bears on the period of this manuscript."
+  },
+  {
+   "id": "p6",
+   "label": "Where the contents came from",
+   "ref": "Part II, Bishop's conclusion",
+   "lines": [
+    7860,
+    7958
+   ],
+   "anchor": {
+    "line": 7907,
+    "words": "There is a constant desire in"
+   },
+   "speaker": "Edmund Bishop",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Says the Prymer holds devotional additions to the daily office, and that a worshipper would hear the same items in Latin at church, said less solemnly.",
+   "limit": "A scholar's account of 1897, built on Sarum service books. He rejects Henry Bradshaw's earlier theory of the book's origin.",
+   "read_with": "c15"
+  }
+ ]
+}

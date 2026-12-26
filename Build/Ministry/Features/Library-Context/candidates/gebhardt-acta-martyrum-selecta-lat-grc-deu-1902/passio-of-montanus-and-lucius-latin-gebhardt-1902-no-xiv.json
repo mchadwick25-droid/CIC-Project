@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "gebhardt-acta-martyrum-selecta-lat-grc-deu-1902/passio-of-montanus-and-lucius-latin-gebhardt-1902-no-xiv",
+ "file": "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt",
+ "title": "The martyrdom of Montanus, Lucius and their companions (Latin)",
+ "row_ids": [
+  "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902--passio-of-montanus-and-lucius-latin-gebhardt-1902-no-xiv"
+ ],
+ "work_lines": [
+  7492,
+  8211
+ ],
+ "in_brief": "A letter from imprisoned Christians, followed by a narrator's account of their deaths, in Latin. It tells of prison, visions, a quarrel and last exhortations among Christians taught by Cyprian. Its genuineness was debated around 1900.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Chapters I-XI are a letter in the voice of the arrested group; from chapter XII another narrator continues, saying Flavian privately charged him to supply what was missing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7508,
+     "words": "uiolentia apprehensi sumus Lucius Montanus"
+    },
+    {
+     "line": 7804,
+     "words": "XII. Haec omnes de carcere simul scripserant,"
+    },
+    {
+     "line": 7809,
+     "words": "priuatim hoc nobis munus iniunxit, ut quiequid"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Harnack, agreeing with Monceaux, thinks Flavian wrote the letter in the martyrs' name, and that the narrator later reworked it in places of style.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26424,
+     "words": "aber  Monceaux  wird  recht  haben:  Flavianus  wird  diesen  Brief"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26429,
+     "words": "das  natürlich  manche  Stilkorrekturen  erforderte"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Harnack reports that Harris and Gifford called the work a forgery, and that Schultze held the letter forged and the whole from about Diocletian's time; Franchi, Monceaux and Harnack defend it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26380,
+     "words": "„a  deliberate  forgery,  based  chiefly  upon  the  Acts  of  Perpetua"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26419,
+     "words": "Ganze  als  ein  Werk  etwa  aus  der  Zeit  Diokletians."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26422,
+     "words": "beiden   Gelehrten   beizustimmen."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Monceaux places the arrests in autumn 258 and the deaths on 23 and 25 May 259, using the calendar of Carthage. He rejects the Roman Martyrology's 24 February.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9710,
+     "words": "le 23 mai; Flavianus, le 25 mai."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9715,
+     "words": "le 14 septembre 258, on est amené à placer l'arrestation de"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9670,
+     "words": "Quant à la date, le Martyrologe Romain"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Monceaux places the events at Carthage, though the text does not name the place outright. It says the brothers who gathered had learned their faith from Cyprian's teaching.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9512,
+     "words": "ramène à Carthage, et met en scène un groupe de martyrs qui"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9660,
+     "words": "Quoique le lieu du martyre ne soit pas indiqué expressément"
+    },
+    {
+     "line": 7845,
+     "words": "testibus pro religione et fide, quam Cypriano docente"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The letter sets the arrests after a popular uproar and, the next day, a fierce persecution of Christians. A procurator who was acting for a dead proconsul later heard the prisoners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7504,
+     "words": "II Post popularem tumultum quem ferox uultus"
+    },
+    {
+     "line": 7507,
+     "words": "acerrimam persecutionem Christianorum, praeuaricata"
+    },
+    {
+     "line": 7593,
+     "words": "ı5 procuratorem, qui defuncti proconsulis partes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The prisoners write to dearest brothers, so that later brothers may remember God's greatness and their own sufferings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7495,
+     "words": "I. Et nobis est apud uos certamen, dilectissimi"
+    },
+    {
+     "line": 7500,
+     "words": "nos impulit litteras, ut fratribus post futuris et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The work combines a prison letter, reports of dreams and visions, speeches to fellow Christians, and an account of the executions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7500,
+     "words": "nos impulit litteras, ut fratribus post futuris et"
+    },
+    {
+     "line": 7758,
+     "words": "nocte Montano hoc. 2 Visum est, inquit, mihi uenisse"
+    },
+    {
+     "line": 8176,
+     "words": "huiusmodi uerba dimisit: ° Habetis, inquit, fratres"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The continuing narrator was close to the events: he says he stood at Flavian's side, holding his hands, when Flavian waited before the governor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8034,
+     "words": "XIX. Illie nos in latere eius constituti eramus,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Monceaux and Harnack see reminiscences of the Passion of Perpetua in it; Monceaux holds that these do not count against its genuineness.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 10200,
+     "words": "dans les apostrophes aux fidèles2. Les réminiscences de la Passio"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26431,
+     "words": "unerfindbar,  und  die  Abhängigkeit  von  den  Acta  Perpetuae  kann"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text printed here is Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7495,
+     "words": "I. Et nobis est apud uos certamen, dilectissimi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Gebhardt (1902) had Franchi de' Cavalieri's recension, and marks under the text where he departs from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "hergestellte Recension Franchi de"
+    },
+    {
+     "line": 264,
+     "words": "Verfügung: wo ich davon abweiche, habe ich es,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan has letter errors and some readings are conjectures or disputed; check a quoted word against a page image and Gebhardt's notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7616,
+     "words": "11s. cf. Ps. 118, 105. 31 aegrorum scripsi"
+    },
+    {
+     "line": 8066,
+     "words": "15 timere] coni. amare"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "In Gebhardt's text the governor's fierce look stirs the crowd to killing. Delehaye (1921) takes the uproar as a revolt against the governor, and quotes the phrase as fierce mob.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7504,
+     "words": "II Post popularem tumultum quem ferox uultus"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3059,
+     "words": "suite d'une émeute populaire contre le"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3769,
+     "words": "mais d'un mouvement de révolte du ferox vulgus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hunger in prison and help brought in",
+   "ref": "Passio IX",
+   "lines": [
+    7692,
+    7715
+   ],
+   "anchor": {
+    "line": 7699,
+    "words": "refrigerium dominus per Lucianum carissimum nobis"
+   },
+   "speaker": "the imprisoned writers",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Prisoners left without food receive steady supplies from Lucian through a subdeacon and a catechumen, which restores the weak and sick.",
+   "limit": "One prison and one time, told by the prisoners themselves. It shows care for confessors, not care for the poor in general."
+  },
+  {
+   "id": "p2",
+   "label": "A quarrel, a dream and a plea for peace",
+   "ref": "Passio X-XI",
+   "lines": [
+    7717,
+    7802
+   ],
+   "anchor": {
+    "line": 7793,
+    "words": "quod non statim concordaui cum Iuliano? et in hoc"
+   },
+   "speaker": "the imprisoned writers, with Montanus's dream as quoted",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "Montanus quarrels with Julian over a woman not in communion, dreams of Cyprian and of a stain on his own breast, and the writers urge peace.",
+   "limit": "A letter in the prisoners' name about their own dispute. It does not say who was right about the woman."
+  },
+  {
+   "id": "p3",
+   "label": "Montanus's last exhortations",
+   "ref": "Passio XIV",
+   "lines": [
+    7883,
+    7926
+   ],
+   "anchor": {
+    "line": 7906,
+    "words": "ruptam festinantiam. * negotiationem pacis ad"
+   },
+   "speaker": "Montanus, as reported by the narrator",
+   "questions": [
+    "C9.S2",
+    "C6.S4"
+   ],
+   "establishes": "Montanus condemns sacrifice, rebukes heretics and the haste of the lapsed, puts off their peace until full penance and Christ's judgement, and asks all to honour their leaders and leaders to agree.",
+   "limit": "One martyr's counsel as a sympathetic narrator reports it, not a council's ruling. Gebhardt's note shows the word for the lapsed's bargaining for peace is a correction of the manuscripts."
+  },
+  {
+   "id": "p4",
+   "label": "Flavian before the governor",
+   "ref": "Passio XIX-XX",
+   "lines": [
+    8034,
+    8091
+   ],
+   "anchor": {
+    "line": 8038,
+    "words": "lacrymis etiam ut praesumptione deposita sacrificaret"
+   },
+   "speaker": "the narrator, with Flavian and pagan fellow students reported",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Pagan fellow students beg Flavian to sacrifice for now. A document is produced to show he is not a deacon; he insists that he told the truth, and is sentenced.",
+   "limit": "The narrator's account of one trial; the friends' motives and words reach us through him."
+  },
+  {
+   "id": "p5",
+   "label": "Flavian's vision of a death without pain",
+   "ref": "Passio XXI.1-5",
+   "lines": [
+    8092,
+    8116
+   ],
+   "anchor": {
+    "line": 8102,
+    "words": "dixit: Alia caro patitur cum animus in caelo est."
+   },
+   "speaker": "Flavian, as dictated to the narrator",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "Flavian tells of asking Cyprian, in a vision, whether the blow hurts, and hearing that the body feels nothing when the mind is given wholly to God.",
+   "limit": "One man's vision and the comfort he drew from it; not a teaching about pain or death in general."
+  },
+  {
+   "id": "p6",
+   "label": "Flavian's last walk and farewell",
+   "ref": "Passio XXII-XXIII",
+   "lines": [
+    8156,
+    8211
+   ],
+   "anchor": {
+    "line": 8185,
+    "words": "sermonis sui fide signauit, quod Lucianum"
+   },
+   "speaker": "the narrator, with Flavian's last words quoted",
+   "questions": [
+    "C6.S1",
+    "C9.S1"
+   ],
+   "establishes": "Flavian walks to death with many clergy, urges peace and love, and commends the presbyter Lucian, marking him as far as he could for the sacerdotium, apparently the bishop's office.",
+   "limit": "Shows one dying man's recommendation. It does not show how a successor was in fact chosen."
+  }
+ ]
+}

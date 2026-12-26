@@ -1,0 +1,364 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/the-life-of-paulus-the-first-hermit",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Jerome's Life of Paulus, the first hermit",
+ "row_ids": [
+  "npnf206_jerome-principal-works--the-life-of-paulus-the-first-hermit"
+ ],
+ "work_lines": [
+  29725,
+  30077
+ ],
+ "in_brief": "Jerome tells of Paul of Thebes, whom he presents as the first hermit: his flight from persecution, Antony's visit to him, and his death. The story holds marvels, and Jerome's own words show that some readers doubted it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome is the author. At the end he asks the reader to remember \"Jerome the sinner\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30075,
+     "words": "remember Jerome the sinner"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's headnote dates the Life to 374 or 375, during Jerome's stay in the Syrian desert.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29736,
+     "words": "The Life of Paulus was written in the year 374 or 375"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The headnote places the writing in the Syrian desert, citing chapter 6, where Jerome says he still sees monks in the desert between Syria and the Saracens' country.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29737,
+     "words": "during Jerome’s stay in the desert of Syria"
+    },
+    {
+     "line": 29830,
+     "words": "that I have seen and still see in that part of the desert"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Jerome sent the Life to Paul of Concordia, a very old man, with a letter asking him for books.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4477,
+     "words": "have sent to you, that is to say, to Paul the aged"
+    },
+    {
+     "line": 4466,
+     "words": "mean the commentaries of Fortunatian"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In that letter Jerome says he took great pains to bring his language down to the level of simpler readers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4479,
+     "words": "I have taken great pains to bring my"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Jerome says Antony already had careful accounts in Greek and Latin, while Paul had been passed over, so he would tell Paul's early and last days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29758,
+     "words": "So then inasmuch as both Greek and Roman"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A short life of a holy man, covering his youth and his end, followed by an appeal to the rich. Jerome says nobody knows Paul's middle years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29762,
+     "words": "What his middle life was like"
+    },
+    {
+     "line": 30056,
+     "words": "I may be permitted at the end of this little"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Jerome says Amathas and Macarius, disciples of Antony, still affirm that Paul of Thebes led the way in the hermit life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29750,
+     "words": "by Amathas and Macarius, two of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Jerome argues a side in a dispute about who began the hermit life: others named Antony, but he approves the claim for Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29741,
+     "words": "It has been a subject of wide-spread and frequent"
+    },
+    {
+     "line": 29752,
+     "words": "that a certain Paul of Thebes was the leader"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Jerome dismisses some tales told about Paul as shameless lies, yet asks belief for his own account, including a satyr who speaks with Antony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29756,
+     "words": "invent many incredible tales"
+    },
+    {
+     "line": 29891,
+     "words": "Let no one scruple to believe this incident"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "In his later Life of Hilarion, Jerome says some had disparaged Paul's life and thought Paul, being always out of sight, never existed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30116,
+     "words": "disparaged my hero Paulus"
+    },
+    {
+     "line": 30120,
+     "words": "think he had no"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In his catalogue of writers, Jerome lists this Life first among his own works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41790,
+     "words": "Life of Paul the monk,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Jerome wrote in Latin. What is cited here is a nineteenth-century English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "the great Latin church-writer"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 449,
+     "words": "Vita S. Pauli primi eremitze"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is from the volume whose preface W. H. Fremantle signs. A Latin text is also held, in an uncorrected scan of Migne's Patrologia Latina 23.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 449,
+     "words": "Vita S. Pauli primi eremitze"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The held Athanasius volume's editor says the Life of Antony is silent about Paul's tunic when Antony leaves his garments, and that this throws discredit on Jerome's whole account of Paul.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 33530,
+     "words": "The silence of the Life of Antony throws discredit on"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who was the first hermit?",
+   "ref": "ch. 1",
+   "lines": [
+    29741,
+    29763
+   ],
+   "anchor": {
+    "line": 29752,
+    "words": "that a certain Paul of Thebes was the leader"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Jerome sets out rival views, sides with those who name Paul of Thebes, rejects some stories about him, and says why he writes.",
+   "limit": "One side of a disputed question, argued by the author. His witnesses are reported, not quoted at length."
+  },
+  {
+   "id": "p2",
+   "label": "Two martyrs' torments in the persecutions",
+   "ref": "ch. 2-3",
+   "lines": [
+    29765,
+    29794
+   ],
+   "anchor": {
+    "line": 29776,
+    "words": "A martyr, steadfast in faith"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Jerome describes slow tortures under Decius and Valerian: one man exposed to flies, another bound and sexually assaulted, who bit off the end of his tongue.",
+   "limit": "Unnamed victims, told long after the events to show the enemy's cruelty. It is not evidence for how common such treatment was."
+  },
+  {
+   "id": "p3",
+   "label": "Paul flees and settles in a desert cave",
+   "ref": "ch. 4-6",
+   "lines": [
+    29796,
+    29837
+   ],
+   "anchor": {
+    "line": 29811,
+    "words": "fled to the mountain wilds to"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Orphaned and threatened with betrayal, Paul flees persecution to a cave with a palm and a spring, and stays for life.",
+   "limit": "Jerome's narrative, long after the events. He expects some readers to find it incredible."
+  },
+  {
+   "id": "p4",
+   "label": "Antony meets a centaur and a satyr",
+   "ref": "ch. 7-8",
+   "lines": [
+    29839,
+    29898
+   ],
+   "anchor": {
+    "line": 29867,
+    "words": "Antony was amazed, and thinking over what he had seen"
+   },
+   "speaker": "Jerome, with speeches by Antony and the satyr",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Jerome leaves open what the centaur was, but insists on the satyr, citing a creature shown alive at Alexandria under Constantine.",
+   "limit": "Shows what one learned Christian writer asked readers to believe. The speeches are part of the story, not recorded words."
+  },
+  {
+   "id": "p5",
+   "label": "Antony buries Paul",
+   "ref": "ch. 15-16",
+   "lines": [
+    30012,
+    30054
+   ],
+   "anchor": {
+    "line": 30022,
+    "words": "Then having wrapped up the body and carried it"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Antony wraps the body, chants hymns and psalms by Christian tradition, and raises the customary mound after two lions dig the grave.",
+   "limit": "A hagiographic scene. The words about hymns and the mound show what Jerome treats as usual, not a full burial rite."
+  },
+  {
+   "id": "p6",
+   "label": "Closing appeal to the rich",
+   "ref": "ch. 17-18",
+   "lines": [
+    30056,
+    30077
+   ],
+   "anchor": {
+    "line": 30056,
+    "words": "I may be permitted at the end of this little"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Jerome sets Paul's nakedness against rich people's marble, gold and silk, and says Paradise is open to Paul while they face Gehenna.",
+   "limit": "A rhetorical appeal by one ascetic writer, not a church rule about property."
+  }
+ ]
+}

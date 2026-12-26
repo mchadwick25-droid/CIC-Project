@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/on-virginity",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "On Virginity",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--on-virginity"
+ ],
+ "work_lines": [
+  30135,
+  32812
+ ],
+ "in_brief": "A treatise urging readers toward a life of virginity as a way to contemplate God. It sets the griefs of marriage against this calling, yet refuses to condemn marriage. It tells those choosing this life to find an experienced guide. The 1892 edition gives it as Gregory of Nyssa's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1892 edition prints this treatise among Gregory of Nyssa's ascetic works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "The Treatise On Virginity is probably the work of his youth"
+    },
+    {
+     "line": 30070,
+     "words": "Gregory deals with the celibate life in a different way"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's chronology, based on Heyns and Rupp, puts the treatise in 368; its prolegomena call it probably a work of Gregory's youth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 385,
+     "words": "Dates of Treatises, &c., Here Translated."
+    },
+    {
+     "line": 399,
+     "words": "368. On Virginity."
+    },
+    {
+     "line": 229,
+     "words": "probably the work of his youth; but none"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The edition's prolegomena say the treatise was the fruit of Gregory's life in his brother Basil's monastery.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "Virginity was the fruit of this life in Basil's monastery"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The author aims to create in readers a passion for the life of excellence, with virginity as a door to it. He says he writes at the wish of someone he must obey.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30141,
+     "words": "The object of this treatise is to create in its readers a passion"
+    },
+    {
+     "line": 30312,
+     "words": "the wish of him who has assigned us this task"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It announces a plan: praise of virginity, the troubles of ordinary life, the contemplative life, the true object of desire, and a general exhortation without detailed rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30153,
+     "words": "discourse will accordingly begin with the praises of Virginity"
+    },
+    {
+     "line": 30168,
+     "words": "rules obeyed by the followers of this high calling will"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The author addresses people choosing this life, many of them still young, and urges them to find an experienced guide.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32602,
+     "words": "virginity while still young and unformed in understanding"
+    },
+    {
+     "line": 32603,
+     "words": "to search out a fitting guide"
+    },
+    {
+     "line": 30650,
+     "words": "he is outside our band of novices"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author says secular engagements have shut him off from virginity, so he praises it as an onlooker.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30336,
+     "words": "this my knowledge of the beauty of virginity is in"
+    },
+    {
+     "line": 30341,
+     "words": "whom a gulf now divides from glorious virginity"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Whether chapter III shows Gregory was married is disputed. The prolegomena report that tradition and argue, after Rupp, that \"virginity\" may mean purity of soul.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "passage is contained in the third cap. of Gregory's treatise On"
+    },
+    {
+     "line": 623,
+     "words": "given to parthenia. Rupp asserts"
+    },
+    {
+     "line": 607,
+     "words": "tradition of Gregory's"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The author points to a godly bishop, unnamed, as the living master of this life. The editor takes him to be Basil, noting that some have suggested Gregory Thaumaturgus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30179,
+     "words": "so we have alluded to that most godly bishop"
+    },
+    {
+     "line": 30196,
+     "words": "Basil; rather than Gregory Thaumaturgus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The treatise does not condemn marriage as an institution. Its attack on marriage's troubles stands beside a defence of moderate married life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30972,
+     "words": "herein we depreciate marriage as an"
+    },
+    {
+     "line": 31022,
+     "words": "yet if he can use the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The preface in this edition reads \"virginity\" as detachment of heart, not celibacy as such, while admitting the metaphor sometimes runs away with Gregory.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30091,
+     "words": "It is disengagedness"
+    },
+    {
+     "line": 30120,
+     "words": "certainly at times it runs away with him"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Gregory's works, this one among them, were written in Greek; the text here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "show that patristic Greek could rise to the level"
+    },
+    {
+     "line": 30192,
+     "words": "perispasmon. The allusion must be to 1 Cor. vii. 35"
+    },
+    {
+     "line": 30141,
+     "words": "The object of this treatise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The volume, printed in 1892, gives translations by William Moore and Henry Austin Wilson. For treatises without a named newer text, it relied on the 1638 Paris edition and Migne.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Print Basis: New York: Christian Literature Publishing Co., 1892"
+    },
+    {
+     "line": 95,
+     "words": "Translated, with prolegomena, notes, and indices"
+    },
+    {
+     "line": 107,
+     "words": "Henry Austin Wilson, M.A."
+    },
+    {
+     "line": 2620,
+     "words": "For the other Treatises and Letters the text of the Paris Edition"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The edition says the Paris editors used Livineius' 1574 edition of this treatise, based on Vatican and Cologne manuscripts, and corrected it from two others, Morell's and the Royal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31414,
+     "words": "Claude Morell, used Livineius' edition (1574) of this treatise"
+    },
+    {
+     "line": 2655,
+     "words": "8. Bricman's (Cologne). For the treatise On Virginity"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The edition's own details pull apart. It dates the treatise 368, yet takes the living bishop praised in it to be Basil, whose election as bishop it puts in 370.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "368. On Virginity."
+    },
+    {
+     "line": 30196,
+     "words": "Basil; rather than Gregory Thaumaturgus"
+    },
+    {
+     "line": 705,
+     "words": "Eusebius, a.d. 370, to succeed him in the See"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The prolegomena say this treatise presents human generation as a result of the Fall, in harsh contradiction to the Great Catechism, and explain it by the works' different purposes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1321,
+     "words": "There could not be a harsher contradiction"
+    },
+    {
+     "line": 1327,
+     "words": "represents generation as a consequence of the Fall"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's aim and plan",
+   "ref": "Introduction",
+   "lines": [
+    30139,
+    30197
+   ],
+   "anchor": {
+    "line": 30141,
+    "words": "The object of this treatise is to create in its readers"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [],
+   "establishes": "States the treatise's purpose and order, and why it praises virginity before exhorting, contrasting it with the distractions of ordinary life.",
+   "limit": "A programme announced by the author; it shows intention, not how ascetics actually lived."
+  },
+  {
+   "id": "p2",
+   "label": "The griefs that shadow even a happy marriage",
+   "ref": "Ch. 3",
+   "lines": [
+    30330,
+    30613
+   ],
+   "anchor": {
+    "line": 30339,
+    "words": "Happy they who have"
+   },
+   "speaker": "The author, speaking of himself and of marriage",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Argues that fear of death, childbirth, widowhood and loss shadow the best marriage, and that virginity is free of these.",
+   "limit": "A rhetorical case for one way of life, drawn in general scenes; not a record of particular marriages."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage is not to be despised",
+   "ref": "Ch. 8",
+   "lines": [
+    30970,
+    31105
+   ],
+   "anchor": {
+    "line": 30972,
+    "words": "Let no one think however that herein we depreciate"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Rejects those who call marriage abominable, allows moderate married life with God first, and advises the weaker to avoid the trial.",
+   "limit": "One author's balance, still preferring the unmarried course; the opponents he attacks are not named here."
+  },
+  {
+   "id": "p4",
+   "label": "The fallen image and the way back",
+   "ref": "Ch. 12",
+   "lines": [
+    31438,
+    31635
+   ],
+   "anchor": {
+    "line": 31443,
+    "words": "did not in the course of his first production"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C2.S7",
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Teaches that evil arose from free choice, though man was deceived, and not from God; the divine image is soiled but can be cleared; marriage is left first on the way back.",
+   "limit": "Gregory's account within an argument for virginity; it is not a creed or a church ruling. It tells of a shared loss of Paradise; do not read inherited guilt into it."
+  },
+  {
+   "id": "p8",
+   "label": "Rising from visible beauty to the sight of God",
+   "ref": "Ch. 11",
+   "lines": [
+    31261,
+    31397
+   ],
+   "anchor": {
+    "line": 31378,
+    "words": "visible. The visual eye, purged from its blinding humour"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Teaches that the soul can climb from visible beauty to God, the source of all beauty, and that a cleansed soul gains the power of seeing God. Real virginity has this as its goal.",
+   "limit": "One author's teaching, in largely philosophical language, on what a purified soul may reach; it is not a report of a particular vision. He says it is hard for most people."
+  },
+  {
+   "id": "p5",
+   "label": "Virginity as a barrier to death",
+   "ref": "Ch. 13",
+   "lines": [
+    31637,
+    31781
+   ],
+   "anchor": {
+    "line": 31731,
+    "words": "the Life of Virginity seems to be an actual"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Argues that birth supplies death with victims, that virginity halts this succession, and that it anticipates the angelic life of the resurrection.",
+   "limit": "A strong theological argument from one treatise; read it with chapter 8 on marriage."
+  },
+  {
+   "id": "p6",
+   "label": "Temperance, not punishing the body",
+   "ref": "Ch. 22",
+   "lines": [
+    32435,
+    32531
+   ],
+   "anchor": {
+    "line": 32504,
+    "words": "it looks not to the afflicting of the body"
+   },
+   "speaker": "The author, reporting also a physician's account of the body",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Warns against over-indulgence and over-strictness alike: diet and discipline should keep the body balanced so the soul can work.",
+   "limit": "Advice in one treatise, using the medical ideas of its time; it gives no fixed fasting rule."
+  },
+  {
+   "id": "p7",
+   "label": "Choose a guide; ascetics who went wrong",
+   "ref": "Ch. 23",
+   "lines": [
+    32533,
+    32686
+   ],
+   "anchor": {
+    "line": 32627,
+    "words": "we have known ascetics of this"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Urges beginners to learn from an experienced master, and reports ascetics who fasted to death or lived with women while claiming celibacy.",
+   "limit": "The author's report and judgement of others, made to support his advice; it does not show how common such cases were."
+  }
+ ]
+}

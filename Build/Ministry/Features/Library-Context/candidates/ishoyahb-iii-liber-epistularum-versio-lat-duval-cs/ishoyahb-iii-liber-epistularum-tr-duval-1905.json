@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "ishoyahb-iii-liber-epistularum-versio-lat-duval-cs/ishoyahb-iii-liber-epistularum-tr-duval-1905",
+ "file": "ishoyahb-iii_liber-epistularum-versio-lat_duval-csco1905.txt",
+ "title": "Ishoyahb III's Book of Letters (Duval's Latin translation)",
+ "row_ids": [
+  "ishoyahb-iii_liber-epistularum-versio-lat_duval-csco1905--ishoyahb-iii-liber-epistularum-tr-duval-1905"
+ ],
+ "work_lines": [
+  334,
+  10015
+ ],
+ "in_brief": "Letters of Ishoyahb III, written as bishop, metropolitan and then patriarch, held here in Duval's 1905 Latin. They go to monks, bishops, townspeople and a bereaved believer. They attack rival Christians and bishops who broke away, from his side of each quarrel, and speak of Arab rule.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book collects Ishoyahb's letters in three parts, by the office he held when writing: bishop of Mosul, metropolitan of Arbela and Mosul, then patriarch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "scripsit cum episcopus Mosulae esset; secunda, quas scripsit"
+    },
+    {
+     "line": 225,
+     "words": "cum metropolita Arbelorum et Mosulae factus esset"
+    },
+    {
+     "line": 7606,
+     "words": "EPISTULAE QUAS SCRIPSIT ISO^YAHB CUM ESSET PATRIARCHA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letters are by Ishoyahb III. Duval says he came from Adiabene, son of a wealthy nobleman, studied at the school of Nisibis, and became bishop of Mosul and later metropolitan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "ISO YAHB PATRIARCHAE III"
+    },
+    {
+     "line": 105,
+     "words": "in Adiabenes pago Kuflana dicto natus est"
+    },
+    {
+     "line": 106,
+     "words": "Mosulae urbis episcopus primo et post"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Duval has him join an embassy from the Persian queen Boran to the emperor Heraclius in 630, later become patriarch, and die in 658. The year he became patriarch is damaged in this scan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "Anno 63o, cum amico suo"
+    },
+    {
+     "line": 110,
+     "words": "quem regina Persarum Boran, ad Heraclium"
+    },
+    {
+     "line": 124,
+     "words": "Cum diem supremum anno 6 kj"
+    },
+    {
+     "line": 146,
+     "words": "Anno 658 mortuus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letters go to particular people and groups, among them monks, bishops, the people of Nineveh, a bereaved believer and the clergy of Jerusalem and Edessa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8258,
+     "words": "Ad Fratres qui in monte Izala sunt"
+    },
+    {
+     "line": 7469,
+     "words": "Ad Ninivitas, de pestilentia"
+    },
+    {
+     "line": 6770,
+     "words": "Ad fidelem quemdam, de obitu fratris eius"
+    },
+    {
+     "line": 9805,
+     "words": "Exemplar epistulae quae scripta fuit"
+    },
+    {
+     "line": 8505,
+     "words": "Ecclesiae sanctae in Hierosolimis civitate"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Several later letters answer a break in which bishops of Persis and of the Qataris refused the patriarch's authority. Ishoyahb says he invited them to a synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9174,
+     "words": "Quia vero episcopi Persidis ab hac traditione seipsos excidere"
+    },
+    {
+     "line": 9179,
+     "words": "episcopos Persidis ad synodum Ecclesiae Dei invitavi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Ishoyahb writes as a party to the quarrels he describes. He calls opponents heretics and servants of Satan, and says the bishops who broke away lack true priesthood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3481,
+     "words": "haereticis Satanae ministris"
+    },
+    {
+     "line": 8066,
+     "words": "certaminis huius contra Ecclesiam Dei incitatores sunt. Sahdona"
+    },
+    {
+     "line": 9734,
+     "words": "a virtute sacerdotii destituti"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Duval says Ishoyahb fought the Jacobites in Assyria and wrote several letters against Sahdona, a bishop who had rejected Nestorian teaching on the Incarnation, and so brought about his removal from his see.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "Eo tempore cum Iacobitis"
+    },
+    {
+     "line": 120,
+     "words": "Sahdonae sententiam acriter impugnavit"
+    },
+    {
+     "line": 122,
+     "words": "deiciendi Sahdonae revera causa"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is Rubens Duval's Latin translation. His preface calls the Syriac letters artfully written, full of figures and long periods, from before Arabic displaced Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "INTERPRETATUS EST RUBENS DUVAL"
+    },
+    {
+     "line": 213,
+     "words": "lingua syriaca adhuc pura vigente"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Duval calls this the first printing of the whole collection. He copies the whole Vatican manuscript and checks a Paris copy, which helps with some words now faded in the older book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "codicem Vaticanum totum exscripsimus"
+    },
+    {
+     "line": 285,
+     "words": "Integra collectio epistularum nunc prima vice editur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Duval reports that the Vatican manuscript has lost leaves, so the last letter breaks off. A copy finished in 1696 hid the gaps by leaving out broken letters and completing the last one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "Vaticanus codex mancus sit"
+    },
+    {
+     "line": 250,
+     "words": "lutus est mense octobre anni p. Cbr. n. 1696"
+    },
+    {
+     "line": 254,
+     "words": "ut eius vitia tegeret"
+    },
+    {
+     "line": 10009,
+     "words": "Hic desinit codex Vaticanus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Duval reports that the Vatican catalogue put its manuscript in the tenth century. He thinks it older, perhaps from the end of the eighth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "saeculo decimo exaratus est, sed antiquior videtur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan. Its header calls the Latin good and the Syriac pages garbled, and numbers and names in the Latin show scanning errors.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Syriac textus that follows, scanned in reverse"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Where Duval's Latin reads \"Arabes Mohammetani\", that is the translator's wording. Check the Syriac before resting anything on the religious label used there.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3539,
+     "words": "enim Mohammetani illis non opitulantur"
+    },
+    {
+     "line": 73,
+     "words": "INTERPRETATUS EST RUBENS DUVAL"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "In the last letter, written as patriarch, he thanks the Edessenes for a restful place of exile after long months of what he calls prison at Soba, which Duval identifies as Nisibis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9852,
+     "words": "quae nobis fuit Oasis per longos menses"
+    },
+    {
+     "line": 9853,
+     "words": "pro carcere in Soba nostra"
+    },
+    {
+     "line": 9883,
+     "words": "Est aliud nomen urbis Nisibis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Duval says the first part's letters are well written but harder to follow, because their subjects are mostly unknown. He rates the second and third parts important for church history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "tamen nobis obscurior est"
+    },
+    {
+     "line": 228,
+     "words": "Secunda autem et tertia"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Writing to Simeon of Rev-Ardashir, he says God has now given rule to the Arabs, who do not attack Christianity but praise his faith and help churches and monasteries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8715,
+     "words": "Atqui Arabes isti"
+    },
+    {
+     "line": 8717,
+     "words": "nec solum cliristiannm religionem non impugnant"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For dates of individual letters: Duval's preface, lines 80-330, the Latin index of letters, lines 11250-11600, and the letters cited here."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Apostasy in Mazun, the Arab rulers, and the succession of bishops",
+   "ref": "Part III, letter 14",
+   "lines": [
+    8570,
+    8835
+   ],
+   "anchor": {
+    "line": 8715,
+    "words": "Atqui Arabes isti"
+   },
+   "speaker": "Ishoyahb III, as patriarch, to Simeon, metropolitan of Rev-Ardashir",
+   "questions": [
+    "C11.S4",
+    "C6.S4",
+    "C14.S7"
+   ],
+   "establishes": "He says the Arab rulers honour priests and help churches and monasteries, and that Mazun's Christians left the faith to keep half their goods, not forced to convert. He blames broken episcopal succession.",
+   "limit": "A patriarch rebuking a metropolitan who resists him. The blame he lays and his picture of Arab goodwill serve that argument. Parts of the scan are damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Church door sealed by opponents, and the excuse of an Arab order",
+   "ref": "Part I, letter 48",
+   "lines": [
+    3410,
+    3554
+   ],
+   "anchor": {
+    "line": 3538,
+    "words": "quidem Arabum evenit quod evenit"
+   },
+   "speaker": "Ishoyahb III, as bishop, to seven named Christians he calls weak sons of true believers",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "He bars them from any church until they break the seals on their church door. He rejects the excuse of an Arab order, saying Arabs do not help those who say God died.",
+   "limit": "One bishop's claim in a dispute with rival Christians. He himself allows that Arabs might have helped them for some reason. The wording is Duval's Latin."
+  },
+  {
+   "id": "p3",
+   "label": "Whether those who left the church can come back",
+   "ref": "Part III, letter 5",
+   "lines": [
+    7963,
+    8155
+   ],
+   "anchor": {
+    "line": 8108,
+    "words": "Aperta quidem est porta Ecclesiae hic"
+   },
+   "speaker": "Ishoyahb III, as patriarch, to Berikvai, whom he calls a noble layman",
+   "questions": [
+    "C14.S7",
+    "C4.S4"
+   ],
+   "establishes": "He mourns Mahuzaeans who rejected their clergy, in a quarrel he ties to Sahdona. He doubts they wish to return, but says the church door is open. If they are insincere, Berikvai must shun them.",
+   "limit": "His own view of one group's departure. The report that they now want to return comes from the man he answers."
+  },
+  {
+   "id": "p4",
+   "label": "What proves a church's faith, and who may ordain",
+   "ref": "Part III, letter 21",
+   "lines": [
+    9636,
+    9804
+   ],
+   "anchor": {
+    "line": 9646,
+    "words": "Per duas demonstrationes firmatur fides perfecta Christianorum"
+   },
+   "speaker": "Ishoyahb III, as patriarch, to monks of the Qatari province",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "He names holy life, miracles and above all martyrdom as proofs of faith, from the Spirit given through true priesthood. He refuses these monks communion with the rebel bishops and sets out who ordains whom.",
+   "limit": "A patriarch's case against bishops who reject him. It states his claim about where valid orders come from, not what his opponents held."
+  },
+  {
+   "id": "p5",
+   "label": "Refusing to take Sahdona back",
+   "ref": "Part II, letter 30",
+   "lines": [
+    7258,
+    7468
+   ],
+   "anchor": {
+    "line": 7306,
+    "words": "Octies siquidem Sabdona"
+   },
+   "speaker": "Ishoyahb III, as metropolitan, to the bishops of Beth Garmai",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He opposes the patriarch's wish to see Sahdona restored. He says Sahdona accepted the church's faith eight times before synods and each time went back, and now teaches one hypostasis in Christ.",
+   "limit": "A hostile account by Sahdona's opponent. Its report that Rome and other western lands now profess two hypostases is his own polemical claim."
+  },
+  {
+   "id": "p6",
+   "label": "Plague at Nineveh: fear sin more than death",
+   "ref": "Part II, letter 31",
+   "lines": [
+    7469,
+    7532
+   ],
+   "anchor": {
+    "line": 7488,
+    "words": "a causa tamen huius mortis maxime tremete"
+   },
+   "speaker": "Ishoyahb III, as metropolitan, to the people of Nineveh",
+   "questions": [
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "Asked for prayer, he says he has asked holy people to pray. He calls sin the cause of death, reads the deaths as God's merciful correction, and urges repentance, prayer and help for the poor.",
+   "limit": "One pastoral letter from a church leader. It shows how he answered, not how the townspeople understood the plague."
+  },
+  {
+   "id": "p7",
+   "label": "Comfort for a man whose brother has died",
+   "ref": "Part II, letter 25",
+   "lines": [
+    6770,
+    6889
+   ],
+   "anchor": {
+    "line": 6814,
+    "words": "mors pro immortalibus eadem res est"
+   },
+   "speaker": "Ishoyahb III, as metropolitan, to a believer whose brother has died",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He grants that grief at parting is usual but urges the man to drive it out. He likens death to birth, into immortal life, and asks him to treat his brother's children as his own.",
+   "limit": "One letter of consolation to one man, in a learned and rhetorical style."
+  },
+  {
+   "id": "p8",
+   "label": "Christ truly God and truly man, to a church that sheltered him",
+   "ref": "Part III, letter 22",
+   "lines": [
+    9805,
+    10015
+   ],
+   "anchor": {
+    "line": 10003,
+    "words": "esse Deum verum in natura et in hypostasi divina"
+   },
+   "speaker": "Ishoyahb III, as patriarch, to the clergy and faithful of Edessa",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He thanks them for shelter, then sorts errors about Christ into three kinds and confesses Christ as true God in a divine hypostasis, with a real human hypostasis alongside.",
+   "limit": "His own church's teaching argued against rivals. The text breaks off before the letter ends."
+  }
+ ]
+}

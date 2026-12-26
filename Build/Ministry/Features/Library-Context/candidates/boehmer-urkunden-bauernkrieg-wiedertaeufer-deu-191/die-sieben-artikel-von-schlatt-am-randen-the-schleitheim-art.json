@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "boehmer-urkunden-bauernkrieg-wiedertaeufer-deu-191/die-sieben-artikel-von-schlatt-am-randen-the-schleitheim-art",
+ "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+ "title": "The Schleitheim Articles of 1527 (the seven articles of Schlatt am Randen), German text",
+ "row_ids": [
+  "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910--die-sieben-artikel-von-schlatt-am-randen-schleitheim-1527"
+ ],
+ "work_lines": [
+  1711,
+  2257
+ ],
+ "in_brief": "A German agreement of an Anabaptist meeting on seven points: baptism, the ban, breaking bread, separation, shepherds, the sword and oaths. The 1910 editor Böhmer dates it to February 1527 and introduces it. The blackletter text is badly garbled in this scan; check wording on page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The articles speak as \"we\" who had met at Schlatt am Randen and agreed together, God's obedient children separated from the world. They address the readers as brothers and sisters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1842,
+     "words": "Jperni ftU edUaten am Stauten"
+    },
+    {
+     "line": 1844,
+     "words": "tie qeborfamen ®pttef fintcr"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Böhmer says Michael Sattler, the meeting's leader, soon passed the articles on to the Anabaptist congregations in the form of a circular letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1716,
+     "words": "von  dem  leiter  derselben,  Michael"
+    },
+    {
+     "line": 1717,
+     "words": "Sattler,  den  täuferischen  gemeinden  mitgeteilt."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Böhmer dates the adoption to 24 February 1527, at a meeting of Upper German Anabaptists in Schlatt, in Baden when he wrote. The text's own closing line gives the feast of Matthias as its date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1713,
+     "words": "wurden  am  24  Februar  1527"
+    },
+    {
+     "line": 1714,
+     "words": "deutscher täufer  in  dem  jetzigen  badischen  dorfe  Schlatt,"
+    },
+    {
+     "line": 2253,
+     "words": "9lcta ednaten am JHanben / anff"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letter greets all who love God and the children of light, scattered everywhere, and then addresses dear brothers and sisters in the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1812,
+     "words": "3ei mit allen licM)abevu"
+    },
+    {
+     "line": 1818,
+     "words": "l'ieben in bem .'öerrn bruber »nb fd^wejlern"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The text says false brothers among them had caused great offence: some had left the faith, claiming the freedom of the Spirit, and were given over to the freedom of the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1853,
+     "words": "Cr^ ilT i>on etlid>en falfd>en bn'ibern iMiter une iHift (!i^pf;e eniernuf; in="
+    },
+    {
+     "line": 1857,
+     "words": "(\\\\\\ jrem mtepl) ber (lenlbent iMinb freihewt bef5 flepfd^e / unb haben flead^tet"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a letter of agreement with a greeting, seven listed articles (baptism, ban, bread, separation, shepherds, sword, oath) and a closing exhortation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1874,
+     "words": "■Die ^ilrticfel / fo wir (lebanbelt haben / unb in benen wir eune"
+    },
+    {
+     "line": 1877,
+     "words": "1. Zaiü. 2. 33ann. 3. '^redNung tcy, hm. 4. ^v^lbfnnberunii uon"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The articles speak for one side in a dispute: they reject both papal and counter-papal works and worship as things to flee.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1979,
+     "words": "wir meiben follen unb fliehen. 3\" bem werben oennei>nt alle '^apillid>e"
+    },
+    {
+     "line": 1980,
+     "words": "Pub wiberbäp)'{lid>e *\" werF onnb öotti^bientlc / perfammelung / fird>gaug/"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The articles are in early German. Böhmer says Zwingli put one version of them word for word into Latin in July 1527 and published it with a long refutation in August.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1728,
+     "words": "wie er meinte, sie nicht drucken ließen, übersetzte der Züricher"
+    },
+    {
+     "line": 1730,
+     "words": "ad  verbum  ins  lateinische"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Böhmer's 1910 edition prints the German with footnotes citing early printings, Zwingli's Latin, Calvin and a later Moravian copy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1783,
+     "words": "1908. Eine aus den kreisen der mährischen täufer stammende"
+    },
+    {
+     "line": 1991,
+     "words": "I  'sui'  Zw."
+    },
+    {
+     "line": 1935,
+     "words": "in  occulto'  Zw.,  'jusqu'ä  deux  fois'  Calvin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Böhmer says handwritten copies spread very widely at once, apparently mostly of the articles alone; Zwingli was sent them in April 1527 as the Bern Anabaptists' confession.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1718,
+     "words": "handschriftlich  sofort  eine  außerordentliche  Verbreitung."
+    },
+    {
+     "line": 1725,
+     "words": "sie  wenigstens  Zwingli  im  April  1527"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "According to Böhmer, two German printings survive, one undated; a French version is lost and known through Calvin's 1544 reply; a Dutch translation followed in 1560.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1765,
+     "words": "Zwei  dieser  drucke"
+    },
+    {
+     "line": 1748,
+     "words": "ihn  nur  aus  der  gegenschrift,"
+    },
+    {
+     "line": 1779,
+     "words": "Sattlers  1560  ins  holländische  übersetzt,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In this scan the blackletter articles are badly garbled, while Böhmer's introduction and notes read clearly. Check any wording of the articles against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1806,
+     "words": "^15rütier(ichc »ei'cpnj.cjung e^lic^cr finber ©ottce\""
+    },
+    {
+     "line": 1884,
+     "words": "Schlatt  am  Randen,  amtsbezirk  Engen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Böhmer thinks a phrase near the opening, about the articles, probably stands in the wrong place through the typesetter's error.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1888,
+     "words": "wohl  durch  versehen  des  setzers"
+    },
+    {
+     "line": 1889,
+     "words": "gehört  nach:"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The text rejects papal works and others Zwingli's Latin calls \"second-papist\". Zwingli, an opponent, took this to mean churches like his own, which Rome called heretical but which kept infant baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1980,
+     "words": "Pub wiberbäp)'{lid>e"
+    },
+    {
+     "line": 1995,
+     "words": "'secundopapistica"
+    },
+    {
+     "line": 1997,
+     "words": "ut qui baptismum infantiura"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Böhmer gives 21 May 1527 as the date of Sattler's martyrdom. The German printings carried the articles together with Sattler's letter to Horb and an account of his death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1733,
+     "words": "Geraume zeit nach Sattlers märtyrertod, 21 Mai 1527"
+    },
+    {
+     "line": 1761,
+     "words": "war A samt einem sendbriefe Sattlers"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The held sources disagree on printing. McGlothlin, whose 1911 English follows Zwingli's Latin, says the articles were never printed, so far as known; Böhmer describes two surviving German printings.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 490,
+     "words": "So far as known, they"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 513,
+     "words": "A translation of his translation follows"
+    },
+    {
+     "line": 1765,
+     "words": "Zwei dieser drucke"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Böhmer on where the articles came from and how they spread",
+   "ref": "Section IV, introduction",
+   "lines": [
+    1711,
+    1803
+   ],
+   "anchor": {
+    "line": 1718,
+    "words": "handschriftlich  sofort  eine  außerordentliche  Verbreitung."
+   },
+   "speaker": "Heinrich Böhmer, the 1910 editor.",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Böhmer's account of the meeting, Sattler's circulation of the articles, Zwingli's Latin version, the French, German and Dutch printings, and signs of the articles' standing.",
+   "limit": "A modern editor's account from 1910, not part of the articles. He cites Zwingli and Calvin, both opponents, among his witnesses to their reach."
+  },
+  {
+   "id": "p2",
+   "label": "Greeting, false brothers and the list of seven articles",
+   "ref": "Opening",
+   "lines": [
+    1806,
+    1880
+   ],
+   "anchor": {
+    "line": 1853,
+    "words": "Cr^ ilT i>on etlid>en falfd>en bn'ibern iMiter une iHift (!i^pf;e eniernuf; in="
+   },
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
+   "questions": [],
+   "establishes": "The meeting's own account of what it agreed and why: offence from members who claimed spiritual freedom and fell into licence, followed by the seven headings.",
+   "limit": "The meeting's view of those it calls false brothers; their own case is not given here. The scan is badly garbled."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism for those taught repentance, not for infants",
+   "ref": "Article 1",
+   "lines": [
+    1878,
+    1902
+   ],
+   "anchor": {
+    "line": 1881,
+    "words": "in ber roar^cpt / ia\\, jbre"
+   },
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Baptism is for those taught repentance, who believe and ask for it themselves; all infant baptism is excluded, with scripture references offered as grounds.",
+   "limit": "This agreement's rule, sharply worded against the pope. It is not a record of how any one baptism was done. Garbled scan."
+  },
+  {
+   "id": "p4",
+   "label": "The ban and who may share the broken bread",
+   "ref": "Articles 2 and 3",
+   "lines": [
+    1904,
+    1955
+   ],
+   "anchor": {
+    "line": 1904,
+    "words": "2. 3nm anbern: @int miv fevennigt wovben oon bem 33ann alfo:"
+   },
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Members who slip into sin are warned twice privately, and the third time publicly rebuked or banned, before the bread is broken; only those first united by baptism may break it together.",
+   "limit": "A rule laid down by this group, not evidence of how often it was followed. Read the garbled German on the page images."
+  },
+  {
+   "id": "p5",
+   "label": "Separation from the world, its worship and its weapons",
+   "ref": "Article 4",
+   "lines": [
+    1956,
+    2008
+   ],
+   "anchor": {
+    "line": 1956,
+    "words": "4. Büm uievben: feint wir i'erennigt werben i'on ber atumbiung '."
+   },
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Members are to separate from what they call evil, including papal and counter-papal worship, wine houses and civic ties, and to give up weapons of violence.",
+   "limit": "A call to the group's own members, in polemical terms for other churches. Footnotes interrupt the text and the scan is garbled."
+  },
+  {
+   "id": "p6",
+   "label": "The shepherd: duties, support, discipline and replacement",
+   "ref": "Article 5",
+   "lines": [
+    2010,
+    2029
+   ],
+   "anchor": {
+    "line": 2010,
+    "words": "5. 3nm fünften: feint wiv i'ei*ei)niiit lüovbcn oon ben Jpivten in bev"
+   },
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "The shepherd reads, teaches, disciplines and breaks bread; the congregation that chose him supports his need; accusing him takes two or three witnesses; if he is driven out or killed, another is appointed at once.",
+   "limit": "The order this meeting agreed for its own congregations. It does not show how any particular shepherd was chosen or kept."
+  },
+  {
+   "id": "p7",
+   "label": "The sword, lawsuits and public office",
+   "ref": "Article 6",
+   "lines": [
+    2031,
+    2126
+   ],
+   "anchor": {
+    "line": 2031,
+    "words": "H. Bnm fed>|Ten : feint ipiv pevei)nigt ipovben Pon bem fdnpevt alfo :"
+   },
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
+   "questions": [
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "The sword is God's ordering outside Christ's perfection, for rulers; within it only the ban is used. Christians should not judge worldly disputes or hold office.",
+   "limit": "One Anabaptist meeting's position of 1527, not every Anabaptist's. Footnotes interrupt the text and the scan is garbled."
+  },
+  {
+   "id": "p8",
+   "label": "No oaths, with answers to objections, and the closing",
+   "ref": "Article 7 and close",
+   "lines": [
+    2128,
+    2257
+   ],
+   "anchor": {
+    "line": 2128,
+    "words": "7. Biim ftebenben feint wir pereijnigt werben pon bem 6j)b a(fo:"
+   },
+   "speaker": "Those who met at Schlatt, speaking together as \"we\".",
+   "questions": [],
+   "establishes": "All swearing is refused on Christ's words; objections from God's oath and the apostles are answered; the close asks readers to keep the agreed articles.",
+   "limit": "The meeting's own reading of these scriptures, answering objections it reports rather than quoting named opponents. Garbled scan."
+  }
+ ]
+}

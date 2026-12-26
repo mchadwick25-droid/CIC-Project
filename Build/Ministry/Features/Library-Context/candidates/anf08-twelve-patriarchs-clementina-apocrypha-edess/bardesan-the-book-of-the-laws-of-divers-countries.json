@@ -1,0 +1,508 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/bardesan-the-book-of-the-laws-of-divers-countries",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Book of the Laws of Divers Countries (Bardesan's dialogue on fate and freedom)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--bardesan-the-book-of-the-laws-of-divers-countries"
+ ],
+ "work_lines": [
+  67888,
+  69070
+ ],
+ "in_brief": "A dialogue, surviving in Syriac, on why God did not make people unable to sin. Bardesan argues that nature, fate and freedom each have a share, and that people choose their conduct. Eusebius gives him the work; many later scholars credit a pupil.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator reports that Eusebius gives the work to Bardesan, but many modern critics credit a pupil. Harnack in 1904 agrees, thinking Philip, the narrator, very probably the writer.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 67854,
+     "words": "attributes the work now translated"
+    },
+    {
+     "line": 67855,
+     "words": "Many modern critics have come to the"
+    },
+    {
+     "line": 67856,
+     "words": "written by a scholar of Bardesanes"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7715,
+     "words": "sondern als ein solches eines seiner Schüler"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7716,
+     "words": "sehr wahrscheinlich eines Philippus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The narrator speaks as \"I\", and Bardesan addresses him as Philip. Bardesan is the main speaker; Avida raises the opening question.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68100,
+     "words": "Philip,” said he, “will the elements be judged"
+    },
+    {
+     "line": 67921,
+     "words": "Avida here,” said we to him"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Accounts of Bardesan's life differ slightly. The translator gives birth at Edessa in 154 and death between 224 and 230; a note to Eusebius gives 155 and 223.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 67845,
+     "words": "Bardesan, or Bardesanes, according to one"
+    },
+    {
+     "line": 67847,
+     "words": "is supposed that he died sometime between 224 and 230"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26586,
+     "words": "he was born July 11, 155"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26587,
+     "words": "he died in 223 at"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Bardesan concludes that people are governed by nature all alike, by fate in differing ways, and by freedom as each one chooses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68441,
+     "words": "men are found to be"
+    },
+    {
+     "line": 68442,
+     "words": "by Fate variously, and by our freedom"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Harnack in 1904 holds it was written after Bardesan's death, in the second quarter of the third century at the earliest. Nöldke says it presupposes the third century.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7735,
+     "words": "gewiß  nicht  vor"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7736,
+     "words": "gehört  demgemäß  frühestens"
+    },
+    {
+     "line": 69823,
+     "words": "which presupposes throughout the third"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The translator says Bardesan first belonged to the Valentinians, left them and seemed to move nearer orthodox belief, but reportedly devised errors of his own.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 67850,
+     "words": "He at first belonged to the"
+    },
+    {
+     "line": 67852,
+     "words": "nearer the orthodox beliefs"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Bardesan speaks as a Christian. He calls Christians a new people whom Christ planted in every country, gathering on the first day of the week.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68966,
+     "words": "And what shall we say of the new race of us"
+    },
+    {
+     "line": 68970,
+     "words": "week, we assemble ourselves together"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a dialogue that turns into a long teaching speech. The translator's note says Eusebius calls it a discourse on fate, and the \"laws\" serve as illustrations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67899,
+     "words": "Called by Eusebius"
+    },
+    {
+     "line": 67905,
+     "words": "adduced only as illustrations of the argument"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The talk starts from Avida's question: if God is one and wills right conduct, why did he not make people unable to do wrong?",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67922,
+     "words": "saying to us, ‘If God is one, as ye say"
+    },
+    {
+     "line": 67924,
+     "words": "so create men that they should not be able to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It survives in Syriac. A note to Eusebius calls that the original language; Harnack in 1904 thought it was hardly first written in Syriac, being Greek in its thinking.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 67860,
+     "words": "The Syriac was first published by Cureton"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26617,
+     "words": "extant in the original Syriac"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7727,
+     "words": "schwerlich ursprüng"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7728,
+     "words": "griechisch ist das Werk gedacht"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is B. P. Pratten's English translation in Ante-Nicene Fathers volume 8. The American editor moved it beside the other Edessene documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67777,
+     "words": "In vol. 22, equally out of place"
+    },
+    {
+     "line": 67779,
+     "words": "Bardesanes, to which I now assign a natural collocation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The translator says the Clementine Recognitions contain a large part of the work. His notes sometimes follow Eusebius and the Recognitions against the Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67859,
+     "words": "contain a large portion of the work"
+    },
+    {
+     "line": 68779,
+     "words": "The text of"
+    },
+    {
+     "line": 68781,
+     "words": "with the context.  The Syriac reads"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "One passage about eastern customs is printed with gaps, and other notes mark a passage as difficult and give rival renderings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68770,
+     "words": "to us, and are"
+    },
+    {
+     "line": 68469,
+     "words": "This difficult passage is rendered by Cureton"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Eusebius says Bardesan's dialogue On Fate was addressed to Antoninus. A note to Eusebius doubts this, suggesting a mix-up between the names Avidas and Antoninus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26642,
+     "words": "most able dialogue"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26609,
+     "words": "been addressed to Antoninus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26611,
+     "words": "rests upon a confusion of the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Bardesan says that after King Abgar became a believer, he forbade self-castration in honour of Tharatha, and that it stopped in the country of Edessa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68959,
+     "words": "In Syria and in Edessa men used to part"
+    },
+    {
+     "line": 68964,
+     "words": "every one that did so should have his hand cut off"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "After the dialogue ends, the volume adds a separate extract, introduced as from another work by Bardesan, reckoning that the world would last six thousand years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69036,
+     "words": "Bardesan, therefore, an aged man"
+    },
+    {
+     "line": 69067,
+     "words": "These things did Bardesan thus compute"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translator's introduction (lines 67843-67861) and the opening of the work (67908-67920)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Should one only believe, or be convinced?",
+   "ref": "opening exchange",
+   "lines": [
+    67908,
+    67986
+   ],
+   "anchor": {
+    "line": 67969,
+    "words": "I too,” said Avida, “shall be"
+   },
+   "speaker": "Narrator, Avida and Bardesan",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "Avida says others told him only to believe; he wants to be convinced. Bardesan welcomes sincere questions, though he says some lack faith to be convinced.",
+   "limit": "A teacher's scene inside a dialogue. Bardesan says he addresses those who believe, with Avida listening; it sets no general rule about doubt."
+  },
+  {
+   "id": "p2",
+   "label": "Why God gave people freedom to sin",
+   "ref": "first answer",
+   "lines": [
+    68006,
+    68095
+   ],
+   "anchor": {
+    "line": 68021,
+    "words": "But God in His benignity chose not so to make man"
+   },
+   "speaker": "Bardesan",
+   "questions": [
+    "C4.S3",
+    "C2.S7",
+    "C13.S4"
+   ],
+   "establishes": "Without freedom a person would be an instrument, with no praise or blame of his own. Freedom makes humans angels' equals; some angels sinned and fell.",
+   "limit": "Bardesan's argument, reported in the dialogue. It also holds that sun, moon and elements are largely bound but not wholly without freedom."
+  },
+  {
+   "id": "p3",
+   "label": "Whether God's commands are too hard",
+   "ref": "answer to Avida",
+   "lines": [
+    68121,
+    68218
+   ],
+   "anchor": {
+    "line": 68128,
+    "words": "For men have not been commanded to do anything"
+   },
+   "speaker": "Bardesan, answering Avida",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Bardesan says two commands, to refrain from wrong and to do right, are within anyone's power, even the poor and sick, because they depend on the will.",
+   "limit": "Bardesan's view of human ability in answer to one objection. He grants that bodily action can be hindered by age, sickness and poverty."
+  },
+  {
+   "id": "p4",
+   "label": "Is wrongdoing part of human nature?",
+   "ref": "on nature and freedom",
+   "lines": [
+    68236,
+    68332
+   ],
+   "anchor": {
+    "line": 68326,
+    "words": "From hence, lo! it will be evident"
+   },
+   "speaker": "Bardesan",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Animals follow their nature; people choose and can change. Nature brings neither blame nor praise, but free acts do. Those ruled by appetite, he says, blame their Maker for their wrongs.",
+   "limit": "An argument about nature and choice, made against the claim that people are formed to do wrong. It is Bardesan's case, not a church ruling."
+  },
+  {
+   "id": "p5",
+   "label": "How far fate rules human life",
+   "ref": "on the astrologers",
+   "lines": [
+    68333,
+    68443
+   ],
+   "anchor": {
+    "line": 68397,
+    "words": "Fate, as the astrologers say"
+   },
+   "speaker": "Bardesan",
+   "questions": [
+    "C4.S3",
+    "C14.S1"
+   ],
+   "establishes": "Bardesan grants that fate exists and governs wealth, health, children and the like, while nature rules all alike and people choose freely.",
+   "limit": "Bardesan says he was once fond of this astral learning himself. He accepts part of it here and goes on to say fate does not rule everything."
+  },
+  {
+   "id": "p6",
+   "label": "Customs of many peoples against the stars",
+   "ref": "the laws of the countries",
+   "lines": [
+    68605,
+    68869
+   ],
+   "anchor": {
+    "line": 68606,
+    "words": "and observe, that that which the stars decree"
+   },
+   "speaker": "Bardesan",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Peoples keep different laws on killing, food, sex, marriage and burial whatever their birth stars, so custom and freedom prevail there. Wealth, rank and health still follow fate.",
+   "limit": "Claims about distant peoples used to prove a point; several are sweeping or hearsay. One passage about eastern customs is printed with gaps."
+  },
+  {
+   "id": "p7",
+   "label": "Jews and Christians keep their own law everywhere",
+   "ref": "after the zones argument",
+   "lines": [
+    68929,
+    68991
+   ],
+   "anchor": {
+    "line": 68966,
+    "words": "And what shall we say of the new race of us"
+   },
+   "speaker": "Bardesan",
+   "questions": [
+    "C11.S1",
+    "C7.S6",
+    "C7.S5",
+    "C8.S6"
+   ],
+   "establishes": "Jews keep circumcision and Sabbath everywhere. Christians assemble on the first day, fast on set days, and drop local customs: men in Gaul do not take males as wives, nor Parthians two wives.",
+   "limit": "A Christian's claim about Christians, made to defeat astrology; it describes an ideal of obedience. The days of \"readings\" are unclear, the translator notes."
+  },
+  {
+   "id": "p8",
+   "label": "Suffering now and the new world to come",
+   "ref": "close of the dialogue",
+   "lines": [
+    68992,
+    69031
+   ],
+   "anchor": {
+    "line": 68992,
+    "words": "On the other hand, sickness and health"
+   },
+   "speaker": "Bardesan",
+   "questions": [
+    "C14.S1",
+    "C3.S3"
+   ],
+   "establishes": "Christians too meet sickness and poverty. A time is coming when the urge to harm ends, the foolish are convinced, and peace comes through God's gift.",
+   "limit": "Bardesan's hope, stated in general terms about \"beings\" and \"the foolish\"; the lines do not spell out who is included."
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-claudius-apollinaris",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragments of Claudius Apollinaris of Hierapolis",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-claudius-apollinaris-2",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-claudius-apollinaris-3",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-claudius-apollinaris"
+ ],
+ "work_lines": [
+  72429,
+  72513
+ ],
+ "in_brief": "Three short extracts from a second-century bishop of Hierapolis. One, through Eusebius, tells how soldiers' prayer brought rain to the emperor's army. Two, from the Chronicon Paschale, concern the date of the Passover and the meaning of Christ's death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Claudius Apollinaris was bishop of Hierapolis and an apologist; Jerome says he addressed a book for the Christian faith to Marcus Antoninus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40044,
+     "words": "bishop of Hierapolis in Asia,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American editor gives 160 to 180. McGiffert says he was dead at least before 202, and probably some years before 200. A footnote to Jerome puts his death before 180.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72433,
+     "words": "160–180.] This author, an early"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26018,
+     "words": "Apolinarius’ episcopate, or of his death."
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40044,
+     "words": "died before 180"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Serapion of Antioch calls him most blessed; McGiffert takes this notice as showing a skilful opponent of Montanism. Jerome lists a work of his against the Cataphrygians, written as Montanus was beginning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25987,
+     "words": "first extant notice of Apolinarius is that of Serapion"
+    },
+    {
+     "line": 72464,
+     "words": "Serapion calls him"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40048,
+     "words": "Against the Cataphrygians"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The rain story comes through Eusebius; the two Passover extracts are taken from the preface to the Chronicon Paschale.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72470,
+     "words": "v. 5) is given"
+    },
+    {
+     "line": 72489,
+     "words": "extract and the following are taken from"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The first extract is mostly Eusebius speaking. Only the last sentence, on the legion's title, is given as Apollinaris's words, and the other Eusebius translation held here reports it without quotation marks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72482,
+     "words": "To this number Apollinaris must be considered as"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 27894,
+     "words": "who says that from that time the legion"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "McGiffert says Apollinaris is very far from the truth about the legion's name, which is older; he reports Neander's view that the error may be Eusebius's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 27880,
+     "words": "Apolinarius is very far"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 27888,
+     "words": "He prefers to think that the error is"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The extracts differ in kind: one sentence of narrative about an answered prayer, and two pieces of argument and confession from a work on the Passover.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72487,
+     "words": "From the Book Concerning the"
+    },
+    {
+     "line": 72482,
+     "words": "way. To this number"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The first Passover extract answers people who, he says through ignorance, hold that the Lord ate the lamb on the fourteenth and suffered on the great day of unleavened bread.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72491,
+     "words": "There are, then, some who through ignorance raise"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "McGiffert reads the first Passover extract as opposing the Quartodecimans, while noting that the fragments have caused discussion about Apollinaris's own position.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26046,
+     "words": "These fragments have caused a discussion"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The held editors report other works by him, on truth and against the Greeks among them; a listed work against the Jews is judged an interpolation by McGiffert.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72462,
+     "words": "He also wrote Adversus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26071,
+     "words": "Five mss. of Eusebius"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26078,
+     "words": "and therefore must be regarded as an"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This English is Pratten's translation, and a note gives a Greek term behind one phrase.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69915,
+     "words": "[Translated by the Rev. B. P."
+    },
+    {
+     "line": 72507,
+     "words": "the two purifying"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "The American editor reports that Routh refutes the idea that Apollinaris wrote the anti-Montanist work ascribed to Asterius Urbanus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72446,
+     "words": "Apollinaris, as well as Rhodon, has been imagined"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "These extracts stand in the volume's Remains; the American editor sends students to Routh for the Greek text with notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72454,
+     "words": "text, with notes, must be consulted"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "McGiffert thinks the work on the Passover was probably written in the seventies of the second century, before the controversy grew bitter under Victor of Rome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26053,
+     "words": "which it took when Victor became bishop of Rome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "lines 72429-72513 for the extracts' own readers; npnf201 lines 25986-26080 address only the lost Apology"
+  },
+  {
+   "field": "place",
+   "looked_in": "lines 72429-72513; npnf201 lines 25980-26080, which give his see but not where he wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The soldiers' prayer and the rain",
+   "ref": "From an unknown book (Eusebius, History 5.5)",
+   "lines": [
+    72467,
+    72486
+   ],
+   "anchor": {
+    "line": 72483,
+    "words": "‘Thereupon,’ he says, ‘the legion"
+   },
+   "speaker": "Eusebius, quoting one sentence of Apollinaris",
+   "questions": [
+    "C13.S3",
+    "C9.S4"
+   ],
+   "establishes": "Christians held that prayer brought rain to Marcus Aurelius's army and thunderbolts on the enemy, and that the legion received a title for it.",
+   "limit": "A Christian telling; Eusebius says outside historians record the marvel but not that it answered Christian prayer. McGiffert rejects the claim about the title and reports rival pagan explanations."
+  },
+  {
+   "id": "p2",
+   "label": "Dispute over the fourteenth day",
+   "ref": "From the Book Concerning the Passover, first extract",
+   "lines": [
+    72487,
+    72500
+   ],
+   "anchor": {
+    "line": 72494,
+    "words": "and say that on the fourteenth day the Lord ate the lamb"
+   },
+   "speaker": "Apollinaris, stating and rejecting others' view",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Some said the Lord ate the lamb on the fourteenth and suffered on the great feast day, citing Matthew; Apollinaris answers that this conflicts with the law and seemingly with the Gospels.",
+   "limit": "The middle sentences state the opponents' view, not his. A short extract; the full argument is lost."
+  },
+  {
+   "id": "p3",
+   "label": "Christ as the true Passover",
+   "ref": "From the same book, second extract",
+   "lines": [
+    72501,
+    72513
+   ],
+   "anchor": {
+    "line": 72502,
+    "words": "The fourteenth day, the true Passover of the Lord"
+   },
+   "speaker": "Apollinaris",
+   "questions": [
+    "C1.S3",
+    "C7.S6",
+    "C5.S2c"
+   ],
+   "establishes": "One second-century bishop calls the fourteenth the Lord's true Passover, the Son of God sacrificed in place of the lamb, pouring out water and blood.",
+   "limit": "A compressed confession from one writer; it does not set out a theory of how the death saves."
+  }
+ ]
+}

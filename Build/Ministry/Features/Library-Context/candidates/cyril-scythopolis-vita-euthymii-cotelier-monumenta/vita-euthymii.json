@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "cyril-scythopolis-vita-euthymii-cotelier-monumenta/vita-euthymii",
+ "file": "cyril-scythopolis_vita-euthymii-cotelier-monumenta-v2-grc-lat_1681.txt",
+ "title": "Life of Euthymius (Cyril of Scythopolis, in Cotelier's Greek and Latin)",
+ "row_ids": [
+  "cyril-scythopolis_vita-euthymii-cotelier-monumenta-v2-grc-lat_1681--vita-euthymii"
+ ],
+ "work_lines": [
+  26551,
+  45716
+ ],
+ "in_brief": "A saint's Life of the monk Euthymius, from the promise of his birth to miracles at his tomb, gathered by Cyril from older monks' memories. Its writer sides with Chalcedon. Cotelier prints it with Latin and suspects later reworking. The scan is damaged, so quotations need checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer speaks in the first person. In the vision he reports near the end, he is called Cyril.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45603,
+     "words": "gnum Euthymium ; Eece"
+    },
+    {
+     "line": 45624,
+     "words": "rillus tuus , manu quidem te"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Cotelier says the Life was first composed by Cyril, a monk of Scythopolis, whom he calls a most distinguished writer of Lives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72940,
+     "words": "pofita primitus 4 Cyrillo Monacho"
+    },
+    {
+     "line": 72941,
+     "words": "Scythopolita,clariffimo V itarum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Cotelier thinks the Life he prints was later, as it seems, reworked with additions by Symeon Metaphrastes. It may therefore not be Cyril's own wording throughout.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72942,
+     "words": "ptore , poftea verd, uti viderur, in"
+    },
+    {
+     "line": 72898,
+     "words": "terpolata per Symeonem Metaphr"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Cotelier notes that passages Allatius and Nicephorus Callistus quote from Cyril's Life read differently here, and that this text lacks the opening letter and begins differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72970,
+     "words": "At Vita noftra"
+    },
+    {
+     "line": 72972,
+     "words": "Accedit huc quod ceftimonia"
+    },
+    {
+     "line": 72974,
+     "words": "variis libris , dlicer in hae proferuocur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The writer says he first made notes without order. After the fifth ecumenical council at Constantinople, and after Origen's followers were driven from the laura they held, he moved there, and later began composing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45471,
+     "words": "omnia quidem accuraté"
+    },
+    {
+     "line": 45474,
+     "words": "confequente 5 Gecumenica"
+    },
+    {
+     "line": 45475,
+     "words": "fan@4 quinté Synodo"
+    },
+    {
+     "line": 45535,
+     "words": "Lauram tenuerant Origeni"
+    },
+    {
+     "line": 45552,
+     "words": "etiam verfor in-hac Laura"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says fatherly letters urged him to write the history, and that he could not find how to begin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45558,
+     "words": "que hortabantur me, ur"
+    },
+    {
+     "line": 45559,
+     "words": "componerem hiftoriam bea"
+    },
+    {
+     "line": 45569,
+     "words": "Cm autem oratio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "He tells that Euthymius and Sabas appeared to him in sleep. Euthymius three times put into his mouth something from a silver vessel, sweeter than honey. He woke and began to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45589,
+     "words": "Et ftatim magnus"
+    },
+    {
+     "line": 45684,
+     "words": "mellis alabaftrum illinc"
+    },
+    {
+     "line": 45699,
+     "words": "prafens opus inchoavi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The prologue offers Euthymius's life to those who will read it, to cheer and calm them and stir them to imitate such deeds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26601,
+     "words": "fima ad latificandos demul-"
+    },
+    {
+     "line": 26604,
+     "words": "ftudium. excitandos: adeo ut"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a saint's Life. It runs from the promise of Euthymius's birth to his death and the many miracles reported at his coffin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26884,
+     "words": "Deus dat vobis filium, qui ab"
+    },
+    {
+     "line": 45452,
+     "words": "multis featere miraculis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The writer names sources: older Fathers, Terebon's grandson of the same name, and, for some accounts, Bishop John the solitary and the presbyter Thalelaeus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28447,
+     "words": "quas cuncti quidem fe-"
+    },
+    {
+     "line": 28450,
+     "words": "vero Terebon ille, vereris"
+    },
+    {
+     "line": 35858,
+     "words": "Johannes, olitarius, inquam,"
+    },
+    {
+     "line": 35859,
+     "words": "& Epifcopus, & Thalcleus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The narrator writes for the side of Chalcedon. He calls Theodosius, who seized the Jerusalem see, a monk in dress only, a deadly trickster and corrupt in mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36077,
+     "words": "Monachus , moribus yerd"
+    },
+    {
+     "line": 36079,
+     "words": "mente corruptus , veniensin"
+    },
+    {
+     "line": 36096,
+     "words": "bellum gerit adversus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The volume prints Greek with Cotelier's own Latin. He says the Life had often appeared in Latin, while the Greek had not yet been published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Latiné interpretatus eft"
+    },
+    {
+     "line": 72938,
+     "words": "Vita hae Latiné fepe edita,"
+    },
+    {
+     "line": 72939,
+     "words": "Gracé:nondum lucem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Cotelier's 1681 Paris volume, the second of his Greek Church Monuments. Its contents list names royal manuscripts and three Colbert manuscripts for this Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "TOMUS SECUNDUS"
+    },
+    {
+     "line": 107,
+     "words": "LUTECIA PARISIORUM"
+    },
+    {
+     "line": 376,
+     "words": "tribus Colbertinis. 200"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan's Greek is unreadable and its Latin is damaged, with columns run together. Any quotation needs checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Greek unrecoverable in OCR; SECOND WITNESS ONLY"
+    },
+    {
+     "line": 20,
+     "words": "heavy OCR corruption throughout"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The writer says he will set out Sabas's deeds in another work. That Life of Sabas is a different book from this one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45701,
+     "words": "fcribenda pro viribustin alio"
+    },
+    {
+     "line": 45702,
+     "words": "opére gefta preftantiflimi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Aspebet's son is healed and the family baptised",
+   "ref": "ch. XVIII-XXIV",
+   "lines": [
+    28444,
+    29126
+   ],
+   "anchor": {
+    "line": 28596,
+    "words": "nullum Terebon ex"
+   },
+   "speaker": "The narrator, retelling what older Fathers and a younger Terebon told him",
+   "questions": [
+    "C7.S1",
+    "C13.S2",
+    "C13.S3"
+   ],
+   "establishes": "A Saracen chief's half-paralysed son dreams of Euthymius, who then heals him with prayer and the sign of the cross. Euthymius baptises the father, renaming him Peter, then the son and others.",
+   "limit": "A monastery's story of its founder, told at a distance through family and monastic memory. It is evidence of how the conversion was remembered."
+  },
+  {
+   "id": "p2",
+   "label": "How Euthymius taught his monks to live",
+   "ref": "ch. XVI-XVII",
+   "lines": [
+    28169,
+    28443
+   ],
+   "anchor": {
+    "line": 28338,
+    "words": "Otsofus eniminquit , nec man-"
+   },
+   "speaker": "Euthymius, as the narrator reports his instruction",
+   "questions": [
+    "C7.S5",
+    "C10.S7",
+    "C12.S3"
+   ],
+   "establishes": "Monks should obey, remember death and work with their hands, not share nothing while householders give from their labour. The best fasting stops before one is full.",
+   "limit": "Instruction to monks, reported in a saint's Life. It sets no rule for married believers, and the fasting lines are badly damaged."
+  },
+  {
+   "id": "p3",
+   "label": "Who may come to communion",
+   "ref": "ch. LXXIX-LXXXI",
+   "lines": [
+    36815,
+    37087
+   ],
+   "anchor": {
+    "line": 36900,
+    "words": "quodque in Dominici"
+   },
+   "speaker": "Euthymius, as remembered by monks; the narrator frames it",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Euthymius is said to see some communicants lit up and others darkened, and to warn that whoever holds anger, envy or other vice should repent before approaching.",
+   "limit": "A monastic saint's vision and warning. It shows one community's teaching on worthiness, not a general church rule."
+  },
+  {
+   "id": "p4",
+   "label": "Euthymius weighs the definition of Chalcedon",
+   "ref": "ch. LXXIII-LXXVI",
+   "lines": [
+    36069,
+    36397
+   ],
+   "anchor": {
+    "line": 36280,
+    "words": "fententiam trecentorum"
+   },
+   "speaker": "The narrator, with Euthymius's answer to Theodosius's envoys",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Euthymius stays apart from Theodosius and says he cannot fault Chalcedon's statement of faith, which follows earlier councils and confesses one Christ in two natures.",
+   "limit": "A Chalcedonian account of a disputed council. Euthymius says he has not yet examined everything, and one envoy remains unpersuaded."
+  },
+  {
+   "id": "p5",
+   "label": "The empress Eudocia returns to communion",
+   "ref": "ch. LXXXII-LXXXVI",
+   "lines": [
+    37088,
+    37654
+   ],
+   "anchor": {
+    "line": 37373,
+    "words": "videns opes tuarum"
+   },
+   "speaker": "The narrator, with counsel attributed to a stylite and to Euthymius",
+   "questions": [
+    "C4.S4",
+    "C6.S3"
+   ],
+   "establishes": "After family losses Eudocia seeks advice, hears Euthymius urge her to accept Chalcedon, and returns to communion with Juvenal, bringing many monks and lay people.",
+   "limit": "A partisan monastic account. It ties her family's misfortunes to her break, a reading it also gives to her and to Euthymius."
+  },
+  {
+   "id": "p6",
+   "label": "Gerasimus's rule for solitaries by the Jordan",
+   "ref": "ch. LXXXIX-XCIII",
+   "lines": [
+    37902,
+    38276
+   ],
+   "anchor": {
+    "line": 37954,
+    "words": "mada in fua cella unufquif"
+   },
+   "speaker": "The narrator, describing Gerasimus",
+   "questions": [
+    "C12.S1",
+    "C12.S2",
+    "C10.S3"
+   ],
+   "establishes": "Seasoned monks stayed in cells five days on bread, water and dates, came together Saturday and Sunday for communion, cooked food and a little wine, owned almost nothing and held it in common.",
+   "limit": "One Jordan laura's practice, praised by a later writer. Newcomers were kept in the coenobium instead."
+  },
+  {
+   "id": "p7",
+   "label": "Euthymius's last instructions and his successor",
+   "ref": "ch. CVII-CVIII",
+   "lines": [
+    39715,
+    40016
+   ],
+   "anchor": {
+    "line": 39729,
+    "words": "Nam quod fal pani,"
+   },
+   "speaker": "Euthymius, in a farewell speech reported by the narrator",
+   "questions": [
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "He names love and humility as chief virtues and asks that the door stay open to travellers. The monks choose Domitian, then Elias, as superior; Elias is told the laura must become a coenobium.",
+   "limit": "A deathbed speech in a saint's Life, shaped by the writer. It concerns the head of one monastery, not a bishop, and the scan is damaged."
+  },
+  {
+   "id": "p8",
+   "label": "How the writer gathered and began the Life",
+   "ref": "final chapters",
+   "lines": [
+    45442,
+    45716
+   ],
+   "anchor": {
+    "line": 45465,
+    "words": "qui partim reété"
+   },
+   "speaker": "The writer, in the first person",
+   "questions": [
+    "C16.S1",
+    "C13.S7"
+   ],
+   "establishes": "He collected what many desert Fathers told him, wrote it down in disorder, and later composed after seeing Euthymius and Sabas in sleep.",
+   "limit": "His own account of his method. It names oral informants but does not let a reader test each story, and the text may have been reworked."
+  }
+ ]
+}

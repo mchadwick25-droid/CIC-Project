@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "russell-millennial-dawn-v1-plan-of-the-ages-1886/millennial-dawn-the-path-of-the-just-is-as-the-shining-light",
+ "file": "russell_millennial-dawn-v1-plan-of-the-ages_1886.txt",
+ "title": "Millennial Dawn, volume 1: The Plan of the Ages",
+ "row_ids": [
+  "russell_millennial-dawn-v1-plan-of-the-ages_1886--millennial-dawn-the-path-of-the-just-is-as-the-shining-light"
+ ],
+ "work_lines": [
+  145,
+  12935
+ ],
+ "in_brief": "Charles T. Russell's first Millennial Dawn volume, dated 1886, argues from Scripture for one plan of God: a ransom for all, a future trial for the dead, and no eternal torment. The copy is apparently a later printing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface is signed Charles T. Russell, of Allegheny, Pennsylvania, who speaks there as the author and credits his \"help-mate\" with valuable assistance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 350,
+     "words": "Charles  T.  Russell."
+    },
+    {
+     "line": 293,
+     "words": "things  of  the  divine  plan  which,  for  the  past  fifteen  years,"
+    },
+    {
+     "line": 340,
+     "words": "have  afforded  the  author  (and  his  help-mate"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1886 and the preface November 1886. The scan damages the month in the preface and the year in the copyright notice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "ACTS  3 ;  19-21.  1886."
+    },
+    {
+     "line": 353,
+     "words": "NcvembeTy 1886,"
+    },
+    {
+     "line": 272,
+     "words": "COPYRIGHT t^B6,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This copy is apparently a later printing: a footnote broadens an earlier statement, the closing notices offer Volumes II and III, and the title page has a damaged 'thousand' line.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5800,
+     "words": "entire  human  family,  we  now  recognize  a  still  broader  meaning"
+    },
+    {
+     "line": 12949,
+     "words": "VOL.  ll.-THE  TIME  IS  AT  HAND."
+    },
+    {
+     "line": 186,
+     "words": "SeOth TfiOUSAJ^O."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is the first volume of Millennial Dawn, a treatise arguing that all Scripture reveals one harmonious plan of God, with later volumes promised to develop it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 663,
+     "words": "Believing  that  the  Scriptures  reveal  a  consistent  and"
+    },
+    {
+     "line": 12828,
+     "words": "fully  in  harmony  with  the  views  herein  presented."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says friends had waited since the book was promised, and that the subject outgrew one volume as ideas unfolded over the past fifteen years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "In  sending  forth  this  first  volume  of  the  Millennial"
+    },
+    {
+     "line": 299,
+     "words": "tended  more  than  one  volume  would  be  necessary."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It addresses students of the Bible, especially those who already accept it as God's revelation, though its early chapters also argue with unbelief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 669,
+     "words": "as  the  revelation  of  God's  plan"
+    },
+    {
+     "line": 650,
+     "words": "its  testimony,  even  to  the  unbeliever."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author says he cites Scripture alone, using secular history only for fulfilments; modern theologians get no weight and the early church fathers are left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 712,
+     "words": "ture  only,  except  where  secular  history  may  be  called  in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He argues that Christ's ransom secures everyone a trial for everlasting life, not that life itself. The church is tried now; the faithful before Christ were tried earlier; the world, dead included, in the Millennium.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5785,
+     "words": "blessing  to  any  man ;  but  it  does  guarantee  to  every  man"
+    },
+    {
+     "line": 3999,
+     "words": "the  Millennial  age  upon  all  those  in  their  graves"
+    },
+    {
+     "line": 5880,
+     "words": "only  these  few,  the  Church,  called  out  and  tried  beforehand"
+    },
+    {
+     "line": 5558,
+     "words": "the latter being composed of the faithful overcomers who preceded the Christian dispensation."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He rejects eternal torment: man is mortal, and the full penalty of wilful sin against full light is a second death, from which there is no release.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7147,
+     "words": "stroys  the  very  foundation  of  the  dodlrine  of  eternal"
+    },
+    {
+     "line": 7157,
+     "words": "be  a  life  in  torment,  but  a  second  death."
+    },
+    {
+     "line": 5817,
+     "words": "no  release,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He teaches that before becoming man Christ was a spirit being above the angels, and that he is now higher still, a partaker of Jehovah's nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6843,
+     "words": "Notice  that  this  teaches  not  only  that  angelic  nature  is"
+    },
+    {
+     "line": 6848,
+     "words": "willing  ransom.  (Phil.  2  :  8,  9.)  He  is  now  of  the  highest"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "He wrote in English and says Scripture quotations are not always from the common version; the book also notes German supply and French and Scandinavian translations in progress.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "always  from  the  common  English  version"
+    },
+    {
+     "line": 280,
+     "words": "N.  B.— This  work  can  be  supplied  also  in  the  German  language,  and"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Treat his numbers and proofs as claims of his time: about 143 billion people since Adam, six thousand years ago, and a Great Pyramid that some astronomers, he says, call divine in origin.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4005,
+     "words": "It  is  estimated^  that  about  one  hundred  and  forty-three"
+    },
+    {
+     "line": 6328,
+     "words": "we  find  the  Great  Pyramid  of  EgN-pt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan has frequent reading errors, especially in capitals, numerals and ligatures; check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "NcvembeTy 1886,"
+    },
+    {
+     "line": 5725,
+     "words": "Thb  Rbstitution  Guarantbbd  by  the  Ransom."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says he is not a Universalist. God will save all, he writes, by giving each light and a chance to choose life; those who wilfully disobey will die a second death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4229,
+     "words": "ignored  except  by  Universalists"
+    },
+    {
+     "line": 4258,
+     "words": "general salvation, which will come"
+    },
+    {
+     "line": 5815,
+     "words": "receive  the  penalty  of  the  second  trial"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title page, preface and closing notices, lines 145-360 and 12880-13107, for how this printing differs from the first"
+  },
+  {
+   "field": "relationship",
+   "looked_in": "preface and concluding chapter, lines 285-353 and 12590-12870, for named earlier works or teachers the author depends on"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture alone, not creeds or fathers",
+   "ref": "Chapter I",
+   "lines": [
+    663,
+    726
+   ],
+   "anchor": {
+    "line": 679,
+    "words": "As  inquirers,  we  have  two  methods  open  to  us."
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C5.S1d",
+    "C5.S2a",
+    "C6.S4"
+   ],
+   "establishes": "He sets aside gathering views from the churches and seeks one plan from Scripture itself, giving creeds and tradition no authority of their own.",
+   "limit": "His statement of method; it does not show that the readings which follow keep to it."
+  },
+  {
+   "id": "p2",
+   "label": "Those who died without hearing of Christ",
+   "ref": "Chapter VI",
+   "lines": [
+    3996,
+    4180
+   ],
+   "anchor": {
+    "line": 4060,
+    "words": "nominations  assent  (notwithstanding  the  creeds  of  some  to"
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C3.S7",
+    "C4.S6"
+   ],
+   "establishes": "He rejects both election to hell and salvation by ignorance, holding faith in Christ the only way and expecting an opportunity for the dead.",
+   "limit": "His account of Calvinist and Arminian positions is an opponent's summary. The total of the dead is an estimate he reports without naming a source here."
+  },
+  {
+   "id": "p3",
+   "label": "The ransom and a second trial",
+   "ref": "Chapter IX",
+   "lines": [
+    5733,
+    5844
+   ],
+   "anchor": {
+    "line": 5783,
+    "words": "must  vanish.  The  \"ransom  for  all**  given  by"
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C1.S3",
+    "C3.S4"
+   ],
+   "establishes": "The ransom releases all from Adam's penalty and grants another trial; those wilfully disobedient in it die a second death.",
+   "limit": "His own doctrine, argued from selected texts. A footnote within these lines broadens an earlier point."
+  },
+  {
+   "id": "p4",
+   "label": "Man is mortal; no eternal torment",
+   "ref": "Chapter X",
+   "lines": [
+    7043,
+    7160
+   ],
+   "anchor": {
+    "line": 7145,
+    "words": "The  proper  recognition  of  the  meaning  of  the  terms"
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C3.S2",
+    "C3.S4"
+   ],
+   "establishes": "He reserves immortality for the divine nature and argues from this that the incorrigible cease to exist instead of suffering for ever.",
+   "limit": "His argument from his own definitions of mortal and immortal; it is one strand of his case."
+  },
+  {
+   "id": "p5",
+   "label": "The Day of Judgment as an age",
+   "ref": "Chapter VIII",
+   "lines": [
+    5296,
+    5457
+   ],
+   "anchor": {
+    "line": 5296,
+    "words": "A  very  vague  and  indefinite  idea  prevails  in  regard  to  the"
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He rejects a single-day last judgment and reads the day as a long period in which mankind is tried, with earlier judgment days before it.",
+   "limit": "The common view is as he describes it, partly from one sermon. He treats the parable of the sheep and goats as figurative."
+  },
+  {
+   "id": "p6",
+   "label": "Why Christ will return in person",
+   "ref": "Chapter VI",
+   "lines": [
+    3749,
+    3929
+   ],
+   "anchor": {
+    "line": 3749,
+    "words": "That  our  Lord  intended  his  disciples  to  understand  that"
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He expects a personal return and denies that the church is meant to convert the world first; the present age selects the church.",
+   "limit": "His case against the views he names; it shows one premillennial position of the 1880s as its author stated it."
+  },
+  {
+   "id": "p7",
+   "label": "The church and present governments",
+   "ref": "Chapter XIII",
+   "lines": [
+    10080,
+    10193
+   ],
+   "anchor": {
+    "line": 10135,
+    "words": "The  Church  of  God  should  give  its  entire  attention  and"
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C15.S5",
+    "C9.S3"
+   ],
+   "establishes": "He would have saints obey laws and pay taxes but stay out of politics, and blames an early alliance with earthly powers for producing the Papacy.",
+   "limit": "His counsel to his own readers and a polemical, brief account of church history."
+  },
+  {
+   "id": "p8",
+   "label": "Christ's nature before and after becoming man",
+   "ref": "Chapter X",
+   "lines": [
+    6820,
+    6912
+   ],
+   "anchor": {
+    "line": 6843,
+    "words": "Notice  that  this  teaches  not  only  that  angelic  nature  is"
+   },
+   "speaker": "Russell",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He holds that Christ was a spirit being, became a perfect man and not a blend of two natures, and was raised to the divine nature after his death.",
+   "limit": "A short stretch of a longer argument about natures; it does not set out his whole view of Christ."
+  }
+ ]
+}

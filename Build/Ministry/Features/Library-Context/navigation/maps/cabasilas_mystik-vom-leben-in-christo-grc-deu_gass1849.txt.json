@@ -1,0 +1,13 @@
+{"file":"cabasilas_mystik-vom-leben-in-christo-grc-deu_gass1849.txt","sha256":"af0d4d02e6a6b753df0288bdc2206ab4da8db246f66e1b8f49dd0b7506b08a1e","extractor":"1.0","language":["grc","deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["n",8,8,6849]],"evidence":{"words":136448,"covered":0.996,"families":{"bare-roman":{"n":11,"missing":1,"resets":0,"quality":0.89,"clean":0.91,"median_words":4087,"ok":true}},"contents_lines":[[489,717],[1945,1975],[19396,19446],[20238,20306],[20454,20492],[20999,21630]]},"sections":[
+["n1",1,"I",102,231,258,0,"dd044ac984c1"],
+["n2",1,"II",235,269,210,0,"1f25f11787a8"],
+["n3",1,"III",273,4657,27038,0,"0131a7c6688d"],
+["n4",1,"IV. / Das doppelte Prlncip.",4661,5565,5851,0,"ad60f407006a"],
+["n5",1,"V.",5569,6261,4426,0,"68ccea15830b"],
+["n6",1,"VI. / Das Myron.",6265,6845,3748,0,"0fc2d59cdf00"],
+["n7",1,"VIL / Das Saerainent des Altars«",6849,8664,11611,0,"97f9e932cd50"],
+["n9",1,"IX.",8668,9453,4905,0,"a259097d7b0f"],
+["n10",1,"X. / Schmerz und Freude.",9457,9952,3062,0,"bffbcdb1e7f5"],
+["n11",1,"XI.",9956,10427,3132,0,"168dc37393e2"],
+["n12",1,"XII. / S c h 1 u s s.",10431,22133,71697,4,"6a3a4418318a"]
+]}

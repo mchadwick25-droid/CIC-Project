@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "niemeyer-collectio-confessionum-in-ecclesiis-refor/catechesis-palatina-1563-german-and-latin",
+ "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+ "title": "The Heidelberg (Palatinate) Catechism of 1563, German and Latin",
+ "row_ids": [
+  "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840--catechesis-palatina-1563-german-and-latin"
+ ],
+ "work_lines": [
+  30305,
+  35405
+ ],
+ "in_brief": "A question-and-answer teaching book issued in 1563 for the churches and schools of the Palatinate by order of the Elector Frederick III. It moves from human misery to deliverance and then gratitude. The German printed here is the third 1563 edition; the Latin comes from a 1584 edition. The Latin scan is mostly readable; the German is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Frederick III says he charged his theologians and chief church overseers to write a catechism of Christian religion from God's word, in German and Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32947,
+     "words": "rum cura est commendata, negotium dedimus"
+    },
+    {
+     "line": 32948,
+     "words": "ligionis Christianae, ex verbo Dei, Germanice et Latine"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Niemeyer says Caspar Olevianus and Zacharias Ursinus wrote it at Frederick III's command, and a synod of church inspectors and superintendents at Heidelberg approved it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2871,
+     "words": "Casparo Oleviano, Calvini discipulo, et a Zacharia Ursino"
+    },
+    {
+     "line": 2873,
+     "words": "intendentium, quae Heidelbergae habita est, probata"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The German title page gives Heidelberg, printed by Johann Mayer, 1563. Schaff notes that the Elector's preface is dated 19 January 1563.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30322,
+     "words": "burd) Sobannem SUtayer. 1563."
+    },
+    {
+     "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+     "line": 1954,
+     "words": "Preface of the Elector, dated Tuesday, January 19, 1563"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface says it is meant for the young, and also gives preachers and schoolmasters a fixed form for teaching in churches and schools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32949,
+     "words": "quo in posterum non iuventuti solum"
+    },
+    {
+     "line": 32950,
+     "words": "etiam et ludimagistri 4), certam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says schools were neglected and there was no settled, agreed Christian instruction, so the young were taught badly, at each teacher's whim, or not at all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32928,
+     "words": "lacebant Scholae, tenera iuventus negligebatur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a catechism of questions and answers in three parts: human misery, deliverance, and gratitude.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33037,
+     "words": "PRIMA PARS. DE HOMINIS MISERIA."
+    },
+    {
+     "line": 33156,
+     "words": "SECUNDA PARS. DE LIBERATIONE"
+    },
+    {
+     "line": 34532,
+     "words": "TERTIA PARS. DE GRATITUDIN"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It teaches for the Palatine church and is printed here among Reformed confessions. Answer 80 says the Mass rests on denying Christ's one sacrifice and is an accursed idolatry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34400,
+     "words": "Quid interest inter Coenam Domini, et Missam Papisticam?"
+    },
+    {
+     "line": 34416,
+     "words": "et passionis Iesu Christi, et execranda idololatria."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It was issued in German and in Latin. Niemeyer says Joshua Lagus and Lambert Pithopoeus made the Latin version that year, approved for school use.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2907,
+     "words": "Eodem anno latina"
+    },
+    {
+     "line": 2908,
+     "words": "catechismi interpretatio, quam losua Lagus et Lambertus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Niemeyer says the first 1563 edition left out question 80 or cut it down, and the second and third added it in differing words. Schaff's later account says the first edition lacked it altogether.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2883,
+     "words": "coeha sacra et de missa catholicorum vel prorsus omissa vel"
+    },
+    {
+     "line": 2885,
+     "words": "tertia huius catechismi editiones publici iuris"
+    },
+    {
+     "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+     "line": 1975,
+     "words": "In the first edition this question was"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Niemeyer's 1840 Leipzig collection prints the German from the third 1563 edition. Its Latin is from a 1584 edition, with Bible references added and corrected from the 1585 Neustadt edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3127,
+     "words": "ex editione tertia anni"
+    },
+    {
+     "line": 3128,
+     "words": "latinum ex editione, quam. prodiisse supra diximus anno 1584."
+    },
+    {
+     "line": 3129,
+     "words": "correctis bibliorum locis ex editione Neostadiensi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In this scan the German Fraktur is badly garbled, and the Latin has smaller errors. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30321,
+     "words": "Gebrudt in ber Gfurfürftlid)en"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Müller's 1903 edition says Ursinus's own earlier theological summary and two catechisms were its groundwork, and that Luther's catechism and nearly all the existing Reformed ones were also used.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 2922,
+     "words": "Als Vorarbeiten erweisen sich des Ursinus"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 2934,
+     "words": "Benützt wurde neben Luthers Katechismus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Niemeyer reports a later quarrel in the Palatinate over the catechism, above all question 80. He quotes a 1720 decree allowing the book again if the gloss on question 80 was left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3040,
+     "words": "imprimis vero de quaestione 80. gestum"
+    },
+    {
+     "line": 3043,
+     "words": "electoris promulgatum die XVI. Maii anni 1720."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and prefaces, lines 30305-30345 and 32866-32985: Heidelberg is named as the place of printing; where it was drafted was not looked for further"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Elector's preface: why a catechism was made",
+   "ref": "Preface (Latin)",
+   "lines": [
+    32866,
+    32985
+   ],
+   "anchor": {
+    "line": 32928,
+    "words": "lacebant Scholae, tenera iuventus negligebatur"
+   },
+   "speaker": "Frederick III, Elector Palatine",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "The prince's reasons: neglected schools and unsettled teaching, his duty to lead subjects to know God, and the order to teach this book diligently.",
+   "limit": "A ruler's official account of his own measure."
+  },
+  {
+   "id": "p2",
+   "label": "The one comfort in life and death",
+   "ref": "Questions 1-2",
+   "lines": [
+    32988,
+    33036
+   ],
+   "anchor": {
+    "line": 32992,
+    "words": "Quae est unica tua consolatio ín vita et in morte?"
+   },
+   "speaker": "The catechism, answered in the first person",
+   "questions": [
+    "C4.S4",
+    "C12.S7"
+   ],
+   "establishes": "The opening answer: belonging to Christ, who paid for sins and keeps the believer, and the three things one must know to live and die in that comfort.",
+   "limit": "A set answer for learners, stating the church's teaching; not a personal testimony."
+  },
+  {
+   "id": "p3",
+   "label": "God the Father and providence",
+   "ref": "Questions 26-28",
+   "lines": [
+    33397,
+    33475
+   ],
+   "anchor": {
+    "line": 33441,
+    "words": "Quid est providentia Dei?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Rain and drought, health and sickness, riches and poverty come not by chance but by God's fatherly will. He turns evils to the believer's good, which calls for patience in trouble and thanks in prosperity.",
+   "limit": "Teaching to be learned. It does not argue through objections from suffering."
+  },
+  {
+   "id": "p4",
+   "label": "Righteous before God by faith alone",
+   "ref": "Questions 59-64",
+   "lines": [
+    33995,
+    34080
+   ],
+   "anchor": {
+    "line": 34008,
+    "words": "Quomodo iustus es coram Deo?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Christ's righteousness is counted to the believer by faith alone; good works cannot be any part of it, yet faith must bear fruit.",
+   "limit": "The catechism's set answers, in a Latin text taken from a 1584 edition."
+  },
+  {
+   "id": "p5",
+   "label": "Sacraments, baptism and infants",
+   "ref": "Questions 65-74",
+   "lines": [
+    34081,
+    34263
+   ],
+   "anchor": {
+    "line": 34248,
+    "words": "Suntne etiam infantes baptizandi ?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Sacraments are signs and seals of the gospel; water does not itself wash away sin; infants belong to God's covenant and are to be baptized.",
+   "limit": "The church's teaching answer; the scripture proofs are listed, not argued."
+  },
+  {
+   "id": "p6",
+   "label": "The Supper and how it differs from the Mass",
+   "ref": "Questions 75-80",
+   "lines": [
+    34264,
+    34426
+   ],
+   "anchor": {
+    "line": 34400,
+    "words": "Quid interest inter Coenam Domini, et Missam Papisticam?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bread and wine do not become Christ's body and blood, yet by the Spirit believers truly share in them; the Mass is rejected as denying his one sacrifice.",
+   "limit": "Question 80 is polemic against Rome and was not in this form in the first edition, according to Niemeyer."
+  },
+  {
+   "id": "p7",
+   "label": "Who comes to the table, and church discipline",
+   "ref": "Questions 81-85",
+   "lines": [
+    34427,
+    34531
+   ],
+   "anchor": {
+    "line": 34428,
+    "words": "Quibus accedendum est, ad mensam Domini?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The table is for the repentant; the openly unbelieving are kept back; preaching and discipline, after repeated warning, open and close the kingdom.",
+   "limit": "A rule as taught, not a report of how discipline was carried out."
+  },
+  {
+   "id": "p8",
+   "label": "Images of God and in churches",
+   "ref": "Questions 96-98",
+   "lines": [
+    34780,
+    34830
+   ],
+   "anchor": {
+    "line": 34818,
+    "words": "Minime: .neque enim decet nos sapientiores esse Deo"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "God must not be pictured, and images are not allowed in churches even as books for the unlearned; the living preaching of the word teaches.",
+   "limit": "One church's ruling in a dispute; it gives the opposing case only as a question."
+  }
+ ]
+}

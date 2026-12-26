@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "synod-of-dort-articles-with-history-of-events-scot/the-preface-of-the-synod-of-dort-to-the-reformed-churches-th",
+ "file": "synod-of-dort_articles-with-history-of-events_scott1831.txt",
+ "title": "The Synod of Dort's preface and history of the controversy",
+ "row_ids": [
+  "synod-of-dort_articles-with-history-of-events_scott1831--the-preface-of-the-synod-of-dort-to-the-reformed-churches"
+ ],
+ "work_lines": [
+  703,
+  4965
+ ],
+ "in_brief": "The Synod of Dort's own history of how the quarrel with Arminius and the Remonstrants grew until the Synod met, with its preface to the canons. It speaks for the winning side. Thomas Scott's English translation from the Latin carries his introduction and notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A history of the Dutch quarrel up to the Synod's opening, prefixed to its Acts as a preface, followed here by the preface to the canons and Scott's remarks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1001,
+     "words": "seemed  good  to  prefix,  in  the  place  of  a  preface"
+    },
+    {
+     "line": 4474,
+     "words": "was  begun  in  the  name  of  the  Lord,  on  the  13th  day"
+    },
+    {
+     "line": 4751,
+     "words": "On  this  preface,  I  would  make  a  few  remarks"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It takes material from a brief narrative of dealings with the Remonstrants which the national Synod at times directed, especially the South Holland deputies, to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 998,
+     "words": "sometimes  enjoined,  especially  on  the"
+    },
+    {
+     "line": 999,
+     "words": "deputies  of  the  South  Holland  churches,  to  write  a  brief"
+    },
+    {
+     "line": 1001,
+     "words": "from  it,  (that"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The States General ordered the Synod's acts printed because many wished to know what was done, and the Remonstrants were expected to publish accounts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 986,
+     "words": "that  they  themselves,  in  order  to  veil  their"
+    },
+    {
+     "line": 989,
+     "words": "States  General,  that  the  acts  also"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed especially to foreign Reformed churches, so that they might know how the controversies began and why the States General called the Synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1003,
+     "words": "the  foreign  churches  especially,  might  for  once  know"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "It was written after the Synod's canons had appeared, which it calls the previous summer; the heading of the canons gives their publication as 5 May 1619.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 970,
+     "words": "In  the  course  of  the  last  summer"
+    },
+    {
+     "line": 4602,
+     "words": "Published  on  the  fifth  of  May"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It tells the quarrel from the side of the Remonstrants' opponents: Arminius appears as a man pleased only by novelty, who attacked received Reformed doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1060,
+     "words": "whom  nothing  pleased  except  that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The Remonstrants' positions and motives are reported by their opponents, who call their Remonstrance unfaithful and slanderous. It is not their own account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2439,
+     "words": "unfaithfully,  {mala  fide,)  and  not  without  open  and  atrocious"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The introduction and footnotes are Thomas Scott's, not the Synod's. He judges the history authentic and fair, though he allows faults on both sides, unequally shared.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 781,
+     "words": "every  internal  evidence  of  authenticity"
+    },
+    {
+     "line": 926,
+     "words": "faults  on  both  sides,  in  this  vehement  contest"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Scott translated from the Latin, keeping close to literal wording; his parentheses sometimes give the Latin word and sometimes add a word not in it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 937,
+     "words": "self  more  closely  to  literal  translation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is the 1831 Utica printing of Scott's translation, whose preface is dated 15 March 1818. It is scanned text with page heads mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 700,
+     "words": "MARCH  15, 1818."
+    },
+    {
+     "line": 3,
+     "words": "Utica: William Williams"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The narrative says King James's ambassador, Dudley Carleton, urged the States General toward a national synod, and that theologians of foreign Reformed churches were invited.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4020,
+     "words": "by  a  very  weighty  and  prudent  speech,  had  earnestly  stirred"
+    },
+    {
+     "line": 4057,
+     "words": "to  invite,  from  all  the  reformed  churches  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Scott says the history was drawn up and published by the authority of the States General and the Prince of Orange, as well as the Synod's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 720,
+     "words": "published  by  the  authority  and  with  the  sanction  of  the  States"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Scott notes that printing or selling any other account in Latin, Dutch or French was strictly forbidden in the provinces for seven years without special licence. He calls this impolitic, if not unjustifiable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 791,
+     "words": "hibition of  printing  or  vending  any  other  account"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a stated place of writing: the history's opening, lines 967-1015, its close, lines 4460-4530, and the preface to the canons, lines 4605-4747"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "a named writer of the history: its opening, lines 967-1015, and its close, lines 4460-4530"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Arminius is admitted to teach at Leiden on conditions",
+   "ref": "History, pages 9-10",
+   "lines": [
+    1087,
+    1146
+   ],
+   "anchor": {
+    "line": 1128,
+    "words": "this  condition,  that  a  conference  having  been  first  held"
+   },
+   "speaker": "The Synod's narrative",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Despite objections from church deputies, Arminius got the chair after a conference in which he rejected Pelagian doctrines and promised to teach nothing against received doctrine.",
+   "limit": "His opponents' telling of his promise, used to show he later broke it. Scott's footnotes sit among these lines."
+  },
+  {
+   "id": "p2",
+   "label": "The Remonstrance and the break among pastors",
+   "ref": "History, pages 35-36",
+   "lines": [
+    2383,
+    2470
+   ],
+   "anchor": {
+    "line": 2430,
+    "words": "as  they  called  it,  the  Remonstrance"
+   },
+   "speaker": "The Synod's narrative",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The account says pastors who followed Arminius met without authority, formed a separate body and petitioned the States of Holland for protection from church censure.",
+   "limit": "The charge of schism and slander is the opponents'. The lines name predestination and perseverance as the topics but do not set out either side's teaching."
+  },
+  {
+   "id": "p3",
+   "label": "Mutual toleration or a national synod",
+   "ref": "History, page 46",
+   "lines": [
+    2955,
+    2983
+   ],
+   "anchor": {
+    "line": 2964,
+    "words": "concord  could  be  entered  on,  than  a  mutual  toleration"
+   },
+   "speaker": "The Synod's narrative",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Asked how to settle the five articles, the Remonstrants proposed that each side teach freely. The other pastors asked for a national synod to judge by God's word and the Reformed churches' common judgment.",
+   "limit": "One side's summary of both proposals. Scott's footnote argues against the toleration proposed."
+  },
+  {
+   "id": "p4",
+   "label": "Congregations split over their pastors",
+   "ref": "History, pages 47-49",
+   "lines": [
+    3018,
+    3125
+   ],
+   "anchor": {
+    "line": 3041,
+    "words": "disgraces,  and  injuries  on  that  account.  And  these  were"
+   },
+   "speaker": "The Synod's narrative",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "It says Remonstrants forced pastors on unwilling churches, so members worshipped elsewhere or apart, first at Alkmaar and Rotterdam, and suffered for it.",
+   "limit": "Partisan account of who began the persecution. Its charges against named pastors' lives are not tested here."
+  },
+  {
+   "id": "p5",
+   "label": "Cities raise soldiers and the States General call the Synod",
+   "ref": "History, pages 65-67",
+   "lines": [
+    3962,
+    4066
+   ],
+   "anchor": {
+    "line": 3987,
+    "words": "decreed  to  levy  soldiers"
+   },
+   "speaker": "The Synod's narrative",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Some city rulers, defending each province's right to decide religion, raised troops; the States General then decreed a national synod and invited foreign theologians.",
+   "limit": "The narrative blames the Remonstrants and warns of civil war. It is the victorious government's explanation."
+  },
+  {
+   "id": "p6",
+   "label": "Who has authority: province, nation or general council",
+   "ref": "History, pages 67-68",
+   "lines": [
+    4067,
+    4118
+   ],
+   "anchor": {
+    "line": 4108,
+    "words": "the  Illustrious  and  most  powerful  the  States  General,  would"
+   },
+   "speaker": "The Synod's narrative",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The Remonstrants asked for a provincial synod, then a general council. The reply: this national synod would be as good as general, and they might appeal later if they obeyed it meanwhile.",
+   "limit": "The argument of those who called the Synod, with the other side's requests described as evasions."
+  },
+  {
+   "id": "p7",
+   "label": "Provincial synods remove pastors before the national one",
+   "ref": "History, pages 72-74",
+   "lines": [
+    4342,
+    4418
+   ],
+   "anchor": {
+    "line": 4416,
+    "words": "marked  no  one  with  any  censure  because  of  the  opinion  of"
+   },
+   "speaker": "The Synod's narrative",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "In South Holland pastors were cited and removed or suspended for vocation, doctrine or life, while the five articles were reserved to the national Synod.",
+   "limit": "The claim that no one was censured for the five articles is the authors' own defence."
+  },
+  {
+   "id": "p8",
+   "label": "The preface to the canons: Scripture alone as rule",
+   "ref": "Judgment of the Synod, preface",
+   "lines": [
+    4605,
+    4747
+   ],
+   "anchor": {
+    "line": 4711,
+    "words": "the  Holy  Scriptures  alone  as  the  rule  of  judgment"
+   },
+   "speaker": "The national Synod",
+   "questions": [
+    "C6.S3",
+    "C5.S1d"
+   ],
+   "establishes": "The Synod says it swore to judge by Scripture alone, and that when the cited Remonstrants refused its terms it examined their writings instead.",
+   "limit": "The judges' account of the procedure. It does not give the Remonstrants' reasons for refusing."
+  }
+ ]
+}

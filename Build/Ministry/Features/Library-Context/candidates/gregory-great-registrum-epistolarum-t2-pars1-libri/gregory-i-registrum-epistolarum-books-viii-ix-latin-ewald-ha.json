@@ -1,0 +1,516 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-registrum-epistolarum-t2-pars1-libri/gregory-i-registrum-epistolarum-books-viii-ix-latin-ewald-ha",
+ "file": "gregory-great_registrum-epistolarum-t2-pars1-libri-8-9-lat_ewald-hartmann1893.txt",
+ "title": "Gregory the Great's Register of Letters, Books VIII and IX (Latin)",
+ "row_ids": [
+  "gregory-great_registrum-epistolarum-t2-pars1-libri-8-9-lat_ewald-hartmann1893--registrum-epistolarum-books-viii-ix-latin"
+ ],
+ "work_lines": [
+  158,
+  16295
+ ],
+ "in_brief": "Latin official letters of Gregory, bishop of Rome, from 597 to 599 by the editors' dating, with one letter to him from King Reccared that some scholars called false. They deal with church property, burial fees, seized synagogues, idol worship, images and bishops' conduct. The text is a rough scan with footnotes mixed in and seems to lack pages; check quotations against the page image.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening heading calls these letters from the register of lord Gregory, and the letters run under his name. One printed among them is instead written to him, by King Reccared of the Goths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "EPISTOLAE EX REGISTRO"
+    },
+    {
+     "line": 178,
+     "words": "GREG0RIU8 PETRO EPI800PO 00R8ICAE"
+    },
+    {
+     "line": 15299,
+     "words": "AD BEATUM GREGORtUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "These are working official letters from Books VIII and IX of Gregory's Register: instructions, rulings, commendations, replies and pastoral counsel.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "EPISTOLAE EX REGISTRO"
+    },
+    {
+     "line": 134,
+     "words": "LIBRI VIII— IX."
+    },
+    {
+     "line": 13484,
+     "words": "vobis ordinavimus sacerdotem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Addressees include bishops, such as Antioch's and Sardinia's, the Frankish queen Brunichild, the Lombard king Agilulf, church agents and lay people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "GREG0RIU8 ANASTASIO EPI8C01'0"
+    },
+    {
+     "line": 386,
+     "words": "GREGORTUS BRUNIGILDAE REGINAE"
+    },
+    {
+     "line": 5311,
+     "words": "GREGORIUS AGILULPO REGI"
+    },
+    {
+     "line": 15740,
+     "words": "GREQ0RIU8 ITALICAE PATRICIAE"
+    },
+    {
+     "line": 3946,
+     "words": "GREGORIUS PANTINO DEFEN"
+    },
+    {
+     "line": 2251,
+     "words": "lANUARIO EPISCOPO SARDINIAE"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Each letter answers its own business, for example converting idol worshippers in Corsica, a burial charge, seized synagogues, images broken in Marseilles, or bishops' conduct in Gaul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "ad cultum idolorum"
+    },
+    {
+     "line": 2252,
+     "words": "Questa nobia est Nereida"
+    },
+    {
+     "line": 3948,
+     "words": "questi fuerunt synagogas"
+    },
+    {
+     "line": 13415,
+     "words": "quosdam iraaginum"
+    },
+    {
+     "line": 14209,
+     "words": "qnod in Qallianim"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editors of 1893 date the letters here from September 597 to August 599, under month headings for the first and second indictions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "facto addil. 597, Sept"
+    },
+    {
+     "line": 16229,
+     "words": "persistant\". 599, Aug"
+    },
+    {
+     "line": 16295,
+     "words": "EXPLICIT INDICTIO II"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Gregory writes as bishop of Rome, giving orders, rulings and advice from that office. Other parties are mostly heard only through him; Reccared's letter is an exception.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3474,
+     "words": "Cui ego^ respondi"
+    },
+    {
+     "line": 14075,
+     "words": "apostolicae sedis anctoritate sancita sunt"
+    },
+    {
+     "line": 15299,
+     "words": "AD BEATUM GREGORtUM"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letters are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 179,
+     "words": "Susceptia epiBtoliB"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the Monumenta Germaniae Historica edition (Berlin, 1893), volume II part I: Ludwig Hartmann edited it after Paul Ewald's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "POST PAVLI EWALDI OBITVM"
+    },
+    {
+     "line": 139,
+     "words": "LVDOVICVS M. HARTMANN"
+    },
+    {
+     "line": 145,
+     "words": "APVD WEIDMANNOS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Latin summaries above each letter, their dates and the footnotes are the modern editors' work, not Gregory's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "Gregorius I papa Petrutn"
+    },
+    {
+     "line": 136,
+     "words": "POST PAVLI EWALDI OBITVM"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The text is a second witness only: a rough scan with misread letters and footnotes mixed into the letters. Check any quotation against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only"
+    },
+    {
+     "line": 8,
+     "words": "nothing here is quotable until"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The scan seems to lack pages. The letter on the universal title opens mid-sentence, and the answer to Secundinus on unbaptised infants stops soon after the question.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1744,
+     "words": "tantie miraculis vel ipse vel hi"
+    },
+    {
+     "line": 10070,
+     "words": "caritas sciat, quia de origine animae"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors say the letter to Secundinus survives in a genuine form and an enlarged one. They treat the passages on the lapsed and on images as additions, and print them beneath the letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9759,
+     "words": "farma genuina in B et C"
+    },
+    {
+     "line": 9775,
+     "words": "additamentum de lapsis et additamentum de imaginibus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The held English selection gives the Eulogius letter on the English baptisms and the universal title, with its opening, as Book VIII, Epistle XXX.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48126,
+     "words": "To Eulogius, Bishop of Alexandria",
+     "file": "npnf212_leo-great-gregory-great.xml"
+    },
+    {
+     "line": 48168,
+     "words": "first indiction, more than ten thousand Angli",
+     "file": "npnf212_leo-great-gregory-great.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Gregory says Jews may do in synagogues only what law allows, but must suffer no injustice. He orders payment for synagogues seized at Palermo, yet bars Jewish traders from keeping Christian slaves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3960,
+     "words": "dare pretium debeat"
+    },
+    {
+     "line": 3964,
+     "words": "quam lege decretum est"
+    },
+    {
+     "line": 6858,
+     "words": "transacto hoc dierum numero nullum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Reccared's letter to Gregory is disputed. The editor reports that Gams called it false and Mommsen agreed, thinking it made up from Gregory's next letter; he himself thinks it badly preserved and corrupt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15336,
+     "words": "contendil hanc epittiilam falaam esse"
+    },
+    {
+     "line": 15337,
+     "words": "credo et hanc ep. male"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The edition's preface says the Lateran register was excerpted under Pope Hadrian (772-795). That collection has 686 letters; two smaller collections survive beside it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "primi Hadriani papae temporibus",
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt"
+    },
+    {
+     "line": 268,
+     "words": "686  epistulas  exhibent",
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt"
+    },
+    {
+     "line": 748,
+     "words": "Tertia classis codicum Gregorianorum",
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a stated place of writing for the letters: title pages and opening, lines 120-200, and the letters cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "English baptisms, and refusing the title universal pope",
+   "ref": "VIII, 29 (to the bishop of Alexandria)",
+   "lines": [
+    1742,
+    1794
+   ],
+   "anchor": {
+    "line": 1773,
+    "words": "verbum universalem mc papam diccntes"
+   },
+   "speaker": "Gregory, writing to Eulogius of Alexandria",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He reports over ten thousand English baptised at Christmas and asks not to be called universal pope, since that takes honour from his brother bishops.",
+   "limit": "Gregory's own stance in one letter; the baptism figure is what was reported to him. The opening is not in this scan."
+  },
+  {
+   "id": "p2",
+   "label": "Defending Roman worship customs against copying Constantinople",
+   "ref": "IX, 26 (to John of Syracuse)",
+   "lines": [
+    3455,
+    3542
+   ],
+   "anchor": {
+    "line": 3493,
+    "words": "OratioDem vero Dominicam idcirco mox post precem dicimus"
+   },
+   "speaker": "Gregory, writing to John, bishop of Syracuse",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C7.S8"
+   ],
+   "establishes": "He answers critics on the alleluia, subdeacons' dress, the Kyrie and the Lord's Prayer after the canon, explaining how each differs from Greek practice or where it came from.",
+   "limit": "Gregory defending his own changes; his history of the customs is his account. The last part is badly garbled in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Keep pictures in churches, but do not adore them",
+   "ref": "IX, 208 (to Serenus of Marseilles)",
+   "lines": [
+    13398,
+    13423
+   ],
+   "anchor": {
+    "line": 13418,
+    "words": "Idcirco enim pictura in ecclesiis adbibetur"
+   },
+   "speaker": "Gregory, writing to Serenus, bishop of Marseilles",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He praises zeal against adoring anything made by hand but says the images should not have been broken: pictures let the unlettered read on walls.",
+   "limit": "One bishop's ruling to another, giving Gregory's account of what Serenus did and why."
+  },
+  {
+   "id": "p4",
+   "label": "Synagogues seized and consecrated at Palermo",
+   "ref": "IX, 38 (to Fantinus, church agent)",
+   "lines": [
+    3934,
+    3971
+   ],
+   "anchor": {
+    "line": 3956,
+    "words": "quia quod semeP consecratum est ludaeis non valet ultro"
+   },
+   "speaker": "Gregory, writing to the defensor Fantinus",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "A bishop had taken and consecrated synagogues without good cause. Gregory rules they cannot now be handed back, so the bishop must pay their value and return books or ornaments clearly taken.",
+   "limit": "One local case, from Gregory's side. The same letter says Jews should have no freedom in synagogues beyond what law allows."
+  },
+  {
+   "id": "p5",
+   "label": "Persuasion, then beatings or confinement, for idol worshippers",
+   "ref": "IX, 204 (to Januarius of Cagliari)",
+   "lines": [
+    13136,
+    13258
+   ],
+   "anchor": {
+    "line": 13207,
+    "words": "eervi eunt, verberibue cniciadbusque"
+   },
+   "speaker": "Gregory, writing to Januarius, bishop in Sardinia",
+   "questions": [
+    "C9.S5",
+    "C8.S3",
+    "C13.S6"
+   ],
+   "establishes": "Against idol worshippers and soothsayers he asks preaching and persuasion; those unmoved, if slaves, are to be beaten and tormented, if free, confined to penance.",
+   "limit": "An instruction to one bishop for one island. It shows what Gregory urged, not what was carried out."
+  },
+  {
+   "id": "p6",
+   "label": "Against buying orders and sudden promotion of laymen",
+   "ref": "IX, 218 (to four bishops of Gaul)",
+   "lines": [
+    14142,
+    14512
+   ],
+   "anchor": {
+    "line": 14506,
+    "words": "ut nullus pro adipiscendia ecclesiasticiB ordinibus"
+   },
+   "speaker": "Gregory, writing to Syagrius, Etherius, Vergilius and Desiderius",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "He asks them to hold a council against buying ordination, sudden promotion of laymen and clergy sharing homes with women the canons bar, and to meet yearly.",
+   "limit": "Gregory's demands on reports reaching him; they do not show what the council did."
+  },
+  {
+   "id": "p7",
+   "label": "Gout, plague and the end of the world",
+   "ref": "IX, 232 (to Italica and Venantius)",
+   "lines": [
+    15726,
+    15801
+   ],
+   "anchor": {
+    "line": 15794,
+    "words": "adpropinquante fine mundi generalem percussionem"
+   },
+   "speaker": "Gregory, writing to the patrician Italica and to Venantius",
+   "questions": [
+    "C12.S4",
+    "C3.S8"
+   ],
+   "establishes": "He tells of eleven months mostly bedridden with gout, fevers and deaths around Rome and abroad, and urges care of souls as the world's end nears.",
+   "limit": "One sick bishop's pastoral letter to two people he knows; the news of other places is what reached him."
+  },
+  {
+   "id": "p8",
+   "label": "A bishop should not charge for a burial",
+   "ref": "VIII, 35 (to Januarius of Cagliari)",
+   "lines": [
+    2240,
+    2262
+   ],
+   "anchor": {
+    "line": 2255,
+    "words": "pretium de terra concessa putredini quaerere"
+   },
+   "speaker": "Gregory, writing to Januarius, bishop in Sardinia",
+   "questions": [
+    "C10.S6",
+    "C12.S5"
+   ],
+   "establishes": "A woman complains she is asked three solidi to bury her daughter. Gregory says, if true, seeking profit from another's grief is far from a priest's office.",
+   "limit": "Rests on her complaint, which Gregory states conditionally. The letter's end is not in this scan."
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "theophilus-ad-autolycum-grc-lat-otto1861/theophilus-to-autolycus",
+ "file": "theophilus_ad-autolycum-grc-lat_otto1861.txt",
+ "title": "Theophilus to Autolycus, three books (Otto's Latin translation)",
+ "row_ids": [
+  "theophilus_ad-autolycum-grc-lat_otto1861--theophilus-to-autolycus"
+ ],
+ "work_lines": [
+  3782,
+  27846
+ ],
+ "in_brief": "Three books in which Theophilus, who says he once did not believe the dead would be raised, answers Autolycus. Autolycus had challenged him to show his God and thought Christian scriptures recent. Here only Otto's Latin translation is readable, not the Greek.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Book III opens as a letter from Theophilus to Autolycus, naming the writer in its greeting. The scan slightly damages his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20355,
+     "words": "Autolyco salutem. Quoniam scriptores amant"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Eusebius calls Theophilus bishop of Antioch. The 1890 translator of Eusebius says only Eusebius's word supports this, but sees no good ground for doubting it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25228,
+     "words": "whom we have mentioned as bishop of",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 25170,
+     "words": "bishop of Antioch (his extant works do not mention the fact",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 25171,
+     "words": "those who quote from his writings), but there is no good ground",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The writer says he once did not believe the dead would be raised. Closer thought, and meeting the prophets' scriptures, persuaded him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7052,
+     "words": "non credebam hoo futurum, sed nuno credo postquam ea"
+    },
+    {
+     "line": 7053,
+     "words": "simul etiam quod in sacras. scripturas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The writer says the Tigris and Euphrates are close to \"our regions\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13961,
+     "words": "Reliqui autem duo fluvii, qui Tigris et"
+    },
+    {
+     "line": 13963,
+     "words": "nostris regionibus vicini"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Book III counts years to the death of Aurelius Verus. Otto takes him as Marcus Aurelius, dating it 181 and Books I-II 180. A held English note means the Verus who died in 169.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27311,
+     "words": "usque ad mortem imperatoris Aurelii Veri anni 741"
+    },
+    {
+     "line": 250,
+     "words": "modi non recenset, hunc patet librum paullo post"
+    },
+    {
+     "line": 252,
+     "words": "h. e. anno 181; duo libri priores tempori proxime"
+    },
+    {
+     "line": 27129,
+     "words": "rus, Marci Aurelii Antonini"
+    },
+    {
+     "line": 27134,
+     "words": "ipse Marcus Aurelius"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11079,
+     "words": "As Verus died"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The books are addressed to Autolycus, whom the writer calls friend. Autolycus honours gods of stone and wood and speaks of the Christian name as a bad one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3789,
+     "words": "Quoniam igitur, amice,"
+    },
+    {
+     "line": 3967,
+     "words": "venditans deos tuos lapide"
+    },
+    {
+     "line": 3970,
+     "words": "meque praeterea Christianum dicis quasi malum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Autolycus had challenged the writer to show him his God. Book II follows an earlier conversation, after which Autolycus urged him to explain further.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7186,
+     "words": "Quoniam adiecisti, amice"
+    },
+    {
+     "line": 7291,
+     "words": "Quun ante hos dies sermonem inter nos haberemus"
+    },
+    {
+     "line": 7298,
+     "words": "adhortatus es, quamvis imperitus sim dicendi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Book III was written because Autolycus still thought Christian teaching foolish and its scriptures recent. The writer sets out to show their antiquity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20361,
+     "words": "ctrinam veritatis, recentes admodum esse scripturas nostras"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "This is a defence of Christian faith in three books. Otto judges that they were written and sent one at a time, close together, and only later joined into one work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "dierunt, sed singulatim eodem ordine quo nunc ha"
+    },
+    {
+     "line": 233,
+     "words": "vero, tamquam ad idem spectantes argumentum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Book III reports charges of shared wives, incest and eating human flesh made against Christians. These are accusers' words, which the writer calls false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20982,
+     "words": "linguis falso nos incusantibus"
+    },
+    {
+     "line": 20983,
+     "words": "quippe dicentibus communes omnium"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Theophilus wrote in Greek. In this file the Greek is scan noise; only Otto's Latin translation and notes are readable. An English translation is held in the Ante-Nicene Fathers volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "Textus librorum Theophili Antiocheni"
+    },
+    {
+     "line": 6,
+     "words": "the Greek layer is Latin-letter noise, so this is not a Greek witness"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 7740,
+     "words": "Theophilus to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Otto's edition (Jena, 1861) has a Greek text, critical and explanatory notes, and a Latin translation: Maran's, which Otto says he corrected in countless places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "Versio est Maraniana, sed innumeris locis a"
+    },
+    {
+     "line": 3,
+     "words": "Publisher: Jena: prostat apud Frider. Mauke, 1861"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Otto knew three manuscripts. He rates an eleventh-century Venice copy best; the Paris copy has only Book III.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 506,
+     "words": "Reperiuntur hodie, ut investigando cognovi, tres"
+    },
+    {
+     "line": 508,
+     "words": "quorum primus, Venetiis servatus, potiores"
+    },
+    {
+     "line": 545,
+     "words": "culo undecimo scriptus, loco septimo fol. 160b"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The writer refers to another book of his that traced genealogies; Otto calls it lost. The 1890 translator of Eusebius thinks it a work on history. Otto takes the \"first book\" on histories as Genesis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16438,
+     "words": "jam facta est expositio in"
+    },
+    {
+     "line": 16440,
+     "words": "primo libro de historiis agente"
+    },
+    {
+     "line": 25222,
+     "words": "of his <i>ad Autol.</i> we learn that Theophilus had written also a",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 15312,
+     "words": "H. e. in alio"
+    },
+    {
+     "line": 16477,
+     "words": "bro de historiis exponente h. e."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The volume prints Latin Gospel commentaries under Theophilus's name. Otto judges a later Latin writer compiled them. The 1890 translator of Eusebius agrees, though he reports Zahn defended them as genuine, with large interpolations.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "die, sed latine tantum, sub Theophili nostri no"
+    },
+    {
+     "line": 305,
+     "words": "scriptore latino"
+    },
+    {
+     "line": 25201,
+     "words": "still maintains that the Commentary is a genuine work of Theophilus",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 25202,
+     "words": "with large interpolations",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan repeats some page runs, including the opening of Book I. A passage met twice here is one text, not two witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2576,
+     "words": "qui mentem gerunt corruptam; veritatis autem amator"
+    },
+    {
+     "line": 3787,
+     "words": "qui mentem gerunt corruptam; veritatis autem amator"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Show me your God: seeing God needs clear eyes",
+   "ref": "Book I, ch. 1-2",
+   "lines": [
+    3782,
+    4306
+   ],
+   "anchor": {
+    "line": 3980,
+    "words": "Ostende mihi deum tuum"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C2.S6",
+    "C2.S1"
+   ],
+   "establishes": "To the demand 'Show me your God', the writer answers that God is seen by those whose soul's eyes are open, and that sins cloud them.",
+   "limit": "One apologist's answer to one challenger, read in Otto's Latin. Greek and Latin notes are mixed into these lines."
+  },
+  {
+   "id": "p2",
+   "label": "Raising the dead, and how the writer came to believe it",
+   "ref": "Book I, ch. 13-14",
+   "lines": [
+    6617,
+    7189
+   ],
+   "anchor": {
+    "line": 7052,
+    "words": "non credebam hoo futurum, sed nuno credo"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C3.S6",
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Nature's renewals are offered as signs that God can raise the dead. The writer says he once did not believe this. He warns of eternal punishment for unbelief and promises eternal life.",
+   "limit": "Theophilus's own argument and warning to Autolycus. It shows what he urged, not what all Christians then held."
+  },
+  {
+   "id": "p3",
+   "label": "Honour the emperor, but do not worship him",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    6286,
+    6603
+   ],
+   "anchor": {
+    "line": 6449,
+    "words": "Regem autem cole diligendo eum"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The emperor is a man appointed by God to judge justly. He is to be honoured, obeyed and prayed for, but only God is worshipped.",
+   "limit": "A statement of principle in a defence written to a non-Christian; it does not show how Christians behaved in any trial."
+  },
+  {
+   "id": "p4",
+   "label": "God made all from nothing through his Word",
+   "ref": "Book II, ch. 9-10",
+   "lines": [
+    9949,
+    10468
+   ],
+   "anchor": {
+    "line": 10131,
+    "words": "10. Ac primum quidem summo consensu docuerunt deum"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "The prophets, inspired by God, taught that God made everything from nothing. He had his Word within himself, brought it forth before all things, and made everything through it.",
+   "limit": "Theophilus's reading of Genesis and the prophets, early language about the Word. Otto says it fits neither the Arian nor the Nicene position, so do not read later council wording into it."
+  },
+  {
+   "id": "p5",
+   "label": "Three days as an image of the triad",
+   "ref": "Book II, ch. 15",
+   "lines": [
+    11717,
+    11885
+   ],
+   "anchor": {
+    "line": 11865,
+    "words": "imago sunt triadis, dei et logi"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "The three days before the lights are called an image of the triad: God, his Word and his Wisdom. The fourth day answers to man, who needs light.",
+   "limit": "A passing figure within a reading of the creation days, in Latin translation, not a worked-out doctrine. Otto's note says \"triad\" first appears among the Fathers here, and takes Wisdom as the Holy Spirit."
+  },
+  {
+   "id": "p6",
+   "label": "Adam made able to go either way",
+   "ref": "Book II, ch. 25-27",
+   "lines": [
+    14109,
+    15033
+   ],
+   "anchor": {
+    "line": 14835,
+    "words": "Liberum enim et sui iuris fecit deus hominem"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C4.S3",
+    "C4.S2"
+   ],
+   "establishes": "Adam was made neither mortal nor immortal but capable of both. God made humanity free. Death came through Adam's disobedience, and whoever obeys God's commands can gain eternal life.",
+   "limit": "Theophilus's account of Genesis. It bears on free will and the fall; whether Adam's guilt itself is inherited is a further question these lines do not settle."
+  },
+  {
+   "id": "p7",
+   "label": "Accusations against Christians stated",
+   "ref": "Book III, ch. 1-4",
+   "lines": [
+    20355,
+    20998
+   ],
+   "anchor": {
+    "line": 20983,
+    "words": "quippe dicentibus communes omnium"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Autolycus gave credit to an old rumour that Christians share wives, commit incest and eat human flesh, and that their religion is new. The writer calls the charges false.",
+   "limit": "The charges are others' talk, reported by a defender. This shows what one Christian said was rumoured, not how widely.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "How Christians live, against the charges",
+   "ref": "Book III, ch. 15",
+   "lines": [
+    23023,
+    23290
+   ],
+   "anchor": {
+    "line": 23147,
+    "words": "diatorum lüdos spectare nobis liceat"
+   },
+   "speaker": "Theophilus, to Autolycus",
+   "questions": [
+    "C9.S1",
+    "C12.S1"
+   ],
+   "establishes": "Christians are not to watch gladiator fights or other shows. The writer lists their disciplines, including self-control and marriage to one spouse.",
+   "limit": "A defence's picture of Christian conduct, stating the rule. It does not show that every Christian kept it.",
+   "read_with": "p7"
+  }
+ ]
+}

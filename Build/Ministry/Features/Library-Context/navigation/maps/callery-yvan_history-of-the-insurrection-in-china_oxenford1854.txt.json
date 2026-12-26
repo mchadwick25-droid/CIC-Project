@@ -1,0 +1,22 @@
+{"file":"callery-yvan_history-of-the-insurrection-in-china_oxenford1854.txt","sha256":"5f2c8dc3a73298aa2766c7f8f3310c64433c108027fa9855b1cc28ae0bb5ad3a","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":88300,"covered":0.856,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":0.94,"median_words":3827,"ok":true}},"contents_lines":[[249,330],[13685,13721],[13740,13793],[14459,14495],[14759,14770]]},"sections":[
+["preface",1,"PREFACE.",130,239,634,1,"93e038505238"],
+["contents",1,"CONTENTS.",242,434,463,1,"2b8c5091e5d1"],
+["chapter1",1,"CHAPTER I. / The Emperor Tao-kouang — the last years of his reign.",437,1059,3881,0,"e92333c09c50"],
+["chapter2",1,"CHAPTER II. / Accession of the Emperor Hifen-foung.",1062,1329,1586,0,"499372dae332"],
+["chapter3",1,"CHAPTER III.",1332,1995,4228,0,"c7708fa8f5b7"],
+["chapter4",1,"CHAPTER IV.",1998,2528,3225,0,"9fb4ce38cc58"],
+["chapter5",1,"CHAPTER V.",2531,2949,2700,0,"ac6311d36158"],
+["chapter6",1,"CHAPTER VI.",2952,3612,4146,0,"f8148cc4e7a9"],
+["chapter7",1,"CHAPTER VII. / A crime — The sap^ues — Kouft'-Iiin.",3615,4167,3479,0,"8e52ffc75e59"],
+["chapter8",1,"CHAPTER VIII. / A sanguinary scene — Policy of the insurgents.",4170,4812,4126,0,"752899c1edc4"],
+["chapter9",1,"CHAPTER IX.",4815,5302,2988,0,"3d871737325a"],
+["chapter10",1,"CHAPTER X.",5305,5866,3566,0,"f1e2dd2c672a"],
+["chapter11",1,"CHAPTER XL",5869,6504,3911,2,"fd1df72404ac"],
+["chapter12",1,"CHAPTER XII.",6507,7187,4069,0,"fb423d7818c5"],
+["chapter13",1,"CHAPTER XIII.",7190,7777,3774,0,"13836039c59a"],
+["chapter14",1,"CHAPTER XIV.",7780,8578,5081,0,"4b2fdecb2325"],
+["chapter15",1,"CHAPTER XV. / Proclamation of the Empress— Disgrace of Siu.",8581,8943,2299,0,"a912e40f3f72"],
+["chapter16",1,"CHAPTER XVI.",8946,10109,7506,0,"960eba4c7530"],
+["chapter17",1,"CHAPTER XVII.",10112,12909,15056,0,"794b390fce07"],
+["appendix",1,"APPENDIX.",12912,14827,11420,1,"9193b030ca0e"]
+]}

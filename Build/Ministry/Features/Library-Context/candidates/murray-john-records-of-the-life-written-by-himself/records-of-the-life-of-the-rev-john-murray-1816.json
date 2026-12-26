@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "murray-john-records-of-the-life-written-by-himself/records-of-the-life-of-the-rev-john-murray-1816",
+ "file": "murray-john_records-of-the-life-written-by-himself_1816.txt",
+ "title": "Records of the Life of the Rev. John Murray, written by himself, with a friend's continuation",
+ "row_ids": [
+  "murray-john_records-of-the-life-written-by-himself_1816--records-of-the-life-of-the-rev-john-murray-1816"
+ ],
+ "work_lines": [
+  26,
+  11476
+ ],
+ "in_brief": "John Murray, an English-born preacher who held that Christ redeemed the whole human family, tells of his childhood, his change of belief in London and his early ministry in America. A friend carries the story to his death. Published in Boston in 1816, it is partisan testimony, and the held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page presents the Records as written by John Murray himself, followed by a brief continuation to his death by a friend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "WRITTEN  BY  HIMSELF."
+    },
+    {
+     "line": 57,
+     "words": "A  BRIEF  CONTINUATION,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The continuation's writer calls herself the Editor. The held file's header says the library catalogue names Judith Sargent Murray; the title page says only 'by a friend'.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8851,
+     "words": "Editor  fondly  calculating  upon  assistance,  which  she  believed"
+    },
+    {
+     "line": 2,
+     "words": "the host catalogue names Judith Sargent Murray"
+    },
+    {
+     "line": 60,
+     "words": "BY  A  FRIEND."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface is dated Boston, May 2, 1816, and the book was published there by Munroe and Francis in 1816.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "MAY  2,  1816."
+    },
+    {
+     "line": 3,
+     "words": "published by Munroe and Francis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Murray's pages were written at the earnest request of a close friend who shared his beliefs; he addresses that friend as he begins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "written  at  the  earnest  request  of  one"
+    },
+    {
+     "line": 245,
+     "words": "earnest  solicitations,  my  inestimable,  my  best  friend"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface says the pages were first meant for that one friend, and are now published at the request of those who valued Murray's message, and addressed to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "originally  designed only  for  the  eye  of  a  tender  and  beloved  friend."
+    },
+    {
+     "line": 161,
+     "words": "their  solicitations  that  they  are  sent  into  the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a religious life story: Murray's birth in England, his years in Ireland and London, his voyage to America and his preaching there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 271,
+     "words": "I  drew  my  first  breath"
+    },
+    {
+     "line": 186,
+     "words": "Arrival  in  England^  and  further  progress"
+    },
+    {
+     "line": 5253,
+     "words": "The  bereaved  man,  quitting  his  native  shores"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Chapter VII onward is the friend's work. She says Murray had not carried his narrative further and that she was left to finish it alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8850,
+     "words": "the  beloved  Preacher  had  continued  his  narrative."
+    },
+    {
+     "line": 8852,
+     "words": "pledged  herself  to  continue  the  sketch"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Murray writes as a preacher convinced that Christ died for everyone; the title page calls him senior pastor of Boston's Universalists. Preface and continuation are by admirers, so their praise is not neutral testimony.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4568,
+     "words": "any  testimony  in  divine"
+    },
+    {
+     "line": 44,
+     "words": "SENIOR  PASTOR  OF  THE  UNIVERSALISTS"
+    },
+    {
+     "line": 156,
+     "words": "inspired  Preacher"
+    },
+    {
+     "line": 10656,
+     "words": "we  feel  ourselves  inadequate  to  a  task  so  arduous"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The continuation draws on Murray's journal and letters and on minutes taken by a man who heard a Gloucester committee question him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8869,
+     "words": "journal  of  the  Preacher,  we  find  a  memorandum"
+    },
+    {
+     "line": 9121,
+     "words": "gentleman,  who  was  an  ear  witness  of  the  scene."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "earnest  solicitations,  my  inestimable"
+    },
+    {
+     "line": 8850,
+     "words": "beloved  Preacher  had  continued  his  narrative."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held file is uncorrected scan text of the 1816 Boston printing. Despite the header's praise, many lines are badly garbled, and Relly is sometimes read as Kelly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "nothing else altered, no OCR error corrected"
+    },
+    {
+     "line": 4345,
+     "words": "for  if  Kelly  were  right"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "After the text the file carries an advertisement for Murray's Letters and Sketches of Sermons and an 1881 newspaper cutting; neither belongs to the 1816 narrative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11482,
+     "words": "SKETCHES    OF   SERMONS."
+    },
+    {
+     "line": 11522,
+     "words": "OCTOBEK  27,  1881."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "For Murray's view of the Lord's Supper the continuation sends readers to his Letters and Sketches of Sermons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8950,
+     "words": "upon  the sacred  and  consolatory  ordinance  of  the  Lord's  Supper"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The friend says Murray often denied believing in 'universal salvation', since most people were not saved, yet firmly believed in 'universal redemption'. She says neglect of this distinction often brought him charges of evasion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11332,
+     "words": "did  not  believe  in  universal  salvation"
+    },
+    {
+     "line": 11339,
+     "words": "It  was  the  neglecting  to  distinguish  between"
+    },
+    {
+     "line": 11334,
+     "words": "Universal  Redemption"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Universalists differed among themselves. The friend quotes Murray's sharp rejection of Winchester's teaching, which he called purgatorial, and knows of only two living preachers in America exactly in agreement with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11387,
+     "words": "I  know  no  persons  further"
+    },
+    {
+     "line": 11444,
+     "words": "we  do  not  know  that  the  sentiments  of  any  Preacher"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "preface and opening of chapter I, lines 138-260, for when Murray wrote his own narrative"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A boyhood under fear of being a reprobate",
+   "ref": "Chapter I",
+   "lines": [
+    493,
+    543
+   ],
+   "anchor": {
+    "line": 532,
+    "words": "that  I  was  a  reprobate,  predestined"
+   },
+   "speaker": "Murray",
+   "questions": [
+    "C4.S3",
+    "C3.S1",
+    "C8.S7"
+   ],
+   "establishes": "He recalls a strict Calvinist upbringing: beatings joined with prayers, terror of never-ending misery, and a child's belief that he was a reprobate, predestined to eternal loss.",
+   "limit": "One man's memory of one home, written long after, by someone who had since come to believe otherwise."
+  },
+  {
+   "id": "p2",
+   "label": "How an argument against universal atonement persuaded him",
+   "ref": "Chapter IV",
+   "lines": [
+    4520,
+    4578
+   ],
+   "anchor": {
+    "line": 4548,
+    "words": "with  Mr.  Hitchins,  on  this  important  subject."
+   },
+   "speaker": "Murray, quoting his minister Mr. Hitchins",
+   "questions": [
+    "C4.S3",
+    "C3.S3"
+   ],
+   "establishes": "Reading Relly, Murray asks about election; Hitchins argues that if Christ died for all, all must be saved, to silence Arminians. Murray and his wife accept that conclusion.",
+   "limit": "Hitchins offers the argument against universal atonement; Murray turns it the other way. The scan is rough here.",
+   "read_with": "Read the chapter from line 4040, where he describes his earlier hatred of Relly."
+  },
+  {
+   "id": "p3",
+   "label": "Thomas Potter and the first sermon in America",
+   "ref": "Chapter V",
+   "lines": [
+    5662,
+    5965
+   ],
+   "anchor": {
+    "line": 5699,
+    "words": "The  moment  I  beheld  your  vessel  on  shore,"
+   },
+   "speaker": "Murray, with Potter's words reported",
+   "questions": [],
+   "establishes": "Potter, who had built a meeting-house and awaited a preacher, presses the stranded Murray to speak; Murray resists, takes the unchanged wind as his answer, and consents.",
+   "limit": "Murray's own telling of his calling, with speeches recalled long after; its providential reading is his."
+  },
+  {
+   "id": "p4",
+   "label": "Questioned on whether everyone will be saved",
+   "ref": "Chapter VI",
+   "lines": [
+    7915,
+    8000
+   ],
+   "anchor": {
+    "line": 7937,
+    "words": "Not  as  unbelievers;  they,  who"
+   },
+   "speaker": "Murray, Mr. Snow and members of Snow's church",
+   "questions": [
+    "C3.S3",
+    "C3.S7"
+   ],
+   "establishes": "Murray says Christ is Saviour of all, yet unbelievers are damned; he argues from Adam and Christ and that ministers already pray for all people to be taught of God.",
+   "limit": "A debate as Murray reports it. His opponents' replies are brief and chosen by him.",
+   "read_with": "Read lines 11328-11360, where the friend explains what he meant by 'saved' and 'damned'."
+  },
+  {
+   "id": "p5",
+   "label": "Stones through the window in Boston",
+   "ref": "Chapter VI, end",
+   "lines": [
+    8780,
+    8838
+   ],
+   "anchor": {
+    "line": 8797,
+    "words": "This  argument  is  solid,  and  weighty,"
+   },
+   "speaker": "Murray",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He tells of stones thrown while he preached, of religious people wanting the old punishment of heretics revived, and of his thanks for the religious liberty of America.",
+   "limit": "His own account of his opponents; what they wanted is as he describes it."
+  },
+  {
+   "id": "p6",
+   "label": "Gloucester Universalists' goods seized for the established minister",
+   "ref": "Continuation, Chapter VII",
+   "lines": [
+    9355,
+    9430
+   ],
+   "anchor": {
+    "line": 9377,
+    "words": "that  this  act  of  violence took  place."
+   },
+   "speaker": "The friend (the continuation's writer), quoting the Massachusetts declaration of rights and letters",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "In 1782, as she believes, an officer seized and sold members' goods to meet the established minister's demands. The church sued, and Murray, though reluctant, was urged to let the suit proceed in his name.",
+   "limit": "Told by a partisan of the Gloucester society; the minister's side is not given in these lines.",
+   "read_with": "Read on to line 9600: the friend reports the later trials and the final verdict for the Gloucester church in 1786."
+  },
+  {
+   "id": "p7",
+   "label": "Forming a Universalist convention, and Winchester",
+   "ref": "Continuation, Chapter VII",
+   "lines": [
+    9620,
+    9655
+   ],
+   "anchor": {
+    "line": 9640,
+    "words": "Thus  was  a  convention  formed,"
+   },
+   "speaker": "The friend, quoting a letter of Murray's",
+   "questions": [],
+   "establishes": "A meeting at Oxford discussed a name, common defence, yearly representatives and letters; she says trouble soon followed, and calls Winchester a Universalist of another school.",
+   "limit": "A brief, friendly account; these lines do not explain what set the two kinds of Universalism apart.",
+   "read_with": "Read lines 11376-11390, where Murray says why he rejects Winchester's kind of Universalism."
+  },
+  {
+   "id": "p8",
+   "label": "What Murray taught about salvation, judgment and the end",
+   "ref": "Continuation, Chapter IX (Conclusion)",
+   "lines": [
+    11328,
+    11434
+   ],
+   "anchor": {
+    "line": 11332,
+    "words": "did  not  believe  in  universal  salvation"
+   },
+   "speaker": "The friend (the continuation's writer), summarising Murray and quoting one of his letters",
+   "questions": [
+    "C3.S3",
+    "C3.S7",
+    "C3.S1",
+    "C3.S5"
+   ],
+   "establishes": "She says he held all are redeemed, though only believers are now saved. Unbelievers stay unhappy after death until the judgment, when everyone is found in the book of life. He rejected purgatory.",
+   "limit": "A devoted friend's summary, not Murray's own exposition, apart from the quoted letter about Winchester. It is one preacher's view; she says other Universalists differed."
+  }
+ ]
+}

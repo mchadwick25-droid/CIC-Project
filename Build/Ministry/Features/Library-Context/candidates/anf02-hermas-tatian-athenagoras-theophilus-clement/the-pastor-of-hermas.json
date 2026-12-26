@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/the-pastor-of-hermas",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "The Pastor (Shepherd) of Hermas",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--the-pastor-of-hermas"
+ ],
+ "work_lines": [
+  230,
+  5508
+ ],
+ "in_brief": "A book of visions, commandments and parables told by a man named Hermas, set at Rome and calling Christians to repent while there is time. Who wrote it and when are disputed in the volume itself. Some early writers treated it as inspired; Tertullian rejected it.",
+ "claims": [
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator reports that the most widespread ancient view made the author the Hermas named in Romans, a view Origen states and Eusebius and Jerome repeat.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "The most widely spread was, that the Pastor of"
+    },
+    {
+     "line": 511,
+     "words": "states this opinion distinctly,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Muratorian fragment, as quoted here, says Hermas wrote it lately in Rome while his brother Pius was bishop there.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "The fragment says, “The Pastor was written very lately"
+    },
+    {
+     "line": 546,
+     "words": "times, in the city of Rome, by Hermas, while Bishop Pius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The American editor concludes that this later Hermas wrote it as a fiction under the earlier Hermas's name. The translator notes that others take Hermas as merely an invented character.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5329,
+     "words": "Hermas was brother of Pius,"
+    },
+    {
+     "line": 550,
+     "words": "Pastor of Hermas is regarded as a fiction"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The translator thinks the reign of Hadrian or Antoninus Pius most probable; the American editor gives a.d. 160, resting on the Muratorian fragment.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 558,
+     "words": "The most probable date assigned to"
+    },
+    {
+     "line": 246,
+     "words": "The fragment known as the “Muratorian"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The story places Hermas at Rome and by the river Tiber.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 649,
+     "words": "brought me up, sold me to one Rhode in Rome."
+    },
+    {
+     "line": 654,
+     "words": "time after, I saw her bathe in the river Tiber;"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "In the story Hermas is to read the words in the city with the presiding presbyters, and copies go to Clement, to be sent to foreign countries, and to Grapte.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1010,
+     "words": "send the one to"
+    },
+    {
+     "line": 1026,
+     "words": "city, along with the presbyters who preside over the Church"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The book presents itself as a call to repentance, first for Hermas and his household and then for the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 905,
+     "words": "shall they be forgiven all the sins which in former times"
+    },
+    {
+     "line": 914,
+     "words": "Filled up are the days of repentance to all the saints"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The American editor reads the work as a mild answer to Montanism, though he grants that Montanism is not named in it. This is his interpretation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "It accounts for"
+    },
+    {
+     "line": 305,
+     "words": "Montanism is not named;"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The book is arranged in three parts: Visions, Commandments and Similitudes (parables), much of it spoken by heavenly figures who explain to Hermas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "Book First.—Visions."
+    },
+    {
+     "line": 1738,
+     "words": "Book Second.—Commandments."
+    },
+    {
+     "line": 2828,
+     "words": "Book Third.—Similitudes."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The translator states that the work was written in Greek and was long known to scholars only in a Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "The Pastor of Hermas was written in Greek."
+    },
+    {
+     "line": 570,
+     "words": "For a long time the Pastor of Hermas was known to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The translator lists Latin, Greek and Ethiopic witnesses, one Latin version differing widely from the common one. He still judges the Greek and Latin forms substantially the same, with scarcely any differences of importance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "A Latin translation has been edited, widely differing from the common"
+    },
+    {
+     "line": 580,
+     "words": "to all these, there is an Æthiopic translation."
+    },
+    {
+     "line": 587,
+     "words": "the Greek and Latin forms the Pastor of Hermas is substantially the"
+    },
+    {
+     "line": 588,
+     "words": "There are many minute differences; but there are scarcely any of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "F. Crombie's translation follows Hilgenfeld's text, which he says is based on the Sinaitic Codex. A note in the held Eusebius volume says it has only the Visions and a small part of the Commandments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "[Translated by the Rev. F. Crombie, M.a.]"
+    },
+    {
+     "line": 591,
+     "words": "In this translation the text of Hilgenfeld, which is"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14828,
+     "words": "unfortunately it contains only the Visions and a small part of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The narrator, addressed as Hermas, presents it as revelation: a young man tells him in his sleep that the old woman who gave him the book is the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 682,
+     "words": "from the sky, and saying, “Hail, Hermas!”"
+    },
+    {
+     "line": 993,
+     "words": "Now a revelation was given to me, my brethren,"
+    },
+    {
+     "line": 998,
+     "words": "And he said, “It is"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The translator says Irenaeus quotes it as Scripture, Clement says it speaks “divinely”, Origen calls it divinely inspired (some see doubt there), and Tertullian rejects it; Eusebius reports both dispute and public reading in churches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "Irenæus quotes it as Scripture;"
+    },
+    {
+     "line": 519,
+     "words": "Clemens Alexandrinus speaks of it as making its statements"
+    },
+    {
+     "line": 521,
+     "words": "and Origen, though a few of"
+    },
+    {
+     "line": 525,
+     "words": "inspiration of the book, some opposing its claims, and others maintaining"
+    },
+    {
+     "line": 529,
+     "words": "For this latter reason it was read publicly,"
+    },
+    {
+     "line": 532,
+     "words": "The only voice of antiquity decidedly opposed to"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Introductory Note before the translator's notice, the bracketed footnotes and the closing Elucidations are the American editor's own, including his theory of authorship and purpose; keep them apart from the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "and elucidations. Relying upon the invaluable aid of Dr."
+    },
+    {
+     "line": 496,
+     "words": "But the reader will now be eager to examine the"
+    },
+    {
+     "line": 5480,
+     "words": "The American editor has devoted more than his usual"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "place",
+   "statement": "The translator says the work bears traces of having been written in Italy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "Yet the work bears traces of having been written"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The book, the Church, and who is to read it",
+   "ref": "Vision Second, ch. 4",
+   "lines": [
+    991,
+    1026
+   ],
+   "anchor": {
+    "line": 993,
+    "words": "Now a revelation was given to me, my brethren,"
+   },
+   "speaker": "Hermas, narrating; a young man and the old woman (the Church) speaking",
+   "questions": [
+    "C6.S1",
+    "C8.S2"
+   ],
+   "establishes": "The visions are to reach the elect through Hermas; Clement is to send them abroad, Grapte to admonish widows and orphans, and Hermas to read them with the presiding presbyters.",
+   "limit": "A visionary narrative. It names these tasks without defining any office; the editor's footnote reading Grapte as a deaconess is a supposition."
+  },
+  {
+   "id": "p2",
+   "label": "Stones of the tower: leaders, sufferers and the rich",
+   "ref": "Vision Third, ch. 5-6",
+   "lines": [
+    1217,
+    1300
+   ],
+   "anchor": {
+    "line": 1219,
+    "words": "with regard to the stones which are in"
+   },
+   "speaker": "The old woman (the Church), answering Hermas",
+   "questions": [
+    "C6.S1",
+    "C10.S1"
+   ],
+   "establishes": "The fitted stones are godly apostles, bishops, teachers and deacons; others suffered for the Lord. Sinners near the tower may be used if they repent in time. Rich believers must have their riches cut down.",
+   "limit": "Allegory in a vision. It lists kinds of members, not a church's organisation. Repentance is open only while the tower is being built; those cut down and thrown far away are not saved."
+  },
+  {
+   "id": "p3",
+   "label": "Adultery, separation and taking back",
+   "ref": "Commandment Fourth, ch. 1",
+   "lines": [
+    1887,
+    1956
+   ],
+   "anchor": {
+    "line": 1921,
+    "words": "The husband should put her away,"
+   },
+   "speaker": "The Shepherd, a heavenly teacher, answering Hermas",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "A husband who knows his wife persists in adultery must put her away and stay unmarried, and must take her back if she repents; man and woman are to be treated alike.",
+   "limit": "One book's rule. It says repentance for God's servants is only one, and the footnotes show the manuscripts vary."
+  },
+  {
+   "id": "p4",
+   "label": "Is there repentance after baptism?",
+   "ref": "Commandment Fourth, ch. 3",
+   "lines": [
+    1988,
+    2027
+   ],
+   "anchor": {
+    "line": 1990,
+    "words": "some teachers maintain that there is no other"
+   },
+   "speaker": "The Shepherd, answering Hermas",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "The teaching that there is no repentance beyond baptism is called sound. Yet those called before these days are given one further repentance, which is not extended to those who believe now or later.",
+   "limit": "The book's own position, set beside a stricter one that it reports. A footnote says some words appear only in one manuscript."
+  },
+  {
+   "id": "p5",
+   "label": "Testing true and false prophets",
+   "ref": "Commandment Eleventh",
+   "lines": [
+    2527,
+    2638
+   ],
+   "anchor": {
+    "line": 2571,
+    "words": "Try the man who has the Divine"
+   },
+   "speaker": "The Shepherd, answering Hermas",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "A prophet is tested by his life: the true one is humble and speaks in the assembly when God wills; the false one seeks the first seat, takes pay and prophesies privately.",
+   "limit": "A teaching in this one book. The footnotes report disorder and omissions in the manuscripts here."
+  },
+  {
+   "id": "p6",
+   "label": "Strangers in this city",
+   "ref": "Similitude First",
+   "lines": [
+    2854,
+    2927
+   ],
+   "anchor": {
+    "line": 2857,
+    "words": "He says to me,"
+   },
+   "speaker": "The Shepherd",
+   "questions": [
+    "C10.S4",
+    "C10.S1"
+   ],
+   "establishes": "God's servants live as foreigners; instead of lands they should buy afflicted souls, visit widows and orphans and spend their wealth that way.",
+   "limit": "Exhortation in parable form. It assumes some hearers own fields and houses."
+  },
+  {
+   "id": "p7",
+   "label": "The elm and the vine: rich and poor",
+   "ref": "Similitude Second",
+   "lines": [
+    2932,
+    3020
+   ],
+   "anchor": {
+    "line": 2968,
+    "words": "The rich man has much wealth, but is poor"
+   },
+   "speaker": "The Shepherd, answering Hermas",
+   "questions": [
+    "C10.S2",
+    "C10.S1"
+   ],
+   "establishes": "The rich supply the poor and the poor, rich in prayer, intercede for the rich, so both share in one righteous work.",
+   "limit": "An ideal picture from one writer. The footnotes show the versions differ in wording here."
+  },
+  {
+   "id": "p8",
+   "label": "Fasting that helps the widow and orphan",
+   "ref": "Similitude Fifth, ch. 1-3",
+   "lines": [
+    3094,
+    3248
+   ],
+   "anchor": {
+    "line": 3234,
+    "words": "you fast you will taste nothing but bread and"
+   },
+   "speaker": "The Shepherd and Hermas",
+   "questions": [
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "Fasting is first keeping God's commandments; on a fast day one takes bread and water and gives the price of the meal saved to someone in want.",
+   "limit": "One book's counsel. It shows that Hermas knew a fast day called a 'station', not how widely this was practised."
+  }
+ ]
+}

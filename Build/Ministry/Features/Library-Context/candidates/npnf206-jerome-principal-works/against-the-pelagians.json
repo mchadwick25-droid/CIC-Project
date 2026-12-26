@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/against-the-pelagians",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Against the Pelagians (a dialogue)",
+ "row_ids": [
+  "npnf206_jerome-principal-works--against-the-pelagians"
+ ],
+ "work_lines": [
+  42432,
+  46153
+ ],
+ "in_brief": "Jerome's three-book dialogue, dated 417, 416 or the end of 415 by held editions, in which Atticus answers Critobulus on whether people can live without sin. Jerome says he uses the two names to voice his own side and his opponents'.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dialogue's prologue speaks as Jerome: after his letter to Ctesiphon, brethren pressed him to write the promised answer to the teachers of sinless perfection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42533,
+     "words": "received frequent expostulations from the brethren, who wanted to know"
+    },
+    {
+     "line": 42569,
+     "words": "aimed at their errors, so far"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Held editions disagree. This volume's introduction says 417, its table of works 416. The preface in the Latin edition (Migne 1883) argues for the end of 415, from Orosius and a letter of Jerome.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42444,
+     "words": "having been written in the year 417, within three"
+    },
+    {
+     "line": 1872,
+     "words": "Dialogue with a Pelagian, Bethlehem, 416"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 38325,
+     "words": "nulli dubium sit exeunti anno"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editor traces Jerome's interest to his growing regard for Augustine and to the arrival of the Spaniard Orosius, which he puts in 414; other held editions say 415. Pelagius had also come to Palestine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42449,
+     "words": "increasing regard for Augustin, and by"
+    },
+    {
+     "line": 42450,
+     "words": "the coming of the young Spaniard, Orosius, in 414"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 898,
+     "words": "whither in the summer of 415"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 38314,
+     "words": "nam qui hoc anno Bethleem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a dialogue in three books. Jerome says he uses the names Atticus and Critobulus to express his own side's views and his opponents'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42571,
+     "words": "now endeavouring to hammer out, I shall adhere to the method of"
+    },
+    {
+     "line": 42636,
+     "words": "have made use of the names of Atticus and Critobulus in order to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Atticus carries the Catholic side as Jerome sees it. Jerome says he wants heresy condemned but its holders reformed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42633,
+     "words": "do not hate the men but their"
+    },
+    {
+     "line": 42637,
+     "words": "own views and those of our opponents"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Critobulus speaks lines Jerome wrote for him. Keep these apart from the chapter headings Atticus quotes, which the editor says come from a work of Pelagius.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 42636,
+     "words": "have made use of the names of Atticus and Critobulus in order to"
+    },
+    {
+     "line": 42461,
+     "words": "He quotes a work of Pelagius, though giving only the headings"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The editor says Jerome quotes a work of Pelagius, giving only its chapter headings and their numbers, up to 100.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42461,
+     "words": "He quotes a work of Pelagius, though giving only the headings"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Near the end Atticus quotes a letter of Cyprian on infant baptism and commends Augustine's recent treatises, saying little is left to add.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46079,
+     "words": "epistle addressed to Bishop Fidus on"
+    },
+    {
+     "line": 46099,
+     "words": "That holy man and eloquent bishop Augustin not long"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Fremantle judges that Jerome sometimes seems to argue against his own side. The introduction says some passages prompt the observation that he unconsciously leaned to Pelagius, but calls the dialogue clear as a whole.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2245,
+     "words": "Dialogue against the Pelagians, where it is evident that he is far from"
+    },
+    {
+     "line": 42465,
+     "words": "really, if unconsciously, inclined to the views of Pelagius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The introduction says the dialogue appears to have stirred strong hostility: Pelagius's supporters attacked and burned the Bethlehem monasteries, and Jerome escaped by taking refuge in a tower.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42471,
+     "words": "attacked and burned the monasteries of Bethlehem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Jerome writes in answer to brethren who had pressed him, and at one point Atticus speaks of not wearying his opponent and his hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42533,
+     "words": "received frequent expostulations from the brethren, who wanted to know"
+    },
+    {
+     "line": 45636,
+     "words": "weary you and my hearers."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Fremantle discusses Jerome as a writer of notably pure Latin, so the English here is a translation of a Latin author.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2083,
+     "words": "His Latinity is"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Fremantle's preface says G. Lewis and W. G. Martley drafted the volume's translation and added most notes, and that he revised every part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The edition's table of Jerome's works places the dialogue at Bethlehem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1872,
+     "words": "Dialogue with a Pelagian, Bethlehem, 416"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "An editor's note says that in Book I, chapter 29, Jerome seems to speak in his own person and address Pelagius directly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43915,
+     "words": "here to speak in his own person and to address Pelagius directly"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Can a person be without sin, with God's help?",
+   "ref": "Dialogue, Book I, ch. 1-2",
+   "lines": [
+    42671,
+    42768
+   ],
+   "anchor": {
+    "line": 42687,
+    "words": "C. I said, Atticus, that man can be without sin, if he"
+   },
+   "speaker": "Atticus and Critobulus",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Critobulus says a person can be without sin if he chooses, with God's grace presupposed. Asked whether grace is given once at creation or needed in each act, he affirms both.",
+   "limit": "Both voices are written by Jerome. It sets out the dispute as he frames it, not Pelagius's own account."
+  },
+  {
+   "id": "p2",
+   "label": "Women knowing Scripture and singing",
+   "ref": "Dialogue, Book I, ch. 25",
+   "lines": [
+    43758,
+    43778
+   ],
+   "anchor": {
+    "line": 43766,
+    "words": "have elsewhere"
+   },
+   "speaker": "Atticus, quoting headings he attributes to his opponent",
+   "questions": [
+    "C8.S2",
+    "C7.S4"
+   ],
+   "establishes": "Atticus mocks headings saying women should know the law and sing to God. He holds that women keep silence in churches and sing privately, away from the congregation.",
+   "limit": "A polemical voice stating Jerome's side. It does not show what women actually did in any church; it shows that the point was disputed."
+  },
+  {
+   "id": "p3",
+   "label": "Judgment, mercy, and who perishes for ever",
+   "ref": "Dialogue, Book I, ch. 28",
+   "lines": [
+    43839,
+    43912
+   ],
+   "anchor": {
+    "line": 43880,
+    "words": "of the resurrection is a different thing from perishing for ever."
+   },
+   "speaker": "Atticus, answering a heading of his opponent",
+   "questions": [
+    "C3.S2",
+    "C3.S3",
+    "C3.S1"
+   ],
+   "establishes": "Atticus says unbelievers, the devil and the impious perish for ever, while sinning Christians are punished and saved. He rejects letting the devil repent.",
+   "limit": "Jerome's voice in controversy. The edition notes that the sense of the line about Christians is much disputed."
+  },
+  {
+   "id": "p4",
+   "label": "After baptism: can one stay free from sin?",
+   "ref": "Dialogue, Book III, ch. 1-3",
+   "lines": [
+    45182,
+    45296
+   ],
+   "anchor": {
+    "line": 45203,
+    "words": "baptism condones past offences, and does not preserve righteousness in"
+   },
+   "speaker": "Critobulus and Atticus",
+   "questions": [
+    "C4.S4",
+    "C4.S5",
+    "C5.S1c"
+   ],
+   "establishes": "Atticus says baptism forgives past sins but does not keep a person righteous; that takes effort and, above all, God's mercy. He quotes a Gospel according to the Hebrews, still used by the Nazarenes.",
+   "limit": "One side of a staged debate. Atticus grants that the newly baptised are free from sin, but credits God's grace, not human ability."
+  },
+  {
+   "id": "p5",
+   "label": "Grace and free will: what depends on whom",
+   "ref": "Dialogue, Book III, ch. 9-10",
+   "lines": [
+    45596,
+    45657
+   ],
+   "anchor": {
+    "line": 45652,
+    "words": "when we are concerned with grace and mercy, free will is"
+   },
+   "speaker": "Atticus",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Atticus argues from Scripture that people cannot come to Christ unaided. To wish and assent is ours; the power to carry it out depends on God.",
+   "limit": "Jerome's formula at this point, in argument. The editor elsewhere judges him far from Augustine, so do not read it as Augustine's position."
+  },
+  {
+   "id": "p6",
+   "label": "The baptised still pray 'Forgive us our debts'",
+   "ref": "Dialogue, Book III, ch. 15",
+   "lines": [
+    45919,
+    45961
+   ],
+   "anchor": {
+    "line": 45936,
+    "words": "No sooner do they rise from the baptismal font, and by"
+   },
+   "speaker": "Atticus",
+   "questions": [
+    "C7.S3",
+    "C7.S2",
+    "C4.S4"
+   ],
+   "establishes": "Atticus says believers say the Lord's Prayer daily at the sacrifice of Christ's body, and that people fresh from the font ask forgiveness at their first communion because they fear human frailty.",
+   "limit": "An argument against claims of sinlessness. Its evidence for the prayer's use at the eucharist is incidental, and comes from Jerome's side."
+  },
+  {
+   "id": "p7",
+   "label": "Why are infants baptised?",
+   "ref": "Dialogue, Book III, ch. 17-19",
+   "lines": [
+    45996,
+    46153
+   ],
+   "anchor": {
+    "line": 46057,
+    "words": "A. That their sins may be forgiven them in baptism."
+   },
+   "speaker": "Critobulus and Atticus",
+   "questions": [
+    "C4.S2",
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Atticus holds that infants are baptised for forgiveness, being released from the chain of Adam's sin. He quotes Cyprian and points to Augustine. Critobulus objects that infants cannot sin.",
+   "limit": "Jerome's side of a live dispute. The opponent's alternative, baptism for entry to the kingdom, is reported by Atticus."
+  }
+ ]
+}

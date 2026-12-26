@@ -1,0 +1,15 @@
+{"file":"freeman-johns_narrative-of-the-persecution-of-the-christians-in-madagascar_1840.txt","sha256":"3b536d3b2d070c1b6369fe3cd69991c9eebfe58fe713a0d7c4060baf7b5c7d08","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":98022,"covered":0.981,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":7994,"ok":true}},"contents_lines":[[247,344],[253,270],[286,338]]},"sections":[
+["preface",1,"PREFACE.",96,247,1031,1,"4c43055d0c78"],
+["contents",1,"CONTENTS,",250,349,464,1,"5e1f93dc9467"],
+["chapter1",1,"CHAPTER I. / INTRODUCTORY.",352,1191,6680,0,"75b35df326d3"],
+["chapter2",1,"CHAPTER II. / GENERAL STATE OF THE COUNTRY SINCE THE ACCESSION / OF RANAYALONA.",1194,2210,7853,0,"d1d41652369a"],
+["chapter3",1,"CHAPTER III.",2213,2777,4734,0,"c02879379830"],
+["chapter4",1,"CHAPTER IV.",2780,3556,6024,0,"2f9a180921b5"],
+["chapter5",1,"CHAPTER V.",3559,4678,8963,0,"345e1e1875fb"],
+["chapter6",1,"CHAPTER VI.",4681,6048,11613,0,"dcb4fff63e14"],
+["chapter7",1,"CHAPTER VII.",6051,7619,13197,0,"c23caf1df93e"],
+["chapter8",1,"CHAPTER VIII.",7622,8577,7971,0,"72c60b547a08"],
+["chapter9",1,"CHAPTER IX.",8580,9804,10262,0,"2b89542a0065"],
+["chapter10",1,"CHAPTER X.",9807,10772,8017,0,"81ffede667c1"],
+["chapter11",1,"CHAPTER XI.",10775,12626,10813,0,"74ac418bc0f5"]
+]}

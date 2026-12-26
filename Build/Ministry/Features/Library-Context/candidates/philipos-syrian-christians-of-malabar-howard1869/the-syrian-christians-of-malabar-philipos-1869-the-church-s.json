@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "philipos-syrian-christians-of-malabar-howard1869/the-syrian-christians-of-malabar-philipos-1869-the-church-s",
+ "file": "philipos_syrian-christians-of-malabar_howard1869.txt",
+ "title": "The Syrian Christians of Malabar: their belief and history in a priest's own answers (1869)",
+ "row_ids": [
+  "philipos_syrian-christians-of-malabar_howard1869--answers-on-the-belief-and-history-of-the-syrian-christians-2"
+ ],
+ "work_lines": [
+  45,
+  3110
+ ],
+ "in_brief": "A Jacobite priest of Cottayam answers numbered questions on his church's belief, worship, orders and history, ending in a live quarrel over its bishop. An Anglican editor adds a preface, notes and letters. It is evidence for how one priest saw his community in the 1860s, not for earlier events.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by Edavalikel Philipos, a chorepiscopus and priest of the Great Church at Cottayam in Travancore. The Rev. G. B. Howard edited it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "REV. EDAVALIKEL PHILIPOS,"
+    },
+    {
+     "line": 2,
+     "words": "Chorepiscopus, Cathanar of the Great Church at Cottayam, in Travancore; edited by the Rev. G. B. Howard"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "Howard reports that the author said he wrote the treatise first in Malayalam and then put it into English himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 473,
+     "words": "It was written, he tells me, first in Malayalim"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Howard marks his own corrections with curved brackets and the author's additions with square ones. He also changed some spellings without marking them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "is any correction of my own it is always indicated by curved"
+    },
+    {
+     "line": 481,
+     "words": "spelling, in which I have taken the liberty of making a few"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The book is dated 1869. Howard says it had been sent to him more than two years before, and that lack of money delayed printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "JAMES PARKER AND CO. 1869."
+    },
+    {
+     "line": 92,
+     "words": "to me more than two years ago for publication"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Howard believes the author wrote hoping that Howard's 1864 book had raised some interest in England in his suffering countrymen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "THE preparation of the following Treatise is due, I believe,"
+    },
+    {
+     "line": 90,
+     "words": "country by a work of mine published in 1864"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Howard offers the book to readers interested in Eastern churches, in missionary work, or in the reunion of Christendom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "Those who take an interest in the affairs"
+    },
+    {
+     "line": 115,
+     "words": "advancement of the Visible Reunion of Christendom"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The body is a set of numbered questions and answers, from belief and worship to church history and a current quarrel, with Bible references under many answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 602,
+     "words": "WHAT is the belief of the Syrians with regard to God"
+    },
+    {
+     "line": 2501,
+     "words": "What is to be considered about the Dewan"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author writes as a priest of the Syrians of Malabar under the Patriarch of Antioch, and calls his own side's faith true against Nestorius and the Pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 509,
+     "words": "am named a Priest of the"
+    },
+    {
+     "line": 1001,
+     "words": "Pope Leo adopted certain of the heresies of Arius"
+    },
+    {
+     "line": 1303,
+     "words": "the true faith, came out from his seclusion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Howard, the Anglican editor, concludes that the treatise shows the author's church holds the Jacobite heresy, and cannot see how to work with it. He still hopes agreement may one day come.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "sent Treatise, I fear, precludes us from continuing to entertain"
+    },
+    {
+     "line": 149,
+     "words": "heresy by which, alas, they are separated"
+    },
+    {
+     "line": 462,
+     "words": "Yet I cannot forbear"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Howard says the exact point in dispute over Christ's natures is not easy to find, and suggests the two sides may use the word Nature differently.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "But indeed it does not seem to me an easy thing to discover"
+    },
+    {
+     "line": 464,
+     "words": "some basis of a Concordat be found in the examination of the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The author's council dates and accounts are his church's telling. Howard's notes correct several dates, for example Nicaea to 325 and Chalcedon to 451.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 748,
+     "words": "at Nice (Nicsea) A.D. 336"
+    },
+    {
+     "line": 761,
+     "words": "636 of the Computation of the Macedonians,\" i.e. A.D. 325"
+    },
+    {
+     "line": 1046,
+     "words": "date usually received is A.D. 451"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Howard notes that the author quotes nothing to show that Ephesus taught one Nature in Christ. He then prints Cyril's strongest phrases, which he thought might seem to lend the claim some colour.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 841,
+     "words": "This important statement, bearing"
+    },
+    {
+     "line": 845,
+     "words": "As it is, it is Cathanar Philipos's statement, and"
+    },
+    {
+     "line": 850,
+     "words": "I thought it not improbable that"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A letter of 17 December 1866 from the author asked for one more question and answer, on Nestorians in Malabar, to be added to the tract.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2517,
+     "words": "In a letter dated 17th Dec., 1866, the Author desires"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "An appendix prints two letters to Malabar, from the Metropolitan of Edessa (1845) and Patriarch Elias of Antioch (1847). Howard was later sent the originals, to confirm the author's account of Athanasius Matthew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2669,
+     "words": "NOTE. The two letters that follow were sent to me"
+    },
+    {
+     "line": 2670,
+     "words": "confirmation of the Author's statements"
+    },
+    {
+     "line": 2728,
+     "words": "on all the Churches of Malabar"
+    },
+    {
+     "line": 2968,
+     "words": "the Greeks.\" (i.e. A.D. 1845.)"
+    },
+    {
+     "line": 2978,
+     "words": "Antioch, who is Elias II. the humble"
+    },
+    {
+     "line": 3073,
+     "words": "Adar, the year 1847 of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The work is a witness of the 1860s. What it says about Thomas, the fourth century or 1599 is a later account, as one priest of the community told it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "JAMES PARKER AND CO. 1869."
+    },
+    {
+     "line": 2071,
+     "words": "The Apostle Mar Thomas came to Malabar"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "On Archbishop Menezes the author sends readers to a book about his visits to the churches, which he says was printed in Portuguese in 1606.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2132,
+     "words": "thoughtfully reads that book containing his visit news"
+    },
+    {
+     "line": 2134,
+     "words": "1606, in the office of Deogoo Gomis Low Tire"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, editor's preface and postscript, lines 45-600, for where the answers themselves were written"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "the editor's preface and notes and Questions 1-82, lines 86-2525, for a named source of the answers as a whole"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Belief in the Trinity, Christ and the creed",
+   "ref": "Questions 1-6",
+   "lines": [
+    602,
+    714
+   ],
+   "anchor": {
+    "line": 654,
+    "words": "like wine and water they are"
+   },
+   "speaker": "Philipos, answering for the Syrians",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "How this priest states his church's belief in the Trinity, the joining of godhead and manhood in Christ like wine and water, and its one creed.",
+   "limit": "One Jacobite priest's statement, published in 1869 in his own English. It is not an official decree, and Howard treats the teaching on Christ's nature as heresy.",
+   "read_with": "Philipos's 1868 letter in Howard's preface, lines 206-336. There the literal version of his Syriac says the natures were \"mingled\"; his own English says \"without mixture\"."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Pope and Chalcedon are rejected",
+   "ref": "Questions 13-14",
+   "lines": [
+    999,
+    1069
+   ],
+   "anchor": {
+    "line": 1001,
+    "words": "Pope Leo adopted certain of the heresies"
+   },
+   "speaker": "Philipos; footnotes are Howard's",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C2.S5"
+   ],
+   "establishes": "His church's account of the break: Pope Leo, the Council of Chalcedon forced on its members, Dioscorus's refusal, and what Chalcedon is said to have changed.",
+   "limit": "One side's memory of the dispute, with wrong or disputed dates. It reports the opposing position in the author's own terms, not the other side's.",
+   "read_with": "Howard's preface, lines 138-205 and 459-470."
+  },
+  {
+   "id": "p3",
+   "label": "The Eucharist, saints and prayer for the dead",
+   "ref": "Questions 18-23",
+   "lines": [
+    1310,
+    1390
+   ],
+   "anchor": {
+    "line": 1313,
+    "words": "Offering of the Kooroobana to be a holy"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C7.S2",
+    "C7.S7",
+    "C13.S5",
+    "C3.S5"
+   ],
+   "establishes": "His answers that the offering is a sacrifice and real body and blood, that saints are honoured and asked to pray, and that the dead are prayed for.",
+   "limit": "Short catechism answers from one priest, with proof texts listed and little argument. His word \"worship\" for the saints is set apart from what is due to God alone."
+  },
+  {
+   "id": "p4",
+   "label": "Confession, holy oils and married clergy",
+   "ref": "Questions 26-31",
+   "lines": [
+    1423,
+    1499
+   ],
+   "anchor": {
+    "line": 1464,
+    "words": "It is appointed that a layman or a Deacon"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C6.S6",
+    "C7.S5"
+   ],
+   "establishes": "Confession is commanded for everyone above seven years of age. A married man may be ordained priest, but an unmarried man, once priest, may not marry. Bishops keep celibacy, some only after a wife's death.",
+   "limit": "The rules as one priest states them in the 1860s. It does not show how well they were kept, or how old they are."
+  },
+  {
+   "id": "p5",
+   "label": "The books his church receives",
+   "ref": "Questions 64-65",
+   "lines": [
+    1940,
+    2010
+   ],
+   "anchor": {
+    "line": 1940,
+    "words": "What Books do [they (the Syrians) receive"
+   },
+   "speaker": "Philipos; footnotes are Howard's",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "A list of Old and New Testament books, ending with the Canons and Liturgy, and a note of other old and later writings.",
+   "limit": "Howard questions the list's source and thinks it may be compiled from the Church of England's Sixth Article. Do not take it as the settled Syriac canon.",
+   "read_with": "Howard's note, lines 1991-2048."
+  },
+  {
+   "id": "p6",
+   "label": "Where souls stay until the judgment",
+   "ref": "Questions 60-63",
+   "lines": [
+    1894,
+    1938
+   ],
+   "anchor": {
+    "line": 1897,
+    "words": "It is supposed that they stay in Paradise"
+   },
+   "speaker": "Philipos",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He answers that saints' souls are supposed to stay in Paradise, while the wicked live in fire and darkness until judgment, with heaven and hell given after it.",
+   "limit": "Brief answers, two of them hedged with \"It is supposed\". Howard's note reports a crossed-out question on whether heaven and hell are everlasting; its reply only mentions a Malayalam treatise by the author's father.",
+   "read_with": "Purgatory is denied at Question 48, line 1663."
+  },
+  {
+   "id": "p7",
+   "label": "St Thomas, the Syrian colony and the Portuguese",
+   "ref": "Questions 69-71",
+   "lines": [
+    2068,
+    2190
+   ],
+   "anchor": {
+    "line": 2071,
+    "words": "The Apostle Mar Thomas came to Malabar"
+   },
+   "speaker": "Philipos; footnotes are Howard's",
+   "questions": [
+    "C6.S9",
+    "C9.S5"
+   ],
+   "establishes": "The author's account of Thomas, a later Syrian colony under Antioch, Menezes forcing the church to Rome in 1599, and the return of some churches under Mar Evanious.",
+   "limit": "Written some 270 years after 1599, and far later than Thomas. Its dates and events need other evidence; Howard's note reports a writer who put the Perumal kings, here dated 345, in the ninth century."
+  },
+  {
+   "id": "p8",
+   "label": "The quarrel with Athanasius Matthew",
+   "ref": "Questions 73-82",
+   "lines": [
+    2202,
+    2515
+   ],
+   "anchor": {
+    "line": 2218,
+    "words": "He is a native of Malabar"
+   },
+   "speaker": "Philipos; copied government documents speak in their own voices",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "His account of a rival bishop deposed by the Patriarch yet backed by Travancore's government, with copies of official papers. One, from the Court of Directors, leaves the choice to the Syrian Church's members.",
+   "limit": "A partisan in a live dispute, attacking his opponent's character. The rival's own complaint is heard here only as a government circular reports it.",
+   "read_with": "Appendix letters, from line 2666."
+  }
+ ]
+}

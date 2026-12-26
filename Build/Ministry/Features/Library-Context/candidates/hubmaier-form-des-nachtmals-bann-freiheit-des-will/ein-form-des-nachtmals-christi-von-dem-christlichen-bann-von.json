@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "hubmaier-form-des-nachtmals-bann-freiheit-des-will/ein-form-des-nachtmals-christi-von-dem-christlichen-bann-von",
+ "file": "hubmaier_form-des-nachtmals-bann-freiheit-des-willens-deu_1527.txt",
+ "title": "Hubmaier: an order for the Lord's Supper, On the Christian Ban, and On Free Will (1527)",
+ "row_ids": [
+  "hubmaier_form-des-nachtmals-bann-freiheit-des-willens-deu_1527--ein-form-des-nachtmals-christi-von-dem-christlichen-bann-von-der-freih"
+ ],
+ "work_lines": [
+  11,
+  6387
+ ],
+ "in_brief": "Three German pieces by Balthasar Hubmaier from Nikolsburg: how the Lord's Supper was held there, how church members are warned, excluded and received back, and a defence of human free will. The scan is badly damaged, so check the page images before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Three German pieces stand together: an order for the Lord's Supper, a treatise on the Christian ban with written forms, and a treatise on the freedom of the will.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Three pieces of 1527 read in the OCR in this order"
+    },
+    {
+     "line": 3418,
+     "words": "jn Summa. Sise Bannschutften bezesgen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The name Balthasar closes the Supper dedication, and 'von Fridberg' stands on the free will title page. Vedder's 1905 list gives all three pieces to Balthasar Hubmaier of Friedberg, dated 1527.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2166,
+     "words": "Mili ter Bathasar"
+    },
+    {
+     "line": 4133,
+     "words": "ms: von Fridbcrg,"
+    },
+    {
+     "line": 2,
+     "words": "Creator: Balthasar Hubmaier"
+    },
+    {
+     "file": "vedder_balthasar-hubmaier_1905.txt",
+     "line": 504,
+     "words": "Ein  Form  des  Nachtmals  Christi"
+    },
+    {
+     "file": "vedder_balthasar-hubmaier_1905.txt",
+     "line": 514,
+     "words": "Von  dem  Christlichen"
+    },
+    {
+     "file": "vedder_balthasar-hubmaier_1905.txt",
+     "line": 519,
+     "words": "Von  der  Freyhait  des  Willens"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The free will dedication is signed at Nicolspurg; the damaged scan reads the date as April 1527.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4376,
+     "words": "colfpurq.am erste: r&4 Apul- Anno 1 5 2 7%"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The writer calls the Supper order the form of the meal as it was held at Nicolspurg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2146,
+     "words": "A ets was Form solch Mad rmal"
+    },
+    {
+     "line": 2149,
+     "words": "ze {7licolspurg gehalrcn."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Supper order is dedicated to Lord Burian of Cornitz and printed for the good of all Christian believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2089,
+     "words": "Sem wolgcbomen herren herren Burians"
+    },
+    {
+     "line": 2152,
+     "words": "ze eeccne vii allen Chiistglaubigen ze hall"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The free will treatise is dedicated to George, Margrave of Brandenburg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4214,
+     "words": "Georgen {arg z8 Beanndenburg."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The free will dedication complains that many had learned from years of preaching only that faith saves and that people have no free will, which the writer calls half truths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4227,
+     "words": "Durchleuchttaster Aust gnevt"
+    },
+    {
+     "line": 4244,
+     "words": "Wolher aber gantze v:tail daraub be»"
+    },
+    {
+     "line": 4249,
+     "words": "chedlicher«enn ein gar ganne lugen,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The writer says he means soon to write another piece defending human freedom for good and evil from Scripture, taking Pharaoh, Esau and Jacob. Vedder lists a second free will book of 1527.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4364,
+     "words": "Kee Will auch cylents cinjanders darvalicf"
+    },
+    {
+     "line": 4369,
+     "words": "Phaarone. Esau. Jacoby"
+    },
+    {
+     "file": "vedder_balthasar-hubmaier_1905.txt",
+     "line": 525,
+     "words": "Das  ander  Bicchlein  von  der"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer ties the Supper to baptism: he calls it a new trick of the devil to set up the Supper without water baptism going before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2136,
+     "words": "wi4 Saran cen anrn ranckh erdacht.vnus"
+    },
+    {
+     "line": 2138,
+     "words": "Llachtmal.on allen vorgcenten Wassertauff.sol"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer says that where great lords, cities and territories will not accept the Christian ban, it is very hard to set up Christian government among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3873,
+     "words": "mechtt3c1/grossen pud gweltigeu Perren Stet"
+    },
+    {
+     "line": 3875,
+     "words": "straffe/vnd tes Chiistenlichen Banns nit ance"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The pieces are in early New High German, printed in blackletter.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "German, blackletter on microfilm."
+    },
+    {
+     "line": 7,
+     "words": "the text is early New High German"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is a machine reading of a microfilm of a 1527 print, with long s changed to s; the year comes from the host library.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Header prepended; the OCR text follows unchanged apart from long-s to s normalisation"
+    },
+    {
+     "line": 3,
+     "words": "the year is the host's; printer not read"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The free will title page says God, through his sent word, offers all people power to become his children, or leaves them children of wrath as by nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4122,
+     "words": "Eetc Gott durch sein gests"
+    },
+    {
+     "line": 4130,
+     "words": "ZH RLBKhintr tes Soms,wie sy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is badly damaged, with whole stretches unreadable. Do not quote any wording before reading it on the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Nothing is quotable until read on the page images."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "In the Supper order the priest and the church kneel and confess their sins; he opens the Scriptures; those seated may then ask questions. Women are to keep silent and ask their husbands at home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "anfcngflich sich felbs-anflagen solle"
+    },
+    {
+     "line": 875,
+     "words": "zefcagen.wo.y.ctwan ene"
+    },
+    {
+     "line": 891,
+     "words": "Die weiber schweyage still im"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The pledge of love and the breaking of bread",
+   "ref": "Order of the Supper, pledge and words of institution",
+   "lines": [
+    1723,
+    1875
+   ],
+   "anchor": {
+    "line": 1779,
+    "words": "Frafft wer lebendizen getechtnuss es leytens ond:"
+   },
+   "speaker": "The order: priest's questions, the people's answers, then the priest",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Each person pledges love of God and neighbour, obedience, brotherly correction and forgiveness before the meal; then bread and cup are shared in remembrance of Christ's death.",
+   "limit": "One church's printed order at Nicolspurg. It shows what was to be done, not how every gathering went. Heavily damaged scan."
+  },
+  {
+   "id": "p2",
+   "label": "Bread is bread: Christ eaten spiritually, after baptism",
+   "ref": "Dedication to Burian of Cornitz",
+   "lines": [
+    2089,
+    2170
+   ],
+   "anchor": {
+    "line": 2097,
+    "words": "wein wein iff in teax Abenemal Chiijtj."
+   },
+   "speaker": "The writer to Lord Burian of Cornitz",
+   "questions": [
+    "C7.S2",
+    "C7.S1"
+   ],
+   "establishes": "Says bread and wine stay bread and wine, Christ sits at the Father's right hand and is eaten spiritually in faith, and baptism must precede the Supper.",
+   "limit": "The writer's own teaching against other views, not a neutral account of them. The lines are damaged and need the page image."
+  },
+  {
+   "id": "p3",
+   "label": "Warning before excommunication",
+   "ref": "Treatise on the ban, on the steps",
+   "lines": [
+    2392,
+    2445
+   ],
+   "anchor": {
+    "line": 2395,
+    "words": "darch seinen Buiider erstlich ermanet vii gstra"
+   },
+   "speaker": "The writer of the ban treatise",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "A sinner is warned in private, then before two or three, then before the whole congregation; one who will not leave the sin is excluded.",
+   "limit": "The prescribed procedure. It does not show how often or how fairly it was used."
+  },
+  {
+   "id": "p4",
+   "label": "How to treat the banned",
+   "ref": "Treatise on the ban, fourth point",
+   "lines": [
+    3067,
+    3116
+   ],
+   "anchor": {
+    "line": 3074,
+    "words": "folle/weder mit jnr essen /trincthen/griessen/ noch"
+   },
+   "speaker": "The writer of the ban treatise",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Members are not to eat, drink or greet with the banned, yet not hate or strike them as enemies; the ruler's sword is not thereby taken away.",
+   "limit": "The writer's rule for members toward someone this church has excluded. It leaves the ruler's sword aside and does not show how members in fact behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Receiving the penitent back",
+   "ref": "Treatise on the ban, last point",
+   "lines": [
+    3781,
+    3830
+   ],
+   "anchor": {
+    "line": 3788,
+    "words": "das reach Chiistz/ us Eraffe irer qebuen Schliifile"
+   },
+   "speaker": "The writer of the ban treatise",
+   "questions": [
+    "C4.S4",
+    "C7.S5",
+    "C14.S7"
+   ],
+   "establishes": "A banned person who turns, does penance and amends is to be taken back with joy, not only seven times but seventy times seven.",
+   "limit": "The writer's rule for his church. The next lines, on what true repentance is, are badly scanned."
+  },
+  {
+   "id": "p6",
+   "label": "Why write on free will: against half truths",
+   "ref": "Dedication to the Margrave of Brandenburg",
+   "lines": [
+    4227,
+    4382
+   ],
+   "anchor": {
+    "line": 4236,
+    "words": "8:das man fagte Wir glaunben « Ser glaub"
+   },
+   "speaker": "The writer to George, Margrave of Brandenburg",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Attacks a half gospel of faith alone and no free will, says such half truths breed sects and lead people to drop prayer, fasting and alms, and announces the treatise.",
+   "limit": "The writer's picture of other preachers, whom these lines do not let answer. Several lines are unreadable."
+  },
+  {
+   "id": "p7",
+   "label": "What the fall did to flesh, spirit and soul",
+   "ref": "Free will treatise, after the fall",
+   "lines": [
+    4768,
+    5060
+   ],
+   "anchor": {
+    "line": 4793,
+    "words": "fceyhait verlotens Als so c eelman. ein Lehen"
+   },
+   "speaker": "The writer of the free will treatise",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Humans were first free to will good or evil; Adam lost that freedom for his descendants, the flesh wholly; the spirit stayed upright though captive; the wounded soul is healed by God's word.",
+   "limit": "One theologian's account, argued from Scripture. The scan is damaged, so the finer distinctions need the page image."
+  },
+  {
+   "id": "p8",
+   "label": "What denying free will does",
+   "ref": "Free will treatise, closing",
+   "lines": [
+    6277,
+    6387
+   ],
+   "anchor": {
+    "line": 6281,
+    "words": "i die Frethatit xs willens m mennschen;"
+   },
+   "speaker": "The writer of the free will treatise",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Argues that denying free will makes God a tyrant, voids Christ's judgment, lets the wicked blame God for their sins and drives people to sloth or despair.",
+   "limit": "Consequences the writer draws from a view he opposes, in his own hostile words. It is not a fair account of what those who denied free will taught. Damaged scan."
+  }
+ ]
+}

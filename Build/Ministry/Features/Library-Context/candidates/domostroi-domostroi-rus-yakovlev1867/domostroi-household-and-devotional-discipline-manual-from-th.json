@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "domostroi-domostroi-rus-yakovlev1867/domostroi-household-and-devotional-discipline-manual-from-th",
+ "file": "domostroi_domostroi-rus_yakovlev1867.txt",
+ "title": "Domostroi: a Russian manual for running a Christian household (Yakovlev's 1867 edition)",
+ "row_ids": [
+  "domostroi_domostroi-rus_yakovlev1867--domostroi-household-and-devotional-discipline-manual-from",
+  "domostroi_domostroi-rus_yakovlev1867--domostroi-household-and-devotional-discipline-manual-from-2"
+ ],
+ "work_lines": [
+  309,
+  8776
+ ],
+ "in_brief": "An old Russian household manual on faith, family, servants and housekeeping. The 1867 editor calls it attributed to the priest Sylvester and prints it from a seventeenth-century manuscript with variants. One chapter is a letter from Sylvester, a priest of the Annunciation, to his son.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1867 editor introduces the book as the Domostroi attributed to the priest Sylvester.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "Издавая въ св*тъ Доморрой, приписываемый лопу"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "One chapter is headed as a father's letter to his son, and opens as a blessing from the Annunciation priest Sylvester to his only son Anfim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6894,
+     "words": "Благословеше отъ благовещенскаго попа Силивррста"
+    },
+    {
+     "line": 6895,
+     "words": "возлюбленному и единородному моему сыну г Анеиму"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor treats it as a monument of Muscovite Russia that takes in the whole inner life of a sixteenth-century Russian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 226,
+     "words": "издашю этого айам'Ьчательнаго памятника Московской"
+    },
+    {
+     "line": 227,
+     "words": "обнимающаго'весь внутреншй быть Русскаго человека"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A manual in chapters on belief and worship, honouring tsar and clergy, family and servants, and the running and provisioning of a house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "Како в-Ьровати во Святую Троипу и Пречистую"
+    },
+    {
+     "line": 485,
+     "words": "Како поучати мужу своя жена Богу угодити и мужу"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The book's opening calls it teaching of spiritual fathers to all Orthodox Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "Предисловге и начало книги сея, поучеше"
+    },
+    {
+     "line": 310,
+     "words": "отецъ духовныхъ ко всЬмъ православнымъ хриспанамъ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In the letter the father urges his son, as God and the tsar have set him to serve in the treasury and customs, to serve faithfully and without fraud.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7350,
+     "words": "вел*Ьлъ послужити теб* въ своей царьской казни"
+    },
+    {
+     "line": 7348,
+     "words": "Чадо мое, единородное и любимое"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Much of the book addresses the master of the house, who is to teach and discipline wife, children and servants and, the letter says, to answer to God for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 485,
+     "words": "Како поучати мужу своя жена Богу угодити и мужу"
+    },
+    {
+     "line": 353,
+     "words": "съ домочадцы и ихъ наказывати и учити и страхомъ"
+    },
+    {
+     "line": 7323,
+     "words": "ответь даси въ день страшнаго суда"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Russian of an older kind; the editor speaks of it as belonging to old Russian literature.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "древне-русской литературой"
+    },
+    {
+     "line": 224,
+     "words": "Издавая въ св*тъ Доморрой"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Yakovlev prints a seventeenth-century manuscript, Pogodin no. 1627, chosen for its fuller chapters, with variants from other library manuscripts and Golokhvastov's earlier edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "Для варьянтовъ служило"
+    },
+    {
+     "line": 240,
+     "words": "Эта рукопись принята за основаше, такъ"
+    },
+    {
+     "line": 237,
+     "words": "1. Рукопись ХУЛ в-Ька, Древнехранилища Погодина,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The manuscripts differ: the editor reports that some are shortened or lack beginnings and ends, and that Golokhvastov's edition lacks the final list of dishes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "Штъ ни начала ни конца и"
+    },
+    {
+     "line": 231,
+     "words": "кром* того, издаше это не полно, въ немъ н*тъ последней"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The book includes borrowed teaching, such as an instruction to young people under the name of Basil of Caesarea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2604,
+     "words": "ВЕЛИКАГО ВАСИЛ1Я КЕСАРШСКАГО ПОУЧЕШЕ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uncorrected: letters are often misread, footnotes and variants run into the text, and in the rule on punishing a wife or child the word for the whip is garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4888,
+     "words": "шетлю постегати, по вин* смотря"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The printed text is composite. Chapters missing from the base manuscript come from another, and the list of dishes through the year comes from a third.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "рукописи напечатаны, главы которыхъ"
+    },
+    {
+     "line": 262,
+     "words": "По этой рукописи напечатана"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The four library manuscripts Yakovlev used are, he says, of the seventeenth century. He dates one older, to the sixteenth: Konshin's, the base of Golokhvastov's edition, known here through variants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "Коншина, принятый за основ"
+    },
+    {
+     "line": 237,
+     "words": "Древнехранилища Погодина"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The first chapter, too, is a father's instruction to an only son, but the text has \"name\" written where the father's and son's names would stand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "Благословляю азъ многогрешный (им. рекъ)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "In the letter Sylvester says he raised orphans in Novgorod and \"here in Moscow\", so the letter presents itself as written in Moscow. This does not settle where the whole book was made.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7157,
+     "words": "ротъ и работныхъ и убогихъ, мужеска полу и женска, и въ"
+    },
+    {
+     "line": 7158,
+     "words": "Нов* град* и зд*ся"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "for the book as a whole: editor's introduction (lines 224-297) and the opening preface (lines 309-370); for the letter see c16"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "for the book as a whole: editor's introduction (lines 224-297) and the opening preface (lines 309-370)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sickness, prayer and the refusal of sorcerers",
+   "ref": "Chapter on healing",
+   "lines": [
+    950,
+    1257
+   ],
+   "anchor": {
+    "line": 957,
+    "words": "Аще Богъ пошлеть на кого болезнь или какую скорбь"
+   },
+   "speaker": "The book's author",
+   "questions": [
+    "C13.S6",
+    "C13.S2",
+    "C2.S6",
+    "C14.S1"
+   ],
+   "establishes": "Heal sickness by God's mercy, repentance, alms and church rites, not sorcerers or herbalists; sickness can punish sin, yet the righteous suffer too.",
+   "limit": "One manual's teaching, not a record of what people did when ill."
+  },
+  {
+   "id": "p2",
+   "label": "Household prayer through the day and night",
+   "ref": "Chapter on prayer at home",
+   "lines": [
+    1521,
+    1572
+   ],
+   "anchor": {
+    "line": 1537,
+    "words": "Всякому жъ хриспанину молитися о своемъ согр"
+   },
+   "speaker": "The book's author",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The whole household is to say evening and morning offices, rise at night to pray for their sins, and pray for the tsar, clergy, sick and prisoners. Where nobody can sing them, they simply pray.",
+   "limit": "A prescribed ideal; it does not show how often it was kept."
+  },
+  {
+   "id": "p3",
+   "label": "How to stand in church; the Jesus Prayer",
+   "ref": "Chapter on prayer in church",
+   "lines": [
+    1576,
+    1690
+   ],
+   "anchor": {
+    "line": 1581,
+    "words": "Въ церкви стояти на всякомъ"
+   },
+   "speaker": "The book's author",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "Stand in church silent and attentive, without leaning or looking round; keep a prayer rope and repeat the Jesus Prayer everywhere.",
+   "limit": "One manual's counsel to lay worshippers. Its promise that Christ, the Spirit and the Father come to dwell in one who says the prayer for three years is its own claim here."
+  },
+  {
+   "id": "p4",
+   "label": "Feeding servants and slaves, and letting them go",
+   "ref": "Chapter on feeding and clothing servants",
+   "lines": [
+    2255,
+    2363
+   ],
+   "anchor": {
+    "line": 2360,
+    "words": "но доброволно ихъ отпущати, а како возможно"
+   },
+   "speaker": "The book's author",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Slaves are made by God and entrusted for service. Keep only as many as you can support; do not sell others into bondage but free them, with a gift if possible. Feed old servants.",
+   "limit": "Counsel to masters that assumes slavery; it does not show what slaves experienced.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p5",
+   "label": "Raising children with the rod",
+   "ref": "Chapter on teaching children",
+   "lines": [
+    2541,
+    2602
+   ],
+   "anchor": {
+    "line": 2545,
+    "words": "аще бо жезломъ"
+   },
+   "speaker": "The book's author",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Parents are told to discipline sons with blows and daughters with fear, not to play with them or give them power when young, and promised rest in old age.",
+   "limit": "A harsh rule of one manual, not evidence of how every family behaved."
+  },
+  {
+   "id": "p6",
+   "label": "Teaching servants to obey",
+   "ref": "Chapter on what kind of people to keep",
+   "lines": [
+    2985,
+    3074
+   ],
+   "anchor": {
+    "line": 3027,
+    "words": "Павла заповеди, еже пишетъ къТимоФею"
+   },
+   "speaker": "The book's author, citing the apostle Paul",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Servants are to be taught fear of God and honesty, and to obey their masters, on the words of Paul to Timothy and Titus, with warnings and threats.",
+   "limit": "A master's use of scripture; it is not the servants' own view.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p7",
+   "label": "Punishing a wife, a child or a servant",
+   "ref": "Chapter on keeping the house in order",
+   "lines": [
+    4869,
+    4965
+   ],
+   "anchor": {
+    "line": 4914,
+    "words": "людьми и, поучивъ примолвите и пожаловати"
+   },
+   "speaker": "The book's author",
+   "questions": [
+    "C8.S2",
+    "C8.S8"
+   ],
+   "establishes": "A disobedient wife, son or daughter is to be whipped, privately and painfully, as the fault deserves; servants are beaten too. Anger, blows to ear, face or heart, and staff, iron or wood are forbidden.",
+   "limit": "One manual's rule, not proof of practice. Its first chapter (lines 566-567) tells a son to correct his household without force, wounds or heavy labour. Take care with anyone affected by violence."
+  },
+  {
+   "id": "p8",
+   "label": "A priest tells his son how he freed his slaves and raised orphans",
+   "ref": "Letter of father to son",
+   "lines": [
+    7144,
+    7195
+   ],
+   "anchor": {
+    "line": 7150,
+    "words": "Работныхъ своихъ"
+   },
+   "speaker": "Sylvester, priest of the Annunciation, writing to his son Anfim",
+   "questions": [
+    "C8.S3",
+    "C10.S4"
+   ],
+   "establishes": "Sylvester says he freed and provided for all his bondsmen, bought others' freedom, helped prisoners, debtors and the hungry, and raised orphans and taught them trades. He tells his son to do likewise.",
+   "limit": "A father's account of his own good deeds, offered as a pattern for his son. Those he freed do not speak here.",
+   "read_with": "p4"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "stojanovic-stari-srpski-zapisi-i-natpisi-knj4-srp/stojanovi-1923",
+ "file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923.txt",
+ "title": "Stojanović, Old Serbian Notes and Inscriptions, book IV (1923)",
+ "row_ids": [
+  "stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923--stojanovic-stari-srpski-zapisi-4"
+ ],
+ "work_lines": [
+  14,
+  13985
+ ],
+ "in_brief": "Ljubomir Stojanović's 1923 collection of dated or datable notes and inscriptions, with corrections to records printed earlier. Many hands wrote the records; the compiler adds sources and notes. The held scan badly garbles the older lettering, so check wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says Ljubomir Stojanović collected and arranged the book. The records are others' notes and inscriptions, some signed by their writers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "ИРИКУПИО II X И СРЕДИО"
+    },
+    {
+     "line": 63,
+     "words": "јЉуБ. рТОЈАНОВИЂ"
+    },
+    {
+     "line": 9112,
+     "words": "rp'fciuiihi поп Погдан"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page reads 1923. The records inside are much older: the first stands under the year 996 and the last under 1700 and 1701.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "1923. I Записи и натписи"
+    },
+    {
+     "line": 99,
+     "words": "5984 Их ,\\'кто"
+    },
+    {
+     "line": 13971,
+     "words": "1700.,  1701."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "This part gathers records and inscriptions that state a year, or whose year can be roughly worked out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Записи и натписи с означеном годином или"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "A second number in brackets beside an entry number means the record is printed again from a better reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "Испод кога броја стоји у загради други"
+    },
+    {
+     "line": 91,
+     "words": "поново штампа по бољем читању"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Many entries are corrections that send readers back to earlier entry numbers, moving a record to another year or mending its wording.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2777,
+     "words": "свакојако под ову годину треба ставити"
+    },
+    {
+     "line": 2811,
+     "words": "Бр. 438 ставити под ову годину"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Entries usually end with a note saying where the record is, such as a manuscript or a wall, and who published or supplied it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2838,
+     "words": "Запнс у рук. (осмогл.) Пећ. Патријаршиј."
+    },
+    {
+     "line": 9131,
+     "words": "Запис у рук. (Требник)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The editor writes in Serbian. Many of the records are in Church Slavonic.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "значи да се запис"
+    },
+    {
+     "line": 2831,
+     "words": "aipe ч‘то погр'кшп"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "A note at the front says the book was supported from the fund of Dr Ljubomir Radivojević.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "Ова је књига помогнута из фонда др-а Љубомира"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The editor sometimes doubts a year. For one famine note dated to Sultan Murad's time, he suggests it may concern Murad's war with the Poles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8654,
+     "words": "Ове године били су кругови"
+    },
+    {
+     "line": 8656,
+     "words": "да се ово односи иа рат Муратов с Пољацпма"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Stojanović writes as a compiler checking others' work: he says when a year must be moved and when a reading is unreliable.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2777,
+     "words": "свакојако под ову годину треба ставити"
+    },
+    {
+     "line": 13964,
+     "words": "Издавач чнтао 7208"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held file is a scan whose Church Slavonic letters are often turned into Latin letters and symbols. Names, numbers and wording need the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2877,
+     "words": "11'кр‘ски Ооулелмнк Еешгрлд"
+    },
+    {
+     "line": 9113,
+     "words": "к?ино крапшо чис"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The held file's last entry is number 7277, a record under the years 1700 and 1701.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13973,
+     "words": "7277 Прих«>дн зде"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The title pages place the book in the Serbian Royal Academy's series on Serbian history, language and literature, as book X of its Serbian-language monuments, printed at the Serbian monastery press, Sremski Karlovci.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "књижевност  српског  народа"
+    },
+    {
+     "line": 45,
+     "words": "СИОМЕНИЦИ НА СРПСКОМ ЈЕЗИКУ КЊИГА X"
+    },
+    {
+     "line": 53,
+     "words": "МАНАСТИРСКОЈ"
+    },
+    {
+     "line": 59,
+     "words": "СРПСКА RPA/bEBCKA АКАДЕМИЈА"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title pages and opening note (lines 14-95) and the end of the file (lines 13930-13985)"
+  },
+  {
+   "field": "place",
+   "looked_in": "title pages (lines 14-95); places of writing differ from record to record"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the compiler did his collecting: title pages and opening note, lines 14-95"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the book holds and the mark for re-read records",
+   "ref": "Opening note to the dated records",
+   "lines": [
+    84,
+    92
+   ],
+   "anchor": {
+    "line": 90,
+    "words": "Испод кога броја стоји у загради други"
+   },
+   "speaker": "Ljubomir Stojanović, compiler",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The scope of this part (records with a stated or roughly fixed year) and the sign for a record printed again from a better reading.",
+   "limit": "A brief note on method. It says nothing about how reliable any single record is."
+  },
+  {
+   "id": "p2",
+   "label": "Moving and mending earlier entries",
+   "ref": "nos. 6212-6217, under 1517-1520",
+   "lines": [
+    2775,
+    2822
+   ],
+   "anchor": {
+    "line": 2811,
+    "words": "Бр. 438 ставити под ову годину"
+   },
+   "speaker": "Ljubomir Stojanović, compiler, with one book note (no. 6213)",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The compiler moves earlier entries to other years, explains some moves from the dates given, and supplies corrected or missing wording.",
+   "limit": "Editorial work on entries printed in earlier books; those books are needed to follow it. The scan garbles the quoted wording."
+  },
+  {
+   "id": "p3",
+   "label": "A priest ends his copying and asks for blessing",
+   "ref": "no. 6218",
+   "lines": [
+    2824,
+    2838
+   ],
+   "anchor": {
+    "line": 2826,
+    "words": "пр'кзкнтера Костадина"
+   },
+   "speaker": "Kostadin, a priest and the copyist, in his own note",
+   "questions": [],
+   "establishes": "A copyist asks elders, equals and the young to correct what he got wrong and to bless him, not curse him.",
+   "limit": "One copyist's closing note in one manuscript. The scan is damaged, so exact wording and the year need the page image."
+  },
+  {
+   "id": "p4",
+   "label": "Births, deaths and the taking of Belgrade",
+   "ref": "nos. 6222-6228, under 1520-1522 and a later year",
+   "lines": [
+    2864,
+    2884
+   ],
+   "anchor": {
+    "line": 2877,
+    "words": "Ооулелмнк Еешгрлд"
+   },
+   "speaker": "Unsigned short notes; a priest Kostadin's mother and wife are named in two death notes",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Brief dated notes record births and deaths, two of the deaths with a prayer that God forgive the dead. One note records the Turkish emperor Suleiman taking Belgrade.",
+   "limit": "Very short notes, partly garbled; the compiler himself queries a later year in the heading. They show one manner of noting deaths, not the whole burial or memorial practice."
+  },
+  {
+   "id": "p5",
+   "label": "A scribe's plea and a time of famine",
+   "ref": "no. 6362, about 1571",
+   "lines": [
+    4672,
+    4689
+   ],
+   "anchor": {
+    "line": 4687,
+    "words": "w TSpKA, и гладА к*клмка"
+   },
+   "speaker": "The copyist of a church book, in his own closing note",
+   "questions": [],
+   "establishes": "A copyist asks readers to correct and bless rather than curse, then notes trouble from the Turks, great famine, and remarks on salt measured against grain, amount for amount.",
+   "limit": "One writer's note. The scan is badly garbled; the reading here is partial and should be checked against the page image."
+  },
+  {
+   "id": "p6",
+   "label": "A copyist from Zadar on famine and war",
+   "ref": "no. 6397, about 1579",
+   "lines": [
+    5064,
+    5079
+   ],
+   "anchor": {
+    "line": 5074,
+    "words": "Тбрцн KoeRame *r летл"
+   },
+   "speaker": "Theodore of Zadar, the copyist, after a book-gift note by others",
+   "questions": [],
+   "establishes": "The writer reports great famine and war reaching to Malta and Zadar. Turks fought three years, gained nothing and lost many men; many Serbian young men were seized and taken to Constantinople.",
+   "limit": "One copyist's account of events, not a checked history. The scan is damaged, above all in the number of captives, and the editor marks two words with (!)."
+  },
+  {
+   "id": "p7",
+   "label": "Famine and food prices under Sultan Murad",
+   "ref": "no. 6751, under 1635, with the editor's footnote",
+   "lines": [
+    8637,
+    8658
+   ],
+   "anchor": {
+    "line": 8639,
+    "words": "Tarara наста гладк келнкк"
+   },
+   "speaker": "A priest signing the note; then the compiler's footnote",
+   "questions": [],
+   "establishes": "A priest's note tells of great famine and hardship among Christians, with grain and food prices; the compiler questions its year.",
+   "limit": "One place and one season as one writer saw it. Figures and the signer's name are unclear in the scan."
+  },
+  {
+   "id": "p8",
+   "label": "Hard winter, hunger and lost animals, 1641",
+   "ref": "no. 6792",
+   "lines": [
+    9112,
+    9131
+   ],
+   "anchor": {
+    "line": 9113,
+    "words": "Тогда kkic(tz) зи.иа зла н гладно"
+   },
+   "speaker": "The priest Bogdan, in a note in a service book",
+   "questions": [],
+   "establishes": "A priest records a harsh winter and hunger, high prices for wine and food, and the death of livestock.",
+   "limit": "One priest's record. Prices and some words are garbled in the scan."
+  }
+ ]
+}

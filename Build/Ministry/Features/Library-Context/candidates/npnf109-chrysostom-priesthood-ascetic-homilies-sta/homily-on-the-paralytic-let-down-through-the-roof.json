@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/homily-on-the-paralytic-let-down-through-the-roof",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Chrysostom's homily on the paralytic let down through the roof, and on the Son's equality with the Father",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--homily-on-the-paralytic-let-down-through-the-roof-2",
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--homily-on-the-paralytic-let-down-through-the-roof"
+ ],
+ "work_lines": [
+  14975,
+  15854
+ ],
+ "in_brief": "A sermon in English comparing two healings: the man by the pool and the man let down through the roof. It draws lessons on patience in suffering and argues that they are different men, and that Christ's forgiving sins shows he is equal with the Father. It ends with comfort for the troubled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as a homily of St. Chrysostom, translated by W. R. W. Stephens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14980,
+     "words": "St. Chrysostom: Homily"
+    },
+    {
+     "line": 14989,
+     "words": "translated by"
+    },
+    {
+     "line": 14991,
+     "words": "rev. w. r. w. stephens,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's note says the opening most probably refers to Homily XII against the Anomoeans, delivered at Constantinople in 398; if so, this homily came after it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15006,
+     "words": "across the incident of the paralytic"
+    },
+    {
+     "line": 15007,
+     "words": "against the Anomœans, in which Chrysostom proves"
+    },
+    {
+     "line": 15010,
+     "words": "Anomœans was delivered at Constantinople, A.D. 398."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Since the preacher says he treated the other paralytic 'lately', and the note places that sermon at Constantinople, this one may well have been preached there too.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15005,
+     "words": "Having lately come"
+    },
+    {
+     "line": 15010,
+     "words": "Anomœans was delivered at Constantinople, A.D. 398."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The hearers had heard the earlier sermon on the man by the pool and are urged to keep meeting 'in this place'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15033,
+     "words": "And you are witnesses who with great"
+    },
+    {
+     "line": 15730,
+     "words": "in this place."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Having lately preached on the man at the pool, the preacher turns to the paralytic in Matthew, since many careless readers took the two for one man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15267,
+     "words": "And now since we have derived so much profit"
+    },
+    {
+     "line": 15271,
+     "words": "further excavation again in the same place"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an expository sermon that compares Gospel accounts, answers objections and moves into moral comfort.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15283,
+     "words": "How then shall we make"
+    },
+    {
+     "line": 15399,
+     "words": "Christ in the act of healing"
+    },
+    {
+     "line": 15808,
+     "words": "And not only from the New Testament but from"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues for the Son's equality with the Father and says the discussion will serve against Greeks, Jews and many heretics, who fault the evangelists as contradicting each other.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15276,
+     "words": "discourse when it has received its proper solution will be"
+    },
+    {
+     "line": 15683,
+     "words": "and yet is manifested of the Son whose"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English translation. The volume counts Chrysostom among the Greek Fathers, and a footnote here explains his reading from the Greek Old Testament.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15559,
+     "words": "The allusion is to"
+    },
+    {
+     "line": 15560,
+     "words": "where the words rendered in"
+    },
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This English stands in volume IX of Schaff's Nicene and Post-Nicene Fathers; its preface, dated 1889, says Stephens, aided by two friends, newly translated or thoroughly revised the translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "The translations are entirely new, or thoroughly"
+    },
+    {
+     "line": 472,
+     "words": "pains, with the aid of two friends"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889."
+    },
+    {
+     "line": 14991,
+     "words": "rev. w. r. w. stephens,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The preacher refers to truths spoken 'yesterday and the day before', so this sermon belongs to a run of preaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15727,
+     "words": "things, both those which were spoken yesterday"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A translator's note says the preacher, speaking from memory, confused the Canaanite woman's daughter with the boy of Matthew 17.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15460,
+     "words": "These words occur in the description of the lunatic lad"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The sermon speaks of 'envious and misanthropical Jews' who found fault with Christ's miracles; this is a Christian preacher's polemic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15518,
+     "words": "For some envious and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The volume says of Chrysostom's sermons generally that he published some himself, but most were taken down by shorthand writers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He has the man at the pool answer 'Yea Lord'. The translator notes that these words are not in John 5:7 and supposes he thought them implied.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15067,
+     "words": "We must suppose that Chrysostom considered such"
+    },
+    {
+     "line": 15068,
+     "words": "They are not in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "how this particular homily came down: the homily's title pages and footnotes, lines 14975-15854, and the volume preface, lines 455-485"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God tries people as a refiner tries gold",
+   "ref": "sections 1-2",
+   "lines": [
+    15084,
+    15197
+   ],
+   "anchor": {
+    "line": 15099,
+    "words": "God permits the souls of men to"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He teaches that God permits trials to purify, ends them in time, and stays present; even Peter or Paul could not stand without divine help.",
+   "limit": "A pastoral explanation of suffering built on John 5. It asks sufferers not to demand an account from God."
+  },
+  {
+   "id": "p2",
+   "label": "Christ does not publish sins",
+   "ref": "section 3",
+   "lines": [
+    15218,
+    15265
+   ],
+   "anchor": {
+    "line": 15236,
+    "words": "For He never makes a public display of our sins"
+   },
+   "speaker": "Chrysostom",
+   "questions": [],
+   "establishes": "He says Christ reproved the healed man privately, and that in baptism sins are known only to God and the one forgiven.",
+   "limit": "A reading of John 5:14 applied to baptism; not a full account of penance or confession. He allows an exception: Christ exposes sins when people are insensible to them."
+  },
+  {
+   "id": "p3",
+   "label": "Two paralytics, and why the Gospels do not contradict",
+   "ref": "sections 3-4",
+   "lines": [
+    15267,
+    15362
+   ],
+   "anchor": {
+    "line": 15290,
+    "words": "statements which are diverse, and another"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "He distinguishes differing accounts from contradictory ones, and lists place, season, day and manner of cure to show the two paralytics differ.",
+   "limit": "His method of harmonising the Gospels. It assumes there is no real contradiction and argues from that."
+  },
+  {
+   "id": "p4",
+   "label": "Sickness, sin and forgiveness in baptism",
+   "ref": "sections 5-6",
+   "lines": [
+    15540,
+    15599
+   ],
+   "anchor": {
+    "line": 15580,
+    "words": "we are not able to call God Father until we have"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S5",
+    "C14.S1"
+   ],
+   "establishes": "He says these maladies sprang from sin, that long suffering can work off sins, and that we cannot call God Father until washed in baptism.",
+   "limit": "One preacher's view. He speaks here of these two men, but also calls sin in general the cause of disease. Elsewhere in the sermon he says God permits suffering out of care.",
+   "read_with": "Sections 1-2 and 8"
+  },
+  {
+   "id": "p5",
+   "label": "Forgiving sins shows the Son equals the Father",
+   "ref": "sections 6-7",
+   "lines": [
+    15628,
+    15724
+   ],
+   "anchor": {
+    "line": 15657,
+    "words": "wishing to prove to them the power of His"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He argues that knowing hearts and forgiving sins belong to God alone, and Christ did both, so he has the same authority as the Father.",
+   "limit": "A doctrinal argument from Matthew 9 by one preacher. The volume's note connects the sermon's opening with a homily against the Anomoeans on the same equality."
+  },
+  {
+   "id": "p6",
+   "label": "Comfort for poverty, sickness, slander and death",
+   "ref": "section 8",
+   "lines": [
+    15726,
+    15852
+   ],
+   "anchor": {
+    "line": 15798,
+    "words": "If you mourn immoderately over him who has departed"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S1",
+    "C12.S5"
+   ],
+   "establishes": "He offers Scripture to the poor, the sick, the slandered and the bereaved, calls death a sleep, warns against immoderate mourning and commends Job's words.",
+   "limit": "Pastoral counsel to a congregation. It allows mourning but sets limits on it."
+  }
+ ]
+}

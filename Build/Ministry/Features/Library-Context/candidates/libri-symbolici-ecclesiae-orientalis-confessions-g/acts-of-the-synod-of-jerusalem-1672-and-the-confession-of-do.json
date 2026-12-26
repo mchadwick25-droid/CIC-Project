@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "libri-symbolici-ecclesiae-orientalis-confessions-g/acts-of-the-synod-of-jerusalem-1672-and-the-confession-of-do",
+ "file": "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843.txt",
+ "title": "Acts of the Synod of Jerusalem of 1672 with the Confession of Dositheus",
+ "row_ids": [
+  "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843--acts-of-the-synod-of-jerusalem-1672-and-the-confession-of",
+  "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843--acts-of-the-synod-of-jerusalem-1672-and-the-confession-of-2"
+ ],
+ "work_lines": [
+  40197,
+  59782
+ ],
+ "in_brief": "A synod at Jerusalem in 1672 under Patriarch Dositheus answers Calvinist claims that the Eastern church agreed with them. It defends the patriarch Cyril Lucaris's name and sets out an eighteen-point confession with four questions. Greek and Latin stand in parallel columns, and the scan has errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title presents it as a defence composed by the synod of Jerusalem under Patriarch Dositheus. The confession speaks as Dositheus, setting out the faith of the Eastern church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40254,
+     "words": "Dositheo composita"
+    },
+    {
+     "line": 52045,
+     "words": "Dositheus, miseratione"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Kimmel reports that seventy-one men signed, among them eight archbishops, bishops and metropolitans, with a Russian monk.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59772,
+     "words": "mam faeimus, LXXI."
+    },
+    {
+     "line": 59777,
+     "words": "moetheus monachus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text is dated at Jerusalem, 16 March 1672.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59720,
+     "words": "XVI. Martii Apud"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses orthodox bishops everywhere, as brothers and fellow ministers, and all devout orthodox Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40263,
+     "words": "Universis ubique terrarum, sive"
+    },
+    {
+     "line": 40268,
+     "words": "libus Christianis filiis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The synod answers Calvinists who, it says, claimed the Eastern church shared their teaching, citing a confession under the name of Cyril Lucaris, patriarch some forty years before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40255,
+     "words": "versus Calvinistas"
+    },
+    {
+     "line": 41713,
+     "words": "càrem Cretensem, qui ante"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Kimmel says Dositheus convened it on hearing Jean Claude's views, prompted also by troubles at Jerusalem and by advice from the French ambassador at the Ottoman court.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3848,
+     "words": "gratia itinera in Georgiam et Russiam"
+    },
+    {
+     "line": 3853,
+     "words": "sed quae íacile possent redintegrari"
+    },
+    {
+     "line": 3854,
+     "words": "Portam Gallici"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are synod acts in chapters: a case about Cyril, earlier synodal decrees, then Dositheus's confession in eighteen decrees, four questions and an epilogue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41850,
+     "words": "Caput I. Cyrill"
+    },
+    {
+     "line": 48679,
+     "words": "Decretum synodi"
+    },
+    {
+     "line": 57019,
+     "words": "Quaestio I. Decetne sacram scripturam"
+    },
+    {
+     "line": 59577,
+     "words": "Epilogws. . Haec ex multis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is polemical: it calls the Calvinists heretics and liars, and argues that Cyril was never known in the East as holding their views.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40255,
+     "words": "versus Calvinistas"
+    },
+    {
+     "line": 41729,
+     "words": "praedietum Cyrillum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Its defence of Cyril has limits. It says two synods anathematised him for refusing to write against the chapters, and it anathematises him itself if he died an unrepentant Calvinist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41833,
+     "words": "nodis duabüs freqüentissimis"
+    },
+    {
+     "line": 51798,
+     "words": "ticus Calvinista neque"
+    },
+    {
+     "line": 51804,
+     "words": "sempiterno anathemati"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The synod says the Eastern church receives the Orthodox Confession of Peter of Kiev, as explained and corrected by Meletius on the orders of the synod at Jassy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41507,
+     "words": "Confessio orthodoxa ecclesiae Orien"
+    },
+    {
+     "line": 41592,
+     "words": "syncello, jussu Synodi apud"
+    },
+    {
+     "line": 41596,
+     "words": "excipit ecclesia Orientalis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The confession is set out to answer Cyril's chapters one for one, keeping their order and often their words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51909,
+     "words": "idem ordo servabitur et in nostris"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Greek and Latin run in parallel columns. Kimmel cites a Paris edition naming a Benedictine as translator, so disputed Latin wording should be checked against the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40251,
+     "words": "sive Apologia 1) ab Synodo"
+    },
+    {
+     "line": 4452,
+     "words": "anno 1672, sub Patr. Jerosol."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Kimmel's 1843 printing follows Hardouin's text up to the Jassy acts and the Paris edition after them. He says Aymon's printing cut so much it barely counts as an edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4463,
+     "words": "Abhinc sectatus sum Paris, editionem"
+    },
+    {
+     "line": 4469,
+     "words": "digna est. fcilicet"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Whether Roman influence shaped the decrees was disputed: some held they were drawn from Roman sources; Kimmel grants close French contacts but denies that Greek doctrine was altered.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4330,
+     "words": "quaevis ejus decreta et argumenta ex Romanorum ore"
+    },
+    {
+     "line": 4372,
+     "words": "Graecis dogmatis vel detractionem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan with Kimmel's footnotes mixed into the text. Check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
+    },
+    {
+     "line": 41582,
+     "words": "1) P. Συριγὸφ."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Kimmel says the synod met in Jerusalem itself. It has sometimes been named after Bethlehem, he says, either without good reason or because it was decided on there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3866,
+     "words": "Non vero ipsa synodus Bethleemi"
+    },
+    {
+     "line": 3884,
+     "words": "Bethleemitica nuncupata est"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The case that Cyril was never known as a Calvinist",
+   "ref": "Synod acts, chapter I opening",
+   "lines": [
+    41700,
+    42090
+   ],
+   "anchor": {
+    "line": 41850,
+    "words": "Caput I. Cyrill"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The synod lists six points against the Calvinists' use of Cyril, then argues from those who knew him and from his sermons that he taught otherwise.",
+   "limit": "An apologetic defence of a former patriarch by the party answering his use by opponents; it is not an independent inquiry into what Cyril believed."
+  },
+  {
+   "id": "p2",
+   "label": "Scripture and the church's authority",
+   "ref": "Confession, decree II",
+   "lines": [
+    52168,
+    52335
+   ],
+   "anchor": {
+    "line": 52171,
+    "words": "Credimus sacram ' "
+   },
+   "speaker": "Dositheus's confession",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Scripture is God-given and to be received as the Catholic church has handed down and interpreted it; the church's authority is no less than Scripture's, and it cannot err.",
+   "limit": "The synod's position stated against Calvinist teaching, by one Eastern synod of 1672."
+  },
+  {
+   "id": "p3",
+   "label": "Predestination and free will",
+   "ref": "Confession, decree III",
+   "lines": [
+    52335,
+    52868
+   ],
+   "anchor": {
+    "line": 52338,
+    "words": "Credimus Deum Optimum"
+   },
+   "speaker": "Dositheus's confession",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God chose those he foresaw would use their free will well; grace comes first and is offered to all; God is never the author of evil.",
+   "limit": "A doctrinal statement aimed at Calvinist predestination, in polemical language."
+  },
+  {
+   "id": "p4",
+   "label": "Bishops as successors of the apostles",
+   "ref": "Confession, decree X",
+   "lines": [
+    53478,
+    54350
+   ],
+   "anchor": {
+    "line": 53656,
+    "words": "Quod ita necessaria est"
+   },
+   "speaker": "Dositheus's confession",
+   "questions": [
+    "C6.S1",
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Christ alone is head of the whole church, since no mortal can be; bishops are necessary to it, are chosen by a synod, stand above priests, and succeed the apostles in an unbroken line.",
+   "limit": "The synod's claim of an unbroken succession is its own argument, not independent history."
+  },
+  {
+   "id": "p5",
+   "label": "The Eucharist",
+   "ref": "Confession, decree XVII",
+   "lines": [
+    55995,
+    56800
+   ],
+   "anchor": {
+    "line": 56107,
+    "words": "sed vere realiterque"
+   },
+   "speaker": "Dositheus's confession",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ is truly present, not as figure or alongside the bread; bread and wine are transubstantiated, in a manner beyond explaining; the Eucharist is a sacrifice offered for living and dead.",
+   "limit": "It rejects the Lutheran view and others as the synod understood them; it states 1672 teaching, not earlier centuries'."
+  },
+  {
+   "id": "p6",
+   "label": "The souls of the dead",
+   "ref": "Confession, decree XVIII",
+   "lines": [
+    56801,
+    57015
+   ],
+   "anchor": {
+    "line": 56806,
+    "words": "poenis esse, prouf quisque"
+   },
+   "speaker": "Dositheus's confession",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls rest or suffer before the final judgement; those who repented but bore no fruits of penance may be freed by priests' prayers, alms and above all the liturgy, at an unknown time.",
+   "limit": "One synod's doctrinal statement; it leaves the time of release unknown."
+  },
+  {
+   "id": "p7",
+   "label": "Who should read Scripture, and which books",
+   "ref": "Confession, questions I to III",
+   "lines": [
+    57019,
+    57420
+   ],
+   "anchor": {
+    "line": 57025,
+    "words": "Non decet. Enimvero"
+   },
+   "speaker": "Dositheus's confession",
+   "questions": [
+    "C5.S6b",
+    "C5.S1a"
+   ],
+   "establishes": "Not all should read Scripture, though all may hear it; its depth needs trained interpreters; the canon includes books others call apocrypha.",
+   "limit": "One synod's rule in a controversy with Protestants; it does not show what ordinary believers actually read."
+  },
+  {
+   "id": "p8",
+   "label": "Honouring saints and images",
+   "ref": "Confession, question IV",
+   "lines": [
+    57420,
+    58190
+   ],
+   "anchor": {
+    "line": 57445,
+    "words": "duplicem Sanctis cultum"
+   },
+   "speaker": "Dositheus's confession",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Saints are honoured as intercessors, Mary above all; worship belongs to God alone, while icons receive honour that passes to those they show.",
+   "limit": "A defence against the charge of idolatry, in the synod's own terms."
+  }
+ ]
+}

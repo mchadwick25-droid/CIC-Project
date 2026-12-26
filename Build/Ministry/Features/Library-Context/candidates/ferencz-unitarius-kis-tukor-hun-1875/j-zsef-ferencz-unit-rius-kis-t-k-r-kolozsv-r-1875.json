@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "ferencz-unitarius-kis-tukor-hun-1875/j-zsef-ferencz-unit-rius-kis-t-k-r-kolozsv-r-1875",
+ "file": "ferencz_unitarius-kis-tukor-hun_1875.txt",
+ "title": "A Little Unitarian Mirror (Unitárius kis tükör), by József Ferencz, 1875",
+ "row_ids": [
+  "ferencz_unitarius-kis-tukor-hun_1875--ferencz-unitarius-kis-tukor-1875"
+ ],
+ "work_lines": [
+  104,
+  5554
+ ],
+ "in_brief": "A Hungarian handbook of 1875 by a Unitarian pastor in Kolozsvár. It gives his church's history, beliefs, government and worship from the inside, and lists its bishops and officers. The history takes the church's side. The text is uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives Ferencz as pastor of the Unitarian congregation in Kolozsvár and theology teacher at its college; the scan garbles the name line.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "A KOLOZSVÁRI UNITÁRIUS EGYHÁZKÖZSÉG LELKÉSZE"
+    },
+    {
+     "line": 2,
+     "words": "Jozsef Ferencz, pastor of the Unitarian congregation"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book was published in 1875; its appendix lists the officers of the Transylvanian Unitarian church for that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4182,
+     "words": "Az erdélyi unitárius anyaszentegyház tiszti"
+    },
+    {
+     "line": 4183,
+     "words": "névtára 1875-re"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1875"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The library record for this copy gives Kolozsvár as the place of publication and Stein as publisher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Kolozsvar: Stein J. M., 1875"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A short handbook in Hungarian: history, statement of belief, church constitution and ceremonies, with lists of bishops and officers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "E kis munka czélja az unitárius egyház"
+    },
+    {
+     "line": 1887,
+     "words": "HITTANI RÉSZ"
+    },
+    {
+     "line": 3113,
+     "words": "SZERTARTASI RÉSZ"
+    },
+    {
+     "line": 4113,
+     "words": "Az unitárius egyház püspökeinek névsora"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface aims to make the church's history, beliefs, order and rites known, saying this community of nearly 60,000 deserves public attention.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "E kis munka czélja az unitárius egyház"
+    },
+    {
+     "line": 192,
+     "words": "óta létezik, törvényes ehsmertetóssel bir, közel 60,000"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface speaks of readers both inside the church and interested outsiders, and does not expect the small book to satisfy them fully.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "lásnak ulv kimerita és hű képét adom"
+    },
+    {
+     "line": 220,
+     "words": "akár az ezen kivül álló érdeklődőket"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Ferencz writes as an insider. He holds the Unitarian faith to be as old as Christianity and says the first three centuries could rightly be called Unitarian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "rán tul messze keresendő"
+    },
+    {
+     "line": 266,
+     "words": "a keresztény vallással. Nevezetesen a három első"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He praises Ferencz Dávid's teaching that Christ should not be worshipped as bold, and says it was vindicated only three hundred years later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 624,
+     "words": "ta a Krisztus nem imádásának merész"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He says the church claims no infallibility, and that unity lies in the spirit of its principles, not in particular words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2146,
+     "words": "tosabb elvei, melyeknek nem egyes szavaiban"
+    },
+    {
+     "line": 2157,
+     "words": "igazságnak csak gyenge sugara; de az unitárius egyház"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is in Hungarian. It says Unitarian worship in the homeland is held only in Hungarian, the members being mostly Székelys and Magyars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3156,
+     "words": "rok, az isteni tisztelet gyülekezeteinkben csak magyar"
+    },
+    {
+     "line": 6,
+     "words": "Language: hun"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "It reports contact with English Unitarians since 1821 and with American ones, including American money raised for professorships at the Kolozsvár college.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1704,
+     "words": "Az angol unitáriusok a magyarországiakkal 1821"
+    },
+    {
+     "line": 1786,
+     "words": "Az amerikai unitáriusokkal a magyar unitárhisok"
+    },
+    {
+     "line": 1825,
+     "words": "atyánkfiai már is tetemes segélyt gyűjtöttek kolozsvári"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The ceremonies section ends with the author's own wishes for changing worship and funerals; these are proposals, not current practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4023,
+     "words": "dom, hogy javitni való ne lenne rajtok"
+    },
+    {
+     "line": 4068,
+     "words": "Mit mondjak a búcsúztatásról"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The history is told from the church's side and calls the Jesuits branded enemies of purified faith and freedom; check it against other accounts before treating it as settled.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 608,
+     "words": "vallások ügyében is mind nagyobb befolyást engedett a"
+    },
+    {
+     "line": 609,
+     "words": "jezsuitáknak, a tisztult hit és szabadság"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is uncorrected library-scan text of the 1875 book; Hungarian accents and some words are misread, especially on the title page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Extracted unaltered"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: readable Hungarian with accent errors"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Ferencz says the Trinity doctrine was wholly unknown in the church's first three centuries. This is his own claim about early Christianity, made as a Unitarian in a brief opening sketch.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "zadokban a szentháromság tana teljesen ismeretlen volt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "header, title pages and preface, lines 1-252"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "preface and openings of the history and doctrine parts, lines 183-300 and 1887-1960, for named sources"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What sets Unitarian faith apart",
+   "ref": "Hittani rész, opening",
+   "lines": [
+    1887,
+    1957
+   ],
+   "anchor": {
+    "line": 1889,
+    "words": "unitárius vallás a keresztény vallás más"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C4.S2",
+    "C5.S1d"
+   ],
+   "establishes": "Denies the Trinity, original sin, satisfaction through Christ's death and any hidden power in sacraments; accepts from Scripture only what agrees with Jesus' spirit, sound reason and conscience.",
+   "limit": "One pastor's summary of his church's position in 1875, partly answering critics."
+  },
+  {
+   "id": "p2",
+   "label": "God, Jesus, Spirit and human nature",
+   "ref": "Hittani rész, principles 1-4",
+   "lines": [
+    1959,
+    2058
+   ],
+   "anchor": {
+    "line": 1985,
+    "words": "köz^ volt Istennek a maga megismertetésében"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C2.S4",
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "God is one in being and person; Jesus is the greatest prophet, Messiah and perfect human; the Spirit is God's power within; people are born innocent, with free will, and answer for their deeds.",
+   "limit": "A brief statement of principles by one pastor; he adds just after (line 2146) that unity lies in their spirit, not in single words."
+  },
+  {
+   "id": "p3",
+   "label": "Church, Bible, rites and life to come",
+   "ref": "Hittani rész, principles 5-7",
+   "lines": [
+    2060,
+    2164
+   ],
+   "anchor": {
+    "line": 2070,
+    "words": "A keresztény anyaszentegyháznak, mint erkölcsi"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C5.S3a",
+    "C6.S4",
+    "C3.S1"
+   ],
+   "establishes": "Scripture is inspired yet written by people; differing readings do not split the one church if all honour the law of love; the good are rewarded and the wicked punished after death.",
+   "limit": "His church's teaching as he states it. The words on reward and punishment after death are a single brief sentence."
+  },
+  {
+   "id": "p4",
+   "label": "Ferencz Dávid condemned",
+   "ref": "history, the year 1579",
+   "lines": [
+    621,
+    700
+   ],
+   "anchor": {
+    "line": 622,
+    "words": "vid Ferencz, ki félúton nem állott meg"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Tells how Dávid's refusal to worship Christ led Blandrata to accuse him, the assembly to judge it innovation, and Dávid to life imprisonment and death.",
+   "limit": "A Unitarian's account written three centuries later, openly on Dávid's side; the motives it gives Blandrata are the author's judgment."
+  },
+  {
+   "id": "p5",
+   "label": "Churches seized after 1693",
+   "ref": "history",
+   "lines": [
+    1036,
+    1127
+   ],
+   "anchor": {
+    "line": 1085,
+    "words": "met vetettek, annak áldozatul kellett esni"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Under Habsburg rule the Unitarians lost their Kolozsvár college, then the main church in 1716, further churches, and political office.",
+   "limit": "The church's own memory of persecution, told by one of its pastors; dates and blame should be checked elsewhere."
+  },
+  {
+   "id": "p6",
+   "label": "Plain churches and public worship",
+   "ref": "Szertartási rész, opening and worship",
+   "lines": [
+    3113,
+    3296
+   ],
+   "anchor": {
+    "line": 3118,
+    "words": "templomok, melyek a nyilvános isteni tisztelet"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C7.S4",
+    "C2.S8",
+    "C7.S3",
+    "C7.S6"
+   ],
+   "establishes": "Churches have no images, altar or candles; the pulpit with the Bible is the chief ornament. Describes singing, free or read prayer, preaching, private worship, and the feasts kept.",
+   "limit": "A description of practice as of 1875, with local differences the text itself notes."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism, confirmation and the Lord's Supper",
+   "ref": "Szertartási rész, sections 2-4",
+   "lines": [
+    3298,
+    3584
+   ],
+   "anchor": {
+    "line": 3360,
+    "words": "Ámbár az unitárius egytiáz szerint a keresztelés"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C4.S5",
+    "C3.S7"
+   ],
+   "establishes": "Infants are baptised, though a child dying unbaptised is not damned. The Supper is a memorial meal, usually four times a year; unconfirmed children and some others may not take it.",
+   "limit": "The rules and customs as one pastor sets them out; they show intended practice, not how every congregation behaved."
+  },
+  {
+   "id": "p8",
+   "label": "Funerals and no masses for the dead",
+   "ref": "Szertartási rész, end of funeral rite",
+   "lines": [
+    3994,
+    4017
+   ],
+   "anchor": {
+    "line": 4010,
+    "words": "A temetéssel vége van minden egyházi"
+   },
+   "speaker": "Ferencz",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Church rites end with burial: the church holds no mass for the souls of the dead and keeps no feast for them.",
+   "limit": "States what this church does; it is not an argument about the state of the soul after death."
+  }
+ ]
+}

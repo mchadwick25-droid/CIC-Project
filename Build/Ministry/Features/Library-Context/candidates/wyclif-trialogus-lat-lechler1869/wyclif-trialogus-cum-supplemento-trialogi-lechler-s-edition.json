@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-trialogus-lat-lechler1869/wyclif-trialogus-cum-supplemento-trialogi-lechler-s-edition",
+ "file": "wyclif_trialogus-lat_lechler1869.txt",
+ "title": "Wyclif's Trialogus with its Supplement on church endowment (Lechler's Latin edition)",
+ "row_ids": [
+  "wyclif_trialogus-lat_lechler1869--wyclif-trialogus-cum-supplemento-trialogi-lechler-s-edition",
+  "wyclif_trialogus-lat_lechler1869--wyclif-trialogus-cum-supplemento-trialogi-lechler-s-edition-2"
+ ],
+ "work_lines": [
+  586,
+  27434
+ ],
+ "in_brief": "Wyclif's late Latin dialogue sets out his teaching on God, creation, virtue and sin, the sacraments, ministers, friars and the last things. Its Supplement, a continuous treatise, attacks church endowment. Lechler's 1869 edition builds the text from Vienna manuscripts, with a long Latin introduction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Three voices talk: Alithia, a sound philosopher; Pseustis, a captious unbeliever who objects; and Phronesis, a subtle and mature theologian who decides the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2087,
+     "words": "ubi primo tanquam AUthia^ solidus philosophus* loqueretur,"
+    },
+    {
+     "line": 2089,
+     "words": "subtilis theologus et maturus tanquam Phronesis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The prologue offers the dialogue as something that may help many people, because speech addressed person to person pleases more and sharpens the mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2084,
+     "words": "CuM locutio ad personam multis plus complacet"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The work is Wyclif's. Lechler reports that an early opponent, William Woodford, quoted many of its statements around 1400 by book and chapter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 725,
+     "words": "Cum Guilielmus"
+    },
+    {
+     "line": 726,
+     "words": "circa annum 1400 articulos aliquot"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It has four books: God; the world; virtues, vices, sin and Christ; then the sacraments, church ministers, the mendicant orders and the last things.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 740,
+     "words": "Principales operis partes ita dispositae sunt"
+    },
+    {
+     "line": 745,
+     "words": "Quarto denique Hbro"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The fourth book speaks of the friars' council in London at the earthquake. Lechler, following three manuscripts against the printed editions, reads the year as 1382 and identifies the council of May that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22409,
+     "words": "in suo conciHo terraemotus Londoniis"
+    },
+    {
+     "line": 693,
+     "words": "verba auctoris ad annum 1382 referantur."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Lechler thinks the book was finished in 1383 or even 1384, when Wyclif died. He reports and rejects an earlier scholar's dating between 1372 and 1377.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "nerus quidem, vir clarissimus, Trialogum inter annos 1372 et 1377"
+    },
+    {
+     "line": 713,
+     "words": "quippe quo concilium mense"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The Supplement is a continuous treatise on church endowment, not a dialogue. Lechler thinks Wyclif himself tied it closely to the Trialogue, and dates it no earlier than 1383.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1934,
+     "words": "nonnisi post Trialogum scribi potuit"
+    },
+    {
+     "line": 1950,
+     "words": "a Trialogo eo distinguitur"
+    },
+    {
+     "line": 1904,
+     "words": "et auctor ipse commentationem hanc cum Trialogo arcte conjunxit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Latin. Lechler says Wyclif probably coined the title Trialogus, from a mistaken view of the word dialogue.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 809,
+     "words": "ipsum neque Graecis neque Romanis usitatum, sed a Wiclifo"
+    },
+    {
+     "line": 1438,
+     "words": "omnes illi sermones, tractatus, libri, quos Latino sermone Wiclifus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Lechler's critical edition compares four Vienna manuscripts and judges each disputed reading separately. It prints the Supplement for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1423,
+     "words": "non unus solus sed quatuor"
+    },
+    {
+     "line": 1780,
+     "words": "nisi ut, quotiescunque libri inter se ipsos dissentirent"
+    },
+    {
+     "line": 1870,
+     "words": "Postremo de Supplemento Trialogi, hic primum typis exscripto,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Lechler judges the first printing of 1525 very faulty, and the 1753 reprint repeats it. Readings from older editions of the Trialogus need checking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1354,
+     "words": "Igitur satis comprobavisse nobis videmur"
+    },
+    {
+     "line": 1380,
+     "words": "Volumen hoc nihil omnino proprii habet"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Lechler credits the survival of these manuscripts to Bohemian followers of Hus, who copied Wyclif's Latin works. He judges the copy dated 1418 closest to the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1429,
+     "words": "Quod vero tot libri manu exarati"
+    },
+    {
+     "line": 1721,
+     "words": "Hic enim, ut supra monuimus, brevitatis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Lechler says manuscript notes and indexes show how closely it was studied after Wyclif's death, and that the Bohemians seem to have worked on it harder than the English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 908,
+     "words": "Trialogum ab amicis et discipulis Wiclifi post ejus obitum"
+    },
+    {
+     "line": 924,
+     "words": "qua in re Bohemi, Joannis Husi asseclae,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Lechler remarks how often and how heatedly the author attacks the mendicant friars, and that he examines and rejects transubstantiation. The captious Pseustis is there to dispute against the truth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 672,
+     "words": "Accedit, quod attentius legentes latere non potest"
+    },
+    {
+     "line": 665,
+     "words": "examinatur,  exploditur"
+    },
+    {
+     "line": 848,
+     "words": "infidelis captiosus, perspicuas agit partes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The argument is scholastic and often hard, especially in the earlier books, which treat logical and metaphysical questions, as Lechler warns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 992,
+     "words": "obscuritatem vero"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The digital text mixes page headings, margin notes and variant readings into the Latin, so quotations need checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2150,
+     "words": "JOANNIS WICLIF LIB. I."
+    },
+    {
+     "line": 2134,
+     "words": "omni homini] omnium hominum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Lechler's prolegomena, lines 586-2072, and the prologue, lines 2081-2103"
+  },
+  {
+   "field": "place",
+   "looked_in": "Lechler's prolegomena, lines 586-2072, and the prologue, lines 2081-2103"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Grace of predestination that cannot be lost",
+   "ref": "Book III, ch. 7",
+   "lines": [
+    8827,
+    9060
+   ],
+   "anchor": {
+    "line": 9000,
+    "words": "Et patet, quod sicut praedestinatus non potest"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Distinguishes grace according to present righteousness from the grace of predestination, which the predestined cannot lose and the foreknown cannot keep for ever.",
+   "limit": "Scholastic argument in Wyclif's own voice through Phronesis; it shows his teaching, not what ordinary followers believed."
+  },
+  {
+   "id": "p2",
+   "label": "Scripture above every other writing",
+   "ref": "Book III, ch. 31",
+   "lines": [
+    14070,
+    14372
+   ],
+   "anchor": {
+    "line": 14129,
+    "words": "sit infinitum magis autentica et credenda"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C5.S1d",
+    "C5.S2a"
+   ],
+   "establishes": "Holds Scripture infinitely more authoritative than any other writing, papal bulls included, and gives rules for reading its sense.",
+   "limit": "Wyclif's theory of authority; he still draws on Augustine and asks for trained logic to read the text rightly."
+  },
+  {
+   "id": "p3",
+   "label": "The bread remains bread after consecration",
+   "ref": "Book IV, ch. 4",
+   "lines": [
+    15076,
+    15264
+   ],
+   "anchor": {
+    "line": 15262,
+    "words": "quod hoc sacramentum venerabile est in natura sua verus panis"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Argues from the Gospels and Paul that the consecrated host remains truly bread and is sacramentally Christ's body.",
+   "limit": "A controversial position argued against opponents he calls heretics, friars among them; their view appears only as Wyclif frames it."
+  },
+  {
+   "id": "p4",
+   "label": "Pains of infants who die with original sin only",
+   "ref": "Book IV, ch. 13",
+   "lines": [
+    17099,
+    17329
+   ],
+   "anchor": {
+    "line": 17216,
+    "words": "videntur mihi habere aliquam poenam sensus"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C3.S7",
+    "C4.S2"
+   ],
+   "establishes": "Holds that damned infants, even those dying in the womb, suffer some pain of sense besides loss of bliss, in unequal degrees.",
+   "limit": "He calls the manner of punishment largely unknown and reports other doctors' contrary views; chapter 12 refuses to decide one unbaptised infant's fate."
+  },
+  {
+   "id": "p5",
+   "label": "Two orders only: presbyters and deacons",
+   "ref": "Book IV, ch. 15",
+   "lines": [
+    17520,
+    17785
+   ],
+   "anchor": {
+    "line": 17613,
+    "words": "idem presbyter atque episcopus"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Says the early church had priests and deacons only, priest and bishop being one; clergy should live poor, and the king coerce rebels.",
+   "limit": "A reformer's reading of the early church and of Old Testament law, not independent evidence about either."
+  },
+  {
+   "id": "p6",
+   "label": "Against papal indulgences",
+   "ref": "Book IV, ch. 32",
+   "lines": [
+    21273,
+    21519
+   ],
+   "anchor": {
+    "line": 21286,
+    "words": "indulgentiae papales, si ita se habeant ut dicuntur"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Calls indulgences as reported manifest blasphemy and attacks the claim that the pope can dispense a treasury of saints' merits.",
+   "limit": "Hostile account of the friars' defence of indulgences; do not take it as their own statement of it."
+  },
+  {
+   "id": "p7",
+   "label": "The pains of the damned, and no invented horrors",
+   "ref": "Book IV, ch. 43",
+   "lines": [
+    23959,
+    24080
+   ],
+   "anchor": {
+    "line": 24029,
+    "words": "videtur mihi probabile, quod radix"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Holds damnation everlasting, roots its pain in loss of bliss, and says fictitious terrors of the senses should be left unsaid.",
+   "limit": "Offers some points, such as hell's place, only as probable; it shows one theologian's teaching, not popular preaching."
+  },
+  {
+   "id": "p8",
+   "label": "The pope as source of the church's wickedness",
+   "ref": "Supplement, ch. 4",
+   "lines": [
+    25193,
+    25505
+   ],
+   "anchor": {
+    "line": 25199,
+    "words": "sit fons et origo totius nequitiae in militante"
+   },
+   "speaker": "The author of the Supplement, in his own voice",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Attacks the Avignon claimant, then both rival popes, and says no such pope is necessary by Christ's ordinance.",
+   "limit": "Fierce polemic from the years of the papal schism; the digital text carries variant readings that affect some phrases."
+  }
+ ]
+}

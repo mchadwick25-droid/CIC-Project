@@ -1,0 +1,523 @@
+{
+ "schema_version": 1,
+ "work_key": "synodicon-orientale-das-buch-der-synhados-deu-brau/das-buch-der-synhados-the-synods-of-isaak-410-jahballaha-420",
+ "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
+ "title": "The Book of the Synods: the synods of Isaac (410), Yahballaha (420) and Dadisho (424), in German",
+ "row_ids": [
+  "synodicon-orientale_das-buch-der-synhados-deu_braun1900--synods-of-isaak-410-and-dadiso-424-german"
+ ],
+ "work_lines": [
+  231,
+  2972
+ ],
+ "in_brief": "Acts of three synods of the Church of the East under Isaac, Yahballaha and Dadisho, in Braun's German of 1900. Yahballaha's bishops asked for western church laws; Dadisho's met to ask him back. Braun's manuscript was faulty, and his introductions stand among the texts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These pages hold the acts of three synods of the Church of the East, under Isaac, Yahballaha and Dadisho: narrative, speeches, a creed, canons and bishops' names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "Erste Synode, diejenige des K. Mar Isaak."
+    },
+    {
+     "line": 1793,
+     "words": "Es folgt die Synode des Mar Jahballähä"
+    },
+    {
+     "line": 2242,
+     "words": "Es folgt die Synode des Dädisö"
+    },
+    {
+     "line": 776,
+     "words": "Symbolum des Glaubens der 318 Väter"
+    },
+    {
+     "line": 1719,
+     "words": "Es unterschrieben"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts speak as the bishops' own assembly; Isaac's synod says \"we forty bishops\". Braun calls the compiler of the wider collection unknown and thinks him a contemporary of Henanisho.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "und wir vierzig BB. alle, versammelt von verschie"
+    },
+    {
+     "line": 165,
+     "words": "Verfasser muss vielmehr wol ein Zeitgenosse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Isaac's synod dates itself to Yazdgerd's eleventh year. Braun thinks it opened on 1 February 410, and Chabot's French edition also gives 410.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "(Es war) im elften Jahre der Regierung Jezdegerds"
+    },
+    {
+     "line": 343,
+     "words": "1. Febr. 410 in der Hauptkirche eröffnet"
+    },
+    {
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+     "line": 16077,
+     "words": "[A. D. 410.)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Yahballaha's synod is dated to Yazdgerd's twenty-first year, Dadisho's to Varan's fourth. Braun gives 419/20 and 423/4; Chabot gives 420 and 424.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1918,
+     "words": "Im einundzwanzigsten Jahre der Regierung"
+    },
+    {
+     "line": 2297,
+     "words": "(Es war) im vierten Jahre des Grosskönigs Varan"
+    },
+    {
+     "line": 1901,
+     "words": "(also 419/20)"
+    },
+    {
+     "line": 2287,
+     "words": "423/4 gehaltenen Synode"
+    },
+    {
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+     "line": 17937,
+     "words": "[ Ann. 420.)"
+    },
+    {
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+     "line": 18554,
+     "words": "[A. D. 424."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "After persecution ended, Isaac's synod says, Maruta was to have the western bishops' letter read to King Yazdgerd. The king heard it gladly and ordered the Persian bishops to assemble to settle disputes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "nachdem die Kirchen des Herrn Frie"
+    },
+    {
+     "line": 491,
+     "words": "und liessen ihn mit festen Eiden schwören"
+    },
+    {
+     "line": 505,
+     "words": "dass man vermittels schneller"
+    },
+    {
+     "line": 515,
+     "words": "die Streitigkeiten zu schlichten"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Yahballaha's synod met when Acacius, bishop of Amid, came as the Romans' envoy. The bishops asked to receive the western church laws in writing and sign them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1954,
+     "words": "würdige Akäkis, B. der Stadt Amid"
+    },
+    {
+     "line": 1979,
+     "words": "es uns zustehe, die berühmten"
+    },
+    {
+     "line": 2009,
+     "words": "aufzuschreiben und mit Unterschrift und Sigel"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Dadisho's synod met to ask him back. He had wished to lay down the office of catholicos after opponents' accusations, imprisonment and scourging.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2244,
+     "words": "Versammlung der MM. und BB. in Markabtä"
+    },
+    {
+     "line": 2246,
+     "words": "Dädiso‘ von der Leitung des Katholikates abdanken wollte"
+    },
+    {
+     "line": 2515,
+     "words": "Sie überlieferten mich den"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The rules are meant for the church's own leaders: Isaac's synod orders each metropolitan to keep a written copy, and Yahballaha hands every bishop the western canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1022,
+     "words": "(bestimmen wir), dass jeder M., der über"
+    },
+    {
+     "line": 2176,
+     "words": "so übergeben wir jedem von euch diese geord"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "These are the leadership's official acts. In Dadisho's synod the detailed charges against him come through his own speech, which quotes his deposed opponents and condemns them as wicked.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2446,
+     "words": "Ihr kennt die Schlechtigkeit dieser Leute"
+    },
+    {
+     "line": 2477,
+     "words": "Wir nehmen das Urteil des Dädi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Isaac's synod says Maruta and Isaac translated the western bishops' letter from Greek into Persian before it was read to the king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 497,
+     "words": "mütigen Willen übertrugen sie den Brief aus dem Griechi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This is Oskar Braun's German translation of 1900, with his introductions and notes; he describes the underlying synod text as Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "ÜBERSETZT UND ERLÄUTERT"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1900"
+    },
+    {
+     "line": 198,
+     "words": "Der syrische Originaltext dieses Synodikons findet sich in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Square brackets mark Braun's filling of gaps, round brackets his other additions. He says he sometimes condensed long-winded Syriac while keeping what seemed worth notice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "den so weit als möglich ergänzt und als solche durch eckige"
+    },
+    {
+     "line": 218,
+     "words": "mich etwas knapper fasste"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Braun translated from a Borgia manuscript copied from an Alqosh exemplar. He thinks that exemplar badly preserved; the copyist left gaps, and beginning and end are missing. He calls the copy handsome but incorrect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "Auf ihr beruht"
+    },
+    {
+     "line": 189,
+     "words": "entsprechende Lücken. Anfang und Schluss fehlen."
+    },
+    {
+     "line": 195,
+     "words": "die Abschrift ebenso incorrect als kalligraphisch schön und"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Braun's own introductions before each synod and his footnotes run among the translated pages. They are a scholar of 1900 speaking, not the bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "Als Jezdegerd I i. J. 399 König von Persien"
+    },
+    {
+     "line": 1842,
+     "words": "Jahballaha ein Schüler des Mönches"
+    },
+    {
+     "line": 2248,
+     "words": "Unmittelbar nach dem Tode Jahballähäs"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Dadisho's synod presents a western letter on Catholicos Papa as genuine. Braun judges it fictitious because its chronology contradicts itself.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2695,
+     "words": "unsern ersten, abendländischen Vätern bestimmt und schriftlich"
+    },
+    {
+     "line": 2710,
+     "words": "Schon wegen der chronologischen Widersprüche ist dieser Brief"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Braun reports that Assemani, an earlier scholar, held Dadisho's acts to be spurious because they abolish appeal to the see of Antioch.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2322,
+     "words": "Assemani glaubt desshalb B. O. III 176 f. diese Acten für unecht"
+    },
+    {
+     "line": 2288,
+     "words": "Die wichtigste Tat dieser Synode war die Ab"
+    },
+    {
+     "line": 2289,
+     "words": "Appellation an den Stul v. Antiochien"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The king gives peace and calls the bishops together",
+   "ref": "Synod of Isaac, opening narrative",
+   "lines": [
+    411,
+    606
+   ],
+   "anchor": {
+    "line": 513,
+    "words": "Und es wurden aufgeschrieben die Namen der vierzig BB."
+   },
+   "speaker": "The synod's own narrator",
+   "questions": [
+    "C6.S7",
+    "C9.S3"
+   ],
+   "establishes": "After persecution, the Persian king frees prisoners, lets churches be rebuilt, calls the bishops together and tells them to hear and keep the western letter; they thank God and pray for his long life.",
+   "limit": "The bishops' own grateful account of a ruler who has just favoured them. It is not a neutral record of the king's motives."
+  },
+  {
+   "id": "p2",
+   "label": "The western bishops' points, Nicaea accepted, and the king's backing",
+   "ref": "Synod of Isaac, the western letter, acceptance of Nicaea and the royal order",
+   "lines": [
+    606,
+    774
+   ],
+   "anchor": {
+    "line": 622,
+    "words": "Zweitens. Gemeinsam, in gleicher Weise begehen wir das"
+   },
+   "speaker": "The western bishops' letter as the synod records it; Isaac and Maruta; the king's officials; the bishops",
+   "questions": [
+    "C7.S6",
+    "C7.S2",
+    "C3.S5",
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "The bishops accept the western points (one bishop per city, common feasts, an offering for living and dead) and Nicaea's canons. Officials say the king made Isaac head; dissenters face royal punishment.",
+   "limit": "Points proposed from the west and adopted by one Persian synod, in the bishops' own account of royal favour. The scan has stray marks here."
+  },
+  {
+   "id": "p3",
+   "label": "Rules on bishops, money, charms and the care of strangers",
+   "ref": "Synod of Isaac, canons I-VIII",
+   "lines": [
+    817,
+    1007
+   ],
+   "anchor": {
+    "line": 817,
+    "words": "Kanonen, die auf der Synode aufgestellt wur"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C6.S1",
+    "C10.S5",
+    "C10.S4",
+    "C13.S6"
+   ],
+   "establishes": "The canons ask who cares for the poor when choosing a bishop, bar clergy from lending at interest, condemn charms and amulets, and set aside a house for strangers and the poor.",
+   "limit": "Laws show what leaders required or forbade, not what people did. The canon numbers are partly garbled in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "Sunday worship, one altar and no offering in houses",
+   "ref": "Synod of Isaac, canons IX-XIII",
+   "lines": [
+    1008,
+    1110
+   ],
+   "anchor": {
+    "line": 1011,
+    "words": "An allen Sonntagen soll das Evangelium mit den übrigen"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C7.S4",
+    "C7.S6",
+    "C7.S2"
+   ],
+   "establishes": "Sunday brings Gospel and other scriptures, preaching and the offering; worship is to follow the western order, at one altar in each church, no longer in houses.",
+   "limit": "Prescribed practice, and a sign that other practice existed before. The same pages set rank and obedience under the see of Seleucia-Ctesiphon."
+  },
+  {
+   "id": "p5",
+   "label": "The bishops ask for the western canons and receive them",
+   "ref": "Synod of Yahballaha",
+   "lines": [
+    1918,
+    2239
+   ],
+   "anchor": {
+    "line": 2012,
+    "words": "Weil unser angebeteter Gott allenthalben"
+   },
+   "speaker": "The bishops, then Yahballaha and Acacius",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The bishops ask for the laws of Nicaea and other western synods, and Yahballaha grants them. He calls Isaac's rules fitted to their time, yet keeps their stern terms to frighten rebels.",
+   "limit": "Official acts of one synod. The translation marks damage and gaps in the text here."
+  },
+  {
+   "id": "p6",
+   "label": "Dadisho answers why he will not return",
+   "ref": "Synod of Dadisho, the catholicos's speech",
+   "lines": [
+    2415,
+    2545
+   ],
+   "anchor": {
+    "line": 2477,
+    "words": "Wir nehmen das Urteil des Dädi"
+   },
+   "speaker": "Bishops' plea, then Dadisho, quoting his accusers",
+   "questions": [
+    "C6.S8",
+    "C9.S2"
+   ],
+   "establishes": "Dadisho reports deposed clergy's charges of invalid ordination, a sealed denial before the Magians, fornication, usury, bribery and ignorance, then recalls his imprisonment and scourging and says many Christians denied the faith.",
+   "limit": "Dadisho quotes the charges as the malice of men he had condemned. The account of the opponents is from the man they accused."
+  },
+  {
+   "id": "p7",
+   "label": "Agapet cites a western ruling: one head, as Peter",
+   "ref": "Synod of Dadisho, speech of Agapet",
+   "lines": [
+    2546,
+    2789
+   ],
+   "anchor": {
+    "line": 2658,
+    "words": "aber ist es recht, dass in der h. Kirche"
+   },
+   "speaker": "Bishop Agapet, reading and reporting a letter of western bishops",
+   "questions": [
+    "C6.S2",
+    "C6.S1",
+    "C8.S2"
+   ],
+   "establishes": "Agapet tells of Catholicos Papa's deposition and a western ruling that disciples may not judge their head, argued from children, servants, wives and Christ's words to Peter. He then calls Dadisho their Peter.",
+   "limit": "One bishop's speech for one side. The comparisons stand in the western ruling he cites, which Braun judges fictitious. Wives' subjection serves as a comparison in an argument about church rank.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "No appeal against the catholicos",
+   "ref": "Synod of Dadisho, plea and decree",
+   "lines": [
+    2790,
+    2972
+   ],
+   "anchor": {
+    "line": 2878,
+    "words": "appelliren dürfen. Sondern jedes Gericht"
+   },
+   "speaker": "Hosea of Nisibis, the bishops and Dadisho",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C14.S6"
+   ],
+   "establishes": "The bishops fall at Dadisho's feet, forbid appeals to the western patriarchs or any assembly against him, and reserve his judgment to Christ; he agrees, excluding those already deposed, and forgives the misled.",
+   "limit": "The synod's own decree after a bitter split, showing what these bishops resolved, not that all eastern Christians accepted it. Braun takes the forbidden appeal to be the one to Antioch.",
+   "read_with": "p7"
+  }
+ ]
+}

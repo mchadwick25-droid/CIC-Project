@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "eugippius-life-of-saint-severinus-robinson1914/eugippius-life-of-saint-severinus",
+ "file": "eugippius_life-of-saint-severinus_robinson1914.txt",
+ "title": "Eugippius, Life of Saint Severinus",
+ "row_ids": [
+  "eugippius_life-of-saint-severinus_robinson1914--life-of-severinus"
+ ],
+ "work_lines": [
+  272,
+  4315
+ ],
+ "in_brief": "Eugippius, who later headed Severinus's monastery, sends the deacon Paschasius a memoir of the saint's prophecies and miracles, to be made into a book. Paschasius replies that it needs nothing added. It is a devoted follower's account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Eugippius says he prepared this memoir on Severinus, filled with testimonies from the elder brethren's daily narrations, which he knew well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "LETTER OF EUGIPPIUS TO"
+    },
+    {
+     "line": 294,
+     "words": "In response to this offer, I prepared a"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Eugippius belonged to Severinus's community and later headed its monastery: he says Marcianus preceded him in that office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3380,
+     "words": "Marcianus the monk, who was afterward priest, and"
+    },
+    {
+     "line": 3836,
+     "words": "this verse, while we could hardly make the responses"
+    },
+    {
+     "line": 3963,
+     "words": "by, that we fell on the earth for joy and wonder"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Eugippius writes about two years after reading a letter in Importunus's consulship, which the editor puts in 509. The editor dates the sending to 511, some thirty years after Severinus's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "About two years ago, in the consulship of"
+    },
+    {
+     "line": 301,
+     "words": "■ A.D. 509."
+    },
+    {
+     "line": 4908,
+     "words": "511. Eugippius, second abbot of the monastery"
+    },
+    {
+     "line": 4863,
+     "words": "c. 482, 8 Jan. Death of Severinus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The 1914 editor says Eugippius sent the Life as abbot of Saint Severinus's monastery at the Lucullan castle, near Naples.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4908,
+     "words": "511. Eugippius, second abbot of the monastery"
+    },
+    {
+     "line": 4899,
+     "words": "the body of Severinus is removed to the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Eugippius addresses the deacon Paschasius and asks him to build a finished book from the memoir.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 275,
+     "words": "To the holy and venerable Deacon Paschasius"
+    },
+    {
+     "line": 4204,
+     "words": "Illustrious minister of Christ, thou hast the memoir."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "A layman who had written on the monk Bassus asked for notes to write Severinus's life. Eugippius prepared them but was unwilling to have a layman write it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "When the author of the letter knew of this"
+    },
+    {
+     "line": 298,
+     "words": "I deemed it unreasonable, that, while thou wert alive"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Eugippius calls the work a memoir and rough materials, with a table of chapters. It tells a saint's miracles and prophecies, which he thought ought not to be hidden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "the great miracles which the divine power had wrought"
+    },
+    {
+     "line": 354,
+     "words": "difficulty prepared and most miserably put together"
+    },
+    {
+     "line": 480,
+     "words": "his marvellous life accompany this letter, arranged"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Paschasius's reply, printed after the Life, declines to rewrite it. He says trained eloquence can add nothing and the whole church can read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4222,
+     "words": "Thou hast sent me a memoir to which the eloquence"
+    },
+    {
+     "line": 4254,
+     "words": "I have thought it best not to try to make any"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is a devoted follower's account, presenting Severinus as a man of God whose warnings come true and whose scorners suffer.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2807,
+     "words": "CHAPTER XXVII"
+    },
+    {
+     "line": 2818,
+     "words": "by examples of salvation. He foretold that the"
+    },
+    {
+     "line": 2859,
+     "words": "were butchered, the rest led off into captivity"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Some stories name informants: the priest Marcianus for the tapers at Cucullis, and Marcus the subdeacon and Maternus the janitor for a dead priest's revival.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1830,
+     "words": "We heard the amazing"
+    },
+    {
+     "line": 2236,
+     "words": "from the account of Marcus the subdeacon"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Eugippius has no clear evidence of Severinus's homeland. His speech showed pure Latin stock, and it is understood he had first gone to the East.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "confess I have no clear evidence"
+    },
+    {
+     "line": 446,
+     "words": "Yet his speech revealed a man of purest Latin stock"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Life sets the Rugian court outside the Catholic faith; the editor infers these rulers were Arians. Their side is heard only as this Catholic writer reports it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1300,
+     "words": "If the one"
+    },
+    {
+     "line": 1305,
+     "words": "to Queen Giso's attempt"
+    },
+    {
+     "line": 1308,
+     "words": "of the Arian sect. The fact that"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work was written in Latin, as the editor's notes on its Latin wording show. This English translation follows Theodor Mommsen's 1898 edition of the text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "This translation of the Life of Severinus, the first,"
+    },
+    {
+     "line": 3848,
+     "words": "Locellum: in the next chapter, loculum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "George W. Robinson's annotated translation, published by Harvard in 1914, was as far as he knew the first in English, though he notes that some chapters had already been translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "This translation of the Life of Severinus, the first,"
+    },
+    {
+     "line": 54,
+     "words": "GEORGE W. ROBINSON"
+    },
+    {
+     "line": 127,
+     "words": "Professor Carlton H. Hayes translates Chapters"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This raw scan runs the editor's footnotes into the pages of the Life. Check that a sentence is Eugippius's before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "It is exceedingly doubtful whether the request"
+    },
+    {
+     "line": 1304,
+     "words": "A comparison of this passage with the reference"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The 1914 notes question the account in places. Chapter 36 seems out of time order, and Julius Jung is cited as thinking the exodus to Italy less general than Eugippius implies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3317,
+     "words": "This chapter is apparently out of the regular chronological"
+    },
+    {
+     "line": 3980,
+     "words": "believes that the exodus was less general than the words"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and from what the memoir was written",
+   "ref": "Letter of Eugippius to Paschasius",
+   "lines": [
+    272,
+    500
+   ],
+   "anchor": {
+    "line": 294,
+    "words": "In response to this offer, I prepared a"
+   },
+   "speaker": "Eugippius, writing to Paschasius; he also reports Severinus's answer about his homeland",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The author's sources, purpose and sense of his own limits, and what he did not know about Severinus's origins.",
+   "limit": "This is the author's own account of his work, with a letter-writer's modesty; an older scholar quoted in the notes doubts the request was serious."
+  },
+  {
+   "id": "p2",
+   "label": "A Rugian queen, rebaptism and captive Romans",
+   "ref": "Chapter 8",
+   "lines": [
+    1527,
+    1625
+   ],
+   "anchor": {
+    "line": 1536,
+    "words": "ted to rebaptize certain Catholics"
+   },
+   "speaker": "Eugippius, narrating, with speeches by Giso and Severinus",
+   "questions": [],
+   "establishes": "Queen Giso attempted to rebaptize some Catholics, gave up when her husband withheld consent, and sent back Romans she had seized after her son was held hostage.",
+   "limit": "Eugippius is hostile to Giso and reads the hostage crisis as divine punishment. It reports an attempt, not a carried-out policy of rebaptism."
+  },
+  {
+   "id": "p3",
+   "label": "Relics received and a bishopric refused",
+   "ref": "Chapter 9",
+   "lines": [
+    1626,
+    1732
+   ],
+   "anchor": {
+    "line": 1689,
+    "words": "He was asked to accept the honorable office of"
+   },
+   "speaker": "Eugippius, narrating, with a relic-bearer's and Severinus's words",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Severinus gathered martyrs' relics only after revelation, for fear of deception, placed them in his monastery church, and refused to become a bishop.",
+   "limit": "One holy man's practice as a follower tells it, not a rule for churches in general."
+  },
+  {
+   "id": "p4",
+   "label": "Hidden pagan sacrifice exposed by tapers",
+   "ref": "Chapter 11",
+   "lines": [
+    1789,
+    1904
+   ],
+   "anchor": {
+    "line": 1833,
+    "words": "continued to practise abominable sacrifices"
+   },
+   "speaker": "Eugippius, retelling a story heard from the priest Marcianus",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "In one town, the story goes, some townspeople kept up \"abominable sacrifices\" and hid it; it tells of fasting, a taper test, confession and repentance.",
+   "limit": "A miracle story about one town, told from the church's side. The editor takes the sacrifices as heathen rites and doubts they were human sacrifices."
+  },
+  {
+   "id": "p5",
+   "label": "Tithes for the poor in Noricum",
+   "ref": "Chapters 17 and 18",
+   "lines": [
+    2242,
+    2415
+   ],
+   "anchor": {
+    "line": 2370,
+    "words": "Severinus, had delayed offering to the poor the tithes"
+   },
+   "speaker": "Eugippius, narrating, with Severinus's warning to the citizens",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Severinus urged towns to give tithes for the poor; some delayed, and the stories link their troubles to that delay.",
+   "limit": "A follower's view of one region. A historian quoted in the editor's note thinks the biographer overstates the tithe practice."
+  },
+  {
+   "id": "p6",
+   "label": "Pleading with King Feva for the townspeople",
+   "ref": "Chapter 31",
+   "lines": [
+    3117,
+    3195
+   ],
+   "anchor": {
+    "line": 3146,
+    "words": "come to thee as ambassador of Christ"
+   },
+   "speaker": "Eugippius, narrating, with speeches of Severinus and King Feva",
+   "questions": [],
+   "establishes": "Severinus persuaded Feva to withdraw his army and entrust the refugees at Lauriacum to him; they were settled in towns tributary to the Rugii.",
+   "limit": "The speeches are as a disciple presents them. The editor notes that this removal from Lauriacum was only partial."
+  },
+  {
+   "id": "p7",
+   "label": "Three proud monks handed to Satan",
+   "ref": "Chapter 36",
+   "lines": [
+    3296,
+    3377
+   ],
+   "anchor": {
+    "line": 3300,
+    "words": "were stained with horrid pride"
+   },
+   "speaker": "Eugippius, narrating and defending the act from Paul, Ambrose and Sulpicius Severus",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Severinus prayed for correction of three monks, who were seized by the devil, then fasted forty days and were freed; Eugippius defends this.",
+   "limit": "One monastic community's discipline as remembered by a member. Eugippius himself expects that some readers might think it cruel."
+  },
+  {
+   "id": "p8",
+   "label": "Farewell discourse, death and no weeping",
+   "ref": "Chapter 43",
+   "lines": [
+    3709,
+    3844
+   ],
+   "anchor": {
+    "line": 3828,
+    "words": "and altogether forbade that they"
+   },
+   "speaker": "Severinus's discourse as Eugippius reports it, then Eugippius narrating",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Severinus told his monks that habit and name profited nothing without keeping God's commands, took communion, forbade weeping for him, and died during a psalm on 8 January.",
+   "limit": "A deathbed speech written down about thirty years later by the editor's dating; it is addressed to monks. The scan prints the chapter heading a little below the chapter's opening."
+  }
+ ]
+}

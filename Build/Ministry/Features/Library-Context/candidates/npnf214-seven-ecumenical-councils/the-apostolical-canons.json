@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-apostolical-canons",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Apostolical Canons: eighty-five church rules in the apostles' name",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-apostolical-canons"
+ ],
+ "work_lines": [
+  42351,
+  43095
+ ],
+ "in_brief": "Eighty-five short rules that speak in the apostles' name, mostly on clergy and discipline, ending with a list of sacred books. The editor denies the apostles compiled them. Held discussions disagree on their date and sources, and on what the Council in Trullo settled about them. The West's reception was mixed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Some canons speak in the first person as the apostles (\"me Peter\", \"us the Apostles\"), and the last also speaks as Clement (\"me Clemens\").",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42750,
+     "words": "as Simon Magus was by me Peter"
+    },
+    {
+     "line": 43090,
+     "words": "the Constitutions of me Clemens"
+    },
+    {
+     "line": 43092,
+     "words": "And the Acts of us the Apostles"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume's editor rejects that the apostles compiled this collection, though he thinks much of its matter may go back to them or their first successors.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42356,
+     "words": "To affirm that the"
+    },
+    {
+     "line": 42371,
+     "words": "committed to writing, some"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor thinks most canons older than 300 and the collection no later than about 350. Funk, whom he reports, puts it not before the early fifth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42402,
+     "words": "most of them are earlier than the year 300"
+    },
+    {
+     "line": 42405,
+     "words": "later than the middle of the fourth century"
+    },
+    {
+     "line": 42574,
+     "words": "hence not before the beginning"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Scholars reported here disagree on sources: Drey saw a patchwork from the Apostolic Constitutions and synod canons; Funk makes the Synod of Antioch the source.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42505,
+     "words": "are a patchwork taken from the"
+    },
+    {
+     "line": 42566,
+     "words": "declares (p. 188) that"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A numbered set of short rules, largely on ordaining and disciplining bishops, clergy and laity, with penalties such as removal from office or from communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42612,
+     "words": "Let a bishop be ordained by two or three"
+    },
+    {
+     "line": 42640,
+     "words": "If any bishop, presbyter, or deacon, shall celebrate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The closing canon speaks to clergy and laity together, and mentions Constitutions addressed to bishops that are not to be published to everyone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43075,
+     "words": "Let the following books be counted venerable"
+    },
+    {
+     "line": 43090,
+     "words": "addressed to you Bishops"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The rules speak for church order with authority: they command, forbid and set penalties, and put the church's goods and clergy under the bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42818,
+     "words": "Let not the presbyters or deacons do anything without"
+    },
+    {
+     "line": 42836,
+     "words": "We ordain that the bishop have authority"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Hefele, quoted here, says the Council in Trullo decided the eighty-five canons' authenticity for the East. The volume's editor disagrees: he says it settled their number, not their authorship.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42422,
+     "words": "the authenticity of the"
+    },
+    {
+     "line": 42416,
+     "words": "opinion that there is not contained in the Quinisext"
+    },
+    {
+     "line": 26804,
+     "words": "was the number not the authorship of the canons"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Hefele, quoted here, credits Pope Hormisdas, where Drey credited Gelasius, with declaring the canons apocryphal. Yet they, particularly the fifty Dionysius Exiguus mentioned, came to be received in the West and gradually gained legal force.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42432,
+     "words": "according to which Gelasius declared"
+    },
+    {
+     "line": 42454,
+     "words": "Pope Hormisdas had already explicitly declared"
+    },
+    {
+     "line": 42456,
+     "words": "these canons, and particularly the"
+    },
+    {
+     "line": 42467,
+     "words": "and they gradually obtained the force"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The editor's notes treat Greek as the text behind the English, quoting its words where versions differ; a Latin caption and translation also exist.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 42935,
+     "words": "the Greek is"
+    },
+    {
+     "line": 42603,
+     "words": "The Latin caption is"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is Hammond's translation except where the editor notes changes. Canon numbers follow Hammond, with Hefele's numbering in parentheses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42597,
+     "words": "And that I have taken, except where noted"
+    },
+    {
+     "line": 42606,
+     "words": "The numbering which I"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Canon 85 asks readers to receive the Apostolic Constitutions. Trullo's second canon keeps the eighty-five canons but rejects those Constitutions as corrupted by heretics.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43090,
+     "words": "and the Constitutions of me Clemens"
+    },
+    {
+     "line": 26725,
+     "words": "adulterous matter was introduced"
+    },
+    {
+     "line": 26727,
+     "words": "We therefore reject these"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The book list in canon 85 includes three of Maccabees and two letters of Clement, and does not list Revelation. Its text differs across manuscripts and versions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43081,
+     "words": "the Maccabees, three"
+    },
+    {
+     "line": 43089,
+     "words": "Two Epistles of Clemens"
+    },
+    {
+     "line": 43092,
+     "words": "The text of this canon"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Hefele, quoted here, reports that Beveridge took the canons as rulings of second- and third-century synods, while Daillé thought them the work of a forger of the fifth and sixth centuries.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42478,
+     "words": "Beveridge considered"
+    },
+    {
+     "line": 42481,
+     "words": "regarded it as the work of a"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the introduction and the eighty-five canons, lines 42351-43095"
+  },
+  {
+   "field": "place",
+   "looked_in": "the introduction, lines 42351-42600, which reports Drey on the origin of the Constitutions only"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clergy wives, the date of Easter, and missing communion",
+   "ref": "Canons V-IX",
+   "lines": [
+    42632,
+    42653
+   ],
+   "anchor": {
+    "line": 42651,
+    "words": "All the faithful who come in and hear"
+   },
+   "speaker": "The canons, in the apostles' name",
+   "questions": [
+    "C7.S2",
+    "C6.S6",
+    "C7.S6"
+   ],
+   "establishes": "Clergy may not put away wives under pretence of religion, or keep Easter before the equinox with the Jews. Clergy not sharing the offering must explain; faithful who leave before Communion are excommunicated.",
+   "limit": "Rules show what was demanded, not how many obeyed. Other canons here bar men married twice after baptism from the clergy and let only readers and singers marry after admission."
+  },
+  {
+   "id": "p2",
+   "label": "Offices bought, won by rulers, or set up apart",
+   "ref": "Canons XXIX-XXXI",
+   "lines": [
+    42746,
+    42762
+   ],
+   "anchor": {
+    "line": 42747,
+    "words": "If any bishop, presbyter, or deacon, shall obtain"
+   },
+   "speaker": "The canons, in the apostles' name",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Office got by money, or a church got through secular powers, means removal; a presbyter may break from his bishop only with grounds in religion or justice.",
+   "limit": "Church rules, not a record of cases. The warnings before penalty apply to the breakaway congregation."
+  },
+  {
+   "id": "p3",
+   "label": "The bishop, his fellow bishops and church goods",
+   "ref": "Canons XXXIV-XLI",
+   "lines": [
+    42775,
+    42847
+   ],
+   "anchor": {
+    "line": 42803,
+    "words": "Let there be a meeting of the bishops"
+   },
+   "speaker": "The canons, in the apostles' name",
+   "questions": [
+    "C6.S1",
+    "C6.S3",
+    "C10.S6"
+   ],
+   "establishes": "Bishops of each nation recognise a first who acts only with all's consent, meet twice a year on doctrine and disputes, and control church goods, kept distinct from their own.",
+   "limit": "An ideal of order for one collection of rules; the date and region it reflects are disputed."
+  },
+  {
+   "id": "p4",
+   "label": "Heretics' baptism and three immersions",
+   "ref": "Canons XLV-L",
+   "lines": [
+    42858,
+    42888
+   ],
+   "anchor": {
+    "line": 42868,
+    "words": "Let a bishop or presbyter who shall baptize again"
+   },
+   "speaker": "The canons, in the apostles' name",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Accepting heretics' baptism means removal; rightly given baptism must not be repeated; baptism takes the Trinity's names and three immersions.",
+   "limit": "Rules of one collection. Other rulings in this volume accept the baptism of some heretics."
+  },
+  {
+   "id": "p5",
+   "label": "Refusing marriage or food, and receiving penitents",
+   "ref": "Canons LI-LIII",
+   "lines": [
+    42889,
+    42906
+   ],
+   "anchor": {
+    "line": 42890,
+    "words": "If any bishop, presbyter, or deacon, or any one"
+   },
+   "speaker": "The canons, in the apostles' name",
+   "questions": [
+    "C8.S5",
+    "C4.S4"
+   ],
+   "establishes": "Self-denial is allowed as discipline but not from disgust at marriage, meat or wine; a bishop or presbyter who rejects a returning sinner is to be deposed.",
+   "limit": "Mainly rules for clergy; only the first is extended to laity here."
+  },
+  {
+   "id": "p6",
+   "label": "Jews, heretics, fasting days and the Lord's day",
+   "ref": "Canons LXII-LXXI",
+   "lines": [
+    42942,
+    42993
+   ],
+   "anchor": {
+    "line": 42963,
+    "words": "If any of the clergy be found fasting"
+   },
+   "speaker": "The canons, in the apostles' name",
+   "questions": [
+    "C11.S1",
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Rules bar praying in synagogues or sharing Jewish fasts and feasts, forbid fasting on Sunday and all Sabbaths but one, and require the Lenten and weekly fasts.",
+   "limit": "Hostile boundary rules from the church's side; they are not evidence of what Jews did or taught."
+  },
+  {
+   "id": "p7",
+   "label": "Public office, slaves as clergy, army and rulers",
+   "ref": "Canons LXXXI-LXXXIV",
+   "lines": [
+    43049,
+    43073
+   ],
+   "anchor": {
+    "line": 43066,
+    "words": "If a bishop, presbyter, or deacon, shall serve"
+   },
+   "speaker": "The canons, in the apostles' name",
+   "questions": [
+    "C9.S4",
+    "C8.S3",
+    "C9.S3"
+   ],
+   "establishes": "Clergy may not hold army or Roman office; a slave may be ordained only when masters agree and free him; insulting a ruler wrongly is punished.",
+   "limit": "The army rule is about clergy, not lay soldiers. The slave rule protects masters' consent."
+  },
+  {
+   "id": "p8",
+   "label": "Which books are sacred",
+   "ref": "Canon LXXXV",
+   "lines": [
+    43074,
+    43094
+   ],
+   "anchor": {
+    "line": 43075,
+    "words": "Let the following books be counted venerable"
+   },
+   "speaker": "The canon, speaking as the apostles through Clement",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "The list includes Esther, three of Maccabees, two letters of Clement and the Constitutions, and commends Sirach for teaching the young.",
+   "limit": "One list, whose wording differs in the manuscripts and versions; it does not match other lists in this volume."
+  }
+ ]
+}

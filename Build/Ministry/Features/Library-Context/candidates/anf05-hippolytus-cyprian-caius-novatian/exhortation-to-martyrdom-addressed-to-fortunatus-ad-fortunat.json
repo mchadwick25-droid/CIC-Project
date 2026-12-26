@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/exhortation-to-martyrdom-addressed-to-fortunatus-ad-fortunat",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Exhortation to Martyrdom, to Fortunatus",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--exhortation-to-martyrdom-addressed-to-fortunatus-ad"
+ ],
+ "work_lines": [
+  49305,
+  50415
+ ],
+ "in_brief": "Cyprian's collection of scripture passages under headings, sent to Fortunatus to prepare Christians for persecution. It rejects idols, urges endurance, gives scripture examples including the Maccabees, and describes the reward awaiting those who suffer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Treatise XI of Cyprian. The writer speaks of a people divinely entrusted to him and of giving believers their first baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49311,
+     "words": "Exhortation to Martyrdom, Addressed to"
+    },
+    {
+     "line": 49337,
+     "words": "than to prepare the people divinely"
+    },
+    {
+     "line": 49396,
+     "words": "the Lord’s permission, have given the first baptism to believers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The date is disputed. The American edition's note gives A.D. 252 or 257; Bardenhewer and Benson argue for 257 under Valerian; Koch argues for spring 253, before Gallus's persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 49310,
+     "words": "[Oxford number, xiii. Assigned to a.d. 252 or 257.]"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1491,
+     "words": "so kann nur die um die Mitte des Jahres 257"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1523,
+     "words": "Dementsprechend setzen Benson"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 27812,
+     "words": "seem to fit only the time after the first edict of Valerian"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9047,
+     "words": "am Vorabend einer Verfolgung verfaßt worden"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9051,
+     "words": "die (im Frühjahr 253) vor der heraufziehenden Verfolgung unter Gallus"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "place",
+   "statement": "Benson (1897) thinks Cyprian compiled it during his exile at Curubis. This rests on dating it to Valerian's persecution, which Koch disputes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 27774,
+     "words": "One occupation of the forced leisure of Curubis"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 27821,
+     "words": "respite of Curubis with its daily increasing danger"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9047,
+     "words": "am Vorabend einer Verfolgung verfaßt worden"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9051,
+     "words": "die (im Frühjahr 253) vor der heraufziehenden Verfolgung unter Gallus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Fortunatus asked for scripture exhortations because persecution lay heavy and, the writer says, Antichrist's time was beginning to draw near.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49314,
+     "words": "You have desired, beloved"
+    },
+    {
+     "line": 49320,
+     "words": "Antichrist is already beginning to draw near"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Fortunatus, called \"beloved brother\", who is to use it to help others; the writer also addresses \"beloved brethren\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49361,
+     "words": "that I might not extend my discourse, beloved brother"
+    },
+    {
+     "line": 49385,
+     "words": "Moreover also, beloved brethren, I have"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The writer calls it a compendium: headings followed by sayings of scripture, meant as material for others to shape, not a finished treatise of his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49363,
+     "words": "I have made a compendium"
+    },
+    {
+     "line": 49367,
+     "words": "that I might not appear to have sent you my own treatise"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It treats martyrdom as a second baptism, greater in grace than water baptism, to be desired and asked for in prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49398,
+     "words": "a baptism greater in grace"
+    },
+    {
+     "line": 49408,
+     "words": "This thing is to be"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It reads the writer's time in a long frame: nearly six thousand years since the devil first attacked humanity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49345,
+     "words": "thousand years are now nearly completed since the devil first attacked"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Under its fifth heading it quotes Deuteronomy's death command for enticers to idolatry and says such precepts deserve even more regard now, then turns to Christ's example of suffering.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49659,
+     "words": "But if before the coming of Christ these precepts"
+    },
+    {
+     "line": 49664,
+     "words": "that He might teach us to suffer and to die by His example"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The notes report differing wording among editions. One variant concerns whether the martyrs' mother was founded on \"a rock\" or on Peter; the note prefers \"a rock\" over Migne's reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50096,
+     "words": "is the reading of Migne; but by far the more"
+    },
+    {
+     "line": 49729,
+     "words": "The Oxford edition here interpolates"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text read here is English. Its bracketed notes are later editors' remarks, not Cyprian's words; one quotes the Latin behind \"a baptism after which no one sins any more\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49402,
+     "words": "[“Baptisma post quod nemo jam peccat.”"
+    },
+    {
+     "line": 49332,
+     "words": "[Compare, On the Glory of Martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Its argument is built from scripture, including books such as Wisdom, Tobit and Maccabees, cited alongside the gospels and apostles.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 49492,
+     "words": "the Wisdom of Solomon: “They counted all the idols"
+    },
+    {
+     "line": 50067,
+     "words": "Tobias also, although under a"
+    },
+    {
+     "line": 50073,
+     "words": "Maccabees of seven brethren"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English of Cyprian, translated by Ernest Wallis, who says the general form of Migne's text has been followed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 27621,
+     "words": "For a similar reason, the general form of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Its headings move from rejecting idols, through clinging to Christ and not returning to the world, to persecution as a test and the reward awaiting martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49420,
+     "words": "in the first place, that"
+    },
+    {
+     "line": 49454,
+     "words": "For that afflictions and persecutions are"
+    },
+    {
+     "line": 49469,
+     "words": "In the last place, it must be laid down what"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Who Fortunatus was is disputed. The American note only points to a bishop of Tucca of that name at Carthage in 256; Bardenhewer reports that identification as common; Benson calls him a layman.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 49316,
+     "words": "[In the Council of Carthage,"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1494,
+     "words": "wird gern identifiziert mit dem"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16205,
+     "words": "at the request of a layman, Fortunatus by name"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Jerome names Cyprian among church writers who dealt with odd numbers, and points to what he said about the number seven in what he sent to Fortunatus. The passage is under heading 11.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10190,
+     "words": "Cyprian said to Fortunatus about the number seven",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 50083,
+     "words": "here also the number seven of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preparing soldiers of Christ: a second baptism",
+   "ref": "Preface",
+   "lines": [
+    49313,
+    49411
+   ],
+   "anchor": {
+    "line": 49396,
+    "words": "the Lord’s permission, have given the first baptism"
+   },
+   "speaker": "The writer, Cyprian, to Fortunatus",
+   "questions": [
+    "C3.S8",
+    "C13.S1",
+    "C4.S5",
+    "C9.S2"
+   ],
+   "establishes": "Cyprian says persecution and Antichrist are near, the devil is an old enemy, and martyrdom is a baptism of blood after which no one sins.",
+   "limit": "A bishop's call to readiness in time of persecution; it states his teaching and expectation, not how many stood firm."
+  },
+  {
+   "id": "p2",
+   "label": "Enticers to idolatry to be slain, and Christ's example",
+   "ref": "Heading 5",
+   "lines": [
+    49628,
+    49688
+   ],
+   "anchor": {
+    "line": 49659,
+    "words": "But if before the coming of Christ these precepts"
+   },
+   "speaker": "Scripture quoted and applied by Cyprian",
+   "questions": [
+    "C5.S7"
+   ],
+   "establishes": "Cyprian quotes Deuteronomy's commands to kill enticers to idolatry and destroy idolatrous cities, recalls Mattathias killing a man come to sacrifice, says these precepts matter more since Christ, then urges Christians to suffer and die.",
+   "limit": "His aim is to steel Christians against sacrificing. His sentence on keeping these precepts runs straight on to Christ's suffering as the example, so it should not be read alone."
+  },
+  {
+   "id": "p3",
+   "label": "Afflictions come to prove believers",
+   "ref": "Headings 9-10",
+   "lines": [
+    49841,
+    49952
+   ],
+   "anchor": {
+    "line": 49841,
+    "words": "That afflictions and persecutions"
+   },
+   "speaker": "Scripture chain arranged by Cyprian",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Cyprian gathers texts to show that persecutions test believers and are not to be feared, since God protects more strongly than the devil attacks.",
+   "limit": "Addressed to persecution; it is not a general account of every kind of suffering."
+  },
+  {
+   "id": "p4",
+   "label": "The Maccabean mother, a certificate, and Eleazar",
+   "ref": "Heading 11",
+   "lines": [
+    50072,
+    50261
+   ],
+   "anchor": {
+    "line": 50212,
+    "words": "lest any, when the opportunity either of a certificate"
+   },
+   "speaker": "The writer, Cyprian, retelling Maccabees with characters' speeches",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Cyprian praises the seven brothers and their mother, then warns against using a certificate or similar deception, citing Eleazar who refused to pretend.",
+   "limit": "A retelling to exhort. The torture and speeches are from Maccabees, not events of the writer's own time."
+  },
+  {
+   "id": "p5",
+   "label": "Reward for martyrs, and for confessors not killed",
+   "ref": "Heading 12",
+   "lines": [
+    50265,
+    50353
+   ],
+   "anchor": {
+    "line": 50330,
+    "words": "if the passion itself be wanting to the faithful"
+   },
+   "speaker": "The writer, Cyprian, with scripture",
+   "questions": [
+    "C9.S2",
+    "C3.S6"
+   ],
+   "establishes": "Cyprian promises martyrs hope and vindication, and says one who keeps faith and forsakes possessions is honoured among martyrs even without suffering death.",
+   "limit": "Exhortation under threat of persecution; its promises and its picture of persecutors' regret are the writer's teaching."
+  },
+  {
+   "id": "p6",
+   "label": "Paradise opened at once",
+   "ref": "Heading 13",
+   "lines": [
+    50357,
+    50413
+   ],
+   "anchor": {
+    "line": 50388,
+    "words": "In persecutions, earth is shut"
+   },
+   "speaker": "The writer, Cyprian",
+   "questions": [
+    "C3.S6",
+    "C3.S5"
+   ],
+   "establishes": "Cyprian says suffering cannot compare with glory: the martyr closes his eyes on the world and at once sees God, and one called before persecution still has his reward.",
+   "limit": "Words to strengthen people facing death. They give Cyprian's hope, not a full account of what follows death."
+  }
+ ]
+}

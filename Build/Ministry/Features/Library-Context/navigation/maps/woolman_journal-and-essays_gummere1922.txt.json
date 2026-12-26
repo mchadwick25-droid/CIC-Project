@@ -1,0 +1,17 @@
+{"file":"woolman_journal-and-essays_gummere1922.txt","sha256":"8c73ca79f850e72e410f84bcb3a162fc0399897bdd5fcff2e9cc54ad6819009d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",2,2,23461]],"evidence":{"words":264599,"covered":0.778,"families":{"chapter":{"n":10,"missing":1,"resets":1,"quality":0.98,"clean":1.0,"median_words":7884,"ok":true}},"contents_lines":[[809,822],[904,1167],[987,1001],[1095,1109],[2281,2547],[3483,3493],[3812,3822],[6956,7018],[10494,10503],[10632,10663],[18442,18497],[18537,29607],[21689,23105],[26153,26798],[28228,28414],[28238,28269],[28287,28332],[32600,32618],[32634,33853],[32653,32671]]},"sections":[
+["preface",1,"PREFACE",114,347,1873,1,"9483248ec3a2"],
+["introduction",1,"INTRODUCTION",350,802,4010,1,"35bf3811487b"],
+["contents",1,"CONTENTS",805,1182,1094,1,"a91f04e0a118"],
+["chapter1",1,"CHAPTER I / THE IMMIGRANT ANCESTOR",1184,1717,4218,0,"809771dc2e1f"],
+["chapter2",1,"CHAPTER II / YOUTH AND EDUCATION",1720,3047,9228,0,"5a5c1a68639a"],
+["chapter3",1,"CHAPTER III",3050,4306,9411,0,"3f956bf0d7cb"],
+["chapter4",1,"CHAPTER IV",4309,5275,7408,0,"9f341cf02cb2"],
+["chapter5",1,"CHAPTER V",5278,6295,7884,0,"6788c1fd955d"],
+["chapter6",1,"CHAPTER VI",6298,7991,11198,0,"5a3de16445ad"],
+["chapter7",1,"CHAPTER VII",7994,23459,128705,4,"163fa5175683"],
+["chapter1~2",1,"CHAPTER I. / On serving the Lord in our outward employments.",23461,23880,3637,0,"2f293d5e528f"],
+["chapter3~2",1,"CHAPTER III. / On Merchandizing.",23883,24213,2895,0,"96e55a187614"],
+["chapter4~2",1,"CHAPTER IV. / On Divine Admonitions.",24215,26940,21316,0,"55d452e40665"],
+["appendix",1,"APPENDIX",26943,33920,46607,1,"502da0a9b2bb"],
+["index",1,"INDEX",33923,35719,4779,1,"1e4c5da40d4e"]
+]}

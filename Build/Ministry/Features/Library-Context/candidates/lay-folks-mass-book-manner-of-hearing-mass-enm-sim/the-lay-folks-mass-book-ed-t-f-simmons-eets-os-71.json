@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "lay-folks-mass-book-manner-of-hearing-mass-enm-sim/the-lay-folks-mass-book-ed-t-f-simmons-eets-os-71",
+ "file": "lay-folks-mass-book_manner-of-hearing-mass-enm_simmons1879.txt",
+ "title": "The Lay Folks Mass Book: how laypeople were to hear Mass (ed. Simmons, 1879)",
+ "row_ids": [
+  "lay-folks-mass-book_manner-of-hearing-mass-enm_simmons1879--the-lay-folks-mass-book-ed-t-f-simmons-eets-os-71"
+ ],
+ "work_lines": [
+  53,
+  48763
+ ],
+ "in_brief": "Middle English verse telling a layperson what to do and pray while a priest says Mass, printed in parallel manuscript versions. The text names a Jeremy as source. Simmons thinks it was first written in French. The volume adds prayers, related pieces and long notes. The scan is uneven.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work gives directions and private prayers in verse for a layperson hearing Mass: when to kneel or stand and what to say.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4858,
+     "words": "how )ion shnlde )ii messe here"
+    },
+    {
+     "line": 1610,
+     "words": "devotions  are  provided  for"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The text says it draws on a book by a devout man, Dan Jeremy. Simmons reports that some manuscripts put Saint Jerome's name there instead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4848,
+     "words": "In boke fynde I [loryten] of ane"
+    },
+    {
+     "line": 1822,
+     "words": "was,  no  doubt,  Jeremy  or  Jeremias"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Simmons proposes that Jeremy was an archdeacon of Cleveland who had been a canon of Rouen. He calls this a mere guess without conclusive evidence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2397,
+     "words": "Dan  Jeremy ” and  Archdeacon  Jeremias"
+    },
+    {
+     "line": 2393,
+     "words": "This  is a mere  guess"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The English is a translation: the translator says he draws it into English. Simmons concludes the original was in French, though he found no copy of it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5054,
+     "words": "In-til englishe )>n8 I draw hit"
+    },
+    {
+     "line": 1887,
+     "words": "First — That  the  original  was  written  in  French"
+    },
+    {
+     "line": 572,
+     "words": "I have  altogether  failed  in  the  search  for"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Simmons places the French original near the middle of the twelfth century, by a Norman or someone writing with the liturgy of Rouen in view.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1894,
+     "words": "Third — That  he  wrote  towards  the  middle"
+    },
+    {
+     "line": 1889,
+     "words": "Second — That  the  author  was  a Norman"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Simmons places the English translation in the later half of Edward the First's reign, near the end of the thirteenth century, and dates the British Museum copy (text B) about 1375.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3061,
+     "words": "to  place  the  date  of  the  translation"
+    },
+    {
+     "line": 4266,
+     "words": "Date  about  1375"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Simmons judges it was first written for an educated class hearing Mass in the chapels of the great, to be read rather than heard, and later adapted for general or monastic use.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1579,
+     "words": "Onr  Mass  Book  was  written  for  a  more"
+    },
+    {
+     "line": 1593,
+     "words": "oratories  of  the  great"
+    },
+    {
+     "line": 1596,
+     "words": "be  read  rather  than  heard"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The versions differ. Simmons says texts B and E keep closely to the original translation, while A, C and D are revised and F is further adapted for English use.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4138,
+     "words": "L As  in  texts  B and  E"
+    },
+    {
+     "line": 4141,
+     "words": "IL A, C,  and  D are  in  a revised  form"
+    },
+    {
+     "line": 4147,
+     "words": "III.  Text  F has  been  further  adapted"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Simmons stresses that the book had no church authority, and so takes it as evidence of the private prayers of its author and of readers who adopted them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1038,
+     "words": "Lay  Folks  Mass  Book^  as  possessing  no"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Simmons edited the book for the Early English Text Society, with an introduction, appendices and notes; his preface is dated December 1878 and the volume 1879.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 968,
+     "words": "6th  December,  1878"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1879"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The volume also prints York bidding prayers, the York order of Mass, statements on the Eucharist including Oldcastle's trial, and a Vernon manuscript treatise on hearing Mass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "BIDDING  PRAYERS"
+    },
+    {
+     "line": 269,
+     "words": "APPENDIX  I.— YORK  ORDER  OF  MASS"
+    },
+    {
+     "line": 14705,
+     "words": "JUDICIAL DETEBMINATION"
+    },
+    {
+     "line": 15462,
+     "words": "APPENDIX  IV."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text, with parallel versions, margin notes and page headings run together. Check wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Nothing corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Simmons explains the private prayers partly by the fact that the people no longer understood the Latin of the service.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1049,
+     "words": "people  did  not  understand  the  Latin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Simmons thinks the translation was made in a northern dialect. He takes texts B, E and F as Midland and C as later northern. Dr Morris, seeing only B, had called it East Midland.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3221,
+     "words": "specimen  of  the  East  Midland  dialect"
+    },
+    {
+     "line": 3236,
+     "words": "the  original  was  translated  into  a northern  dialect"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Simmons says text C was written for the Cistercian abbey of Rievaulx and altered for use in the monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4317,
+     "words": "It  was  written  for  the  Cistercian  Abbey"
+    },
+    {
+     "line": 4366,
+     "words": "The  ritual  changes  that  were  made  in  this  manuscript"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Simmons says the book's directions leave out the giving of communion, and takes this as proof of how far the celebration of Mass had been separated from lay communion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1606,
+     "words": "Nothing  is  said  of  the  houselling"
+    },
+    {
+     "line": 1608,
+     "words": "how  completely  the  celebration  of  the  mass"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Simmons's introduction on author, translation and dialect, lines 1886-3300; a single place of composition is not settled there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opening: Jeremy, no chattering, how to hear Mass",
+   "ref": "Prologue, texts B, C and E",
+   "lines": [
+    4815,
+    5060
+   ],
+   "anchor": {
+    "line": 4853,
+    "words": "he saies, )ion shnlde gode tent take"
+   },
+   "speaker": "The verse narrator, citing Dan Jeremy",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The layperson is to worship the sacrament in cleanness and with good intent, avoid chatter at Mass, listen when the priest says or sings aloud, and pray when the priest prays privately.",
+   "limit": "A prescription in a devotional book; it shows what was asked of hearers, not what they did. Versions are printed side by side."
+  },
+  {
+   "id": "p2",
+   "label": "Standing for the gospel, and hearing without Latin",
+   "ref": "The gospel",
+   "lines": [
+    5990,
+    6440
+   ],
+   "anchor": {
+    "line": 6187,
+    "words": "But lewed men) he-howue anoJ?er to lere"
+   },
+   "speaker": "The verse instructor, addressing a lay hearer",
+   "questions": [
+    "C7.S4",
+    "C5.S6a"
+   ],
+   "establishes": "Kneel with Our Fathers, then stand, sign oneself, keep silent and pray while the gospel is read. Clerks and unlearned people, the verses say, hear differently; text C has non-readers repeat Our Fathers.",
+   "limit": "Instruction for one kind of hearer at this point of the Mass. Wording differs between versions; the scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "The offering: give or stay, and pray",
+   "ref": "The offertory",
+   "lines": [
+    6625,
+    6861
+   ],
+   "anchor": {
+    "line": 6744,
+    "words": "Odhr whejjur Jie loste"
+   },
+   "speaker": "The verse instructor, addressing a lay hearer",
+   "questions": [
+    "C10.S2",
+    "C7.S3"
+   ],
+   "establishes": "The hearer may offer or not as they wish. While standing they pray that Jesus accept offerings and prayers as he accepted the gifts of the three kings.",
+   "limit": "Shows this book's guidance only; it does not show what any parish expected or collected."
+  },
+  {
+   "id": "p4",
+   "label": "The bell, the elevation and the presence of Christ",
+   "ref": "The elevation",
+   "lines": [
+    8316,
+    8680
+   ],
+   "anchor": {
+    "line": 8352,
+    "words": "for-)^i I rede with gode entent"
+   },
+   "speaker": "The verse instructor, addressing a lay hearer",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "At the bell the hearer kneels, raises both hands and looks at the elevation. The sacrament is identified with the Christ Judas sold; disbelief is warned against.",
+   "limit": "Teaching in a lay devotional book, in several versions. Simmons reads its argumentative tone as showing the doctrine was not generally accepted when the original was written, by his dating the twelfth century."
+  },
+  {
+   "id": "p5",
+   "label": "A prayer that this Mass may avail in sudden mishap",
+   "ref": "Close of the Mass",
+   "lines": [
+    10031,
+    10160
+   ],
+   "anchor": {
+    "line": 10083,
+    "words": "we pmye fis messe vs stande in stede"
+   },
+   "speaker": "The layperson's own prayer, supplied by the book",
+   "questions": [
+    "C7.S3",
+    "C7.S2"
+   ],
+   "establishes": "The hearer asks protection through the day, and that if sudden mishap comes this Mass may stand in place of confession and the bread of communion.",
+   "limit": "A prayer's request, not a church ruling that hearing Mass replaces confession or communion."
+  },
+  {
+   "id": "p6",
+   "label": "The fiend who wrote down two women's chatter",
+   "ref": "Appendix IV, Vernon treatise",
+   "lines": [
+    16537,
+    16925
+   ],
+   "anchor": {
+    "line": 16908,
+    "words": "He let comaunden * at f e Masse"
+   },
+   "speaker": "The Vernon poet, telling a tale about Augustine and Pope Gregory",
+   "questions": [
+    "C13.S1",
+    "C7.S4"
+   ],
+   "establishes": "In this tale a devil records two women's talk during Mass until his parchment runs out. The lesson: stay silent until Mass ends; the Pope then orders all to stand still in church.",
+   "limit": "A moral story in a separate treatise, not the Mass Book itself, and no evidence that the events happened."
+  }
+ ]
+}

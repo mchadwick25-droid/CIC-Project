@@ -1,0 +1,548 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-unitate-ecclesiae-catholicae-lat-hartel/de-unitate-ecclesiae-catholicae-csel-3-latin-text-tei",
+ "file": "cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt",
+ "title": "Cyprian, On the Unity of the Catholic Church (Latin, Hartel's text)",
+ "row_ids": [
+  "cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei--de-unitate-ecclesiae-catholicae-csel-3-latin-text-tei-2",
+  "cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei--de-unitate-ecclesiae-catholicae-csel-3-latin-text-tei",
+  "cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei--de-unitate-ecclesiae-catholicae-csel-3-latin-text-tei-3"
+ ],
+ "work_lines": [
+  105,
+  1243
+ ],
+ "in_brief": "Cyprian's Latin treatise argues against schism and heresy and denies that those who resist the church are in it. It speaks for one side of a quarrel. Chapter 4, on Peter, survives in two main forms, and whether Cyprian wrote the one stressing Peter's primacy is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The file names Cyprian as author. A letter headed with his name speaks of a short book in which he had set out the unity of the catholic church.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "<author>Cyprian, Saint</author>"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7286,
+     "words": "CVPEIANVS MAXIMO PRESBVTERO"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7397,
+     "words": "sed et catholicae ecclesiae unitatem quantum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The treatise addresses dearly loved brothers. At one point it turns especially to the bishops, and the writer counts himself among those who preside in the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "fratres dilectissimi"
+    },
+    {
+     "line": 308,
+     "words": "Quam unitatem tenere firmiter et uindicare debemus, maxime"
+    },
+    {
+     "line": 309,
+     "words": "episcopi qui in ecclesia praesidemus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Writing to Maximus and others, Cyprian says he had recently read these short books where he was, and had already sent them for these readers to read too.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7394,
+     "words": "Quae omnia penitus potestis inspicere lectis libellis quos hic"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7395,
+     "words": "nuper legeram et ad uos quoque legendos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The held scholars agree on the year 251 but not the season. Bardenhewer (1914) says summer. D'Alès (1922) and Koch (1926) put it earlier, before Cyprian came back to Carthage.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1046,
+     "words": "aus dem Sommer des Jahres 251"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 6681,
+     "words": "Vers la fin de sa retraite, il avait écrit"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 6762,
+     "words": "avec toute vraisemblance, fixer aux trois premiers mois de"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 42105,
+     "words": "251. Although, in"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 6039,
+     "words": "Cyprians aus seinem Versteck geschrieben und dann auf"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Benson says the treatise was read to the council under Cyprian. D'Alès calls this a very plausible guess, placing that council in spring 251.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 11864,
+     "words": "The conjuncture at which it was read to the Council^"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 6749,
+     "words": "Ceci est une conjecture trés plausible de Benson"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Scholars disagree on which schism is in view. Bardenhewer names the split at Carthage under Felicissimus, and Koch (1926) comes to agree. Benson (1897) holds that it answers Novatian, the rival at Rome.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1062,
+     "words": "Angesichts der Spaltung zu Karthago"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 11865,
+     "words": "Allusions to Novatian and to his having"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 11893,
+     "words": "as after the settlement of the question of Felicissimus and"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 6036,
+     "words": "und nur auf sie abzielt und immer wieder auf karthagische"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7140,
+     "words": "Wäre die Einheitsschrift gegen Novatian gerichtet, so"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It argues from scripture and images, warns against schism and heresy, and appeals for unity. Cyprian's letter calls it a small book; Bardenhewer calls it a pastoral letter of warning.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "haereses inuenit et schismata, quibus subuerteret"
+    },
+    {
+     "line": 1102,
+     "words": "Opto equidem, dilectissimi fratres, et consulo pariter et"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7398,
+     "words": "quem libellum magis"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1045,
+     "words": "der Anlage nach gleichfalls ein oberhirtliehes Mahnschreiben"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks as an insider against those who have left. He blames the devil for schisms and denies that the separated are in the church. It is one side of a dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "haereses inuenit et schismata, quibus subuerteret"
+    },
+    {
+     "line": 300,
+     "words": "se fidem credit? qui ecclesiae renititur et resistit in ecclesia"
+    },
+    {
+     "line": 636,
+     "words": "non enim nos ab illis, sed illi a nobis recesserunt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Cyprian's letter mentions books he had already sent. The lapsed, those who gave way in persecution, get rebuke and healing there, and unity is set out. Bardenhewer links it closely with On the Lapsed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7396,
+     "words": "transmiseram, ubi lapsis nec censura deest"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7397,
+     "words": "sed et catholicae ecclesiae unitatem quantum"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1043,
+     "words": "In engem Zusammenhange mit der Schrift De lapsis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Chapter 4 survives in two main forms, which Bardenhewer calls roughly equal in length. One presses Peter's primacy harder. Hartel prints the other; in this file the variant sits only in an unaligned footnote.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "sed primatus Petro datur ut"
+    },
+    {
+     "line": 293,
+     "words": "sua auctoritate disposuit. hoc erant utique et ceteri apostoli quod"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1129,
+     "words": "gestaltung, in zwei an Umfang ziemlich gleichen Rezensionen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The form stressing Peter's primacy is disputed. Hartel, Benson and the American editor call it interpolated. Bardenhewer reports that Chapman argued Cyprian wrote it himself, and won near-general agreement; Koch objected.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 38091,
+     "words": "bilitati-que iu hunc mndum foedissime interpolauit"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 13008,
+     "words": "every italicised word"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 42113,
+     "words": "subjected to falsifying interpolations"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1136,
+     "words": "sich nicht um eine Interpolation, sondern um eine von Cyprian selbst"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1178,
+     "words": "Gegen die These Chapmans von der Echtheit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Koch (1910) counts three manuscript forms of chapter 4. He finds the form Hartel printed in the oldest and best copies, and treats the third as a blend of the other two.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "koch_cyprian-und-der-roemische-primat-deu_1910.txt",
+     "line": 7835,
+     "words": "Textform überliefert. Eine Handschrifteufamilie"
+    },
+    {
+     "file": "koch_cyprian-und-der-roemische-primat-deu_1910.txt",
+     "line": 7844,
+     "words": "Da dieser Text C notorisch eine Kontamination aus A und B"
+    },
+    {
+     "file": "koch_cyprian-und-der-roemische-primat-deu_1910.txt",
+     "line": 8408,
+     "words": "<len ältesten und besten Handschriften geboten"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Bardenhewer warns that Hartel's notes on chapter 4 are very inadequate and largely wrong. Do not rebuild the variant form from this file's footnote alone.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1152,
+     "words": "Stelle nicht nur sehr unzureichend, sondern auch grofienteils falsch"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Chapter 6 says it is written of Father, Son and Spirit, \"and the three are one\". D'Alès (1922) finds this wording not fully explained, and doubts the old African Bible had the heavenly witnesses verse.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "sumus. et iterum de Patre et Filio et Spiritu sancto scriptum"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 3250,
+     "words": "sunt demeure imparfaitement expliquée"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The treatise is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Cum moneat Dominus et dicat: uos estis sal terrae"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is Hartel's 1868 text (CSEL 3) in a Leipzig machine-corrected transcription. The footnotes are not tied to lines, so variant readings need checking against the printed scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the printed edition"
+    },
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "treatise, lines 105-1243; Cyprian's letter 54 in the epistulae file, lines 7279-7440; d'Alès, lines 6655-6780"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One church, one episcopate, beginning from one",
+   "ref": "Chapters 4-5",
+   "lines": [
+    252,
+    356
+   ],
+   "anchor": {
+    "line": 260,
+    "words": "super unum aedificat ecclesiam, et quamuis apostolis omnibus"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Cyprian argues that Christ builds the church on one, gave the apostles equal power, and began unity from one. Bishops hold one episcopate; the church spreads like rays and streams from one source.",
+   "limit": "Hartel's main text. Another form of chapter 4, of disputed origin, speaks of Peter's primacy and chair. This is Cyprian's argument, not a record of Rome's standing.",
+   "read_with": "The footnote at lines 268-288, with Bardenhewer's warning about it, and the dispute over the other form."
+  },
+  {
+   "id": "p2",
+   "label": "No father in God without the church as mother",
+   "ref": "Chapters 6-7",
+   "lines": [
+    358,
+    444
+   ],
+   "anchor": {
+    "line": 364,
+    "words": "habere non potest Deum patrem qui ecclesiam non habet"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C6.S4",
+    "C3.S7"
+   ],
+   "establishes": "Cyprian holds that whoever separates from the church is cut off from its promises. He reads Noah's ark and Christ's undivided tunic as signs that the church cannot be split.",
+   "limit": "A claim made in one dispute. It is aimed at people who split or leave the church, though some phrases about being outside are general."
+  },
+  {
+   "id": "p3",
+   "label": "Self-made bishops and baptism outside the church",
+   "ref": "Chapters 10-11",
+   "lines": [
+    538,
+    613
+   ],
+   "anchor": {
+    "line": 550,
+    "words": "qui nemine episcopatum dante episcopi sibi nomen adsumunt"
+   },
+   "speaker": "Cyprian, with scripture quoted",
+   "questions": [],
+   "establishes": "Cyprian says heresies come from minds without peace, and God permits them so that faith is tested. He attacks men who make themselves bishops, and says baptism outside the church soils rather than cleanses.",
+   "limit": "Polemic by a bishop against rivals he leaves unnamed here. It gives his view of their baptism and office, not theirs."
+  },
+  {
+   "id": "p4",
+   "label": "Death for the name does not heal division",
+   "ref": "Chapters 14-15",
+   "lines": [
+    713,
+    812
+   ],
+   "anchor": {
+    "line": 716,
+    "words": "esse martyr non potest qui in ecclesia non"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C9.S2",
+    "C3.S7",
+    "C4.S1"
+   ],
+   "establishes": "Cyprian says one who dies confessing Christ outside the church is no martyr, because love is missing. Prophecy and mighty works also fail: God's commands must be obeyed for merits to receive their reward.",
+   "limit": "One bishop's argument against rivals. It does not show what the separated groups held about their own dead."
+  },
+  {
+   "id": "p5",
+   "label": "Keep away from the separated; schism worse than lapsing",
+   "ref": "Chapters 17-19",
+   "lines": [
+    860,
+    967
+   ],
+   "anchor": {
+    "line": 954,
+    "words": "uestram statuatis. peius hoc crimen est quam quod admisisse"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C6.S5",
+    "C9.S2"
+   ],
+   "establishes": "Cyprian tells the faithful to avoid anyone separated from the church. He calls founding a schism worse than giving way in persecution, since the lapsed do penance and seek God.",
+   "limit": "Polemic against opponents, whose own account is not given here. It states how Cyprian ranks the two faults, not what penance the lapsed actually received."
+  },
+  {
+   "id": "p6",
+   "label": "Confessors can still fall",
+   "ref": "Chapters 20-22",
+   "lines": [
+    971,
+    1098
+   ],
+   "anchor": {
+    "line": 1011,
+    "words": "Confessio exordium gloriae est, non meritum iam coronae"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C4.S4",
+    "C9.S2"
+   ],
+   "establishes": "Cyprian says confessing under persecution begins glory but does not secure the crown. Some confessors have sinned or broken faith, while the larger and better part have stood firm.",
+   "limit": "His picture of confessors during a quarrel. The charges are general, laid against \"certain\" confessors, and only his side is heard."
+  },
+  {
+   "id": "p7",
+   "label": "An appeal to those drawn away",
+   "ref": "Chapter 23",
+   "lines": [
+    1102,
+    1143
+   ],
+   "anchor": {
+    "line": 1102,
+    "words": "Opto equidem, dilectissimi fratres, et consulo pariter et"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Cyprian wishes that none be lost. If the leaders of schism will not return, he urges those caught by simplicity or error to free themselves. Whatever leaves the mother, he warns, loses salvation.",
+   "limit": "An appeal and a warning from the side they left. It does not show how many returned or how they were received."
+  },
+  {
+   "id": "p8",
+   "label": "Early sharing compared with present giving",
+   "ref": "Chapters 25-26",
+   "lines": [
+    1182,
+    1208
+   ],
+   "anchor": {
+    "line": 1197,
+    "words": "at nunc de patrimonio nec decimas"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C10.S2",
+    "C10.S3"
+   ],
+   "establishes": "Cyprian recalls believers who sold houses and land for the needy. He complains that \"we\" now do not even give tithes from our inheritance, but buy and add to it.",
+   "limit": "A preacher's rebuke, contrasting an ideal past with present slackness. It is not a measure of actual giving in his church."
+  }
+ ]
+}

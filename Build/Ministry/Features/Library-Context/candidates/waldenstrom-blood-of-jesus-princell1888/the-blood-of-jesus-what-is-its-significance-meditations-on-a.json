@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "waldenstrom-blood-of-jesus-princell1888/the-blood-of-jesus-what-is-its-significance-meditations-on-a",
+ "file": "waldenstrom_blood-of-jesus_princell1888.txt",
+ "title": "The Blood of Jesus: What Is Its Significance?",
+ "row_ids": [
+  "waldenstrom_blood-of-jesus_princell1888--the-blood-of-jesus-what-is-its-significance-meditations-on"
+ ],
+ "work_lines": [
+  122,
+  1830
+ ],
+ "in_brief": "Two Swedish devotional meditations, in an 1888 English translation, on what the New Testament says of the blood of Jesus. Waldenström reads the blood as Christ's life given in death and shared by believers, not as a payment to God. The publisher reports that his atonement views were contested.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "P. Waldenström, professor of theology and biblical languages at Gefle in Sweden, wrote it. J. G. Princell translated it and added an introduction and some notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "PROFESSOR OF THEOLOGY -AND OF BIBLICAL HEBREW AND"
+    },
+    {
+     "line": 74,
+     "words": "TRANSLATED FROM THE SWEDISH AND FURNISHED WITH AN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator says the two meditations first appeared in 1880, in Waldenström's serial work God's Eternal Plan of Salvation. This English edition is Chicago, 1888.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "This treatise comprises two Chapters or Meditations,"
+    },
+    {
+     "line": 196,
+     "words": "Chicago, October, 1888. J. G. P."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The meditations speak to readers directly, to believers and to those still living in sin, and urge each to examine their own life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "O my friend, do you live?"
+    },
+    {
+     "line": 1167,
+     "words": "Are you born from above?"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Princell says this is the author's first separate treatise in English for the general public, and uses his introduction to present him to American readers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "As this is the first time the Author of this little book"
+    },
+    {
+     "line": 142,
+     "words": "American public. Even to this public"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Two devotional Bible meditations in numbered paragraphs, which go through the New Testament passages that speak of the blood of Jesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "by the grace of God, we will consider briefly"
+    },
+    {
+     "line": 1777,
+     "words": "These,-then, are all the passages in the New"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Waldenström holds that the blood of Jesus means his life given in death, which believers come to share by faith, and by which they are cleansed from sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "is nothing else than his life given in his death for us"
+    },
+    {
+     "line": 1494,
+     "words": "Nothing else than his life given in death for us"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He denies that Scripture ever calls the blood a payment to God. It is given by God to people, to make them alive and reconcile them to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "Never does the Bible say a word about the blood of Christ"
+    },
+    {
+     "line": 734,
+     "words": "neither is the blood ever spoken of as a payment to God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The English is translated from Swedish. Princell calls it quite literal, aiming to keep the author's meaning and style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "The translation"
+    },
+    {
+     "line": 191,
+     "words": "is quite literal, aiming to give the Author"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Footnotes not signed Translator are the author's. Signed notes, for instance on Greek words and Bible versions, are Princell's additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "All foot-notes not subscribed Translator"
+    },
+    {
+     "line": 662,
+     "words": "English Authorized Version rendered mercy-seat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The publisher says Waldenström took over the journal Pietisten from C. O. Rosenius in 1868 and at first taught Rosenius's doctrinal views.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1986,
+     "words": "In 1868 he assumed the charge of writing and"
+    },
+    {
+     "line": 1998,
+     "words": "Until 1872 he wrote and preached"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The publisher reports that Waldenström's views on the atonement, voiced from 1872, were attacked and called heresy by some. He says the great majority of Swedish believers accepted them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2007,
+     "words": "number of Pietisten for that year Dr. W. expressed himself"
+    },
+    {
+     "line": 2031,
+     "words": "the cry of heresy raised in some quarters"
+    },
+    {
+     "line": 2027,
+     "words": "accepted by the great majority of believ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator and publisher promote the author warmly; their praise of his leadership and sales figures is their own account, from his own side.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "doctrinally, under God, he has been and yet is the"
+    },
+    {
+     "line": 2051,
+     "words": "Hardly less wonderful than the contents of the book"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He still calls Christ's death a sacrifice offered to God and required by the Father, and a ransom. He rejects the blood as a payment to God for sins or to make him gracious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "offered up by himself to God, because he sacrificed his"
+    },
+    {
+     "line": 213,
+     "words": "The Father required of his Son"
+    },
+    {
+     "line": 313,
+     "words": "being a payment to God for our sins"
+    },
+    {
+     "line": 393,
+     "words": "of as the ransom, or means, for our redemption"
+    },
+    {
+     "line": 735,
+     "words": "in order to make him gracious"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, translator's introduction and the publisher's account (lines 13-196 and 1832-2097), for where the meditations were written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Blood in Scripture means life given in death",
+   "ref": "First Meditation, sections 4-8",
+   "lines": [
+    271,
+    398
+   ],
+   "anchor": {
+    "line": 394,
+    "words": "terms mean absolutely the same thing"
+   },
+   "speaker": "Waldenström",
+   "questions": [
+    "C1.S3",
+    "C5.S2a"
+   ],
+   "establishes": "From Leviticus 17 and many other texts he argues that blood stands for life, so the blood of Jesus is his life given in death for us.",
+   "limit": "One Swedish author's reading, argued from selected texts to support one view of the atonement."
+  },
+  {
+   "id": "p2",
+   "label": "The Lord's Supper as real sharing in Christ",
+   "ref": "First Meditation, sections 9-10",
+   "lines": [
+    400,
+    500
+   ],
+   "anchor": {
+    "line": 435,
+    "words": "Human reason cries"
+   },
+   "speaker": "Waldenström",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "In the bread and wine believers really partake of Christ's life; worldly people who take it for forgiveness while unwilling to receive that life commit ungodliness.",
+   "limit": "His own teaching in passing, not a treatise on the sacrament. 'Life' is his key to the body and blood."
+  },
+  {
+   "id": "p3",
+   "label": "God sets forth the mercy-seat; no payment to God",
+   "ref": "First Meditation, sections 16-19",
+   "lines": [
+    627,
+    815
+   ],
+   "anchor": {
+    "line": 734,
+    "words": "neither is the blood ever spoken of as a payment to God"
+   },
+   "speaker": "Waldenström, with footnotes by the translator",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ is not a shield for sinners against God; God himself gives the Son so that sinners, by faith, become alive and reconciled.",
+   "limit": "The book's side of a disputed question. The opposing view appears only as he states it in order to reject it."
+  },
+  {
+   "id": "p4",
+   "label": "No hope outside Christ",
+   "ref": "First Meditation, sections 20-21",
+   "lines": [
+    816,
+    875
+   ],
+   "anchor": {
+    "line": 854,
+    "words": "he is without hope"
+   },
+   "speaker": "Waldenström, expounding Ephesians 2",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "Whoever is without Christ is without God and without any hope, and eternal death awaits.",
+   "limit": "One author's warning, drawn from words to former heathens at Ephesus and turned on the reader. It is his view of everyone outside Christ, stated without exceptions."
+  },
+  {
+   "id": "p5",
+   "label": "The blood is no entrance fee for sin",
+   "ref": "Second Meditation, section 30",
+   "lines": [
+    1155,
+    1178
+   ],
+   "anchor": {
+    "line": 1160,
+    "words": "The blood of Jesus is not an entrance-fee which God has"
+   },
+   "speaker": "Waldenström",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Claiming the blood while still living in sin is vain; it is given to make the unclean clean.",
+   "limit": "His warning, in general terms, against one way of preaching the blood."
+  },
+  {
+   "id": "p6",
+   "label": "Walking in the light and real cleansing",
+   "ref": "Second Meditation, sections 37-38",
+   "lines": [
+    1463,
+    1535
+   ],
+   "anchor": {
+    "line": 1502,
+    "words": "whether I walk in the light or not?"
+   },
+   "speaker": "Waldenström, answering a reader's imagined question",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "A reader unsure of hidden sins is told that praying God to search and reveal them is itself walking in the light.",
+   "limit": "A pastoral answer to one worry about self-knowledge, not a full doctrine of assurance."
+  },
+  {
+   "id": "p7",
+   "label": "The publisher's account of the author and the atonement dispute",
+   "ref": "Announcements, pp. 45-47",
+   "lines": [
+    1928,
+    2039
+   ],
+   "anchor": {
+    "line": 2007,
+    "words": "number of Pietisten for that year Dr. W. expressed himself"
+   },
+   "speaker": "John Martenson, the publisher",
+   "questions": [],
+   "establishes": "Waldenström's birth, conversion, offices and journal, and how a sermon of 1872 on the work of Christ set off a wide controversy.",
+   "limit": "An admiring publisher's notice that advertises the books. It gives the opponents' side only briefly."
+  }
+ ]
+}

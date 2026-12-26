@@ -1,0 +1,512 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/the-letters-of-st-jerome",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "The Letters of St. Jerome",
+ "row_ids": [
+  "npnf206_jerome-principal-works--the-letters-of-st-jerome"
+ ],
+ "work_lines": [
+  3459,
+  29722
+ ],
+ "in_brief": "A large body of letters, mostly Jerome's, in English with the editor's headnotes; some appear only as summaries. They range over ascetic life, scripture, church office, grief and controversy. The editor says two near the end are not Jerome's work and the last belongs to Procopius of Gaza.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Most letters here are Jerome's, but others are printed too: letters to him from Damasus, Epiphanius, Augustine and Theophilus, and some neither by him nor to him, such as Augustine's to Optatus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5386,
+     "words": "Letter XIX. From Pope Damasus."
+    },
+    {
+     "line": 19755,
+     "words": "From Epiphanius to Jerome"
+    },
+    {
+     "line": 13139,
+     "words": "first letter to Jerome (printed in his"
+    },
+    {
+     "line": 19587,
+     "words": "From Theophilus to Jerome"
+    },
+    {
+     "line": 28665,
+     "words": "From Augustine to Optatus."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says Letters CXLVIII and CXLIX are not Jerome's work, and that CL belongs to Procopius of Gaza.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29700,
+     "words": "the work of Jerome, of whose style"
+    },
+    {
+     "line": 29709,
+     "words": "It has no claim to be considered a"
+    },
+    {
+     "line": 29717,
+     "words": "This letter is extant also among those of Procopius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates the first letter to about 370 and Augustine's Letter CXLIV to 420. His list prints the first as 311, an evident error, since he has Jerome born in 345.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3472,
+     "words": "earliest extant composition of Jerome"
+    },
+    {
+     "line": 28672,
+     "words": "The date of the letter is a.d. 420"
+    },
+    {
+     "line": 1881,
+     "words": "The series of letters"
+    },
+    {
+     "line": 2549,
+     "words": "345. Jerome born at Stridon"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The note on Letter XXXIX says Rome, 389, but the editor's list puts Letters XIX to XLV at Rome in 382 to 385, and another note in the volume dates Blesilla's death to 384.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7772,
+     "words": "Written at Rome in"
+    },
+    {
+     "line": 1882,
+     "words": "18, Constantinople, 381; 19–45, Rome, 382–85"
+    },
+    {
+     "line": 40484,
+     "words": "death was in 384"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The editor's list places the letters' writing at Aquileia, Antioch, the desert, Constantinople, Rome and Bethlehem.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1881,
+     "words": "The series of letters"
+    },
+    {
+     "line": 1882,
+     "words": "18, Constantinople, 381; 19–45, Rome, 382–85"
+    },
+    {
+     "line": 1884,
+     "words": "Bethlehem, 386–418"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The addressees vary widely: a pope, a presbyter, a Roman mother asking how to raise her daughter, a soldier, and many others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5002,
+     "words": "XV. To Pope Damasus."
+    },
+    {
+     "line": 11135,
+     "words": "Nepotian, the nephew of Heliodorus"
+    },
+    {
+     "line": 20270,
+     "words": "Laeta, the daughter-in-law of Paula"
+    },
+    {
+     "line": 29058,
+     "words": "Jerome advises Exuperantius, a Roman soldier"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Many letters answer a request or a loss: a presbyter asking for rules of life, a mother grieving a daughter, a parent asking about a child.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11143,
+     "words": "Again and again you ask me, my dear Nepotian"
+    },
+    {
+     "line": 7766,
+     "words": "Blæsilla died within three months of her"
+    },
+    {
+     "line": 20270,
+     "words": "Laeta, the daughter-in-law of Paula"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The editor says no clear line separates private letters from pieces meant for publication, and the letters often turn into treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2121,
+     "words": "One of these is the"
+    },
+    {
+     "line": 2129,
+     "words": "his letters frequently pass into treatises"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor reports that publication was uneven: between Letters XLVI and XLVII lies a gap of seven years with no letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2132,
+     "words": "there is a gap of seven years"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Augustine's first letter to Jerome went astray; the editor says it did not reach Jerome for nearly ten years, while its criticisms circulated in the West.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2136,
+     "words": "by the early correspondence of Jerome with Augustin"
+    },
+    {
+     "line": 2142,
+     "words": "but it was copied by others and became"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The editor finds the letters very personal, bringing Jerome and his circle to life, and notes their satirical portraits of Onasus and Rufinus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2091,
+     "words": "His letters gain their special charm"
+    },
+    {
+     "line": 2104,
+     "words": "satirical description of Onasus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is an English selection by Fremantle, revised from first drafts by G. Lewis and W. G. Martley, with a preface dated 1892. He says he left out the exegetical letters and those to Augustine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
+    {
+     "line": 527,
+     "words": "W. H. Fremantle."
+    },
+    {
+     "line": 2032,
+     "words": "Of the Letters, which, excepting the Vulgate"
+    },
+    {
+     "line": 2035,
+     "words": "omissions are (1) the exegetical letters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A number of letters appear only as the editor's summary, including some to Augustine, such as Letter CXII. Check whether words are Jerome's or the translator's before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17025,
+     "words": "Vitalis had asked Jerome"
+    },
+    {
+     "line": 17043,
+     "words": "Evangelus had sent Jerome an anonymous treatise"
+    },
+    {
+     "line": 22433,
+     "words": "On receiving Letter CIV."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Jerome wrote in Latin, but the letter of Epiphanius to John was Greek and Jerome put it into Latin. A Latin edition of Letters 1 to 70 (Hilberg, 1910) is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "the great Latin church-writer"
+    },
+    {
+     "line": 10627,
+     "words": "Originally written in Greek, the letter was"
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 49,
+     "words": "EPISTVLAE I-LXX."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor says Jerome's works were on the whole well preserved, with few variations for so many manuscripts. He says the first printed edition of the Letters appeared at Rome in 1470.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1897,
+     "words": "on the whole, well preserved, owing to"
+    },
+    {
+     "line": 1899,
+     "words": "of the Letters and a few of the Treatises appeared in Rome in 1470"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The editor follows the dates in Vallarsi's eighteenth-century edition, and says he found reason to alter them only once or twice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1925,
+     "words": "Vallarsi the learned priest of Verona"
+    },
+    {
+     "line": 1929,
+     "words": "I have only in one or"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jerome asks Damasus whom to follow",
+   "ref": "Letter XV",
+   "lines": [
+    5002,
+    5169
+   ],
+   "anchor": {
+    "line": 5049,
+    "words": "As I follow no leader save Christ"
+   },
+   "speaker": "Jerome, writing to Damasus of Rome",
+   "questions": [
+    "C6.S2",
+    "C2.S3"
+   ],
+   "establishes": "From the desert he appeals to the chair of Peter, which he calls the rock on which the church is built. He asks whom to join at Antioch and whether to speak of three hypostases.",
+   "limit": "One petitioner's view in one dispute, about 376 or 377 by the editor's date. It is not Rome's answer."
+  },
+  {
+   "id": "p2",
+   "label": "Comfort and rebuke to a grieving mother",
+   "ref": "Letter XXXIX",
+   "lines": [
+    7763,
+    8181
+   ],
+   "anchor": {
+    "line": 7819,
+    "words": "But what is this? I wish to check"
+   },
+   "speaker": "Jerome, to Paula; he voices Christ and Blesilla, and reports a crowd",
+   "questions": [
+    "C12.S5",
+    "C14.S1",
+    "C14.S2",
+    "C8.S5"
+   ],
+   "establishes": "He weeps with Paula for Blesilla, asks why the young die, and rebukes unrestrained mourning; he reports onlookers blaming her fasting.",
+   "limit": "Speeches put in Christ's and Blesilla's mouths are Jerome's. The crowd's charge is reported by one whose circle it attacked."
+  },
+  {
+   "id": "p3",
+   "label": "Rules of life for a clergyman",
+   "ref": "Letter LII, to Nepotian",
+   "lines": [
+    11132,
+    11749
+   ],
+   "anchor": {
+    "line": 11315,
+    "words": "A clergyman, then, as he serves Christ"
+   },
+   "speaker": "Jerome, to the presbyter Nepotian",
+   "questions": [
+    "C6.S8",
+    "C10.S6",
+    "C7.S5"
+   ],
+   "establishes": "He warns against enrichment, inheritance-hunting and unwitnessed visits to women, and urges study, honest almsgiving, moderate fasting and respect for bishops.",
+   "limit": "One ascetic writer's advice and complaints. It shows what he feared among clergy, not how widespread it was."
+  },
+  {
+   "id": "p4",
+   "label": "No one understands scripture without a guide",
+   "ref": "Letter LIII, to Paulinus",
+   "lines": [
+    11755,
+    12317
+   ],
+   "anchor": {
+    "line": 11974,
+    "words": "that in the holy scriptures you can make no progress"
+   },
+   "speaker": "Jerome, to Paulinus",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2c"
+   ],
+   "establishes": "He insists scripture needs a teacher, attacks self-appointed interpreters, then surveys the books of both Testaments, reading hidden meanings about Christ and the church.",
+   "limit": "A learned writer's method and recommendation to one friend, not a church rule on who may read."
+  },
+  {
+   "id": "p5",
+   "label": "Fabiola's penance and her hospital",
+   "ref": "Letter LXXVII, 1-6",
+   "lines": [
+    17329,
+    17584
+   ],
+   "anchor": {
+    "line": 17542,
+    "words": "first person to found a hospital"
+   },
+   "speaker": "Jerome, to Oceanus",
+   "questions": [
+    "C8.S4",
+    "C10.S4",
+    "C7.S5"
+   ],
+   "establishes": "Fabiola, remarried after leaving a vicious husband, did public penance in Rome, was restored, sold her goods and nursed the sick.",
+   "limit": "A funeral eulogy by an admirer. His claim that she founded the first hospital is his own."
+  },
+  {
+   "id": "p6",
+   "label": "How to bring up a girl vowed to virginity",
+   "ref": "Letter CVII, to Laeta, 1-5",
+   "lines": [
+    20265,
+    20495
+   ],
+   "anchor": {
+    "line": 20402,
+    "words": "Get for her a set of letters made of boxwood"
+   },
+   "speaker": "Jerome, to Laeta",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He speaks of paganism declining, then gives advice on letters, praise, teachers, companions and dress for the infant Paula.",
+   "limit": "Advice for one child of a wealthy family dedicated before birth; not a picture of ordinary childhood."
+  },
+  {
+   "id": "p7",
+   "label": "Marcella, her learning and the fall of Rome",
+   "ref": "Letter CXXVII",
+   "lines": [
+    25933,
+    26387
+   ],
+   "anchor": {
+    "line": 26178,
+    "words": "as to the testimony of scripture on any subject"
+   },
+   "speaker": "Jerome, to Principia",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Marcella was consulted on scripture, including by priests, gave answers as learned from others, opposed Origenists, and was beaten when Rome fell.",
+   "limit": "A memorial by her friend and ally. The scenes in Rome's fall he says he has from others."
+  },
+  {
+   "id": "p8",
+   "label": "Presbyters and bishops are the same",
+   "ref": "Letter CXLVI, to Evangelus",
+   "lines": [
+    29121,
+    29236
+   ],
+   "anchor": {
+    "line": 29176,
+    "words": "subsequently one presbyter was chosen to preside"
+   },
+   "speaker": "Jerome, to Evangelus",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "Against ranking deacons above presbyters, he argues from scripture that presbyter and bishop were one, and that one was later set over the rest. A bishop's dignity is the same at Rome as anywhere.",
+   "limit": "One presbyter's argument, of unknown date, in a quarrel over rank; his account of early history is not independent evidence.",
+   "read_with": "Letter XV, where Jerome appeals to Rome's authority"
+  }
+ ]
+}

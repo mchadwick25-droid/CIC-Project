@@ -1,0 +1,303 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-polemical-works-lat-v2-buddensieg1883/john-wiclif-s-polemical-works-in-latin-vol-ii-wyclif-society",
+ "file": "wyclif_polemical-works-lat-v2_buddensieg1883.txt",
+ "title": "Wyclif's Latin polemical tracts, volume 2 (Buddensieg, 1883)",
+ "row_ids": [
+  "wyclif_polemical-works-lat-v2_buddensieg1883--john-wiclif-s-polemical-works-in-latin-vol-ii-wyclif-society"
+ ],
+ "work_lines": [
+  60,
+  39827
+ ],
+ "in_brief": "Latin tracts attacking the religious orders, the endowed 'Caesarean' clergy and the popes, including one against the 1383 crusade. Buddensieg's English introductions weigh date and genuineness tract by tract. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This second volume continues Wyclif's polemical Latin tracts against the 'sects' and then gives tracts against the Pope.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "In this second volume the Poleynical Tracts of Wiclif against"
+    },
+    {
+     "line": 68,
+     "words": "the Sects are continued"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Rudolf Buddensieg edited the tracts from manuscripts, with English introductions, summaries and notes; page numbers run on from the first volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "the paging is carried on in this second"
+    },
+    {
+     "line": 36,
+     "words": "FROM THE MAlSrUSCRIPTS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The introductions list manuscript witnesses for the tracts, mostly codices in the Imperial Library at Vienna, with some at Prague.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1521,
+     "words": "these in the Imperial Lihrary at Vienna"
+    },
+    {
+     "line": 1525,
+     "words": "the latter in the Univ.-Lihr. at"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Buddensieg weighs each tract's genuineness. For the tract on Christ and his adversary Antichrist he finds hardly a shadow of doubt.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11680,
+     "words": "Upon this matter there can hardly be the shadow of a doubt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Buddensieg calls De Religione Privata I the least authenticated of the polemical writings, and argues against its genuineness.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4527,
+     "words": "Amongst all the polemical writings of W.''^, this is the least"
+    },
+    {
+     "line": 6325,
+     "words": "against the genuineness of the latter Tract"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Buddensieg places Cruciata in summer 1383, following Lechler, and the tract on Christ and Antichrist at the end of 1383 or start of 1384.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8931,
+     "words": "Lechler has already fixed the summer of 1383 as the date"
+    },
+    {
+     "line": 11674,
+     "words": "compelled to return to England soon after Michaelmas.^ The end of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Cruciata answers the crusade preached to the English during the papal schism, which Buddensieg's note identifies with Bishop Spenser's 1383 campaign in Flanders.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9260,
+     "words": "The Crusade hegan in the middle of May 1383"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The tracts attack the popes and the 'sects': monks, canons, friars and, as a fourth, what Wyclif calls the Caesarean clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1504,
+     "words": "ut monachos, canonicos et fratres"
+    },
+    {
+     "line": 1505,
+     "words": "onus pauperum regni nostri"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "De Daemonio Meridiano presents itself as a word to be said to the clergy, lords and people of the realm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1585,
+     "words": "Verbum communiter dicendum clero"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The tracts are in Latin; the editor's introductions and summaries are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9202,
+     "words": "secundum fidem catholicam"
+    },
+    {
+     "line": 67,
+     "words": "In this second volume"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Buddensieg notes that Jan Hus made frequent use of De Citationibus Frivolis in his De Ecclesia, without naming the tract or its author.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7236,
+     "words": "The present Tract has frequently heen made use of hy Sus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This is uncorrected scan text in which footnotes, variant readings and margin numbers break into the Latin, so quotations need checking against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Latin text, unaltered including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Buddensieg thinks De Daemonio Meridiano sounds written soon after the Black Prince's death, but its complaint of hindered preachers points to 1382 or later. He leaves the date uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1462,
+     "words": "shortly after the death of the Black Prince"
+    },
+    {
+     "line": 1472,
+     "words": "would not suit this antagonism"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the tracts were written: the preface, lines 60-100, and the introductions to De Daemonio Meridiano, Cruciata and De Christo, lines 1405-1530, 8750-9050 and 11525-11700"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The wealth of prelates and the poor",
+   "ref": "Tract XV, De Daemonio Meridiano",
+   "lines": [
+    1585,
+    1995
+   ],
+   "anchor": {
+    "line": 1585,
+    "words": "Verbum communiter dicendum clero"
+   },
+   "speaker": "The writer of the Latin tract",
+   "questions": [
+    "C10.S6",
+    "C4.S7"
+   ],
+   "establishes": "Argues that rich clergy wrong the poor and neglect their office, that if indulgences could be bought the rich would have all the hope of heaven, and that faithful priests are barred from preaching.",
+   "limit": "A polemic calling on lords and people to act. Buddensieg accepts it as genuine with some reserve about style and leaves its date uncertain."
+  },
+  {
+   "id": "p2",
+   "label": "Against the pope's war and its indulgence",
+   "ref": "Tract XXIII, Cruciata, chapters 1-2",
+   "lines": [
+    9198,
+    9668
+   ],
+   "anchor": {
+    "line": 9202,
+    "words": "secundum fidem catholicam"
+   },
+   "speaker": "The writer of the Latin tract",
+   "questions": [
+    "C9.S4",
+    "C4.S7"
+   ],
+   "establishes": "Argues that the war for one pope serves the devil, that lords should remove its worldly cause, and that the promised pardon from penalty and guilt is a lie.",
+   "limit": "Written against one campaign and two rival popes, and argued from that case. It is the writer's polemic, not a neutral account of the crusade."
+  },
+  {
+   "id": "p3",
+   "label": "Confession: necessary penance, later private form",
+   "ref": "Tract XXIII, Cruciata, chapter 9",
+   "lines": [
+    10989,
+    11167
+   ],
+   "anchor": {
+    "line": 10999,
+    "words": "Hic dictum est sepius"
+   },
+   "speaker": "The writer, replying to an objection",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Holds penance always necessary but private confession to a priest a later rule under Innocent III. Heartfelt contrition often suffices without it, yet the newer custom too should be used as far as it helps.",
+   "limit": "A reply within an attack on indulgences; its history of the practice is the writer's own argument. One sentence calls confession, the new custom included, necessary for Christians, so he does not simply reject it."
+  },
+  {
+   "id": "p4",
+   "label": "Is Peter, or the pope, head of the church?",
+   "ref": "Tract XXIV, De Christo et suo Adversario Antichristo, chapters 5-7",
+   "lines": [
+    12836,
+    13249
+   ],
+   "anchor": {
+    "line": 12843,
+    "words": "Sed de primatu apostolorum est apud modernos"
+   },
+   "speaker": "The writer of the Latin tract",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Argues that Christ alone is head of the church, that the apostles shared the power to bind and loose, that Peter excelled in humility, and that papal power came from the emperor.",
+   "limit": "One side of a dispute, written during the schism. The writer says he will retract if shown to be against scripture or reason."
+  }
+ ]
+}

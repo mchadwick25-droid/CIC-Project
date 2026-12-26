@@ -1,0 +1,470 @@
+{
+ "schema_version": 1,
+ "work_key": "speculum-perfectionis-mirror-of-perfection-evans18/the-mirror-of-perfection-speculum-perfectionis-english-by-se",
+ "file": "speculum-perfectionis_mirror-of-perfection_evans1899.txt",
+ "title": "The Mirror of Perfection (English by Sebastian Evans, 1899)",
+ "row_ids": [
+  "speculum-perfectionis_mirror-of-perfection_evans1899--the-mirror-of-perfection-speculum-perfectionis-english-by"
+ ],
+ "work_lines": [
+  62,
+  9162
+ ],
+ "in_brief": "Short chapters on Francis of Assisi's poverty, charity and death, translated from Sabatier's Latin. The writer sides with strict observance. Sabatier gave it to Brother Leo and dated it 1227; that was disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1899 translator names Brother Leo as writer: Francis's companion, and in his last six years his sick-nurse, secretary and confessor.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "The writer. Brother Leo, was not merely a"
+    },
+    {
+     "line": 48,
+     "words": "Being the oldest Life of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The narrator at times speaks as one of those who were with Francis and claims their witness; the first chapter also names brother Leo in the third person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2302,
+     "words": "we that were with him do bear"
+    },
+    {
+     "line": 443,
+     "words": "brother Leo of Assisi and brother Bonyzo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Sabatier reports that the manuscripts he had studied head the work as compiled from older pieces by Francis's companions; he nevertheless argues it is Leo's single work.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2135,
+     "words": "modum legendæ ex quibusdam antiquis quæ in",
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt"
+    },
+    {
+     "line": 2123,
+     "words": "Cette date, aussi bien que l'attribution à fr. Léon me",
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator says the work was finished on 11 May 1227. Its closing line prints 1228; a note explains Leo's dates use Pisan reckoning, ahead of ours.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "translated was finished on May n, 1227."
+    },
+    {
+     "line": 9159,
+     "words": "the Ides of May in the year of Our Lord"
+    },
+    {
+     "line": 9485,
+     "words": "his dates Brother Leo makes use of the Pisan style"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Sabatier reports that the Italian scholar Della Giovanna concluded it was composed after 1305 by a bold impostor. Sabatier rejects that and holds to 1227.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1056,
+     "words": "composé après 1305 par un audacieux",
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt"
+    },
+    {
+     "line": 1032,
+     "words": "fixant la composition à 1227",
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "In 1902 Walter Goetz wrote that the dispute over this work's worth had not yet reached clear results, though Lempp had accepted Sabatier's view of Leo and 1227.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15675,
+     "words": "Streit um den Wert des Speculum Perfectionis, der Legenda trium Sociorum",
+     "file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt"
+    },
+    {
+     "line": 15679,
+     "words": "Lempp hat sich den Anschauungen Sabatiers über die",
+     "file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt"
+    },
+    {
+     "line": 15782,
+     "words": "Franzforschung. Walter Goetz.",
+     "file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Sabatier argues that Leo wrote after Francis's death to rally true Franciscans against those loading Francis's thought with misleading commentary.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2361,
+     "words": "de sonner le ralliement des vrais Franciscains et de",
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A collection of short chapters of episodes and sayings, grouped in parts on such themes as poverty, charity, humility, obedience and Francis's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "THE SECOND PART, OF THE"
+    },
+    {
+     "line": 2203,
+     "words": "THE THIRD PART, OF CHARITY"
+    },
+    {
+     "line": 8855,
+     "words": "THE THIRTEENTH PART, OF HIS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It takes the side of strict poverty and blames ministers for removing a Gospel clause from the Rule. The translator grants that the writer is more than partial towards Francis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "yet nevertheless did they make be removed"
+    },
+    {
+     "line": 184,
+     "words": "and more than partial towards the subject"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work was written in Latin, which the translator calls provincial and medieval; this volume is an English version of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "mediaeval Latin. My first object in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Sebastian Evans's English (Boston, 1899) translates the Latin that Paul Sabatier edited, and gives it without note or comment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "Boston : L. C. Page & Company 1899"
+    },
+    {
+     "line": 55,
+     "words": "Paul Sabatier and now published in"
+    },
+    {
+     "line": 383,
+     "words": "script into English, without note or comment,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Sabatier says his Latin reproduces a Mazarine Library manuscript with its 124 chapters, and that the chapter headings are later additions, not the original division.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 569,
+     "words": "est la reproduction scrupuleuse du Mz.",
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt"
+    },
+    {
+     "line": 573,
+     "words": "La preuve que les 124 rubriques constituent une interpolation",
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt"
+    },
+    {
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt",
+     "line": 8158,
+     "words": "Ms. Mazarinus 1743"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The writer refers to the Rule, to Francis's will and his other writings, and says he and others were present when the Rule was written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1264,
+     "words": "made be written in his will"
+    },
+    {
+     "line": 1273,
+     "words": "Rule and his other writings many things"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The closing chapter puts Francis's death in his forty-first year. The volume's index note says Sabatier holds he was forty-five.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9123,
+     "words": "forty-first year of his age"
+    },
+    {
+     "line": 9488,
+     "words": "M. Sabatier regards"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The closing note says the work was done at St Mary of the Little Portion. An earlier chapter calls that place the first and chief one of the Order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9157,
+     "words": "Done in the most holy place of S. Mary of the"
+    },
+    {
+     "line": 1256,
+     "words": "chief place of the whole Order"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Sabatier's notes say the final lines, which carry the date, stand only in Mazarine manuscript 1743. He describes that manuscript as dated 1459.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt",
+     "line": 27969,
+     "words": "Ce qui suit ne se trouve que dans le"
+    },
+    {
+     "file": "speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt",
+     "line": 8166,
+     "words": "Daté de 1459"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translator's preface, lines 66-410; chapters I-III, lines 421-698; the closing chapter and colophon, lines 9100-9162"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The ministers refuse a stricter Rule",
+   "ref": "ch. I",
+   "lines": [
+    421,
+    507
+   ],
+   "anchor": {
+    "line": 443,
+    "words": "brother Leo of Assisi and brother Bonyzo"
+   },
+   "speaker": "The narrator, reporting Francis, Elias, the ministers and a voice of Christ",
+   "questions": [],
+   "establishes": "The ministers, through Elias, say they will not be bound by a harsh Rule; a voice from the air says it is Christ's and must be kept to the letter.",
+   "limit": "A partisan narrative of an inner quarrel, told as miracle. It shows how this writer defended strict observance, not the ministers' own case."
+  },
+  {
+   "id": "p2",
+   "label": "Francis's first and last intention on poverty",
+   "ref": "ch. II",
+   "lines": [
+    515,
+    601
+   ],
+   "anchor": {
+    "line": 559,
+    "words": "to have anything save his habit as our Rule"
+   },
+   "speaker": "Francis answering brother Richer, and the narrator speaking for those with him",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Francis says a brother ought to have nothing but habit, girdle and hose; the narrator says he yielded unwillingly to brothers who found this too heavy.",
+   "limit": "One side's account of why the Rule was less strict than Francis wished."
+  },
+  {
+   "id": "p3",
+   "label": "Books, a psalter and the Gospel clause",
+   "ref": "chs. III-IV",
+   "lines": [
+    602,
+    826
+   ],
+   "anchor": {
+    "line": 664,
+    "words": "yet nevertheless did they make be removed"
+   },
+   "speaker": "Francis, a minister and a novice, as the narrator reports them",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Francis will not license costly books; he warns a novice that a psalter leads to coveting more, then kneels to confess he was wrong to leave it to a minister.",
+   "limit": "Anecdotes chosen to teach poverty. They show this writer's picture of Francis's distrust of books and learning."
+  },
+  {
+   "id": "p4",
+   "label": "A brother made to carry money in his mouth",
+   "ref": "ch. XIV",
+   "lines": [
+    1361,
+    1408
+   ],
+   "anchor": {
+    "line": 1392,
+    "words": "The Blessed Francis reasoned with him"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Francis rebukes a brother for touching a coin left as an offering and makes him carry it out in his mouth and set it on ass's dung.",
+   "limit": "A single story of discipline among friars. It concerns the brothers' own rule, not what other Christians should do with money."
+  },
+  {
+   "id": "p5",
+   "label": "A meal for a brother dying of hunger",
+   "ref": "ch. XXVII",
+   "lines": [
+    2208,
+    2333
+   ],
+   "anchor": {
+    "line": 2254,
+    "words": "I say unto you that each one of you"
+   },
+   "speaker": "Francis, as the narrator and companions report him",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Francis eats with a starving brother, tells each to heed his own nature, warns against too great abstinence, yet remains austere toward his own body.",
+   "limit": "Advice to friars in one community, reported by the writer's circle."
+  },
+  {
+   "id": "p6",
+   "label": "Praise for the creatures and the Song of Brother Sun",
+   "ref": "chs. CXIX-CXX",
+   "lines": [
+    8740,
+    8852
+   ],
+   "anchor": {
+    "line": 8779,
+    "words": "them “The Song of Brother Sun.”"
+   },
+   "speaker": "The narrator, then the words of Francis's song",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Francis praises God for sun and fire, sings to forget pain, and his song praises God through sun, moon, wind, water, fire, earth and death.",
+   "limit": "Francis's song as this work gives it, in English. Sabatier's Latin edition prints the song itself in old Italian here, taken from an Assisi manuscript."
+  },
+  {
+   "id": "p7",
+   "label": "Elias objects to joy near death",
+   "ref": "ch. CXXI",
+   "lines": [
+    8861,
+    8935
+   ],
+   "anchor": {
+    "line": 8895,
+    "words": "Dearest father, of all the cheerfulness"
+   },
+   "speaker": "Brother Elias and Francis, as the narrator reports them",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Elias fears townspeople will think singing unfit for a dying man; Francis says he has long thought on his end and asks leave to rejoice in God.",
+   "limit": "One dying man's answer, told by an admirer. It does not show how friars or others generally faced death."
+  },
+  {
+   "id": "p8",
+   "label": "No papal privilege to preach",
+   "ref": "ch. L",
+   "lines": [
+    3419,
+    3476
+   ],
+   "anchor": {
+    "line": 3453,
+    "words": "I am minded first of all to convert the"
+   },
+   "speaker": "Francis, answering certain brethren",
+   "questions": [],
+   "establishes": "Asked to get a papal privilege against bishops who bar them from preaching, Francis refuses: humility and reverence should win the prelates, who will then invite the friars.",
+   "limit": "One reported saying on relations with bishops; the writer's version of Francis's mind."
+  }
+ ]
+}

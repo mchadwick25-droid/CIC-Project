@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars3-lat-kroymann-csel47/against-the-valentinians",
+ "file": "tertullian_opera-pars3-lat_kroymann-csel47.txt",
+ "title": "Against the Valentinians (Tertullian, Latin text, Kroymann's edition)",
+ "row_ids": [
+  "tertullian_opera-pars3-lat_kroymann-csel47--against-the-valentinians-2",
+  "tertullian_opera-pars3-lat_kroymann-csel47--against-the-valentinians"
+ ],
+ "work_lines": [
+  9473,
+  11083
+ ],
+ "in_brief": "Tertullian's Latin account of the Valentinian system, told to expose and mock it, with fuller combat put off. He names earlier writers he follows. It is a hostile witness, and Kroymann judges its surviving text badly corrupted.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Kroymann prints the work as Tertullian's. His apparatus shows the manuscript F opening it under Tertullian's full name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9498,
+     "words": "Incipit hber eiusdem"
+    },
+    {
+     "line": 9499,
+     "words": "Septimii Florentis Tertulliaui aduersus Valentinianos F"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The author calls this book a narrative and a mock skirmish before the battle: he will show the doctrine, with some ridicule, and put off the full assault.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9745,
+     "words": "autem distulerim congressionem"
+    },
+    {
+     "line": 9747,
+     "words": "congressionis lusionem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says the sect hides what it teaches so carefully that merely showing it is already a way of destroying it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9627,
+     "words": "quia quod tanto impendio absconditur"
+    },
+    {
+     "line": 9628,
+     "words": "demonstrare destruere est"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He speaks directly to a reader, asking that reader to take the narrative as a preliminary bout before the fight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9748,
+     "words": "deputa, lector, ante pugnam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author writes as an opponent. He counts the Valentinians as heretics, a very crowded society made up largely of deserters from the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9475,
+     "words": "freqiientissimum plane collegium inter"
+    },
+    {
+     "line": 9476,
+     "words": "plurimum ex apostatis ueritatis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says he has not invented his material: Justin, Miltiades, Irenaeus and 'our' Proculus had already published and refuted it in learned volumes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9704,
+     "words": "nec utique dicemur ipsi nobis finxisse materias"
+    },
+    {
+     "line": 9708,
+     "words": "ut lustinus, philosophus et martyr"
+    },
+    {
+     "line": 9710,
+     "words": "ut Proculus noster"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin. The author says he will often keep the Greek names, because some have no ready Latin equivalent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9721,
+     "words": "quorundara enim de Graeco"
+    },
+    {
+     "line": 9724,
+     "words": "itaque plurimum Graeca ponemus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "A bracketed note in the Ante-Nicene Fathers translation says the tract may be assigned to any date not earlier than 207.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 42916,
+     "words": "tract may be assigned to any date not earlier than"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Emil Kroymann's critical text (CSEL 47, 1906). It stands here as uncorrected scan, with apparatus mixed into the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "ex recensione Aemilii Kroymann, Pars III"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Kroymann lists the manuscripts M, P and F and Rhenanus's first and third editions as his witnesses for this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1555,
+     "words": "Aduersus Valentinianos (MPFR"
+    },
+    {
+     "line": 1499,
+     "words": "Montepessulanus 54 saec. XI"
+    },
+    {
+     "line": 1501,
+     "words": "Paterniacensis 439 saec. XI"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Kroymann judges this work and Against Hermogenes so wretchedly preserved that one can hardly believe any corrector had worked over them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "Hermogenem  et  adiiersus  Valentinianos"
+    },
+    {
+     "line": 430,
+     "words": "quorum tam misera est condicio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The printed text often rests on the editor's decisions: Kroymann brackets words, supplies others and moves whole clauses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10458,
+     "words": "quaero — pictoris, quae in lihris mss."
+    },
+    {
+     "line": 9868,
+     "words": "uocaretur seclusi 6 bythios"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Kroymann's notes set most of the account of the system beside the first book of Irenaeus, and he sometimes fills or mends the Latin from Irenaeus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9862,
+     "words": "cf. Iren. I 1, 1"
+    },
+    {
+     "line": 10449,
+     "words": "cf. Iren. I 5, 2"
+    },
+    {
+     "line": 10679,
+     "words": "cf. Iren. I 7, 2"
+    },
+    {
+     "line": 10451,
+     "words": "supplenda sunt ex Irenaeo"
+    },
+    {
+     "line": 10505,
+     "words": "Irenaeiim  secutus  liuc  transposui"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the whole Latin text, lines 9473-11083, the preface, and the translation's opening at anf03 lines 42892-42935"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The sect's secrecy and the charge of being simple",
+   "ref": "chs. 1-3",
+   "lines": [
+    9475,
+    9628
+   ],
+   "anchor": {
+    "line": 9479,
+    "words": "custodiae officium conscientiae"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He likens the Valentinians to the Eleusinian mysteries: they guard and conceal their teaching. To their scorn of simple believers he answers with the dove and serpent.",
+   "limit": "A polemical portrait by an opponent. It is evidence of how he presented them, not of their own account of themselves."
+  },
+  {
+   "id": "p2",
+   "label": "How Valentinus left the church, as his opponent tells it",
+   "ref": "ch. 4",
+   "lines": [
+    9630,
+    9700
+   ],
+   "anchor": {
+    "line": 9633,
+    "words": "sperauerat episco-"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "Valentinus, able and eloquent, hoped to be bishop; angry that another got the place through the prestige of martyrdom, he broke away. Named disciples then developed his teaching in several directions.",
+   "limit": "A hostile explanation of a rival's motive, given without a named source in these lines. It should not be repeated as established fact."
+  },
+  {
+   "id": "p3",
+   "label": "His predecessors and his method",
+   "ref": "chs. 5-6",
+   "lines": [
+    9702,
+    9755
+   ],
+   "anchor": {
+    "line": 9704,
+    "words": "nec utique dicemur ipsi nobis finxisse materias"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He names earlier opponents of the sect, explains how he will handle the Greek names, and defends laughing at what does not deserve gravity.",
+   "limit": "It states his intention. It does not show how faithfully he reproduces his sources."
+  },
+  {
+   "id": "p4",
+   "label": "The Valentinian Christ as reported",
+   "ref": "ch. 27",
+   "lines": [
+    10657,
+    10710
+   ],
+   "anchor": {
+    "line": 10665,
+    "words": "transmeatorio potius quam generatorio"
+   },
+   "speaker": "Tertullian, reporting Valentinians",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Some are said to hold that the Demiurge's Christ passed through the virgin, not born of her substance; Jesus descended on him at baptism and left him when he was seized and tried before Pilate.",
+   "limit": "A rival teaching summarised by its opponent, for some Valentinians only. It is not the author's own belief, and the text is emended."
+  },
+  {
+   "id": "p5",
+   "label": "Three natures, works and martyrdom",
+   "ref": "chs. 29-30",
+   "lines": [
+    10723,
+    10812
+   ],
+   "anchor": {
+    "line": 10774,
+    "words": "disciplinae munia obseruant, martyrii"
+   },
+   "speaker": "Tertullian, reporting Valentinians",
+   "questions": [
+    "C11.S7",
+    "C4.S1",
+    "C9.S2"
+   ],
+   "establishes": "He says they divide humanity into three natures; the spiritual are saved by nature and skip discipline and martyrdom, while other believers must earn salvation by conduct.",
+   "limit": "Accusations from an opponent, including loose living. These lines do not let the Valentinians answer. Ironic passages are easy to misread."
+  }
+ ]
+}

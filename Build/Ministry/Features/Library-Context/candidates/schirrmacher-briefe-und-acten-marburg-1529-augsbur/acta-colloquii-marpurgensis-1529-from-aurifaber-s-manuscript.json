@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "schirrmacher-briefe-und-acten-marburg-1529-augsbur/acta-colloquii-marpurgensis-1529-from-aurifaber-s-manuscript",
+ "file": "schirrmacher_briefe-und-acten-marburg-1529-augsburg-1530-lat-deu_1876.txt",
+ "title": "A Latin report of the Marburg Colloquy of 1529, from Aurifaber's manuscript",
+ "row_ids": [
+  "schirrmacher_briefe-und-acten-marburg-1529-augsburg-1530-lat-deu_1876--acta-colloquii-marpurgensis-1529-from-aurifaber-s-manuscript-schirrmacher"
+ ],
+ "work_lines": [
+  1104,
+  1848
+ ],
+ "in_brief": "A Latin account of the talks at Marburg in 1529 on the Lord's supper: a short summary, a poem, then the arguments speaker by speaker between Luther, Zwingli and Oecolampadius. It is told from Luther's side by an unnamed reporter and is not an official record.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The piece has a short summary, a Latin verse appeal to the theologians, and then a report of the disputation that sets down the speakers' arguments in turn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1123,
+     "words": "Colloquium Marpurgense super causa"
+    },
+    {
+     "line": 1170,
+     "words": "Euricii dordi clarissimi medici exhortatio"
+    },
+    {
+     "line": 1308,
+     "words": "Suscipiens argumentum primum Oecolampadius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The reporter writes as one who arrived at Marburg and speaks of \"some of us\" standing by when Bucer greeted Luther.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1227,
+     "words": "Die louis post Michaelis Marpurgum uenimus"
+    },
+    {
+     "line": 1236,
+     "words": "respondit, nostrum aliquot astantibus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1876 editor, on an archivist's judgement, says the pages holding Luther's letters and this report are in the hand of Johann Aurifaber.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "lateinifd^en ^onbfd^rift iji untüiberleglid^ ber literarifd^ Belonnte"
+    },
+    {
+     "line": 358,
+     "words": "entmtenb bie S3tiefe"
+    },
+    {
+     "line": 363,
+     "words": "fämmtüd^e ©d^tiftfiüdte toon äntifaBetö $anb finb."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The report places the meeting in 1529, the arrival on the Thursday after Michaelmas; the summary says the parties left at the start of October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1222,
+     "words": "Colloquium Marpurgense super causa sacramentaiia"
+    },
+    {
+     "line": 1227,
+     "words": "Die louis post Michaelis Marpurgum uenimus"
+    },
+    {
+     "line": 1163,
+     "words": "Et ita quidem amice discessum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The report has Luther received at the Marburg castle, private talks beginning there, and the Saturday session in the prince's chamber with the prince present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1228,
+     "words": "meridiem, ubi postquam in arcem conscendimus"
+    },
+    {
+     "line": 1233,
+     "words": "et in atrio arcis seorsim"
+    },
+    {
+     "line": 1250,
+     "words": "sabbathi die ad horam sextam in principis conclaui"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The summary says Philip, Landgrave of Hesse, called the meeting after three years of dispute between Luther and Zwingli over the Lord's supper.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1129,
+     "words": "Cum dissidium Lutheri et Zwinglij super coena domini"
+    },
+    {
+     "line": 1137,
+     "words": "optabant. Quapropter Philippus Landgrauius Hassiae cum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is told from Luther's side: at one point it says Zwingli, wishing to spoil a passage of Fulgentius, explained it figuratively.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1236,
+     "words": "respondit, nostrum aliquot astantibus"
+    },
+    {
+     "line": 1784,
+     "words": "istum locum Zwinglius corrurapere uolens"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The report is in Latin, with a few sentences given in German as spoken, such as Luther's on Christ's body being there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1716,
+     "words": "Tum Lutherus testamenti uerba proposuit"
+    },
+    {
+     "line": 1717,
+     "words": "eaque germanice sie reddens"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Friedrich Wilhelm Schirrmacher printed it at Gotha in 1876 from Aurifaber's manuscript, in a volume on Marburg and the Diet of Augsburg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "^riedrii:!» 'Wilhelm ^chirrmacher,"
+    },
+    {
+     "line": 3,
+     "words": "Gotha: Friedrich Andreas Perthes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor says the opening summary stands almost word for word in Sleidan's sixth book, and part of the disputation almost word for word in Scultetus's annals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 439,
+     "words": "Scr SInfang ber S^ietation"
+    },
+    {
+     "line": 443,
+     "words": "putation feibjl @. 15, öou „Tum Lutherus testamenti"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Schirrmacher in 1876 called this the only extensive Protestant-side account and thought it might be the record the Elector took to Augsburg. The 1910 Weimar editors list several other participants' reports.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "3um Senjeife l^terfür btent"
+    },
+    {
+     "line": 423,
+     "words": "SWarBurgcr ®efj)ra(i^ ^), in n}eld)er ntön nid^t ol^nc (Srunb"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 7018,
+     "words": "Als dritter Bericht eines Ohrenzeugen"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 7025,
+     "words": "4. Nach ſeiner eigenen Angabe aus dem Gedächtnis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor traces the manuscript to the library of Duke Johann Albrecht of Mecklenburg, whose catalogue of 1599 lists it with the Marburg acts. The library later passed to Rostock.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "fd^riften unb S)ru(fen reid^en SiBliotl^e!"
+    },
+    {
+     "line": 201,
+     "words": "epistolae scriptae anno 1529 et acta colloqnii"
+    },
+    {
+     "line": 186,
+     "words": "9io|iod einverleibt."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The Weimar editors say Johannes Wigand had already printed this report in 1575, from a source he did not describe. They treat Aurifaber's copy as one dated 1574.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 6979,
+     "words": "2. Ahnlichen Urſprungs iſt der Bericht eines Anonymus"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 6982,
+     "words": "vom Jahre 1574 bei Schirrmacher"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The Weimar editors take the unnamed reporter for an eyewitness among Luther's friends, working from notes made during the talks and later revised. They suggest Rörer only as a guess.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 6983,
+     "words": "von einem Ohrenzeugen („a quodam, qui interfuit“)"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 6988,
+     "words": "unter Luthers Freunden zu ſuchen"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This is not an official record. The Weimar editors say Luther opposed appointing notaries and that listeners were even forbidden to take private notes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 6960,
+     "words": "Ein offizielles Protokoll freilich liegt nicht vor"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 6962,
+     "words": "eines Protokolls unterblieb"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The Weimar edition prints this report beside those of Hedio and Collinus, and treats Hedio's notes as the chief source for the talks.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 7115,
+     "words": "Wir geben unten den Text der Berichte Hedios"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 6971,
+     "words": "als die Hauptquelle betrachtet werden"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "whom the report was written for: its opening and close, lines 1104-1165 and 1222-1260 and 1836-1848, and the editor's foreword, lines 160-500 (German, badly scanned)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Summary: why they met and how they parted",
+   "ref": "Summary account",
+   "lines": [
+    1123,
+    1165
+   ],
+   "anchor": {
+    "line": 1153,
+    "words": "Sed cum pestis Marpurgi coepisset grassari"
+   },
+   "speaker": "The summary's writer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Scholars met at the Landgrave's call; plague cut the talks short; they agreed on the chief heads of doctrine, to stop quarrelling, and to pray for light on this one.",
+   "limit": "A brief summary, which the editor finds nearly word for word in Sleidan. It says only Luther and Zwingli argued the case; the longer report gives Oecolampadius a large part."
+  },
+  {
+   "id": "p2",
+   "label": "Luther first raises other disputed doctrines",
+   "ref": "Opening of the session",
+   "lines": [
+    1256,
+    1306
+   ],
+   "anchor": {
+    "line": 1299,
+    "words": "Respondit Lutherus, ista se dixisse ideo"
+   },
+   "speaker": "Luther, Oecolampadius and Zwingli, as reported",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Luther names further points of difference before the supper; the two Swiss answer that the meeting was for the supper; Luther holds to the words \"This is my body\".",
+   "limit": "Reported speech from Luther's side. Charges he relays about others are his, not findings."
+  },
+  {
+   "id": "p3",
+   "label": "Figures of speech and John 6",
+   "ref": "First arguments",
+   "lines": [
+    1308,
+    1385
+   ],
+   "anchor": {
+    "line": 1319,
+    "words": "Kespondit Lutherus: Non satis esse"
+   },
+   "speaker": "Oecolampadius and Luther in turn, as reported",
+   "questions": [
+    "C7.S2",
+    "C5.S2b"
+   ],
+   "establishes": "Oecolampadius argues the words may be figurative and that John 6 teaches spiritual eating; Luther says possibility is not proof and that spiritual eating does not rule out bodily eating.",
+   "limit": "One report's compression of the exchange, from Luther's side. The Latin scan has errors."
+  },
+  {
+   "id": "p4",
+   "label": "\"The flesh profits nothing\"",
+   "ref": "Zwingli and Luther",
+   "lines": [
+    1387,
+    1512
+   ],
+   "anchor": {
+    "line": 1391,
+    "words": "est. Respondit Lutherus : Argumentum hoc"
+   },
+   "speaker": "Zwingli and Luther in turn, as reported",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Zwingli presses John 6 and Ezekiel's figure; Luther replies that the flesh eaten in faith is not useless, and that God's word works even when a bad minister speaks it.",
+   "limit": "Arguments as one report sets them down; page numbers and scan errors interrupt the lines."
+  },
+  {
+   "id": "p5",
+   "label": "Can a body be in more than one place?",
+   "ref": "Oecolampadius and Luther",
+   "lines": [
+    1532,
+    1644
+   ],
+   "anchor": {
+    "line": 1580,
+    "words": "Oecolampadius : ex corporum circumscriptione"
+   },
+   "speaker": "Oecolampadius and Luther in turn, as reported",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Oecolampadius argues from the ascension and the limits of a body; Luther refuses mathematical reasoning, says God can set a body in many places, and demands plain scripture.",
+   "limit": "Reported from Luther's side; it shows the arguments offered, not who had the better of them."
+  },
+  {
+   "id": "p6",
+   "label": "Zwingli catches at \"there\"",
+   "ref": "Exchange on place",
+   "lines": [
+    1716,
+    1756
+   ],
+   "anchor": {
+    "line": 1723,
+    "words": "IbiZwinglius iUico prosiliens dixit"
+   },
+   "speaker": "Luther and Zwingli, as reported",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Zwingli says Luther's German places Christ's body locally; Luther rejects the word \"there\" and says he would rather not know whether it is in a place.",
+   "limit": "A sharp exchange told by Luther's side. The German words are badly scanned."
+  },
+  {
+   "id": "p7",
+   "label": "Appeals to Augustine and Fulgentius, and the close",
+   "ref": "Closing arguments",
+   "lines": [
+    1758,
+    1848
+   ],
+   "anchor": {
+    "line": 1842,
+    "words": "Istis argumentis a textu coenae"
+   },
+   "speaker": "Zwingli, Oecolampadius and Luther, as reported",
+   "questions": [
+    "C7.S2",
+    "C5.S1d"
+   ],
+   "establishes": "The Swiss cite Augustine and Fulgentius on bodies being in a place; Luther answers with other passages and says the fathers must be measured by scripture; Oecolampadius proposes stopping, and the dispute ends.",
+   "limit": "Fathers quoted at second hand inside a disputation; check any quotation in its own work."
+  }
+ ]
+}

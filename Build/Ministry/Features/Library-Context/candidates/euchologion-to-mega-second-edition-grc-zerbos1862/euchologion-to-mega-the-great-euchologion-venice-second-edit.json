@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "euchologion-to-mega-second-edition-grc-zerbos1862/euchologion-to-mega-the-great-euchologion-venice-second-edit",
+ "file": "euchologion-to-mega_second-edition-grc_zerbos1862.txt",
+ "title": "The Great Euchologion, Greek service book (Venice, second edition, 1862)",
+ "row_ids": [
+  "euchologion-to-mega_second-edition-grc_zerbos1862--euchologion-to-mega-the-great-euchologion-venice-second-2",
+  "euchologion-to-mega_second-edition-grc_zerbos1862--euchologion-to-mega-the-great-euchologion-venice-second"
+ ],
+ "work_lines": [
+  623,
+  35706
+ ],
+ "in_brief": "A Greek service book of the Orthodox Church, printed at Venice in 1862. It gives the rites of the mysteries, ordination and many occasional prayers, with rubrics and some older rulings. The held scan is partly garbled, so check wording against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A church service book. Its title page lists the services of the seven mysteries, ordination orders, the consecration of a church, other services and prayers, and readings for major feasts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "ΤΑΣ ΤΩΝ ΕΠΤΑ ΜΥΣΤΗΡΙΩΝ ΑΚΟΛΟΥΘΙΑΣ"
+    },
+    {
+     "line": 636,
+     "words": "τοῦ ναοῦ ἀκολουθίαν"
+    },
+    {
+     "line": 637,
+     "words": "᾿Αποστολοευάγγιλα τῶν ἐπισημοτέρων ἑορτῶν"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is the second edition, printed at Venice in 1862 by the Greek press of the Phoenix, under the care of Spyridon Zerbos, hieromonk and archimandrite of the Ecumenical Throne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "ΣΠΥΡΙΔΩΝΟΣ ΙΕΡΟΜΟΝΑΧΟΥ ΖΕΡΒΟΥ"
+    },
+    {
+     "line": 645,
+     "words": "᾿Αρχιμανδρίτου τοῦ Οἰκουμενικφῦ Θρόνου"
+    },
+    {
+     "line": 651,
+     "words": "ΕΝ ΒΕΝΕΤΙΑ ΕΚ ΤΗΣ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The title page says the ordination orders follow the explanation in the bishop's book, and the church consecration follows the Bucharest edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "κατα τὴν ἐν τῷ ἀρχιερατικῷ ἱρμηνείαν"
+    },
+    {
+     "line": 636,
+     "words": "κατὰ τὴν ὃν Βουκορεστίῳ ἔκδοσιν"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The book is a collection, not one author's work. Some parts carry names, such as a deacon's order ascribed to Patriarch Philotheos and chapters of Patriarch Nikephoros on second marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 772,
+     "words": "Συντεθεῖσα παρα τοῦ ἁγιωτάτου"
+    },
+    {
+     "line": 773,
+     "words": "Πατριάρχου, Κυρίου"
+    },
+    {
+     "line": 13733,
+     "words": "Κεφάλαιον Νικηφόρου Πατριάρχου"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The printing is dated 1862. Parts are ascribed to much earlier people, so the book's material is not all of that date.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "ΕΝ ΒΕΝΕΤΙΑ ΕΚ ΤΗΣ"
+    },
+    {
+     "line": 772,
+     "words": "Συντεθεῖσα παρα τοῦ ἁγιωτάτου"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The rubrics tell priest and deacon what to do and say, so the book is made for those who conduct the services.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 768,
+     "words": "ὑπηρετοὶ ὁ Διάκονος μετα τοῦ ἱερεως"
+    },
+    {
+     "line": 805,
+     "words": "λαθών τὸ Στοιχαριον αὐτοῦ ὁ Διάκονος"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks from within the Orthodox Church, which it also calls Catholic, and treats other groups, among them those it names heretics, as outside it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7541,
+     "words": "Καθολικῇ προσιόντας Ἐκκλησίᾳ"
+    },
+    {
+     "line": 30490,
+     "words": "ΤΗΝ ΟΡΘΟΔΌΞΟΝ"
+    },
+    {
+     "line": 7518,
+     "words": "πως χρὴ δέχεσθαι τοὺς ἐξ αἱ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is Greek. One rubric lets a sponsor answer when the candidate for baptism is what it calls a barbarian, or a child.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7823,
+     "words": "Ανάδοχος αὐτοῦ, εἰ ἔστιν ὁ βαπτιζόμενος"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A rubric itself notes that one older practice is no longer done that way, so a direction printed here need not describe what was done when the book was printed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 811,
+     "words": "Τοῦτο νῦν ὀχ οὕτω γίνεται"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Before the baptism service material stand rules on baptism drawn from the Apostolic Canons, councils and church fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7461,
+     "words": "Κανονες των αγίων"
+    },
+    {
+     "line": 7465,
+     "words": "τῶν ἁγίων ᾿Αποστόλων Κανών"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held copy is a scan with partly garbled Greek accents and letters, not a critical edition. Check any wording against the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the accented Greek is partly garbled"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The service for receiving Jews contains hostile charges against Jewish practice and teachers. These record what the rite required a convert to say; they are not evidence of what Jews did.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 34755,
+     "words": "αἱρέσεις πάσας ἀναθεματίζω"
+    },
+    {
+     "line": 34760,
+     "words": "τὸν ἀμνόν προσηλοῦντες"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The title page is followed by an epigraph from Second Thessalonians, telling the brethren to stand fast and hold the traditions they were taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 708,
+     "words": "Αδελφοὶ, στήχετε, καὶ χρατεῖτε τὰς παραδόσεις"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It also holds a prayer for an Orthodox emperor and his army, asking victory and a peaceful reign free of civil war.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29928,
+     "words": "Ὀρθοδόξου Αὐτοκρά"
+    },
+    {
+     "line": 29931,
+     "words": "εἰρηνικὸν καὶ ἀτάραχον τὸ βασίλειον"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "A war prayer here names 'Agarenes' as the enemy. Other held works use the like name, Hagarenes, for Saracens and for Turks; which people this prayer first meant is not settled by that.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29639,
+     "words": "᾿Αγαρηνοὺς ἐχθροὺς ἡμῶν"
+    },
+    {
+     "line": 18766,
+     "words": "Hagarenes (Saracens)",
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt"
+    },
+    {
+     "line": 9760,
+     "words": "Turkish Hagarenes have risen",
+     "file": "foxe_acts-and-monuments-v4_cattley-townsend1837.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "why this second edition was made: the title page and the pages after it, lines 623-760, and the index and ending, lines 35398-35706"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the first edition appeared: the title page and opening, lines 623-760"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rules on who is baptised, and how",
+   "ref": "Canons of the apostles and fathers on baptism",
+   "lines": [
+    7461,
+    7606
+   ],
+   "anchor": {
+    "line": 7504,
+    "words": "τρία Βαπτίσματα μιᾶς μυήσεως"
+   },
+   "speaker": "Canons and fathers, as summarised in the book",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "The rules call for three immersions in the Trinity's names, baptise dying catechumens, admit pregnant women, delay the possessed unless dying, and either anoint or rebaptise returning heretics.",
+   "limit": "A compilation of older rulings as this book reports them, in a damaged scan. It states what was required, not what every parish did."
+  },
+  {
+   "id": "p2",
+   "label": "Renouncing Satan, joining Christ, and baptism",
+   "ref": "Prayers and order of baptism",
+   "lines": [
+    7777,
+    8307
+   ],
+   "anchor": {
+    "line": 7818,
+    "words": "ποτάσση τῷ Σατανᾷ"
+   },
+   "speaker": "The priest, with the catechumen or sponsor answering",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "The candidate renounces Satan facing west, joins himself to Christ, is anointed, baptised in the threefold name held upright facing east, and clothed; a prayer speaks of new birth.",
+   "limit": "The set form of the rite, not an account of one baptism. The scan is damaged in places, including parts of the responses."
+  },
+  {
+   "id": "p3",
+   "label": "Crowning at a marriage, with its readings",
+   "ref": "Order of crowning",
+   "lines": [
+    13394,
+    13711
+   ],
+   "anchor": {
+    "line": 13397,
+    "words": "στέφεται ὁ δοῦλος τοῦ Θεοῦ"
+   },
+   "speaker": "The priest, with appointed readings from scripture",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "The priest crowns groom and bride three times; Ephesians on wives' submission and husbands' love and the wedding at Cana are read; prayers ask long life and children.",
+   "limit": "The liturgical form for a marriage. It shows what was read and prayed, not how couples lived."
+  },
+  {
+   "id": "p4",
+   "label": "Whether the twice-married are crowned",
+   "ref": "Chapters on second marriage",
+   "lines": [
+    13731,
+    13757
+   ],
+   "anchor": {
+    "line": 13737,
+    "words": "Δίγαμος οὗ στεφανοῦται"
+   },
+   "speaker": "Patriarch Nikephoros and Niketas of Herakleia, as quoted",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Nikephoros forbids crowning and bars communion two years, five for a third marriage. Niketas says strictness does not crown them, but the Great Church's custom does, with one or two years without communion.",
+   "limit": "Two authorities printed side by side, differing. It shows rule and custom both recorded, not which a given parish followed."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer for the rest of a dead layperson",
+   "ref": "Funeral of lay people",
+   "lines": [
+    21085,
+    21147
+   ],
+   "anchor": {
+    "line": 21107,
+    "words": "ὑπὲρ ἀναπαύσεως τῆς ψυχῆς"
+   },
+   "speaker": "Priest and deacon, praying for the dead person",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "The church prays that the dead person's sins be forgiven and the soul rest where the righteous rest, in light and without pain; then the body is carried to church.",
+   "limit": "The set prayers of a funeral. They show what was asked for the dead, not a full account of what follows death."
+  },
+  {
+   "id": "p6",
+   "label": "Receiving back those who had denied the faith",
+   "ref": "Order for those returning from denial",
+   "lines": [
+    30487,
+    30759
+   ],
+   "anchor": {
+    "line": 30510,
+    "words": "Εἰ ϑέτινες ἀπὸ προαιρέσεως"
+   },
+   "speaker": "The book's rubric, then the priest's prayers",
+   "questions": [
+    "C9.S2",
+    "C14.S7"
+   ],
+   "establishes": "Someone seized as a child gets a week of prayers, washing and anointing; adults who denied under torture fast two forty-day periods; willing deniers get communion only at death.",
+   "limit": "Rules in a service book, giving no cases or numbers. Basil's canon is cited for the hardest case. The scan is damaged."
+  },
+  {
+   "id": "p7",
+   "label": "What a Jew had to renounce to be baptised",
+   "ref": "How to receive a convert from the Jews",
+   "lines": [
+    34672,
+    34886
+   ],
+   "anchor": {
+    "line": 34691,
+    "words": "ἐξ Ἑθραίων σήμερον προσιὼν"
+   },
+   "speaker": "The convert, led by the priest, or a sponsor",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The convert denies coming from force, fear or gain, renounces Jewish law and feasts, curses Jewish teachers, confesses the Trinity, honours images, and calls down curses on any return.",
+   "limit": "A church's required formula, hostile to Judaism, with accusations it does not prove. It is not evidence of what any Jew believed or did."
+  },
+  {
+   "id": "p8",
+   "label": "A prayer under enemy nations",
+   "ref": "Prayers at the incursion of nations",
+   "lines": [
+    29530,
+    29648
+   ],
+   "anchor": {
+    "line": 29539,
+    "words": "τοῖς περικύκλῳ ἀθέοις ᾿Αγα"
+   },
+   "speaker": "A set prayer in the people's own voice (\"we\")",
+   "questions": [
+    "C14.S1",
+    "C11.S4"
+   ],
+   "establishes": "The people confess that captivity and mockery by godless Agarenes come from their own sins, and ask God to strengthen their army and destroy these enemies.",
+   "limit": "A set prayer for wartime, hostile to the enemy it names. Other held works use that name for Saracens and for Turks. It is not a report of any particular attack."
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/dorotheus-of-gaza-doctrinae-diversae-instructions-and-letter",
+ "file": "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88.txt",
+ "title": "Dorotheus of Gaza: instructions to monks and letters",
+ "row_ids": [
+  "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--dorotheus-doctrinae"
+ ],
+ "work_lines": [
+  121948,
+  141986
+ ],
+ "in_brief": "Talks and letters by a monastic teacher of Palestine, printed in Greek with a Latin translation. The instructions cover renouncing the world, humility, not judging others, bearing hardship and fasting. A prefatory letter says only part of his teaching could be gathered.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The notice Migne prints calls Dorotheus an archimandrite of Palestine, whose teacher was abbot John, the disciple of Barsanuphius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121957,
+     "words": "Dorotheus archimandrita Palestinus, Joannem abbatem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The notice reports that the Bollandists and others place Dorotheus in the late sixth century. It sets aside Oudin, who dated him otherwise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 121961,
+     "words": "Ex quibus temporum notationibus sub finen"
+    },
+    {
+     "line": 121964,
+     "words": "dinum, qui auctorem quo de agimus, modo ultra seculi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The printed work is a set of instructions to monks, followed by questions and answers, a short rule of conduct and letters to various people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122091,
+     "words": "EXPOSITIONES ET DOCTRIN.E DIVERSAE,"
+    },
+    {
+     "line": 141383,
+     "words": "liec est modesta et grata Deo compositio"
+    },
+    {
+     "line": 141541,
+     "words": "EPISTOLÆ AD DIVERSOS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Dorotheus addresses his hearers as brothers who have left the world for a monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128318,
+     "words": "Si meminerimus, fratres, dicta sanctorum"
+    },
+    {
+     "line": 123446,
+     "words": "mundum crucifixisse, quia reliquimus cum cet ad"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A prefatory letter says its writer sends the teachings to a brother who asked for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122272,
+     "words": "pistola ad fratrem qui petebat. sibi mitui"
+    },
+    {
+     "line": 122370,
+     "words": "anima tua ornalissima, aggressus sum quod jussisti"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The writer of that letter says he could not find all of Dorotheus's teachings, only a very few, gathered here and there by zealous people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122379,
+     "words": "Omnes autem doctrinas ejus invenire non potui"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The teaching is monastic. It treats the commandments as owed by all Christians, and virginity and poverty as freely offered gifts beyond them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123376,
+     "words": "Data sunt decem-procepta Christianis omnibus"
+    },
+    {
+     "line": 123407,
+     "words": "teris virtutibus et dona, qualia praediximus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The teaching leans on earlier Fathers, quoting sayings of the old men and naming writers such as Basil and Gregory Nazianzen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128318,
+     "words": "dicta sanctorum"
+    },
+    {
+     "line": 136902,
+     "words": "sunt, juxta quas ex ' Basilii sententia"
+    },
+    {
+     "line": 140361,
+     "words": "Gregorii Nazianzeni : qua cantatur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Dorotheus recalls serving abbot John, when abbot Seridus headed the house, and receiving from him one of four sayings each evening.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126276,
+     "words": "Cum essem aliquando apud abbatem Seriduw"
+    },
+    {
+     "line": 126288,
+     "words": "autem senex quatuor verba in ore"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The notice Migne reprints says its text follows the Paris printing of 1624 and keeps Hilarion of Verona's Latin translation, as revised by Fronto Ducaeus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121980,
+     "words": "Porro editionem nostram ad eam exegimus"
+    },
+    {
+     "line": 121990,
+     "words": "ili. Versionem retinuimus Hilarionis Veronensis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The volume prints Greek with a Latin translation. In this scan the Latin is readable but the Greek is largely garbled, so this record rests on the Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Language: grc (Greek with Latin; the Latin columns are what the OCR reads"
+    },
+    {
+     "line": 18,
+     "words": "garbled - SECOND WITNESS ONLY"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A preface by an unnamed writer separates two men named Dorotheus, and two named Barsanuphius: one pair defended the errors of Severus, the other kept sound teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122103,
+     "words": "Cum duo Dorothei, totidemque Darsanuphii"
+    },
+    {
+     "line": 122104,
+     "words": "alteri Severi errores defenderunt,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Latin holds some matter that the edition marks as missing from the Greek, so a Latin sentence is not always evidence of Dorotheus's own wording.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 122467,
+     "words": "Sequentia non habentur in Greco."
+    },
+    {
+     "line": 123102,
+     "words": "Ínclusa desunt in Graco."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected and repeats runs of pages. Parts of Instruction IV and Instruction XIV, for example, appear twice, so page order cannot be trusted. Check wording against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 126276,
+     "words": "IX. Cum essem aliquando apud abbatem Seriduw"
+    },
+    {
+     "line": 127169,
+     "words": "IX. Cum essem aliquando apud abbatem Seriduw"
+    },
+    {
+     "line": 136646,
+     "words": "concurrere : ut verbi gratia, voluntas Dei est per"
+    },
+    {
+     "line": 137516,
+     "words": "concurrere : ut verbi gratia, voluntas Dei est per"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The printed list of contents names twenty-four instructions, among them renunciation, humility, conscience, not judging a neighbour, bearing adversity and the holy fast.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141918,
+     "words": "De renuniiatione, doctrina f."
+    },
+    {
+     "line": 141927,
+     "words": "Ne proximum judiceinus, doct. VI."
+    },
+    {
+     "line": 141948,
+     "words": "Ut viriliter cum gratiarum actione adversa"
+    },
+    {
+     "line": 141978,
+     "words": "Scrmo novissimus de compositione"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the notice and prefatory matter, lines 121948-122390, for where the instructions were given"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fall, law, Christ and baptism",
+   "ref": "Instruction I, on renunciation",
+   "lines": [
+    122506,
+    123039
+   ],
+   "anchor": {
+    "line": 122815,
+    "words": "gatos nos reddens per baptisma a quavis labe"
+   },
+   "speaker": "Dorotheus",
+   "questions": [
+    "C4.S1",
+    "C4.S5"
+   ],
+   "establishes": "He tells of Adam's fall, the law and prophets, and Christ, who frees people and cleanses them in baptism, then gives commandments to purge sins and passions.",
+   "limit": "One monastic teacher's account, in Latin translation. It opens a talk to monks and leads on to humility."
+  },
+  {
+   "id": "p2",
+   "label": "Commandments for all, gifts for monks",
+   "ref": "Instruction I",
+   "lines": [
+    123204,
+    123465
+   ],
+   "anchor": {
+    "line": 123389,
+    "words": "Neque euim cuiquam omnimn aliquaudo przceptum"
+   },
+   "speaker": "Dorotheus",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "No one is commanded to stay unmarried or to sell everything; monks offer these as gifts, yet must also give up the passions they carried into the monastery.",
+   "limit": "A monk's view of monastic life, spoken to monks."
+  },
+  {
+   "id": "p3",
+   "label": "Do not judge your neighbour",
+   "ref": "Instruction VI, on not judging",
+   "lines": [
+    128316,
+    128617
+   ],
+   "anchor": {
+    "line": 128349,
+    "words": "Aliud autem cst obloqui, aliud condemnare"
+   },
+   "speaker": "Dorotheus, with two stories he has heard or read",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He separates speaking ill from condemning a whole person, ranks rash judgement as very grave, and says judging belongs to God, who alone knows each person's condition.",
+   "limit": "Counsel for life inside a community of monks. The angel story is told as a lesson from the book of the elders."
+  },
+  {
+   "id": "p4",
+   "label": "Serving abbot John",
+   "ref": "Instruction IV",
+   "lines": [
+    127169,
+    127256
+   ],
+   "anchor": {
+    "line": 127214,
+    "words": "uovem in co ministerio fuiss"
+   },
+   "speaker": "Dorotheus about himself",
+   "questions": [],
+   "establishes": "He tells how he was told to care for abbot John, received a daily saying, offered to yield the office to another, and bore insults and ill treatment from brothers without answering back.",
+   "limit": "His own memory, told to teach humility and patience. The scan also prints an earlier, incomplete copy of these pages."
+  },
+  {
+   "id": "p5",
+   "label": "Illness and hardship under God's providence",
+   "ref": "Instruction XII, opening",
+   "lines": [
+    134292,
+    134416
+   ],
+   "anchor": {
+    "line": 134379,
+    "words": "Optimum est, fratres, quod"
+   },
+   "speaker": "Dorotheus, ill with gout",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "From his own illness he teaches that nothing happens without God's will or permission, that hardships should be referred to God, and warns against wishing for death.",
+   "limit": "A teacher's view of his own sickness. It is not advice about medical care."
+  },
+  {
+   "id": "p6",
+   "label": "What the soul suffers after death",
+   "ref": "Instruction XII",
+   "lines": [
+    134445,
+    134680
+   ],
+   "anchor": {
+    "line": 134487,
+    "words": "corpore enim hocfit, ut aukma"
+   },
+   "speaker": "Dorotheus",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "He teaches that the body now distracts the soul, but after death it is left alone with its passions and remembers its deeds; he describes places of darkness and unending torment.",
+   "limit": "One monastic teacher's warning to monks, drawing its pictures of torment partly from Scripture and Chrysostom."
+  },
+  {
+   "id": "p7",
+   "label": "Lent as a tithe of the year",
+   "ref": "Instruction XV, on the holy fast",
+   "lines": [
+    137004,
+    137152
+   ],
+   "anchor": {
+    "line": 137012,
+    "words": "excellentius et magnificentius redderemus"
+   },
+   "speaker": "Dorotheus",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "He explains the fast as a tenth of the year, given by the apostles for cleansing sins, later lengthened by a week, and leading to Easter communion.",
+   "limit": "His explanation and his claim of apostolic origin; it is not proof of when the fast began."
+  },
+  {
+   "id": "p8",
+   "label": "Why people give alms",
+   "ref": "Instruction XIV, on building up the virtues",
+   "lines": [
+    136712,
+    136999
+   ],
+   "anchor": {
+    "line": 136727,
+    "words": "einosyna. Alius enim facit eleemosynam ut"
+   },
+   "speaker": "Dorotheus",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "He ranks motives for almsgiving: for crops or safety, from fear, for reward, or for the good itself, and shows that the poorest can still be merciful.",
+   "limit": "Moral teaching to monks, not a record of what anyone gave."
+  }
+ ]
+}

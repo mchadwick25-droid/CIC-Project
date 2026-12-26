@@ -1,0 +1,14 @@
+{"file":"vedder_balthasar-hubmaier_1905.txt","sha256":"6ecf20f908f51efd1086fe39ccf64f00929b1b9b763a7283c287e14dff4311f1","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":85676,"covered":0.748,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":0.99,"clean":0.88,"median_words":7697,"ok":true}},"contents_lines":[[197,231],[207,455],[246,271],[2992,3057],[3771,3784],[8434,8473]]},"sections":[
+["preface",1,"PREFACE",111,183,472,1,"e81249855cea"],
+["contents",1,"CONTENTS",186,844,3023,1,"5c07c96d967c"],
+["chapter1",1,"CHAPTER I / THE ANABAPTISTS AND THE REFORMATION",847,1516,4741,0,"4b5aef28c154"],
+["chapter2",1,"CHAPTER II / THE YEARS OF TREPARATION",1519,2969,10535,0,"f43352ea62f9"],
+["chapter3",1,"CHAPTER III / HUBMAIER AN EVANGELICAL REFORMER",2972,4061,7697,0,"5760af5f6eb6"],
+["chapter4",1,"CHAPTER IV / HUBMAIER BECOMES AN ANABAPTIST",4064,5654,11989,0,"1e477daf8605"],
+["chapter5",1,"CHAPTER V",5657,6611,6662,2,"ddd8e2cd31df"],
+["chapter6",1,"CHAPTER VI / THE TEACHINGS OF HUBMAIER",6614,7993,10219,0,"96b24c9d8ea1"],
+["chapter7",1,"CHAPTER VII / HUBMAIER THE MARTYR",7996,8857,6042,0,"a6cad808b0a4"],
+["chapter8",1,"CHAPTER VIII / THE SUPPRESSION OF THE MORAVIAN ANABAPTISTS",8860,9749,6188,0,"ae020784a98b"],
+["appendix",1,"APPENDIX",9752,11606,12967,1,"22248730b193"],
+["index",1,"INDEX",11609,13226,4956,1,"5f9ccd7178ff"]
+]}

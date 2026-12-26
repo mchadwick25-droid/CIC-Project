@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-apostolicae-sedis-v18-lat-1926/acta-apostolicae-sedis-volume-18-1926-pius-xi-to-the-chinese",
+ "file": "acta-apostolicae-sedis_v18-lat_1926.txt",
+ "title": "Pius XI on the missions, China and its newly consecrated bishops (Acta Apostolicae Sedis, 1926)",
+ "row_ids": [
+  "acta-apostolicae-sedis_v18-lat_1926--acta-apostolicae-sedis-volume-18-1926-pius-xi-to-the-chinese"
+ ],
+ "work_lines": [
+  3549,
+  24474
+ ],
+ "in_brief": "Three 1926 texts of Pius XI: an encyclical on the missions, a letter to mission leaders in China and a homily at the consecration of Chinese bishops. They call for native clergy and deny that the Church serves foreign powers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "All three are printed as acts of Pius XI: the encyclical and the letter to China carry his name, and the homily is spoken in the Pope's own voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3560,
+     "words": "PIUS PP. XI"
+    },
+    {
+     "line": 16917,
+     "words": "PIUS PP. XI"
+    },
+    {
+     "line": 24468,
+     "words": "quoque Christi Vicarius in hac"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Rerum Ecclesiae is dated 28 February 1926 at St Peter's, the letter Ab ipsis 15 June 1926, and the homily 28 October 1926.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4367,
+     "words": "Datum Romae apud Sanctum Petrum die xxvin mensis"
+    },
+    {
+     "line": 17094,
+     "words": "die XV mensis iunii anno"
+    },
+    {
+     "line": 24419,
+     "words": "DIE XXVIII OCT. MDCCCCXXVI"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Rerum Ecclesiae goes to the world's bishops in communion with Rome; Ab ipsis to the vicars and prefects apostolic of China; the homily to newly consecrated Chinese bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3555,
+     "words": "AD VENERABILES FRATRES PATRIARCHAS, PRIMATES"
+    },
+    {
+     "line": 16912,
+     "words": "AD RE. PP. DD. VICARIOS ET PRAEFECTOS APOSTOLICOS SINARUM"
+    },
+    {
+     "line": 24417,
+     "words": "AD NOVENSILES EPISCOPOS E CLERO INDIGENA SINENSI"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ab ipsis answers a spreading opinion, especially among the young, that the Church and its missionaries serve foreign states and block a people's independence and national claims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16950,
+     "words": "veheretur si vana illa fallaxque exstirparetur opinio"
+    },
+    {
+     "line": 16955,
+     "words": "exterarum gentium servire, atque idcirco obstare quominus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The homily marks the consecration in St Peter's of native bishops from the Chinese clergy. Pius calls them the first such bishops to be consecrated by a Roman Pontiff.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24433,
+     "words": "non possumus quo toti perfundimur ob consecratos primum a"
+    },
+    {
+     "line": 24419,
+     "words": "IN BASILICA VATICANA"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The record covers three kinds of text: an encyclical on the missions, a letter to missionary leaders in China against mistaken opinions, and a homily at a consecration Mass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3552,
+     "words": "LITTERAE ENCYCLICAE"
+    },
+    {
+     "line": 16913,
+     "words": "ADVERSUS QUASDAM FALLACES OPINIONES DE ECCLESIAE OPERA"
+    },
+    {
+     "line": 24414,
+     "words": "HOMILIA\n\n\nAD NOVENSILES"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "They give the papacy's own view of the missions: spreading the Gospel is the Church's purpose, and peoples without it sit in darkness and superstition, to be brought to salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3572,
+     "words": "Neque enim ad aliud nata Ecclesia est, nisi ut, regno Christi"
+    },
+    {
+     "line": 3695,
+     "words": "quam si eos e superstitionis tenebris educendos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Both the encyclical and the China letter build on Benedict XV's apostolic letter Maximum illud, which they recall to their readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3949,
+     "words": "fel. rec. decessor Noster Benedictus XV hac in re conquestus"
+    },
+    {
+     "line": 17022,
+     "words": "Benedictus XV in Enc. Litt. Maximum illud adhibuit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The acts are in Latin, as printed in the Holy See's official gazette.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "COMMENTARIUM JOFFICIALE"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held file is unaltered machine-read text of a 1926 volume of Acta Apostolicae Sedis. Its optical reading is rated fair, with garbled letters and numbers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    },
+    {
+     "line": 4,
+     "words": "title page: MDCCCCXXVI, which the OCR garbles"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "These are Rome's statements of policy. They command or hope for native clergy and political neutrality; what they report of progress in China is the Pope's own account, not independent evidence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4051,
+     "words": "haud dissimili ratione perfici non tam cupimus quam volumus"
+    },
+    {
+     "line": 17059,
+     "words": "Cavet enim Ecclesia ne se in civilia negotia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The encyclical calls some pagans savage and barbarous. It denies that native people are of a lower kind, and puts any great slowness among the most barbarous down to little use of the mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3803,
+     "words": "ethnici, ii praesertim qui in sua feritate ac barbaria consi"
+    },
+    {
+     "line": 4082,
+     "words": "eiusmodi indígenas quasi inferioris generis"
+    },
+    {
+     "line": 4086,
+     "words": "quodsi in hominibus ex in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Ab ipsis tells the China vicars that several native priests already work with them, that some share in church government, and that several newly founded missions have been entrusted to Chinese clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17033,
+     "words": "vobismet enim ipsis plures iam presby"
+    },
+    {
+     "line": 17038,
+     "words": "auspicato contigit ut plures sacrae"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Pope held missions to be a duty of love",
+   "ref": "Rerum Ecclesiae, opening argument",
+   "lines": [
+    3662,
+    3735
+   ],
+   "anchor": {
+    "line": 3682,
+    "words": "Qui de ovili Christi sunt, eos nihil quicquam curare"
+   },
+   "speaker": "Pius XI",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Pius argues that love of God and neighbour requires Christians, and bishops above all, to bring those outside the fold to the knowledge of the truth and to salvation.",
+   "limit": "The papal case for seeking converts in 1926. It speaks of non-Christians but does not give their side."
+  },
+  {
+   "id": "p2",
+   "label": "Native priests are needed to found the Church",
+   "ref": "Rerum Ecclesiae, on the native clergy",
+   "lines": [
+    3918,
+    4059
+   ],
+   "anchor": {
+    "line": 3931,
+    "words": "Ac primum omnium, cogitationes eo vestras revocamus"
+   },
+   "speaker": "Pius XI, quoting Benedict XV in part",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Native clergy are not mere helpers but are to govern their own people; politics might expel foreigners; and no promising candidate from among local people is to be kept from the priesthood.",
+   "limit": "An order to mission heads, with reasons that include practical ones. It admits progress was far short of what was needed."
+  },
+  {
+   "id": "p3",
+   "label": "No native priest is to be treated as lesser",
+   "ref": "Rerum Ecclesiae, on training and rank of native clergy",
+   "lines": [
+    4061,
+    4103
+   ],
+   "anchor": {
+    "line": 4095,
+    "words": "praestant. Est praeterea cur sacerdotes indigenas ne patiamini"
+   },
+   "speaker": "Pius XI",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Native seminarians are to get the full course of studies. Pius denies that they are of a lower kind or dull, and wants no distinction made between European and native missionaries.",
+   "limit": "What the Pope required, not how missions behaved. His praise is qualified: he says some distant peoples match Europeans in mind, but calls those from deepest barbarism very slow, through lack of use."
+  },
+  {
+   "id": "p4",
+   "label": "The Church's mission is not a foreign state's tool",
+   "ref": "Ab ipsis, to the China vicars",
+   "lines": [
+    16920,
+    17098
+   ],
+   "anchor": {
+    "line": 17059,
+    "words": "Cavet enim Ecclesia ne se in civilia negotia"
+   },
+   "speaker": "Pius XI",
+   "questions": [
+    "C9.S6",
+    "C15.S5"
+   ],
+   "establishes": "Pius says the Church is for every people, without distinction of race, keeps out of civil affairs, forbids missionaries to push their nation's interests, and accepts foreign protection only against harm to missions.",
+   "limit": "Pius's defence against a charge current in China. He concedes a few missionaries had strayed; he is a party to the dispute."
+  },
+  {
+   "id": "p5",
+   "label": "Care of the sick and children, and modest buildings",
+   "ref": "Rerum Ecclesiae, on how missionaries should work",
+   "lines": [
+    4216,
+    4291
+   ],
+   "anchor": {
+    "line": 4216,
+    "words": "Meminerint interea evangelii praecones, haud secus sibi ad"
+   },
+   "speaker": "Pius XI",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Missionaries are told to imitate Jesus in healing the sick and welcoming children, to avoid costly buildings, to open hospitals and schools, and not to neglect leading families.",
+   "limit": "Instruction, partly strategic: the Pope says care wins goodwill and that converting leaders brings others. It is not an account of practice."
+  },
+  {
+   "id": "p6",
+   "label": "Chinese bishops consecrated in Rome are sent home",
+   "ref": "Homily, 28 October 1926",
+   "lines": [
+    24414,
+    24474
+   ],
+   "anchor": {
+    "line": 24439,
+    "words": "Vos enim in Urbem, quae christianae"
+   },
+   "speaker": "Pius XI, to the new Chinese bishops",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "Pius says he called them to Rome, the source of all apostolate, to be consecrated and to see Peter. He says Chinese approved the step, and charges them with a bishop's labours.",
+   "limit": "A liturgical address. Its report of Chinese approval is the Pope's, and it leaves out those estranged from all religion."
+  }
+ ]
+}

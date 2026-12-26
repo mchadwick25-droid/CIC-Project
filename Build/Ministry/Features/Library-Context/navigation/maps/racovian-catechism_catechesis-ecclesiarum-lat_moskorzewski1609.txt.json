@@ -1,0 +1,13 @@
+{"file":"racovian-catechism_catechesis-ecclesiarum-lat_moskorzewski1609.txt","sha256":"5b0426b215dd02f003778c94b386c57ae9e4a3b1bb41265d68ddfd8b5f924dd1","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",2,2,320]],"evidence":{"words":39279,"covered":0.975,"families":{"chapter":{"n":10,"missing":1,"resets":1,"quality":0.87,"clean":0.8,"median_words":1054,"ok":true}},"contents_lines":[[12302,12395]]},"sections":[
+["preface",1,"PRAEFATIO.",200,317,413,1,"39ea6f312255"],
+["chapter1",1,"Caput I.",320,7291,22392,4,"14f9e86bc206"],
+["chapter3",1,"Caput III.",7294,7656,1054,0,"e4737d40de65"],
+["chapter4",1,"Caput IV.",7659,7906,737,2,"872e4a2aa09d"],
+["chapter5",1,"Caput V.",7909,8060,565,0,"c52d71ef5d98"],
+["chapter6",1,"Caput VI.",8063,8425,1284,0,"d0e79f018f18"],
+["chapter7",1,"Caput VII.",8428,11473,9541,4,"64f16444347a"],
+["chapter1~2",1,"Caput I.",11476,11553,240,0,"8e78ea45b12f"],
+["chapter2",1,"Caput П.",11556,11916,1130,2,"8c43298d856d"],
+["chapter3~2",1,"Caput III.",11919,12185,794,0,"ac7ab700537c"],
+["chapter4~2",1,"Caput IV.",12188,12400,560,0,"60307a1e0b32"]
+]}

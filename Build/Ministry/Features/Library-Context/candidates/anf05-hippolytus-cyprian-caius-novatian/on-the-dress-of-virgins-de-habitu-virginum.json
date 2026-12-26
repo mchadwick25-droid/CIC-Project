@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-dress-of-virgins-de-habitu-virginum",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Dress of Virgins (Cyprian)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-dress-of-virgins-de-habitu-virginum"
+ ],
+ "work_lines": [
+  42953,
+  43603
+ ],
+ "in_brief": "Cyprian urges women who have vowed virginity to Christ to dress simply, spend their wealth on the poor, shun cosmetics, wedding parties and mixed bathing, and hold to their vow. Some of his warnings he extends to married women.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is printed as Cyprian's. Pontius, his deacon, asks who else would have restrained virgins into modest discipline and holy dress, and Augustine quotes it as Cyprian's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27885,
+     "words": "Who was there to restrain"
+    },
+    {
+     "line": 42955,
+     "words": "deacon Pontius, in his life of Cyprian, in few words comprises the"
+    },
+    {
+     "line": 55291,
+     "words": "shouldst dye it the color of flame",
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed editor's note dates it to 248, the year the introduction makes Cyprian bishop. Harnack (1904) thinks it probably belongs to 249, his first year as bishop.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42986,
+     "words": "[Written, a.d. 248."
+    },
+    {
+     "line": 27524,
+     "words": "constrained him to accept the office of Bishop of Carthage"
+    },
+    {
+     "line": 20600,
+     "words": "wahrscheinlich  im  ersten  Jahr  des  Episkopats",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It speaks chiefly to women who have vowed themselves to Christ as virgins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43063,
+     "words": "My address is now to virgins, whose"
+    },
+    {
+     "line": 43082,
+     "words": "dedicated themselves to Christ, and who depart from carnal"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "On altering face and hair, the writer says widows, married women and all women should be warned too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43366,
+     "words": "which brotherhood requires, I think that not virgins only and widows,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says the Church often mourns over scandals among its virgins, and links them to adornment and to virgins wishing to move about more freely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43482,
+     "words": "For this reason, therefore, the Church"
+    },
+    {
+     "line": 43488,
+     "words": "Thus, while virgins wish to be more"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an exhortation. After praising discipline it tells virgins to dress simply, give their wealth to the poor, avoid cosmetics, wedding parties and mixed baths, and keep what they have begun.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42990,
+     "words": "Discipline, the safeguard of hope, the"
+    },
+    {
+     "line": 43074,
+     "words": "I exhort with affection rather"
+    },
+    {
+     "line": 43262,
+     "words": "Let the poor"
+    },
+    {
+     "line": 43504,
+     "words": "baths be performed with women"
+    },
+    {
+     "line": 43530,
+     "words": "Hold fast, O virgins"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as a concerned pastor and parent, saying he claims no right to censure. The women's own case appears only as he puts it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43075,
+     "words": "than with power; not that I would claim"
+    },
+    {
+     "line": 43495,
+     "words": "Therefore hear me, O virgins, as a"
+    },
+    {
+     "line": 43467,
+     "words": "say you, “look to the disposition with which he comes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The argument rests on quoted scripture, especially Paul, Peter and Isaiah. It also says sinning angels taught the painting of faces and dyeing of hair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43210,
+     "words": "Also Peter consents to these same"
+    },
+    {
+     "line": 43313,
+     "words": "Moreover Isaiah, full of the Holy"
+    },
+    {
+     "line": 43357,
+     "words": "All which things sinning and apostate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The American editor calls Cyprian the spiritual son and pupil of Tertullian, and a note on this treatise asks the reader to compare Tertullian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27391,
+     "words": "But while Cyprian is the spiritual son and pupil of"
+    },
+    {
+     "line": 42986,
+     "words": "Compare Tertullian, vol. iv."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The edition's notes show that copies differ, for example one manuscript adding a sentence at the end of chapter 2.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43060,
+     "words": "One codex adds here:"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Ernest Wallis's English translation in Ante-Nicene Fathers volume 5, with a summary at its head and notes that are not part of the treatise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 42961,
+     "words": "Cyprian Celebrates the Praises of Discipline"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This is a call to an ideal with sharp warnings. Its picture of adorned, wedding-going and bathing virgins is a rebuke, not a measure of how many did so.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43443,
+     "words": "Some are not"
+    },
+    {
+     "line": 43461,
+     "words": "But what of those who frequent promiscuous"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "It was written in Latin. A Latin text, transcribed from Hartel's 1868 edition, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Disciplina custos spei, retinaculum fidei",
+     "file": "cyprian_de-disciplina-et-habitu-virginum-lat_hartel1868-csel3-tei.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Augustine says Cyprian wrote it about the dress and conduct of virgins, not about the duty of taking up virginity, and quotes it as an example of temperate and majestic style.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55254,
+     "words": "did not write about the duty of taking up the",
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
+    },
+    {
+     "line": 55183,
+     "words": "celebrated encomium on virginity from",
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and its notes, lines 42953-43603, and the introduction to Cyprian, lines 27382-27656"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p7",
+   "label": "Discipline after baptism, and the danger of sinning again",
+   "ref": "ch. 2",
+   "lines": [
+    43021,
+    43062
+   ],
+   "anchor": {
+    "line": 43054,
+    "words": "had not known God’s discipline; but there is no further pardon"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing all Christians",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "The baptised are God's temples and must stay clean. The writer warns men, women, boys and girls that there is no further pardon for sinning after coming to know God.",
+   "limit": "A stern warning inside an exhortation, not a worked-out rule on penance. It stands beside his later hope of pardon for the fallen.",
+   "read_with": "On the Lapsed, ch. 35-36 (lines 44548-44618), where the penitent may be pardoned"
+  },
+  {
+   "id": "p1",
+   "label": "Who the virgins are and why he speaks",
+   "ref": "ch. 3-4",
+   "lines": [
+    43063,
+    43103
+   ],
+   "anchor": {
+    "line": 43063,
+    "words": "My address is now to virgins, whose"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Virgins are praised as the more illustrious part of Christ's flock; they have vowed themselves to God in flesh and spirit, and the promise is for women as well as men.",
+   "limit": "One pastor's praise; it shows the honour he gave virginity, not how others ranked it."
+  },
+  {
+   "id": "p2",
+   "label": "Modesty must show in dress; the true ornament",
+   "ref": "ch. 5-6",
+   "lines": [
+    43104,
+    43166
+   ],
+   "anchor": {
+    "line": 43123,
+    "words": "A virgin ought not only to be so"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "A virgin should be seen to be one by her dress; if she glories in the body, let it be in suffering for the faith.",
+   "limit": "A rule urged, with a rebuke implying some dressed otherwise."
+  },
+  {
+   "id": "p3",
+   "label": "Wealth is for the poor, not for display",
+   "ref": "ch. 8-11",
+   "lines": [
+    43203,
+    43288
+   ],
+   "anchor": {
+    "line": 43261,
+    "words": "use them, but for good purposes"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
+   "questions": [
+    "C10.S1",
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "A rich virgin should spend on the poor, whose prayers help her; wealth is a temptation unless used so, and can redeem sins.",
+   "limit": "Addressed to wealthy women who claimed a right to use their riches; one writer's teaching."
+  },
+  {
+   "id": "p4",
+   "label": "Cosmetics and dye alter God's work",
+   "ref": "ch. 14-17",
+   "lines": [
+    43347,
+    43438
+   ],
+   "anchor": {
+    "line": 43368,
+    "words": "that the work of God and His fashioning"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Paint, dye and pierced ears are traced to the devil or fallen angels. All women are warned against paint and dye, with judgment threatened; virgins so adorned should be driven from the company of virgins.",
+   "limit": "Severe rhetoric from one writer; it implies some did these things, not that any penalty was applied."
+  },
+  {
+   "id": "p5",
+   "label": "Wedding feasts and mixed bathing",
+   "ref": "ch. 18-20",
+   "lines": [
+    43439,
+    43494
+   ],
+   "anchor": {
+    "line": 43461,
+    "words": "But what of those who frequent promiscuous"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Virgins are rebuked for going to bawdy wedding banquets and to baths shared with men; the writer quotes their defence that they only wash.",
+   "limit": "Their defence comes only through the writer, who rejects it."
+  },
+  {
+   "id": "p6",
+   "label": "Closing appeal: hold to what you have begun",
+   "ref": "ch. 21-24",
+   "lines": [
+    43495,
+    43601
+   ],
+   "anchor": {
+    "line": 43540,
+    "words": "You have no fear of child-bearing; nor is your husband"
+   },
+   "speaker": "Cyprian (as the edition assigns it), addressing vowed virgins",
+   "questions": [
+    "C8.S5",
+    "C8.S2"
+   ],
+   "establishes": "Virgins are free from childbirth pains and a husband's rule, share an equal lot with men, stand second to martyrs, and choose this freely.",
+   "limit": "Encouragement to vowed women; its freedoms are tied to the vow and do not describe married women."
+  }
+ ]
+}

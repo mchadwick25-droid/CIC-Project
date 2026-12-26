@@ -1,0 +1,17 @@
+{"file":"neatby_history-of-the-plymouth-brethren_1901.txt","sha256":"875d6f6f06b4624a84dc030c80ceb5eed1937fb4233851b056dca69949ed7ddf","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["n",5,5,3022]],"evidence":{"words":113540,"covered":1.0,"families":{"bare-roman":{"n":15,"missing":1,"resets":0,"quality":0.89,"clean":0.87,"median_words":8361,"ok":true}},"contents_lines":[[246,291]]},"sections":[
+["n1",1,"l / VICTORIA UNIVERSITY LIBRARY / TORONTO, ONTARIO",16,1294,9241,2,"db063c27759b"],
+["n2",1,"II / Causes and Conditions",1297,2047,5831,0,"4d6f259d4c9f"],
+["n3",1,"Ill",2050,3019,7921,0,"fd111cb43b95"],
+["n4",1,"IV / The Expansion of Brethrenism— Groves in the",3022,4447,11424,0,"2a0f742a6671"],
+["n6",1,"VI / The Strife at Plymouth in 1845",4450,5637,9614,0,"738e88cce4f1"],
+["n7",1,"VII / The Doctrinal Controversy at Plymouth",5640,6722,8853,0,"b8fe4bbe7e8e"],
+["n8",1,"VIII / The Strife at Bristol in 1848",6725,7774,8578,0,"db3d9cde7dec"],
+["n9",1,"IX",7777,8463,5491,0,"f2b4d75f98ef"],
+["n10",1,"X",8466,9599,8857,0,"7a8b43977a46"],
+["n11",1,"XI / The Theological Position of Brethrenism",9602,10071,3475,0,"c3f68604c2f1"],
+["n12",1,"XII",10074,11143,8590,0,"9bb267dd33b9"],
+["n13",1,"XIII / Life among the Brethren",11146,11822,5286,0,"fc99cd14ed9c"],
+["n14",1,"XIV",11825,12861,8144,0,"332dabaf4971"],
+["n15",1,"XV",12864,13855,7385,0,"2ff67a689354"],
+["n16",1,"XVI / A General Review of the Movement",13858,14524,4848,0,"8db6adedf666"]
+]}

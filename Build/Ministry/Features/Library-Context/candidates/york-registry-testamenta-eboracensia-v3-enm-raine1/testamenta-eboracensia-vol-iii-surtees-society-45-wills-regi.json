@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "york-registry-testamenta-eboracensia-v3-enm-raine1/testamenta-eboracensia-vol-iii-surtees-society-45-wills-regi",
+ "file": "york-registry_testamenta-eboracensia-v3-enm_raine1865.txt",
+ "title": "Wills registered at York, Testamenta Eboracensia volume III (Surtees Society, 1865)",
+ "row_ids": [
+  "york-registry_testamenta-eboracensia-v3-enm_raine1865--testamenta-eboracensia-vol-iii-surtees-society-45-wills-registered-at-york-wills-of-about-1380-to-1500-peaking"
+ ],
+ "work_lines": [
+  230,
+  31518
+ ],
+ "in_brief": "A selection of wills and inventories from York, in Latin and English, printed in 1865 with long editorial footnotes and an index. Testators arrange burial, prayers, gifts and debts. A list of marriage licences and widows' vows follows. The scanned text has many misread letters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This third volume is a selection of wills from the York registry. It also gives much room to several very early inventories of goods.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "A third Tolume of Wills from the Registry at"
+    },
+    {
+     "line": 240,
+     "words": "A large space, also, has been devoted to several"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The wills come from many testators. In 1863 the Surtees Society resolved that its Secretary, James Raine, should prepare this third volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 215,
+     "words": "Resolved, That a Third Volume of the Testamenta"
+    },
+    {
+     "line": 234,
+     "words": "Wills from the Registry at"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A testator's hand is not always behind the writing: Robert Est, suddenly stricken, asked a scribe, Thomas Freman, to finish his will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9527,
+     "words": "plura in hoc testimonio scribere curavi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface is dated at York in June 1865.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "York, June 1865."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The documents include wills from at least 1395 to 1485. The editor says the period added after the previous volume is only eighteen years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "Oct. 15, 1395. Johannes de Scardeburgh"
+    },
+    {
+     "line": 18330,
+     "words": "the xxvij day of July, in the yere of our Lorde God"
+    },
+    {
+     "line": 236,
+     "words": "The period of time that it covers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Many wills are in Latin and many in the testators' English. Some early widows' vows in the closing list are in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "Oct. 15, 1395. Johannes de Scardeburgh"
+    },
+    {
+     "line": 14676,
+     "words": "I Janett Candell, late the wife of John Can"
+    },
+    {
+     "line": 18757,
+     "words": "En la noim de Dieu, amen. Jeo, Elizabet de Musgrave"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The editor offers the volume to the members of the Surtees Society, whose aim he describes as supplying materials from which history can be written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "York is submitted to the members of the Surtees"
+    },
+    {
+     "line": 269,
+     "words": "chief object of the Surtees Society"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The wills were made with death in view. A York precentor, John Castell in the editor's note, writes that he wishes to get ahead of the hour of death while he still can.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9104,
+     "words": "cupiens horam mess"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor values the wills for language, religious customs and daily life, and for rebuilding the pedigrees of Yorkshire gentry.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "which they throw upon language, religious customs"
+    },
+    {
+     "line": 254,
+     "words": "lished, buUd up or reconstruct the pedigrees of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "This is a selection, not the whole register. The editor says the number and value of the York documents make progress through them slow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "The number and value of the docu"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The headings name sources: mostly York registers of wills, but also an archbishop of Canterbury's register and original documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "[Rog. Test. Deo. et Capit. Ebor. i. 112"
+    },
+    {
+     "line": 1677,
+     "words": "[Reg. Thorns Arundel, uchiep. Cant"
+    },
+    {
+     "line": 755,
+     "words": "[Ex Botalo Original"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "After the wills the editor lists marriage licences, dispensations and widows' vows of chastity from York, Durham and Richmond registers, from Richard II's reign onward.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18648,
+     "words": "I now give a list of all the licences and dispensations"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor's footnotes run beneath the wills and quote other documents, some much later, such as a will of 1510. Check whose words a line is.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11567,
+     "words": "Son of John Middleton, merchant, who U mentioned in this will"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scanned text is damaged: names, numbers and words are often misread, even in headings. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14728,
+     "words": "XCIII. THE WILL OF SIR BICHABD FITZWILLIAM OF"
+    },
+    {
+     "line": 10588,
+     "words": "XLin. THE WILL OF JOHN FERRIBT, ESQ."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "Indexes of the wills and inventories, of names and of places close the volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21938,
+     "words": "INDEX OF WILLS AND INVENTORIES"
+    },
+    {
+     "line": 22347,
+     "words": "INDEX NOMINUM, VOLUME"
+    },
+    {
+     "line": 27291,
+     "words": "INDEX LOCORUM, VOLUME III."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "the preface, lines 230-303, and the opening of the wills, lines 304-750"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A knight's debts, a hospital and restitution, 1404",
+   "ref": "IV, will of Sir William Heron",
+   "lines": [
+    1675,
+    1823
+   ],
+   "anchor": {
+    "line": 1751,
+    "words": "most nedful men that kyng Richard is detour to"
+   },
+   "speaker": "Sir William Heron, first in Latin, then in English to his executors",
+   "questions": [
+    "C4.S7",
+    "C10.S4",
+    "C3.S5"
+   ],
+   "establishes": "Heron wants a hospital for poor men, already begun, completed with a chantry priest. For pay beyond his worth, he orders sums paid to King Richard's creditors and to two earls, their executors or creditors.",
+   "limit": "One knight's instructions for his own soul, and once for King Richard's. Of two payments he says only 'paraventure' (perhaps) he had too much. The will does not show whether the hospital was finished."
+  },
+  {
+   "id": "p2",
+   "label": "Robert Est's books and gifts, 1467",
+   "ref": "XXXVI, will of Robert Est",
+   "lines": [
+    9444,
+    9533
+   ],
+   "anchor": {
+    "line": 9472,
+    "words": "unum alium librum qui vocatur Speculum Chris"
+   },
+   "speaker": "Robert Est, in Latin; a scribe finished the will",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Est leaves books, vestments, a glossed psalter in Richard the hermit's own writing, gifts to an anchoress, friars and each leper in four houses outside York.",
+   "limit": "One testator, whom the editor calls a scholar and believes was a chantry priest. Lists of bequests show ownership, not how the books were read."
+  },
+  {
+   "id": "p3",
+   "label": "A York widow's burial, prayers and household goods, 1479",
+   "ref": "XCII, will of Joan Candell",
+   "lines": [
+    14673,
+    14725
+   ],
+   "anchor": {
+    "line": 14676,
+    "words": "I Janett Candell, late the wife of John Can"
+   },
+   "speaker": "Janett Candell, widow of York",
+   "questions": [
+    "C12.S5",
+    "C7.S7",
+    "C3.S5",
+    "C10.S4"
+   ],
+   "establishes": "She asks to be buried in her parish church with wax burning, asks a friar to pray, gives her Primer away, and leaves half the residue to poor householders to pray.",
+   "limit": "One townswoman of some means, under the parish and mortuary customs of York. It shows what she ordered, not whether it was done."
+  },
+  {
+   "id": "p4",
+   "label": "A priest to sing, and prayers for ever, 1470",
+   "ref": "XLIII, will of John Ferriby",
+   "lines": [
+    10586,
+    10773
+   ],
+   "anchor": {
+    "line": 10639,
+    "words": "petually De profundis for my saule"
+   },
+   "speaker": "John Ferriby, esquire, in English",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Ferriby pays a priest to sing for a year, binds Beverley clergy to say the De profundis perpetually, orders trentals and a hundred masses, and gives his wife his mass book.",
+   "limit": "A propertied man's plan for his soul and his family. The sums and the extent of the prayers reflect his means, not ordinary parishioners'."
+  },
+  {
+   "id": "p5",
+   "label": "The Earl of Northumberland arranges prayers and redress, 1485",
+   "ref": "CXXIV, will of Henry Percy",
+   "lines": [
+    18276,
+    18620
+   ],
+   "anchor": {
+    "line": 18362,
+    "words": "wol and charge myne executours, if any person can compleyne"
+   },
+   "speaker": "Henry Percy, earl of Northumberland, in English",
+   "questions": [
+    "C3.S5",
+    "C4.S7",
+    "C12.S5"
+   ],
+   "establishes": "The earl orders prayers from friars and monasteries, payment for forgotten tithes, redress for anyone who proves he wronged them, care for maimed servants and support for beadmen praying for him.",
+   "limit": "A great nobleman's will, made in good health; its scale is exceptional. Footnotes on his murder in 1489 are the editor's, not the will's."
+  },
+  {
+   "id": "p6",
+   "label": "How a widow became a vowess",
+   "ref": "Appendix: vows of chastity",
+   "lines": [
+    18642,
+    18973
+   ],
+   "anchor": {
+    "line": 18712,
+    "words": "was allowed to take the vow of chastity"
+   },
+   "speaker": "The editor's explanation, then the vows as registers record them",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The editor explains that a widow could vow chastity, receiving mantle, veil and ring, while still living in the world and making a will. Vows in French and English follow.",
+   "limit": "The description is a nineteenth-century editor's summary; he says 'I believe' of when the ceremony took place. The vows show the form used, not why each woman took it."
+  }
+ ]
+}

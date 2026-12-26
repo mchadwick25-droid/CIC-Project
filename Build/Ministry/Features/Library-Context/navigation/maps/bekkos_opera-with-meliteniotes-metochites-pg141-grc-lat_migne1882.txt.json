@@ -1,0 +1,13 @@
+{"file":"bekkos_opera-with-meliteniotes-metochites-pg141-grc-lat_migne1882.txt","sha256":"846a080ce5394ab66de5b118eaf034c85c1a8955b366660fdb7e083b13c8f050","extractor":"1.0","language":["grc","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",8,8,16295]],"evidence":{"words":625554,"covered":0.892,"families":{"chapter":{"n":11,"missing":1,"resets":0,"quality":0.99,"clean":1.0,"median_words":3018,"ok":true}},"contents_lines":[[13907,14115],[14273,14943],[15194,15417],[16306,17169],[17323,17526],[21099,23338],[23541,27689],[105017,105069]]},"sections":[
+["chapter1",1,"CAPUT I.",12137,13898,10622,0,"9a7bc803a0f0"],
+["chapter2",1,"CAPUT II.",13901,14260,2016,0,"27d6768ee1a3"],
+["chapter3",1,"CAPUT III.",14263,15184,5556,0,"f6fe70aa15f9"],
+["chapter4",1,"CAPUT IV.",15187,15780,4020,0,"57028b9579df"],
+["chapter5",1,"CAPUT V.",15783,16063,1517,0,"1b177b568530"],
+["chapter6",1,"CAPUT VI.",16066,16292,1174,0,"4f1ddff071a4"],
+["chapter7",1,"CAPUT VII. / Ad eos qui addiscere cupiunt, que&nam sit media-",16295,17314,6542,0,"ebb62375982e"],
+["chapter9",1,"CAPUT IX.",17317,17605,1796,0,"87bcb0ec9454"],
+["chapter10",1,"CAPUT X.",17606,17710,697,0,"55b7c0e659c6"],
+["chapter11",1,"CAPUT XI.",17713,18666,6003,0,"a5374970c805"],
+["chapter12",1,"CAPUT XII.",18669,105081,517978,4,"7b62f1132630"]
+]}

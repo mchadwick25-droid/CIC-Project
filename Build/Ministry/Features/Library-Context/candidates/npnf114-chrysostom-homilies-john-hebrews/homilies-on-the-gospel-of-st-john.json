@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf114-chrysostom-homilies-john-hebrews/homilies-on-the-gospel-of-st-john",
+ "file": "npnf114_chrysostom-homilies-john-hebrews.xml",
+ "title": "Homilies on the Gospel of John (John Chrysostom)",
+ "row_ids": [
+  "npnf114_chrysostom-homilies-john-hebrews--homilies-on-the-gospel-of-st-john"
+ ],
+ "work_lines": [
+  787,
+  15516
+ ],
+ "in_brief": "John Chrysostom's sermons working through John's Gospel, in English. They argue hard against those who denied the Son was equal to the Father, and close with moral appeals. Editors place them at Antioch, and one infers a select early-morning audience.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these as homilies of John Chrysostom, archbishop of Constantinople, on the Gospel of John.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 853,
+     "words": "homilies of St. John Chrysostom,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1848 preface writer, C. Marriott, judges it most likely they were not begun before 390, and come before Chrysostom's removal to Constantinople in 398.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 816,
+     "words": "it is most likely that they were not begun before A.D. 390"
+    },
+    {
+     "line": 816,
+     "words": "before the year 398, in which he was removed to Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Marriott reports that Chrysostom, while still at Antioch, referred readers to this exposition as already published. Schaff, in another volume, says they were preached at Antioch.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 814,
+     "words": "referred to by the Author, while still at Antioch, as already published"
+    },
+    {
+     "line": 1914,
+     "words": "on John, also preached at",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 3891,
+     "words": "not to be continually handling the",
+     "file": "npnf112_chrysostom-homilies-corinthians.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He speaks to adults whom he urges to come and listen two days in the week, and addresses the unbaptised among them directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4307,
+     "words": "two days only in the week do we exhort you"
+    },
+    {
+     "line": 4319,
+     "words": "Hear, ye as many as are unilluminated"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "One homily speaks of meeting in the morning under a roof. Marriott infers a select early audience, less mixed than Chrysostom's usual hearers and less in need of teaching on common duties.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5303,
+     "words": "at morning-tide, and beneath a roof like this"
+    },
+    {
+     "line": 812,
+     "words": "they were delivered to a select audience at an early hour of the day"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are eighty-eight sermons expounding the Gospel in order. Marriott says they are more controversial than usual for Chrysostom, with shorter moral exhortation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 811,
+     "words": "They are far more controversial than is usual with him"
+    },
+    {
+     "line": 1914,
+     "words": "The eighty-eight Homilies on John",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Marriott says Chrysostom is most careful to arm hearers against the Anomœans, who held that the Son is not even of like substance with the Father.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 818,
+     "words": "most careful to supply arguments, the Anom"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher defends the Son's eternity and full divinity, and treats those who deny it as enemies of the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1191,
+     "words": "we have contests against the enemies of the truth"
+    },
+    {
+     "line": 1221,
+     "words": "is only indicative of His eternal Being"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Schaff says Greek was Chrysostom's mother tongue; this volume gives the homilies in English translation.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1900,
+     "words": "the Greek as his mother tongue",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 838,
+     "words": "The editors are indebted for the present translation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "G. T. Stupart made the translation for the Oxford Library of the Fathers; Schaff edited it with added notes. Savile's text is followed, except where the Benedictine improves it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 838,
+     "words": "present translation to the Rev. G. T. Stupart"
+    },
+    {
+     "line": 800,
+     "words": "The Oxford Translation Edited, with Additional Notes"
+    },
+    {
+     "line": 835,
+     "words": "The text of Savile has been followed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The story of the woman taken in adultery is not expounded here. Marriott thinks it probably was not in Chrysostom's copy; Schaff adds that the best critics of his day judge it a later insertion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 827,
+     "words": "The history of the woman taken in adultery is omitted in this commentary"
+    },
+    {
+     "line": 828,
+     "words": "it is probable that it was not found in the copy"
+    },
+    {
+     "line": 830,
+     "words": "is considered by the best modern critics as an interpolation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The sermons can speak harshly of Jews. One, on those who tried to seize Jesus in the Gospel, opens with 'the folly of the Jews' and says they 'set themselves to their wickedness'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8828,
+     "words": "Oh the folly of the Jews"
+    },
+    {
+     "line": 8828,
+     "words": "but set themselves to their wickedness"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "Volume preface, lines 492-519; preface to the John homilies, lines 807-849; npnf109 prolegomena, lines 1896-1945"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Preface to the John homilies, lines 807-849; Homily I, lines 865-956"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Talk it over at home, and teach the children",
+   "ref": "Homily III, on John 1.1",
+   "lines": [
+    1154,
+    1188
+   ],
+   "anchor": {
+    "line": 1167,
+    "words": "our children ought not to be occupied with these things"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Chrysostom asks hearers to discuss the sermon with spouse and children, give one day of seven to God, and let children hear these things early.",
+   "limit": "One preacher's appeal; his rebuke about theatres shows what he wished, not what households did."
+  },
+  {
+   "id": "p2",
+   "label": "The Word was eternal and was God",
+   "ref": "Homily III, on John 1.1",
+   "lines": [
+    1190,
+    1273
+   ],
+   "anchor": {
+    "line": 1221,
+    "words": "is only indicative of His eternal Being"
+   },
+   "speaker": "John Chrysostom, preaching; objectors quoted to be answered",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Against those who call the Son created, he argues from 'was' that the Word is eternal, and explains why early preaching first spoke of him as man.",
+   "limit": "A polemical sermon; the opposing arguments reach us only as he states them."
+  },
+  {
+   "id": "p3",
+   "label": "Read the Gospel at home before you hear it",
+   "ref": "Homily XI, on John 1.14",
+   "lines": [
+    2231,
+    2281
+   ],
+   "anchor": {
+    "line": 2238,
+    "words": "sit down at home and read it through"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "He asks hearers to read the coming Gospel section at home. He answers two excuses, business and lack of books; the very poor, he says, can learn Scripture from its continual reading in the assembly.",
+   "limit": "One preacher's appeal. He supposes many of the poorer hearers plead that they have no books; his reply does not show how many owned them."
+  },
+  {
+   "id": "p4",
+   "label": "Born of water and the Spirit",
+   "ref": "Homily XXV, on John 3.5",
+   "lines": [
+    4295,
+    4453
+   ],
+   "anchor": {
+    "line": 4427,
+    "words": "when we immerse our heads in the water"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He teaches that baptism is necessary for salvation, describes threefold immersion as burial and rising, and warns the unbaptised against dying uninitiated.",
+   "limit": "One preacher's teaching to his own hearers; he holds back some 'hidden mystery' for later."
+  },
+  {
+   "id": "p5",
+   "label": "No one comes unless the Father draws",
+   "ref": "Homily XLVI, on John 6.44",
+   "lines": [
+    7716,
+    7752
+   ],
+   "anchor": {
+    "line": 7720,
+    "words": "do not take away our free will"
+   },
+   "speaker": "John Chrysostom, preaching; Manichaean claim quoted to be answered",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He reads the Father's drawing as help to a willing person, against the Manichaean claim that nothing lies in our power.",
+   "limit": "A brief verse comment within a sermon, shaped by his quarrel with the Manichaeans."
+  },
+  {
+   "id": "p6",
+   "label": "Eating his flesh: the Mysteries",
+   "ref": "Homily XLVI, on John 6.51-52",
+   "lines": [
+    7799,
+    7862
+   ],
+   "anchor": {
+    "line": 7810,
+    "words": "He hath mixed up Himself with us"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He speaks of communicants as truly blended with Christ's flesh and blood, calls the altar awful, and warns against receiving with an evil conscience.",
+   "limit": "Vivid sermon language from one preacher, addressed to the initiated; not a church definition."
+  },
+  {
+   "id": "p7",
+   "label": "How to mourn the dead",
+   "ref": "Homily LXII, on John 11",
+   "lines": [
+    10512,
+    10590
+   ],
+   "anchor": {
+    "line": 10546,
+    "words": "forbid weeping, but I forbid the beating yourselves"
+   },
+   "speaker": "John Chrysostom, preaching; objectors quoted",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "He rebukes loud public wailing, allows gentle weeping, and urges alms and offerings to bring some comfort to one who died a sinner.",
+   "limit": "His rebuke of women's mourning shows the custom through a critic's eyes."
+  },
+  {
+   "id": "p8",
+   "label": "Feed my sheep: Peter's charge",
+   "ref": "Homily LXXXVIII, on John 21.15",
+   "lines": [
+    15356,
+    15424
+   ],
+   "anchor": {
+    "line": 15370,
+    "words": "the mouth of the disciples, the leader of the band"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He calls Peter the leader of the apostles, given chief authority among the brethren after his denial, and appointed teacher of the world.",
+   "limit": "An exposition of John 21. These lines speak of Peter himself, set beside James's chair at Jerusalem, not of any later bishop."
+  }
+ ]
+}

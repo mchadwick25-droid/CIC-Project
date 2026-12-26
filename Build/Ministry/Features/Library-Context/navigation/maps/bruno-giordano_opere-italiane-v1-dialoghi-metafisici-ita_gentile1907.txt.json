@@ -1,0 +1,16 @@
+{"file":"bruno-giordano_opere-italiane-v1-dialoghi-metafisici-ita_gentile1907.txt","sha256":"4149feaeea6324cd5c97e64ba7c79374ed16aabb31253bce6ad5598c7b404fc9","extractor":"1.0","language":["ita"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["dialogue",3,3,17259]],"evidence":{"words":150808,"covered":0.941,"families":{"dialogue":{"n":13,"missing":1,"resets":2,"quality":1.0,"clean":0.85,"median_words":8445,"ok":true}},"contents_lines":[[926,998],[2300,2753],[3522,3640],[9895,10412],[16316,16320],[23604,23660],[23606,23658]]},"sections":[
+["preface",1,"PREFAZIONE.",93,1606,8847,1,"c60f4bb61143"],
+["dialogue1",1,"DIALOGO PRIMO.",1610,2923,7723,0,"7b50fab6f0c8"],
+["dialogue2",1,"DIALOGO SECOmK).",2927,4119,7777,2,"a6adaddcbecf"],
+["dialogue3",1,"DIALOGO TERZO.",4123,5588,9398,0,"053935d515b6"],
+["dialogue4",1,"DIALOGO QUARTO.",5592,8627,19294,0,"2d90307231dc"],
+["dialogue1~2",1,"DIALOGO PRIMO.",8631,10064,9113,0,"83e8cae57f59"],
+["dialogue2~2",1,"DIALOGO SECONDO.",10068,11368,7738,0,"7fc9e09612be"],
+["dialogue3~2",1,"DIALOGO TKUZO.",11372,12813,9682,2,"a6564bf3b431"],
+["dialogue4~2",1,"DIALOGO QUARTO.",12817,13928,7479,0,"3f77c73721f8"],
+["dialogue5",1,"DIALOGO QUINTO.",13932,16111,14351,0,"1c8dcc7c0d25"],
+["dialogue1~3",1,"DIALOGO PRIMO.",16116,17254,7542,0,"104d8eab2257"],
+["dialogue2~3",1,"DIALOGO SECONDO.",17259,20550,22301,0,"1784cd0a6a32"],
+["dialogue4~3",1,"DIALOGO QUARTO.",20554,21523,6777,0,"3d48a1e96e10"],
+["dialogue5~2",1,"DIALOGO QUINTO. / Albertino, nuovo interlocutore.",21527,23664,12726,0,"0c7581b21444"]
+]}

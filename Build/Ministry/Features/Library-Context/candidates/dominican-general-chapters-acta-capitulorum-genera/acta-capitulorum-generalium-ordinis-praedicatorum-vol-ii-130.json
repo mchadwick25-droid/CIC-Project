@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "dominican-general-chapters-acta-capitulorum-genera/acta-capitulorum-generalium-ordinis-praedicatorum-vol-ii-130",
+ "file": "dominican-general-chapters_acta-capitulorum-generalium-v2-1304-1378-lat_reichert1899.txt",
+ "title": "Acts of the Dominican general chapters, 1304-1378",
+ "row_ids": [
+  "dominican-general-chapters_acta-capitulorum-generalium-v2-1304-1378-lat_reichert1899--acta-capitulorum-generalium-ordinis-praedicatorum-vol-ii-1304-1378"
+ ],
+ "work_lines": [
+  352,
+  27035
+ ],
+ "in_brief": "Latin records of what the Dominicans' governing assemblies ordered between 1304 and 1378, edited by Reichert in 1899. They give the governing body's view: what it ordered, forbade or complained of. The acts of five years are lost and survive only in excerpts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are the recorded decisions of the Dominican general chapters: changes to the constitutions, declarations, orders and admonitions, appointments, releases from office, and Masses asked of the friars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "Iste sunt approbaciones."
+    },
+    {
+     "line": 439,
+     "words": "Iste sunt inchoaciones."
+    },
+    {
+     "line": 1734,
+     "words": "Iste sunt admoniciones et ordinaciones."
+    },
+    {
+     "line": 673,
+     "words": "Iste sunt absoluciones. Absolvimus priores provinciales."
+    },
+    {
+     "line": 682,
+     "words": "Ista sunt suffragia pro vivis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts are corporate. A chapter speaks as 'we', and many orders are given by the Master of the Order with the counsel and consent of the chapter's definitors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10930,
+     "words": "precipii magister ordinis in virtute sancte obediencie de diffinitorum consilio et assensu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume covers the chapters from 1304 to 1378, and each set of acts is headed with its own place and year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "Volumen hoc usquc ad annum 1378 extenditur"
+    },
+    {
+     "line": 9462,
+     "words": "ACTA CAPITOLI GENERALIS APUD VENECIAS CELEBRATI"
+    },
+    {
+     "line": 19219,
+     "words": "ACTA CAPITULl GENERALIS APUD LUGDUNUM CELEBRATI"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The chapters met in different cities and provinces, among them Toulouse, Metz, Venice, Lyon and Carcassonne; a chapter's acts may name where the next is to meet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "ACTA CAPITULI GENERALIS APUD THOLOSAM CELEBRATI"
+    },
+    {
+     "line": 9462,
+     "words": "ACTA CAPITOLI GENERALIS APUD VENECIAS CELEBRATI"
+    },
+    {
+     "line": 25941,
+     "words": "ACTA CAPITULI GENERALIS CELEBRATI APUD CARCASSONAM"
+    },
+    {
+     "line": 1202,
+     "words": "Sequens generale capiiulum assignamus Parisius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The acts were for the friars. Companions were to carry complete copies to provinces and convents; in 1376 priors were ordered to have the chapters' rulings read monthly to the assembled friars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "socii priorum provincialium et diffinitorum pro tempore portent acta"
+    },
+    {
+     "line": 25213,
+     "words": "eorumdem portenlur ad suas provincias"
+    },
+    {
+     "line": 25222,
+     "words": "denunciaciones dictorum capitulorum semel in mense"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Chapters met repeatedly to govern the Order. A constitution recorded at Florence in 1374 provides for chapters every two or three years, by authority of Pope Gregory XI.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25115,
+     "words": "Constitucio nova de capitulo generali biennali vel triennali facta in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The acts give the governing body's view: what it ordered, forbade or complained of. A repeated rule shows concern; it does not by itself show how friars behaved.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9767,
+     "words": "Item. Cum ad nos gravis et notabilis querimonia pervenerit"
+    },
+    {
+     "line": 10931,
+     "words": "in virtute sancte obediencie de diffinitorum consilio et assensu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The acts are in Latin, printed with the editor's Latin preface, footnotes and variant readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "socii priorum provincialium et diffinitorum pro tempore portent acta"
+    },
+    {
+     "line": 171,
+     "words": "Methodum porro, quam in priori volumine"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Benedictus Maria Reichert's edition, Rome 1899, volume II of the chapter acts. He reports collating every manuscript known to him, so the apparatus carries many variant readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "omnes ad unum codices mihi notos contuh dihgenter"
+    },
+    {
+     "line": 3,
+     "words": "printed at the Polyglot Press of the Propaganda, 1899"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Reichert says most of these acts had not been printed before; Martene's earlier edition stops at 1316.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "eo quod eorum maxima pars ad hanc usque diem"
+    },
+    {
+     "line": 160,
+     "words": "Martene (i) debemus , non continet nisi acta ad"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Reichert reports the acts of 1364, 1367, 1369, 1372 and 1374 as lost; he supplies excerpts of their declarations from a Grenoble manuscript compilation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "Acta capitulorum, quae celebrata fuere Valentiae"
+    },
+    {
+     "line": 202,
+     "words": "perierunt. Quorum capitulorum declarationes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The editor ends at 1378 because the schism in the Roman church then split the Order in two, each part with its own master and chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "tissimum schisma , quod ecclesiam Romanam dire"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume follows an earlier one reaching 1303. A publisher's list in it announces the Masters' encyclical letters, an appendix to both, as still in press.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27070,
+     "words": "Tomus quinius: Liiierae Encyclicae magisirorum ge?teralium"
+    },
+    {
+     "line": 27053,
+     "words": "Tomus ieriius : Acia capiiulorum ge^ieralium Ord. Praed. ab"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected: letters are often wrong, and footnotes and variant readings interrupt the text across page breaks. Check any quotation against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9795,
+     "words": "fratres quosdam in predicacione vulgaii"
+    },
+    {
+     "line": 9775,
+     "words": "item — Kanekc om. A2."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Reichert took the acts of 1370, 1376 and 1378 from a copy in the Order's archive at Rome, sent in 1749 and made from an exemplar once kept in Barcelona.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "actorum exemplar, cx arche"
+    },
+    {
+     "line": 240,
+     "words": "in bibhothcca conventus S. Catharinae"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "editor's preface and list of sigla, lines 150-345, and the opening of the 1304 acts, lines 352-560"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Study, preaching and the teaching of Thomas Aquinas",
+   "ref": "Chapter of Metz, 1313",
+   "lines": [
+    4075,
+    4124
+   ],
+   "anchor": {
+    "line": 4081,
+    "words": "Item. Cum doctrina venerabilis doctoris fratris Thome de Aquino"
+   },
+   "speaker": "The general chapter at Metz",
+   "questions": [],
+   "establishes": "Three years of theology are required before preaching or hearing confessions. No friar may assert against what is commonly held to be Thomas's opinion; students need three years in it before Paris.",
+   "limit": "A rule for Dominican teaching at this date. It shows what was required, not how fully lecturers kept it."
+  },
+  {
+   "id": "p2",
+   "label": "Students told to avoid beguines and other women",
+   "ref": "Chapter of Bologna, 1315",
+   "lines": [
+    5014,
+    5021
+   ],
+   "anchor": {
+    "line": 5014,
+    "words": "Item. Cum discursus et famiiiaritates mulierum animura avertant"
+   },
+   "speaker": "The general chapter at Bologna",
+   "questions": [],
+   "establishes": "Students may not wander into town or be familiar with beguines and other women, must not visit their houses, and should not talk often with them at the door or in church.",
+   "limit": "A discipline for students, framed as protecting study. It gives the chapter's view and nothing of the women's own."
+  },
+  {
+   "id": "p3",
+   "label": "A complaint about vernacular preaching in the German province",
+   "ref": "Chapter of Venice, 1325",
+   "lines": [
+    9766,
+    9800
+   ],
+   "anchor": {
+    "line": 9795,
+    "words": "fratres quosdam in predicacione vulgaii quedam personis vulgaribus ac"
+   },
+   "speaker": "The general chapter at Venice",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Trustworthy reports say some German friars preach things to simple people that can easily lead them into error. Gervase, prior of Angers, is appointed to investigate and punish.",
+   "limit": "No preacher is named here. The editor's footnote says it cannot be settled whether Master Eckhart belongs among them."
+  },
+  {
+   "id": "p4",
+   "label": "Subtle matters banned from sermons to the people",
+   "ref": "Chapter of Toulouse, 1328",
+   "lines": [
+    10928,
+    10943
+   ],
+   "anchor": {
+    "line": 10928,
+    "words": "Item. Cum ex eo quod aliqui in predicacionibus ad populum"
+   },
+   "speaker": "The general chapter and the Master of the Order",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "No one is to treat subtle matters in popular sermons, as they do not improve conduct and lead people into error; lecturers too must avoid teaching what may sound wrong.",
+   "limit": "A prohibition with penalties. It names no person and no particular doctrine."
+  },
+  {
+   "id": "p5",
+   "label": "Obey the church against Ludwig of Bavaria",
+   "ref": "Chapter of Toulouse, 1328",
+   "lines": [
+    10844,
+    10880
+   ],
+   "anchor": {
+    "line": 10851,
+    "words": "quod Ludovicum quondam ducem Bavarie,"
+   },
+   "speaker": "The general chapter and the Master of the Order",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Friars must shun Ludwig as a condemned heretic and enemy of the Roman church, keep the interdict, give him no help, and publish the papal proceedings in their preaching.",
+   "limit": "One side of a fight between pope and ruler, stated as a command to the Order, with prison for disobedience."
+  },
+  {
+   "id": "p6",
+   "label": "Friars sought for a mission to unbelievers",
+   "ref": "Chapter of Toulouse, 1328",
+   "lines": [
+    10815,
+    10832
+   ],
+   "anchor": {
+    "line": 10816,
+    "words": "Cum sanctissimus pater et domiiius noster sunimus pontifex"
+   },
+   "speaker": "The acts, reporting a papal request and the Master's arrangement",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "At the pope's request for friars to convert peoples to the faith, provincials may assign volunteers, neither too young nor too old, sound in religious life and learning, with the crusade indulgence.",
+   "limit": "A call for volunteers. It does not show how many went or what they did."
+  },
+  {
+   "id": "p7",
+   "label": "Fewer friars after the plague",
+   "ref": "Chapter of Lyon, 1348",
+   "lines": [
+    19287,
+    19305
+   ],
+   "anchor": {
+    "line": 19290,
+    "words": "et, deo permittente, numerus fratrum nostrorum per comniunem pestilen"
+   },
+   "speaker": "The general chapter at Lyon",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "The chapter says the common pestilence has reduced the friars in various places. It charges all friars to draw in good young men, and lets any convent receive them, even from outside its own territory.",
+   "limit": "It gives no death figures, and speaks only of the Order's own numbers."
+  },
+  {
+   "id": "p8",
+   "label": "Recruiting and teaching young friars after the pestilence",
+   "ref": "Chapter of Besancon, 1353",
+   "lines": [
+    20864,
+    20887
+   ],
+   "anchor": {
+    "line": 20864,
+    "words": "Item. Cum propter pestilenciam preteritam generalem ordo noster"
+   },
+   "speaker": "The general chapter",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Fearing worse decline, superiors are to recruit suitable youths, give each group a mature master for religious formation, and appoint teachers of grammar, logic and natural philosophy.",
+   "limit": "An order for rebuilding numbers and study; it does not show what resulted."
+  }
+ ]
+}

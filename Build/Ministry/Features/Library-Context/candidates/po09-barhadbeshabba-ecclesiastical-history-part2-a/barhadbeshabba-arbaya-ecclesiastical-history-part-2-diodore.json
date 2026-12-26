@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "po09-barhadbeshabba-ecclesiastical-history-part2-a/barhadbeshabba-arbaya-ecclesiastical-history-part-2-diodore",
+ "file": "po09_barhadbeshabba-ecclesiastical-history-part2-and-others-fra_1913.txt",
+ "title": "Barhadbeshabba 'Arbaya, History of the holy Fathers (Ecclesiastical History), part 2: chapters XIX-XXXII",
+ "row_ids": [
+  "po09_barhadbeshabba-ecclesiastical-history-part2-and-others-fra_1913--barhadbeshabba-church-of-the-east"
+ ],
+ "work_lines": [
+  31505,
+  38199
+ ],
+ "in_brief": "A Syriac history by a priest of the school of Nisibis, read here in a French translation. It tells of Theodore, Nestorius, the council of Ephesus, Narsai and Abraham, wholly from Nestorius's side. It prints chapters XIX to XXXII, so Diodore's own chapter is not in it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work's title and closing note name Mar Barhadbeshabba 'Arbaya. The title calls him priest and head of the overseers of the holy school of Nisibis; the note, priest and interpreter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31696,
+     "words": "pieux Mar Barliadbesabba, pretre et chefdes"
+    },
+    {
+     "line": 38188,
+     "words": "recueillies par Mar Barhadbesabba 'Arbai"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Nau, the 1913 editor, thinks it not impossible that this writer is the Barhadbeshabba who was bishop of Halwan in 605, if he wrote the history when young.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31579,
+     "words": "Nous trouvons a cette epoque un certain Bar Hadbesabba Arbaia"
+    },
+    {
+     "line": 31601,
+     "words": "II n'est pas impossible que notre auteur"
+    },
+    {
+     "line": 31603,
+     "words": "II sullit de supposcr qu'il a ecrit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Nau dates the history to the late sixth century, because it ends with Abraham of Nisibis, whose death he puts in 569. He rejects Assemani's late seventh century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31572,
+     "words": "avec Assemani, vers la fin du"
+    },
+    {
+     "line": 31576,
+     "words": "histoire des saints Peres, qui se termine avec Abraham"
+    },
+    {
+     "line": 31577,
+     "words": "chance d'avoir ete ecrite a la fin du"
+    },
+    {
+     "line": 38146,
+     "words": "II serait mort ea 569"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a church history told largely through the lives of persecuted fathers. Nau says 'Ecclesiastical History' suits the contents, but the exact title is 'History of the holy Fathers persecuted because of the truth'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31569,
+     "words": "Le titre « Histoire ecclesiastique » que uous avons conserve"
+    },
+    {
+     "line": 31571,
+     "words": "Histoire des saints Peres persecutes a cause de la verite"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The author says love for the fathers' deeds overcame his ignorance, youth and the bad times. He wrote so that their courage might be a mirror for others to imitate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31740,
+     "words": "J'etais empeche par bien des choses de travailler"
+    },
+    {
+     "line": 31744,
+     "words": "mais Famour et Fairoction pour les actions des"
+    },
+    {
+     "line": 31750,
+     "words": "afin que par la ils servent de miroii-"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The author says he gathered not only sections but also any saying in others' writings that shows the fathers' courage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31748,
+     "words": "non seulement des sections, mais, s'il y auneparole"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Nau finds that this part uses Socrates, Nestorius's Book of Heraclides, another writing of Nestorius and a collection of Ephesus documents, perhaps with oral sources for Narsai and Abraham.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31976,
+     "words": "Barhadbesabba, dans sa seconde partie, a connu"
+    },
+    {
+     "line": 31977,
+     "words": "Socrate, le livre d'IIeraclide, dont il cite textuellement une page"
+    },
+    {
+     "line": 31994,
+     "words": "Narses et Abraham, il pouvait disposer de sources orales"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Nau knows a single manuscript, British Museum Or. 6714, on parchment, of the ninth to tenth century. The first and last leaves of that volume are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31609,
+     "words": "L'unique manuscrit conserve a ete acquis recemment"
+    },
+    {
+     "line": 31615,
+     "words": "Les premiers et les derniers feuillets ont disparu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This 1913 fascicle prints chapters XIX to XXXII, on Theodore, Nestorius, Ephesus, Narsai and Abraham. Nau left I to XVIII for later, so Diodore's life, chapter XVII, appears only as a listed title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31972,
+     "words": "Nous alloiis editer les cbapitres XIX a XXXII"
+    },
+    {
+     "line": 31974,
+     "words": "Nous editerons plus tard les cliapitres I a XVIII"
+    },
+    {
+     "line": 31865,
+     "words": "Histoire desactionsde Tillustre Diodore"
+    },
+    {
+     "line": 31969,
+     "words": "Hisloire des actions de Mar Abraham, pretre et docteur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The history was written in Syriac. The readable text in this file is Nau's French translation; the facing Syriac was not recovered by the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31521,
+     "words": "TEXTE SYRIAQUE EDITE ET TRADUIT"
+    },
+    {
+     "line": 6,
+     "words": "the facing Syriac text was NOT recovered"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The work takes Nestorius's side without reserve. It calls him a blessed martyr of Christ, slandered and trapped by 'the impious Cyril'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32780,
+     "words": "Puisque nous en sommes arrive a ecrire Thistoire"
+    },
+    {
+     "line": 32783,
+     "words": "embuchcs insidieuses qui lui furent tendues par Timpie"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Nau, the editor, holds that Nestorius's theories deserved condemnation in doctrine, yet that history needs the motives and feelings of those in the quarrel made known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32053,
+     "words": "au point de vue dogmatique, que Nestorius avait des theories qui"
+    },
+    {
+     "line": 32054,
+     "words": "meritaient condamnation, il n'en est pas nioins important"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Letters quoted here reach the reader through Syriac and then French. Nau's notes show places where they differ from the Greek, including an outright mistranslation in a letter of Nestorius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33781,
+     "words": "Contresens. Le grec"
+    },
+    {
+     "line": 34180,
+     "words": "Le grec porte qu'il fallait d6cr6ter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The stories of Nestorius's exile include wonders. Nau notes that Nestorius himself told of one capture by raiders, but calls this version, where a river bursts out, legendary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35945,
+     "words": "Alors un fleuve jaillit et sortit"
+    },
+    {
+     "line": 35949,
+     "words": "Nestorius a raconle cet ineident"
+    },
+    {
+     "line": 35950,
+     "words": "La pr6sente r^daction est 16gendaire"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Nau says this appears to be the oldest church history of the Nestorians, used by all their later writers, and a source of the Syriac legend of Nestorius.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31999,
+     "words": "la presente histoire parait etro la plus ancienne histoire"
+    },
+    {
+     "line": 32002,
+     "words": "est encore la source de la legende syriaque de Nestorius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "The author speaks of readers who will learn the history's aim from the chapter headings, and of hearers he does not wish to tire.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31784,
+     "words": "lecteurs, en les rencontrant, apprennent par la tout le but"
+    },
+    {
+     "line": 36637,
+     "words": "de crainte que le recit ne fatigue les auditeurs"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Nau's introduction, lines 31554-32090, and the closing lines 38178-38194"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nestorius's zeal as bishop: shows suppressed, heretics pressed, monks reined in",
+   "ref": "Chs. XX-XXI",
+   "lines": [
+    32961,
+    33434
+   ],
+   "anchor": {
+    "line": 33011,
+    "words": "il supprima entierement aussi a CiDislantiiiDplr"
+   },
+   "speaker": "Barhadbeshabba, praising Nestorius and quoting a reply of Nestorius to Cyril",
+   "questions": [
+    "C9.S5",
+    "C12.S1"
+   ],
+   "establishes": "The author praises Nestorius for pressing the emperor against Arians and others, ending circus, theatre and games, confining monks and ordaining clergy for barbarian peoples.",
+   "limit": "An admirer's account written long afterwards; what he counts as virtue others resisted. It is not evidence of how far these measures took effect."
+  },
+  {
+   "id": "p2",
+   "label": "Mother of God or mother of man: Nestorius proposes 'Mother of Christ'",
+   "ref": "Ch. XXI",
+   "lines": [
+    33434,
+    33564
+   ],
+   "anchor": {
+    "line": 33470,
+    "words": "au sujet de la naissance "
+   },
+   "speaker": "Barhadbeshabba, with words he gives to Nestorius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "In this telling two parties quarrelled over Mary's title; Nestorius rejected each title alone, offered 'Mother of Christ', and both sides accepted before others stirred up trouble again.",
+   "limit": "A partisan memory of the dispute. Nau thinks the author drew on Nestorius's Book of Heraclides, and calls the naming of Eutyches in Nestorius's speech an anachronism."
+  },
+  {
+   "id": "p3",
+   "label": "Cyril opens the council of Ephesus before John of Antioch arrives",
+   "ref": "Ch. XXIII",
+   "lines": [
+    33997,
+    34296
+   ],
+   "anchor": {
+    "line": 34044,
+    "words": "avant que Ton arrivat k Tetude de la foi"
+   },
+   "speaker": "Barhadbeshabba, quoting Nestorius at length and Cyril once",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The losing side's charge: Cyril would not wait, signatures were got by gold and force, and accuser acted as judge. Cyril's own reason for starting is quoted too.",
+   "limit": "Nestorian account resting largely on Nestorius's own defence. The paragraph saying 'we had waited more than twenty days' is Cyril speaking, not the author."
+  },
+  {
+   "id": "p4",
+   "label": "John's counter-council, imperial envoy, gold, and Nestorius's withdrawal",
+   "ref": "Chs. XXIV-XXV",
+   "lines": [
+    34297,
+    34663
+   ],
+   "anchor": {
+    "line": 34580,
+    "words": "Je ne combats pas pour mon honneur personnel"
+   },
+   "speaker": "Barhadbeshabba, quoting a letter of Nestorius",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "How the author says the emperor decided: John's council deposed Cyril, the court wavered, Cyril's gold turned it, and Nestorius offered to give up office and was sent to his monastery.",
+   "limit": "The bribery charges, including gold to the emperor himself, are the author's, from one side. The scan has interleaved footnotes."
+  },
+  {
+   "id": "p5",
+   "label": "The Eastern bishops defend Diodore and Theodore",
+   "ref": "Ch. XXIX",
+   "lines": [
+    35287,
+    35682
+   ],
+   "anchor": {
+    "line": 35397,
+    "words": "n'aurait pas ete necessaire maintenant que chacun"
+   },
+   "speaker": "Barhadbeshabba, quoting the Eastern council's letters",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Easterners refused to condemn dead teachers from extracts, arguing that condemning these sayings would condemn earlier fathers too, and that judging the dead is not their task.",
+   "limit": "Letters given in part, in translation, chosen by a writer on the same side. Nau's notes compare fragments preserved in Latin."
+  },
+  {
+   "id": "p6",
+   "label": "Nestorius in exile: attackers won over, wonders, and death",
+   "ref": "Ch. XXX",
+   "lines": [
+    35704,
+    36064
+   ],
+   "anchor": {
+    "line": 36026,
+    "words": "La solitude. dans sa desolation, me rejouit"
+   },
+   "speaker": "Barhadbeshabba, with speeches he gives to Nestorius",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "How this tradition remembered a condemned bishop: hounded by Cyril even in the desert, working wonders, refusing recall and dying on the way.",
+   "limit": "Saint's-life material, partly legendary by Nau's own note. Nau thinks a death about 451 more probable than the exile count gives."
+  },
+  {
+   "id": "p7",
+   "label": "Narsai accused of heresy flees Edessa and is given a school at Nisibis",
+   "ref": "Ch. XXXI",
+   "lines": [
+    36639,
+    37082
+   ],
+   "anchor": {
+    "line": 36684,
+    "words": "Ils disaient : « Cet"
+   },
+   "speaker": "Barhadbeshabba, with speeches of Narsai and Barsauma",
+   "questions": [
+    "C6.S5",
+    "C12.S3"
+   ],
+   "establishes": "Narsai, head of teaching at Edessa, was accused of following Theodore and Nestorius and of favouring Persia. Warned of a plot to burn him, he fled, and bishop Barsauma persuaded him to teach at Nisibis.",
+   "limit": "A later Nisibis schoolman's admiring memory; its speeches are not verbatim records. The text says schools had existed there before. Nau finds problems with the Edessa bishops' names and dates."
+  },
+  {
+   "id": "p8",
+   "label": "Abraham builds up the school of Nisibis: hospice, cells, baths, income",
+   "ref": "Ch. XXXII",
+   "lines": [
+    37644,
+    37852
+   ],
+   "anchor": {
+    "line": 37761,
+    "words": "par leur batir un hospice"
+   },
+   "speaker": "Barhadbeshabba",
+   "questions": [
+    "C12.S3",
+    "C10.S4"
+   ],
+   "establishes": "Over a thousand brothers are said to gather; Abraham wrote clearer commentaries, built a hospice for the sick and eighty cells, and bought a village whose income supported teachers.",
+   "limit": "The author praises his own school's head; numbers are his. The hospice served the school's own brothers. It describes one East Syrian school, not churches in general."
+  }
+ ]
+}

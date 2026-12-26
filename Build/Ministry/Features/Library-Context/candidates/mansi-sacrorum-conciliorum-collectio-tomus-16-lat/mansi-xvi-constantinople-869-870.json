@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-16-lat/mansi-xvi-constantinople-869-870",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-16-lat_welter-facsimile1902.txt",
+ "title": "Mansi's collection of councils, volume 16: the Constantinople council of 869-870",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-16-lat_welter-facsimile1902--mansi-xvi-constantinople-869-870"
+ ],
+ "work_lines": [
+  55,
+  91408
+ ],
+ "in_brief": "Records of the Constantinople council of 869-870, which judged the case of Photius and Ignatius, with papers of other synods. The acts come in Anastasius's Latin version and a shorter Greek one. A later synod under Photius rejected this council. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A volume of council records: acts and canons of the Constantinople council of 869-870, followed by papers of other synods and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 393,
+     "words": "VUI. CONSTANTINOPOLIT A"
+    },
+    {
+     "line": 399,
+     "words": "SANCT.4 SYNODUS GENERALIS"
+    },
+    {
+     "line": 645,
+     "words": "ICONCILIUM DUZIACENSE."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Anastasius, librarian of the Roman see, attended the council and put its acts into Latin, word for word where Latin allowed, though he sometimes changed the Greek sentence order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 852,
+     "words": "Anaftafii prefatio comple"
+    },
+    {
+     "line": 887,
+     "words": "mulus vefter Anaftafius peceator abbas"
+    },
+    {
+     "line": 1653,
+     "words": "-Ioterpretans igitur hanc fanétam fynodum"
+    },
+    {
+     "line": 1658,
+     "words": "conftru&ionem Grecam in Latinam neceflario"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Anastasius says the Roman envoys lost their official copy to robbers, but he had brought to Rome another book into which he had transcribed the acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1613,
+     "words": "Unde fa&um eft , ut eifdem loci"
+    },
+    {
+     "line": 1616,
+     "words": "tibus in predones incidentibus, & codicem ipfum"
+    },
+    {
+     "line": 1638,
+     "words": "ego codicem quem detuleram Romam"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Anastasius warns that Greek copies might later show additions or changes made at Constantinople; he holds to the signed copy kept in the Roman church's archive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1693,
+     "words": "Ad extremum plane monendum eft"
+    },
+    {
+     "line": 1699,
+     "words": "definitum fuiffe , nifi que in Greco"
+    },
+    {
+     "line": 1700,
+     "words": "dem fynodi aéionum codice in Romana ecclefia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The Roman editors print Anastasius's Latin first, without Greek, because the surviving Greek is shorter; the Greek text follows with a new Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 854,
+     "words": "propterez Anaftafii verfio cum ejufdem fcholiis"
+    },
+    {
+     "line": 857,
+     "words": "xiorem, non exequabat. Ergo hanc ejufdem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is Welter's Paris facsimile, dated 1902 on the title page and printed by Reinecke of Berlin, of Zatta's Venice edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "EN FAC-SIMILE"
+    },
+    {
+     "line": 77,
+     "words": "C. REINECKE, a Bertin"
+    },
+    {
+     "line": 318,
+     "words": "DD AN TONITUM ZATTA."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The heading above Binius's notes says the council opened on 5 October 869 and closed on the last day of February 870. The volume's title page runs to 871 inclusive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47600,
+     "words": "die 5. O&obris inchoatum"
+    },
+    {
+     "line": 47601,
+     "words": "870, ultimo Februarii abfolutum"
+    },
+    {
+     "line": 314,
+     "words": "DCCCLXXI. inclufive"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Anastasius addresses his account to Pope Hadrian, to put on record and report to him what the council was about and what it decided.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 885,
+     "words": "Domino fanéto & coangelico patri patrum"
+    },
+    {
+     "line": 865,
+     "words": "opere pretium duxi, tam ad laudem auétoris"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Pope Hadrian's letter to Emperor Basil asks for a large council at Constantinople, with Roman envoys presiding, to weigh the different faults of those caught up in the schism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2361,
+     "words": "contra pacem ecclefis"
+    },
+    {
+     "line": 2366,
+     "words": "celebrari concilium, cui noftri quoque"
+    },
+    {
+     "line": 2367,
+     "words": "cu!parum perfonarumque"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Anastasius writes for Rome and against Photius, whom he shows seizing Ignatius's see by imperial backing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 979,
+     "words": "fruftratum intuens, ad fedem apoftolicam mittit"
+    },
+    {
+     "line": 1037,
+     "words": "abegit, fubrogatufque eft pro eo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The acts survive here in Latin and in a shorter Greek text with a Latin version beside it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 855,
+     "words": "pracedit fine Graco contextu, quia Graca fynodus"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat, grc"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The volume also carries related papers, including a letter of Stylian of Neocaesarea to Pope Stephen and letters of popes Stephen and Formosus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "Styliani Ep. Neocafarez ad"
+    },
+    {
+     "line": 556,
+     "words": "Formofi Pape ad Stylianum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is uncorrected: long s reads as f, Greek is garbled, and the two columns and margin notes often run into each other.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair: long s"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Canon numbers differ between the versions. Anastasius's Latin runs to canon XXVII; the rule on rulers at councils falls within his canon XVII but is canon XII in the shorter Greek series.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18336,
+     "words": "venerunt, fed nec nobis confonare in ver- XXVII."
+    },
+    {
+     "line": 17867,
+     "words": "quiddam ab auribus noftris repulimus"
+    },
+    {
+     "line": 38124,
+     "words": "Perlatum eft ad nos, non poffe fine"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Photius later returned to power. Binius reports that the synod of 879-880 under him cursed the councils held against him under Pope Hadrian; Binius calls that synod false.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42983,
+     "words": "de pfeudolynodo Photii"
+    },
+    {
+     "line": 38725,
+     "words": "lice fedis, cum. deteftatione omnium",
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-17-18-lat_welter-facsimile1902.txt"
+    },
+    {
+     "line": 38126,
+     "words": "feudofynodi a&ta Grece confcripta",
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-17-18-lat_welter-facsimile1902.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place for the whole compilation beyond Venice and the Paris reprint: title pages and licence, lines 55-370"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Anastasius on how Ignatius was removed",
+   "ref": "Anastasius's preface",
+   "lines": [
+    910,
+    1075
+   ],
+   "anchor": {
+    "line": 1033,
+    "words": "Tunc imperator aure"
+   },
+   "speaker": "Anastasius the librarian, writing to Pope Hadrian II",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He tells how Ignatius, elected patriarch, angered Bardas and refused to tonsure the emperor's mother and sister, was driven out, and Photius, a layman, was put in his place.",
+   "limit": "A Roman partisan's account of a disputed history; it is not the other side's version."
+  },
+  {
+   "id": "p2",
+   "label": "Rome asks that the records of Photius's council be burned",
+   "ref": "Pope Hadrian's letter to Basil, read in Action I",
+   "lines": [
+    2355,
+    2412
+   ],
+   "anchor": {
+    "line": 2374,
+    "words": "que delata , contemplantibus cunttis., igni"
+   },
+   "speaker": "Pope Hadrian II, writing to Emperor Basil",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He asks that all copies of the acts against the Roman see be taken and burned, with anathema for anyone keeping one, and the emperor's laws against concealers.",
+   "limit": "A request in one letter; it does not by itself show what was carried out. Two columns are mixed in the scan; the request is in the right-hand one."
+  },
+  {
+   "id": "p3",
+   "label": "Photius will not answer the council",
+   "ref": "Action V, Anastasius's version",
+   "lines": [
+    8144,
+    8300
+   ],
+   "anchor": {
+    "line": 8238,
+    "words": "Rome dixerunt: Per filentium non effugies"
+   },
+   "speaker": "Photius, the Roman envoys and others present, as recorded in the acts",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Asked whether he accepts the popes' rulings, Photius stays silent, or says that God hears him though silent and that Jesus's silence did not spare him; the envoys have Nicholas's letters read.",
+   "limit": "The acts as translated by his opponents' side; read the replies as recorded there."
+  },
+  {
+   "id": "p4",
+   "label": "Honour for images of Christ and the saints",
+   "ref": "Action X, canon III (Greek series with Latin version)",
+   "lines": [
+    37721,
+    37756
+   ],
+   "anchor": {
+    "line": 37741,
+    "words": "ratione colendam ftatuimus"
+   },
+   "speaker": "The council of 869-870",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Christ's image is to be honoured like the Gospel book, since pictures teach learned and unlearned alike; images of his mother, angels and saints too; dissenters are anathema.",
+   "limit": "A conciliar rule from Constantinople; it states what was to be taught, not how people practised. Greek and Latin columns are mixed.",
+   "read_with": "Anastasius's fuller Latin of the same rule, lines 16957-17026"
+  },
+  {
+   "id": "p5",
+   "label": "No sudden promotion of laymen to bishop",
+   "ref": "Action X, canon V (Greek series with Latin version)",
+   "lines": [
+    37795,
+    37834
+   ],
+   "anchor": {
+    "line": 37807,
+    "words": "neminem ex ordine fenatorio & laico"
+   },
+   "speaker": "The council of 869-870",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No senator or layman tonsured with a bishop's rank in view may get it, least of all by imperial power; one tonsured without ambition must serve set years as reader, subdeacon, deacon and priest.",
+   "limit": "One council's law, made while condemning Photius, a layman raised quickly. It adds that bishops may shorten the years for proven clergy."
+  },
+  {
+   "id": "p6",
+   "label": "Lay rulers and councils",
+   "ref": "Action X, canon XII (Greek series with Latin version)",
+   "lines": [
+    38124,
+    38133
+   ],
+   "anchor": {
+    "line": 38125,
+    "words": "principum prafentia concilium agi"
+   },
+   "speaker": "The council of 869-870",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "It rejects the claim that a synod cannot meet without rulers, saying only bishops should attend, except that rulers have been at ecumenical councils.",
+   "limit": "A short rule; it sits beside an emperor's active part in this same council.",
+   "read_with": "Anastasius's canon XVII, lines 17777-17898, where the same rule closes a canon on obeying a patriarch's summons"
+  },
+  {
+   "id": "p7",
+   "label": "Emperor Basil tells laymen they may not dispute the council",
+   "ref": "Emperor's address at the close",
+   "lines": [
+    38266,
+    38313
+   ],
+   "anchor": {
+    "line": 38307,
+    "words": "concefla. Nam laicus etfi omni pietatis"
+   },
+   "speaker": "Emperor Basil, in an address read at the council",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "He forbids opposing the council on pain of banishment, and says church disputes belong to patriarchs, priests and teachers, while a layman, however wise, is a sheep.",
+   "limit": "The emperor's own words as recorded; a ruler's stance at one council, not general practice."
+  }
+ ]
+}

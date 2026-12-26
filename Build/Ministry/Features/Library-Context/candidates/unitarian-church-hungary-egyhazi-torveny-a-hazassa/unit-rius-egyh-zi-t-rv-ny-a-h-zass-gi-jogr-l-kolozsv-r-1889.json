@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "unitarian-church-hungary-egyhazi-torveny-a-hazassa/unit-rius-egyh-zi-t-rv-ny-a-h-zass-gi-jogr-l-kolozsv-r-1889",
+ "file": "unitarian-church-hungary_egyhazi-torveny-a-hazassagi-jogrol-hun_1889.txt",
+ "title": "The Unitarian church law on marriage (Kolozsvár, 1889)",
+ "row_ids": [
+  "unitarian-church-hungary_egyhazi-torveny-a-hazassagi-jogrol-hun_1889--unitarius-egyhazi-torveny-a-hazassagi-jogrol-1889"
+ ],
+ "work_lines": [
+  128,
+  4235
+ ],
+ "in_brief": "A Hungarian church law, printed at Kolozsvár in 1889, by which the Unitarian community ruled how its members marry and how marriages are annulled or dissolved, with its own court procedure. It shows what the church required, not how people lived.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page presents this as a law settled by the Főtanács, the chief council of the Unitarian religious community, at one of its sessions. The line is garbled in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Mesállíttatott az nnítáríns"
+    },
+    {
+     "line": 98,
+     "words": "martins öayáliaii tartott"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page dates the print 1889. The line dating the council session is garbled in the scan and cannot be read safely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "NYOMATOTT GÁMÁK JÁNOS, ÖRÖKÖSEINÉL. 1889."
+    },
+    {
+     "line": 98,
+     "words": "martins öayáliaii tartott"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a church law in numbered sections on making marriages, ending them, and the church court procedure for annulling or dissolving them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "Jelen törvény magában foglalja"
+    },
+    {
+     "line": 158,
+     "words": "felbontása körüli eljárásra vonatkozó szabályokat."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The law reaches members of Unitarian congregations anywhere in the territory of the Hungarian state. Particular sections say how far it applies to others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "E törvény hatálya kiterjed a magyar állam"
+    },
+    {
+     "line": 147,
+     "words": "Mennyiben alkalmazandó e törvény a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The law is written in Hungarian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "A házasság egy férfinak és egy nőnek egy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The law works alongside state law: consents for minors and soldiers follow state statutes and decrees, and several sections cite statutes of 1868, including on mixed marriages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "tartozóknak a beleegyezést, illetőleg"
+    },
+    {
+     "line": 354,
+     "words": "rendeletek határozzák meg."
+    },
+    {
+     "line": 617,
+     "words": "Vegyes házasságok bármelyik fél papja előtt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It sets aside earlier church laws on marriage that conflict with it, and charges the church's Representative Council with carrying it out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4226,
+     "words": "A házassági jogra vonatkozó s jelen"
+    },
+    {
+     "line": 4232,
+     "words": "E törvény végrehajtásával és"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The church speaks here as lawgiver and judge: its own courts hear Unitarian and mixed marriage suits, and their rulings ordinarily bind only the Unitarian party.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1761,
+     "words": "Az unitárius egyházi bíróságok, mint"
+    },
+    {
+     "line": 1788,
+     "words": "(103. §.) csak"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The law states rules. It does not show how often couples married or divorced, or how the courts actually decided.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "E törvény hatálya kiterjed a magyar állam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held file is an uncorrected machine scan of the 1889 Kolozsvár print. Letters and margin headings are often garbled, and some sections on divorce are badly broken, so check wording against the page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the item's own djvu.txt is reproduced whole"
+    },
+    {
+     "line": 3,
+     "words": "Kolozsvár: Nyomatott Gámán János örököseinél, 1889"
+    },
+    {
+     "line": 1354,
+     "words": "Há2aníct9rést köret el iz"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "In mixed-marriage suits each party is normally judged by its own church's court. Under an agreement of 1870, Unitarian courts could also bind a Reformed plaintiff from the Transylvanian Reformed church district.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1802,
+     "words": "Mindenik félre nézve egyedül saját illetékes"
+    },
+    {
+     "line": 1812,
+     "words": "hez tartozik, a nevezett egyházkerülettel 1870."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title page, opening sections and closing sections, lines 90-300 and 4200-4240"
+  },
+  {
+   "field": "date",
+   "looked_in": "a legible day for the council session: title page, lines 90-112; closing lines 4224-4287"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What marriage is and who may not marry",
+   "ref": "§§ 3-11",
+   "lines": [
+    163,
+    295
+   ],
+   "anchor": {
+    "line": 166,
+    "words": "A házasság egy férfinak és egy nőnek egy"
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Marriage is a freely chosen lifelong bond of one man and one woman resting on love. Being under 18 or 14, close kinship, incapacity, lacking consent as a minor and non-Christian faith can bar it.",
+   "limit": "Legal rules of 1889; margin notes and some letters are garbled in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Consent, witnesses and the wedding itself",
+   "ref": "§§ 40-44",
+   "lines": [
+    810,
+    868
+   ],
+   "anchor": {
+    "line": 820,
+    "words": "A házasságba való beleegyezésnek"
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C7.S7",
+    "C8.S4"
+   ],
+   "establishes": "Before the pastor and two witnesses both declare a free, serious consent; the pastor follows the church rite; witnesses must be men with full legal standing; Sundays and holy week normally need the bishop's leave.",
+   "limit": "The legal form of a wedding; the words and order of the rite are not set out in these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Rights and duties of husband and wife",
+   "ref": "§§ 50-54",
+   "lines": [
+    934,
+    1035
+   ],
+   "anchor": {
+    "line": 1009,
+    "words": "férje iránt engedelmességgel"
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Both owe shared life, love, faithfulness, patience and care of children; the husband heads the family, must rule it with restraint and must support it; the wife owes him obedience.",
+   "limit": "What the law asks, not how households lived. Other relations are left to the church's tenets and civil law."
+  },
+  {
+   "id": "p4",
+   "label": "Grounds for dissolving a marriage",
+   "ref": "§§ 73-91",
+   "lines": [
+    1306,
+    1542
+   ],
+   "anchor": {
+    "line": 1311,
+    "words": "Felbontandó a házassági kötelék"
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Divorce follows where shared life has become impossible or pointless: attempts on a spouse's life, adultery, desertion, irreconcilable hatred, refusal of marital duty, a wife's abortion or making herself infertile, incurable insanity.",
+   "limit": "A church's legal grounds, with conditions on who may sue; read each condition with its ground. The scan is badly damaged at §§ 74-76."
+  },
+  {
+   "id": "p5",
+   "label": "Release from a ban on remarrying",
+   "ref": "§§ 92-93",
+   "lines": [
+    1556,
+    1582
+   ],
+   "anchor": {
+    "line": 1561,
+    "words": "Liga alól az egyházi főtanács nevében a"
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The bishop may for weighty reasons lift a remarriage ban after six months if the person has lived morally, shown repentance and pays a fee for a church purpose; some cases are excluded.",
+   "limit": "Applies only where a judgment imposed the ban."
+  },
+  {
+   "id": "p6",
+   "label": "Reconciliation must be tried before a divorce suit",
+   "ref": "§§ 121-126",
+   "lines": [
+    2132,
+    2205
+   ],
+   "anchor": {
+    "line": 2143,
+    "words": "ma előtt elválási szándékát kijelenteni."
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "In an ordinary suit where both, or the defendant, are Unitarian, the one seeking divorce first tells the other's pastor or presbytery, which must try hard to reconcile the couple.",
+   "limit": "The required procedure, not a record of how often it was followed or worked."
+  },
+  {
+   "id": "p7",
+   "label": "When a marriage is void or can be annulled",
+   "ref": "§§ 62-72",
+   "lines": [
+    1132,
+    1304
+   ],
+   "anchor": {
+    "line": 1285,
+    "words": "Érvénytelen a házasság akkor is, ha egyik"
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Bigamy, close kinship or marriage with a non-Christian makes a marriage void. Lack of proper consent, abduction or deceit can annul it; so can marrying for money or under persuasion rather than love, if unconsummated.",
+   "limit": "Legal rules with their own limits on who may sue. Section 68, on threats, is badly garbled in the scan."
+  },
+  {
+   "id": "p8",
+   "label": "Mixed marriages in the church courts",
+   "ref": "§§ 101-103",
+   "lines": [
+    1756,
+    1816
+   ],
+   "anchor": {
+    "line": 1802,
+    "words": "Mindenik félre nézve egyedül saját illetékes"
+   },
+   "speaker": "The church's law",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "A divorce suit in a mixed marriage starts in the defendant's church court and then passes to the plaintiff's. Each party is bound by the judgment of their own court, on their own church's tenets.",
+   "limit": "Procedure under a cited state statute of 1868, with one exception for the Transylvanian Reformed. It covers ending a mixed marriage, not making one; for that see section 31."
+  }
+ ]
+}

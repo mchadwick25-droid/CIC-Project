@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "burchard-diarium-tome-2-1492-1499-lat-thuasne1884/burchard-diarium-tome-2-1492-1499-thuasne-s-latin-text",
+ "file": "burchard_diarium-tome-2-1492-1499-lat_thuasne1884.txt",
+ "title": "Johann Burchard's diary of the papal court, volume 2, 1492-1499 (Latin, edited by Thuasne)",
+ "row_ids": [
+  "burchard_diarium-tome-2-1492-1499-lat_thuasne1884--burchard-diarium-tome-2-1492-1499-thuasne-s-latin-text"
+ ],
+ "work_lines": [
+  30,
+  36220
+ ],
+ "in_brief": "A Latin record of the papal court under Alexander VI by its master of ceremonies, Johann Burchard: ceremonies, consistories, scandals and public events from 1492 to 1499. Thuasne filled two gaps, in 1492 and 1493, with text by Infessura, so the opening pages are not Burchard's. Thuasne's French notes and documents are a separate, later voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The diary is Johann Burchard's. A heading for 1497 names him as writer and as clerk of ceremonies of the pope's chapel, and he writes of his own house in the first person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16590,
+     "words": "Incipilliber nolarum per me"
+    },
+    {
+     "line": 16595,
+     "words": "clericum reremoniarum"
+    },
+    {
+     "line": 10441,
+     "words": "domum meam intrasse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This volume covers 1492 to 1499. It opens with the election of Alexander VI on 11 August 1492; Burchard's own text begins at 2 December.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "Domiiii MCCCCLXXXXll"
+    },
+    {
+     "line": 499,
+     "words": "prima advontus, 2 decembris"
+    },
+    {
+     "line": 1,
+     "words": "Tome second (1492-1499)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "It is centred on the court at Rome, and records events in the city around it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21518,
+     "words": "venerunt nova ad Urbem"
+    },
+    {
+     "line": 21491,
+     "words": "in Campum Flore ducli siint"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a dated diary of the papal court, mixing detailed ceremonial arrangements with news of violence, executions, scandals and politics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29298,
+     "words": "Hodie, peracto prandio. complela"
+    },
+    {
+     "line": 10459,
+     "words": "spoliata et depredata fuit per Gallos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Burchard is a court insider. He records some things as seen or arranged by himself, marks others as what was said, and at times notes that he was absent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18949,
+     "words": "interrogantibus fortur talo responsum"
+    },
+    {
+     "line": 29303,
+     "words": "Sed, vcsperis inceptis, vidi plures"
+    },
+    {
+     "line": 20888,
+     "words": "Ego non interfui"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The diary is in Latin, with some Italian speech; the editor's introduction, notes and tables are in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: lat (mixed: Latin diary"
+    },
+    {
+     "line": 58,
+     "words": "TEXTE LATIN Pl BI.IK"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "L. Thuasne's edition, published by Ernest Leroux in Paris; this is the second tome. The scan's year is damaged and reads as 1883 or 1884.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the year is 1883 or 1884"
+    },
+    {
+     "line": 1,
+     "words": "Tome second (1492-1499)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Thuasne's title page says he edited the Latin from manuscripts at Paris, Rome and Florence; his notes report places where those manuscripts differ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "LES MANUSCRITS DE PARIS, DE ROME ET DE FLORENCE"
+    },
+    {
+     "line": 10462,
+     "words": "De meme les autres mss."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Thuasne's notes and appendix add other witnesses, such as dispatches of the Florentine envoy Valori. These are not Burchard's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "depeche de Valori"
+    },
+    {
+     "line": 29527,
+     "words": "610 APPENDICE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A note says the diary breaks off at 14 June 1497 and resumes on 7 August, and quotes Gregorovius saying that the break was perhaps deliberate.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19042,
+     "words": "Le journal cle Burcharrl s'arrgte ici"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Thuasne names Cesare Borgia as the Duke of Gandia's murderer, while reporting that other suspects were rumoured. Burchard's account says he does not know where the duke rode.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19063,
+     "words": "Le verilable assassin etait Cesar"
+    },
+    {
+     "line": 18913,
+     "words": "et quo equitavit nescio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan with many letter errors, and its Latin text and French notes share pages. Check names, figures and dates against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "readable, with scattered letter errors"
+    },
+    {
+     "line": 18913,
+     "words": "et quo equitavit nescio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Thuasne says two stretches are Stefano Infessura's, taken in to fill gaps in Burchard's manuscripts: August to December 1492, and June to October 1493. He prints them in brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 523,
+     "words": "Ce passage enlre crocliots"
+    },
+    {
+     "line": 528,
+     "words": "il a paru utile de reproduire cette interpolation"
+    },
+    {
+     "line": 3755,
+     "words": "Le journal de Burcliard s"
+    },
+    {
+     "line": 3757,
+     "words": "une interpolation d'Infessura"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Burchard left Rome for Strasbourg on 30 June 1498, with leave until November. Entries for the months between, such as the Marranos' penance in July, may therefore rest on others' reports.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23860,
+     "words": "recessi ex Urbe"
+    },
+    {
+     "line": 23881,
+     "words": "constilutum fuerat suggestum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "A heading for 1497 describes the book as notes on events of Burchard's own time that concern ceremonies, with some matters outside them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16596,
+     "words": "de rebus tempore meo gestis"
+    },
+    {
+     "line": 16597,
+     "words": "aliquibus extraeas"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Thuasne notes that the diary has a gap of eight months, from 12 April to 10 December 1495.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12096,
+     "words": "presentc une lacune de 8 mois"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the title pages and opening, lines 25-240, the heading for 1497, lines 16590-16602, and the passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The election of Alexander VI and what was said to buy it",
+   "ref": "August 1492",
+   "lines": [
+    126,
+    235
+   ],
+   "anchor": {
+    "line": 212,
+    "words": "Fertur etiani. anlequam intrarent conclave"
+   },
+   "speaker": "Stefano Infessura, according to Thuasne's note, partly reporting rumour",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "After his election Alexander gave offices and goods to cardinals; five wanted nothing, saying votes for a pope should be free. Rumour said he had sent four mules loaded with silver to Ascanio.",
+   "limit": "Printed inside Burchard's diary but not his words. The silver is marked as report. The note calling the election simoniacal is Thuasne's.",
+   "read_with": "Thuasne's note on the source, lines 523-530."
+  },
+  {
+   "id": "p2",
+   "label": "A Spanish ambassador's complaints, and expelled Marranos outside Rome",
+   "ref": "June 1493",
+   "lines": [
+    3899,
+    4018
+   ],
+   "anchor": {
+    "line": 4001,
+    "words": "De prima parte, marrani steterunt"
+   },
+   "speaker": "Stefano Infessura, according to Thuasne's note, reporting the ambassador's speech and then his own account",
+   "questions": [
+    "C6.S8",
+    "C11.S1"
+   ],
+   "establishes": "The ambassador protests that the pope received Marranos expelled from Spain, and that church offices are sold. The writer blames a plague in Rome on the Marranos' coming.",
+   "limit": "Printed inside Burchard's diary but not his words. The speech is partly given as report. The blame for plague is the writer's hostile view, not an established cause.",
+   "read_with": "Thuasne's note on the source, lines 3755-3759."
+  },
+  {
+   "id": "p3",
+   "label": "The killing of the pope's son, the Duke of Gandia",
+   "ref": "June 1497",
+   "lines": [
+    18870,
+    19040
+   ],
+   "anchor": {
+    "line": 18949,
+    "words": "interrogantibus fortur talo responsum"
+   },
+   "speaker": "Burchard, including a timber-seller's account",
+   "questions": [],
+   "establishes": "The duke parts from his brother, vanishes and is found in the Tiber with nine wounds. A witness says he saw a hundred bodies thrown there without inquiry. The pope weeps and fasts.",
+   "limit": "Burchard says he does not know where the duke rode. The timber-seller's account is given as report. French notes running through the pages are the editor's."
+  },
+  {
+   "id": "p4",
+   "label": "A Moor who dressed as a woman is executed",
+   "ref": "April 1498",
+   "lines": [
+    21400,
+    21500
+   ],
+   "anchor": {
+    "line": 21492,
+    "words": "Maurus vero super cnmulo lignorum positus"
+   },
+   "speaker": "Burchard",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A courtesan and a Moor who lived in women's dress are paraded through Rome because of their relations. She is released; he is later strangled at a stake, and rain prevents the full burning.",
+   "limit": "One incident as Burchard records it, in hostile terms. The long French and Latin note that interrupts it is the editor's."
+  },
+  {
+   "id": "p5",
+   "label": "News of Savonarola's ordeal by fire and arrest",
+   "ref": "April 1498",
+   "lines": [
+    21518,
+    21955
+   ],
+   "anchor": {
+    "line": 21519,
+    "words": "paratus fuit"
+   },
+   "speaker": "Burchard, reporting news brought from Florence",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "The planned trial by fire collapses in dispute over what the Dominican may carry in; the crowd then storms San Marco, several die, and Savonarola is seized.",
+   "limit": "News received in Rome, not eyewitness; it calls his preaching feigned. Damaged scan in places."
+  },
+  {
+   "id": "p6",
+   "label": "Spanish Marranos do penance before Saint Peter's",
+   "ref": "July 1498",
+   "lines": [
+    23881,
+    23973
+   ],
+   "anchor": {
+    "line": 23903,
+    "words": "admissi sunt clxxx Marrani"
+   },
+   "speaker": "Burchard's diary, for a month when he was away from Rome",
+   "questions": [
+    "C11.S1",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "One hundred and eighty Spanish Marranos, one in a Franciscan habit, hear a sermon on their errors, ask pardon, are given a penance and absolved, and walk in penitential garments with yellow crosses.",
+   "limit": "Burchard had left Rome a month earlier, so this is probably not eyewitness. It gives the organisers' side, not what the penitents believed. The note's talk of money is another witness's.",
+   "read_with": "Burchard's departure, lines 23857-23862."
+  },
+  {
+   "id": "p7",
+   "label": "Opening the holy door for the jubilee",
+   "ref": "December 1499",
+   "lines": [
+    28999,
+    29297
+   ],
+   "anchor": {
+    "line": 29216,
+    "words": "arressit pedester ad portam aperiendam"
+   },
+   "speaker": "Burchard, who helped plan the rite",
+   "questions": [
+    "C4.S7",
+    "C7.S4"
+   ],
+   "establishes": "Burchard proposes a rite and prayers asking full pardon for the jubilee; the pope changes parts. The pope strikes the walled door and, once workmen break through, enters with Burchard supporting his arm.",
+   "limit": "His own ceremony, told by its planner; it shows the official rite, not what pilgrims understood."
+  }
+ ]
+}

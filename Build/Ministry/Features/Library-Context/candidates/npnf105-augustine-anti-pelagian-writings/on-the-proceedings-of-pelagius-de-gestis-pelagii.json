@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-the-proceedings-of-pelagius-de-gestis-pelagii",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On the Proceedings of Pelagius (the synod of 415 in Palestine)",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-the-proceedings-of-pelagius-de-gestis-pelagii"
+ ],
+ "work_lines": [
+  9395,
+  10594
+ ],
+ "in_brief": "Augustine's examination, written about early 417 for Aurelius, of the record of the synod of fourteen bishops in Palestine that acquitted Pelagius. He goes through the charges and answers, and argues that the heresy was condemned even though the man was cleared.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's later review of his works says that when the acts of the synod of fourteen bishops in Palestine reached him, he wrote a treatise on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9418,
+     "words": "when the Acts of this synod found their way into our hands"
+    },
+    {
+     "line": 9418,
+     "words": "was heard on his trial by fourteen prelates"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the work to about the beginning of 417. The printed preface rests this on supposing that Augustine published it immediately after receiving the synod's record.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9468,
+     "words": "written about the commencement of the year"
+    },
+    {
+     "line": 1992,
+     "words": "scriptus sub initium anni 417"
+    },
+    {
+     "line": 9448,
+     "words": "supposing it to have been published immediately after"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The work speaks to Aurelius, whom Augustine calls holy father; the heading names him bishop of Carthage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9478,
+     "words": "holy father Aurelius"
+    },
+    {
+     "line": 9464,
+     "words": "addressed to bishop aurelius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says he wrote to stop the idea that, because Pelagius was in a manner acquitted, the bishops had also approved his opinions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9418,
+     "words": "to prevent the idea gaining ground that"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It goes through the charges, Pelagius's answers and the bishops' rulings from the synod's record, adds comment, and later sketches the history of the dispute.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9478,
+     "words": "the ecclesiastical proceedings, by which fourteen bishops"
+    },
+    {
+     "line": 9486,
+     "words": "His answers, indeed, they not without reason approved"
+    },
+    {
+     "line": 10484,
+     "words": "after the older heresies, there has been just now introduced"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The synod's words reach us here as Augustine quotes them from the record, within his own argument. Pelagius's accusers were absent from the hearing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9418,
+     "words": "in the absence of his accusers"
+    },
+    {
+     "line": 10473,
+     "words": "This is the concluding clause of their judgment"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Augustine's reading of the verdict, not a neutral report: he argues the bishops condemned the heresy while acquitting a man whose real meaning they did not grasp.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10501,
+     "words": "while yet without hesitation condemning the heresy"
+    },
+    {
+     "line": 9863,
+     "words": "ignorant of his being a heretic, they acquitted him as a catholic"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Besides the synod's record, Augustine uses a paper of defence Pelagius sent him, writings ascribed to Pelagius and Caelestius, and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9478,
+     "words": "in a paper which he himself forwarded to me"
+    },
+    {
+     "line": 10380,
+     "words": "A certain epistle found its way into our hands"
+    },
+    {
+     "line": 10305,
+     "words": "Timasius and Jacobus send greeting"
+    },
+    {
+     "line": 10577,
+     "words": "which bears no title of its author, but is commonly reported to be the work of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Augustine says Pelagius read out at the trial Augustine's private letters to him, to show that Augustine was well disposed toward him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10276,
+     "words": "even our private letters to him, and reading them at the trial"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Augustine says he first heard of Pelagius with great praise, later caught only glimpses of him, and for a time answered his teaching without naming him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10285,
+     "words": "I first became acquainted with Pelagius"
+    },
+    {
+     "line": 10295,
+     "words": "I refrained from inserting Pelagius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work has a Latin title, and Warfield says the translation was compared with the Latin; we take Latin as its original language. The synod itself heard Pelagius answer in Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1992,
+     "words": "De gestis Pelagii ad Aurelium episcopum"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    },
+    {
+     "line": 9518,
+     "words": "which was spoken in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Peter Holmes's translation, revised for the 1887 American volume edited with Benjamin Warfield; the contents mark other treatises as Wallis's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "the others by Dr. Holmes"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine himself is unsure whether the boastful letter he quotes is really by Pelagius; he says it was ascribed to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10380,
+     "words": "which was ascribed to Pelagius himself"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Augustine allows that books circulating under Pelagius's name might not be his, since false works had also circulated under Augustine's own name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9783,
+     "words": "sundry writings have found their way into Spain under my name"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The printed preface places the synod at Diospolis, also called Lydda, in December 415. It follows an earlier hearing under John of Jerusalem, about 30 July, of which no regular record was kept.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9431,
+     "words": "The second trial took place afterwards at Diospolis"
+    },
+    {
+     "line": 9428,
+     "words": "no regular record was kept of the proceedings"
+    },
+    {
+     "line": 9440,
+     "words": "held at the approach of Christmas"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Pelagius sent out his own paper about the trial. Augustine complains that it left out his anathema on several opinions, which the synod's record contains, and so hid that they had been condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10440,
+     "words": "In his paper, however, he refused to anathematize these same opinions"
+    },
+    {
+     "line": 10443,
+     "words": "to pass off this paper in all directions as an abridgment"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first charge, and judges who could not read the book",
+   "ref": "Chapters 2-3",
+   "lines": [
+    9484,
+    9506
+   ],
+   "anchor": {
+    "line": 9503,
+    "words": "as they were ignorant of the Latin language"
+   },
+   "speaker": "Augustine, quoting the synod and Pelagius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The synod accepted Pelagius's spoken explanation that knowing the law helps against sin. Augustine says the judges, who knew no Latin, needed an interpreter for his book and did not examine its words.",
+   "limit": "Why the judges accepted the answer is Augustine's explanation. The exchange is quoted from a record he had and we read through him.",
+   "read_with": "Chapter 4, where Augustine says Pelagius's own reply was given in Greek and understood"
+  },
+  {
+   "id": "p2",
+   "label": "What did Pelagius mean by 'grace'?",
+   "ref": "Chapter 22",
+   "lines": [
+    9855,
+    9878
+   ],
+   "anchor": {
+    "line": 9861,
+    "words": "what he meant by God’s grace was that"
+   },
+   "speaker": "Augustine, citing a statement by Pelagius",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Augustine says the bishops took 'grace' in the church's sense, while Pelagius had elsewhere defined it as the ability not to sin given with free will at creation.",
+   "limit": "Augustine's charge of ambiguity, from a book he says former followers of Pelagius gave him to refute. It is not Pelagius's defence of himself.",
+   "read_with": "Chapter 31, where Augustine says Pelagius's later anathema removed this fear, and chapter 55, where he again says the bishops did not know Pelagius was speaking of nature"
+  },
+  {
+   "id": "p3",
+   "label": "Opinions anathematized at the synod",
+   "ref": "Chapters 23-25",
+   "lines": [
+    9880,
+    9919
+   ],
+   "anchor": {
+    "line": 9901,
+    "words": "Adam was made mortal"
+   },
+   "speaker": "Augustine, quoting Pelagius and the synod",
+   "questions": [
+    "C4.S2",
+    "C6.S5"
+   ],
+   "establishes": "Pelagius anathematized opinions put to him, and Augustine lists those he counts condemned, including that unbaptized infants have eternal life and Adam's sin harmed only himself.",
+   "limit": "The list and the reading that all were condemned are Augustine's. Pelagius said most were not his own opinions; he explained, rather than disowned, two about living without sin."
+  },
+  {
+   "id": "p4",
+   "label": "A church without spot, and daily prayer for forgiveness",
+   "ref": "Chapters 27-28",
+   "lines": [
+    9936,
+    9958
+   ],
+   "anchor": {
+    "line": 9954,
+    "words": "during which her cry must of necessity be"
+   },
+   "speaker": "Augustine, quoting the charge, Pelagius and the synod",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "Pelagius said baptism cleanses the church from every spot. Augustine agrees, but holds that the church must still pray daily for forgiveness until the kingdom.",
+   "limit": "Augustine says the synod made no ruling about the time between baptism and the kingdom."
+  },
+  {
+   "id": "p5",
+   "label": "Grace given to the unworthy",
+   "ref": "Chapter 33",
+   "lines": [
+    10056,
+    10068
+   ],
+   "anchor": {
+    "line": 10059,
+    "words": "if it is not bestowed gratuitously"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Against Pelagius's answer that God gives graces to those proved worthy, Augustine argues that what is owed to the worthy is no longer grace.",
+   "limit": "Augustine's argument from Paul. He reports that the synod had approved Pelagius's answer.",
+   "read_with": "Chapter 32, for the charge, the answer and the synod's ruling"
+  },
+  {
+   "id": "p6",
+   "label": "Augustine's account of where the heresy came from",
+   "ref": "Chapter 61",
+   "lines": [
+    10479,
+    10491
+   ],
+   "anchor": {
+    "line": 10484,
+    "words": "by certain would-be monks"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Augustine says the teaching arose not among clergy but among would-be monks, and sums up what he takes them to hold about free will, law and grace.",
+   "limit": "A hostile summary by an opponent, not the teaching in its holders' own words."
+  },
+  {
+   "id": "p7",
+   "label": "The verdict recalled point by point",
+   "ref": "Chapters 62-64",
+   "lines": [
+    10493,
+    10558
+   ],
+   "anchor": {
+    "line": 10501,
+    "words": "the fourteen bishops of the province of Palestine pronounced him"
+   },
+   "speaker": "Augustine, quoting Pelagius and the synod",
+   "questions": [
+    "C6.S5",
+    "C4.S1"
+   ],
+   "establishes": "Augustine recounts Caelestius's condemnation at Carthage and Pelagius's acquittal in Palestine, then sets out in what sense the bishops approved each answer.",
+   "limit": "A recapitulation by one party. Where he says what the bishops saw or understood, he is interpreting them."
+  },
+  {
+   "id": "p8",
+   "label": "Reported violence against Jerome's community",
+   "ref": "Chapter 66",
+   "lines": [
+    10584,
+    10594
+   ],
+   "anchor": {
+    "line": 10590,
+    "words": "slain his deacon"
+   },
+   "speaker": "Augustine, reporting what is said",
+   "questions": [],
+   "establishes": "Augustine passes on reports that followers of Pelagius beat monks and nuns in Jerome's care, killed his deacon and burnt his monastic houses. He leaves punishment to the local bishops.",
+   "limit": "Hearsay, as his words 'are said' show. It does not establish who did it or that Pelagius approved."
+  }
+ ]
+}

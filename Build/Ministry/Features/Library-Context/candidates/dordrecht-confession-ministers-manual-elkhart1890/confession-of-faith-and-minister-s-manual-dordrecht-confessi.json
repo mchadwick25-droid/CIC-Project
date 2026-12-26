@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "dordrecht-confession-ministers-manual-elkhart1890/confession-of-faith-and-minister-s-manual-dordrecht-confessi",
+ "file": "dordrecht-confession_ministers-manual_elkhart1890.txt",
+ "title": "Mennonite Confession of Faith (Dordrecht, 1632) and Ministers' Manual, 1890",
+ "row_ids": [
+  "dordrecht-confession_ministers-manual_elkhart1890--confession-of-faith-and-minister-s-manual-dordrecht-2",
+  "dordrecht-confession_ministers-manual_elkhart1890--confession-of-faith-and-minister-s-manual-dordrecht"
+ ],
+ "work_lines": [
+  72,
+  4148
+ ],
+ "in_brief": "An 1890 English Mennonite handbook. It gives the eighteen articles of faith adopted at Dort in 1632, a question-and-answer catechism for those wishing to join, forms for baptism, communion, ordination, marriage and discipline, and funeral lessons. The publishers say the service forms came partly from an 1840 German work and partly from manuscripts then in use.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book holds a confession of faith in eighteen articles, a shorter catechism, forms for baptism, the Lord's Supper, marriage, ordination and dealing with transgressors, and funeral lessons and texts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "CONFESSION   OF    FAITH    ADOPTED   AT"
+    },
+    {
+     "line": 88,
+     "words": "THE  LORD'S  SUPPER,  MARRIAGE,"
+    },
+    {
+     "line": 1773,
+     "words": "eighteen articles of our confession"
+    },
+    {
+     "line": 2902,
+     "words": "DEALING  WITH  TRANSGRESSORS."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The confession states that the united churches adopted it in the city of Dort, in Holland, on 21 April 1632.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1058,
+     "words": "concluded by our united churches in the city of Dort, in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Ministers and teachers of the churches signed the confession. The signature lists name men under headings that include Dort, Amsterdam and Utrecht.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1060,
+     "words": "and signed by the following ministers and"
+    },
+    {
+     "line": 1085,
+     "words": "AMSTERDAM. Tobias Goverts,"
+    },
+    {
+     "line": 1115,
+     "words": "UTRECHT. Herman Segers,"
+    },
+    {
+     "line": 1064,
+     "words": "DORT. SCHIEDAM."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A postscript says the confession was drawn up to heal a schism. Fifty-one ministers met at Dort to found a peace and union on a shared scriptural confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1247,
+     "words": "there assembled at Dort,"
+    },
+    {
+     "line": 1251,
+     "words": "that a scriptural confession"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Ministers and elders in Alsace record adopting the confession at Onenheim on 4 February 1660. A notice says it was translated from the Holland into French and German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1155,
+     "words": "translated from the Holland"
+    },
+    {
+     "line": 1167,
+     "words": "assembled this 4th of Feb. in the year of our"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is an English edition from Elkhart, Indiana, entered for copyright in 1890. The publishers say they made it because members, especially ministers, wanted one compact English book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "Entered according to act of Congress in the year 1890,"
+    },
+    {
+     "line": 123,
+     "words": "of a book, in the English language, containing,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The publishers say the service forms were partly translated from a German work published in Canada by Bishop Benjamin Eby in 1840, and partly arranged from manuscripts then in use.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "the German work published in Canada, by Bish."
+    },
+    {
+     "line": 135,
+     "words": "from various manuscripts containing forms, now"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The publishers expect the book to help ministers and members, and young people and others thinking of joining the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "to young people and others who"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The catechism is headed as instruction for the young, designed for those who desire to unite with the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1263,
+     "words": "QUESTIONS AND ANSWERS, FOR THE YOUNG."
+    },
+    {
+     "line": 1269,
+     "words": "who desire to unite with the church."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The articles speak for a believing community as \"we\", and hold that they contain the only true Christian faith, which the apostles believed and taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1043,
+     "words": "contain the only true Christian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The postscript calls the signers' tradition non-resistant Christians and describes their churches as growing despite bloody persecution. This is the community's own account of itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1219,
+     "words": "These leaders of the non-resistant Christians"
+    },
+    {
+     "line": 1222,
+     "words": "it grew against all bloody"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Article IX provides for widows chosen as servants. A publishers' footnote on deacons says the choosing of deaconesses has passed out of use in their churches, as far as they know.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "honorable old widows should be"
+    },
+    {
+     "line": 2529,
+     "words": "deaconesses, or female deacons."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The confession is here in English. A notice speaks of its translation from the Holland into French and German, which points to a Dutch original behind this text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1155,
+     "words": "translated from the Holland"
+    },
+    {
+     "line": 123,
+     "words": "of a book, in the English language, containing,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This digital text keeps its scanning errors. Names, dates and Bible references should be checked against a page image before quotation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16,
+     "words": "Body text unaltered including its own OCR errors."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The publishers say some of the forms they used differed widely in substance and wording. They arranged a set in harmony with present usage, so the forms are an 1890 blend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "Some  of  these  differed  widely  in  substance,"
+    },
+    {
+     "line": 141,
+     "words": "arrange  a  set  of  forms  well  adapted"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Another English version, in the held 1886 Martyrs Mirror, words Article IX differently: aged widows are \"chosen and ordained deaconesses\". Here they are \"chosen as servants\", and its deacons are \"almoners\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "van-braght_martyrs-mirror_sohm-elkhart1886.txt",
+     "line": 5676,
+     "words": "chosen  and  ordained  deaconesses,"
+    },
+    {
+     "line": 652,
+     "words": "chosen  as  servants,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "preface and title pages, lines 72-183, and the closing notices of the confession, lines 1057-1206, for the maker of the English translation of the confession"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "preface, lines 118-183, and postscript, lines 1207-1261, for which earlier printing this English text of the eighteen articles was taken from"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism of penitent believers",
+   "ref": "Confession, Article VII",
+   "lines": [
+    496,
+    518
+   ],
+   "anchor": {
+    "line": 497,
+    "words": "Regarding baptism, we confess that all"
+   },
+   "speaker": "The 1632 signers, as 'we'",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "The article requires baptism with water, in the triune name, of penitent believers on confession of faith and renewal of life, which joins them to the communion of saints.",
+   "limit": "A confessional statement of these churches. The lines do not describe how the water was applied; the 1890 baptism form is a separate, later witness.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p2",
+   "label": "Government, non-resistance and oaths",
+   "ref": "Confession, Articles XIII-XV",
+   "lines": [
+    776,
+    879
+   ],
+   "anchor": {
+    "line": 780,
+    "words": "instituted civil government, for the punishment"
+   },
+   "speaker": "The 1632 signers, as 'we'",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Government is God's institution, to be obeyed where God's commands allow, paid its taxes and prayed for; revenge and resistance by the sword are forbidden to disciples, and so are all oaths.",
+   "limit": "The signers' rule for their own members, stated as Christ's command. It shows what they professed, not how members acted."
+  },
+  {
+   "id": "p3",
+   "label": "The ban and shunning",
+   "ref": "Confession, Articles XVI-XVII",
+   "lines": [
+    880,
+    990
+   ],
+   "anchor": {
+    "line": 885,
+    "words": "We also believe in and acknowledge the"
+   },
+   "speaker": "The 1632 signers, as 'we'",
+   "questions": [
+    "C6.S5",
+    "C14.S7"
+   ],
+   "establishes": "Wilful or grave sinners in doctrine or life are expelled and shunned, including at table, for their amendment; the church must still help them in need and treat them as brethren, not enemies.",
+   "limit": "Confessional rule, with its own stated purpose. It does not show how often or how harshly it was applied. The catechism, questions 31-33, speaks of withdrawing spiritual communion."
+  },
+  {
+   "id": "p4",
+   "label": "Ministers, almoners and widows",
+   "ref": "Confession, Article IX",
+   "lines": [
+    556,
+    678
+   ],
+   "anchor": {
+    "line": 567,
+    "words": "appointed and prescribed his offices and ordi"
+   },
+   "speaker": "The 1632 signers, as 'we'",
+   "questions": [
+    "C6.S1",
+    "C6.S6",
+    "C8.S2",
+    "C10.S4"
+   ],
+   "establishes": "The article describes ministers, bishops and elders chosen with prayer and ordained, almoners for the poor, who may also exhort if chosen for it, and older widows chosen to visit and care for the needy.",
+   "limit": "The heading says 'male and female'; the female role the article describes is widows' care and service. Another English version has them 'ordained deaconesses' (claim c16), so check the wording before resting anything on it."
+  },
+  {
+   "id": "p5",
+   "label": "Good works and justification",
+   "ref": "Catechism, questions 3-6",
+   "lines": [
+    1294,
+    1338
+   ],
+   "anchor": {
+    "line": 1294,
+    "words": "Do you then expect to be justified"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The learner answers that salvation is unmerited grace bought by Christ, that obedience is evidence of true faith, and that justification is through Christ by faith working by love.",
+   "limit": "A set answer taught to candidates for baptism. The book does not date the catechism in these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Marrying within the church",
+   "ref": "Confession, Article XII",
+   "lines": [
+    731,
+    775
+   ],
+   "anchor": {
+    "line": 735,
+    "words": "of God an \"honorable\" state of matrimony"
+   },
+   "speaker": "The 1632 signers, as 'we'",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Marriage is honourable between two believers of different sexes, and believers may marry only those already in the same church, faith, baptism and way of life.",
+   "limit": "The signers call the reading of 'in the Lord' their opinion. Catechism questions 25-26 teach the rule to candidates for baptism."
+  },
+  {
+   "id": "p7",
+   "label": "Resurrection and last judgment",
+   "ref": "Confession, Article XVIII",
+   "lines": [
+    991,
+    1055
+   ],
+   "anchor": {
+    "line": 996,
+    "words": "Regarding the resurrection of the dead, we"
+   },
+   "speaker": "The 1632 signers, as 'we'",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "All the dead will be raised and judged; the good receive eternal life and the wicked are cast into eternal torments, with no comfort or redemption throughout eternity.",
+   "limit": "A confessional statement of these churches, built on quoted Scripture."
+  },
+  {
+   "id": "p8",
+   "label": "The 1890 form of baptism",
+   "ref": "Ministers' Manual, Administration of Baptism",
+   "lines": [
+    1896,
+    2060
+   ],
+   "anchor": {
+    "line": 1959,
+    "words": "Upon the confession of thy faith, which"
+   },
+   "speaker": "The manual's compilers, giving words for the minister",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "The minister pours water on the kneeling candidate's head; some are baptized in water, also by pouring. Those baptized in infancy must be rebaptized; those baptized on confession of faith need not be.",
+   "limit": "Usage as the 1890 publishers set it out, partly from current manuscripts. It is not evidence for the practice of 1632."
+  }
+ ]
+}

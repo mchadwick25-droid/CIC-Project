@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "marie-de-l-incarnation-compiegne-histoire-des-carm/histoire-des-religieuses-carm-lites-de-compi-gne-posthumous",
+ "file": "marie-de-l-incarnation-compiegne_histoire-des-carmelites-de-compiegne-fra_1836.txt",
+ "title": "History of the Carmelite nuns of Compiègne, guillotined in 1794 (published 1836)",
+ "row_ids": [
+  "marie-de-l-incarnation-compiegne_histoire-des-carmelites-de-compiegne-fra_1836--histoire-des-religieuses-carmelites-de-compiegne-posthumous"
+ ],
+ "work_lines": [
+  166,
+  8112
+ ],
+ "in_brief": "A member of the Compiègne Carmel, away when her companions were arrested, tells of their expulsion, trial and deaths and portrays each one. An editor who had been her superior arranged her loose papers after her death, added a preface and notes, and printed documents with them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface names the author as Sister Marie de l'Incarnation, born Françoise-Geneviève Philippe, a former Carmelite of Compiègne who lived nearly eight years with the sisters she describes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "mais  de  la  sœur  Marie"
+    },
+    {
+     "line": 691,
+     "words": "née  à  Paris  le  23  novembre  1761"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "She says she was absent from Compiègne when her companions were arrested, and she cites eyewitness reports for what they suffered in prison there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1483,
+     "words": "J'ai  déjà  dit,  plus  haut,  que  j'étais  absente"
+    },
+    {
+     "line": 1675,
+     "words": "témoins  oculaires,  tout  ce  qu'elles"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editor says she wrote at his request and under obedience, meaning only to add to the house's chronicle, not to publish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 653,
+     "words": "qu'elle  raconte  n'étaient  pas  destinés  à"
+    },
+    {
+     "line": 660,
+     "words": "c'est  par  obéissance  qu'elle"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor, her superior at Sens, says he gathered her loose leaves and notes after her death and put them in order. Her manuscript was then kept at the Carmel of Sens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 932,
+     "words": "J  ai  réuni  les  feuilles  éparses"
+    },
+    {
+     "line": 954,
+     "words": "toutes  ses  parties  au  monastère  des  Carmélites"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "She died on 10 January 1836, and the book was printed at Sens that year. The scan misreads the title page date as 4836.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 916,
+     "words": "a  cessé  de  vivre"
+    },
+    {
+     "line": 143,
+     "words": "Chez  THOMAS-MALYIN"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1836"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The editor says he left her accounts of the individual sisters unchanged except for cuts and chapter divisions, and added a third book of notes and supporting documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 940,
+     "words": "J'ai  conservé  son  travail"
+    },
+    {
+     "line": 958,
+     "words": "troisième  Gvre  les  Notes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A community memorial in three books: the persecution and deaths, a notice of each victim, then songs, letters, the advice of the community's official visitor in 1780, and National Assembly debates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2221,
+     "words": "LIVRE  SECOND."
+    },
+    {
+     "line": 2224,
+     "words": "WOTICB  PARTICULIERB  SUR  CHACUNE  DBS  VIC"
+    },
+    {
+     "line": 4173,
+     "words": "LIVRE  TROISIË9IE"
+    },
+    {
+     "line": 6207,
+     "words": "Précis de ce que nom avons pa retenir"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Preface and account openly take the sisters' side. The editor writes of their martyrdom, and the author says she called the town officials her community's executioners to their faces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1581,
+     "words": "devant les bourreaux de ma communauté"
+    },
+    {
+     "line": 601,
+     "words": "la double palme de la virginité et du martyre"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor vouches strongly for her memory and truthfulness, after four years of close dealings with her. This is a friend's testimonial, not an independent check.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 625,
+     "words": "les  rapports  les  plus"
+    },
+    {
+     "line": 630,
+     "words": "La  ténacité  de  sa  mémoire"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in French. The held file is an uncorrected scan with frequent misread letters, so quotations should be checked against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "Chez  THOMAS-MALYIN"
+    },
+    {
+     "line": 1193,
+     "words": "Dtf  serment  de  liberté"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The editor hopes the little work may edify the whole Church and offers some letters especially for Carmelite nuns and other consecrated persons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "que  rÉglise  entière  peut  en  être  édifiée"
+    },
+    {
+     "line": 964,
+     "words": "mélites,  en  rapportant  quelques  lettres"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The author believes her companions were saints and martyrs, but says she has mostly avoided those titles until the Church decides. She asks only the trust given to histories resting on human authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4122,
+     "words": "tentée de leur donner les qualités de saintes"
+    },
+    {
+     "line": 4141,
+     "words": "ne prétends exiger d*autre foi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Two other sisters, Stanislas and Thérèse de Jésus, had also left Compiègne before the arrests. The author says both had since died and that she alone remained.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1328,
+     "words": "les Sœurs Stanislas et Thérèse de Jésus"
+    },
+    {
+     "line": 4106,
+     "words": "MaSœur Stanislas et ma Sœur Thérèse"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Dates do not all agree. The held scan gives 17 July 1794 for the deaths in most places, but 14 July twice in the chapter on the song.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2011,
+     "words": "le courage le plus héroïque, te 17"
+    },
+    {
+     "line": 2018,
+     "words": "du 14 juillet 1794"
+    },
+    {
+     "line": 2042,
+     "words": "immolées le 1 4 juit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "editor's preface, lines 166-1040, for the year or years the sister wrote her narrative"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The editor on the author and her papers",
+   "ref": "Preface",
+   "lines": [
+    608,
+    1048
+   ],
+   "anchor": {
+    "line": 614,
+    "words": "mais  de  la  sœur  Marie"
+   },
+   "speaker": "The unnamed editor, her former superior at Sens",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "Who wrote the account, why, how far the editor trusts her, her life, and how he arranged and supplemented her papers.",
+   "limit": "The editor's own witness and praise. The notes marked as his are not the sister's."
+  },
+  {
+   "id": "p2",
+   "label": "Officials offer the nuns their liberty, then expel them",
+   "ref": "Book I, chs. I-II",
+   "lines": [
+    1050,
+    1188
+   ],
+   "anchor": {
+    "line": 1083,
+    "words": "Nou^  voulons j  disaient-ils"
+   },
+   "speaker": "Sister Marie de l'Incarnation",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Officials visit three times, question each nun alone and offer release; she says all refused. They left the monastery on 14 September 1792 for four houses.",
+   "limit": "A participant's account of her own community's answers; the officials' motives are as she reads them."
+  },
+  {
+   "id": "p3",
+   "label": "The oath obtained by a blank page, and its withdrawal",
+   "ref": "Book I, chs. III-V",
+   "lines": [
+    1191,
+    1665
+   ],
+   "anchor": {
+    "line": 1298,
+    "words": "d  avoir  trompé  notre  bonne  foi"
+   },
+   "speaker": "Sister Marie de l'Incarnation",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "She says the mayor got their signatures on a blank page and had an oath written above them. The arrested sisters later withdrew it, and she withdrew her own at the town hall.",
+   "limit": "Her account, including what she says the mayor told her. The community's superior had at first told them they could take the oath."
+  },
+  {
+   "id": "p4",
+   "label": "Trial before the revolutionary tribunal and execution",
+   "ref": "Book I, ch. VI",
+   "lines": [
+    1667,
+    2012
+   ],
+   "anchor": {
+    "line": 1767,
+    "words": "un  crucifix,  et  lui  dît"
+   },
+   "speaker": "Sister Marie de l'Incarnation, reporting the prioress, the prosecutor and the judges",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The charges, the prioress's answers, the death sentence and the singing and renewal of vows on the way to the scaffold on 17 July 1794.",
+   "limit": "Not her own eyewitness: she was absent. The courtroom speeches reach us through her account and the editor's arrangement. Footnotes marked as the editor's are his."
+  },
+  {
+   "id": "p5",
+   "label": "A prisoner's memory and a song written in charcoal",
+   "ref": "Book I, ch. VII",
+   "lines": [
+    2014,
+    2209
+   ],
+   "anchor": {
+    "line": 2029,
+    "words": "témoin  de  l'entrée  de  nos  Sœurs"
+   },
+   "speaker": "Sister Marie de l'Incarnation, quoting the prisoner Blot; the closing footnote is the editor's",
+   "questions": [
+    "C16.S4",
+    "C9.S2"
+   ],
+   "establishes": "A fellow prisoner recalls their joy after the sentence. She prints a parody of the Marseillaise, copied from a charcoal original, said to be composed by the Carmelites on the eve of their death.",
+   "limit": "Blot's words are as she recalls them. The song's composition by the sisters rests on report and her reading of the handwriting."
+  },
+  {
+   "id": "p6",
+   "label": "The prioress's offering of the community",
+   "ref": "Book II, ch. I",
+   "lines": [
+    2307,
+    2362
+   ],
+   "anchor": {
+    "line": 2313,
+    "words": "s'offrirait  en  holocauste  pour  appaiser"
+   },
+   "speaker": "Sister Marie de l'Incarnation, quoting Mother Thérèse",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The prioress proposed that the community offer itself to appease God's anger, so that peace might return to Church and state. It began that evening and continued until their deaths.",
+   "limit": "The author's memory of her prioress, written after the deaths."
+  },
+  {
+   "id": "p7",
+   "label": "What the author claims for her own account",
+   "ref": "Book II, closing pages",
+   "lines": [
+    4093,
+    4155
+   ],
+   "anchor": {
+    "line": 4141,
+    "words": "ne prétends exiger d*autre foi"
+   },
+   "speaker": "Sister Marie de l'Incarnation",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The last survivor says the deaths are public fact, which many still living could have seen. For the rest she offers human testimony and says she would not state a doubtful fact as certain.",
+   "limit": "Her own assurance about her honesty. It does not separate, point by point, what she saw from what she was told."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"file":"court-antoine_histoire-des-troubles-des-cevennes-t1-fra_1819.txt","sha256":"46966b3dda18dabf013f58dcab8e6624c005fbf2bafab7c6ba2cc6b6c436e6e1","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":96670,"covered":0.951,"families":{"book":{"n":5,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":18764,"ok":true}},"contents_lines":[]},"sections":[
+["book1",1,"LIVRE PREMIER / $SERVANT D'INTRODUCTION:",1247,4690,17681,0,"2a1adfb36385"],
+["book2",1,"LIVRE SECOND. / PRE",4693,8646,19605,0,"5c55b4c6858a"],
+["book3",1,"LIVRE TROISIÈME. |",8649,12488,17923,0,"7fe647adb8f9"],
+["book4",1,"LIVRE QUATRIEME. / SOMMAIRE.",12491,16914,20156,0,"f703d5ba83b5"],
+["book5",1,"LIVRE CINQUIEME. / SOMMAIRE.",16917,20662,16587,0,"cafaed032763"]
+]}

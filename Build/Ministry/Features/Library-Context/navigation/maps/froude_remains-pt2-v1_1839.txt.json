@@ -1,0 +1,10 @@
+{"file":"froude_remains-pt2-v1_1839.txt","sha256":"8da162c22e4f44e087e937e3fd65abbfebf0e0fd5c31d2fd4031c33c68223e84","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":129137,"covered":0.865,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4714,"ok":true}},"contents_lines":[[1399,1498],[1593,1795],[1827,1953],[2040,2090],[2745,2858],[3723,3932],[4363,4465],[4844,4848],[7871,9341],[8339,8725],[10301,10359],[11944,11955],[14254,17431],[18066,18086],[18223,18319]]},"sections":[
+["preface",1,"PREFACE.",49,2064,17280,1,"b3bc216ab963"],
+["contents",1,"CONTENTS.",2067,2100,95,1,"c91292a1cdad"],
+["chapter1",1,"CHAPTER I. / INTRODUCTORY. / THE UNIVERSALITY OF RATIONALISM.",2103,2723,4714,0,"4355bafd411f"],
+["chapter2",1,"CHAPTER II. / THE PROPER OFFICE OF REASON1.",2726,3413,5272,0,"d9f10c3877d9"],
+["chapter3",1,"CHAPTER III. / UNREASONABLENESS OF RATIONALISM*.",3416,5348,13849,0,"a93b5e1b21d5"],
+["chapter4",1,"CHAPTER IV. / [THE INFLUENCE OF PREJUDICE] IN THE INTER- / PRETATION OF SCRIPTURE.",5351,5444,785,0,"587a0d17921c"],
+["chapter5",1,"CHAPTER V. / REVERENCE NOT DANGEROUS LIN THE INTER- / PRETATION OF SCRIPTURE.]",5447,5678,1673,0,"95709da1d897"],
+["chapter6",1,"CHAPTER VI. / THE CHURCH SYSTEM UNDER THE APOSTLES, AS / EXHIBITED IN SCRIPTURE.",5681,18371,85406,4,"b3eb302e8439"]
+]}

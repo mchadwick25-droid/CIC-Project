@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/epistles-on-the-arian-heresy-and-the-deposition-of-arius",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Letters and a discourse of Alexander of Alexandria: the Arian quarrel and the deposing of Arius",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--epistles-on-the-arian-heresy-and-the-deposition-of-arius",
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--epistles-on-the-arian-heresy-and-the-deposition-of-arius-2"
+ ],
+ "work_lines": [
+  28456,
+  29603
+ ],
+ "in_brief": "Letters given to Alexander, bishop of Alexandria, warning others against Arius and calling for support for his removal, with short fragments and a discourse on Christ's death. Arius appears as his opponent reports him. A held editor records a case that Athanasius drafted the circular letter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these pieces to Alexander, bishop of Alexandria. His letters on Arius to other clergy open with greetings in his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28469,
+     "words": "like-minded brother, Alexander,"
+    },
+    {
+     "line": 28999,
+     "words": "To our beloved and most reverend fellow-ministers"
+    },
+    {
+     "line": 29269,
+     "words": "Alexander, to the priests and deacons"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The 1892 editor of Athanasius reports Newman's case that Athanasius himself drafted the circular letter (Epistle II here), and judges that it may fairly be said to hold the field.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18916,
+     "words": "The possibility that the Encyclical",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 18919,
+     "words": "The Athanasian authorship is maintained by Newman",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 18934,
+     "words": "may fairly be said to",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A note in this volume dates the epistles to 321. The translator infers that the first letter followed the Alexandrian synod that condemned Arius, noting that there were two synods.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28460,
+     "words": "321.] Apud. Theodoritum,"
+    },
+    {
+     "line": 28523,
+     "words": "It is inferred from these words that this letter"
+    },
+    {
+     "line": 28525,
+     "words": "But Alexander convened two synods"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1892 editor puts Arius's deposition in 320 or 321, more likely 321. He leaves open whether the circular letter was drawn up then or some two years later.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18935,
+     "words": "The deposition of Arius at Alexandria took place",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 18938,
+     "words": "some two years later",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letters go to Alexander, bishop of Constantinople; to fellow ministers everywhere; to the priests and deacons of Alexandria and Mareotis; and to Æglon, bishop of Cynopolis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28467,
+     "words": "To Alexander, Bishop of the"
+    },
+    {
+     "line": 29000,
+     "words": "Catholic Church in every place"
+    },
+    {
+     "line": 29269,
+     "words": "Alexander, to the priests and deacons"
+    },
+    {
+     "line": 29296,
+     "words": "From a letter of St. Alexander"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Alexander writes because Arius and his companions, expelled for their teaching about the Son, are seeking support from other bishops. He warns others not to receive them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28520,
+     "words": "And we, indeed, though we discovered"
+    },
+    {
+     "line": 28529,
+     "words": "begun to betake themselves to our colleagues"
+    },
+    {
+     "line": 29162,
+     "words": "that you should not receive any of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The collection is mixed: two letters to bishops on Arius, a summons to local clergy, short definitions from a further letter, a discourse on soul, body and the Passion, and a variant passage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29272,
+     "words": "Although you have been forward to subscribe"
+    },
+    {
+     "line": 29298,
+     "words": "Natural will is the free faculty"
+    },
+    {
+     "line": 29308,
+     "words": "On the Soul and Body"
+    },
+    {
+     "line": 29546,
+     "words": "The Addition in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These are the words of Arius's opponent. Arius's teaching appears as Alexander reports and words it, inside a sharp attack that calls its holders apostates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29040,
+     "words": "And the words invented by them"
+    },
+    {
+     "line": 29034,
+     "words": "Now the apostates from the Church are these"
+    },
+    {
+     "line": 28481,
+     "words": "how to use hypocrisy to carry out their fraud"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "A note refers the first letter to Theodoret's Church History, Book I, chapter 4. The held translation of Theodoret prints Alexander's letter to the bishop of Constantinople, there numbered chapter III.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28460,
+     "words": "321.] Apud. Theodoritum,"
+    },
+    {
+     "line": 5373,
+     "words": "The Epistle of Alexander, Bishop",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 5379,
+     "words": "Impelled by avarice and",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The volume's notes take the second and third letters from an edition of Athanasius's works, and print the letter to Æglon as two fragments from the works of Maximus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28997,
+     "words": "Taken from the Works of St. Athanasius"
+    },
+    {
+     "line": 29267,
+     "words": "On the deposition of Arius"
+    },
+    {
+     "line": 29293,
+     "words": "Two fragments from an epistle. St. Maxim."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The discourse on soul and body survives in an Arabic and a Syriac manuscript; its Greek is lost. The English chiefly follows Mai's Latin translation of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29313,
+     "words": "In an Arabic ms. he discovered a large portion"
+    },
+    {
+     "line": 29316,
+     "words": "The Greek version being lost"
+    },
+    {
+     "line": 29319,
+     "words": "version has been chiefly followed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The volume's note says there is no doubt the discourse is genuine. That is the editor's judgement, resting partly on a passage also found under Alexander's name in an Arabic collection.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29320,
+     "words": "Of its genuineness there is no doubt"
+    },
+    {
+     "line": 29440,
+     "words": "The passage, as far as to"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "A note concludes that Alexander wrote the discourse on soul and body in Greek, and that it was afterwards translated into Syriac and Arabic.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29446,
+     "words": "It is established therefore"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the English of the Rev. James B. H. Hawkins in volume 6 of the Ante-Nicene Fathers, with an American editor's introduction and closing remarks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28337,
+     "words": "Translated by the Rev. James B. H."
+    },
+    {
+     "line": 28354,
+     "words": "Edinburgh series in this volume"
+    },
+    {
+     "line": 29606,
+     "words": "Elucidations."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The held Athanasius volume prints the summons to the clergy (Epistle III here) as the opening of the circular letter, under the title Deposition of Arius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18975,
+     "words": "Deposition of Arius and his",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 18982,
+     "words": "Although you have already subscribed",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The 1892 editor points out that the circular letter does not use the word homoousion ('of one substance'), later the test word at Nicaea. He counts this important for the word's history.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18942,
+     "words": "It should be noted that the",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 18944,
+     "words": "in this document, a fact of importance",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notice and the headings and openings of the six pieces, lines 28341-28470, 28995-29000, 29266-29321"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the letter to Æglon, the discourse on soul and body and the variant passage: their headings and notes, lines 29290-29321, 29546-29548"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alexander's account of the break with Arius",
+   "ref": "Epistle I, sections 1-2",
+   "lines": [
+    28467,
+    28561
+   ],
+   "anchor": {
+    "line": 28483,
+    "words": "Arius, therefore, and"
+   },
+   "speaker": "Alexander, writing to the bishop of Constantinople",
+   "questions": [
+    "C2.S5",
+    "C6.S5"
+   ],
+   "establishes": "Alexander says Arius and Achilles hold their own assemblies, were cast out by common vote, seek letters of support, and teach that there was a time when the Son was not.",
+   "limit": "One side of the quarrel, in heated language. The charges about motives and conduct are Alexander's; Arius is not heard here in his own words."
+  },
+  {
+   "id": "p2",
+   "label": "Alexander argues that the Son is Son by nature",
+   "ref": "Epistle I, sections 7-8",
+   "lines": [
+    28687,
+    28766
+   ],
+   "anchor": {
+    "line": 28693,
+    "words": "regards good; who, not in time"
+   },
+   "speaker": "Alexander, arguing against the teaching he reports",
+   "questions": [
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "He argues the Father was always Father, so the Son always was, and that the Son's sonship is by nature while others become sons by adoption.",
+   "limit": "One bishop's argument from scripture in a controversy letter. The teaching he answers is stated in his words, not his opponents'."
+  },
+  {
+   "id": "p3",
+   "label": "Alexander's statement of what the Church believes",
+   "ref": "Epistle I, section 12",
+   "lines": [
+    28859,
+    28941
+   ],
+   "anchor": {
+    "line": 28859,
+    "words": "Concerning whom we thus believe"
+   },
+   "speaker": "Alexander, in his own name and his church's",
+   "questions": [
+    "C2.S3",
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "He confesses the unbegotten Father, the only-begotten Son always existing, one Holy Spirit, one Church and the resurrection; he calls the Son inferior only in not being unbegotten.",
+   "limit": "A bishop's own summary inside a letter, in translation; it is not a council's creed."
+  },
+  {
+   "id": "p4",
+   "label": "The circular letter quotes the Arians' teaching",
+   "ref": "Epistle II, sections 1-3",
+   "lines": [
+    28999,
+    29115
+   ],
+   "anchor": {
+    "line": 29040,
+    "words": "And the words invented by them"
+   },
+   "speaker": "Alexander's circular letter, quoting his opponents' words",
+   "questions": [
+    "C2.S5",
+    "C6.S5"
+   ],
+   "establishes": "The letter names Eusebius of Nicomedia as backer, lists the expelled clergy, gives their teaching in quoted form, and reports anathema by nearly a hundred bishops of Egypt and Libya.",
+   "limit": "The quotation is chosen and set down by opponents. A held editor reports a case that Athanasius drafted this letter."
+  },
+  {
+   "id": "p5",
+   "label": "The clergy are called to add their consent",
+   "ref": "Epistle III, with the signatures before it",
+   "lines": [
+    29172,
+    29287
+   ],
+   "anchor": {
+    "line": 29272,
+    "words": "Although you have been forward to subscribe"
+   },
+   "speaker": "Alexander to the clergy of Alexandria and Mareotis; signers' own formulas",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Presbyters and deacons sign for Arius's deposition; Alexander gathers the city and Mareotis clergy to declare consent, since some of their number had joined Arius.",
+   "limit": "The names listed are presbyters and deacons, so this shows clergy consent. Those who refused are seen only through Alexander's words."
+  },
+  {
+   "id": "p6",
+   "label": "A sermon-like account of why Christ died",
+   "ref": "On the Soul and Body, sections 5-6",
+   "lines": [
+    29420,
+    29511
+   ],
+   "anchor": {
+    "line": 29423,
+    "words": "it might not for ever be the sport of death"
+   },
+   "speaker": "The preacher of the discourse, given to Alexander",
+   "questions": [
+    "C1.S3",
+    "C11.S1"
+   ],
+   "establishes": "God sent the Son to save lost humanity; he suffered to free people from death, and in his Spirit loosed the souls held in Hades. It charges Israel with killing its benefactor.",
+   "limit": "A vivid homily known through Syriac and Arabic and a Latin version; its wording is several steps from the Greek. The charge against Israel is the preacher's rhetoric, not a report of events."
+  }
+ ]
+}

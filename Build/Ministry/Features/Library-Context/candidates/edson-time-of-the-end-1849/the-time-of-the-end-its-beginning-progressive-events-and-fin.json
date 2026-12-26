@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "edson-time-of-the-end-1849/the-time-of-the-end-its-beginning-progressive-events-and-fin",
+ "file": "edson_time-of-the-end_1849.txt",
+ "title": "The Time of the End: a discourse by Hiram Edson (1849)",
+ "row_ids": [
+  "edson_time-of-the-end_1849--the-time-of-the-end-its-beginning-progressive-events-and"
+ ],
+ "work_lines": [
+  13,
+  1596
+ ],
+ "in_brief": "An 1849 discourse by Hiram Edson to 'the scattered flock', reading Daniel and Revelation against recent events. He argues that the time of the end began in 1840, that the 2300 days ended in 1844, and that Christ would come before 1850 had passed. He urges keeping the seventh-day Sabbath.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Hiram Edson as author of the discourse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "A DISCOURSE BY HIRAM EDSON."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was printed in 1849.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "HENRY OLIPHANlT 1849."
+    },
+    {
+     "line": 37,
+     "words": "PRINTED BY HENRY OLIPHAN"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Henry Oliphant printed it at Auburn, and Edson offers copies to anyone who applies to him at Port Gibson, New York.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "PRINTED BY HENRY OLIPHAN"
+    },
+    {
+     "line": 59,
+     "words": "Any person wishing copies of this work"
+    },
+    {
+     "line": 61,
+     "words": "Port Gibson, N. Y. HIRAM EDSON."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to 'the scattered flock, the remnant', whom Edson calls companions in tribulation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "TO THE SCATTERED FLOCK"
+    },
+    {
+     "line": 74,
+     "words": "Dear and well beloved companions in tribulation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a biblical discourse without chapters, reading Daniel and Revelation against recent events and urging its readers to act.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "tous crisis which is just ready to burst upon us, I wish to offer"
+    },
+    {
+     "line": 91,
+     "words": "and the event now in process of fulfilment"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Edson says a few short days or weeks hang in the balance and writes to offer thoughts on the present crisis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "Dear and well beloved companions"
+    },
+    {
+     "line": 77,
+     "words": "consequences, which hang upon a few short days or weeks"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Edson writes as one who proclaimed the midnight cry in 1844 and now teaches the third angel's message with the seventh-day Sabbath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 735,
+     "words": "And now, with all the confidence andpositiveness"
+    },
+    {
+     "line": 1028,
+     "words": "and receive his mark in his forehead, the Pope's sabbath"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The discourse is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "TO THE SCATTERED FLOCK"
+    },
+    {
+     "line": 74,
+     "words": "Dear and well beloved companions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Edson quotes newspaper reports, the Advent Shield and Guthrie's geography, and sends readers to Josiah Litch on the trumpets and Crichton's history of Arabia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "Says the Advent Shield"
+    },
+    {
+     "line": 501,
+     "words": "Let me here introduce a few extracts from the New York Tri"
+    },
+    {
+     "line": 1544,
+     "words": "please read Josiah"
+    },
+    {
+     "line": 1573,
+     "words": "Andrew Crichton's History of"
+    },
+    {
+     "line": 1565,
+     "words": "Guthrie's Universal Geography"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Edson points readers to books by Joseph Bates of Fairhaven and to the present truth James White was publishing at Middletown.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1294,
+     "words": "J oseph Bates , of"
+    },
+    {
+     "line": 1297,
+     "words": "White, in Middletown, Conn."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He sets aside the view that Daniel 11 traces Napoleon, which he says was the best light 'we then had'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "But there are insurmountable difficulties in that ap"
+    },
+    {
+     "line": 140,
+     "words": "But it was the best light we then had"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The discourse places a great Russian campaign in 1849 and Christ's coming before 1850 has passed. These are Edson's forecasts, not established facts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 499,
+     "words": "thunder tones — in 1849."
+    },
+    {
+     "line": 616,
+     "words": "before 1850 passes."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is one printing from 1849. The held text is an uncorrected scan, with visible errors and stray marks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "PRINTED BY HENRY OLIPHAN"
+    },
+    {
+     "line": 1294,
+     "words": "wilfKTeF~y qu to books written by"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Edson reckons twice. He calls it plausible that Christ's time in the most holy place would end before the tenth day of the seventh month, 1849. He ends the last generation on 19 May 1850.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 743,
+     "words": "years, and would terminate before the 10th of the 7th month"
+    },
+    {
+     "line": 622,
+     "words": "sun, May 19th, 1780, and it ends May 19th, 1850"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Edson holds that the third angel's message includes keeping the commandments of God, and says faith does not set aside the law but restores a person to obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1022,
+     "words": "this is a part of the third Angel's message"
+    },
+    {
+     "line": 1267,
+     "words": "made void through faith, but faith establishes"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening address to the scattered flock",
+   "ref": "Opening",
+   "lines": [
+    65,
+    100
+   ],
+   "anchor": {
+    "line": 65,
+    "words": "TO THE SCATTERED FLOCK"
+   },
+   "speaker": "Hiram Edson",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Edson says the time is short and sets out his subject: the time of the end, the opened book and Michael's standing up.",
+   "limit": "An opening of one Adventist's tract; it states urgency and aim, not evidence."
+  },
+  {
+   "id": "p2",
+   "label": "The time of the end begins in August 1840",
+   "ref": "Middle of the first section",
+   "lines": [
+    188,
+    303
+   ],
+   "anchor": {
+    "line": 257,
+    "words": "reaching to the time of the end, expired on the 11th day"
+   },
+   "speaker": "Hiram Edson",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "Edson ties Egypt's war with Turkey and the end of the sixth trumpet to 11 August 1840, when he says the book was fully unsealed.",
+   "limit": "His own interpretation of prophecy and events; the historical account serves the argument and is not independent evidence. Scan errors."
+  },
+  {
+   "id": "p3",
+   "label": "The advent movement and the three angels",
+   "ref": "Recapitulation",
+   "lines": [
+    344,
+    434
+   ],
+   "anchor": {
+    "line": 357,
+    "words": "that there should be time no longer. Here in 1844"
+   },
+   "speaker": "Hiram Edson",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "Edson holds that the 2300 days ended in 1844 and that believers now stand under the third angel's message, keeping God's commandments.",
+   "limit": "One participant's reading of 1844; he treats it as fulfilment and allows no failed prediction."
+  },
+  {
+   "id": "p4",
+   "label": "Russia, 1849 and the end before 1850",
+   "ref": "King of the north",
+   "lines": [
+    443,
+    627
+   ],
+   "anchor": {
+    "line": 499,
+    "words": "thunder tones — in 1849."
+   },
+   "speaker": "Hiram Edson, quoting newspapers and reported old prophecies",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Edson identifies Russia as the king of the north, places its campaign in 1849 and says Christ will come before 1850 passes.",
+   "limit": "The newspaper extracts and prophecies are quoted to support his forecast. The forecast is his, not a fact."
+  },
+  {
+   "id": "p5",
+   "label": "The High Priest about to leave the most holy place",
+   "ref": "Sanctuary section",
+   "lines": [
+    696,
+    760
+   ],
+   "anchor": {
+    "line": 737,
+    "words": "confidence and positiveness, we now declare"
+   },
+   "speaker": "Hiram Edson",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "Edson says Christ entered the most holy place in 1844 and is now beginning to come out, so God's servants must be sealed within weeks.",
+   "limit": "His own sanctuary reasoning, partly offered as 'plausible'; it ends Christ's time in the most holy place before the tenth day of the seventh month, 1849."
+  },
+  {
+   "id": "p6",
+   "label": "Why the Sabbath still binds",
+   "ref": "Sabbath section",
+   "lines": [
+    1085,
+    1135
+   ],
+   "anchor": {
+    "line": 1112,
+    "words": "will say this belonged to the Jews"
+   },
+   "speaker": "Hiram Edson, answering an imagined objector",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Edson answers that the Sabbath is not only for Jews: those who have faith are children of Abraham and owe it as a perpetual covenant.",
+   "limit": "His argument for seventh-day keeping; the objection is put by him in order to answer it."
+  },
+  {
+   "id": "p7",
+   "label": "Mohammedan power in Daniel 11",
+   "ref": "Appendix note",
+   "lines": [
+    1530,
+    1593
+   ],
+   "anchor": {
+    "line": 1533,
+    "words": "Since this work was put into the hands of the printer"
+   },
+   "speaker": "Hiram Edson, answering an Advent preacher's objection",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Edson reports being stopped by an Advent preacher and argues that Daniel's king who magnifies himself is the Mohammedan power.",
+   "limit": "A polemical reading of Islam through prophecy and second-hand books; it shows Edson's view, not Muslim belief."
+  }
+ ]
+}

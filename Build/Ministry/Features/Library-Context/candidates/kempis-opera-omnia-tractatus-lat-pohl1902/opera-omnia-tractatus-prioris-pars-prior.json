@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-opera-omnia-tractatus-lat-pohl1902/opera-omnia-tractatus-prioris-pars-prior",
+ "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+ "title": "Thomas a Kempis: Prayers and Meditations on the Life of Christ (Pohl, volume 5, Latin)",
+ "row_ids": [
+  "kempis_opera-omnia-tractatus-lat_pohl1902--opera-omnia-tractatus-prioris-pars-prior"
+ ],
+ "work_lines": [
+  679,
+  16431
+ ],
+ "in_brief": "Latin prayers and meditations following Christ's life, passion, resurrection, ascension and the sending of the Spirit, edited by Pohl, who argues they are Thomas a Kempis's. The catalogue title names only the first division. The scan is uncorrected and loses some text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "caution",
+   "statement": "The catalogue title, First Treatise Part One, names only the opening division. The printed book is volume five, two treatises of prayers and meditations on the life of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "VOLVMEN QVINTVM"
+    },
+    {
+     "line": 697,
+     "words": "[TRACTATVS PRIORIS"
+    },
+    {
+     "line": 9923,
+     "words": "[TRACTATVS ALTER.]"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The work is a chain of prayers of praise and thanks to Christ, following his life, passion, resurrection, ascension, the sending of the Spirit and the apostles' preaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 734,
+     "words": "Incipiunt devotae gratiarum actiones"
+    },
+    {
+     "line": 2848,
+     "words": "DE PASSIONE CHRISTI"
+    },
+    {
+     "line": 15811,
+     "words": "Oratio ad regratiandum Christo pro sua"
+    },
+    {
+     "line": 16390,
+     "words": "Benedico et laudo te, optime lesu, pro"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Pohl argues the work is Thomas's, citing a list of his books made within seventeen years of his death, Mauburnus, and three early editions naming him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17513,
+     "words": "Tituli librorum et tractatuum fratris"
+    },
+    {
+     "line": 17594,
+     "words": "Mauburnum moneo socium fuisse"
+    },
+    {
+     "line": 17613,
+     "words": "Nec minus valere arbitror trium"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The writer calls Augustine our holy father, which Pohl takes as showing an Augustinian canon regular.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12211,
+     "words": "sanctus pater noster Au"
+    },
+    {
+     "line": 17640,
+     "words": "patris nostri"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Thomas's community chronicle says the thought of the Lord's passion filled his heart with love. Pohl cites that line as agreeing with this book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3432,
+     "words": "thought of the Lord's passion filled his heart with love",
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt"
+    },
+    {
+     "line": 17741,
+     "words": "narrat: „Fuit etiam multum amorosus in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Pohl lists many likenesses of wording and thought between these meditations and the books of the Imitation of Christ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17666,
+     "words": "atque sententias quanta saepe"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Pohl holds these were first two separate treatises, the oldest editions and some manuscripts giving only the first. He thinks it certain they were joined by the end of the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17468,
+     "words": "duos primitus fuisse tractatus"
+    },
+    {
+     "line": 17474,
+     "words": "saeculo XV in unum"
+    },
+    {
+     "line": 17480,
+     "words": "legitur, certum est. Vt breviter dicam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Pohl says he doubts whether the title he gave the book came from the author himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17436,
+     "words": "Atque titulus quidem, quem huic"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The preface speaks to a reader who wants to be freed from vices and grow in virtue, and urges constant exercise in Christ's life and passion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 704,
+     "words": "desideras perfecte mundari"
+    },
+    {
+     "line": 717,
+     "words": "exerce te in vita et in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 995,
+     "words": "enedico et gratias ago tibi, Domine"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Michael Joseph Pohl's critical Latin edition, published by Herder at Freiburg in 1902, uses manuscripts and early printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "AD CODICVM MANV SCRIPTORVM"
+    },
+    {
+     "line": 220,
+     "words": "MICHAEL lOSEPHVS POHL"
+    },
+    {
+     "line": 234,
+     "words": "MDCCCCII VIMDOBONAE"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text jumps mid-word from chapter three into the account of the annunciation, so some of the printed text is missing there. Check page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1000,
+     "words": "hominem diabolica malignitate de"
+    },
+    {
+     "line": 1010,
+     "words": "dignissimae incarnationis annuntiatione"
+    },
+    {
+     "line": 352,
+     "words": "Cap. IIII. De redemptione humani generis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "In volume three Pohl judges this work older than Thomas's Meditation on the Incarnation and sermons, whose manuscript ends with the year 1456, and sees those as in effect a reworking of it.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17997,
+     "words": "existimem antiquius opus esse, quod in",
+     "file": "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt"
+    },
+    {
+     "line": 18032,
+     "words": "manu scriptis: ANNO DNI. M.CCCC.LVI",
+     "file": "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Duthoit's 1904 English translation, made from Pohl's text, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_prayers-and-meditations-on-the-life-of-christ_duthoit1904.txt",
+     "line": 9,
+     "words": "Duthoit's English of Kempis's prayers and meditations"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the preface, lines 697-728; the ending, lines 15800-16431; Pohl's notes, lines 17434-17720"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why meditate on Christ's life",
+   "ref": "Preface to the first treatise",
+   "lines": [
+    702,
+    728
+   ],
+   "anchor": {
+    "line": 717,
+    "words": "exerce te in vita et in"
+   },
+   "speaker": "The writer, to the reader",
+   "questions": [],
+   "establishes": "Whoever wants cleansing, virtue, light in Scripture, comfort or a good death should exercise himself in Christ's life and passion: love Christ, follow Jesus, embrace the Crucified.",
+   "limit": "A short preface setting out the book's aim. It states what the writer hopes this practice will do."
+  },
+  {
+   "id": "p2",
+   "label": "The Son takes flesh",
+   "ref": "First treatise, Part One, ch. 4 (heading missing in scan)",
+   "lines": [
+    1008,
+    1083
+   ],
+   "anchor": {
+    "line": 1038,
+    "words": "formavit. Tu enim verus Deus, aeterno"
+   },
+   "speaker": "The writer, praying to Christ",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is addressed as true God, of one substance with the Father, who became one flesh with us without sin in Mary's womb so we might become God's children.",
+   "limit": "Devotional praise, not argument. The passage begins partway through the chapter because of the break in the held scan."
+  },
+  {
+   "id": "p3",
+   "label": "The Last Supper and the sacrament",
+   "ref": "First treatise, Part One, ch. 23",
+   "lines": [
+    2600,
+    2685
+   ],
+   "anchor": {
+    "line": 2635,
+    "words": "post esum agni paschalis"
+   },
+   "speaker": "The writer, praying to Christ",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ instituted the sacrament of his body and blood after the paschal lamb, gave the disciples and priests they would ordain authority to celebrate Mass, and is truly present, hidden under the sacrament.",
+   "limit": "A late medieval Latin writer's reading of the supper in prayer, including what worthy receiving asks: contrition, confession, faith and devotion."
+  },
+  {
+   "id": "p4",
+   "label": "The crowd's cry to crucify",
+   "ref": "First treatise, Part Two, ch. 13",
+   "lines": [
+    4126,
+    4317
+   ],
+   "anchor": {
+    "line": 4149,
+    "words": "Heu quanta saevitia infelicium"
+   },
+   "speaker": "The writer, praying to Christ and exhorting the reader",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The writer blames the Jews, chief priests and Pharisees for demanding the crucifixion, in harsh words against Jews, and calls it the killing of God, while Pilate is shown as partly reluctant.",
+   "limit": "This is hostile language about Jews and belongs to the writer's passion devotion. The passage then turns to bearing insults patiently as Christ did."
+  },
+  {
+   "id": "p5",
+   "label": "Christ prays for those who crucify him",
+   "ref": "First treatise, Part Two, ch. 20",
+   "lines": [
+    5890,
+    6065
+   ],
+   "anchor": {
+    "line": 5962,
+    "words": "Quis iam desperet de peccatorum venia"
+   },
+   "speaker": "The writer, praying, and addressing his own soul",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "If Christ's crucifiers met such kindness, no sinner need despair. Whoever wants mercy should forgive a brother fully and pray for those who do him wrong.",
+   "limit": "Devotional encouragement. It also speaks harshly of an obstinate people who were not moved by Christ's words."
+  },
+  {
+   "id": "p6",
+   "label": "Thanks for the whole work of salvation",
+   "ref": "Second treatise, Part Two, ch. 4",
+   "lines": [
+    15809,
+    15922
+   ],
+   "anchor": {
+    "line": 15840,
+    "words": "crucifigi, mori et sepeliri, ut innocenti"
+   },
+   "speaker": "The writer, praying to Christ",
+   "questions": [
+    "C1.S3",
+    "C3.S6"
+   ],
+   "establishes": "Christ's innocent death frees from eternal death; his rising gives hope of being raised with the elect; he went up to prepare a place and will return to judge.",
+   "limit": "A summary prayer of thanks in the first person. It states hopes and beliefs without arguing for them."
+  }
+ ]
+}

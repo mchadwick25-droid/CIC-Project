@@ -1,0 +1,507 @@
+{
+ "schema_version": 1,
+ "work_key": "manichaean-texts-dr-steins-turkish-khuastuanift-in/the-khuastuanift-the-manichaean-hearers-confession-turkish-w",
+ "file": "manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt",
+ "title": "The Khuastuanift, a Manichaean lay confession (Le Coq's 1911 translation)",
+ "row_ids": [
+  "manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911--khuastuanift-manichaean-confession-english-le-coq-1911"
+ ],
+ "work_lines": [
+  15389,
+  19058
+ ],
+ "in_brief": "A Turkish confession prayer for Manichaean laypeople, called Hearers, in fifteen articles. Le Coq edited and translated it in 1911 from a roll found at Tun-huang and fragments from Turfan. The held scan is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Le Coq describes a confession prayer: a list of sins that may have been committed, in fifteen articles, each asking forgiveness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15502,
+     "words": "of an enumeration of possibly committed sins"
+    },
+    {
+     "line": 15504,
+     "words": "prehends fifteen articles or counts"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Le Coq says this and similar prayers were meant for the auditores, the Manichaean laymen. The speakers of the prayer call themselves Auditores, that is, Hearers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15527,
+     "words": "auditores. or Maniclueau layiaen"
+    },
+    {
+     "line": 15528,
+     "words": "for Avliose use this and similar prayers tvere intended"
+    },
+    {
+     "line": 16685,
+     "words": "we became Auditores."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The prayer speaks as \"we\", lay Hearers who also confess wrongs against the pure Electi. They admit that they bear the name of Hearers but cannot do the deeds it requires.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17515,
+     "words": "do we hold the name of"
+    },
+    {
+     "line": 17518,
+     "words": "their actions we are"
+    },
+    {
+     "line": 17581,
+     "words": "(namely) the pure Elect! ;"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The prayer is for repeated use. Its thirteenth article speaks of a rule to seek cleansing every \"day of the Moon-God\", and its close confesses sins every month and every day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17147,
+     "words": "The Thirteenth. It Avas a"
+    },
+    {
+     "line": 17220,
+     "words": "every day of the Moon-God"
+    },
+    {
+     "line": 17598,
+     "words": "every month and every day !"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "A Berlin leaf has the penitent name himself Raimast farzind. Le Coq's note takes this, with a query, as the Persian name of the person for whom that copy was made.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15714,
+     "words": "now- I Raim(a)st"
+    },
+    {
+     "line": 17658,
+     "words": "person for whoiii this text was copied"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The text is in an old Turkish, written in the Manichaean alphabet. Le Coq prints it in Latin letters with his English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15405,
+     "words": "letters of the"
+    },
+    {
+     "line": 15407,
+     "words": "Purkish speech in which it is edited."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Le Coq holds that Turkish Buddhist confession prayers served as models for Manichaean ones, which may be translations from Persian. In a note he says this one surely is such a translation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15452,
+     "words": "confession-prayers, which evidently have served as models"
+    },
+    {
+     "line": 15454,
+     "words": "These latter may be translations from the"
+    },
+    {
+     "line": 17874,
+     "words": "tor surely it is a translation from the Persian"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Stein's copy is a paper roll of 338 lines, acquired in 1907 from a library in the Buddhist cave temples near Tun-huang. Its first 15 to 17 lines are torn and damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15398,
+     "words": "lot through the partial acquisition in 1907 of an ancient"
+    },
+    {
+     "line": 15433,
+     "words": "taining a total of 338 lines."
+    },
+    {
+     "line": 15734,
+     "words": "the first 15"
+    },
+    {
+     "line": 15735,
+     "words": "lines of which being torn and mutilated"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Le Coq's 1911 edition adds, under a separate heading, Berlin fragments from Turfan that keep part of the lost beginning. A St Petersburg copy in Uighur script had been edited by Radloff in 1909.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15491,
+     "words": "beginning of the confession, I have availed myself of"
+    },
+    {
+     "line": 15543,
+     "words": "(Contaiiiine part of the be.eimiing and of the First Article"
+    },
+    {
+     "line": 15461,
+     "words": "Bussgebet der Manichaer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Le Coq finds the age of Stein's copy hard to judge but suggests a relatively late date. Stein says its paper seems to resemble dated Chinese manuscripts of a period the scan garbles, apparently T'ang.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15440,
+     "words": "It is difficult to form an opinion as to the age of this"
+    },
+    {
+     "line": 15447,
+     "words": "same category, to a relatively more recent date."
+    },
+    {
+     "line": 15416,
+     "words": "in appearance it seems to resemble the paper of certain dated Chinese"
+    },
+    {
+     "line": 15417,
+     "words": "of the Thing period discovered in the same library"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "What \"day of the Moon-God\" means was disputed. Chavannes and Pelliot (1913) report that Radloff thought of new and full moon; they themselves take it as simply Monday.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913.txt",
+     "line": 4788,
+     "words": "pouvait s’agir de la nouvelle et de la pleine lune"
+    },
+    {
+     "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913.txt",
+     "line": 4791,
+     "words": "simplenient le lundi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Le Coq calls unfamiliarity with the Manichaean faith a great obstacle to reliable translation. In the Berlin text, square brackets mark destroyed words that have been reconstructed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15481,
+     "words": "The want of familiarity with tlie ManicliEean faith is,"
+    },
+    {
+     "line": 15547,
+     "words": ".ind -word- have been reeon-trueted and -tand in [ ]."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held scan is damaged. In the twelfth article the number of fast days is lost from the English; Chavannes and Pelliot (1913), citing Le Coq's page, give it as fifty.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17109,
+     "words": "days’ rosiajnti"
+    },
+    {
+     "line": 18287,
+     "words": "dliq (fifty), 245."
+    },
+    {
+     "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913.txt",
+     "line": 4762,
+     "words": "pendant cinquante jours, a la facon des elus purs"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Chavannes and Pelliot correct Le Coq on points of doctrine. They read the \"Five-God\" as five gods, sons of Khormuzta, and \"before there was an Earth-God\" as before earths and heavens existed.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt1-in-journal-asiatique-10-18-fra_chavannes-pelliot1911.txt",
+     "line": 26038,
+     "words": "designe ccles cinq dieuxw"
+    },
+    {
+     "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913.txt",
+     "line": 6165,
+     "words": "avant qu'ii n’y eut un Dieu de la Terre"
+    },
+    {
+     "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913.txt",
+     "line": 6169,
+     "words": "il n’y avail ni cieux ni terres"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Gaps remain: Le Coq marks one or more leaves as missing in the Berlin text, and leaves some terms, such as yimki, unexplained.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15661,
+     "words": "a lacuna of one or more leaves"
+    },
+    {
+     "line": 18142,
+     "words": ">/{i)mki. This word is as yet unexplained"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "basis": "editor",
+   "confidence": "Contested",
+   "statement": "Le Coq says the Persian original was composed for Manichaeans before they met the Turks. He rejects Radloff's idea that the text was written for Turks newly converted from Shamanism.",
+   "anchors": [
+    {
+     "line": 17873,
+     "words": "written for Turks recently converted from Shamanism"
+    },
+    {
+     "line": 17875,
+     "words": "and its original had been com"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who composed the prayer: Le Coq's introduction, lines 15389-15537, and his notes, lines 17628-18180"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year or century for the prayer's first composition: Le Coq's introduction, lines 15389-15537, and his notes, lines 17628-18180"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the prayer was composed: introduction, lines 15389-15537, and notes, lines 17628-18180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The battle with the Demon, and sayings to repent of",
+   "ref": "First article (Berlin fragments)",
+   "lines": [
+    15541,
+    15733
+   ],
+   "anchor": {
+    "line": 15682,
+    "words": "have said the Good und the Bad"
+   },
+   "speaker": "A lay penitent, at one point naming himself Raimast farzind",
+   "questions": [
+    "C2.S7",
+    "C11.S7"
+   ],
+   "establishes": "Khormuzta and the Five-God fight the Demon, and Light and Darkness mingle. It is counted blasphemy to say God created both good and bad, or that Khormuzta and the Demon are brothers.",
+   "limit": "A broken text with a missing leaf and bracketed reconstructions. It states what these Hearers repent of saying, not an argument for their teaching."
+  },
+  {
+   "id": "p2",
+   "label": "The Five-God's light in all things on earth",
+   "ref": "Third article",
+   "lines": [
+    15900,
+    16091
+   ],
+   "anchor": {
+    "line": 15989,
+    "words": "earth, the Five-God is"
+   },
+   "speaker": "The Hearers confessing together",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "The Five-God, called the youth of Khormuzta, is ensnared in Darkness and is the soul and light of earthly things. Hearers confess paining God by eating living bodies, and sinning against earth, creatures and plants.",
+   "limit": "A liturgical summary of the myth and its duties, in a 1911 translation from a rough scan. Chavannes and Pelliot read \"the five gods\" where Le Coq has \"the Five-God\"."
+  },
+  {
+   "id": "p3",
+   "label": "Harm to living things and ten kinds of sin",
+   "ref": "Fifth and sixth articles",
+   "lines": [
+    16207,
+    16436
+   ],
+   "anchor": {
+    "line": 16247,
+    "words": "My God ! if in sinful state, we"
+   },
+   "speaker": "The Hearers confessing together",
+   "questions": [],
+   "establishes": "Sins confessed include frightening, hurting or killing creatures of five kinds, and ten kinds of sin in thought, word or deed, among them lies, false witness, sorcery, killing and fraud.",
+   "limit": "A list of possible sins for confession. It shows what was forbidden, not how often anyone did it."
+  },
+  {
+   "id": "p4",
+   "label": "False faiths and calling the Demon God",
+   "ref": "Seventh article",
+   "lines": [
+    16437,
+    16571
+   ],
+   "anchor": {
+    "line": 16441,
+    "words": "the entrance of the two"
+   },
+   "speaker": "The Hearers confessing together",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "False faiths and worship of the Demon under God's name lead to hell. Hearers repent of trusting false preachers, mistaken fasts, prostrations and alms, and of sacrificing living beings to demons.",
+   "limit": "The Manichaean view of other worship, stated from within. It speaks of other worship in broad terms."
+  },
+  {
+   "id": "p5",
+   "label": "What Hearers came to know and believe",
+   "ref": "Eighth article",
+   "lines": [
+    16572,
+    16786
+   ],
+   "anchor": {
+    "line": 16575,
+    "words": "we knew the two Hoots and"
+   },
+   "speaker": "The Hearers confessing together",
+   "questions": [
+    "C2.S7",
+    "C11.S7"
+   ],
+   "establishes": "On knowing the true God, they learned two Roots, Light and Dark, and Three Times: before the mingling, how it happened, and the parting to come. They became Auditores with four seals.",
+   "limit": "A short creed inside a confession. Le Coq finds the count of four seals puzzling beside other accounts, and Chavannes and Pelliot translate the lines on the Three Times differently."
+  },
+  {
+   "id": "p6",
+   "label": "Ten commandments and four daily blessings",
+   "ref": "Ninth and tenth articles",
+   "lines": [
+    16787,
+    16995
+   ],
+   "anchor": {
+    "line": 16894,
+    "words": "every day, four blessings upon"
+   },
+   "speaker": "The Hearers confessing together",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Ten commandments are divided among mouth, heart, hand and the whole self. Four blessings were ordained each day, to be said with attention; wandering thoughts and laxness are confessed.",
+   "limit": "A rule for Manichaean Hearers. It shows the duty set, not how well it was kept."
+  },
+  {
+   "id": "p7",
+   "label": "Seven kinds of alms, and yearly fasting",
+   "ref": "Eleventh and twelfth articles",
+   "lines": [
+    16996,
+    17146
+   ],
+   "anchor": {
+    "line": 17031,
+    "words": "purify itself, to our"
+   },
+   "speaker": "The Hearers confessing together",
+   "questions": [
+    "C10.S2",
+    "C7.S5"
+   ],
+   "establishes": "Seven kinds of alms were ordained; keeping back the Five-God's light or giving it to evil people is confessed. A yearly fast after the manner of the Electi was also prescribed.",
+   "limit": "The scan loses the number of fast days; Chavannes and Pelliot give fifty. That the Electi freed the light by eating the food given is Le Coq's suggestion, in his notes."
+  },
+  {
+   "id": "p8",
+   "label": "Regular cleansing, yearly observances and daily failure",
+   "ref": "Thirteenth to fifteenth articles",
+   "lines": [
+    17147,
+    17607
+   ],
+   "anchor": {
+    "line": 17350,
+    "words": "evil thoughts do we think !"
+   },
+   "speaker": "The Hearers confessing together",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Hearers are to seek cleansing before God, the Law and the Electi every \"day of the Moon-God\", and pray for pardon yearly. They confess daily evil thoughts, words and deeds that harm the light.",
+   "limit": "A set formula of self-accusation shared by the group; it is not one person's account of their life. Some terms are unexplained or damaged."
+  }
+ ]
+}

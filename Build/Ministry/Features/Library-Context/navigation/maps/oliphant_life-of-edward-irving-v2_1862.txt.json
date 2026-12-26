@@ -1,0 +1,10 @@
+{"file":"oliphant_life-of-edward-irving-v2_1862.txt","sha256":"419c750181cddbd944770f3309b7309966bdec6ffc2586038f5949e2f4d8bbc8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":197495,"covered":0.692,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":0.89,"clean":1.0,"median_words":21458,"ok":true}},"contents_lines":[[118,347]]},"sections":[
+["chapter1",1,"CHAPTER I.",376,3056,22432,0,"f8941fa230e2"],
+["chapter2",1,"CHAPTEE II.",3059,4565,12266,0,"70aaf20e0ebf"],
+["chapter3",1,"CHAPTEE III.",4568,7255,21789,0,"c025dfa21379"],
+["chapter4",1,"CHAPTEE IV.",7258,9764,21128,0,"e7ce79f4c5dd"],
+["chapter5",1,"CHAPTER V.",9767,13708,32927,0,"5ad447641849"],
+["chapter6",1,"CHAPTEE VI.",13711,15303,13353,0,"4aa01b6db0b7"],
+["chapter7",1,"CHAPTEE VII. / 1834 THE END.",15306,16814,12787,0,"f6cfbdcfa9e5"],
+["appendix",1,"APPENDICES",16817,22551,58626,5,"0f585fb434e3"]
+]}

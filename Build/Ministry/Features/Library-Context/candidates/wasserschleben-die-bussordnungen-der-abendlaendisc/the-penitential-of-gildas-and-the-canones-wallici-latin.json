@@ -1,0 +1,346 @@
+{
+ "schema_version": 1,
+ "work_key": "wasserschleben-die-bussordnungen-der-abendlaendisc/the-penitential-of-gildas-and-the-canones-wallici-latin",
+ "file": "wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851.txt",
+ "title": "The penance rules of Gildas and the Welsh canons, in Latin",
+ "row_ids": [
+  "wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851--gildas-and-welsh-penitentials"
+ ],
+ "work_lines": [
+  5972,
+  8279
+ ],
+ "in_brief": "Two Latin texts. A short rule under Gildas's name sets penances mostly for monks and clergy. The Welsh canons, as Wasserschleben classes them, are largely a tariff of payments and oaths for killing, injury and property. Other penance texts are printed between them in this edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Two different things: a short penance rule under Gildas's name, mostly for monks and clergy, and a long list of penalties for killing, injury, theft and property.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5972,
+     "words": "PREFATIO GILDAE DE PEN1TENTIA"
+    },
+    {
+     "line": 7204,
+     "words": "INCIPIT JUDICIUM CULPARUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first text is headed as Gildas's preface on penance and closes \"thus far Gildas\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5972,
+     "words": "PREFATIO GILDAE DE PEN1TENTIA"
+    },
+    {
+     "line": 6161,
+     "words": "Huc usque Gildas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Wasserschleben says Gildas, a British monk, died in 583 at Bangor in Wales, and that this work is somewhat younger than the other Irish and British penance rules he goes on to discuss.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1254,
+     "words": "welcher im Jahre 583"
+    },
+    {
+     "line": 1262,
+     "words": "Ich nenne diess Werk von Gildas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Wasserschleben reads the Gildas fragment as apparently meant for monks, and says its limit to monastic discipline probably kept its influence small.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1257,
+     "words": "Fragment eines, wie es scheint"
+    },
+    {
+     "line": 2527,
+     "words": "das Werk des Gildas scheint überhaupt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The Gildas rules speak from inside a monastery under an abbot, who may ease penances. A brother who sees a fault must not hide it, but first urges the sinner to confess to the abbot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6002,
+     "words": "habet tarnen abas hujus rei moderandae"
+    },
+    {
+     "line": 6156,
+     "words": "Qui viderit aliquem ex fratribus abatis transgredi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The so-called Welsh canons read largely as compensation law: payments in slaves or silver, proof by sworn men, and rulings on trade and animals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7208,
+     "words": "Si quis homieidium ex intentione"
+    },
+    {
+     "line": 7376,
+     "words": "argenti libras tres noverit se rediturum"
+    },
+    {
+     "line": 7278,
+     "words": "in ecclesja jurent"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Wasserschleben says the collection headed Judicium culparum undoubtedly belongs to Welsh popular law, comparing it with the printed Welsh laws.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1328,
+     "words": "mit der Aufschrift: Incipit"
+    },
+    {
+     "line": 1336,
+     "words": "Volksrechten vorkommt, zu denen jene Sammlung"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Wasserschleben prints the Welsh canons from an eighth-century St-Germain manuscript. He notes a closely related Paris copy, and one at Lyon, whose headings call them extracts from books of the Romans and Franks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7225,
+     "words": "Aus dem Cod. Paris. S. Germani"
+    },
+    {
+     "line": 7232,
+     "words": "Incipiunt excerpta de libris Romanorum"
+    },
+    {
+     "line": 7229,
+     "words": "in der Bibliothek von Lyon"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The Gildas text is printed from a Paris manuscript (number 3182), which Martène had used before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6005,
+     "words": "Pa/iS' nF' 3l82' (°,im Big0t) P 280' *U Marlene"
+    },
+    {
+     "line": 6006,
+     "words": "col. 1. seqq. Siehe oben"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Both texts are in Latin; Wasserschleben's introduction and notes are in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5975,
+     "words": "Presbiter aut diaconus faciens fornicationem"
+    },
+    {
+     "line": 1253,
+     "words": "Von Gildas , einem britischen Mönche"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Wasserschleben (Halle, 1851) says he followed the manuscripts closely, corrected only obvious copying errors, and added chapter and paragraph numbers himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "Ich habe übrigens den Text"
+    },
+    {
+     "line": 469,
+     "words": "und Paragraphen - Einteilungen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This is raw scan text with garbled words. Footnotes giving other manuscripts' readings break into the Latin and often differ in sums and wording.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 7232,
+     "words": "Incipiunt excerpta de libris Romanorum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "introduction, lines 1245-1340 and 2510-2530; the Gildas and Welsh texts, lines 5972-6161 and 7204-8279"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "for the Welsh canons: introduction lines 1325-1340; heading and footnotes, lines 7204-7235"
+  },
+  {
+   "field": "date",
+   "looked_in": "for the Welsh canons: introduction lines 1325-1340; footnotes at lines 7225-7235 (manuscript dates only)"
+  },
+  {
+   "field": "audience",
+   "looked_in": "for the Welsh canons: lines 7204-8279"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sexual sin by clergy and monks, and the way back",
+   "ref": "Gildas, paragraphs 1-4",
+   "lines": [
+    5972,
+    6003
+   ],
+   "anchor": {
+    "line": 5975,
+    "words": "Presbiter aut diaconus faciens fornicationem"
+   },
+   "speaker": "The penitential under Gildas's name",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "A priest or deacon under monastic vow does three years on a set diet with prayer for pardon, but receives the eucharist again after a year and a half.",
+   "limit": "Rules for people in religious life. The reason given is that the soul should not go so long without its medicine."
+  },
+  {
+   "id": "p2",
+   "label": "Care for the sacrament, and offering for rulers",
+   "ref": "Gildas, paragraphs 7-10 and 19-24",
+   "lines": [
+    6037,
+    6150
+   ],
+   "anchor": {
+    "line": 6129,
+    "words": "Pro bonis regibus"
+   },
+   "speaker": "The penitential under Gildas's name",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Penances cover vomiting or dropping the sacrament and errors in the sacred words; the offering is to be made for good kings, never for bad ones.",
+   "limit": "A monastic rule-book's line on kings; it does not say who judged a king good or bad. Wasserschleben's note says two later penance books read \"things\", not \"kings\", here."
+  },
+  {
+   "id": "p3",
+   "label": "Killing paid for in slaves, and oaths of innocence",
+   "ref": "Welsh canons, chapters 1-6",
+   "lines": [
+    7204,
+    7306
+   ],
+   "anchor": {
+    "line": 7208,
+    "words": "Si quis homieidium ex intentione"
+   },
+   "speaker": "The Welsh canons (Judicium culparum)",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Slaves are handed over as payment for killing; a slave who kills a free man can be given to the relatives; a suspect may be cleared by sworn men in church.",
+   "limit": "Legal tariff, not church teaching as such. The clause on the slave who kills is unclear in this text."
+  },
+  {
+   "id": "p4",
+   "label": "Children, slaves and thieves before the judge",
+   "ref": "Welsh canons, chapters 18-22",
+   "lines": [
+    7573,
+    7598
+   ],
+   "anchor": {
+    "line": 7574,
+    "words": "Si quis parvulus usque ad annos XV"
+   },
+   "speaker": "The Welsh canons (Judicium culparum)",
+   "questions": [
+    "C8.S7",
+    "C8.S3"
+   ],
+   "establishes": "A child up to fifteen gets only discipline for a wrong; a slave who steals is whipped and restores; a thief killed in the act at night brings no penalty.",
+   "limit": "Manuscripts differ: the footnoted copy gives twelve years, not fifteen, for the child."
+  },
+  {
+   "id": "p5",
+   "label": "A slave concubine beside a marriage, and marrying a slave woman",
+   "ref": "Welsh canons, chapters 59-60 (as in the Bigot manuscript)",
+   "lines": [
+    8220,
+    8267
+   ],
+   "anchor": {
+    "line": 8223,
+    "words": "Si quis legitimae legis voluntate patrum nuptam"
+   },
+   "speaker": "Chapters the Bigot manuscript adds after the St-Germain text ends",
+   "questions": [
+    "C8.S4",
+    "C8.S3"
+   ],
+   "establishes": "Keeping a slave concubine alongside a marriage made by the parents' will brings exclusion from church and Christian tables until penance; one who married his slave woman may not sell her.",
+   "limit": "The St-Germain manuscript ends before these chapters; Wasserschleben takes them from the Bigot copy. The first is awkwardly worded. They are rules, not a record of how often this happened."
+  }
+ ]
+}

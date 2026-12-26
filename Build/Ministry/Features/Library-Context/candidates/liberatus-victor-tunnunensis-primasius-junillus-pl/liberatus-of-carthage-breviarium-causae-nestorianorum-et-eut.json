@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "liberatus-victor-tunnunensis-primasius-junillus-pl/liberatus-of-carthage-breviarium-causae-nestorianorum-et-eut",
+ "file": "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866.txt",
+ "title": "Liberatus of Carthage, Short Account of the Nestorian and Eutychian Dispute",
+ "row_ids": [
+  "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866--liberatus-breviarium"
+ ],
+ "work_lines": [
+  75462,
+  82416
+ ],
+ "in_brief": "A short Latin history of the Nestorian and Eutychian disputes, compiled by Liberatus, an archdeacon of Carthage, from records and reports. Its editor counts him a defender of the Three Chapters and unfair to Cyril; Liberatus calls their condemnation a scandal. The held scan is rough, with the editor's notes mixed into the text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The printed title names the compiler as Liberatus, archdeacon of the sixth region of the church of Carthage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75465,
+     "words": "a Liberato archidiacono Ecclesicc Carthaginensis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Liberatus calls it a short compilation on the Nestorian and Eutychian heresies, drawn from church history, council records, Fathers' letters, a Greek writing and trustworthy people's accounts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75542,
+     "words": "um hxreseon, hoc esl, Neslorianorum"
+    },
+    {
+     "line": 75548,
+     "words": "tnriim i atriiui epistolis, hoc Breviarium collegi"
+    },
+    {
+     "line": 75554,
+     "words": "m didici nariatione lideli"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says he made it for his own instruction and to answer partisans on both sides who speak of their own authorities otherwise than the truth is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75554,
+     "words": "Quod facicns pro inca"
+    },
+    {
+     "line": 75556,
+     "words": "respdiisione conlra falsiloquos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He offers it to catholic brothers who do not know the records of these heresies and wish to read them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75562,
+     "words": "libenler b offeio catholicis fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Liberatus says Pope Vigilius's afflictions and end are known to everyone, and that Theodosius of Alexandria lives on to this day. So he wrote after the one's death and before the other's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 81650,
+     "words": "Ab ipsa bceresl afflicius Vlgilius, nec coronalus"
+    },
+    {
+     "line": 81329,
+     "words": "vivitque usque nunc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The editor places its writing after Primosus of Carthage had died, while Apollinaris ruled Alexandria and Theodosius still lived. The scan damages several of his year figures.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 75117,
+     "words": "Vid.iur liliellus isle scriplus posi ammin"
+    },
+    {
+     "line": 75126,
+     "words": "sc Bcribere cum Apolliuariua Alexandrinam regeret"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor counts Liberatus among the African defenders of the Three Chapters, and says he slyly tries to make readers think the fifth council a meeting of bishops flattering the emperor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74963,
+     "words": "de Alricanis trium Capiluloruin delensoribus"
+    },
+    {
+     "line": 74976,
+     "words": "add cere, qua synodum v non legilimuiu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Liberatus himself states his belief that the deacon Pelagius and Theodore of Caesarea brought into the Church the scandal over the Three Chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82415,
+     "words": "Iltud liqucre omnibua ciedo, per Pelagium diac"
+    },
+    {
+     "line": 82319,
+     "words": "eiTIicoJorum CaBsarcaeCappadociaeepiscopuin"
+    },
+    {
+     "line": 82340,
+     "words": "scaiidalum in Ecclesiain fuisse ingressum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Liberatus writes that he was present at Rome when Pope John confirmed by letter the confession that the emperor's envoys had asked about.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81238,
+     "words": "passum. Sed papa Joannes, nobis ibi positis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor identifies the journeys behind the work: Liberatus, as deacon of Bishop Reparatus of Carthage, went with him into exile at Euchaida.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 75120,
+     "words": "incunlc. Deinde peregriiiaUo"
+    },
+    {
+     "line": 75566,
+     "words": "Peregrinationis, etc. j Qua ncnpe Reparato"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The editor says Liberatus drew much on a short history of the Eutychians, often keeping its very wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75091,
+     "words": "quanlum ex Breviculo historioe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin, using Greek sources. The editor calls its style very lowly and uneven, partly from poor Latin versions of Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75148,
+     "words": "Quamvis diclionis htimilitas"
+    },
+    {
+     "line": 75544,
+     "words": "de Graico in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Migne's Latin text with an editor's notes, said to be corrected from three good manuscripts. The held copy is uncorrected scan text with columns and notes interleaved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75157,
+     "words": "Prodiit nuper cuoi inmnneris mendis"
+    },
+    {
+     "file": "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866.txt",
+     "line": 15,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor warns that Liberatus narrates events and bishops' successions but does not always carefully mark the years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75056,
+     "words": "Non tradit explicatissimam temporum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Liberatus quotes a secret letter of Vigilius to anti-Chalcedonian bishops. The editor reports that Baronius held it forged, and argues against his reasons.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 81625,
+     "words": "implens pr.>f ssionem .stiain"
+    },
+    {
+     "line": 81879,
+     "words": "quibits commentitiam csse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor judges Liberatus too kind to Nestorius, or at least to Theodoret, and unfair to Cyril and Emperor Theodosius. He reports Baronius's charge that Liberatus sometimes trusted historians who favoured Nestorius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 74980,
+     "words": "Ul erat propeusior erga Nestorium"
+    },
+    {
+     "line": 75019,
+     "words": "Accusat Liberatum Baronius"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's preface and Liberatus's preface, lines 74956-75460 and 75532-75570"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Liberatus says why and from what he compiled",
+   "ref": "ch. 1",
+   "lines": [
+    75532,
+    75570
+   ],
+   "anchor": {
+    "line": 75548,
+    "words": "hoc Breviarium collegi"
+   },
+   "speaker": "Liberatus, in his own preface",
+   "questions": [
+    "C16.S4",
+    "C16.S1"
+   ],
+   "establishes": "He names his sources, both written and oral, joined in order of time, and says partisans of both sides misreport their own authorities.",
+   "limit": "His own account of his method. It does not show how faithfully he used each source; editor's notes follow in the same lines."
+  },
+  {
+   "id": "p2",
+   "label": "An ejected bishop appeals to Rome; Rome breaks with Constantinople",
+   "ref": "ch. 18",
+   "lines": [
+    80354,
+    80525
+   ],
+   "anchor": {
+    "line": 80360,
+    "words": "Simplicium appellavit, sicut beatus fecit"
+   },
+   "speaker": "Liberatus narrating",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "John Talaia appeals to Simplicius; Simplicius's successor Felix condemns Acacius, who keeps communion with Peter Mongus under imperial protection, and the two sees separate.",
+   "limit": "A sixth-century compiler's account of events long before. The scan is rough, and editorial notes stand elsewhere in the columns."
+  },
+  {
+   "id": "p3",
+   "label": "Two rival bishops of Alexandria and street fighting",
+   "ref": "ch. 20",
+   "lines": [
+    81225,
+    81345
+   ],
+   "anchor": {
+    "line": 81263,
+    "words": "Consueludo quidem est Alexandiia"
+   },
+   "speaker": "Liberatus narrating",
+   "questions": [
+    "C6.S1",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "He describes the custom by which a new Alexandrian bishop took office, then Theodosius and Gaianus contending, the empress's officer restoring Theodosius by force, and many dead on both sides.",
+   "limit": "One author's account, written after the events. The editor's notes are interleaved, so follow the Latin around them."
+  },
+  {
+   "id": "p4",
+   "label": "How Vigilius replaced Pope Silverius",
+   "ref": "ch. 22",
+   "lines": [
+    81473,
+    81652
+   ],
+   "anchor": {
+    "line": 81585,
+    "words": "Augusta vero vocans Vigilium Agapeli diaconum"
+   },
+   "speaker": "Liberatus narrating, quoting a letter in Vigilius's name",
+   "questions": [
+    "C6.S2",
+    "C6.S7",
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Liberatus tells of the empress's bargain with Vigilius, Silverius accused of treason, exiled, returned, handed to Vigilius's men and dying of hunger.",
+   "limit": "Written by an opponent of Vigilius's later course. The forged accusation is reported as hearsay. Scan columns run out of order."
+  },
+  {
+   "id": "p5",
+   "label": "A bishop, a tortured deacon, and Origen condemned",
+   "ref": "ch. 23",
+   "lines": [
+    81955,
+    82076
+   ],
+   "anchor": {
+    "line": 82051,
+    "words": "coepil Psoium compcllere facere rationes"
+   },
+   "speaker": "Liberatus narrating",
+   "questions": [
+    "C6.S8",
+    "C14.S6",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "A deacon dies under torture and Bishop Paul of Alexandria is deposed; then Pelagius, to hurt Theodore of Caesarea, presses the emperor to condemn Origen.",
+   "limit": "Liberatus says only reportedly that Paul did not know of the killing. The motive given to Pelagius is the author's judgement."
+  },
+  {
+   "id": "p6",
+   "label": "How the Three Chapters came to be condemned",
+   "ref": "ch. 24",
+   "lines": [
+    82319,
+    82416
+   ],
+   "anchor": {
+    "line": 82374,
+    "words": "ilorce Augustaj favore, imperatori suggessJt"
+   },
+   "speaker": "Liberatus narrating, with a reported speech of Theodore of Caesarea's party",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "He says Theodore of Caesarea moved the emperor to write against the Three Chapters, and that bishops who agreed were enriched, while others were deposed and exiled or lived in hiding.",
+   "limit": "A partisan of the losing side. The chapter's closing words are displaced by the scan, to lines 82319 and 82340-82343."
+  }
+ ]
+}

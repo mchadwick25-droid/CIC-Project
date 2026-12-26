@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "michael-the-syrian-chronique-tome1-livres-i-vii-fr/chronique-tome-i-books-i-vii-chabot-s-french-translation-189",
+ "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+ "title": "Michael the Syrian's Chronicle, Books I to VII (Chabot's French translation, 1899)",
+ "row_ids": [
+  "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899--chronique-tome-i-books-i-vii-french"
+ ],
+ "work_lines": [
+  229,
+  62295
+ ],
+ "in_brief": "A world history finished in 1196 by a patriarch of the Jacobite church of Antioch, here in French from the origins to the last year of Theodosius. It compiles older writers, some now lost, and writes from inside its own church. Chabot, the editor, corrects some statements and reports many copyists' mistakes in the tables.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Chabot identifies the author as Michael, patriarch of the Jacobite church of Antioch from 1166 to 1199, born at Melitene in 1126.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62880,
+     "words": "occupa le siège patriarcal de l'Eglise"
+    },
+    {
+     "line": 62882,
+     "words": "il élait né à Mélitène"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Chabot says Michael finished the chronicle in 1196, over eight centuries after the fourth-century events that Book VII tells.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62890,
+     "words": "achevé en l'an 1 19 G"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A world history. The whole work runs from the origins to Michael's own day; this volume holds Books I to VII, ending with the last year of the emperor Theodosius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62888,
+     "words": "histoire générale du"
+    },
+    {
+     "line": 62287,
+     "words": "Fin du septième Livre quiembrasseT espace de 84 ans"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says the author compiled useful things from church and secular writers to rouse many from idleness, lighten ignorance, and leave a treasure behind him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "récits [existants], et j'ai compilé, en recueillant, des écrivains ecclésiastiques"
+    },
+    {
+     "line": 237,
+     "words": "Je laisserai ce trésor à l'Eglise et aux"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface addresses devout and studious brothers, and leaves the work to the Church and its teachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "Frères dévots et studieux"
+    },
+    {
+     "line": 237,
+     "words": "ce trésor à l'Eglise et aux"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The opening, including the preface, is not from the Syriac manuscript, whose first leaf is lost. Chabot supplies it from the Armenian abridgement, translated for him by D. Parisot.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "nous suppléons le début de la Chronique par"
+    },
+    {
+     "line": 249,
+     "words": "la traduction de l'abrégé arménien"
+    },
+    {
+     "line": 63013,
+     "words": "Le premier feuillet du manuscrit syriaque a également"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Chabot worked from a copy of a manuscript in the Jacobite church library at Orfa (Edessa), apparently the only one. Its first leaf is lost and it has some gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62963,
+     "words": "dans la modeste bibliothèque de l'église jacobile d'Orfa"
+    },
+    {
+     "line": 62977,
+     "words": "Le manuscrit d'Orfa , duquel provient aussi la copie"
+    },
+    {
+     "line": 63013,
+     "words": "Le premier feuillet du manuscrit syriaque a également"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Chabot's French, volume I, Paris 1899. He puts variants from the Arabic version in the notes and postponed his full introduction to the final part, so this volume lacks it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "ERiNEST LEROUX"
+    },
+    {
+     "line": 63200,
+     "words": "Nous les donnons dans les noies de la"
+    },
+    {
+     "line": 108,
+     "words": "Introduction développée; mais les nombreux renvois"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Michael's text is Syriac, and this file gives Chabot's French of it, apart from the opening taken from the Armenian abridgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "chapitre de l'Introduction consacré à la Clironologie de Michel le Syriep. — 2. Ici commence le"
+    },
+    {
+     "line": 249,
+     "words": "la traduction de l'abrégé arménien"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Chabot says the first six books reproduce Eusebius's Chronicle almost whole, and that Michael elsewhere often quotes, with their names, historical works now lost, especially for the fifth to tenth centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63125,
+     "words": "dont la Chronique est reproduite à peu près intégralement"
+    },
+    {
+     "line": 62896,
+     "words": "période qui va du v\" au x\" siècle, Michel cite"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "In Book VII the chronicler says that from Constantine onward he draws on writers who began their histories there. Chabot's note says the Nicaea account summarises Socrates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55309,
+     "words": "nous avons fait commencer ce livre au"
+    },
+    {
+     "line": 55636,
+     "words": "Mais Michel résume le texte de Sockate"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The chronicle writes from inside its own church: it calls the historian Theodoret outside \"our religion\". Chabot notes that many Jacobites regard Theodoret as Nestorian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55282,
+     "words": "qui est en dehors de notre reli-"
+    },
+    {
+     "line": 55294,
+     "words": "Théodoret est regardé comme nestorien par beaucoup de"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Check its facts. Chabot calls the claim that Constantine's youngest son turned Arian wrong, Ephrem's presence at Nicaea improbable, and the leprosy legend moved from Constantine to his father.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56926,
+     "words": "Il est à peine nécessaire de remarquer que cet"
+    },
+    {
+     "line": 55810,
+     "words": "La présence de S. Ephrem au Concile de Nicée est"
+    },
+    {
+     "line": 55385,
+     "words": "On sait que la légende de la lèpre est rapportée à Constantin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Treat table figures with care: Chabot reports many copyists' mistakes in the figures of the chronological tables.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "eu égard au grand nombre de fautes de copiste qui"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The pages often set parallel columns, such as church and civil history. In this scan they may run together on one line or follow in turn, so trace one column.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63181,
+     "words": "La plupart des chapitres de ia Chronique sont partagés en"
+    },
+    {
+     "line": 55282,
+     "words": "troisième de la semaine; celui"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Chabot says that from Book VI the chronicle stops being a simple translation and becomes a truly Syrian document, so from there his notes compare it with its sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "la Chronique cesse d'être une simple"
+    },
+    {
+     "line": 188,
+     "words": "nous employons une tout autre méthode"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Chabot's avant-propos, lines 95-214; the preface, lines 229-249; Chabot's note to the Académie, lines 62869-63236"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The council of Nicaea, with Paphnutius on married clergy",
+   "ref": "Book VII, ch. 2",
+   "lines": [
+    55601,
+    55798
+   ],
+   "anchor": {
+    "line": 55609,
+    "words": "Trois cent dix-huit évêques se réunirent"
+   },
+   "speaker": "Michael the chronicler, in Book VII; Chabot says he summarises Socrates",
+   "questions": [
+    "C2.S5",
+    "C6.S3",
+    "C6.S7",
+    "C6.S6",
+    "C7.S6"
+   ],
+   "establishes": "Constantine calls 318 bishops over Easter and Arius; creed and canons follow; he exiles those refusing \"consubstantial\"; Paphnutius argues against forbidding clergy to take wives.",
+   "limit": "A twelfth-century retelling of older histories, not an eyewitness record. Columns interleave, and the Ephrem side note is one Chabot doubts.",
+   "read_with": "The list of bishops that follows it"
+  },
+  {
+   "id": "p2",
+   "label": "Tyre: the severed hand and the living Arsenius",
+   "ref": "Book VII, ch. 3",
+   "lines": [
+    57208,
+    57390
+   ],
+   "anchor": {
+    "line": 57275,
+    "words": "allèrent h Tyr. Ils coupèrent la main"
+   },
+   "speaker": "Michael the chronicler; the other column carries a letter of Constantine and other matter",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Athanasius is accused of murder with a dead man's hand; Arsenius appears with both hands, yet the accusers depose Athanasius. In the other column Constantine exiles him. A woman falsely accuses Eustathius of Antioch.",
+   "limit": "Favours Athanasius and draws on older historians. Chabot notes the Greek makes Arsenius a bishop of the Meletian sect, not of Melitene. Two columns interleave; follow one at a time."
+  },
+  {
+   "id": "p3",
+   "label": "Persecution in Persia; faith reaches Ethiopia and Iberia",
+   "ref": "Book VII, ch. 3",
+   "lines": [
+    56912,
+    57001
+   ],
+   "anchor": {
+    "line": 56958,
+    "words": "Une femme chaste* fut faite captive par un Ibère"
+   },
+   "speaker": "Michael the chronicler; Chabot traces both conversion stories to Socrates",
+   "questions": [
+    "C8.S2",
+    "C13.S3"
+   ],
+   "establishes": "Frumentius becomes bishop for the \"Indians\" (Ethiopians, says Chabot); a captive woman's healings lead an Iberian king and people to Christ, and she preaches to all.",
+   "limit": "Told as wonder stories centuries later. The text says Constantine ended the Persian persecution, yet soon after (lines 57023-57028) Sapor ignores his letter; Chabot dates the great persecution from 340 to 379."
+  },
+  {
+   "id": "p4",
+   "label": "Julian: incense for soldiers, and the Jews of Edessa killed",
+   "ref": "Book VII, ch. 5",
+   "lines": [
+    58681,
+    58738
+   ],
+   "anchor": {
+    "line": 58730,
+    "words": "et traita les Juifs avec honneur. Les Juifs d'Edesse"
+   },
+   "speaker": "Michael the chronicler, hostile to Julian",
+   "questions": [
+    "C9.S2",
+    "C11.S1"
+   ],
+   "establishes": "The chronicle says Julian ordered paid soldiers to offer incense, and exiled a Christian who had burned incense for gold, then confessed with others. Edessa's Jews rose against the Christians, who killed them all.",
+   "limit": "A late, brief report of the killing, from a Christian chronicle that puts the first move on the Jews; it shows how the event was told and does not by itself establish it."
+  },
+  {
+   "id": "p5",
+   "label": "Edessa: a mother runs to share martyrdom under Valens",
+   "ref": "Book VII, ch. 7",
+   "lines": [
+    60229,
+    60322
+   ],
+   "anchor": {
+    "line": 60233,
+    "words": "Il vint à Edesse pour voir le"
+   },
+   "speaker": "Michael the chronicler",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The Arian emperor Valens orders Nicene believers at Edessa killed; a poor woman hurries there with her son to be martyred; the prefect Modestus persuades the emperor to relent.",
+   "limit": "A story of courage told by heirs of the Nicene side. The pages are two-column and other news sits between the parts."
+  },
+  {
+   "id": "p6",
+   "label": "Aphraates answers Valens; Ephrem's hymns",
+   "ref": "Book VII, ch. 7",
+   "lines": [
+    60515,
+    60703
+   ],
+   "anchor": {
+    "line": 60524,
+    "words": "Le moine Aphraate en apprenant ces"
+   },
+   "speaker": "Michael the chronicler; Aphraates and Valens speak within the story",
+   "questions": [
+    "C6.S7",
+    "C7.S4"
+   ],
+   "establishes": "A monk leaves his cell to help a church the emperor has driven out; Ephrem takes the metre of Harmonius, Bardaisan's son, to make hymns full of piety.",
+   "limit": "Stories of admired holy men. The Ephrem note is short and shares its page with a column on Themistius and the Goths."
+  },
+  {
+   "id": "p7",
+   "label": "Ambrose bars Theodosius after the Thessalonica massacre",
+   "ref": "Book VII, ch. 8",
+   "lines": [
+    60918,
+    61005
+   ],
+   "anchor": {
+    "line": 60923,
+    "words": "Quand l'empereur rint à Milan, l'évêque Ambroise"
+   },
+   "speaker": "Michael the chronicler; Ambrose and Theodosius speak within the story",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Ambrose refuses the emperor entry after seven thousand are killed; Theodosius accepts the penance, makes a law delaying death sentences, and stays outside the sanctuary rail.",
+   "limit": "Chabot says it is translated from Theodoret. The text gives three days' delay; Chabot reads thirty, following Theodoret."
+  },
+  {
+   "id": "p8",
+   "label": "Bardaisan of Edessa: convert, then heretic",
+   "ref": "Book VI, ch. 6",
+   "lines": [
+    14521,
+    14722
+   ],
+   "anchor": {
+    "line": 14521,
+    "words": "En l'an 475, qui est l'an 15 de Sahroq"
+   },
+   "speaker": "Michael the chronicler, hostile to Bardaisan",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Bardaisan is baptised at Edessa, made deacon, writes against heresies, turns to Valentinian teaching and is anathematised by bishop Aqai. The chronicle sets out his teaching and curses his memory.",
+   "limit": "An opponent's summary many centuries later, not Bardaisan's own words. Chabot's note says Nau denied that Bardaisan fell into gnostic errors; Chabot thinks Nau wrong. A second column is mixed in."
+  }
+ ]
+}

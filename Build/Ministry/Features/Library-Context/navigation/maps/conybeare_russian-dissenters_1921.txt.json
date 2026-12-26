@@ -1,0 +1,17 @@
+{"file":"conybeare_russian-dissenters_1921.txt","sha256":"f54ae83cc6b8e86e9598c99264a2b6cf8a48495424057934f660b511cf221117","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,3658]],"evidence":{"words":135421,"covered":0.884,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":0.9,"clean":1.0,"median_words":91725,"ok":true},"chapter":{"n":10,"missing":1,"resets":1,"quality":0.99,"clean":1.0,"median_words":9318,"ok":true}},"contents_lines":[[307,390],[309,385],[312,354],[371,390],[10595,10617],[11820,11848],[15699,15735]]},"sections":[
+["preface",1,"PREFACE",100,296,744,1,"22d354f33be8"],
+["contents",1,"CONTENTS",299,393,370,1,"9ac6d93b4d85"],
+["introduction",1,"INTRODUCTION",396,787,3244,1,"adf6a4691a75"],
+["part1",1,"Part I / THE OLD BELIEVERS / OF GREAT RUSSIA",790,11597,91725,0,"6e0406f53d26"],
+["part1/chapter2",2,"CHAPTER II / THE EARLY DAYS OF THE SCHISM",3658,4597,8069,0,"b5209962530c"],
+["part1/chapter3",2,"CHAPTER III / THE DISPERSION",4600,6810,19121,0,"fd46342cc609"],
+["part1/chapter4",2,"CHAPTER IV / THE BEZPOPO\\TSY OR PRIESTLESS SECT",6813,8519,14521,0,"4ea0f91c8532"],
+["part1/chapter5",2,"CHAPTER V / THE QUESTION OF MARRIAGE",8522,9612,9318,0,"d38c38f3adb3"],
+["part1/chapter6",2,"CHAPTER VI / THE ORGANIZATION, LEGAL POSITION, AND NUMBERS OF THE / RASKOL",9615,11597,16107,0,"83381ad6f4d2"],
+["part2",1,"Part II / THE RATIONALIST SECTS OF SOUTH RUSSIA",11600,14787,27935,0,"f6a4d243c99c"],
+["part2/chapter1",2,"CHAPTER I / THE DUKHOBORTSY",11813,12732,8154,0,"747901963d35"],
+["part2/chapter2",2,"CHAPTER II / THE MOLOKANYE",12735,14405,14809,0,"4b123807c7d5"],
+["part2/chapter3",2,"CHAPTER III / THE COMMUNISTS, STUNDISTS AND OTHER SMALL SECTS",14408,14787,3159,0,"500a12093a50"],
+["chapter1",2,"CHAPTER I / THE KHLYSTY",14790,15861,8420,0,"0df400c71255"],
+["chapter2",2,"CHAPTER II / THE SKOPTSY",15864,16214,2893,0,"884d7b9fd5c8"]
+]}

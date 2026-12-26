@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v3-selected-various1930/secular-authority-to-what-extent-it-should-be-obeyed",
+ "file": "luther_works-v3-selected_various1930.txt",
+ "title": "Secular Authority: To What Extent It Should Be Obeyed (1523)",
+ "row_ids": [
+  "luther_works-v3-selected_various1930--secular-authority-to-what-extent-it-should-be-obeyed"
+ ],
+ "work_lines": [
+  11655,
+  14403
+ ],
+ "in_brief": "Luther argues that God ordains the secular sword, that Christians may serve it for their neighbour's sake, and that it has no power over souls or faith. He ends with advice to a Christian prince. The treatise is dedicated to Duke John of Saxony.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication to John, Duke of Saxony, is signed by Martin Luther.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11885,
+     "words": "Your Princely Grace’s obedient servant,"
+    },
+    {
+     "line": 11807,
+     "words": "To the Illustrious, High-born Prince and Lord, John,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dedication says New Year's Day 1523. The editor takes this to mean Christmas, 25 December 1522, and says the treatise appeared only in March 1523.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11887,
+     "words": "Wittenberg, New Year’s Day,"
+    },
+    {
+     "line": 11741,
+     "words": "By New Year Luther undoubtedly means Christmas"
+    },
+    {
+     "line": 11744,
+     "words": "however, until March, 1523, for Duke George complains"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The dedication is dated from Wittenberg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11887,
+     "words": "Wittenberg, New Year’s Day,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Duke John, and Luther says it is also for the profit of everyone who may need it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11807,
+     "words": "To the Illustrious, High-born Prince and Lord, John,"
+    },
+    {
+     "line": 11879,
+     "words": "This will I do as a dutiful service to your princely grace,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther says many people, and above all the duke's wishes, moved him to write, because people were perplexed by Christ's words on not resisting evil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11816,
+     "words": "the entreaties of many, and above all your grace"
+    },
+    {
+     "line": 11832,
+     "words": "For men are perplexed by the word of Christ in Matthew v,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor says Duke George's order against selling Luther's New Testament may have hurried the writing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11737,
+     "words": "Duke George’s order against the sale of Luther’s New Testament,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a treatise in three parts: that secular authority is ordained by God, how far it reaches, and how a prince should use it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11748,
+     "words": "The treatise is divided into three parts."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The editor says it grew from two of six sermons Luther preached at Weimar in October 1522 before Duke John.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11732,
+     "words": "The basis of our treatise is to be found in the third"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It gives Luther's own case against both the university teachers' counsels of perfection and rulers who command what people must believe.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11855,
+     "words": "they taught that these sayings of Christ are not precepts"
+    },
+    {
+     "line": 11915,
+     "words": "In this way they presumptuously set"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor says Luther here reaffirms what he had said about Church and State in the Open Letter to the Christian Nobility.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11701,
+     "words": "tian Nobility"
+    },
+    {
+     "line": 11728,
+     "words": "rate and distinct spheres of Church and State. It was necessary to"
+    },
+    {
+     "line": 11901,
+     "words": "Formerly I addressed a booklet to the German nobility"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is from the Philadelphia Edition, volume three, with an introduction signed by Schindel; the translation follows the text given in Clemen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11787,
+     "words": "This translation is based on the text as given in Clemen."
+    },
+    {
+     "line": 11790,
+     "words": "SCHINDEL, ALLENTOWN, PA."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor credits the treatise with a new theory of the State and the first ethical defence of government against the view tracing all authority to the Church. This is his own admiring judgment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11770,
+     "words": "the first ethical defence of government over against the current Roman"
+    },
+    {
+     "line": 11772,
+     "words": "the world a new theory of the State"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther argues that the sword is God's ordinance, that a Christian may bear it for a neighbour's sake, and that rulers have power over life and goods but not over souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12052,
+     "words": "sword and secular law be used for the punishment of the"
+    },
+    {
+     "line": 12668,
+     "words": "yours, you govern yourself by the Gospel and suffer"
+    },
+    {
+     "line": 13472,
+     "words": "For, as was said, the soul is not under Cesar’s power"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work appears to have been written in German: the edition's notes explain words Luther uses, such as Maulaffen, from the German.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13601,
+     "words": "Luther says, Maulaffen, jackanapes."
+    },
+    {
+     "line": 12454,
+     "words": "is a literal translation of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two kingdoms and two governments",
+   "ref": "Part I, sections III and IV",
+   "lines": [
+    12139,
+    12421
+   ],
+   "anchor": {
+    "line": 12319,
+    "words": "the two governments; the spiritual, which by the Holy"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Luther divides people between God's kingdom and the world's, and says God ordains both a spiritual and a secular government, neither sufficient without the other.",
+   "limit": "Luther's theological scheme; he holds that true Christians are always few."
+  },
+  {
+   "id": "p2",
+   "label": "A Christian may bear the sword for others",
+   "ref": "Part I, sections V and VI",
+   "lines": [
+    12485,
+    12900
+   ],
+   "anchor": {
+    "line": 12668,
+    "words": "yours, you govern yourself by the Gospel and suffer"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Luther says Christians need no sword for themselves but should serve as judges, hangmen, soldiers or princes where neighbours need it.",
+   "limit": "His argument from Scripture and examples; it allows violence in office, not personal revenge."
+  },
+  {
+   "id": "p3",
+   "label": "Resist not evil is a command for all",
+   "ref": "Part I, end of section VI",
+   "lines": [
+    12949,
+    13073
+   ],
+   "anchor": {
+    "line": 13055,
+    "words": "for himself and for his cause; but for another he can and"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Luther says Christ's command binds every Christian in personal matters, while for others a Christian may and should seek protection and justice.",
+   "limit": "His answer to the view that these sayings are only counsels for the perfect."
+  },
+  {
+   "id": "p4",
+   "label": "Rulers have no power over souls",
+   "ref": "Part II",
+   "lines": [
+    13153,
+    13341
+   ],
+   "anchor": {
+    "line": 13319,
+    "words": "to which no one can be forced"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Luther argues that worldly law reaches only life, goods and outward things, and that faith cannot be forced on anyone.",
+   "limit": "A 1523 statement of principle; it does not show how Luther or his followers later acted.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p5",
+   "label": "When a prince orders books surrendered",
+   "ref": "Part II",
+   "lines": [
+    13502,
+    13569
+   ],
+   "anchor": {
+    "line": 13508,
+    "words": "you command me to believe, and to put away books, I will"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Luther says subjects should refuse to hand over New Testaments, yet endure search and seizure without violent resistance.",
+   "limit": "Aimed at actual orders in several German lands as Luther reports them; refusal is passive."
+  },
+  {
+   "id": "p6",
+   "label": "Force cannot overcome heresy",
+   "ref": "Part II",
+   "lines": [
+    13605,
+    13681
+   ],
+   "anchor": {
+    "line": 13616,
+    "words": "Heresy can never be prevented by force. That must be"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Luther holds that bishops must fight heresy with God's word, and that burning heretics converts no one.",
+   "limit": "His view in this treatise against the princes of his day."
+  },
+  {
+   "id": "p7",
+   "label": "No one rules another among Christians",
+   "ref": "Part II",
+   "lines": [
+    13734,
+    13809
+   ],
+   "anchor": {
+    "line": 13791,
+    "words": "Their government is not one of authority or power, but a"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Luther says all Christians are equal, and that priests and bishops hold a service of God's word, not power over others.",
+   "limit": "His ideal for true Christians; not a description of actual church government."
+  },
+  {
+   "id": "p8",
+   "label": "When a prince may make war",
+   "ref": "Part III, section III",
+   "lines": [
+    14178,
+    14265
+   ],
+   "anchor": {
+    "line": 14181,
+    "words": "To act here as a Christian, I say, a prince should not wage"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Luther forbids war against an overlord, allows defence against equals, inferiors or foreigners after offering peace, and says subjects must not follow a prince into known wrong.",
+   "limit": "His advice to a Christian prince. Where subjects cannot know the right, he says they may obey; in a just defence he calls killing and pillaging the enemy a Christian act."
+  }
+ ]
+}

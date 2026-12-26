@@ -1,0 +1,314 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/letter-of-origen-to-gregory",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "Origen's Letter to Gregory",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--letter-of-origen-to-gregory"
+ ],
+ "work_lines": [
+  20176,
+  20317
+ ],
+ "in_brief": "Origen urges his pupil Gregory to aim all his gifts at Christianity, using Greek learning as preparation. The story of Israel taking Egyptian treasure shows both the gain and the danger. He ends by pressing him to study scripture with prayer. The date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter greets Gregory in Origen's own name and calls him son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20205,
+     "words": "All hail to thee in God, most excellent and reverend"
+    },
+    {
+     "line": 20206,
+     "words": "Sir, son Gregory, from Origen."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The editor says Gregory was Origen's pupil and later the bishop called Thaumaturgus. He calls him bishop of Caesarea; a note in volume 4 of the same series says Neo-Caesarea.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20184,
+     "words": "This letter to Gregory, afterwards bishop of"
+    },
+    {
+     "line": 20194,
+     "words": "was written about 235, when Origen, after having had Gregory as his"
+    },
+    {
+     "line": 35739,
+     "words": "the Wonder-worker, (Thaumaturgus) was afterwards bishop of",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The reader addressed is one gifted man. Origen says his ability is enough to make him a consummate Roman lawyer and a Greek philosopher of the most famous schools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20210,
+     "words": "the which he desires to practise, and your natural aptitude is"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Origen wants Gregory to direct his whole intelligence to Christianity, taking from Greek philosophy, geometry and astronomy what helps that end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20212,
+     "words": "But my desire for you"
+    },
+    {
+     "line": 20215,
+     "words": "I would wish that you should take with you on the one hand those parts"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a letter of advice that moves from a rule about learning, through a reading of Exodus, to a personal appeal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20226,
+     "words": "It is something of this sort perhaps that is"
+    },
+    {
+     "line": 20295,
+     "words": "Do you then, sir, my son, study first of all the divine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is one teacher's counsel. Origen says from experience that few take what is useful from Egypt and use it for God's service.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20278,
+     "words": "I have learned by experience and"
+    },
+    {
+     "line": 20279,
+     "words": "can tell you that there are few who have taken of the useful things of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "This volume's editor follows Dräseke: written about 235, Origen having fled to Cappadocia, and Gregory apparently gone to Egypt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20193,
+     "words": "has shown that it"
+    },
+    {
+     "line": 20196,
+     "words": "under Maximinus Thrax to Cappadocia; while Gregory, to judge from the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Other held editors differ. One puts the letter about 230, before Gregory's baptism; another soon after Gregory's arrival in Neo-Caesarea.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35846,
+     "words": "Gregory was unbaptized when Origen",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+     "line": 36625,
+     "words": "written soon after Gregory’s arrival in Neo-Cæsarea, and",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The letter survives in the Philocalia, extracts from Origen. This editor names Gregory of Nyssa and Basil as compilers; another names Gregory Nazianzen and Basil.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20185,
+     "words": "Cæsarea, and called Thaumaturgus, was preserved in the Philocalia,"
+    },
+    {
+     "line": 47442,
+     "words": "382 with a copy of the Philocalia, or Chrestomathy",
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml"
+    },
+    {
+     "line": 47443,
+     "words": "edited by himself and S. Basil",
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "An introduction in volume 4 of the series says the letter is so short that it may be only a fragment of the original.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22022,
+     "words": "and that to Gregory Thaumaturgus on the use of Greek",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+     "line": 22024,
+     "words": "brevity of the latter, it is questionable whether it is more than",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The original was Greek: the translator's footnote gives a Greek reading he follows at one point.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20249,
+     "words": "Reading with"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This English text is in Allan Menzies's section of the volume, placed before the John commentary as a preface. Volume 4 of the series holds another translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19864,
+     "words": "Allan Menzies, D.D."
+    },
+    {
+     "line": 20188,
+     "words": "Lommatzsch in the forefront of their editions of the works."
+    },
+    {
+     "line": 20189,
+     "words": "forms a good preface to the commentaries"
+    },
+    {
+     "line": 35737,
+     "words": "A Letter from",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor notes that Origen confuses Ader the Edomite with Jeroboam in the warning drawn from 1 Kings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20267,
+     "words": "in the Israelite worship of Him.  Ader the"
+    },
+    {
+     "line": 20268,
+     "words": "Origen confuses him with"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Greek learning as preparation for Christianity",
+   "ref": "section 1",
+   "lines": [
+    20203,
+    20223
+   ],
+   "anchor": {
+    "line": 20222,
+    "words": "might speak of philosophy itself as being ancillary to"
+   },
+   "speaker": "Origen, to Gregory",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Origen asks Gregory to take parts of Greek philosophy and some geometry and astronomy as aids, calling philosophy itself a helper to Christianity.",
+   "limit": "One teacher's advice to one very able pupil, not a rule for all believers."
+  },
+  {
+   "id": "p2",
+   "label": "Spoiling the Egyptians: the use and danger of worldly learning",
+   "ref": "section 2",
+   "lines": [
+    20224,
+    20293
+   ],
+   "anchor": {
+    "line": 20264,
+    "words": "wrapped up. For some it is of evil that they should dwell"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He reads the Egyptian spoils as learning turned to God's service, and warns that many, building on some piece of Greek learning, have brought forth heretical ideas.",
+   "limit": "A figurative reading of scripture, offered with 'perhaps', and Origen's own judgement of others.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Study scripture deeply and pray to understand it",
+   "ref": "section 3",
+   "lines": [
+    20294,
+    20315
+   ],
+   "anchor": {
+    "line": 20298,
+    "words": "think; and while you study these divine works with a believing and"
+   },
+   "speaker": "Origen, to Gregory",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Origen urges close study, a search for the hidden sense he says is in most passages, and prayer as most needed for understanding.",
+   "limit": "A personal appeal to a pupil; it gives the aim of reading, not a worked method."
+  }
+ ]
+}

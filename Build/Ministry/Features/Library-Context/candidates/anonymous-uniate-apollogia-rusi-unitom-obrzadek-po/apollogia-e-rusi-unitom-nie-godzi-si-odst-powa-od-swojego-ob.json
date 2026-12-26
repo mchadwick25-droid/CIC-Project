@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "anonymous-uniate-apollogia-rusi-unitom-obrzadek-po/apollogia-e-rusi-unitom-nie-godzi-si-odst-powa-od-swojego-ob",
+ "file": "anonymous-uniate_apollogia-rusi-unitom-obrzadek-pol_1772.txt",
+ "title": "Apology that Uniate Ruthenians may not leave their rite (a plea at Vilnius, about 1772)",
+ "row_ids": [
+  "anonymous-uniate_apollogia-rusi-unitom-obrzadek-pol_1772--apollogia-ze-rusi-unitom-nie-godzi-sie-odstepowac-od-swojego"
+ ],
+ "work_lines": [
+  11,
+  4668
+ ],
+ "in_brief": "A Polish version of a Latin legal plea, made for the Ruthenian instigator before the Latin consistory of Vilnius. It argues that the Staro-Miadziol parishioners could not lawfully pass to the Latin rite without the Holy See's dispensation, and answers the lawyer Pawel Mejer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The plea is made in the name of the Ruthenian instigator, also called the Metropolitan instigator, an official of his church rather than a named private author.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "nayprzod Imieniem Wiele-\nbnego Jnftygatora",
+     "line": 62
+    },
+    {
+     "words": "ftygatora Metropolitańfkiego",
+     "line": 4269
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "It answers a printed Information by Pawel Mejer, doctor of both laws and patron of the Vilnius consistory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "PRZECIW JNFORMACYT VRODZO",
+     "line": 25
+    },
+    {
+     "words": "fora y Patrona Konsystorza Wileńskiego",
+     "line": 34
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The dispute is the passing of the Staro-Miadziol parish from the Greek to the Latin rite without an Apostolic dispensation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Parochyi Staro- Miadziol",
+     "line": 82
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The plea says Koszczyc, starosta of Zarzecze, helped by the Discalced Carmelites of Miadziol, brought his Ruthenian subjects to the Latin rite by private authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "00. Karmelitow Bofych Miadziolfkich",
+     "line": 4274
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to the Latin consistory of Vilnius, and asks it to order the parishioners back to their former Greek rite.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Do TEGOZ Jaś: wiel: KONSYSTORZA",
+     "line": 46
+    },
+    {
+     "words": "do Obrzadku Greckiego dawnego",
+     "line": 4286
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A lawyer's plea in numbered sections that quotes papal constitutions and congregation decrees in Latin and ends by petitioning for judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "nayprzod mówić o Konfytucyach",
+     "line": 101
+    },
+    {
+     "words": "Uprafza karami",
+     "line": 4656
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The title page says it was translated from Latin into Polish. Latin texts of decrees stand inside the Polish argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "ZŁacińskiego na Polski Język\nPRZETŁUMACZONA",
+     "line": 50
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "It speaks of a case of 1771 as recent, so it cannot be earlier than that year. The holding library dates it 1772.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "1771. gdy Szlachetna Panna",
+     "line": 1332
+    },
+    {
+     "words": "Publication Date: [1772]",
+     "line": 4
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is one party's case, from a Ruthenian side loyal to Rome. It holds that union with Rome does not turn Ruthenians into Latins.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "by wfzyfcy tylko byli Katolikami",
+     "line": 565
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It rests on Benedict XIV's constitutions, Urban VIII's decrees of 1624, and a manuscript instruction by the Jesuit de Lamarsch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Benedykta XIV. Allate funt",
+     "line": 253
+    },
+    {
+     "words": "za powaga Urbana VIII. wypadł",
+     "line": 1398
+    },
+    {
+     "words": "ręką fwoią pisaney",
+     "line": 1563
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Disputed within the work: Mejer says Urban VIII's later decree limited the ban to clergy; the plea says it left the ban on laity in force.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "words": "uczyniw(zy reftrykcyg icgo do",
+     "line": 1189
+    },
+    {
+     "words": "ani uięcia , ani",
+     "line": 1392
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Mejer's arguments appear only as his opponent quotes them. The writer mocks his learning and calls a document he relies on spurious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "ciemne, nieznaiome y podrzucone",
+     "line": 1932
+    },
+    {
+     "words": "Nudność mię bierze y wftydzę fie",
+     "line": 2454
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is uncorrected machine reading of an old print, with long s read as f and Latin often garbled. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "words": "Ze Rusi Unitom niegodzi fie",
+     "line": 14
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "By the plea's account, Mejer charged the instigator with falsifying Urban VIII's decree. The plea says the decree is genuine and that the 1749 declaration Mejer relies on is spurious.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1924,
+     "words": "wkładać kryminał faifzu"
+    },
+    {
+     "line": 4639,
+     "words": "falfzerza Dekretu Urbanowego Laikom"
+    },
+    {
+     "line": 1932,
+     "words": "ciemne, nieznaiome y podrzucone"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "file header and title page, lines 1-60, and the closing lines 4540-4668"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and imprint area, lines 11-60; no place of printing read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The case and the plan of the answer",
+   "ref": "title page and opening, before section I",
+   "lines": [
+    11,
+    140
+   ],
+   "anchor": {
+    "words": "Parochyi Staro- Miadziol",
+    "line": 82
+   },
+   "speaker": "The instigator's pleader",
+   "questions": [],
+   "establishes": "States the question, whether the Staro-Miadziol parish could pass to the Latin rite without dispensation, and sets out the order of the reply.",
+   "limit": "Opening of one side's plea; it states the other side only to refute it."
+  },
+  {
+   "id": "p2",
+   "label": "Those leaving schism give up heresy, not their rite",
+   "ref": "sections V-VI on the encyclical Allatae sunt",
+   "lines": [
+    505,
+    607
+   ],
+   "anchor": {
+    "words": "by wfzyfcy tylko byli Katolikami",
+    "line": 565
+   },
+   "speaker": "The pleader, citing Benedict XIV",
+   "questions": [],
+   "establishes": "Argues Rome wants those returning from schism to keep their rite, and bars missionaries from drawing them over. He holds this covers even willing converts, though not in express words.",
+   "limit": "A reading of the papal texts made to win a case; the Latin is badly scanned."
+  },
+  {
+   "id": "p3",
+   "label": "A Jesuit general told Jesuits not to draw Ruthenians over",
+   "ref": "section XVIII, the de Lamarsch instruction",
+   "lines": [
+    1543,
+    1728
+   ],
+   "anchor": {
+    "words": "Fezuickiego Ge-\nnerala do Polki",
+    "line": 1586
+   },
+   "speaker": "The pleader, quoting letters of the Jesuit general Vitelleschi, 1628 and 1629",
+   "questions": [],
+   "establishes": "Quotes letters telling Jesuit confessors and teachers not to urge Uniates to take the Latin rite. The 1629 letter cites requests from the Ruthenian metropolitan and the Congregation; the 1628 one, the pope's order.",
+   "limit": "Quoted at second hand from de Lamarsch's instruction; shows the rule, not whether it was obeyed."
+  },
+  {
+   "id": "p4",
+   "label": "Does church law bind when a soul seems endangered?",
+   "ref": "sections XL-L",
+   "lines": [
+    3120,
+    3625
+   ],
+   "anchor": {
+    "words": "Prawa Kościelne nie \nobowiązuią tam gdzie",
+    "line": 3462
+   },
+   "speaker": "The pleader, answering Mejer",
+   "questions": [],
+   "establishes": "Mejer argued that the rite rule lapsed when the parish lacked a Greek priest; the pleader denies that church law ceases whenever salvation is claimed to be at risk.",
+   "limit": "Technical canon-law and moral argument in a lawsuit. Mejer's words are those his opponent chose to quote, in order to refute them."
+  },
+  {
+   "id": "p5",
+   "label": "Sacraments from a Latin priest do not change one's rite",
+   "ref": "sections L-LIII",
+   "lines": [
+    3625,
+    4003
+   ],
+   "anchor": {
+    "words": "dla niedoflatku Parocha",
+    "line": 3631
+   },
+   "speaker": "The pleader, citing Benedict XIV and a Jesuit ruling",
+   "questions": [],
+   "establishes": "Says Greeks without their own priest may take sacraments from Latin priests, keep their rite, and return fully; communion in unleavened bread is allowed at the point of death.",
+   "limit": "Rule for necessity as this side reads it; Easter communion in the Latin form was disputed among the theologians it quotes."
+  },
+  {
+   "id": "p6",
+   "label": "Why the rite would vanish if unlawful passing stood",
+   "ref": "section LXI",
+   "lines": [
+    4434,
+    4505
+   ],
+   "anchor": {
+    "words": "ledwie ktory Rufin ieft",
+    "line": 4497
+   },
+   "speaker": "The pleader",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Warns that hardly any Ruthenian would not wish to be Latin, partly because of the heavy fasts and partly because some Latins scorn the Greek rite.",
+   "limit": "A rhetorical warning inside a legal argument, not a count of what people wanted."
+  },
+  {
+   "id": "p7",
+   "label": "The closing petition for the Miadziol parishioners",
+   "ref": "sections LXII-LXIV",
+   "lines": [
+    4505,
+    4668
+   ],
+   "anchor": {
+    "words": "Pokazuie fie na ofiatek",
+    "line": 4506
+   },
+   "speaker": "The pleader, in the instigator's name",
+   "questions": [],
+   "establishes": "Says the parish was taken by force from its pastors and must keep the Greek rite as far as it can. Asks that the subjects be ordered back and that Mejer be punished.",
+   "limit": "A request to the court by one party. The work ends with the petition, not with a ruling."
+  }
+ ]
+}

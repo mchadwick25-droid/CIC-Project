@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/the-nisibene-hymns",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Ephraim the Syrian, the Nisibene Hymns (selection)",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--the-nisibene-hymns"
+ ],
+ "work_lines": [
+  13699,
+  17504
+ ],
+ "in_brief": "Syriac hymns that the editor gives to Ephraim: first on Nisibis under siege and its bishops, then contests in which Death and Satan speak. The editor counts 46 of an original 77 here, one of them lost, and dates the Nisibis hymns from 350 to about 363.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor presents these hymns as Ephraim's. In them the singer calls himself a sinner who strove to be the disciple of three bishops.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 12841,
+     "words": "compositions offered in"
+    },
+    {
+     "line": 14911,
+     "words": "And I the sinner who have striven to"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor places hymns I-XXI in 350, the year of the third siege, and the thirteen years after it, with XVII-XXI falling between 361 and 363.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 12896,
+     "words": "confidently be assigned to the year of the third siege"
+    },
+    {
+     "line": 12906,
+     "words": "The Hymns therefore which celebrate"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The editor reports that Bickell dates hymns IV-XII to 359, XIII-XVI to 358-359 and XVII-XXI to 363, narrower than the editor's own ranges.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12914,
+     "words": "Bickell assigns IV.–XII. to the months"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The editor thinks hymns XXXV-XLII apparently belong to Ephraim's later years at Edessa, under Valens. He calls them \"not included here\", yet this volume prints them, so his hymn numbers may be a slip.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12892,
+     "words": "first division.  Hymns XXXV.–XLII. (not included here)"
+    },
+    {
+     "line": 12883,
+     "words": "the second division, two series—one of 8 hymns"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first hymn is a prayer in the city's voice while waters and weapons press on its walls; it speaks of a third peril.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13746,
+     "words": "Lo! all the billows trouble me; and Thou"
+    },
+    {
+     "line": 13839,
+     "words": "didst rise on the third day, give us not over"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The third hymn addresses Nisibis directly and says these things were written and spoken for its sake.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14006,
+     "words": "O Nisibis, hear these things, for, for thy sake"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are stanzaic hymns with a sung response; many of the later ones are contests or monologues in which Death and Satan speak.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13733,
+     "words": "Stretch forth Thy bow against the flood"
+    },
+    {
+     "line": 12883,
+     "words": "the second division, two series—one of 8 hymns"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The hymns read the city's sufferings as God's chastisement for its people's sins, which God does not wish to inflict.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14032,
+     "words": "We know that the Blessed wills not the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor says hymns XIII-XXI treat of four bishops of Nisibis under whom Ephraim lived: Jacob, Babu, Valgesh and Abraham.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12901,
+     "words": "the rest (XIII.–XXI.) treat of the four successive"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The editor says these hymns are translated from Syriac texts in manuscripts brought to the British Museum from a monastery in Egypt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10445,
+     "words": "and are translated from Syriac texts"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The editor counts 46 of an original 77 hymns here, including lost hymn VIII, from Bickell's 1866 text. The preface credits I-XXI to J. T. S. Stopford; the title page names him for all.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10455,
+     "words": "I have placed the Nisibene series first, including forty-six"
+    },
+    {
+     "line": 10459,
+     "words": "The translation of these is the work of the Rev. Joseph T."
+    },
+    {
+     "line": 14450,
+     "words": "[Hymn VIII. is wanting, as also the earlier"
+    },
+    {
+     "line": 13705,
+     "words": "Translated By"
+    },
+    {
+     "line": 12867,
+     "words": "the text as first printed by Dr. Bickell"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The series is incomplete: hymn VIII and part of IX are missing, XXII-XXV are wanting, and only a fragment of XXVI remains.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14450,
+     "words": "[Hymn VIII. is wanting, as also the earlier"
+    },
+    {
+     "line": 15628,
+     "words": "[XXII.–XXV. (wanting); XXVI."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor notes that the dashes printed in some hymns are an attempt to show the Syriac verse form; the English is not the metre itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14489,
+     "words": "An attempt is here made to represent by means of dashes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Hymn LXVII is harshly anti-Jewish. Its Death says the People crucified Jesus and calls them hateful and defiled. This needs care before it is repeated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17399,
+     "words": "It was not Death indeed that"
+    },
+    {
+     "line": 17427,
+     "words": "the heralds of their doings"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The editor says he revised the translations of the hymns in this volume and rewrote parts of them, chiefly to bring three translators' work closer to one style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10482,
+     "words": "I have carefully revised and in parts rewritten"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's dating section, lines 12890-12969: no place is stated for where hymns I-XXI were composed beyond their concern with Nisibis"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The besieged city prays",
+   "ref": "Hymn I, stanzas 1-11",
+   "lines": [
+    13724,
+    13842
+   ],
+   "anchor": {
+    "line": 13746,
+    "words": "Lo! all the billows trouble me; and Thou"
+   },
+   "speaker": "The city of Nisibis, speaking in the hymn",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "A prayer that compares the walled city to Noah's ark and asks God for deliverance in its third danger.",
+   "limit": "A poem with a sung refrain, voiced in a crisis; the city's voice is a figure, not a report of events."
+  },
+  {
+   "id": "p2",
+   "label": "Why the afflictions came",
+   "ref": "Hymn III, stanzas 8-12",
+   "lines": [
+    14032,
+    14065
+   ],
+   "anchor": {
+    "line": 14038,
+    "words": "The Earth, the vine, and the olive, are in need"
+   },
+   "speaker": "Ephraim, addressing Nisibis",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Suffering comes from the people's offences; God strikes unwillingly, to correct, and the past sieges should be read as warning books.",
+   "limit": "One poet's reading of his own city's sieges; it is not a general account of all suffering."
+  },
+  {
+   "id": "p3",
+   "label": "The first bishop as the city's wall",
+   "ref": "Hymn XIII (Mar Jacob and his companions)",
+   "lines": [
+    14690,
+    14788
+   ],
+   "anchor": {
+    "line": 14782,
+    "words": "her bosom her vinedresser, that she should be delivered through her"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Three bishops are praised in turn; the first, buried within Nisibis, is called fruit that preserved the city and a wall around it.",
+   "limit": "Praise in verse from a disciple of these bishops; it shows devotion to a buried bishop, not a rite of prayer at his grave."
+  },
+  {
+   "id": "p4",
+   "label": "Counsel to the new bishop and prayer for the city",
+   "ref": "Hymn XXI, stanzas 8-23",
+   "lines": [
+    15510,
+    15626
+   ],
+   "anchor": {
+    "line": 15510,
+    "words": "Let evil customs be cut off: let"
+   },
+   "speaker": "Ephraim, addressing Abraham",
+   "questions": [
+    "C12.S5",
+    "C9.S3",
+    "C6.S8"
+   ],
+   "establishes": "He asks that the church hold no wealth, that the dead be buried without heathen lament, and that priests and kings each do their work.",
+   "limit": "Hopes and rebukes at one bishop's accession; they show what was criticised, not how widespread it was."
+  },
+  {
+   "id": "p5",
+   "label": "Death's boast and Christ's answer",
+   "ref": "Hymn XXXVI, stanzas 1-11",
+   "lines": [
+    15813,
+    15894
+   ],
+   "anchor": {
+    "line": 15814,
+    "words": "Our Lord subdued His might and"
+   },
+   "speaker": "The poet in stanzas 1 and 11; Death as a character in stanzas 2-10",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ's wounds answer Adam's act. Death boasts that none escapes him but Enoch and Elijah, and asks for a pledge of resurrection; Christ's voice then bursts the graves.",
+   "limit": "A dramatic poem: Death's lines are a character's speech, overturned in stanza 11."
+  },
+  {
+   "id": "p6",
+   "label": "The Evil One on habit, sloth and anger",
+   "ref": "Hymn XLI, stanzas 1-8",
+   "lines": [
+    16362,
+    16418
+   ],
+   "anchor": {
+    "line": 16391,
+    "words": "As with a chain I have bound men with"
+   },
+   "speaker": "The Evil One, as a character",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The poet has Satan tell how he binds people by sloth, by childhood faults left unrooted and by slowly formed habit. He adds that people curse him while their own anger grinds them daily.",
+   "limit": "A character's speech in a hymn; it teaches moral vigilance and is not a report of experiences."
+  },
+  {
+   "id": "p7",
+   "label": "Death concedes the resurrection",
+   "ref": "Hymn LXVIII",
+   "lines": [
+    17439,
+    17503
+   ],
+   "anchor": {
+    "line": 17488,
+    "words": "mortals, and I will console you: I have afflicted you and I"
+   },
+   "speaker": "Man and Death in dialogue",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Man and Death argue over the just; at the end Death confesses that the dead will have life and hears the coming trumpet.",
+   "limit": "A sung dialogue; the speakers are personifications."
+  },
+  {
+   "id": "p8",
+   "label": "Death accuses the People",
+   "ref": "Hymn LXVII",
+   "lines": [
+    17394,
+    17435
+   ],
+   "anchor": {
+    "line": 17399,
+    "words": "It was not Death indeed that"
+   },
+   "speaker": "Death as a character; the poet closes",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Death argues that he is less hateful than the People, whom he blames for crucifying Jesus and killing the just, and speaks of them with contempt.",
+   "limit": "A character's speech in a hymn. It shows hostile Christian teaching about Jews, not how Jews lived or acted."
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "schema_version": 1,
+ "work_key": "patrologia-orientalis-tomus16-synaxaire-arabe-jaco/le-synaxaire-arabe-jacobite-r-daction-copte-iv-les-mois-de-b",
+ "file": "patrologia-orientalis-tomus16_synaxaire-arabe-jacobite-barmahat-bachons-synaxaire-armenien-tre-fra_graffin-nau1922.txt",
+ "title": "Coptic calendar of saints in Arabic, months of Barmahat, Barmoudah and Bachons (French translation)",
+ "row_ids": [
+  "patrologia-orientalis-tomus16_synaxaire-arabe-jacobite-barmahat-bachons-synaxaire-armenien-tre-fra_graffin-nau1922--synaxaire-arabe-jacobite-barmahat-barmoudah-bachons-french"
+ ],
+ "work_lines": [
+  10401,
+  21244
+ ],
+ "in_brief": "A day-by-day church calendar of saints for three Coptic months, compiled in Arabic and read here in Basset's French translation, printed in 1922. It remembers Mark, Athanasius, later patriarchs of Alexandria, ascetics and martyrs. It is later church memory, not eyewitness record.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a church calendar of commemorations, set out day by day through three Coptic months, each entry usually closing with a request for the saint's prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10407,
+     "words": "LES MOIS DE BARMAHAT, BARMOUDAH ET BACHONS"
+    },
+    {
+     "line": 10477,
+     "words": "PREMiER .jouR"
+    },
+    {
+     "line": 10478,
+     "words": "A pareil jour mourut le saint pere"
+    },
+    {
+     "line": 21190,
+     "words": "Que la benediction de sa priere"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In manuscript A, the opening note calls this second volume of the Synaxarium a copy of what Michael, bishop of Atrib and Malig, and other fathers composed. Manuscript B words its opening differently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10469,
+     "words": "qu'a redige notre pere"
+    },
+    {
+     "line": 10470,
+     "words": "ainsi que d'autres peres"
+    },
+    {
+     "line": 10480,
+     "words": "Cette doxologie est remplacee par la suivanle dans B"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It commemorates Patriarch Gabriel ibn Toraik, whom the editor dates to 1131-1146, so this form of the calendar is no earlier than that.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15496,
+     "words": "palriarche de la villed'Alexandrie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "It speaks from the Egyptian church of the patriarchs of Alexandria, and treats the Melkites as holding a rival patriarchate and a contested view of Christ.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12498,
+     "words": "sur les Melchites un patriarche"
+    },
+    {
+     "line": 12499,
+     "words": "la mention de Tunite"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The calendar was written in Arabic. What the held file preserves readably is Basset's French translation; the Arabic columns are scanned as unusable characters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10408,
+     "words": "TEXTE ARABE PUBLIE, TRADUIT ET ANNOTE"
+    },
+    {
+     "line": 6,
+     "words": "Arabic and Armenian originals are not usable from this OCR"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Rene Basset edited and translated it; this part is in Patrologia Orientalis 16, printed in Paris in 1922.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10410,
+     "words": "PAR RENE BASSET"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1922"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editor works from two Paris manuscripts, labelled A and B, and also compares earlier printed catalogues and calendars.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10421,
+     "words": "Manuscrits :"
+    },
+    {
+     "line": 10423,
+     "words": "Fonds arabe 256"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The manuscripts differ: for one patriarch's life the editor notes that manuscript B ends with a different and much shorter text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12900,
+     "words": "A partir de ce passage, B donne pour termiuer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The calendar tells saints' lives with visions and miracles long after many events. Read its account of early centuries as church memory, not as proof.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18400,
+     "words": "le patriarclie dWntioche"
+    },
+    {
+     "line": 18401,
+     "words": "Le Seigneur envoya son ange qui les"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The French scan is rough, with many misread letters and interleaved unreadable Arabic. Check names and numbers against a printed copy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15508,
+     "words": "Lorsqu^ilmonta au desert"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "Its entries remember Mark as Alexandria's first patriarch, Athanasius and later patriarchs, along with ascetics such as Sarah and martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17581,
+     "words": "En ce jour mourut le grand saintMarc"
+    },
+    {
+     "line": 18319,
+     "words": "En ce jour mourut notre pere le patriarche Athanase"
+    },
+    {
+     "line": 12354,
+     "words": "En ce jour mourut la sainte et vertueuse athlete"
+    },
+    {
+     "line": 18443,
+     "words": "mourut martyr saint Jean"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening note, lines 10465-10471, and the closing colophon, lines 21159-21244"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the title page and opening note, lines 10401-10475"
+  },
+  {
+   "field": "place",
+   "looked_in": "the opening note, lines 10465-10471"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "the manuscript list and opening note, lines 10421-10471"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Athanasius remembered: exile, flight and return",
+   "ref": "7 Bachons, Athanasius",
+   "lines": [
+    18317,
+    18415
+   ],
+   "anchor": {
+    "line": 18319,
+    "words": "En ce jour mourut notre pere le patriarche Athanase"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The calendar tells of Athanasius's childhood, his exile under an Arian emperor, the intruder George, prison, an angel's rescue, flight from Julian and return.",
+   "limit": "A much later church memory with legendary features. It is not evidence for the fourth-century events."
+  },
+  {
+   "id": "p2",
+   "label": "A patriarch and his church under persecution in Egypt",
+   "ref": "16 Barmahat, Patriarch Khayil (743-767)",
+   "lines": [
+    12446,
+    12600
+   ],
+   "anchor": {
+    "line": 12448,
+    "words": "En ce jour mourut notre pere, le saint patriarche"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "It says many Christians fled Egypt and twenty-four thousand left the faith; it reports union talks with the Melkites, imprisonment and release through an Ethiopian king's invasion.",
+   "limit": "Later memory with miracles and round numbers. The dates in brackets are the editor's."
+  },
+  {
+   "id": "p3",
+   "label": "A governor demands the church's wealth",
+   "ref": "20 Barmahat, Patriarch Khayil (881-899)",
+   "lines": [
+    12816,
+    12951
+   ],
+   "anchor": {
+    "line": 12898,
+    "words": "vingt mille dinars"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "A deposed bishop accuses the patriarch of hoarding; the governor jails him; he raises money from bishops, faithful, monks and Alexandrians, until the emir dies and his son cancels the debt.",
+   "limit": "One church's memory of one crisis. It includes a monk's prophecy, and manuscript B ends the life differently."
+  },
+  {
+   "id": "p4",
+   "label": "Patriarch Gabriel's rules and a eucharist formula",
+   "ref": "10 Barmoudah, Gabriel ibn Toraik (1131-1146)",
+   "lines": [
+    15468,
+    15560
+   ],
+   "anchor": {
+    "line": 15512,
+    "words": "Notre coutumc n'est pas de prononcer cette parole"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C7.S2",
+    "C6.S1"
+   ],
+   "establishes": "Leaders of the faithful choose Gabriel, and a holy Syrian elder names him; his added confession at the eucharist is disputed, then accepted; he makes rules, and believers pay a sultan's demand.",
+   "limit": "A commemoration praising one patriarch. It shows how the church wished to remember him."
+  },
+  {
+   "id": "p5",
+   "label": "Mark the first patriarch of Alexandria",
+   "ref": "30 Barmoudah, Saint Mark",
+   "lines": [
+    17579,
+    17735
+   ],
+   "anchor": {
+    "line": 17581,
+    "words": "En ce jour mourut le grand saintMarc"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The calendar tells of Mark's travels, his healing and baptising a cobbler, ordaining him bishop, and his death after being dragged through Alexandria.",
+   "limit": "The Egyptian church's origin story as told many centuries later. It is not a first-century record."
+  },
+  {
+   "id": "p6",
+   "label": "Sarah, a nun who fought for chastity",
+   "ref": "15 Barmahat, Sarah of Upper Egypt",
+   "lines": [
+    12354,
+    12441
+   ],
+   "anchor": {
+    "line": 12354,
+    "words": "En ce jour mourut la sainte et vertueuse athlete"
+   },
+   "speaker": "The calendar, quoting sayings ascribed to Sarah",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Sarah enters a virgins' convent, struggles for thirteen years, refuses Satan's praise, and gives sayings about death, chastity and humility; she dies at eighty.",
+   "limit": "Sayings handed down through monastic stories, not writing by her own hand."
+  },
+  {
+   "id": "p7",
+   "label": "Mary the Egyptian's return to God",
+   "ref": "6 Barmoudah, Mary the Egyptian",
+   "lines": [
+    14924,
+    15102
+   ],
+   "anchor": {
+    "line": 14926,
+    "words": "mourut la sainte errante, Marie"
+   },
+   "speaker": "The calendar's compiler, reporting words of Mary, Zosimus and a voice",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Born to Christians, Mary lives in sexual sin, is barred from entering the holy door, prays before the Virgin's image, lives long in the desert and receives communion.",
+   "limit": "A saint's legend of repentance. Her speeches are part of the story."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"file":"booth-catherine_aggressive-christianity_boston1883.txt","sha256":"44f41e2e3cbf4e5b2f164aa81d6ce1a7fd71817160f8193df3e4bf3f9fafd5b8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":56712,"covered":0.961,"families":{"sermon":{"n":10,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":5587,"ok":true}},"contents_lines":[[354,386]]},"sections":[
+["introduction",1,"INTRODUCTION\".",107,348,1821,1,"5eb02886e0b8"],
+["contents",1,"CONTENTS.",351,387,63,1,"4b35674fcc86"],
+["sermon1",1,"SERMON I. / AGGRESSIVE CHRISTIANITY.",390,1038,5441,0,"5daffc2c9fc3"],
+["sermon2",1,"SERMON II. / A PURE GOSPEL.",1041,1696,5727,0,"8bed8cdd5642"],
+["sermon3",1,"SERMON III. / ADAPTATION OF MEASURES.",1699,2358,5594,0,"2bc95472f62a"],
+["sermon4",1,"SERMON IV. / ASSURANCE OF SALVATION.",2361,3019,5646,0,"ecd8eb854387"],
+["sermon5",1,"SERMON V. / HOW CHRIST TRANSCENDS THE LAW.",3022,3655,5587,0,"1995a9ed4a3c"],
+["sermon6",1,"SERMON VI. / THE FRUITS OF UNION WITH CHRIST.",3658,4229,5101,0,"379736b17e72"],
+["sermon7",1,"SERMON VII. / WITNESSING FOE CHRIST.",4232,5067,7274,0,"ac1a0162bdc6"],
+["sermon8",1,"SERMON VIII. / FILLED WITH THE SPIEIT.",5070,5624,4771,0,"5d1cdbb361ed"],
+["sermon9",1,"SERMON IX. / THE WOELD'S NEED.",5627,6167,4501,0,"2b6185f44288"],
+["sermon10",1,"SERMON X. / THE HOLY GHOST.",6170,6737,4836,0,"02c75ed2f9d5"]
+]}

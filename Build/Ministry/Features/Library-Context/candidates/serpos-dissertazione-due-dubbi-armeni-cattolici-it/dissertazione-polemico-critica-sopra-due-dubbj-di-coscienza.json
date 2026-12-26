@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "serpos-dissertazione-due-dubbi-armeni-cattolici-it/dissertazione-polemico-critica-sopra-due-dubbj-di-coscienza",
+ "file": "serpos_dissertazione-due-dubbi-armeni-cattolici-ita_1783.txt",
+ "title": "Serpos's dissertation on two questions of conscience for Catholic Armenians under Ottoman rule (1783)",
+ "row_ids": [
+  "serpos_dissertazione-due-dubbi-armeni-cattolici-ita_1783--dissertazione-polemico-critica-sopra-due-dubbj-di-coscienza"
+ ],
+ "work_lines": [
+  74,
+  10972
+ ],
+ "in_brief": "A 1783 Italian plea to Rome by an Armenian Catholic layman, Giovanni de Serpos. He argues that Catholic Armenians may sometimes attend and give alms at the national churches commonly called schismatic, and may keep the national calendar for six feasts. He writes as advocate for one side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Marchese Giovanni de Serpos, an Armenian who speaks of the Armenians as his own nation. The scan garbles his surname on the title page and dedication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "DAI, MARCHESE GIOVANNI DE SEUPOS"
+    },
+    {
+     "line": 79,
+     "words": "Giovanni de Sekpos"
+    },
+    {
+     "line": 84,
+     "words": "infelice mia Ha^Jone"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "He calls himself a layman, busy with affairs and unversed in theology. Friends supplied doctrine, criticism and national history, and he drew on letters, his own observation and missionaries from the East.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "col mio carattere di uom secolare"
+    },
+    {
+     "line": 205,
+     "words": "plemento de' miei personali discapiti"
+    },
+    {
+     "line": 212,
+     "words": "versatissimi nella Storia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page dates it 1783, and the censors' licence to print is dated October 1783.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "MD C CLX XXIII"
+    },
+    {
+     "line": 317,
+     "words": "Dat. li p. Ottobre 1783"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to the cardinals of the Congregation of Propaganda Fide, and through them laid before Pope Pius VI.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "SACIL4 CONGREGAZIONE"
+    },
+    {
+     "line": 10962,
+     "words": "per mezzo della S. Congregazione di"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says discord over conscience has burned for years among his people, costing goods, liberty and sometimes life. Propaganda allowed him to report, then urged him to do it quickly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "no in un funesto incendio"
+    },
+    {
+     "line": 181,
+     "words": "non solo mi permise di poter far ciò"
+    },
+    {
+     "line": 183,
+     "words": "mi comandò , e mi sollecitò"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A polemical and critical dissertation in numbered sections on two disputed questions; Serpos calls himself plaintiff and advocate of the cause.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "POLEMICO-CRITICA"
+    },
+    {
+     "line": 253,
+     "words": "di cui mi presento al Vostro"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Two questions: may Catholic Armenians sometimes attend and give alms at the national churches, to escape harassment; and may they keep the national calendar for certain feasts, six in number?",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "permettersi à suddetti Armeni"
+    },
+    {
+     "line": 417,
+     "words": "se à medesimi possa permettersi di conformarsi"
+    },
+    {
+     "line": 8058,
+     "words": "sono queste sei precisamente"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He argues one side. He holds Catholic Armenians the Sultan's most faithful subjects, and blames some missionaries' rigour and innovations for their troubles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "quando anT^ eglino"
+    },
+    {
+     "line": 10814,
+     "words": "essendo troppo notorie le loro eccessive rigidezze"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is written in Italian, quoting canonists, theologians and Scripture at length in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: ita"
+    },
+    {
+     "line": 467,
+     "words": "La comunicazione in Divinis cogli Eretici e cogli Scismatici é proibita"
+    },
+    {
+     "line": 474,
+     "words": "Si quis venie ad vos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Printed in Venice by Carlo Palese with official permission; the held text is an uncorrected scan, so names and figures need care.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "ISELLA STAMPT.RIA DI CARLO PALESE"
+    },
+    {
+     "line": 312,
+     "words": "concediamo licenza a Carlo Palese"
+    },
+    {
+     "line": 8,
+     "words": "no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He says a historical compendium of the Armenian nation will soon follow as a kind of appendix. A Compendio storico by him, dated 1786, is also held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "a cui aggiungerò fra non molto"
+    },
+    {
+     "line": 1,
+     "words": "Compendio storico di memorie cronologiche",
+     "file": "serpos_compendio-storico-nazione-armena-t1-ita_1786.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Closing in words adapted from Bossuet, he promises to obey if the Apostolic See orders silence for now, and professes loyalty to Pius VI. The scan is damaged at this point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10943,
+     "words": "Si Seder Apostolica"
+    },
+    {
+     "line": 10944,
+     "words": "silere interim ed inerir, polliceor pariturum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "He argues that most Armenians called schismatics are not strictly so, through ignorance rather than stubbornness. He offers this only as opinion, subject to the Holy See's judgement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7743,
+     "words": "sommo grado quasi in tutti gli Armeni"
+    },
+    {
+     "line": 7747,
+     "words": "to in via puramente opinativa"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "how Rome answered the two questions: dedicatory letter, lines 82-300, and conclusions, lines 7769-8014 and 10690-10972"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Serpos took up the cause",
+   "ref": "Dedicatory letter",
+   "lines": [
+    82,
+    300
+   ],
+   "anchor": {
+    "line": 83,
+    "words": "no in un funesto incendio"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Discord over conscience, the losses it brought, Ottoman suspicion of Catholic Armenians, Propaganda's permission, and the helpers behind the work.",
+   "limit": "Serpos's own account of his motives and merit; pages are scanned with many errors."
+  },
+  {
+   "id": "p2",
+   "label": "The two questions put to Rome",
+   "ref": "Opening of the dissertation",
+   "lines": [
+    368,
+    462
+   ],
+   "anchor": {
+    "line": 374,
+    "words": "queste verità notorie"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C12.S6",
+    "C6.S4"
+   ],
+   "establishes": "Catholic Armenians, he says, may not have their own Catholic churches, must obey the national Patriarch, and with Rome's consent receive baptism, marriage and burial from national clergy. Two questions follow.",
+   "limit": "The situation as Serpos states it to support his answer."
+  },
+  {
+   "id": "p3",
+   "label": "The patriarchs' motives: state power and fear",
+   "ref": "§. VIII",
+   "lines": [
+    1448,
+    1675
+   ],
+   "anchor": {
+    "line": 1461,
+    "words": "Costantinopoli è non solo costituito"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The Porte makes the Patriarch answerable for all Armenians, with power to jail them and, with its assent, banish them. One patriarch, Golot, refused a yearly payment offered in place of church attendance.",
+   "limit": "A Catholic's reading of the patriarchs' motives. For the refused offer he cites a letter of the Vicar Apostolic Bona."
+  },
+  {
+   "id": "p4",
+   "label": "Rivalry, missionaries and alms",
+   "ref": "§§. IX-X",
+   "lines": [
+    1684,
+    2194
+   ],
+   "anchor": {
+    "line": 1728,
+    "words": "per ispirito di carit'u di scusar"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C10.S6",
+    "C6.S4"
+   ],
+   "establishes": "Some missionaries taught loathing of national priests and their sacraments; Serpos says patriarchs insist on church alms to keep their revenue, citing the yearly state taxes.",
+   "limit": "Hostile to the patriarchs and also sharply critical of missionaries; motives are his judgment."
+  },
+  {
+   "id": "p5",
+   "label": "Conclusion on the first question",
+   "ref": "§. XX",
+   "lines": [
+    7769,
+    8014
+   ],
+   "anchor": {
+    "line": 7771,
+    "words": "Concludiamo pertanto, e mettiamo"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "His grounds: the ban on sharing worship is church law, morally impossible for these Armenians to keep, and eased by the Constance decree. Some sharing remains sinful, but theirs, he argues, is not.",
+   "limit": "A lay advocate's legal argument with friends' theological help; not a ruling by Rome."
+  },
+  {
+   "id": "p6",
+   "label": "The six feasts and the Armenian calendar",
+   "ref": "§. XXI",
+   "lines": [
+    8017,
+    8188
+   ],
+   "anchor": {
+    "line": 8055,
+    "words": "Quali sono adunque in prima le Feste"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Names the six disputed feasts and their Armenian dates, with Christmas and Epiphany together on 6 January, and begins describing the calendar's order.",
+   "limit": "Serpos's description, made to defend the practice; later sections carry the historical argument."
+  },
+  {
+   "id": "p7",
+   "label": "Conclusion and plea for the old calendar",
+   "ref": "§. XXIV",
+   "lines": [
+    10690,
+    10806
+   ],
+   "anchor": {
+    "line": 10698,
+    "words": "celebrazione delle da Noi divisare sei Feste"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He argues no natural, divine or church law forbids the old calendar, cites an earlier allowance for Armenians at Livorno, and asks the same for the East.",
+   "limit": "His petition; the legal and historical claims are his to prove."
+  },
+  {
+   "id": "p8",
+   "label": "Defence of criticising missionaries and speaking gently of the national clergy",
+   "ref": "§. XXIV",
+   "lines": [
+    10807,
+    10972
+   ],
+   "anchor": {
+    "line": 10878,
+    "words": "che io abbia parlato con della modera"
+   },
+   "speaker": "Serpos",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He defends his criticism of missionaries' harshness and his mildness towards Armenians called schismatics, who, he says, call Roman Catholics elder brothers and Peter's see most holy. He finds their errors more verbal than malicious.",
+   "limit": "His own claim about the other side's attitude, offered to Rome; he still calls their positions errors."
+  }
+ ]
+}

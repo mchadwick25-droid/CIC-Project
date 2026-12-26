@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "po08-john-rufus-plerophories-and-others-fra-1912/severus-of-antioch-cathedral-homilies-lviii-lxix-syriac-vers",
+ "file": "po08_john-rufus-plerophories-and-others-fra_1912.txt",
+ "title": "Severus of Antioch, Cathedral Homilies 58 to 69",
+ "row_ids": [
+  "po08_john-rufus-plerophories-and-others-fra_1912--severus-cathedral-homilies-58-69"
+ ],
+ "work_lines": [
+  17399,
+  28877
+ ],
+ "in_brief": "Twelve sermons by Severus of Antioch, preached in 513 to 515 by the editor's reckoning, known here through a Syriac translation and a French one. They argue for one incarnate nature of Christ against two-natures teaching, and also deal with repentance, giving, fasting and feasts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor presents these as twelve cathedral homilies, numbers 58 to 69, by Severus of Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17430,
+     "words": "Nous continuons l'édition des"
+    },
+    {
+     "line": 17436,
+     "words": "douze homélies suivantes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "They are printed from a Syriac translation by Jacob of Edessa, with a French translation facing it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17431,
+     "words": "la traduction syriaque de Jacques d'Édesse"
+    },
+    {
+     "line": 17435,
+     "words": "nous éditons et traduisons en francais"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Brière takes the Syriac from two manuscripts, in the British Museum and the Vatican, mostly following the London one and noting the Roman copy's variants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17440,
+     "words": "Nous donnons le texte syriaque d'apres les deux manuscrits"
+    },
+    {
+     "line": 17442,
+     "words": "suivons ordinairement le manuscrit de Londres"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Brière's 1912 French aims to be literal and adds some words in brackets for clarity. He calls all twelve previously unpublished, with only number 67 already translated into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17473,
+     "words": "tion littérale. Comme le sujet"
+    },
+    {
+     "line": 17437,
+     "words": "sont toutes inédites"
+    },
+    {
+     "line": 17471,
+     "words": "nous avons ajouté certains mots entre"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Brière's notes place numbers 58 to 60 in Severus's second year as bishop (November 513-514) and 61 to 69 in his third (from November 514).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17543,
+     "words": "ont été prononcées durant la seconde année"
+    },
+    {
+     "line": 20100,
+     "words": "marque le début de la troisiéme année"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Numbers 58 to 60 were preached at Cyrrhus during a visit; the third was added because the local Christians pressed him to stay and teach again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19453,
+     "words": "QUAND LES CHRÉTIENS DE CYR LUI DEMANDERENT"
+    },
+    {
+     "line": 19513,
+     "words": "nous ne sommes venu dans votre ville que pour la visite"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Headings tie the later ones to particular days or events: a return from visiting monasteries, the Nativity, Epiphany, the start of Lent and the closing of the baptistery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20071,
+     "words": "SUR SON RETOUR QUI SUIVIT LA VISITE"
+    },
+    {
+     "line": 22036,
+     "words": "SUR LA NATIVITÉ OU L'ÉPIPHANIE"
+    },
+    {
+     "line": 24880,
+     "words": "SUR L'ÉPIPHANIE"
+    },
+    {
+     "line": 27118,
+     "words": "SUR LE DEVOIR DU JEUNE"
+    },
+    {
+     "line": 28422,
+     "words": "SUR LA PRÉPARATION A L'ENTRÉE AU BAPTISTERE"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He preaches to congregations: as a visitor at Cyrrhus, and to his own people, including at Antioch, where number 62's objects were shown.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19513,
+     "words": "nous ne sommes venu dans votre ville"
+    },
+    {
+     "line": 21009,
+     "words": "DE DIEU D'ANTIOCHE"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The collection holds preaching of several kinds: doctrine, a call to repent amid a calamity, feasts, praise of saints and of Mary, fasting and baptismal preparation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28830,
+     "words": "Sur les verres envoyés de Palestine"
+    },
+    {
+     "line": 28838,
+     "words": "Homélie LXV. — Sur saint Basile"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Severus preaches one Christ, one incarnate nature of the Word, and rejects both Eutyches' teaching and the division into two natures after the union, which he ties to Nestorius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18555,
+     "words": "l'imagination manichéenne et athée d'Eutychés"
+    },
+    {
+     "line": 18561,
+     "words": "la seule nature incarnée du Verbe"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Number 59 is headed against the blasphemies of Theodoret, and number 64 repeats it, adapted for the commemoration of the children killed by Herod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18508,
+     "words": "DE THÉODORET"
+    },
+    {
+     "line": 23692,
+     "words": "COMME LES FIDELES AVAIENT DEMANDÉ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "What opponents hold is given here by Severus in order to refute it; read these sermons for his view of the two-natures side, not for that side's own case.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19650,
+     "words": "en confessant d'abord un seu!"
+    },
+    {
+     "line": 19680,
+     "words": "Cependant ceux-ci, comme"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In this scanned file the facing Syriac is garbled, so only Brière's French, itself a translation of a translation, can be read.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17431,
+     "words": "la traduction syriaque de Jacques d'Édesse"
+    },
+    {
+     "line": 17680,
+     "words": "μμ.» y-le οι o9. Los Jas [05 ooo"
+    },
+    {
+     "line": 6,
+     "words": "the facing Syriac text was NOT recovered"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the language Severus preached in: Brière's foreword, lines 17427-17500"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One Christ from two, and Mary as Mother of God",
+   "ref": "Hom. 58",
+   "lines": [
+    17693,
+    17896
+   ],
+   "anchor": {
+    "line": 17693,
+    "words": "Disons donc quel est le fondement"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "A sustained statement of who Christ is: eternal Son, truly made flesh, one nature and person from two, so that Mary is rightly called Mother of God.",
+   "limit": "One side of a live dispute, preached to the church at Cyrrhus."
+  },
+  {
+   "id": "p2",
+   "label": "A calamity, the possessed, and a call to repent",
+   "ref": "Hom. 62",
+   "lines": [
+    21141,
+    21525
+   ],
+   "anchor": {
+    "line": 21141,
+    "words": "lorsque j'appris autrefois la calamité"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C13.S2",
+    "C3.S1"
+   ],
+   "establishes": "He reports letters from Palestine about possessed people vomiting coals and glass, has shown the congregation what was sent, and takes it as proof of the endless fire to come and a call to repent.",
+   "limit": "The account rests on letters and objects sent to him; it is a preacher's use of them."
+  },
+  {
+   "id": "p3",
+   "label": "What parents teach their children",
+   "ref": "Hom. 62",
+   "lines": [
+    21527,
+    21608
+   ],
+   "anchor": {
+    "line": 21533,
+    "words": "Qui parle, en effet, jamais à son propre fils"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Speaking as 'we', he faults parents who take pains to teach children writing and sharp trading but do not speak to them of the resurrection, the kingdom or a commandment of Scripture.",
+   "limit": "A rebuke in a sermon; it shows what he wished for, and his complaint about practice, not how all families lived."
+  },
+  {
+   "id": "p4",
+   "label": "Alms in the crisis, and lenders to the church",
+   "ref": "Hom. 62",
+   "lines": [
+    21896,
+    22008
+   ],
+   "anchor": {
+    "line": 21945,
+    "words": "Donnons aux pauvres"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C10.S2",
+    "C10.S5"
+   ],
+   "establishes": "He asks for alms from surplus clothes and jewels for the hungry and a debt-laden church. He rebukes some who take heavy interest through the church, then asks their pardon, fearing they will stop lending.",
+   "limit": "One bishop's appeal in one emergency."
+  },
+  {
+   "id": "p5",
+   "label": "Monks as a pattern for people in the world",
+   "ref": "Hom. 61",
+   "lines": [
+    20846,
+    20915
+   ],
+   "anchor": {
+    "line": 20846,
+    "words": "Ceux qui professent l'état monastique"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He gives ordinary believers their own version of monastic disciplines: do no harm, share, sing in church, shun slander and the theatre.",
+   "limit": "His advice for reaching the kingdom in this setting, not a full account of how he taught salvation."
+  },
+  {
+   "id": "p6",
+   "label": "Virgins, the married, and building Mary's church",
+   "ref": "Hom. 67",
+   "lines": [
+    26958,
+    27109
+   ],
+   "anchor": {
+    "line": 26964,
+    "words": "Comment ne s'estimeraient-elles pas grandement les vierges"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C8.S5",
+    "C10.S6"
+   ],
+   "establishes": "He honours virgins, bids wives live their marriage chastely with regret for virginity, and asks all, the poor too, to give toward enlarging the house of prayer.",
+   "limit": "A feast sermon; the fundraising concerns one building."
+  },
+  {
+   "id": "p7",
+   "label": "Why fast? Answers to objections",
+   "ref": "Hom. 68",
+   "lines": [
+    28058,
+    28357
+   ],
+   "anchor": {
+    "line": 28099,
+    "words": "parvenus à une 51 grande perfection"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He answers hearers who say fasting is for apostles, not sinners: its aim is to restrain the flesh, and God asks nothing impossible.",
+   "limit": "The objections are voiced by the preacher himself, in the words he gives to hearers."
+  },
+  {
+   "id": "p8",
+   "label": "Lent, the baptistery and Sunday",
+   "ref": "Hom. 69",
+   "lines": [
+    28422,
+    28549
+   ],
+   "anchor": {
+    "line": 28436,
+    "words": "nous voulons encore vous"
+   },
+   "speaker": "Severus of Antioch",
+   "questions": [
+    "C7.S6",
+    "C7.S2"
+   ],
+   "establishes": "As the baptistery is closed, he explains the forty days of cleansing before Easter and speaks of each Sunday as remembering the resurrection with the same sacrifice.",
+   "limit": "The practice as this bishop explains it; the French renders a Syriac version."
+  }
+ ]
+}

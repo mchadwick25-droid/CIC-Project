@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "voetius-catechisatie-heidelbergschen-catechismus-v/voetius-catechisatie-over-den-heidelbergschen-catechismus-v1",
+ "file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt",
+ "title": "Voetius's Catechising on the Heidelberg Catechism, volume 1 (questions 1-68)",
+ "row_ids": [
+  "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891--voetius-catechisatie-over-den-heidelbergschen-catechismus-v1"
+ ],
+ "work_lines": [
+  794,
+  32877
+ ],
+ "in_brief": "Dutch question-and-answer lessons on the first 68 questions of the Heidelberg Catechism, drawn from Gisbertus Voetius's teaching, written down by Cornelis Poudroyen and checked by Voetius. Kuyper reissued them in 1891 with his own introduction. They argue a Reformed case against named opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Poudroyen, who names himself on the title page, says the lessons' matter was chiefly taken and written down from Voetius's mouth and writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 794,
+     "words": "CORNELIUS VOVDROY EN, Hcufdanus"
+    },
+    {
+     "line": 1175,
+     "words": "van dese onse Catechisatie ten principale uyt U E. E."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Voetius wrote in 1659 that he had sifted the whole work, correcting even small words and turns of speech where needed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 831,
+     "words": "geheele werck ten naeuwsten te willen txamineeren"
+    },
+    {
+     "line": 833,
+     "words": "selfs tot de minste woorden ende mauierea"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Kuyper judges the work Voetius's and says Voetius wrote and published the questions. Poudroyen says he himself noted them down from Voetius's lessons, published them and added more.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 295,
+     "words": "De zaak staat dus zoo, dat"
+    },
+    {
+     "line": 307,
+     "words": "moeite van het schrijven op zich nam; maar het"
+    },
+    {
+     "line": 1123,
+     "words": "voor desen by ons uyt de Catechisatien"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Poudroyen's dedication is dated January 1659; Voetius's approvals are dated 23 July 1659 and 4 March 1661.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1204,
+     "words": "Actuin Crevecoeur, desen"
+    },
+    {
+     "line": 844,
+     "words": "Actum tot Utrecht desen"
+    },
+    {
+     "line": 876,
+     "words": "Actum tot Utrecht desen 4. Maitg, ouden stijls, 1661."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The title page says Kuyper's 1891 reissue follows Poudroyen's 1662 edition, which Kuyper calls the last and fullest of four printings; he added a few notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "Naar Poudroyeii's editie yan 1662 op nieuw"
+    },
+    {
+     "line": 188,
+     "words": "minder dan vier drukken^ waarvan de laatste en"
+    },
+    {
+     "line": 760,
+     "words": "De enkele aanteekeningen, die hier en daar bij"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Questions and answers: preliminary lessons on theology, religion and Scripture, then the Heidelberg Catechism's questions, each broken into many short follow-ups.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1122,
+     "words": "hebben te beantwoorden de Vragen over den Catechismum"
+    },
+    {
+     "line": 4690,
+     "words": "V. Waer in bestaet de Leere des Catechismi?"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Poudroyen says he now answers the questions he had earlier taken from Voetius's lessons and published unanswered, so that others can catechise and strengthen people against heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1122,
+     "words": "hebben te beantwoorden de Vragen over den Catechismum"
+    },
+    {
+     "line": 1134,
+     "words": "onderrechten , ende alsoo tegen de valsheden ende"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It is addressed to young people in catechism classes, with questions marked by letters for beginners up to the more advanced, and meant for teachers and households too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1208,
+     "words": "Aen de Christelicke Jeught deser Nederlanden"
+    },
+    {
+     "line": 1137,
+     "words": "letteren A, B, C, D. hebben gestelt"
+    },
+    {
+     "line": 1110,
+     "words": "onder de Schoolmeesters, Huysvaders, ende"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks as the Dutch Reformed church against others it names, such as Roman Catholics, Remonstrants, Socinians and Mennonites; their views appear as it reports them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28421,
+     "words": "Wy ontkennen dat 'er secten in onse Kercke"
+    },
+    {
+     "line": 3205,
+     "words": "A. De Mennoniten ende Socinianen."
+    },
+    {
+     "line": 28750,
+     "words": "V. Wie stellen de verkiesinge met conditie ?"
+    },
+    {
+     "line": 2742,
+     "words": "A. De Papisten , welverstaende van het meerendeel"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is seventeenth-century Dutch; Kuyper contrasts it with the theologians' Latin works, saying some wrote also for ordinary people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "Godgeleerden zich plachten te bedienen van"
+    },
+    {
+     "line": 61,
+     "words": "Naar Poudroyeii's editie yan 1662 op nieuw"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The lessons explain the Catechism, which they say was written in 1563 at Count Palatine Frederick's command; they hold it agrees with God's word but is not itself that word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4699,
+     "words": "In het jaer 1563."
+    },
+    {
+     "line": 4706,
+     "words": "Door het bevel van den Paltz-Graef Frederick."
+    },
+    {
+     "line": 4740,
+     "words": "d V. Houden wy den Catechismus voor Godts woort ?"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Kuyper warns against treating Voetius's answers as infallible or using them to stop further development of the confession; Scripture alone has divine authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 660,
+     "words": "Slechts wake men daarbij tegen misbruik van"
+    },
+    {
+     "line": 662,
+     "words": "aan de uitspraak van Voetius een onfeilbaar karak"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Kuyper says the book was forgotten because it went under Poudroyen's name, and reads Voetius's Politica Ecclesiastica as claiming the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "den veel minder beduidenden Cornelis Poudroyen is"
+    },
+    {
+     "line": 211,
+     "words": "Hij zegt toch in zijn Politica Ecclesiastica I"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Voetius says some appendices and digressions were inserted by 'the author', for the ablest pupils, and sends readers to other writers for their grounds. Not every page need be his own teaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 838,
+     "words": "ende leerlingen, hier ende daer by den Autheur ingevoeght"
+    },
+    {
+     "line": 839,
+     "words": "met hare gronden ende"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, approvals and introduction, lines 60-1210"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Apocrypha and why they are not Scripture",
+   "ref": "Preliminary lessons: on Holy Scripture",
+   "lines": [
+    2735,
+    2845
+   ],
+   "anchor": {
+    "line": 2745,
+    "words": "V. Hoe worden die boecken genoemt?"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "Lists the Apocrypha, gives four reasons they are outside Scripture, keeps them from public reading, yet allows private reading, especially by theology students.",
+   "limit": "One Reformed teacher's answers against Roman Catholic practice; its points about early Jewish and church lists rest on named writers not set out here."
+  },
+  {
+   "id": "p2",
+   "label": "Unwritten tradition rejected",
+   "ref": "Appendix on traditions",
+   "lines": [
+    3537,
+    3625
+   ],
+   "anchor": {
+    "line": 3539,
+    "words": "c V. Verwerpen wy alle Traditien ende Kerckelicke"
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Not all church customs are rejected, but no unwritten word adding necessary teaching is accepted; Scripture shows all that is needed for salvation.",
+   "limit": "Polemic against the Roman position as the lessons state it; it is not Rome's own account."
+  },
+  {
+   "id": "p3",
+   "label": "Original sin, imputed and indwelling",
+   "ref": "Lord's Day 2, follow-ups to Catechism question 3",
+   "lines": [
+    5627,
+    5924
+   ],
+   "anchor": {
+    "line": 5627,
+    "words": "A. Tweederley, erfsonde ende datelicke sonde."
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Adam's sin is counted to all and an inner corruption is inherited, including by infants and Mary; baptism does not remove it, though it does not rule the reborn.",
+   "limit": "A Reformed account set against Pelagians, Catholics and others as the lessons name them."
+  },
+  {
+   "id": "p4",
+   "label": "Comfort under hardship from God's hand",
+   "ref": "Catechism question 28",
+   "lines": [
+    18155,
+    18290
+   ],
+   "anchor": {
+    "line": 18161,
+    "words": "Antw. Dat wy in alle tegenspoet geduldigh"
+   },
+   "speaker": "The Catechism's answer and follow-ups",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Everything that befalls a believer, including harm from people, comes from God's hand for their good; yet the means God appoints must still be used.",
+   "limit": "A teaching of providence in question form; it does not describe any particular person's suffering."
+  },
+  {
+   "id": "p5",
+   "label": "Election is eternal and unconditional",
+   "ref": "Appendix on election",
+   "lines": [
+    28591,
+    28968
+   ],
+   "anchor": {
+    "line": 28607,
+    "words": "A. Het besluyt Godes, daer mede hy van alle"
+   },
+   "speaker": "Questions and answers, against the Remonstrants",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God chose certain people from eternity by his will alone, not for foreseen faith; faith is its fruit, and one may be assured of one's own election.",
+   "limit": "The Reformed side of a sharp dispute; the Remonstrant view appears only as the lessons state it. Questions on reprobation follow directly after these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Can true children of God be lost?",
+   "ref": "On the church: perseverance",
+   "lines": [
+    28030,
+    28182
+   ],
+   "anchor": {
+    "line": 28050,
+    "words": "V Kan men oock volkomentlick vast setten de"
+   },
+   "speaker": "Questions and answers, against Catholics, Remonstrants and Mennonites",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "True believers may fall into grave sins but cannot be wholly lost; God restores them, and those who leave never had true faith.",
+   "limit": "A doctrine argued from chosen texts against named opponents, not an account of anyone's experience."
+  },
+  {
+   "id": "p7",
+   "label": "The true church, Rome and earlier believers",
+   "ref": "On the church: separation and continuity",
+   "lines": [
+    28355,
+    28545
+   ],
+   "anchor": {
+    "line": 28365,
+    "words": "A. In 't minste niet."
+   },
+   "speaker": "Questions and answers of the lessons",
+   "questions": [
+    "C6.S4",
+    "C15.S4"
+   ],
+   "establishes": "Denies salvation outside 'our faith and religion', yet says ancestors under the papacy who repented and trusted Christ were saved. One must leave Rome. Waldensians, Hussites, martyrs and eastern churches are claimed as forerunners.",
+   "limit": "The Reformed church claims itself the true church; its reading of earlier and eastern Christians serves that claim."
+  },
+  {
+   "id": "p8",
+   "label": "Good works, merit and careless living",
+   "ref": "End of question 62, and questions 63-64",
+   "lines": [
+    31721,
+    31967
+   ],
+   "anchor": {
+    "line": 31875,
+    "words": "Maer . maeckt dese leere niet sorgeloose ende"
+   },
+   "speaker": "The Catechism's answers and follow-ups",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Good works cannot justify and earn nothing; reward is by grace for Christ's sake, yet works are necessary and follow true faith.",
+   "limit": "A Reformed answer framed against Roman teaching on merit, which is described by an opponent."
+  }
+ ]
+}

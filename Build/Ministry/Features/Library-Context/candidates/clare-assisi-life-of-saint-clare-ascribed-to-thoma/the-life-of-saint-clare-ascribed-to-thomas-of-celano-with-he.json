@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "clare-assisi-life-of-saint-clare-ascribed-to-thoma/the-life-of-saint-clare-ascribed-to-thomas-of-celano-with-he",
+ "file": "clare-assisi_life-of-saint-clare-ascribed-to-thomas-of-celano_robinson1910.txt",
+ "title": "The Life of Saint Clare ascribed to Thomas of Celano, with her Rule",
+ "row_ids": [
+  "clare-assisi_life-of-saint-clare-ascribed-to-thomas-of-celano_robinson1910--the-life-of-saint-clare-ascribed-to-thomas-of-celano-with-her-ru"
+ ],
+ "work_lines": [
+  43,
+  11460
+ ],
+ "in_brief": "A saint's life of Clare of Assisi, written for the Pope who canonized her, in English of 1910. Its author withheld his name; the translator follows those who name Thomas of Celano, without certainty. The volume adds her Rule, translated from the Pope's confirming bull of 1253.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer withheld his name. The 1910 translator reports that Bonaventure was once credited, that most scholars then named Thomas of Celano, and that this is not absolutely certain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1298,
+     "words": "this writer elected to withhold his"
+    },
+    {
+     "line": 1343,
+     "words": "and most scholars have since"
+    },
+    {
+     "line": 1347,
+     "words": "ascribed to Thomas of Celano with absolute"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator dates the Life between 1255 and 1261, because its prefatory letter shows it was written while Alexander IV, who canonized Clare, was still alive.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1283,
+     "words": "written during the lifetime"
+    },
+    {
+     "line": 1289,
+     "words": "composed between these two dates"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The prefatory letter says the Pope told the writer to examine the records on Clare and compose her Legend. He also consulted companions of Francis and the sisters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2425,
+     "words": "having examined the"
+    },
+    {
+     "line": 2432,
+     "words": "I had recourse to the"
+    },
+    {
+     "line": 2434,
+     "words": "community of the virgins of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The prefatory letter is addressed to the Pope. The writer expects consecrated virgins to read it, and calls on men to follow the new disciples and women to imitate Clare.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2359,
+     "words": "PREFATORY LETTER ADDRESSED TO"
+    },
+    {
+     "line": 2460,
+     "words": "virgins will delight to read the"
+    },
+    {
+     "line": 2465,
+     "words": "let women imitate"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The translator describes a medieval saint's legend in two parts: her life up to death, then miracles after death. Events are grouped by theme, mostly not in order of time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1828,
+     "words": "Our Life divides itself into two parts"
+    },
+    {
+     "line": 1864,
+     "words": "follow the chronological order of events"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The translator judges that the writer can hardly have been an eyewitness. He drew on official records of her life and miracles, and on people who had known her.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1621,
+     "words": "can hardly, in any"
+    },
+    {
+     "line": 1662,
+     "words": "ofiicial acta of St."
+    },
+    {
+     "line": 1705,
+     "words": "who had known St. Cläre"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The translator warns of heavy rhetoric and of events out of order. Agnes's death is put days after Clare's, though he reckons it more than three months.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1766,
+     "words": "allowance must be"
+    },
+    {
+     "line": 1873,
+     "words": "more than three months"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "An Italian version names Thomas as author. The translator examined its Florence manuscript, found a seventeenth-century hand, and gives it limited weight; he rests the case for Thomas on likenesses of style and method instead.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1446,
+     "words": "Magliabechian Codex, as it is"
+    },
+    {
+     "line": 1500,
+     "words": "by a seventcenth"
+    },
+    {
+     "line": 1505,
+     "words": "ascription of our Life to Thomas"
+    },
+    {
+     "line": 1556,
+     "words": "wanting to support Celano’s Claims"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Life was written in Latin. This English is made from an Assisi manuscript, the earliest copy the translator knew, which he believes dates from the late thirteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2196,
+     "words": "end of the thirteenth Century"
+    },
+    {
+     "line": 2207,
+     "words": "taken this text as the basis"
+    },
+    {
+     "line": 2218,
+     "words": "first edition of the Latin text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is an English translation published by the Dolphin Press, Philadelphia, with a long introduction, the Life, the Rule and notes. The repository's file header names the translator as Robinson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Pnblisheli bu"
+    },
+    {
+     "line": 2,
+     "words": "translator Robinson (host record)"
+    },
+    {
+     "line": 6577,
+     "words": "to append one to the present translation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The Rule here is translated from Innocent IV's confirming bull of August 1253, found at the Assisi monastery in 1893 wrapped in an old habit of the saint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6733,
+     "words": "selfsame Bull"
+    },
+    {
+     "line": 1077,
+     "words": "wrapped inside an old habit"
+    },
+    {
+     "line": 6636,
+     "words": "Finally, 9 August, 1253, the latter Pontiff"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The translator says the Rule mostly adapts the Friars Minor Rule of 1223, that Cardinal Rainaldo was its principal author, and that Clare had a hand in it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6644,
+     "words": "adaptation, mutatis mutandis"
+    },
+    {
+     "line": 6647,
+     "words": "may be regarded as its principal author"
+    },
+    {
+     "line": 6648,
+     "words": "St Cläre herseif had a hand"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Taking Thomas as author, the translator says he wrote the Life near Tagliacozzo, late in life, while spiritual director of the Poor Clares there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1604,
+     "words": "Thomas found that leisure toward the end"
+    },
+    {
+     "line": 1607,
+     "words": "near Tagliacozzo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Rule's chapter numbers and headings are not in the original bull. The translator took them from the Quaracchi edition of the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6735,
+     "words": "following translation is made. The number"
+    },
+    {
+     "line": 6737,
+     "words": "are not found in the original, are taken from"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clare's flight by night and reception at the Porziuncola",
+   "ref": "Part I, her conversion",
+   "lines": [
+    2849,
+    2979
+   ],
+   "anchor": {
+    "line": 2924,
+    "words": "began her longed-for"
+   },
+   "speaker": "The anonymous biographer of the Life, ascribed to Thomas of Celano, in the 1910 English",
+   "questions": [
+    "C8.S1",
+    "C12.S6"
+   ],
+   "establishes": "Francis directs her to leave home on the night after Palm Sunday; she breaks out, the Friars cut her hair, and Francis lodges her at St Paul's.",
+   "limit": "A saint's life written after canonization, not Clare's own account; it frames the flight with biblical allusions and praise."
+  },
+  {
+   "id": "p2",
+   "label": "Poverty, and her refusal of Pope Gregory's offer of possessions",
+   "ref": "Part I, Of her true and holy poverty",
+   "lines": [
+    3432,
+    3539
+   ],
+   "anchor": {
+    "line": 3488,
+    "words": "petitioned Innocent III"
+   },
+   "speaker": "The anonymous biographer of the Life, ascribed to Thomas of Celano, in the 1910 English",
+   "questions": [
+    "C10.S1",
+    "C10.S2",
+    "C8.S1"
+   ],
+   "establishes": "The Life says Clare gave her inheritance to the poor, sought a privilege of poverty, and refused possessions even when Gregory offered to release her vow.",
+   "limit": "The biographer's telling, with her words as he reports them; it shows one community's claim, not what religious houses generally held."
+  },
+  {
+   "id": "p3",
+   "label": "Her fasting and bodily penance, and the limits set on it",
+   "ref": "Part I, Of the mortification of her flesh",
+   "lines": [
+    3655,
+    3773
+   ],
+   "anchor": {
+    "line": 3760,
+    "words": "forbade Cläre these three days"
+   },
+   "speaker": "The anonymous biographer of the Life, ascribed to Thomas of Celano, in the 1910 English",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "The Life describes hair garments, hard bed and days without food, says illness followed, and reports that Francis and the Bishop of Assisi required her to eat daily.",
+   "limit": "Admiring hagiography about one woman; the writer himself says readers cannot imitate some of it."
+  },
+  {
+   "id": "p4",
+   "label": "The Saracens driven from San Damiano by her prayer",
+   "ref": "Part I, Of the wonders wrought through her prayers",
+   "lines": [
+    3948,
+    4028
+   ],
+   "anchor": {
+    "line": 3962,
+    "words": "Saracen archers numerous as bees"
+   },
+   "speaker": "The anonymous biographer of the Life, ascribed to Thomas of Celano, in the 1910 English",
+   "questions": [
+    "C7.S3",
+    "C13.S3"
+   ],
+   "establishes": "The Life tells how Saracens in the emperor Frederick's service entered the cloister, and fled after Clare prayed before the Sacrament and heard a child's voice promise protection.",
+   "limit": "A miracle account in a saint's legend, with hostile language about Saracens; it is not independent evidence of the event."
+  },
+  {
+   "id": "p5",
+   "label": "Her hunger for preaching, though not versed in letters",
+   "ref": "Part I, Of her eager desire to hear the word",
+   "lines": [
+    4974,
+    5036
+   ],
+   "anchor": {
+    "line": 4984,
+    "words": "not versed in let-"
+   },
+   "speaker": "The anonymous biographer of the Life, ascribed to Thomas of Celano, in the 1910 English",
+   "questions": [
+    "C7.S4",
+    "C5.S6a"
+   ],
+   "establishes": "Clare had preachers feed the sisters; when Gregory restricted friars' visits she sent back the alms-gathering friars too, and he eased the order.",
+   "limit": "One community and one abbess as her biographer presents her; the phrase about letters is his, in translation."
+  },
+  {
+   "id": "p6",
+   "label": "Her last days, death and the sisters' grief",
+   "ref": "Part I, Of her last end",
+   "lines": [
+    5379,
+    5552
+   ],
+   "anchor": {
+    "line": 5488,
+    "words": "without fear. For thou hast a good"
+   },
+   "speaker": "The anonymous biographer of the Life, ascribed to Thomas of Celano, in the 1910 English",
+   "questions": [
+    "C12.S5",
+    "C12.S4"
+   ],
+   "establishes": "Friars read the Passion, companions of Francis stand by, the sisters weep in enforced silence, Clare speaks to her soul, and visions are reported before she dies.",
+   "limit": "A shaped deathbed scene with visions; the translator thinks it rests on an eyewitness, which is his inference."
+  },
+  {
+   "id": "p7",
+   "label": "The Rule on electing, restraining and removing the abbess",
+   "ref": "Rule, chapter IV",
+   "lines": [
+    7054,
+    7159
+   ],
+   "anchor": {
+    "line": 7073,
+    "words": "does not suffice for their"
+   },
+   "speaker": "The Rule of St Clare as confirmed by Innocent IV, in the 1910 English",
+   "questions": [
+    "C6.S1",
+    "C8.S1",
+    "C8.S2"
+   ],
+   "establishes": "The sisters elect the abbess, must replace her if all judge she does not serve their common good, hold weekly chapter, and may remove officials and councillors.",
+   "limit": "A rule for one order's monasteries, stating what should happen; it does not show how elections or removals went in practice."
+  },
+  {
+   "id": "p8",
+   "label": "The Rule on poverty, work and alms",
+   "ref": "Rule, chapters VI to VIII",
+   "lines": [
+    7267,
+    7538
+   ],
+   "anchor": {
+    "line": 7434,
+    "words": "shall not appropriate anything"
+   },
+   "speaker": "The Rule of St Clare, chapter VI speaking in Clare's own first person",
+   "questions": [
+    "C10.S3",
+    "C10.S7",
+    "C8.S1"
+   ],
+   "establishes": "Chapter VI quotes Francis's promise and last wish; the sisters own nothing beyond needed ground, work with their hands, send for alms and care for the sick.",
+   "limit": "A normative text for enclosed women; the translator credits it mainly to Cardinal Rainaldo, so first-person passages do not show sole authorship."
+  }
+ ]
+}

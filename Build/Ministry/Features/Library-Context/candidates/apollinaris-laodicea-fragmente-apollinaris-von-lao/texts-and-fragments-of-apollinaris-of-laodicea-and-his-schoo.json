@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "apollinaris-laodicea-fragmente-apollinaris-von-lao/texts-and-fragments-of-apollinaris-of-laodicea-and-his-schoo",
+ "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+ "title": "Texts and fragments of Apollinaris of Laodicea and his school (Lietzmann, 1904)",
+ "row_ids": [
+  "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904--texts-and-fragments-of-apollinaris-and-his-school",
+  "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904--texts-and-fragments-of-apollinaris-and-his-school-2"
+ ],
+ "work_lines": [
+  195,
+  16510
+ ],
+ "in_brief": "Lietzmann's 1904 German history of the Apollinarian movement, with writings and fragments of Apollinaris and his pupils, mainly in Greek. Much of it came down through opponents' quotations or under orthodox names, so many attributions are argued rather than given. The held scan is faulty; check wording against the printed pages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume sets out the church-political history of the Apollinarian movement and studies its writings, in German, then edits the texts and fragments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "quellenmässig zu zeichnen"
+    },
+    {
+     "line": 414,
+     "words": "IV SCHRIFTEN DES APOLLINARIS UND SEINER SCHÜLER"
+    },
+    {
+     "line": 417,
+     "words": "V TEXTE 167—322"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The collection holds writings and fragments of Apollinaris and of pupils Lietzmann ties closely to him, including Vitalis, Polemon and Timotheus, with some writings by unnamed authors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "des Apollinaris und seiner mit ihm untrennbar verbundenen"
+    },
+    {
+     "line": 447,
+     "words": "Vitalis περὶ πίστεως"
+    },
+    {
+     "line": 462,
+     "words": "Schriften ungenannter verfasser"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The attributions are Lietzmann's judgments. To texts he found secure he added, apart from small Syriac pieces, only texts earlier scholars had already claimed as probably Apollinarian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "Zu dem als sicher befundenen habe"
+    },
+    {
+     "line": 263,
+     "words": "von andern forschern bereits durch wahrscheinliche"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Lietzmann says the church destroyed Apollinaris's doctrinal writings. Under his own name only the Psalm paraphrase came down directly; exegetical fragments survive indirectly in chain commentaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4098,
+     "words": "unter dem namen des Apollinaris ist nur die"
+    },
+    {
+     "line": 4096,
+     "words": "seine schriften, wo immer sie ihr erreichbar"
+    },
+    {
+     "line": 4105,
+     "words": "überlieferung der catenen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "He gives three routes of survival: quotation by opponents, florilegia of heretics' sayings, and works that sympathisers inside the great church put under orthodox names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4139,
+     "words": "Was uns trotzdem"
+    },
+    {
+     "line": 4154,
+     "words": "werke des meisters mit rechtgläubig"
+    },
+    {
+     "line": 4155,
+     "words": "Gregorius Thaumaturgus, Julius und Felix"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The Kata meros pistis, handed down under Gregory Thaumaturgus, is Apollinaris's in Lietzmann's judgment; he cites Theodoret and Leontius as independent witnesses and sees no reasonable ground for doubt.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6692,
+     "words": "ein unter dem namen des Gregorius Thaumaturgus erhaltener"
+    },
+    {
+     "line": 6697,
+     "words": "richtigkeit dieser behauptung zu zweifeln liegt kein"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The confession to Emperor Jovian circulated as Athanasius's, and Cyril quoted it so. Lietzmann holds it fully secured as Apollinaris's; he cannot check that it went to Jovian but sees no reason to doubt it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7425,
+     "words": "Athanasius erhaltene bekenntnis über die göttliche"
+    },
+    {
+     "line": 6163,
+     "words": "wenn es auch Cyrill"
+    },
+    {
+     "line": 7428,
+     "words": "völlig sichergestellt"
+    },
+    {
+     "line": 7433,
+     "words": "controlieren, haben aber keine ursache sie zu bezweifeln"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Lietzmann dates the confession presented to Jovian to about July 363. He cites Gregory of Nazianzus for placing the start of the Apollinarian heresy about 352.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 911,
+     "words": "welcher den anfang der apollinaristischen häresie um 352"
+    },
+    {
+     "line": 913,
+     "words": "juli 363 überreichte bekenntnis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Lietzmann, using Rufinus, Epiphanius and the fragments, finds two successive theories: first the Word dwells as soul in the body born of Mary; later it replaces only the mind.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 918,
+     "words": "Die erste lässt den logos, die zweite person der trinität, als"
+    },
+    {
+     "line": 933,
+     "words": "setzung mit den gegnern erwachsene theorie lässt den logos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The first canon of the synod of Constantinople in 381, as Lietzmann gives it, orders every heresy anathematised and names the Apollinarians among them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1971,
+     "words": "den ersten canon"
+    },
+    {
+     "line": 1984,
+     "words": "die der Apollinaristen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The letters in the collection go to different readers, among them Emperor Jovian, Serapion, Terentius, bishops at Diocaesarea and Dionysius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "Briefe: πρὸς Ἰοβιανόν 146, 250. πρὸς Σαραπίωνα"
+    },
+    {
+     "line": 437,
+     "words": "πρὸς Τερέντιον"
+    },
+    {
+     "line": 438,
+     "words": "πρὸς Διονύσιον"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Gregory of Nyssa's Antirrheticus, written while Apollinaris still lived as Lietzmann reads it, is the oldest directly transmitted work from which fragments can be drawn.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4172,
+     "words": "Die älteste uns in directer überlieferung erhaltene schrift"
+    },
+    {
+     "line": 4174,
+     "words": "antirrheticus contra Apollinarem des Gregor von Nyssa"
+    },
+    {
+     "line": 4176,
+     "words": "Apollinaris noch als lebend voraussetzt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The texts are mainly Greek, with Lietzmann's study and notes in German. Some pieces known from Syriac appear here in German, and some witnesses are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12939,
+     "words": "ΜΟΛΟΓΟΥ͂ΜΕΝ τὸν υἱὸν τοῦ θεοῦ"
+    },
+    {
+     "line": 16255,
+     "words": "Unterweisung des glaubens vom"
+    },
+    {
+     "line": 307,
+     "words": "lateinischen und syrischen texte"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the first volume, Bonn preface of October 1904, published by Mohr at Tübingen. A second was planned mainly for the exegetical fragments and indexes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "bringen, der vornehmlich für die exegetischen fragmente und"
+    },
+    {
+     "line": 344,
+     "words": "Bonn, im october 1904"
+    },
+    {
+     "line": 207,
+     "words": "VERLAG VON 1. C. B. MOHR"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held copy is a machine-read scan. Page heads and variant notes run into the text, letters are misread, one stretch is unreadable and some pages appear twice. Check wording against the printed pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4141,
+     "words": "worte des Apeollinaris"
+    },
+    {
+     "line": 4224,
+     "words": "„u zU_- Tuer"
+    },
+    {
+     "line": 7409,
+     "words": "146 IV SCHRIFTEN DES APOLLINARIS"
+    },
+    {
+     "line": 7503,
+     "words": "146 IV SCHRIFTEN DES APOLLINARIS"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Lietzmann says the Göttingen learned society set the collection and study of Apollinaris's surviving writings as a prize task. It gave his unfinished draft the prize in 1899; this book grew from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "Göttinger Gesellschaft der Wissenschaften auf vorschlag"
+    },
+    {
+     "line": 239,
+     "words": "lassenschaft des Apollinaris als preisaufgabe gestellt habe"
+    },
+    {
+     "line": 243,
+     "words": "1899 hat die Göttinger Gesellschaft dem eingereichten torso"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and contents, lines 195-470; opening of the political history, lines 722-800 (Laodicea is given as Apollinaris's home, but I did not find a place of composition for the collected texts)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the writings survived",
+   "ref": "Lietzmann, part III, pp. 81-83",
+   "lines": [
+    4093,
+    4170
+   ],
+   "anchor": {
+    "line": 4151,
+    "words": "Schon vor den"
+   },
+   "speaker": "Lietzmann (1904)",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Lietzmann's account of the destruction of the doctrinal writings and of their survival by quotation, florilegia and false orthodox names.",
+   "limit": "A 1904 scholar's reconstruction in German, not an ancient witness. It speaks generally; each attribution is argued elsewhere in the volume."
+  },
+  {
+   "id": "p2",
+   "label": "The incarnation and the passion",
+   "ref": "Kata meros pistis 11-12, pp. 170-171",
+   "lines": [
+    8555,
+    8589
+   ],
+   "anchor": {
+    "line": 8581,
+    "words": "ἀσεβὴς οὖν ὁ τὸ πάθος ἀνάγων εἰς"
+   },
+   "speaker": "The Kata meros pistis (Apollinaris in Lietzmann's judgment)",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The Word took flesh to renew humanity without changing; the divine power stayed free of suffering while the flesh suffered; by death he destroyed death.",
+   "limit": "One side's confession, handed down under Gregory Thaumaturgus. Lines of variant notes interrupt it and the scan garbles some words.",
+   "read_with": "English in Ante-Nicene Fathers 6, among Gregory's dubious or spurious writings, as 'A Sectional Confession of Faith'"
+  },
+  {
+   "id": "p3",
+   "label": "Three persons and one godhead",
+   "ref": "Kata meros pistis 25-28, pp. 176-177",
+   "lines": [
+    8812,
+    8870
+   ],
+   "anchor": {
+    "line": 8812,
+    "words": "Πῶς τρία πρόσωπα καὶ πῶς μία θεότης"
+   },
+   "speaker": "The Kata meros pistis (Apollinaris in Lietzmann's judgment)",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "A direct answer to how there are three persons and one godhead, rejecting that Son or Spirit is a creature, then confessing one person and one worship of Word and flesh.",
+   "limit": "One author's formula with polemic anathemas. Apparatus and page heads interrupt it; section 28 continues past these lines.",
+   "read_with": "English in Ante-Nicene Fathers 6, among Gregory's dubious or spurious writings, as 'A Sectional Confession of Faith'"
+  },
+  {
+   "id": "p4",
+   "label": "Confession to Emperor Jovian",
+   "ref": "Ad Jovianum, pp. 250-253",
+   "lines": [
+    12936,
+    13122
+   ],
+   "anchor": {
+    "line": 12944,
+    "words": "καὶ εἶναι τὸν αὐτὸν υἱὸν θεοῦ καὶ θεὸν κατὰ πνεῦμα"
+   },
+   "speaker": "A confession transmitted as Athanasius's (Apollinaris in Lietzmann's judgment)",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "One Son, born of Mary: God according to spirit, man according to flesh; one enfleshed nature of God the Word, not two. He suffered in the flesh, unchanged in godhead. Contrary teaching is anathema.",
+   "limit": "The author's side of a dispute. The claim to speak for the catholic church is its own. Variant notes are mixed into the text."
+  },
+  {
+   "id": "p5",
+   "label": "Letter to the bishops at Diocaesarea",
+   "ref": "Ad episcopos Diocaesareae 1-2, pp. 255-256",
+   "lines": [
+    13252,
+    13301
+   ],
+   "anchor": {
+    "line": 13289,
+    "words": "μὴ ἀνειληφότα νοῦν ἀνθρώπινον"
+   },
+   "speaker": "Apollinaris, writing to bishops (as the heading in Leontius gives it)",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The writer says the Word became flesh without taking a human mind, being himself a divine, unchangeable mind. Yet he says the Saviour's body was not without soul, sense or mind.",
+   "limit": "His own statement to bishops, quoted by Leontius from an old copy found at Sidon. Lietzmann notes that part repeats word for word the Alexandrian synod's letter of 362."
+  },
+  {
+   "id": "p6",
+   "label": "Fragments quoted by Gregory of Nyssa",
+   "ref": "Apodeixis, frr. 68-76, pp. 220-222",
+   "lines": [
+    11221,
+    11364
+   ],
+   "anchor": {
+    "line": 11351,
+    "words": "οὐκ ἄρα σώζεται τὸ ἀνθρώπινον γένος δι᾽ ἀναλήψεως"
+   },
+   "speaker": "Apollinaris as quoted by Gregory of Nyssa, with Gregory's comments",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Arguments that the Lord is an enfleshed mind, that no human mind was in Christ, and that humanity is saved by his taking flesh, not a whole man.",
+   "limit": "Excerpts chosen and framed by an opponent refuting them; Gregory's replies and mockery stand between the fragments."
+  },
+  {
+   "id": "p7",
+   "label": "Condemnation and laws",
+   "ref": "Lietzmann, part I, pp. 29-32",
+   "lines": [
+    1914,
+    2060
+   ],
+   "anchor": {
+    "line": 2036,
+    "words": "Macedonianern Apollinaristen und sonstigen häretikern"
+   },
+   "speaker": "Lietzmann (1904), quoting Ambrose, the canon and imperial laws",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Western complaints after 381, the canon naming Apollinarians, and the laws of 383 and 384 against their worship, ordinations and teachers as Lietzmann reports them.",
+   "limit": "A 1904 historian's summary and reading. His view of what the council tacitly meant is his interpretation, not the canon's words."
+  }
+ ]
+}

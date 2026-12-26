@@ -1,0 +1,338 @@
+{
+ "schema_version": 1,
+ "work_key": "ethiopian-synaxarium-book-of-saints-ethiopian-chur/the-ethiopian-synaxarium-vols-ii-iv-notices-of-the-aksumite",
+ "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-v4-microform_budge1928.txt",
+ "title": "The Ethiopian Synaxarium, volumes II to IV: saints of Aksum and King Kaleb",
+ "row_ids": [
+  "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-v4-microform_budge1928--synaxarium-v2-v4",
+  "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-v4-microform_budge1928--synaxarium-v2-v4--voice"
+ ],
+ "work_lines": [
+  261,
+  49442
+ ],
+ "in_brief": "Budge's 1928 English of the Ethiopian church's calendar of saints, including Frumentius, Kaleb, Yared and Garima. The calendar came from Arabic, and Ethiopian saints were added later, so these notices are late memory. Budge warns of legends and errors and says the compilation date is uncertain.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A church calendar of saints, read day by day. Its notices here are short commemorations or longer life stories with a closing salutation, among them Kaleb, Yared, Garima and Abba Salama.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30426,
+     "words": "On this day died the holy and just man kaleb"
+    },
+    {
+     "line": 28513,
+     "words": "And on this day also died yared"
+    },
+    {
+     "line": 553,
+     "words": "work was to be read daily",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Budge reports that the work's title names Michael, bishop of Athribis, and John, bishop of Birles, with other fathers, as compilers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "been made by ‘‘the honourable father Abba Mika’él",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The manuscripts Budge cites date the compilation variously (1187, 1247, 1267; another report implies 1425). He thinks the earlier date probably more correct.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 512,
+     "words": "the date of the making of the compilation is somewhat",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 535,
+     "words": "date is probably the more correct",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Budge says the accounts passed into Ethiopic from Arabic, the Arabic from Coptic Lives, and those from Greek and sometimes Syriac. Ethiopian saints were added later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 402,
+     "words": "lated into Ethiopic (Gé‘éz) from Arabic",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 698,
+     "words": "churches and monasteries of Abyssinia, the scribes began to",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Budge translates British Museum Oriental 660 and 661, a copy of the second recension begun in 1654-55. His preface is dated 1927; the volumes appeared at Cambridge in 1928.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "The translation printed in the following pages has been made",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 308,
+     "words": "It was begun in the 21st year of the",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 382,
+     "words": "November 21st, 1927",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 6,
+     "words": "Cambridge, at the University Press, 1928",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-v4-microform_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The held text is Budge's English from Ethiopic (Ge'ez). He says it is as literal as possible; proper names often come in corrupt or differing forms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "has been made as literal as possible",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Budge says the compilers aimed to teach the Jacobite doctrine that Christ has one nature, and to teach the faithful their history through martyrs' and saints' lives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "The principal object of the compilers of the MASHAFA SENKESAR",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Budge warns that the writers often erred on history, include many anachronisms and repeated doubtful legends without question.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "mistakes in their historical facts, and the anachronisms in",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Budge says the work was arranged for daily readings in monasteries to clergy or laity, and presumably by chaplains to kings or rich owners.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 553,
+     "words": "work was to be read daily, either to the clergy",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Budge thinks scribes added Ethiopian saints after the calendar was translated from Arabic, and the oldest copy he names is late fifteenth century. The Aksumite notices therefore show later memory, not testimony from the time.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 697,
+     "words": "soon after the Ethiopic translation began to be read",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 706,
+     "words": "Codex of the SENKESAR is No. 66",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The entry for Abba Salama under 18 Takhshash points to 27 Hamle for his story, but here the full story stands under 26 Hamle. Check the date before citing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4958,
+     "words": "On this day is commemorated Abba sal am A"
+    },
+    {
+     "line": 4961,
+     "words": "seventh day of the month Hamle"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan of a microfilm; capitals and marks in proper names are garbled. Check the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 30426,
+     "words": "the holy and just man kaleb"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The text translated here holds later material too: under 11 Genbot it commemorates Abba Asher, killed in the time of King Wanag Sagad. Budge dates that king's death to 1540.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28506,
+     "words": "also became a martyr Abba asher"
+    },
+    {
+     "line": 28508,
+     "words": "time of wanag sagad (died a.d. 1540)"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Budge's preface and introduction, volume I file, lines 235-720, for why the compilation was first made"
+  },
+  {
+   "field": "place",
+   "looked_in": "Budge's introduction, volume I file, lines 385-720, for where the Ethiopic translation was made"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Frumentius and Aedesius bring the faith to Aksum",
+   "ref": "26 Hamle",
+   "lines": [
+    43570,
+    43613
+   ],
+   "anchor": {
+    "line": 43570,
+    "words": "And on this day also died Abba salAm A"
+   },
+   "speaker": "The Synaxarium compiler",
+   "questions": [
+    "C6.S9",
+    "C16.S2"
+   ],
+   "establishes": "Two youths of a Greek traveller's family, captive at Aksum, teach the children there the faith. Athanasius makes Frumentius bishop; he returns, preaches 'the peace of Christ' and so is called Abba Salama.",
+   "limit": "A late liturgical telling. It is how the Ethiopian church remembered its beginnings, not a witness from the time. Spellings are garbled in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "King Kaleb avenges Najran and becomes a monk",
+   "ref": "20 Genbot",
+   "lines": [
+    30426,
+    30516
+   ],
+   "anchor": {
+    "line": 30426,
+    "words": "On this day died the holy and just man kaleb"
+   },
+   "speaker": "The Synaxarium compiler, with Kaleb's prayer",
+   "questions": [
+    "C16.S2",
+    "C9.S4",
+    "C11.S1"
+   ],
+   "establishes": "Kaleb prays at the altar after hearing Jews killed Christians at Najran, kills all the Jews who had laid it waste, then gives up his throne and lives shut in a monastery cell.",
+   "limit": "Praise of a royal saint, centuries later. It presents killing Jews as holy zeal; never treat that as neutral or as an eyewitness report of Najran."
+  },
+  {
+   "id": "p3",
+   "label": "Yared learns the hymns of heaven",
+   "ref": "11 Genbot",
+   "lines": [
+    28513,
+    28599
+   ],
+   "anchor": {
+    "line": 28513,
+    "words": "And on this day also died yared"
+   },
+   "speaker": "The Synaxarium compiler",
+   "questions": [
+    "C7.S4",
+    "C16.S2"
+   ],
+   "establishes": "A worm's persistence sends the boy back to study; birds from Eden take him to the heavenly Jerusalem; he sings in Aksum and arranges hymns in three modes for the church's year.",
+   "limit": "A legend of how sacred song began. The bracketed date of 1344 for King Gabra Maskal is Budge's note, not the narrative; check it before using."
+  },
+  {
+   "id": "p4",
+   "label": "Abba Garima, a Roman emperor turned monk",
+   "ref": "17 Sane",
+   "lines": [
+    36116,
+    36173
+   ],
+   "anchor": {
+    "line": 36116,
+    "words": "the blessed Saint Abba garimA"
+   },
+   "speaker": "The Synaxarium compiler",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Isaac, said to be emperor of Rome, is called by Pantaleon, carried to him by Gabriel, lives as a monk working wonders, is accused of eating before consecrating, and is renamed Garima.",
+   "limit": "Hagiography with marvels. The claim of an emperor's past and the timing with King Alameda are the story's own and not to be taken as history."
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "amelineau-histoire-de-saint-pakhome-annales-guimet/the-life-of-pachomius-in-the-bohairic-dialect-with-am-lineau",
+ "file": "amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889.txt",
+ "title": "The Bohairic Life of Pachomius, in Amélineau's French (1889)",
+ "row_ids": [
+  "amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889--bohairic-life-of-pachomius-with-french"
+ ],
+ "work_lines": [
+  4889,
+  14802
+ ],
+ "in_brief": "An anonymous Life of Pachomius in Bohairic Coptic, read here in Amélineau's French. He judges it a shortened translation of a fuller southern Coptic Life. The single manuscript lacks its beginning and end. It tells his conversion, his communities and many visions and healings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Life of Pachomius, founder of communal monasteries, in the Bohairic (\"Memphitic\") dialect of Coptic, printed with Amélineau's French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4889,
+     "words": "VIE DE PAKIIOME"
+    },
+    {
+     "line": 4892,
+     "words": "TEXTE MEMPHITIQUE ET TRADUCTION"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writer is unnamed where the surviving text opens and speaks as \"we\", setting out to tell each deed of Pachomius from childhood for God's glory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4958,
+     "words": "il faut maintenant que nous racontions chacune des actions"
+    },
+    {
+     "line": 4959,
+     "words": "pour la gloire de Dieu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Amélineau knew this Life from a single Vatican Coptic manuscript, missing its beginning and end. The printed text breaks off during a healing story.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "il en manque à la fois le commencement et la fin"
+    },
+    {
+     "line": 2129,
+     "words": "conservée en exemplaire unique"
+    },
+    {
+     "line": 14795,
+     "words": "et comme notre père priait encore pour l’homme"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Amélineau judges it a translation and shortening of a fuller Life in Sahidic (\"Theban\") Coptic, the dialect of Upper Egypt.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2139,
+     "words": "la vie primitive de"
+    },
+    {
+     "line": 2171,
+     "words": "toirement que la vie memphitique de Pakhôme n’est qu’un abrégé"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Amélineau thinks the translation and shortening were probably made in the first half of the fifth century, by a monk of Scetis, but cannot fix it precisely.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2264,
+     "words": "l’abréviation de la vie de Pakhôme furent l’œuvre d’un moine"
+    },
+    {
+     "line": 2270,
+     "words": "je ne saurais la préciser"
+    },
+    {
+     "line": 2294,
+     "words": "dans la première moitié"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "For the first Life behind it, Amélineau argues that it was written at Phbow while Theodore was alive, about fifteen years after Pachomius's death. He calls that date provisional.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1128,
+     "words": "La conclusion à tirer de ces diverses citations"
+    },
+    {
+     "line": 1131,
+     "words": "avant que Théodore n’ait été choisi"
+    },
+    {
+     "line": 1132,
+     "words": "environ quinze ans après la"
+    },
+    {
+     "line": 1153,
+     "words": "à savoir que la vie de Pakhôme fut écrite"
+    },
+    {
+     "line": 1161,
+     "words": "Je ne donne ici cette date que comme hypothétique"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Amélineau holds that it was put into Bohairic for monks of Lower Egypt, who could not easily read works in the southern dialect.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2163,
+     "words": "Basse-Égypte n’ait pu comprendre les œuvres"
+    },
+    {
+     "line": 2164,
+     "words": "Donc pour les lire il fallait les traduire"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Its opening places Pachomius among the monastic fathers with Antony and Amoun, and announces an account of his life for God's glory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4906,
+     "words": "de notre saint père Antoine"
+    },
+    {
+     "line": 4908,
+     "words": "abba Amoun, le père des frères"
+    },
+    {
+     "line": 4958,
+     "words": "il faut maintenant que nous racontions chacune des actions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It is told by admirers who call him \"our father Pachomius\" and relate visions, demons and healings as God's work through him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14753,
+     "words": "le diable, il pria le Christ pour le"
+    },
+    {
+     "line": 14756,
+     "words": "rendirent gloire à Dieu pour les"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Amélineau shows that parts, such as the childhood story, run word for word with the Arabic Life, which elsewhere has details the Bohairic leaves out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2558,
+     "words": "Pour les autres récits"
+    },
+    {
+     "line": 2565,
+     "words": "dans les deux versions, on a suivi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Amélineau judges that the Life deserves only moderate trust on visions and miracles, but full trust on ordinary monastic life. This is his 1889 assessment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4466,
+     "words": "la vie de Pakhôme ne mérite qu’une confiance modérée"
+    },
+    {
+     "line": 4489,
+     "words": "l’œuvre copte mérite"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator's notes mark places where the Coptic text is faulty or muddled, so the French there is uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6541,
+     "words": "Le texte doit être fautif"
+    },
+    {
+     "line": 6734,
+     "words": "Ce passage est très embrouillé"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The French is Amélineau's own, set beside the Coptic in his Paris volume of 1889.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "HISTOIRE DE SAINT PAKHÔME"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1889 (title page"
+    },
+    {
+     "line": 4892,
+     "words": "TEXTE MEMPHITIQUE ET TRADUCTION"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Amélineau's introduction passes sweeping, hostile judgments on Egyptians as a people and on the monks' morals. Read his assessments apart from his translation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4542,
+     "words": "elle a toujours été bestiale"
+    },
+    {
+     "line": 4787,
+     "words": "les mœurs de ces célèbres"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The Vatican manuscript carries no date. From its handwriting Amélineau places it around the tenth or eleventh century, and says it came from a monastery of Scetis.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2133,
+     "words": "Le manuscrit d’où elle provient"
+    },
+    {
+     "line": 2301,
+     "words": "il ne porte aucune date"
+    },
+    {
+     "line": 2304,
+     "words": "placer la copie du manuscrit vers le"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Library's note on the held file says its French can be quoted after a check against the page image. The Coptic beside it is scrambled in the scan and cannot be quoted or searched.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Coptic text is garbage"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction on the Coptic sources, lines 2037-2368; opening, lines 4889-5100"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Young Pachomius is conscripted, meets Christian charity, and is baptized",
+   "ref": null,
+   "lines": [
+    5093,
+    5246
+   ],
+   "anchor": {
+    "line": 5139,
+    "words": "furent arrivés à Esneh"
+   },
+   "speaker": "Narrator; Pachomius and his fellow recruits speak",
+   "questions": [
+    "C6.S9",
+    "C10.S4"
+   ],
+   "establishes": "Christians feed the imprisoned recruits though strangers; Pachomius vows to serve people, is released, settles at Shenesit and is baptized.",
+   "limit": "A hagiography's account of its founder's conversion, shortened in Bohairic. It does not show how converts in general came to believe."
+  },
+  {
+   "id": "p2",
+   "label": "The old ascetic Palamon tests Pachomius with the monastic rule",
+   "ref": null,
+   "lines": [
+    5366,
+    5483
+   ],
+   "anchor": {
+    "line": 5424,
+    "words": "La règle de la vie monacale telle que"
+   },
+   "speaker": "Abba Palamon and Pachomius, as narrated",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C12.S1"
+   ],
+   "establishes": "Night vigils, handwork, giving the surplus to the poor, fasting, and sixty prayers by day and fifty by night.",
+   "limit": "This is one anchorite's rule as given to a candidate, before Pachomius's community; it is not the later common rule."
+  },
+  {
+   "id": "p3",
+   "label": "Why Pachomius wanted no clergy among his monks",
+   "ref": null,
+   "lines": [
+    6346,
+    6437
+   ],
+   "anchor": {
+    "line": 6390,
+    "words": "notre père Pakhôme ne désirait pas qu’il y eût"
+   },
+   "speaker": "Narrator and Pachomius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Village clergy came to offer the eucharist; Pachomius feared rank would bring envy, yet received priests who came as monks under the common rules.",
+   "limit": "This community's practice as its own Life tells it; it is not the rule for other monasteries or the wider church."
+  },
+  {
+   "id": "p4",
+   "label": "Mary, Pachomius's sister, and the community of women",
+   "ref": null,
+   "lines": [
+    6523,
+    6632
+   ],
+   "anchor": {
+    "line": 6523,
+    "words": "une sœur qu’il avait, elle se nommait Marie"
+   },
+   "speaker": "Narrator; Pachomius sends word to Mary",
+   "questions": [
+    "C8.S1",
+    "C12.S5"
+   ],
+   "establishes": "Pachomius will not see her but offers a cell; other women join; an elder leads them, they learn the brothers' rules, and brothers sing at their burials.",
+   "limit": "Told by monks about the women; the passage gives none of their own writing. It shows one community's arrangement."
+  },
+  {
+   "id": "p5",
+   "label": "Pachomius hides from Athanasius to avoid being ordained priest",
+   "ref": null,
+   "lines": [
+    6663,
+    6732
+   ],
+   "anchor": {
+    "line": 6671,
+    "words": "ordonne prêtre Pakhôme"
+   },
+   "speaker": "Narrator; Bishop Sarapamon and Athanasius speak",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The bishop of Denderah asks the archbishop to ordain Pachomius; Pachomius hides, and Athanasius praises his refusal of rank.",
+   "limit": "The speech is the narrator's version, and the translator marks it as muddled. It serves the community's ideal of humility."
+  },
+  {
+   "id": "p6",
+   "label": "A dying catechumen, and angels who baptize him",
+   "ref": null,
+   "lines": [
+    10427,
+    10566
+   ],
+   "anchor": {
+    "line": 10510,
+    "words": "pendant la (sainte) quarantaine, pour les baptiser"
+   },
+   "speaker": "Narrator; Pachomius and the monastery head speak",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C13.S4"
+   ],
+   "establishes": "Catechumens were brought to Phbow in Lent for baptism; one too sick to travel is baptized by angels, and angels of differing rank fetch the dying.",
+   "limit": "The custom is stated in passing; the angelic baptism is a vision story and gives no church ruling on the unbaptized."
+  },
+  {
+   "id": "p7",
+   "label": "An angel at the holy table draws back from the unworthy",
+   "ref": null,
+   "lines": [
+    10889,
+    10931
+   ],
+   "anchor": {
+    "line": 10926,
+    "words": "ils virent l’Ange de"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Pachomius and Theodore often saw an angel give the mysteries through priest or bishop; for an unworthy person the angel drew back and the cleric alone gave.",
+   "limit": "A short vision report; it shows awe at the sacrament and worthiness to receive, not a stated teaching on the elements."
+  },
+  {
+   "id": "p8",
+   "label": "Famine and plague: Pachomius fasts and prays for the whole world",
+   "ref": null,
+   "lines": [
+    12890,
+    13118
+   ],
+   "anchor": {
+    "line": 12891,
+    "words": "une grande famine était par le monde"
+   },
+   "speaker": "Narrator; Pachomius speaks and prays",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He fasts while others starve, prays for the Nile flood and bread, and intercedes for monks, virgins, the married, those led into error, rulers and clergy.",
+   "limit": "A portrait of the founder's compassion; the passage shows fasting and prayer, not an organised distribution of food."
+  }
+ ]
+}

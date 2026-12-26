@@ -1,0 +1,415 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-opera-omnia-pg151-grc-lat-migne1865/the-three-synodal-tomes-against-barlaam-akindynos-and-their",
+ "file": "palamas_opera-omnia-pg151-grc-lat_migne1865.txt",
+ "title": "Three synodal tomes against Barlaam, Akindynos and their followers (Greek, Migne 151)",
+ "row_ids": [
+  "palamas_opera-omnia-pg151-grc-lat_migne1865--the-three-synodal-tomes-against-barlaam-akindynos-and-their-2"
+ ],
+ "work_lines": [
+  14261,
+  15896
+ ],
+ "in_brief": "Official acts of synods at Constantinople against Barlaam, Akindynos, Prochoros and their followers, upholding Palamas and the monks. They give the synods' own case and procedure. Migne prints them in Greek only, from a Jassy edition of 1698. The held scan appears to have lost pages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are acts of church synods at Constantinople, closed with signatures of patriarchs, bishops and church officials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14768,
+     "words": "Ἰωάννης ἐλέῳ Θεοῦ"
+    },
+    {
+     "line": 15323,
+     "words": "Φιλόθεος ἐλέῳ Θεοῦ"
+    },
+    {
+     "line": 15382,
+     "words": "Νήφων ἐλέῳ Θεοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The contents list names three synodal tomes: against Barlaam and Akindynos; against Prochoros Kydones; and against the followers of Barlaam and Akindynos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "Tomus contra Barlaam"
+    },
+    {
+     "line": 299,
+     "words": "coutra Prochorum Cydomum"
+    },
+    {
+     "line": 301,
+     "words": "contra Darlaamitas et Acindyníanos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first tome closes dated August, ninth indiction, under the hand of John, patriarch of Constantinople. No year stands in that closing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14766,
+     "words": "Αὔγουστον τῆς ἐννάτης"
+    },
+    {
+     "line": 14768,
+     "words": "Ἰωάννης ἐλέῳ Θεοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Prochoros tome is dated April, sixth indiction, year 6876, under Patriarch Philotheos; by the Byzantine count from creation that is 1368.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15318,
+     "words": "νάμου, τοῦ μεγάλου Θεοῦ καὶ Σωτῆρος"
+    },
+    {
+     "line": 15320,
+     "words": "xavà μῆνα ᾿Απρίλλιον"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The printed order need not be the order in time. The second tome, on Prochoros, says it agrees with synodal tomes before it, and two patriarchs recall signing one against Barlaam and Akindynos.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "coutra Prochorum Cydomum"
+    },
+    {
+     "line": 15307,
+     "words": "τοῖς πρὸ αὐτοῦ συνοδιχοῖς τόμοις"
+    },
+    {
+     "line": 15372,
+     "words": "ἡμεῖς ὑπεγράψαμεν πρότερον"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The third tome looks back to an earlier one, issued when Patriarch John was deposed. Thirty bishops signed it, and the patriarch of Jerusalem later added his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15500,
+     "words": "Τόμος ἱερὸς ἐχτίθετα"
+    },
+    {
+     "line": 15504,
+     "words": "ὑπογραφαῖς ἀρχιερέων τριάχοντα"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are official verdicts of the synods that upheld Palamas and the monks. Words of Barlaam, Akindynos and Prochoros are quoted or reported in order to be condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14748,
+     "words": "'Anoxfipuxtoz"
+    },
+    {
+     "line": 15376,
+     "words": "αἱρετιχὸν τὸν μονα"
+    },
+    {
+     "line": 15474,
+     "words": "οὐκ ἀνωτέρους"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The first ruling speaks to the whole church, forbidding anyone to argue doctrine further on these matters, in writing or otherwise.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14753,
+     "words": "μηκέτι δογματίζειν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The first tome says Barlaam of Calabria accused monks who lived in stillness, then brought charges to the church, above all against the priest-monk Gregory Palamas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14350,
+     "words": "στὰ; ἀποτρόπαιον ἐγγράφως"
+    },
+    {
+     "line": 14368,
+     "words": "τοῦ τιμιωτάτου ἐν ἱερομουάχοις"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Migne prints these documents in Greek only, on the ground that they are not part of what he counts as orthodox tradition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12793,
+     "words": "Ea tamen Greece tantum exhibemus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca, volume 151, printed in 1865. Its editor, who calls the Palamite teaching a heresy, says he first meant to leave such documents out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1865"
+    },
+    {
+     "line": 12782,
+     "words": "Sequentia monumenta (1), que ad Gregorii Palame"
+    },
+    {
+     "line": 12785,
+     "words": "tarum heresis, jam inde"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The tomes are taken from Patriarch Dositheos's Tomos Agapes, printed at Jassy in 1698, whose note excuses errors by a printer who did not know Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14276,
+     "words": "τυπωθεὶς παρὰ Δοσιθέου"
+    },
+    {
+     "line": 14295,
+     "words": "γράμματα * καὶ λοιπὸν ἔστω συγγνώμη"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The second and third tomes appear to begin partway through, and pages seem to be lost after the third, judging by the numbering and broken text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14850,
+     "words": "τὸ ῥητὸν ἱξιγούύμενος"
+    },
+    {
+     "line": 15418,
+     "words": "TOMUS SYNODICUS ΠῚ"
+    },
+    {
+     "line": 15891,
+     "words": "Nugæ, una illa distinctione"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The contents list names Palamas's confession, a report to Anna and an imperial rescript; I did not find their texts in the scan.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "Gregorii Palame confessio"
+    },
+    {
+     "line": 306,
+     "words": "Relatio pontificum ad Annam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Latin footnotes under the Greek, ascribed to Combefis, argue against the text's theology. They are not part of the synods' acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15879,
+     "words": "Fr. Combef(isii note"
+    },
+    {
+     "line": 15891,
+     "words": "Nugæ, una illa distinctione"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "A Latin footnote takes the deposed Patriarch John to be John Beccus. The volume's contents list instead names a synod sentence against John Calecas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15537,
+     "words": "Joannes hic Beccus"
+    },
+    {
+     "line": 310,
+     "words": "mans synodalem sententiam contra Joa"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the tome headings and closings, lines 14261-14330, 14740-14870, 15290-15420"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the third tome: its pages, lines 15418-15891, and the contents list, lines 290-312"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Barlaam's charges against the monks reached the church",
+   "ref": "First tome, opening",
+   "lines": [
+    14334,
+    14395
+   ],
+   "anchor": {
+    "line": 14362,
+    "words": "οὗ τὴν οὐσίαν, ἀλλὰ"
+   },
+   "speaker": "The synod narrating, reporting Barlaam and the monks",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Barlaam complains in writing against monks; the monks answer; he then brings charges to the church, above all against Palamas, and asks that they be summoned to the synod.",
+   "limit": "The synod's own account, written to condemn Barlaam; his case appears only as reported."
+  },
+  {
+   "id": "p2",
+   "label": "The first synod's sentence and ban on further argument",
+   "ref": "First tome, closing",
+   "lines": [
+    14740,
+    14848
+   ],
+   "anchor": {
+    "line": 14753,
+    "words": "μηκέτι δογματίζειν"
+   },
+   "speaker": "The synod; then a signing bishop, Athanasios of Kyzikos",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Barlaam is to be cut off unless he repents, and so is anyone repeating his charges; further dogmatic argument is forbidden. A bishop explains that altered extracts had misled him about Palamas.",
+   "limit": "A ruling on paper; it does not show whether the ban was obeyed. The scan mixes the page's columns, so the sections stand out of order."
+  },
+  {
+   "id": "p3",
+   "label": "Prochoros Kydones condemned",
+   "ref": "Second tome, closing",
+   "lines": [
+    15292,
+    15400
+   ],
+   "anchor": {
+    "line": 15376,
+    "words": "αἱρετιχὸν τὸν μονα"
+   },
+   "speaker": "The synod, then patriarchs of Alexandria and Jerusalem signing",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Prochoros is cut off unless he repents, for teaching the synod calls new heresy; the patriarchs of Alexandria and Jerusalem add their agreement and hold him suspended and deposed.",
+   "limit": "Judgement by his opponents; it gives their summary of his view."
+  },
+  {
+   "id": "p4",
+   "label": "A patriarch deposed and a new synod summoned",
+   "ref": "Third tome",
+   "lines": [
+    15440,
+    15545
+   ],
+   "anchor": {
+    "line": 15496,
+    "words": "ἐμφύλιον μάχην ὡς"
+   },
+   "speaker": "The third synod narrating",
+   "questions": [
+    "C6.S7",
+    "C6.S8"
+   ],
+   "establishes": "Patriarch John is accused of using the civil war against Palamas's side and is deposed; renewed agitation leads the emperor and Patriarch Kallistos to summon bishops.",
+   "limit": "Hostile to John, written after his fall; the scan lacks the tome's opening."
+  },
+  {
+   "id": "p5",
+   "label": "Voting, deposing bishops and the emperor's questions",
+   "ref": "Third tome",
+   "lines": [
+    15578,
+    15716
+   ],
+   "anchor": {
+    "line": 15637,
+    "words": "Τοσούτων προχειμένων ἡμῖν ζητημάτων"
+   },
+   "speaker": "The synod narrating, with emperor, patriarch and bishops",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Members give opinions one by one; the patriarch strips two bishops of office; a further synod follows, where the emperor has six questions taken one at a time.",
+   "limit": "The synod's own account of its process. It says the opponents refused to come to the second meeting."
+  }
+ ]
+}

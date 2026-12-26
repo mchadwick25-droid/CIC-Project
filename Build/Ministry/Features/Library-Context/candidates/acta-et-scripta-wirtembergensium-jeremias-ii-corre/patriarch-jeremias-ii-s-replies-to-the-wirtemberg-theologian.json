@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-et-scripta-wirtembergensium-jeremias-ii-corre/patriarch-jeremias-ii-s-replies-to-the-wirtemberg-theologian",
+ "file": "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584.txt",
+ "title": "Patriarch Jeremias II's replies to the Wirtemberg theologians on the Augsburg Confession, in Latin (printed 1584)",
+ "row_ids": [
+  "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584--patriarch-jeremias-ii-s-replies-to-the-wirtemberg-2",
+  "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584--patriarch-jeremias-ii-s-replies-to-the-wirtemberg"
+ ],
+ "work_lines": [
+  9586,
+  54260
+ ],
+ "in_brief": "Three replies of Patriarch Jeremias II to Lutheran theologians on the Augsburg Confession, printed in Latin translation in 1584 with the theologians' answers. He says he answers from the seven councils and the holy teachers, and finally asks them to write only for friendship, not doctrine. The Lutherans published the volume.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Three replies by the Patriarch to the Augsburg Confession and its defenders, printed with the Wirtemberg theologians' answers between them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9689,
+     "words": "ni,D.Hieremie,ad"
+    },
+    {
+     "line": 30863,
+     "words": "Rimüm aq Caput"
+    },
+    {
+     "line": 51256,
+     "words": "Martino Crüfio, Tybing"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The replies go out in the name of Jeremias, Patriarch of Constantinople; the theologians' portions of the volume are a different, Lutheran voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9689,
+     "words": "ni,D.Hieremie,ad"
+    },
+    {
+     "line": 51256,
+     "words": "Martino Crüfio, Tybing"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title gives the exchange as 1576 to 1581. A May date with the fourth indiction precedes the first reply; the third reply's damaged date line reads 6 June.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "ab Anno M.D"
+    },
+    {
+     "line": 9645,
+     "words": "MENSE. MAIO, IK"
+    },
+    {
+     "line": 54256,
+     "words": "anno, VA lun. 6."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The replies are headed as turned into Latin by Martin Crusius; the title page says the exchange is printed in Greek and Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9689,
+     "words": "ni,D.Hieremie,ad"
+    },
+    {
+     "line": 30822,
+     "words": "Profeffore,latiné conuerfum"
+    },
+    {
+     "line": 23,
+     "words": "Latine ab ijdem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The theologians themselves published this volume, printed at Wittenberg in 1584. In this scan the Greek is not recovered, so only their Latin can be used.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "Latine ab ijdem"
+    },
+    {
+     "line": 26,
+     "words": "Witebergae 1584"
+    },
+    {
+     "line": 9,
+     "words": "The Greek column is garbled beyond use"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first reply answers a letter and booklet from the theologians setting out the heads of their religion, saying where the two sides agree and differ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9695,
+     "words": "VM LITERAS dile&ionis veftrz,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The theologians say they printed the whole exchange after Stanislaus Socolovius published the Patriarch's censure. They had held back partly to spare him danger, partly because they expected little benefit to the church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "qui inter caufas aditiomirefponfh"
+    },
+    {
+     "line": 562,
+     "words": "tum in [umma ver[aretur periculo"
+    },
+    {
+     "line": 564,
+     "words": "quód nullum admodum ex iffa editione"
+    },
+    {
+     "line": 570,
+     "words": "vifum eff omnia"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Patriarch says he will add nothing of his own, but answer from the seven ecumenical councils and the holy teachers the catholic Church has received.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9718,
+     "words": "ftrum adferenres"
+    },
+    {
+     "line": 9719,
+     "words": "Oecumenicis Synodis ( quas"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The first reply's cover letter is addressed to Jacob, a doctor of theology and chancellor, and Martin Crusius. It calls them wise Germans and spiritual sons, and sends the writing they had long asked for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9593,
+     "words": "amisViri:TbheologirDoétori"
+    },
+    {
+     "line": 9599,
+     "words": "Martino Crufio"
+    },
+    {
+     "line": 9605,
+     "words": "Germani, filij Spirituales"
+    },
+    {
+     "line": 9609,
+     "words": "requifiuiftis, ad finem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The third reply ends by asking them to send no more on doctrine, though they may write for friendship's sake.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54217,
+     "words": "Rogamusir. oflhac"
+    },
+    {
+     "line": 54238,
+     "words": "amicitiz taritüm caufa"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Greek columns, Latin columns, side notes and answering texts are mixed in the scan; check each passage's speaker and wording against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9695,
+     "words": "VM LITERAS dile&ionis veftrz,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The preface disputes Socolovius's charge that the Lutherans made the Greeks judges and sought their communion. The authors call it false and say they wanted to bring the Greeks to their side.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "nos Grecos elegiffe"
+    },
+    {
+     "line": 480,
+     "words": "ipfas magis ad nos perducere"
+    },
+    {
+     "line": 492,
+     "words": "quod Polonus fcribit, fed"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First reply: the rule of answering, and the Creed on the Spirit's procession",
+   "ref": "First reply, opening",
+   "lines": [
+    9689,
+    10095
+   ],
+   "anchor": {
+    "line": 9719,
+    "words": "Oecumenicis Synodis ( quas"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C2.S5",
+    "C6.S4"
+   ],
+   "establishes": "He will answer from the seven councils and the holy teachers. He approves the article on one God in three persons, but insists the creed says the Spirit proceeds from the Father.",
+   "limit": "Only the opening of the Patriarch's reply, in Crusius's Latin, not his Greek. The Lutheran answer stands elsewhere in the volume."
+  },
+  {
+   "id": "p2",
+   "label": "Seven sacraments of the Church",
+   "ref": "First reply, on the Church and sacraments",
+   "lines": [
+    12747,
+    12930
+   ],
+   "anchor": {
+    "line": 12757,
+    "words": "Sacramenta veró rituíd"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "There are seven mysteries, matched to the Spirit's seven gifts. Baptism regenerates and washes away the sins in which people are conceived; chrism, communion, ordination and marriage are explained in turn.",
+   "limit": "One patriarch's exposition written for Lutherans. Greek scan noise surrounds the lines, and the part on penance runs on past them."
+  },
+  {
+   "id": "p3",
+   "label": "Baptizing infants and giving them communion",
+   "ref": "First reply, article 9",
+   "lines": [
+    13967,
+    13991
+   ],
+   "anchor": {
+    "line": 13967,
+    "words": "nono dicitur,Baptizandos"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Infants are baptized without waiting for an older age, in case something happens in the delay. They are then given communion, since the reborn need spiritual food.",
+   "limit": "His statement of Greek church practice, addressed to outsiders."
+  },
+  {
+   "id": "p4",
+   "label": "The bread and wine of the Eucharist",
+   "ref": "First reply, article 10",
+   "lines": [
+    14004,
+    14061
+   ],
+   "anchor": {
+    "line": 14036,
+    "words": "panis quidem in ipfum Do"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "At consecration, by the Spirit, the bread is changed into Christ's body and the wine into his blood. The bread is leavened, and no mere figure. Some reported Lutheran teaching displeases him.",
+   "limit": "A doctrinal statement in Latin translation; wording of the change should be checked on the page."
+  },
+  {
+   "id": "p5",
+   "label": "Repentance, faith and works",
+   "ref": "First reply, fifth chapter",
+   "lines": [
+    11153,
+    11257
+   ],
+   "anchor": {
+    "line": 11153,
+    "words": "quintum caput, precedenti"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Sins are forgiven through true repentance turning to God, with a living faith made firm by good works; he cites Gospel sayings about doing God's will.",
+   "limit": "The opening of his argument on this article, answering the Augsburg wording."
+  },
+  {
+   "id": "p6",
+   "label": "Calling on saints and honouring images",
+   "ref": "First reply, chapter 21",
+   "lines": [
+    20016,
+    20349
+   ],
+   "anchor": {
+    "line": 20023,
+    "words": "Inuocatio pro"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Prayer belongs properly to God; saints, angels and the Lord's mother are asked as mediators. Images are venerated relatively, not with worship due to God alone. Intercession ends after the judgement.",
+   "limit": "His reply to the Augsburg article on saints, in Latin translation, with Greek scan noise between the lines."
+  },
+  {
+   "id": "p7",
+   "label": "Second reply: the Spirit proceeds from the Father alone",
+   "ref": "Second reply, first chapter",
+   "lines": [
+    30836,
+    31215
+   ],
+   "anchor": {
+    "line": 30863,
+    "words": "Rimüm aq Caput"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C2.S5",
+    "C6.S4"
+   ],
+   "establishes": "After explaining his delay and noting much agreement, he argues that the Spirit proceeds from the Father alone though the Son sends him, reading Scripture as the Fathers did.",
+   "limit": "Only the first part of a long argument, in Latin translation; the scan is broken in places. The Lutherans answered it."
+  },
+  {
+   "id": "p8",
+   "label": "Third reply's close: saints, relics, images, and an end to debate",
+   "ref": "Third reply, ending",
+   "lines": [
+    54099,
+    54239
+   ],
+   "anchor": {
+    "line": 54238,
+    "words": "amicitiz taritüm caufa"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C13.S5",
+    "C7.S7",
+    "C11.S1"
+   ],
+   "establishes": "He defends asking saints' intercession, venerating images and greeting relics, and blames Jews for contempt of images. He asks the Germans to trouble him no more on doctrine, writing only for friendship.",
+   "limit": "One patriarch's polemic. The charge against Jews is hostile and rests, in part, on what he calls report. The scan is heavily damaged; the last words are reliable only in outline."
+  }
+ ]
+}

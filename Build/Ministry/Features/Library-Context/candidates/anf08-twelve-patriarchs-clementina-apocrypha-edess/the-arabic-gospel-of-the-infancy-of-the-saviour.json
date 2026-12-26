@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-arabic-gospel-of-the-infancy-of-the-saviour",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Arabic Gospel of the Infancy of the Saviour",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-arabic-gospel-of-the-infancy-of-the-saviour",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-arabic-gospel-of-the-infancy-of-the-saviour-2"
+ ],
+ "work_lines": [
+  40576,
+  41513
+ ],
+ "in_brief": "A collection of miracle stories about the birth and childhood of Jesus, with Mary prominent. It draws on gospel infancy material and tales of healing, magic and demons. The translator calls it a compilation, reports arguments for a Syriac original, and says its date cannot be fixed accurately.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a set of miracle stories about Jesus' birth, the flight to Egypt and his boyhood, up to the temple at twelve, closing with praise to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40584,
+     "words": "write a book of the miracles of our Lord and Master"
+    },
+    {
+     "line": 40975,
+     "words": "Hence they turned aside to that sycamore"
+    },
+    {
+     "line": 41507,
+     "words": "Here endeth the whole Gospel of the Infancy"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The text says its contents were found in the book of Joseph the high priest, of Christ's time, whom some identify with Caiaphas. This is the work's own claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40588,
+     "words": "what follows in the book of Joseph the"
+    },
+    {
+     "line": 40589,
+     "words": "Some say that he is"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator judges the work a compilation whose compiler was an Oriental.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36066,
+     "words": "It is evident that the work is a compilation"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator says there is not enough evidence to fix with any accuracy when it was composed or compiled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36073,
+     "words": "There are not sufficient data for fixing with any"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The translator reports that various arguments are offered to show the original language was Syriac. He does not set them out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36067,
+     "words": "Various arguments are adduced to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The translator says chapters 1 to 9 rest on Luke, Matthew and the Protevangelium of James, and chapter 36 onward comes from the Gospel of Thomas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36060,
+     "words": "Chapters i.–ix. are founded on"
+    },
+    {
+     "line": 36062,
+     "words": "chapters xxxvi. to the end are"
+    },
+    {
+     "line": 36062,
+     "words": "from the Gospel of Thomas; the rest"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The translator finds chapters 10 to 35 thoroughly Oriental in character, reminding him of the Arabian Nights or Apuleius's Golden Ass.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36063,
+     "words": "chapters x. to xxxv., is thoroughly Oriental in its"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Walker's English follows Tischendorf's text, which the translator describes as Sike's Latin version of 1697 amended by Fleischer. So this English stands on a Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36071,
+     "words": "Tischendorf’s text is"
+    },
+    {
+     "line": 36069,
+     "words": "It was first published, with a Latin translation"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The work speaks as a believer: Jesus is Son of God and Logos from the cradle, and the closing words adore him as the one who took a body and redeemed us.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40594,
+     "words": "I am Jesus, the Son of God, the Logos"
+    },
+    {
+     "line": 41501,
+     "words": "who for our sakes assumed a human body"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Mary has a large role. Many sufferers bring their need to her, and she heals through water in which Jesus was washed or through his clothes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40857,
+     "words": "I got from His mother the water in which"
+    },
+    {
+     "line": 41008,
+     "words": "a little of that water in which I have washed my son"
+    },
+    {
+     "line": 41165,
+     "words": "her also from the clothes of the Lord Jesus a swathing-cloth"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The boy Jesus in these stories strikes down children and a teacher who cross him. A boy withers, another falls dead, and a flogging teacher dies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41388,
+     "words": "As thou hast thrown me down, so thou shalt fall"
+    },
+    {
+     "line": 41420,
+     "words": "his hand dried up, and he died"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The stories give childhood meetings to later gospel figures, among them Bartholomew, Judas Iscariot and Simon the Cananite.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41086,
+     "words": "is he who in the Gospel is called Bartholomew"
+    },
+    {
+     "line": 41203,
+     "words": "was Judas Iscariot, who"
+    },
+    {
+     "line": 41332,
+     "words": "And this is Simon the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The work twice lays Jesus' death on \"the Jews\": the child foretells that they will crucify him, and the narrator says they pierced his side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40969,
+     "words": "the Jews will crucify me at Jerusalem"
+    },
+    {
+     "line": 41205,
+     "words": "the Jews transfixed with a lance"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36059-36074, and the work's opening and ending"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the translator's notice, lines 36059-36074, and the work's opening and ending"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's notice, lines 36059-36074; it calls the compiler an Oriental but names no town or region"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening claim, birth in the cave and the first healing",
+   "ref": "chs. 1-4",
+   "lines": [
+    40581,
+    40643
+   ],
+   "anchor": {
+    "line": 40594,
+    "words": "I am Jesus, the Son of God, the Logos"
+   },
+   "speaker": "the narrator, with the infant Jesus, Mary and an old woman",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The infant tells Mary from the cradle that he is Son of God and Logos. In the cave an old Hebrew woman is healed by touching him.",
+   "limit": "A later legend that claims an old source. It shows what was told about Jesus, not what happened at his birth."
+  },
+  {
+   "id": "p2",
+   "label": "The idol falls in Egypt and demons flee",
+   "ref": "chs. 10-12",
+   "lines": [
+    40707,
+    40759
+   ],
+   "anchor": {
+    "line": 40722,
+    "words": "The idol answered them"
+   },
+   "speaker": "the narrator, with an idol, a priest's son and his father",
+   "questions": [
+    "C11.S2",
+    "C13.S2"
+   ],
+   "establishes": "At the holy family's arrival an idol declares that the Son of God has come, and falls. A priest's possessed son is healed by putting one of Jesus' cloths on his head.",
+   "limit": "A story picture of pagan Egypt from a Christian teller. It is not evidence about Egyptian religion."
+  },
+  {
+   "id": "p3",
+   "label": "A man turned into a mule by witchcraft is restored",
+   "ref": "chs. 20-22",
+   "lines": [
+    40878,
+    40952
+   ],
+   "anchor": {
+    "line": 40899,
+    "words": "moved by mutual"
+   },
+   "speaker": "the narrator, with three women and the healed girl",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Women are said to have bewitched a man into a mule. No magician can help; Mary sets Jesus on its back and it becomes a man again.",
+   "limit": "A folk-tale style story. It assumes witchcraft is real within the tale; it is not teaching about how to meet it."
+  },
+  {
+   "id": "p4",
+   "label": "Mothers bring sick children to Mary",
+   "ref": "chs. 27-31",
+   "lines": [
+    41001,
+    41098
+   ],
+   "anchor": {
+    "line": 41008,
+    "words": "a little of that water in which I have washed my son"
+   },
+   "speaker": "the narrator, with Mary and several women",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Women appeal to Mary for sick children and for leprosy. Healing comes through Jesus' wash water or clothes, and Mary sometimes tells them to thank God.",
+   "limit": "Story scenes set in Jesus' infancy. They are not a record of how any church prayed to Mary."
+  },
+  {
+   "id": "p5",
+   "label": "A swaddling cloth drives off Satan as a dragon",
+   "ref": "chs. 33-34",
+   "lines": [
+    41133,
+    41187
+   ],
+   "anchor": {
+    "line": 41178,
+    "words": "live coals began to dart forth from it"
+   },
+   "speaker": "the narrator, with a tormented young woman and her mother",
+   "questions": [
+    "C13.S1",
+    "C13.S2",
+    "C13.S5"
+   ],
+   "establishes": "Satan appears as a dragon and torments a young woman. A cloth from Jesus' clothes, given by Mary, shoots fire at him and he leaves for good.",
+   "limit": "One legend's imagery of the devil and of a holy object. It does not show actual practice with relics."
+  },
+  {
+   "id": "p6",
+   "label": "Judas as a possessed child strikes Jesus",
+   "ref": "ch. 35",
+   "lines": [
+    41188,
+    41205
+   ],
+   "anchor": {
+    "line": 41203,
+    "words": "was Judas Iscariot, who"
+   },
+   "speaker": "the narrator",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "A boy named Judas, tormented by Satan, strikes Jesus on the side and is freed. The narrator identifies him with Judas Iscariot.",
+   "limit": "The story reads later betrayal and the spear wound back into childhood. It is not history about Judas."
+  },
+  {
+   "id": "p7",
+   "label": "The boy Jesus, those who cross him, and his teachers",
+   "ref": "chs. 46-49",
+   "lines": [
+    41370,
+    41422
+   ],
+   "anchor": {
+    "line": 41388,
+    "words": "As thou hast thrown me down, so thou shalt fall"
+   },
+   "speaker": "the narrator, with Jesus, Joseph and teachers",
+   "questions": [],
+   "establishes": "Jesus makes a boy wither and another die, shows a teacher more about the letters than he knew, and a teacher who flogs him dies.",
+   "limit": "A legendary portrait that a reader may find disturbing. It is not evidence for Jesus' childhood or character."
+  },
+  {
+   "id": "p8",
+   "label": "The temple at twelve and the closing praise",
+   "ref": "chs. 50-55",
+   "lines": [
+    41423,
+    41509
+   ],
+   "anchor": {
+    "line": 41501,
+    "words": "who for our sakes assumed a human body"
+   },
+   "speaker": "the narrator, with Jesus, teachers, philosophers and Mary",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Luke's temple visit is enlarged with Jesus explaining astronomy and medicine. He then hides his miracles until thirty, and the book ends adoring him as redeemer.",
+   "limit": "A note signed R. says Luke shows no such precocity or talk of sciences. The closing words show the writer's worship."
+  }
+ ]
+}

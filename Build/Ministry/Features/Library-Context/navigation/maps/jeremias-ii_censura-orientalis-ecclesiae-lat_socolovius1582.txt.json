@@ -1,0 +1,23 @@
+{"file":"jeremias-ii_censura-orientalis-ecclesiae-lat_socolovius1582.txt","sha256":"4116ea4ace2b7b663ad2451482e77ccac72ceb217cc41d7056483db872d705bb","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",8,8,3176]],"evidence":{"words":78939,"covered":0.949,"families":{"chapter":{"n":20,"missing":1,"resets":0,"quality":0.94,"clean":0.95,"median_words":1837,"ok":true}},"contents_lines":[[10742,10789]]},"sections":[
+["preface",1,"Prooemium",749,808,308,1,"3042780ef098"],
+["chapter1",1,"Caput I.",811,1807,7895,0,"63d477047c60"],
+["chapter2",1,"Caput II. / Diuinitatc, inquam, & humanitate.",1810,1978,1030,0,"57cb6135e316"],
+["chapter3",1,"Caput III.",1981,2282,2505,0,"5f7a3a2818fc"],
+["chapter4",1,"Caput IIII* / VARTVM CAPVT, M O-",2284,2409,727,0,"5fccfcb51a65"],
+["chapter5",1,"Caput V. / VINTVM CAPVT CON-",2411,2784,2633,0,"fba524a80cd4"],
+["chapter6",1,"Caput VI. / EXTO LOCO DOCETIS,",2786,3174,2736,0,"1d80fcfd9e6b"],
+["chapter7",1,"Caput VII.",3176,3745,3816,0,"4f463289fbf5"],
+["chapter9",1,"Caput IX. / ONVMCAPVT CON-",3747,3793,178,0,"b8b323c19f0c"],
+["chapter10",1,"Caput X. / EGIMVM CAPVTDE",3795,4197,3437,0,"fef6c86e34a1"],
+["chapter11",1,"Caput XI. / NDECIMVM CAPVT, RE-",4199,4355,1008,0,"17a8f9e3ff96"],
+["chapter12",1,"Caput XII. / VODECIMVM CAPVT",4357,4772,2873,0,"4ee00b2c83f3"],
+["chapter13",1,"Caput XIII. / (E RTIODECI MO LOCd",4774,7901,25494,4,"49218077f3a7"],
+["chapter14",1,"Caput XIIII.",7904,8124,1521,0,"92378b040a34"],
+["chapter15",1,"Caput XV. / E Q_V INTODECIMO AV-",8125,8357,1690,0,"5d4197d6d6fc"],
+["chapter16",1,"Caput XVI. / EXTODECIMO LOCO",8359,8475,680,0,"aefabc2725e3"],
+["chapter17",1,"Caput XVII. / jECIMVMSEPTIMVM",8478,8511,122,2,"eea8e4d5570e"],
+["chapter18",1,"Caput XVIII. / Iom: iy.",8513,8743,1837,0,"5d2e0c5aab91"],
+["chapter19",1,"Caput XIX. / ECIMONONO IGITVR LOCO",8746,8889,992,0,"64c2cf639c49"],
+["chapter20",1,"Caput XX. J83*",8892,9328,3017,0,"2f7d573a74f7"],
+["chapter21",1,"Caput XXI. / IGESIMVM PRIMVM CA-",9330,10875,10748,0,"8e1cb612871c"]
+]}

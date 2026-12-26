@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "new-york-state-historian-ecclesiastical-records-st/ecclesiastical-records-state-of-new-york-vol-i-1901",
+ "file": "new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt",
+ "title": "Ecclesiastical Records of the State of New York, volume I (1901)",
+ "row_ids": [
+  "new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901--ecclesiastical-records-v1"
+ ],
+ "work_lines": [
+  73,
+  44275
+ ],
+ "in_brief": "A State of New York collection, published 1901, of documents on church life from 1621 to 1680, largely from Dutch Reformed archives and mostly in English translation. It includes letters, minutes, orders and petitions. Editorial notes are mixed in, and the scan needs checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The State published the work under State Historian Hugh Hastings. His preface says the Rev. Edward T. Corwin conducted the active work, with the Rev. Daniel Van Pelt assisting in translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "The active prosecution of this work has been conducted, however"
+    },
+    {
+     "line": 137,
+     "words": "Corwin's assistant in translations, the Eev. Daniel Van Pelt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Hastings dates his preface January 1, 1901, at Albany. The documents in this first volume begin in 1621; the last year reached is 1680.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "State Oapitoi-, Albany, I^. T., Jan. 1, 1901."
+    },
+    {
+     "line": 178,
+     "words": "Aug. 24 et seq. Synod of North Holland at Haarlem 32"
+    },
+    {
+     "line": 44238,
+     "words": "1680, July 15."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "An appropriation of 1899 paid for translating documents from church archives in Amsterdam and The Hague on the colony's history, and preparing them for print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "Tor translation of copied documents in the possession of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Hastings submits the work to the New York Legislature, addressing the Lieutenant-Governor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "Lieutenant-Governor of the State of"
+    },
+    {
+     "line": 79,
+     "words": "Sir: Herewith I have the honor to aubmit to the Legislature"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A documentary collection in date order under the governors' terms: church minutes, letters, civil orders and petitions, with editorial notes and extracts from later historians.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "All doeumenta arranged under the heads of the respective Governors"
+    },
+    {
+     "line": 323,
+     "words": "Note from Brodhead as to his arrival"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Much of the material comes from the Dutch Reformed Classis of Amsterdam, its deputies and its ministers. Other voices, such as petitioners and civil officers, appear among them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "As most of the Extracts are from the Acts of the Classis"
+    },
+    {
+     "line": 25126,
+     "words": "Eight Honorable. Ton haye been pleased to send np Hnto us"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The volume is chiefly in English, translated from Dutch and other records. Michaelius's letter of 1628 is printed in Dutch and English side by side.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "the work of translating and transcribing the records began"
+    },
+    {
+     "line": 4992,
+     "words": "First translation by Hon. Henry C. Murpky, 1858"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Corwin says students translated much of the earlier correspondence about 1875, not always in good English idiom, and that he later revised those translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3376,
+     "words": "But these translations did not always prove to be in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Corwin reports searching the Amsterdam and Hague archives in 1897-98, adding to transcripts Brodhead had obtained from 1841. He believed the new Classis extracts complete for the American Dutch churches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3508,
+     "words": "He remained in Amsterdam for nine months"
+    },
+    {
+     "line": 3641,
+     "words": "It is believed that everything in the Minutes of the Olassis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The preface says these first two volumes hold only half the material in hand, so a missing item here does not show that no record existed.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "mitted to the Legislature represent fifty per cent, of the entire"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Corwin reports gaps in the Dutch archives: one early letter volume too damaged to use, and an apparent hiatus of about eleven years after 1655.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3770,
+     "words": "There was once, another volume, still earlier"
+    },
+    {
+     "line": 3776,
+     "words": "1655, when an hiatus occurs of about eleven years"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uncorrected, and pages of parallel Dutch and English columns or footnotes can run together. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5031,
+     "words": "IlTOrDEWTS. De goede gelegenheyd, die mij nu"
+    },
+    {
+     "line": 25126,
+     "words": "Eight Honorable. Ton haye been pleased to send np Hnto us"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and Corwin's introduction, lines 73-4000; the documents come from many places"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A first Dutch congregation at Manhattan",
+   "ref": "Michaelius to Smoutius, 1628: The Church",
+   "lines": [
+    5351,
+    5682
+   ],
+   "anchor": {
+    "line": 5507,
+    "words": "At the first administration of the"
+   },
+   "speaker": "Jonas Michaelius, minister",
+   "questions": [
+    "C6.S1",
+    "C7.S2"
+   ],
+   "establishes": "He reports choosing two elders, meaning to replace one next year; about fifty communicants at the first Lord's Supper; communion every four months for the present; and a French administration for Walloons.",
+   "limit": "One newly arrived minister's own report of his arrangements, to a minister in Amsterdam. Dutch and English pages alternate in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "A minister's view of the Native people",
+   "ref": "Michaelius to Smoutius, 1628: The Natives",
+   "lines": [
+    5831,
+    6406
+   ],
+   "anchor": {
+    "line": 6272,
+    "words": "It would be well then to leave"
+   },
+   "speaker": "Jonas Michaelius, minister",
+   "questions": [
+    "C11.S6",
+    "C11.S8"
+   ],
+   "establishes": "He calls the Native people savage and devilish. He proposes getting their children by gifts and promises, with the parents' consent, and separating them to be taught Dutch and Christian religion, though parents resist.",
+   "limit": "A hostile outsider's account after about four months. It shows his attitude and a proposal, not Native life or belief, and not that the plan was carried out."
+  },
+  {
+   "id": "p3",
+   "label": "Ministers ask that Lutherans be refused",
+   "ref": "Megapolensis and Drisius to the Classis, 6 October 1653",
+   "lines": [
+    20022,
+    20092
+   ],
+   "anchor": {
+    "line": 20036,
+    "words": "We have hitherto enjoyed the full benefit of our religion in"
+   },
+   "speaker": "Johannes Megapolensis and Samuel Drisius",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Two ministers ask help to block a Lutheran request for their own pastor and congregation, saying the Governor is sworn to permit no religion but the Reformed.",
+   "limit": "The side seeking the refusal speaks. The Lutherans' own petition is only reported here.",
+   "read_with": "The Classis's later letter, from line 20343, which says the Directors refused the Lutherans' request"
+  },
+  {
+   "id": "p4",
+   "label": "A minister asks that Jews be expelled",
+   "ref": "Megapolensis to the Classis, 18 March 1655",
+   "lines": [
+    21030,
+    21110
+   ],
+   "anchor": {
+    "line": 21068,
+    "words": "Some Jews came from"
+   },
+   "speaker": "Johannes Megapolensis, minister",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He reports Jews arriving, says several hundred guilders went on supporting poor ones, abuses them in harsh terms, and asks that they be sent away.",
+   "limit": "One minister's hostile request, with anti-Jewish abuse. It was not granted: the Directors' letter of 26 April 1655 let Jews stay. Jews' own words are only reported.",
+   "read_with": "The Directors' letter to Stuyvesant, 26 April 1655, lines 21239-21258"
+  },
+  {
+   "id": "p5",
+   "label": "Meetings outside the Reformed church forbidden",
+   "ref": "Ministers' petition and ordinance on conventicles, 1656",
+   "lines": [
+    21497,
+    21638
+   ],
+   "anchor": {
+    "line": 21591,
+    "words": "forbid all such public or private conventicles"
+   },
+   "speaker": "Ministers; then Director General Stuyvesant and Council",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The ministers complain of unqualified people teaching at Middleburgh; the Council forbids religious meetings other than Reformed ones, with fines, while disclaiming force on consciences and allowing family prayer.",
+   "limit": "A petition and a law. They show what was ordered, not how far it was enforced."
+  },
+  {
+   "id": "p6",
+   "label": "Flushing townsmen refuse to punish Quakers",
+   "ref": "Remonstrance of Flushing, 27 December 1657",
+   "lines": [
+    25120,
+    25205
+   ],
+   "anchor": {
+    "line": 25165,
+    "words": "The law of lone, peace and"
+   },
+   "speaker": "Inhabitants of Flushing, written by Edward Hart",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The townsmen tell the authorities they cannot punish or banish Quakers, appeal to love and liberty extending to Jews, Turks and Egyptians, and cite their town patent.",
+   "limit": "A petition from one town. The scan is badly garbled in places; check wording against the page.",
+   "read_with": "Lines 25207-25370: the arrests that followed, and the sentence on the schout Tobias Feake"
+  },
+  {
+   "id": "p7",
+   "label": "A ruling on baptizing Black and Native children",
+   "ref": "Classis to Van Beaumont on Curaçao, 8 July 1661",
+   "lines": [
+    30488,
+    30579
+   ],
+   "anchor": {
+    "line": 30553,
+    "words": "As to yonr inquiry regarding the administration of"
+   },
+   "speaker": "Deputies for the Classis of Amsterdam",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Adults must be taught and confess faith before baptism; children of parents who are still heathen may not be baptized, even if the parents were baptized wholesale by Catholics.",
+   "limit": "Advice from Amsterdam to one minister on Curaçao, not New Netherland. It does not show what he then did."
+  },
+  {
+   "id": "p8",
+   "label": "A minister refuses enslaved parents' requests",
+   "ref": "Selyns to the Classis, 9 June 1664",
+   "lines": [
+    33009,
+    33150
+   ],
+   "anchor": {
+    "line": 33048,
+    "words": "As to baptisms, the negroes occasionally request"
+   },
+   "speaker": "Henry Selyns, minister",
+   "questions": [
+    "C8.S3",
+    "C7.S1"
+   ],
+   "establishes": "He says he refused to baptize Black parents' children, citing their lack of knowledge and faith and saying they sought freedom from bondage; he catechized them, hoping for the young.",
+   "limit": "The minister's account and judgment of motives. The parents do not speak for themselves."
+  }
+ ]
+}

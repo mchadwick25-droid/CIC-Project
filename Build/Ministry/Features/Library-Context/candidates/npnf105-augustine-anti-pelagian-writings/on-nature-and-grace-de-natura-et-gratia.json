@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-nature-and-grace-de-natura-et-gratia",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On Nature and Grace",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-nature-and-grace-de-natura-et-gratia"
+ ],
+ "work_lines": [
+  6811,
+  8272
+ ],
+ "in_brief": "Augustine's reply, dated 415, to a book by Pelagius sent to him by Timasius and Jacobus. He quotes it and answers it, arguing that human nature is damaged by sin and needs Christ's grace, not only God's gift of creation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. In his later review of his works he says that On Nature and Grace is his reply to a book by Pelagius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6831,
+     "words": "came into my hands a certain book of Pelagius"
+    },
+    {
+     "line": 6831,
+     "words": "The treatise which contains my reply to him"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1887 volume dates it to 415. Its note says the work was begun, but unfinished, when Orosius sailed for Palestine that spring.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6871,
+     "words": "written in the year of our lord 415"
+    },
+    {
+     "line": 6847,
+     "words": "The work had been begun, but was not completed, when Orosius sailed"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Timasius and Jacobus, whom Augustine calls his beloved sons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6884,
+     "words": "my beloved sons, Timasius and Jacobus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The two had sent him a book. The editor's note quotes Augustine saying its author had persuaded some brethren to accept a harmful opinion against Christ's grace.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6884,
+     "words": "The book which you sent to me"
+    },
+    {
+     "line": 6847,
+     "words": "at the request of some brethren, whom he had persuaded"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a single book of argument that quotes the other writer's statements and answers them, taking up near the end that writer's quotations from Catholic authors, and closing on love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6999,
+     "words": "For he first of all makes a distinction"
+    },
+    {
+     "line": 7993,
+     "words": "with respect also to the passages which he has adduced"
+    },
+    {
+     "line": 8262,
+     "words": "Inchoate love, therefore, is inchoate holiness"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is Augustine's side of a dispute. He grants the other writer's zeal against excusing sin, but says his book makes the cross of Christ of no effect, unknowingly, as he believes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6992,
+     "words": "is the zeal which the author of the book you have forwarded"
+    },
+    {
+     "line": 6992,
+     "words": "attempts to render the cross of Christ of none effect"
+    },
+    {
+     "line": 6993,
+     "words": "This is actually done in the book to which I refer"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Augustine says elsewhere that he kept Pelagius's name out of this work, hoping to stay on friendly terms. The chapter headings that name Pelagius are the edition's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10295,
+     "words": "I refrained from inserting Pelagius"
+    },
+    {
+     "line": 6849,
+     "words": "Augustin, however, did not actually employ in this work"
+    },
+    {
+     "line": 6990,
+     "words": "He Refrains as Yet from Mentioning Pelagius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Pelagius's words appear here as extracts Augustine chose to answer, set in Augustine's argument. Judge Pelagius's position with that in mind.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6999,
+     "words": "For he first of all makes a distinction"
+    },
+    {
+     "line": 7061,
+     "words": "But before I proceed further, see what he has said"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The other writer had quoted Hilary, Ambrose, John of Constantinople, Xystus, Jerome, Augustine himself and an author Augustine could not name. The editor identifies that author as Lactantius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7994,
+     "words": "I do not see here the author"
+    },
+    {
+     "line": 7999,
+     "words": "Lactantius is the writer from whom Pelagius takes"
+    },
+    {
+     "line": 8129,
+     "words": "some words of the venerable presbyter Jerome"
+    },
+    {
+     "line": 8160,
+     "words": "Bishop Augustin also"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Augustine later decided the sayings he treats as Bishop Xystus's were by the philosopher Sextus, whom this translation calls heathen. Editors of two other held volumes think their present form is Christian, one only probably.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6835,
+     "words": "Sextus the heathen philosopher, and not Xystus the Christian bishop"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44706,
+     "words": "they are in their present form the writings of a Christian"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 27866,
+     "words": "production of an early Christian philosopher working up heathen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor reports that Augustine sent this work with Pelagius's book to John of Jerusalem, and that both were later forwarded to Pope Innocent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6853,
+     "words": "despatched this work, along with Pelagius"
+    },
+    {
+     "line": 6853,
+     "words": "forwarded to Pope Innocent"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor reports that Julian, who took Pelagius's side, later called this treatise a work written against free will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6857,
+     "words": "Julianus [who espoused the side of Pelagius]"
+    },
+    {
+     "line": 6860,
+     "words": "calumniously pronounces it to be written"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Augustine wrote in Latin. This English is the Edinburgh translation, compared with the Latin and corrected for the American edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    },
+    {
+     "line": 1988,
+     "words": "De natura et gratia contra Pelagium"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Nicene and Post-Nicene Fathers, series I, volume V (1887). Peter Holmes translated from the Benedictine edition; Benjamin Warfield revised the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2089,
+     "words": "made from the (Antwerp) Benedictine edition"
+    },
+    {
+     "line": 2097,
+     "words": "Peter Holmes"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED, AND AN INTRODUCTION PREFIXED"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The preface to the next treatise says Augustine does not yet strongly resist, in this work, the opinion that some live without sin. After the Carthage council of 418 he called it an error.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8293,
+     "words": "does not yet think it necessary stoutly to resist"
+    },
+    {
+     "line": 8294,
+     "words": "he cautions people against the opinion as a pernicious error"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Augustine later copied out the thanks of Timasius and Jacobus. They say his teaching had already freed them from Pelagius's errors, which they once believed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10305,
+     "words": "Timasius and Jacobus send greeting in the Lord"
+    },
+    {
+     "line": 10316,
+     "words": "thrown off our subjection to his errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Retractations extract, editor's note and argument, lines 6823-6878; the opening, lines 6882-6915; the ending, lines 8200-8272"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The unbaptised infant and those who never heard",
+   "ref": "Chs. 7-10",
+   "lines": [
+    6990,
+    7039
+   ],
+   "anchor": {
+    "line": 7018,
+    "words": "an infant born in a place where it was not possible"
+   },
+   "speaker": "Augustine, quoting and answering the other writer",
+   "questions": [
+    "C3.S7",
+    "C4.S6"
+   ],
+   "establishes": "Augustine holds that an unbaptised infant, even one who could not be baptised, is shut out of the kingdom, and that nobody unreached could be righteous by nature and will alone.",
+   "limit": "One side of a live dispute. He quotes opponents saying such an infant is not condemned; that their argument would also acquit the unreached adult is his inference."
+  },
+  {
+   "id": "p2",
+   "label": "Human nature made sound, now sick, healed by free grace",
+   "ref": "Chs. 3-5",
+   "lines": [
+    6936,
+    6977
+   ],
+   "anchor": {
+    "line": 6938,
+    "words": "nature, indeed, was created at first faultless"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "He teaches that nature was made faultless, is now unsound through original sin, justly deserves condemnation, and is rescued by grace given freely, without merits.",
+   "limit": "Augustine's own doctrinal summary, argued against opponents. It states his position and does not report what Christians generally held."
+  },
+  {
+   "id": "p3",
+   "label": "How sin can damage nature without being a thing",
+   "ref": "Chs. 21-22",
+   "lines": [
+    7190,
+    7224
+   ],
+   "anchor": {
+    "line": 7216,
+    "words": "we have already learnt that sin is not a substance"
+   },
+   "speaker": "Augustine, quoting Pelagius and an imagined dialogue",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Quoting the argument that sin, having no substance, cannot weaken nature, he answers with fasting: going without food is no substance, yet it wastes the body.",
+   "limit": "The exchange with the Psalmist is Augustine's staged dialogue. The opposing argument is given only in the portions he quotes."
+  },
+  {
+   "id": "p4",
+   "label": "Grace goes before and follows; free will remains",
+   "ref": "Chs. 35-36",
+   "lines": [
+    7423,
+    7492
+   ],
+   "anchor": {
+    "line": 7489,
+    "words": "take away freedom of will, but we preach the grace of God"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "God's mercy goes ahead of us and follows us; we work as fellow-workers; pride is a danger even in good deeds; preaching grace does not remove free will.",
+   "limit": "Augustine's account of how grace and will fit, in this work of 415. His other writings need their own reading."
+  },
+  {
+   "id": "p5",
+   "label": "Mary, and whether any saint lived without sin",
+   "ref": "Ch. 42",
+   "lines": [
+    7540,
+    7553
+   ],
+   "anchor": {
+    "line": 7543,
+    "words": "We must except the holy Virgin Mary"
+   },
+   "speaker": "Augustine, answering a list of holy people",
+   "questions": [],
+   "establishes": "Out of honour to the Lord he raises no question of sin about Mary, saying she received abundant grace to overcome it in every particular. The others listed, he says, would confess sin.",
+   "limit": "Augustine declines to raise the question of sin about Mary, and points to the grace given her. It should not be read as a later, fuller doctrine about her."
+  },
+  {
+   "id": "p6",
+   "label": "What is left open about a sinless life",
+   "ref": "Ch. 70",
+   "lines": [
+    7975,
+    7990
+   ],
+   "anchor": {
+    "line": 7977,
+    "words": "may be an open question among true and pious Christians"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He thinks scripture denies that anyone living is without sin, but will not dispute the point. He insists no one advances in righteousness without Christ's grace and the Spirit.",
+   "limit": "His position in 415, within this controversy. The volume's editor says he opposed the opinion openly after the Council of Carthage of 418."
+  },
+  {
+   "id": "p7",
+   "label": "How to urge people on, and love makes commands light",
+   "ref": "Chs. 82-84",
+   "lines": [
+    8200,
+    8272
+   ],
+   "anchor": {
+    "line": 8222,
+    "words": "could not possibly have enjoined impossibilities"
+   },
+   "speaker": "Augustine, partly in words the editor thinks are quoted from Pelagius",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Call outsiders to faith; warn and encourage careless Christians, teaching prayer and thanks. God commands nothing impossible, and love, given by the Spirit, makes the commands easy.",
+   "limit": "The line that God enjoins nothing impossible is one of the marked quotations; Augustine accepts it and turns it towards grace. This is his advice, not a report of church practice."
+  }
+ ]
+}

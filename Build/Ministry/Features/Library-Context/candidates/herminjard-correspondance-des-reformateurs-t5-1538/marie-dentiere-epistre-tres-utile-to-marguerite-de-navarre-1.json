@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "herminjard-correspondance-des-reformateurs-t5-1538/marie-dentiere-epistre-tres-utile-to-marguerite-de-navarre-1",
+ "file": "herminjard_correspondance-des-reformateurs-t5-1538-1539-fra-lat_1878.txt",
+ "title": "Marie Dentière, A very useful epistle to Marguerite of Navarre (1539), abridged",
+ "row_ids": [
+  "herminjard_correspondance-des-reformateurs-t5-1538-1539-fra-lat_1878--marie-dentiere-epistre-tres-utile-to-marguerite-de-navarre-1539-abridged-herminjard-5-no-785"
+ ],
+ "work_lines": [
+  14927,
+  15419
+ ],
+ "in_brief": "A French open letter of 1539 to the Queen of Navarre, defending women's writing and attacking ministers after Farel and Calvin were banished from Geneva. Herminjard prints it abridged and judges it Dentière's; her authorship was disputed at the time.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says a Christian woman of Tournai composed it; the dedication is signed M. D. The editor quotes Froment's manuscripts naming his wife, Marie Dentière of Tournai, as the sender.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14933,
+     "words": "faicte  &  composée  par  vne  femme  Chreslienne"
+    },
+    {
+     "line": 14943,
+     "words": "M.  D.*  désire  salut"
+    },
+    {
+     "line": 14930,
+     "words": "à  Marguerite  de  Navarre"
+    },
+    {
+     "line": 14964,
+     "words": "On  lit  dans  les  manuscrits"
+    },
+    {
+     "line": 14967,
+     "words": "mère,  nommée  Marie  Dentière"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Authorship was disputed. Béat Comte told Bern no woman had composed it, and officials credited Froment. The editor judges it hers, Froment perhaps supplying ideas, phrasing and Latin church-law quotations.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16880,
+     "words": "Voici  le  jugement  que"
+    },
+    {
+     "line": 16886,
+     "words": "que  le  titre  annonce  qu'une  femme"
+    },
+    {
+     "line": 15409,
+     "words": "formateur  dauphinois  fut  le  véritable  auteur"
+    },
+    {
+     "line": 15411,
+     "words": "les  citations  latines  des  canons"
+    },
+    {
+     "line": 15416,
+     "words": "les  actes  officiels  continuèrent"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor places publication at Geneva near the end of April 1539. The title page carries the year 1539.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14931,
+     "words": "Publiée  à  Genève  vers  la  fin  d'avril  1539"
+    },
+    {
+     "line": 14937,
+     "words": "Aniiers,  M.  W  XXXIX"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The title page names Antwerp, but the Geneva records show the printer Jean Gérard was held for printing it, and Froment explained the Antwerp imprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15295,
+     "words": "faulcement  impriiner  en  ceste  ville"
+    },
+    {
+     "line": 15305,
+     "words": "Johan  Girard,  imprimeur,  est  détenus"
+    },
+    {
+     "line": 15342,
+     "words": "que  cella  n'est  poien"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "What is printed here is abridged: the dedication, then extracts. The editor worked from a 64-page italic copy lent to him, and says he suppressed passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14953,
+     "words": "Ce  rarissime  ouvrage"
+    },
+    {
+     "line": 15092,
+     "words": "(Extraits  de  l'Épistre.)"
+    },
+    {
+     "line": 15412,
+     "words": "qui  existent  dans  les  passages  que  nous  avons  supprimés"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is addressed to Marguerite, Queen of Navarre, and also meant to encourage other women, especially those wanting to know the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14941,
+     "words": "A  Très-Chrestienne  Princesse  Marguerite  de  France"
+    },
+    {
+     "line": 15067,
+     "words": "Non-seulement  pour  vous,  ma"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Froment says the Queen wished to know how the quarrel arose and why the ministers were driven from Geneva, and that the epistle answered her.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14969,
+     "words": "voullut  sçavoir  de"
+    },
+    {
+     "line": 14971,
+     "words": "deschassé  les  ministres"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "An open letter in print, part counsel to a ruler and part polemic. Its title sets it against Turks, Jews, unbelievers, false Christians, Anabaptists and Lutherans.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14958,
+     "words": "EPISTRE  I  TREsvTiLK"
+    },
+    {
+     "line": 14960,
+     "words": "Lés Tarez, Juifs, Infidèles"
+    },
+    {
+     "line": 15098,
+     "words": "Si  avez  l'Esciiplure  pour  vous"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author writes as a woman driven from her country for God's word, sides with the banished ministers and attacks those who did not stand with them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15076,
+     "words": "cr aingnent  point  d'estre  deschassées"
+    },
+    {
+     "line": 15240,
+     "words": "ainsi  que  ceux  qui"
+    },
+    {
+     "line": 15246,
+     "words": "taxant  faulsement  les  aultres"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "She says women are not permitted to preach in public assemblies and churches, but are not forbidden to write to and admonish one another. The editor supplies the first \"not\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15065,
+     "words": "permiz  de  prescher  es  assemblées"
+    },
+    {
+     "line": 15066,
+     "words": "n'est  pas  deffendu  d'escrire  et  admonester"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The epistle is in sixteenth-century French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14947,
+     "words": "Tout  ainsi,  ma  très-honnorée  Dame"
+    },
+    {
+     "line": 14961,
+     "words": "Nounellcmcnt  imprimée  à  Anuers"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Geneva's Council had the printed copies seized. Froment said 1,500 were printed and he had received 450; in 1542 he asked for about 1,500 still held. The editor thinks some reached the public.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15309,
+     "words": "en  az  fayct  imprimer  xvc"
+    },
+    {
+     "line": 16346,
+     "words": "quinze  cens  espistres"
+    },
+    {
+     "line": 14994,
+     "words": "Bien  que  le  Conseil  de  Genève"
+    },
+    {
+     "line": 14996,
+     "words": "qu'il  s'en  répandit  quelques-uns"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The attacks are partisan and often do not name their targets. Who is meant, such as Gérard Roussel or Pierre Caroli, is the editor's identification.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15211,
+     "words": "Allusion  évidente  à  Gérard  Roussel"
+    },
+    {
+     "line": 15276,
+     "words": "fardz  qui  font  ces  troubles"
+    },
+    {
+     "line": 15368,
+     "words": "Allusion  à  Pierre  Caroli"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Froment told the Council his wife sent the letter to the Queen on 14 April 1538. The editor thinks that date was set too early, since the ministers were banished only on 23 April.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15306,
+     "words": "prison  pour  lavoyr  imprimer"
+    },
+    {
+     "line": 15307,
+     "words": "le  14  d'apvril"
+    },
+    {
+     "line": 15319,
+     "words": "avait  dû  être  antidatée"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "She says she was driven from her country for God's word, and Froment agrees. The editor notes that, by Jeanne de Jussie's account, she left her convent willingly.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15076,
+     "words": "d'estre  deschassées  de  leurs  pays"
+    },
+    {
+     "line": 14968,
+     "words": "femme  déchassée  pour  l'Évangile"
+    },
+    {
+     "line": 15113,
+     "words": "Si  l'on  en  croit  Jeanne  de  Jussie"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Béat Comte's report to Bern found the book not against scripture, but open to malicious readings and ill-timed. He advised suppressing it, giving the woman's authorship as untrue.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16880,
+     "words": "Voici  le  jugement  que"
+    },
+    {
+     "line": 16882,
+     "words": "n'est  pas  contre  la  Sainte  Écriture"
+    },
+    {
+     "line": 16885,
+     "words": "pas  non  plus  convenable"
+    },
+    {
+     "line": 16888,
+     "words": "censet  supprimendum"
+    }
+   ]
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a woman writes to the Queen",
+   "ref": "No. 785, dedication",
+   "lines": [
+    14941,
+    15089
+   ],
+   "anchor": {
+    "line": 15065,
+    "words": "permiz  de  prescher  es  assemblées"
+   },
+   "speaker": "Marie Dentière, signing M. D.",
+   "questions": [
+    "C8.S1",
+    "C8.S2",
+    "C5.S6"
+   ],
+   "establishes": "She asks the Queen to act with the King against divisions. Women may not preach in assemblies but may write to one another; it had seemed they should not read scripture.",
+   "limit": "One Protestant woman's plea in 1539; her authorship was questioned at the time. In the line on preaching, the word \"not\" is supplied by the editor."
+  },
+  {
+   "id": "p2",
+   "label": "Against preferment bought by silence, and against images",
+   "ref": "No. 785, extracts",
+   "lines": [
+    15143,
+    15194
+   ],
+   "anchor": {
+    "line": 15171,
+    "words": "Mais,  clisent-ilz,  un  aultre  le  feroit  aussi"
+   },
+   "speaker": "Marie Dentière, addressing the Queen",
+   "questions": [
+    "C6.S8",
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "She attacks preachers who accept Church livings with the excuse that worse men would take them, warns the Queen they flatter her, and calls images contrary to God's command.",
+   "limit": "Sharp polemic from one side. The motives it gives opponents are her charge, not established fact."
+  },
+  {
+   "id": "p3",
+   "label": "Against ministers she calls cowards",
+   "ref": "No. 785, extracts and conclusion",
+   "lines": [
+    15196,
+    15401
+   ],
+   "anchor": {
+    "line": 15236,
+    "words": "des  nostres"
+   },
+   "speaker": "Marie Dentière",
+   "questions": [
+    "C6.S8",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Those judged heretics should be answered with sound doctrine, not sword, banishment or fire. She calls some ministers of her own side cowards, wants false teachers driven out, and says true pastors are persecuted.",
+   "limit": "A partisan in Geneva's quarrel. The lines on heretics are aimed at bishops, priests, monks and preachers. The editor reads later targets as the new Geneva ministers and Pierre Caroli; her accusations are untested here."
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the fate of the seized copies after August 1542: notes to nos. 785 and 792, lines 14960-15000 and 16340-16360"
+  }
+ ]
+}

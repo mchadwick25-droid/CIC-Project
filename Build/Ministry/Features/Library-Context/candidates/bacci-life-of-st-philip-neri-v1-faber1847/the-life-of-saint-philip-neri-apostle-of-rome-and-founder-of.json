@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "bacci-life-of-st-philip-neri-v1-faber1847/the-life-of-saint-philip-neri-apostle-of-rome-and-founder-of",
+ "file": "bacci_life-of-st-philip-neri-v1_faber1847.txt",
+ "title": "The Life of Saint Philip Neri, volume 1 (Faber's translation)",
+ "row_ids": [
+  "bacci_life-of-st-philip-neri-v1_faber1847--life-of-saint-philip-neri-vol-1"
+ ],
+ "work_lines": [
+  610,
+  16667
+ ],
+ "in_brief": "Bacci, an Oratory priest, tells Philip Neri's life, virtues and gifts, drawing on the canonization record. This is volume one of Faber's 1847 English translation from an enlarged 1837 Italian edition, which holds additions later than Bacci. It is devotional and sympathetic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life is by Pietro Giacomo Bacci, a priest of the Roman Oratory, the congregation Philip founded.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 390,
+     "words": "translated from the enlarged and corrected edition of"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 391,
+     "words": "the Life of the Saint, by Father Pietro Giacomo Bacci"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 392,
+     "words": "of the Roman Oratory"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "This is an English translation from the Italian. The series prospectus printed in the volume names F. W. Faber as translator, and Faber signs its advertisement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 585,
+     "words": "The First Vol. of the Life of S. Purzip Neri"
+    },
+    {
+     "line": 586,
+     "words": "the Italian of Bacci, by the Rev. F. W. Faber"
+    },
+    {
+     "line": 257,
+     "words": "F. W. Faper."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Faber translated the enlarged and corrected edition of Bacci's Life published at Rome by Marini in 1837.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "is the enlarged and corrected edition of Father Bacci"
+    },
+    {
+     "line": 234,
+     "words": "St. Philip, published at Rome, by Marini, in 1837."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "An Italian Life of Philip by Bacci was printed in 1622. This English volume is dated 1847.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 92,
+     "words": "Prete della medefima Congrcgatione"
+    },
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 98,
+     "words": "ApprefTo Andrea Brugiotti . M. DC. XXII."
+    },
+    {
+     "line": 168,
+     "words": "M. D. CCC, XLVIL."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The 1622 Italian title page says the Life was gathered from the processes for Philip's canonization. The English narrative also cites testimony given in the process.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 88,
+     "words": "Raccolta da' Proceffi fatti"
+    },
+    {
+     "line": 2836,
+     "words": "when he was examined in the process"
+    },
+    {
+     "line": 10006,
+     "words": "numerous alms recorded in the processes"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The 1622 dedication to Gregory XV, from the Oratory congregation, offers the Life for many people's spiritual profit and hopes he will complete Philip's canonization.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 158,
+     "words": "-LA CONGR.EGATIONE'"
+    },
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 168,
+     "words": "& profitto di molti dar"
+    },
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 191,
+     "words": "alla Sacra Congregatone de Riti"
+    },
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 192,
+     "words": "ceda innanzi per la Canonizatione"
+    },
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 197,
+     "words": "dato principio à queft’imprela"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The 1847 series editors meant these Lives for English Catholics, especially families, schools and religious refectories.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "taken this task have been"
+    },
+    {
+     "line": 315,
+     "words": "a cabinet-library of interesting as well as edifying reading"
+    },
+    {
+     "line": 316,
+     "words": "especially for families, schools, and religious refectories"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The series editors also aimed to show the fruit of the Council of Trent, as an argument for enquirers. The translation comes with a confessional purpose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "samples of the fruit which the system"
+    },
+    {
+     "line": 325,
+     "words": "cipline established by the holy and blessed Council of Trent"
+    },
+    {
+     "line": 327,
+     "words": "about their souls, an argument more cegent"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author writes from inside Philip's congregation, calling it \"our congregation\", and calls Philip \"the Saint\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4975,
+     "words": "Paul V., from whom our congregation gratefully"
+    },
+    {
+     "line": 2215,
+     "words": "the Saint took some others close by"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "It is a saint's Life arranged as Philip's actions, then his virtues, then God's gifts to him, including raptures and predictions told as fact.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "THE ACTIONS OF PHILIP FROM HIS BIRTH TILL HE WENT"
+    },
+    {
+     "line": 5904,
+     "words": "IN WHICH AN ACCOUNT OF HIS VIRTUES IS GIVEN."
+    },
+    {
+     "line": 14344,
+     "words": "WHICH TREATS OF THE GIFTS GOD VOUCHSAFED TO HIM."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "This volume stops within Book III and is marked end of volume one. The 1902 editor says the 1847 translation appeared in two volumes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16667,
+     "words": "END OF YOL, I."
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 389,
+     "words": "It appeared in two volumes, 8vo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Bacci says he withholds the names of heretics Philip converted, out of respect to them, and relates only one case, as among the most remarkable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2945,
+     "words": "Besides these Jews, Philip converted many"
+    },
+    {
+     "line": 2946,
+     "words": "heretics, whose names we cannot mention, out"
+    },
+    {
+     "line": 2948,
+     "words": "conversion of one of them, named Paleologo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The narrative reports cures and foreknowledge as miraculous. It also records Philip warning against easy belief in predictions, since the devil might deceive through them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9561,
+     "words": "recovery made a formal oath that he believed"
+    },
+    {
+     "line": 16659,
+     "words": "by no means to give easy credence to similar"
+    },
+    {
+     "line": 16603,
+     "words": "But his prediction of the papacy to Cardinal"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The preface to the 1794 Venice edition says Bacci revised six printings himself, and that Giacomo Ricci's 1670 Rome edition corrected, changed and added to his work, not always happily.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1335,
+     "words": "of some twenty years; and it is to be noted that six"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1434,
+     "words": "1670 a twelfth edition was published in Rome of"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1457,
+     "words": "it cannot be denied that he has too liberally laid hands"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Not every line here is Bacci's. The text mentions the jubilee of 1750 and Pope Leo XII, long after the 1656 date the 1794 preface gives for Bacci's death.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1962,
+     "words": "in 1725 by Clement XI., in 1750 by"
+    },
+    {
+     "line": 1964,
+     "words": "by Benedict XIV., and later"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1352,
+     "words": "in Latin, which, however, after his death in 1656 was"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "advertisement and series prospectus, lines 228-606, and the 1622 title page and dedication, Italian file lines 76-200"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Confessions and talks in Philip's room",
+   "ref": "Book I, ch. X",
+   "lines": [
+    2079,
+    2219
+   ],
+   "anchor": {
+    "line": 2137,
+    "words": "In a word, he had such a spiritual relish in"
+   },
+   "speaker": "The narrator, with sayings of Philip",
+   "questions": [
+    "C7.S5",
+    "C7.S4"
+   ],
+   "establishes": "Philip's frequent hearing of confessions and the informal afternoon talks, walks and church visits with penitents that grew into the Oratory.",
+   "limit": "A devotional account by a member of the Oratory. It also reports bodily lifting and shaking as fact."
+  },
+  {
+   "id": "p2",
+   "label": "Jews, and the heretic Paleologo",
+   "ref": "Book I, ch. XII",
+   "lines": [
+    2719,
+    3035
+   ],
+   "anchor": {
+    "line": 2961,
+    "words": "was condemned to death, and, as an obstinate"
+   },
+   "speaker": "The narrator, quoting Philip and others",
+   "questions": [
+    "C11.S1",
+    "C11.S6",
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Philip's efforts to convert Jews, including four boys whom a converted uncle took from their Jewish family; and his halting of Paleologo's burning. Paleologo later wavered and was beheaded as a relapsed heretic.",
+   "limit": "Told from the converting side and as praise of Philip. One convert's testimony from the process is cited; the family's and Paleologo's words come only as this account reports them."
+  },
+  {
+   "id": "p3",
+   "label": "Insults at San Girolamo and patient prayer",
+   "ref": "Book I, ch. XVI",
+   "lines": [
+    4123,
+    4250
+   ],
+   "anchor": {
+    "line": 4193,
+    "words": "Jesus, why dost Thou not hear me?"
+   },
+   "speaker": "The narrator, quoting Philip",
+   "questions": [
+    "C14.S2",
+    "C14.S5"
+   ],
+   "establishes": "Philip asks why God has not heard his long prayer for patience; an inner voice says he must gain it through these insults. His chief persecutors are later reconciled.",
+   "limit": "A hagiographic account that presents the opponents as envious and malicious; it is one side only."
+  },
+  {
+   "id": "p4",
+   "label": "The institute of the Oratory",
+   "ref": "Book I, ch. XIX",
+   "lines": [
+    4889,
+    5168
+   ],
+   "anchor": {
+    "line": 4925,
+    "words": "things to be conformed to that state"
+   },
+   "speaker": "The narrator, quoting Philip",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "Priests and secular clerks living without vows; plain discourses every day but Saturday, evening mental prayer, and the sacraments; women not admitted to the evening exercise.",
+   "limit": "Describes the Roman congregation's ideal and rules as an Oratorian presents them."
+  },
+  {
+   "id": "p5",
+   "label": "Winning sinners gently",
+   "ref": "Book II, ch. VI",
+   "lines": [
+    7661,
+    7781
+   ],
+   "anchor": {
+    "line": 7708,
+    "words": "A penitent went to confess to him, who was"
+   },
+   "speaker": "The narrator, quoting Philip",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "At first Philip asks habitual sinners only to abstain from mortal sins. He tells one penitent to return to confession after each fall. Stories of changed lives follow.",
+   "limit": "Exemplary anecdotes chosen to praise Philip's method; they do not show how often it failed."
+  },
+  {
+   "id": "p6",
+   "label": "Melancholy and scruples",
+   "ref": "Book II, ch. X",
+   "lines": [
+    9456,
+    9786
+   ],
+   "anchor": {
+    "line": 9464,
+    "words": "low spirits and scruples"
+   },
+   "speaker": "The narrator, quoting Philip and witnesses",
+   "questions": [
+    "C14.S8",
+    "C13.S2"
+   ],
+   "establishes": "Philip treats despondency and scruple with reassurance, company, confession and simple rules. He tells a man he is not possessed, yet later offers to exorcise him in the night.",
+   "limit": "Devotional case stories of cures, some held to be miraculous. They are not medical evidence."
+  },
+  {
+   "id": "p7",
+   "label": "Philip's alms",
+   "ref": "Book II, ch. XI",
+   "lines": [
+    9787,
+    10084
+   ],
+   "anchor": {
+    "line": 9873,
+    "words": "ticularly towards poor girls. Some nieces of"
+   },
+   "speaker": "The narrator and witnesses",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Money, food and help to the sick, the poor, widows and poor girls, and his dislike of begging inside church.",
+   "limit": "Praise of one man's charity, drawing on the canonization record; not evidence of general Roman practice."
+  }
+ ]
+}

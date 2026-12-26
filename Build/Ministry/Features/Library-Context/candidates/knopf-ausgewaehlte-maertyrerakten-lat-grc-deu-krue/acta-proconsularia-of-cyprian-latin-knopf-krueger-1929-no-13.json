@@ -1,0 +1,348 @@
+{
+ "schema_version": 1,
+ "work_key": "knopf-ausgewaehlte-maertyrerakten-lat-grc-deu-krue/acta-proconsularia-of-cyprian-latin-knopf-krueger-1929-no-13",
+ "file": "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+ "title": "The proconsular records of Cyprian's trial and death (Acta Cypriani, Latin)",
+ "row_ids": [
+  "knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929--acta-proconsularia-of-cyprian-latin-knopf-krueger-1929-no-13"
+ ],
+ "work_lines": [
+  4820,
+  4973
+ ],
+ "in_brief": "A short Latin account of Bishop Cyprian before two Roman proconsuls: a hearing and exile, then recall, arrest, sentence and beheading. Much is direct question and answer, told by a Christian narrator. Delehaye, writing in 1921, says printed versions blend two forms of the second hearing. Whether Cyprian's biographer knew the Acts is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The record joins two hearings, given largely as question and answer, to Christian narrative of the exile, arrest and execution, and closes with a doxology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4823,
+     "words": "tertio kalendarum Septembrium Carthagine in secretario Paternus proconsul"
+    },
+    {
+     "line": 4851,
+     "words": "cumque diu ibidem moraretur, successit Aspasio Paterno"
+    },
+    {
+     "line": 4956,
+     "words": "regnante uero domino nostro Iesu Christo, cui est honor et gloria"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The narrating voice is Christian, calling Cyprian blessed and a holy martyr chosen by God.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4850,
+     "words": "jussit beatum Cyprianum episcopum in exilium"
+    },
+    {
+     "line": 4853,
+     "words": "cumque Cyprianus sanctus martyr electus a deo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The record dates the first hearing by the consulship of Valerian and Gallienus, 30 August, and Cyprian's death to 14 September under the same emperors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4823,
+     "words": "Imperatore Valeriano quartum et Gallieno tertium consulibus tertio kalendarum"
+    },
+    {
+     "line": 4955,
+     "words": "Passus est autem beatissimus Cyprianus martyr die octaua decima"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Benson, writing in 1897, puts the first hearing on 30 August 257. Harnack gives 257 for the first hearing and 258 for the final sentence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32006,
+     "words": "Cyprian, on Aug. 30, A.D. 257"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 5290,
+     "words": "vom J. 257 und das im J. 258"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first proconsul says Valerian and Gallienus have ordered that those who do not follow Roman religion must acknowledge Roman rites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4825,
+     "words": "Sacratissimi imperatores Valerianus et Gallienus literas"
+    },
+    {
+     "line": 4827,
+     "words": "debere Romanas caeremonias recognoscere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The account gives the proconsuls' orders and sentence in their words, but frames them from the Christian side, with Cyprian as God's chosen martyr.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4902,
+     "words": "Diu sacrilega mente uixisti et plurimos"
+    },
+    {
+     "line": 4853,
+     "words": "cumque Cyprianus sanctus martyr electus a deo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The record is printed here in Latin, with a German heading and notes on sources.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4828,
+     "words": "Christianus sum et episcopus. nullos alios deos noui"
+    },
+    {
+     "line": 4961,
+     "words": "Text: Cypriani opera ed. G. Hartel"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Knopf's collection, third edition revised by Krüger (1929), takes its text from Hartel's edition of Cyprian and from von Gebhardt's Acta.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4961,
+     "words": "Text: Cypriani opera ed. G. Hartel"
+    },
+    {
+     "line": 4962,
+     "words": "v. Gebhardt, Acta, 124"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Benson holds that these Acts are older than Pontius's Life of Cyprian, and that Pontius quotes them and silently corrects two details.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 30442,
+     "words": "The Acta were certainly older than the Life of Cyprian by Pontius"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 30444,
+     "words": "quotes from them, and silently but evidently corrects two details"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Harnack, following Monceaux, holds that Pontius did not know the Acts in their present form, only a report of the first hearing and the sentence's wording.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 1823,
+     "words": "Pontius die Acta proconsularia, wie sie uns vorliegen, nicht ge-"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 1831,
+     "words": "den Bericht über das erste Verhör"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Delehaye (1921), using Reitzenstein's manuscript study, says some copies hold all three parts, others only the second hearing, with or without the execution. He calls Hartel's text faulty and thin in manuscript support.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3443,
+     "words": "Combien elle est défectueuse, combien"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3485,
+     "words": "crits, les catégories suivantes : actes complets(A)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Delehaye says printed editions combine two versions of the second hearing. He thinks the shorter one alone is faithful, and that the order to sacrifice and Cyprian's refusal were supplied later.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3651,
+     "words": "dans nos éditions. Après"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3720,
+     "words": "Nous croyons donc que B seul a conservé fidèlement"
+    },
+    {
+     "line": 4896,
+     "words": "caeremoniari. Cyprianus episcopus dixit: Non facio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Delehaye agrees with Reitzenstein that the sentence joining Cyprian's exile to his recall by Galerius Maximus is an insertion, though Delehaye thinks it older than Reitzenstein does.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3602,
+     "words": "nuscrits examinés par M. Reitzensteint qui la regarde"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3606,
+     "words": "transition doit être plus ancienne, et sous d'autres"
+    },
+    {
+     "line": 4851,
+     "words": "exilium deportari. cumque diu ibidem moraretur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Delehaye holds it impossible to settle whether the first hearing copies an official shorthand record, private notes, or an account by Cyprian himself, but says the testimony goes back to the event.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3586,
+     "words": "une sténographie officielle plutôt que des notes privées"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3592,
+     "words": "où le témoignage remonte à l'événement, ce qui n'est"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the record itself, lines 4820-4946, and the source note and literature list, lines 4954-4973"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First hearing: Cyprian confesses, refuses to name presbyters, is exiled",
+   "ref": "Chapter I",
+   "lines": [
+    4823,
+    4851
+   ],
+   "anchor": {
+    "line": 4828,
+    "words": "Christianus sum et episcopus. nullos alios deos noui"
+   },
+   "speaker": "A narrator reporting the proconsul Paternus and Bishop Cyprian in dialogue",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C9.S3"
+   ],
+   "establishes": "Cyprian confesses one God, says Christians pray for the emperors' safety, and will not name his presbyters; discipline forbids offering oneself. The proconsul bans meetings and cemetery visits on pain of death.",
+   "limit": "A record kept and framed by Christians of one bishop's hearing; the answers are his as this account reports them."
+  },
+  {
+   "id": "p2",
+   "label": "Recall, arrest, sentence",
+   "ref": "Chapters II-IV",
+   "lines": [
+    4850,
+    4911
+   ],
+   "anchor": {
+    "line": 4890,
+    "words": "Tu es Thascius Cyprianus?"
+   },
+   "speaker": "A Christian narrator, quoting the proconsul Galerius Maximus and Cyprian",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "After exile at Curubis, Cyprian is arrested, held overnight while the brothers wait outside, tried, and sentenced to the sword as a ringleader against Rome's gods.",
+   "limit": "One famous bishop's case. Delehaye thinks the exchange about sacrificing was added to the hearing later, so the dialogue here should not be read as a court transcript."
+  },
+  {
+   "id": "p3",
+   "label": "Execution and burial",
+   "ref": "Chapter V",
+   "lines": [
+    4913,
+    4953
+   ],
+   "anchor": {
+    "line": 4950,
+    "words": "inde per noctem sublatum cum cereis"
+   },
+   "speaker": "The Christian narrator, with a short cry from the crowd of brothers",
+   "questions": [
+    "C12.S5",
+    "C9.S1"
+   ],
+   "establishes": "The brothers ask to die with him; Cyprian is beheaded; his body is laid nearby, then carried by night with lights and solemnity to a burial ground.",
+   "limit": "A Christian account of one bishop's death and burial, told with reverence; it is not evidence for ordinary funerals."
+  }
+ ]
+}

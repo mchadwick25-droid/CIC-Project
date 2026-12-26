@@ -1,0 +1,20 @@
+{"file":"duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt","sha256":"7c765d6d3d21d846eccf549c6b4ff60bdfd68c2c37c46ab1b2e6ba6c33ce938a","extractor":"1.0","language":["fra"],"method":"curated","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":182613},"sections":[
+["front",1,"______________________________________________________________________",11,252,1273,1,"29143bc9a294"],
+["chapter1",1,"L'Eglise au temps des Théodose.",255,1574,9446,0,"b579811cee94"],
+["chapter2",1,"L'Origénisme et saint Jérôme.",1577,2692,8083,0,"a94dd0498a02"],
+["chapter3",1,"Chrysostome et Théophile.",2695,4036,9661,0,"2560f5bbbbde"],
+["chapter4",1,"La fin du Donatisme.",4039,5508,10655,0,"7c7c5da60b76"],
+["chapter5",1,"Alaric.",5511,7404,13836,0,"ed3d3eac81ab"],
+["chapter6",1,"Pé lage.",7407,8438,7416,0,"34bb66459b38"],
+["chapter7",1,"Le pape Zosime.",8441,9561,8178,0,"df755d76b472"],
+["chapter8",1,"L'Augustinianisme.",9564,10633,7749,0,"ae53d67147ba"],
+["chapter9",1,"Atticus et Cyrille.",10636,11559,6551,0,"114d792c5d62"],
+["chapter10",1,"La tragédie de Nestorius.",11562,14402,20510,0,"cd8aa8aef79f"],
+["chapter11",1,"Le concile de Chalcédoine.",14405,16829,17637,0,"cf6eadcf2e70"],
+["chapter12",1,"Les Mon ophysites.",16832,19184,16809,0,"5b905cb0d517"],
+["chapter13",1,"Le christianisme à l'est de l'empire.",19187,21447,15833,0,"b22100869e11"],
+["chapter14",1,"L'Occident au V^ siècle.",21450,23861,17492,0,"020fd0428e77"],
+["chapter15",1,"L'Eglise romaine au V^ siècle.",23864,25195,9564,0,"a9c451ed56e8"],
+["index",1,"TABLE DES MATIERES",25198,25494,1718,1,"ea3aeb1deecc"],
+["text/line25497",2,"",25497,25497,0,0,"da39a3ee5e6b"]
+]}

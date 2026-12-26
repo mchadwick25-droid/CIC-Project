@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "unity-of-the-brethren-historie-tezkych-protivenstv/historie-o-t-k-ch-protivenstv-ch-c-rkve-esk-894-1632-with-th",
+ "file": "unity-of-the-brethren_historie-tezkych-protivenstvi-cirkve-ceske-ces_1890.txt",
+ "title": "History of the heavy sufferings of the Czech church, 894-1632, with the Waldensian persecution of 1655",
+ "row_ids": [
+  "unity-of-the-brethren_historie-tezkych-protivenstvi-cirkve-ceske-ces_1890--historie-o-t-k-ch-protivenstv-ch-c-rkve-esk-894-1632-with-th",
+  "unity-of-the-brethren_historie-tezkych-protivenstvi-cirkve-ceske-ces_1890--historie-o-t-k-ch-protivenstv-ch-c-rkve-esk-894-1632-with-th-2",
+  "unity-of-the-brethren_historie-tezkych-protivenstvi-cirkve-ceske-ces_1890--historie-o-t-k-ch-protivenstv-ch-c-rkve-esk-894-1632-with-th-3"
+ ],
+ "work_lines": [
+  19,
+  11880
+ ],
+ "in_brief": "A Czech history, by exiles who withhold their names, of their church's sufferings from 894 to 1632, with a short account of the 1655 Waldensian persecution. It is the persecuted side's telling.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A summary history of the sufferings of the Czech church, from its conversion in 894 to 1632, told chapter by chapter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "hned od počátku jejího na víru křesťanskou"
+    },
+    {
+     "line": 188,
+     "words": "od léta 894. až do léta 1632."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writers speak as \"we\", exiles asked by countrymen in Holland for material. They withhold their names, closing the preface with a row of the letter N.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "Srozuměvše někteří z rozptýlených krajanů"
+    },
+    {
+     "line": 174,
+     "words": "Dáno ve vyhnanství*) našem, léta 1632."
+    },
+    {
+     "line": 176,
+     "words": "N. N. N. N."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The host catalogue ascribes the book to Jan Amos Comenius with Adam Hartmann; the title page names no author. The text mentions Hartmann as a servant of the church.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "The host catalogue ascribes it to Jan Amos Comenius with Adam Hartmann"
+    },
+    {
+     "line": 7529,
+     "words": "dnoho z  služebníkův  církve,  Adama  Hartmanna"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface is dated in exile in 1632. A closing note says the history is only now being published, in 1655.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "Dáno ve vyhnanství*) našem, léta 1632."
+    },
+    {
+     "line": 11703,
+     "words": "poněvadž se tato suma historie"
+    },
+    {
+     "line": 11705,
+     "words": "1655.) na světlo dává"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Exiles in Holland, hearing of a new English edition of Foxe's book of martyrs and invited to add to it, wrote asking scattered countrymen for material.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "našich, v Hollandu se zdržujících, že se v Anglii"
+    },
+    {
+     "line": 60,
+     "words": "knihy o mučedlnících někdy od Jana Foxa sepsané"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The writers say they drew older events from their ancestors' records and newer ones from what they saw or from truthful eyewitnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "věci vybírajíc z pamětí našich předků"
+    },
+    {
+     "line": 123,
+     "words": "nové z vlastního spatření, aneb"
+    },
+    {
+     "line": 124,
+     "words": "očitých svědků pravdivého svědectví."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "They write to share their story with the church of God, since foreigners know little of it, and so that later generations may know.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "uvésti, a jimi se s církví Boží sděliti"
+    },
+    {
+     "line": 95,
+     "words": "kové, jaké jsme my nynější prošli proudy"
+    },
+    {
+     "line": 111,
+     "words": "málo ještě cizí vědí"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the persecuted side's account. It counts the sufferings as martyrdom for the truth and calls the victorious enemy the sword of Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "však že všecko to jest, co tuto pro vyznání pravdy"
+    },
+    {
+     "line": 11401,
+     "words": "antikristův vítězící meč blýskati se"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The writers warn that their broken and scattered state kept them from gathering the material fully and ordering it well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "shledati a pilněji spořádati byly mohly"
+    },
+    {
+     "line": 167,
+     "words": "roztrhaný spůsob dopouští"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The account runs past its 1632 preface: it mentions a Jesuit's death in 1633 and an exile's death at Leszno in 1647, and the closing note was written in 1655.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10910,
+     "words": "Až léta 1633, když pater Lukáš, jezuita"
+    },
+    {
+     "line": 7472,
+     "words": "1647. v Lesně polském život dokonal"
+    },
+    {
+     "line": 11705,
+     "words": "1655.) na světlo dává"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "A closing addition summarises the 1655 persecution of the Protestant inhabitants of the Alpine valleys in Italy, the Waldensians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11724,
+     "words": "nad evanjelickými"
+    },
+    {
+     "line": 11745,
+     "words": "jící Albingenskými a Valdenskými jmenováni"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Czech. Its footnotes often give a borrowed foreign word where the text has a Czech one, as with \"theatrum\" for the execution scaffold.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "historie o protivenstvích"
+    },
+    {
+     "line": 5963,
+     "words": "lešení popravném *) nové práce"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is a Prague print by Edvard Grégr, paid for by the Czech Evangelical Reformed church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "Tiskem dra. Edv. Grégra."
+    },
+    {
+     "line": 37,
+     "words": "formované církve pražské."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The print's year needs checking: the scanned title page reads \"1S90\", while the file header gives 1870 and the file name says 1890.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "formované církve pražské."
+    },
+    {
+     "line": 3,
+     "words": "the title page, read on the page image"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Those footnotes suggest that the printed text replaces some of the original's loanwords, so single words should not be quoted as the 1632 writers' own without checking.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "Dáno ve vyhnanství*) našem, léta 1632."
+    },
+    {
+     "line": 179,
+     "words": "Datum v Exilium."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the exiles wrote: preface, lines 52-179, and closing note, lines 11701-11727"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the writers count these sufferings as martyrdom",
+   "ref": "Writers' preface to readers, 1632",
+   "lines": [
+    52,
+    179
+   ],
+   "anchor": {
+    "line": 129,
+    "words": "mučedlnictvím však že všecko to jest"
+   },
+   "speaker": "The book's writers",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "They say God visits the church with the cross for several reasons. Though the last persecution seems political, the godly suffered for confessing truth; God means to correct, the enemy to destroy.",
+   "limit": "The exiles' own theology of their suffering, set out to frame the history. It answers an objection they foresee; it does not settle the political causes."
+  },
+  {
+   "id": "p2",
+   "label": "How the Brethren set up their own ministry",
+   "ref": "Chapter XX",
+   "lines": [
+    1929,
+    2111
+   ],
+   "anchor": {
+    "line": 1973,
+    "words": "několik let minulo, shromáždili se"
+   },
+   "speaker": "The book's writers",
+   "questions": [
+    "C6.S1",
+    "C6.S4",
+    "C6.S9"
+   ],
+   "establishes": "In 1467 about seventy leading members chose nine men by vote and three of them by lot. Waldensian bishops consecrated envoys and gave power to ordain. The Brethren refused the Waldensian name.",
+   "limit": "The Brethren's own memory, written about a century and a half later. The Waldensians' account of their succession is reported, not tested."
+  },
+  {
+   "id": "p3",
+   "label": "The last night before the Prague executions of 1621",
+   "ref": "Chapter LX",
+   "lines": [
+    5809,
+    6006
+   ],
+   "anchor": {
+    "line": 5839,
+    "words": "se to z obzvláštní"
+   },
+   "speaker": "The book's writers",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The condemned are refused a priest of the Unity; Jesuits and Capuchins press them to change. Pastors giving communion in both kinds attend. They sing, pray, share supper and take a rainbow as God's sign.",
+   "limit": "A martyr narrative from the victims' side. The motive given for refusing Brethren priests is the writers' conjecture."
+  },
+  {
+   "id": "p4",
+   "label": "Martin Fruwein's death in prison and the question of suicide",
+   "ref": "Chapter LXXXIII",
+   "lines": [
+    7483,
+    7615
+   ],
+   "anchor": {
+    "line": 7590,
+    "words": "mučedlnictví"
+   },
+   "speaker": "The book's writers, who also report Fruwein's words to Hartmann",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "Tortured and imprisoned, Fruwein was found dead below a tower. The writers doubt he leapt, yet say that even if he did, fearing worse torment, the martyr's crown cannot be denied him.",
+   "limit": "One community's judgement on one man under torture, argued with Ambrose, Augustine and Eusebius. It is not a general teaching on suicide."
+  },
+  {
+   "id": "p5",
+   "label": "Forcing ordinary people to become Catholic",
+   "ref": "Chapter CIII",
+   "lines": [
+    9945,
+    10120
+   ],
+   "anchor": {
+    "line": 9999,
+    "words": "mocí k svému náboženství nutíce"
+   },
+   "speaker": "The book's writers",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They describe expelled pastors, seized books, monks' promises of grain, raids on worship, a 1624 order, refusal of marriage, burial and baptism, stopped trades and brutal confinement until people conformed.",
+   "limit": "An accusing account by the persecuted, with named places and persons. The methods are as they report them, not checked against the other side."
+  },
+  {
+   "id": "p6",
+   "label": "Churches, books and graves",
+   "ref": "Chapter CV",
+   "lines": [
+    10738,
+    10990
+   ],
+   "anchor": {
+    "line": 10749,
+    "words": "kostely, knihy, kazatelnice, obrazy, hroby"
+   },
+   "speaker": "The book's writers",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They report pulpits and altars whipped, chalice emblems removed, thousands of Bibles and other books burned or destroyed, ministers' graves opened, and honourable burial refused.",
+   "limit": "A polemical account; it likens the enemy to the beast of Revelation. Some reports, such as that on Rokycana's grave, the writers say come from eyewitnesses."
+  },
+  {
+   "id": "p7",
+   "label": "Those who fell away, those who left, and those left behind",
+   "ref": "Chapter CVII",
+   "lines": [
+    11475,
+    11666
+   ],
+   "anchor": {
+    "line": 11631,
+    "words": "kteříž skrze ustoupení z vlasti"
+   },
+   "speaker": "The book's writers",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "They warn that those who conformed are in grave danger, yet hope for their repentance. They report many weeping and returning, over seven thousand who kept faith at home, and refuges abroad.",
+   "limit": "The exiles' judgement on their own countrymen. The numbers are theirs, including about twelve thousand who left; the seven thousand is worded after the Bible's seven thousand who would not bow to Baal."
+  }
+ ]
+}

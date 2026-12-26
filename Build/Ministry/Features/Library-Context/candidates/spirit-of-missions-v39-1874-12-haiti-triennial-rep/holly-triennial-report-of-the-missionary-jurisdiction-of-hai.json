@@ -1,0 +1,308 @@
+{
+ "schema_version": 1,
+ "work_key": "spirit-of-missions-v39-1874-12-haiti-triennial-rep/holly-triennial-report-of-the-missionary-jurisdiction-of-hai",
+ "file": "spirit-of-missions_v39-1874-12-haiti-triennial-report_1874.txt",
+ "title": "Holly's three-year report on the Haiti mission, with the terms for a Haitian bishop (The Spirit of Missions, December 1874)",
+ "row_ids": [
+  "spirit-of-missions_v39-1874-12-haiti-triennial-report_1874--holly-triennial-report-of-the-missionary-jurisdiction-of-haiti-in-the-"
+ ],
+ "work_lines": [
+  2963,
+  3151
+ ],
+ "in_brief": "Dean J. Theodore Holly's signed report, here a damaged statistical table, printed with the mission committee's account of Haiti and the covenant that led to Holly's consecration as bishop. Most of the prose is the American church's, not Holly's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Triennial Report of the Missionary Jurisdiction of Haiti for 1872-74 is signed by J. Theodore Holly, Dean. As printed here it is a statistical table with footnotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3035,
+     "words": "TRIENNIAL REPORT* OF THE MISSIONARY JURISDICTION OF HAITI"
+    },
+    {
+     "line": 3069,
+     "words": "Je THEODORE HOLLY,"
+    },
+    {
+     "line": 3070,
+     "words": "Port-Au-PRIncE, June 30, 1874. Dean."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The signature is dated at Port-au-Prince on June 30, 1874; the issue of The Spirit of Missions that prints it is dated December 1874.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3070,
+     "words": "Port-Au-PRIncE, June 30, 1874. Dean."
+    },
+    {
+     "line": 21,
+     "words": "DECEMBER, 1874."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The narrative headed \"The Haiti Mission\" and the matter headed \"Haitien Episcopate\" surround the table but are not signed by Holly; the narrative speaks of him in the third person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2963,
+     "words": "THE HAITI MISSION."
+    },
+    {
+     "line": 2990,
+     "words": "We are sorry to say that the Rey. Mr. Holly was not able to"
+    },
+    {
+     "line": 3073,
+     "words": "HAITIEN EPISCOPATE,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The periodical prints portions of the Foreign Committee's report to the Board of Missions, and continues those extracts after the Haiti episcopate matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2188,
+     "words": "WE publish below portions of the Report of the Foreign Committee to"
+    },
+    {
+     "line": 3153,
+     "words": "Proceeding with our extracts from the Keport of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The material is set out for readers of the church's missionary periodical, as part of an account of the Board of Missions meeting of October 1874.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2185,
+     "words": "MEETING OF THE BOARD OF MISSIONS, OCTOBER, 1874."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "A special committee reported to the Board at its recent meeting on a missionary bishop for Haiti, and the Board adopted its resolutions unanimously.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3076,
+     "words": "iThe subject of a Missionary Episcopate for ITaiti was committed by"
+    },
+    {
+     "line": 3080,
+     "words": "the Bishop of Western New York, to the Board of Missions at its recent meete"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The accounts come from the American Protestant Episcopal Church's mission bodies, which judge the Haiti field and speak of the Haitian church's infant development.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2970,
+     "words": "In this field we have good reason to believe that there has been"
+    },
+    {
+     "line": 3123,
+     "words": "it is to be still aided by the Missionary succour of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The report and the surrounding accounts are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3035,
+     "words": "TRIENNIAL REPORT* OF THE MISSIONARY JURISDICTION OF HAITI"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held text is the raw scan text of one monthly issue, The Spirit of Missions, December 1874.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "SPIRIT OF MISSIONS."
+    },
+    {
+     "line": 21,
+     "words": "DECEMBER, 1874."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The table's column headings and many figures are badly damaged in the scan, so do not quote numbers from it without checking a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3045,
+     "words": "Missronary Dts-"
+    },
+    {
+     "line": 3060,
+     "words": "Wotaleor cee."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "By a covenant the Haitian church was recognised as a foreign church, to follow the American Episcopal Church's doctrine, worship and discipline in essentials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3121,
+     "words": "1. The Church in Haiti was recognized to be a foreign Church in the"
+    },
+    {
+     "line": 3137,
+     "words": "4, The Haitien Church agrees always to observe a conformity to the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The covenant leaves choosing and consecrating Haiti's bishops to the American House of Bishops until there are three, choosing from the Haitian clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3142,
+     "words": "5. The Haitien Church concedes to the House of Bishops the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Though titled a triennial report for 1872-74, its footnote says the figures are annual for every district except Port-au-Prince and Leogane.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3064,
+     "words": "This is annual for all the districts except Port-au-Prince and Leogane"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Under the covenant the House of Bishops chose Holly as first bishop in Haiti; he was consecrated at Grace Church, New York, on November 8, 1874, after signing this report as Dean.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3147,
+     "words": "In eonformity with this covenant"
+    },
+    {
+     "line": 3150,
+     "words": "in Grace Church, New York, on Sunday, November 8, 1874"
+    },
+    {
+     "line": 3070,
+     "words": "Port-Au-PRIncE, June 30, 1874. Dean."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Haiti mission in the Committee's account",
+   "ref": "The Haiti Mission",
+   "lines": [
+    2963,
+    2993
+   ],
+   "anchor": {
+    "line": 2970,
+    "words": "In this field we have good reason to believe that there has been"
+   },
+   "speaker": "The Foreign Committee",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Staff of eleven, changes of station, and Holy Trinity Church at Port-au-Prince rebuilt. Of about $5,300 for church and rectory, $2,600 was raised locally and $1,000 sent by the Committee.",
+   "limit": "The American committee's account, not Holly's. Its description of people at Buteau as \"substantially heathen\" is the committee's judgment."
+  },
+  {
+   "id": "p2",
+   "label": "Holly's table for 1872-74",
+   "ref": "Triennial Report",
+   "lines": [
+    3035,
+    3071
+   ],
+   "anchor": {
+    "line": 3035,
+    "words": "TRIENNIAL REPORT* OF THE MISSIONARY JURISDICTION OF HAITI"
+   },
+   "speaker": "J. Theodore Holly, Dean",
+   "questions": [],
+   "establishes": "Holly's report lists missionary districts including Port-au-Prince, Leogane with Buteau, Jérémie, Cayes, Gonaives and Cape Haitien, which had no missionary the past year.",
+   "limit": "A table only, under a provisional overseeing bishop. The scan damages headings and figures, and most districts' figures are annual, not triennial."
+  },
+  {
+   "id": "p3",
+   "label": "A bishop for Haiti: resolutions, covenant and consecration",
+   "ref": "Haitien Episcopate",
+   "lines": [
+    3073,
+    3151
+   ],
+   "anchor": {
+    "line": 3090,
+    "words": "Resolved, Tnat in the opinion of this Board it is desirable"
+   },
+   "speaker": "The periodical, quoting the Board's resolutions and summarising the covenant",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The Board judged an African-race, Haitian-citizen bishop desirable; the Haitian Dean treated with full powers; Holly was consecrated in New York on November 8, 1874.",
+   "limit": "The American church's record of its own acts and the covenant's terms, not a Haitian account of them."
+  }
+ ]
+}

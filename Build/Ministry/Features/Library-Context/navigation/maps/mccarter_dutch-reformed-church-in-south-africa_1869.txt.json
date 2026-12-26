@@ -1,0 +1,12 @@
+{"file":"mccarter_dutch-reformed-church-in-south-africa_1869.txt","sha256":"7f7498f59a3f7489031264fa5cdd9e69f28554d375c6bf5c3fcbaa93caac36ce","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":29344,"covered":0.921,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4516,"ok":true}},"contents_lines":[[135,173]]},"sections":[
+["preface",1,"PREFACE.",71,115,238,1,"c319ee429ef1"],
+["contents",1,"CONTENTS.",118,222,282,1,"6013ed7cde9d"],
+["chapter1",1,"CHAPTER I. / THE PERIOD OF THE DUTCH RULE.",225,999,4685,0,"6947d279e725"],
+["chapter2",1,"CHAPTER II. / THE CAPE BECOMES AN ENGLISH COLONY.",1002,1257,1494,0,"bd9f945164fc"],
+["chapter3",1,"CHAPTER III. / GROWTH OF THE CHUKCH, 1806-1868.",1260,1695,2262,0,"0eac5029de2a"],
+["chapter4",1,"CHAPTER IV. / COLLISION WITH THE CIVIL COUETS. / THE CASE OF DARLING *",1698,2643,5599,0,"752689b93297"],
+["chapter5",1,"CHAPTER V. / EXTRA COLONIAL CHURCHES.",2646,3562,4893,0,"fb8d6b502ca9"],
+["chapter6",1,"CHAPTER VI. / GENERAL SURVEY OF PARTIES.",3565,4375,4347,0,"4befa9f9333e"],
+["chapter7",1,"CHAPTER VII. / PRESENT CONDITION PROSPECTS.",4378,5007,3733,0,"5cbbe062dfda"],
+["appendix",1,"APPENDIX.",5010,5214,1607,1,"77f2f621be57"]
+]}

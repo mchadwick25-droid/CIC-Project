@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "didymus-alexandria-de-trinitate-lat-grc-mingarelli/de-trinitate-on-the-trinity-three-books",
+ "file": "didymus-alexandria_de-trinitate-lat-grc_mingarelli1769.txt",
+ "title": "On the Trinity, in three books (Mingarelli's 1769 edition)",
+ "row_ids": [
+  "didymus-alexandria_de-trinitate-lat-grc_mingarelli1769--de-trinitate-on-the-trinity-three-books"
+ ],
+ "work_lines": [
+  7009,
+  71756
+ ],
+ "in_brief": "A Greek treatise on the Trinity, readable here in Mingarelli's Latin translation from a damaged scan. The one manuscript he used names no author. He attributes it to Didymus of Alexandria. Its three books treat the Son and the Holy Spirit and answer heretics' arguments from Scripture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Mingarelli, the 1769 editor, concludes that Didymus of Alexandria wrote the work, although the one manuscript he published from does not give the author's name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "tis exemplaribus divulgo, fed ex uno dumtaxat"
+    },
+    {
+     "line": 140,
+     "words": "quod neque Auftoris nomen praefefert"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The church historian Socrates says that Didymus composed three books on the Trinity, among other works. This ancient notice does not itself identify the text printed here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13827,
+     "words": "besides three books on the",
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Mingarelli argues from the author twice citing his own book on the Holy Spirit. He admits a difficulty, since Book II here also treats the Spirit, and decides the separate book is meant.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 599,
+     "words": "bis citat Aurtor nofter"
+    },
+    {
+     "line": 647,
+     "words": "fcendi fentmtiam , ut putarem citari"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Mingarelli reports objections from a Paris journal: the style is not eloquent, some terms look later, the geography is poor, and the writer seems a medieval monk. He answers each.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3425,
+     "words": "raria Ephemeride Paiifina objefta fue"
+    },
+    {
+     "line": 3462,
+     "words": "Monachus aliquis medii zvi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Mingarelli takes it that Didymus was dictating the work about 384, shortly after the council whose rule on heretics' baptism he thinks the author may have had in view.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 62092,
+     "words": "anno Domini 384, nempe eo circiter tempore quo"
+    },
+    {
+     "line": 47310,
+     "words": "mcnicc Synodi , paulo ante quam hic ipfc diftarct"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a doctrinal treatise in three books. Mingarelli says Book I speaks of the Son and Book II of the Holy Spirit. Book III answers heretics' objections from Scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 710,
+     "words": "de Spiritu Sando , ficut in primo fermo"
+    },
+    {
+     "line": 22502,
+     "words": "quo de Spiritu S an fio fertno"
+    },
+    {
+     "line": 51856,
+     "words": "Objeflioncs Hareticorum dufia ex Seri"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author writes as a defender of the Trinity against opponents. He says that many say he has always come forward on such matters, ready to start a dispute or to meet one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36052,
+     "words": "trario plerique a;unt me pro hujufmodi"
+    },
+    {
+     "line": 36057,
+     "words": "tem aut intentandam , aut fuftinendam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was written in Greek. The 1769 edition prints the Greek with a Latin translation, but in the file held here only the Latin can be read, and imperfectly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Primum ex Passioneiano Codice Graece Editi, Latine"
+    },
+    {
+     "line": 45,
+     "words": "No Greek characters survive in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Mingarelli's edition, printed at Bologna in 1769, is the first. He copied the Greek in 1759 from a manuscript he dates to the eleventh century, which had belonged to Cardinal Passionei.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Print Basis: Bologna: Typis Laelii a Vulpe, 1769"
+    },
+    {
+     "line": 7060,
+     "words": "cflem, anno MDCCLIX. exlcripfi , XI. feculo exa"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The text is incomplete. The first six chapters of Book I are missing, Mingarelli reports gaps in three places in Book II, and Book III breaks off unfinished in the chapter on the Manichaeans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7023,
+     "words": "fex Capita defderantur"
+    },
+    {
+     "line": 639,
+     "words": "dus liber tribus in locis mutilus eft"
+    },
+    {
+     "line": 71737,
+     "words": "Reliqua dejiderantur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Mingarelli thinks the chapter headings and chapter lists are not the author's but a copyist's additions. Do not quote a heading as Didymus's own words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 678,
+     "words": "Quod enim fpedat ad argumenta ini"
+    },
+    {
+     "line": 680,
+     "words": "e(Te , fed ftudiofi amanuenlis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Mingarelli says in his dissertation that Ambrose's On the Mysteries came almost wholly from Book II, chapter 14. In a later footnote he leaves direct borrowing to the reader's judgment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1166,
+     "words": "fere Ambrofii librum dc Myfteriis"
+    },
+    {
+     "line": 46749,
+     "words": "Utrum vero Ambrotius hinc aliqua illuc"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Mingarelli reports that many condemned Didymus after the fifth century, for views linked to Origen. He sets out the case on both sides and leaves the judgment to the reader.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6710,
+     "words": "damnatum atque anathemate percullum"
+    },
+    {
+     "line": 6748,
+     "words": "tiymus perverlis Origenianorum"
+    },
+    {
+     "line": 6943,
+     "words": "attingenda ratus Ium. Ex his judicium"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is a poor scan of an old printing. The Latin columns are mixed with garbled Greek and long footnotes by the editor, so wording must be checked against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "and notes do NOT \"OCR cleanly\" either"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The manuscript has no title at its damaged opening. A later hand, which Mingarelli puts around the fifteenth century, wrote \"of the divine Cyril\" in the margin. Mingarelli supplied the name of Didymus himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7041,
+     "words": "Dceft titulus in codice"
+    },
+    {
+     "line": 7043,
+     "words": "ina receniior quidam feculo circiter XV"
+    },
+    {
+     "line": 7045,
+     "words": "Cyrilli . Equidem Didymi nomen hdenter hic appo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Mingarelli counts among the likenesses between this author and Didymus that both were Alexandrians and both catechists. This is part of his case for the authorship.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 528,
+     "words": "uterque Alexandrinus fuit; uterque Cat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Mingarelli's preface and dissertation (lines 130-700), the opening of Book I (7009-7500), the chapter lists of Books II and III, and the passages cited here"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Mingarelli's dissertation (lines 330-700), the opening of Book I (7009-7500), and the openings of Books II and III (22500-22900, 51854-52420)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism renews, and needs faith in the Spirit as God",
+   "ref": "Book II, ch. 12",
+   "lines": [
+    42621,
+    43161
+   ],
+   "anchor": {
+    "line": 42920,
+    "words": "nili tamen zqualiter & fimilitcr in ipfam"
+   },
+   "speaker": "The author (Didymus, in Mingarelli's judgment), in Mingarelli's Latin translation",
+   "questions": [
+    "C4.S5",
+    "C2.S4"
+   ],
+   "establishes": "The author teaches that the Spirit, as God, renews people in baptism and frees them from sin and death. He says those baptized without equal faith in the Spirit cannot gain the kingdom.",
+   "limit": "One writer's argument for the Spirit's divinity, read in an old Latin translation. It shows what he taught about baptism, not how every church practised it. The chapter continues beyond these lines."
+  },
+  {
+   "id": "p2",
+   "label": "The church's baptism, daily and for all ages",
+   "ref": "Book II, ch. 14",
+   "lines": [
+    46190,
+    46375
+   ],
+   "anchor": {
+    "line": 46222,
+    "words": "vero animx fanabat. Authenticus10 enim"
+   },
+   "speaker": "The author (Didymus, in Mingarelli's judgment), in Mingarelli's Latin translation",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Against the once-a-year pool of Bethesda, he sets the church's baptism, given daily or hourly. He says even those too young or old to be trusted with property receive the whole divine inheritance.",
+   "limit": "A rhetorical contrast between type and fulfilment. The words about the young are brief; the editor was unsure of the rare Greek word behind them. He notes that other churches kept set seasons."
+  },
+  {
+   "id": "p3",
+   "label": "Baptizing and anointing those who come from heresy",
+   "ref": "Book II, ch. 15",
+   "lines": [
+    47023,
+    47300
+   ],
+   "anchor": {
+    "line": 47277,
+    "words": "quidem, quia unam facium immerfionem"
+   },
+   "speaker": "The author (Didymus, in Mingarelli's judgment), in Mingarelli's Latin translation",
+   "questions": [
+    "C7.S1",
+    "C6.S5"
+   ],
+   "establishes": "He says Eunomians, who use one immersion, and Phrygians, who do not baptize into three persons, are baptized on joining; he denies this is rebaptism. Comers from any heresy are anointed. Only bishops make chrism.",
+   "limit": "The author's account of the church practice he knows and his reason for it. The charges about Eunomians and Phrygians are an opponent's account of them."
+  },
+  {
+   "id": "p4",
+   "label": "Angels, shrines and pilgrims",
+   "ref": "Book II, ch. 7",
+   "lines": [
+    35603,
+    36216
+   ],
+   "anchor": {
+    "line": 35781,
+    "words": "non folum in civitatibus , fed 6 1 in vicis"
+   },
+   "speaker": "The author (Didymus, in Mingarelli's judgment), in Mingarelli's Latin translation",
+   "questions": [
+    "C13.S5",
+    "C13.S4",
+    "C7.S7"
+   ],
+   "establishes": "He asks the angels, naming Michael and Gabriel, to pray for him. Shrines built to God under their names stand in towns, villages, houses and fields, he says; people travel far seeking their intercession.",
+   "limit": "A devotional digression inside an argument about the Spirit. It is one writer's witness to such shrines and requests, placed by the editor's own date in the late fourth century."
+  },
+  {
+   "id": "p5",
+   "label": "'The Father is greater than I'",
+   "ref": "Book III, ch. 18",
+   "lines": [
+    61365,
+    62648
+   ],
+   "anchor": {
+    "line": 62358,
+    "words": "bulum illud. Major i ad Incarnationem"
+   },
+   "speaker": "The author (Didymus, in Mingarelli's judgment), in Mingarelli's Latin translation",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The author argues that John 14:28 speaks of the Son's becoming human, in which he was made lower than the angels. As God the Son is equal to the Father.",
+   "limit": "A reply to opponents who read the verse as ranking the Son below the Father. Long editorial footnotes break into the text in these pages and are not the author's."
+  },
+  {
+   "id": "p6",
+   "label": "Against the Montanists: the Spirit, Montanus and women",
+   "ref": "Book III, ch. 41",
+   "lines": [
+    71013,
+    71590
+   ],
+   "anchor": {
+    "line": 71447,
+    "words": "turpat caput : quod fignificat , non licere"
+   },
+   "speaker": "The author (Didymus, in Mingarelli's judgment), in Mingarelli's Latin translation",
+   "questions": [
+    "C2.S4",
+    "C8.S2"
+   ],
+   "establishes": "He rejects Montanist claims that Father, Son and Spirit are one person and that Montanus had the Spirit's fulness. He accepts biblical prophetesses, but bars women from writing their own books or teaching in church.",
+   "limit": "Hostile testimony: Montanist views are quoted to be refuted. The ruling on women is this author's reading of Paul; the editor supplied the words on teaching in church where the manuscript is blank."
+  },
+  {
+   "id": "p7",
+   "label": "Against the Manichaeans",
+   "ref": "Book III, ch. 42",
+   "lines": [
+    71591,
+    71737
+   ],
+   "anchor": {
+    "line": 71599,
+    "words": "fent , neque partim experientia * nobis"
+   },
+   "speaker": "The author (Didymus, in Mingarelli's judgment), in Mingarelli's Latin translation",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "The author traces the Manichaean teaching to Simon Magus and later teachers, says part of what he knows comes from experience and part from report, and warns readers never to keep company with such people.",
+   "limit": "A polemic by an opponent, not a neutral account of Manichaeans. The text breaks off before the chapter and the book end."
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "phillippo-jamaica-its-past-and-present-state-1843/jamaica-its-past-and-present-state-by-james-m-phillippo-twen",
+ "file": "phillippo_jamaica-its-past-and-present-state_1843.txt",
+ "title": "Jamaica: Its Past and Present State",
+ "row_ids": [
+  "phillippo_jamaica-its-past-and-present-state_1843--jamaica-its-past-and-present-state-by-james-m-phillippo"
+ ],
+ "work_lines": [
+  13,
+  19465
+ ],
+ "in_brief": "A Baptist missionary's 1843 survey of Jamaica: its land, peoples, government, trade, slavery, emancipation, social life and religion. He writes from a missionary's standpoint and knows his own Baptist churches best.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "James M. Phillippo wrote the book. The title page calls him twenty years a Baptist missionary in Jamaica.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "BY JAMES M. PHILLIPPO,"
+    },
+    {
+     "line": 25,
+     "words": "TWENTY YEARS A BAPTIST MISSIONARY IN THAT ISLAND."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated London, September 1843, and the title page gives the same year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "LONDON, SEPTEMBER, 1843."
+    },
+    {
+     "line": 35,
+     "words": "JOHN SNOW, PATERNOSTER ROW. MDCCCXLIII."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "He wrote after leaving the island, during a stay in his native land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "regrets. But having left the island without any"
+    },
+    {
+     "line": 178,
+     "words": "service during his sojourn in his native land,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Long illness kept him from more active work, and he used the leisure to write a book on Jamaica that missionary societies' supporters had wanted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "THE author of the following pages, having been"
+    },
+    {
+     "line": 56,
+     "words": "work on JAMAICA, which he ventures to hope"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He offers the volume to the churches and hopes it will encourage those supporting missionary efforts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "As it is, he commends his volume to the attention of"
+    },
+    {
+     "line": 103,
+     "words": "those Christian philanthropists to whose benevolent"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It surveys the island's history, land, peoples, government and trade, then slavery, emancipation, social life and religion, closing with a missionary appeal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "PHYSICAL ASPECTS OF THE COUNTRY."
+    },
+    {
+     "line": 333,
+     "words": "SECT. I. POLITICAL CONDITION OF THE BLACK POPULATION."
+    },
+    {
+     "line": 503,
+     "words": "INCREASED CLAIM OF MISSIONARY SOCIETIES,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer knows his own denomination best and says he gives the Baptists a fuller account than other churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "As a matter of necessity, the writer is more inti"
+    },
+    {
+     "line": 164,
+     "words": "has given to it a more full and circumstantial account."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "For past history, commerce and some other matters he relies on historians. He says the greater part rests on his own observation since 1823.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "other particulars, he has been compelled to avail"
+    },
+    {
+     "line": 87,
+     "words": "Having been a re"
+    },
+    {
+     "line": 94,
+     "words": "portion is the result of his own observation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Written in English. The preface says he used many anecdotes and features of Black Jamaican speech, on friends' advice, to interest readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "It may possibly be thought by some that too many"
+    },
+    {
+     "line": 120,
+     "words": "a use made of the peculiarities of the negro dialect."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The title page marks this printing as the second thousand, published in London by John Snow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "SECOND THOUSAND."
+    },
+    {
+     "line": 35,
+     "words": "JOHN SNOW, PATERNOSTER ROW."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Black Jamaicans' words reach us through a missionary's retelling and dialect spelling, often inside stories chosen to show piety.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "facts narrated, illustrative of the fervent piety,"
+    },
+    {
+     "line": 125,
+     "words": "method of illustrating the various topics to which"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "He calls the converts' earlier state heathenism and savage darkness. That is a missionary's judgment. His total of about 200,000 converts and inquirers rests partly on his own estimates.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11970,
+     "words": "converted from heathenism and savage darkness to the"
+    },
+    {
+     "line": 11931,
+     "words": "of evangelical clergymen, which will increase the gross"
+    },
+    {
+     "line": 11964,
+     "words": "since  the  commencement  of  missionary  efforts  to  the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Phillippo calls George Lisle a slave brought to Jamaica by his master. Rippon's earlier account says his master had already freed him, and quotes Lisle that he came as an indentured servant.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11505,
+     "words": "Mr. George Lisle, a black man, the slave of a British"
+    },
+    {
+     "file": "rippon_baptist-annual-register-1790-1793_1793.txt",
+     "line": 26800,
+     "words": "a deacon of the church which called George Liele to the"
+    },
+    {
+     "file": "rippon_baptist-annual-register-1790-1793_1793.txt",
+     "line": 26812,
+     "words": "maica, as an indented fervant, for money I owed him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He writes as an open enemy of slavery, calling it a monster and the day of full freedom in 1838 glorious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7482,
+     "words": "British  Lion  was  provoked  to  anger"
+    },
+    {
+     "line": 7489,
+     "words": "the glorious and never-to-be-forgotten"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Persecution of the missionaries and the chapel destruction of 1831-32",
+   "ref": "Chapter XI, section II",
+   "lines": [
+    7075,
+    7268
+   ],
+   "anchor": {
+    "line": 7111,
+    "words": "multitude. This object it is probable they might have"
+   },
+   "speaker": "Phillippo, with letters of fellow missionaries quoted",
+   "questions": [
+    "C9.S1",
+    "C9.S5",
+    "C8.S3"
+   ],
+   "establishes": "He says some slaves' refusal to work met martial law and atrocities, missionaries were tried on charges never substantiated, chapels were destroyed, and appeals in Britain fed the demand for abolition.",
+   "limit": "A partisan account by the accused missionaries' colleague, who admits church members were among the movement's leaders. He was in England then and quotes others."
+  },
+  {
+   "id": "p2",
+   "label": "The night and day of emancipation, 1 August 1838",
+   "ref": "Chapter XI, section IV",
+   "lines": [
+    7486,
+    7625
+   ],
+   "anchor": {
+    "line": 7529,
+    "words": "witnessed the actual bestowment of the inestimable"
+   },
+   "speaker": "Phillippo",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He describes crowded chapels awaiting the day of liberty, hymns, sermons, a procession of thousands from the Spanish Town Baptist chapel and the Governor's address.",
+   "limit": "A celebratory account from the missionary side. Its numbers are his."
+  },
+  {
+   "id": "p3",
+   "label": "Enslaved Christians punished for praying",
+   "ref": "Chapter XVI, section III",
+   "lines": [
+    14645,
+    14773
+   ],
+   "anchor": {
+    "line": 14686,
+    "words": "A magistrate, and a considerable proprietor and"
+   },
+   "speaker": "Phillippo, with words of the punished reported in dialect",
+   "questions": [
+    "C9.S1",
+    "C8.S3"
+   ],
+   "establishes": "He tells of flogging, forced kneeling labour and a reported execution for prayer, including an overseer's flogging that ended in death.",
+   "limit": "Stories told to support his claim of piety. The execution is only 'currently reported'."
+  },
+  {
+   "id": "p4",
+   "label": "A prayer meeting mocked, and how they say they pray",
+   "ref": "Chapter XVI, section III",
+   "lines": [
+    14775,
+    14919
+   ],
+   "anchor": {
+    "line": 14847,
+    "words": "When we pray we say, \" Our Fader which art in"
+   },
+   "speaker": "Phillippo, reporting an African woman and an old man",
+   "questions": [
+    "C7.S3",
+    "C14.S5"
+   ],
+   "establishes": "In his telling, she says they use the Lord's Prayer and ask for new hearts, forgiveness and patience; the group then prays for the mocker.",
+   "limit": "A dialogue as a missionary retells it, not a transcript."
+  },
+  {
+   "id": "p5",
+   "label": "Probation, examination and discipline for church members",
+   "ref": "Chapter XVI, section II",
+   "lines": [
+    13429,
+    13719
+   ],
+   "anchor": {
+    "line": 13439,
+    "words": "The term of probation, of course, varies according"
+   },
+   "speaker": "Phillippo, quoting other missionaries and a deacon",
+   "questions": [
+    "C7.S1",
+    "C14.S5"
+   ],
+   "establishes": "Baptist candidates usually waited at least twelve months and many were refused. Members reported offences, and dancing or horse-racing brought exclusion.",
+   "limit": "A defence against charges of lax admission. He speaks chiefly of Baptists he knew."
+  },
+  {
+   "id": "p6",
+   "label": "Leaders, tickets and members who bring others in",
+   "ref": "Chapter XVI, section V",
+   "lines": [
+    15980,
+    16249
+   ],
+   "anchor": {
+    "line": 15984,
+    "words": "leaders and helpers. In addition to the employment"
+   },
+   "speaker": "Phillippo",
+   "questions": [
+    "C6.S1",
+    "C8.S2"
+   ],
+   "establishes": "Native leaders, chosen for piety, visit the sick and hold meetings; tickets track members. He tells of three women, one then enslaved, who each drew many people into the churches.",
+   "limit": "A missionary's description, praising the system. Practice varied between churches."
+  },
+  {
+   "id": "p7",
+   "label": "Obeah and Myalism",
+   "ref": "Chapter XIV, section III",
+   "lines": [
+    10263,
+    10367
+   ],
+   "anchor": {
+    "line": 10268,
+    "words": "practised. The principal of these were Obeism,"
+   },
+   "speaker": "Phillippo, with a trial witness and another man quoted in his notes",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "He describes charms, curses and a Myal fraternity whose 'Doctor' claimed to cure by extracting objects, and says that shortly before he wrote almost every estate had such a priest or priestess.",
+   "limit": "A hostile outsider who calls it superstition. The few Black voices in it are quoted briefly by him, in a note, to make his case."
+  },
+  {
+   "id": "p8",
+   "label": "The first missionaries, including George Lisle",
+   "ref": "Chapter XV, section II",
+   "lines": [
+    11494,
+    11545
+   ],
+   "anchor": {
+    "line": 11505,
+    "words": "Mr. George Lisle, a black man, the slave of a British"
+   },
+   "speaker": "Phillippo",
+   "questions": [
+    "C6.S9",
+    "C9.S1"
+   ],
+   "establishes": "He names Moravians from 1754, George Lisle, a Black Baptist pastor from Georgia, in 1782, Wesleyans in 1789 and the Baptist Missionary Society in 1813, and tells of white opposition and hostile laws.",
+   "limit": "A brief later summary from the missionaries' side. He calls Lisle a slave brought by his master; Lisle's own account says he was already freed.",
+   "read_with": "George Liele's account in Rippon's Baptist Annual Register, 1790-1793"
+  }
+ ]
+}

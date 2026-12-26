@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "benavides-memorial-que-fray-juan-de-santander-spa/benavides-memorial-of-1630-madrid-spanish",
+ "file": "benavides_memorial-que-fray-juan-de-santander-spa_1630.txt",
+ "title": "Benavides's Memorial of 1630 on the New Mexico missions, Madrid printing in Spanish",
+ "row_ids": [
+  "benavides_memorial-que-fray-juan-de-santander-spa_1630--memorial-1630-spa"
+ ],
+ "work_lines": [
+  22,
+  3129
+ ],
+ "in_brief": "A Franciscan's report to Philip IV on the New Mexico missions, presented by his order's commissary in Madrid in 1630. It tells of peoples, conversions, miracles and riches to win more friars. Its large numbers are disputed, and Indigenous voices reach us only through the friar.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the Memorial was made by Fray Alonso de Benavides, commissary of the Holy Office and former custodian of the New Mexico provinces and conversions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "HECHO POR EL PADRE F RAT ALONSO"
+    },
+    {
+     "line": 35,
+     "words": "Comiffario del Santo Oficio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Commissary-General Santander's opening says Benavides reached the court in 1630 after travelling that year. The title page names the Royal Press in Madrid; its year is not legible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "eftaCorte íblocon eftc fin,auiendo caminado"
+    },
+    {
+     "line": 56,
+     "words": "En Madrid en la Iropíctt^cal^"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Santander says a royal order of 1627 sent thirty friars, who went in 1629, and that officials then had Benavides come to report the mission's fruits in person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "drid, quinze de Nouiembrc de mil"
+    },
+    {
+     "line": 134,
+     "words": "de Mexico,el año paífado de feiíciétos"
+    },
+    {
+     "line": 159,
+     "words": "uc.rfiones eílos años , vinieíTe personalmente"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to King Philip IV. Juan de Santander presents it with his own letter, and his closing statement asks the King to send more friars from Spain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "QVE FRAY IVA"
+    },
+    {
+     "line": 201,
+     "words": "SeñoiL;. RAI Alonfo de Bcnauidcs"
+    },
+    {
+     "line": 3096,
+     "words": "j fea feruido mandar de nueuo fe íauorezcan"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A report to the crown that surveys peoples and missions, tells conversions and miracles, and describes the land, its minerals and its resources.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "del Nucuo-Mexico, digo : Que"
+    },
+    {
+     "line": 1412,
+     "words": "TOda eftatierrit esfertililsima"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks for the Franciscans, whom it calls the first and only friars there, and presents conversion as bringing the King both souls and wealth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "cia de V. M. los Religiofos de mi Padre"
+    },
+    {
+     "line": 222,
+     "words": "Francifco, primeros, -y vnicos en el"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Santander's closing statement says Benavides gathered it from things he experienced and saw, a legal inquiry, and other authentic reports sent by the Commissary General of New Spain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3068,
+     "words": "ESte es el Memorial, que el dicho padre"
+    },
+    {
+     "line": 3075,
+     "words": "tas por el en fu tiempo,como"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The last part, on the southern coast, Sonora, Cibola and towns beyond, recounts Coronado's expedition, not the writer's own travels. He puts it seventy years back; the 1916 notes date it 1540-42.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2842,
+     "words": "fe UegatTe fa hora. Avrá fetenta anos"
+    },
+    {
+     "line": 2844,
+     "words": "Mendoza embió al Capitán A Ionio Vázquez"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 10085,
+     "words": "the chroniclers of Coronado's expedition (1540-42)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Santander's letter claims 500,000 converted souls, over 86,000 of them baptised; the 1627 royal order he quotes counts 34,320 Indians. Hodge, in 1916, thinks the larger figures refer to Mexico.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "de mas del teíbro de quinientas mil almas"
+    },
+    {
+     "line": 167,
+     "words": "de las ochenta y feis mil"
+    },
+    {
+     "line": 111,
+     "words": "y los Indios que alli ay fon trei nta"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 624,
+     "words": "by Santander toward the close of his letter doubtless refers to the missionary"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "It tells miracle stories and reads Indigenous ritual specialists' resistance as the devil's work; their words and motives reach us only through the writer.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 975,
+     "words": "vn rayo, y mató a aquélla infernal miniftra"
+    },
+    {
+     "line": 1113,
+     "words": "niftrosinfernalesí tenian fobre aquellas al"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Spanish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The Spanish original of the Memorial of 1630"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the Madrid print, marked as licensed. The scan reads long s as f and mixes catchwords and page marks into the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "CON LICENCIA"
+    },
+    {
+     "line": 9,
+     "words": "Long-s is read as f and as accented look-alikes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Library also holds Mrs. Ayer's English translation of 1916, with notes by Hodge and Lummis and the Spanish reprinted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 43,
+     "words": "Translated by MRS. EDWARD E. AYER"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Hodge, the 1916 annotator, finds two impressions of this Spanish Memorial printed from the same type, and says it appeared in four other languages within four years.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 8557,
+     "words": "that there were two"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 8690,
+     "words": "within four years it appeared in four other languages"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The Jumanos say the woman who preached to them dressed as in Mother Luisa de Carrión's portrait, but was young and beautiful. Hodge says she was later asserted to be María de Jesús of Ágreda.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2396,
+     "words": "que vna muger como aquella"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 13625,
+     "words": "young and beautiful nun was afterward asserted to be"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Lummis, introducing the 1916 translation, calls Benavides honest but enthusiastic, writing to win missionaries. He would cut the population figures by sixty per cent and says the promised mines never paid.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 328,
+     "words": "honest chronicler, though an enthusiastic one"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 335,
+     "words": "was optimistic, so far as populations go"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 342,
+     "words": "which never panned out"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, Santander's letter, opening and closing, lines 20-230 and 3060-3130"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the friar was sent to court",
+   "ref": "Santander's letter to the King",
+   "lines": [
+    68,
+    195
+   ],
+   "anchor": {
+    "line": 80,
+    "words": "librar vna Real cédula del tenor"
+   },
+   "speaker": "Commissary-General Juan de Santander, quoting a royal order",
+   "questions": [],
+   "establishes": "A royal order for thirty more friars, their going in 1629, great fruits claimed with miracles and riches, and the request that the King hear Benavides.",
+   "limit": "An official petition for royal support; its figures are its own claims."
+  },
+  {
+   "id": "p2",
+   "label": "Lightning and Christian marriage at Taos",
+   "ref": "Taos nation",
+   "lines": [
+    940,
+    991
+   ],
+   "anchor": {
+    "line": 974,
+    "words": "moñ , eftando el ciclo claro y fereno"
+   },
+   "speaker": "Benavides",
+   "questions": [
+    "C8.S4",
+    "C13.S3"
+   ],
+   "establishes": "Converts found giving up plural wives hard; an old woman argued against Christian marriage, lightning killed her, and others then married.",
+   "limit": "A missionary's miracle story treating a death as heaven's verdict; her view comes only through him."
+  },
+  {
+   "id": "p3",
+   "label": "Daily worship, confession and church building",
+   "ref": "How well they support Christianity",
+   "lines": [
+    1253,
+    1315
+   ],
+   "anchor": {
+    "line": 1270,
+    "words": "y fe ptóene para la confefsio"
+   },
+   "speaker": "Benavides",
+   "questions": [
+    "C7.S4",
+    "C7.S5"
+   ],
+   "establishes": "He describes daily doctrine, sung hours, confession with sins marked on knotted cords, and more than fifty churches with walls built by women and children.",
+   "limit": "An idealising picture written to the King; how deep belief went cannot be judged from it."
+  },
+  {
+   "id": "p4",
+   "label": "A Xila Apache captain's painted deerskin",
+   "ref": "Apaches of Xila",
+   "lines": [
+    1655,
+    1746
+   ],
+   "anchor": {
+    "line": 1665,
+    "words": "lia llamado Sanaba.por auerme oído predicar"
+   },
+   "speaker": "Captain Sanaba, as Benavides reports him",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Sanaba shows a skin with sun and moon under crosses, saying they had honoured these as benefactors but now adore their Creator above them.",
+   "limit": "His words come through the friar, who praises them as proof of conversion."
+  },
+  {
+   "id": "p5",
+   "label": "A Navajo Apache peace, and a captain kept from Mass",
+   "ref": "Apaches of Navajo",
+   "lines": [
+    1819,
+    2158
+   ],
+   "anchor": {
+    "line": 2065,
+    "words": "Pues como yo quería comencar la Mifla"
+   },
+   "speaker": "Benavides, reporting the captain and others",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C8.S4"
+   ],
+   "establishes": "After peace oaths, Benavides marries converts to one wife each and tells an unbaptised captain to leave before Mass. He refuses, is escorted to his lodging, takes offence, but stays three or four days listening.",
+   "limit": "The friar's own diplomacy told by himself; the captain's feelings are his report."
+  },
+  {
+   "id": "p6",
+   "label": "A governor's slaving raid",
+   "ref": "Vaquero Apaches",
+   "lines": [
+    2269,
+    2332
+   ],
+   "anchor": {
+    "line": 2296,
+    "words": "de nueftro Gouernador Eípaííol"
+   },
+   "speaker": "Benavides",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "He says the Spanish governor, wanting slaves to sell, sent an Indian captain, who killed a chief pledged to become Christian. Amid the outcry the governor refused the captives, and the province rose.",
+   "limit": "A friar's charge against a governor, told from one side. He blames the devil, working through the governor's greed."
+  },
+  {
+   "id": "p7",
+   "label": "The Jumanos and the woman who preached",
+   "ref": "Xumana nation",
+   "lines": [
+    2355,
+    2560
+   ],
+   "anchor": {
+    "line": 2396,
+    "words": "Reípondieron-, que vna muger como aquella"
+   },
+   "speaker": "Benavides, reporting the Jumanos",
+   "questions": [
+    "C13.S3",
+    "C7.S1"
+   ],
+   "establishes": "Jumanos say a woman dressed like a painted nun urged them to seek baptism; crowds raise their arms, and many sick are healed by the friars.",
+   "limit": "A missionary's account of marvels at a visit made by two other friars."
+  },
+  {
+   "id": "p8",
+   "label": "The friars' working day",
+   "ref": "Offices of the religious",
+   "lines": [
+    2729,
+    2827
+   ],
+   "anchor": {
+    "line": 2746,
+    "words": "cotinua q tienen es de Marta y Maria"
+   },
+   "speaker": "Benavides",
+   "questions": [
+    "C10.S4",
+    "C12.S3"
+   ],
+   "establishes": "Friars care for the sick and poor, plough and build, teach trades, reading and singing, and keep the night office and fasts.",
+   "limit": "The order's picture of its own men, written to win support."
+  }
+ ]
+}

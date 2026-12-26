@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/sermo-ad-caesariensis-ecclesiae-plebem",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Augustine's sermon to the church of Caesarea, with the Donatist bishop Emeritus present",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--sermo-ad-caesariensis-ecclesiae-plebem"
+ ],
+ "work_lines": [
+  71494,
+  72032
+ ],
+ "in_brief": "Augustine's Latin address of 418 to the congregation at Caesarea, urging the Donatist bishop Emeritus, who was present, to join the Catholic church. It defends receiving Donatist baptism, denies salvation outside the Catholic church and defends persecuting those who revile it. It gives one side only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, speaking two days later, speaks of this address as his own: he had spoken at length about peace, love and the Catholic church's unity, addressing both the people and Emeritus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72092,
+     "words": "diutius remorante allocutus sum dilectionem uestram"
+    },
+    {
+     "line": 72096,
+     "words": "in quo meo sermone"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The meeting record that follows is headed with the consuls of 418, on 20 September, and places Emeritus's arrival and this address shortly before it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72047,
+     "words": "duodecimo Kalendas Octobres Caesareae"
+    },
+    {
+     "line": 72061,
+     "words": "quando uenit ad hanc ciuitatem"
+    },
+    {
+     "line": 60750,
+     "words": "Anno 418 a. d. XII Kal. Octobres"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Reports of the day differ. The meeting record, dated 20 September, puts Emeritus's arrival two days earlier, and Monceaux (1922) agrees. Petschenig dates the arrival 20 September; Augustine's Retractations put the meeting on 21 September.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72063,
+     "words": "nudiustertiana frater noster Emeritus"
+    },
+    {
+     "line": 60750,
+     "words": "Anno 418 a. d. XII Kal. Octobres Emeritus"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 9483,
+     "words": "le  18  septembre,  sur  la  grande  place"
+    },
+    {
+     "line": 72801,
+     "words": "XI  Kalendas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Augustine spoke in the Catholic church at Caesarea in Mauretania Caesariensis, the city where Emeritus was the Donatist bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72784,
+     "words": "Mauritaniam Caesariensem"
+    },
+    {
+     "line": 72792,
+     "words": "in  qua  ciuitate  et  ciuis  et"
+    },
+    {
+     "line": 71511,
+     "words": "ingressus est istam ecclesiam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The hearers are the Caesarea congregation, addressed as brothers. Emeritus is present, and Augustine at times turns from them to speak to him directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71504,
+     "words": "Alacritatem caritatis uestrae"
+    },
+    {
+     "line": 71718,
+     "words": "Attende ergo, frater, attende, obsecro te"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "On entering the church Emeritus had said, \"I cannot help wanting what you want, but I can want what I want.\" Augustine takes this up and presses him to leave the Donatist side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71515,
+     "words": "non possum nolle quod uultis, sed possum"
+    },
+    {
+     "line": 71532,
+     "words": "esse in dissensione a catholica ecclesia"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A church address that includes the crowd's shout, \"Either here or nowhere\", and Augustine's reply to it. This suggests it preserves the occasion as spoken.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71558,
+     "words": "ab omnibus acclamatum est"
+    },
+    {
+     "line": 71993,
+     "words": "Haec locutns sum caritati uestrae"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A Catholic bishop's partisan case: he calls the Donatists schismatics and heretics, accepts their baptism as Christ's, says Emeritus can have salvation only in the Catholic church, and defends persecuting those who revile it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71605,
+     "words": "nam haeretici sunt"
+    },
+    {
+     "line": 71575,
+     "words": "qui  sub  schis"
+    },
+    {
+     "line": 71859,
+     "words": "non potest habere nisi in ecclesia catholica"
+    },
+    {
+     "line": 71611,
+     "words": "baptismus non est ipsorura"
+    },
+    {
+     "line": 71979,
+     "words": "persequar plane"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Where Emeritus seems to answer (\"Why do you seek me?\"), these are replies Augustine himself voices within his appeal. They should not be read as a record of Emeritus speaking.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 71718,
+     "words": "Attende ergo, frater, attende, obsecro te"
+    },
+    {
+     "line": 71725,
+     "words": "respondes et dicis mihi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Petschenig says Emeritus had dictated the Council of Bagai's sentence against the Maximianists and, with six others, had defended the Donatist side at the Carthage conference.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60751,
+     "words": "in concilio Bagaiensi sententiam"
+    },
+    {
+     "line": 60752,
+     "words": "cum aliis sex causam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Augustine argues from Scripture, above all Paul on love, and recalls the conference at Carthage, where, he says, the Donatists admitted that their forebears had persecuted Caecilian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71676,
+     "words": "si sciero omnia sacramenta,"
+    },
+    {
+     "line": 71894,
+     "words": "in collatione nostra fuerunt quam"
+    },
+    {
+     "line": 71896,
+     "words": "fecerunt persecutionem Caeciliano episcopo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Augustine's later note mentions a speech of his only about the Maximianists. It belongs to his account of the later meeting record; do not take it as a summary of this address.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 72793,
+     "words": "ecclesiastica gesta testantur"
+    },
+    {
+     "line": 72795,
+     "words": "quem de solis Maximianistis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The address is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71504,
+     "words": "Alacritatem caritatis uestrae quanto gaudio"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Petschenig's Latin text (CSEL 53, 1910) uses the one manuscript he tracked down, thirteenth-century Grenoble 152, which he calls very late and of little value. His notes also cite the Froben and Migne editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60764,
+     "words": "unus, quem ipse indagaui, Gratianopolitanus 152"
+    },
+    {
+     "line": 60765,
+     "words": "et recentissimus est et fructus exigui"
+    },
+    {
+     "line": 71499,
+     "words": "cod.  Gratianopolitanus  152  saec.  XIII"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Petschenig takes it as Augustine's. He remarks that, by style alone, it and the books against Parmenian would scarcely seem one writer's, showing how Augustine fitted style to readers and hearers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24462,
+     "words": "adcommodare consuesse"
+    },
+    {
+     "line": 24464,
+     "words": "ueluti sola elocutione considerata"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is uncorrected, with page heads and textual notes mixed into the Latin, and some words misread. Check any quotation against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "Raw, uncorrected OCR"
+    },
+    {
+     "line": 71993,
+     "words": "Haec locutns sum caritati uestrae"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Emeritus's answer, the crowd's shout, and an offer on bishops' rank",
+   "ref": "Section 1",
+   "lines": [
+    71504,
+    71573
+   ],
+   "anchor": {
+    "line": 71558,
+    "words": "ab omnibus acclamatum est"
+   },
+   "speaker": "Augustine, quoting Emeritus and the crowd",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "A congregation breaks into the sermon with a shout; Augustine says he and others had promised in council to set their own rank below unity.",
+   "limit": "Augustine's report of one occasion. The council offer is his account, not the council's own document, and he does not spell out its terms here."
+  },
+  {
+   "id": "p2",
+   "label": "Receiving Donatists: their baptism is Christ's, their schism is not",
+   "ref": "Section 2",
+   "lines": [
+    71575,
+    71668
+   ],
+   "anchor": {
+    "line": 71611,
+    "words": "baptismus non est ipsorura"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Augustine accepts Donatist baptism, and the calling on God when their bishops are ordained, as Christ's or God's own. He compares baptism to a soldier's mark that stays on a deserter, while rejecting their schism.",
+   "limit": "One Catholic bishop's argument against Donatists; it does not show how Donatists understood their own baptism."
+  },
+  {
+   "id": "p3",
+   "label": "Why seek me? The appeal to a lost brother",
+   "ref": "Section 4",
+   "lines": [
+    71718,
+    71777
+   ],
+   "anchor": {
+    "line": 71739,
+    "words": "cum signo errasti"
+   },
+   "speaker": "Augustine, voicing both sides",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Augustine says he seeks Emeritus as a brother and a marked sheep: the sign he bears does him no good outside unity and love.",
+   "limit": "The other side's questions are voiced by Augustine inside his own appeal."
+  },
+  {
+   "id": "p4",
+   "label": "No salvation outside the Catholic church, even by martyrdom",
+   "ref": "Section 6",
+   "lines": [
+    71853,
+    71892
+   ],
+   "anchor": {
+    "line": 71860,
+    "words": "extra catholicam ecclesiam totum potest praeter salutem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4",
+    "C3.S7"
+   ],
+   "establishes": "Augustine holds that outside the Catholic church one may have honour, sacraments and gospel but not salvation, nor a martyr's crown.",
+   "limit": "Said of a Donatist bishop, in a dispute between Christians. It is one side's teaching about the other."
+  },
+  {
+   "id": "p5",
+   "label": "Who really persecutes? Caecilian, and a defence of persecuting those who revile the church",
+   "ref": "Sections 7-8",
+   "lines": [
+    71894,
+    71991
+   ],
+   "anchor": {
+    "line": 71972,
+    "words": "profiteor. psalmum lego"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Augustine argues that the just may persecute the unjust, openly owns persecuting those who revile the church, and sets it against a forced Donatist baptism and ordination at Constantina.",
+   "limit": "One side's case: a Catholic tells the history of Caecilian and the forced baptism. This edition keeps the manuscript's name \"Petialius\" for the man who used force; the older Froben and Migne editions read Petilian."
+  }
+ ]
+}

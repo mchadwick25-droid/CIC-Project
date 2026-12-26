@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/a-letter-to-origen-from-africanus-about-the-history-of-susan",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Africanus's letter to Origen questioning the story of Susanna",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--a-letter-to-origen-from-africanus-about-the-history-of"
+ ],
+ "work_lines": [
+  35052,
+  35125
+ ],
+ "in_brief": "A short letter from Africanus to Origen. Origen had quoted the story of Susanna as part of Daniel. Africanus argues that the passage is a later forgery, from its wordplay, its style, details of the story and its absence from the Jews' Daniel. He asks Origen to answer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter names Africanus as its writer and greets Origen as lord and son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35060,
+     "words": "my lord and son,"
+    },
+    {
+     "line": 35061,
+     "words": "most worthy Origen, from Africanus."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Africanus says that in a discussion with 'Agnomon' (Origen's reply names Bassus) Origen used the prophecy of the young Daniel. Africanus accepted it then, and now writes that this part is spurious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35070,
+     "words": "sacred discussion with Agnomon you referred to that prophecy of Daniel"
+    },
+    {
+     "line": 35072,
+     "words": "Now, however, I cannot understand how it"
+    },
+    {
+     "line": 35073,
+     "words": "escaped you that this part of the book is spurious."
+    },
+    {
+     "line": 35151,
+     "words": "discussion with our friend Bassus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a brief letter of objections, closing with greetings and a request: he has struck the blow, and Origen is to answer and instruct him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35120,
+     "words": "I have struck the blow; do you give the echo; answer,"
+    },
+    {
+     "line": 35121,
+     "words": "and instruct me. Salute all my masters."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Africanus gives a critical view of the Susanna passage: elegantly written, but plainly a more modern forgery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35074,
+     "words": "section, although apart from this it is elegantly written,"
+    },
+    {
+     "line": 35075,
+     "words": "is plainly a more modern forgery."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Origen's reply speaks of the discussion as held with 'our friend Bassus', while this letter names Agnomon. The held English gives both names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35070,
+     "words": "sacred discussion with Agnomon"
+    },
+    {
+     "line": 35151,
+     "words": "discussion with our friend Bassus, I used the Scripture which contains"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "A later editor, McGiffert, says it seems that Africanus was present when Origen quoted Susanna, and judges that Origen's reply shows weaker critical judgment than the letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36736,
+     "words": "It seems that Origen, in a discussion"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36737,
+     "words": "with a certain Bassus (see Origen"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36738,
+     "words": "at which Africanus was present"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36746,
+     "words": "thereby showing himself inferior to Africanus in critical judgment."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The letter gives no date. McGiffert links Origen's answer, probably, to a second Athens visit, perhaps under Gordian (238-244); Harnack puts the exchange about 240; Tillemont, as de la Rue reports, preferred 228.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36747,
+     "words": "Origen’s reply was written from Nicomedia"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36749,
+     "words": "visit to Nicomedia was made on his way to or from his second visit to"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36852,
+     "words": "cause of this second visit to Athens we do not know, nor the date of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36854,
+     "words": "reign of Gordian (238–244)"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5568,
+     "words": "stammt  aus  der  Zeit  um  240"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11182,
+     "words": "Tillemontius potius primo iti"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11205,
+     "words": "id est anno 228"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It is addressed to Origen himself, and ends with greetings to Africanus's 'masters' and wishes for the health of Origen and his circle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35060,
+     "words": "my lord and son,"
+    },
+    {
+     "line": 35121,
+     "words": "Salute all my masters. The learned all"
+    },
+    {
+     "line": 35122,
+     "words": "salute thee. With all my heart I pray for your and your"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "McGiffert, writing on Eusebius, calls this letter the only one of Africanus's writings preserved in complete form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36735,
+     "words": "The epistle of Africanus to Origen is the only one of his writings"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The English, headed as Crombie's translation, is that of the Ante-Nicene Fathers volume 4. The volume 6 editor regrets that the letter was made a mere preface to Origen's answer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21332,
+     "words": "Translated by the Rev. Frederick"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 12885,
+     "words": "I regret that the Edinburgh editors thought it"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 12886,
+     "words": "necessary to make the Letter to Origen concerning the Apocryphal"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The argument from wordplay rests on Greek words that sound alike while the Hebrew ones differ. Origen answers that he is still in doubt on the Hebrew point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35091,
+     "words": "Greek, it happens that"
+    },
+    {
+     "line": 35093,
+     "words": "sound alike; but in Hebrew they are quite distinct."
+    },
+    {
+     "line": 35298,
+     "words": "On this point, however, I am still in doubt; because,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He also objects from Daniel's way of prophesying, the captives' condition, the passage's absence from the Jews' Daniel, word-for-word quotation and its style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35078,
+     "words": "the first place, it is always in some other way that Daniel"
+    },
+    {
+     "line": 35105,
+     "words": "prophesied of the former captivity"
+    },
+    {
+     "line": 35113,
+     "words": "the Daniel received among the Jews."
+    },
+    {
+     "line": 35119,
+     "words": "Moreover, the style is"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Whether Africanus was a bishop is disputed. The volume 6 translator notes that Dionysius Bar-Salibi calls him bishop of Emmaus; McGiffert thinks he was not a bishop.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 12903,
+     "words": "Dionysius Bar-Salibi speaks of Africanus as bishop of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36702,
+     "words": "does not appear to have been a clergyman, or at any rate not a bishop"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The volume 6 editor says the Church Catholic has sustained Africanus's judgment. Origen's reply says Susanna is found in every church in the Greek copy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 12884,
+     "words": "with that great author, and the Church Catholic has sustained his"
+    },
+    {
+     "line": 35162,
+     "words": "Susanna, which is found in every Church of Christ in that Greek copy"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "Huet's Origeniana, reprinted in 1846, says many handwritten Greek copies of both letters, this one and Origen's reply, were in circulation.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 10859,
+     "words": "Plurima utriusque circumferuntur"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 10859,
+     "words": "manu exarata"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter, lines 35052-35123; McGiffert's note on Eusebius VI.31 in npnf201"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Daniel's prophecy in Susanna called a modern forgery",
+   "ref": "Letter of Africanus, section 1",
+   "lines": [
+    35059,
+    35095
+   ],
+   "anchor": {
+    "line": 35071,
+    "words": "This at that time, as was meet, I"
+   },
+   "speaker": "Africanus, writing to Origen",
+   "questions": [
+    "C5.S3",
+    "C5.S1"
+   ],
+   "establishes": "Africanus argues from Daniel's manner of prophesying, and from wordplay that works in Greek but not in Hebrew, that the Susanna story is a more modern forgery.",
+   "limit": "One man's argument in a letter. It does not show what churches generally held; Origen's reply defends the story."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Jews' Daniel and the style count against it",
+   "ref": "Letter of Africanus, section 2",
+   "lines": [
+    35096,
+    35123
+   ],
+   "anchor": {
+    "line": 35112,
+    "words": "section, along with the other two at the end of it, is not contained in"
+   },
+   "speaker": "Africanus, writing to Origen",
+   "questions": [
+    "C5.S1",
+    "C5.S3"
+   ],
+   "establishes": "Africanus objects from the captives' condition, the absence of three passages from the Jews' Daniel, word-for-word quotation and the style.",
+   "limit": "His reasons, not a ruling. The statement about the Jews' text is his report; read Origen's reply beside it."
+  }
+ ]
+}

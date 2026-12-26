@@ -1,0 +1,12 @@
+{"file":"sverdrup_explanation-of-luthers-small-catechism-based-on-pontoppidan_lund1900.txt","sha256":"b9c65ad3a1ed0ca4add99caedb6b25742a8ec7d6aa6bc1061a583123f7ab742b","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":24204,"covered":0.834,"families":{"part":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4144,"ok":true},"article":{"n":3,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":1882,"ok":true}},"contents_lines":[[175,711],[335,388],[802,827],[910,934],[2267,2275],[2685,2711],[3691,3702]]},"sections":[
+["preface",1,"PREFACE.",105,781,3489,1,"30e4945aaa6c"],
+["introduction",1,"INTRODUCTION.",784,873,434,1,"62eaf4435dae"],
+["part1",1,"THE FIRST PART. / THE TEN COMMANDMENTS, / OR THE LAW.",876,1951,4983,0,"cbe80ad3a0e1"],
+["part2",1,"THE SECOND PART. / THE ARTICLES OF FAITH.",1953,3464,7609,0,"c055f58ab8f0"],
+["part2/article1",2,"THE FIRST ARTICLE. / OF CREATION.",2053,2331,1367,0,"7ec83b6b173d"],
+["part2/article2",2,"THE SECOND ARTICLE. / OF REDEMPTION.",2334,2810,2397,0,"fd2062e79937"],
+["part2/article3",2,"THE THIRD ARTICLE. / OF SANCTIFICATION.",2812,3464,3338,0,"415228ac3400"],
+["part3",1,"THE THIRD PART. / THE LORD'S PRAYER.",3466,4151,3306,0,"0751e33813e0"],
+["part4",1,"THE FOURTH PART. / THE SACRAMENT OF BAPTISM.",4154,4376,1180,0,"fa2aae67d183"],
+["part5",1,"THE FIFTH PART. / THE SACRAMENT OF THE ALTAR.",4379,4972,3104,0,"535233d77ebe"]
+]}

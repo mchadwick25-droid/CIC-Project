@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars3-lat-kroymann-csel47/on-patience",
+ "file": "tertullian_opera-pars3-lat_kroymann-csel47.txt",
+ "title": "On Patience (Tertullian, Latin text, Kroymann's edition)",
+ "row_ids": [
+  "tertullian_opera-pars3-lat_kroymann-csel47--on-patience"
+ ],
+ "work_lines": [
+  1566,
+  2654
+ ],
+ "in_brief": "Tertullian's Latin treatise on patience. He admits he is an impatient man, shows God and Christ as its pattern, traces impatience to the devil, and applies patience to loss, mourning, revenge, repentance and bodily suffering. This is Kroymann's 1906 text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints the work as Tertullian's. Kroymann's apparatus shows the manuscript P opening it under Tertullian's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1596,
+     "words": "INCIP DE PACIENTIA MN, INCIP DE PACIENTIA"
+    },
+    {
+     "line": 1607,
+     "words": "Quinti Septimi Florentis Tertulliani"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The author opens by calling himself unfit to write on patience, always sick with impatience. Discussing what he lacks will be a kind of comfort to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1569,
+     "words": "etiam impudenter, de patientia componere ausum"
+    },
+    {
+     "line": 1584,
+     "words": "uelut solacium erit disputare super"
+    },
+    {
+     "line": 1587,
+     "words": "semper aetger calo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a moral treatise that praises patience, gives its grounds, works through cases, and ends by urging Christians to love it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2456,
+     "words": "Usque huc de patientia tantum"
+    },
+    {
+     "line": 2609,
+     "words": "Haec patientiae ratio, haec disciplina"
+    },
+    {
+     "line": 2640,
+     "words": "ignis expectat. ceterum nos amemus patientiam dei"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks as a Christian to fellow Christians: 'we' ought to be found well-behaved after the Lord's pattern, as servants of the living God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1767,
+     "words": "seruos scilicet dei uiui"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author contrasts Christian patience, heavenly and true, with a false pagan patience that he says the devil taught his own people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2610,
+     "words": "caelestis et uerae. scilicet Christiana"
+    },
+    {
+     "line": 2615,
+     "words": "docuit et suos patientiam propriam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The work makes impatience the root of wrongdoing: every sin, it says, is to be put down to impatience, which began in the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1828,
+     "words": "igitur natales impatientiae"
+    },
+    {
+     "line": 1954,
+     "words": "omne peccatum impatientiae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "A bracketed note in the Ante-Nicene Fathers translation says it was written possibly as late as 202, and that Neander and Kaye count it as catholic-orthodox work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 60165,
+     "words": "possibly as late as"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 60166,
+     "words": "by Neander and Kaye, with Catholic Orthodoxy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 1566,
+     "words": "DE PATIENTIA"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Emil Kroymann's critical text in the Vienna corpus (CSEL 47, 1906), with apparatus mixed into the scanned lines. Nothing in the scan has been corrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "ex recensione Aemilii Kroymann, Pars III"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Kroymann's witnesses for this work include two eleventh-century manuscripts, two fifteenth-century Florentine ones, and early printed editions by Mesnart and Rhenanus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1549,
+     "words": "De patientia {MPNFBnUP)"
+    },
+    {
+     "line": 1499,
+     "words": "Montepessulanus 54 saec. XI"
+    },
+    {
+     "line": 1503,
+     "words": "Florentinus Magliabechianus Conu. soppr. VI, 9 saec. XV"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A stretch of chapter 13, from 'corporis quoque' to 'prophetae quae', is absent from the manuscripts PMNF. It comes from Mesnart's 1545 edition, using a lost manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2482,
+     "words": "totum hoc lemma inde a uerbis"
+    },
+    {
+     "line": 2484,
+     "words": "attulit haec primum editio Mesnartiana"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Kroymann says bold correctors altered the later manuscript text. He sees their hands across the volume, though he cannot prove it for each work. He himself brackets, supplies and moves words here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "ex libidine quadam"
+    },
+    {
+     "line": 428,
+     "words": "deprehendantur correctorum manus"
+    },
+    {
+     "line": 1920,
+     "words": "inde — temperauit seclusi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the whole Latin text, lines 1566-2654, the preface and the translation's heading note, anf03 lines 60158-60175"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God and Christ as the pattern of patience",
+   "ref": "chs. 2-3",
+   "lines": [
+    1625,
+    1760
+   ],
+   "anchor": {
+    "line": 1628,
+    "words": "exejmplum iam primum, qui"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S2",
+    "C1.S6"
+   ],
+   "establishes": "God bears with the unworthy, giving light and seasons to just and unjust. Christ endured birth, insult, a betrayer and the cross without retaliating.",
+   "limit": "One Christian author's argument for a virtue, built on scripture. It draws God's and Christ's character toward that single point."
+  },
+  {
+   "id": "p2",
+   "label": "Impatience born in the devil, then in Adam and Cain",
+   "ref": "ch. 5",
+   "lines": [
+    1815,
+    1995
+   ],
+   "anchor": {
+    "line": 1828,
+    "words": "igitur natales impatientiae"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S7",
+    "C13.S1"
+   ],
+   "establishes": "He traces impatience to the devil, who envied humanity, then to Eve, Adam, Cain and Israel, and makes it the source of sin.",
+   "limit": "His own moral reading of the early Bible stories, shaped to the theme. The text is emended and bracketed in places."
+  },
+  {
+   "id": "p3",
+   "label": "Losing money without anguish",
+   "ref": "ch. 7",
+   "lines": [
+    2042,
+    2124
+   ],
+   "anchor": {
+    "line": 2046,
+    "words": "si detrimento rei"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Scripture teaches contempt for wealth. Since all is God's, grieving over loss is greed, and bearing loss trains a person to give and share.",
+   "limit": "An exhortation to an ideal. It shows what he urged, not how Christians actually handled property."
+  },
+  {
+   "id": "p4",
+   "label": "Grief for the dead",
+   "ref": "ch. 9",
+   "lines": [
+    2190,
+    2227
+   ],
+   "anchor": {
+    "line": 2198,
+    "words": "cur enim doleas, si perisse non credis?"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S5",
+    "C14.S2"
+   ],
+   "establishes": "Because of the resurrection, he says, death is a journey. The one who goes ahead is not to be mourned, only missed, and patience must temper even the missing.",
+   "limit": "One writer's counsel against grief, resting on Paul. It does not describe burial rites or how mourners actually felt."
+  },
+  {
+   "id": "p5",
+   "label": "Against revenge",
+   "ref": "ch. 10",
+   "lines": [
+    2229,
+    2289
+   ],
+   "anchor": {
+    "line": 2241,
+    "words": "qui omne nequam et prohibet et damnat"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Whoever repays a wrong is as guilty as the one who began it; vengeance belongs to God, who will reward patience.",
+   "limit": "Ethical teaching about avenging one's own injuries, with God as the only rightful judge. It is exhortation, not church law."
+  },
+  {
+   "id": "p6",
+   "label": "Patience, forgiveness, repentance and love",
+   "ref": "ch. 12",
+   "lines": [
+    2367,
+    2454
+   ],
+   "anchor": {
+    "line": 2379,
+    "words": "etiam paenitentiae ministrat"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S4",
+    "C14.S5"
+   ],
+   "establishes": "Patience makes forgiveness possible, waits for the fallen to repent, like the shepherd and the prodigal's father, and teaches love.",
+   "limit": "Scripture examples turned to his theme of patience. It shows one writer's attitude to the fallen, not a rule of the churches."
+  },
+  {
+   "id": "p7",
+   "label": "Patience of the body, and persecution",
+   "ref": "ch. 13",
+   "lines": [
+    2456,
+    2509
+   ],
+   "anchor": {
+    "line": 2462,
+    "words": "inprimis adflictatio carnis"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C9.S2",
+    "C8.S5"
+   ],
+   "establishes": "He praises bodily discipline: fasting, sackcloth, chastity and virginity, and endurance in flight, prison, chains and execution.",
+   "limit": "Nearly all of this chapter rests only on Mesnart's 1545 edition, per Kroymann's apparatus. It is exhortation about what patience should bear, not a report of events."
+  }
+ ]
+}

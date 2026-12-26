@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "riedemann-rechenschaft-deu-berne1902/rechenschaft-unsrer-religion-lehre-und-glaubens-riedemann-be",
+ "file": "riedemann_rechenschaft-deu_berne1902.txt",
+ "title": "Peter Riedemann, Account of Our Religion, Teaching and Faith (Hutterite confession, German, 1902 reprint)",
+ "row_ids": [
+  "riedemann_rechenschaft-deu_berne1902--rechenschaft-unsrer-religion-lehre-und-glaubens"
+ ],
+ "work_lines": [
+  106,
+  9039
+ ],
+ "in_brief": "A German account of faith and life for the Hutterite brethren, ascribed to Peter Riedemann. Their chronicle says he wrote it in prison in Hesse; its date is disputed. It treats the Creed, baptism, shared goods, government and war, answering slander. The digital scan is badly garbled, so check page images before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1902 publishers say the Rechenschaft was written by Brother Peter Riedemann, a leader of the whole community, who died in 1556.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "Die ,,9le(^enf(%aft'' mürbe Don bem im ^al^re"
+    },
+    {
+     "line": 92,
+     "words": "ftorbenen Sruber ^eter Stiebemann, einem Sßorftel^er"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The title presents an account of the religion, teaching and faith of the brethren called the Hutterites, and cites 1 Peter 3:15 on readiness to give an answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "Son bcn Srübern, Mc man"
+    },
+    {
+     "line": 25,
+     "words": "<Stii aSejeU erbietig }nt äSetatttttiortnttg"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "After a preface, the first part takes up twelve chief points of the Creed, then topics such as baptism, the Supper, shared goods and conduct. A second part treats the people God has set apart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "5luf§ erfte trollen toir t)or un§ nel^men bie"
+    },
+    {
+     "line": 200,
+     "words": "iekenntnb unfre0 ^lauben0,"
+    },
+    {
+     "line": 5204,
+     "words": "3tx ?nieite teil."
+    },
+    {
+     "line": 5207,
+     "words": "nnb jnr ©onbertrant erioä^Iet l^at^ Mafien toifl. iJP"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The book speaks as 'we', the brethren themselves. They deny that they have left the church in Christ or started a sect, as their slanderers claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "baß tüxx ni($t tüie man un§ läftert"
+    },
+    {
+     "line": 127,
+     "words": "abgefd^ritten finb, bagu auc^ feine"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says the brethren set out their faith chiefly because the truth is much slandered, and so that no one, the authorities too, should incur further guilt against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "^Religion vortragen; aüermeift aber barum, tüeil"
+    },
+    {
+     "line": 119,
+     "words": "Obrigfeit, bie fc^on, bielleii^t burd) anbere bal^in ber^^e^t,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The book closes by saying it has reported on the points and articles most asked about in the land of Hesse. We conclude it was written partly for questioners there.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9018,
+     "words": "5llfo l^aben tüir 33erid)t gegeben"
+    },
+    {
+     "line": 9022,
+     "words": "Reffen am meiften befragt toerben."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "The Hutterite chronicle says Riedemann composed the account of the brethren's religion, teaching and faith while imprisoned at Marburg and Wolkersdorf in Hesse.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20401,
+     "words": "Er hat auch die Rechenschaft unserer ganzen"
+    },
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20403,
+     "words": "Gefängnis zu Marburg und Wolkersdorf in Hessen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The date is disputed. A damaged margin note in the chronicle reads 'printed' and 1540. McGlothlin (1911) says written about 1545. Wolkan (1923) says perhaps printed in 1545, but knew no edition before 1565.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20403,
+     "words": "Jabr 1540. Gefängnis zu Marburg"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 926,
+     "words": "was drawn up about 1545"
+    },
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20365,
+     "words": "die vielleicht schon 1545 gedruckt wurde"
+    },
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20366,
+     "words": "deren erste uns bekannte Ausgabe aber erst 1565"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The text speaks of the Münsterites, deceived by the devil, rebelling against the authorities 'in our times', so the writer presents that revolt as recent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8896,
+     "words": "mie bei unfern Seiten bie"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "man feiig\", fo trollen tüir aud) in unferer"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is a print of 1902 from Berne, Indiana; its publishers call it an unaltered reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "üorliegenbe 5Iu^gabe ift ein unberänberter 3lbbrudf."
+    },
+    {
+     "line": 41,
+     "words": "Berne, Indiana."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The publishers say the book was printed several times in the sixteenth century and later copied by hand; an earlier print at the University of Chicago is perhaps the only one left.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "®a§ 33u(^ erfd^ien im ^tämt^n^ ten"
+    },
+    {
+     "line": 95,
+     "words": "tourbe e§ huxä) 2Ibfd)riften DerDielfältigt. ^ßieüeid^t ba§"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The publishers explain that the community takes its name from Jakob Huter, who set up its community of goods about 1533 and was burned at Innsbruck.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "^fj naä) t)em Sruber 3a!ob ^nkx, ber unter"
+    },
+    {
+     "line": 62,
+     "words": "rol lebenbig Derbrannt n^orben ift."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "After the second part the volume adds other matter, including a hymn of thanksgiving headed as made by Hans Hut and a register of the first part.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9048,
+     "words": "Son §an§ §ut g"
+    },
+    {
+     "line": 9242,
+     "words": "üf) ex ben erften X eil"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "McGlothlin (1911) divides the work into three parts and thinks the last, largely a repetition, is apparently by another hand. The publishers ascribe the book to Riedemann without that reserve.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 945,
+     "words": "a third part, which is largely a repetition of the second"
+    },
+    {
+     "line": 91,
+     "words": "Die ,,9le(^enf(%aft'' mürbe Don bem im ^al^re"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The digital text is an uncorrected scan of Fraktur type and badly garbled. Nothing should be quoted from it without checking the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Content note: SECOND WITNESS for scan"
+    },
+    {
+     "line": 16,
+     "words": "unfrer ISeligion, feilte unb"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the brethren set out their faith",
+   "ref": "Preface (Vorrede)",
+   "lines": [
+    106,
+    199
+   ],
+   "anchor": {
+    "line": 116,
+    "words": "^Religion vortragen; aüermeift aber barum, tüeil man"
+   },
+   "speaker": "Riedemann, speaking for the brethren as 'we'",
+   "questions": [],
+   "establishes": "They confess because faith and confession belong to salvation, answer slander, warn authorities, deny having left Christ's church, and list the topics to follow.",
+   "limit": "The community's own self-defence; it states their intent and is not evidence of what opponents actually said or did."
+  },
+  {
+   "id": "p2",
+   "label": "Why the saints hold goods in common",
+   "ref": "On community of goods (Von der Gemeinschaft der Güter)",
+   "lines": [
+    3153,
+    3323
+   ],
+   "anchor": {
+    "line": 3154,
+    "words": "SSon ber ©emeinfi^aft ber ©titer. l^ietDeil"
+   },
+   "speaker": "Riedemann for the brethren, answering an objection",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "God's gifts are for all members, not for private holding; creation and the first church in Acts show it, and the Jerusalem example still binds.",
+   "limit": "A normative case for how the church ought to live, argued from scripture; it does not by itself show how fully any household practised it."
+  },
+  {
+   "id": "p3",
+   "label": "Why they reject infant baptism",
+   "ref": "On infant baptism (Von der Kindertaufe), first ground and reply",
+   "lines": [
+    2353,
+    2450
+   ],
+   "anchor": {
+    "line": 2357,
+    "words": "toerben, benn bie Saufe ift eine 51ufna^me in"
+   },
+   "speaker": "Riedemann for the brethren, quoting defenders of infant baptism to answer them",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Children are not yet born of Christ through preached word and faith; scripture reports no infant baptism; defenders' appeal to Matthew 28 is answered: teaching comes first.",
+   "limit": "A polemical case from one side. The defenders' words are reported by their opponent. The excerpt ends before all their grounds are answered."
+  },
+  {
+   "id": "p4",
+   "label": "Why government exists and whether rulers can be Christians",
+   "ref": "Why government is ordained; whether rulers may be Christians",
+   "lines": [
+    3778,
+    3997
+   ],
+   "anchor": {
+    "line": 3877,
+    "words": "n(}ier geltet ganj ein anbre§ 9ieid) unb"
+   },
+   "speaker": "Riedemann for the brethren",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Government was given in God's anger because people turned away; it is to be obeyed, not over conscience; a ruler cannot be a Christian unless he gives up worldly rule.",
+   "limit": "The Hutterite position as this book argues it, not the view of other Anabaptists or of Christians generally in the period.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "A Christian wages no war and uses no worldly sword",
+   "ref": "On Christ's kingdom of peace",
+   "lines": [
+    3998,
+    4072
+   ],
+   "anchor": {
+    "line": 3998,
+    "words": "laieioeil nun g^riftuö, ber griebefürft, ibm ein"
+   },
+   "speaker": "Riedemann for the brethren, raising and answering the example of David",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Christ's followers may neither wage war nor take revenge; David's wars do not license them, since Christ said not to resist evil.",
+   "limit": "A statement of the community's teaching; it does not report how members acted when pressed to serve.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Which taxes to pay and which to refuse",
+   "ref": "On tax (Von der Steuer), first part",
+   "lines": [
+    4073,
+    4143
+   ],
+   "anchor": {
+    "line": 4073,
+    "words": "Pietofil bie Dbrigfeit Don @ott georbnet ift"
+   },
+   "speaker": "Riedemann for the brethren, answering an objection",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "They pay the ordained yearly taxes, rents and dues willingly, but give nothing specially demanded for war and bloodshed, out of fear of God, not defiance.",
+   "limit": "The teaching of this community; the second part returns to tax. Scan damage makes exact wording uncertain."
+  },
+  {
+   "id": "p7",
+   "label": "How children are raised and schooled",
+   "ref": "On the upbringing of children",
+   "lines": [
+    4938,
+    4996
+   ],
+   "anchor": {
+    "line": 4950,
+    "words": "@§ gef(^ieöt aber atfo bei un§. ©obalb"
+   },
+   "speaker": "Riedemann for the brethren, describing their own practice",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Weaned children go to a school under appointed sisters, later a schoolmaster; where they have room, as in Moravia, they keep their own schools and avoid others.",
+   "limit": "An insider's description of the intended order; it shows the rule, not how every child or settlement lived it."
+  },
+  {
+   "id": "p8",
+   "label": "Exclusion from the community and taking back",
+   "ref": "On exclusion and on readmission (Vom Wiederaufnehmen)",
+   "lines": [
+    4993,
+    5072
+   ],
+   "anchor": {
+    "line": 5004,
+    "words": "©0 einer aber in ben groben |)aubtlaftern"
+   },
+   "speaker": "Riedemann for the brethren",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Members warn one another; those who refuse correction, and gross sinners at once, are excluded and shunned. The excluded are urged to repent and, after proof of repentance, received again by laying on of hands.",
+   "limit": "The community's own rule of discipline; it does not show how individual cases went."
+  }
+ ]
+}

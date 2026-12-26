@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "libri-symbolici-ecclesiae-orientalis-confessions-g/the-orthodox-confession-confessio-orthodoxa-greek-with-latin",
+ "file": "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843.txt",
+ "title": "The Orthodox Confession of Peter Mogila, Greek with Latin (Kimmel 1843)",
+ "row_ids": [
+  "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843--the-orthodox-confession-confessio-orthodoxa-greek-with-latin",
+  "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843--the-orthodox-confession-confessio-orthodoxa-greek-with-latin-2",
+  "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843--the-orthodox-confession-confessio-orthodoxa-greek-with-latin-3"
+ ],
+ "work_lines": [
+  8824,
+  40178
+ ],
+ "in_brief": "A question-and-answer statement of Orthodox faith from Peter Mogila's Kyiv circle, examined in Moldavia and approved by the patriarchs. It covers faith, hope and love. Kimmel's 1843 edition prints Greek beside Latin; the scan needs checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Patriarch Nectarius writes that Peter Mogila, Metropolitan of Kyiv, with three bishops and learned men of his province, agreed to set out their faith in writing and submit it to Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8987,
+     "words": "trus Mogilas, qui nuper ad"
+    },
+    {
+     "line": 9096,
+     "words": "interposita mora, opus ur"
+    },
+    {
+     "line": 9102,
+     "words": "illos, tribus. Episcopis suis"
+    },
+    {
+     "line": 9110,
+     "words": "suae expositione scripto ca"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Kimmel says Mogila called a provincial synod in his city in 1640. There he reread a draft, said to be by Isaiah Trophimovich Kozlovsky, cutting and adding.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2790,
+     "words": "Convocavit igitur anno"
+    },
+    {
+     "line": 2821,
+     "words": "mus auctor fuisse fertur"
+    },
+    {
+     "line": 2823,
+     "words": "lterum ac saepius legit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Nectarius says delegates from Constantinople, Porphyrius and Meletius Syrigus, met Kyiv's envoys in Moldavia, where the book was cleared of foreign doctrine and sent to four patriarchs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9292,
+     "words": "caeae Metropolita Porphy"
+    },
+    {
+     "line": 9322,
+     "words": "disputationibus, perpurgatum"
+    },
+    {
+     "line": 9327,
+     "words": "templo piissimis atque Ortho"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Patriarch Parthenius's letter of approval, signed also by the patriarchs of Alexandria, Antioch and Jerusalem, is dated 11 March 1643. Nectarius's prefatory letter is dated 20 November 1662.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9777,
+     "words": "no Salutis c19 10c XLIII,"
+    },
+    {
+     "line": 9641,
+     "words": "c120 12€ LXII. Novembris"
+    },
+    {
+     "line": 9879,
+     "words": "Macarius, Dei misericordia"
+    },
+    {
+     "line": 9792,
+     "words": "Ioannicius , Dei misericordia"
+    },
+    {
+     "line": 9886,
+     "words": "Dei misericordia Pa"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Parthenius and his synod say they confirm only the Greek text in their own tongue. They had not read the Latin translation facing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9760,
+     "words": "terum alteram libri partem,"
+    },
+    {
+     "line": 9763,
+     "words": "tigimus: ita illam solam, quae"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Nectarius says Mogila, on taking up his see, found his flock confused by new opinions of sectarians and set out to restore the church's old teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8998,
+     "words": "gem suum novis quibusdam"
+    },
+    {
+     "line": 9002,
+     "words": "abhorrentibus, confusum in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Nectarius says the plain, common style lets unlearned people as well as scholars follow it. Parthenius and his synod direct every Orthodox Christian to read it diligently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9553,
+     "words": "lis eruditis, sed et imperitae"
+    },
+    {
+     "line": 9768,
+     "words": "mandamusque: pio cuivis et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a confession of faith in question and answer form, in three parts: faith with the Creed, hope with the Lord's Prayer and Beatitudes, love with the commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10052,
+     "words": "Quaestio prima."
+    },
+    {
+     "line": 10187,
+     "words": "Kesp. In tribus hisce"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The text speaks as the Eastern Orthodox Church. It grounds its articles of faith partly in Scripture and partly in church tradition and the teaching of councils and Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10046,
+     "words": "Orthodoxa Confessio Fi"
+    },
+    {
+     "line": 10321,
+     "words": "nemque suam partim sacrae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Kimmel reports that some judged the book too Roman and blamed Syrigus. He disagrees: it attacks Roman teaching on the Spirit's procession, he says, and grants nothing to papal power.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3022,
+     "words": "Smitbius, qui in Miscellan"
+    },
+    {
+     "line": 3017,
+     "words": "alii asperius judica"
+    },
+    {
+     "line": 3040,
+     "words": "netiis typis exscriberetur. Et ipsius catechismi"
+    },
+    {
+     "line": 3069,
+     "words": "prorsus aequabili, Papae potestati"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Kimmel infers the first draft was written in Russian. He calls the Greek a mixed form, neither ancient nor modern, chosen to reach unlearned readers too.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2825,
+     "words": "Res ipsa docet, hoc symboli breviarium"
+    },
+    {
+     "line": 3221,
+     "words": "meruerit. Est enim ista quasi media, nec prisca nec"
+    },
+    {
+     "line": 3237,
+     "words": "et scribere nescivisset; sed ut eo melius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Nectarius says Russians long had it in print while Greeks read a few manuscripts, until Panagiota paid to print it. Kimmel cites Arnauld's report that the Dutch States bore the cost.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9435,
+     "words": "Verumenimvero ut"
+    },
+    {
+     "line": 9446,
+     "words": "Dominus Panagiota, Orien"
+    },
+    {
+     "line": 9529,
+     "words": "sua impensa, quanquam"
+    },
+    {
+     "line": 3258,
+     "words": "misisse illum quidem in Belgiam pecunias"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Kimmel's 1843 Jena edition, with Greek and Latin in parallel columns. Kimmel says the first edition appeared at Amsterdam in 1662.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3245,
+     "words": "Edit. princ. prodiit Amstelodami"
+    },
+    {
+     "line": 333,
+     "words": "MDCCCXLIIIL."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Kimmel says the Synod of Jerusalem of 1672 testified that the Eastern church accepted the book as a true statement of its teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3075,
+     "words": "potius non solum synodus Hierosolymitana"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is uncorrected: Greek accents and letters are often misread, and some question numbers are garbled. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18694,
+     "words": "Quaestio XLV."
+    },
+    {
+     "line": 10100,
+     "words": "\"Epergo:s p."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Kimmel says the work was begun in Kyiv and corrected in Moldavia. How much the envoys there changed the draft, he adds, we do not know.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2889,
+     "words": "ita nt opus Kio"
+    },
+    {
+     "line": 2919,
+     "words": "Quantum vero legati illi in breviario"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith and works, Scripture and tradition",
+   "ref": "Part I, qq. 1-4",
+   "lines": [
+    10006,
+    10465
+   ],
+   "anchor": {
+    "line": 10064,
+    "words": "Rectam fidem et bona"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C4.S1",
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Eternal life requires right faith and good works; faith comes first. The articles of faith rest partly on Scripture, partly on tradition, councils and Fathers.",
+   "limit": "A doctrinal statement approved for Orthodox readers; it shows what was to be taught, not what ordinary people believed."
+  },
+  {
+   "id": "p2",
+   "label": "Free will after the fall",
+   "ref": "Part I, q. 27",
+   "lines": [
+    13888,
+    14068
+   ],
+   "anchor": {
+    "line": 14059,
+    "words": "inquam, in manu atque potestate"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "The fall corrupted reason. The will, though hurt, can still desire good or evil, and leans to evil in some, good in others. Each person can choose; grace helps and restrains without compelling.",
+   "limit": "One formal answer, citing Basil; the Latin column is read here."
+  },
+  {
+   "id": "p3",
+   "label": "The dead, prayers for them, and purgatory",
+   "ref": "Part I, qq. 63-68",
+   "lines": [
+    18390,
+    19248
+   ],
+   "anchor": {
+    "line": 18827,
+    "words": "De Purgatorio autem Igne,"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Torments after the last judgment are eternal; meanwhile many sinners are freed from Hades by the church's prayers, alms and liturgy, not their own repentance. Purgatory is denied.",
+   "limit": "Official teaching of this Confession against purgatory; it does not record how people mourned or prayed."
+  },
+  {
+   "id": "p4",
+   "label": "The Spirit proceeds from the Father alone",
+   "ref": "Part I, q. 71",
+   "lines": [
+    19391,
+    19660
+   ],
+   "anchor": {
+    "line": 19444,
+    "words": "Resp. Quod Spiritus"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The Spirit proceeds from the Father only; adding 'and from the Son' is rejected, with appeal to John 15, Athanasius, Gregory and Pope Leo III's silver tablets.",
+   "limit": "The Orthodox side of the dispute, argued from its own chosen authorities."
+  },
+  {
+   "id": "p5",
+   "label": "Mother church, Christ as head, councils",
+   "ref": "Part I, qq. 84-86",
+   "lines": [
+    20835,
+    21421
+   ],
+   "anchor": {
+    "line": 21055,
+    "words": "haud dubie mater et princeps"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Jerusalem is mother of churches, though emperors later ranked Old and New Rome first. Christ alone is head; general councils may judge and punish patriarchs and bishops.",
+   "limit": "A confessional position on church authority; its history of Jerusalem and Rome is the Confession's own account."
+  },
+  {
+   "id": "p6",
+   "label": "What happens in the Eucharist",
+   "ref": "Part I, q. 107",
+   "lines": [
+    23653,
+    24334
+   ],
+   "anchor": {
+    "line": 23781,
+    "words": "confestim \"Transsubstantiatio"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A lawfully ordained priest invokes the Spirit; bread and wine change in substance into Christ's body and blood. All receive both kinds; it is offered for living and dead.",
+   "limit": "Rules and doctrine for the rite, not a description of any particular congregation's practice.",
+   "read_with": "Kimmel's prolegomena, lines 3056-3067: he thinks the authors used the word 'transubstantiation' only because of the quarrel over Cyril Lucaris."
+  },
+  {
+   "id": "p7",
+   "label": "Asking the saints to pray",
+   "ref": "Part III, q. 52",
+   "lines": [
+    37421,
+    38064
+   ],
+   "anchor": {
+    "line": 37440,
+    "words": "neutiquam illos ve"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Saints are asked to intercede as God's friends, not invoked as gods; the worship due to God alone is not given them.",
+   "limit": "The Confession's defence of the practice, answering an objection that saints cannot hear prayers. It is teaching, not a report of how people prayed."
+  },
+  {
+   "id": "p8",
+   "label": "Images, idols, amulets and charms",
+   "ref": "Part III, qq. 53-56",
+   "lines": [
+    38064,
+    38800
+   ],
+   "anchor": {
+    "line": 38343,
+    "words": "Ingens inter imagines et simulacra"
+   },
+   "speaker": "The Confession's own answer",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C13.S6"
+   ],
+   "establishes": "Idols, divination and amulets are forbidden; images of Christ and the saints are honoured for those they show, with lesser honour than God's, citing the seventh council.",
+   "limit": "States what is permitted; its long list of charms shows what the authors opposed, not how common they were."
+  }
+ ]
+}

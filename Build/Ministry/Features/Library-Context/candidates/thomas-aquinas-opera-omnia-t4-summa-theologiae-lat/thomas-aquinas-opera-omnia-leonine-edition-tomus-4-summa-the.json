@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t4-summa-theologiae-lat/thomas-aquinas-opera-omnia-leonine-edition-tomus-4-summa-the",
+ "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+ "title": "Thomas Aquinas, Summa of Theology, First Part, questions 1-49 (Leonine edition, volume 4)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888--thomas-aquinas-opera-omnia-leonine-edition-tomus-4-summa-theolog"
+ ],
+ "work_lines": [
+  858,
+  90869
+ ],
+ "in_brief": "A Latin textbook of theology for beginners by Thomas Aquinas, argued question by question. This volume holds the First Part, questions 1 to 49. It is printed with Cajetan's later commentary, which the scan mixes into the same file.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A thirteenth-century Vatican manuscript, the editors report, calls the work a sum of theology by Brother Thomas of Aquino of the Order of Preachers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 506,
+     "words": "Incipit sumtna de theologia edita a"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The Prologue says the work is meant to teach Christian religion in a way suited to beginners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 870,
+     "words": "gruit ad eruditionem incipientium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The author says novices are hindered by other writings: too many useless questions, poor teaching order, and wearying repetition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 872,
+     "words": "Gonsideravimus namque huius doctrinae"
+    },
+    {
+     "line": 880,
+     "words": "tiplicationem  '  inutilium quaestionum"
+    },
+    {
+     "line": 883,
+     "words": "tur  secundum  ordinem  disciplinae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "An article poses a question, states objections, gives a contrary authority, answers in the author's own voice, then replies to the objections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3997,
+     "words": "Videtur quod haec doctrina non sit argumentativa"
+    },
+    {
+     "line": 4028,
+     "words": "Sed contra est quod dicitur ad Titum"
+    },
+    {
+     "line": 4035,
+     "words": "Respondeo dicendum quod, sicut aliae scientiae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "An article's opening objections state positions the author goes on to answer; his own view stands after \"Respondeo dicendum\" and in the replies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5797,
+     "words": "Videtur quod Deus non sit"
+    },
+    {
+     "line": 5824,
+     "words": "Respondeo dicendum quod Deum esse quinque"
+    },
+    {
+     "line": 6017,
+     "words": "Ad primum ergo dicendum quod, sicut dicit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The argument openly draws on Scripture and on writers such as Augustine, Aristotle, Gregory and Dionysius, and says how much weight each kind carries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4135,
+     "words": "auctoritatibus philosophorum sacra"
+    },
+    {
+     "line": 4148,
+     "words": "Auctoritatibus autem aliorum doctorum"
+    },
+    {
+     "line": 4735,
+     "words": "Sed contra est quod dicit Gregorius"
+    },
+    {
+     "line": 63007,
+     "words": "Dicit enim Aristoteles, in I"
+    },
+    {
+     "line": 63054,
+     "words": "Augustinus vero * procedit ad manifestandum"
+    },
+    {
+     "line": 63178,
+     "words": "Dionysius dicit, ii cap. de Div. Nom."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 867,
+     "words": "propositum nostrae intentionis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is volume four of the Leonine edition, Rome 1888, holding the First Part, questions 1 to 49, with Cardinal Cajetan's commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "TOMUS  QUARTUS"
+    },
+    {
+     "line": 59,
+     "words": "A    QUAESTIONE  I  AD   QUAESTIONEM  XLIX"
+    },
+    {
+     "line": 77,
+     "words": "PROPAGANDA FIDE MDCCCLXXXVIII"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors say the author's own copy is lost, so they compared earlier editions with manuscripts of his time or near it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 425,
+     "words": "ut res ipsa postulat, solvendae"
+    },
+    {
+     "line": 426,
+     "words": "autographus, praeter accuratam editionum collationem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The editors say they lacked time and could use only Vatican manuscripts, and offer their text as a sample of a better edition that may one day be made.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "peteret ,  nec  datum  esset"
+    },
+    {
+     "line": 472,
+     "words": "specimen  saltem  dederimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Cajetan's commentary is printed alongside the text. The editors say he finished it on the First Part in 1507; it first appeared at Venice in 1508.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 572,
+     "words": "a  doctissimo  viro  anno  iSoy  absoluta  fuisse"
+    },
+    {
+     "line": 575,
+     "words": "Publicam  autem  lucem  Venetiis  aspexerunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held scan mixes Cajetan's commentary, manuscript variants and page heads with Thomas's text. Check that a sentence is Thomas's before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 910,
+     "words": "Commentaria Cardinalis Caietani"
+    },
+    {
+     "line": 913,
+     "words": "INTENTio divi Thomae in hoc Prooemio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors used seven Vatican manuscripts, which they place between the thirteenth and fifteenth centuries, and two early printed editions, of 1473 and 1484.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 503,
+     "words": "Editioni inservierunt sequentes codices ex Bibliotheca Apostolica Vaticana"
+    },
+    {
+     "line": 506,
+     "words": "saec. xiii; in principio"
+    },
+    {
+     "line": 539,
+     "words": "Palatinus 235"
+    },
+    {
+     "line": 544,
+     "words": "Ex editionibus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors say they took in a manuscript reading only for a sure reason. Elsewhere they nearly always kept the better editions' common reading, even where manuscripts seemed better. Variants stand at each article's foot.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "in  textum  assumpsimus,  quando  certa  ratio  id  suadebat"
+    },
+    {
+     "line": 477,
+     "words": "in ceteris, lectionem in"
+    },
+    {
+     "line": 478,
+     "words": "communiter receptam, ubique fere retinuimus"
+    },
+    {
+     "line": 443,
+     "words": "in calce cuiuslibet articuli annotavimus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title page and papal letter, lines 1-170; editors' preface, lines 172-720; Prologue, lines 858-910 (these give manuscript and edition dates, not the date of writing)"
+  },
+  {
+   "field": "place",
+   "looked_in": "editors' preface, lines 172-720; Prologue, lines 858-910"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: why a book for beginners",
+   "ref": "Prima pars, Prologue",
+   "lines": [
+    858,
+    908
+   ],
+   "anchor": {
+    "line": 861,
+    "words": "catholicae veritatis doctor"
+   },
+   "speaker": "The author (Thomas), in his own voice",
+   "questions": [],
+   "establishes": "The author states his aim: to set out sacred teaching briefly and clearly, in an order suited to learners.",
+   "limit": "His stated intention for the whole work; it does not show who in fact read it."
+  },
+  {
+   "id": "p2",
+   "label": "Argument, reason and authority in sacred teaching",
+   "ref": "Prima pars, q. 1, a. 8",
+   "lines": [
+    3978,
+    4175
+   ],
+   "anchor": {
+    "line": 3998,
+    "words": "haec doctrina non sit argumentativa"
+   },
+   "speaker": "The author; the two opening objections are positions he answers",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "He ranks canonical Scripture as proper and necessary authority, church doctors as proper but probable, philosophers as outside and probable.",
+   "limit": "One theologian's account of method. The opening objections are not his view. Cajetan's commentary stands next to it in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Literal and spiritual senses of Scripture",
+   "ref": "Prima pars, q. 1, a. 10",
+   "lines": [
+    4689,
+    4830
+   ],
+   "anchor": {
+    "line": 4692,
+    "words": "sub una littera non ha-"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "He holds that words signify things and things signify further: allegorical, moral and anagogical senses, all resting on the literal, which alone grounds argument.",
+   "limit": "His theory of interpretation, argued here, not a survey of how ordinary people read."
+  },
+  {
+   "id": "p4",
+   "label": "Whether God exists: the five ways",
+   "ref": "Prima pars, q. 2, a. 3",
+   "lines": [
+    5785,
+    6062
+   ],
+   "anchor": {
+    "line": 5797,
+    "words": "Videtur quod Deus non sit"
+   },
+   "speaker": "The author; the denial at the start is an objection",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "He argues God's existence from motion, efficient causes, necessity, degrees and natural order, and answers objections from evil and from natural causes.",
+   "limit": "A compressed scholastic argument for students; the opening denial of God is not his position."
+  },
+  {
+   "id": "p5",
+   "label": "What natural reason can know of God",
+   "ref": "Prima pars, q. 12, a. 12",
+   "lines": [
+    24698,
+    24830
+   ],
+   "anchor": {
+    "line": 24714,
+    "words": "per naturalem rationem Deum in"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He holds that reason, starting from the senses, can know that God is and is first cause, but cannot see the divine essence.",
+   "limit": "Concerns natural knowledge only; knowledge by grace is treated in the next article."
+  },
+  {
+   "id": "p6",
+   "label": "Whether reason can reach the Trinity",
+   "ref": "Prima pars, q. 32, a. 1",
+   "lines": [
+    62975,
+    63380
+   ],
+   "anchor": {
+    "line": 62980,
+    "words": "UTRUM TRINITAS DIVINARUM PERSONARUM"
+   },
+   "speaker": "The author; the opening arguments for reason are answered",
+   "questions": [],
+   "establishes": "He holds that natural reason cannot reach the Trinity of persons, and that weak proofs of it expose the faith to mockery.",
+   "limit": "His judgement against other arguments, some of which he reports; it is not an explanation of the doctrine itself."
+  },
+  {
+   "id": "p7",
+   "label": "Whether foreseen merits cause predestination",
+   "ref": "Prima pars, q. 23, a. 5",
+   "lines": [
+    49946,
+    50340
+   ],
+   "anchor": {
+    "line": 49956,
+    "words": "praescientia meritorum sit causa"
+   },
+   "speaker": "The author; he reports and rejects several opinions",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He rejects foreseen merit as the cause of predestination as a whole. That some are chosen and others rejected displays God's goodness; why these and not those rests on God's will alone.",
+   "limit": "A scholastic position within a disputed question. The views he reports, of Origen, the Pelagians and others who appeal to foreseen use of grace, are not his."
+  },
+  {
+   "id": "p8",
+   "label": "Whether God is the cause of evil",
+   "ref": "Prima pars, q. 49, a. 2",
+   "lines": [
+    90245,
+    90385
+   ],
+   "anchor": {
+    "line": 90253,
+    "words": "UTRUM SUMMUM BONUM, QUOD EST DEUS, SIT CAUSA MALI"
+   },
+   "speaker": "The author; the opening arguments that God causes evil are answered",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "He holds God is not the cause of fault or defective action, but causes corruption indirectly and punishment as part of the order of the universe.",
+   "limit": "His metaphysical account; it is not pastoral counsel to a sufferer."
+  }
+ ]
+}

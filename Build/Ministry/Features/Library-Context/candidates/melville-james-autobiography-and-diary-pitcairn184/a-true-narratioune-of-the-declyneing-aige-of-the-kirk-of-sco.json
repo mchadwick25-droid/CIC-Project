@@ -1,0 +1,415 @@
+{
+ "schema_version": 1,
+ "work_key": "melville-james-autobiography-and-diary-pitcairn184/a-true-narratioune-of-the-declyneing-aige-of-the-kirk-of-sco",
+ "file": "melville-james_autobiography-and-diary_pitcairn1842.txt",
+ "title": "A True Narration of the Declining Age of the Kirk of Scotland, 1596-1610 (James Melvill's Continuation)",
+ "row_ids": [
+  "melville-james_autobiography-and-diary_pitcairn1842--true-narration-of-the-declining-age-of-the-kirk-1596-1610"
+ ],
+ "work_lines": [
+  24236,
+  36687
+ ],
+ "in_brief": "James Melvill's Scots account of how the Kirk of Scotland lost its Presbyterian order between 1596 and 1610, with many documents copied in. It is a committed Presbyterian's view. Pitcairn printed it in 1842 from later copies, keeping one copyist's spelling, and the scan needs checking before quotation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Pitcairn says the two Advocates' Library manuscripts have always been reputed James Melvill's work, and that writers who cited them accepted their authenticity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 823,
+     "words": "as from the circumstance of the two MSS."
+    },
+    {
+     "line": 820,
+     "words": "tions, and has also been cited"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The writer calls this a history of the declining age of the Kirk of Scotland. He dates the start of the decline to a synod of 17 December 1596 and carries it to 1610.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24289,
+     "words": "And, now, necessitie is laid upon me, with"
+    },
+    {
+     "line": 24291,
+     "words": "thereof, ^ which took the sensibill begining at"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The opening says the decline has continued to this present year, 1610, and a margin note in one manuscript says the history was written then.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24293,
+     "words": "haith continewit, from eviU to woi'se,"
+    },
+    {
+     "line": 24304,
+     "words": "^ \" This History written in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The conclusion reports the Earl of Dunbar's death in the February after the bishops' consecration of 1610. We conclude the ending was written, or added, in 1611 or later.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36664,
+     "words": "And in the moneth of"
+    },
+    {
+     "line": 36665,
+     "words": "February thaireftir immediatlie following"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says necessity is laid on him, sorrowful at heart, to set down the Kirk's declining age.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24289,
+     "words": "And, now, necessitie is laid upon me, with"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He protests that he writes for God's glory and for the good and true information of posterity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24259,
+     "words": "sail nocht be neidfiill for His glory, and the good and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a committed Presbyterian account: it calls the Kirk's earlier state perfect, its later course a woeful decay, and ends by naming two chief instruments of its discipline's overthrow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24276,
+     "words": "growth to liir fiill perfectioun was"
+    },
+    {
+     "line": 36660,
+     "words": "botis, Bisschop of Londoun, had the commendatioune of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "James Melvill was himself among the ministers dealt with in London; a royal charge of 1607 ordered him to Newcastle, and its heading calls Andrew Melville his uncle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32722,
+     "words": "THE COPPIE OF MR JAMES MELVINE's CHAIRGE, QUIIO ONLY WES CONFYNIT AND DETEANED IN ENGLAND W^ITII HIS UNCLE,"
+    },
+    {
+     "line": 32734,
+     "words": "New Castel upon Tyne, within our"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The narrative copies in documents at length, among them a minister's declinature of the king's judgment, royal proclamations and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24440,
+     "words": "THE DECLYNATOUR OF THE KING AND COUNSELLE S"
+    },
+    {
+     "line": 24582,
+     "words": "[CHAEGE AGAINST THE MINISTERS"
+    },
+    {
+     "line": 32703,
+     "words": "Siris, I am directit to mak intimatioune"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is written in Scots. Pitcairn did not modernise the spelling, but it is that of the Edinburgh University copy, not of any manuscript in the author's hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 863,
+     "words": "most correct text, and has also adopted its orthography"
+    },
+    {
+     "line": 886,
+     "words": "berty to modernize the orthography, or"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Pitcairn could trace no original manuscript. He found three copies that seem to come from one common original, and followed the Edinburgh University copy as the oldest and most correct.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 872,
+     "words": "have been copied from one"
+    },
+    {
+     "line": 862,
+     "words": "Editor has followed this last MS., as containing"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Pitcairn says Ninian Dunlop seems to have made the Edinburgh copy early in the seventeenth century. He signed almost every leaf, which probably led the library to catalogue it as his own work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 852,
+     "words": "seems to have been transcribed early in the seventeenth cen"
+    },
+    {
+     "line": 857,
+     "words": "the Keepers of the Library to catalogue and title this Volume"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Pitcairn says the Continuation had never been printed before this Wodrow Society edition; it records differing readings of the other manuscripts in footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "Until now the Continuation has never"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Pitcairn warns that the two Advocates' Library copies were very carelessly made and omit most of the original papers, so several documents here rest on the Edinburgh copy alone among the three.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24431,
+     "words": "very few of the Original Papers have been preserved"
+    },
+    {
+     "line": 24425,
+     "words": "This very important paper is omitted"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The digital text is raw scan text that often reads the letter w as 'Av' or a similar mark. Check quoted words against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR sampled at five points (10/30/50/70/90"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Pitcairn's prefatory notice on the Continuation (lines 810-895), the Continuation's opening (24236-24295) and its close (36588-36687); where it was written was not found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the writer records the Kirk's decline",
+   "ref": "Opening of the Continuation",
+   "lines": [
+    24251,
+    24295
+   ],
+   "anchor": {
+    "line": 24253,
+    "words": "quhilk the birth, grov>'th, and declyneing is the"
+   },
+   "speaker": "James Melvill in his own voice",
+   "questions": [],
+   "establishes": "He sets out to write truthfully, suppressing nothing material, and dates the decline from the synod of 17 December 1596.",
+   "limit": "The writer's own statement of purpose and perspective; a promise of truthfulness does not itself establish accuracy."
+  },
+  {
+   "id": "p2",
+   "label": "A minister refuses the king's judgment on his preaching",
+   "ref": "1596, the declinature of David Blak",
+   "lines": [
+    24401,
+    24686
+   ],
+   "anchor": {
+    "line": 24440,
+    "words": "THE DECLYNATOUR OF THE KING AND COUNSELLE S"
+   },
+   "speaker": "David Blak's declinature, quoted within Melvill's narrative",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Blak argues that preaching must first be judged by the church's own court, not king and council; a proclamation then orders the Assembly's commissioners out of Edinburgh.",
+   "limit": "One side's formal plea, preserved by a sympathiser. The king's answer here is only as this narrative reports and quotes it."
+  },
+  {
+   "id": "p3",
+   "label": "The Edinburgh tumult of 17 December 1596",
+   "ref": "1596",
+   "lines": [
+    24694,
+    24758
+   ],
+   "anchor": {
+    "line": 24694,
+    "words": "The next sermone day, quhilk was the 17 day of"
+   },
+   "speaker": "James Melvill, narrating",
+   "questions": [],
+   "establishes": "A warning, a petition to the king and a cry of armed Papists set off a tumult; ministers calmed it, yet it was declared treasonable and ministers were ordered imprisoned.",
+   "limit": "A partisan account of a disputed event, written from the side that was blamed."
+  },
+  {
+   "id": "p4",
+   "label": "Ministers answer King James at Hampton Court",
+   "ref": "1606",
+   "lines": [
+    30440,
+    30553
+   ],
+   "anchor": {
+    "line": 30440,
+    "words": "Mononday, the 22, we wer sent for to"
+   },
+   "speaker": "The narrator, with speeches by the king and Mr James Melvill",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Summoned ministers ask time to advise; the king presses them about their assembly, their prayers for imprisoned brethren and Melvill's letter, and Melvill answers.",
+   "limit": "The exchange is reported by the ministers' side; the words given to the king are their record of them."
+  },
+  {
+   "id": "p5",
+   "label": "Andrew Melville is taken to the Tower",
+   "ref": "1607",
+   "lines": [
+    32573,
+    32698
+   ],
+   "anchor": {
+    "line": 32616,
+    "words": "Upon the 26 of Appril, being the Sabboth day, betymes,"
+   },
+   "speaker": "James Melvill, narrating, with Andrew Melville's reported words",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Andrew Melville wrote verses against St George's day at the English court. Called to Lord Salisbury, then before the Council, he was taken by water to the Tower; his companions could not reach him.",
+   "limit": "Told by a close relative who was nearby but barred from the palace; he did not see the Council hearing. The conversations are as he recalls them."
+  },
+  {
+   "id": "p6",
+   "label": "James Melvill is confined to Newcastle",
+   "ref": "1607, the king's charge",
+   "lines": [
+    32722,
+    32814
+   ],
+   "anchor": {
+    "line": 32722,
+    "words": "THE COPPIE OF MR JAMES MELVINE's CHAIRGE, QUIIO ONLY WES"
+   },
+   "speaker": "A royal charge quoted, then James Melvill narrating",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The king ordered him to Newcastle under pain of rebellion; he sailed in sorrow, leaving his uncle, after declining money that well-wishers had collected.",
+   "limit": "The charge is the king's order; the motives and feelings are the narrator's account of himself."
+  },
+  {
+   "id": "p7",
+   "label": "A synod refuses a bishop as permanent moderator",
+   "ref": "1607, Synod of Fife at Dysart",
+   "lines": [
+    32930,
+    33023
+   ],
+   "anchor": {
+    "line": 32984,
+    "words": "The second day, being the second Tuysday of"
+   },
+   "speaker": "James Melvill, narrating",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Commissioners urged the Archbishop of St Andrews as permanent moderator; the brethren refused, calling it tyranny in the Kirk and doubting the act cited.",
+   "limit": "A hostile account of the bishop and the Crown's commissioners; one synod's resistance, not the whole Kirk's. The narrative goes on to a second attempt that August."
+  },
+  {
+   "id": "p8",
+   "label": "The bishops are consecrated and the history closes",
+   "ref": "1610, conclusion",
+   "lines": [
+    36588,
+    36676
+   ],
+   "anchor": {
+    "line": 36655,
+    "words": "And now, in conclusioune of this"
+   },
+   "speaker": "James Melvill, narrating",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "After protests in sermons, three bishops were consecrated in England; the writer reads the deaths of two chief opponents of Kirk discipline as God's judgment.",
+   "limit": "The providential reading is the writer's own theology. He gives only months for the two deaths; the exact date in the footnote is the editor's."
+  }
+ ]
+}

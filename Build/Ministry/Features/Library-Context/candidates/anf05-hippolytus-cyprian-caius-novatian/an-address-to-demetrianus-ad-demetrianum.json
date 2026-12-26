@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/an-address-to-demetrianus-ad-demetrianum",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Cyprian, An Address to Demetrianus",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--an-address-to-demetrianus-ad-demetrianum-2",
+  "anf05_hippolytus-cyprian-caius-novatian--an-address-to-demetrianus-ad-demetrianum"
+ ],
+ "work_lines": [
+  45605,
+  46323
+ ],
+ "in_brief": "Cyprian answers Demetrianus, who blamed Christians for war, plague, famine and drought. He replies that the world is old and near its end, and that God is angry because Demetrianus and others do not worship him. Speaking as one of a persecuted people, he urges his opponents to repent while they live.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The address is by Cyprian, whose treatises this volume prints; the 1868 critical edition also gives it under his name.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45610,
+     "words": "Cyprian, in Reply to Demetrianus the Proconsul of Africa"
+    },
+    {
+     "file": "cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt",
+     "line": 1,
+     "words": "S. Thasci Caecili Cypriani Opera omnia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's note gives 252. Koch, 1926, reports Harnack's date of late 251 or early 252, and argues for a later one, after the persecution under Gallus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45608,
+     "words": "[Written a.d"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7487,
+     "words": "mit einiger Wahrscheinlichkeit auf das Ende des Jahres 251"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7724,
+     "words": "Für eine spätere Abfassung der Schrift ad Demetr."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Cyprian answers the complaint that Christians are to blame for wars, plague, famine and drought because they do not worship the gods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45669,
+     "words": "when you say that very many are complaining that to us"
+    },
+    {
+     "line": 45683,
+     "words": "caused by us, and that to us ought to be attributed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses Demetrianus by name, and also others he may have stirred up against the Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45675,
+     "words": "I reply, therefore, as well to you, Demetrianus, as to others"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Demetrianus, the author says, often came to him, eager to contradict and not to learn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45655,
+     "words": "you used often to come to me with the desire of contradicting"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The printed summary calls Demetrianus proconsul of Africa. Benson, 1897, rejects that, calls him an aged magistrate, and disputes Rettberg's view that he was fictitious. Harnack, 1904, calls him a private man, not a statesman.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45610,
+     "words": "Cyprian, in Reply to Demetrianus the Proconsul of Africa"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15525,
+     "words": "Pearson  exposes  the  older  state-"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15480,
+     "words": "utterances  of  an  aged  magistrate,  Demetrian."
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15771,
+     "words": "to be a fictitious personage"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20646,
+     "words": "Ad  Demetrianum  (kein  Staatsmann"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20647,
+     "words": "sondern  ein  Privatmann"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a written reply to a hostile outsider: a defence of Christians, a charge against their accusers and an appeal to turn to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45675,
+     "words": "I reply, therefore, as well to you, Demetrianus, as to others"
+    },
+    {
+     "line": 46285,
+     "words": "mind and advice. And because we may not hate"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The printed summary and Koch say it draws on Tertullian's Apology and To Scapula and on the Octavius of Minucius Felix.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45633,
+     "words": "In this tract Cyprian partly imitates"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3829,
+     "words": "Nun ist aber in der Schrift ad Demetrianum neben"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks as a Christian under persecution; the accuser's views and conduct are known here only through the author's sharp attack.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45938,
+     "words": "Look what that very matter is of which"
+    },
+    {
+     "line": 45656,
+     "words": "than with the wish to learn, and preferred impudently"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Two arguments frame his account of the disasters: the world has grown old and is near its end, and God is angry because his opponents do not worship him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45687,
+     "words": "that the world has now grown old, and does not abide"
+    },
+    {
+     "line": 46225,
+     "words": "and since now the end of the world is at hand"
+    },
+    {
+     "line": 45747,
+     "words": "because your gods are not worshipped by us, but because God is"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "It was written in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt",
+     "line": 1,
+     "words": "Title: Ad Demetrianum"
+    },
+    {
+     "file": "cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt",
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English of volume five of the Ante-Nicene Fathers, Treatise V. The Latin of Hartel's 1868 edition is held in a machine-corrected transcription.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45609,
+     "words": "An Address to Demetrianus."
+    },
+    {
+     "file": "cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt",
+     "line": 9,
+     "words": "Primary original in a machine-corrected TEI"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Lactantius faulted this work: Demetrianus should have been answered with arguments and reason, not Scripture, which Demetrianus thought false. Benson says Jerome echoed this, and defends Cyprian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 4573,
+     "words": "he ought to have been refuted not by the testimonies of Scripture"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15740,
+     "words": "has echoed a criticism of Lactantius that Cyprian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Bardenhewer, 1914, thinks it was aimed less at pagans than at Christians weak in faith. D'Alès, 1922, calls it an open letter, aimed past Demetrianus at the faithful and at public opinion.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1257,
+     "words": "Heiden  als  vielmehr  auf  glaubensschwache"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 19306,
+     "words": "le troupeau fidéle qu'il fallait"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 19310,
+     "words": "qu’a agir sur l’opinion"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the address, XML lines 45605-46323; Benson on it, lines 15460-15580 and 15756-15860"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A world grown old, not Christians, explains the failures",
+   "ref": "sections 3-5",
+   "lines": [
+    45682,
+    45756
+   ],
+   "anchor": {
+    "line": 45687,
+    "words": "that the world has now grown old, and does not abide"
+   },
+   "speaker": "Cyprian, answering Demetrianus",
+   "questions": [
+    "C3.S8",
+    "C9.S1"
+   ],
+   "establishes": "He answers the charge with the world's old age, foretold troubles of the last times, and God's anger at those who do not worship him.",
+   "limit": "An argument made to an accuser. Its picture of failing harvests and mines is rhetoric, not a record of conditions."
+  },
+  {
+   "id": "p2",
+   "label": "Masters who torment slaves yet will not serve God",
+   "ref": "section 8",
+   "lines": [
+    45809,
+    45838
+   ],
+   "anchor": {
+    "line": 45832,
+    "words": "him in conformity to your will, you, as an imperious"
+   },
+   "speaker": "Cyprian, to Demetrianus",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "A master demands obedience from a fellow human born and dying as he does, and beats and starves him, while refusing to obey God.",
+   "limit": "A rebuke used to shame a pagan master into acknowledging God; its point is that comparison, not a judgment on slavery itself."
+  },
+  {
+   "id": "p3",
+   "label": "Greed and abandonment of the sick in the plague",
+   "ref": "sections 10-11",
+   "lines": [
+    45870,
+    45937
+   ],
+   "anchor": {
+    "line": 45898,
+    "words": "men are timid in the duties of affection, but rash"
+   },
+   "speaker": "Cyprian, to Demetrianus",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "He charges his hearers with hoarding, leaving the dying and seizing their goods while plague rages, and with letting crime go unpunished.",
+   "limit": "Moral accusation against pagans in polemic; it is not a neutral report of behaviour during the epidemic."
+  },
+  {
+   "id": "p4",
+   "label": "Persecution, torture and open confession",
+   "ref": "sections 12-13",
+   "lines": [
+    45938,
+    45992
+   ],
+   "anchor": {
+    "line": 45970,
+    "words": "To be a Christian is either a crime"
+   },
+   "speaker": "Cyprian, to Demetrianus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Christians lose homes and goods, are chained, imprisoned, killed and tortured to make them deny; he asks why a freely confessed charge needs torture.",
+   "limit": "A persecuted Christian's protest; it shows what he says was done, in general terms and without named cases."
+  },
+  {
+   "id": "p5",
+   "label": "Gods driven out and exposed when Christians adjure them",
+   "ref": "section 15",
+   "lines": [
+    46010,
+    46028
+   ],
+   "anchor": {
+    "line": 46011,
+    "words": "they are adjured by us, and tortured with spiritual"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "He invites Demetrianus to watch the gods adjured by Christians: driven from possessed bodies, groaning, they confess the coming judgment and betray what they are.",
+   "limit": "A claim put forward as proof to an opponent; it describes no particular exorcism."
+  },
+  {
+   "id": "p6",
+   "label": "No resistance, patience, and prayer for persecutors' peace",
+   "ref": "sections 17-20",
+   "lines": [
+    46060,
+    46161
+   ],
+   "anchor": {
+    "line": 46160,
+    "words": "entreat constantly and urgently, day and night, for your peace"
+   },
+   "speaker": "Cyprian, speaking for Christians",
+   "questions": [
+    "C9.S3",
+    "C14.S1"
+   ],
+   "establishes": "Christians do not resist, trusting God to avenge; they share the world's troubles patiently and pray for rain, for enemies to be driven off, and for their persecutors.",
+   "limit": "An apologist's picture of his own people. The patience he describes rests partly on expected divine vengeance."
+  },
+  {
+   "id": "p7",
+   "label": "Repent while there is time; punishment without end",
+   "ref": "sections 23-25",
+   "lines": [
+    46223,
+    46323
+   ],
+   "anchor": {
+    "line": 46300,
+    "words": "worship of God and the fruits of faith"
+   },
+   "speaker": "Cyprian, to Demetrianus and those like him",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C4.S1"
+   ],
+   "establishes": "Unbelievers face endless torment of soul and body, seen by the faithful; yet forgiveness is open to anyone who confesses and believes, even at life's end.",
+   "limit": "A closing appeal to persecutors. There is no repentance, he says, after departure from this life."
+  }
+ ]
+}

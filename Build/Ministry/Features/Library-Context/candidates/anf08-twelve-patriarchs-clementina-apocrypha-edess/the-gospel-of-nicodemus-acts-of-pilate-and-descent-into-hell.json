@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-gospel-of-nicodemus-acts-of-pilate-and-descent-into-hell",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Gospel of Nicodemus: the Acts of Pilate and Christ's Descent into Hell",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-gospel-of-nicodemus-acts-of-pilate-and-descent-into-hell"
+ ],
+ "work_lines": [
+  41514,
+  45637
+ ],
+ "in_brief": "Two apocryphal books in six forms. One retells Jesus' trial before Pilate and the council's inquiry into his resurrection; in the other, two men raised from the dead tell what Christ did in Hades. Prologues connect the first with Nicodemus. Its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints two books under one name: the Acts of Pilate, in two Greek forms and one Latin, and the Descent into Hell, in one Greek and two Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36081,
+     "words": "documents inserted under this name are various forms of two"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The prologues make their own claims. In the first Greek and Latin forms Nicodemus records in Hebrew and Ananias or Æneas translates; in the second Greek form Æneas, a Jew, writes and Nicodemus translates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41565,
+     "words": "The account that Nicodemus wrote in Hebrew"
+    },
+    {
+     "line": 41529,
+     "words": "of the proprætor’s body-guard"
+    },
+    {
+     "line": 43700,
+     "words": "I Æneas was at first a"
+    },
+    {
+     "line": 42510,
+     "words": "Written by a Jew, Æneas by name"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The volume's translator says the author was probably a Hellenistic Jewish convert, or, as Tischendorf and Maury hold, a Christian with Judaic and Gnostic beliefs.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36103,
+     "words": "The author was probably a Hellenistic Jew converted to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Dates reported in the introduction disagree: Tischendorf second century (the translator thinks too early), Smith's Dictionary late third, Maury and Renan 405 to 420, a reviewer 439.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36093,
+     "words": "Tischendorf attributes it to the second century"
+    },
+    {
+     "line": 36096,
+     "words": "t. xx.) places it in the beginning of the fifth century"
+    },
+    {
+     "line": 36100,
+     "words": "the author of the article Pilate"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The first Greek prologue dates its translation to Theodosius's seventeenth year and Valentinian's sixth. The Latin prologue instead names Theodosius's seventeenth consulship and Valentinian's fifth. These are the texts' own claims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41536,
+     "words": "the seventeenth year of the reign"
+    },
+    {
+     "line": 43710,
+     "words": "his seventeenth consulship"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The translator says the original language was most probably Greek, though some argue for Latin, and that the printed Latin text is a translation.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 36105,
+     "words": "The original language was most"
+    },
+    {
+     "line": 36110,
+     "words": "The Latin text we have, however, is obviously a translation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The first Greek prologue addresses all who call on the name of Jesus, and asks those who read and copy the book to pray for the translator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41535,
+     "words": "for the information of all who call upon the"
+    },
+    {
+     "line": 41542,
+     "words": "All ye, therefore, who read and transfer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The story gives a believer's case for Jesus. It shows Pilate reluctant and lays the guilt on the Jews and their leaders.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41923,
+     "words": "Why do you wish to pour"
+    },
+    {
+     "line": 41975,
+     "words": "His blood be upon us, and upon our children"
+    },
+    {
+     "line": 45178,
+     "words": "that the Jews, through envy"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The translator notes that Justin Martyr and Eusebius mention other books called Acts of Pilate, one of them pagan, and says neither could be this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36088,
+     "words": "Justin Martyr mentions a book called the Acts of Pilate"
+    },
+    {
+     "line": 36092,
+     "words": "but neither of these could have been the work under consideration"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The translator says only two or three of twelve manuscripts give the Descent straight after the Acts, and the title 'Gospel of Nicodemus' appears first in the thirteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36084,
+     "words": "two or three give the second part consecutively with the first"
+    },
+    {
+     "line": 36087,
+     "words": "Nicodemus does not appear before the thirteenth century"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 8 translation from Tischendorf's critical text. It aims to be literal and leaves out the variant readings and manuscript evidence, apart from some footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 35931,
+     "words": "Our aim in these translations"
+    },
+    {
+     "line": 41577,
+     "words": "great variation as to these"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Professor Riddle, introducing the Apocrypha, says none of these writings ever gained general recognition among Christians or a place in the New Testament canon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35843,
+     "words": "No one of them ever obtained any general"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The work's charges against the Jewish people, including their own confession of shed blood, are its story. They are not evidence about who killed Jesus.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45618,
+     "words": "shed sacred blood upon the earth"
+    },
+    {
+     "line": 45196,
+     "words": "that they gave money to my soldiers"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The Acts retell Jesus' trial and the council's inquiry into reports that he rose. In the Descent, two men raised from the dead write down what Christ did in Hades.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41579,
+     "words": "came to Pilate accusing Jesus about many"
+    },
+    {
+     "line": 42411,
+     "words": "on the following day the Sanhedrin sat"
+    },
+    {
+     "line": 43386,
+     "words": "grant us grace that we may give an account"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The translator says the legend itself was formed by the end of the second century, and that most authorities place this book within the first four centuries.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36094,
+     "words": "without doubt the legend was formed by"
+    },
+    {
+     "line": 35954,
+     "words": "The greater number of the authorities"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The forms of the Descent differ on who is freed. In the Greek, Hades says none of its dead is left; in the second Latin version Christ throws some into Tartarus and leads others up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43575,
+     "words": "not one of the dead has been left in"
+    },
+    {
+     "line": 45581,
+     "words": "immediately threw some down into Tartarus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Introductory notices, lines 35819-36125, and the prologues, lines 41528-41571 and 43700-43725. A footnote at 41538 calls the work supplementary to the Gospels but gives no occasion."
+  },
+  {
+   "field": "place",
+   "looked_in": "Translator's notice on this work, lines 36075-36125, and the prologues."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pilate gives way and sentences Jesus",
+   "ref": "Acts of Pilate, first Greek form, ch. 9",
+   "lines": [
+    41930,
+    41984
+   ],
+   "anchor": {
+    "line": 41972,
+    "words": "And, taking water, Pilate washed his"
+   },
+   "speaker": "Narrator, with Pilate and the Jewish crowd in dialogue",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Pilate says he finds no fault in Jesus and washes his hands, yet passes sentence, while the Jews take the blood on themselves and their children.",
+   "limit": "A later retelling that builds on Gospel scenes. It shows how this story assigns blame, not what happened."
+  },
+  {
+   "id": "p2",
+   "label": "Joseph tells how the risen Jesus freed him",
+   "ref": "Acts of Pilate, first Greek form, ch. 15",
+   "lines": [
+    42319,
+    42349
+   ],
+   "anchor": {
+    "line": 42337,
+    "words": "And he said to me, I am"
+   },
+   "speaker": "Joseph of Arimathea, as a character in the story",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "Joseph says the risen Jesus released him from a locked room, showed him the empty tomb with its linen, and took him home.",
+   "limit": "A story character's speech in an apocryphal work, not an eyewitness account."
+  },
+  {
+   "id": "p3",
+   "label": "The witnesses of the ascension are questioned apart",
+   "ref": "Acts of Pilate, first Greek form, ch. 16",
+   "lines": [
+    42402,
+    42495
+   ],
+   "anchor": {
+    "line": 42416,
+    "words": "Annas says:  Take them away from one another"
+   },
+   "speaker": "Narrator, three men called from Galilee, and the Sanhedrin's priests and teachers",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "Three men, questioned separately, give the same account of Jesus taken up in a cloud. The teachers weigh it against scripture, citing both Enoch and the curse on one who hangs on a tree.",
+   "limit": "A narrative argument that the testimony agrees. It is not independent evidence."
+  },
+  {
+   "id": "p4",
+   "label": "John the Baptist preaches repentance in Hades",
+   "ref": "Descent into Hell, Greek form, ch. 2",
+   "lines": [
+    43383,
+    43420
+   ],
+   "anchor": {
+    "line": 43416,
+    "words": "On this account I say to you"
+   },
+   "speaker": "Two men raised from the dead, reporting John",
+   "questions": [
+    "C3.S5",
+    "C3.S7"
+   ],
+   "establishes": "The dead see a great light, and John tells them this is their one time to repent of idolatry and sins before Christ comes.",
+   "limit": "An imaginative narrative. It shows one picture of the dead awaiting Christ, not a settled doctrine."
+  },
+  {
+   "id": "p5",
+   "label": "Satan and Hades quarrel over receiving Jesus",
+   "ref": "Descent into Hell, Greek form, ch. 4",
+   "lines": [
+    43460,
+    43505
+   ],
+   "anchor": {
+    "line": 43462,
+    "words": "And when all were in such joy, came Satan"
+   },
+   "speaker": "Satan and Hades as characters",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Satan boasts that he had the Jews crucify Jesus; Hades fears that receiving him will cost it all its dead.",
+   "limit": "Dramatic speech by figures in a story. Satan's claims about Jesus are there to be overturned."
+  },
+  {
+   "id": "p6",
+   "label": "Christ breaks Hades and raises Adam and the saints",
+   "ref": "Descent into Hell, Greek form, chs. 5-8",
+   "lines": [
+    43511,
+    43612
+   ],
+   "anchor": {
+    "line": 43595,
+    "words": "King of glory stretched out His right hand"
+   },
+   "speaker": "Two men raised from the dead, as narrators",
+   "questions": [
+    "C3.S5",
+    "C13.S1"
+   ],
+   "establishes": "The gates of Hades shatter, Satan is bound until the second appearing, and Christ raises Adam and leads the dead out.",
+   "limit": "Narrative built on the Psalms and prophets, in one form of the story. The second Latin version ends differently, with some thrown into Tartarus."
+  },
+  {
+   "id": "p7",
+   "label": "Enoch, Elijah and the robber in paradise",
+   "ref": "Descent into Hell, Greek form, chs. 9-10",
+   "lines": [
+    43620,
+    43658
+   ],
+   "anchor": {
+    "line": 43626,
+    "words": "I am Enoch, who was"
+   },
+   "speaker": "Characters in the story, reported by the two raised men",
+   "questions": [
+    "C3.S5",
+    "C3.S8"
+   ],
+   "establishes": "Christ hands the just to Michael; Enoch and Elijah await Antichrist, and the crucified robber enters by the sign of the cross.",
+   "limit": "Story tradition about paradise and the end, not a teaching statement by a church."
+  },
+  {
+   "id": "p8",
+   "label": "Pilate's report to Claudius",
+   "ref": "Descent into Hell, Latin first version, ch. 13",
+   "lines": [
+    45167,
+    45205
+   ],
+   "anchor": {
+    "line": 45177,
+    "words": "Pontius Pilate to Claudius his king, greeting"
+   },
+   "speaker": "A letter in Pilate's name inside the story",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Pilate is made to affirm the miracles and resurrection, admit handing Jesus over to be scourged, and blame the chief priests and the Jews for the crucifixion and the cover story.",
+   "limit": "A letter composed for Pilate. It is not a Roman record."
+  }
+ ]
+}

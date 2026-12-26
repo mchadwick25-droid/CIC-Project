@@ -1,0 +1,13 @@
+{"file":"noble_appeal-eng_boston1830.txt","sha256":"5e9555aa1ae6ce4202ae48590368be8bf776ff26cf5961212b50c4182924b0c0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":117554,"covered":0.984,"families":{"section":{"n":9,"missing":0,"resets":0,"quality":0.99,"clean":0.89,"median_words":12750,"ok":true}},"contents_lines":[[185,297],[187,304],[195,197]]},"sections":[
+["preface",1,"PREFACE.",95,177,694,1,"535301f65ad7"],
+["contents",1,"CONTENTS.",180,311,959,1,"0771372d931d"],
+["section1",1,"SECTION I. / INTRODUCTION.",314,614,2583,0,"899f3b52d901"],
+["section2",1,"SECTION II. / The Second Coming of the Lord.",617,1699,9545,0,"503bd1241321"],
+["section3",1,"SECTION III. / The Resurrection.",1702,3489,15956,0,"25981b15c7d2"],
+["section4",1,"SECTION IV. / The Last Judgment.",3492,5936,21813,0,"1a7c5aa86a0d"],
+["section5",1,"SECTION V. / A Human Instrument Necessary^ and therefore granted.",5938,8289,21478,0,"721b241db9a3"],
+["section6",1,"SECTION VI.",8292,10781,24594,0,"129ddfae291e"],
+["section7",1,"SECTION VII.",10784,11612,7214,0,"8ecfc7f4a39f"],
+["section8",1,"SECTION VIIL / The Aionement and Mediation of Jesus Christ.",11615,12439,7233,0,"27f0cfba12f9"],
+["section9",1,"SECTION IX. / The Christian Life.",12442,13100,5312,0,"4c978e742d1d"]
+]}

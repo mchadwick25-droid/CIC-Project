@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "catherine-of-siena-dialogue-thorold1896/the-dialogue-treatise-of-divine-providence-of-catherine-of-s",
+ "file": "catherine-of-siena_dialogue_thorold1896.txt",
+ "title": "The Dialogue of Catherine of Siena, in Algar Thorold's English (1896)",
+ "row_ids": [
+  "catherine-of-siena_dialogue_thorold1896--the-dialogue-treatise-of-divine-providence-of-catherine-of"
+ ],
+ "work_lines": [
+  13,
+  16170
+ ],
+ "in_brief": "Catherine of Siena dictated this book to secretaries: a soul asks God for herself, the Church and the world, and God answers. It treats providence, discretion, prayer and obedience. This is Thorold's 1896 English. The held texts disagree on its date: 1370 or October 1378.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is Catherine of Siena's, dictated to secretaries while she was in ecstasy. A disciple names Barduccio, Stefano Maconi and Neri di Landoccio as taking turns to write.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "DICTATED BY HER, WHILE IN A STATE OF ECSTASY"
+    },
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14403,
+     "words": "Ella diceva e uno scriveva"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Maconi testified that he wrote part of it as she dictated. He and her confessor Raymond of Capua each put it into Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14449,
+     "words": "quem ego pro parte scripsi"
+    },
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14479,
+     "words": "Lo voltò in latino anche il beato Raimondo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The held texts disagree. The 1896 title page says completed in 1370; the 1912 Italian editor, citing some manuscripts, says it was finished in October 1378.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "COMPLETED IN THE YEAR OF OUR LORD 1370"
+    },
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14375,
+     "words": "libro condotto a termine nell'ottobre del medesimo anno"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Raymond, as the 1912 editor quotes him, says Catherine returned home after her mission to Florence and there gave herself to composing the book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14351,
+     "words": "sappiamo dal beato Raimondo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a dialogue: a soul puts four requests to God, and God answers at length. This English divides it into treatises on providence, discretion, prayer and obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1453,
+     "words": "asked of God four requests"
+    },
+    {
+     "line": 2184,
+     "words": "A TREATISE OF DISCRETION"
+    },
+    {
+     "line": 6493,
+     "words": "A TREATISE OF PRAYER"
+    },
+    {
+     "line": 14269,
+     "words": "A TREATISE OF OBEDIENCE"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The book opens with her four requests: for herself, for the reform of the Church, for the world and peace, and for providence, including a particular case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1505,
+     "words": "addressed four requests to the Supreme and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Her desire grew when a letter from her spiritual father told of offences against God, lost souls and persecution of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1527,
+     "words": "she had understood this the better from a letter, which she"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Most of the teaching is given as God speaking to her in the first person; she appears as 'this soul'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2366,
+     "words": "I wish therefore that the works of penance"
+    },
+    {
+     "line": 1453,
+     "words": "asked of God four requests"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Catherine spoke it in Italian; her disciple Guidini says all the words were in the vernacular and that he later turned it into Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14397,
+     "words": "tutte queste parole erano per volgare"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Algar Thorold's English, London 1896, mostly from Gigli's Italian text, once or twice from a sixteenth-century Venetian editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1422,
+     "words": "followed the text of Gigli"
+    },
+    {
+     "line": 1425,
+     "words": "Once or twice I have preferred the cinquecento Venetian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Thorold aimed to translate literally, but where her metaphors run together obscurely he sometimes keeps only the first image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1426,
+     "words": "editor. My aim has been to translate as literally"
+    },
+    {
+     "line": 1433,
+     "words": "occasionally taken the liberty of adhering to the first simile"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Thorold's chapters 83 and 84 are incomplete. The 1912 editor says Gigli's edition lost over half of 83 and the opening of 84; Thorold's 83 stops where her text runs on.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14572,
+     "words": "capitolo LXXXIII è mutilo piú che della metá"
+    },
+    {
+     "line": 8030,
+     "words": "defects, and founded him in My charity"
+    },
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 5733,
+     "words": "Cristo crucifixo. E strinselo per"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The 1912 editor says the disciples' original writing is lost, and that later copies and early prints altered her words and turns of speech.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14644,
+     "words": "non esiste piú"
+    },
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14518,
+     "words": "riscontrano alterazioni di vocaboli"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1912 editor judges the Sienese manuscript she prints the oldest, partly because its division into treatises and chapters was added later in another hand.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14648,
+     "words": "Che poi questo codice sia piú antico"
+    },
+    {
+     "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+     "line": 14651,
+     "words": "ha avuto originariamente la partizione in trattati e in capitoli"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Thorold's introduction (lines 696-1440), chapters I-II, and Fiorilli's note (lines 14339-14660)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Four requests to God",
+   "ref": "Treatise of Divine Providence, ch. I-II",
+   "lines": [
+    1446,
+    1558
+   ],
+   "anchor": {
+    "line": 1505,
+    "words": "addressed four requests to the Supreme and"
+   },
+   "speaker": "Catherine as narrator of 'this soul'",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer rooted in knowing self and God unites the soul to Christ; she asks first for herself, then for Church, world and providence.",
+   "limit": "Her own frame for the book, in a translation."
+  },
+  {
+   "id": "p2",
+   "label": "Whether suffering can pay for sin",
+   "ref": "Treatise of Divine Providence, ch. III-IV",
+   "lines": [
+    1560,
+    1820
+   ],
+   "anchor": {
+    "line": 1577,
+    "words": "that not all the pains that are given to men"
+   },
+   "speaker": "God, speaking to Catherine",
+   "questions": [
+    "C14.S1",
+    "C4.S7",
+    "C3.S5"
+   ],
+   "establishes": "No finite pain pays for sin; contrition and love do. Not every pain in this life is punishment; some is correction. Those whose contrition covers the guilt but not the penalty go to Purgatory.",
+   "limit": "A mystic's teaching given as God's voice; it is not about indulgences as such."
+  },
+  {
+   "id": "p3",
+   "label": "Penance is a tool, not the goal",
+   "ref": "Treatise of Discretion, ch. XI",
+   "lines": [
+    2335,
+    2515
+   ],
+   "anchor": {
+    "line": 2367,
+    "words": "corporal exercises, should be observed merely as means"
+   },
+   "speaker": "God, speaking to Catherine",
+   "questions": [
+    "C8.S5",
+    "C7.S5"
+   ],
+   "establishes": "Bodily penance is only a means to virtue. Heavier penance does not make anyone more perfect; merit lies in love with discretion.",
+   "limit": "Addressed to Catherine, herself drawn to great penance. It does not reject penance."
+  },
+  {
+   "id": "p4",
+   "label": "From spoken prayer to prayer of the heart",
+   "ref": "Treatise of Prayer, ch. LXVI",
+   "lines": [
+    6531,
+    6768
+   ],
+   "anchor": {
+    "line": 6598,
+    "words": "mental prayer, I should reply"
+   },
+   "speaker": "God, speaking to Catherine",
+   "questions": [
+    "C7.S3",
+    "C7.S2"
+   ],
+   "establishes": "Communion may be received sacramentally or by desire. Spoken prayer should be joined to the mind, and paused when God visits the soul. Work for a neighbour's salvation is virtually prayer, but not a substitute.",
+   "limit": "Long and dense. Counsel for people pursuing a life of prayer."
+  },
+  {
+   "id": "p5",
+   "label": "Telling God's visitations from the Devil's",
+   "ref": "Treatise of Prayer, ch. CVI",
+   "lines": [
+    10330,
+    10446
+   ],
+   "anchor": {
+    "line": 10387,
+    "words": "thou canst not trust in joy alone"
+   },
+   "speaker": "God, speaking to Catherine",
+   "questions": [
+    "C13.S1",
+    "C2.S6"
+   ],
+   "establishes": "Joy alone proves nothing. A visitation from God leaves humility, love and hunger for virtue; the Devil's joy leaves the soul as it was.",
+   "limit": "One test of visions, from one visionary."
+  },
+  {
+   "id": "p6",
+   "label": "Selling sacraments, using church goods, bad priests' sacraments",
+   "ref": "Treatise of Prayer, ch. CXIV-CXV",
+   "lines": [
+    11061,
+    11187
+   ],
+   "anchor": {
+    "line": 11068,
+    "words": "through cupidity and avarice, to sell the grace of the"
+   },
+   "speaker": "God, speaking to Catherine",
+   "questions": [
+    "C10.S6",
+    "C6.S8",
+    "C6.S2"
+   ],
+   "establishes": "Priests must not sell sacraments; alms are split three ways. Sin does not lessen a sacrament, and only the pope may punish clergy.",
+   "limit": "A high view of clerical and papal authority, given as God speaking."
+  },
+  {
+   "id": "p7",
+   "label": "The sins of wicked priests",
+   "ref": "Treatise of Prayer, ch. CXXI",
+   "lines": [
+    11962,
+    12102
+   ],
+   "anchor": {
+    "line": 11992,
+    "words": "for indiscreetly do they seize honour and glory"
+   },
+   "speaker": "God, speaking to Catherine",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Denounces pride, greed, simony and lust among clergy, robbing the poor; people should follow true doctrine, not their lives, and leave punishment to God.",
+   "limit": "A sweeping rebuke in visionary speech, not a count of how many priests did this."
+  },
+  {
+   "id": "p8",
+   "label": "The last judgment, and the damned bound for ever",
+   "ref": "Treatise of Discretion, ch. XXXIX-XL",
+   "lines": [
+    4424,
+    4504
+   ],
+   "anchor": {
+    "line": 4477,
+    "words": "and their hatred is so great that they cannot will or"
+   },
+   "speaker": "God, speaking to Catherine",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "At the last judgment the Son reproves in power; those who die in mortal hatred stay bound for ever and their pains increase.",
+   "limit": "Her teaching as God's voice; it shows one late medieval conviction about hell."
+  }
+ ]
+}

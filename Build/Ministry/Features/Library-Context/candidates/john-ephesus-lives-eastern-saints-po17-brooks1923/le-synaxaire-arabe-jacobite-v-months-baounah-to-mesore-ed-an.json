@@ -1,0 +1,320 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-lives-eastern-saints-po17-brooks1923/le-synaxaire-arabe-jacobite-v-months-baounah-to-mesore-ed-an",
+ "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+ "title": "The Arabic Coptic church calendar of saints (Synaxarium), months Baounah to Mesore, in René Basset's French",
+ "row_ids": [
+  "john-ephesus_lives-eastern-saints-po17_brooks1923--synaxaire-arabe-jacobite-v-basset--voice",
+  "john-ephesus_lives-eastern-saints-po17_brooks1923--synaxaire-arabe-jacobite-v-basset"
+ ],
+ "work_lines": [
+  49935,
+  64535
+ ],
+ "in_brief": "Daily notices of saints, martyrs and patriarchs from the Coptic church's Arabic calendar, for the summer months and extra days, edited and put into French by René Basset. Bound in the same volume as John of Ephesus, but a separate work. It includes notices about people from far later than the early church.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a church calendar of saints: short notices set under the days of Baounah, Abib, Mesore and the extra days, many ending with a request for the saint's prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49944,
+     "words": "LES MOIS DE BAOUNAH, ABIB, MESORE ET JOURS COMPLEMENTAIRES"
+    },
+    {
+     "line": 50029,
+     "words": "PREMIER DE BAOUNAH (26 mai)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Basset published the Arabic text with a French translation and notes, for the Coptic recension of the Synaxarium.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49935,
+     "words": "LESYNANAIRE ARABE JACOBITE"
+    },
+    {
+     "line": 49947,
+     "words": "TEXTE ARABE PUBLIE, TRADUIT ET ANNOTE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The work is in Arabic; the readable text held here is Basset's French, so quotations from it are his translation, not the Arabic.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 49947,
+     "words": "TEXTE ARABE PUBLIE, TRADUIT ET ANNOTE"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Basset lists two Paris manuscripts, marked A and B; his notes record words and whole notices missing from one manuscript or from earlier scholars' versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49972,
+     "words": "Manuserits :"
+    },
+    {
+     "line": 49973,
+     "words": "A — Paris, Bibliotheque Nationale, Fonds arabe 256"
+    },
+    {
+     "line": 50434,
+     "words": "Haec commemoratio deest in Ludolf"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "One late notice is dated to the year 1033 of the Martyrs, so this form of the calendar contains material from many centuries after the early church.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 64443,
+     "words": "Cela arriva en l’an 1033"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The closing address speaks to faithful, orthodox brothers and calls them to praise God on the last day of the Coptic year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64450,
+     "words": "En ce jour fortune et beni, il convient"
+    },
+    {
+     "line": 64472,
+     "words": "ce jour, le dernier"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for the Egyptian church that rejected Chalcedon: Dioscorus is 'our father' and 'combatant for the faith', and supporters of the council are called heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60311,
+     "words": "le combattant pour la foi, Dioscore"
+    },
+    {
+     "line": 63692,
+     "words": "chez les heretiques, partisans"
+    },
+    {
+     "line": 63693,
+     "words": "du concile de Chaleedoine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "This volume's scan mixes damaged Arabic with the French, breaks some words and sometimes puts lines out of order; check any quotation against the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54512,
+     "words": "il resta trois mois"
+    },
+    {
+     "line": 62920,
+     "words": "derable et innombrable se rassembla"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "It is not John of Ephesus's work: the volume's contents list it as a separate item under Basset's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "RENE BASSET."
+    },
+    {
+     "line": 136,
+     "words": "LE SYNAXAIRE ARABE JACOBITE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Basset lists earlier instalments of the same work, in earlier fascicles, for the other months, from Tout to Bachons. This part ends the calendar's year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49989,
+     "words": "mois de Tout et de Babeh"
+    },
+    {
+     "line": 49995,
+     "words": "mois de Barmahat, Barmoudah et Bachons"
+    },
+    {
+     "line": 64472,
+     "words": "ce jour, le dernier"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "volume contents, lines 125-145; the Synaxarium's title pages and sigla, lines 49935-50030; its closing lines 64440-64535"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the Synaxarium's title pages, lines 49935-50030, and its closing address, lines 64450-64535"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyril and the council of Ephesus remembered",
+   "ref": "3 Abib",
+   "lines": [
+    55212,
+    55280
+   ],
+   "anchor": {
+    "line": 55266,
+    "words": "Lorsque Nestorios (Nestour)"
+   },
+   "speaker": "The calendar's compiler, on Cyril of Alexandria",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Cyril is remembered as head of the council of two hundred bishops at Ephesus, deposing Nestorius and teaching one nature of the incarnate Word.",
+   "limit": "A later church calendar's memory of the council from the Alexandrian side; it is not a record of the council."
+  },
+  {
+   "id": "p2",
+   "label": "Patriarch Theodosius, a disputed election and exile",
+   "ref": "28 Baounah",
+   "lines": [
+    54455,
+    54639
+   ],
+   "anchor": {
+    "line": 54458,
+    "words": "En ce jour mourut notre pöre le patriarche Anba"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Theodosius's rival is set aside after 120 priests rule for Theodosius; Justinian then presses him on the faith, banishes him and installs another.",
+   "limit": "A devotional account of a Coptic hero, written from his own church's side; its sources are not stated in these lines and the scan is damaged."
+  },
+  {
+   "id": "p3",
+   "label": "Proterius murdered and thirty thousand killed",
+   "ref": "23 Mesore",
+   "lines": [
+    62212,
+    62372
+   ],
+   "anchor": {
+    "line": 62314,
+    "words": "envoyerent dire"
+   },
+   "speaker": "The calendar's compiler, reporting what 'our brothers' and Proterius's party said",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "After Chalcedon a rival bishop is found dead; the calendar denies Dioscorus's followers did it and says the emperor's army then killed thirty thousand.",
+   "limit": "One side's memory of a bitter conflict; the number and the innocence claim are its own, unchecked here."
+  },
+  {
+   "id": "p4",
+   "label": "George, son of a Muslim father, becomes a Christian and dies",
+   "ref": "19 Baounah",
+   "lines": [
+    52920,
+    53025
+   ],
+   "anchor": {
+    "line": 52923,
+    "words": "A pareil jour saint Georges"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "A young man raised between two faiths is baptised, seized more than once, tried and beheaded; his wife and mother keep faith with him.",
+   "limit": "A martyr story told for devotion, with an angel and a wonder; it does not measure how converts were usually treated."
+  },
+  {
+   "id": "p5",
+   "label": "Mary, an enslaved Armenian woman, is burned",
+   "ref": "27 Mesore",
+   "lines": [
+    62847,
+    62935
+   ],
+   "anchor": {
+    "line": 62850,
+    "words": "mourut martyre sainte Marie"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C11.S4",
+    "C8.S3"
+   ],
+   "establishes": "A woman enslaved to a guard of Sultan Baibars refuses to deny Christ before her master and the sultan. Condemned to be burned at Cairo, she throws herself into the furnace.",
+   "limit": "A martyr account; the scan places part of the story after the next day's heading.",
+   "read_with": "The lines after the heading of 28 Mesore, where the story's end continues."
+  },
+  {
+   "id": "p6",
+   "label": "Anba Barsaouma the ascetic in a time of persecution",
+   "ref": "5 Nasi",
+   "lines": [
+    64222,
+    64445
+   ],
+   "anchor": {
+    "line": 64222,
+    "words": "En ce jour aussi arriva la mort de notre pere"
+   },
+   "speaker": "The calendar's compiler",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "He lived in austerity and fasted while Christians suffered closed churches and blue turbans. He was imprisoned, kept his white turban, and was visited by officials.",
+   "limit": "A saint's life with miracles, written from the Coptic side; it is not evidence for the early church."
+  }
+ ]
+}

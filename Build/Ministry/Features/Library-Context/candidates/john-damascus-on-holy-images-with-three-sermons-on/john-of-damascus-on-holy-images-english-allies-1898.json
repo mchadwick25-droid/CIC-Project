@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "john-damascus-on-holy-images-with-three-sermons-on/john-of-damascus-on-holy-images-english-allies-1898",
+ "file": "john-damascus_on-holy-images-with-three-sermons-on-the-assumption_allies1898.txt",
+ "title": "John of Damascus, three treatises defending holy images (Allies's English, 1898)",
+ "row_ids": [
+  "john-damascus_on-holy-images-with-three-sermons-on-the-assumption_allies1898--john-of-damascus-on-holy-images-english-allies-1898"
+ ],
+ "work_lines": [
+  186,
+  4784
+ ],
+ "in_brief": "Three treatises defending holy images while an emperor was opposing them. John argues that Christ may be pictured because God became visible in flesh, separates the worship due to God from honour given to saints and things, and gathers older writers as witnesses. Some of those writings were later judged spurious, and the third part's authorship has been doubted. The English leaves some testimonies out.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as John Damascene's apologia against those who decry holy images; Mary H. Allies translated it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "APOLOGIA OF ST JOHN DAMASCENE AGAINST"
+    },
+    {
+     "line": 2,
+     "words": "Creator: John of Damascus; translated by Mary H. Allies"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a one-sided defence in three parts. John states his adversaries' objections, answers them, and then quotes earlier writers as testimony, often adding his own comment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1158,
+     "words": "AUTHENTIC TESTIMONY OF ANCIENT FATHERS"
+    },
+    {
+     "line": 2792,
+     "words": "TESTIMONY OF ANCIENT AND LEARNED"
+    },
+    {
+     "line": 1170,
+     "words": "Commentary. — Mark that he cautions us"
+    },
+    {
+     "line": 368,
+     "words": "Now adversaries say : God's commands to"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "John says he wrote the second part because some children of the Church urged him: the first had not been clear enough to everyone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1950,
+     "words": "the force of the arguments. This is the second"
+    },
+    {
+     "line": 1951,
+     "words": "part of my work on images. Certain children"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "John writes against an emperor's action on images. In Part II he says Germanus has been exiled, calls this persecution, and denies that emperors may order Church matters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2390,
+     "words": "And now holy Germanus, shining by"
+    },
+    {
+     "line": 2580,
+     "words": "Thomas, and you will follow that of Leo"
+    },
+    {
+     "line": 2581,
+     "words": "do not admit an emperor's tyrannical action"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Latin introduction and notes in Migne's 1860 volume place the first part about 727 or 728 and the second in 730, when Germanus was deposed. Part II itself calls Germanus an exile.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32066,
+     "words": "Atque adeo hoc anno 727",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 87932,
+     "words": "emisit, cum Germanum patriarcham Leo furens detrusisset",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 32114,
+     "words": "quo Germanus solio",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 2390,
+     "words": "And now holy Germanus, shining by"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Migne's volume reports that Humphrey Hody doubted whether the third part is John's, since it quotes John Malalas, whom Hody thought later. The volume's editor defends it as genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 87974,
+     "words": "in dubium vertit, num tertia hae",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 87975,
+     "words": "oratio auctori nostro tribuenda sit",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "In Part I John asks God's people and the shepherd of the orthodox flock to receive his treatise. Part II calls on Christian men, women and children of all nations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "all God's people, the chosen ones of His royal"
+    },
+    {
+     "line": 2071,
+     "words": "Listen to me, people of all nations"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "John holds that no image can be made of the invisible God, but that Christ may be pictured because God became flesh and was seen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2141,
+     "words": "It is impossible to make an image of God,"
+    },
+    {
+     "line": 674,
+     "words": "Of old, God the incorporeal and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "John separates latreia, the worship owed to God alone, from the honour given for God's sake to saints, holy places and holy things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 600,
+     "words": "different degrees of worship. First of all the"
+    },
+    {
+     "line": 603,
+     "words": "for the sake of God who is worshipful by"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He leans on earlier writers, among them Basil, Leontius of Neapolis and Dionysius the Areopagite. The English once labels 'Blessed Denis' 'the Carthusian'; do not take that bracket as John's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1042,
+     "words": "ing the Holy Spirit, St Basil says"
+    },
+    {
+     "line": 4229,
+     "words": "St Leontius of Naples, in Cyprus, against the"
+    },
+    {
+     "line": 3157,
+     "words": "Dionysius the Areopagite says, a man"
+    },
+    {
+     "line": 512,
+     "words": "Blessed Denis (the Carthusian) who has made"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Latin introduction in Migne's volume warns that some of the older writings John quotes carry false names and were rejected as spurious by scholars of its day, though many more come from approved authors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88013,
+     "words": "Nonnulla quidem testimonia profert auctor",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 88014,
+     "words": "auctorum Patrumque nominibus falso inscribuntur",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Against the claim that Epiphanius rejected images, John calls the work spurious, then answers as if it might be genuine, saying Epiphanius's own church still has images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1095,
+     "words": "If, again, you object that the great"
+    },
+    {
+     "line": 1107,
+     "words": "Thus, supposing that he really wrote this work"
+    },
+    {
+     "line": 1116,
+     "words": "own church, which is adorned with images"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The work contains hostile language about Jews, in John's own words and in the passages he quotes from writings against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3588,
+     "words": "salvation through it. I do not worship the"
+    },
+    {
+     "line": 1558,
+     "words": "If you, O Jew, reproach me saying that"
+    },
+    {
+     "line": 2637,
+     "words": "reed and sponge, by means of which the Jews"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Allies's 1898 English, the first in English by its preface's account. Footnotes say some testimonies were left out as repeated, unsuitable, irrelevant or untraced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "published for the first time in English"
+    },
+    {
+     "line": 3770,
+     "words": "A few Testimonies have been suppressed as un"
+    },
+    {
+     "line": 1570,
+     "words": "A short passage from St John Chrysostom, which"
+    },
+    {
+     "line": 2818,
+     "words": "The first quotations are only repetitions"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "John's original is Greek; the translator's footnotes give some Greek words and phrases behind her English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "TRANSLATED FROM THE ORIGINAL GREEK"
+    },
+    {
+     "line": 582,
+     "words": "* Trjv ayiav irapOtvov /cat OCOTOKOV."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The translator's preface is a Catholic polemic of its own day, aimed at image breakers in Anglican churches. Keep it apart from John's argument.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "language which present"
+    },
+    {
+     "line": 83,
+     "words": "image breakers are in the camp of Leo the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translator's preface (lines 60-200) and the openings and endings of the three treatises"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "which Greek edition the translator used: title page, preface (lines 32-200) and file header"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Christ may be pictured though God may not",
+   "ref": "Part I",
+   "lines": [
+    368,
+    492
+   ],
+   "anchor": {
+    "line": 455,
+    "words": "form. When the Invisible One becomes visible"
+   },
+   "speaker": "John of Damascus, after stating the adversaries' text",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "John reads the ban on images as given against idolatry, and argues that once God became man his human life may be drawn.",
+   "limit": "One defender's reading of the law in a live dispute; the opponents' case appears only as he puts it."
+  },
+  {
+   "id": "p2",
+   "label": "Honouring matter without worshipping it as God",
+   "ref": "Part I",
+   "lines": [
+    674,
+    723
+   ],
+   "anchor": {
+    "line": 678,
+    "words": "God whom I see. I do not worship matter"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "He says he honours matter through which salvation came, naming the Cross, the Gospel book, the holy table and Christ's body and blood.",
+   "limit": "John's theological argument; it shows how he defends veneration, not how every Christian of his time practised it."
+  },
+  {
+   "id": "p3",
+   "label": "Unwritten tradition as a ground for images",
+   "ref": "Part I",
+   "lines": [
+    1034,
+    1073
+   ],
+   "anchor": {
+    "line": 1037,
+    "words": "It is not in writing only that they have be"
+   },
+   "speaker": "John of Damascus, quoting Basil",
+   "questions": [
+    "C6.S4",
+    "C7.S8"
+   ],
+   "establishes": "He argues that the Church keeps practices such as praying eastward and triple immersion without written command, and images belong with them.",
+   "limit": "His claim that these customs are apostolic is his own argument from Basil and Paul, not independent evidence of their origin."
+  },
+  {
+   "id": "p4",
+   "label": "Pictures as books for the unlettered; what a picture does in church",
+   "ref": "Part I, comment on Basil",
+   "lines": [
+    1438,
+    1466
+   ],
+   "anchor": {
+    "line": 1439,
+    "words": "that images are the books of the illiterate"
+   },
+   "speaker": "John of Damascus, commenting on Basil",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He calls images books for the illiterate and describes a wearied mind going into church, refreshed by a picture and moved to worship God through the martyr.",
+   "limit": "A defender's description; the 'I' may be a figure for any believer rather than a report about himself."
+  },
+  {
+   "id": "p5",
+   "label": "Which images are rejected",
+   "ref": "Part II",
+   "lines": [
+    2261,
+    2351
+   ],
+   "anchor": {
+    "line": 2290,
+    "words": "to images we must manifest the truth, and take"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "He judges images by their maker's intention: he rejects images of almighty God, of the devil, and divine honours given to statues of any created thing.",
+   "limit": "His own rule, stated while defending images; it does not show how images were actually treated."
+  },
+  {
+   "id": "p6",
+   "label": "The emperor has no say in Church doctrine",
+   "ref": "Part II",
+   "lines": [
+    2352,
+    2417
+   ],
+   "anchor": {
+    "line": 2352,
+    "words": "Kings have no call to make laws in the"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He grants the king taxes and civil matters but says church government belongs to pastors and teachers, and cites Germanus's exile as persecution.",
+   "limit": "One side's protest; the emperor is seen only through an opponent's words. Hefele's history follows another account, in which Germanus resigned and lived quietly at home."
+  },
+  {
+   "id": "p7",
+   "label": "Kinds of worship, and why saints are honoured",
+   "ref": "Part III",
+   "lines": [
+    3418,
+    3558
+   ],
+   "anchor": {
+    "line": 3418,
+    "words": "The first kind is the worship of latreia"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "He reserves latreia for God, lists other forms of reverence, and says saints are honoured as God's friends whose intercession is heard.",
+   "limit": "A systematic defence by one theologian; the distinctions are his."
+  }
+ ]
+}

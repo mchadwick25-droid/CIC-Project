@@ -1,0 +1,15 @@
+{"file":"niebuhr_moral-man-and-immoral-society_1936.txt","sha256":"00b14f3cd29f528a8192c81045ced6df4186d1f6973bbf0139ad43acf5e88681","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":86551,"covered":0.93,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":8600,"ok":true}},"contents_lines":[[76,99],[82,97]]},"sections":[
+["contents",1,"CONTENTS",62,105,91,1,"33542b428e1f"],
+["introduction",1,"INTRODUCTION",110,701,4092,1,"f1bbc45221ae"],
+["chapter1",1,"CHAPTER ONE / MAN AND SOCIETY: THE ART OF LIVING / TOGETHER",706,1543,6286,0,"2c204052bafb"],
+["chapter2",1,"CHAPTER TWO / THE RATIONAL RESOURCES OF THE INDIVIDUAL / FOR SOCIAL LIVING",1547,2636,8013,0,"3612873aae88"],
+["chapter3",1,"CHAPTER THREE / THE RELIGIOUS RESOURCES OF THE INDIVIDUAL / FOR SOCIAL LIVING",2640,3921,9522,0,"a56297280ec8"],
+["chapter4",1,"CHAPTER FOUR / THE MORALITY OF NATIONS",3925,5118,8767,0,"7c990ff824e5"],
+["chapter5",1,"CHAPTER FIVE / THE ETHICAL ATTITUDES OF PRIVILEGED CLASSES",5122,6306,8600,0,"863b5cc2fad8"],
+["chapter6",1,"CHAPTER SIX / THE ETHICAL ATTITUDES OF THE PROLETARIAN / CLASS",6310,7354,7770,0,"9453a1aa21a1"],
+["chapter7",1,"CHAPTER SEVEN / JUSTICE THROUGH REVOLUTION",7358,8573,9013,0,"fa28251c0a6b"],
+["chapter8",1,"CHAPTER EIGHT / JUSTICE THROUGH POLITICAL FORCE",8577,9793,9033,0,"3ac5f7bfd94c"],
+["chapter9",1,"CHAPTER NINE / THE PRESERVATION OF MORAL VALUES IN / POLITICS",9797,10813,7538,0,"331027d3bf11"],
+["chapter10",1,"CHAPTER TEN / THE CONFLICT BETWEEN INDIVIDUAL AND / SOCIAL MORALITY",10817,11651,5912,0,"07f48319287c"],
+["index",1,"INDEX",11656,12269,1841,1,"ea87f4b6a4fc"]
+]}

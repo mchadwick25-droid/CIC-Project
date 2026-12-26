@@ -1,0 +1,371 @@
+{
+ "schema_version": 1,
+ "work_key": "priscillian-quae-supersunt-lat-schepss1889-csel18/priscillian-s-canons-on-the-letters-of-paul-in-peregrinus-s",
+ "file": "priscillian_quae-supersunt-lat_schepss1889-csel18.txt",
+ "title": "Priscillian's Canons on the letters of Paul, revised by Peregrinus",
+ "row_ids": [
+  "priscillian_quae-supersunt-lat_schepss1889-csel18--canones-pauli"
+ ],
+ "work_lines": [
+  7721,
+  10133
+ ],
+ "in_brief": "Ninety short Latin statements drawn from Paul's letters, with references. A preface by Bishop Peregrinus says Priscillian wrote them and that Peregrinus corrected what had been put in a wrong sense. The wording is therefore a revised one.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface of Bishop Peregrinus says the prologue and canons that follow were not made by Jerome but written by Priscillian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7780,
+     "words": "putot  ab  Hieronymo  factos,  sed  potius  a  Priscilliauo"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Peregrinus says he corrected what had been set down in a wrong sense and copied the rest, usefully arranged, as the Catholic faith required it to be understood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7783,
+     "words": "rectis  his  quae  prauo  sensu  posita  fuerant  alia"
+    },
+    {
+     "line": 7784,
+     "words": "iuxta  sensuin  fidei"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Readers have Priscillian's canons only as revised. Peregrinus's preface gives no list of his changes, so it does not show which wording is Priscillian's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7783,
+     "words": "rectis  his  quae  prauo  sensu  posita  fuerant  alia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Schepss says it is not sufficiently established who this holy bishop Peregrinus was.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2337,
+     "words": "Quis  fuerit  ille  'sanctus  Peregrinus  episcopus'"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Priscillian's prologue says his correspondent asked him for a firm defence from the divine scriptures against the deceitful arguments of heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7826,
+     "words": "Postulaueras  onim,  ut  eontra  haoreticornni  uersutani"
+    },
+    {
+     "line": 7827,
+     "words": "firmissimuni  aliquod  propiignaeulum  in  diuiuis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue is a reply to one person, addressed as \"dearest\", who had written asking for the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7825,
+     "words": "litteris  tuis  tardius  respondi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "He marked and numbered testimonies in Paul's fourteen letters, then made ninety brief canons from their words, each followed by references for finding the testimony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7869,
+     "words": "quattuordecim  epistulas  beatissimi  Pauli"
+    },
+    {
+     "line": 7882,
+     "words": "epistulas  canones  nonaginta"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The prologue repeats the correspondent's wish for a defence free of swelling oratory and slippery dialectic, resting on plain truth and scripture's authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7834,
+     "words": "lubricis  dialecticae"
+    },
+    {
+     "line": 7837,
+     "words": "constet  scripturarum  auctoritate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The canons are in Latin. Schepss observes that Peregrinus seems to have introduced readings from a Bible version differing from the one Priscillian used.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2340,
+     "words": "contemplantibus  lectiones"
+    },
+    {
+     "line": 2341,
+     "words": "uersiouis  cuiusdam  biblicae  Peregrinus  induxisse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Schepss says many manuscripts carry the canons, which were placed before Paul's letters in the Spanish family of Bibles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1736,
+     "words": "Sat  multis  codicibus  Priscilliani  in  epistulas  S.  Pauli"
+    },
+    {
+     "line": 1738,
+     "words": "familia  ante  epistulas  Pauli"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Schepss suggests Peregrinus removed the letter to the Laodiceans from the canons and so changed the count of letters from fifteen to fourteen.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2367,
+     "words": "Peregrinura  sustulisse  ex  canonibus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Schepss's 1889 edition (CSEL 18), which mainly follows manuscripts C, L, A and T. He warns that copyists often erred in the numbers attached to the canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2307,
+     "words": "praecipue  Codices  C(r)LAT  secutus"
+    },
+    {
+     "line": 2322,
+     "words": "saepe  librarii  errauerint"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is raw scan text. Canons, reference lists and critical notes run together with many letter errors, so wording and numbers need checking against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Schepss sees two main groups of manuscripts. One has more polished Latin, and he ventures that Theodulf or a contemporary made it. He thinks manuscripts C and L best keep Peregrinus's and Priscillian's words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2310,
+     "words": "maiori  elegantiae  studet  sermonis  latini"
+    },
+    {
+     "line": 2313,
+     "words": "existimans  in  codicibus  potissimum  CL"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Schepss holds that Peregrinus lived before Theodulf, on whose orders one manuscript of the canons was written and who died around 821.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16711,
+     "words": "certe  ante  Theodulfum  ui"
+    },
+    {
+     "line": 16712,
+     "words": "xisse,  cuius  iussu  canonum  codex"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for the canons or for the revision: Peregrinus's preface and Priscillian's prologue, lines 7776-7925, Schepss on the canons, lines 1736-2400, and his index entry on Peregrinus, lines 16689-16730"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the canons were written or revised: lines 7776-7925 and Schepss on the canons, lines 1736-2400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peregrinus explains his revision",
+   "ref": "Preface of Peregrinus",
+   "lines": [
+    7776,
+    7789
+   ],
+   "anchor": {
+    "line": 7783,
+    "words": "rectis  his  quae  prauo  sensu"
+   },
+   "speaker": "Bishop Peregrinus",
+   "questions": [],
+   "establishes": "Peregrinus names Priscillian as author, says he corrected wrongly slanted items, and invites readers to compare the original work with his sounder copy.",
+   "limit": "The reviser's own claim about his work; the original is not printed beside it."
+  },
+  {
+   "id": "p2",
+   "label": "Why and how the canons were made",
+   "ref": "Priscillian's prologue",
+   "lines": [
+    7822,
+    7925
+   ],
+   "anchor": {
+    "line": 7837,
+    "words": "constet  scripturarum  auctoritate"
+   },
+   "speaker": "Priscillian, replying to a correspondent (as headed and attributed)",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Asked for a defence against heretics that rests on scripture's authority and not on rhetoric, the writer numbered testimonies in Paul's letters and drew short canons from them.",
+   "limit": "It comes within a text Peregrinus revised; the scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Food, wine and voluntary poverty",
+   "ref": "Canons XXXV-XXXVII",
+   "lines": [
+    8720,
+    8775
+   ],
+   "anchor": {
+    "line": 8743,
+    "words": "per  beatam  uoluntariam  paupertatem"
+   },
+   "speaker": "The canons, summing up Paul",
+   "questions": [
+    "C12.S1",
+    "C10.S1"
+   ],
+   "establishes": "Those who abstain from meat and wine should neither judge nor be judged. Wine is to be avoided, except a little for illness. The just, voluntarily poor, reject greed, content with daily provision and clothing.",
+   "limit": "Brief summaries of Paul in a revised form, not a record of what any community practised."
+  },
+  {
+   "id": "p4",
+   "label": "The body as temple, and virgins",
+   "ref": "Canons XXXIII-XXXIV",
+   "lines": [
+    8668,
+    8697
+   ],
+   "anchor": {
+    "line": 8672,
+    "words": "uirgines  iuxta  apostoli  consilium"
+   },
+   "speaker": "The canons, summing up Paul",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The bodies of the holy are God's temple and should abstain from the works of the flesh; virgins should remain so, following the apostle's advice.",
+   "limit": "A summary of Paul, revised by Peregrinus; reference lists interrupt the lines."
+  },
+  {
+   "id": "p5",
+   "label": "Rule for households and women",
+   "ref": "Canon LVI",
+   "lines": [
+    9242,
+    9245
+   ],
+   "anchor": {
+    "line": 9244,
+    "words": "mulieres  in  ecclesia  taceant"
+   },
+   "speaker": "The canons, summing up Paul",
+   "questions": [
+    "C8.S3",
+    "C8.S2"
+   ],
+   "establishes": "Paul is summed up: be subject to authorities, work with your hands, love wives, children and slaves; slaves should love their masters; women should be silent in church and not presume to teach.",
+   "limit": "A short restatement of Paul in a revised text; it does not show practice. The scan is rough."
+  },
+  {
+   "id": "p6",
+   "label": "Keeping disputes out of public courts",
+   "ref": "Canon XLVI",
+   "lines": [
+    8984,
+    8987
+   ],
+   "anchor": {
+    "line": 8985,
+    "words": "publica  adire  iudicia  sed  tantum  ecclesiastica"
+   },
+   "speaker": "The canons, summing up Paul",
+   "questions": [],
+   "establishes": "Church people should not seek their own defence in public courts but only in church ones, judge nothing unjustly, and prove a matter by two or three witnesses.",
+   "limit": "A short rule drawn from Paul, in revised form; it shows no case decided."
+  }
+ ]
+}

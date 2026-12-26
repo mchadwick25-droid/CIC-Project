@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "russian-primary-chronicle-psrl-t1-lavrentevskaia-l/the-laurentian-chronicle-psrl-i-1926",
+ "file": "russian-primary-chronicle_psrl-t1-lavrentevskaia-letopis-orv_1926.txt",
+ "title": "The Laurentian Chronicle, in the 1926 edition (Complete Collection of Russian Chronicles, volume 1)",
+ "row_ids": [
+  "russian-primary-chronicle_psrl-t1-lavrentevskaia-letopis-orv_1926--laurentian-chronicle-psrl-1-1054-1240",
+  "russian-primary-chronicle_psrl-t1-lavrentevskaia-letopis-orv_1926--the-laurentian-chronicle-psrl-i-1926"
+ ],
+ "work_lines": [
+  41,
+  23542
+ ],
+ "in_brief": "A year-by-year chronicle of Rus in its old language. It opens with the Tale of Bygone Years, goes on with a Suzdal chronicle, and was copied by the monk Lavrentii in 1377. The printed volume adds a continuation from another manuscript to 1419.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a chronicle set out by years. It opens by asking whence the Rus land came and who first ruled in Kiev.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "Се повѣсти времАньнъР ' лѣ’^."
+    },
+    {
+     "line": 50,
+     "words": "въ киевѣ нача первѣе"
+    },
+    {
+     "line": 924,
+     "words": "Въ лѣ’^ ./8 . т о . д ~"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A closing note says the monk Lavrentii wrote out this book, called the Chronicler, for Grand Prince Dmitrii Konstantinovich, with Bishop Dionisii's blessing. He was its copyist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21082,
+     "words": "многогрѣшнъіи . рабъ Бжии Лаврентеи"
+    },
+    {
+     "line": 21084,
+     "words": "Началъ іесмъ писати книги сиіа ."
+    },
+    {
+     "line": 21086,
+     "words": "Дмитрию КостАнтиновичю ^ А по"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 4370,
+     "words": "colophon of the manuscript declares that it was copied"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Lavrentii says he began on 14 January and finished on 20 March of the year 6885, which the editors give as 1377.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21079,
+     "words": "[6885 (1377)] РадуетсА купецъ"
+    },
+    {
+     "line": 21084,
+     "words": "Началъ іесмъ писати книги сиіа ."
+    },
+    {
+     "line": 21087,
+     "words": "кончалъ іесмъ м'^ца марта ."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Lavrentii asks readers to correct, not curse, whatever he miswrote or left out, because the books he copied were old and his mind young.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21109,
+     "words": "И нынѣ г'^да ѵѵци и бра’^іа . ѵуже"
+    },
+    {
+     "line": 21110,
+     "words": "дописалъ . чтите исправливаіа Ба дѢла . а не"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "At the end of the year-entries for the early period, Sylvester, abbot of St Michael's, says he wrote this Chronicler in 6624, the editors' 1116.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12485,
+     "words": "Игуменъ Силивестръ ^ ста*^ Михаила"
+    },
+    {
+     "line": 12487,
+     "words": "мнѣ в то времА игуменАщю"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "After Sylvester's note a Suzdal chronicle follows. Where the Laurentian copy ends, the editors print a continuation from the Academic copy, which runs to 1419.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12490,
+     "words": "СУЗДАЛЬСЬСАМ ЛѢТОПИСЬ"
+    },
+    {
+     "line": 21117,
+     "words": "[КОНЕЦЪ ЛАВРЕНТЬЕВСКАГО СПИСКА]"
+    },
+    {
+     "line": 21121,
+     "words": "Продолженіе по Академическому списку"
+    },
+    {
+     "line": 23539,
+     "words": "[6927 (1419)] ПрестависА кнагини НастасъА"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is in the old written Slavic of Rus, printed in Cyrillic.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "Се повѣсти времАньнъР ' лѣ’^."
+    },
+    {
+     "line": 21109,
+     "words": "И нынѣ г'^да ѵѵци и бра’^іа . ѵуже"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the second edition of volume 1, issued at Leningrad in 1926-1928 by the Academy of Sciences, with other manuscripts' readings given as variants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "Издание второе"
+    },
+    {
+     "line": 36,
+     "words": "Издательство Академии Наук СССР"
+    },
+    {
+     "line": 52,
+     "words": "Варіанты. ' Т временьныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held file is a text extraction in which page heads, variant lists and notes break into the chronicle, and the Greek in notes is garbled.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "(рёхрі Кирт]ѵг]<;) А марміа"
+    },
+    {
+     "line": 21103,
+     "words": "ѵ^ехогтись Русская по ѵ^авренхьевскому"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Vladimir Monomakh's Instruction, set into the chronicle, is incomplete here: the editors note that its beginning is missing. They also note that two of the compared copies lack it altogether.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10555,
+     "words": "Этого Поученія нѣтъ въ РА."
+    },
+    {
+     "line": 10556,
+     "words": "пробѣлъ въ 4 11 12 строки; начала поученія"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The writers are Christians who read disaster as God's punishment: in telling the Tatar sack of Vladimir they say \"we have sinned and are punished\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20027,
+     "words": "бѣда оупространисА . согрѣшихо\""
+    },
+    {
+     "line": 20028,
+     "words": "казними есмъі . сако* нъі"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Lavrentii addresses those who will read his copy as \"lords, fathers and brothers\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21109,
+     "words": "И нынѣ г'^да ѵѵци и бра’^іа . ѵуже"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Cross's 1930 English translation of the Tale of Bygone Years is made from this 1926 edition, prepared by E. F. Karski.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 4467,
+     "words": "edited by Professor E. F. Karski"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 4468,
+     "words": "it is upon this edition that the present"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The Tale's first compiler is disputed. Some copies' heading credits a monk of Theodosius's Crypt Monastery. Cross in 1930 rejects Sylvester as original compiler, and calls the compiler an otherwise unknown inmate of that monastery.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "черноризца феодосьева монастыря печерьскаго"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5405,
+     "words": "to reproduce the compilation of an otherwise unknown inmate of the"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5410,
+     "words": "clear. It is manifestly impossible, however, to identify him with the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Cross thought Monomakh's Instruction a late insertion, placed here by Lavrentii or an earlier copyist. He reports that Shakhmatov dated its insertion to the 1110s.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5705,
+     "words": "While Shakhmatov supposed that the Testament was"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5753,
+     "words": "where it was found by the scribe Lawrence or one of his"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The account of the Tatars taking Suzdal and Vladimir shares wording with an earlier entry: the editors twice point readers to the taking of Kiev under 6711 (1203).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19883,
+     "words": "ср. выше подъ 6711 годомъ"
+    },
+    {
+     "line": 19976,
+     "words": "годомъ, описаніе взятія Кіева"
+    },
+    {
+     "line": 18012,
+     "words": "[6711 (1203)]"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Sylvester's note, lines 12485-12488, and Lavrentii's closing note, lines 21079-21115"
+  },
+  {
+   "field": "place",
+   "looked_in": "Lavrentii's closing note, lines 21079-21115"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The idols thrown down and Kiev baptized",
+   "ref": "Years 6496 (988) and following in the same entry",
+   "lines": [
+    5145,
+    5282
+   ],
+   "anchor": {
+    "line": 5204,
+    "words": "по всему граду гла ."
+   },
+   "speaker": "The chronicler, with a command given to Vladimir and words given to the people",
+   "questions": [
+    "C6.S9",
+    "C7.S1",
+    "C9.S5"
+   ],
+   "establishes": "Vladimir has Perun dragged to the river, orders everyone to come for baptism on pain of being his enemy, builds churches, and takes leading families' children for book learning.",
+   "limit": "A celebratory account written long after. It says the people went gladly, but also that some wept for Perun and mothers wept over the schoolchildren."
+  },
+  {
+   "id": "p2",
+   "label": "Theodosius teaches how to keep Lent",
+   "ref": "Year 6582 (1074)",
+   "lines": [
+    8127,
+    8212
+   ],
+   "anchor": {
+    "line": 8129,
+    "words": "приходАще постному времени в не^лю Масленую вечеръ"
+   },
+   "speaker": "The chronicler, reporting Theodosius's teaching",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C13.S1"
+   ],
+   "establishes": "Theodosius urges night and day prayer, restraint in food and drink, the psalter, and love among monks, calls the forty days a tithe of the year, and then withdraws to a cave.",
+   "limit": "Counsel given to the monks of the Crypt Monastery, remembered by an admiring writer."
+  },
+  {
+   "id": "p3",
+   "label": "Monomakh to his children: sin, alms and daily duties",
+   "ref": "Instruction of Vladimir Monomakh, in the entry after year 6604 (1096)",
+   "lines": [
+    10685,
+    10844
+   ],
+   "anchor": {
+    "line": 10695,
+    "words": "И побѣдили юго . покаіанъемъ"
+   },
+   "speaker": "Vladimir Monomakh, addressing his children",
+   "questions": [
+    "C4.S1",
+    "C7.S3",
+    "C10.S4",
+    "C9.S4",
+    "C8.S2"
+   ],
+   "establishes": "Repentance, tears and alms overcome sin, without a hermit's or monk's life. Pray nightly, feed the poor, kill neither innocent nor guilty, honour clergy and guests, love your wife but give her no power.",
+   "limit": "One prince's counsel to his heirs. It shows the ideal he set out, not how he or other princes behaved.",
+   "read_with": "Lines 10546-10685 for how the Instruction opens."
+  },
+  {
+   "id": "p4",
+   "label": "The Tatars take Vladimir",
+   "ref": "Year 6745 (1237), entry running into February",
+   "lines": [
+    19915,
+    20035
+   ],
+   "anchor": {
+    "line": 19987,
+    "words": "городъ . а еп‘’пъ Митрофанъ ."
+   },
+   "speaker": "The chronicler, with a prayer given to Bishop Mitrofan",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The bishop, the princely women and many people are burned in the church; clergy, monks and townspeople are killed or led away. The writer reads it as punishment for sin.",
+   "limit": "A lament in biblical language by a Christian of Rus. Part of its wording matches the entry for 6711 (1203), so do not take its details as eyewitness record."
+  },
+  {
+   "id": "p5",
+   "label": "The copyist's closing note",
+   "ref": "Year 6885 (1377), Lavrentii's note",
+   "lines": [
+    21079,
+    21117
+   ],
+   "anchor": {
+    "line": 21109,
+    "words": "И нынѣ г'^да ѵѵци и бра’^іа . ѵуже"
+   },
+   "speaker": "Lavrentii the monk",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Who copied the book, for whom, when, and his plea to readers to correct his mistakes because the source books were old.",
+   "limit": "It concerns the making of this copy in 1377, not the first writing of the earlier entries."
+  }
+ ]
+}

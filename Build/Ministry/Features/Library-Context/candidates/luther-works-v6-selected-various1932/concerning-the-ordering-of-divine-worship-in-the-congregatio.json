@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/concerning-the-ordering-of-divine-worship-in-the-congregatio",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "On the ordering of worship in the congregation (1523)",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--ordering-of-divine-worship"
+ ],
+ "work_lines": [
+  2121,
+  2785
+ ],
+ "in_brief": "Luther says preaching has been silenced and worship corrupted, and proposes restoring it. Word and prayer come first: daily morning and evening readings with exposition, Sunday Mass and Vespers with preaching, no daily masses, and fewer saints' festivals. An editor in the same volume calls it his first general writing on the subject.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The original title page names Doctor Martin Luther and Wittenberg, 1523.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2561,
+     "words": "Doctor Marlin’ Lutther"
+    },
+    {
+     "line": 2562,
+     "words": "Wittemberg M.D. XXiii"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's editor says it was written and issued between January 29 and Pentecost (May 19) 1523, the exact date being uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2363,
+     "words": "Just when or how soon after the date"
+    },
+    {
+     "line": 2365,
+     "words": "It was between the date of"
+    },
+    {
+     "line": 2369,
+     "words": "of Pentecost” — May 19."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The editor says the congregation at Leisnig asked Luther for an order by which they might sing and pray, and that this pamphlet fulfils his promise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2346,
+     "words": "of a direct request for advice from the Congregation"
+    },
+    {
+     "line": 2357,
+     "words": "requested him “to appoint an Order for"
+    },
+    {
+     "line": 2360,
+     "words": "ordenung gottis diensts ynn der gemeyne is the fulfillment"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor also sets it against Carlstadt's radical changes to worship at Wittenberg, which he counts among the situations that forced Luther to take the lead in reforming worship.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2372,
+     "words": "Luther grasped this opportunity to meet the issue forced by"
+    },
+    {
+     "line": 2397,
+     "words": "The situation at Wittenberg is revealed"
+    },
+    {
+     "line": 2219,
+     "words": "eventuated in being one of the situations"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short pamphlet of practical instruction on how public worship should be arranged; the editor says it ran to four quarto pages in the original print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2364,
+     "words": "of four quarto pages in the original print"
+    },
+    {
+     "line": 2592,
+     "words": "Now in order to do away with these misuses"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Luther speaks as a reformer who wants the liturgy restored, not discontinued, and names three misuses: God's Word silenced, fables brought in, and worship treated as earning salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2576,
+     "words": "it is not our intention to discontinue the"
+    },
+    {
+     "line": 2579,
+     "words": "Three great and .serious misuses"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work was German, titled \"Von ordenung gottis diensts ynn der gemeyne\"; the translation was made from the Weimar text and compared with an original print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2125,
+     "words": "VON ORDENUNG GOTTIS DIENSTS YNN"
+    },
+    {
+     "line": 2552,
+     "words": "The translation has been made from the Weimar text"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English is in Volume VI of the Philadelphia Edition (1932), with introduction and notes by Paul Zeller Strodach.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Philadelphia: A. J. Holman Company"
+    },
+    {
+     "line": 2510,
+     "words": "PAUL ZELLER STRODACH"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor of the Formula of Mass calls this Luther's first general writing on the subject, a very cautious position that did not give the detailed answer later demanded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2880,
+     "words": "This forced Luther to enter this field"
+    },
+    {
+     "line": 2885,
+     "words": "sufficient for the moment"
+    },
+    {
+     "line": 2895,
+     "words": "did not give and never was expected to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Luther supports his order from Scripture, citing Psalm 101, 1 Corinthians 14 and, at the close, Mary and Martha in Luke 10.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2606,
+     "words": "See Psalm 101"
+    },
+    {
+     "line": 2608,
+     "words": "And Paul in I Corintliians 14 says"
+    },
+    {
+     "line": 2778,
+     "words": "Christ Himself, also, says, Luke 10"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor's summary puts New Testament readings in the morning and Old in the afternoon. The text takes the morning lesson from the Old Testament, then allows the reverse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2449,
+     "words": "For the morning devotion"
+    },
+    {
+     "line": 2633,
+     "words": "Lesson should be taken from the Old Testament"
+    },
+    {
+     "line": 2682,
+     "words": "use the Old Testament in the morning"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor warns against reading this as a final pronouncement: it was a first attempt, given in a time of transition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2502,
+     "words": "cathedra statement, his position"
+    },
+    {
+     "line": 2505,
+     "words": "This is his first"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He puts Word and prayer first: daily morning and evening readings with exposition, Sunday Mass and Vespers with preaching, an end to daily masses, and saints' festivals largely dropped.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2594,
+     "words": "never should assemble unless God's Word is pnached"
+    },
+    {
+     "line": 2615,
+     "words": "assemble daily in the early morning"
+    },
+    {
+     "line": 2725,
+     "words": "The daily masses are certainly to be abolished"
+    },
+    {
+     "line": 2744,
+     "words": "All saints’ festivals are to be dropped"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor reports that a simple morning devotion, modelled entirely on this pamphlet's suggestion, was begun in the town church on Monday, March 23.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2376,
+     "words": "date is the fact that on Monday after Judica, March 23"
+    },
+    {
+     "line": 2378,
+     "words": "was instituted in the Stadtpfarrkirche"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Three misuses, and restoring rather than abolishing the liturgy",
+   "ref": "Opening",
+   "lines": [
+    2565,
+    2611
+   ],
+   "anchor": {
+    "line": 2579,
+    "words": "Three great and .serious misuses"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Luther will restore the liturgy rather than discontinue it, names three misuses, and says the congregation should never assemble without preaching and prayer.",
+   "limit": "A reformer's judgment of the worship he opposed, written in 1523; not a neutral description of it."
+  },
+  {
+   "id": "p2",
+   "label": "Daily morning and evening reading with exposition",
+   "ref": "Daily services",
+   "lines": [
+    2613,
+    2700
+   ],
+   "anchor": {
+    "line": 2613,
+    "words": "time of the Apostles, and should also"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He proposes early morning and evening gatherings with continuous Bible reading, exposition, psalms and prayer, about an hour, which at least priests and scholars should attend.",
+   "limit": "A proposed programme. The appeal to apostolic custom is Luther's own claim. These lines are not a report of practice; the editor says a morning devotion on this model was begun that March."
+  },
+  {
+   "id": "p3",
+   "label": "Sunday Mass and Vespers; daily masses abolished",
+   "ref": "Sunday services and the Sacrament",
+   "lines": [
+    2702,
+    2729
+   ],
+   "anchor": {
+    "line": 2725,
+    "words": "The daily masses are certainly to be abolished"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "On Sundays the whole congregation keeps Mass and Vespers with preaching; daily masses end, but the Sacrament is still given on other days to those who want it.",
+   "limit": "Luther's proposal of 1523, not a report of practice; he says no law or limit can be laid down about communion on other days."
+  },
+  {
+   "id": "p4",
+   "label": "Saints' festivals and doubtful material in the services",
+   "ref": "Singing and festivals",
+   "lines": [
+    2731,
+    2754
+   ],
+   "anchor": {
+    "line": 2744,
+    "words": "All saints’ festivals are to be dropped"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Sunday singing may stay; antiphons, responsories, collects and legends rest until purified; saints' festivals are dropped, with some Marian and John the Baptist days kept or tolerated and apostles' days movable to Sunday.",
+   "limit": "Provisional choices of 1523 by one reformer; he calls two Marian festivals something to allow for a while."
+  },
+  {
+   "id": "p5",
+   "label": "The Word must prevail",
+   "ref": "Closing",
+   "lines": [
+    2756,
+    2785
+   ],
+   "anchor": {
+    "line": 2758,
+    "words": "everything be done so tlrat the Word prevails"
+   },
+   "speaker": "Martin Luther",
+   "questions": [],
+   "establishes": "Further matters can be settled as needed; what counts is that the Word prevails and worship is not rattled off mechanically, with Mary sitting at Christ's feet as the pattern.",
+   "limit": "A closing statement of principle, not a detailed rule.",
+   "read_with": "p1"
+  }
+ ]
+}

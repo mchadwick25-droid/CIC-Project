@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "john-nikiu-chronicle-charles1916/the-chronicle-of-john-bishop-of-nikiu",
+ "file": "john-nikiu_chronicle_charles1916.txt",
+ "title": "The Chronicle of John, Bishop of Nikiu",
+ "row_ids": [
+  "john-nikiu_chronicle_charles1916--the-chronicle-of-john-bishop-of-nikiu"
+ ],
+ "work_lines": [
+  658,
+  12163
+ ],
+ "in_brief": "A chronicle from Adam to the Arab conquest of Egypt, by a Coptic bishop, strongly opposed to the Council of Chalcedon. It survives in late Ethiopic by way of Arabic, with large losses and many corrupt passages. Read it as partisan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Charles, the 1916 translator, says John, Coptic bishop of Nikiu, was probably born around the Muslim invasion, became administrator of monasteries in 696, and was later deposed for abusing his powers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "John of Nikiu 1 was probably born about the time of the"
+    },
+    {
+     "line": 183,
+     "words": "in 690 A. d. In 696 he was appointed administrator general"
+    },
+    {
+     "line": 185,
+     "words": "the ground that he had abused his powers."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a chronicle from Adam through Roman emperors to the Arab conquest of Egypt, which its author says he composed from many ancient books and from events witnessed in his own times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 673,
+     "words": "tions : i.e. (the events) from Adam to Tiw"
+    },
+    {
+     "line": 1489,
+     "words": "We will begin to compose this work from many ancient books"
+    },
+    {
+     "line": 11244,
+     "words": "conquered all the land of Egypt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The opening says the author aims to leave a memorial to lovers of virtue. The closing note, which speaks of John in the third person, says he composed it for the soul's profit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1493,
+     "words": "leave a noble memorial to the lovers of virtue in this present life."
+    },
+    {
+     "line": 12091,
+     "words": "John the rector bishop of Nikius composed for the profit of the soul."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The work firmly opposes Chalcedon's two natures. It says the Romans lost the throne for rejecting the orthodox faith; the closing note blames disasters on dividing Christ or making him created.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11918,
+     "words": "When they rejected the orthodox faith,"
+    },
+    {
+     "line": 12113,
+     "words": "because they divided Christ into two natures, whilst some of them"
+    },
+    {
+     "line": 12117,
+     "words": "of our Lord Jesus Christ, but divided the indivisible."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Charles says the chronicle was first written in Greek, though, following its French editor Zotenberg, some chapters on Egyptian matters may have been written in Coptic.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "John of Nikiu was written originally in Greek, but it is not"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Charles says the Greek was put into Arabic and then, in 1602, into Ethiopic. Only two Ethiopic manuscripts were known, both derived, not distantly, from one exemplar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 280,
+     "words": "From Greek the Chronicle was translated into Arabic, and"
+    },
+    {
+     "line": 305,
+     "words": "There are only two manuscripts at present known of this"
+    },
+    {
+     "line": 12139,
+     "words": "9. We have translated this book with great care from Arabic"
+    },
+    {
+     "line": 340,
+     "words": "but are derived, and not distantly, from one and the same"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Charles reports large losses, including a gap from 610 to 640 covering the Persian occupation, the patriarch Cyrus's ten-year persecution of the Copts and the opening of the Arab invasion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "Large portions of it have been lost."
+    },
+    {
+     "line": 202,
+     "words": "gap of thirty years, from 610 to 640, from the accession of"
+    },
+    {
+     "line": 227,
+     "words": "of the ten years' persecution of the Copts by Cyrus, patriarch"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The chapter headings at the front, which Charles ascribes to the Arabic translator, do not always match the chapters they summarise. Check the chapter itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "shown by the fact that the rubrics"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is R. H. Charles's 1916 English translation from Zotenberg's Ethiopic text, kept deliberately literal and rough. It marks supplied, restored, corrupt and interpolated words with different brackets and signs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "as literally as possible. In this respect his translation differs"
+    },
+    {
+     "line": 628,
+     "words": "In the translation words enclosed thus ( ) are supplied by"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The held file is raw scan text with possible misreadings, so bracket marks, names and figures need care. Charles also says the Ethiopic text is often corrupt and disguises many proper names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "NOTE ON THIS TRANSCRIPTION: the source is a raw OCR"
+    },
+    {
+     "line": 352,
+     "words": "rupt forms under which a considerable number of the"
+    },
+    {
+     "line": 622,
+     "words": "owing to the corruptness of the text this has not been"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Charles says the Greek chroniclers John Malalas, John of Antioch and the Chronicon Paschale were undoubtedly at the author's disposal.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 637,
+     "words": "Ducange). These were undoubtedly at our author's disposal."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The chronicle cites letters of Severus of Antioch, which it says foretold that no son would sit on his father's throne while the creed of the Chalcedonians prevailed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11895,
+     "words": "(fell out) as they are recorded in the letters of the great Severus"
+    },
+    {
+     "line": 11899,
+     "words": "throne so long as the creed of the Chalcedonians prevails, who say"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The narrative reaches the patriarch Benjamin's return to Alexandria after Amr entered the city, so the finished account cannot be earlier than that return.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12005,
+     "words": "Chapter CXXI. 1. And Abba Benjamin, the patriarch of the"
+    },
+    {
+     "line": 12006,
+     "words": "Egyptians, returned to the city of Alexandria in the thirteenth"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The introduction before the list of chapters and the author's preface both name the author as John, bishop of Nikiu; the introduction also calls him an ascetic and administrator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 688,
+     "words": "together in (their) completeness by John the ascetic and Maddabbar"
+    },
+    {
+     "line": 1479,
+     "words": "John bishop of Nikiu"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Charles calls the Arabic version wholly lost, but reports that Amélineau claimed to know of an Arabic manuscript. Asked by Butler for more information, Amélineau gave none.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "version is wholly lost"
+    },
+    {
+     "line": 283,
+     "words": "triarche Copte Isaac, p. xxiv, n., states that he knows of an"
+    },
+    {
+     "line": 285,
+     "words": "further information by Dr. Butler, none was forthcoming"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Charles rates the chronicle of immense value for Egypt's history, pointing to its light on the revolt against the emperor Phocas and on the Arab conquest.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "His Chronicle, though even imperfectly preserved, is of"
+    },
+    {
+     "line": 190,
+     "words": "Abyssinian expedition which has made it possible"
+    },
+    {
+     "line": 241,
+     "words": "that Egypt took a prominent part in the revolution against"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Charles's introduction, lines 170-650, the author's preface, lines 1478-1497, and the closing chapters, lines 12005-12164"
+  },
+  {
+   "field": "place",
+   "looked_in": "Charles's introduction, lines 170-650, the preface, lines 1478-1497, and the closing note, lines 12090-12164"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year of composition: Charles's introduction, lines 170-650, and the closing chapters and note, lines 12005-12164"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Diocletian's persecution in Egypt",
+   "ref": "Chapter LXXVII.1-17",
+   "lines": [
+    4039,
+    4109
+   ],
+   "anchor": {
+    "line": 4068,
+    "words": "a persecution of all the Christians extending over nineteen years,"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Tells of clergy, monks, men, women and children killed, churches destroyed and scriptures burned, an order to behead the patriarch Peter, and Constantius forbidding harm to Christians under his rule.",
+   "limit": "Written centuries after the events, in sweeping terms; its figures and claims such as the death of every orthodox bishop he found need other evidence."
+  },
+  {
+   "id": "p2",
+   "label": "Alexandria: violence with the Jews and the killing of Hypatia",
+   "ref": "Chapter LXXXIV.87-103",
+   "lines": [
+    6381,
+    6492
+   ],
+   "anchor": {
+    "line": 6381,
+    "words": "87. And in those days there appeared in Alexandria a female"
+   },
+   "speaker": "The chronicler, praising Cyril's side",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "Presents Hypatia as a pagan sorceress, tells of a Jewish night attack, the seizure of synagogues and expulsion of Jews, and Hypatia's killing by a crowd, after which Cyril was acclaimed.",
+   "limit": "A much later, openly partisan account. Its charges against Hypatia and the Jews are the chronicler's, not established fact."
+  },
+  {
+   "id": "p3",
+   "label": "The Council of Chalcedon and its aftermath",
+   "ref": "Chapters LXXXVII.42 to LXXXVIII.21",
+   "lines": [
+    6813,
+    6984
+   ],
+   "anchor": {
+    "line": 6813,
+    "words": "42. And the emperor Marcian convoked a council of bishops in"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Says Marcian's council deposed Dioscorus and Alexandrians killed the Chalcedonian bishop Proterius. Most bishops hid from the emperor Leo what happened; two told him, one saying fear had made them alter the faith.",
+   "limit": "The anti-Chalcedonian memory of the council. It shows how one side told it, not what the council's supporters held."
+  },
+  {
+   "id": "p4",
+   "label": "Two Egyptian factions, imperial patriarchs and Justinian",
+   "ref": "Chapter XCII.1-18",
+   "lines": [
+    8851,
+    8942
+   ],
+   "anchor": {
+    "line": 8851,
+    "words": "Chapter XCII. 1. And after the death of the venerable father"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Tells of rival patriarchs Theodosius and Gainas and Justinian restoring Theodosius. After a gap in the text, Paul, Zoilus and Apollinaris follow in turn; Alexandrians reject the first two.",
+   "limit": "Partisan against Chalcedon, and Charles's note says Zotenberg found verses 12-17 too corrupt to translate. The charge against the patriarch Paul is the chronicler's report, not a tested finding."
+  },
+  {
+   "id": "p5",
+   "label": "The Arabs take Nikiu",
+   "ref": "Chapter CXVIII.1-10",
+   "lines": [
+    11304,
+    11362
+   ],
+   "anchor": {
+    "line": 11304,
+    "words": "Chapter CXVIII. 1. Now the capture of the citadel of Babylon"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "After the Roman commander fled, the Muslim army entered Nikiu and killed those found in streets and churches, including women and infants, then sacked other places.",
+   "limit": "The account of the chronicler's own see, written by a Christian of the conquered people. Some place names are corrupt or disputed in the notes."
+  },
+  {
+   "id": "p6",
+   "label": "Cyrus agrees terms with Amr, and the burdens that followed",
+   "ref": "Chapter CXX.17-33",
+   "lines": [
+    11637,
+    11747
+   ],
+   "anchor": {
+    "line": 11637,
+    "words": "17. And subsequently the patriarch Cyrus set out and went"
+   },
+   "speaker": "The chronicler, reporting speeches of Cyrus and Amr",
+   "questions": [
+    "C11.S4",
+    "C14.S1"
+   ],
+   "establishes": "Gives treaty terms: tribute, Roman troops to leave, Muslims not to seize churches, Jews allowed to stay; then trebled taxes and forced labour, which the chronicler says God allowed because of \"our sins\".",
+   "limit": "Cyrus is the chronicler's opponent, and he reports the speeches and terms; the explanation through sin is his own judgement. The scan is damaged around verses 17-19."
+  },
+  {
+   "id": "p7",
+   "label": "Benjamin returns; taxes, conversions and the closing prayer",
+   "ref": "Chapters CXXI-CXXII",
+   "lines": [
+    12005,
+    12089
+   ],
+   "anchor": {
+    "line": 12008,
+    "words": "2. And every one said"
+   },
+   "speaker": "The chronicler, reporting what people said",
+   "questions": [
+    "C11.S4",
+    "C14.S7"
+   ],
+   "establishes": "Says people blamed the conquest on Heraclius's persecution; Amr spared church property but raised taxes harshly; many Egyptians, whom he calls false Christians, embraced Islam and fought against Christians.",
+   "limit": "A hostile account of converts, using harsh language for Muhammad and his followers. It does not give the converts' own reasons."
+  },
+  {
+   "id": "p8",
+   "label": "Orthodox prisoners maimed, and a call to endure",
+   "ref": "Chapters CXVI.10 to CXVII.8",
+   "lines": [
+    11226,
+    11302
+   ],
+   "anchor": {
+    "line": 11228,
+    "words": "S. Peter. Now Cyrus the patriarch had robbed the church of"
+   },
+   "speaker": "The chronicler; CXVII.6-8 is a passage he quotes from an unnamed writing",
+   "questions": [
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "Accuses Cyrus of robbing a church and persecuting; tells of orthodox prisoners at Babylon scourged and their hands cut off before release; reads defeat as God's punishment. The quoted writing urges patient endurance.",
+   "limit": "Christians accusing fellow Christians across the Chalcedonian divide. The call to endure belongs to the quoted writing, which the chronicler applies here. Charles reports the earlier account of Cyrus's persecution lost."
+  }
+ ]
+}

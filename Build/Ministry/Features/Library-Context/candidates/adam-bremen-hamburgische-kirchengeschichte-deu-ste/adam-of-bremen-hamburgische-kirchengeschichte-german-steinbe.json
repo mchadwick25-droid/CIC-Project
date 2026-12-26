@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "adam-bremen-hamburgische-kirchengeschichte-deu-ste/adam-of-bremen-hamburgische-kirchengeschichte-german-steinbe",
+ "file": "adam-bremen_hamburgische-kirchengeschichte-deu_steinberg1926.txt",
+ "title": "Adam of Bremen, History of the Hamburg Church (German translation)",
+ "row_ids": [
+  "adam-bremen_hamburgische-kirchengeschichte-deu_steinberg1926--adam-of-bremen-hamburgische-kirchengeschichte-german-steinberg-1"
+ ],
+ "work_lines": [
+  2115,
+  16545
+ ],
+ "in_brief": "A German translation of Adam of Bremen's Latin history of the Hamburg-Bremen archbishops and the northern mission, dedicated to Archbishop Liemar. It is partisan for that church. Steinberg calls it fairly reliable on the whole, but he warns of weak chronology and Schmeidler of forged material.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer signs the dedication only as A., least canon of the holy church of Bremen. The volume names him as Adam of Bremen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "widmet A., der geringfte Ka-' noniker der heiligen Bremer Kirche"
+    },
+    {
+     "line": 496,
+     "words": "der Samburgifhen Kirchengefhichte Meifter Adams"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schmeidler argues in this volume that Adam came from southern Germany, most likely the Bamberg area, and reached Bremen under Archbishop Adalbert in 1066 or early 1067.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 612,
+     "words": "weil der zeitgenöſſiſche Verfaſſer des Scholion 151"
+    },
+    {
+     "line": 579,
+     "words": "zwifchen Anfang Mai 1066 und Ende April 10607"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A history of the Hamburg-Bremen archbishops and of the spread of Christianity among the northern peoples, from Willehad to the accession of Archbishop Liemar, with a fourth book describing the north.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2244,
+     "words": "Ich beginne alfo mit dem Auftreten des heiligen Wil-"
+    },
+    {
+     "line": 2171,
+     "words": "die Taten der hochheiligen Väter"
+    },
+    {
+     "line": 1742,
+     "words": "geographifch-ethnographifchen Inhalt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The work is dedicated to Archbishop Liemar of Hamburg, whom Adam asks to be its judge and defender.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "Hamburger Erzbiſchof Liemar widmet A."
+    },
+    {
+     "line": 2182,
+     "words": "ih zum Richter zugleih und Sachwalter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Adam says he saw his church's old honour badly diminished and in need of many hands, and asked what monument of his work could help it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2131,
+     "words": "eurer Kirche das Vorrecht alter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Steinberg dates the books from internal signs between 1072 and about 1075, and thinks Liemar probably received the work in 1076. In the same volume Schmeidler puts the presentation in 1075.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1238,
+     "words": "Als frühefte Grenze ift der im März 1072"
+    },
+    {
+     "line": 1329,
+     "words": "dürfte die Ueberreihung de3 Werkes an Liemar im Jahre 1076"
+    },
+    {
+     "line": 588,
+     "words": "Alter kann er 1075, bei der Ueberreihung an"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Adam says he drew on scattered notes, histories, documents of emperors and popes, and above all the spoken account of older, well-informed people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2227,
+     "words": "habe ich einiges ‚aus zerffreuten Zetteln gefammelt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Steinberg names the Danish king Svein as Adam's chief oral witness, and the Lives of Anskar and Rimbert as leading written sources for the early bishops.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1810,
+     "words": "aus an erfter Stelle der Dänenkönig Spein"
+    },
+    {
+     "line": 1597,
+     "words": "Adam am ausgiebigften"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Steinberg says Adam's partisanship for his own church led him into factual errors: he read its power and rank into his sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1701,
+     "words": "daraus erklären, daß Adam in blinder Befangenheit für"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Steinberg says Adam handles dates very badly, almost never bringing order into them, and not seldom contradicts his own statements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1726,
+     "words": "chronologifhen Kenntniffen und der"
+    },
+    {
+     "line": 1732,
+     "words": "bringen. Nicht felten widerfpriht er"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Schmeidler argues that a Bremen forger, whom he connects with Adam, slipped a forged charter into the work and supplied distorted material that Adam took in good faith.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1042,
+     "words": "Weiter hat dann der Fälſcher nicht gerade einwandfrei"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Steinberg says Adam kept his own copy and added to it until about 1080/81; many notes (scholia) are his, but about 45 certainly by other writers.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1406,
+     "words": "Vach der Ueberreichung des Witd mungseremplars an"
+    },
+    {
+     "line": 1429,
+     "words": "141 von Adam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Sigfrid Steinberg's German translation of 1926, third edition, based on Schmeidler's Latin school edition. Square brackets mark additions from two manuscript classes, some by Adam, some by later revisers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 495,
+     "words": "Die vorliegende dritte Auflage"
+    },
+    {
+     "line": 525,
+     "words": "Eckige Klammern deuten"
+    },
+    {
+     "line": 528,
+     "words": "zum Zeil von Adam felbft, zum Teil von"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work here is a German translation of a Latin original; the Latin text is the authority for exact wording.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 495,
+     "words": "Die vorliegende dritte Auflage der dentfchen"
+    },
+    {
+     "line": 2,
+     "words": "Creator: Adam of Bremen; German translation by Sigfrid Steinberg"
+    },
+    {
+     "line": 585,
+     "words": "fheiden als von einem jugendlihen Wagnis (iuvenilibus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text, with footnotes, marginal notes and page heads running into the chapters; check names and numbers against the page or the Latin edition.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair: long-s and ch noise"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Steinberg judges the work on the whole well balanced and fairly reliable. He says Adam almost always names his informants and weighs differing reports, but accepted forged charters in good faith.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1870,
+     "words": "ein im Ganzen wohl"
+    },
+    {
+     "line": 1844,
+     "words": "iedene Berichte in"
+    },
+    {
+     "line": 1843,
+     "words": "menen Urkundenf"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement of where Adam wrote: preface, lines 2115-2440, and Steinberg's introduction on the work's origin, lines 1213-1350"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Adam's preface: purpose and sources",
+   "ref": "Preface to Liemar",
+   "lines": [
+    2115,
+    2277
+   ],
+   "anchor": {
+    "line": 2230,
+    "words": "bei weitem das meiffe jedoch"
+   },
+   "speaker": "Adam, addressing Archbishop Liemar",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He says why he writes, names his kinds of sources, says he asserts nothing rashly and will support what he says with sure witnesses.",
+   "limit": "An author's own claim of care in a dedication to his superior. It does not prove that each statement holds."
+  },
+  {
+   "id": "p2",
+   "label": "Archbishop Unni goes to Sweden and dies there",
+   "ref": "Book I, ch. 60-62 (62-64)",
+   "lines": [
+    5303,
+    5452
+   ],
+   "anchor": {
+    "line": 5306,
+    "words": "digers Anskar, durchſchifffte das Baltiſche Meer"
+   },
+   "speaker": "Adam, with King Svein's information",
+   "questions": [],
+   "establishes": "Adam tells how Unni crossed the Baltic to Björkö, recalled Swedes and Goths who had fallen back into paganism, died there, and had his head brought to Bremen.",
+   "limit": "Written more than a century later; Adam offers parts as his own judgement of what is credible."
+  },
+  {
+   "id": "p3",
+   "label": "King Harold of Denmark favours Christianity",
+   "ref": "Book II, ch. 25 (22)",
+   "lines": [
+    6508,
+    6577
+   ],
+   "anchor": {
+    "line": 6509,
+    "words": "Der Dänenkönig Harold, durch Frömmigkeit"
+   },
+   "speaker": "Adam; an inserted note tells of Poppo's iron ordeal",
+   "questions": [],
+   "establishes": "Adam praises Harold for long accepting Christianity and holding to it, and says his influence helped Christians in Sweden and Norway.",
+   "limit": "Church praise of a ruler. The Poppo ordeal note is a scholion; a damaged footnote appears to mark it as not by Adam."
+  },
+  {
+   "id": "p4",
+   "label": "Saxon greed blamed for the Slavs' staying unconverted",
+   "ref": "Book III, ch. 22-23 (21-22)",
+   "lines": [
+    10781,
+    10845
+   ],
+   "anchor": {
+    "line": 10823,
+    "words": "Auch habe ich gehört, als der durchaus"
+   },
+   "speaker": "Adam, reporting the Danish king",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "After a Slav war ends in tribute with no word of Christianity, Adam reports the Danish king's view that Saxon greed for tribute hindered the Slavs' conversion.",
+   "limit": "One king's opinion as Adam reports and endorses it, within a church writer's quarrel with Saxon princes."
+  },
+  {
+   "id": "p5",
+   "label": "The temple at Uppsala and its sacrifices",
+   "ref": "Book IV, ch. 26-27",
+   "lines": [
+    15336,
+    15430
+   ],
+   "anchor": {
+    "line": 15339,
+    "words": "Dieſes Volk hat einen hochberühmten Tempel"
+   },
+   "speaker": "Adam, partly citing a Christian informant; scholia interleaved",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Adam describes images of Thor, Wodan and Fricco, a nine-yearly festival no one may avoid, Christians paying to be excused, and human and animal sacrifice.",
+   "limit": "An outsider Christian's report, partly second-hand, of a rite he condemns. The scholia are notes set beside the main text. The translator calls the all-gold temple Adam's exaggeration."
+  },
+  {
+   "id": "p6",
+   "label": "Bishops held back from destroying Uppsala temple",
+   "ref": "Book IV, ch. 29-30 (28-29)",
+   "lines": [
+    15478,
+    15563
+   ],
+   "anchor": {
+    "line": 15527,
+    "words": "brachte er fie Kklüglih von folhem"
+   },
+   "speaker": "Adam",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Bishops Adalward and Egino planned to destroy the temple; King Steinkel dissuaded them, fearing their death, his expulsion and relapse. They broke idols among the Goths instead.",
+   "limit": "Told from the missionaries' side; it shows one intention and one royal restraint."
+  },
+  {
+   "id": "p7",
+   "label": "Norway's Christians and priests who charge fees",
+   "ref": "Book IV, ch. 31 (30)",
+   "lines": [
+    15564,
+    15660
+   ],
+   "anchor": {
+    "line": 15626,
+    "words": "Weihen der Altäre und Einweihung zu"
+   },
+   "speaker": "Adam",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Adam praises the Norwegians' Christian frugality and reverence, but says baptism, confirmation, ordination and burial are sold dearly, and blames the priests' greed.",
+   "limit": "Adam's judgement, qualified by his own 'I believe' and 'I hold as settled'; his picture of Norwegian virtue is idealised in tone."
+  },
+  {
+   "id": "p8",
+   "label": "Adalbert's virtues and his love of glory",
+   "ref": "Book III, ch. 1-2",
+   "lines": [
+    9628,
+    9798
+   ],
+   "anchor": {
+    "line": 9760,
+    "words": "war die Ruhmſucht, die verfraufe Hausmagd"
+   },
+   "speaker": "Adam, who says he lived with Adalbert",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Adam praises Archbishop Adalbert's gifts and zeal, then says love of glory darkened them and that he declined toward the end.",
+   "limit": "A canon's portrait of his own archbishop, both admiring and critical; it is one witness with a stake in the see."
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-sacrae-vol1-lat-g/fragments-of-quadratus",
+ "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+ "title": "The surviving fragment of Quadratus's defence of the Christians",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846--fragments-of-quadratus"
+ ],
+ "work_lines": [
+  5161,
+  5596
+ ],
+ "in_brief": "One short Greek fragment of a defence of the Christians by Quadratus, addressed to the emperor Hadrian and preserved by Eusebius. It speaks of people Jesus healed and raised who lived on. Routh prints it with Jerome's notice; whether Quadratus was bishop of Athens is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Routh prints the fragment as Quadratus's, from his Apology for the Christian religion, and says Eusebius preserved it.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5320,
+     "words": "FRAGMENTUM D. QIADRATIL"
+    },
+    {
+     "line": 5330,
+     "words": "APOLOGIA PRO RELIGIONE CHRISTIANA"
+    },
+    {
+     "line": 5346,
+     "words": "Hec attulit Eusebius lib. iv. Hist. cap. 3"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Jerome makes the writer a disciple of the apostles and bishop of Athens. McGiffert, Eusebius's translator, thinks the apologist can hardly have been the Athenian bishop of Marcus Aurelius's time, but leaves other identifications undecided.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5168,
+     "words": "QUADRATUS Apostolorum discipulus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21017,
+     "words": "confounded with Quadratus, bishop of Athens"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21029,
+     "words": "undecided. Jerome speaks of Quadratus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "A note in Routh's edition says Valesius, Tillemont and others, for reasons of date which it calls far from clear, doubt that bishop and apologist were one. It leaves the question uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5191,
+     "words": "Licet viris doctissimis Valesio"
+    },
+    {
+     "line": 5194,
+     "words": "ob temporum rationes, sed minime expeditas"
+    },
+    {
+     "line": 5202,
+     "words": "missa tanquam incerta"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The year of presentation is given differently: Routh's notes report 123 or 131 and, from Pearson, 127; McGiffert prefers Hadrian's stay in Athens in 125 to 126.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5209,
+     "words": "A. Christi 123. Hadriani septimo"
+    },
+    {
+     "line": 5474,
+     "words": "10. Hadriani, hoc est Christi 127"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21005,
+     "words": "to Hadrian during his stay in Athens"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21007,
+     "words": "Hadrian was in Athens from the fall"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jerome says that while Hadrian wintered at Athens and was initiated into Greek mysteries, enemies of the Christians harassed believers without an imperial order, and Quadratus gave him a book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5171,
+     "words": "dispersam fide et industria sua congregat. Cumque"
+    },
+    {
+     "line": 5173,
+     "words": "omnibus pene Grecis sacris initiatus"
+    },
+    {
+     "line": 5174,
+     "words": "occasionem his, qui Christianos oderant"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Eusebius says the apology was addressed to the emperor Hadrian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20994,
+     "words": "To him Quadratus addressed a discourse"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an apology, a written defence of the Christian religion offered to a ruler. Only a few lines of argument from Jesus's works survive.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5330,
+     "words": "APOLOGIA PRO RELIGIONE CHRISTIANA"
+    },
+    {
+     "line": 5485,
+     "words": "ypappa, nihilque ejus superest"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "A note in Routh's edition says the whole work is lost apart from this one brief fragment, which Eusebius preserved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5484,
+     "words": "Periit eheu egregium istud"
+    },
+    {
+     "line": 5486,
+     "words": "at nobile fragmentum, quod nobis conservavit Euse"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer defends Christ's works as real and lasting: those healed and raised were seen afterwards, stayed alive after the Saviour left, and some reached the writer's own times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5341,
+     "words": "οὐδὲ ἐπιδημοῦντος μόνον"
+    },
+    {
+     "line": 5349,
+     "words": "Servatoris autem nostri opera"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A footnote in the edition observes that the fragment does not expressly say Quadratus saw these people himself, although Jerome's notice says he did.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5290,
+     "words": "In hoc solo sed egregio Quadrati"
+    },
+    {
+     "line": 5292,
+     "words": "id tamen non"
+    },
+    {
+     "line": 5178,
+     "words": "ait, plurimos ^a se visos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The fragment is printed in Greek with a Latin version beside it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5334,
+     "words": "τὰ ἔργα ἀεὶ παρῆν"
+    },
+    {
+     "line": 5349,
+     "words": "Servatoris autem nostri opera"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Jerome says Aristides of Athens gave Hadrian his own apology at the same time as Quadratus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5307,
+     "words": "ARISTIDES Atheniensis, philosophus eloquentissimus"
+    },
+    {
+     "line": 5309,
+     "words": "eodem tempore quo et"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held scan damages the Greek and mixes the two columns. Check any Greek wording against the page image before quoting it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS: check every Greek reading"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is volume one of the second edition of Routh's Reliquiae sacrae, Oxford 1846. Routh says the first appeared over thirty years earlier, and that the notes are now much changed and enlarged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "EDITIO ALTERA."
+    },
+    {
+     "line": 285,
+     "words": "ANNI plus triginta sunt"
+    },
+    {
+     "line": 291,
+     "words": "sunt tamen multa in"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Jerome's letter to Magnus says the book was so admired that Quadratus's talent calmed a severe persecution. McGiffert says Eusebius's Chronicle is wrong to credit the apologies with winning a favourable edict from Hadrian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5257,
+     "words": "persecutionem gravissimam illius excellens"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21010,
+     "words": "apologies were the cause of a favorable edict"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The fragment: those healed and raised lived on",
+   "ref": "Eusebius, History 4.3, as printed by Routh",
+   "lines": [
+    5320,
+    5357
+   ],
+   "anchor": {
+    "line": 5334,
+    "words": "τὰ ἔργα ἀεὶ παρῆν"
+   },
+   "speaker": "Quadratus, as quoted by Eusebius",
+   "questions": [
+    "C13.S3",
+    "C1.S5"
+   ],
+   "establishes": "Says the Saviour's works were real and remained: people healed and raised stayed present, even after he left, and some survived to the writer's times.",
+   "limit": "A few lines of a lost apology. It is an early defender's appeal, not a list of witnesses, and names nobody. The Greek scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Jerome on Quadratus and why he wrote",
+   "ref": "Jerome, On Illustrious Men 19",
+   "lines": [
+    5161,
+    5206
+   ],
+   "anchor": {
+    "line": 5168,
+    "words": "QUADRATUS Apostolorum discipulus"
+   },
+   "speaker": "Jerome, quoted in Routh's edition",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Tells of a bishop's martyrdom, a scattered church regathered, believers harassed without imperial command, and an apology handed to Hadrian.",
+   "limit": "A much later summary. Its identification of the apologist with the bishop is disputed, as the footnote beneath it shows."
+  }
+ ]
+}

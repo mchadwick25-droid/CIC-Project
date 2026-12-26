@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-scotland-records-of-the-commissions-of-t/the-records-of-the-commissions-of-the-general-assemblies-of",
+ "file": "church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt",
+ "title": "Records of the Commissions of the General Assembly of the Church of Scotland, 1650-1652",
+ "row_ids": [
+  "church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909--the-records-of-the-commissions-of-the-general-assemblies-of"
+ ],
+ "work_lines": [
+  50,
+  35180
+ ],
+ "in_brief": "Minutes and papers of the General Assembly's Commission, which acted for the Church of Scotland between Assemblies, from 1650 to 1653. They belong to the years of Cromwell's conquest and of a split between Resolutioners and Protesters. James Christie's 1909 edition prints them from manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints the minute-register of the General Assembly's Commission, a standing body acting between Assemblies, with letters, warnings and remonstrances entered in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1323,
+     "words": "there ;  to  make  supplications,  remonstrances,  declarations  and"
+    },
+    {
+     "line": 205,
+     "words": "Commissions  of  the  General  Assembly,  which,  of  course,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says both manuscripts of the 1650 records are signed by A. Ker, clerk to the Commission. Petitions by others are also read and recorded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "of  the  General  Assembly  of  1650.  Both  of  these  were  pro-"
+    },
+    {
+     "line": 94,
+     "words": "A.  Ker,  who  was  Clerk  to  the  Commission"
+    },
+    {
+     "line": 7807,
+     "words": "the  Remonstrance  was  presented  and  read."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The minutes run from July 1650 to May 1653. Most of the volume, by the introduction's count, covers the Commission of 1650-51.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "The  present  volume  covers  nearly  three  years,  from  July  24,"
+    },
+    {
+     "line": 262,
+     "words": "By  far  the  largest  part  of  this  volume"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The Commission met in many places during these troubled years, among them Edinburgh, Leith, Stirling, Perth, St Andrews, Dundee and Forfar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "during  that  period  appears  from  the  long  list  of  places"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Assembly of July 1650 renewed the Commission to preserve religion, pursue uniformity across the King's dominions, and handle the Kirk's public affairs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1207,
+     "words": "The  Generall  Assembly,  considering  how  necessary  it  is  for"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The register records the Commission's business. Its papers address particular readers, among them the Committee of Estates, Parliament, presbyteries, congregations, ministers and Cromwell.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1549,
+     "words": "£  The  Humble  Remonstrance  of  the  Commission"
+    },
+    {
+     "line": 3819,
+     "words": "A  Short  Declaration  and  Warning  to  all  the  Congregations"
+    },
+    {
+     "line": 666,
+     "words": "in  English  and  in  Latin"
+    },
+    {
+     "line": 2207,
+     "words": "For  the  Commander- in- Cheiff  of  the  Armie"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The introduction says the later-named Protesters controlled the Commission when the volume opens, and the Resolutioners' policy prevailed later. The minutes also record dissents and protests.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "When  the  volume"
+    },
+    {
+     "line": 8116,
+     "words": "After  the  aforesaid  sense  of  the  Commision  had  past  by  voite,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is mostly English of 1650s Scotland, with old spellings; some papers, such as Dr Rivet's letter, are in Latin. The introduction of 1909 finds few Scots expressions and comparatively modern spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 675,
+     "words": "be  struck  by  the  small  proportion  of  Scots  expressions,  and"
+    },
+    {
+     "line": 7393,
+     "words": "Salutem  plurimam  a  Fonte  salutis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "James Christie edited the volume from the original manuscript for the Scottish History Society, published 1909, with an introduction by Lord Guthrie.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "Edited  from  the  Original  Manuscript  by"
+    },
+    {
+     "line": 44,
+     "words": "February  1909"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The editor follows the principal register, gives a duplicate's variant readings in footnotes, puts his added words in square brackets and alters the punctuation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "The  text  of  the  principal"
+    },
+    {
+     "line": 103,
+     "words": "When  it  was  necessary  to  insert  words  to  complete"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The introduction quotes a minute saying the English seized papers when they captured the clerk and others in August 1651, and later northern meetings left only loose notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "The  following  passage  in  the  Commission's  Minute  of  August"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Lord Guthrie, who claims descent from the Protester Robert Traill, defends the Commission's members warmly. Read his introduction of 1909 as one interpreter's judgement.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 419,
+     "words": "But  from  the  true  historic"
+    },
+    {
+     "line": 571,
+     "words": "special  interest,  being  in  the  eighth  step  of  direct  descent"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The introduction sets the volume against Cromwell's triumph in Scotland. It says relaxing and then rescinding the Act of Classes split Scottish Presbyterians into two hostile parties, Resolutioners and Protesters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "covers  the  triumph  of  Cromwell  in  Scotland"
+    },
+    {
+     "line": 322,
+     "words": "split  Scottish  Presbyterianism  into"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "By the 1909 introduction, Commissions sat yearly from 1642 to 1653, but the minutes of 1642 to 1645 are lost. This third volume completes the minutes of that period then known to survive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "The  present  volume  exhausts  the  Commission's"
+    },
+    {
+     "line": 208,
+     "words": "The  Minutes  of  the  Commissions  of  1642"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor warns that the first initials of some signatories of papers were very hard to read, because the manuscript combines them with other letters in monograms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "In  some  cases  it  has  been  very  difficult  to  decipher  the  initial"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Commission presses Parliament to purge the King's household and guard",
+   "ref": "Remonstrance of 1 August 1650",
+   "lines": [
+    1534,
+    1642
+   ],
+   "anchor": {
+    "line": 1549,
+    "words": "£  The  Humble  Remonstrance  of  the  Commission"
+   },
+   "speaker": "The Commission of the General Assembly, to the Committee of Estates",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "A church commission urging the government to remove opponents of the Covenant and scandalous persons from the King's court and guard, warning of God's displeasure.",
+   "limit": "One church body's demand in wartime, from its own register. It shows what was asked, not what the Estates or the King then did."
+  },
+  {
+   "id": "p2",
+   "label": "The Commission answers Cromwell's letter",
+   "ref": "Letter of 7 August 1650",
+   "lines": [
+    2015,
+    2210
+   ],
+   "anchor": {
+    "line": 2017,
+    "words": "Crom  wells  letter  being  read,  the  Commission  approves"
+   },
+   "speaker": "The Commissioners of the General Assembly, to the English commander",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "The Commission's defence of Scotland's resistance by the Covenant and the Word of God, and its rejection of Cromwell's plea that it might be mistaken.",
+   "limit": "A polemical reply to an invading enemy. Its account of Cromwell and his army is the opponents' view; his own letter stands earlier in the register.",
+   "read_with": "Cromwell's letter, read 5 August 1650 (file lines 1690-1785)"
+  },
+  {
+   "id": "p3",
+   "label": "Causes for public humiliation after the army's defeat",
+   "ref": "September 1650",
+   "lines": [
+    3610,
+    3812
+   ],
+   "anchor": {
+    "line": 3646,
+    "words": "The  Causes  of  a  solemne  publict  humiliation  on  the  defate"
+   },
+   "speaker": "The Commission, approving causes drawn up by brethren at Stirling",
+   "questions": [
+    "C14.S1",
+    "C7.S5"
+   ],
+   "establishes": "The defeat read as God's chastisement for named sins of people, King's house, leaders and army, with a day of fasting and humiliation in every congregation.",
+   "limit": "The Kirk leadership's reading of one military defeat. It does not show how congregations kept the fast or agreed with the reasons."
+  },
+  {
+   "id": "p4",
+   "label": "Who may take up arms against the invading army",
+   "ref": "Answer to Parliament's query, 14 December 1650",
+   "lines": [
+    9575,
+    9710
+   ],
+   "anchor": {
+    "line": 9634,
+    "words": "Answere  from  the  Commission  of  the  Generall"
+   },
+   "speaker": "The Commission of the General Assembly, to Parliament",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "In great necessity the Commission will not oppose arming all fit persons, excluding the excommunicated, forfeited, notoriously wicked and obstinate enemies of the Covenant.",
+   "limit": "An answer for this emergency; the Commission says it is no precedent where the case differs and does not exempt anyone from church censure."
+  },
+  {
+   "id": "p5",
+   "label": "A minister ordered to baptize an excommunicated man's child",
+   "ref": "Minute and letter of 15 March 1651",
+   "lines": [
+    17692,
+    17750
+   ],
+   "anchor": {
+    "line": 17692,
+    "words": "Concerning  the  complaint  of  Annas  Stewart,"
+   },
+   "speaker": "The Commissioners of the General Assembly, to James Moriesone, minister in Orkney",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "The Commission rebukes a minister for refusing baptism because the father was excommunicated, and orders it at the mother's request with a Christian sponsor.",
+   "limit": "One ruling on one complaint. The letter says the Commissioners saw the minister's reason but does not quote it."
+  },
+  {
+   "id": "p6",
+   "label": "Vote on the Western Remonstrance, with recorded dissent",
+   "ref": "28 November 1650",
+   "lines": [
+    7991,
+    8177
+   ],
+   "anchor": {
+    "line": 8066,
+    "words": "given  in  to  them,  entituled"
+   },
+   "speaker": "The Commission, with named dissenters and a letter to the western officers",
+   "questions": [
+    "C6.S3",
+    "C9.S6"
+   ],
+   "establishes": "The Commission grants sad truths in the Remonstrance but is dissatisfied: it seems to encroach on Assembly decisions and the King's power, and may breed divisions. Named ministers and an elder record dissent.",
+   "limit": "The majority's judgement and the names of dissenters. Their reasons are not set out in these lines."
+  },
+  {
+   "id": "p7",
+   "label": "Protesters ask the rival commissioners to stop acting",
+   "ref": "Paper read November 1652",
+   "lines": [
+    28740,
+    28832
+   ],
+   "anchor": {
+    "line": 28767,
+    "words": "capacitie  of  Commissioners  from  the  Generall  Assembly  1650"
+   },
+   "speaker": "Protesting ministers, elders and professors, signed by Samuel Rutherfurd",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The Protesters dispute the other side's authority as an Assembly commission, ask it to stop acting and offer the same while they confer, and warn they will defend themselves by all lawful means.",
+   "limit": "One party's paper in a bitter split, entered in the register of the other body. The Commission's answer comes later in the register."
+  }
+ ]
+}

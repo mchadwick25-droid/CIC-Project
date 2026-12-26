@@ -1,0 +1,11 @@
+{"file":"rilliet_calvin-and-servetus_tweedie1846.txt","sha256":"aa490609fbdde57e22689fe4d3c29a6344c065c228ce77ae19317f74c8ad6c57","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":72866,"covered":0.884,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":0.86,"median_words":9331,"ok":true}},"contents_lines":[[9130,9143],[9701,9718]]},"sections":[
+["contents",1,"CONTENTS.",62,414,2528,1,"ca8c22520556"],
+["chapter1",1,"CHAPTER I. / LIFE OF CALVIN.",417,2684,17372,0,"df8ba392a985"],
+["chapter2",1,"CHAPTER II. / LIFE OF SERVETUS.*",2687,3068,2967,0,"d91918b88715"],
+["chapter3",1,"CHAPTER III. / SERVETUS AT GENEVA — THE STATE OF PARTIES THERE,",3071,3549,3498,0,"04493a39e1a3"],
+["chapter4",1,"CHAPTER IV. / THE ARREST OF SERVETTTS FIRST JUDICIAL / PROCEEDINGS AGAINST HIM.",3552,4983,10689,0,"a6b27db3018a"],
+["chapter5",1,"CHAPTER Y. / THE COUNCIL OF GENEVA BECOMES THE PROSECUTOR / OF SERVETUS.",4986,6395,10689,2,"0ab4303da080"],
+["chapter6",1,"CHAPTER VI. / WRITTEN DISCUSSION BETWEEN SERVETUS AND CALVIN / DEBATES UPON EXCOMMUNICATION BETWEEN THE / REFORMER AND THE COUNCIL.",6398,7437,7974,0,"2aa66c2fffe4"],
+["chapter7",1,"CHAPTER VII. / THE COUNCIL APPEALS TO THE SWISS CHURCHES THEIR / REPLIES — THE SENTENCE AND DEATH OF SERVETUS.",7440,8948,11248,0,"9019d50ee222"],
+["appendix",1,"APPENDIX.",8951,9830,5820,1,"1d0107acd86f"]
+]}

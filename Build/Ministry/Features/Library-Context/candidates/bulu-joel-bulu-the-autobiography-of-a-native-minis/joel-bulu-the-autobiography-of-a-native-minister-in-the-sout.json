@@ -1,0 +1,527 @@
+{
+ "schema_version": 1,
+ "work_key": "bulu-joel-bulu-the-autobiography-of-a-native-minis/joel-bulu-the-autobiography-of-a-native-minister-in-the-sout",
+ "file": "bulu_joel-bulu-the-autobiography-of-a-native-minister-in-the-south-seas_2nd-ed1884.txt",
+ "title": "Joel Bulu: the autobiography of a native minister in the South Seas (second edition, 1884)",
+ "row_ids": [
+  "bulu_joel-bulu-the-autobiography-of-a-native-minister-in-the-south-seas_2nd-ed1884--joel-bulu-the-autobiography-of-a-native-minister-in-the"
+ ],
+ "work_lines": [
+  92,
+  3847
+ ],
+ "in_brief": "Joel Bulu, born in Tonga and a minister in Fiji, tells of his conversion, mission work, war, dangers and believers' deaths. An unnamed translator took it down from his speech and put it into English. Letters and an account of his death follow.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The life story is Joel Bulu's, told in the first person. He was born at Vavau in the Friendly Islands before Christianity reached it, and served as a minister in Fiji.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 370,
+     "words": "WAS born at Vavau^ in the heathen"
+    },
+    {
+     "line": 100,
+     "words": "AUTOBIOGRAPHY OF A NATIVE MINISTER"
+    },
+    {
+     "line": 383,
+     "words": "Vavau, one of the Friendly Islands."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The introduction says Joel never wrote an account of his life. The Translator, whom the title page calls only a missionary, noted his words down after many conversations, at sea, ashore and at work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "fair scribe, has never written any account of"
+    },
+    {
+     "line": 143,
+     "words": "given in his own words, which the Translator"
+    },
+    {
+     "line": 144,
+     "words": "carefully noted down after many conversations"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The Translator put it into English, keeping as far as possible the colouring of the Fijian idiom. It was apparently told in Fijian.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "now put into English, preserving, as far as"
+    },
+    {
+     "line": 157,
+     "words": "the peculiar colouring of the Fijian"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is the second edition, published by T. Woolmer in London in 1884, with an introduction signed G. S. E. and dated May 1884.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "SECOND EDITION."
+    },
+    {
+     "line": 116,
+     "words": "T. WOOLMEK, 2, Castle Street"
+    },
+    {
+     "line": 357,
+     "words": "G. S. E."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The story was evidently taken down around 1868 to 1871: a note speaks of 1868, Joel tells of a storm of March 1869, and a first edition dates from 1871.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 994,
+     "words": "This Koroi Ngavoka is still living (1868)"
+    },
+    {
+     "line": 3116,
+     "words": "was His saving me, and them that were with"
+    },
+    {
+     "line": 3117,
+     "words": "me, in the great storm which raged in the month"
+    },
+    {
+     "line": 257,
+     "words": "The above was written for the first edition of this book in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The introduction says many had heard parts of Joel's story from his own lips and wished the whole could be made widely known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "his own life. Many, however, have heard more"
+    },
+    {
+     "line": 138,
+     "words": "and have wished that the whole history could be"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It was published for mission readers: the introduction names those used to reading the missions' periodical records, and hopes readers will give thanks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "To those who have been accustomed to read"
+    },
+    {
+     "line": 323,
+     "words": "will prompt the devout reader to offer thanks to"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "It does not claim to be complete: the introduction says long stretches of Joel's career are passed over, and only the chief events are given.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "made widely known. In the present little book"
+    },
+    {
+     "line": 141,
+     "words": "siderable periods of Joel's devoted career being"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "A spoken life story of conversion, mission work, war and escapes, and believers' deaths, followed by the Translator's own words, two letters and a visitor's account of Joel's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3383,
+     "words": "And now, dear reader, having come to the"
+    },
+    {
+     "line": 3407,
+     "words": "I win now add but the translation of two"
+    },
+    {
+     "line": 3737,
+     "words": "The following extracts from Miss Gordon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Joel speaks as a Christian convert and Wesleyan mission worker. His picture of the old religion, its priests and war is that of an opponent.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "that I turned to Christianity"
+    },
+    {
+     "line": 483,
+     "words": "the priest became inspired after their lying"
+    },
+    {
+     "line": 2169,
+     "words": "was thought worthy of being solemnly set apart"
+    },
+    {
+     "line": 3844,
+     "words": "friend and teacher, the Eev. John Hunt, one of"
+    },
+    {
+     "line": 3845,
+     "words": "the early Wesleyan missionaries"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Footnotes and most end matter are not Joel's, though he helped write the farewell letter printed there. The Translator breaks into the storm story in square brackets, and speaks for himself from line 3383.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3207,
+     "words": "[The translator of this autobiography asked"
+    },
+    {
+     "line": 3384,
+     "words": "end of this grand old veteran's words, suffer me,"
+    },
+    {
+     "line": 3385,
+     "words": "the translator, to add a few"
+    },
+    {
+     "line": 3475,
+     "words": "by Joel himself, or rather by him in conjunction"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Joel names missionaries he worked with, among them Turner, Thomas, Cargill, Hunt, Calvert, Lyth, Watsford and Wilson.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 652,
+     "words": "missionaries (of whom Mr. Turner was one)"
+    },
+    {
+     "line": 788,
+     "words": "Mr. Thomas came in his stead"
+    },
+    {
+     "line": 890,
+     "words": "Mr. Cargill rejoiced greatly at our coming"
+    },
+    {
+     "line": 893,
+     "words": "time, Mr. Hunt and Mr. Calvert came out from"
+    },
+    {
+     "line": 908,
+     "words": "whither I went with Mr. Lyth"
+    },
+    {
+     "line": 2043,
+     "words": "Mr. Watsford and Mr. Ford"
+    },
+    {
+     "line": 2659,
+     "words": "I lived now with Mr. Wilson at Mbua"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "In extracts printed here, Miss Gordon Cumming writes from Bau on 7 May 1877 that Joeli, the old Tongan minister, died soon after midnight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3804,
+     "words": "Bau, Jfcfay 7, 1877."
+    },
+    {
+     "line": 3807,
+     "words": "tation in Bau, for soon after midnight Joeli"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1869 farewell letter to the Rev. William Moore is signed by Joel and many other native missionaries. The Translator says the honour of writing it belongs chiefly to Joel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3478,
+     "words": "the Eev. William Moore at the Fiji district"
+    },
+    {
+     "line": 3481,
+     "words": "honour of having written such a letter belongs"
+    },
+    {
+     "line": 3674,
+     "words": "Joel Bulu. Joseph Ratambua."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1884 introduction says no particulars of Joel's closing years could be got from Fiji. It relies on Miss Gordon Cumming for his last days.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "It has, unfortunately, been found impossible"
+    },
+    {
+     "line": 348,
+     "words": "We are indebted to Miss Gordon"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The introduction is mission advocacy. It counts missions most successful when converts themselves become preachers, offers Joel as an example, and says such men were raised up out of a \"cannibal nation\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "when the converts themselves"
+    },
+    {
+     "line": 324,
+     "words": "God, Who has raised up for His service, out of a"
+    },
+    {
+     "line": 325,
+     "words": "cannibal nation, many good and faithful men,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title page and introduction, lines 92-359, and the Translator's passages at lines 3383-3525, for the Translator's name"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "introduction and narrative, lines 127-3381, for a written source behind Joel's telling"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A Tongan boy turns to the Christian way for heaven",
+   "ref": "Opening, 'Turning to Christianity'",
+   "lines": [
+    370,
+    560
+   ],
+   "anchor": {
+    "line": 477,
+    "words": "that I wanted to live among the stars."
+   },
+   "speaker": "Joel Bulu",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Drawn by a home in the sky for the good, he left the old gods, knowing little else of the faith. Threatened with death, he said he would give it up, but prayed secretly.",
+   "limit": "One man's memory decades later, told as a mature minister. The footnotes on Tongan and Fijian legends are editorial, not Joel's."
+  },
+  {
+   "id": "p2",
+   "label": "Repentance, a love-feast and revival in Tonga",
+   "ref": "'Repentance', 'Joy in Believing'",
+   "lines": [
+    562,
+    786
+   ],
+   "anchor": {
+    "line": 667,
+    "words": "bow and bow, neither being swifter nor slower"
+   },
+   "speaker": "Joel Bulu",
+   "questions": [
+    "C4.S1",
+    "C2.S6"
+   ],
+   "establishes": "A sermon brought him to fear and grief; at an 1834 love-feast Mr. Turner's account led him to believe in Christ with joy, and a revival followed.",
+   "limit": "His own experience of a Methodist revival, recalled long after. It shows one convert's path, not a rule for all."
+  },
+  {
+   "id": "p3",
+   "label": "Facing attack on Vanua Levu without fighting",
+   "ref": "'Persecution', 'Deliverance', 'The Work of Peace'",
+   "lines": [
+    1583,
+    2036
+   ],
+   "anchor": {
+    "line": 1815,
+    "words": "Let every man sit down. Let them see that we"
+   },
+   "speaker": "Joel Bulu",
+   "questions": [
+    "C9.S1",
+    "C9.S4"
+   ],
+   "establishes": "Under threat he refused offered guns, told his people to sit, meaning to fight only if fired on; no blow came, and he stopped revenge.",
+   "limit": "His telling, which credits God's power. He did allow self-defence if fired on, so this is not a flat refusal of force."
+  },
+  {
+   "id": "p4",
+   "label": "Keeping out of a chiefs' war, then suffering for it",
+   "ref": "'Rumours of War', 'Peace-making'",
+   "lines": [
+    2773,
+    3093
+   ],
+   "anchor": {
+    "line": 2814,
+    "words": "Why should we kill those who have done us"
+   },
+   "speaker": "Joel Bulu; Fijian Christians and chiefs speaking",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The lotu people declined a chief's war; Joel carried a consul's peace word, argued against war-fences, and later saw the chief turn Roman Catholic and harass them.",
+   "limit": "Joel's side of a tangled war; he denies bringing the Tongan chief into it. The chiefs speak only as Joel reports them."
+  },
+  {
+   "id": "p5",
+   "label": "Leading Ono and how the faith first came there",
+   "ref": "'Work in Ono'",
+   "lines": [
+    2111,
+    2254
+   ],
+   "anchor": {
+    "line": 2168,
+    "words": "It was during my stay on this island that I"
+   },
+   "speaker": "Joel Bulu; a priest's words are quoted",
+   "questions": [
+    "C6.S1",
+    "C6.S9"
+   ],
+   "establishes": "Teachers who lorded it caused trouble; Joel was set apart as assistant missionary; he tells how a heathen priest first taught Ono to worship Jehovah.",
+   "limit": "The Ono beginning is a local story as Joel retells it. He doubts the priest's teaching did much good."
+  },
+  {
+   "id": "p6",
+   "label": "Dying believers at Ono",
+   "ref": "Daniel Kepa and Reuben",
+   "lines": [
+    2286,
+    2509
+   ],
+   "anchor": {
+    "line": 2343,
+    "words": "see Him now, though you"
+   },
+   "speaker": "Joel Bulu, with words of the dying",
+   "questions": [
+    "C3.S6",
+    "C4.S4"
+   ],
+   "establishes": "Two dying Christians speak of pardon, assurance and heaven, both saying they see the Lord; Joel says their deaths strengthened faith.",
+   "limit": "Deathbed words remembered and retold by their pastor to edify. They show what was hoped for and valued."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer in a storm at sea, March 1869",
+   "ref": "'Perils by the Sea'",
+   "lines": [
+    3114,
+    3315
+   ],
+   "anchor": {
+    "line": 3245,
+    "words": "When we had said Amen to our prayer, a"
+   },
+   "speaker": "Joel Bulu; his own prayer is given from Stephen's written recollection",
+   "questions": [
+    "C7.S3",
+    "C13.S3"
+   ],
+   "establishes": "Stephen and Joel prayed as the crew lost hope. Joel says the storm stopped at once. Next day they reached Nairai in a rising gale and got the canoe ashore as a hurricane blew.",
+   "limit": "Joel's prayer was written out by Stephen from memory at the Translator's request. The sudden calm is Joel's account."
+  },
+  {
+   "id": "p8",
+   "label": "An old man's hope and grief for Fiji",
+   "ref": "'Retrospect', Translator's reply",
+   "lines": [
+    3317,
+    3405
+   ],
+   "anchor": {
+    "line": 3343,
+    "words": "when I think of this people's earthly concerns"
+   },
+   "speaker": "Joel Bulu, then the Translator",
+   "questions": [],
+   "establishes": "Joel rejoices in conversions and his coming heaven but grieves at tribal hatred and growing drunkenness; the Translator answers with Hagar's angel.",
+   "limit": "His view near 1870. A Translator's footnote limits the gloom to politics; do not read it as Joel's."
+  }
+ ]
+}

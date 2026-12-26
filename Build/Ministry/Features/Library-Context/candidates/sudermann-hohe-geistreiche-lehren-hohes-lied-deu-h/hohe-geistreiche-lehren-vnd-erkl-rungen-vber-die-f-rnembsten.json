@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "sudermann-hohe-geistreiche-lehren-hohes-lied-deu-h/hohe-geistreiche-lehren-vnd-erkl-rungen-vber-die-f-rnembsten",
+ "file": "sudermann_hohe-geistreiche-lehren-hohes-lied-deu_heyden1622.txt",
+ "title": "Spiritual lessons and explanations on the chief sayings of the Song of Songs (Sudermann, 1622)",
+ "row_ids": [
+  "sudermann_hohe-geistreiche-lehren-hohes-lied-deu_heyden1622--hohe-geistreiche-lehren-hohes-lied"
+ ],
+ "work_lines": [
+  88,
+  18884
+ ],
+ "in_brief": "A German devotional book reading the Song of Songs, verse by verse, as speaking of Christ and his church. Seipt counts it among Daniel Sudermann's collections. It sets an inward, despised true church against a fleshly one that judges by appearances.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A devotional work on verses of the Song of Songs: verse meditations headed by chapter, with prose explanations, prayers and songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "im Hohen Lied Salomonis am"
+    },
+    {
+     "line": 2666,
+     "words": "Ein Gebet bnd Pehr der glaubigen Seele"
+    },
+    {
+     "line": 18298,
+     "words": "Zum Theyl auß anleitung deß Hohen Lieds"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "An appended piece is marked 'Durch D. S.'. Seipt's 1909 bibliography reads the same initials on the title page and lists the book among Daniel Sudermann's collections.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17140,
+     "words": "Durch D. S."
+    },
+    {
+     "file": "seipt_schwenkfelder-hymnology_1909.txt",
+     "line": 1024,
+     "words": "Durch D. S."
+    },
+    {
+     "file": "seipt_schwenkfelder-hymnology_1909.txt",
+     "line": 1030,
+     "words": "slight variation from the Sudermann collections"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Pieces are headed as by a Christian or old teacher, and margins name writers such as Bernard, Augustine and Tauler. An appended poem says it draws on an old Christian teacher's writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "Vom Hohen Lied Salomonis schreibet"
+    },
+    {
+     "line": 9778,
+     "words": "Taulerus / vber die wort"
+    },
+    {
+     "line": 17123,
+     "words": "Auß eines alten Ehristlichen Lehrers"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Seipt transcribes the year as 1622. The colophon in this scan is damaged and reads 'N De XXIII', so it cannot settle the year.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "seipt_schwenkfelder-hymnology_1909.txt",
+     "line": 1027,
+     "words": "Chalcograph : Anno"
+    },
+    {
+     "line": 18884,
+     "words": "In verlegung Jacobs von der Heyden"
+    },
+    {
+     "line": 18888,
+     "words": "N De XXIII"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The colophon says it was printed at Frankfurt by Eberhard Kiefer (Seipt reads Kieser) and published by the engraver Jacob von der Heyden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18881,
+     "words": "Gedruckt zu Francksurt bey Eberhardt Kiefer"
+    },
+    {
+     "line": 18884,
+     "words": "In verlegung Jacobs von der Heyden"
+    },
+    {
+     "file": "seipt_schwenkfelder-hymnology_1909.txt",
+     "line": 1026,
+     "words": "druckt zu Franckfurt bey Eberhardt Kieser"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The book ends with a list of words misprinted in it, to be corrected from the original copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18844,
+     "words": "Woͤrter nach dem Original"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Hartranft (1907) calls Sudermann an ardent, educated believer in Schwenckfeld's system, working in Strasbourg, and says he died in 1631.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "schwenckfeld_corpus-schwenckfeldianorum-v1-earliest-letters-deu-eng_hartranft1907.txt",
+     "line": 5600,
+     "words": "Daniel Sudermann, an ardent and educated"
+    },
+    {
+     "file": "schwenckfeld_corpus-schwenckfeldianorum-v1-earliest-letters-deu-eng_hartranft1907.txt",
+     "line": 5608,
+     "words": "His death occurred in 1631."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A Schwenkfelder history, in its 1830 edition, calls Sudermann a well-grounded mystical theologian who put teachings from Scripture and old church teachers into rhyme.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt",
+     "line": 2077,
+     "words": "Daniel Sudermann gelebt"
+    },
+    {
+     "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt",
+     "line": 2078,
+     "words": "Theologus mifticus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The opening reads the Song as a prophecy of Christ and his church, understood only by souls joined to Christ, not in a fleshly sense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "ceyung von Christo vnd seiner Kirchen"
+    },
+    {
+     "line": 102,
+     "words": "Das vngetoͤdte Fleisch verstehts nicht"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Since the opening says only loving, reborn souls grasp the Song, we infer the book is meant for devout readers seeking that inward understanding.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "von jederman verstanden / sonder allein von denen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It contrasts the true church, small, poor and persecuted, with a fleshly church that judges by outward appearance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1573,
+     "words": "Die wahr Kirch Christt"
+    },
+    {
+     "line": 1575,
+     "words": "Weil die fleischliche Kirch allein"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in German, in rhymed verse and prose; one closing song is set to the tune of a French song.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "Vom Hohen Lied Salomonis schreibet"
+    },
+    {
+     "line": 18307,
+     "words": "Baisons- nous belle"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The library's file note counts this scan only as a second witness, because of its quality, and says to check page images before quoting. In places margin notes run into the main text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS for scan quality"
+    },
+    {
+     "line": 12980,
+     "words": "Von alln Creaturen dabey"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Seipt says Sudermann collected manuscripts of Bernard, Eckhart, Tauler and other mystics, compiled choice passages from them, and echoed their thought and images in his hymns, with Tauler as his master.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "seipt_schwenkfelder-hymnology_1909.txt",
+     "line": 1998,
+     "words": "unresting enterprise is applied in part"
+    },
+    {
+     "file": "seipt_schwenkfelder-hymnology_1909.txt",
+     "line": 2018,
+     "words": "of this period and later"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "opening, lines 60-130; appended pieces and closing pages, lines 17100-18890"
+  },
+  {
+   "field": "place",
+   "looked_in": "title area, lines 10-87 (unreadable); where Sudermann compiled it is not settled by the colophon, lines 18875-18890"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to read the Song of Songs",
+   "ref": "Opening note",
+   "lines": [
+    88,
+    128
+   ],
+   "anchor": {
+    "line": 102,
+    "words": "Das vngetoͤdte Fleisch verstehts nicht"
+   },
+   "speaker": "An unnamed 'Christian teacher', as headed",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2c"
+   ],
+   "establishes": "The Song is read as a spiritual wedding song about Christ and his church, which the Spirit and a believing heart grasp, not fleshly affections.",
+   "limit": "One devotional book's rule for this biblical book; it does not set out a method for all Scripture."
+  },
+  {
+   "id": "p2",
+   "label": "The soul kissed by God",
+   "ref": "On chapter 1, 'Let him kiss me'",
+   "lines": [
+    168,
+    385
+   ],
+   "anchor": {
+    "line": 172,
+    "words": "im Hohen Lied Salomonis am"
+   },
+   "speaker": "The meditating voice, headed 'a teacher'",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Describes the soul caught up to God: inward speech, silent rest on Christ, sweetness too great to tell, lasting only a short while.",
+   "limit": "Devotional verse with added sayings; it describes an ideal experience and is not a report of a dated event."
+  },
+  {
+   "id": "p3",
+   "label": "Black but lovely: the despised true church",
+   "ref": "On chapter 1, 'I am black but lovely'",
+   "lines": [
+    1425,
+    1862
+   ],
+   "anchor": {
+    "line": 1573,
+    "words": "Die wahr Kirch Christt"
+   },
+   "speaker": "The bride as the church, in teachers' verse and prose",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The true church looks poor, small and persecuted to the world and to an outwardly grand church, but is beautiful inwardly before Christ.",
+   "limit": "A polemical reading by one devotional book, which also sets this church, gathered from the Gentiles, against a proud Synagogue. It names marks of the true church, not which present body is it."
+  },
+  {
+   "id": "p4",
+   "label": "Knowing oneself and knowing Christ",
+   "ref": "On chapter 1, 'If you do not know yourself'",
+   "lines": [
+    2150,
+    2262
+   ],
+   "anchor": {
+    "line": 2206,
+    "words": "in den zweyen Erkandtnussen stehet"
+   },
+   "speaker": "Christ as Bridegroom and the bride, in teachers' words",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Salvation lies chiefly in two kinds of knowledge: ourselves as helpless sinners from Adam, and Christ with his grace.",
+   "limit": "A short devotional statement; it does not discuss infants or how guilt passes on."
+  },
+  {
+   "id": "p5",
+   "label": "Christ rules inwardly and sends servants outwardly",
+   "ref": "On chapter 5",
+   "lines": [
+    9576,
+    9650
+   ],
+   "anchor": {
+    "line": 9585,
+    "words": "vnd Haupt der Christlichen Kirchen"
+   },
+   "speaker": "Prose explanation in the book",
+   "questions": [],
+   "establishes": "Christ as head rules his bride himself in the Spirit, and also provides faithful servants to preach forgiveness and give the sacraments to the penitent.",
+   "limit": "One book's general account of what such servants do; it is not a church order for any congregation."
+  },
+  {
+   "id": "p6",
+   "label": "Free from all creatures, one with God",
+   "ref": "After chapter 6, 'Volget weiter'",
+   "lines": [
+    12979,
+    13060
+   ],
+   "anchor": {
+    "line": 12981,
+    "words": "Gleich wie ein Tropff Wassers"
+   },
+   "speaker": "Verse with 'Taulerus' in the margin",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Urges letting go of all creatures and resting in God alone, becoming one spirit with him as a drop of water blends into wine.",
+   "limit": "Marginal heading points to Tauler; whether these words are his or a reworking is not shown here."
+  },
+  {
+   "id": "p7",
+   "label": "Christ's sheep chewing over the Word",
+   "ref": "On chapter 4, the bride's teeth",
+   "lines": [
+    7311,
+    7450
+   ],
+   "anchor": {
+    "line": 7358,
+    "words": "Sie widertaͤwen auch allein"
+   },
+   "speaker": "The meditating voice on chapter 4",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Believers take in the living Word heard inwardly and chew it over in faith, following only their shepherd, seeking God's kingdom within more than outwardly.",
+   "limit": "An image drawn from one verse of the Song. The verse stresses inward hearing; a margin note applies the chewing to teaching that has been read or heard."
+  },
+  {
+   "id": "p8",
+   "label": "Teachers must go gently with the weak",
+   "ref": "On chapter 3, 'do not wake my love'",
+   "lines": [
+    5578,
+    5700
+   ],
+   "anchor": {
+    "line": 5607,
+    "words": "Die Lehrer from"
+   },
+   "speaker": "Verse and a 'Christian teacher' in prose",
+   "questions": [],
+   "establishes": "Teachers should feed those young in Christ with milk and not drive their consciences hard with outward matters; believers live in the freedom of faith.",
+   "limit": "Advice on patient teaching from one devotional book; the scan's end of the prose is partly garbled."
+  }
+ ]
+}

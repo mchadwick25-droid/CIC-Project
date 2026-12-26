@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/the-enchiridion-on-faith-hope-and-love",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "The Enchiridion: a handbook on faith, hope and love",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--the-enchiridion-on-faith-hope-and-love"
+ ],
+ "work_lines": [
+  19982,
+  23937
+ ],
+ "in_brief": "A handbook Augustine wrote late in life for Laurentius, who had asked for answers to questions about the Christian faith. It treats faith through the Creed, hope through the Lord's Prayer, and love, with faith by far the longest part. He says a handbook is not the place to defend the teaching fully against opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's Retractations, quoted in the introductory notice, claim the book: written on faith, hope and love at the request of the man it addresses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20004,
+     "words": "I also wrote a book on Faith"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Laurentius had asked for a handbook to keep beside him, answering questions about life's chief end, heresies, faith and reason, and the foundation of the catholic faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20162,
+     "words": "should write a sort of handbook for you"
+    },
+    {
+     "line": 20169,
+     "words": "and proper foundation"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Augustine addresses Laurentius as his beloved son and praises his progress in knowledge and his wish to be wise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20097,
+     "words": "express, my beloved son Laurentius, the delight"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The notice says Laurentius is otherwise unknown, one manuscript calling him a deacon, another a notary of Rome, and judges him probably a layman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20028,
+     "words": "This person is otherwise unknown."
+    },
+    {
+     "line": 20030,
+     "words": "He was probably a layman."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The notice places it after Jerome's death in 420, among Augustine's latest books, since chapter 87 speaks of Jerome as of blessed memory.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20023,
+     "words": "which occurred Sept. 30, 420"
+    },
+    {
+     "line": 22835,
+     "words": "presbyter Jerome, of blessed memory, left in writing"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short handbook of Christian teaching built on the Creed and the Lord's Prayer, under the heads of faith, hope and love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20239,
+     "words": "For you have the Creed and the"
+    },
+    {
+     "line": 20145,
+     "words": "worshipped with faith, hope, and love"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The printed argument divides it into faith from the Creed, hope from the Lord's Prayer, and love, with the faith section by far the longest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20079,
+     "words": "to expound the objects of faith, taking as his text the Apostles"
+    },
+    {
+     "line": 20085,
+     "words": "treats of the objects of love"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Augustine says a handbook is not the place to defend true teaching against opponents, which needs much fuller instruction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20227,
+     "words": "requires much fuller and more"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The notice says it refutes the Manichaean, Apollinarian, Arian and Pelagian heresies without naming them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20036,
+     "words": "and refutes, without naming them, the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He holds that what neither the senses nor the mind can reach must be believed on the testimony of the writers of the divine Scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20179,
+     "words": "must undoubtedly be believed on the testimony of those witnesses"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "On faith and works he refers to another book of his own, Of Faith and Works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22208,
+     "words": "this subject, entitled Of Faith and Works"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The notice says the Latin original stands in the sixth volume of the Benedictine edition. This text is an English translation; Bruder's 1838 Latin reprint of the Benedictine text is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20041,
+     "words": "The original is in the sixth volume"
+    },
+    {
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 1,
+     "words": "Enchiridion ad Laurentium"
+    },
+    {
+     "line": 19992,
+     "words": "Translated by Professor J. F. Shaw"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is J. F. Shaw's translation, which the editor calls freer than Cornish's and which he conformed more closely to the original in a few places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20055,
+     "words": "Professor Shaw was first published in Dr. Dods"
+    },
+    {
+     "line": 20058,
+     "words": "conformed it more closely to the original"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "On whether some believers pass through a purifying fire after death, he says it is not impossible, and may be inquired into and either settled or left doubtful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22301,
+     "words": "And it is not impossible that"
+    },
+    {
+     "line": 22305,
+     "words": "purgatorial fire, and in proportion"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notice and argument, lines 19982-20090, chapters 1-8, lines 20091-20322, and the conclusion, lines 23922-23937"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Evil is the lack of good",
+   "ref": "chapters 10-12",
+   "lines": [
+    20357,
+    20431
+   ],
+   "anchor": {
+    "line": 20381,
+    "words": "For what is that which we call evil but the absence of good?"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "All that exists was made good by the Trinity; evil is a loss of good, not a thing of its own, and God permits it only to bring good from it.",
+   "limit": "A philosophical account by one teacher. He takes up where evil will first came from in chapters 15 and 23."
+  },
+  {
+   "id": "p2",
+   "label": "Adam's sin and its penalty",
+   "ref": "chapters 26-27",
+   "lines": [
+    20936,
+    20992
+   ],
+   "anchor": {
+    "line": 20941,
+    "words": "by his sin the whole race of which he was"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "All Adam's descendants are tainted with original sin and under condemnation; restoration would not have been owed and comes from God's mercy.",
+   "limit": "His own late teaching, put briefly in a handbook. The editor says the book refutes the Pelagians, among others, without naming them."
+  },
+  {
+   "id": "p3",
+   "label": "Grace, faith and free will",
+   "ref": "chapters 30-32",
+   "lines": [
+    21051,
+    21167
+   ],
+   "anchor": {
+    "line": 21151,
+    "words": "whole work belongs to God, who both makes the will of man"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "The lost are not restored by works or free choice; faith is God's gift, good works follow, and God both prepares and helps the will.",
+   "limit": "One side of a dispute, argued from Paul; the other view is stated only to be refused."
+  },
+  {
+   "id": "p4",
+   "label": "Can faith without works save?",
+   "ref": "chapters 67-69",
+   "lines": [
+    22192,
+    22318
+   ],
+   "anchor": {
+    "line": 22205,
+    "words": "a kind of benevolent feeling natural to humanity"
+   },
+   "speaker": "Augustine, answering fellow Catholics",
+   "questions": [
+    "C4.S1",
+    "C3.S5"
+   ],
+   "establishes": "He rejects that the baptised who persist in gross sin are saved by fire, and reads Paul's fire as grief for loved goods, possibly also after death.",
+   "limit": "The opposing view is reported by him as held by some Catholics. The purifying fire after death he leaves open."
+  },
+  {
+   "id": "p5",
+   "label": "Alms and forgiveness",
+   "ref": "chapters 70-74",
+   "lines": [
+    22321,
+    22447
+   ],
+   "anchor": {
+    "line": 22398,
+    "words": "But none of those is greater than"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "Alms help win pardon for past sins, but only if life changes, and never buy leave to sin. Many acts of mercy count as alms; forgiving from the heart is the greatest.",
+   "limit": "His teaching to Laurentius; it shows what was urged, not what was practised."
+  },
+  {
+   "id": "p6",
+   "label": "Mercy to some, justice to others",
+   "ref": "chapters 98-99",
+   "lines": [
+    23116,
+    23229
+   ],
+   "anchor": {
+    "line": 23200,
+    "words": "grace alone that separates the redeemed from the lost"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God's choice does not rest on foreseen works; the redeemed are saved by mercy and the rest condemned justly, and the creature cannot answer back.",
+   "limit": "One writer's reading of Romans 9. He meets the objection that this is unfair with Paul's words and his own argument from Adam's sin."
+  },
+  {
+   "id": "p7",
+   "label": "The dead, and prayers and alms for them",
+   "ref": "chapters 109-110",
+   "lines": [
+    23534,
+    23582
+   ],
+   "anchor": {
+    "line": 23577,
+    "words": "propitiatory offerings"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls rest or suffer until the resurrection; the church's offerings and alms help those whose lives made them able to be helped.",
+   "limit": "Evidence that such offerings were made and how he explained them; merit, he says, is won only in this life."
+  },
+  {
+   "id": "p8",
+   "label": "Is punishment for ever?",
+   "ref": "chapters 111-113",
+   "lines": [
+    23587,
+    23668
+   ],
+   "anchor": {
+    "line": 23613,
+    "words": "It is in vain, then, that some"
+   },
+   "speaker": "Augustine, answering some who deny it",
+   "questions": [
+    "C3.S2",
+    "C3.S1"
+   ],
+   "establishes": "After judgment there are two kingdoms; punishment lasts as long as the life of the saints, though he allows the thought that its pains may ease at times.",
+   "limit": "He says very many disbelieve eternal punishment; their view comes through his reply."
+  }
+ ]
+}

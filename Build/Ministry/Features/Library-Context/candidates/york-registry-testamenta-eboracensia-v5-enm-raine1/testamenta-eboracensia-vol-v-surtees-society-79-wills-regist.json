@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "york-registry-testamenta-eboracensia-v5-enm-raine1/testamenta-eboracensia-vol-v-surtees-society-79-wills-regist",
+ "file": "york-registry_testamenta-eboracensia-v5-enm_raine1884.txt",
+ "title": "Wills registered at York, Testamenta Eboracensia volume V (Surtees Society, 1884)",
+ "row_ids": [
+  "york-registry_testamenta-eboracensia-v5-enm_raine1884--testamenta-eboracensia-vol-v-surtees-society-79-wills-registered-at-york-mostly-of-1510-to-the-1530s-so-only-t"
+ ],
+ "work_lines": [
+  125,
+  24210
+ ],
+ "in_brief": "A selection of wills and inventories from York, in English and Latin, with editorial footnotes and an index. They include documents from 1502 to 1531. Testators arrange burial, Masses, alms and schooling. The scanned text has many misread letters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The fifth volume is a further selection of wills and inventories from the York registry.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "After  an  interval  of  nineteen  years"
+    },
+    {
+     "line": 140,
+     "words": "it  has  been  thought  best  to  give  a  selection"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The wills are by many testators. The Surtees Society resolved in June 1883 that its Secretary, James Raine, should edit the volume. He says he prepared four of the five volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Resolved,  That  a  fifth  volume"
+    },
+    {
+     "line": 108,
+     "words": "At  a  General  Meeting  of  the  Surtees  Society"
+    },
+    {
+     "line": 127,
+     "words": "Four  of  these  have  been  prepared"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume was issued for the year 1884. Its preface speaks of a nineteen-year interval, although the held volume IV is dated 1869.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "FOR     THE     YEAR     M.DCCC.LXXXIV"
+    },
+    {
+     "line": 125,
+     "words": "After  an  interval  of  nineteen  years"
+    },
+    {
+     "file": "york-registry_testamenta-eboracensia-v4-enm_raine1869.txt",
+     "line": 222,
+     "words": "York, October, 1869."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The documents include Dame Elizabeth Greystock's will of 1502 and a York vestment maker's inventory of December 1531.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "May  14,  1502.  Dame"
+    },
+    {
+     "line": 16966,
+     "words": "CCXX.      THE       INVENTORY"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Many wills are in English and some in Latin: Alison Clark's is in English, Robert Roose's in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "July  5,  1509.  Alison  Clark  of  the  Citie"
+    },
+    {
+     "line": 6285,
+     "words": "Robertus  Roose*  de  Rudston"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The wills speak for testators and their arrangements; footnotes add the editor's comments and other documents on families and careers, which are not the testator's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13236,
+     "words": "Melton's  will  is  his  own  composition"
+    },
+    {
+     "line": 343,
+     "words": "July  5,  1509.  Alison  Clark  of  the  Citie"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The editor writes for readers of the Surtees Society's publications, and says none of these are so widely and carefully studied as its volumes of wills.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "none  are  so  widely  and  carefully  studied"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Testators dispose of body, soul and goods in view of death: Jane Harper, sick, writes that she fears the hour of death. Agnes Mellers leaves property to a school.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2118,
+     "words": "feryng  t'hour  of  deth"
+    },
+    {
+     "line": 2343,
+     "words": "imploid  to  the  use  of  the  free  scole"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "This is a selection. The editor says the five volumes print over a thousand wills and inventories, whole or largely, from a vast store at York.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "In  these  five  volumes  more  than  a  thousand  Wills"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The editor says he has also noted matter from thousands of other documents, on family history, religion, learning and Northern English, which he might publish later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "In  addition  to  the  Wills  and  Inventories  printed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Headings cite the registers used, including the probate registers of York and those of the Dean and Chapter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "[Reg.  Test.  viii.  11-12.]"
+    },
+    {
+     "line": 341,
+     "words": "[Reg.  Test.  Dec.  &  Capit.  Ebor.  ii.  82.]"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The title page scan reads 1881, while the series line says 1884 and the resolution to edit is of 1883. The 1881 is likely misread.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "BLACKWOOD  &  SONS,  EDINBURGH. 1881."
+    },
+    {
+     "line": 75,
+     "words": "FOR     THE     YEAR     M.DCCC.LXXXIV"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned text is damaged: letters are often misread, and footnotes break into the wills. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "III.     'nil':    WILL    OF    DAME"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "An index of the wills and inventories, with their dates, follows the documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16999,
+     "words": "INDEX  OF  WILLS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Not every will comes from York: Lady Scrope of Upsall's, for example, is taken from a register at Somerset House.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2799,
+     "words": "Mainwaring  at  Somerset  House"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "the preface and resolution, lines 100-180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A London-dwelling widow's Masses and works of mercy, 1502",
+   "ref": "III, will of Dame Elizabeth Greystock",
+   "lines": [
+    285,
+    339
+   ],
+   "anchor": {
+    "line": 290,
+    "words": "May  14,  1502.  Dame"
+   },
+   "speaker": "Dame Elizabeth Greystock, widow of Sir John Vavasour",
+   "questions": [
+    "C3.S5",
+    "C10.S4",
+    "C7.S7"
+   ],
+   "establishes": "She asks for daily Mass for ten years and prayers from religious houses, and leaves the residue for Masses, releasing poor prisoners and relieving the blind and lame.",
+   "limit": "A knight's widow asking burial in London, printed among York wills. Her wishes show one wealthy woman's provision. The scan of this will is badly damaged in places."
+  },
+  {
+   "id": "p2",
+   "label": "A York widow's burial, relics and funeral dinner, 1509",
+   "ref": "IV, will of Alison Clark",
+   "lines": [
+    340,
+    421
+   ],
+   "anchor": {
+    "line": 343,
+    "words": "July  5,  1509.  Alison  Clark  of  the  Citie"
+   },
+   "speaker": "Alison Clark, widow of York",
+   "questions": [
+    "C12.S5",
+    "C7.S7",
+    "C13.S5",
+    "C3.S5"
+   ],
+   "establishes": "She asks burial before Our Lady's image, gives to shrines and Bishop Scrope's ornaments, orders Masses and an obit, feeds neighbours and poor, and gives ale to her customers.",
+   "limit": "One York woman, apparently a brewer. It shows her own arrangements under cathedral and parish custom, not what every household did."
+  },
+  {
+   "id": "p3",
+   "label": "A former mayoress provides for poor men and prisoners",
+   "ref": "XXIX, will of Lady Jane Harper",
+   "lines": [
+    2106,
+    2239
+   ],
+   "anchor": {
+    "line": 2118,
+    "words": "feryng  t'hour  of  deth"
+   },
+   "speaker": "Jayne Harper, widow of a York alderman",
+   "questions": [
+    "C12.S5",
+    "C10.S4",
+    "C3.S5"
+   ],
+   "establishes": "Harper orders thirteen poor men with torches, funeral food for parish and poor, pennies to prisoners and almshouse folk, a year's Sunday food for castle prisoners and a priest to sing for four years.",
+   "limit": "A rich townswoman's provision, dated February 1512 in the will's own reckoning. It is what she ordered, not a record of what followed."
+  },
+  {
+   "id": "p4",
+   "label": "A widow endows the free school she founded, 1513",
+   "ref": "XXXII, will of Agnes Mellers",
+   "lines": [
+    2335,
+    2389
+   ],
+   "anchor": {
+    "line": 2343,
+    "words": "imploid  to  the  use  of  the  free  scole"
+   },
+   "speaker": "Agnes Mellers of Nottingham, widow and vowess",
+   "questions": [
+    "C12.S3",
+    "C10.S4"
+   ],
+   "establishes": "Mellers leaves property to support the free school she founded in St Mary's parish, and money if a young legatee dies before apprenticeship. She aids poor churches and orders alms and gowns for poor people.",
+   "limit": "One bell-founder's widow. The school's rules are only mentioned here, as a draft she had made."
+  },
+  {
+   "id": "p5",
+   "label": "A squire refuses a funeral dole and remembers those he wronged, 1523",
+   "ref": "CXXXIX, will of Marmaduke Constable",
+   "lines": [
+    8834,
+    9035
+   ],
+   "anchor": {
+    "line": 8848,
+    "words": "maide  for  me  any  maner  of"
+   },
+   "speaker": "Marmaduke Constable of North Cliffe, esquire, in English",
+   "questions": [
+    "C3.S5",
+    "C12.S5",
+    "C10.S4"
+   ],
+   "establishes": "Constable forbids a funeral dole except to priests saying Mass and the parish clerk, has a Mass for those he wronged, and directs money to the neediest poor people in named parishes.",
+   "limit": "Written in 1523; one gentleman's wishes. The editor calls it the testator's own composition."
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "benedict-aniane-concordia-regularum-with-ardo-vita/benedict-of-aniane-concordia-regularum-ardo-vita-benedicti-p",
+ "file": "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851.txt",
+ "title": "Benedict of Aniane's Harmony of Monastic Rules and Book of Rules, with Ardo's Life of Benedict",
+ "row_ids": [
+  "benedict-aniane_concordia-regularum-with-ardo-vita-pl103-lat_migne1851--benedict-of-aniane-concordia-regularum-ardo-vita-benedicti"
+ ],
+ "work_lines": [
+  28357,
+  125348
+ ],
+ "in_brief": "Latin works in one Migne volume: Ardo's admiring Life of his teacher Benedict of Aniane, a collection of monastic rules, and Benedict's Concordia, which sets passages from other rules beside Saint Benedict's. The held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life of Benedict of Aniane is by his disciple Ardo, who names himself in its opening letter; the edition's heading also calls him Smaragdus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28575,
+     "words": "Ardo servorum Christi famulus"
+    },
+    {
+     "line": 28361,
+     "words": "Auctore ARDONE 8eu SMARAGDO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Concordia's preface speaks as Benedict, 'last of abbots'. Menard identifies him as Benedict of Aniane from Ardo's Life, though the Fleury manuscript's title named a Benedict, abbot of Fleury.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59449,
+     "words": "BexevdicTvVs ultimus abbatum"
+    },
+    {
+     "line": 58422,
+     "words": "sancto Benedicto abbati Anianz"
+    },
+    {
+     "line": 58444,
+     "words": "Liber patroni nostri beati Benedicti"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says Ardo worked on the Life while Louis the Pious was still alive; a letter from the monks of Inde, printed at its end, puts Benedict's death in February 821.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28395,
+     "words": "Ardo huic scriptioni dabat operam"
+    },
+    {
+     "line": 31232,
+     "words": "Obiit autem septuagenarius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ardo says monks of Inde wrote asking him to tell more fully how Benedict's monastic life began; he delayed, fearing his own weakness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28576,
+     "words": "vestre ad me delatz"
+    },
+    {
+     "line": 28581,
+     "words": "estis dignati, ut latius initium"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Benedict says he had in mind slack monks who ask what rules they never vowed have to do with them, and so gathered the agreeing passages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59471,
+     "words": "tepidis segnibusque monachis dici assolet"
+    },
+    {
+     "line": 59472,
+     "words": "Quid ad me"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Ardo writes to the monks of Inde; Benedict's preface greets all abbots and monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28573,
+     "words": "Dominis -merito venerabilibus Patribus"
+    },
+    {
+     "line": 59449,
+     "words": "BexevdicTvVs ultimus abbatum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The Life is a disciple's account of a holy founder, with miracle stories, closing with an account of his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29322,
+     "words": "quz per hunc gesserit"
+    },
+    {
+     "line": 31092,
+     "words": "autem #gritadine imperatorem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Ardo says Benedict made three books: a collection of the Fathers' rules, the Concordia, and a book from the holy teachers' homilies. In the Concordia, Saint Benedict's words come first and agreeing passages follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30897,
+     "words": "Fecit denique librum"
+    },
+    {
+     "line": 30907,
+     "words": "aliorum fultam esse Regulam"
+    },
+    {
+     "line": 30914,
+     "words": "ex sanctorum doctornm homiliis"
+    },
+    {
+     "line": 59486,
+     "words": "beati Benedicti praecederent"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Ardo writes as a devoted disciple who wants to record what was seen and heard in his own time, for readers' spiritual profit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28715,
+     "words": "quz ipsis nostris temporibus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Life, the collection of rules and the Concordia are printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28575,
+     "words": "Ardo servorum Christi famulus"
+    },
+    {
+     "line": 59455,
+     "words": "Dum communi utilitati"
+    },
+    {
+     "line": 32248,
+     "words": "CODEX REGULARUM"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Migne's Patrologia Latina volume 103 (1851) reprints the Life from Mabillon and the Concordia from Hugo Menard's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1851"
+    },
+    {
+     "line": 28364,
+     "words": "Mabill. Act. SS"
+    },
+    {
+     "line": 58289,
+     "words": "Ex editione Hugouis Menardi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Menard says his Concordia text came from a manuscript of the monastery of Saint Benedict at Fleury, checked against other copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58515,
+     "words": "Codex ms. quem modo edimus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The Concordia draws on many earlier rules, including those of Pachomius, Basil, Augustine and Cassian, as the editor's list shows.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58584,
+     "words": "DE HUJUS CONCORDIA REGULIS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Ardo says Alcuin became Benedict's close friend, wrote to him often, and asked for monks, who were settled at Cormery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30019,
+     "words": "Alcuinus quoque"
+    },
+    {
+     "line": 30031,
+     "words": "monastlcrio, cui nomen est Cormarine"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Between the Life and the Concordia is the Codex regularum, headed as gathered by Benedict of Aniane, from Holste's edition as reissued in 1759. Many rules are only headings pointing to other Migne volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32248,
+     "words": "CODEX REGULARUM"
+    },
+    {
+     "line": 32258,
+     "words": "COLLECTUS OLIM"
+    },
+    {
+     "line": 32261,
+     "words": "Lucz Holstenij"
+    },
+    {
+     "line": 48114,
+     "words": "(Vide tom. LXVI hujus Patrologie"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text in two columns, with notes mixed into the Latin and many damaged words. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29049,
+     "words": "Ccepit interea paulatim turba"
+    },
+    {
+     "line": 29146,
+     "words": "Preterea surrexerunt in regione"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for the year the Concordia was compiled: the editor's prolegomena, lines 58286-59440, and the preface with its notes, lines 59446-59640"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "whether Benedict himself gathered every rule printed in the Codex regularum: its title, the opening of its preface and its ending, lines 32248-32330 and 58240-58274"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hard austerity in Benedict's first years as a monk",
+   "ref": "Life, chs. 7-9",
+   "lines": [
+    28832,
+    28975
+   ],
+   "anchor": {
+    "line": 28936,
+    "words": "Compunctionis gratia"
+   },
+   "speaker": "Ardo, narrating",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Benedict fasts severely, weeps often from fear of hell, wears poor clothes and is mocked; he judges Benedict's Rule fit for beginners or the weak and aims at harsher ways.",
+   "limit": "A disciple's praise of early zeal. Ardo later says Benedict relaxed this rigour as impossible to sustain."
+  },
+  {
+   "id": "p2",
+   "label": "A poor community that refused enslaved people as gifts",
+   "ref": "Life, ch. 14",
+   "lines": [
+    29049,
+    29145
+   ],
+   "anchor": {
+    "line": 29136,
+    "words": "8ervos ancillasque copulari"
+   },
+   "speaker": "Ardo, narrating",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The monastery grows with gifts and shared labour. Benedict accepts property, but refuses enslaved men and women (servos ancillasque) offered with it, and orders that they be freed.",
+   "limit": "Ardo limits this to that time. It concerns one house's gifts and is not a judgment on slavery as a whole."
+  },
+  {
+   "id": "p3",
+   "label": "Feeding the hungry in a famine",
+   "ref": "Life, ch. 16",
+   "lines": [
+    29199,
+    29230
+   ],
+   "anchor": {
+    "line": 29200,
+    "words": "cepit multitudo pauperum"
+   },
+   "speaker": "Ardo, narrating",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "When poor people, widows and orphans crowd the gates, Benedict keeps only enough for the brothers until harvest and shares out the rest daily; monks give secretly from their own food.",
+   "limit": "One house's response as a disciple tells it. Ardo adds that some were still found dead with bread in their mouths."
+  },
+  {
+   "id": "p4",
+   "label": "Against the teaching of Felix",
+   "ref": "Life, ch. 17",
+   "lines": [
+    29230,
+    29318
+   ],
+   "anchor": {
+    "line": 29232,
+    "words": "invaserit dogma"
+   },
+   "speaker": "Ardo, narrating, with an editor's note on the teaching",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Ardo says Felix's teaching had spread through nearly all the province; Benedict stayed free of it, drew many away, including bishops, and argued against it.",
+   "limit": "An opponent's account. The note says the teaching called Christ adoptive Son; that explanation is the editor's, not Ardo's."
+  },
+  {
+   "id": "p5",
+   "label": "Alms, ransom of captives and teaching",
+   "ref": "Life, chs. 29-31",
+   "lines": [
+    29770,
+    29815
+   ],
+   "anchor": {
+    "line": 29775,
+    "words": "Captivis hilariter prabebatur redemptio"
+   },
+   "speaker": "Ardo, narrating",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "A share is set aside for the poor; widows and holy women are known by name; captives are ransomed; donors give large sums for the needy; Benedict teaches the Rule and Gregory's homilies.",
+   "limit": "A hagiographer's summary of its hero's charity; the sums are as Ardo estimates them."
+  },
+  {
+   "id": "p6",
+   "label": "The emperor makes one observance for the monasteries",
+   "ref": "Life, chs. 47-50",
+   "lines": [
+    30535,
+    30690
+   ],
+   "anchor": {
+    "line": 30632,
+    "words": "Prafecit eum quoque imperator"
+   },
+   "speaker": "Ardo, narrating",
+   "questions": [],
+   "establishes": "Louis founds Inda near the palace and sets Benedict over all monasteries; an assembly of abbots settles the Rule's doubtful points and customs; the emperor sends inspectors to enforce it.",
+   "limit": "Ardo presents the result as complete and accepted by all; this is a supporter's account and does not show how far houses complied."
+  },
+  {
+   "id": "p7",
+   "label": "Benedict's last days and the monks' letter",
+   "ref": "Life, chs. 57-58 and closing letter",
+   "lines": [
+    31092,
+    31262
+   ],
+   "anchor": {
+    "line": 31232,
+    "words": "Obiit autem septuagenarius"
+   },
+   "speaker": "Ardo, then the monks Deidonus, Levigildus, Bertadus and Desiderius",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Benedict dies praying a psalm verse; monks of Inde report his fever, last messages, death in February 821 and burial in a stone coffin from the emperor.",
+   "limit": "Eyewitness claims from his own house, shaped by devotion, including a ruddy face three days after death."
+  },
+  {
+   "id": "p8",
+   "label": "Why Benedict made a harmony of the rules",
+   "ref": "Concordia, preface",
+   "lines": [
+    59449,
+    59540
+   ],
+   "anchor": {
+    "line": 59471,
+    "words": "tepidis segnibusque monachis"
+   },
+   "speaker": "Benedict of Aniane, in the first person",
+   "questions": [],
+   "establishes": "He found in other rules the words or sense of Saint Benedict's, and gathered them to show the agreement to monks who thought other rules did not concern them.",
+   "limit": "The compiler's own stated aim. It does not show how the book was received.",
+   "read_with": "Life, lines 30897-30919, where Ardo tells how the three books were made"
+  }
+ ]
+}

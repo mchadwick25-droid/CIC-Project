@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "taffin-markes-of-the-children-of-god-prowse1599/of-the-markes-of-the-children-of-god-and-of-their-comforts-i",
+ "file": "taffin_markes-of-the-children-of-god_prowse1599.txt",
+ "title": "The marks of the children of God and their comforts in affliction (Taffin, translated by Anne Prowse)",
+ "row_ids": [
+  "taffin_markes-of-the-children-of-god_prowse1599--of-the-markes-of-the-children-of-god"
+ ],
+ "work_lines": [
+  22,
+  11973
+ ],
+ "in_brief": "A Reformed pastor, Jean Taffin, writes to believers in the afflicted Low Countries about how to know they are God's children and how to bear suffering. Anne Prowse translated it from French for English readers. The held 1599 text is rough OCR.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is by Jean Taffin, who signs its opening letter as John Taffin, minister of the Gospel in the French church at Haarlem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "lohn Taffin Minifter of the holy"
+    },
+    {
+     "line": 33,
+     "words": "by louxn TAFFIN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The held text is in English. The title page says the book was looked over again and enlarged by the author and translated out of French by Anne Prowse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "Quetseene againe, and argmented by the"
+    },
+    {
+     "line": 40,
+     "words": "by ANNE Provvse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Taffin's letter to the faithful of the Low Countries is dated at Haarlem, 15 September 1586. This English printing carries the date 1599.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "Harlain 15, September. 1586"
+    },
+    {
+     "line": 73,
+     "words": "of the Talbot, 1 59 9"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Taffin says he made this little treatise on a voyage from Germany, out of concern for his readers' comfort and constancy, and published it on his fellow ministers' advice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "made this little treatise Of the"
+    },
+    {
+     "line": 364,
+     "words": "with the aduisc of my brethren"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "His letter addresses the faithful of the Low Countries, whom he describes as under long and heavy afflictions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 371,
+     "words": "middest of your so long"
+    },
+    {
+     "line": 32,
+     "words": "faithfull of the Low Comntrie"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Prowse says she translated it to warn those who have known only peace, to wake the sleepy and to comfort the sorrowful, and dedicates it to the Countess of Warwick.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "I haue translated this"
+    },
+    {
+     "line": 167,
+     "words": "to comfort another fort"
+    },
+    {
+     "line": 88,
+     "words": "of Warwicke,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Prowse writes that because of her sex she may not do great things, but brings her share to strengthening the walls of Jerusalem, meaning the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "of my sex, I may not doe"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a devotional treatise on how believers may know they are God's children and take comfort in affliction. It ends with prayers and verse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 485,
+     "words": "OF THE MARKES OF"
+    },
+    {
+     "line": 359,
+     "words": "made this little treatise Of the"
+    },
+    {
+     "line": 481,
+     "words": "Holy meditations and prayers"
+    },
+    {
+     "line": 11780,
+     "words": "THE NECESSITIE"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Taffin writes as a Reformed minister who holds that God has chosen his children, and he rejects the Mass, images, purgatory and calling on saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1448,
+     "words": "before the foundation of the world"
+    },
+    {
+     "line": 5236,
+     "words": "the change of the holy Supper into the"
+    },
+    {
+     "line": 5243,
+     "words": "worshipping of images, the inuocation of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Besides Scripture, the treatise quotes earlier church writers, including Augustine and Bernard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1204,
+     "words": "Augustine faith. Bur yer how much"
+    },
+    {
+     "line": 1828,
+     "words": "Saint Beraardteacheth the selse-lame"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is a London printing of 1599 by Felix Kingston for Thomas Man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "Imprinted by Felix Kingiton for Thomas Mar"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is uncorrected OCR of microfilm: letters are often wrong, margin references run into sentences, and some patches are unreadable. A filming note warns of a tight binding. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "Imprinted by Felix Kingiton"
+    },
+    {
+     "line": 2078,
+     "words": "tight binding an"
+    },
+    {
+     "line": 9925,
+     "words": "Lowe poey nm _ mn mein oo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The treatise's own list of contents ends with chapter 13, the prayers. A long English verse on affliction follows it. Do not quote the verse as Taffin's without further evidence.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 481,
+     "words": "Holy meditations and prayers"
+    },
+    {
+     "line": 11780,
+     "words": "THE NECESSITIE"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Taffin sometimes voices a doubter's or sufferer's complaint before answering it. He marks one such speech as what the flesh says, coming from ignorance or weakness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2810,
+     "words": "See well (will somesay) that"
+    },
+    {
+     "line": 5660,
+     "words": "Sce what the flesh saith"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when Prowse first made her translation: title page and dedication, lines 22-300"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who wrote the closing verse: contents list, lines 412-481, and the verse, lines 11780-11973"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Anne Prowse dedicates her translation",
+   "ref": "Dedication to the Countess of Warwick",
+   "lines": [
+    83,
+    300
+   ],
+   "anchor": {
+    "line": 199,
+    "words": "of my sex, I may not doe"
+   },
+   "speaker": "Anne Prowse, translator",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A woman translator explains her aims and says her sex bars her from great things but not from this duty to the church.",
+   "limit": "One woman's preface to a translation, in her own words. It does not speak for other women."
+  },
+  {
+   "id": "p2",
+   "label": "The outward and inward marks of God's children",
+   "ref": "Chapter on how we know we are God's children",
+   "lines": [
+    1411,
+    1983
+   ],
+   "anchor": {
+    "line": 1449,
+    "words": "there are two principall"
+   },
+   "speaker": "Taffin",
+   "questions": [
+    "C4.S4",
+    "C6.S4"
+   ],
+   "establishes": "Taffin gives outward marks, membership of a church with true preaching, sacraments and prayer, and inward ones, the Spirit's witness, peace, love and changed life.",
+   "limit": "One Reformed pastor's teaching. It tells readers not to judge other church members as hypocrites in advance."
+  },
+  {
+   "id": "p3",
+   "label": "The general pardon, and the sacraments as seals",
+   "ref": "Chapter on applying the marks to oneself",
+   "lines": [
+    2410,
+    2765
+   ],
+   "anchor": {
+    "line": 2509,
+    "words": "banished for some offence"
+   },
+   "speaker": "Taffin",
+   "questions": [
+    "C4.S4",
+    "C7.S2"
+   ],
+   "establishes": "He likens the gospel to a pardon for banished townspeople, and says baptism names each one while bread and wine seal that Christ died for that person.",
+   "limit": "His own pastoral argument against doubt. He adds that some outward members prove hypocrites."
+  },
+  {
+   "id": "p4",
+   "label": "A small faith is still faith",
+   "ref": "Chapter on small and weak marks",
+   "lines": [
+    2810,
+    3261
+   ],
+   "anchor": {
+    "line": 2820,
+    "words": "betweene vnfaithfulnes and"
+   },
+   "speaker": "Taffin",
+   "questions": [
+    "C4.S4",
+    "C14.S4"
+   ],
+   "establishes": "To a reader who fears having no faith, Taffin answers that weakness differs from unbelief and that one spark of true faith shows a child of God.",
+   "limit": "Pastoral comfort for a troubled believer who desires salvation. It is not addressed to someone who rejects belief."
+  },
+  {
+   "id": "p5",
+   "label": "Why affliction should not shake assurance",
+   "ref": "Chapter on afflictions",
+   "lines": [
+    5590,
+    5748
+   ],
+   "anchor": {
+    "line": 5592,
+    "words": "proceedech from your afflictions"
+   },
+   "speaker": "Taffin, voicing a sufferer's complaint and answering it",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He lets the sufferer complain of exile, prison and death while enemies prosper, then answers that foretold affliction confirms God's children and purifies faith.",
+   "limit": "The complaint is stated in order to be answered; Taffin calls it the voice of the flesh. His answer is one pastor's counsel to people under persecution."
+  },
+  {
+   "id": "p6",
+   "label": "Suffering as the badge of Christ's order",
+   "ref": "Chapter exhorting perseverance",
+   "lines": [
+    9862,
+    10007
+   ],
+   "anchor": {
+    "line": 9989,
+    "words": "the order of Christ , is piison"
+   },
+   "speaker": "Taffin",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Taffin urges readers to persevere, comparing prison, banishment, loss, beatings and death to the ensigns that princes give their knightly orders.",
+   "limit": "An exhortation to people facing persecution, using a courtly comparison. The pages here include a badly garbled patch."
+  },
+  {
+   "id": "p7",
+   "label": "Against hiding one's faith and neglecting the ministry",
+   "ref": "Chapter 12, exhorting perseverance",
+   "lines": [
+    10521,
+    10775
+   ],
+   "anchor": {
+    "line": 10596,
+    "words": "will abandon by a sacrilege"
+   },
+   "speaker": "Taffin",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He rejects those who give their bodies to idolatry while saying their hearts belong to God. He urges readers to stay in the church, their mother, and says private reading is not enough.",
+   "limit": "A polemic from one side of a confessional conflict. Those who conformed outwardly appear only as he describes them."
+  },
+  {
+   "id": "p8",
+   "label": "A prayer of confession for a ruined church",
+   "ref": "Holy meditations and prayers",
+   "lines": [
+    11363,
+    11777
+   ],
+   "anchor": {
+    "line": 11541,
+    "words": "dren arebanished, spoyled, and"
+   },
+   "speaker": "Taffin",
+   "questions": [
+    "C7.S3",
+    "C14.S1"
+   ],
+   "establishes": "The prayer confesses that the people's own sins brought their troubles, describes churches retaken for the Mass, and asks God to restrain enemies and restore the churches.",
+   "limit": "A set prayer in a pastor's book. It does not show how or how often it was used."
+  }
+ ]
+}

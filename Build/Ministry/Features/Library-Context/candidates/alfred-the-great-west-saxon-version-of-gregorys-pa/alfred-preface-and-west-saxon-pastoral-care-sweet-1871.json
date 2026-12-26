@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "alfred-the-great-west-saxon-version-of-gregorys-pa/alfred-preface-and-west-saxon-pastoral-care-sweet-1871",
+ "file": "alfred-the-great_west-saxon-version-of-gregorys-pastoral-care-ang-eng_sweet1871.txt",
+ "title": "King Alfred's preface and Old English version of Gregory's Pastoral Care (Sweet 1871)",
+ "row_ids": [
+  "alfred-the-great_west-saxon-version-of-gregorys-pastoral-care-ang-eng_sweet1871--alfred-preface-and-west-saxon-pastoral-care-sweet-1871"
+ ],
+ "work_lines": [
+  189,
+  21283
+ ],
+ "in_brief": "King Alfred's Old English version of Pope Gregory's book on how to rule and teach, opened by Alfred's letter to his bishops about the decay of learning. Sweet's 1871 edition prints the Old English with his own modern English. The chapters are Gregory's counsel in translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Alfred says he put Gregory's book, called Pastoralis, into English after learning it from Plegmund his archbishop, Asser his bishop, and Grimbold and John his mass-priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "could read English writing, I began, among other various"
+    },
+    {
+     "line": 472,
+     "words": "I had learnt it from Plegmund my archbishop"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The preface is a letter from the king. The book that follows treats who should rule, how a teacher should live, and how different kinds of people should be admonished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "King Alfred bids greet bishop"
+    },
+    {
+     "line": 656,
+     "words": "What kind of man he is to be who is to rule"
+    },
+    {
+     "line": 772,
+     "words": "XXIV. That men are to be admonished in one way, in another"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Alfred says he translated sometimes word by word and sometimes according to the sense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 471,
+     "words": "sometimes word by word and sometimes according to the sense"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Alfred says he will send a copy to every bishopric in his kingdom. The preface printed here greets bishop Wærferth, and the copy is marked for Worcester.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "This Book is for Worcester."
+    },
+    {
+     "line": 216,
+     "words": "King Alfred bids greet bishop"
+    },
+    {
+     "line": 506,
+     "words": "a copy to every bishopric in my kingdom"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Alfred says learning had so decayed that very few on his side of the Humber could understand their rituals in English or translate a letter from Latin into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "there were very few on this side of the Humber who could understand"
+    },
+    {
+     "line": 258,
+     "words": "translate a letter from Latin into English"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He proposes translating the most needful books, and having free young men with means learn to read English, with Latin afterwards for those going on to higher rank.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "for us also to translate some books which are most needful for all"
+    },
+    {
+     "line": 427,
+     "words": "all the youth now in England of free men"
+    },
+    {
+     "line": 464,
+     "words": "taught more in the Latin language"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preface is the king's own look back. He recalls churches full of books, before all was ravaged and burnt, while God's many servants there could not understand them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "before it had been all ravaged and burnt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "In the chapters the 'I' can be Gregory speaking, as where he recalls what he said in his book called Morals. Do not read it there as Alfred.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5135,
+     "words": "as I remember once saying in the book"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The preface speaks of the time when Alfred came to the throne as past, so it was written during his reign. It names Plegmund as his archbishop.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "the Thames when I came to the throne."
+    },
+    {
+     "line": 472,
+     "words": "Plegmund my archbishop"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The version is in Old English, which Sweet takes as evidence for the West-Saxon dialect of the ninth century. Alfred says the book was called Pastoralis in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23345,
+     "words": "West-Saxon dialect of the"
+    },
+    {
+     "line": 470,
+     "words": "which is called in Latin Pastoralis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Sweet, in 1871, uses Hatton 20 and Cotton Tiberius B.xi, both judged of Alfred's reign. The Cotton book held only 49 chapters and is burnt; its text comes through Junius's later copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23629,
+     "words": "Hatton 20 (formerly 88) in the Bodleian"
+    },
+    {
+     "line": 23639,
+     "words": "so that nothing now remains of it but a few"
+    },
+    {
+     "line": 23696,
+     "words": "were written during Alfred's reign is proved"
+    },
+    {
+     "line": 23636,
+     "words": "first forty -nine out of the sixty -five chapters"
+    },
+    {
+     "line": 23668,
+     "words": "A copy of the above, made by"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This 1871 Early English Text Society edition by Henry Sweet gives the Old English with a modern English translation made chiefly from the Old English, not the Latin. The announced Latin text is absent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23537,
+     "words": "direct from the Old English, not from"
+    },
+    {
+     "line": 24999,
+     "words": "that the Latin Text announced in the title-page"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Sweet himself says his English translation needs thorough revision. Check important wording against the Old English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23594,
+     "words": "the translation stands in need of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text is an unchecked scan: page heads, two parallel Old English texts, translation and footnotes run together, and many Old English letters are garbled.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "[Hatton MS.]"
+    },
+    {
+     "line": 258,
+     "words": "their rituals in English"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A verse after the preface, probably Alfred's own in Sweet's view, says Augustine brought this work over the sea and that Alfred put it into English and had copies made.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "This message Augustine over the salt sea brought from the south"
+    },
+    {
+     "line": 558,
+     "words": "king Alfred translated eveiy word of me into English"
+    },
+    {
+     "line": 21420,
+     "words": "probably Alfred's own composition"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Stevenson, in his 1904 Asser, finds no evidence that the version existed in 893. He thinks a date after the summer of 897 more probable than an earlier one.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "asser_life-of-king-alfred-lat_stevenson1904.txt",
+     "line": 4880,
+     "words": "in existence in 893"
+    },
+    {
+     "file": "asser_life-of-king-alfred-lat_stevenson1904.txt",
+     "line": 4883,
+     "words": "a date subsequent to the final discomfiture of the Danes"
+    },
+    {
+     "file": "asser_life-of-king-alfred-lat_stevenson1904.txt",
+     "line": 4885,
+     "words": "seems more probable than an earlier date"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for the translation: the preface, lines 214-515; Sweet's preface and introduction, lines 23327-23990"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the translation was made: the preface, lines 214-560, and Sweet's introduction, lines 23610-23990"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alfred's letter on the decay of learning and his plan",
+   "ref": "Preface to bishop Wærferth",
+   "lines": [
+    214,
+    514
+   ],
+   "anchor": {
+    "line": 257,
+    "words": "there were very few on this side of the Humber who could understand"
+   },
+   "speaker": "King Alfred",
+   "questions": [
+    "C5.S6",
+    "C12.S3"
+   ],
+   "establishes": "The king's account of lost learning, his plan to translate needful books and teach free youths to read English, how he translated, and his copies for every bishopric.",
+   "limit": "One king's view and program for his own kingdom. It states a plan, not how far it was carried out. Sweet's English is used; the Old English alternates with it."
+  },
+  {
+   "id": "p2",
+   "label": "Who should be drawn to lead, and how he must live",
+   "ref": "Chapter X",
+   "lines": [
+    3009,
+    3152
+   ],
+   "anchor": {
+    "line": 3011,
+    "words": "But every effort is to be made to induce him to undertake the"
+   },
+   "speaker": "Gregory, in Alfred's English",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The man to be pressed into a bishop's office lives spiritually, shares others' sorrow, gives from his own, prays constantly and can intercede because his life is known to God.",
+   "limit": "An ideal from Gregory's book, as translated. It does not show how bishops were in fact chosen."
+  },
+  {
+   "id": "p3",
+   "label": "The ruler as equal to those he rules",
+   "ref": "Chapter XVII",
+   "lines": [
+    5061,
+    6022
+   ],
+   "anchor": {
+    "line": 5177,
+    "words": "our ancestors were shepherds"
+   },
+   "speaker": "Gregory, in Alfred's English",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Those set over others should think of their equal nature more than their authority; the chapter warns how praise and power puff a ruler up, yet allows severity toward wrongdoers.",
+   "limit": "Counsel for rulers and teachers. It keeps rank and fear of superiors; it is not a case against authority or bondage."
+  },
+  {
+   "id": "p4",
+   "label": "Different counsel for women and men, old and young, poor and rich",
+   "ref": "Chapters XXIV-XXVI",
+   "lines": [
+    8406,
+    8772
+   ],
+   "anchor": {
+    "line": 8410,
+    "words": "Men are to be admonished in one way, in another women"
+   },
+   "speaker": "Gregory, in Alfred's English",
+   "questions": [
+    "C8.S2",
+    "C10.S1"
+   ],
+   "establishes": "Men are to be taught more severely and women more lightly; the poor are to be consoled and the rich warned against pride, though a teacher must judge each person's temper.",
+   "limit": "Teaching advice to pastors, brief on women. The wording is Sweet's English of the Old English; compare the Latin before weighing single words."
+  },
+  {
+   "id": "p5",
+   "label": "Counsel to servants and masters",
+   "ref": "Chapter XXIX",
+   "lines": [
+    9332,
+    9447
+   ],
+   "anchor": {
+    "line": 9362,
+    "words": "Servants are to be admonished in one way, in another masters"
+   },
+   "speaker": "Gregory, in Alfred's English",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Servants are told to be humble and obey; masters are told that those under them share their nature and are their fellow-servants.",
+   "limit": "It admonishes both sides within the relationship. It does not call for freeing anyone. The chapter heading also names slaves."
+  },
+  {
+   "id": "p6",
+   "label": "Repenting of sins done and sins only intended",
+   "ref": "Chapter LIII",
+   "lines": [
+    18834,
+    19108
+   ],
+   "anchor": {
+    "line": 18842,
+    "words": "perfect repentance, lest they be too tightly bound"
+   },
+   "speaker": "Gregory, in Alfred's English",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Those who have sinned in deed are to recall each sin, weep, and trust in forgiveness; those who have sinned in thought are counselled differently.",
+   "limit": "Pastoral advice on inward repentance. It does not describe a public rite of penance."
+  },
+  {
+   "id": "p7",
+   "label": "The closing plea and the lines on the waters",
+   "ref": "End of chapter LXV and closing lines",
+   "lines": [
+    21190,
+    21283
+   ],
+   "anchor": {
+    "line": 21209,
+    "words": "These are now the waters, which the"
+   },
+   "speaker": "Gregory to John, then closing lines in Alfred's book",
+   "questions": [],
+   "establishes": "The author asks John for prayers, calling himself still tossed by his sins; closing lines then picture Gregory's teaching as water to be fetched with a sound pitcher.",
+   "limit": "The plea and the closing lines are different voices. Sweet, in 1871, thinks the closing piece probably Alfred's own composition; the lines themselves carry no name."
+  },
+  {
+   "id": "p8",
+   "label": "Confessing to a teacher, and the basin before the temple",
+   "ref": "Chapter XVI",
+   "lines": [
+    4950,
+    5086
+   ],
+   "anchor": {
+    "line": 5043,
+    "words": "must confess every temptation which has assailed him to the mind of his confessor"
+   },
+   "speaker": "Gregory, in Alfred's English",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Sinners may run to the teacher like a child to its mother. Whoever would enter eternal life must confess temptations to his confessor. Hearing them may tempt him too, but he need not fear it.",
+   "limit": "Counsel to those who hear confession, built on an image of the temple basin. It sets out what should be done; it is not a record of how often people confessed."
+  }
+ ]
+}

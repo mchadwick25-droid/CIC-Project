@@ -1,0 +1,304 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/letters-of-innocent-of-rome-concerning-chrysostom",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Two Letters of Innocent of Rome about John Chrysostom",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--letters-of-innocent-of-rome-concerning-chrysostom"
+ ],
+ "work_lines": [
+  22169,
+  22286
+ ],
+ "in_brief": "Innocent, bishop of Rome, consoles John and urges patience. To the clergy and people of Constantinople he calls John's expulsion unjust, rejects replacing a living bishop, holds to the canons of Nicaea and says a synod is needed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Both letters are headed with Innocent's name, and the volume presents them as written by Innocent, bishop of Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22171,
+     "words": "to the beloved"
+    },
+    {
+     "line": 21782,
+     "words": "To Chrysostom Innocent writes, as friend to friend"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "One is to John; the other to the presbyters, deacons, clergy and people of the church of Constantinople who are under him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22171,
+     "words": "to the beloved"
+    },
+    {
+     "line": 22202,
+     "words": "bishop, to presbyters and deacons, and to all the clergy and people"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator says both belong to the time of Chrysostom's final exile from Constantinople, which began in 404.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21741,
+     "words": "Of these four letters the"
+    },
+    {
+     "line": 21754,
+     "words": "accuser. His devices were in the end only too successful, and in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The letter to the clergy answers letters they sent by Germanus the presbyter and Casianus the deacon describing their troubles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22206,
+     "words": "From the letters of your"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The letter to John is a short consolation; the other joins consolation to a judgement on the expulsion and on which canons apply.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22193,
+     "words": "patience. Let conscience itself console thy love, most honoured"
+    },
+    {
+     "line": 22245,
+     "words": "priest of his rank: seeing that neither can he be a bishop who is"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "To the clergy Innocent says John suffered unjustly, without a hearing, and that no crime was charged against him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22232,
+     "words": "brother, and fellow minister, John, your bishop has unjustly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The translator's view: the letter to John stays clear of the legal questions and commits Innocent to no decisive action.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21784,
+     "words": "encouragement, not entering into the legal questions of the case,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The church historian Sozomen says he found these two letters translated from Latin into Greek and copies them so.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 44292,
+     "words": "to John and to the clergy of Constantinople in part. Subjoined are the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Sozomen's Ecclesiastical History, book 8, chapter 26, also quotes both letters.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 44275,
+     "words": "Epistles from Innocent, the Pope of Rome"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 44297,
+     "words": "Innocent, to the beloved brother John."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Stephens's 1889 English calls the Greek version clumsy and obscure in places, and in one passage of the letter to the clergy he followed the Latin instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21812,
+     "words": "Latin, and afterwards translated into Greek. The Greek version is"
+    },
+    {
+     "line": 22239,
+     "words": "I have followed the Latin here."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The translator reports that Innocent also wrote to the western emperor Honorius, leading to an Italian synod and a deputation that never gained an audience at Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21791,
+     "words": "He wrote a letter to Honorius, the Emperor of the Western Empire,"
+    },
+    {
+     "line": 21807,
+     "words": "the deputation never succeeded in getting an audience with the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "To the clergy and people Innocent says no one may be ordained in a living bishop's place, and that such an ordination does not remove the bishop's rank.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22242,
+     "words": "fathers; or rather that they were prevented by the fact that no one"
+    },
+    {
+     "line": 22244,
+     "words": "For a spurious ordination cannot deprive the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Innocent says the Catholic Church is bound to obey only the canons of Nicaea, and that a synod is the only means of calming the storm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22248,
+     "words": "were defined at Nicæa, to which alone the Catholic Church is bound"
+    },
+    {
+     "line": 22267,
+     "words": "A synodical decision of them is necessary"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Palladius's Dialogue summarises a letter to Theophilus. Innocent will not break communion with John unless a proper judgment confirms the case, and tells Theophilus to accuse him before a synod by Nicaea's canons.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 2476,
+     "words": "Brother Theophilus, we recognize both you and"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 2485,
+     "words": "from communion with John. If then you are sure"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Patience and a good conscience",
+   "ref": "Innocent to John",
+   "lines": [
+    22169,
+    22196
+   ],
+   "anchor": {
+    "line": 22180,
+    "words": "pastor of so many people needest not to be taught that the best men"
+   },
+   "speaker": "Innocent to John (Chrysostom)",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The best people are often tested; the saints were oppressed and so gained the crown of patience, and a clear conscience gives comfort.",
+   "limit": "Encouragement to one suffering bishop, not a general account of why suffering happens, and no ruling on his case."
+  },
+  {
+   "id": "p2",
+   "label": "No new bishop in a living bishop's place",
+   "ref": "Innocent to the church of Constantinople",
+   "lines": [
+    22206,
+    22245
+   ],
+   "anchor": {
+    "line": 22244,
+    "words": "who was still living. For a spurious ordination cannot deprive the"
+   },
+   "speaker": "Innocent to the clergy and people of Constantinople",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Innocent says John was put out unheard and without charge, and that ordaining another over a living bishop cannot take away his rank.",
+   "limit": "A Roman bishop's judgement, formed from the clergy's letters and from bishops who had fled to Rome. It states a principle and does not show that the East accepted it."
+  },
+  {
+   "id": "p3",
+   "label": "Only Nicaea's canons, and a synod",
+   "ref": "Innocent to the church of Constantinople",
+   "lines": [
+    22246,
+    22285
+   ],
+   "anchor": {
+    "line": 22247,
+    "words": "of the canons we lay it down that we ought to follow those, which"
+   },
+   "speaker": "Innocent",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "Innocent holds the Catholic Church bound only to the Nicene canons and calls a general synod the only remedy, which he is still considering how to assemble.",
+   "limit": "One bishop of Rome's position in a live dispute. He looks to a synod rather than settling the matter by his own decree."
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "codex-canonum-ecclesiae-africanae-bruns-pars1-1839/the-councils-of-toledo-iii-589-to-xvii-694-reccared-s-speech",
+ "file": "codex-canonum-ecclesiae-africanae_bruns-pars1-1839.txt",
+ "title": "The councils of Toledo, third to seventeenth (589-694): royal speeches and canons, Latin text",
+ "row_ids": [
+  "codex-canonum-ecclesiae-africanae_bruns-pars1-1839--toledo-iii-xvii"
+ ],
+ "work_lines": [
+  14601,
+  26224
+ ],
+ "in_brief": "Latin acts of councils held at Toledo under the Gothic kings, with kings' speeches, confessions of faith, bishops' canons and royal confirmations. They speak for Catholic bishops and kings, and are hostile to Arians and Jews. The third council's confession of faith is missing from this print.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Acts of church councils held at Toledo, from the third to the seventeenth: royal addresses, confessions of faith, numbered canons and royal confirmations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14601,
+     "words": "CONCILIUM TOLETANUM TERTIUM"
+    },
+    {
+     "line": 25450,
+     "words": "CONCILIUM TOLETANUM XVII."
+    },
+    {
+     "line": 21469,
+     "words": "In nomine domini Flavius Ervigius rex"
+    },
+    {
+     "line": 26073,
+     "words": "(Ad CONCILIUM TOLETANUM Ill."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's chronological index dates the third council to 589, the fourth to 633, the twelfth to 681 and the seventeenth to 694.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27385,
+     "words": "589 Toletanum III."
+    },
+    {
+     "line": 27406,
+     "words": "633 Toletanum IV."
+    },
+    {
+     "line": 27429,
+     "words": "681 'Toletanum XII."
+    },
+    {
+     "line": 27436,
+     "words": "694 'l'oletanum XVII."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "For the third council the print gives two different years by the \"era\" count: 626 in the heading and 627 in the opening text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14606,
+     "words": "ERA DCXXVI. *)"
+    },
+    {
+     "line": 14614,
+     "words": "era DCXXVII. haec"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Canons are issued by the assembled bishops. Speeches and written statements come from kings, among them Reccared at the third council and Ervig at the twelfth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14752,
+     "words": "quae in dei nomine sancta synodus constituit."
+    },
+    {
+     "line": 14684,
+     "words": "nus nóster Recaredus rex pro reparandis simul"
+    },
+    {
+     "line": 21469,
+     "words": "In nomine domini Flavius Ervigius rex"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Reccared called the third council so the bishops might give thanks for his conversion and that of the Gothic people, and restore church discipline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14617,
+     "words": "Cum pro fidei suae sinceritate"
+    },
+    {
+     "line": 14624,
+     "words": "propter instaurandam disciplinae ecclesiasticae formam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "At the third council the king addresses the bishops directly, and its creed rule is meant for all churches of Spain and Gaul in his kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14623,
+     "words": "reor esse vobis, reverendissimi sacerdotes"
+    },
+    {
+     "line": 14728,
+     "words": "ut propter roborandam gentis nostrae novellam"
+    },
+    {
+     "line": 14729,
+     "words": "omnes Hispaniarum et Galliae *) ecclesiae hanc"
+    },
+    {
+     "line": 14642,
+     "words": "bonensis in regno Gothorum continebatur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are the rulings of Catholic bishops and kings. Arians and Jews appear mainly as people ruled on, described in hostile terms.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14755,
+     "words": "Post damnationem haeresis Arianae"
+    },
+    {
+     "line": 25902,
+     "words": "plebs Judaeofum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Kings shaped the business: Ervig gave the twelfth council a written statement asking it to correct abuses and to uproot what he called the plague of the Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21453,
+     "words": "in brevi complexa et exarata"
+    },
+    {
+     "line": 21517,
+     "words": "Judaeorum pestem, quae in novam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The third council keeps earlier councils and Roman bishops' letters in force, and orders the creed of Constantinople recited after the manner of eastern churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14782,
+     "words": "maneant in suo vigore"
+    },
+    {
+     "line": 14796,
+     "words": "formam origntalium ecclesiarum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The fourth council quotes a letter of Gregory, bishop of Rome, answering Leander's question about single or triple immersion in baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15495,
+     "words": "rius Romanae ecclesiae pontifex"
+    },
+    {
+     "line": 15499,
+     "words": "efllagitante sanctissimo Leandro episcopo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The acts printed here are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14622,
+     "words": "ceps sic venerandum concilium alloquitur"
+    },
+    {
+     "line": 16411,
+     "words": "De Judaeis autem hoc praecepit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Bruns's 1839 edition takes the Spanish councils from the Madrid 1808 edition of the Spanish canon collection, with variant readings, and groups the Toledo councils together.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "Canoues vero couciliorum Hispauiae"
+    },
+    {
+     "line": 316,
+     "words": "Matriti ex typographia regia. 1808."
+    },
+    {
+     "line": 380,
+     "words": "omnia, quae in urbe Toletana sunt habita"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "At the third council this print omits the king's statement of faith, the Gothic confession and the anathemas, listing them only in a footnote. The 1808 Madrid edition prints the confession with signatures.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14677,
+     "words": "rimus, in hunc tomum"
+    },
+    {
+     "line": 14703,
+     "words": "Recensitur tomus: fidei regius"
+    },
+    {
+     "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+     "line": 36828,
+     "words": "Fidei confessio episcoporum, presbyterorum"
+    },
+    {
+     "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+     "line": 37118,
+     "words": "Ugnas in Christi norhine episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A later Toledo gathering under Reccared is not in the Spanish collection; the editor's note says it comes from Mansi's collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15205,
+     "words": "nomine domini constitutio synodi episcoporum"
+    },
+    {
+     "line": 15240,
+     "words": "concilium in Collectione can. eccl. Hispanae"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This is an uncorrected scan with footnotes breaking into the text, so words and numbers can be wrong. Check exact wording against a clean copy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14614,
+     "words": "era DCXXVII. haec"
+    },
+    {
+     "line": 14618,
+     "words": "ceps omnes?) regimjnis??)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Bruns says the Madrid edition rests on the Codex Vigilanus, copied by the monk Vigila in 976, with readings from other manuscripts. He dates those from 994 to 1133.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "Hujus ediüonis archetypus fuit Codex"
+    },
+    {
+     "line": 320,
+     "words": "naeho quodam Vigila conseriptus a. 976"
+    },
+    {
+     "line": 330,
+     "words": "T. 2.: Toletanus secundus a. 1133."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Reccared opens the third council; the creed to be recited",
+   "ref": "Toledo III, speeches and canons 1-2",
+   "lines": [
+    14601,
+    14803
+   ],
+   "anchor": {
+    "line": 14667,
+    "words": "sic ad loquendum exorsus est dicens"
+   },
+   "speaker": "The council record, King Reccared's speeches, and the council's canons",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The king presents his conversion, asks for discipline to be restored, and orders the creed recited before communion; the council confirms this.",
+   "limit": "An official record of a royal occasion. It shows how king and bishops presented the change, not what ordinary Arians thought.",
+   "read_with": "Reccared's edict confirming the council, printed far on at lines 26073-26200, which sets fines and exile for those who disobey"
+  },
+  {
+   "id": "p2",
+   "label": "Laws on Jews, idolatry and the killing of children",
+   "ref": "Toledo III, canons 14-17",
+   "lines": [
+    14987,
+    15060
+   ],
+   "anchor": {
+    "line": 14991,
+    "words": "ut Judaeis non liceat Christia-"
+   },
+   "speaker": "The third council of Toledo",
+   "questions": [
+    "C9.S5",
+    "C8.S5",
+    "C11.S1"
+   ],
+   "establishes": "Jews are barred from Christian wives, slaves and public office, and children of such unions must be baptised. Priests and judges must root out idolatry and punish, short of death, parents who kill their children.",
+   "limit": "Church and royal rules together. They show what was ordered, not how far it was enforced."
+  },
+  {
+   "id": "p3",
+   "label": "Penance not to be repeated at will",
+   "ref": "Toledo III, canons 11-12",
+   "lines": [
+    14927,
+    14955
+   ],
+   "anchor": {
+    "line": 14930,
+    "words": "Quoniam comperimus per quasdam Hispaniarum"
+   },
+   "speaker": "The third council of Toledo",
+   "questions": [
+    "C7.S5",
+    "C4.S5"
+   ],
+   "establishes": "The council condemns seeking reconciliation from a priest after every sin. It requires the older discipline: suspension from communion, shorn hair or changed dress, then reconciliation, and severity for those who relapse.",
+   "limit": "A rule against a practice the council says existed in some Spanish churches. It reflects the bishops' disapproval, not all practice."
+  },
+  {
+   "id": "p4",
+   "label": "One immersion or three in baptism",
+   "ref": "Toledo IV, baptism canon",
+   "lines": [
+    15469,
+    15563
+   ],
+   "anchor": {
+    "line": 15469,
+    "words": "De baptismi autem sacramento propter quod"
+   },
+   "speaker": "The fourth council of Toledo, quoting Gregory of Rome's letter to Leander",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Gregory calls one or three immersions equally blameless but advises Spain against three, because heretics there used it. The council chooses one, to avoid schism and seeming to side with heretics.",
+   "limit": "A choice made for Spanish circumstances. Gregory says his own church immerses three times, and neither he nor the council calls that wrong in itself."
+  },
+  {
+   "id": "p5",
+   "label": "No forced belief, yet harsh laws on Jews",
+   "ref": "Toledo IV, canons 57-66",
+   "lines": [
+    16409,
+    16560
+   ],
+   "anchor": {
+    "line": 16411,
+    "words": "De Judaeis autem hoc praecepit sancta synodus"
+   },
+   "speaker": "The fourth council of Toledo",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "No one is to be forced to believe, but those already forced must stay Christian; further canons take children from parents and bar Jews from office and Christian slaves.",
+   "limit": "Christian bishops' legislation about Jews, some of it at the king's order, in their own hostile words. It shows what was decreed, not how far it was enforced."
+  },
+  {
+   "id": "p6",
+   "label": "Oaths to the king, and a warning to kings",
+   "ref": "Toledo IV, canon 75",
+   "lines": [
+    16687,
+    16925
+   ],
+   "anchor": {
+    "line": 16689,
+    "words": "Post instituta quaedam ecclesiastici ordinis"
+   },
+   "speaker": "The bishops of the fourth council, with clergy and people answering",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "A threefold anathema on anyone who breaks the oath, kills or deposes the king or seizes power. Leading men and bishops are to choose successors. Future kings who rule cruelly are also condemned.",
+   "limit": "A political decree made under King Sisenand, whose favour the bishops hope for. It goes on to exclude the former king Suintila and his family."
+  },
+  {
+   "id": "p7",
+   "label": "Only Catholics in the kingdom; future kings bound",
+   "ref": "Toledo VI, canon 3",
+   "lines": [
+    17374,
+    17410
+   ],
+   "anchor": {
+    "line": 17377,
+    "words": "Inflexibilis Judaeorum perfidia deflexa tandem"
+   },
+   "speaker": "The sixth council of Toledo",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C11.S1"
+   ],
+   "establishes": "The bishops praise the king for letting no non-Catholic live in his realm and require later kings to swear not to let Jews break the faith.",
+   "limit": "The council's approval and demand, in hostile language. It does not show how fully the policy was carried out."
+  },
+  {
+   "id": "p8",
+   "label": "Enslaving the Jews of the kingdom",
+   "ref": "Toledo XVII, canon 8",
+   "lines": [
+    25896,
+    25984
+   ],
+   "anchor": {
+    "line": 25902,
+    "words": "deficiant. Et ideo quia plebs Judaeofum"
+   },
+   "speaker": "The seventeenth council of Toledo",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "Accusing Jews of plotting against throne and church, the council, at the king's order, decrees their goods seized, families enslaved and scattered, and children from age seven taken to be raised by Christians.",
+   "limit": "The council's own charge and sentence. It says the accused confessed, but only the accusers' account is given here.",
+   "read_with": "King Egica's address, lines 25453-25500, which makes the charge and exempts Jews of the Gallic province for the present"
+  }
+ ]
+}

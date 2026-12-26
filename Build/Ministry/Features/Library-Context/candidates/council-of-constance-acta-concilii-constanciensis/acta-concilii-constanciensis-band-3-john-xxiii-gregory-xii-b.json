@@ -1,0 +1,371 @@
+{
+ "schema_version": 1,
+ "work_key": "council-of-constance-acta-concilii-constanciensis/acta-concilii-constanciensis-band-3-john-xxiii-gregory-xii-b",
+ "file": "council-of-constance_acta-concilii-constanciensis-bd3-lat_finke1926.txt",
+ "title": "Acts of the Council of Constance, volume 3: the three popes and the papal election (Finke)",
+ "row_ids": [
+  "council-of-constance_acta-concilii-constanciensis-bd3-lat_finke1926--acta-concilii-constanciensis-band-3-john-xxiii-gregory-xii"
+ ],
+ "work_lines": [
+  58,
+  34798
+ ],
+ "in_brief": "Documents on the three rival popes at the Council of Constance and on how to elect a new one, mostly Latin, with Finke's German introductions. It includes charges against John XXIII, which Finke asks readers to weigh. The scan is often damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume collects documents on John XXIII, Gregory XII and Benedict XIII in relation to the council, then writings on how to elect the next pope.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "I.  Absehnitt."
+    },
+    {
+     "line": 167,
+     "words": "IV.  Abschnitt.     Der  Schriftencyclus  zur  Papstwahl  im"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is the third volume of the edition, published at Münster in 1926 under Heinrich Finke, with Hollnsteiner and Heimpel helping.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "An  der  Fertigstellung  hat  neben  Dr.  Johannes  Hohnsteiner"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1926"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The union and anti-John writings come from many hands. Finke names cardinals, above all Ailli, curial officials, university teachers, theologians and lawyers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "Die  Verfasser  gehören  allen  Kreisen  an:"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Finke says those who came to Constance likely agreed the schism must end but differed widely on how.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "die  nach  Konstanz  kamen,  waren  wohl  darin  einig"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Finke reports that the pamphlets on union and on John were read among theologians, before the pope and later in the nations, handed to deputies and posted up.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "Über  die  Art  der  Publikation  finden  wir  allerlei"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Finke places the pamphlets on union and on John between the council's opening and, it seems, the end of April 1415 (the scan garbles the month). He warns that some datings are not certain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "Beginn  des  Konzils  bis  Ende"
+    },
+    {
+     "line": 279,
+     "words": "daß  manche  Datierung  nicht  absolut  sicher  ist"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The documents printed are largely Latin, with some in German and Catalan; Finke's introductions are in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "selbst  die  deutsche  Sprache  erscheint"
+    },
+    {
+     "line": 33407,
+     "words": "In  nomine  Domini  nostri  Jesu  Christi,  cuius  res  agitiir"
+    },
+    {
+     "line": 12101,
+     "words": "embaxadors  del  senyor  rey"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Finke says the drive against John grew stormier after his flight, and the articles were drawn up and witnesses heard in almost unseemly haste.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 770,
+     "words": "Bei  der  Bewertung  der  Anklagepunkte  muß  man"
+    },
+    {
+     "line": 775,
+     "words": "formulierte  man  die  Artikel  und  vernahm"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Finke judges the witnesses carefully chosen and truthful, but often reporting hearsay; some bad charges could not be proved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1550,
+     "words": "Das  Urteil  über  die  Zeiigennussagen"
+    },
+    {
+     "line": 1556,
+     "words": "Einzelne  schlimme"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Finke doubts anyone will seriously accept the figure of 300 violated nuns, yet calls that charge, even reduced, the most terrible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1513,
+     "words": "Die  Ziffer  der  geschändeten  300  Nonnen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Finke did not reprint the often-published inquiry articles in full; he gave an extract beside the witness statements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1567,
+     "words": "Zur  Edition  bemerke  ich:"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Finke prints a summary of witness statements from a Vatican and a Paris manuscript, and says much fuller statements must once have existed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1573,
+     "words": "Die  Zeugenaussagen  entstammen  dem  Cod.  Vatic."
+    },
+    {
+     "line": 818,
+     "words": "Ich  gebe  nunmehr  eine  Summa"
+    },
+    {
+     "line": 824,
+     "words": "Daß  die  Aussagen  viel  ausführlicher  gelautet  haben"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The election writings, for and against a proposal called Ad laudem, took the form of theses, church-door notices and treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31913,
+     "words": "Eine  Reihe  von  Schriften  für  und  wider  den  Vorschlag"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This digital text is an uncorrected scan. Its header reports garbled introduction pages and patches of misread Latin, and advises checking wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the German introduction's first pages are garbled"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Finke says the trial of John as a whole does not look fully correct from a legal standpoint, though he holds John's bad personal reputation certain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1561,
+     "words": "Der  ganze  Prozeßvorgang"
+    },
+    {
+     "line": 1553,
+     "words": "allgemeine  schlechte  Ruf  Johanns"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Finke rejects the charge that John had Alexander V poisoned. He says it was widely believed, but calls it an evil rumour, unprovable and untrue.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1440,
+     "words": "daß  die  Vergiftung  Alexanders  V."
+    },
+    {
+     "line": 1480,
+     "words": "nicht  bloß  unbeweisbare"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Simony charges against John XXIII, with witnesses",
+   "ref": "Articles I to IV and attestations, May 1415",
+   "lines": [
+    8624,
+    8817
+   ],
+   "anchor": {
+    "line": 8697,
+    "words": "II.  Itciii  (|ii()(l  (liidiim"
+   },
+   "speaker": "The council's promoters, then witnesses summarised",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The promoters charged John with a bad youth, brokering benefices for money, growing rich and buying his cardinalate; witnesses are listed as confirming from knowledge or report.",
+   "limit": "Accusations in a trial that ended in deposition. Several witnesses speak from reputation. The columns are badly scanned and interleaved, with article V running into the fourth attestation."
+  },
+  {
+   "id": "p2",
+   "label": "Karl Malatesta on Gregory XII's resignation",
+   "ref": "Malatesta to Benedict XIII, 25 July 1415",
+   "lines": [
+    18492,
+    18602
+   ],
+   "anchor": {
+    "line": 18573,
+    "words": "nunciavi  expresse  in  sci'iptis"
+   },
+   "speaker": "Karl Malatesta, Gregory XII's proxy, writing to Benedict XIII",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Malatesta says he resigned the papacy for Gregory on 4 July, after the council had been authorised from Gregory's side, and describes the council uniting the obediences.",
+   "limit": "One partisan envoy urging Benedict to follow. Finke says the letter's text is badly corrupted."
+  },
+  {
+   "id": "p3",
+   "label": "Benedict XIII answers his cardinals' call to resign",
+   "ref": "Declaration to notaries, Peniscola, 8 March 1417",
+   "lines": [
+    30737,
+    30884
+   ],
+   "anchor": {
+    "line": 30769,
+    "words": "respondit,  quod  nedum  papa,  set  quicumque  alius  prelatus  non"
+   },
+   "speaker": "Benedict XIII, in a declaration handed to notaries",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Benedict denies that an alleged scandal obliges a pope to resign, says many still follow him, and objects to settling matters at Constance rather than in a safe, free place.",
+   "limit": "His own defence, in a notarial record. Its claims about who still backed him are his."
+  },
+  {
+   "id": "p4",
+   "label": "A pamphlet: the council stands above the cardinals",
+   "ref": "Anonymous opinion, between 29 May and 18 June 1417",
+   "lines": [
+    33397,
+    33571
+   ],
+   "anchor": {
+    "line": 33521,
+    "words": "cum  ipsum  concilium  sit  in  spiritu"
+   },
+   "speaker": "An anonymous opponent of the cardinals' electoral plan",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The writer argues the council represents the whole church and has authority from God, the cardinals only from a pope, so their election plan must be rejected.",
+   "limit": "One side of a fierce dispute, not the council's decision. Finke's heading and dating are his."
+  },
+  {
+   "id": "p5",
+   "label": "Cardinal Cramaud defends the cardinals' share in the election",
+   "ref": "Opinion for Ad laudem, June to July 1417",
+   "lines": [
+    33809,
+    34066
+   ],
+   "anchor": {
+    "line": 34021,
+    "words": "si  procederetur  ad  electionem  Romani"
+   },
+   "speaker": "Simon, Cardinal of Reims, identified by Finke as Simon Cramaud",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "He argues that electing with the cardinals keeps the peace, and that choosing a pope without them would bring a lasting schism.",
+   "limit": "A cardinal defending his college's part. Finke prints it from a recent and very faulty copy."
+  }
+ ]
+}

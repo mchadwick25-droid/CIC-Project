@@ -1,0 +1,492 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/arian-history-historia-arianorum-ad-monachos",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "History of the Arians (Historia Arianorum ad Monachos)",
+ "row_ids": [
+  "npnf204_athanasius--arian-history-historia-arianorum-ad-monachos",
+  "npnf204_athanasius--arian-history-historia-arianorum-ad-monachos-2"
+ ],
+ "work_lines": [
+  37431,
+  40855
+ ],
+ "in_brief": "A fierce account of the persecution of Athanasius and his allies from 335 into the later 350s, aimed at the emperor Constantius. It reproduces letters and a protest, and paints him as a precursor of Antichrist. The 1891 editor takes it as Athanasius's, written in hiding, and dates it 358; Hefele puts all but a small addition earlier. Gwatkin suspected later re-editing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor holds the work substantially Athanasius's beyond question. He reports that Gwatkin inferred re-editing by a later hand, and says he is quite unconvinced.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37478,
+     "words": "The substantially Athanasian authorship of the History cannot"
+    },
+    {
+     "line": 37490,
+     "words": "ground it is inferred that the Arian History"
+    },
+    {
+     "line": 37493,
+     "words": "I am quite"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor dates it 358: begun earlier, and completed after Liberius's lapse was known in Egypt. Hefele holds it was written before that lapse, and that Athanasius added the Liberius passage later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37440,
+     "words": "Written 358.)"
+    },
+    {
+     "line": 37513,
+     "words": "We must therefore suppose that the History was begun"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 14588,
+     "words": "The Historia was written by Athanasius before the fall of"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 14600,
+     "words": "led Athanasius to make a little addition"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The editor says it was written in hiding, perhaps while its author moved from place to place, under great agitation and bitterness.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 37497,
+     "words": "written in hiding, perhaps while moving from place to place"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is commonly titled for monks, because manuscripts join it to a letter to monks. The editor doubts that link and finds clear marks of secret circulation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37583,
+     "words": "derived this title from the fact"
+    },
+    {
+     "line": 37522,
+     "words": "clear marks of having been intended for secret circulation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A polemical history of events from 335 into the later 350s. The editor calls it in effect a fierce anonymous pamphlet against Constantius, and quotes Bright on its picture of him as Antichrist's precursor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37519,
+     "words": "The tract before us is in effect a fierce"
+    },
+    {
+     "line": 37532,
+     "words": "of heresy, a precursor of Antichrist"
+    },
+    {
+     "line": 37632,
+     "words": "V.–VII.) with much more fulness"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The editor reads it as a complete work written to continue the narrative of the second part of the Defence against the Arians, starting in 335.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37474,
+     "words": "The History of the Arians, then, is a complete"
+    },
+    {
+     "line": 37442,
+     "words": "This History takes up"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Letters speak of accounts Athanasius wrote for the monks and later sent to Serapion. The editor cannot be sure this History is the historical part, though he says it is generally thought highly probable.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 37589,
+     "words": "to Athanasius asking for three things"
+    },
+    {
+     "line": 37593,
+     "words": "a document he had written for the monks"
+    },
+    {
+     "line": 37613,
+     "words": "Accordingly we cannot be sure"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is hostile to Constantius and the Arians. The editor warns that speeches put into their mouths represent what was assumed to be in their minds, not their reported words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37563,
+     "words": "the language put into the mouth of Constantius and the"
+    },
+    {
+     "line": 37529,
+     "words": "inhuman towards his nearest of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It reproduces documents, among them letters of Constantius, a letter of Hosius to the emperor, and a protest by the Catholics of Alexandria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38529,
+     "words": "Constantius Augustus, the Great, the"
+    },
+    {
+     "line": 39251,
+     "words": "Hosius to Constantius the Emperor"
+    },
+    {
+     "line": 40725,
+     "words": "The people of the Catholic Church in Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The closing protest is not in Athanasius's voice: it is issued by the Catholic people of Alexandria and tells of a night attack on their church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40725,
+     "words": "The people of the Catholic Church in Alexandria"
+    },
+    {
+     "line": 40764,
+     "words": "As it dawned upon the fifth before the Ides of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor lists slips and disagreements with other writings, which he says may well be due to the pressure under which it was composed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37496,
+     "words": "inconsistencies may well be due to circumstances of composition"
+    },
+    {
+     "line": 37499,
+     "words": "spirit than any other work of Athanasius"
+    },
+    {
+     "line": 37502,
+     "words": "The principal are"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The text opens abruptly. Earlier scholars assumed lost opening chapters; the 1891 editor rejects this and takes the History as complete.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37445,
+     "words": "It has been commonly"
+    },
+    {
+     "line": 37458,
+     "words": "The customary inference from the abrupt"
+    },
+    {
+     "line": 37474,
+     "words": "The History of the Arians, then, is a complete"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Athanasius wrote in Greek. The volume's editor says he is fully sensitive to the fine points of Greek grammar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 926,
+     "words": "nothing in patristic Greek has been steadily resisted"
+    },
+    {
+     "line": 928,
+     "words": "seems to fade away; but generally speaking, Athanasius is fully"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "English from Nicene and Post-Nicene Fathers, series 2, volume 4, edited by Archibald Robertson. It moves two letters once printed before this work to the letter collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Edited, with Prolegomena"
+    },
+    {
+     "line": 37571,
+     "words": "The letter to Serapion on the death of Arius"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Notes in this edition say copyists moved Hosius's letter here from the end, and left out the first of two Protests. One finds the letter's style unlike Athanasius's, except one phrase.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39248,
+     "words": "answer in such terms as these"
+    },
+    {
+     "line": 39249,
+     "words": "Transferred by copyists hither"
+    },
+    {
+     "line": 39343,
+     "words": "It is remarkable, this letter having so much"
+    },
+    {
+     "line": 40718,
+     "words": "the two Protests referred to supr."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Athanasius asserts that church fathers never sought an emperor's consent for councils' judgements. The editor calls this, given fourth-century history, a rhetorical exaggeration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39606,
+     "words": "the Fathers never sought the consent of the Emperor"
+    },
+    {
+     "line": 39608,
+     "words": "may well be taken as a statement of what ought to be"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the introduction, lines 37433-37634"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How bishops are now being replaced",
+   "ref": "§§2-3",
+   "lines": [
+    37856,
+    37921
+   ],
+   "anchor": {
+    "line": 37877,
+    "words": "the man whom the people desire"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He complains that the emperor removes bishops the people want and sends strangers with soldiers, and that opinions rather than blameless conduct now win a bishopric.",
+   "limit": "A charge against opponents by their enemy. It shows what he thought proper: a bishop known, wanted and blameless."
+  },
+  {
+   "id": "p2",
+   "label": "Truth persuades; it does not force",
+   "ref": "§§33-34",
+   "lines": [
+    38841,
+    38914
+   ],
+   "anchor": {
+    "line": 38856,
+    "words": "the truth is not preached with swords or with darts"
+   },
+   "speaker": "Athanasius, quoting Constantius and western bishops",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "He calls forcing belief the Devil's way, unlike the Saviour's gentleness, and reports western bishops warning the emperor not to mix Roman sovereignty with the church.",
+   "limit": "Written by the party then under pressure. The editor counts the emperor's reply as what was assumed to be in his mind, and quotes Bright that the bishops' stand is somewhat coloured by imagination."
+  },
+  {
+   "id": "p3",
+   "label": "Hosius tells the emperor to stay out",
+   "ref": "§44",
+   "lines": [
+    39251,
+    39350
+   ],
+   "anchor": {
+    "line": 39306,
+    "words": "Intrude not yourself into Ecclesiastical"
+   },
+   "speaker": "Hosius, in a letter the History quotes",
+   "questions": [
+    "C6.S7",
+    "C9.S4"
+   ],
+   "establishes": "Hosius says God gave the emperor the empire and bishops the church, cites rendering to Caesar and God, and refuses to condemn Athanasius or join the Arians.",
+   "limit": "One aged bishop's letter, preserved here by an ally of his cause; the History next tells of his lapse under cruelty."
+  },
+  {
+   "id": "p4",
+   "label": "When did a church judgement need an emperor?",
+   "ref": "§52",
+   "lines": [
+    39581,
+    39644
+   ],
+   "anchor": {
+    "line": 39603,
+    "words": "judgment of the Church receive its validity from the Emperor"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "He argues that councils never sought imperial consent, and that emperor and heretics now work together, using bishops' authority to banish opponents.",
+   "limit": "A claim about the past made in the heat of a quarrel. The editor calls it a rhetorical exaggeration: better read as what ought to be than as a history of councils."
+  },
+  {
+   "id": "p5",
+   "label": "Widows and the poor beaten for receiving alms",
+   "ref": "§§61-62",
+   "lines": [
+    39946,
+    40008
+   ],
+   "anchor": {
+    "line": 39974,
+    "words": "Persons were brought to trial for acts of kindness which"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He says believers kept supporting widows put out of the churches, and that Arians had widows beaten and helpers accused. He reports that even pagans were disgusted.",
+   "limit": "An accusation in heated words, including harsh talk against Jews and Manichees. It shows care for widows organised through clergy."
+  },
+  {
+   "id": "p6",
+   "label": "Exiles, violence and purchased bishoprics",
+   "ref": "§§72-73",
+   "lines": [
+    40345,
+    40410
+   ],
+   "anchor": {
+    "line": 40396,
+    "words": "had caused these venerable old men and"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5",
+    "C10.S6"
+   ],
+   "establishes": "He names many bishops and presbyters exiled in Egypt, reports deaths and attacks on virgins and monks, and accuses Arians of making bishops of unbaptised heathen youths and of men who paid gold.",
+   "limit": "A partisan account close to the events. The charges of bribery and profligacy come from the injured side."
+  },
+  {
+   "id": "p7",
+   "label": "The emperor as the likeness of Antichrist",
+   "ref": "§74",
+   "lines": [
+    40412,
+    40457
+   ],
+   "anchor": {
+    "line": 40436,
+    "words": "surely such a one as Antichrist would be"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C3.S8",
+    "C9.S3"
+   ],
+   "establishes": "He applies Daniel's vision to Constantius, pointing to war on the saints, three kings overthrown and church customs changed, and calls him the image of Antichrist.",
+   "limit": "Polemical application of prophecy to a living ruler. It sets out no timetable for the end of the world."
+  },
+  {
+   "id": "p8",
+   "label": "The Alexandrians' protest at the night attack",
+   "ref": "§81",
+   "lines": [
+    40717,
+    40855
+   ],
+   "anchor": {
+    "line": 40764,
+    "words": "As it dawned upon the fifth before the Ides of"
+   },
+   "speaker": "The Catholic people of Alexandria, in a public protest",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They say soldiers broke into their vigil by night, killing virgins and others, and that their bishop urged prayer, was seized, and disappeared. They declare readiness for martyrdom if ordered, and want no other bishop.",
+   "limit": "A protest by supporters against the Duke Syrianus. It appeals to the emperor, arguing that the attack was not his wish. It is appended to the History and speaks for them, not its author."
+  }
+ ]
+}

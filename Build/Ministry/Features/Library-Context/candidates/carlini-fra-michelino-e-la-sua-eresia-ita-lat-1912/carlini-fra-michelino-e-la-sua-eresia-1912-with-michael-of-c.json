@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "carlini-fra-michelino-e-la-sua-eresia-ita-lat-1912/carlini-fra-michelino-e-la-sua-eresia-1912-with-michael-of-c",
+ "file": "carlini_fra-michelino-e-la-sua-eresia-ita-lat_1912.txt",
+ "title": "Armando Carlini, Fra Michelino and his heresy (1912), with Michael of Cesena's protest of 1338",
+ "row_ids": [
+  "carlini_fra-michelino-e-la-sua-eresia-ita-lat_1912--carlini-fra-michelino-e-la-sua-eresia-1912-with-michael-of"
+ ],
+ "work_lines": [
+  180,
+  13204
+ ],
+ "in_brief": "An Italian study of 1912 on Michael of Cesena, head of the Friars Minor who broke with Pope John XXII over the poverty of Christ. It adds Michael's own Latin protest of 1338. The study is Carlini's modern judgement; the protest is one party's case.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by Armando Carlini, with a preface by Renato Serra. Its appendix is not Carlini's: it prints Michael of Cesena's own protest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "ARMANDO CARLINI"
+    },
+    {
+     "line": 193,
+     "words": "RENATO SERRA"
+    },
+    {
+     "line": 12235,
+     "words": "LA PROTESTA DEL 1338"
+    },
+    {
+     "line": 12241,
+     "words": "frater Michael de Cesena, ordinis eorumdem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was printed in 1912; Serra's preface is dated Cesena, November 1911. The appended protest is dated August 1338.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "CESENA, 1912 — TIPOGRAFIA GIUSEPPE VIGNUZZI"
+    },
+    {
+     "line": 786,
+     "words": "Cesena, novembre, 1911"
+    },
+    {
+     "line": 12239,
+     "words": "die mensis augusti, in civi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "An Italian study in eighteen chapters of Michael of Cesena, head of the Friars Minor, who broke with John XXII over poverty; one Latin document follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13225,
+     "words": "V. La sentenza Perugina"
+    },
+    {
+     "line": 13234,
+     "words": "XIV. I michelisti"
+    },
+    {
+     "line": 12235,
+     "words": "LA PROTESTA DEL 1338"
+    },
+    {
+     "line": 12242,
+     "words": "ralis minister et in sacra theologia doctor"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Serra says the book began when Carlini, leafing through Cesena library manuscripts on Michael's supposed retraction, saw that it was a pious forgery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 383,
+     "words": "il piccolo segreto di una falsificazione"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Serra warns that the critical and bibliographical apparatus is incomplete, research is not exhausted, and unvisited archives may hold more.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 402,
+     "words": "L'apparato critico e biblio"
+    },
+    {
+     "line": 403,
+     "words": "grafico, che non poteva esser compiuto"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Carlini writes as a modern critic who judges the dispute. He calls John XXII's decree on Christ's poverty strange, yet thanks the Church for keeping good sense over Christ's intentions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11343,
+     "words": "povertà. E noi dobbiamo esserle grati se ha tras"
+    },
+    {
+     "line": 11297,
+     "words": "riuscirà sempre molto straria"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The study is in Italian and quotes Latin often; the appendix is Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12238,
+     "words": "In nomine Domini, amen. Anno a nativitate Domini"
+    },
+    {
+     "line": 801,
+     "words": "INTRODUZIONE"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The edition is Zanichelli, Bologna, 1912. The held text is an uncorrected scan of a Stanford library copy, with Italian and Latin letter errors.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "ARMANDO CARLINI"
+    },
+    {
+     "line": 197,
+     "words": "DITTA NICOLA ZANICHELLI"
+    },
+    {
+     "line": 13260,
+     "words": "STANFORD UNIVERSITY LIBRARY"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Carlini's note says the protest comes from Paris, Bibliothèque Nationale lat. 5154, a fifteenth-century hand, with a fourteenth-century copy in the Vatican (Vat. lat. 4008).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12259,
+     "words": "Biblioteca Nazionale di Parigi, cod. lat. 5154, ff. 321-331"
+    },
+    {
+     "line": 12262,
+     "words": "Una copia del sec. XIV è in Vaticano"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Carlini notes that parts of the protest had already been printed by K. Müller.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12264,
+     "words": "qui in MiiLLer: Akfenstiicke cit."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The protest's dating clause reads the seventh indiction in this scan; Carlini's note says 1338 was the sixth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12263,
+     "words": "Nel 1338 era l’indizione VI."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Carlini argues that the deathbed retraction published under Michael's name, a Miserere printed by Muratori, is a forgery of the early 1700s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9035,
+     "words": "stiane che contengono il Miserere di Michelino sono"
+    },
+    {
+     "line": 9098,
+     "words": "ragioni che dimostrano intrinsecamente falsa"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Carlini separates true Michaelists, Friars Minor who stayed loyal to Michael's cause, from the wider Fraticelli, though contemporaries often mixed them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9323,
+     "words": "Chi volesse dunque parlar rigorosamente"
+    },
+    {
+     "line": 9220,
+     "words": "confusione e mistura che neppure i contemporanei"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The protest quotes, among its authorities, a letter under Cyril of Jerusalem's name about Jerome; Carlini's note marks it apocryphal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12773,
+     "words": "S. Augustinum ep. Hipp. [apocrifo]"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page, dedication, preface and introduction, lines 180-1460"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The protest: poverty of Christ and the apostles",
+   "ref": "Appendix, protest of 1338, opening and first errors",
+   "lines": [
+    12235,
+    12488
+   ],
+   "anchor": {
+    "line": 12348,
+    "words": "Primus error, qui in dictis statutis"
+   },
+   "speaker": "Michael of Cesena, before notaries",
+   "questions": [
+    "C10.S1",
+    "C10.S3"
+   ],
+   "establishes": "Michael states why Christ's and the apostles' poverty meant giving up ownership, and lists as errors John XXII's denial of this, including his reading of Acts on goods.",
+   "limit": "A deposed minister general's case against two popes; John's positions are given in Michael's wording. Latin scan needs checking."
+  },
+  {
+   "id": "p2",
+   "label": "The protest: the vision of God after death",
+   "ref": "Appendix, on John XXII's preaching and the sight of God",
+   "lines": [
+    12648,
+    12782
+   ],
+   "anchor": {
+    "line": 12648,
+    "words": "Item sepe dictus Io. hereticus in suis sermonibus"
+   },
+   "speaker": "Michael of Cesena, reporting John XXII to refute him",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Michael charges that John preached that the saints' souls do not see God, nor the wicked suffer, before the last judgement. He counters mainly with a letter under Cyril's name that Carlini marks apocryphal.",
+   "limit": "An opponent's report of John's preaching; the miracle story quoted as proof is not evidence of anything in Jerome's time.",
+   "read_with": "Carlini's note at line 12773"
+  },
+  {
+   "id": "p3",
+   "label": "The protest: appeal to a general council",
+   "ref": "Appendix, conclusion and witnesses",
+   "lines": [
+    13103,
+    13204
+   ],
+   "anchor": {
+    "line": 13116,
+    "words": "sacrum generale concilium ecclesie catholice legitime et"
+   },
+   "speaker": "Michael of Cesena and his witnesses",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Michael declares the acts of John and Benedict against him void and appeals to a general council and the church; Ockham, Bonagratia and Henry of Talheim adhere.",
+   "limit": "A legal appeal by one side, sealed at the Munich Franciscan house. It does not show any council heard it."
+  },
+  {
+   "id": "p4",
+   "label": "The Perugia chapter's declaration",
+   "ref": "Chapter V, the general chapter at Perugia, 1322",
+   "lines": [
+    4644,
+    4724
+   ],
+   "anchor": {
+    "line": 4698,
+    "words": "Fu la sentenza perugina firmata da Michelino,"
+   },
+   "speaker": "Carlini, quoting the declaration in Italian",
+   "questions": [
+    "C10.S1",
+    "C6.S3"
+   ],
+   "establishes": "The friars under Michael declared that giving up all property, personal and common, for God is meritorious and holy, as Christ taught; many masters signed and circulated it.",
+   "limit": "Carlini's narrative, built partly on Michael's own account; the declaration is given in an old Italian version.",
+   "read_with": "Chapter V from line 4269"
+  },
+  {
+   "id": "p5",
+   "label": "Flight from Avignon",
+   "ref": "Chapter VIII, the rebellion",
+   "lines": [
+    6150,
+    6330
+   ],
+   "anchor": {
+    "line": 6270,
+    "words": "Nella notte del 26 di maggio, Michelino, insieme"
+   },
+   "speaker": "Carlini",
+   "questions": [],
+   "establishes": "The Bologna chapter re-elected Michael against the pope's wishes. When its envoys reached Avignon he had already fled by night, fearing condemnation, with Ockham, Bonagratia and others, sailing from Aigues-Mortes.",
+   "limit": "A modern historian's reconstruction of motives; who sent the galley is uncertain, as his note says."
+  },
+  {
+   "id": "p6",
+   "label": "Last protest and death",
+   "ref": "Chapter XII, the last protest",
+   "lines": [
+    8538,
+    8670
+   ],
+   "anchor": {
+    "line": 8632,
+    "words": "consegnò a lui il sigillo del generalato"
+   },
+   "speaker": "Carlini",
+   "questions": [],
+   "establishes": "Carlini places the 1338 protest within the Munich friars' work for Louis of Bavaria, and dates Michael's death 29 November 1342, after he passed the order's seal to Ockham.",
+   "limit": "Carlini's judgement about the German constitutions and their meaning is his own and dated. His note rejects other writers' dates for the death: 1343, 1344 and 1350."
+  },
+  {
+   "id": "p7",
+   "label": "The forged retraction",
+   "ref": "Chapter XIII, a false retraction",
+   "lines": [
+    8730,
+    9184
+   ],
+   "anchor": {
+    "line": 9098,
+    "words": "ragioni che dimostrano intrinsecamente falsa"
+   },
+   "speaker": "Carlini",
+   "questions": [
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "Carlini traces how a repentance first asserted by Wadding grew into a Miserere found about 1700, and argues from borrowed phrases and silent witnesses that it is false.",
+   "limit": "One scholar's case of 1912; the chapter shows its evidence, and Carlini cites his own earlier study."
+  },
+  {
+   "id": "p8",
+   "label": "The Michaelists after Michael",
+   "ref": "Chapter XIV, the Michaelists",
+   "lines": [
+    9185,
+    9800
+   ],
+   "anchor": {
+    "line": 9323,
+    "words": "Chi volesse dunque parlar rigorosamente"
+   },
+   "speaker": "Carlini",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Carlini follows Michael's followers in Italy and Munich, the popes' pressure, returns to the order, and the later Fraticelli who claimed his name.",
+   "limit": "A survey from other scholars' documents; he says the groups were often confused even at the time."
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "hilton-scale-of-perfection-underhill1923/the-scale-of-perfection-ed-evelyn-underhill-modern-spelling",
+ "file": "hilton_scale-of-perfection_underhill1923.txt",
+ "title": "Walter Hilton, The Scale of Perfection (Underhill's modern-spelling edition)",
+ "row_ids": [
+  "hilton_scale-of-perfection_underhill1923--the-scale-of-perfection-ed-evelyn-underhill-modern-spelling-from-manuscripts"
+ ],
+ "work_lines": [
+  2894,
+  17213
+ ],
+ "in_brief": "Walter Hilton's English guide to the life of prayer and contemplation, in two books, first addressed to an enclosed woman. Evelyn Underhill edited it in 1923 from manuscripts, modernising the spelling and marking later additions to Book I.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A manuscript note names Walter Hilton, canon of Thurgarton, as maker of the book. Underhill calls it established that he was an Augustinian canon, not a Carthusian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1664,
+     "words": "are  the  words  “ Magister  Walterus"
+    },
+    {
+     "line": 114,
+     "words": "Augustinian  canon  of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Underhill reports Hilton's death on 24 March 1395-6. She thinks Book II was probably written after 1380 and after Book I had circulated for some time.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "March  24th,  1395-6"
+    },
+    {
+     "line": 1620,
+     "words": "probably  written  when  Book  I"
+    },
+    {
+     "line": 1629,
+     "words": "probably  after"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The opening addresses a “ghostly sister” enclosed to live as a contemplative. Some manuscripts address a brother; Underhill infers that Hilton first had a woman reader in mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2904,
+     "words": "GHOSTLY  sister  ir>  Jhesu  Christ"
+    },
+    {
+     "line": 3012,
+     "words": "the  end  and  the  intent  of  thine  enclosing"
+    },
+    {
+     "line": 1577,
+     "words": "show  that  the  author  had  originally  a woman"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Book I ends by saying it was written to stir the writer himself, and the reader or others in the contemplative state, to work more busily at that life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9297,
+     "words": "first  stir  mine  own  negligence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Underhill calls it not a store of secret wisdom but a way-book for the soul, as much concerned with moral and ascetic life as with contemplation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1046,
+     "words": "of  esoteric  wisdom,  but  a way-book"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It writes from inside Church teaching. Book II rejects the view that Jews and Saracens can be saved by keeping their own law without faith in Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9616,
+     "words": "think  me  that  these  men  greatly  and  grievously"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Hilton wrote it in English; the writer himself speaks of possible shortcomings of his English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9318,
+     "words": "shortly,  either  for  lacking  of  English"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Underhill finds him steeped in the Bible and Augustine, and influenced by Gregory, Richard of St Victor, Richard Rolle and The Cloud of Unknowing. Many borrowings are unacknowledged.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 586,
+     "words": "He  quotes  frequently  from  St."
+    },
+    {
+     "line": 604,
+     "words": "great  Augustinian  Richard  of  St.  Victor,  whose"
+    },
+    {
+     "line": 610,
+     "words": "These  borrowings  are  mostly  unacknowledged"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Underhill says many manuscripts survive, mostly of the fifteenth century, many holding Book I alone. It was first printed in 1494 and recast in 1659.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1548,
+     "words": "century,  are  still  in  existence"
+    },
+    {
+     "line": 1835,
+     "words": "The  Scale  of  Perfection  was  first  printed  in"
+    },
+    {
+     "line": 1841,
+     "words": "In  1659  a new  version  appeared"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Underhill's 1923 text follows a London Charterhouse manuscript, checked against two others, with modern spelling and about forty obsolete words replaced. It is not a scholars' text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1912,
+     "words": "based  on  the  London  Charterhouse  MS."
+    },
+    {
+     "line": 1917,
+     "words": "profess  to  be  a text  for  scholars"
+    },
+    {
+     "line": 1935,
+     "words": "replaced  entirely  obsolete  words"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "From ten manuscripts, Underhill infers an earlier and a later form of Book I, the later adding more about Christ. She brackets the chief additions and calls no conclusion definite.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1553,
+     "words": "no  definite  conclusions  can  be"
+    },
+    {
+     "line": 1580,
+     "words": "At  least  two  different  versions  of  Book"
+    },
+    {
+     "line": 1614,
+     "words": "brief  Christo-centric  additions  and  expansions"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In Book II, chapter 21, this scan repeats printed pages 306 and 307, so a passage appears twice.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11813,
+     "words": "306  THE  SCALE  OF  PERFECTION"
+    },
+    {
+     "line": 11883,
+     "words": "306  THE  SCALE  OF  PERFECTION"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Underhill calls the old theory that Hilton wrote The Imitation of Christ generally discredited.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 964,
+     "words": "It  is  hardly  necessary  to  refer  to  the  theory"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Underhill thinks Hilton's works were probably written at Thurgarton Priory, near Southwell in Nottinghamshire. She allows that he may have spent his last years elsewhere.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "Thurgarton  Priory  near  Southwell"
+    },
+    {
+     "line": 130,
+     "words": "gests  the  possibility,  however,  that  his  last  years"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Underhill reads the harsh picture of heretics in Book II, chapter 26, as a portrait of Wycliffite preachers seen by orthodox eyes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "the  Wycliffite  preachers  in  their  russet  gowns"
+    },
+    {
+     "line": 415,
+     "words": "as  seen  by  orthodox  eyes"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "what prompted Book II beyond its opening words that the reader had asked to hear more: Underhill's introduction, lines 1542-1632, and Book II, ch. 1, lines 9330-9385"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The two lives, active and contemplative",
+   "ref": "Book I, chs. 2-3",
+   "lines": [
+    2949,
+    3030
+   ],
+   "anchor": {
+    "line": 2954,
+    "words": "Kirk  two  manner  of  lives,  as  Saint  Gregory  saith"
+   },
+   "speaker": "Hilton, to an enclosed woman, citing Gregory",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He teaches that Christians are saved in an active life of merciful deeds or a contemplative life of inward love, and says who belongs to each.",
+   "limit": "One guide's scheme, framed for a recluse. It sets out what each life should be, not how people lived."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Church's set prayers come first",
+   "ref": "Book I, chs. 27-28",
+   "lines": [
+    4587,
+    4721
+   ],
+   "anchor": {
+    "line": 4631,
+    "words": "the  prayer  of  Holy  Kirk  there  is  no  prayer  so"
+   },
+   "speaker": "Hilton, advising a religious bound to say the offices",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He puts the set vocal prayer of the Church first for her and for beginners, and warns against leaving it too soon for meditation.",
+   "limit": "Advice to those vowed to the hours and to beginners; he goes on to describe freer and wordless prayer."
+  },
+  {
+   "id": "p3",
+   "label": "Receiving visitors at the anchoress's cell",
+   "ref": "Book I, ch. 83",
+   "lines": [
+    8656,
+    8758
+   ],
+   "anchor": {
+    "line": 8715,
+    "words": "Whoso  come  to  thee"
+   },
+   "speaker": "Hilton, to the enclosed woman",
+   "questions": [],
+   "establishes": "He tells her to welcome whoever comes, to find God in them, to comfort the troubled, not to teach a priest except in need, and to cut idle talk short.",
+   "limit": "A director's counsel on how she should behave; it does not show how she or others actually behaved."
+  },
+  {
+   "id": "p4",
+   "label": "Who is not restored by Christ's passion",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    9560,
+    9676
+   ],
+   "anchor": {
+    "line": 9616,
+    "words": "think  me  that  these  men  greatly  and  grievously"
+   },
+   "speaker": "Hilton, answering people who held that Jews and Saracens may be saved",
+   "questions": [
+    "C11.S5",
+    "C3.S7",
+    "C4.S6"
+   ],
+   "establishes": "He says no one is saved without faith in Christ, including Jews, pagans and Saracens, and that Christians without love fare worse.",
+   "limit": "His own judgment, in medieval terms about other peoples. The opposing view appears only as he reports it. Some bracketed words vary by manuscript."
+  },
+  {
+   "id": "p5",
+   "label": "Penance restores a soul fallen into deadly sin",
+   "ref": "Book II, ch. 7",
+   "lines": [
+    9901,
+    10042
+   ],
+   "anchor": {
+    "line": 9908,
+    "words": "ALSO  what  Christian  man  or  woman  that  has  lost"
+   },
+   "speaker": "Hilton",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "He teaches that sorrow and the will to amend restore the soul through penance, explains why confession to a priest is still required, and rejects denial of it.",
+   "limit": "A defence of Church rule by one writer, answering people who call confession to a priest needless."
+  },
+  {
+   "id": "p6",
+   "label": "The pilgrim going to Jerusalem",
+   "ref": "Book II, ch. 21",
+   "lines": [
+    11711,
+    12045
+   ],
+   "anchor": {
+    "line": 11724,
+    "words": "I shall  tell  thee  by  example  of  a good  pilgrim"
+   },
+   "speaker": "Hilton, telling a parable and applying it",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "A pilgrim holds one road through harm and distraction, saying he wants only Jerusalem, which Hilton explains as the sight of Jesus in contemplation.",
+   "limit": "A teaching parable, not an account of a journey. This scan repeats two pages within it."
+  },
+  {
+   "id": "p7",
+   "label": "Meeting Jesus hidden in Holy Writ",
+   "ref": "Book II, ch. 43",
+   "lines": [
+    16467,
+    16747
+   ],
+   "anchor": {
+    "line": 16481,
+    "words": "is  first  to  see  Jhesu  in  Holy  Writ"
+   },
+   "speaker": "Hilton",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "He says grace opens Scripture to a humble, pure soul, lettered or not, in literal, moral, mystical and heavenly senses, with prayer and study going before.",
+   "limit": "Contemplative theory of reading; he denies that heretics and the fleshly reach its inner sense."
+  }
+ ]
+}

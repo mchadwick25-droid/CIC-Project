@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/against-heresies-books-i-v",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Irenaeus, Against Heresies (Books I to V)",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--against-heresies-books-i-v-3",
+  "anf01_apostolic-fathers-justin-irenaeus--against-heresies-books-i-v-2",
+  "anf01_apostolic-fathers-justin-irenaeus--against-heresies-books-i-v"
+ ],
+ "work_lines": [
+  29777,
+  54509
+ ],
+ "in_brief": "Irenaeus, living in Gaul, writes five books for a friend to expose and answer Valentinus's followers and other teachers. He argues from reason and from scripture. Most of the work survives only in a Latin translation. His opponents are described by an opponent.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translators say Irenaeus was bishop of Lyons in the late second century. Eusebius gave the work's full title as a refutation of knowledge falsely so called.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29695,
+     "words": "It is certain that Irenæus was bishop of Lyons"
+    },
+    {
+     "line": 29714,
+     "words": "The full title of the principal work of Irenæus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The writer says he lives among the Celts and mostly uses a barbarous dialect, and speaks of his own district of the Rhone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29885,
+     "words": "from me, who am resident among the Kelt"
+    },
+    {
+     "line": 31913,
+     "words": "in our own district of the Rhone"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Book III says Eleutherius now holds the bishopric at Rome. The translators date the work AD 182 to 188; a later editor of Eusebius dates it, or at least Book III, 174 to 189.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39850,
+     "words": "does now, in the twelfth place from the apostles"
+    },
+    {
+     "line": 29702,
+     "words": "Against Heresies was, we learn, written during the episcopate of"
+    },
+    {
+     "line": 24537,
+     "words": "It was written",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is written to a dear friend who wanted to learn the teaching, so that he can explain it to those around him and warn them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29862,
+     "words": "their brains. I do this, in order"
+    },
+    {
+     "line": 29899,
+     "words": "thy long-cherished desire for information"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Irenaeus writes because teachers are drawing away the inexperienced with plausible words. He means especially the disciples of Ptolemaeus, whose school he calls a bud from that of Valentinus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29808,
+     "words": "means of their craftily-constructed plausibilities"
+    },
+    {
+     "line": 29872,
+     "words": "heresy. I refer especially to the disciples of Ptolem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A refutation in five books: the first describes the opponents' teachings, the second attacks them mainly by reason, and the last three argue from revelation, quoting many passages of scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29572,
+     "words": "In the prosecution of this plan, the author divides his"
+    },
+    {
+     "line": 29579,
+     "words": "The three remaining books set forth more directly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Irenaeus writes as an opponent, calling these teachings madness and blasphemy. His accounts of Valentinians, Marcion and others are hostile descriptions from outside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29865,
+     "words": "to avoid such an abyss of madness and of blasphemy"
+    },
+    {
+     "line": 33572,
+     "words": "Marcion of Pontus succeeded him"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He says he read some writings of Valentinus's disciples and talked with some of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29852,
+     "words": "the Commentaries , as they call them"
+    },
+    {
+     "line": 29853,
+     "words": "Valentinus, and after making myself acquainted"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The original was Greek. The translators say most of Book I survives in Greek, quoted by Hippolytus and Epiphanius, and the rest only in Latin; some fragments also exist in Greek and Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29633,
+     "words": "The great work of Irenæus, now for the first time"
+    },
+    {
+     "line": 29637,
+     "words": "preserved in the original Greek, through means of copious quotations"
+    },
+    {
+     "line": 29755,
+     "words": "thirty-two fragments of a Syriac version"
+    },
+    {
+     "line": 24534,
+     "words": "extracts made from it by later writers",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The translators call the text often very uncertain, knew of only three manuscripts, and judged the Latin version barbarous and its author poorly qualified.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29643,
+     "words": "Greek, is often most uncertain. Only three"
+    },
+    {
+     "line": 29665,
+     "words": "unknown, but he was certainly little qualified"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The date of the Latin version is disputed: Dodwell put it at the end of the fourth century, the translators in the early third, because Tertullian seems to use it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29662,
+     "words": "Dodwell supposes this Latin version"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 1. Roberts translated the first two books; Rambaut supplied the groundwork for the third and part of the fourth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29549,
+     "words": "Notice of the learned translators The first two books"
+    },
+    {
+     "line": 29551,
+     "words": "the third book, and that portion of the fourth book"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The sentence on agreeing with the Church at Rome survives in difficult Latin. The translators are unsure of their rendering, and the American editor argues it gives Rome no papal authority.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39800,
+     "words": "certainty of what words in the Greek original"
+    },
+    {
+     "line": 44179,
+     "words": "That our learned translators have unaccountably"
+    },
+    {
+     "line": 44196,
+     "words": "but the Latin answers every purpose"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Irenaeus says Jesus taught past the age of forty, citing elders who knew John. The translators call this opinion very strange, and Harvey rejects it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37473,
+     "words": "every one will admit; but from the fortieth"
+    },
+    {
+     "line": 29677,
+     "words": "is, for example, quite peculiar in imagining"
+    },
+    {
+     "line": 37483,
+     "words": "testimony, it is most certain"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Irenaeus says he saw Polycarp in his early youth, and that Polycarp was taught by apostles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39860,
+     "words": "whom I also saw in my early youth"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The translators say the first printed editions, in Latin only, lacked the last five chapters, which Feuardent supplied in 1575. A closing note says Grabe and others suppose part of the ending is still lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29738,
+     "words": "version, and were deficient towards the end by five entire chapters"
+    },
+    {
+     "line": 54509,
+     "words": "Grabe and others"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One faith held by the Church across the world",
+   "ref": "Book I, ch. 10",
+   "lines": [
+    31383,
+    31503
+   ],
+   "anchor": {
+    "line": 31388,
+    "words": "The Church, though"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C6.S4",
+    "C2.S3"
+   ],
+   "establishes": "Sets out the faith received from the apostles, in Father, Son and Spirit, and claims the churches of many lands hand it down alike.",
+   "limit": "His claim of unity, made against rivals. It does not by itself show how uniform the churches were."
+  },
+  {
+   "id": "p2",
+   "label": "Apostles, Gospels and the succession of bishops",
+   "ref": "Book III, chs. 1 to 3",
+   "lines": [
+    39665,
+    39898
+   ],
+   "anchor": {
+    "line": 39769,
+    "words": "is within the power of all"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C1.S7"
+   ],
+   "establishes": "Says the apostles' preaching came to be written, names four Gospel writers, and points to successions of bishops, listing Rome's, and to Polycarp.",
+   "limit": "An argument against teachers claiming secret knowledge. The Rome sentence survives in difficult Latin and its meaning is disputed."
+  },
+  {
+   "id": "p3",
+   "label": "Believers who have no written scriptures",
+   "ref": "Book III, ch. 4",
+   "lines": [
+    39904,
+    39962
+   ],
+   "anchor": {
+    "line": 39934,
+    "words": "To which course many nations of those barbarians"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C5.S6a",
+    "C6.S4"
+   ],
+   "establishes": "Says many peoples believing in Christ keep the apostles' tradition without paper or ink, and would flee from heretical teaching.",
+   "limit": "Irenaeus's general report, used to make his argument. He calls them barbarians by language, but wise in doctrine and life."
+  },
+  {
+   "id": "p4",
+   "label": "Why the Gospels are four",
+   "ref": "Book III, ch. 11, sections 8 and 9",
+   "lines": [
+    41044,
+    41192
+   ],
+   "anchor": {
+    "line": 41044,
+    "words": "8. It is not possible that"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C1.S7",
+    "C5.S1c"
+   ],
+   "establishes": "Argues for exactly four Gospels, linked to the four living creatures. Rejects Marcion, who he says cut himself off from the Gospel, those who set John's Gospel aside, and the Valentinian Gospel of Truth.",
+   "limit": "His reasons rest on symbols such as the four winds. It shows one bishop's case, not a formal decision."
+  },
+  {
+   "id": "p5",
+   "label": "The Eucharist as the Church's offering",
+   "ref": "Book IV, ch. 18",
+   "lines": [
+    46531,
+    46740
+   ],
+   "anchor": {
+    "line": 46699,
+    "words": "For as the"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The Church offers bread and cup from creation with a pure mind; bread receiving God's invocation is Eucharist, earthly and heavenly, and bodies receiving it hope for resurrection.",
+   "limit": "Argued against those who despise the created world. It also says hard things of Jews and of heretics."
+  },
+  {
+   "id": "p6",
+   "label": "Cerinthus, the Ebionites, the Nicolaitanes and Marcion",
+   "ref": "Book I, chs. 26 and 27",
+   "lines": [
+    33509,
+    33641
+   ],
+   "anchor": {
+    "line": 33572,
+    "words": "Marcion of Pontus succeeded him"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C11.S7",
+    "C11.S1"
+   ],
+   "establishes": "Describes Cerinthus's teaching, the Ebionites' law-keeping and rejection of Paul, the Nicolaitanes, and Marcion's cutting of Luke and Paul's letters.",
+   "limit": "A hostile summary by an opponent. These groups do not speak for themselves here."
+  },
+  {
+   "id": "p7",
+   "label": "Human freedom to obey or refuse",
+   "ref": "Book IV, ch. 37",
+   "lines": [
+    49827,
+    50049
+   ],
+   "anchor": {
+    "line": 49834,
+    "words": "the ancient law of human liberty"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God made people free, to obey without compulsion; none are good or bad by nature, so praise and judgment are just.",
+   "limit": "Argued against the view that some are saved or lost by nature. Later debates about grace and free will should not be read back into it."
+  },
+  {
+   "id": "p8",
+   "label": "The number of Antichrist and when John saw it",
+   "ref": "Book V, ch. 30",
+   "lines": [
+    53630,
+    53787
+   ],
+   "anchor": {
+    "line": 53691,
+    "words": "These men, therefore, ought to learn"
+   },
+   "speaker": "Irenaeus",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "Defends 666 against the reading 616, offers names without deciding, expects a future Antichrist and the Lord's coming, and says John's vision was seen near the end of Domitian's reign.",
+   "limit": "One second-century reading. He says the name was purposely withheld. The date under Domitian is his report; the editor of the held Eusebius says most scholars of his day placed Revelation earlier, under Nero.",
+   "read_with": "npnf201_eusebius-church-history-life-of-constantine.xml, note 713, from line 16741, on when Revelation was written"
+  }
+ ]
+}

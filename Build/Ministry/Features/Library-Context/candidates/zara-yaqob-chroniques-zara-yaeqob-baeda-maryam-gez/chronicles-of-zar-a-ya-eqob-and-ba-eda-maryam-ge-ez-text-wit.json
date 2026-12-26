@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "zara-yaqob-chroniques-zara-yaeqob-baeda-maryam-gez/chronicles-of-zar-a-ya-eqob-and-ba-eda-maryam-ge-ez-text-wit",
+ "file": "zara-yaqob_chroniques-zara-yaeqob-baeda-maryam-gez-fra_perruchon1893.txt",
+ "title": "Chronicles of the Ethiopian kings Zar'a Ya'eqob and Ba'eda Maryam (Perruchon's edition with French translation)",
+ "row_ids": [
+  "zara-yaqob_chroniques-zara-yaeqob-baeda-maryam-gez-fra_perruchon1893--chronicles-of-zar-a-ya-eqob-and-ba-eda-maryam-ge-ez-text-wit"
+ ],
+ "work_lines": [
+  315,
+  15477
+ ],
+ "in_brief": "Two court chronicles of fifteenth-century Ethiopian kings, printed in Ge'ez with Perruchon's French translation. The first praises its king, yet also tells of terror at his harsh justice. Perruchon dates the writing after both reigns. The appendix translates a later Jesuit's account of the first king, which adds hostile reports.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The first chronicle announces that it will tell and describe all the institutions of King Zar'a Ya'eqob, who was also called Quastantinos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2948,
+     "words": "j'entreprends"
+    },
+    {
+     "line": 2949,
+     "words": "de raconter et de décrire toutes les institutions de notre roi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first chronicle's narrator says \"I\" and recalls seeing the old Sabbath profaned in his youth, before the king restored it. That is hard to square with Perruchon's date after 1508.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7317,
+     "words": "fus moi-même témoin, dans ma jeunesse, qu'on profanait"
+    },
+    {
+     "line": 2715,
+     "words": "C'est certainement sous le règne de Lebna Dengel (de 1508"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Perruchon thinks two writers at two periods made the Ba'eda Maryam chronicle, and would gladly give its second part to the author of the Zar'a Ya'eqob chronicle.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2722,
+     "words": "qui paraît avoir été écrite par deux auteurs et à deux époques"
+    },
+    {
+     "line": 2729,
+     "words": "seconde partie, que j'attribuerais volontiers à l'auteur de la"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1893 editor holds the Zar'a Ya'eqob chronicle was certainly composed under Lebna Dengel (1508-1540), whom the text repeatedly names, praises and prays for.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2954,
+     "words": "double de grâce sur son petit-fils Lebna Dengel"
+    },
+    {
+     "line": 2715,
+     "words": "C'est certainement sous le règne de Lebna Dengel (de 1508"
+    },
+    {
+     "line": 2717,
+     "words": "mention plusieurs fois répétée du nom de Lebna Dengel"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Perruchon dates the unfinished first part of the Ba'eda Maryam chronicle probably to Eskender's reign (1478-1494), and the second part to Lebna Dengel's time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2724,
+     "words": "est inachevée, date vraisemblablement du règne"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The first chronicle is loyal to the crown, likening Zar'a Ya'eqob to the prophets and apostles, yet it also tells of great terror at the severity of his justice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7312,
+     "words": "une grande paix et une grande tranquillité, car ce roi enseigna"
+    },
+    {
+     "line": 7313,
+     "words": "la justice et la foi, et il peut être assimilé aux prophètes"
+    },
+    {
+     "line": 3013,
+     "words": "grande terreur et une grande épouvante"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Perruchon judges the style simple, with no wish to magnify the hero, since God comes before every other consideration.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2754,
+     "words": "Fauteur la moindre intention de grandir son héros"
+    },
+    {
+     "line": 2755,
+     "words": "ridée de Dieu l'emporte toujours sur toute autre"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Perruchon prints the Ethiopian (Ge'ez) text of the chronicles with his French translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "je me suis borné à donner, avec ce texte et sa tra"
+    },
+    {
+     "line": 381,
+     "words": "d'éthiopib de 1434 a 1478 (texte éthiopien ht tkaductios)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In this scan the Ethiopic lines are garbled into nonsense, so the Ge'ez wording cannot be read or quoted from this file.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2979,
+     "words": "XA t JS^IA- » iMh * s rtllî^ * AftAh ' » «DA-Ç.^'OA-ft a iof"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Perruchon gives Zar'a Ya'eqob's reign as 1434 to 1468; the chronicle itself says he reigned thirty-five years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1607,
+     "words": "ce roi régna de 1434 à 1468"
+    },
+    {
+     "line": 8474,
+     "words": "Après un règne de trente-cinq ans"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Perruchon took the text from British Museum manuscript Oriental 821, an 1851 copy of a compilation made in 1784, which he says is sometimes obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "Mâryâm, qui font Tobjet de cette publication, sont tirées du"
+    },
+    {
+     "line": 471,
+     "words": "L'exemplaire du British Muséum n'est"
+    },
+    {
+     "line": 472,
+     "words": "qu'une copie de cet ouvrage faite en 1851"
+    },
+    {
+     "line": 469,
+     "words": "réunies en l'an 1784"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Perruchon corrected spellings he blamed on the copyist and sometimes preferred a Paris manuscript's readings, noting variants. He regretted not consulting the Oxford manuscript, whose text seemed to him much better.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2874,
+     "words": "corriger les fautes orthographiques qui m'ont paru devoir"
+    },
+    {
+     "line": 2877,
+     "words": "Paris, dont j'indique les variantes au bas de chaque page"
+    },
+    {
+     "line": 710,
+     "words": "beaucoup meilleur que celui qui m'a servi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Where the text gives a vision first to the narrator, then to the king, Perruchon says he altered his French translation to make the two agree.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4095,
+     "words": "l'historien qui plus haut"
+    },
+    {
+     "line": 4096,
+     "words": "s'attribue la vision, j'ai cru devoir modifier la traduction de façon à"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The appendix is not the chronicle itself. It translates the Jesuit Almeida's Portuguese chapter, which summarizes the chronicle and then adds reports from other people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14941,
+     "words": "de Ethiopia a alta, etc., ch. xxv"
+    },
+    {
+     "line": 15158,
+     "words": "Voilà ce que raconte sa chronique; mais plusieurs"
+    },
+    {
+     "line": 686,
+     "words": "chapitre du P. d'Almeida sur l'empereur Zar'a Yâ'eqôb"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Perruchon suspects that the persecution of idol worshippers was partly a political move by discontented men against the royal children. This is his own reading.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1789,
+     "words": "C'est là, selon moi, l'origine de cette persécution des"
+    },
+    {
+     "line": 1818,
+     "words": "politique et habile des ennemis des princes et des"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In this scan page 5 of the first chronicle appears twice and page 7 is missing, so the account of the king's edict breaks off in mid-sentence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3143,
+     "words": "La maison de celui qui ne se conformait pas à"
+    },
+    {
+     "line": 3234,
+     "words": "que notre roi aimait beaucoup"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Perruchon's introduction and study of the chronicles (lines 451-2870), the opening of the first chronicle (lines 2940-3010), and the endings of both (lines 8370-8540, 12820-12890)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Perruchon's study (lines 750-2870), the opening of each chronicle (lines 2940-3010, 8565-8600) and their endings (lines 8470-8540, 12820-12890)"
+  },
+  {
+   "field": "place",
+   "looked_in": "Perruchon's introduction and study (lines 451-2870) and the openings and endings of both chronicles"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The persecution of idol worshippers and the forced declarations",
+   "ref": "Zar'a Ya'eqob chronicle, printed pp. 4-6",
+   "lines": [
+    3012,
+    3145
+   ],
+   "anchor": {
+    "line": 3012,
+    "words": "Sous le règne de notre roi Zar'a YîVeqôb, il y eut une"
+   },
+   "speaker": "The court chronicler; a herald's proclamation is quoted",
+   "questions": [
+    "C9.S5",
+    "C13.S1"
+   ],
+   "establishes": "Says informers' word alone condemned those accused of idol worship, many innocent, and the king's own children. An edict ordered a declaration of faith and renunciations of the devil worn on forehead and hands.",
+   "limit": "A court account that presents the king as acting from zeal for God. The passage breaks off at the penalty for refusing the edict, because the scan lacks page 7."
+  },
+  {
+   "id": "p2",
+   "label": "The followers of Estifa are tried and stoned",
+   "ref": "Zar'a Ya'eqob chronicle, printed pp. 69-71",
+   "lines": [
+    6716,
+    6830
+   ],
+   "anchor": {
+    "line": 6719,
+    "words": "Peu de temps après son arrivée, il y eut une insurrection des"
+   },
+   "speaker": "The court chronicler",
+   "questions": [
+    "C9.S5",
+    "C6.S5",
+    "C7.S7"
+   ],
+   "establishes": "Says the sons of Estifa refused to bow before Mary and the cross; they were mutilated and stoned, and a light seen afterwards led to the name Dabra Berhan.",
+   "limit": "Told wholly from the persecutors' side. The footnote's account of other Stephanite teachings comes from the scholar Dillmann, not from the chronicle."
+  },
+  {
+   "id": "p3",
+   "label": "Sabbath, feasts of Mary and the king's books",
+   "ref": "Zar'a Ya'eqob chronicle, printed pp. 75-78",
+   "lines": [
+    7036,
+    7215
+   ],
+   "anchor": {
+    "line": 7036,
+    "words": "Il réglementa le culte d'après la foi orthodoxe et enseigna"
+   },
+   "speaker": "The court chronicler, quoting an apostolic constitution",
+   "questions": [
+    "C7.S6",
+    "C7.S8",
+    "C7.S7"
+   ],
+   "establishes": "Says the king ordered the old Sabbath kept like Sunday, citing apostolic constitutions, set Marian and other feasts, and recorded his instructions in named books.",
+   "limit": "Shows what the crown ordered and how it justified it, not how widely people obeyed. The footnotes on the books are Perruchon's, drawing on later scholars."
+  },
+  {
+   "id": "p4",
+   "label": "Teaching the faith to all the people",
+   "ref": "Zar'a Ya'eqob chronicle, \"Chapter of justice and faith\", printed pp. 80-82",
+   "lines": [
+    7310,
+    7425
+   ],
+   "anchor": {
+    "line": 7317,
+    "words": "fus moi-même témoin, dans ma jeunesse, qu'on profanait"
+   },
+   "speaker": "The chronicler in the first person",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Recalls work done on the old Sabbath before the king's reform; tells how he had priests teach creed, Our Father, commandments and doctrine to men and women, or lose their goods.",
+   "limit": "A loyal witness praising the reform. It states what priests were commanded to do, with the penalty; it does not show how far they did it."
+  },
+  {
+   "id": "p5",
+   "label": "Princes and princesses accused and punished",
+   "ref": "Zar'a Ya'eqob chronicle, \"Chapter IV\", printed pp. 97-100",
+   "lines": [
+    8216,
+    8374
+   ],
+   "anchor": {
+    "line": 8260,
+    "words": "parurent des hommes méchants nommés Ta'âwqa Berhân"
+   },
+   "speaker": "The chronicler; the king's speech to an assembly is quoted",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Says evil men denounced royal princes, princesses and others for idolatry; some of the king's children died under punishment, many more people suffered, and the accusers were later punished too.",
+   "limit": "The chronicler calls the accusers sons of Satan, yet reports the king's claim to be acting from zeal for God. The king's words are as the chronicler gives them."
+  },
+  {
+   "id": "p6",
+   "label": "Plague at Dabra Berhan and a new church",
+   "ref": "Zar'a Ya'eqob chronicle, printed pp. 73-74",
+   "lines": [
+    6948,
+    7035
+   ],
+   "anchor": {
+    "line": 6998,
+    "words": "nage, se rappelant cette promesse [de TEternel] : La peste ne"
+   },
+   "speaker": "The court chronicler",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Says a great plague left no one to bury the dead, and the king built Beta Qirqos so that God would keep it from his neighbourhood, trusting a promise about temples.",
+   "limit": "A court account of the king's response. It credits his faith with keeping the sickness out of the palace enclosure; that is the chronicler's belief."
+  },
+  {
+   "id": "p7",
+   "label": "Ba'eda Maryam's trials and accession",
+   "ref": "Ba'eda Maryam chronicle, opening, printed pp. 105-111",
+   "lines": [
+    8568,
+    8952
+   ],
+   "anchor": {
+    "line": 8568,
+    "words": "A la mort de notre roi Zar'a Yâ'eqôb, son fils Ba'eda"
+   },
+   "speaker": "The chronicler, with speeches of the king, queen and son",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Says the old king had the queen beaten so that she died, then bound his son for offering incense and candles in church on her anniversary; on accession the son pardoned prisoners and exiles.",
+   "limit": "A successor's court chronicle. Speeches are the chronicler's report. The footnotes and some uncertain words, marked (?), are Perruchon's."
+  },
+  {
+   "id": "p8",
+   "label": "Later Ethiopian opinion of Zar'a Ya'eqob",
+   "ref": "Appendix, Almeida's chapter, printed p. 204",
+   "lines": [
+    15158,
+    15181
+   ],
+   "anchor": {
+    "line": 15177,
+    "words": "autre Néron et le condamnent comme un tyran cruel et"
+   },
+   "speaker": "The Jesuit Manoel de Almeida, in Perruchon's French, reporting what others told him",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Reports that the king had a prior of Dabra Libanos and others killed for refusing the Sabbath, and smiths killed as sorcerers. Most Ethiopians, he says, thought him another Nero; others excused him.",
+   "limit": "Hearsay gathered by a foreign missionary about 150 years after the king's death. Almeida's own remarks on smiths and Jews are his prejudice, not evidence about them.",
+   "read_with": "p4"
+  }
+ ]
+}

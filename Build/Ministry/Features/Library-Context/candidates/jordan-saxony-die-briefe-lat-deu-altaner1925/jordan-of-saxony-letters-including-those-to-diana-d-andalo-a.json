@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "work_key": "jordan-saxony-die-briefe-lat-deu-altaner1925/jordan-of-saxony-letters-including-those-to-diana-d-andalo-a",
+ "file": "jordan-saxony_die-briefe-lat-deu_altaner1925.txt",
+ "title": "Letters of Jordan of Saxony, many to Diana d'Andalò and her convent",
+ "row_ids": [
+  "jordan-saxony_die-briefe-lat-deu_altaner1925--jordan-of-saxony-letters-including-those-to-diana-d-andalo-altan"
+ ],
+ "work_lines": [
+  794,
+  4308
+ ],
+ "in_brief": "Latin letters of Jordan, head of the Dominican order, mostly to Diana and the nuns of St Agnes in Bologna. They report his health and new recruits, console, and warn against excessive penance. No letter from Diana to him is preserved. Many of the dates are the 1925 editor's reconstruction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are in the name of Brother Jordan of the Order of Preachers. The editor calls him Dominic's successor at the head of the order from 1222 to 1237.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 882,
+     "words": "Carissimae in Jesu fillae suse Dianae frater Jordanis"
+    },
+    {
+     "line": 281,
+     "words": "der als Nachfolger des hl. Dominikus während der Jahre 1222"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume prints fifty-six Latin letters of spiritual counsel and news, followed by the editor's German studies on their dating, Jordan's travels, his friendship with Diana and his devotion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 599,
+     "words": "Im ganzen sind uns 56 Briefe erhalten"
+    },
+    {
+     "line": 4310,
+     "words": "B. Untersuchungen zu den Briefen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Altaner counts fifty letters to the convent of St Agnes in Bologna, most naming only Diana, and one each to the Lombard provincial and the brothers at Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4331,
+     "words": "Schreiben an den Provinzial der"
+    },
+    {
+     "line": 7645,
+     "words": "Briefe nennen nur Diana als Adressatin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The remaining four letters Altaner thinks were probably all sent to one nun, a friend of Jordan, in the house of canonesses at St Oeren in Trier.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4361,
+     "words": "Die vier restlichen Schreiben sind wahrscheinlich sämtlich"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Altaner arranges the datable letters from 1223 to 1236, many of the dates being his own reconstruction, and lists several that he could not assign to a single year.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7243,
+     "words": "Die Briefe in chronologischer Ordnung mit Angabe"
+    },
+    {
+     "line": 7318,
+     "words": "Briefe,die in kein bestimmtes Jahr datiert werden"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Jordan writes from his journeys to people he cannot visit, to report his health and the new recruits, to console, and to warn the sisters against excessive penance.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1477,
+     "words": "videre non possum, et tecum pariter consolari"
+    },
+    {
+     "line": 1108,
+     "words": "Quoniam de statu meo te novi esse sollicitam"
+    },
+    {
+     "line": 871,
+     "words": "ubi bene viginti boni"
+    },
+    {
+     "line": 859,
+     "words": "indiserete et immoderate currentes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Only Jordan's side survives: Altaner reports that no letter of Diana to him is preserved, so her worries and questions appear through his replies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4540,
+     "words": "Leider ist uns kein"
+    },
+    {
+     "line": 7826,
+     "words": "Diana keinen einzigen Brief Dianas besitzen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Diana of the Andalò family entered the new convent of St Agnes at Bologna in 1223, and Jordan clothed its first nuns that year, according to Altaner.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4426,
+     "words": "die dem altadligen"
+    },
+    {
+     "line": 4495,
+     "words": "bezogen Diana und vier andere Bologneser"
+    },
+    {
+     "line": 4497,
+     "words": "die erste feierliche Einkleidung der Ordensfrauen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letters are in Latin, closely woven with quotations from Scripture that the editor identifies in footnotes; his introduction and studies are in German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat (Latin letters with a German introduction and notes)"
+    },
+    {
+     "line": 754,
+     "words": "einen Nachweis der zahlreichen Schriftstellen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Altaner's 1925 edition was made because he judged the two earlier ones, by Bayonne and Berthier, devotional and unfit for scholarship. It compares a Würzburg manuscript and adds scripture references.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "Die zwei bislang vorhandenen Ausgaben der Briefe"
+    },
+    {
+     "line": 703,
+     "words": "Diesen Text der Briefe habe ich erstmals für meine Edition herangezogen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Bayonne printed most letters from a copy of two manuscripts kept at St Agnes until 1796. Altaner works from the earlier printed editions and one Würzburg manuscript, and admits the manuscript basis is narrow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "nach zwei bis zum Jahre 1796"
+    },
+    {
+     "line": 744,
+     "words": "trotz mangelnder breiterer handschriftlicher"
+    },
+    {
+     "line": 703,
+     "words": "Diesen Text der Briefe habe ich erstmals für meine Edition herangezogen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The text here is raw scan text with footnote numbers and variant readings mixed into the lines, so check names, numbers and wording against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    },
+    {
+     "line": 882,
+     "words": "Carissimae in Jesu fillae suse Dianae"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Altaner says none of the letters Jordan sent to all houses after the yearly general chapters survives, and only two of his letters to brothers of the order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4328,
+     "words": "Von seinen offiziellen Generalkapitelenzykliken ist uns keine"
+    },
+    {
+     "line": 4330,
+     "words": "besitzen wir nur ganze zwei Briefe"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Altaner reads the letters as evidence of a pure friendship between Jordan and Diana, and calls them the oldest Dominican document of mystical piety. That is his interpretation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7544,
+     "words": "idealen, heiligen Freundschaft zwischen zwei"
+    },
+    {
+     "line": 8309,
+     "words": "dominikanische Dokument mystischer Frömmigkeit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The letter numbers do not follow date. Altaner prints the Bologna letters in the order of the manuscripts, adds the other six after them, and gives his dated order in a separate list.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 833,
+     "words": "Die Briefe werden von mir in der Reihenfolge"
+    },
+    {
+     "line": 7243,
+     "words": "Die Briefe in chronologischer Ordnung mit Angabe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Six letters came to print from outside the Bologna manuscripts: four from a manuscript at Metz, one found in the Würzburg manuscript, and one, to the Paris brothers, from a manuscript in Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 638,
+     "words": "haben eine im Cölestinerkloster in Metz"
+    },
+    {
+     "line": 699,
+     "words": "einen bis dahin unbekannten Jordan"
+    },
+    {
+     "line": 736,
+     "words": "der Pariser Nationalbibliothek erstmals"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "no single place for the whole collection: Altaner's introduction and chronological list, lines 277-760 and 7243-7338"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Warning the sisters against excess in fasting and vigils",
+   "ref": "Letter I",
+   "lines": [
+    794,
+    877
+   ],
+   "anchor": {
+    "line": 859,
+    "words": "indiserete et immoderate currentes"
+   },
+   "speaker": "Jordan, writing to the sisters of St Agnes",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "He urges them to walk steadily, neither slack nor headlong, and fears excessive tears, vigils and abstinence that would exhaust their weak bodies.",
+   "limit": "One superior's counsel to one convent of nuns. It shows his worry about excess, not how common such practices were."
+  },
+  {
+   "id": "p2",
+   "label": "Jordan answers Diana's distress over his illness",
+   "ref": "Letter III",
+   "lines": [
+    942,
+    1005
+   ],
+   "anchor": {
+    "line": 955,
+    "words": "filium flagellat, quem recipit"
+   },
+   "speaker": "Jordan, writing to Diana",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He asks her not to grieve: God disciplines every child he receives, the sickness may correct him, and in heaven no scourge comes near.",
+   "limit": "His reading of his own fever, offered to comfort one friend. It is not a general teaching on every kind of suffering."
+  },
+  {
+   "id": "p3",
+   "label": "A wish to die, and a little girl brought to the convent",
+   "ref": "Letter XXIII",
+   "lines": [
+    2131,
+    2183
+   ],
+   "anchor": {
+    "line": 2174,
+    "words": "novit enim theu"
+   },
+   "speaker": "Jordan, writing to Diana",
+   "questions": [
+    "C8.S7",
+    "C8.S5"
+   ],
+   "establishes": "He tells Diana not to hurry death by immoderate penance, then sends a little girl to be brought up, asking that she keep her German beside Lombard.",
+   "limit": "One child's case, told in a few lines at the end of the letter by the man who sent her."
+  },
+  {
+   "id": "p4",
+   "label": "Grief for Henry and Otha, and prayer for them",
+   "ref": "Letter XLIV",
+   "lines": [
+    3269,
+    3375
+   ],
+   "anchor": {
+    "line": 3368,
+    "words": "si forte aliqua venialia secum tulerint"
+   },
+   "speaker": "Jordan, writing to Diana and the sisters",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "He mourns Henry, prior of Cologne, tells Diana not to grieve too much, and asks prayer in case the two dead carried any venial faults.",
+   "limit": "Praise of a close friend in mourning. It shows one leader's hope and practice of prayer, not a full teaching on the dead."
+  },
+  {
+   "id": "p5",
+   "label": "Parting from Diana",
+   "ref": "Letter XLVI",
+   "lines": [
+    3409,
+    3433
+   ],
+   "anchor": {
+    "line": 3419,
+    "words": "tuus in labore, tuus in quiete"
+   },
+   "speaker": "Jordan, writing to Diana",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Jordan says parting grieves him, her distress adds to it, and he remains hers in absence, prayer and hoped-for reward; even his death should not crush her.",
+   "limit": "Personal words between these two friends. Only his side is preserved, and it should not be taken as the usual manner between friars and nuns."
+  },
+  {
+   "id": "p6",
+   "label": "Whether a new rule shut the sisters out",
+   "ref": "Letters XLVIII and XLIX",
+   "lines": [
+    3497,
+    3661
+   ],
+   "anchor": {
+    "line": 3559,
+    "words": "qua mulieres"
+   },
+   "speaker": "Jordan, to Diana and to the Lombard provincial Stephen",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Jordan says a ban on friars clothing or receiving women was meant for outside women, not the order's sisters. He adds that the pope's command binds the order to the sisters.",
+   "limit": "The master's own account of a chapter ruling, defending a house he cares for. The second letter also reports recruits at Vercelli."
+  }
+ ]
+}

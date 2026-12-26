@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "beauduin-notre-piete-pendant-l-avent-fra-1919/beauduin-notre-piete-pendant-l-avent-1919",
+ "file": "beauduin_notre-piete-pendant-l-avent-fra_1919.txt",
+ "title": "Our Devotion during Advent (Lambert Beauduin, 1919)",
+ "row_ids": [
+  "beauduin_notre-piete-pendant-l-avent-fra_1919--beauduin-notre-piete-pendant-l-avent-1919"
+ ],
+ "work_lines": [
+  13,
+  5665
+ ],
+ "in_brief": "A French booklet of 1919 by the Benedictine Lambert Beauduin of Mont-César, Louvain, on living Advent through the Church's official liturgy. It sketches the season's history, meditates on Christ's coming, and comments on Masses, antiphons and hymns.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Dom Lambert Beauduin, a Benedictine of the abbey of Mont-César at Louvain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "par DOM LAMBERT BEAUDUIN, O. S. B."
+    },
+    {
+     "line": 19,
+     "words": "DE L'ABBAYE DU MONT-CÉSAR, A LOUVAIN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated November 1919, and the printed permission to publish is dated 23 November 1919.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "Novembre 1919"
+    },
+    {
+     "line": 5659,
+     "words": "23 Novembris 1919"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "It was published at Louvain by the liturgical works office of the abbey of Mont-César.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "BUREAU DES ŒUVRES LITURGIQUES"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a devotional booklet on Advent: a history of the season, meditations on Christ, commentary on the four Sunday Masses, the great O antiphons and the hymns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "Introduction. Notice historique"
+    },
+    {
+     "line": 36,
+     "words": "ascétique du Cycle Liturgique"
+    },
+    {
+     "line": 70,
+     "words": "Messe du Ier dimanche : Ad te levavi"
+    },
+    {
+     "line": 78,
+     "words": "Les Antiennes O"
+    },
+    {
+     "line": 80,
+     "words": "Les Hymnes de l'Avent"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Beauduin writes for souls who wish to live united to the Church through the season's liturgy. He assumes readers with a breviary, and lists hymn books for clergy, busy people and lay readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 447,
+     "words": "voudrait faciliter l'emploi aux âmes soucieuses"
+    },
+    {
+     "line": 5575,
+     "words": "leur bréviaire et parcourir ces hymnes"
+    },
+    {
+     "line": 5645,
+     "words": "C'est l'ouvrage idéal pour le clergé"
+    },
+    {
+     "line": 5654,
+     "words": "Ouvrage destiné aux gens du monde"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The booklet is meant to prepare readers to sanctify Advent by steeping themselves in its official texts and chants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "Recueillir chaque jour cet enseignement"
+    },
+    {
+     "line": 451,
+     "words": "Pour nous disposer à sanctifier"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a Catholic who holds that divine life reaches humanity only through the visible priestly hierarchy, and that the liturgy's worth comes from that authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 479,
+     "words": "sous Benoît XV), la hiérarchie sacrée"
+    },
+    {
+     "line": 480,
+     "words": "l'unique canal par lequel la vie divine"
+    },
+    {
+     "line": 555,
+     "words": "tire toute sa valeur de louange"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "His history of Advent draws openly on modern scholars, among them Duchesne and Cabrol. He lists Guéranger's Liturgical Year among recent works and quotes it on the O antiphons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "Avent Liturgique, par Dom Cabrol"
+    },
+    {
+     "line": 124,
+     "words": "Les Origines du Culte chrétien"
+    },
+    {
+     "line": 384,
+     "words": "Dom Guéranger. L'Année Liturgique"
+    },
+    {
+     "line": 4590,
+     "words": "dit Dom Guéranger"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The booklet is in French, quoting Latin liturgical texts, often with French translation alongside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "Nos pères, les chrétiens de Rome"
+    },
+    {
+     "line": 3738,
+     "words": "Fratres : Gaudete in Do"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held file is an unedited scan of the 1919 printing. Accents, numbers and the two-column Latin and French pages can come out garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 3745,
+     "words": "cnm gratiarum ac"
+    },
+    {
+     "line": 2491,
+     "words": "E, DU MONDE"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "He dates Gregory of Tours, his witness to a fast from St Martin's to Christmas, to 490. Dalton's edition gives 490 for the death of Bishop Perpetuus, whom Gregory credits with that fast.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "Au Ve siècle, saint Grégoire de Tours (j 490)"
+    },
+    {
+     "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+     "line": 22414,
+     "words": "vigils to be observed during the course of the year"
+    },
+    {
+     "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+     "line": 22436,
+     "words": "From the burial of our lord Martin to the Nativity of our"
+    },
+    {
+     "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+     "line": 30359,
+     "words": "Perpetuus died in 490"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He places the sacred hierarchy in one line from the apostolic college under Peter to the bishops of 1919 under Benedict XV.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "apostolique, sous Pierre, ou le corps épiscopal de 1919"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "His evidence for a three-week Advent in fourth-century Gaul rests on a text of Hilary of Poitiers. Hilary's authorship had been disputed, he says, until recent criticism restored it to him.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "trois semaines est attesté par un texte de saint Hilaire"
+    },
+    {
+     "line": 184,
+     "words": "texte que jusqu'ici on lui avait contesté"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Advent grew, as Beauduin tells it",
+   "ref": "Introduction, historical notice",
+   "lines": [
+    89,
+    361
+   ],
+   "anchor": {
+    "line": 144,
+    "words": "Le plus ancien document est un canon"
+   },
+   "speaker": "Beauduin",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He traces Advent from fourth-century Spanish and Gallic evidence through Ravenna prayers, councils and lectionaries to a settled form by the early seventh century, with varying lengths and fasting.",
+   "limit": "A 1919 reconstruction resting on the authorities he names; the council and patristic quotations are his report of them. He misplaces Gregory of Tours in the fifth century."
+  },
+  {
+   "id": "p2",
+   "label": "Why the official liturgy comes first",
+   "ref": "Chapter I, point 1",
+   "lines": [
+    409,
+    524
+   ],
+   "anchor": {
+    "line": 455,
+    "words": "contact intime et constant avec la liturgie"
+   },
+   "speaker": "Beauduin",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He argues that joining in the liturgy places the soul under Christ's priestly power, exercised on earth through the hierarchy, making it the first source of Catholic piety.",
+   "limit": "A Catholic monk's argument for his own church's worship; it does not describe how parishioners actually prayed."
+  },
+  {
+   "id": "p3",
+   "label": "Praying together against individualism",
+   "ref": "Chapter I, point 3",
+   "lines": [
+    619,
+    696
+   ],
+   "anchor": {
+    "line": 680,
+    "words": "l'antidote le plus efficace"
+   },
+   "speaker": "Beauduin",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He holds that God wants a united people, not isolated worshippers, cites early Christians of one heart, and calls shared liturgy the remedy for individualism.",
+   "limit": "A hope and an appeal for 1919 assemblies; his picture of the first Christians rests on Acts and Paul."
+  },
+  {
+   "id": "p4",
+   "label": "Advent as joy more than penance",
+   "ref": "Chapter II, art. 2",
+   "lines": [
+    1283,
+    1394
+   ],
+   "anchor": {
+    "line": 1298,
+    "words": "Une apparente analogie avec le Carême"
+   },
+   "speaker": "Beauduin",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He says Advent's old Roman texts are full of joy, and that penitential rites crept in by resemblance to Lent, creating a tension.",
+   "limit": "His reading of the liturgical texts and of Batiffol; it concerns the Roman rite."
+  },
+  {
+   "id": "p5",
+   "label": "The Christ who lives in believers",
+   "ref": "Chapter II, art. 3",
+   "lines": [
+    1886,
+    2028
+   ],
+   "anchor": {
+    "line": 1975,
+    "words": "Christ naturel, s'appelle le Christ mystique"
+   },
+   "speaker": "Beauduin",
+   "questions": [],
+   "establishes": "Using John, Paul, Augustine and other Fathers, he explains the 'mystical Christ': Christ's life growing in Christians joined to him, real though not perceived by the senses.",
+   "limit": "A theological meditation; it assumes Catholic teaching on grace."
+  },
+  {
+   "id": "p6",
+   "label": "Awaiting the last judgement with joy",
+   "ref": "Chapter II, art. 4",
+   "lines": [
+    2262,
+    2391
+   ],
+   "anchor": {
+    "line": 2374,
+    "words": "de foi a fait place à l'épouvante"
+   },
+   "speaker": "Beauduin",
+   "questions": [
+    "C3.S1",
+    "C3.S8"
+   ],
+   "establishes": "The liturgy keeps Christ's last coming in view. He says faithful souls should await it with joy; the fear of the Dies irae is wholesome but should not dominate.",
+   "limit": "His pastoral judgement, including a contrast with earlier ages of faith that he does not prove here."
+  },
+  {
+   "id": "p7",
+   "label": "The great O antiphons",
+   "ref": "Chapter III, the O antiphons",
+   "lines": [
+    4525,
+    4615
+   ],
+   "anchor": {
+    "line": 4540,
+    "words": "rappelé le Canon du Concile de Saragosse"
+   },
+   "speaker": "Beauduin",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "From 17 December seven antiphons at Vespers call on the Messiah; he dates them to the seventh and eighth centuries, citing Amalarius, and notes their solemn singing.",
+   "limit": "Dating and symbolism, including the acrostic, are taken partly from older authors he cites."
+  }
+ ]
+}

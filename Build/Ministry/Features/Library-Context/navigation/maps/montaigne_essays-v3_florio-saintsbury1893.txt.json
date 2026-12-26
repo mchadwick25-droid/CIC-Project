@@ -1,0 +1,16 @@
+{"file":"montaigne_essays-v3_florio-saintsbury1893.txt","sha256":"318723d4ad0675be91d6a3cfe7733a5b25bf60f16874f0a111c71dd54d77b572","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":167799,"covered":0.998,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":8125,"ok":true}},"contents_lines":[[80,106]]},"sections":[
+["chapter1",1,"THE FIRST CHAPTER / Of profit and honesty.",112,902,6812,0,"0fb4d42d2c4a"],
+["chapter2",1,"THE SECOND CHAPTER / Of Repenting.",905,1653,6363,0,"a305eabe21a1"],
+["chapter3",1,"THE THIRD CHAPTER / Of three commerces or societies.",1656,2343,5713,0,"0139a03cab7b"],
+["chapter4",1,"THE FOURTH CHAPTER / Of diverting and diversions.",2346,2952,4728,0,"93f2983d2d65"],
+["chapter5",1,"THE FIFTH CHAPTER / Upon some verses of Virgil.",2955,6547,27020,0,"a38fe0511947"],
+["chapter6",1,"THE SIXTH CHAPTER / Of Coaches.",6550,7756,9439,0,"4da7c97366d1"],
+["chapter7",1,"THE SEVENTH CHAPTER / Of the incommoditie of greatnesse.",7758,8025,2417,0,"6a59bd36ed59"],
+["chapter8",1,"THE EIGHTH CHAPTER / Of the Art of conferring.",8028,9365,11510,0,"ce22c654a1d6"],
+["chapter9",1,"THE NINTH CHAPTER / Of Vanitie.",9367,12916,29826,0,"f6294f96d039"],
+["chapter10",1,"THE TENTH CHAPTER / How one ought to governe his will.",12919,14220,10537,0,"44f4383a80b0"],
+["chapter11",1,"THE ELEVENTH CHAPTER / Of the Lame or Crippel.",14223,14831,5162,0,"4e881a803790"],
+["chapter12",1,"THE TWELFTH CHAPTER / Of Phisiognomy.",14834,16535,13865,0,"20a22b9a8bc1"],
+["chapter13",1,"THE THIRTEENTH CHAPTER / Of Experience.",16538,22081,34085,0,"b6f611a9bacc"],
+["appendix",1,"APPENDIX",22084,22166,135,1,"1e1f9c391cc0"]
+]}

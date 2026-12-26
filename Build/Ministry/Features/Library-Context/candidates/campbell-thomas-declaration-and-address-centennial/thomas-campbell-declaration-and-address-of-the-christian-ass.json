@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "campbell-thomas-declaration-and-address-centennial/thomas-campbell-declaration-and-address-of-the-christian-ass",
+ "file": "campbell-thomas_declaration-and-address-centennial-edition_1908.txt",
+ "title": "Thomas Campbell, Declaration and Address of the Christian Association of Washington (1809)",
+ "row_ids": [
+  "campbell-thomas_declaration-and-address-centennial-edition_1908--campbell-thomas-declaration-and-address-1809"
+ ],
+ "work_lines": [
+  137,
+  3097
+ ],
+ "in_brief": "An 1809 pamphlet from an association in western Pennsylvania, produced with Thomas Campbell, urging Christians to end division by taking God's word alone as rule, with the New Testament as the pattern for the church. It has resolutions, thirteen propositions and answers to objections. This is a 1908 reprint with added matter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Centennial introduction names Thomas Campbell as author; the preamble says a committee of twenty-one, with his assistance, produced the declaration and address.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "Thomas Campbell, the author of this pamphlet"
+    },
+    {
+     "line": 174,
+     "words": "which they accordingly did, and appointed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preamble dates the meeting that formed the association, held at Buffaloe, to 17 August 1809 and the agreement to print to 7 September 1809.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "AT a meeting held at Buff aloe, August 17"
+    },
+    {
+     "line": 183,
+     "words": "September 7, 1809."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The Declaration says recent events in the churches, especially in the western country, and weariness of party strife moved the members to form an association.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "X^ ROM the series of events"
+    },
+    {
+     "line": 215,
+     "words": "tired and sick of the bitter jarrings and janglings"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Address is offered to all who love the Lord in all the churches, and calls especially on gospel ministers to lead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "all that love our Lord"
+    },
+    {
+     "line": 417,
+     "words": "you, who occupy the place of gospel ministers, to be leaders"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The pamphlet holds a set of resolutions, an address with thirteen propositions, an appendix answering mistakes and objections, and a postscript with plans for publications.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "DECLARATION, &c"
+    },
+    {
+     "line": 1289,
+     "words": "APPENDIX. TO prevent mistakes"
+    },
+    {
+     "line": 2821,
+     "words": "briefly attempting to answer"
+    },
+    {
+     "line": 2968,
+     "words": "POSTSCRIPT. THE publication of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The society says it is not itself a church and claims no church powers, only the common right of members to work for church reformation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "IV. That this society, by no means considers itself a church"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The authors say the propositions are not meant as a new creed or a condition of communion, only a way back to the apostles' ground.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 850,
+     "words": "Let none imagine that the subjoined propositions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "all that love our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is a 1908 Centennial reprint that says it follows the original page for page and line for line. It prints the errata list too. This record did not compare it with an 1809 copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "This edition follows the original,"
+    },
+    {
+     "line": 3089,
+     "words": "ERRATA — Page 2, line 5"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The introduction and closing Centennial pieces belong to 1908, not to the 1809 work. They report later growth, and say Barton W. Stone and others had taken the same position earlier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "Thomas Campbell, the author of this pamphlet"
+    },
+    {
+     "line": 113,
+     "words": "organized into independent churches of Christ"
+    },
+    {
+     "line": 122,
+     "words": "Though Barton W. Stone and others had taken"
+    },
+    {
+     "line": 3137,
+     "words": "Christian Missionary Society: $250,000"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The Address reads current events through prophecy, speaking of an anti-christian hierarchy and of the witnesses who have arisen, in the context of revolutions abroad.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "hierarchy — and at the same time"
+    },
+    {
+     "line": 769,
+     "words": "Have not the two witnesses arisen"
+    },
+    {
+     "line": 453,
+     "words": "ment of the French revolution than had been"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "The 1908 introduction places Campbell's preaching at that time in western Pennsylvania, which it calls a thinly settled frontier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "AT a meeting held at Buff aloe, August 17"
+    },
+    {
+     "line": 86,
+     "words": "began preaching at once"
+    },
+    {
+     "line": 87,
+     "words": "m Western Pennsylvania"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It takes the divine word alone for its rule, rejects human opinions as authority in the church, and seeks the church's unity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "taking the divine word alone for our rule"
+    },
+    {
+     "line": 219,
+     "words": "restore unity, peace, and purity"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The postscript says printing was delayed by a shortage of suitable paper. It reports meetings of 2 November and 14 December, so it was written after the September agreement to print.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "September  7,  1809"
+    },
+    {
+     "line": 2971,
+     "words": "THE publication of the foregoing address has been delayed"
+    },
+    {
+     "line": 2976,
+     "words": "ington, November 2d, in pursuance"
+    },
+    {
+     "line": 2979,
+     "words": "At the first monthly meeting of the committee"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The propositions hold the two Testaments together as one revelation, but make the New Testament as perfect a constitution for the New Testament church's worship, discipline and government as the Old was for its own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 891,
+     "words": "That although the scriptures of the Old and New Testament"
+    },
+    {
+     "line": 896,
+     "words": "the New Testament is as perfect a constitution"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The 1908 introduction says a presbytery censured Campbell for admitting Presbyterians other than Seceders to communion. The Synod lifted the censure with a warning, and he later withdrew from its jurisdiction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Chartiers censured"
+    },
+    {
+     "line": 101,
+     "words": "withdrew from the Synod"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "Declaration, Address and Appendix openings, lines 186-460 and 1289-1440, for named written sources besides Scripture"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The society's resolutions",
+   "ref": "Declaration",
+   "lines": [
+    186,
+    322
+   ],
+   "anchor": {
+    "line": 193,
+    "words": "for us not only to think, but also to act, for ourselves"
+   },
+   "speaker": "The Christian Association of Washington (Thomas Campbell)",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "States private judgment, the divine word as sole rule, rejection of human opinions as authority, and the terms of the new association, including support for ministers and Scriptures for the poor.",
+   "limit": "The founding rules of one voluntary society; intentions, not a record of what it did."
+  },
+  {
+   "id": "p2",
+   "label": "The evils of division",
+   "ref": "Address, opening",
+   "lines": [
+    325,
+    460
+   ],
+   "anchor": {
+    "line": 396,
+    "words": "our woeful divisions, one evil yet remains"
+   },
+   "speaker": "The Christian Association of Washington (Thomas Campbell)",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Describes divisions as breaking congregations, leaving places without ministry, keeping people from the Supper and discrediting the gospel, and urges ministers to act.",
+   "limit": "The authors' indictment of conditions in their own country and churches, written to persuade."
+  },
+  {
+   "id": "p3",
+   "label": "The thirteen propositions",
+   "ref": "Address, Propositions 1-13",
+   "lines": [
+    845,
+    1012
+   ],
+   "anchor": {
+    "line": 866,
+    "words": "THAT the church of Christ upon earth is essentially"
+   },
+   "speaker": "The Christian Association of Washington (Thomas Campbell)",
+   "questions": [
+    "C5.S1d",
+    "C6.S4",
+    "C7.S1"
+   ],
+   "establishes": "Sets out the church as essentially one, the New Testament as its constitution, express command or approved precedent as the test, inferences and confessions as no terms of communion, and what admission requires.",
+   "limit": "Offered for examination and correction, expressly not as a new creed."
+  },
+  {
+   "id": "p4",
+   "label": "Creeds, and whether they are a party",
+   "ref": "Appendix",
+   "lines": [
+    1330,
+    1442
+   ],
+   "anchor": {
+    "line": 1333,
+    "words": "As to creeds and confessions, although"
+   },
+   "speaker": "The Christian Association of Washington (Thomas Campbell)",
+   "questions": [
+    "C5.S1d",
+    "C6.S3"
+   ],
+   "establishes": "Says the association opposes only the abuse of creeds, denies it is forming a party, and distinguishes express scripture from inferences. It also hopes to help raise churches in desolate places.",
+   "limit": "A defence against expected objections; it states their intention, not how others saw them."
+  },
+  {
+   "id": "p5",
+   "label": "Judging and casting out a brother",
+   "ref": "Appendix",
+   "lines": [
+    1734,
+    1915
+   ],
+   "anchor": {
+    "line": 1740,
+    "words": "First, to determine expressly, in the name of the Lord"
+   },
+   "speaker": "The Christian Association of Washington (Thomas Campbell)",
+   "questions": [
+    "C6.S5",
+    "C14.S5"
+   ],
+   "establishes": "Names three evils: deciding what the Lord has not, judging a brother a transgressor for differing, and putting him out of the church for it.",
+   "limit": "Argues about differences in opinion, not open breach of an express command."
+  },
+  {
+   "id": "p6",
+   "label": "Would scripture alone admit all errors?",
+   "ref": "Appendix",
+   "lines": [
+    2129,
+    2230
+   ],
+   "anchor": {
+    "line": 2133,
+    "words": "latitudinarianism ; for how, otherwise, detect and exclude Arians,"
+   },
+   "speaker": "The Christian Association of Washington (Thomas Campbell)",
+   "questions": [
+    "C6.S5",
+    "C5.S1d",
+    "C6.S3"
+   ],
+   "establishes": "Answers the fear that without a creed Arians and Socinians cannot be kept out, arguing that express scripture suffices and that creeds have been subscribed by men of differing views.",
+   "limit": "Their reply to one objection; a claim about how creeds work that they argue, not prove."
+  },
+  {
+   "id": "p7",
+   "label": "The Six Nations answer a missionary",
+   "ref": "Appendix, close",
+   "lines": [
+    2901,
+    2966
+   ],
+   "anchor": {
+    "line": 2931,
+    "words": "why do you white people differ so much about it"
+   },
+   "speaker": "Chiefs of the Six Nations answering the missionary Cram, as quoted from the Boston Anthology, then the authors' own comment",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "The chiefs ask why white people differ if there is one religion, and will wait to see whether preaching improves their neighbours. The authors answer that conversion awaits Christian reformation and unity.",
+   "limit": "The chiefs' words come through a printed report of an 1805 council and are used here to argue against division. The authors still hope for their conversion."
+  }
+ ]
+}

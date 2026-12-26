@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/deposition-of-arius-depositio-arii-with-alexander-s-encyclic",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Alexander of Alexandria's deposition of Arius and circular letter",
+ "row_ids": [
+  "npnf204_athanasius--deposition-of-arius-depositio-arii-with-alexander-s",
+  "npnf204_athanasius--deposition-of-arius-depositio-arii-with-alexander-s-2"
+ ],
+ "work_lines": [
+  18899,
+  19481
+ ],
+ "in_brief": "Alexander of Alexandria asks his clergy to agree to the removal of Arius and his companions, and to a circular he has written to bishops everywhere. The circular sets out their teaching, answers it from scripture, and asks readers not to receive them. The editor thinks Athanasius may have drafted the circular.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The texts speak in Alexander's name: an address to the clergy of Alexandria and the Mareotis, and a circular letter in which Alexander greets fellow ministers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18980,
+     "words": "greets them in the Lord"
+    },
+    {
+     "line": 19003,
+     "words": "Alexander sends"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says Newman's case that Athanasius, then Alexander's secretary, drafted the circular may fairly be said to hold the field. He rejects the objections of two other scholars, Kölling and Gwatkin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18916,
+     "words": "The possibility that the Encyclical"
+    },
+    {
+     "line": 18932,
+     "words": "while the counter-arguments of Kölling"
+    },
+    {
+     "line": 18933,
+     "words": "misses the points"
+    },
+    {
+     "line": 18935,
+     "words": "hold the field. The deposition of Arius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The introduction puts the deposition in 320 or 321, more likely 321. It leaves open whether the circular was written at that synod or some two years later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18936,
+     "words": "in 320 or 321; more likely the latter."
+    },
+    {
+     "line": 18937,
+     "words": "Whether the Encyclical was drawn up at the Synod"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The volume's longer introduction tentatively puts the synod in 321, and the circular and the clergy's signing in 322.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1767,
+     "words": "We may, therefore, tentatively adopt the"
+    },
+    {
+     "line": 1772,
+     "words": "Memorandum drawn up; Alexandrian clergy assemble"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Alexander writes because some in his diocese are teaching what he calls apostasy, and Eusebius of Nicomedia is writing letters everywhere on their behalf.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19016,
+     "words": "this diocese, at this time, certain lawless"
+    },
+    {
+     "line": 19047,
+     "words": "write letters every where in their"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The first part addresses the presbyters and deacons of Alexandria and the Mareotis. The circular addresses fellow ministers of the Catholic Church in every place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18979,
+     "words": "the Presbyters and Deacons of"
+    },
+    {
+     "line": 19003,
+     "words": "fellow-ministers of the Catholic Church in every place, Alexander"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The work has a short address asking the clergy to agree, then a copy of the circular letter, followed by the signatures of presbyters and deacons who assent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18994,
+     "words": "may testify your agreement thereto"
+    },
+    {
+     "line": 18976,
+     "words": "Encyclical Letter on the subject."
+    },
+    {
+     "line": 19293,
+     "words": "agree with what is"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the case of those who condemned Arius. His side's teaching appears in their summary of it, with hostile names such as apostates and enemies of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19018,
+     "words": "teaching an apostasy, which one may justly suspect"
+    },
+    {
+     "line": 19066,
+     "words": "And the novelties they have invented and put"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The held text is an English translation. The notes quote the Greek wording behind it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18915,
+     "words": "of which the present translation is a revision"
+    },
+    {
+     "line": 19068,
+     "words": "οὐκ ἀεὶ πατήρ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This English text revises the translation in the Oxford Collection of Historical Tracts, printed in volume four of the Nicene and Post-Nicene Fathers, second series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18915,
+     "words": "and in the Oxford Collection of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor notes that the word homoousios, later the Nicene test, does not occur in this document.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18942,
+     "words": "It should be noted that the"
+    },
+    {
+     "line": 18943,
+     "words": "ὁμοούσιον does not occur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor says Athanasius signs fourth among the Alexandrian deacons. The list has a second deacon of that name lower down.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18961,
+     "words": "deacons (Athanasius signs fourth)"
+    },
+    {
+     "line": 19348,
+     "words": "Athanasius, Deacon"
+    },
+    {
+     "line": 19360,
+     "words": "Athanasius Vid. Presbyters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Alexander says the clergy have already subscribed an earlier letter of his to Arius and his companions, urging them to give up their teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18983,
+     "words": "letter I addressed to Arius and his fellows"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor calls the letter's scriptural argument the germ of the case developed in Athanasius's later anti-Arian treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18963,
+     "words": "Epistle is the germ of the polemic"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The circular also appears in the church history of Socrates, held here in another English translation. This volume's editor says the documents are included in the Benedictine edition of Athanasius's works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 2133,
+     "words": "The Epistle of Alexander Bishop of Alexandria"
+    },
+    {
+     "line": 18914,
+     "words": "They are included in the Benedictine edition"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 18908-18964, and the opening address, lines 18975-18998"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alexander asks his clergy to agree",
+   "ref": "Address to the clergy",
+   "lines": [
+    18975,
+    18998
+   ],
+   "anchor": {
+    "line": 18994,
+    "words": "may testify your agreement thereto"
+   },
+   "speaker": "Alexander to the clergy of Alexandria and the Mareotis",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Alexander gathers city clergy and sends for those of the Mareotis, asking them to agree to the circular and the deposition. Some presbyters and deacons have joined Arius.",
+   "limit": "One bishop's request to his own clergy. These lines concern presbyters and deacons, so they do not settle what lay believers were asked."
+  },
+  {
+   "id": "p2",
+   "label": "What Arius taught, as his opponents report it, and the synod's answer",
+   "ref": "Circular, sections 1-3",
+   "lines": [
+    19000,
+    19125
+   ],
+   "anchor": {
+    "line": 19068,
+    "words": "always a Father"
+   },
+   "speaker": "Alexander, summarising the teaching he condemns",
+   "questions": [
+    "C2.S5",
+    "C6.S5"
+   ],
+   "establishes": "The letter names those deposed, lists their teaching that the Son was made and once was not, and reports that nearly a hundred bishops of Egypt and Libya anathematized them.",
+   "limit": "An opponent's summary, not a statement by Arius himself; a note in the volume says its list matches teachings taken from his Thalia. The letter also says others have admitted these men to communion."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture against the teaching",
+   "ref": "Circular, sections 3-4",
+   "lines": [
+    19120,
+    19194
+   ],
+   "anchor": {
+    "line": 19139,
+    "words": "Who that has heard the words of John"
+   },
+   "speaker": "Alexander's letter",
+   "questions": [
+    "C1.S2",
+    "C2.S5"
+   ],
+   "establishes": "The letter argues from John, the Psalms, Hebrews and other texts that the Son is not a creature, always was, and knows the Father perfectly.",
+   "limit": "One side's reading of these texts, written to refute. It does not give the other side's replies."
+  },
+  {
+   "id": "p4",
+   "label": "Do not receive them",
+   "ref": "Circular, sections 5-6",
+   "lines": [
+    19196,
+    19289
+   ],
+   "anchor": {
+    "line": 19235,
+    "words": "you may not receive them,"
+   },
+   "speaker": "Alexander's letter to fellow ministers",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The writers say those concerned have been excommunicated and anathematized, express grief at it, and ask others not to receive them or heed Eusebius.",
+   "limit": "What Alexandria asked of other churches. The historian Socrates says some bishops agreed with the letter and others did the reverse."
+  }
+ ]
+}

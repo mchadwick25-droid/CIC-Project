@@ -1,0 +1,9 @@
+{"file":"edwards_some-thoughts-concerning-the-present-revival_kneeland1742.txt","sha256":"4c6b9f31962fa9188ace85446125009f602c679047f4273832044afa606f6185","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":113103,"covered":0.927,"families":{"part":{"n":5,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":18104,"ok":true}},"contents_lines":[[152,178]]},"sections":[
+["preface",1,"PREFACE",207,1290,7873,1,"004d59ccfdf8"],
+["part1",1,"Part I . Things falfely fuppofed new. Z5",1293,3790,18480,0,"dff9c9c305b8"],
+["part2",1,"PART II.",3792,6139,17728,0,"caac23711320"],
+["part3",1,"PART III.",6142,7779,11936,0,"d82ee309a19a"],
+["part4",1,"PART IV.",7781,13413,41225,0,"a7be4d5d7137"],
+["part5",1,"PART V.",13416,15466,15475,0,"91a326a964de"],
+["errata",1,"ERRATA.",15468,15484,127,1,"b8be9c846259"]
+]}

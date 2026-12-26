@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "mozarabic-liturgy-missale-mixtum-pl85-lat-migne186/the-mozarabic-missale-mixtum-pl-85",
+ "file": "mozarabic-liturgy_missale-mixtum-pl85-lat_migne1862.txt",
+ "title": "The Mozarabic Missal (Missale mixtum) in Migne's Patrologia Latina 85",
+ "row_ids": [
+  "mozarabic-liturgy_missale-mixtum-pl85-lat_migne1862--the-mozarabic-missale-mixtum-pl-85"
+ ],
+ "work_lines": [
+  323,
+  96925
+ ],
+ "in_brief": "The Latin Mass book of the Mozarabic churches of Toledo, printed in 1500 and reprinted with Alexander Leslie's preface and notes. Its texts come from many ages, with some later Roman usages. The scan is rough and runs on into other works.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A full Mass book: it holds not only prayers but also chants, blessings and Scripture readings, which Leslie calls a complete or mixed missal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 752,
+     "words": "qaod PlemarUm perfeetum^ sivo Misaim, appellant."
+    },
+    {
+     "line": 9769,
+     "words": "DICTUM MOZARABES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume 85 of Migne's Latin Patrology (1862), reprinting the Missal with Alexander Leslie's preface, notes and appendices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "PRiEFATIONE, NOTIS ET APPENDICIBUS"
+    },
+    {
+     "line": 1,
+     "words": "tomus prior: Missale mixtum, praefatione, notis et appendicibus ab Alexandro Lesleo ornatum"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1862"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Missal's closing note says it was printed at Toledo in 1500, for Cardinal Ximenes, after Alphonso Ortiz had revised and corrected it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92354,
+     "words": "impressum in regali dvitate Toleti^"
+    },
+    {
+     "line": 92353,
+     "words": "emendatum per reverendissimum"
+    },
+    {
+     "line": 92356,
+     "words": "anno satutis nostrm mittesimo quingentesimo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The title page gives the preface to Leslie, but the volume's contents list calls it Lorenzana's. This record treats it as Leslie's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "PRiEFATIONE, NOTIS ET APPENDICIBUS"
+    },
+    {
+     "line": 384,
+     "words": "Fr. Ani. Lorenzafim Prctfalio in Jfusale Mixium."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "This is a church's own worship book. Leslie says six Mozarabic churches survived at Toledo in the late fifteenth century, their priests then mostly using the Roman rite.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 594,
+     "words": "Ecdesiae Mozarabicae, quibus Saraceni peperce"
+    },
+    {
+     "line": 528,
+     "words": "oflicia more Romano plerumque faciebant."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Leslie says Ximenes had it printed to restore the old rite, because the Gothic-script service books in use could be read easily by only a few.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "cardinalis Ximenius de Gisneros"
+    },
+    {
+     "line": 566,
+     "words": "libris eocleslasiicis quos"
+    },
+    {
+     "line": 568,
+     "words": "cbaraclere Gothicomanu exarati"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "Leslie argues the Missal is not the work of one writer or one age: styles differ, and some Masses are older than Isidore's death, others later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6469,
+     "words": "plures sunt missae quae anu muiern"
+    },
+    {
+     "line": 6471,
+     "words": "qoae post morlem sancti doctoris conscriptae aunt."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "Leslie rejects the common view that Leander or Isidore wrote it. He thinks Julian of Toledo has the best claim, as reviser and supplementer rather than sole writer.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6320,
+     "words": "auctorem non esse MissalisGoibo-Hispani"
+    },
+    {
+     "line": 6454,
+     "words": "ctor Missalia et Bremrii"
+    },
+    {
+     "line": 6244,
+     "words": "nunc ad auctores Missalis Mozarabici devenio."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Not all of it is old. Leslie shows later Mozarabs added Roman usages beside their own, such as saying the confession, and the words 'I will go to the altar', twice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2189,
+     "words": "At recentiores Moza"
+    },
+    {
+     "line": 2190,
+     "words": "rabec in missa sua bis dicunt Inlroibo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Whether the 1500 editors added material is disputed. Leslie reports Robles's claim that Ximenes did, and answers that the later rubrics were already in the manuscripts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2691,
+     "words": "parochum Mozarabicum tradidisse Hissale"
+    },
+    {
+     "line": 2939,
+     "words": "didll Ximeniu!n adjeeissft"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Names read at the offering run on past the Christian recovery of Toledo. Leslie is unsure who several of the earlier ones were, and doubts any Toledo bishop before Archbishop Bernard is among them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10158,
+     "words": "vati. Item Salvati. Bernardi. Reimundi."
+    },
+    {
+     "line": 47722,
+     "words": "Toleiaotts anie Bernnrdun blsce diplychis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In the Adoptionist quarrel Elipandus of Toledo quoted this church's liturgy for his view. Some scholars thought he misread sound texts; Leslie prefers the view that his party had altered them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2961,
+     "words": "131. Testus antem omnino septem e Hbris litur'"
+    },
+    {
+     "line": 2962,
+     "words": "Eodeslae saa Eiipandui in epist')la ad Albi"
+    },
+    {
+     "line": 3154,
+     "words": "ciiaise, sed non bene inleliexisse"
+    },
+    {
+     "line": 3182,
+     "words": "suut, qtiibus lubens assentior"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The texts are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10118,
+     "words": "Deo Domino oblationem Sacerdotes nostri"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Its rubrics speak to those who lead the service, telling priest and choir what to say and do.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10447,
+     "words": "Et deinde faciat Prehbyier bic"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "After this volume's contents list, the held file runs on into pages from other works, including old hymns, a sacramentary and Abelard's poems. Do not quote these as Mozarabic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96915,
+     "words": "nras Tom octogesimi qcwtl"
+    },
+    {
+     "line": 96930,
+     "words": "HYMNORUM ECCLESIASTICORUM"
+    },
+    {
+     "line": 97877,
+     "words": "IN SEOUENS SACRAMENTARIUM VETUS"
+    },
+    {
+     "line": 110393,
+     "words": "PETRI ABiELARDl OPP. PARS IV."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is rough and often damaged, and its two columns are mixed. Check any quotation against the page image before using it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only; quote only after checking"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, lines 323-360; Leslie's preface, sections on the rite and its authors (lines 470-700, 1213-1330, 6244-6600); no place of composition for single prayers found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Names offered at Mass: the pope, saints and the dead",
+   "ref": "Missal, First Sunday of Advent, the offering",
+   "lines": [
+    10112,
+    10180
+   ],
+   "anchor": {
+    "line": 10118,
+    "words": "Deo Domino oblationem Sacerdotes nostri"
+   },
+   "speaker": "The liturgy itself: priest, deacon and choir",
+   "questions": [
+    "C3.S5",
+    "C7.S7",
+    "C7.S2"
+   ],
+   "establishes": "In this Mass the offering names the clergy and pope, commemorates Mary, apostles and martyrs, and then prays by name for those at rest.",
+   "limit": "The printed form of 1500; the list of names grew over centuries, so it does not show one early moment. The scan mixes columns.",
+   "read_with": "c11"
+  },
+  {
+   "id": "p2",
+   "label": "Words over bread and cup, the creed, and the Lord's Prayer",
+   "ref": "Missal, First Sunday of Advent, to communion",
+   "lines": [
+    10340,
+    10610
+   ],
+   "anchor": {
+    "line": 10432,
+    "words": "Credimus in unum Deum Patreni omnipoteniem"
+   },
+   "speaker": "The liturgy itself: priest, deacon and choir",
+   "questions": [
+    "C7.S2",
+    "C7.S3",
+    "C2.S5"
+   ],
+   "establishes": "The priest speaks Christ's words over bread and cup, the creed is said with the Spirit proceeding from Father and Son, and each petition of the Lord's Prayer is answered.",
+   "limit": "The 1500 form, with Leslie's notes mixed into the scan. A printed note says the old consecration wording is set down so it is not forgotten, but the Church's current form is to be used."
+  },
+  {
+   "id": "p3",
+   "label": "Penitents and the people cry for mercy on Good Friday",
+   "ref": "Missal, Good Friday",
+   "lines": [
+    35878,
+    36045
+   ],
+   "anchor": {
+    "line": 36021,
+    "words": "Te precamur Domine. P. Indulgeniia."
+   },
+   "speaker": "The liturgy itself: bishop, priest, deacons, clergy and people",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "On Good Friday the people repeatedly ask for pardon, with petitions for penitents, the lapsed, the dead, the sick and captives.",
+   "limit": "A service text, not a description of how often or by whom it was kept. The number of repetitions is printed in a damaged scan."
+  },
+  {
+   "id": "p4",
+   "label": "Blessing the water for baptism",
+   "ref": "Missal, Easter vigil",
+   "lines": [
+    39178,
+    39572
+   ],
+   "anchor": {
+    "line": 39411,
+    "words": "Te tlepreramnr Domtne Sancte P.iler eler"
+   },
+   "speaker": "The liturgy itself: priest, deacon and choir",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "The priest exorcises and blesses the water, asking that those who go down into it in the Trinity's name receive forgiveness of sins and eternal salvation.",
+   "limit": "A prayer and directions from the 1500 Missal, not a report of a baptism. The closing directions on who is baptised are badly damaged in the scan, and Leslie's notes run through the lines."
+  },
+  {
+   "id": "p5",
+   "label": "The Mozarabic churches and the printing of 1500",
+   "ref": "Leslie's preface, sections 9 to 18",
+   "lines": [
+    590,
+    750
+   ],
+   "anchor": {
+    "line": 594,
+    "words": "Ecdesiae Mozarabicae, quibus Saraceni peperce"
+   },
+   "speaker": "Alexander Leslie, the eighteenth-century editor",
+   "questions": [],
+   "establishes": "Leslie tells how six churches survived at Toledo, how Ximenes restored the rite with a college of thirteen priests, and how the Missal was printed.",
+   "limit": "An editor writing two and a half centuries after the printing; the OCR columns are interleaved."
+  },
+  {
+   "id": "p6",
+   "label": "Who wrote the Missal",
+   "ref": "Leslie's preface, on the authors",
+   "lines": [
+    6244,
+    6480
+   ],
+   "anchor": {
+    "line": 6320,
+    "words": "auctorem non esse MissalisGoibo-Hispani"
+   },
+   "speaker": "Alexander Leslie, the eighteenth-century editor",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Leslie weighs the attribution to Leander and Isidore, rejects it, and concludes that the book grew through many writers and ages.",
+   "limit": "His argument from silence and style; other views he reports differ."
+  },
+  {
+   "id": "p7",
+   "label": "Later Roman additions beside the old usages",
+   "ref": "Leslie's preface, on doubled rites",
+   "lines": [
+    2175,
+    2240
+   ],
+   "anchor": {
+    "line": 2190,
+    "words": "rabec in missa sua bis dicunt Inlroibo"
+   },
+   "speaker": "Alexander Leslie, the eighteenth-century editor",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Leslie lists places where the later rite does things twice, once in the Roman way and once in the older Spanish way.",
+   "limit": "His comparison of rites; it covers these usages, not the whole book."
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-apocalypse-of-sedrach",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Apocalypse of Sedrach",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-apocalypse-of-sedrach"
+ ],
+ "work_lines": [
+  12750,
+  13053
+ ],
+ "in_brief": "A short work in which Sedrach is taken up to heaven, questions God about creation, punishment and repentance, and at last gives up his soul. Its introduction reports a conjectured date in the tenth or eleventh century and notes a close likeness to 4 Esdras.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading presents it as the word of \"the holy and blessed Sedrach\", on love, repentance, Orthodox Christians and Christ's second coming.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12783,
+     "words": "Sedrach concerning love and concerning repentance"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The ANF introduction reports that M. R. James conjecturally dates the original to the tenth or eleventh century; the manuscript used is from the fifteenth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12764,
+     "words": "conjecturally assigns"
+    },
+    {
+     "line": 12763,
+     "words": "fifteenth century"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is mainly a dialogue: Sedrach, raised to the third heaven, questions God about creation, punishment and repentance, and God or Christ answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12803,
+     "words": "as high as the third heaven"
+    },
+    {
+     "line": 12806,
+     "words": "What suit hast thou against God"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The introduction finds passages closely resembling 4 Esdras, whose Greek text the author seems to have known directly, and shared themes with the Apocalypse of Esdras.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12765,
+     "words": "close resemblance in several passages to 4 Esdras"
+    },
+    {
+     "line": 12768,
+     "words": "deals with the subject"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The translation, by Andrew Rutherford, is made from James's text in Texts and Studies, published from a Bodleian Library manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10467,
+     "words": "Andrew Rutherford"
+    },
+    {
+     "line": 12761,
+     "words": "translation is from Mr. M."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Chapter I holds lines from a homily on love found before the work in the manuscript; James calls that homily unimportant and irrelevant here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12772,
+     "words": "from the beginning and end of a homily on love"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The translator warns that the text is often so corrupt that he cannot be sure of giving the original's meaning in every case.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12283,
+     "words": "that of Sedrach which follows, the text is in many places"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Speakers can change without a clear marker, as in chapter VII, where God's reply follows Sedrach's plea; check who speaks before quoting a line.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12874,
+     "words": "Why dost thou"
+    },
+    {
+     "line": 12866,
+     "words": "He failed by thy will"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The work assumes a church with baptism, communion assemblies, services and holy churches, and faults baptised people who stay away and will not repent.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13005,
+     "words": "have been baptized with my baptism"
+    },
+    {
+     "line": 13015,
+     "words": "they do not attend to my messenger"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "It ends with a death scene: Sedrach first refuses to give up his soul, laments his body, bargains for sinners, and is at last placed in Paradise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12918,
+     "words": "I will not give thee my soul"
+    },
+    {
+     "line": 13050,
+     "words": "Now take my soul, O Lord"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction and translation, lines 12750-13053"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction and translation, lines 12750-13053"
+  },
+  {
+   "field": "language",
+   "looked_in": "introduction and translation, lines 12750-13053"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction and translation, lines 12750-13053"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why make man and then punish him?",
+   "ref": "chs. III-V",
+   "lines": [
+    12805,
+    12847
+   ],
+   "anchor": {
+    "line": 12806,
+    "words": "What suit hast thou against God"
+   },
+   "speaker": "Sedrach, with God answering",
+   "questions": [
+    "C2.S7",
+    "C4.S3",
+    "C14.S3"
+   ],
+   "establishes": "Sedrach protests God's punishments, asks why the devil was not slain, and pleads for mercy; God points to Adam's disobedience.",
+   "limit": "Sedrach's charges are a character's protest, answered in the dialogue; not a teaching to quote on their own."
+  },
+  {
+   "id": "p2",
+   "label": "God gave man his own will",
+   "ref": "chs. VI-VIII",
+   "lines": [
+    12848,
+    12909
+   ],
+   "anchor": {
+    "line": 12883,
+    "words": "I have left him to his own will"
+   },
+   "speaker": "God and Sedrach in turn",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God likens man to a son who took his portion and deserted, and says he left man free out of love.",
+   "limit": "One late work's argument; its chapter VII is partly corrupt, and Sedrach keeps objecting."
+  },
+  {
+   "id": "p3",
+   "label": "How long must repentance last?",
+   "ref": "chs. XII-XIII",
+   "lines": [
+    12967,
+    12990
+   ],
+   "anchor": {
+    "line": 12972,
+    "words": "If a man shall live eighty"
+   },
+   "speaker": "Sedrach, God and the Saviour",
+   "questions": [
+    "C4.S4",
+    "C4.S1"
+   ],
+   "establishes": "Under Sedrach's pleading, the repentance needed to have sins forgotten shrinks from three years to forty days.",
+   "limit": "A dramatic bargaining scene; it is not shown to be any church's rule of penance."
+  },
+  {
+   "id": "p4",
+   "label": "Repentance, tears and those outside the law",
+   "ref": "ch. XIV",
+   "lines": [
+    12991,
+    13018
+   ],
+   "anchor": {
+    "line": 13001,
+    "words": "there are nations which have not the law"
+   },
+   "speaker": "God, to Sedrach and Michael",
+   "questions": [
+    "C4.S6",
+    "C3.S7",
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "God names repentance, intercession, services and tears as the way to be saved. People of the nations who do the law's works, receive his spirit and turn to baptism are received.",
+   "limit": "One late work's words given to God. The unbaptised received here are those who turn to baptism."
+  },
+  {
+   "id": "p5",
+   "label": "A last plea and God's promise",
+   "ref": "chs. XV-XVI",
+   "lines": [
+    13019,
+    13053
+   ],
+   "anchor": {
+    "line": 13035,
+    "words": "I made man"
+   },
+   "speaker": "Sedrach and God",
+   "questions": [
+    "C4.S4",
+    "C13.S5"
+   ],
+   "establishes": "Sedrach pleads for those who sin to the last. God lowers forty days to twenty, and promises a place of rest to those who remember Sedrach's name.",
+   "limit": "A closing promise attached to this work and its hero; one late text's view."
+  }
+ ]
+}

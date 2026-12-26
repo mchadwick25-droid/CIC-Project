@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "On Easter, a poem to bishop Felix",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--on-easter-de-pascha"
+ ],
+ "work_lines": [
+  11088,
+  11208
+ ],
+ "in_brief": "Venantius Fortunatus's Latin Easter poem to a bishop Felix, probably Felix of Nantes. Spring joins in praising the risen Christ, who frees the dead, and the newly baptized come out in white.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume's editors give this poem to Venantius Honorius Clementianus Fortunatus, an Italian presbyter and poet. One cites Dupin that the attribution rests on Vatican manuscripts.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11092,
+     "words": "to whom this poem is ascribed, was an Italian presbyter and poet"
+    },
+    {
+     "line": 11050,
+     "words": "upon the testimony of some"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6506,
+     "words": "Ad Felicem episcopum de pascha"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The poem addresses a bishop Felix. The Latin edition's index lists it among poems to Felix, bishop of Nantes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11092,
+     "words": "It was addressed to the bishop"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 51646,
+     "words": "Felix episcopus Namnelicus III, 6, 44."
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 51647,
+     "words": "dala iid eum carmina"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Brandt and Leo take Felix to be the bishop of Nantes. The poem then falls within his episcopate, which held translators of Gregory of Tours date from 549 (Brehaut) to 582 or 583.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt",
+     "line": 12221,
+     "words": "Felix was bishop of Nantes from 549 to 583"
+    },
+    {
+     "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+     "line": 24975,
+     "words": "This bishop, who died in 582"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 51647,
+     "words": "dala iid eum carmina"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 1425,
+     "words": "quibus quoniam Felix episßopus Namneticus' eelebratur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The poem celebrates Easter: Christ's resurrection, the season of spring, and the newly baptized coming up from the water in white.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11122,
+     "words": "For in honour of Christ rising triumphant"
+    },
+    {
+     "line": 11184,
+     "words": "when the sacred laver blesses pure souls"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a festal poem that moves from spring nature to prayer addressed to Christ, then to praise of bishop Felix's pastoral work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11094,
+     "words": "seasons blush varied with the flowery"
+    },
+    {
+     "line": 11140,
+     "words": "O Christ, Thou Saviour of the world"
+    },
+    {
+     "line": 11190,
+     "words": "in this reward, who wishes to give double talents"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The poet praises one bishop: Felix is shown drawing in people who wander in Gentile error, guarding the fold of God and winning rustic hearts by mild conversation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11190,
+     "words": "Drawing those who wander in Gentile error"
+    },
+    {
+     "line": 11192,
+     "words": "By cultivating rustic hearts with mild conversations, a crop is produced from a briar"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The original is Latin verse, headed in the Latin edition as a poem to bishop Felix on Easter. It opens 'Tempora florigero rutilant distincta sereno'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6506,
+     "words": "Ad Felicem episcopum de pascha"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6508,
+     "words": "Tempora florigero rutilant distincta sereno"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This volume prints a prose English version with footnotes giving Latin words and variant readings. The held Latin edition by Leo prints it as Book III, poem 9.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11102,
+     "words": "Other editions read"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 1286,
+     "words": "Venantii Portunati III 9"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6508,
+     "words": "Tempora florigero rutilant distincta sereno"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Brandt reports some twenty later manuscripts, and early printings, that give this poem to Lactantius. He leaves it out because it survives among Fortunatus's poems and does not read like Lactantius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 1286,
+     "words": "Venantii Portunati III 9 Lactantiö ascriptum"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 1394,
+     "words": "Non recepi in haue editionem Carmen"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 1403,
+     "words": "uiginti fere codicibus recentioribus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A note in this volume links the Saxons of its English version to Kent. That is doubtful: the Latin editor places Felix at Nantes and prints saxo, not the people-name.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11052,
+     "words": "conversion of our Saxon forefathers in Kent"
+    },
+    {
+     "line": 11192,
+     "words": "The Saxon, a fierce nation"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 51647,
+     "words": "dala iid eum carmina"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6737,
+     "words": "aspera gens, saxo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "This English version names the Saxons as a fierce nation Felix tamed. Leo's Latin prints lower-case saxo, apparently a people living on rock, and his index does not list the verse under Saxons.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11192,
+     "words": "The Saxon, a fierce nation"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6737,
+     "words": "aspera gens, saxo"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 54343,
+     "words": "Saxonia VII, 16, 47. Saxo VI"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the poem, its footnotes and General Notes, lines 11046-11208; Leo's text of III.9 and its index entry for Felix"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Spring and all creation greet the risen Christ",
+   "ref": "Opening, to 'Hail, festive day'",
+   "lines": [
+    11094,
+    11138
+   ],
+   "anchor": {
+    "line": 11124,
+    "words": "Behold, He who was crucified reigns as God over all things"
+   },
+   "speaker": "The poet",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Easter is praised as the day Christ conquered hell, with spring growth and birdsong joining the praise.",
+   "limit": "A poet's festal praise, not an account of how an Easter service was ordered."
+  },
+  {
+   "id": "p2",
+   "label": "Christ made man, buried, and freeing the dead",
+   "ref": "'O Christ, Thou Saviour of the world'",
+   "lines": [
+    11140,
+    11184
+   ],
+   "anchor": {
+    "line": 11142,
+    "words": "equal to Him, of one mind with Him"
+   },
+   "speaker": "The poet, praying to Christ",
+   "questions": [
+    "C1.S2",
+    "C1.S3"
+   ],
+   "establishes": "Christ is addressed as the Word equal to and coeval with the Father, who became man, died, rose and led a multitude out of death's prison.",
+   "limit": "Poetry and prayer, not a doctrinal definition. The pleas to rise are addressed as if Christ were still in the tomb."
+  },
+  {
+   "id": "p3",
+   "label": "The white-robed baptized and bishop Felix",
+   "ref": "From 'Oh, sacred King' to the end",
+   "lines": [
+    11184,
+    11200
+   ],
+   "anchor": {
+    "line": 11186,
+    "words": "come forth from the bright waves"
+   },
+   "speaker": "The poet, then addressing Felix",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism is linked with Easter: the washed come out in white, cleansed of old fault. Felix is praised for bringing pagans into the church.",
+   "limit": "Praise of one bishop in verse; the water imagery is poetic and should not be pressed for method. The volume's 'original sin' is its footnote's gloss."
+  }
+ ]
+}

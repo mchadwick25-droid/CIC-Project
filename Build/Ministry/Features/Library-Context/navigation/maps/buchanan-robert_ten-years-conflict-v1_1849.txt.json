@@ -1,0 +1,11 @@
+{"file":"buchanan-robert_ten-years-conflict-v1_1849.txt","sha256":"dc6d582d41187fa97f266aff8d00c2f61537bbdbb7c131e2914e614f9505487e","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":159400,"covered":0.976,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":0.62,"median_words":17476,"ok":true}},"contents_lines":[[119,350],[128,588],[450,696]]},"sections":[
+["preface",1,"PREFACE.",67,711,3822,1,"f24720a3b633"],
+["chapter1",1,"CHAP. I. / THE NATURE OF THE (QUESTION.",714,1771,7971,0,"646c548a76ab"],
+["chapter2",1,"CHAP. II. / THE SCOTTISH REFORMATION. A CONTRAST.",1774,2854,7512,0,"a44b252e2273"],
+["chapter3",1,"CHAP. III. / CHURCH AND STATE IN SCOTLAND FROM THE REFORMA- / TION TO THE REVOLUTION.",2857,6851,26969,0,"ba6d5aa7b015"],
+["chapter4",1,"CHAP. IV. / THE EIGHTEENTH CENTURY. THE DARK AGE OF THE / SCOTTISH CHURCH.",6854,10844,26530,0,"19891f8d3d51"],
+["chapter5",1,"CHAP. V. / THE BALANCE OF PARTIES.",10847,13417,17476,0,"d1443d224a23"],
+["chapter6",1,"CHAP. YI. / THE ASSEMBLY OF 1834. THE VETO LAW AND THE / CHAPEL ACT.",13420,16620,23422,0,"7f6b43c8735d"],
+["chapter7",1,"CHAP. vir. / THE FRUITS OF EVANGELICAL ASCENDENCY.",16623,18924,15430,0,"5abb915c4a69"],
+["chapter8",1,"CHAP. YIII. / THE AUCHTERA.RDER CASE.",18927,23355,30198,0,"1ecd98d4f785"]
+]}

@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-letter-of-dionysius-of-alexandria-to-basilides",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Dionysius of Alexandria's letter to Basilides (Johnson's summary)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-letter-of-dionysius-of-alexandria-to-basilides"
+ ],
+ "work_lines": [
+  43097,
+  43157
+ ],
+ "in_brief": "Dionysius of Alexandria answers Basilides's questions on when to end the pre-Easter fast, menstruating women and communion, marital abstinence, and night emissions. This is a condensed summary with notes. A fuller translation is held elsewhere and differs in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is headed as from Dionysius, Archbishop of Alexandria, to Basilides the bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43099,
+     "words": "The Letter of the Blessed Dionysius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Dionysius greets Basilides as beloved son, brother and fellow minister.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43105,
+     "words": "Dionysius to my beloved son, and brother"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The heading says Basilides made enquiries on various subjects, and these answers were received as canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43102,
+     "words": "which Answers have been received as Canons."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The edition presents the answers as four canons, mostly in condensed form, with explanatory notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43110,
+     "words": "I have here placed"
+    },
+    {
+     "line": 43142,
+     "words": "In this epitome Johnson has set forth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Percival reports Johnson's date of about 247. Feltoe (1904) calls the date uncertain, reports a dating as late as 262, and thinks an earlier one possible.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43109,
+     "words": "wrote in about"
+    },
+    {
+     "file": "dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt",
+     "line": 9475,
+     "words": "The date of the letter is uncertain though it has"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Dionysius says he gave his opinion simply and not as a teacher, and invites Basilides to say whether he agrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43151,
+     "words": "consulted me, not as a doctor, but in all simplicity"
+    },
+    {
+     "line": 43154,
+     "words": "to you better or whether you agree with my opinions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Percival prints Johnson's epitome here, noting that the Ancient Epitome is lacking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43111,
+     "words": "Johnson’s epitome of these canons; the Ancient Epitome is"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A fuller translation of the letter to Basilides is held in volume six of the Ante-Nicene Fathers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9505,
+     "words": "Dionysius to Basilides, my beloved son, and my brother"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Canon II's wording varies. The summary bars menstruating women from churches; the fuller translation bars anyone impure from the holy of holies. Feltoe reads the Greek as naming both nave and sanctuary.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43125,
+     "words": "churches, but pray elsewhere."
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9734,
+     "words": "approaching the holy of holies."
+    },
+    {
+     "file": "dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt",
+     "line": 10662,
+     "words": "corresponds to the nave"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The note on Canon III says Johnson gave the meaning as Greek commentators understood it instead of translating or summarising the canon itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43143,
+     "words": "canon, as understood by the Greek scholiasts, rather than translated"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Canon II of the Council in Trullo names the canons of Dionysius, formerly Archbishop of Alexandria, among those it seals; the edition glosses these as his decretal letters.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26742,
+     "words": "Likewise too the Canons [i.e. the"
+    },
+    {
+     "line": 26743,
+     "words": "decretal letters] of Dionysius, formerly Archbishop"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The answers concern ending the fast before Easter, menstruation and communion, marital abstinence, and involuntary night emissions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43113,
+     "words": "When the Paschal fast is to be broken depends on the"
+    },
+    {
+     "line": 43122,
+     "words": "Menstruous women ought not to come to the Holy Table"
+    },
+    {
+     "line": 43146,
+     "words": "They who have had involuntary nocturnal pollutions"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Eusebius calls Basilides bishop of the parishes in Pentapolis. His editor identifies him as the man this canonical epistle addresses.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 41717,
+     "words": "Moreover, in a letter to"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 41723,
+     "words": "A canonical epistle addressed to him by Dionysius is still extant"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The text printed here is English. Percival says his captions to all these non-conciliar canons follow the Greek text in Beveridge's Synodicon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43103,
+     "words": "the captions to all these non-conciliar canons the Greek text of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In the fuller translation, Canon II calls the question of menstruating women entering the house of God superfluous, expects believing women to keep from the holy table, and calls prayer blameless.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9719,
+     "words": "The question touching women in the time of their"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9731,
+     "words": "are exercises altogether blameless."
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9722,
+     "words": "do not think that, if they are believing and pious women"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "When to end the fast before Easter",
+   "ref": "Canon I",
+   "lines": [
+    43097,
+    43120
+   ],
+   "anchor": {
+    "line": 43113,
+    "words": "When the Paschal fast is to be broken depends on the"
+   },
+   "speaker": "Dionysius, as summarised by Johnson",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "The Gospels leave the Resurrection hour uncertain. Fasting only Friday and Saturday is no great thing; those who fasted all six days are not blamed for stopping after midnight. Some fast none of them.",
+   "limit": "A condensed summary of one bishop's opinion; the fuller translation gives his reasoning.",
+   "read_with": "The fuller translation in volume six of the Ante-Nicene Fathers, Canon I, which reports Rome and Basilides's own region ending the fast at different hours."
+  },
+  {
+   "id": "p2",
+   "label": "Menstruating women and the Holy Table",
+   "ref": "Canon II",
+   "lines": [
+    43121,
+    43135
+   ],
+   "anchor": {
+    "line": 43122,
+    "words": "Menstruous women ought not to come to the Holy Table"
+   },
+   "speaker": "Dionysius, as summarised by Johnson, with Balsamon's comment",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "As summarised, the canon keeps menstruating women from the Holy Table and the churches, and tells them to pray elsewhere; the note gives Balsamon's explanation.",
+   "limit": "A condensed summary. The fuller translation names only the holy of holies in its closing ban; Feltoe reads the Greek as covering the nave too. The note is Balsamon's, not Dionysius's.",
+   "read_with": "Canon II in volume six of the Ante-Nicene Fathers, and Feltoe's 1904 Greek text and notes."
+  },
+  {
+   "id": "p3",
+   "label": "Conscience, marital abstinence and communion",
+   "ref": "Canons III-IV",
+   "lines": [
+    43136,
+    43157
+   ],
+   "anchor": {
+    "line": 43150,
+    "words": "I have given opinion on the points about which you have"
+   },
+   "speaker": "Dionysius, as summarised and quoted in a note",
+   "questions": [
+    "C7.S2",
+    "C8.S5"
+   ],
+   "establishes": "As summarised, those who are aged and able to contain judge abstinence for themselves, and those with night emissions use their own discretion about communion.",
+   "limit": "Dionysius offers opinion, not a command. Percival says the Canon III summary gives the meaning as Greek commentators understood it. Feltoe's 1904 Greek text reads \"the married\" where this summary has \"aged\"."
+  }
+ ]
+}

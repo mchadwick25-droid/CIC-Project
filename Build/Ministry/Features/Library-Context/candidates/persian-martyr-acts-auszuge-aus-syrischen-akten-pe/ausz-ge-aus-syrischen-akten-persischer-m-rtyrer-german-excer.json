@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "work_key": "persian-martyr-acts-auszuge-aus-syrischen-akten-pe/ausz-ge-aus-syrischen-akten-persischer-m-rtyrer-german-excer",
+ "file": "persian-martyr-acts_auszuge-aus-syrischen-akten-persischer-martyrer-deu_hoffmann1880.txt",
+ "title": "Excerpts from the Syriac acts of the Persian martyrs (Hoffmann's German, 1880)",
+ "row_ids": [
+  "persian-martyr-acts_auszuge-aus-syrischen-akten-persischer-martyrer-deu_hoffmann1880--excerpts-from-the-syriac-persian-martyr-acts-german"
+ ],
+ "work_lines": [
+  111,
+  21354
+ ],
+ "in_brief": "Georg Hoffmann's German excerpts from Syriac stories of Christian martyrs and confessors under Persian kings, with long notes mostly on geography. The stories honour their subjects. Some are summaries or fragments, and Hoffmann rejects some details as forged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Georg Hoffmann translated these excerpts from Syriac into German and explained them through studies of historical topography. He signs the preface at Kiel, 14 April 1880.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "SYRISCHEN  AKTEN  PERSISCHER"
+    },
+    {
+     "line": 430,
+     "words": "Kiel,  14.  April  1880.  Georg  Hoffmann."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Syriac pieces have different authors. Headings name Gabriel for the Tur Brain martyrs and the abbot Babhai for Giwargis. Hoffmann infers that a monk of Tahmazgerd's monastery wrote the Karka account.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 584,
+     "words": "verfasst  von  Gabnrlel"
+    },
+    {
+     "line": 5028,
+     "words": "verfasst  von  dem  heiligen  Rabban"
+    },
+    {
+     "line": 3282,
+     "words": "509;  Der  Verfasser  war  also  Mönch  im  Kloster  des  H.  Tohmjazdgerd."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Hoffmann says that in autumn 1878, at the British Museum, he opened two manuscripts to find place names. Their content soon led him to translate excerpts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "Als  sich  im  Herbst  1878"
+    },
+    {
+     "line": 196,
+     "words": "topographische  Nomencia  tur  und  Ortsbestimmungen"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Hoffmann dates one manuscript, Add. 7200, to the twelfth or thirteenth century and the other, Add. 12,174, to 1197. One piece, the Hormizd poem, is by a bishop who died in 1080.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "Add.  7200    ist    aus    dem    12/13.  Jahrb.,"
+    },
+    {
+     "line": 339,
+     "words": "vom  Jahr  1197"
+    },
+    {
+     "line": 1135,
+     "words": "Gedicht  verfasst  von  'Ammanuel  al-Bagarmi,  Bischof \nvon  Beth   Garmai  f   1080   Chr."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are excerpts, not a full edition. Hoffmann says he translated quickly but kept the thread, as exactly as his interest in factual details seemed to require. He hopes for a new, fuller edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "allein  sehr  bald  bewog  mich"
+    },
+    {
+     "line": 199,
+     "words": "und  so  genau,  als  mein  auf  Realien  gerichteter  Zweck"
+    },
+    {
+     "line": 208,
+     "words": "Mittbeilungen  werden  hoffentlich"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Hoffmann names British Museum manuscripts Add. 7200 and 12,174. For Karka he translated Moesinger's print, comparing only 7200, incomplete there. For the Hormizd poem he cites Cardahi's printed Liber thesauri (Rome, 1875).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "Dem  Material  aus  diesen  Hss.  habe  ich  aus  Moesingers  Monumenta \nden  Versuch  einer  Uebersetzung  der  Akten  der  Bekenner  von  Ker- \nkük  hinzugefügt,  obgleich  ich  sie  nur  mit  dem  hier  unvollständigen \nCod.  7200  collationieren  konnte."
+    },
+    {
+     "line": 338,
+     "words": "Add.  7200    ist    aus    dem    12/13.  Jahrb.,"
+    },
+    {
+     "line": 1154,
+     "words": "Liber    thesauri    de    arte    poetica"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The excerpts have holes. Some pieces are marked as fragments, Hoffmann marks a missing leaf in the Narsai story, and he says lack of time left his Behnam extract incomplete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1946,
+     "words": "Bruders  des  heiligen  Herrn  'A  b  h  d  ä. \n\nFragment."
+    },
+    {
+     "line": 2175,
+     "words": "Es  fehlt  ein  Blatt."
+    },
+    {
+     "line": 1031,
+     "words": "ich  excerpiert  habe,  obgleich  mein  Auszug  aus  Mangel  an  Zeit  unvollständig"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Hoffmann says his notes and excursuses deliberately avoid, with few exceptions, any historical use or judgment of the material in the texts. They mostly give geographical orientation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "Meine  Anmerkungen  und  Excurse  vermeiden  mit  wenig  Aus- \nnahmen geflissentlich  jede  historische  Ausbeutung  und  Be- \nurtheilung  des  in  den  Texten  enthaltenen  Stoffs."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The acts speak from the Christian side and honour the dead. The Karka narrator calls King Yazdgard wretched and prays that 'we' may share the martyrs' hope through their prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2807,
+     "words": "Der  Erbärmliche  glaubte,"
+    },
+    {
+     "line": 3238,
+     "words": "und  uns  alle  möge  unser  Herr  durch  ihre"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Hoffmann rejects some content. He calls a Karka story about the city's metropolitan rank a childish forgery, and the Hormizd poem's account of the monastery's founding a clumsy forgery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3173,
+     "words": "Welche  kindische  Fälschung!"
+    },
+    {
+     "line": 10111,
+     "words": "eine  ebenso  freche  wie  plumpe  Fälschung"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Hoffmann holds that Babhai's life of Giwargis was meant as a memorial, not a history, to build up the brothers and the congregation and move them to imitation. Babhai addresses it to a deacon, Sabhor.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9689,
+     "words": "könnte.  Immerhin  wollte  Babhai  keine  Geschichte  schreiben,"
+    },
+    {
+     "line": 5031,
+     "words": "Wäre  mir  von  Deiner  Meisterschaft,  mein  edler  Herr,  Herr"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The Karka narrative reports the yearly commemoration that bishop Maron and the catholicos Babhowai arranged, so the text as given was written after that. It calls itself much shortened.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3242,
+     "words": "Märön500)  aber,  der  selige  Bischof"
+    },
+    {
+     "line": 3246,
+     "words": "Er  mit  Herrn  Babhowai  dem  Katholiqos"
+    },
+    {
+     "line": 3266,
+     "words": "Athleten;  und  es  ist  sehr  abgekürzt  erzählt.  Allein  ich  hoffe,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The book is a German translation of Syriac texts. Its footnotes quote Syriac words, which the scan renders largely as garbled characters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "die  nachfolgenden  Auszüge  zu  übersetzen"
+    },
+    {
+     "line": 2119,
+     "words": "311)  JJQJ  k»3.  312)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is volume VII, number 3 of the German Oriental Society's Abhandlungen für die Kunde des Morgenlandes, from F. A. Brockhaus in Leipzig, 1880.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "Kunde  des  Morgenlandes"
+    },
+    {
+     "line": 118,
+     "words": "Vn.  Band. \n\nNo.  3."
+    },
+    {
+     "line": 152,
+     "words": "IN   COMMISSION  BEI  F.  A.  BROCKHAUS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Hoffmann seems to write for scholars: he hopes his excerpts will speed a new, fuller edition of the eastern martyr acts, and tells his reader to consult Nöldeke's new history.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Mittbeilungen  werden  hoffentlich"
+    },
+    {
+     "line": 427,
+     "words": "Daher  konnte  ich  nicht  so  oft  darauf"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "A list of martyrs and confessors arranges entries by Persian king, from Shapur II to Khusrau Parwez. Twenty excursuses, many on places, and a supplement follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "Verzeicbniss  der  Märtyrer  und  Bekenner."
+    },
+    {
+     "line": 514,
+     "words": "Excurse. \n\n\nSeite \n\n1.  Ueber"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "preface (lines 190-430), martyr list (444-577) and the headings and endings of the excerpted acts read: when most of the Syriac pieces were composed"
+  },
+  {
+   "field": "audience",
+   "looked_in": "openings and closings of Tur Brain, Narsai, Peroz and Karka: whom these pieces were first written for"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Karka account says the faith came to the city",
+   "ref": "Karka de Beth Slokh, opening history",
+   "lines": [
+    2527,
+    2655
+   ],
+   "anchor": {
+    "line": 2527,
+    "words": "Es  blieb  nun  die  Stadt  (S.  65)  im  Heidenthum  seit \nsie  erbaut  ward,  bis  zur  Ankunft"
+   },
+   "speaker": "the Karka narrator",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Here the apostles Addai and Mari come to preach, a convert named Joseph builds a church, bishop Tuqrita later sets church order, and vowed virgins killed in a persecution are remembered at Beth Titta.",
+   "limit": "A local church's own story of its origins, told long afterwards, not eyewitness history. It also ranks the neighbouring sees. The scan garbles the footnotes."
+  },
+  {
+   "id": "p2",
+   "label": "Bishops of Karka who give alms and found a hospice",
+   "ref": "Karka de Beth Slokh, bishops Aqballaha to Shaborbaraz",
+   "lines": [
+    2672,
+    2794
+   ],
+   "anchor": {
+    "line": 2789,
+    "words": "und  baute  aus  ihrer  Erblassenschaft  ein  Xenodochion,"
+   },
+   "speaker": "the Karka narrator",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Aqballaha secretly takes his parents' gold, silver and clothes for alms, and later gives the church their treasure. Shaborbaraz builds a hospice for the sick, distressed, poor and needy, with property to pay doctors.",
+   "limit": "Praise of local bishops in a church history that also credits them with wonders and with driving out Manichaean teaching. It shows what was honoured, not an audited record."
+  },
+  {
+   "id": "p3",
+   "label": "A bishop and priest questioned by King Yazdgard",
+   "ref": "'Abhda and companions, fragment",
+   "lines": [
+    1949,
+    2016
+   ],
+   "anchor": {
+    "line": 1949,
+    "words": "Im  zweiundzwanzigsten  28°)  Jahre"
+   },
+   "speaker": "the narrator, with the king, 'Abhda's group and the priest Hasu speaking",
+   "questions": [
+    "C9.S1",
+    "C11.S2"
+   ],
+   "establishes": "Nobles and magi accuse Christians of scorning the king's gods and wrecking fire altars. The reply calls this a lie; then the priest Hasu admits he pulled down a fire stand and quenched its fire.",
+   "limit": "A fragment from a Christian writer. It shows the accusation and one priest's admission in this story; it does not show how common such acts were."
+  },
+  {
+   "id": "p4",
+   "label": "Narsai puts out a fire in a church turned fire temple",
+   "ref": "Narsai from Beth Raziqaye",
+   "lines": [
+    2040,
+    2175
+   ],
+   "anchor": {
+    "line": 2097,
+    "words": "gebaut,  und  Feuer  darin  befindlich,  und  er  löschte  es  aus;"
+   },
+   "speaker": "a third-person account in which Christian narrators speak as 'we'",
+   "questions": [
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "A dispute over a church built for a convert leads Narsai to clear out the Magian fire. He refuses to restore it, is held nine months, is bailed by Christians, and goes singing toward execution.",
+   "limit": "The narrators take part and speak for their own side. A leaf is missing at the end, so the death is not in the excerpt. Hoffmann summarises rather than translating every word."
+  },
+  {
+   "id": "p5",
+   "label": "Persecution under Vahran, and Peroz who denies and returns",
+   "ref": "Peroz of Beth Lapat",
+   "lines": [
+    2201,
+    2398
+   ],
+   "anchor": {
+    "line": 2345,
+    "words": "Allein ,  da  die  Eisen  ihm  zu  heiss  wurden 355)  und  ihn \nallzusehr  molestierten,  verzagte  er  kleinmüthig  und  verleugnete"
+   },
+   "speaker": "the Christian narrator, with Peroz and the king speaking",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "A Christian account of Vahran's measures against nobles and churches. Peroz, chained, loses heart and denies God; after his family's letter of reproach he returns, confesses before the king and is killed.",
+   "limit": "One story about one nobleman, told to honour him. It shows a lapse and return honoured in this telling, not a general church rule on the lapsed. Hoffmann shortens parts of it."
+  },
+  {
+   "id": "p6",
+   "label": "The bishop of Karka and many others face the judge",
+   "ref": "Karka de Beth Slokh under Yazdgard",
+   "lines": [
+    2799,
+    3101
+   ],
+   "anchor": {
+    "line": 3010,
+    "words": "Kirche,  die  Hirten  mit  ihren  Heerden,  und  bereiteten  das"
+   },
+   "speaker": "the Karka narrator, with speeches by martyrs and judge",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The account tells of Christians brought from several districts. Before going to Beth Titta they share the Eucharist and the holy kiss. Isaac, bishop John and many others are tortured and killed, refusing offered honours.",
+   "limit": "A martyr story shaped for veneration, with set speeches and very large numbers. Hoffmann's footnotes report variant readings, and the scan is rough."
+  },
+  {
+   "id": "p7",
+   "label": "A woman seeks death and the judge confesses Christ",
+   "ref": "Karka, Shirin and Tahmazgerd",
+   "lines": [
+    3183,
+    3241
+   ],
+   "anchor": {
+    "line": 3191,
+    "words": "sie  des  Weges492)  nicht  berauben,  auf  den  die  heiligen  Märtyrer"
+   },
+   "speaker": "the Karka narrator",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Shirin leaves her baking, takes her two sons to the judge and begs not to be denied the martyrs' road; all three are killed. The judge then sees a vision, confesses Christ and is crucified.",
+   "limit": "A vision and conversion told in a martyr story. It shows that such eagerness for death is praised in this account, not what Christians generally taught."
+  },
+  {
+   "id": "p8",
+   "label": "Bishop Maron's monastery and the yearly commemoration",
+   "ref": "Karka, close of the account",
+   "lines": [
+    3242,
+    3352
+   ],
+   "anchor": {
+    "line": 3249,
+    "words": "einem  festen  Vertrage :  es  solle  ein  Gedächtnissfest  dieser  Heiligen"
+   },
+   "speaker": "the Karka narrator",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Maron built a monastery where the martyr was crowned. With the catholicos Babhowai, bishops agreed a three-day yearly feast; a district bishop who wilfully stays away without good cause may not perform his service.",
+   "limit": "One city's practice and rule as its own account reports them. The notes on the calendar are Hoffmann's, not part of the narrative."
+  }
+ ]
+}

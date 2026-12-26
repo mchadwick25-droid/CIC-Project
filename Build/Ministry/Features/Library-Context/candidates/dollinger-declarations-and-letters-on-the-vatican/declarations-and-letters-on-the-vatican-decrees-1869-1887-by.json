@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "dollinger-declarations-and-letters-on-the-vatican/declarations-and-letters-on-the-vatican-decrees-1869-1887-by",
+ "file": "dollinger_declarations-and-letters-on-the-vatican-decrees-1869-1887_1891.txt",
+ "title": "Declarations and Letters on the Vatican Decrees, 1869-1887, by Ignaz von Döllinger",
+ "row_ids": [
+  "dollinger_declarations-and-letters-on-the-vatican-decrees-1869-1887_1891--declarations-and-letters-on-the-vatican-decrees-1869-1887-by"
+ ],
+ "work_lines": [
+  108,
+  6117
+ ],
+ "in_brief": "Statements and letters by Döllinger against papal infallibility and boundless papal power, printed with letters from bishops and others, several urging him to submit, and the notices of his excommunication in 1871. An English translation, with a preface by F. H. Reusch.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Döllinger wrote about half the pieces. The rest are by others: Archbishops von Scherr and von Steichele, the Munich Ordinariate, Bishop Hefele, a lady and the Nuncio, several of them urging him to submit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "V.  Archbishop  von  Scherr  to  Dollinger"
+    },
+    {
+     "line": 265,
+     "words": "XII.  The  Ordinariate  of  Munich-Freising  to  Dollinger"
+    },
+    {
+     "line": 296,
+     "words": "XIX.  A  Lady  of  High  Rank  to  Dollinger"
+    },
+    {
+     "line": 302,
+     "words": "XXI.  Bishop  Hefele  to  Dollinger"
+    },
+    {
+     "line": 311,
+     "words": "Archbishop  von  Steichele  to  Dollinger"
+    },
+    {
+     "line": 5872,
+     "words": "You  will  be  proud  of  your  submission"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The editor F. H. Reusch signs a preface at Bonn in 1890. He gathered letters printed singly before with others not yet published, adding an older letter as an appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "F.  H.  REUSCH."
+    },
+    {
+     "line": 218,
+     "words": "It  will  be  considered  opportune  that  with  these"
+    },
+    {
+     "line": 227,
+     "words": "BONN, /«««.•  1890."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Reusch says Döllinger spoke of printing his letters to the Nuncio and the Archbishop to vindicate his stand, so publishing them follows the dead man's intentions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "letters  supplemented  each  other  in  vindication  of"
+    },
+    {
+     "line": 198,
+     "words": "It  is  then  fully  in  accordance  with  the  intentions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The pieces run from a letter of February 1868, before the Council, to the exchange with the Nuncio in October 1887. The held printing is dated 1891.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5889,
+     "words": "(February  7th,  1868.')"
+    },
+    {
+     "line": 5503,
+     "words": "DOLLINGER  TO  NUNCIO  RUFFO  SCILLA."
+    },
+    {
+     "line": 315,
+     "words": "XXV.  Nuncio  Rufib  Scilla  to  Dollinger,  Oct.  1st,  1887,"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1891"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a collection of public considerations, private and public letters, a pastoral letter and official notices, not one continuous book.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3728,
+     "words": "(April  2nd,  1871.)"
+    },
+    {
+     "line": 4073,
+     "words": "(April  18th,  1871.)"
+    },
+    {
+     "line": 333,
+     "words": "(October  1869.1)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Audiences differ by piece. The first is addressed to the bishops of the Council, and Manz of Munich published it without the author's name. Later letters go to churchmen, a lady and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "CONSIDERATIONS  FOR  THE  BISHOPS  OF  THE"
+    },
+    {
+     "line": 346,
+     "words": "Published  by  Manz  of  Munich  without  the  author's  name."
+    },
+    {
+     "line": 4503,
+     "words": "ANSWER  TO  THE  LETTERS  OF  A"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Döllinger rejects papal infallibility and boundless papal power as Christian, theologian, historian and citizen. In 1874 he says he belongs by conviction to the Old Catholic community.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3654,
+     "words": "This  power  is  bound"
+    },
+    {
+     "line": 3675,
+     "words": "I  cannot  accept  this  doctrine."
+    },
+    {
+     "line": 4114,
+     "words": "I  consider  that  I  belong  by  con"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The other side is heard too: the Archbishop's pastoral letter says the Council has decided the matter and that opposing the Church's dictum opposes God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3775,
+     "words": "The  matter  is  already  decided."
+    },
+    {
+     "line": 3786,
+     "words": "dictum  of  the  Church  opposes  God."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The Munich authorities declared in April 1871 that Döllinger had incurred the greater excommunication for publicly denying the Council's decrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4073,
+     "words": "(April  18th,  1871.)"
+    },
+    {
+     "line": 4084,
+     "words": "obstinate,  and  public  denial  of  clear  and  certain"
+    },
+    {
+     "line": 3970,
+     "words": "THE  ORDINARIATE  OF  MUNICH-FRE I  SING"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is English, an authorised translation whose translator the title page does not name. The 1887 exchange with the Nuncio is printed in French with English versions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "AUTHORISED    TRANSLATION."
+    },
+    {
+     "line": 5506,
+     "words": "MONSEIGNEUR !  A  mon  age"
+    },
+    {
+     "line": 5656,
+     "words": "TRANSLATION."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Reusch says the series of letters Döllinger planned in 1886, The Vatican Decrees in the Light of History, was apparently never begun for publication.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "Preparations  for  these  \"  Letters  \"  have  been  found"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Döllinger's claims about forgeries and about what the Fathers held are his historical arguments, made in a controversy. The book prints his opponents' rejection of them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 448,
+     "words": "series  of  forgeries  and  inventions."
+    },
+    {
+     "line": 3775,
+     "words": "The  matter  is  already  decided."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is uncorrected scanning: names and headings are often garbled, and footnotes and page heads break into the letters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2775,
+     "words": "D$  LUNGER  TO  ARCHBISHOP  VON  SCHERR."
+    },
+    {
+     "line": 2973,
+     "words": "DO  LUNGER  TO  ARCHBISHOP  VON  SCHERR."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "In 1887 he tells the Nuncio he does not wish to belong to a schismatic society, calls himself isolated, and still regards himself as a member of the great Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5716,
+     "words": "Nor  do  I"
+    },
+    {
+     "line": 5719,
+     "words": "I  persist  in  regarding  myself  as  a  member"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A footnote says pieces IV to XIV are reprinted from the documents of the Munich-Freising Ordinariate on the Vatican Council, Ratisbon 1871.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2522,
+     "words": "Nos.  iv.-xiv.  are  reprinted  from  the  Documents"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title pages and preface, lines 30-230, for the translator's name"
+  },
+  {
+   "field": "language",
+   "looked_in": "title page and preface, lines 85-230, for the original language of the pieces other than the French letters"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Infallibility tested against the early church",
+   "ref": "I, sections 1-5",
+   "lines": [
+    336,
+    515
+   ],
+   "anchor": {
+    "line": 374,
+    "words": "In  the  first  place,  it  was  altogether"
+   },
+   "speaker": "Döllinger, published without his name",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "His case that papal infallibility was unknown for centuries, that the Fathers refer disputes to tradition and Councils, and that it entered late through forgeries.",
+   "limit": "An argument written to sway the Council. A note prints his own remark that the points are mostly bare assertions; the fuller proof he planned was not published."
+  },
+  {
+   "id": "p2",
+   "label": "Why he would not simply submit",
+   "ref": "VI, to Archbishop von Scherr, 29 January 1871",
+   "lines": [
+    2776,
+    2876
+   ],
+   "anchor": {
+    "line": 2776,
+    "words": "(January  29th,  1871.)"
+   },
+   "speaker": "Döllinger",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "He says a bare submission against conviction would be a lie, that he is studying the question afresh, and asks for more time.",
+   "limit": "A letter to his bishop before the break. It is not yet his final refusal.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The refusal of March 1871",
+   "ref": "X, closing part",
+   "lines": [
+    3643,
+    3727
+   ],
+   "anchor": {
+    "line": 3675,
+    "words": "I  cannot  accept  this  doctrine."
+   },
+   "speaker": "Döllinger",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He describes the decrees as claiming boundless power over Church and individual, and refuses them on gospel, tradition, history and civic grounds.",
+   "limit": "His reading of what the decrees mean. The archbishop's pastoral letter answers him.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Excommunication",
+   "ref": "XII-XIV, April 1871",
+   "lines": [
+    3905,
+    4100
+   ],
+   "anchor": {
+    "line": 3945,
+    "words": "head  of  heresy,  that  formal  heresy  is  followed  ipso"
+   },
+   "speaker": "The Ordinariate of Munich-Freising",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The archbishop's office warns him of heresy and reports that theology students are barred from his lectures. It then declares him excommunicated and orders this read from a pulpit.",
+   "limit": "The church authority's own notices. They state its case, not his.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Old Catholics and their task",
+   "ref": "XV, to Pastor Widmann, 1874",
+   "lines": [
+    4102,
+    4238
+   ],
+   "anchor": {
+    "line": 4114,
+    "words": "I  consider  that  I  belong  by  con"
+   },
+   "speaker": "Döllinger",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He sees Old Catholics bearing witness to the early Church's truth, growing free of superstition, and serving a future reunion. He hopes for nothing from the next popes, but expects some reaction in time.",
+   "limit": "One man's view in 1874, with harsh words about the Jesuits and Liguori."
+  },
+  {
+   "id": "p6",
+   "label": "Answer to a lady who feared for his soul",
+   "ref": "XX, 1880",
+   "lines": [
+    4501,
+    4664
+   ],
+   "anchor": {
+    "line": 4562,
+    "words": "It  was  in  vain  that"
+   },
+   "speaker": "Döllinger",
+   "questions": [
+    "C6.S5",
+    "C14.S4"
+   ],
+   "establishes": "He says he was orthodox one day and a heretic the next without changing his teaching, and that swearing to the decrees would be perjury.",
+   "limit": "His own account of his case, in reply to a private appeal printed just before."
+  },
+  {
+   "id": "p7",
+   "label": "To the Nuncio, sixteen years on",
+   "ref": "XXVI, English translation, 1887",
+   "lines": [
+    5656,
+    5782
+   ],
+   "anchor": {
+    "line": 5757,
+    "words": "punishments  is  contained  in  the  celebrated  Bull  of  Pope  Urban  II."
+   },
+   "speaker": "Döllinger",
+   "questions": [
+    "C6.S5",
+    "C14.S7"
+   ],
+   "establishes": "He recounts his teaching, the pressure at the Council as he had heard it, the sermons against him, a police warning, and why he still counts himself Catholic.",
+   "limit": "His own memory and reading of canon law, here in English from his French. That the Council was not free rests on what bishops and others told him.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p8",
+   "label": "Declining to declare his submission, 1868",
+   "ref": "Appendix",
+   "lines": [
+    5885,
+    6112
+   ],
+   "anchor": {
+    "line": 5922,
+    "words": "have  not  yet  been  placed  on  the  Index."
+   },
+   "speaker": "Döllinger",
+   "questions": [],
+   "establishes": "Before the Council he declines a request to declare his submission to the Roman See, arguing among other things that he would seem bound to approve praise of the Inquisition.",
+   "limit": "A private letter; a translator's note names the recipient as Dr. Westermayer. Irony runs through it."
+  }
+ ]
+}

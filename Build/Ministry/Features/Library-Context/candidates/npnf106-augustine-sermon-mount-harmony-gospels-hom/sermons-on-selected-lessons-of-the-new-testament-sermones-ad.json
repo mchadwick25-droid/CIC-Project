@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf106-augustine-sermon-mount-harmony-gospels-hom/sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+ "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+ "title": "Augustine's sermons on selected lessons from the Gospels",
+ "row_ids": [
+  "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+ ],
+ "work_lines": [
+  9332,
+  21762
+ ],
+ "in_brief": "Ninety-seven sermons by Augustine on Gospel texts, in English translation. Hearers are said to have often taken them down. Some address candidates for baptism, at least one was preached at Carthage, and several argue against Donatists, Pelagians or Arians.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition presents these as sermons of St. Augustine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9356,
+     "words": "The Sermons of St. Augustin, besides their other excellencies"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The collection runs from Sermon I to Sermon XCVII, each on a Gospel text, with the Benedictine edition's number in brackets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9390,
+     "words": "[LI. Benedictine Edition.]"
+    },
+    {
+     "line": 21723,
+     "words": "Sermon XCVII."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Pusey's preface says the sermons appear to have often been written down at the time by the more attentive hearers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9358,
+     "words": "to have been often taken down in writing at the time"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Possidius says that hearers, heretics among them, brought shorthand writers who took down what Augustine said.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 2028,
+     "words": "quisquis, ut voluit et potuit, notarios"
+    },
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 2029,
+     "words": "ea quae dicebantur excepta describentes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Some sermons are addressed to the competentes, people preparing for baptism, and speak of their coming baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10630,
+     "words": "to the Competentes"
+    },
+    {
+     "line": 10996,
+     "words": "when you will be here to be baptized"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Sermons often open from the Gospel reading the congregation has just heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17971,
+     "words": "The Holy Gospel which we heard just now"
+    },
+    {
+     "line": 11441,
+     "words": "In the lesson of the Holy Gospel the Lord hath exhorted us"
+    },
+    {
+     "line": 11587,
+     "words": "We have heard, as the Gospel was being read"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "Headings place one sermon at Carthage in the Restituta, another in the basilica Restituta, and two at the table of St. Cyprian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15415,
+     "words": "Delivered at Carthage in the Restituta"
+    },
+    {
+     "line": 17969,
+     "words": "Delivered at the Table of St. Cyprian"
+    },
+    {
+     "line": 17743,
+     "words": "Delivered in the basilica Restituta"
+    },
+    {
+     "line": 19865,
+     "words": "Delivered at the Table of the Martyr St. Cyprian"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Sermon LV speaks of Goths having taken Rome, so it was preached after that. An edition note dates Alaric's capture of the city to 410.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17259,
+     "words": "and they took Rome"
+    },
+    {
+     "line": 17257,
+     "words": "four years before the taking of Rome by Alaric, 410"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Several headings mark sermons as directed against Donatists, Pelagians or Arians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15415,
+     "words": "against the Donatists, on charity"
+    },
+    {
+     "line": 19863,
+     "words": "Against the Pelagians"
+    },
+    {
+     "line": 18227,
+     "words": "Against the Arians"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Sermon XLIX mentions a recent conference with the Donatists, so it was preached after that meeting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16530,
+     "words": "that lately, in our conference"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This is an English translation, made from the text of the Benedictine editors. Its notes give Latin words from the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9375,
+     "words": "the text used is that of the Benedictines"
+    },
+    {
+     "line": 9409,
+     "words": "Ipsos venatores venatus est ad salutem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "R. G. Macmullen translated the sermons; Pusey's preface is dated 1844, and the NPNF volume prints them as edited by Philip Schaff.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9375,
+     "words": "R. G. Macmullen, M.A."
+    },
+    {
+     "line": 9379,
+     "words": "Feast of St. Barnabas, 1844"
+    },
+    {
+     "line": 9347,
+     "words": "philip schaff, d.d."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Pusey's preface defends reading spiritual meanings, such as in numbers, and links the opposite approach with rationalism and heresy. This is his view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9363,
+     "words": "stood connected with a cold rationalism, and with heresy"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Sermon LXXXI says two councils had written to the apostolic see about the Pelagian question and replies had come. The edition's note identifies these as Pope Innocent's rescripts of 417.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20024,
+     "words": "For already have two"
+    },
+    {
+     "line": 20027,
+     "words": "councils on this question been sent to the Apostolic see"
+    },
+    {
+     "line": 20026,
+     "words": "And the rescripts of the Roman Pontiff"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "preface, lines 9349-9379; sermon headings, lines 9381-21762; dates for the collection as a whole not found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Lord's Prayer taught to baptism candidates",
+   "ref": "Sermon VIII, sections 1-5",
+   "lines": [
+    10975,
+    11054
+   ],
+   "anchor": {
+    "line": 11052,
+    "words": "thy Eucharist, our daily food"
+   },
+   "speaker": "Augustine, preaching to candidates for baptism",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C7.S3",
+    "C8.S3"
+   ],
+   "establishes": "Candidates learn the prayer before baptism; slave and lord alike call God Father; daily bread means bodily need, the Eucharist and God's word.",
+   "limit": "One preacher's instruction in his own church setting; it asks lords not to disdain slaves as brothers."
+  },
+  {
+   "id": "p2",
+   "label": "Daily forgiveness and loving enemies before baptism",
+   "ref": "Sermon VI, sections 12-17",
+   "lines": [
+    10764,
+    10819
+   ],
+   "anchor": {
+    "line": 10777,
+    "words": "Let us therefore say every day"
+   },
+   "speaker": "Augustine, preaching to candidates for baptism",
+   "questions": [
+    "C4.S5",
+    "C7.S5",
+    "C14.S5"
+   ],
+   "establishes": "Baptism forgives all sins; daily sins are cleansed by prayer and alms; grave sins separate from the altar; forgive whoever asks pardon.",
+   "limit": "Pastoral preaching; he grants that few love their enemies, and keeps a place for discipline."
+  },
+  {
+   "id": "p3",
+   "label": "When Rome fell: is Christ to blame?",
+   "ref": "Sermon LV, sections 8-13",
+   "lines": [
+    17158,
+    17265
+   ],
+   "anchor": {
+    "line": 17238,
+    "words": "let him not speak of Rome"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C14.S1",
+    "C11.S2"
+   ],
+   "establishes": "He answers people who blame Christian times for the losses, says earthly kingdoms pass, and denies that abandoning idols caused Rome's capture.",
+   "limit": "A preacher's answer to critics he voices himself; his account of the events serves his argument."
+  },
+  {
+   "id": "p4",
+   "label": "Eating Christ's flesh, and grace",
+   "ref": "Sermon LXXXI, sections 1-6",
+   "lines": [
+    19859,
+    19957
+   ],
+   "anchor": {
+    "line": 19880,
+    "words": "eaten spiritually, drunk"
+   },
+   "speaker": "Augustine, preaching against Pelagian teaching",
+   "questions": [
+    "C7.S2",
+    "C4.S3"
+   ],
+   "establishes": "The sacrament received visibly must be eaten spiritually; believing is itself God's gift, and free will lost by sin needs grace to heal.",
+   "limit": "Preached at the table of the martyr Cyprian within a controversy; the Eucharist is treated briefly on the way to grace."
+  },
+  {
+   "id": "p5",
+   "label": "Good and bad guests in one church",
+   "ref": "Sermon XL",
+   "lines": [
+    15408,
+    15630
+   ],
+   "anchor": {
+    "line": 15429,
+    "words": "one to which the good and evil come"
+   },
+   "speaker": "Augustine, preaching at Carthage",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Good and bad share the Lord's table and sacraments now; members should bear with evil inside rather than seek good outside, and have charity.",
+   "limit": "Directed against the Donatists; it gives Augustine's side of that dispute only."
+  },
+  {
+   "id": "p6",
+   "label": "Who forgives sins when ministers are unworthy?",
+   "ref": "Sermon XLIX, sections 8-13",
+   "lines": [
+    16524,
+    16618
+   ],
+   "anchor": {
+    "line": 16557,
+    "words": "the Spirit remits them, not ye"
+   },
+   "speaker": "Augustine, answering Donatist claims",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The Holy Spirit, not human merit, forgives through the Church, so the believer may trust even when a minister does not live as he preaches.",
+   "limit": "The Donatist voice is Augustine's rendering of it; the sermon answers one disputed question."
+  },
+  {
+   "id": "p7",
+   "label": "Riches, pride and giving to the poor",
+   "ref": "Sermon XI, sections 7-13",
+   "lines": [
+    11509,
+    11576
+   ],
+   "anchor": {
+    "line": 11562,
+    "words": "Let thy superfluities then be the"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Covetousness, not wealth itself, is condemned; the rich should share, treat the poor as equals and give what is needful. The poor urge Augustine to speak for them.",
+   "limit": "A preacher's exhortation; he notes his hearers applaud and asks for deeds."
+  },
+  {
+   "id": "p8",
+   "label": "\"Compel them to come in\" applied to heretics",
+   "ref": "Sermon LXII, section 8",
+   "lines": [
+    17837,
+    17857
+   ],
+   "anchor": {
+    "line": 17857,
+    "words": "Let compulsion be found outside, the will arise within"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Augustine reads the parable's hedges as the divisions heretics make. He rejects their wish to come only of their own will: compulsion outside, he says, lets the will arise within.",
+   "limit": "One preacher's use of a parable. It is the edition's note, not the sermon's words here, that links it to imperial laws against the Donatists."
+  }
+ ]
+}

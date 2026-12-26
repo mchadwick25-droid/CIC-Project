@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "amr-ibn-matta-de-patriarchis-nestorianorum-pars-al/de-patriarchis-nestorianorum-amr-and-sliba-the-lives-of-the",
+ "file": "amr-ibn-matta_de-patriarchis-nestorianorum-pars-altera-textus-ara_gismondi1896.txt",
+ "title": "Amr and Sliba, lives of the patriarchs of the Church of the East (Arabic text)",
+ "row_ids": [
+  "amr-ibn-matta_de-patriarchis-nestorianorum-pars-altera-textus-ara_gismondi1896--lives-of-the-patriarchs-arabic-text"
+ ],
+ "work_lines": [
+  30,
+  5418
+ ],
+ "in_brief": "Arabic lives of the heads of the Church of the East, from Mar Mari to Yahballaha III, linked to the writers Amr and Sliba. It is a late, inside account. The scan is rough and its pages run backwards, so check any quotation against the printed page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work gives lives of the heads of the Church of the East, one after another, from Mar Mari onward. Gismondi's edition presents it as from the Book of the Tower.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5376,
+     "words": "في ذكر aeo)‏ كرمى المشرق الواحد بعد الاخر"
+    },
+    {
+     "line": 5379,
+     "words": "مار مارى 6د هذا a‏ الطاهرهو الذي اسس كرسي المشرق"
+    },
+    {
+     "line": 5394,
+     "words": "من كتاب المجدل"
+    },
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 14884,
+     "words": "EX  LIBRO    TURRIS  CAP.  V,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Gismondi reports that historians of the eastern church accept that Amr of Tirhan reworked the Tower of Mari son of Solomon, and that Sliba of Mosul arranged Amr's work somewhat differently.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "Salomonis suo libro T'urris intexuit"
+    },
+    {
+     "line": 87,
+     "words": "Slibam Iohannis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Gismondi finds the two versions essentially one work. He prints Sliba's text under Amr's name as first author, as opinion holds, but leaves open which of them took over the other's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "Utriusque textus collatio idem prorsus opus prodit"
+    },
+    {
+     "line": 124,
+     "words": "auctori scilicet primo, ut fert opinio"
+    },
+    {
+     "line": 147,
+     "words": "uter opus alterius fecerit suum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Gismondi quotes the opening of the fuller manuscript, where the writer names himself as Sliba son of Yuhanna, a priest of Mosul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "اضعف عباده واحوجهم الى رحنته صلييا ابن يوحنا القسيس الموصلي"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The opening of Sliba's manuscript gives a Greek-era year and a matching second year, both damaged in this scan. The legible parts fit 1643 of the Greeks, which would be 1332 of the Christian era.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "فضل نعمته في شهور سنة الف Aus‏ وثلاثة وارعين بونانة الموافقة"
+    },
+    {
+     "line": 115,
+     "words": "لسنة الف وثلاية واثنيز"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The series is summed up as running to the death of the patriarch Yahballaha III, which the text places on 13 November of a year it also gives as 717 of the Muslim calendar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2261,
+     "words": "وهو الثالك عشر من تشرين الثانى سنة الف"
+    },
+    {
+     "line": 2262,
+     "words": "وستابة وتسعة وعشرين [ts]‏ بسرجاد زحد d gl‏ سابع رمضان"
+    },
+    {
+     "line": 2269,
+     "words": "صاحب الكرسي الى هذا oat‏ [اعني وفاة MW‏ الثالث]"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writing speaks from inside this church. It holds that no Arian or bringer of new teaching entered the line of patriarchs, and that its faith is old and apostolic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2207,
+     "words": "الى الاخر [بالتواتر المذكور وسانه انه] / بدخل بينهم اريوسي"
+    },
+    {
+     "line": 2208,
+     "words": "ولا مخالف ولامن ادع بدعة في الددن او غير شمًا في الامانة"
+    },
+    {
+     "line": 2209,
+     "words": "على انها قديمة في الد"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is in Arabic. Gismondi says he kept its irregular, everyday forms of speech, except where they would badly trouble a reader.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "Dictionis soloecismos, quorum complures"
+    },
+    {
+     "line": 132,
+     "words": "textu. sunt, retinui, nisi nimiae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Gismondi's Arabic text, Rome 1896, from a very old Vatican manuscript of Amr with misbound leaves and a second codex with Sliba's fuller version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "vaticanus codex inter arabieos CX pervetustus"
+    },
+    {
+     "line": 93,
+     "words": "Uberiorem Slibae"
+    },
+    {
+     "line": 94,
+     "words": "ad bibliothecam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Square brackets mark what Sliba has and Amr lacks, and some of Amr's own differing matter is gathered in an appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "pria sunt uncinis inclusa repraesentans"
+    },
+    {
+     "line": 125,
+     "words": "seorsim collecta in appendice recensui"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "A Latin version by Gismondi, printed in 1897, is held in a separate file. It helps check the Arabic, whose scan is poor. Its pages also run backwards.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 14959,
+     "words": "AMRI  ET  SLIBAE  TEXTUS"
+    },
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 14961,
+     "words": "VERSIO  LATINA"
+    },
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 14965,
+     "words": "EXCUDEBAT  C.  DE  LUIGI \n\niMDCCCXCVII"
+    },
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 6,
+     "words": "both parts are scanned in reverse page order"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The text points to other writing: beside the patriarch Ahai's book on the martyrs, it says Daniel son of Mary also wrote of them in an Ecclesiastical History.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 14209,
+     "words": "de  quibus  .scrip.sit  eliam  Daniel  filius  Mariae  in"
+    },
+    {
+     "line": 4757,
+     "words": "وعمل AUS‏ ابت فه اخار الشهدا"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In this scan the Arabic body pages run backwards: the first chapter stands near the end of the file. Read a long account page by page, moving upward.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5376,
+     "words": "في ذكر aeo)‏ كرمى المشرق الواحد بعد الاخر"
+    },
+    {
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt",
+     "line": 6,
+     "words": "both parts are scanned in reverse page order"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Arabic scan has frequent errors and stray Latin letters. Names, numbers and any quotation need checking against the printed page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the Arabic OCR has frequent errors and Latin-script intrusions"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "This is a late gathering of memory: its early lives were set down many centuries after their events. It cannot on its own settle what happened then.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2263,
+     "words": "سنة سبعة عشر وسبعأنة عرسة"
+    },
+    {
+     "line": 5379,
+     "words": "مار مارى 6د هذا a‏ الطاهرهو الذي اسس كرسي المشرق"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Gismondi thinks the old Amr manuscript looks like the author's own copy, since it is full of corrections in the same hand. A third copy, missing its beginning and end, helped with doubtful readings.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "lisque eodem calamo exaratis passim conspersus, autographi potius"
+    },
+    {
+     "line": 101,
+     "words": "Eiusdem operis exemplar initio et fine mancum extat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Gismondi's preface with the quoted opening, lines 82-160, and the close of the series, lines 2205-2269"
+  },
+  {
+   "field": "audience",
+   "looked_in": "Gismondi's preface and quoted opening, lines 82-160; the first chapter, lines 5360-5390; the close, lines 2205-2269"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Gismondi's preface and quoted opening, lines 82-160, and the close of the series, lines 2205-2269; the quoted opening is damaged"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mar Mari founds the see of the East",
+   "ref": "Opening chapter, on Mar Mari",
+   "lines": [
+    5336,
+    5390
+   ],
+   "anchor": {
+    "line": 5379,
+    "words": "مار مارى 6د هذا a‏ الطاهرهو الذي اسس كرسي المشرق"
+   },
+   "speaker": "The compiler, narrating",
+   "questions": [
+    "C6.S9",
+    "C6.S4"
+   ],
+   "establishes": "The text says Mari founded the see, preached at al-Mada'in and widely beyond, and ruled that the eastern patriarch be ordained only there; his successor was to be sought from Jerusalem.",
+   "limit": "A church's own account of its founding, written many centuries later. Pages run upward: start at lines 5376-5390, then 5336-5359."
+  },
+  {
+   "id": "p2",
+   "label": "A crucifixion at Antioch and a western decree",
+   "ref": "Lives of the early patriarchs, the election of Ahadabuh and the letter of the western fathers",
+   "lines": [
+    5187,
+    5283
+   ],
+   "anchor": {
+    "line": 5246,
+    "words": "شه أنه لا بعود يجي الى e i‏ ولا الى غيرها ليسام من"
+   },
+   "speaker": "The narrator, then a letter in the name of the western patriarchs",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Two candidates sent to Antioch are accused as spies; one is crucified along with Antioch's patriarch. Western leaders rule that eastern patriarchs be consecrated at home, ranking that see next after four named for evangelists.",
+   "limit": "The letter is as this collection gives it, inside Gismondi's brackets for Sliba's additions. It is no independent proof of such a decree. Read upward: lines 5280-5283, 5236-5257, 5212-5232, then 5187-5210.",
+   "read_with": "Lines 5084-5182, the rest of the letter."
+  },
+  {
+   "id": "p3",
+   "label": "How a patriarch is made and judged",
+   "ref": "The western fathers' letter, its rules",
+   "lines": [
+    5095,
+    5184
+   ],
+   "anchor": {
+    "line": 5128,
+    "words": "امره الى الملك حتى يحضره وقومه بحضرة"
+   },
+   "speaker": "The letter in the name of the western fathers",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Metropolitans, bishops and all who can gather choose the man and pray over him. An unjust patriarch is corrected before a Christian king and the bishops; under another king, judgement waits for Christ's coming.",
+   "limit": "Rules set out in one document the collection quotes; they do not show what was done in any case. Read upward: lines 5165-5184, 5142-5161, 5119-5138, then 5096-5104.",
+   "read_with": "Lines 5187-5232, the opening of the letter."
+  },
+  {
+   "id": "p4",
+   "label": "Simeon bar Sabbae and the killing under Shapur",
+   "ref": "Life of Simeon bar Sabbae",
+   "lines": [
+    4927,
+    5044
+   ],
+   "anchor": {
+    "line": 4930,
+    "words": "القديس مار og‏ بر صباعي ببلاد الاهواز في كرخ ليذان"
+   },
+   "speaker": "The narrator, with speeches given to Simeon, the king and the Christians",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Simeon refuses to turn Magian, urges his flock to stand, and dies with many clergy and faithful in al-Ahwaz. The text then counts 190,000 Christians killed in several regions.",
+   "limit": "A much later telling with set speeches. The figure is this text's own and is not checked here. Read upward: lines 5030-5044, 5001-5021, 4976-4995, 4953-4972, then 4927-4933."
+  },
+  {
+   "id": "p5",
+   "label": "Qayuma steps forward, then hands over to Isaac; the synod",
+   "ref": "Lives of Qayuma and Isaac",
+   "lines": [
+    4775,
+    4873
+   ],
+   "anchor": {
+    "line": 4818,
+    "words": "منهم اربعين استفا ومطرانا في السنة الحخادية عشر لملك يزدجرد"
+   },
+   "speaker": "The narrator, with words given to Qayuma and a letter of the Roman emperor",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Qayuma takes the see in danger; when peace comes he resigns despite protest and chooses and ordains Isaac. Marutha heals Yazdgard and brings the emperor's plea; forty bishops and metropolitans meet and make twenty-two canons.",
+   "limit": "A much later account, not the synod's own record. Read upward: lines 4853-4873, then 4830-4850, 4806-4825 and 4777-4795."
+  },
+  {
+   "id": "p6",
+   "label": "Dadisho flogged and jailed, resigning, begged back",
+   "ref": "Life of Dadisho",
+   "lines": [
+    4676,
+    4724
+   ],
+   "anchor": {
+    "line": 4715,
+    "words": "الانا والروسا لعزل قرابخت اختاروا هذا"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Leaders choose Dadisho in place of an unwanted patriarch, the king consents, later flogs and jails him; freed, he withdraws to a monastery until clergy persuade him back.",
+   "limit": "One patriarch's life in a late collection; it shows how the compiler remembered royal power and election. Read lines 4714-4724 first, then 4678-4690."
+  },
+  {
+   "id": "p7",
+   "label": "Ishoyahb II, Heraclius and the Arabs",
+   "ref": "Life of Ishoyahb II",
+   "lines": [
+    4019,
+    4092
+   ],
+   "anchor": {
+    "line": 4067,
+    "words": "واخذ منه العهد والزمام c‏ التصارى"
+   },
+   "speaker": "The narrator, with a confession of faith given to Ishoyahb",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "The patriarch sets out his faith to Heraclius. He writes early to the Arabs' lawgiver, sending gifts, and later obtains a covenant of protection for Christians in lands that ruler and his successors would govern.",
+   "limit": "The church's later memory of a covenant; nothing here shows the document itself. Read upward: lines 4072-4092, then 4049-4068, then 4021-4029.",
+   "read_with": "The Latin version, lines 13248-13256 of its file, for the terms of the covenant; and lines 4112-4118 here, the opening of this life."
+  },
+  {
+   "id": "p8",
+   "label": "The count of patriarchs and the unbroken faith",
+   "ref": "Close of the series",
+   "lines": [
+    2205,
+    2269
+   ],
+   "anchor": {
+    "line": 2207,
+    "words": "الى الاخر [بالتواتر المذكور وسانه انه] / بدخل بينهم اريوسي"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "Seven who took the see by the ruler's power without election are struck from the count. The metropolitan sees are listed, and the line is said to have kept one apostolic faith.",
+   "limit": "A claim made by the church about itself, not a test of it. Read upward: lines 2268-2269, then 2225-2244, then 2206-2218."
+  }
+ ]
+}

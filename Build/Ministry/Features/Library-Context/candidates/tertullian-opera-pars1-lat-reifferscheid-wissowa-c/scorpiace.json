@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/scorpiace",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "Antidote for the Scorpion's Sting (Tertullian, Scorpiace), Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--scorpiace"
+ ],
+ "work_lines": [
+  8516,
+  10340
+ ],
+ "in_brief": "A Latin treatise by Tertullian, written while Christians were being killed and imprisoned. Against Gnostics, Valentinians and others who argued against martyrdom, he uses scripture to argue that God commands Christians to die rather than deny him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1890 editors print Scorpiace as the fifth work in their first volume of Tertullian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Q. SEPT. FLORENT. TERTYLLIANI OPERA"
+    },
+    {
+     "line": 549,
+     "words": "V. Scorpiace (AB) 144"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A controversial treatise: it sets out to show from scripture that God commanded and willed martyrdom, against those who deny that martyrdom is good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8668,
+     "words": "Sed nondum de bono martyri, nisi de debito"
+    },
+    {
+     "line": 8965,
+     "words": "scorpius plagam, hanc negans"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says persecution is at its height as he writes: Christians have been tried by fire, sword and beasts, and others wait in prison for martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8625,
+     "words": "nunc in praesentia rerum est medius ardor"
+    },
+    {
+     "line": 8626,
+     "words": "alios ignis, alios"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He names Gnostics, Valentinians and other opponents of martyrdom, who break out when persecution heats up and work on simple and weak Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8563,
+     "words": "tunc Gnostici erumpunt"
+    },
+    {
+     "line": 8565,
+     "words": "nam quod sciant multos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He offers the work as an antidote for readers against the \"little beasts\" among their own, meaning heretics: whoever reads it will drink it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8631,
+     "words": "admonuit aduersus nostrates bestiolas"
+    },
+    {
+     "line": 8632,
+     "words": "qui legeris, biberis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He speaks as one of the hunted, saying that they are besieged from a distance like hares marked out for the chase.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8629,
+     "words": "destinata uenatio, de longinquo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "In chapter 1 some lines give the opponents' voice, such as the plea that Christ was slain once so that we should not be slain.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8579,
+     "words": "semel occisus est"
+    },
+    {
+     "line": 8584,
+     "words": "haec et si qua alia adinuenta"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He says the Marcionites have already learned from him that God is good, and that he contends about God elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9012,
+     "words": "a nobis didicerunt Marcioni"
+    },
+    {
+     "line": 8969,
+     "words": "nos autem de deo alibi dimi-"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He argues from the Law, the prophets, sayings of Jesus, the letters of Peter, John and Paul, Revelation and Acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8676,
+     "words": "exprimo legem"
+    },
+    {
+     "line": 9993,
+     "words": "Iohannes ueLro"
+    },
+    {
+     "line": 10280,
+     "words": "Acta decurrens"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "A remark that the Greek contests' popularity has now reached Africa too, with Carthage named, suggests the writer is in North Africa.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9155,
+     "words": "iam et Africae licuit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "A 19th-century English edition's note says the work was written about A.D. 205. That is an editor's estimate.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 53979,
+     "words": "[Written about"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8518,
+     "words": "Magnum de modico malum scorpio"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the 1890 Vienna edition (CSEL 20) of Reifferscheid and Wissowa, held as an uncorrected scan in which apparatus and line numbers are mixed into the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "F. Tempsky; G. Freytag"
+    },
+    {
+     "line": 9,
+     "words": "Critical apparatus is interleaved with the text"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors' list shows this work resting on the ninth-century Agobardinus manuscript and the 1545 Paris edition. They bracket letters no longer legible in the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 549,
+     "words": "V. Scorpiace (AB) 144"
+    },
+    {
+     "line": 489,
+     "words": "A = Parisin. 1622 saec. IX"
+    },
+    {
+     "line": 494,
+     "words": "B = editio Ioannis Gangnei"
+    },
+    {
+     "line": 244,
+     "words": "quibus inclusit litteras in A non iam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The argument speaks harshly of Jews, naming their synagogues as sources of persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9760,
+     "words": "fontes persecutionum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The same edition reports that Neander and Kaye both counted this work as written after Tertullian turned to Montanism; Kaye thought it certain.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1087,
+     "words": "32. Scorpiace.",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 1108,
+     "words": "II. Montanist (certainly).",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 1133,
+     "words": "19. Scorpiace.",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The scorpion season: heretics at work in persecution",
+   "ref": "ch. 1",
+   "lines": [
+    8518,
+    8666
+   ],
+   "anchor": {
+    "line": 8625,
+    "words": "nunc in praesentia rerum est medius ardor"
+   },
+   "speaker": "Tertullian; part of the middle voices the opponents",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C11.S7"
+   ],
+   "establishes": "He likens heresy to a scorpion's sting, describes Christians burned, beheaded, thrown to beasts or imprisoned, and voices objections that dying for God is needless.",
+   "limit": "A hostile picture of opponents by one side, in vivid language. The objections are his rendering, not their own writings."
+  },
+  {
+   "id": "p2",
+   "label": "Martyrdom as a physician's harsh cure",
+   "ref": "ch. 5",
+   "lines": [
+    9009,
+    9143
+   ],
+   "anchor": {
+    "line": 9063,
+    "words": "sic et martyria desaeuiunt"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Martyrdom is good because it opposes idolatry; like a surgeon with knife and fire, God may heal for eternal life through sword and pain.",
+   "limit": "An argument about death suffered for refusing idolatry, not a treatment of illness or suffering in general."
+  },
+  {
+   "id": "p3",
+   "label": "A second washing, in blood",
+   "ref": "ch. 6",
+   "lines": [
+    9145,
+    9263
+   ],
+   "anchor": {
+    "line": 9249,
+    "words": "martyrii et lauacrum sanguinis"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "God foresaw that faith would be endangered and many lost after baptism, and gave martyrdom, a washing in blood, after which nothing can be charged.",
+   "limit": "One writer's argument in a polemic for martyrdom; it is not his whole account of sin after baptism."
+  },
+  {
+   "id": "p4",
+   "label": "Confessing and denying Christ before others",
+   "ref": "ch. 9",
+   "lines": [
+    9464,
+    9621
+   ],
+   "anchor": {
+    "line": 9559,
+    "words": "qui in me confessus fuerit coram hominibus"
+   },
+   "speaker": "Tertullian, expounding sayings of Jesus",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Jesus' words to the apostles bind later disciples too: whoever denies being a Christian denies Christ. He alludes to a recent struggle of this kind.",
+   "limit": "His reading against opponents. The allusion to a recent case stands in a damaged line and names no one."
+  },
+  {
+   "id": "p5",
+   "label": "Confession on earth, not before powers in heaven",
+   "ref": "ch. 10",
+   "lines": [
+    9623,
+    9856
+   ],
+   "anchor": {
+    "line": 9721,
+    "words": "memento claues eius"
+   },
+   "speaker": "Tertullian, answering a view tied to Valentinus",
+   "questions": [
+    "C6.S2",
+    "C11.S7",
+    "C9.S2"
+   ],
+   "establishes": "He mocks the idea that confession is made only after death before heavenly powers, and says the Lord left heaven's keys to Peter and through him to the Church.",
+   "limit": "The opposing view is reported by an opponent and ridiculed. The remark on the keys serves this argument about confession."
+  },
+  {
+   "id": "p6",
+   "label": "Scripture means what it says, as the apostles read it",
+   "ref": "chs. 11-12",
+   "lines": [
+    9858,
+    10081
+   ],
+   "anchor": {
+    "line": 9970,
+    "words": "Quis nunc medullam scripturarum"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S2b",
+    "C3.S5"
+   ],
+   "establishes": "He rejects figurative escapes from the sayings on martyrdom, appeals to Peter, John and Revelation, and pictures martyrs' souls resting under the altar.",
+   "limit": "His rule of reading is pressed for this dispute; it does not show how he reads every passage."
+  },
+  {
+   "id": "p7",
+   "label": "Obeying the powers, and where honour stops",
+   "ref": "ch. 14",
+   "lines": [
+    10232,
+    10252
+   ],
+   "anchor": {
+    "line": 10248,
+    "words": "regem quidem honorandum"
+   },
+   "speaker": "Tertullian, on Paul and Peter",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Obeying rulers concerns good living and does not excuse escape from martyrdom. Taxes go to Caesar, the person to God; a king is honoured short of divine honours.",
+   "limit": "A brief exposition of Paul and Peter set inside an argument for martyrdom, not a full account of Christian duty to rulers."
+  },
+  {
+   "id": "p8",
+   "label": "What the apostles suffered",
+   "ref": "ch. 15",
+   "lines": [
+    10254,
+    10338
+   ],
+   "anchor": {
+    "line": 10289,
+    "words": "Romae primus Nero cruentauit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He points to Acts and to records of the empire: Nero first stained the faith with blood at Rome, Peter was bound to a cross and Paul met martyrdom.",
+   "limit": "A writer well after the events, using them in argument; not independent proof of how each apostle died."
+  }
+ ]
+}

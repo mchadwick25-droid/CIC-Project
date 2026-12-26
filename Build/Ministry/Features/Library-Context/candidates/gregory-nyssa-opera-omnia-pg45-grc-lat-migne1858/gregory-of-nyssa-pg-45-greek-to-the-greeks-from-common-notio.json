@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nyssa-opera-omnia-pg45-grc-lat-migne1858/gregory-of-nyssa-pg-45-greek-to-the-greeks-from-common-notio",
+ "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+ "title": "Gregory of Nyssa, To the Greeks, from Common Notions (Greek, PG 45)",
+ "row_ids": [
+  "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858--ad-graecos-ad-ablabium-against-eunomius-pg-45-greek"
+ ],
+ "work_lines": [
+  12161,
+  12964
+ ],
+ "in_brief": "A short Greek argument, printed as Gregory of Nyssa's, on why Father, Son and Spirit are not three Gods: 'God' names the one essence, not a person. It answers the comparison with three men. The scan needs checking against the page before any quotation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the treatise as Gregory of Nyssa's, and the prolegomena to an 1892 English edition of Gregory calls it his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12161,
+     "words": "ΤΟΥ ΑΥ̓ΤΟΥ ΓΡΗΓΟΡΙΟΥ"
+    },
+    {
+     "line": 2186,
+     "words": "in his treatise peri koinon ennoion",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "An 1892 note mentions a treatise of Gregory introducing Christianity to the Greeks 'from innate ideas', and says some wrongly give that title to a later hand. The treatise printed here argues about the Trinity.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42894,
+     "words": "There is a Treatise of Gregory",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    },
+    {
+     "line": 42895,
+     "words": "This title has been, wrongly, attributed by some to a later hand",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    },
+    {
+     "line": 12204,
+     "words": "μίαν οὐσίαν ὁμολογοῦντες τῆς ἁγίας Τριάδος"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a short argument, headed 'To the Greeks, from common notions', that answers objections step by step using the terms of logic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12164,
+     "words": "ΠΡῸΣ ΕΛΛΗΝΑΣ"
+    },
+    {
+     "line": 12167,
+     "words": "ἘΚ ΤΩΝ ΚΟΙΝΩΝ ἘΝΝΟΊΩΝ"
+    },
+    {
+     "line": 12674,
+     "words": "σόφισμα τὸ πᾶν εἶναι"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The 1892 prolegomena say the question why three Persons are not three Gods pressed Gregory for an answer, and find his reply in this treatise and in the letter to Ablabius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2178,
+     "words": "To S. Gregory, however, the question did",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    },
+    {
+     "line": 2184,
+     "words": "S. Gregory's reply to the difficulty may be found",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The title addresses it to Greeks, yet it also meets an objection from Scripture's wording, so its argument should not be assumed to concern pagans only.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12164,
+     "words": "ΠΡῸΣ ΕΛΛΗΝΑΣ"
+    },
+    {
+     "line": 12572,
+     "words": "τρεῖς ἄνδρας χατὰ περιουσίαν"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The argument is that 'God' signifies the essence, not a person. So those who confess one essence of the Trinity rightly glorify one God, not three.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12182,
+     "words": "Εἰ τὸ Θεὸς ὄνομα προσώπων δηλωτιχὸν ὑπῆρχε"
+    },
+    {
+     "line": 12204,
+     "words": "μίαν οὐσίαν ὁμολογοῦντες τῆς ἁγίας Τριάδος"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The name 'God' points to the divine essence without saying what it is, which cannot be grasped. It is taken from a property, seeing and knowing all things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12313,
+     "words": "οὐ τὸ τί αὐτῆς πχαριστῶν, ἐπεὶ ἀχατάληπτον"
+    },
+    {
+     "line": 12317,
+     "words": "τὸ πάντα ἐποπτεύειν χαὶ θεωρεῖν"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Persons are never more or fewer, and are not parted by time, place or activity. They differ in that Father is not Son, and the Spirit neither.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12506,
+     "words": "διὰ τὸ τὰ αὐτὰ"
+    },
+    {
+     "line": 12508,
+     "words": "μήτε προσθήχην"
+    },
+    {
+     "line": 12526,
+     "words": "Οὔτε γὰρ χρόνῳ διαιρεῖται ἀλλήλων"
+    },
+    {
+     "line": 12529,
+     "words": "ἣ μόνον ὅτι ὁ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Calling Peter, Paul and Barnabas 'three men' is treated as loose customary speech, not proper speech, so it gives no ground for saying 'three Gods'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12395,
+     "words": "ὅτι χαταχρηστιχῶς χαὶ οὐ χυρίως τοῦτο λέγομεν"
+    },
+    {
+     "line": 12547,
+     "words": "Διὸ οὐ λεχτέον ἐπὶ τῶν τριῶν προσώπων"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The Father is named as the one cause, from whom the Son is begotten and the Spirit proceeds, and this is given as a reason for saying one God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12522,
+     "words": "Ἕν γὰρ χαὶ τὸ αὐτὸ πρόσωπον τοῦ Πατέρος"
+    },
+    {
+     "line": 12524,
+     "words": "Διὸ καὶ χυρίως τὸν ἕνα αἴτιον ὄντα"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The 1892 prolegomena report that some critics thought Gregory's doctrine open to a charge of tritheism. The writer acquits him, but allows that his illustration from human individuals could mislead.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2244,
+     "words": "S. Gregory's own doctrine, indeed, has seemed to some critics",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    },
+    {
+     "line": 2254,
+     "words": "illustration was one not unlikely to produce misconceptions",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The 1892 prolegomena say the letter To Ablabius goes over the same ground in a less philosophical style, with more attention to the meaning of the word for God.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2219,
+     "words": "In the treatise addressed to",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    },
+    {
+     "line": 2221,
+     "words": "somewhat less philosophical dress; but he devotes more space",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The treatise is in Greek and turns on technical terms: essence (ousia), person (prosopon), hypostasis, individual and species.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12802,
+     "words": "Λέγω δὲ εἶδος"
+    },
+    {
+     "line": 12182,
+     "words": "Εἰ τὸ Θεὸς ὄνομα προσώπων δηλωτιχὸν ὑπῆρχε"
+    },
+    {
+     "line": 12678,
+     "words": "Πολλὰς γὰρ ὑποστάσεις τοῦ ἑνὸς"
+    },
+    {
+     "line": 12850,
+     "words": "οὐδία, ἄτομον, ἄνθρωπος"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This 1858 printing sets the Greek beside a Latin version. The damaged heading appears to name Federicus Morellus as its translator.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12179,
+     "words": "Ἐεάοτίςυβ ΜοΓΘΙ]α 5 ἱπίογ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A catalogue of Gregory's writings printed in volume 44 of the same series lists this treatise, gives its opening words and notes Morellus's version.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1146,
+     "words": "Πρὸς Ἕλληνας ἐκ τῶν κοιγῶν ἐνγοιῶν",
+     "file": "gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858.txt"
+    },
+    {
+     "line": 1149,
+     "words": "Εἰ τὸ Θεὸς ὄνομα προσώπων δηλω",
+     "file": "gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is a machine reading with Greek errors and a badly garbled Latin column. Nothing should be quoted until checked against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing here is quotable until the passage is checked"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the treatise, PG 45 lines 12161-12964; the 1892 prolegomena, lines 2140-2260, and note at 42894; the catalogue entry in PG 44, lines 1140-1150"
+  },
+  {
+   "field": "place",
+   "looked_in": "the treatise, PG 45 lines 12161-12964; the 1892 prolegomena, lines 2140-2260"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why confessing three Persons is not confessing three Gods",
+   "ref": "Opening of the treatise",
+   "lines": [
+    12161,
+    12308
+   ],
+   "anchor": {
+    "line": 12182,
+    "words": "Εἰ τὸ Θεὸς ὄνομα προσώπων δηλωτιχὸν ὑπῆρχε"
+   },
+   "speaker": "Gregory, in his own argument",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "'God' names the essence, not a person; 'and' joins Father, Son and Spirit but not 'God and God and God'; one essence means one God.",
+   "limit": "This is Gregory's own logical argument in a dense Greek treatise. It does not show how ordinary believers were taught."
+  },
+  {
+   "id": "p2",
+   "label": "What the name 'God' tells and does not tell",
+   "ref": "On the meaning of the name",
+   "lines": [
+    12308,
+    12328
+   ],
+   "anchor": {
+    "line": 12312,
+    "words": "Δηλωτιχὸν γὰρ τοῦτο τῆς"
+   },
+   "speaker": "Gregory, in his own argument",
+   "questions": [
+    "C2.S3",
+    "C2.S6"
+   ],
+   "establishes": "The name indicates the essence from a property, overseeing all, without showing what the essence is; it therefore is not a name for one Person only.",
+   "limit": "A brief step inside the argument about the Trinity, not a full account of how God may be known."
+  },
+  {
+   "id": "p3",
+   "label": "Why we say 'three men' but not 'three Gods'",
+   "ref": "The Peter, Paul and Barnabas objection",
+   "lines": [
+    12380,
+    12550
+   ],
+   "anchor": {
+    "line": 12380,
+    "words": "ὅτι Πέτρον καὶ Παῦλον χαὶ Βαρ"
+   },
+   "speaker": "Gregory, in his own argument",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Human individuals change in number and have different origins, while the three Persons are always the same, with the Father as one cause; 'three men' is loose speech.",
+   "limit": "Gregory's answer to one objection. The human comparison rests on his own account of essence and individuals.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p4",
+   "label": "Why Scripture speaks of three men, and of God's ears and eyes",
+   "ref": "The objection from Scripture",
+   "lines": [
+    12569,
+    12609
+   ],
+   "anchor": {
+    "line": 12593,
+    "words": "αὐτὴ γὰρ χαὶ ὦτα, χαὶ ὀφθαλμοὺς"
+   },
+   "speaker": "Gregory, in his own argument",
+   "questions": [
+    "C2.S3",
+    "C5.S2b"
+   ],
+   "establishes": "Scripture sometimes speaks in customary or figurative ways for the sake of the more childlike, as with God's ears and eyes, while its settled teaching is precise.",
+   "limit": "One author's rule for reading such wording, used here to defend one God; it is not a general treatment of how to read the Bible."
+  },
+  {
+   "id": "p5",
+   "label": "The conclusion: one God, Maker of all, in three Persons",
+   "ref": "End of the treatise",
+   "lines": [
+    12881,
+    12954
+   ],
+   "anchor": {
+    "line": 12952,
+    "words": "ὡς ἕνα Θεόν φαμεν τὸν τῶν ἀπάντων"
+   },
+   "speaker": "Gregory, in his own argument",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "If 'three men' is not strictly proper, much less may one say or even think three Gods; there is one God, Maker of all, contemplated in three Persons or hypostases.",
+   "limit": "A conclusion reached by argument in one treatise; it does not record a council's definition or common preaching."
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "griffith-nubian-texts-of-the-christian-period-grif/the-nubian-texts-of-the-christian-period-old-nubian-document",
+ "file": "griffith_nubian-texts-of-the-christian-period_griffith1913.txt",
+ "title": "The Nubian Texts of the Christian Period (Old Nubian documents with English translations)",
+ "row_ids": [
+  "griffith_nubian-texts-of-the-christian-period_griffith1913--the-nubian-texts-of-the-christian-period-old-nubian-document"
+ ],
+ "work_lines": [
+  53,
+  9139
+ ],
+ "in_brief": "Griffith's 1913 edition of Old Nubian Christian texts, with English translations: a saint's miracle, a Sunday homily headed as Nicene canons, lectionary fragments, writing on the Cross, a sale record and graffiti. The editor warns that much of the translating is guess-work.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "F. Ll. Griffith edited, translated and annotated the documents. A colleague, whose name the scan garbles, had deciphered much earlier, proposed a joint edition, then handed over his copies, translations and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "in collecting and editing all the documents"
+    },
+    {
+     "line": 114,
+     "words": "left me to build alone the present structure on"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The ancient texts have various writers, mostly unnamed. A witness named Darme says he wrote the deed of sale, and some graffiti name their writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3425,
+     "words": "I Darme have written, witness"
+    },
+    {
+     "line": 3863,
+     "words": "Peter, priest of Christ of Pakhoras"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Griffith says none of the manuscripts is dated; a graffito at Wadi es Sabu is dated in year 511 of the martyrs, which he gives as A.D. 795.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "Unfortunately none are dated"
+    },
+    {
+     "line": 199,
+     "words": "is dated in 511 of the martyrs, A.D. 795"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Griffith says almost all the known Nubian texts come from between Medik and Sai. The most important manuscripts seem to come from Serra, while others belong to Halfa and Dirr.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "The provenance of almost all that are known extends"
+    },
+    {
+     "line": 230,
+     "words": "from Medik to Sai, comprising the whole"
+    },
+    {
+     "line": 192,
+     "words": "The most important of the Nubian MSS. thus seem to have come"
+    },
+    {
+     "line": 193,
+     "words": "from Serra while others belong to Halfa and Dirr"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The texts are in Old Nubian; Griffith finds it free of the Arabic words common in modern dialects and close to the Fadija-Mahass dialect, with words borrowed from Egyptian and Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4282,
+     "words": "free of the Arabic words which abound in the modern dialects"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The collection is mixed: a miracle of Saint Menas, a text headed as Nicene canons, a lectionary, a discourse and hymn on the Cross, a sale record, fragments and graffiti.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "1. Miracle of St. Menas."
+    },
+    {
+     "line": 1067,
+     "words": "These are the canons of the churches which the holy fathers"
+    },
+    {
+     "line": 3314,
+     "words": "IV. Berlin Museum P. 11277."
+    },
+    {
+     "line": 3527,
+     "words": "The Graffiti."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Griffith warns that his translations and vocabulary hold much guess-work; many words in them carry a question mark.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "There is necessarily much guess-work involved in the translations"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Although headed as canons of Nicaea, the second text is in Griffith's judgement not a series of canons but a Sunday homily on oblations and behaviour at the Eucharist.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1293,
+     "words": "which is evidently not a series of canons but a Sunday homily"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The homily text itself says the priest is to have its hearers hear it each Lord's day, though the translation of this line is marked uncertain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1280,
+     "words": "shall cause them to hear* this"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "A colophon after the Cross texts records that the book was written and dedicated before Jesus of East Serra, in the name of the Cross.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3179,
+     "words": "hath aroused and written, in the name of the glorious Cross"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The documents come from inside Christian Nubia: church instruction, devotion to the Cross and saints, and private records made under the Trinity's name.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3384,
+     "words": "In the name of the Father, the Son, and the Holy Ghost"
+    },
+    {
+     "line": 3179,
+     "words": "in the name of the glorious Cross"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Griffith argues the Menas miracle comes from a Greek source without a Coptic intermediary, and notes a parallel Greek hymn to the Cross from a sermon he calls Pseudo-Chrysostom's.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 787,
+     "words": "There is evidence too that it is derived from a Greek source"
+    },
+    {
+     "line": 3190,
+     "words": "extracted from a sermon of the Pseudo-Chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The British Museum manuscript was bought in 1908; the lectionary and Cross fragments were bought in Cairo and Upper Egypt in 1906.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "The MS. was purchased by the British Museum in 1908"
+    },
+    {
+     "line": 141,
+     "words": "were purchased partly in Cairo and"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file is an uncorrected scan of the 1913 Berlin edition: English reads fairly well, but the Nubian wording is garbled and should not be quoted from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "VERLAG DER KONIGL. AKADEMIE DER WISSENSCHAFTEN"
+    },
+    {
+     "line": 8,
+     "words": "the Old Nubian texts, printed in Greek and Coptic letters, are partly garbled"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "A Gebel Adda graffito names Joel king of 'Dotauwo'; Griffith leaves open whether this means a fortress, Nubia, or Lower Nubia, and marks the reading with a question mark.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4081,
+     "words": "I Joel the king, the king of Dotauwo"
+    },
+    {
+     "line": 4095,
+     "words": "great fortress of Gebel Adda"
+    },
+    {
+     "line": 4096,
+     "words": "it may be the name of Nubia or of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Griffith gives dates for some pieces that came with the Nubian manuscripts: Coptic manuscripts of 985 and 1053 offered with the British Museum book, and tenth-century Arabic contracts bought with the Nubian sale.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "monastery of St. Mercurius in A.D. 985"
+    },
+    {
+     "line": 155,
+     "words": "in 1053 by some person"
+    },
+    {
+     "line": 178,
+     "words": "which were in Arabic of the tenth century"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The miracle of Saint Menas and the egg",
+   "ref": "Text I.1, translation",
+   "lines": [
+    537,
+    742
+   ],
+   "anchor": {
+    "line": 537,
+    "words": "Beloved ; a certain woman was dwelling in a certain village"
+   },
+   "speaker": "The narrator of the miracle story",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "A childless pagan woman vows an egg to Saint Menas's church; a boatman eats it and is punished; she conceives, and she and her household are baptised.",
+   "limit": "A miracle story told for devotion, set near Alexandria; the translation has many doubtful words."
+  },
+  {
+   "id": "p2",
+   "label": "Oblations and conduct at the sacrament",
+   "ref": "Text I.2, translation",
+   "lines": [
+    1067,
+    1285
+   ],
+   "anchor": {
+    "line": 1222,
+    "words": "Woe be to the man who speaketh in the church"
+   },
+   "speaker": "The homilist, under a heading that attributes canons to the fathers at Nicaea",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Urges cheerful offerings, hearing epistle and gospel before receiving, staying until the dismissal, and not talking while the sacrament is on the table.",
+   "limit": "One homily's demands, not proof of how congregations behaved. The translation is often uncertain, Griffith finds no clear link to known canons, and the text uses the Jews as a hostile comparison."
+  },
+  {
+   "id": "p3",
+   "label": "Peter asks about the Cross at the judgment",
+   "ref": "Text III, discourse",
+   "lines": [
+    2994,
+    3081
+   ],
+   "anchor": {
+    "line": 2995,
+    "words": "on the Mount of Olives and stands"
+   },
+   "speaker": "The narrating apostles, with words given to Peter and to the Saviour",
+   "questions": [
+    "C3.S1",
+    "C11.S1"
+   ],
+   "establishes": "Christ tells the apostles he will come with the Cross to repay the Jews who mocked him, and will judge the world. Those who believed in the Cross shall be saved.",
+   "limit": "A devotional discourse that puts these words, hostile to the Jews, in Christ's mouth. It is evidence for this text's teaching, not for sayings of Jesus; the translation has many doubts."
+  },
+  {
+   "id": "p4",
+   "label": "Hymn to the Cross",
+   "ref": "Text III, hymn",
+   "lines": [
+    3082,
+    3160
+   ],
+   "anchor": {
+    "line": 3082,
+    "words": "Beloved*, if indeed ye desire to know the power of the Cross"
+   },
+   "speaker": "Apparently the apostles addressing the church, as Griffith reads it",
+   "questions": [],
+   "establishes": "Lists the Cross as hope of Christians, resurrection of the dead, help of the weak and poor, victory over the devil and more.",
+   "limit": "A litany of praise; several lines are doubtfully translated, and Griffith reports a Greek parallel."
+  },
+  {
+   "id": "p5",
+   "label": "A sale recorded on leather",
+   "ref": "Text IV, Berlin P. 11277",
+   "lines": [
+    3314,
+    3432
+   ],
+   "anchor": {
+    "line": 3384,
+    "words": "In the name of the Father, the Son, and the Holy Ghost"
+   },
+   "speaker": "The parties and witnesses of a private transaction",
+   "questions": [],
+   "establishes": "Opens in the Trinity's name, dates by a king of Dotaui, records a sale to a son for gold pieces, and lists witnesses, among them priests of Dur.",
+   "limit": "A broken private document; names, places and terms are partly unreadable."
+  },
+  {
+   "id": "p6",
+   "label": "A prayer to Peter in a temple turned church",
+   "ref": "Graffito at Wadi es Sabu",
+   "lines": [
+    3785,
+    3866
+   ],
+   "anchor": {
+    "line": 3854,
+    "words": "Peter who hast the keys of the seven heavens"
+   },
+   "speaker": "A graffito writer; Griffith reads the closing line as naming Peter, priest of Christ of Pakhoras",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Asks the apostle Peter for forgiveness of sins in this life and speaks of being placed with the Lord Jesus. Griffith gives its date as A.D. 795.",
+   "limit": "One inscription, and Griffith says much of the translation is hazardous."
+  },
+  {
+   "id": "p7",
+   "label": "Joel, king of Dotawo",
+   "ref": "Graffito at Gebel Adda, no. 10",
+   "lines": [
+    4036,
+    4101
+   ],
+   "anchor": {
+    "line": 4091,
+    "words": "I Joel son of Uru"
+   },
+   "speaker": "A graffito in the name of Joel, king",
+   "questions": [],
+   "establishes": "An inscription in a church made from an Egyptian grotto names Joel as king of Dotauwo (queried) and mentions Epimachus.",
+   "limit": "Fragmentary; what Dotauwo names is left open by the editor."
+  },
+  {
+   "id": "p8",
+   "label": "The Christmastide lectionary",
+   "ref": "Text II, Berlin Or. Quart 1019",
+   "lines": [
+    1385,
+    1421
+   ],
+   "anchor": {
+    "line": 1387,
+    "words": "The portion of the lectionary that survives extends from 24 to 30"
+   },
+   "speaker": "Griffith, describing the manuscript",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "For 24 to 30 Choiak the surviving leaves set readings from Paul's letters and from the Gospels each day.",
+   "limit": "The editor's summary of a fragment; it shows one short season, not the whole church year."
+  }
+ ]
+}

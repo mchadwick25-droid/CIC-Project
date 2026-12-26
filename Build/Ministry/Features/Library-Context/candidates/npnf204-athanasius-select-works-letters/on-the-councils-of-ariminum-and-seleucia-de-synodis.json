@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/on-the-councils-of-ariminum-and-seleucia-de-synodis",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "On the Councils of Ariminum and Seleucia (De Synodis)",
+ "row_ids": [
+  "npnf204_athanasius--on-the-councils-of-ariminum-and-seleucia-de-synodis",
+  "npnf204_athanasius--on-the-councils-of-ariminum-and-seleucia-de-synodis-2"
+ ],
+ "work_lines": [
+  55952,
+  59724
+ ],
+ "in_brief": "Athanasius's account of the twin councils of 359, the creeds put out by the other side, and an appeal to those who doubted only Nicaea's word \"coessential\". It quotes many documents, but from a partisan who speaks fiercely of the Arians. The editor questions part of his story.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives this as Athanasius's work, one of the writings of his third exile. Its writer speaks in the first person and says he is giving his own account of what happened.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55963,
+     "words": "is the last of the great"
+    },
+    {
+     "line": 56361,
+     "words": "I have determined upon giving you an"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The writer says the council is at that time the subject of general conversation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56355,
+     "words": "which is at this time"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Robertson dates it to 359, after the Seleucia council broke up, except sections 30 and 31, which he says were added after Constantius died.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55965,
+     "words": "which were inserted at a later recension"
+    },
+    {
+     "line": 55971,
+     "words": "It was written moreover"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says he is giving an account of what he saw and accurately ascertained, because some are misrepresenting what happened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56362,
+     "words": "account of what I have seen myself"
+    },
+    {
+     "line": 56364,
+     "words": "parties who are in the habit of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses readers as \"you\", who take an interest in the events and may have heard of the councils; in one place it urges them not to be troubled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56360,
+     "words": "you take that interest in the"
+    },
+    {
+     "line": 56968,
+     "words": "you, however, be not troubled"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A letter in three parts: a history of the two councils, a history of Arian opinions and creeds, and a discussion of \"of the essence\" and \"coessential\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55982,
+     "words": "The first part only"
+    },
+    {
+     "line": 58503,
+     "words": "Part III. On the Symbols"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is written against the Arian party, and says the councils aimed at overturning Nicaea rather than finding truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56597,
+     "words": "that the aim of the present Councils was not truth"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Those who accept Nicaea but doubt only the word \"coessential\" it treats as brothers, not enemies, naming Basil of Ancyra's position.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58854,
+     "words": "everything else that was defined"
+    },
+    {
+     "line": 58864,
+     "words": "Now such is Basil"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Its language about opponents is fierce, speaking of heresy, irreligion and what Arius's party \"vomited from their heretical hearts\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57198,
+     "words": "This is a part of what Arius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Robertson thinks Athanasius probably wrong to trace the great council to the Homoean side; the Semi-Arians wanted a settlement. Hefele reads him as blaming the Anomoeans only for its division into two synods.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55992,
+     "words": "Athanasius is probably mistaken"
+    },
+    {
+     "line": 55997,
+     "words": "were the persons who desired"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 15436,
+     "words": "contradict this supposition, for he only means that the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "It copies out documents at length, among them creeds, a letter of Arius to Alexander, and the Ariminum council's letter to the emperor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56617,
+     "words": "The Catholic Faith"
+    },
+    {
+     "line": 56694,
+     "words": "10. Copy of an Epistle"
+    },
+    {
+     "line": 57091,
+     "words": "16. And what they wrote by letter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "It is in Greek: the writer says the council's Latin statement is given in substance in Greek, and a Sirmium creed written in Latin likewise translated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56692,
+     "words": "substance into Greek, thus"
+    },
+    {
+     "line": 58210,
+     "words": "Latin what is here translated into Greek"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English is Newman's translation, closely revised for this volume, with notes cut down. In sections 10 and 11 Athanasius's own version is followed, though Robertson finds it inaccurate in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56150,
+     "words": "The translation of this tract by Newman"
+    },
+    {
+     "line": 56153,
+     "words": "the Athanasian version has been"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Robertson notes it is not a full list of Arian creeds, nor a full history of the double council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56125,
+     "words": "Lastly it must be remembered"
+    },
+    {
+     "line": 56127,
+     "words": "any more than at giving a full history"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Robertson says Basil of Caesarea, writing a few months later, took up words of this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56091,
+     "words": "this young theologian, Basil of"
+    },
+    {
+     "line": 56092,
+     "words": "adopts the words of the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Athanasius says he tells what he has seen himself and accurately ascertained. Robertson calls ill-founded the tradition, built on those words, that he secretly watched the councils.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56362,
+     "words": "account of what I have seen myself"
+    },
+    {
+     "line": 55987,
+     "words": "words which have given rise to the romantic but ill-founded tradition"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Robertson's introduction (lines 55956-56158), the opening sections (56354-56600) and the postscript (59646-59703)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two councils and a creed with a date on it",
+   "ref": "sections 1 to 4",
+   "lines": [
+    56354,
+    56505
+   ],
+   "anchor": {
+    "line": 56430,
+    "words": "never was heard of among Christians"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Reports the calling of councils at Ariminum and Seleucia and mocks a creed headed with the year's consuls as proof that its faith was new.",
+   "limit": "A partisan opening. Robertson calls the use made of the dating blunder somewhat unfair."
+  },
+  {
+   "id": "p2",
+   "label": "Why Nicaea met, and why no new council is needed",
+   "ref": "sections 5 to 7",
+   "lines": [
+    56507,
+    56600
+   ],
+   "anchor": {
+    "line": 56570,
+    "words": "for divine Scripture is"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C6.S3",
+    "C2.S5",
+    "C5.S1d",
+    "C7.S6"
+   ],
+   "establishes": "Nicaea met over Easter and the Arian heresy. Scripture is sufficient, but if a council is needed there is already Nicaea's.",
+   "limit": "One defender of Nicaea. The speech he puts in his opponents' mouths is his own account of their motives."
+  },
+  {
+   "id": "p3",
+   "label": "The Dated Creed is read out and rejected",
+   "ref": "sections 8 and 9",
+   "lines": [
+    56602,
+    56692
+   ],
+   "anchor": {
+    "line": 56617,
+    "words": "The Catholic Faith"
+   },
+   "speaker": "Athanasius, quoting the Sirmium creed and the bishops at Ariminum",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C2.S5"
+   ],
+   "establishes": "Quotes the creed presented under Constantius, which drops the word \"essence\", and tells how the western bishops rejected it and deposed its backers.",
+   "limit": "The creed is quoted by its opponent, within his narrative. It reports Ariminum as matters stood when he wrote."
+  },
+  {
+   "id": "p4",
+   "label": "Arius's words as Athanasius quotes them",
+   "ref": "sections 15 and 16",
+   "lines": [
+    56997,
+    57199
+   ],
+   "anchor": {
+    "line": 57099,
+    "words": "Our faith from our forefathers"
+   },
+   "speaker": "Arius and his fellows, quoted by Athanasius",
+   "questions": [
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "Gives extracts from Arius's Thalia, and the letter to Alexander. The letter calls the Son \"perfect creature of God, but not as one of the creatures\", and says he is not eternal with the Father.",
+   "limit": "Arius's side as chosen and framed by an opponent who calls it blasphemy; the extracts are not the whole of the Thalia."
+  },
+  {
+   "id": "p5",
+   "label": "A Sirmium creed that says the Father is greater",
+   "ref": "section 28",
+   "lines": [
+    58208,
+    58273
+   ],
+   "anchor": {
+    "line": 58250,
+    "words": "the Father is greater"
+   },
+   "speaker": "The second Sirmium creed, quoted by Athanasius",
+   "questions": [
+    "C1.S2",
+    "C2.S5"
+   ],
+   "establishes": "The creed bars talk of essence as unscriptural and beyond human knowledge, and calls the Father greater than the Son in honour and godhead.",
+   "limit": "A creed Athanasius quotes in order to condemn it. The note after it in this edition is an editorial comment, not the creed."
+  },
+  {
+   "id": "p6",
+   "label": "Using words that are not in Scripture",
+   "ref": "sections 36 to 39",
+   "lines": [
+    58655,
+    58816
+   ],
+   "anchor": {
+    "line": 58779,
+    "words": "Yet, though a man use terms not in"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Answers the charge that Nicaea's words are unscriptural: opponents use such words too, and what matters is that the meaning be religious.",
+   "limit": "His argument against named opponents, pressed with heavy invective."
+  },
+  {
+   "id": "p7",
+   "label": "Brothers who differ only over a word",
+   "ref": "section 41",
+   "lines": [
+    58852,
+    58939
+   ],
+   "anchor": {
+    "line": 58857,
+    "words": "the matter with them as brothers"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Says those who accept the rest of Nicaea share its meaning, and argues \"coessential\" says more exactly what \"like in essence\" tries to say.",
+   "limit": "An appeal made by one side. It does not show how those addressed received it."
+  },
+  {
+   "id": "p8",
+   "label": "The emperor delays the envoys; the bishops ask to go home",
+   "ref": "section 55, postscript",
+   "lines": [
+    59646,
+    59703
+   ],
+   "anchor": {
+    "line": 59683,
+    "words": "The letter of your humanity"
+   },
+   "speaker": "Athanasius, quoting Constantius and the bishops at Ariminum",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Constantius has told the council's envoys to wait at Adrianople, and asks the bishops at Ariminum to await their return. They reply that they will not change their purpose, and ask to go home.",
+   "limit": "Letters as Athanasius obtained and copied them, with his hostile comment on the emperor. Robertson says he had not yet heard that the envoys later gave way."
+  }
+ ]
+}

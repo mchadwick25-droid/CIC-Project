@@ -1,0 +1,17 @@
+{"file":"cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei.txt","sha256":"cddf3ddf8a6e35deb892f6b8dfb3700425a9b533f63925e6980245913e0e8536","extractor":"1.0","language":["lat"],"method":"markup","grade":"marked-up","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":1888},"sections":[
+["section1",1,"section 1",109,118,65,0,"4bf793fdce1c"],
+["section2",1,"section 2",119,163,131,0,"948434fe1755"],
+["section3",1,"section 3",164,201,78,0,"39adc6ee4120"],
+["section4",1,"section 4",202,251,136,0,"0b2dba4e95ed"],
+["section5",1,"section 5",252,303,180,0,"7f15801e47e4"],
+["section6",1,"section 6",304,347,115,0,"558e0bd6471d"],
+["section7",1,"section 7",348,402,198,0,"e358c2d50494"],
+["section8",1,"section 8",403,443,114,0,"90cd7bffaf36"],
+["section9",1,"section 9",444,489,146,0,"e3dc6bcb0d07"],
+["section10",1,"section 10",490,533,92,0,"917bc56af5d3"],
+["section11",1,"section 11",534,580,114,0,"4e5e814c5e9b"],
+["section12",1,"section 12",581,592,75,0,"c01ef0a6782d"],
+["section13",1,"section 13",593,636,96,0,"c6e25e44ab8e"],
+["section14",1,"section 14",637,685,156,0,"6784f8eb1376"],
+["section15",1,"section 15",686,731,75,0,"6446c9d6fba6"]
+]}

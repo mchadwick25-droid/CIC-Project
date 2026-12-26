@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/synodal-letter-to-the-bishops-of-africa-ad-afros-epistola-sy",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Letter of the bishops of Egypt and Libya to the bishops of Africa",
+ "row_ids": [
+  "npnf204_athanasius--synodal-letter-to-the-bishops-of-africa-ad-afros-epistola",
+  "npnf204_athanasius--synodal-letter-to-the-bishops-of-africa-ad-afros-epistola-2"
+ ],
+ "work_lines": [
+  60402,
+  60974
+ ],
+ "in_brief": "A letter in the name of some ninety bishops of Egypt and Libya, Athanasius among them, urging African bishops to hold to the creed of Nicaea and reject appeals to the council of Ariminum. The 1892 edition dates it about 369.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter speaks as \"we\" and claims to come from all the bishops of Egypt and the Libyas, some ninety. They had met together, and they sign for any who are absent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60906,
+     "words": "ourselves that write, but all the bishops of Egypt and the Libyas"
+    },
+    {
+     "line": 60909,
+     "words": "since we happened to be assembled, we wrote"
+    },
+    {
+     "line": 60907,
+     "words": "ninety in number. For we all are of one mind in this, and we always"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The edition heads it as a letter of ninety bishops including Athanasius, and its editor treats Athanasius as the man who wrote the reply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60499,
+     "words": "Letter of Ninety Bishops of"
+    },
+    {
+     "line": 60436,
+     "words": "Athanasius to write in reply"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1892 editor places it between 368 and 372, heading it \"about 369\", and calls the date correspondingly doubtful because the history of Damasus's synods is obscure.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60412,
+     "words": "Written About"
+    },
+    {
+     "line": 60422,
+     "words": "the date of our"
+    },
+    {
+     "line": 60434,
+     "words": "Accordingly our encyclical falls between 368 and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is headed to the bishops of Africa. The writers tell these readers that they write to people who know, to remind them rather than to teach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60496,
+     "words": "To the Bishops"
+    },
+    {
+     "line": 60902,
+     "words": "But since we write to you who know"
+    },
+    {
+     "line": 60905,
+     "words": "we are not meaning to teach, but to put you in mind"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writers have heard that some who oppose Nicaea are citing a council held at Ariminum and trying to make it prevail. They ask the readers not to endure this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60528,
+     "words": "we have heard that certain wishing to"
+    },
+    {
+     "line": 60531,
+     "words": "we think it right to write and put you in mind"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a synodical letter: the editor calls it an encyclical. It defends the Nicene creed by argument from Scripture and from the history of the councils.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60414,
+     "words": "The synodical letter"
+    },
+    {
+     "line": 60461,
+     "words": "proceeds to vindicate the Nicene creed"
+    },
+    {
+     "line": 60434,
+     "words": "Accordingly our encyclical falls between"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues for one side. It calls those who reject Nicaea Arians who deserve to share their punishment, and calls the Ariminum appeal a second growth of the Arian heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60532,
+     "words": "for this is nothing else but a second"
+    },
+    {
+     "line": 60535,
+     "words": "What then do such men deserve, but to be called"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "It refers to letters from Damasus, bishop of Rome, and his assembled bishops, and reports writing to thank him for expelling Ursacius and Valens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60508,
+     "words": "The letters are sufficient which were written by"
+    },
+    {
+     "line": 60910,
+     "words": "beloved Damasus, bishop of the Great Rome"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "They report telling Damasus of their surprise that Auxentius, who has intruded upon the church at Milan, has not yet been deposed and expelled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60910,
+     "words": "giving an account of"
+    },
+    {
+     "line": 60938,
+     "words": "while expressing our surprise that so far he has not"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor says its account of how other wordings were evaded at Nicaea is substantially the same as that in Athanasius's Defence of the Nicene Definition (De Decretis).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60463,
+     "words": "This he illustrates"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The letter appears to have been written in Greek: the editor drops a Greek word on the evidence of most manuscripts, and says section 4 turns on the Greek terms ousia and hypostasis.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 60471,
+     "words": "Letter is that of"
+    },
+    {
+     "line": 60867,
+     "words": "superfluous, as well as any"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English of Nicene and Post-Nicene Fathers, series 2, volume 4. Its editor says the translation was made independently of Dr. Bright's but carefully compared with it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "ARchibald Robertson"
+    },
+    {
+     "line": 59885,
+     "words": "N.B. The translation of the present tract as well"
+    },
+    {
+     "line": 60490,
+     "words": "The translation has been carefully compared with"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor judges that the section-4 argument, equating subsistence and essence, would appeal to Westerns but carry little force with those used to Eastern terms.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60474,
+     "words": "would appeal to Westerns"
+    },
+    {
+     "line": 60475,
+     "words": "would not have much"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor questions details about Ariminum. Eudoxius was at Seleucia instead, and the orthodox majority must have been far more than the letter's \"nearly 200\", though Gwatkin leaned towards accepting that figure.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60598,
+     "words": "Eudoxius was at Seleucia, not at Ariminum"
+    },
+    {
+     "line": 60605,
+     "words": "were some 400 in all, so that the orthodox"
+    },
+    {
+     "line": 60606,
+     "words": "more than 200 (see de Syn. 8, 33). But Gwatkin"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter, lines 60496-60972, and the editor's introduction, lines 60407-60491, for where the bishops assembled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nicaea is enough; Ariminum must not replace it",
+   "ref": "§1",
+   "lines": [
+    60505,
+    60543
+   ],
+   "anchor": {
+    "line": 60526,
+    "words": "sufficient and enough by itself"
+   },
+   "speaker": "The bishops of Egypt and Libya",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "The writers hold that the Nicene confession, already received across many provinces, is enough against every heresy, and that citing Ariminum against it renews Arianism.",
+   "limit": "A partisan statement. The list of agreeing regions is the writers' own claim."
+  },
+  {
+   "id": "p2",
+   "label": "Why a world council met at Nicaea",
+   "ref": "§2",
+   "lines": [
+    60545,
+    60575
+   ],
+   "anchor": {
+    "line": 60569,
+    "words": "For the former council was summoned because of the Arian"
+   },
+   "speaker": "The bishops of Egypt and Libya",
+   "questions": [
+    "C6.S3",
+    "C7.S6",
+    "C2.S5"
+   ],
+   "establishes": "They say 318 bishops met because of the Arian heresy and because some kept Easter with the Jews, and that later local synods cannot override it.",
+   "limit": "A looking-back account some forty years after Nicaea, written to defend its authority."
+  },
+  {
+   "id": "p3",
+   "label": "What happened at Ariminum, as the writers tell it",
+   "ref": "§3",
+   "lines": [
+    60577,
+    60615
+   ],
+   "anchor": {
+    "line": 60607,
+    "words": "wrote that they were satisfied with the"
+   },
+   "speaker": "The bishops of Egypt and Libya",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "They say nearly 200 bishops at Ariminum held to Nicaea alone, and Ursacius, Valens and others were deposed. These went to Constantius and had their accusers insulted and threatened, to force them to tolerate changes.",
+   "limit": "One side's account of a disputed council, and the emperor's part only as these writers saw it. The editor corrects or questions some details."
+  },
+  {
+   "id": "p4",
+   "label": "How the word \"coessential\" came to be chosen",
+   "ref": "§§5-6",
+   "lines": [
+    60658,
+    60753
+   ],
+   "anchor": {
+    "line": 60699,
+    "words": "that the Son is of the Essence of"
+   },
+   "speaker": "The bishops of Egypt and Libya",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "They say the Nicene bishops first wanted Scripture's own words, found their opponents reading those words their own way, and so wrote \"of the Essence\" and \"coessential\".",
+   "limit": "A defender's account of the debate; the opponents' private words are reported by their adversaries."
+  },
+  {
+   "id": "p5",
+   "label": "The Spirit and the whole Trinity in Nicaea's faith",
+   "ref": "§11",
+   "lines": [
+    60954,
+    60972
+   ],
+   "anchor": {
+    "line": 60965,
+    "words": "that our faith is not in the Creature"
+   },
+   "speaker": "The bishops of Egypt and Libya",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "They argue that Nicaea's belief in the Holy Spirit also condemns calling the Spirit a creature, and they confess one God in Trinity, into which believers are baptized.",
+   "limit": "The writers' reading of the creed's short clause on the Spirit; it is an argument, not the creed's own wording."
+  }
+ ]
+}

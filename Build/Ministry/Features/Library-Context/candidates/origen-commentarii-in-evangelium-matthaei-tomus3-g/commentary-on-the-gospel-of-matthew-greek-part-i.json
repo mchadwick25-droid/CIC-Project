@@ -1,0 +1,510 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-commentarii-in-evangelium-matthaei-tomus3-g/commentary-on-the-gospel-of-matthew-greek-part-i",
+ "file": "origen_commentarii-in-evangelium-matthaei-tomus3-grc-lat_lommatzsch1834.txt",
+ "title": "Origen's Commentary on Matthew, Greek books, first part (tomes X to XV with two early extracts)",
+ "row_ids": [
+  "origen_commentarii-in-evangelium-matthaei-tomus3-grc-lat_lommatzsch1834--commentary-on-the-gospel-of-matthew-greek-part-i"
+ ],
+ "work_lines": [
+  932,
+  23968
+ ],
+ "in_brief": "Origen's running exposition of Matthew in Greek: tomes X to XV and extracts from two early tomes, in Lommatzsch's 1834 edition. Eusebius lists it among works of his later life. It holds that wise things lie hidden beneath the Gospel's simple wording.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is Origen's commentary on Matthew. Eusebius lists twenty-five books by him on this Gospel; this volume prints part of them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37161,
+     "words": "twenty-five books on the Gospel of Matthew"
+    },
+    {
+     "line": 83,
+     "words": "Evangelium Matthae1"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Eusebius lists the commentary among works of the time when Origen was, as people said, over sixty.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37094,
+     "words": "sixty years old"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37161,
+     "words": "twenty-five books on the Gospel of Matthew"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The ANF introduction, following Eusebius, assigns the commentary to probably 246-248 and says evidence within the work supports this.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29579,
+     "words": "period 246–248"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29579,
+     "words": "This statement is confirmed by internal"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Eusebius says Origen moved from Alexandria to Caesarea in the tenth year of Alexander Severus. A commentary written late in life therefore probably belongs to his Caesarean years.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36331,
+     "words": "removed from"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37094,
+     "words": "sixty years old"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a running exposition of Matthew in numbered tomes, taking the Gospel passage by passage. This volume has extracts from tomes I and II, then tomes X to XV.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 939,
+     "words": "EX TOY ΠΡΩΤΟῪ TOMOY TON"
+    },
+    {
+     "line": 1043,
+     "words": "EK TOY A4EYTEPOY TOMOY"
+    },
+    {
+     "line": 12854,
+     "words": "Tomus XIII. 207"
+    },
+    {
+     "line": 19498,
+     "words": "Περὶ διαφορᾶς εὐνούχων"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The extracts from the lost early tomes reach this edition through other works: the first through Eusebius's Church History, the second through the Philocalia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 963,
+     "words": "Hoc fragmentum exhibet Euseb"
+    },
+    {
+     "line": 1075,
+     "words": "Hoc REN exhibet"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "An edition note says Huet's Greek text was compared with four manuscripts. Petermann reports a Venice manuscript dated 1374 containing tomes X to XVII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1272,
+     "words": "Collata sunt Graeca"
+    },
+    {
+     "line": 237,
+     "words": "X. scilicet ad XVII"
+    },
+    {
+     "line": 259,
+     "words": "Christi 1374"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Origen's text here is Greek. The notes are Latin and often cite an old Latin translator, whose version, the ANF introduction says, has many omissions and some interpolations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 948,
+     "words": "ἃ xol μόνα ἀναντίῤῥητά"
+    },
+    {
+     "line": 1272,
+     "words": "Collata sunt Graeca"
+    },
+    {
+     "line": 9353,
+     "words": "vetus interpres"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29604,
+     "words": "though it contains some interpolations"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is Lommatzsch's Berlin edition of 1834, a revision of the Cologne and Paris editions with both De la Rues' full commentary and selected notes by Huet and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "Nova Editionum Coloniensis"
+    },
+    {
+     "line": 103,
+     "words": "Utriusque Ruaei Commentario"
+    },
+    {
+     "line": 106,
+     "words": "Selectis Huetii Aliorumque Virorum"
+    },
+    {
+     "line": 110,
+     "words": "Carol. Henric. Eduard. Lommatzsch"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "ANF volume 9 holds John Patrick's English of tomes X to XIV. Its introduction says the Greek survives for X to XVII and an old Latin version runs from XII.9.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29565,
+     "words": "John Patrick, D.D."
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29588,
+     "words": "books x.–xvii."
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29592,
+     "words": "book xii. 9 to"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 29580,
+     "words": "In the portion here translated"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Origen holds that the Gospel is not merely simple wording. It is plain for simple readers, while wise things lie hidden for those willing and able to hear more keenly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1481,
+     "words": "ὡς οἴονταί τινες"
+    },
+    {
+     "line": 1487,
+     "words": "σοφὰ xal ἄξια"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "He writes for readers: closing tome XV, he asks their pardon if he has not reached the full intent of what is written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23937,
+     "words": "αἰτοῦμεν ἀπὸ τῶν"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He writes against teachers he counts heterodox, naming Marcion, Basilides and Valentinus as each building a gate of Hades.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9813,
+     "words": "τῶν ἑτεροδόξων"
+    },
+    {
+     "line": 9815,
+     "words": "Μῆαρκίων, καὶ Βασιλίδης"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In tome XV one manuscript adds that Origen hints at his own reported self-castration. Huet, quoted in the notes, judges this a margin remark that entered the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19727,
+     "words": "περὶ αὑτοῦ ἱστορούμενον"
+    },
+    {
+     "line": 19731,
+     "words": "id esse additamentum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Eusebius reports that the young Origen took Matthew 19:12 too literally and acted on it. In tome XV this commentary argues against that literal reading.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33197,
+     "words": "are eunuchs who have made"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33198,
+     "words": "in too literal"
+    },
+    {
+     "line": 19706,
+     "words": "ἑωράκειμεν τοὺς τολμήσαντας"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The main file is scan text with misread letters and stray footnote marks; printed page 214, in tome XIII, is missing. Check any quotation against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "occasional misreadings"
+    },
+    {
+     "line": 13214,
+     "words": "Towus XIII. 213"
+    },
+    {
+     "line": 13280,
+     "words": "ToMUs XH. 215"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the editor's front matter, lines 60-930, the opening of tome X, lines 1263-1500, and the close of tome XV, lines 23880-23968"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Four undisputed Gospels and how they were written",
+   "ref": "Extract from tome I",
+   "lines": [
+    939,
+    993
+   ],
+   "anchor": {
+    "line": 948,
+    "words": "ἃ xol μόνα ἀναντίῤῥητά"
+   },
+   "speaker": "Origen, reporting what he learned by tradition",
+   "questions": [
+    "C1.S7",
+    "C5.S1a"
+   ],
+   "establishes": "Only four Gospels are undisputed in the church: Matthew first, in Hebrew letters for Jewish believers; Mark from Peter; Luke for Gentiles; John last.",
+   "limit": "A third-century report of inherited tradition, preserved as an extract by Eusebius. It does not show how the order was first known."
+  },
+  {
+   "id": "p2",
+   "label": "The brothers of Jesus, James, and Josephus",
+   "ref": "Tome X.17",
+   "lines": [
+    3573,
+    3814
+   ],
+   "anchor": {
+    "line": 3725,
+    "words": "«Φλάβιον ᾿Ιώσηπον"
+   },
+   "speaker": "Origen, reporting others' view and Josephus",
+   "questions": [
+    "C1.S5",
+    "C1.S7"
+   ],
+   "establishes": "Some, relying on the Gospel of Peter or the Book of James, call the brothers Joseph's sons by an earlier wife; Origen thinks Mary's lasting virginity fitting; he reports Josephus on James.",
+   "limit": "His account of Josephus is a report, not a quotation to be relied on; check it against Josephus. The view on the brothers he attributes to others."
+  },
+  {
+   "id": "p3",
+   "label": "What makes the Lord's bread of benefit",
+   "ref": "Tome XI.14",
+   "lines": [
+    7259,
+    7373
+   ],
+   "anchor": {
+    "line": 7363,
+    "words": "ὁ ἐπὶ αὐτῷ εἰρημένος λόγος"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread does not sanctify by its own nature; its matter is digested, while the prayer and word over it benefit, by faith, a worthy eater. He calls this the typical, symbolic body.",
+   "limit": "One teacher's exposition, which he sets against what simpler believers may think. He goes on to speak of the Word made flesh as true food."
+  },
+  {
+   "id": "p4",
+   "label": "Every true disciple as Peter, and bishops who claim the keys",
+   "ref": "Tome XII.10-14",
+   "lines": [
+    9464,
+    10076
+   ],
+   "anchor": {
+    "line": 10011,
+    "words": "οἱ τὸν τόπον τῆς ἐπισχοπῆς"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "The rock and keys are not Peter's alone. Bishops who claim them bind validly only if they live as Peter; one bound by his own sins binds and looses in vain.",
+   "limit": "Origen's interpretation, argued against a narrower reading. It does not show how churches actually handled a sinful bishop. The scan puts some lines near 10006-10041 out of order."
+  },
+  {
+   "id": "p5",
+   "label": "Elijah, John the Baptist and rebirth of souls",
+   "ref": "Tome XIII.1-2",
+   "lines": [
+    12763,
+    13339
+   ],
+   "anchor": {
+    "line": 12815,
+    "words": "μετενσωματώσεως δόγμα"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He rejects passing of souls into new bodies as foreign to the church, untaught by the apostles and unseen in scripture; John came in Elijah's spirit and power, not his soul.",
+   "limit": "His argument on this question; it shows that some were raising it. It is not a survey of what ordinary Christians believed. The scan lacks printed page 214, near the end of the passage.",
+   "read_with": "John Patrick's English of tome XIII.1-2 in ANF volume 9, which covers the page missing here"
+  },
+  {
+   "id": "p6",
+   "label": "Divorce, remarriage and leaders who allow it",
+   "ref": "Tome XIV.23-24",
+   "lines": [
+    19113,
+    19345
+   ],
+   "anchor": {
+    "line": 19169,
+    "words": "τῶν ἡγουμένων τῆς ἐχχλησίας"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Some church leaders have let a woman remarry while her husband lived, against what is written, though perhaps to avoid worse. He calls such a union adultery, and probes grounds for dismissing a wife.",
+   "limit": "Evidence that some leaders allowed this, from one writer who thinks it contrary to scripture yet not wholly unreasonable. Several of his questions about other grave offences he leaves open."
+  },
+  {
+   "id": "p7",
+   "label": "Against taking the saying on eunuchs bodily",
+   "ref": "Tome XV.1-5",
+   "lines": [
+    19492,
+    19964
+   ],
+   "anchor": {
+    "line": 19706,
+    "words": "ἑωράκειμεν τοὺς τολμήσαντας"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C8.S5",
+    "C5.S2b"
+   ],
+   "establishes": "Some had castrated themselves in fear of God and zeal for chastity. He rejects the bodily reading, says he has seen those who dared it, and reads all three kinds of eunuch figuratively.",
+   "limit": "His own judgement; he says he once understood Christ by the letter and no longer does. He reports opposing readings and quotes Sextus and Philo; do not give those as his view."
+  },
+  {
+   "id": "p8",
+   "label": "Differing copies, the rich man and shared goods",
+   "ref": "Tome XV.14-15",
+   "lines": [
+    20984,
+    21420
+   ],
+   "anchor": {
+    "line": 21185,
+    "words": "γὲν ἡ τῶν ἀντιγράφων"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S3a",
+    "C5.S3b",
+    "C10.S1",
+    "C10.S3"
+   ],
+   "establishes": "He says Gospel copies differ widely through careless scribes and bold correctors, describes marking the Greek Old Testament against other versions, then argues that selling all is possible, citing Acts.",
+   "limit": "That 'love your neighbour' was added to this story is only a possibility he raises; he offers another reading. On common goods he says what worthy bishops might encourage, not what his church did."
+  }
+ ]
+}

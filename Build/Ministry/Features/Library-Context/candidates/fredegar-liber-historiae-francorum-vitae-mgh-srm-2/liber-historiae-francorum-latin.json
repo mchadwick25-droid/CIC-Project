@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2/liber-historiae-francorum-latin",
+ "file": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+ "title": "The Book of the History of the Franks (Liber historiae Francorum)",
+ "row_ids": [
+  "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888--liber-historiae-francorum"
+ ],
+ "work_lines": [
+  17151,
+  26228
+ ],
+ "in_brief": "An anonymous Latin history of the Franks, from a Trojan legend to the 720s, told from a Neustrian side. Its earlier chapters lean on Gregory of Tours and on legend. The editor trusts it little, except somewhat for the author's own time.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is anonymous. Krusch rejects the title that credits Gregory of Tours and says the author's name is wholly hidden.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15642,
+     "words": "auctoris nomen omnino latet"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Krusch says the author was certainly a Neustrian, a point on which he says all agree.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15642,
+     "words": "Certe homo Neustrasius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Where in Neustria he wrote is disputed. Krusch argues for Rouen or its diocese, against Monod's view that he lived in a Paris monastery.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15658,
+     "words": "in monasterio vel S. Vincentii"
+    },
+    {
+     "line": 15723,
+     "words": "Rotomagi vel potius in dioecesi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Krusch says the author tells events wholly from a Neustrian point of view, calling Neustrians in particular simply the Franks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15644,
+     "words": "Neustrasios uhique Francos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The last sentence of version A says Theuderic, son of the younger Dagobert, is in his sixth year as king. From this Krusch dates the book to 727.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15764,
+     "words": "qui nunc anno sexto in regno"
+    },
+    {
+     "line": 15765,
+     "words": "cum a. 722. in. rex creatus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Krusch distinguishes the first edition of 727, called A, from a revision B made by another hand a few years later, before 736, and credited to Gregory of Tours.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15840,
+     "words": "Paucis annis post a. 727. altera"
+    },
+    {
+     "line": 15841,
+     "words": "Priorem a. 727. compositam"
+    },
+    {
+     "line": 15844,
+     "words": "Cum itaque qui B recognovit hoc"
+    },
+    {
+     "line": 15905,
+     "words": "recognitam hanc Historiam Francorum extitisse"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a history of the Franks in chapters, running from a claimed Trojan origin to the author's own day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17153,
+     "words": "1. De origine ac"
+    },
+    {
+     "line": 17367,
+     "words": "1. *Principium^ regum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Krusch says the author had only Gregory of Tours's first six books, used them up to his own chapter 35, and some pages match Gregory word for word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15772,
+     "words": "sex tantum priores Gregorii lihros habuit"
+    },
+    {
+     "line": 15769,
+     "words": "paginae vero nonnullae ad verbum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For much that has no written source, Krusch cites Junghans's suggestion that it came from songs then current among the people.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15780,
+     "words": "plurima e carminibus, quae per vidgum ferehantur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Krusch gives the work very little authority. He says whatever in its earlier part did not come from Gregory is pure fable, such as the Frankish origins.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15789,
+     "words": "auctoritatem fidemque minimam habet"
+    },
+    {
+     "line": 15791,
+     "words": "e Gregorio non fluxerunt, merae sunt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Krusch allows more trust for the closing chapters on the author's own time, but not as a witness's account before about 700.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15816,
+     "words": "vix ante a. 700"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Its time markers are too vague to fix the year of events; Krusch adds that its reign lengths are often wrong.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15821,
+     "words": "Temporum indiciis anonymus adeo vagis utitur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The book is in Latin, which Krusch judges somewhat better than Fredegar's, though cases and verb forms are often confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15829,
+     "words": "Fredegariano aliquanto melior est"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Krusch's 1888 edition prints versions A and B side by side. The held scan is uncorrected, and the two columns often run into each other.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15635,
+     "words": "BRUNO KRUSCH"
+    },
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR (readable)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "For the part after Gregory, from chapter 35, Krusch says whatever Fredegar does not confirm is suspect or invented. He adds that chapters 43 to 45 are full of errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15810,
+     "words": "Omnia enim, quae a Fredegario non confirmantur"
+    },
+    {
+     "line": 15813,
+     "words": "Neque meliora sunt, quae in c. 43"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Krusch reports Monod's view that the history was composed only under the authority of Neustria's kings, and objects that it is too full of errors for that.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15659,
+     "words": "Idem Historiam hanc nisi auctoritate regum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Krusch's preface, lines 15631-15860, and the book's opening and ending, lines 17362-17560 and 26150-26190"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Franks traced to the fall of Troy",
+   "ref": "ch. 1",
+   "lines": [
+    17367,
+    17512
+   ],
+   "anchor": {
+    "line": 17367,
+    "words": "1. *Principium^ regum"
+   },
+   "speaker": "The anonymous author",
+   "questions": [],
+   "establishes": "The author derives the Franks from Trojans who escaped under Priam and Antenor, crossed the Maeotic marshes and built a city called Sicambria.",
+   "limit": "An origin legend, which the editor counts as fable. It shows what was told in the eighth century, not where Franks came from."
+  },
+  {
+   "id": "p2",
+   "label": "Clotild preaches; a baptised infant son dies",
+   "ref": "ch. 14",
+   "lines": [
+    19479,
+    19576
+   ],
+   "anchor": {
+    "line": 19506,
+    "words": "mine* Dei vestri baptizatus est, vivere uon"
+   },
+   "speaker": "The author, with speeches given to Clovis and Clotild",
+   "questions": [
+    "C7.S1",
+    "C14.S1"
+   ],
+   "establishes": "Clovis blames baptism for his son's death; Clotild thanks God for receiving the child. A second baptised son falls ill and recovers after her prayer.",
+   "limit": "A story rewritten from Gregory long after the events. The speeches are not a record of what either said."
+  },
+  {
+   "id": "p3",
+   "label": "Clovis calls on Christ in battle and is baptised",
+   "ref": "ch. 15",
+   "lines": [
+    19577,
+    19870
+   ],
+   "anchor": {
+    "line": 19786,
+    "words": "Remegio baptizare. Venity novus"
+   },
+   "speaker": "The author, rewriting Gregory",
+   "questions": [
+    "C7.S1",
+    "C6.S9"
+   ],
+   "establishes": "After a battle vow, Clovis is instructed by Remigius and baptised, with streets hung with cloths, a font made ready and scented candles; his sisters and more than three thousand men are baptised too.",
+   "limit": "A later, heightened retelling. Version B adds praise and miracles for Remigius; the two columns are mixed in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "A queen tricked into sponsoring her own daughter",
+   "ref": "ch. 31",
+   "lines": [
+    22431,
+    22527
+   ],
+   "anchor": {
+    "line": 22491,
+    "words": "Numquam *similems tuae^"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Fredegund persuades Queen Audovera to receive her own daughter from the font; the king then puts her away and has her veiled with the child, and the bishop is exiled.",
+   "limit": "A tale the editor says the author added to Gregory and counts as pure fable. It shows the idea that sponsoring one's own child ended a marriage, not that these events happened."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops in the struggle over the mayor's office",
+   "ref": "ch. 45",
+   "lines": [
+    25127,
+    25370
+   ],
+   "anchor": {
+    "line": 25327,
+    "words": "'De Fredegunde tibi subveniat"
+   },
+   "speaker": "The anonymous Neustrian author",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Bishop Leodegar backs the choice of a mayor; Bishop Audoin sends Ebroin a veiled hint; Ebroin acts, kills his rival and has Leodegar tortured and executed.",
+   "limit": "One Neustrian account, by an author the editor judges specially devoted to Audoin, in chapters he calls full of errors. It tells the deeds briefly and gives little of anyone's reasons."
+  }
+ ]
+}

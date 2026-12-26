@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "ore-luis-jeronimo-rituale-seu-manuale-peruanum-lat/rituale-seu-manuale-peruanum-naples-1607",
+ "file": "ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607.txt",
+ "title": "Peruvian Ritual, or manual for giving the sacraments to Indians (Naples, 1607)",
+ "row_ids": [
+  "ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607--rituale-seu-manuale-peruanum"
+ ],
+ "work_lines": [
+  25,
+  25493
+ ],
+ "in_brief": "A Franciscan's handbook for priests giving the sacraments to Indians in Peru, printed at Naples. Latin and Spanish stand beside several Indian languages, including Guaraní. It also carries council rulings and rules for confessors. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Luis Jerónimo de Oré, of the Order of Friars Minor, preacher and reader in theology, as the man behind the manual.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "PER R.P.F. LVDOVICVM HIERONYMVM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a working manual for priests giving the sacraments to Indians: baptism, penance, Eucharist, marriage and extreme unction, with further rites and Christian teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Extremse vn^lioDis Sacramenta"
+    },
+    {
+     "line": 33,
+     "words": "nitentiae » £ttcharifti«"
+    },
+    {
+     "line": 23100,
+     "words": "DOCtRlNA CHRlStiAN A TRADVZIDA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Oré says he wrote it because Peru lacked some translations needed to give the sacraments to Indians in their general languages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "A faltt qne ty tn Us pronioclas del Pirii"
+    },
+    {
+     "line": 569,
+     "words": "me ha obligadcv"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Its prefaces speak to the clergy of Indian parishes, and Oré offers the book for their use and for the salvation of souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "por cl bicnde los Indios , y dc fuscurasa"
+    },
+    {
+     "line": 594,
+     "words": "prudencia Chriftianalo rcccbiran"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "It mixes Latin and Spanish with Indian languages. Oré names Quechua, Aymara, Puquina, Mochica and Guaraní; a text in the Brazilian tongue is also included.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 568,
+     "words": "Quichhua,Aymara,Pu"
+    },
+    {
+     "line": 569,
+     "words": "Mochica,y Guarani"
+    },
+    {
+     "line": 23116,
+     "words": "Finalmente la 'Brafilica es hecha"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Oré says he compared manuals of Salamanca, Seville and Mexico, and those used in Portugal, Brazil and French churches, and reduced the essentials to one manual, Roman, Peruvian and of Cuzco.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "el Manoal Salmanmode"
+    },
+    {
+     "line": 575,
+     "words": "y el Mextcanq anriguo y nueuo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "A heading credits others with translations: Quechua and Aymara commissioned and approved by the Third Council of Lima, Puquina mostly by Father Alonso de Barzana, Mochica by secular and religious priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23104,
+     "words": "por eommijffion^y af."
+    },
+    {
+     "line": 23106,
+     "words": "Fuquina la maicr parte"
+    },
+    {
+     "line": 23110,
+     "words": "Moebiea fit eraduzida"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The same heading, badly scanned, credits the Guaraní to Friar Luis de Bolaños and the Brazilian text to Benedictines, reformed Franciscans and Portuguese Jesuits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23112,
+     "words": "Fadre Frai Lnys"
+    },
+    {
+     "line": 23116,
+     "words": "Finalmente la 'Brafilica es hecha"
+    },
+    {
+     "line": 23117,
+     "words": "Religiofos reformados de S."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A communion instruction here is taken from the author's own earlier book, the Symbolo Catholico Indiano, and was approved by a Cuzco synod and several bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5253,
+     "words": "breue ^pprobada poretSynodo"
+    },
+    {
+     "line": 5256,
+     "words": "Symbolo Catholico l ndiano"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks from within the colonial mission church: the bishop of Cuzco had the books examined, and the Franciscan Minister General licensed printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 406,
+     "words": "Padre Fray Sebaftian Ramos"
+    },
+    {
+     "line": 410,
+     "words": "examinador de las dichas dos"
+    },
+    {
+     "line": 485,
+     "words": "FR. ARCHANGELVS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The Cuzco bishop's certificate seems to be of 1604, and the Franciscan General's licence, at Naples in May, seems to read 1607. Both year figures are damaged in the scan.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "Dadas en la Ciudad del Cuzco"
+    },
+    {
+     "line": 533,
+     "words": "Val^aftumNeapolidie"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "The title page gives Naples as the place of printing, with Iacobus Carlinus and Constantinus Vitalis as printers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "N E A P O L I"
+    },
+    {
+     "line": 51,
+     "words": "Apud Io.Iajcobiim Carlioimi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is uncorrected machine-read scan of a Rome library copy. Indian-language lines are badly garbled, so check the page images before quoting any.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Biblioteca Nazionale Centrale di Roma"
+    },
+    {
+     "line": 9,
+     "words": "OCR poor: Google OCR of 1607 type"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Much of the book carries other people's words: council decrees, a catechism translation by several hands, and a bishop's instruction. Attribute each part to its own source.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4816,
+     "words": "praecipit fandta Synodus"
+    },
+    {
+     "line": 23112,
+     "words": "Fadre Frai Lnys"
+    },
+    {
+     "line": 24625,
+     "words": "mandada guardar porel Reuereudijfm"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Before the Christian doctrine the manual prints, in Latin and Spanish, Pope Alexander's grant of the Indies to Ferdinand and Isabella, dated at Rome in May 1493.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22896,
+     "words": "Eft Mttlftar Efpaqol"
+    },
+    {
+     "line": 23069,
+     "words": "Dada en Roma cn fanc Pedro"
+    },
+    {
+     "line": 25408,
+     "words": "donationit Indiarum RtgihutCa"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date for when Oré wrote the whole manual, beyond the dated approvals: licences and prologue, lines 360-600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Oré made the manual",
+   "ref": "Spanish prologue to the clergy of Peru",
+   "lines": [
+    561,
+    599
+   ],
+   "anchor": {
+    "line": 569,
+    "words": "me ha obligadcv"
+   },
+   "speaker": "Oré",
+   "questions": [],
+   "establishes": "He names the lack of translations in the languages of Peru, the manuals he compared, the regions he means to serve, and his submission of the book to Rome.",
+   "limit": "An author's own preface; it states aims, not how the book was received."
+  },
+  {
+   "id": "p2",
+   "label": "Baptising in one's own language",
+   "ref": "On the matter and form of baptism",
+   "lines": [
+    1988,
+    2104
+   ],
+   "anchor": {
+    "line": 2072,
+    "words": "ordcndcbaptizarqualquiera Indiocn lalengua"
+   },
+   "speaker": "The manual's rubrics",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Water may be poured, dipped or sprinkled; Peru pours. The form is given in Latin, Spanish and Indian languages so an Indian can baptise in danger when the priest is absent.",
+   "limit": "A rule for practice, citing Cuzco synod statutes. The Indian-language formulae are garbled in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "A catechism on communion, and why some are refused",
+   "ref": "Instruction approved by the Synod of Cuzco",
+   "lines": [
+    5250,
+    5400
+   ],
+   "anchor": {
+    "line": 5349,
+    "words": "Pues porque no reciben efte Sacramenco"
+   },
+   "speaker": "Oré's catechism, in question and answer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "It says many baptised Indians are barred from communion for worshipping huacas, drinking, enmity and keeping others' goods, and sets out confession and fasting beforehand.",
+   "limit": "The clergy's account of Indians, written to be taught to them. It is not Indians' own testimony."
+  },
+  {
+   "id": "p4",
+   "label": "The Lima council on giving communion to Indians",
+   "ref": "On the sacrament of the Eucharist",
+   "lines": [
+    4783,
+    4876
+   ],
+   "anchor": {
+    "line": 4816,
+    "words": "praecipit fandta Synodus parochis"
+   },
+   "speaker": "A council of Lima, quoted in the manual",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Priests must teach Indians about the sacrament, give it at least at Easter to those judged ready, and give it to dying Indians and Africans who show faith and repentance in their own way.",
+   "limit": "A council's law, and its judgement of Indian faith and morals. It complains that many priests were still withholding communion from the dying; it does not show whether that changed."
+  },
+  {
+   "id": "p5",
+   "label": "Hearing an Indian's confession",
+   "ref": "Exhortation and questions on the first commandment",
+   "lines": [
+    7462,
+    7549
+   ],
+   "anchor": {
+    "line": 7533,
+    "words": "Primer mandaniiento"
+   },
+   "speaker": "The manual's questions and exhortation for confessors",
+   "questions": [
+    "C7.S5",
+    "C13.S6"
+   ],
+   "establishes": "Priests are to urge full confession, say they are sinners too, and ask about worship of huacas, hills, rivers and the sun, about sorcerers, dreams and doubts.",
+   "limit": "A script of what confessors should ask. It shows clerical concerns, not what penitents actually did or believed."
+  },
+  {
+   "id": "p6",
+   "label": "Questions for native chiefs and officials",
+   "ref": "Confession questions for caciques, alcaldes and fiscales",
+   "lines": [
+    7729,
+    7775
+   ],
+   "anchor": {
+    "line": 7743,
+    "words": "Has quicado i cus Indios"
+   },
+   "speaker": "The manual's questions to native leaders",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Confessors ask leaders about forced labour, taking Indians' lands and pay, hiding sorcerers and idolaters, keeping people from Mass, taking daughters as concubines and forcing marriages.",
+   "limit": "Questions, not findings. They show which abuses the clergy looked for among Indian officials."
+  },
+  {
+   "id": "p7",
+   "label": "Restitution and the freedom of Indians in the Río de la Plata",
+   "ref": "Instruction for confessors of the bishopric of Río de la Plata",
+   "lines": [
+    24623,
+    24788
+   ],
+   "anchor": {
+    "line": 24720,
+    "words": "Indios que Ilaman YanacQfnas fon tan libres"
+   },
+   "speaker": "An instruction ordered kept by Bishop Martín Ignacio de Loyola, signed by Fr. Juan de Escobar",
+   "questions": [
+    "C8.S3",
+    "C9.S6",
+    "C9.S4",
+    "C8.S4"
+   ],
+   "establishes": "Confessors must require restitution for unjust war, return of Indians taken or bought, respect for the liberty of yanaconas and free consent in marriage, refusing absolution otherwise.",
+   "limit": "One diocese's rules for confessors. They show what was demanded of Spaniards, not whether it was obeyed. Labour dues stay in force: yanaconas still owe part of each year. The scan is damaged."
+  },
+  {
+   "id": "p8",
+   "label": "Praying in one's own language, and who made the translations",
+   "ref": "On Christian instruction, and the heading to the doctrine in the Indian languages",
+   "lines": [
+    23081,
+    23120
+   ],
+   "anchor": {
+    "line": 23091,
+    "words": "nullus Indorum de"
+   },
+   "speaker": "The manual's rule and heading",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "No Indian is to be made to learn prayers or catechism in Latin; one's own language is enough, though Spanish is allowed. A heading then names translators or approvers for each language.",
+   "limit": "A rule and a heading, not a report of practice. The scan is bad; read the page image before relying on any name's spelling."
+  }
+ ]
+}

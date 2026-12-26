@@ -1,0 +1,12 @@
+{"file":"bod-peter_historia-hungarorum-ecclesiastica-t2-lib3-lat_prins1890.txt","sha256":"434ec90c970c79110a8f3f7870a427e011e4be63b7fcc92b629d603bcca4b9c0","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",8,8,10087]],"evidence":{"words":233278,"covered":0.995,"families":{"chapter":{"n":10,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":12751,"ok":true}},"contents_lines":[[198,266],[659,661],[704,709],[843,849],[893,938],[1014,1060],[1171,1173],[1218,1219],[2035,2220],[2265,2266],[2653,2678],[2969,2989],[3375,5415],[3382,3386],[3396,3403],[3407,3411],[5113,5125],[7355,7357],[7632,7633],[7749,7753]]},"sections":[
+["chapter1",1,"CAPUT PRIMUM.",277,771,5998,0,"44c4193440cf"],
+["chapter2",1,"CAPUT SECUNDUM.",776,1819,13222,0,"51c2991d16dd"],
+["chapter3",1,"CAPUT TERTIUM.",1824,2607,7526,0,"9589d4f58b6f"],
+["chapter4",1,"CAPUT QUARTUM.",2612,5963,44491,0,"b3eaffc5e2ea"],
+["chapter5",1,"CAPUT QUINTUM.",5968,8805,31744,0,"045c3502e053"],
+["chapter6",1,"CAPUT SEXTUM. / D e Statu P r o t e s t a n t iu m in T r a n s y l v a n ia sub",8810,10082,12751,0,"b593053986cc"],
+["chapter7",1,"CAPUT SEPTIMUM.",10087,12509,25028,0,"9576dad056c9"],
+["chapter9",1,"C A P UT NONUM. / De PRAECIPUIS VERBI DlVINI MlNISTRIS AC MAXIME IIS , QUORUM MEMORIA, / SCRIPTO ALIQUO IN PUBLICUM EDITO, CONSERVATA EST.",12514,13152,6764,0,"e43aba5bd2e9"],
+["chapter10",1,"CAPUT DECIMUM.",13157,13825,7197,0,"d042f7f32919"],
+["chapter11",1,"CAPUT UNDECIMUM. / De U n ita r iis in T r a n s y lv a n ia .",13830,21428,77432,0,"0a1cdcebd998"]
+]}

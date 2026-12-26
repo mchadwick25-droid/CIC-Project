@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-de-ecclesia-lat-loserth1886/tractatus-de-ecclesia",
+ "file": "wyclif_de-ecclesia-lat_loserth1886.txt",
+ "title": "John Wyclif, On the Church (Latin, Loserth's edition)",
+ "row_ids": [
+  "wyclif_de-ecclesia-lat_loserth1886--tractatus-de-ecclesia"
+ ],
+ "work_lines": [
+  1420,
+  36871
+ ],
+ "in_brief": "John Wyclif's long Latin treatise on the Church, which he holds to be the whole body of the predestinate under Christ. Loserth, its 1886 editor, dates it to 1378 or 1379 and traces it to Wyclif's conflict with the hierarchy. One chapter answers a Westminster sanctuary case.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is edited as John Wyclif's treatise On the Church, first printed from the manuscripts by Johann Loserth for the Wyclif Society.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "IOHANNIS WYCLIF"
+    },
+    {
+     "line": 76,
+     "words": "TRACTATVS DE ECCLESIA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Loserth accepts Shirley's date of 1378 or 1379. He thinks the separate parts were probably put together in the autumn and winter of 1378.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1050,
+     "words": "Shirley has rightly fixed the time of composition at 1378"
+    },
+    {
+     "line": 1093,
+     "words": "therefore probably put together during the autumn and winter of 1378"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Loserth traces the book to the years 1377 and 1378, when Wyclif was under attack from the church hierarchy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "Church, we must go back to the years 1377 and 1378"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Chapter seven gives, at the king's command, an opinion on a case of two men who fled a royal prison to sanctuary at Westminster.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9777,
+     "words": "Convenimus ex mandato domini regis ad dicendum"
+    },
+    {
+     "line": 9795,
+     "words": "prostrato custode carceris intrarunt"
+    },
+    {
+     "line": 9796,
+     "words": "Westmonasterii, in quibus vendicarunt omnino eximi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a Latin scholastic treatise in chapters, not written in one piece: Loserth says chapter seven began as a separate tract.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 387,
+     "words": "originally had no connexion with the other portions of the book"
+    },
+    {
+     "line": 1071,
+     "words": "that the tract consists of several parts, which were originally written"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Near the close of the last chapter Wyclif says he spoke on suffrages and indulgences to instruct those of lower rank in the church, and submits it to superiors' correction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36773,
+     "words": "ciam de suffragiis et indulgenciis dixerim ad"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The work argues that the holy Catholic Church is the whole body of the predestinate, past, present and future, with Christ as its head.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1639,
+     "words": "lice quod ipsa est omnes predestinati presentes, prete"
+    },
+    {
+     "line": 1760,
+     "words": "dicit quod Christus est caput tocius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The treatise is in Latin; the edition's introduction, running summaries and side-notes are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1435,
+     "words": "una, decet christianos cognoscere matrem suam"
+    },
+    {
+     "line": 91,
+     "words": "(ENGLISH SIDE-NOTES BY F. D. MATTHEW;)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Loserth's 1886 Wyclif Society edition with English side-notes by F. D. Matthew, scanned from a 1966 photographic reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "(ENGLISH SIDE-NOTES BY F. D. MATTHEW;)"
+    },
+    {
+     "line": 120,
+     "words": "First reprinting, 1966"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Loserth based his text on a Vienna manuscript copied at Oxford in 1407 by a Bohemian student, often taking better readings from a Prague manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 695,
+     "words": "undoubtedly transcribed at Oxford, at the"
+    },
+    {
+     "line": 1344,
+     "words": "has been preserved, A has formed the basis of the following text"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Loserth states that Hus's book On the Church is only a meagre abridgment of this work of Wyclif's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "book is only a meagre abridgment of Wyclif's"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uncorrected: Latin text, English side-notes and footnote variants run together, so a sentence must be checked against the page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "Body text unaltered including its own OCR errors"
+    },
+    {
+     "line": 91,
+     "words": "(ENGLISH SIDE-NOTES BY F. D. MATTHEW;)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Wyclif's tone towards Urban VI changes inside the book: Loserth notes high praise in chapter two and the name pseudo-monk later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1091,
+     "words": "mentioned passage the title of \"pseudo-monk\" is bestowed upon him"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Loserth says no copy of the treatise has been preserved in England except a fragment. The one partial copy he describes, at Trinity College, Dublin, contains only chapter seven.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 693,
+     "words": "no copy of Wyclif's treatise on the Church has been"
+    },
+    {
+     "line": 692,
+     "words": "With the exception of a fragment"
+    },
+    {
+     "line": 957,
+     "words": "This Codex contains only the 7th chapter"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Loserth thinks some parts older than others: chapter twenty may be much earlier, and the last chapter was apparently written while Gregory XI, who died in March 1378, still lived.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1074,
+     "words": "Chapter xx, for example"
+    },
+    {
+     "line": 1077,
+     "words": "The last chapter was apparently written whilst"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "file header, title page and editor's introduction, lines 1-1420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Church as the whole number of the predestinate",
+   "ref": "ch. 1",
+   "lines": [
+    1420,
+    1700
+   ],
+   "anchor": {
+    "line": 1499,
+    "words": "scilicet congregacione omnium"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Defines the Church as all the predestinate with Christ alone as head; no pope should presume to call himself its head, or without special revelation even its member.",
+   "limit": "Wyclif's own scholastic argument, the premise of the book; it shows his doctrine, not what the church of his day taught or what lay followers held."
+  },
+  {
+   "id": "p2",
+   "label": "Canonised saints and miracles are no certain proof",
+   "ref": "ch. 2",
+   "lines": [
+    3875,
+    4023
+   ],
+   "anchor": {
+    "line": 3875,
+    "words": "Ad aliam difficultatem de canonizacione sanctorum"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "Calls Rome's canonising strong but fallible evidence, trusts the saints of the early church, doubts modern canonisations made for family or money, and questions current miracles.",
+   "limit": "He does not deny any canonised person is in heaven; he doubts certainty. One theologian's argument, not a report of popular practice."
+  },
+  {
+   "id": "p3",
+   "label": "The clergy's first privilege was poverty; endowments may be removed",
+   "ref": "ch. 9",
+   "lines": [
+    12480,
+    12740
+   ],
+   "anchor": {
+    "line": 12494,
+    "words": "tales elemosine non possunt donari in perpetuam"
+   },
+   "speaker": "Wyclif, in his own voice, citing decrees and Scripture",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Argues that gifts to clergy are conditional on apostolic living, that endowment distracts from ministry, and that temporal lords ought in some cases to remove it.",
+   "limit": "Polemical argument for disendowment in an English dispute; it states what Wyclif holds lords may do, not what any lord did."
+  },
+  {
+   "id": "p4",
+   "label": "Whether the foreknown can hold church office",
+   "ref": "ch. 19",
+   "lines": [
+    28041,
+    28240
+   ],
+   "anchor": {
+    "line": 28076,
+    "words": "videtur mihi indubie quod nullus prescitus est"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Says one foreknown to damnation holds no office as part of the Church, yet like Judas can exercise within it real ministries that serve it.",
+   "limit": "Scholastic distinction about the damned in office, only the opening of a long chapter. Loserth says the chapter goes on to ask how such a priest may be known and how lay people should act."
+  },
+  {
+   "id": "p5",
+   "label": "Believe a pope only as far as Scripture grounds him",
+   "ref": "ch. 23",
+   "lines": [
+    35312,
+    35395
+   ],
+   "anchor": {
+    "line": 35347,
+    "words": "sollicitor quid papa facit vel loquitur"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C5.S1d",
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Says Christ left his testament to rule the Church, that pope and doctors are to be believed only as far as they ground themselves in Scripture, and that pope and cardinals often err.",
+   "limit": "A position taken inside the argument on indulgences. He goes on to name Christ, with his Scripture and the holy doctors, as the Church's rule in doubtful matters."
+  },
+  {
+   "id": "p6",
+   "label": "Eight conclusions on indulgences and absolution",
+   "ref": "ch. 23",
+   "lines": [
+    36600,
+    36778
+   ],
+   "anchor": {
+    "line": 36606,
+    "words": "nemo est capax indulgencie, nisi fuerit"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C4.S7",
+    "C7.S5"
+   ],
+   "establishes": "Holds that indulgences profit only as God has made a person worthy, that unrevealed grants of days or years are illicit, and that penance remains necessary.",
+   "limit": "His conclusions after weighing arguments for and against; he offers them subject to superiors' correction and allows for special revelation."
+  },
+  {
+   "id": "p7",
+   "label": "What sin and punishment remain after death",
+   "ref": "ch. 23",
+   "lines": [
+    36778,
+    36871
+   ],
+   "anchor": {
+    "line": 36780,
+    "words": "Sed ad materiam de peccati purgacione quam"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Suggests that sin lasts in purgatory as long as punishment does, and that the blessed and the souls there continue to merit.",
+   "limit": "Offered tentatively, as what seems probable to him; it assumes purgatory, and ends by sending the reader elsewhere."
+  }
+ ]
+}

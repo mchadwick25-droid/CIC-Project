@@ -1,0 +1,500 @@
+{
+ "schema_version": 1,
+ "work_key": "manichaean-texts-traite-manicheen-retrouve-en-chin/a-manichaean-treatise-found-in-china-french-translation-firs",
+ "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt1-in-journal-asiatique-10-18-fra_chavannes-pelliot1911.txt",
+ "title": "A Manichaean treatise from Dunhuang, in French (Chavannes and Pelliot 1911, first part)",
+ "row_ids": [
+  "manichaean-texts_traite-manicheen-retrouve-en-chine-pt1-in-journal-asiatique-10-18-fra_chavannes-pelliot1911--chinese-manichaean-treatise-part-1-chavannes-pelliot-1911"
+ ],
+ "work_lines": [
+  25323,
+  32990
+ ],
+ "in_brief": "A Chinese Manichaean teaching discourse found at Dunhuang, in annotated French. The Envoy of Light explains how demons trapped light in the human body, how it is freed, and the signs of pure teachers. The opening is lost, the author is not settled, and the scan is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is Édouard Chavannes and Paul Pelliot's annotated French translation of a Chinese Manichaean work. The manuscript's end is intact, but the title is not repeated there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25329,
+     "words": "TRADU1T ET ANNOTE"
+    },
+    {
+     "line": 25332,
+     "words": "CHAVANNES ET P. PELLIOT."
+    },
+    {
+     "line": 25422,
+     "words": "La fin du rouleau est inlacte;"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The translators say the manuscript, from the Dunhuang find, was in Peking when they wrote in 1911. They worked from Lo Tchen-yu's printed edition, which is not a facsimile.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25377,
+     "words": "Les quelques milliers de textes ainsi"
+    },
+    {
+     "line": 25412,
+     "words": "tient 1’ouvrage manichden aujourd’hui conserve a Pdkin"
+    },
+    {
+     "line": 25517,
+     "words": "qui n’est pas un fac-simild"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The beginning of the work is missing. The translators think the lost opening was not large, because rolls wear first at their first sections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25418,
+     "words": "Le manuscril est en effet incomplet : le ddbut manque."
+    },
+    {
+     "line": 25421,
+     "words": "et la lacune initiale ne doit pas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translators provisionally propose about 900 for the Chinese translation, leaving a century's margin for the manuscript. Its latest possible date is about 1035, when the cave niche was walled up.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25520,
+     "words": "L’annde io35 environ est"
+    },
+    {
+     "line": 25559,
+     "words": "la date approximative de 900 A. D., et de"
+    },
+    {
+     "line": 25560,
+     "words": "iaisser une marge d’un siecle pour I’ex^cution du manuscrit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The work is in Chinese, set in rhythmic groups of four words but still prose. It uses much Buddhist wording, which the translators' notes point out repeatedly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25527,
+     "words": "rythmd en groupes de quatre mots"
+    },
+    {
+     "line": 25540,
+     "words": "Ce rythme facilite la lecture a haute"
+    },
+    {
+     "line": 25877,
+     "words": "nique du bouddhisme, traduisant le kalyanamitra"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a discourse framed, the translators note, like a Buddhist sutra: a disciple asks, the Envoy of Light answers A-t'o at length, and at the end the assembly accepts the teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25827,
+     "words": "Tout ce debut est construit a la mani&re d’un sutra bouddhique"
+    },
+    {
+     "line": 25821,
+     "words": "Alors 1’Envoye de la lumi&re"
+    },
+    {
+     "line": 29834,
+     "words": "Alors, quand tous les membres de la grande assembly"
+    },
+    {
+     "line": 29839,
+     "words": "m4me cadre de sutra bouddhique"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Within the work the teaching is addressed to A-t'o and an assembly. Near the end the speaker tells men and women to plant the trees of light in their hearts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25821,
+     "words": "Alors 1’Envoye de la lumi&re"
+    },
+    {
+     "line": 29631,
+     "words": "hommes et femmes de forme superieure"
+    },
+    {
+     "line": 29646,
+     "words": "Alors, quand dans I’assemblee les mou-cho et autres eurent"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "After one detached sentence, the surviving text opens on a question: is the nature of the fleshly body single or double? The Envoy answers by telling how the world and the body were made.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25764,
+     "words": "Si on ne rencontre pasune cause occasionnelle"
+    },
+    {
+     "line": 25767,
+     "words": "La nature primitive du corps charnel"
+    },
+    {
+     "line": 25871,
+     "words": "Vous tous done, il vous'faut"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The work teaches Manichaean doctrine from inside: the demon of greed shuts the light natures in the body of flesh, a teaching Envoy frees them, and pure teachers are known by set signs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26796,
+     "words": "des sentiments envieux et empoisonnds; il enferma les cinq"
+    },
+    {
+     "line": 27239,
+     "words": "aussit6t s^parer les deux forces de la Lumiere et de"
+    },
+    {
+     "line": 29106,
+     "words": "de sagesse, il vous faut savoir que de tels maitres en montrent"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The translators hold that the speaking Envoy of Light is certainly Mani. They warn that the same title elsewhere in the work covers several different figures.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25426,
+     "words": "l’Envoyd de la Lumiere, qui est cerlainement"
+    },
+    {
+     "line": 27161,
+     "words": "un peu plus loin (cf. p. 536, h. 2 ) que le nom d’Envoyd de la lumidre"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The translators read one recurring word, 'beneficent wisdom', as plain 'wisdom', and, in the technical lists, 'form' as 'thought'. Where their French says 'thought', the Chinese edition gives 'form'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25569,
+     "words": "toujours traduit comme s’il y avait"
+    },
+    {
+     "line": 25611,
+     "words": "est une faute g4u£ralis£e pour siang"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The translators warn that new terms and a faulty manuscript make translation hard, and that the text has gaps, insertions and some disorder.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25515,
+     "words": "les autres resultent de l’4tat meme"
+    },
+    {
+     "line": 25575,
+     "words": "On verra au cours de la traduction que le texte n’est pas exempt de"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The file's header calls the scan's French fair and the Chinese characters lost. Many accents, letters and numbers in the French are misread, so quotations need checking against a page image.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the French is fair; the Chinese characters are lost."
+    },
+    {
+     "line": 27391,
+     "words": "Le corps charnel est appehS aussi le"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The translators think A-t'o is probably Addas, whom the Acta Archelai call Manichaeism's apostle in the East. They ask whether this could be one of his writings, and leave it open.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25427,
+     "words": "s’adresse a un certain A-t’o"
+    },
+    {
+     "line": 25435,
+     "words": "Notre ouvrage reprdsenterail-il"
+    },
+    {
+     "line": 25462,
+     "words": "sible, et peut-etre 1’etude ult4rieure du texte"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "A note signed R. G. (Robert Gauthiot) says Pahlavi, a Middle Persian language, lies behind the Chinese text. He argues from the way its foreign names are spelled.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26552,
+     "words": "pelilvi , car c’est bien le pehlvi qui est a la base du texte"
+    },
+    {
+     "line": 25358,
+     "words": "en chinois; on les trouvera entre crochets"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is the first part of a two-part study in the Journal asiatique, 1911. It carries the translation to the work's end; the second part was to treat a Paris fragment and Chinese historical texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25467,
+     "words": "Dans une seconde partie, nous dtudierons le fragment"
+    },
+    {
+     "line": 29838,
+     "words": "Nous retrouvons a la fin du texte"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translators' introduction, lines 25327-25600"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "author of the Chinese work: introduction, lines 25385-25470, and closing lines 29820-29880"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The question, and how the world was made to free the light",
+   "ref": "pp. 508-523 (opening of the surviving text)",
+   "lines": [
+    25761,
+    26546
+   ],
+   "anchor": {
+    "line": 26126,
+    "words": "Ainsi done 1’univers est la pharmacie ou"
+   },
+   "speaker": "The Envoy of Light (the translators identify him as Mani)",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Before this world existed, two Envoys draw the light bodies, with demons stuck to them, out of dark gulfs. They build the universe to heal the light and to imprison the demons.",
+   "limit": "A Manichaean account in translation, broken up by long notes. The translators infer that the lost opening told of two principles and the invasion of the light; the surviving lines start after that.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "The demon makes the human body as a copy of the universe",
+   "ref": "pp. 523-531",
+   "lines": [
+    26547,
+    26944
+   ],
+   "anchor": {
+    "line": 26797,
+    "words": "natures lumineuses dans le corps charnel dont il fit un petit"
+   },
+   "speaker": "The Envoy of Light (the translators identify him as Mani)",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "The demon of greed makes the body a small universe, shuts five light natures in it, and plants five trees of death whose fruits are vices. The light natures forget their first feelings.",
+   "limit": "Manichaean teaching about the body, not a report of practice. The translators argue that the demon named here usually stands for the chief power of darkness.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p3",
+   "label": "The two sexes made to keep light in rebirth",
+   "ref": "pp. 531-534",
+   "lines": [
+    26939,
+    27131
+   ],
+   "anchor": {
+    "line": 27036,
+    "words": "jalousie; il fit alors les formes des deux sexes, la mule et la"
+   },
+   "speaker": "The Envoy of Light (the translators identify him as Mani)",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The demon makes male and female in imitation of the sun and moon ships, to deceive the light nature, so that it enters hells, passes through five states of existence and is hard to free.",
+   "limit": "A story of how the sexes began, not a rule on marriage. 'Five states' borrows a Buddhist phrase, and the translators doubt that rebirth in this form belonged to Mani's original system."
+  },
+  {
+   "id": "p4",
+   "label": "The Envoy conquers the body and sets the new man against the old",
+   "ref": "pp. 535-542",
+   "lines": [
+    27137,
+    27513
+   ],
+   "anchor": {
+    "line": 27239,
+    "words": "aussit6t s^parer les deux forces de la Lumiere et de"
+   },
+   "speaker": "The Envoy of Light (the translators identify him as Mani)",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A teaching Envoy enters the body through the hearing, imprisons hatred, irritation, lust, anger and folly, frees the light, and gives five virtues. The body of flesh is called the old man.",
+   "limit": "A doctrine of deliverance in one text. A note on p. 589, crediting Prosper Alfaric, links 'old man' and 'new man' to the Manichaean Faustus, who cites Paul. That link is editorial, not the speaker's.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "Lapse and recovery in the struggle of old man and new",
+   "ref": "pp. 546-550",
+   "lines": [
+    27696,
+    27891
+   ],
+   "anchor": {
+    "line": 27703,
+    "words": "Tbomme nouveau. Si cet homme nouveau ne prend pas garde"
+   },
+   "speaker": "The Envoy of Light (the translators identify him as Mani)",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Demons from the old man attack the new. One who forgets the signs loses pity, good faith, contentment, patience or wisdom; one who keeps them wakes, drives the vice out and is pure again.",
+   "limit": "A general picture of inner struggle, not a rite for restoring the fallen. 'Signs' covers both what the new man must keep in mind and marks of a lapse, in conduct and in feelings.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "What happens to a faithful teacher at death",
+   "ref": "pp. 553-556",
+   "lines": [
+    28070,
+    28220
+   ],
+   "anchor": {
+    "line": 28151,
+    "words": "ieur mort leur vieil homme, avec la force obscure non"
+   },
+   "speaker": "The Envoy of Light (the translators identify him as Mani)",
+   "questions": [
+    "C3.S5",
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "When a pure dinavar (religious) who holds firm dies, his old man falls into hells for ever. The Beneficent Light goes to the world of Light, and the teacher has lasting joy.",
+   "limit": "Concerns these faithful religious only. What falls into hell is the dark part, the old man, not the teacher. The two books quoted are cited by the text; the translators know nothing else of them."
+  },
+  {
+   "id": "p7",
+   "label": "Signs of teachers: rules, confession, community and restraint",
+   "ref": "pp. 572-584",
+   "lines": [
+    29009,
+    29597
+   ],
+   "anchor": {
+    "line": 29171,
+    "words": "grand soin de ne pas les violer: s’ils les violent par m^garde,"
+   },
+   "speaker": "The Envoy of Light (the translators identify him as Mani)",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Signs of pure teachers include confessing broken rules before the assembly, one meal a day, studying only their own law, sharing alms, receiving Auditors' offerings, and seeing women as deceptive appearances.",
+   "limit": "An ideal of conduct, not proof that all lived so. Rules apply to the religious, with Auditors named as their supporters. The translators note the meal rule was also recorded by Chinese observers."
+  },
+  {
+   "id": "p8",
+   "label": "The closing charge and the assembly's prayer for pardon",
+   "ref": "pp. 584-589",
+   "lines": [
+    29599,
+    29840
+   ],
+   "anchor": {
+    "line": 29733,
+    "words": "descendre sur nous son coeur pitoyable pour supprimer les"
+   },
+   "speaker": "The Envoy of Light; then the mou-cho (a note suggests 'masters') and others; a narrator closes",
+   "questions": [
+    "C7.S3",
+    "C4.S1"
+   ],
+   "establishes": "The Envoy tells men and women to plant the trees of light. The mou-cho and others kneel, praise 'the Great Saint', ask that he remove age-old grave sins, and promise to tend the trees.",
+   "limit": "A prayer within a discourse; use in worship is not shown. Notes suggest 'Great Saint' is the Father of Greatness, but another title here seems meant for Mani, and washing may allude to baptism."
+  }
+ ]
+}

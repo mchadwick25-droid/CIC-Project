@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-select-english-works-v1-arnold1869/select-english-works-of-john-wyclif-vol-i-sermons-on-the-gos",
+ "file": "wyclif_select-english-works-v1_arnold1869.txt",
+ "title": "Select English works of Wyclif, volume 1: Sunday and saints' day Gospel sermons (Arnold, 1869)",
+ "row_ids": [
+  "wyclif_select-english-works-v1_arnold1869--select-english-works-of-john-wyclif-vol-i-sermons-on-the"
+ ],
+ "work_lines": [
+  60,
+  26203
+ ],
+ "in_brief": "Middle English sermons on the Gospels for Sundays and saints' days, hostile to friars. Arnold holds them Wyclif's and dates them to his last two years; many read as outlines for preachers. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds Middle English sermons on the Sunday Gospels and on the Gospels for saints' days, common and proper.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 598,
+     "words": "Gospels, and those for the Commune and Proprium Sanctorum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Thomas Arnold's 1869 text is based on a Bodleian manuscript, Bodley 788, with other manuscripts collated in whole or part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "excellent Bodleian Codex, upon which the text of the following"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Arnold holds Wyclif's authorship established beyond reasonable doubt, from manuscript tradition and internal evidence.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 618,
+     "words": "The authenticity of these sermons, taken as a whole, cannot"
+    },
+    {
+     "line": 700,
+     "words": "reasonable doubt."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Arnold reports that no manuscript names Wyclif in handwriting of the copy's own time; the attribution comes down by tradition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 653,
+     "words": "names W}'chf as the author in a handwriting contemporary with"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Arnold dates the series to Wyclif's last two years, preached at Lutterworth, pointing to allusions to the 1383 crusade.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "series of sermons preached in his parish of Lutterworth during the"
+    },
+    {
+     "line": 683,
+     "words": "the crusade of Bishop Spencer"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Arnold thinks Wyclif wrote many of these as outline sermons that other preachers might take and fill in.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 717,
+     "words": "Wyclif composed these homilies more as drafts, or skeleton sermons"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Some sermons tell priests what they may preach from the Gospel and lengthen as time requires.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1896,
+     "words": "may preestis telle of fals pride of riche men"
+    },
+    {
+     "line": 9252,
+     "words": "men may large"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The sermons follow the Gospels read through the church year. Arnold says the Gospels for the common of saints appear to be taken from the Sarum missal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11058,
+     "words": "by the writer from the Sarum missal"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The preacher writes with marked hostility to the friars; some sermons speak of his side as called heretics and persecuted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13391,
+     "words": "symple men, j?at been clepid eretikes"
+    },
+    {
+     "line": 682,
+     "words": "special hostility to the friars"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Passages on burning of Wyclif's followers made Arnold test whether some sermons post-date Wyclif; he found that ground for doubt insufficient.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 471,
+     "words": "in the face of these passages, the authenticity of at least"
+    },
+    {
+     "line": 580,
+     "words": "it appears that the mention of ' brennyng '"
+    },
+    {
+     "line": 582,
+     "words": "is not conclusive against their authenticity"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The sermons are in Middle English, each headed by the opening Latin words of its Gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1800,
+     "words": "Homo quidam erat dives."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This scan is uncorrected: Arnold's side-headings and footnotes break into the text, and Middle English letters appear as brackets and stray signs.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Body text unaltered including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Arnold says the sermons survive in numerous manuscripts. He places the handwriting of his base copy, Bodley 788, probably in the last decade of the fourteenth century, after Wyclif's death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 652,
+     "words": "numerous and widely separated MSS. which contain them"
+    },
+    {
+     "line": 807,
+     "words": "probably of the last decade of the fourteenth"
+    },
+    {
+     "line": 448,
+     "words": "Wyclif died at Lutterworth in 1384"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The rich man and Lazarus",
+   "ref": "Sermon I",
+   "lines": [
+    1798,
+    1904
+   ],
+   "anchor": {
+    "line": 1800,
+    "words": "Homo quidam erat dives"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C10.S1",
+    "C3.S5"
+   ],
+   "establishes": "Neither rich nor poor are blessed as such; the rich man was damned for failing in mercy, not for extortion. Abraham's bosom was holy souls' resting place before Christ's ascension.",
+   "limit": "One sermon's reading of one parable, with a closing note telling priests what they may enlarge on."
+  },
+  {
+   "id": "p2",
+   "label": "Good shepherds and hired hands",
+   "ref": "Sermon XLVIII",
+   "lines": [
+    9627,
+    9800
+   ],
+   "anchor": {
+    "line": 9640,
+    "words": "Ego sum pastor bonus"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "A herd is better the more like Christ he is; pastors who love the pay more than the flock are hirelings, and friars and others are likened to wolves.",
+   "limit": "A polemical sermon; its charges against friars and clergy are accusations, not independent evidence."
+  },
+  {
+   "id": "p3",
+   "label": "The sacred bread: bread and God's body",
+   "ref": "Sermon XLVI, later part",
+   "lines": [
+    9252,
+    9348
+   ],
+   "anchor": {
+    "line": 9262,
+    "words": "algatis of |?is breed"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The sacrament is by its nature bread and sacramentally God's body; the preacher rejects the friars' teaching of an accident without a subject and calls for faith, hope and charity.",
+   "limit": "One side of the Eucharist quarrel. The earlier part of the sermon treats the women at the tomb."
+  },
+  {
+   "id": "p4",
+   "label": "Who forgives sins, and what of indulgences?",
+   "ref": "Sermon XLVII",
+   "lines": [
+    9360,
+    9613
+   ],
+   "anchor": {
+    "line": 9364,
+    "words": "telli]) of j?e fifjje apperynge"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Priests bind and loose only as far as they agree with Christ; papal indulgences are doubted, including promised years of pardon and release for those who kill fellow Christians.",
+   "limit": "The sermon's argument against indulgences of its day. Arnold's note ties the words on killing fellow Christians to Bishop Spencer's crusade."
+  },
+  {
+   "id": "p5",
+   "label": "Comfort for those called heretics",
+   "ref": "Sermon LXV",
+   "lines": [
+    13196,
+    13415
+   ],
+   "anchor": {
+    "line": 13200,
+    "words": "pis gospel telle]? foure confortis of martiris"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The preacher says simple men are called heretics for telling God's law, are summoned, imprisoned and burned or killed, and are to rejoice.",
+   "limit": "The preacher's own account of persecution of his side, not independent evidence that burnings took place. Arnold weighs in his introduction what it means for the sermons' date."
+  },
+  {
+   "id": "p6",
+   "label": "Peter, the rock and the keys",
+   "ref": "Sermon C",
+   "lines": [
+    22077,
+    22272
+   ],
+   "anchor": {
+    "line": 22082,
+    "words": "pis gospel tellij) how Petre apostle passide"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Christ is the corner stone; Peter and every man signify it. The keys are knowledge and power held also by others, and bind only when they agree with heaven.",
+   "limit": "A sermon on Matthew 16. It ends by warning against Antichrist, the fiend's vicar, who says he lives closest to Christ and so whatever he says must be true."
+  },
+  {
+   "id": "p7",
+   "label": "Plain speech and figures in scripture",
+   "ref": "Sermon XXX, later part",
+   "lines": [
+    6007,
+    6104
+   ],
+   "anchor": {
+    "line": 6071,
+    "words": "speki|), and strange not in speche"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Scripture can say one thing is another by signifying it; preachers should speak so that people understand, keep the meaning, and explain Christ's words to avoid error.",
+   "limit": "Argued in passing against sophists; the preacher refers to a fuller Latin treatment elsewhere."
+  }
+ ]
+}

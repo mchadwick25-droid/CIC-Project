@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "sahagun-historia-general-de-las-cosas-de-nueva-esp/sahagun-historia-general-de-las-cosas-de-nueva-espana-volume",
+ "file": "sahagun_historia-general-de-las-cosas-de-nueva-espana-t1-spa_bustamante1829.txt",
+ "title": "General History of the Things of New Spain, volume 1 (Books I to IV), Sahagún",
+ "row_ids": [
+  "sahagun_historia-general-de-las-cosas-de-nueva-espana-t1-spa_bustamante1829--sahagun-historia-general-de-las-cosas-de-nueva-espana-volume-1-bustamante"
+ ],
+ "work_lines": [
+  13,
+  20186
+ ],
+ "in_brief": "A Franciscan's account of Mexican gods, feasts, beliefs about the dead and divination, gathered from native informants so missionaries could recognise and oppose idolatry. This 1829 Spanish edition holds Books I to IV, with its editor's notes and insertions. The author's Mexican (Nahuatl) version is not here.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Bernardino de Sahagún, a Franciscan of the Observance from the town of Sahagún, says he wrote twelve books on New Spain at his provincial's command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 728,
+     "words": "cial de  esta  provincia  del  santo  Evangelio"
+    },
+    {
+     "line": 730,
+     "words": "libros de  las  cosas  divinas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says his superior ordered him to write in Mexican what would help the teaching of native Christians and the workers who instructed them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "que escribiese  en  lengua  mexicana"
+    },
+    {
+     "line": 256,
+     "words": "e  tos  naturales   de  ésta  Nueva  España"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "He writes as a missionary: preachers and confessors are physicians of souls who must know idolatry in order to preach against it and question penitents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 687,
+     "words": "cadores y  confesores,  médicos  son  de  las  almas"
+    },
+    {
+     "line": 719,
+     "words": "ministros del  evangelio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "He describes his method: elders at Tepeopulco answered with paintings, his Latin-trained former students wrote explanations beneath, and nobles and students at Tlatelolco revised it; Mexicans amended it again in Mexico City.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "cosas que  conferimos    me    las    dieron    por   pinturas"
+    },
+    {
+     "line": 291,
+     "words": "los  gramáticos  las  declararon  en  su  lengua"
+    },
+    {
+     "line": 304,
+     "words": "me   señalaron   hasta  ocho  ó  diez"
+    },
+    {
+     "line": 331,
+     "words": "el  primer  cedaso  por"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The work was first written in Mexican (Nahuatl). Fray Rodrigo de Sequera later ordered a Spanish version, set beside the Mexican. This edition prints Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "mandó  al  dicho  autor  que  los"
+    },
+    {
+     "line": 407,
+     "words": "cana en  una  columna,  y  el"
+    },
+    {
+     "file": "sahagun_historia-general-de-las-cosas-de-nueva-espana-t1-spa_bustamante1829.txt",
+     "line": 6,
+     "words": "Language: spa"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "In the introduction to Book I the author says the twelve books were finished in fair copy in 1569, before the Spanish translation had been made.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 763,
+     "words": "baron de  sacar  en  blanco  este  año  de  1569"
+    },
+    {
+     "line": 764,
+     "words": "no  se  han  podido  romanzar"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A record of native gods, feasts, afterlife beliefs and divination, with appendices and the author's own rebuttals. This volume holds the first four of the twelve books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "el primero  de  los  cuales  trata  de  los  dioses"
+    },
+    {
+     "line": 19673,
+     "words": "FIN  DEL  TOMO  PRIMERO"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The author writes for future ministers of the gospel in New Spain. The appendix to Book I turns to address the native peoples directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 719,
+     "words": "ministros del  evangelio  que"
+    },
+    {
+     "line": 2729,
+     "words": "habitadores de  esta  nueva  España"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Carlos María de Bustamante published it in Mexico in 1829, with notes. He says he made slight changes to old words and idioms, and moved the Book II prologue to the front.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 215,
+     "words": "cho algunas   ligeras    variantes    accidentales"
+    },
+    {
+     "line": 225,
+     "words": "y  es  la  de  presentar  ahora  el  prólogo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Where the author gave Wisdom 13 and 14 in Latin to refute idolatry, Bustamante prints instead the Spanish translation of Torres Amat.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2763,
+     "words": "El    autor  presenta  dichos  capítulos"
+    },
+    {
+     "line": 2764,
+     "words": "yo  lo  hago  en    castellano  siguiendo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Bustamante says the work lay hidden over two centuries at a Franciscan house in Tolosa, Navarre; a copy made in Madrid passed through several owners to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "después de  haber  estado  oculta"
+    },
+    {
+     "line": 431,
+     "words": "(b)  Esta  obra  se  copió  en  Madrid"
+    },
+    {
+     "line": 435,
+     "words": "á  D.  Miguel  José  Bellido"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The author says definitors of his order made him dismiss his scribes, stalling work over five years; in that time the provincial took the books, which circulated in the province before being returned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "despidiese á  los   escribanos"
+    },
+    {
+     "line": 384,
+     "words": "se   esparcieron  por  toda"
+    },
+    {
+     "line": 389,
+     "words": "en  censuras  tornó  á  recoger"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The pages mix the friar's text with Bustamante's footnotes and long inserted essays. Check whose voice a line is before quoting it; the scan is also rough.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2758,
+     "words": "Para  cumplir  con  la  voluntad"
+    },
+    {
+     "line": 12862,
+     "words": "ADVERTENCIA   DEL   EDITOR"
+    },
+    {
+     "line": 241,
+     "words": "escrituras lo   mejor    que"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "A biography printed with it, taken from Betancourt, says Sahagún taught at the college of Santa Cruz in Tlatelolco and died in Mexico in October 1590.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 455,
+     "words": "de  Santa  Cruz,  donde  lució"
+    },
+    {
+     "line": 492,
+     "words": "se  vino  á  la  enfermería  de  México"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Bustamante notes that the copy he printed from lacked the painted calendar the text refers to. He cites Beristain that the original twelve volumes had drawings and were taken from the author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19218,
+     "words": "En  la  copia  de  esta  obra"
+    },
+    {
+     "line": 19637,
+     "words": "Cuando se escribió la obra del padre Sahagun"
+    },
+    {
+     "line": 19643,
+     "words": "le  fué  arrebatada  de"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The author's dedication and the list of contents speak of a first volume of five books. This printed volume ends after Book IV.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "el  cual  contiene  cinco  libros"
+    },
+    {
+     "line": 539,
+     "words": "SE  CONTIENEN  CINCO"
+    },
+    {
+     "line": 19673,
+     "words": "FIN  DEL  TOMO  PRIMERO"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of composition for the Spanish version: author's prologue, lines 236-418, and introduction to Book I, lines 676-958"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the Spanish translation ordered by Sequera: prologue lines 395-418, dedication to Sequera lines 560-680"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the friar gathered and checked his information",
+   "ref": "Author's prologue",
+   "lines": [
+    236,
+    418
+   ],
+   "anchor": {
+    "line": 240,
+    "words": "Todos  los  escritores  trabajan  de  autorizar"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He tells how elders answered through paintings, names students, copyists and towns, describes three rounds of review, and the delays it suffered.",
+   "limit": "The author's own account of his method, offered to vouch for the work. It does not let a reader test each informant's statement."
+  },
+  {
+   "id": "p2",
+   "label": "Why a confessor must know the old rites",
+   "ref": "Introduction to Book I",
+   "lines": [
+    676,
+    736
+   ],
+   "anchor": {
+    "line": 687,
+    "words": "cadores y  confesores,  médicos  son  de  las  almas"
+   },
+   "speaker": "Sahagún",
+   "questions": [],
+   "establishes": "Ministers who do not know the old rites miss idolatry done before their eyes; some excuse it as childishness, and confessors do not ask.",
+   "limit": "One friar's charge about practice among converts and about his fellow clergy, made to justify his work."
+  },
+  {
+   "id": "p3",
+   "label": "Conquest, ruin and the worth of the people",
+   "ref": "Introduction to Book I",
+   "lines": [
+    776,
+    957
+   ],
+   "anchor": {
+    "line": 802,
+    "words": "pues fueron  tan  atropellados  y  destruidos"
+   },
+   "speaker": "Sahagún",
+   "questions": [],
+   "establishes": "He reads the conquest as Jeremiah's curse fulfilled: Spaniards so crushed these peoples that no semblance of what they were remained. Yet they are brothers from Adam, able in arts, theology and Christianity.",
+   "limit": "A missionary's view that also calls their former worship the devil's work. The scan and footnotes need care."
+  },
+  {
+   "id": "p4",
+   "label": "Aztec confession, and converts who still use it",
+   "ref": "Book I, ch. 12",
+   "lines": [
+    1409,
+    1649
+   ],
+   "anchor": {
+    "line": 1618,
+    "words": "Este  embuste  casi  nin-"
+   },
+   "speaker": "Sahagún, reporting the rite and then commenting",
+   "questions": [],
+   "establishes": "He describes confession to a priest with penances, then says converts sought friars' penance and a signed note to show officials, to escape punishment.",
+   "limit": "The friar's reading of native motives, from what he calls long experience. The rite described is pre-Christian, not Christian penance."
+  },
+  {
+   "id": "p5",
+   "label": "A direct appeal to the native peoples to believe",
+   "ref": "Appendix to Book I",
+   "lines": [
+    2721,
+    2753
+   ],
+   "anchor": {
+    "line": 2729,
+    "words": "habitadores de  esta  nueva  España"
+   },
+   "speaker": "Sahagún, addressing the peoples of New Spain",
+   "questions": [
+    "C11.S2",
+    "C11.S6"
+   ],
+   "establishes": "He tells them they lived in the darkness of idolatry, that God has sent them the faith, and that they should receive the scripture that follows.",
+   "limit": "A preacher's appeal from the missionary side. It shows what was said to them, not how anyone heard it."
+  },
+  {
+   "id": "p6",
+   "label": "Why record the myths: the devil waits",
+   "ref": "Prologue to Book III",
+   "lines": [
+    12787,
+    12835
+   ],
+   "anchor": {
+    "line": 12812,
+    "words": "que  el  demonio  ni  duerme"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C11.S2",
+    "C13.S1"
+   ],
+   "establishes": "Citing Augustine, he records the fables so they can be answered; if some think idolatry forgotten, he warns the devil waits to regain his rule.",
+   "limit": "His stated purpose and fear. He treats the native gods as lying devils; the footnote below is Bustamante's."
+  },
+  {
+   "id": "p7",
+   "label": "Where the dead were said to go",
+   "ref": "Appendix to Book III, chs. 1-3",
+   "lines": [
+    14060,
+    14297
+   ],
+   "anchor": {
+    "line": 14069,
+    "words": "Lo  que  dijeron  y  supieron  los  naturales"
+   },
+   "speaker": "Sahagún, reporting native elders, with speeches to the dead and to their kin",
+   "questions": [],
+   "establishes": "Reports three destinations set by manner of death, words spoken to the corpse, offerings, a dog as guide, burning or burial of bodies, and slaves killed when a lord died.",
+   "limit": "Native beliefs as told to and worded by a friar, who uses terms like hell and paradise. Not Christian teaching."
+  },
+  {
+   "id": "p8",
+   "label": "Refuting a fellow religious on the day-count",
+   "ref": "End of Book IV",
+   "lines": [
+    19172,
+    19408
+   ],
+   "anchor": {
+    "line": 19234,
+    "words": "El  celo  de  la  verdad"
+   },
+   "speaker": "Sahagún, quoting another religious's treatise in order to refute it",
+   "questions": [],
+   "establishes": "Against a treatise praising the 260-day count as harmless, he argues it is no calendar but divination, full of idolatry and invocation of demons.",
+   "limit": "A dispute between friars. The praise of the count belongs to the unnamed opponent, not to Sahagún."
+  }
+ ]
+}

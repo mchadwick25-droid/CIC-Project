@@ -1,0 +1,324 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-peter-of-alexandria-from-his-sermon-on-peniten",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Peter of Alexandria's rules on penance (shortened form)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-peter-of-alexandria-from-his-sermon-on"
+ ],
+ "work_lines": [
+  43159,
+  43236
+ ],
+ "in_brief": "Fifteen short rules under the name of Peter of Alexandria, mostly on Christians who gave way or fled in persecution, ending with fasting and Sunday. This volume gives a shortened summary by John Johnson; a fuller English text is held elsewhere.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading gives these canons to Peter, Archbishop of Alexandria and martyr, as found in his Sermon on Penitence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43161,
+     "words": "The Canons of the Blessed Peter,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "They are penance rules: most set what a particular kind of lapsed, fleeing or suffering Christian must do, or may be admitted to.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43175,
+     "words": "But if they endured imprisonment only, without torments,"
+    },
+    {
+     "line": 43190,
+     "words": "Slaves forced by their masters to incense idols"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Percival reprints John Johnson's summary here, with a few omissions supplied and notes added. These are shortened canons, not a full translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42342,
+     "words": "reprinted Johnson’s epitome of the"
+    },
+    {
+     "line": 609,
+     "words": "non-synodal canons which have received the sanction"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "A fuller English version, with Balsamon's and Zonaras's commentaries, is held in the Ante-Nicene Fathers volume 6.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 26599,
+     "words": "The Canons of the Blessed Peter,"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 26595,
+     "words": "With the Commentaries of Theodore"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The first canon says the fourth Easter since the persecution began had come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43167,
+     "words": "The fourth Easter from the beginning of the persecution"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1890 Eusebius editor and the Ante-Nicene introduction both date the canons to 306.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 43238,
+     "words": "Fourteen Canons,"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 25777,
+     "words": "St. Peter wrote in the fourth year of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The canons deal with people who had sacrificed, evaded, fled, paid or suffered during a persecution, and the terms of their return.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43167,
+     "words": "The fourth Easter from the beginning of the persecution"
+    },
+    {
+     "line": 43198,
+     "words": "They who first fell, and afterwards recovered"
+    },
+    {
+     "line": 43217,
+     "words": "That they who with money purchased their ease"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The rules grade penance by how far a person resisted: falling after torture is treated more gently than falling without torment or imprisonment.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43167,
+     "words": "The fourth Easter from the beginning of the persecution"
+    },
+    {
+     "line": 43178,
+     "words": "If they fell voluntarily, without torments or"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "These canons go back to a Greek text: Percival takes the captions of such canons from Beveridge's Greek, and Johnson, quoted at canon XI, discusses the Greek.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43103,
+     "words": "the Greek text of"
+    },
+    {
+     "line": 43214,
+     "words": "“The truth is, there is occasion for a critic"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "At canon XI Johnson judged the Greek certainly corrupted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43214,
+     "words": "“The truth is, there is occasion for a critic"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Canon XIV here places certain sufferers in the Liturgy, glossed as the diptychs, among the confessors. The fuller version also ranks them among the confessors, but says \"in the ministry\". Check both before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43227,
+     "words": "That they who endured tortures, and afterwards"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 27641,
+     "words": "can be placed in the ministry amongst the confessors"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Council in Trullo, canon 2, confirms by name the canons of Peter, Archbishop of Alexandria and martyr.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26744,
+     "words": "of Alexandria; and of Peter, Archbishop of Alexandria and Martyr"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The 1890 Eusebius editor counts fourteen canons on the lapsed. This summary prints fifteen, the last on weekly fasts and the Lord's Day.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 43238,
+     "words": "Fourteen Canons,"
+    },
+    {
+     "line": 43232,
+     "words": "Wednesday is to be fasted"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The summary leaves out examples. Percival's note says canon XIII contains a legend, refuted by Jerome, about John the Baptist's escape from Herod; the fuller version prints it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43221,
+     "words": "This canon contains"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 27600,
+     "words": "Zacharias between the temple and the altar"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the summary and its notes, lines 43159-43236; the Ante-Nicene introductory notice, lines 25748-25800 of that volume"
+  },
+  {
+   "field": "place",
+   "looked_in": "the heading and canons, lines 43159-43236, which give Peter's see but not where the sermon was given"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Penance for those who gave way",
+   "ref": "Canons I-IX",
+   "lines": [
+    43159,
+    43204
+   ],
+   "anchor": {
+    "line": 43167,
+    "words": "The fourth Easter from the beginning of the persecution"
+   },
+   "speaker": "Peter's rulings in Johnson's summary",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C7.S5",
+    "C8.S3"
+   ],
+   "establishes": "Penance varies with torture, prison, falling without either, trickery and compulsion. Slaves forced to sacrifice receive one year, their masters three. Those who recovered and endured torments return at once.",
+   "limit": "One Alexandrian bishop's rules, as summarised. The wording is condensed; check the fuller version before quoting."
+  },
+  {
+   "id": "p2",
+   "label": "Clergy, prayer for the fallen, payment and flight",
+   "ref": "Canons X-XIV",
+   "lines": [
+    43205,
+    43230
+   ],
+   "anchor": {
+    "line": 43206,
+    "words": "That clergymen, who run themselves into persecution"
+   },
+   "speaker": "Peter's rulings in Johnson's summary",
+   "questions": [
+    "C9.S2",
+    "C6.S8"
+   ],
+   "establishes": "Clergy who ran into persecution and fell may not serve again, even after recovering. Prayer for some fallen is allowed, payment commended, flight not blamed. Some whose hands were forced count as confessors.",
+   "limit": "Summarised rules, with one passage Johnson thought corrupt. They show what was ruled, not how widely it was followed."
+  },
+  {
+   "id": "p3",
+   "label": "Weekly fasts and the Lord's Day",
+   "ref": "Canon XV",
+   "lines": [
+    43231,
+    43236
+   ],
+   "anchor": {
+    "line": 43232,
+    "words": "Wednesday is to be fasted"
+   },
+   "speaker": "Peter's ruling in Johnson's summary",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "Wednesday and Friday are fasts, with reasons given; the Lord's Day is kept with joy, and by tradition without kneeling.",
+   "limit": "One brief statement of Alexandrian practice as summarised; the reason given for Wednesday blames the Jews."
+  }
+ ]
+}

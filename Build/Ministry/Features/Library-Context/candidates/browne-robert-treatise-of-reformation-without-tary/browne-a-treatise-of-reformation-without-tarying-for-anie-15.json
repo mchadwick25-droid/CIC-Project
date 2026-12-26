@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "browne-robert-treatise-of-reformation-without-tary/browne-a-treatise-of-reformation-without-tarying-for-anie-15",
+ "file": "browne-robert_treatise-of-reformation-without-tarying-for-anie_crippen1903.txt",
+ "title": "A Treatise of Reformation without Tarrying for Any (Robert Browne, 1582)",
+ "row_ids": [
+  "browne-robert_treatise-of-reformation-without-tarying-for-anie_crippen1903--treatise-of-reformation"
+ ],
+ "work_lines": [
+  568,
+  1435
+ ],
+ "in_brief": "Robert Browne's 1582 tract says preachers must reform the church without waiting for magistrates. It grants the Queen supreme civil power but denies rulers the right to compel religion. The held 1903 edition is a damaged scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A polemical tract arguing that preachers must reform the church without waiting for magistrates to command or compel them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 572,
+     "words": "A TREATISE OF REFORMATION WITHOUT TARYING FOR ANIE"
+    },
+    {
+     "line": 573,
+     "words": "THE WICKEDNESSE OF THOSE PREACHERS WHICH WILL NOT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The tract bears Robert Browne's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 581,
+     "words": "ROBERT BROWNE."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume's title page gives Middelburg, 1582. The editor Crippen sets the printing during the exile of Browne and his company there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "By me, ROBERT BROWNE. MIDDELBVRGH"
+    },
+    {
+     "line": 494,
+     "words": "Imprinted by Richarde Painter 1582"
+    },
+    {
+     "line": 182,
+     "words": "they migrated to Middelburgh in Zeeland."
+    },
+    {
+     "line": 208,
+     "words": "Middelburgh i in. 1582"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Browne answers accusations that his company bore ill will to Queen Elizabeth and their country, forsook the church and discredited its preachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 590,
+     "words": "for they beare eutll will to their Princes Oueene"
+    },
+    {
+     "line": 591,
+     "words": "yea they forsake the church"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He attacks preachers who wait for the magistrate and urges the Lord's faithful servants to speak out despite kings, princes and priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 932,
+     "words": "ye the Lords faithfull seruauntes trusse vppe your loines"
+    },
+    {
+     "line": 940,
+     "words": "Therefure yee vanishe in vanity yee wicked Preachers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He grants the Queen the highest civil power under God over all persons and causes, including putting to death those who deserve it by law, whether of church or commonwealth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "her Authoritie is cinil, and that power"
+    },
+    {
+     "line": 621,
+     "words": "By that she may put to death all that deserue it"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He denies magistrates any spiritual authority over the church. They may act on it only as civil rulers, and may not compel religion, plant churches by power or force submission by laws.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1154,
+     "words": "Yet may they doo nothing concerning the Chureh, but onelie"
+    },
+    {
+     "line": 1156,
+     "words": "to be Prophetes or Priestes, or spiritual Kings"
+    },
+    {
+     "line": 1175,
+     "words": "religion, to plant churches by power,"
+    },
+    {
+     "line": 1177,
+     "words": "belongeth not to them"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Much of the tract quotes opponents, with words such as \"say they\", in order to answer them. Those words are not Browne's view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 947,
+     "words": "But (say they)"
+    },
+    {
+     "line": 1086,
+     "words": "still, for (say they) Moses and the kinges of Iuda"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Crippen says, against the common view, that this tract does not set out Congregational independency, which Browne expounds in another book, but affirms the mutual independence of church and state.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Robert Browne. It does not, as is commonly supposed,"
+    },
+    {
+     "line": 65,
+     "words": "it affirms a higher and more comprehensive principle"
+    },
+    {
+     "line": 192,
+     "words": "pounded the .theory..of Congregational Indenendency"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Crippen reports that a royal proclamation of June 1583 ordered these and similar books destroyed, and that Thacker and Copping were hanged that month for distributing them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "In June of the following year a royal proclamation"
+    },
+    {
+     "line": 216,
+     "words": "Thacker and John Copping were hanged at Bury St. Edmund"
+    },
+    {
+     "line": 219,
+     "words": "distributing them."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Crippen says Browne later submitted, at an uncertain date, and served as a parish rector, while apparently keeping his own view of the church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "The date of Browne's submission is uncertain"
+    },
+    {
+     "line": 372,
+     "words": "it is pretty certain"
+    },
+    {
+     "line": 365,
+     "words": "sented by Burghley to the rectory of Achurch-with-Thorpe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is in sixteenth-century English with old spelling, marks for omitted letters, and scripture references in brackets.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 584,
+     "words": "EEING in this Booke wee shewe the state of Christians"
+    },
+    {
+     "line": 624,
+     "words": "Seeing we graunt and holde thus much"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This 1903 Congregational Historical Society edition by T. G. Crippen follows an American reprint, collated with an original in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "tew years ago it was published in a cheap form"
+    },
+    {
+     "line": 70,
+     "words": "edition is from the American reprint, carefully collated"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan is damaged: page edges cut off letters, and some lines near the middle are out of order. Check quotations against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1086,
+     "words": "still, for (say they) Moses and the kinges of Iuda"
+    },
+    {
+     "line": 1099,
+     "words": "armies in holie beautie"
+    },
+    {
+     "line": 645,
+     "words": "must giue ouer his charge at their discharging"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Browne says his opponents charge his company with being Anabaptists who deny magistrates. The reason, he says, is that his company will not set up these preachers or the magistrates above Christ and his kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1187,
+     "words": "Yea they charge vs as Anabaptistes"
+    },
+    {
+     "line": 1188,
+     "words": "because we set not vp them, nor the Magistrates."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Crippen says the 1582 printing is extremely rare, with three copies known, and that the tract was meant to stand with another before Browne's larger book on the life of true Christians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "printed in Holland in 1582, is extremely rare"
+    },
+    {
+     "line": 204,
+     "words": "the two latter were designed to be prefixed to the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Queen's civil power, and preachers who wait for it",
+   "ref": "Opening",
+   "lines": [
+    584,
+    643
+   ],
+   "anchor": {
+    "line": 619,
+    "words": "her Authoritie is cinil, and that power"
+   },
+   "speaker": "Browne, speaking for his company",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He answers the charge of disloyalty: the Pope is Antichrist, the Queen's authority is civil and highest, and preachers who wait for magistrates to make them do their duty are accursed.",
+   "limit": "A self-defence against accusations. The scan clips words at line edges."
+  },
+  {
+   "id": "p2",
+   "label": "A lawful preacher must not stop when a magistrate forbids",
+   "ref": "Middle of the tract",
+   "lines": [
+    841,
+    906
+   ],
+   "anchor": {
+    "line": 891,
+    "words": "maundement, must not be a rule vnto me"
+   },
+   "speaker": "Browne, first reporting his opponents' argument",
+   "questions": [
+    "C6.S7",
+    "C6.S1"
+   ],
+   "establishes": "He argues that a calling given by God with the church's consent cannot be taken away by the magistrate; he must preach unless imprisoned or forcibly held back.",
+   "limit": "Browne's argument about preachers' duty. He also says God may remove an unworthy one."
+  },
+  {
+   "id": "p3",
+   "label": "The Lord's kingdom is not built by force",
+   "ref": "Middle of the tract",
+   "lines": [
+    1005,
+    1066
+   ],
+   "anchor": {
+    "line": 1064,
+    "words": "For it is the conscience and not the power of man that will driue"
+   },
+   "speaker": "Browne",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "He says church government cannot be forced on people, who come willingly by conscience, and condemns those who seek discipline by prison and violence.",
+   "limit": "He also holds that Israel's kings might put to death those who fell away after receiving the covenant."
+  },
+  {
+   "id": "p4",
+   "label": "What magistrates may and may not do",
+   "ref": "On Moses, the kings and magistrates",
+   "lines": [
+    1141,
+    1184
+   ],
+   "anchor": {
+    "line": 1151,
+    "words": "We knowe that Moses might reforme"
+   },
+   "speaker": "Browne",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Magistrates may reform and command expedient things, but only as civil rulers, keeping outward justice; compelling religion and forcing submission do not belong to them.",
+   "limit": "One reformer's theory of church and magistrate in 1582, not a description of English law."
+  },
+  {
+   "id": "p5",
+   "label": "Christian rulers under the church's censure",
+   "ref": "On the church's authority",
+   "lines": [
+    1242,
+    1266
+   ],
+   "anchor": {
+    "line": 1252,
+    "words": "For whodnoweth not"
+   },
+   "speaker": "Browne",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Rulers keep their civil power and royal dignity, yet if Christians they come under church censure and must humble themselves when they sin openly.",
+   "limit": "A claim about what ought to be; no case of its use is given in these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Christmas, Easter and the unworthy at the Lord's table",
+   "ref": "Against tolerating preachers",
+   "lines": [
+    1316,
+    1350
+   ],
+   "anchor": {
+    "line": 1319,
+    "words": "Beholde, the Lorde hath cast dunge on their faces"
+   },
+   "speaker": "Browne, in part reporting his opponents' answers",
+   "questions": [
+    "C7.S6",
+    "C7.S2"
+   ],
+   "establishes": "He scorns solemn feasts such as Christmas, Easter and Whitsuntide, and preachers who say open sinners at communion must be borne with.",
+   "limit": "Polemic in harsh terms against other Protestants; the excuses quoted are as he reports them."
+  },
+  {
+   "id": "p7",
+   "label": "No open wickedness may be tolerated in the church",
+   "ref": "Close of the tract",
+   "lines": [
+    1364,
+    1435
+   ],
+   "anchor": {
+    "line": 1370,
+    "words": "cof the Church) shal be all righteous"
+   },
+   "speaker": "Browne",
+   "questions": [],
+   "establishes": "Offenders must be reclaimed by admonition or separated; where open disorder cannot be cured, he says, there is not the Lord's church.",
+   "limit": "His rule for a true church. It does not show how any congregation applied it."
+  }
+ ]
+}

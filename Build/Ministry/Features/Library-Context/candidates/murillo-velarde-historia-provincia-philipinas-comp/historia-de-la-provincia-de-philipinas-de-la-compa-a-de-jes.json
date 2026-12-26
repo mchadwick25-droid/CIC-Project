@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "murillo-velarde-historia-provincia-philipinas-comp/historia-de-la-provincia-de-philipinas-de-la-compa-a-de-jes",
+ "file": "murillo-velarde_historia-provincia-philipinas-compania-jesus-spa_1749.txt",
+ "title": "History of the Jesuit Province of the Philippines, second part, 1616 to 1716 (Murillo Velarde, 1749)",
+ "row_ids": [
+  "murillo-velarde_historia-provincia-philipinas-compania-jesus-spa_1749--historia-de-la-provincia-de-philipinas-de-la-compania-de",
+  "murillo-velarde_historia-provincia-philipinas-compania-jesus-spa_1749--historia-de-la-provincia-de-philipinas-de-la-compania-de-2"
+ ],
+ "work_lines": [
+  545,
+  83732
+ ],
+ "in_brief": "A Spanish history of the Jesuits in the Philippines from 1616 to 1716 by their province chronicler, printed in Manila in 1749. It tells of missions, conversions, Jesuit virtues, miracles and quarrels over jurisdiction. It speaks for the order, and the scan is uncorrected and often damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Father Pedro Murillo Velarde of the Society of Jesus, chronicler of the province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "P PEDRO MVRILLO"
+    },
+    {
+     "line": 571,
+     "words": "DE LA compañía DE JESYS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Printed in Manila at the Jesuit press in 1749, after licences dated November 1747 and January 1748.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "Con las Licencias necefarias"
+    },
+    {
+     "line": 884,
+     "words": "viembre de 1747. años."
+    },
+    {
+     "line": 1757,
+     "words": "obiípal de Mamla,i los veinte"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is the second part of the province's history, covering 1616 to 1716: missions, conversions, virtues of Jesuits and favours attributed to the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "DE ESTA PROVINCIA"
+    },
+    {
+     "line": 1996,
+     "words": "rLa materia ion las hazañas heroycas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says earlier writers, Chirino first and Colin after him to 1615, had told the story, and obedience helped him overcome his hesitation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1866,
+     "words": "El Padre Pedro Chirino"
+    },
+    {
+     "line": 2041,
+     "words": "de la mano. Y fobre todo h obediencia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "He says he drew on earlier Jesuit histories and lives, various manuscripts, and edifying letters in the archives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1873,
+     "words": "algunos Varones IluRres de"
+    },
+    {
+     "line": 1874,
+     "words": "tas de edificación de los Archivos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is a Jesuit's history of his own order, written to give God glory and foster devotion, piety and imitation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2007,
+     "words": "mo á eftas Chriftiandades"
+    },
+    {
+     "line": 2019,
+     "words": "ta la edificación délos íieles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "He says he kept only what he holds secure, and that miracles and prophecies here claim no more than human faith until the Church judges them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1875,
+     "words": "con tan efcrupubfa cau-ela"
+    },
+    {
+     "line": 1930,
+     "words": "Milagros, de Martirios , de Revelaciones"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "On the Manila quarrels over jurisdiction he promises to report public facts without taking sides, yet judges a censure on a Jesuit to have been against law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67719,
+     "words": "lo los hechos , que fueron públicos"
+    },
+    {
+     "line": 67874,
+     "words": "De hecho, y"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "It addresses the reader, and near the end of the volume it appeals to Jesuits everywhere to help their brothers in the islands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1811,
+     "words": "En efla Hiñoria de la Provincia de Philipinas verá"
+    },
+    {
+     "line": 82832,
+     "words": "ala piedad de los lefuitas"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is written in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: spa"
+    },
+    {
+     "line": 1811,
+     "words": "En efla Hiñoria de la Provincia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is uncorrected scanning of a John Carter Brown Library copy of the 1749 print; long s reads as f and many lines are damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "John Carter Brown Library scan; clean OCR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Blair and Robertson's volume 44 (1906) gives extracts in English translation, chiefly on the Jesuits' missionary work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 471,
+     "words": "The first of these documents is compiled from Murillo",
+     "file": "blair-robertson_philippine-islands-v44_1906.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the author composed it: title page, licences, approvals and prologue, lines 545-2050"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the historian says he worked",
+   "ref": "Prologue and protest",
+   "lines": [
+    1864,
+    1934
+   ],
+   "anchor": {
+    "line": 1875,
+    "words": "con tan efcrupubfa cau-ela"
+   },
+   "speaker": "Murillo Velarde",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He names earlier writers and archive papers, says he chose only what he holds secure, and submits claims of miracles and martyrdom to the Church's judgement.",
+   "limit": "The author's own statement of method. It does not show how well he kept to it."
+  },
+  {
+   "id": "p2",
+   "label": "A dead priest's tomb and Bohol healings",
+   "ref": "Book I, chapter 17, life of Alonso de Humanes",
+   "lines": [
+    15452,
+    15640
+   ],
+   "anchor": {
+    "line": 15452,
+    "words": "EnBoholavia muchas reli."
+   },
+   "speaker": "Murillo Velarde",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He says Boholanos still went to their maganitos in need. After Father Humanes died, people sought healings and relief from locusts at his tomb, and the author saw their devotion there himself.",
+   "limit": "The healings are told long afterwards to honour a Jesuit; the author's own visit witnesses only to the later devotion. What islanders thought comes through the order's telling."
+  },
+  {
+   "id": "p3",
+   "label": "A widow of Bohol refuses a king's offer",
+   "ref": "Book II, chapter 1",
+   "lines": [
+    16892,
+    16991
+   ],
+   "anchor": {
+    "line": 16924,
+    "words": "la por miigerx pero ella"
+   },
+   "speaker": "Murillo Velarde",
+   "questions": [
+    "C8.S4",
+    "C8.S1"
+   ],
+   "establishes": "A widow of a leading Bohol family gives up property and slaves and refuses the king of Jolo. Unable to become a nun in Manila, she is persuaded by priests to live devoutly at home.",
+   "limit": "A Jesuit's model life. The lines name both Doña Marta and Doña María; check the scan before naming the widow."
+  },
+  {
+   "id": "p4",
+   "label": "A Butuan chief is moved by a suffering Christ",
+   "ref": "Book II, chapter 1",
+   "lines": [
+    17034,
+    17190
+   ],
+   "anchor": {
+    "line": 17076,
+    "words": "refpondió Sirongan, eftoy mirando efte"
+   },
+   "speaker": "Murillo Velarde, giving Sirongan's words",
+   "questions": [
+    "C8.S3",
+    "C1.S3"
+   ],
+   "establishes": "Sirongan asks what crimes the man in the image committed, is baptised, keeps one wife, frees a hundred slaves, and later bears being beaten and put in the stocks patiently.",
+   "limit": "His speech comes through a Jesuit's later retelling, shaped as a conversion example. The author notes that Father Colín tells it somewhat differently."
+  },
+  {
+   "id": "p5",
+   "label": "The Chinese rising of 1639 and the killing",
+   "ref": "Book II, chapter 8",
+   "lines": [
+    23372,
+    23635
+   ],
+   "anchor": {
+    "line": 23561,
+    "words": "Al principio del alzamiento dio"
+   },
+   "speaker": "Murillo Velarde",
+   "questions": [
+    "C9.S6",
+    "C9.S4"
+   ],
+   "establishes": "Chinese farmers rise; the Governor orders Chinese near Manila, Christian or not, put to the sword. He reports over twenty-two thousand Chinese dead and says it is better called a slaughter than a war.",
+   "limit": "One Spanish-side account, hostile to the rebels, though it admits its early reports were confused. The figures are his."
+  },
+  {
+   "id": "p6",
+   "label": "The Samar rising and a priest's death",
+   "ref": "Book II, chapter 24",
+   "lines": [
+    35720,
+    36325
+   ],
+   "anchor": {
+    "line": 35930,
+    "words": "424.^ Martes pr imero de lunío de 1649"
+   },
+   "speaker": "Murillo Velarde",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Forced labour levies for Cavite stir revolt; Sumoroy kills the Jesuit rector; churches are sacked; the rebel stronghold is taken in July 1650, and disillusioned islanders kill Sumoroy.",
+   "limit": "He faults the Governor's handling of the levies but condemns the rebels as apostates. Their reasons reach us only through him."
+  },
+  {
+   "id": "p7",
+   "label": "A Manila archbishop against the royal court",
+   "ref": "Book IV, chapter 16",
+   "lines": [
+    67742,
+    67954
+   ],
+   "anchor": {
+    "line": 67772,
+    "words": "caba el dia de la Epifánia,de 1682."
+   },
+   "speaker": "Murillo Velarde",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Disputed cases and a Dominican's sermon set Archbishop Pardo against the royal judges. He posts a Jesuit executor as excommunicated and ignores the court's order to absolve him; the judges have him seized and exiled.",
+   "limit": "A Jesuit writing on a quarrel in which a Jesuit was censured; he calls the censure void. The archbishop's side comes only through him."
+  },
+  {
+   "id": "p8",
+   "label": "The province's state and a plea for workers",
+   "ref": "Present state of the Province, near the end of the volume",
+   "lines": [
+    82811,
+    82867
+   ],
+   "anchor": {
+    "line": 82818,
+    "words": "Las Almas qi£ eAan"
+   },
+   "speaker": "Murillo Velarde",
+   "questions": [],
+   "establishes": "He counts over two hundred thousand souls in ninety-three towns under Jesuit care, names the languages used, and begs Jesuits elsewhere to help.",
+   "limit": "The order's own figures and appeal, for its own time, not the years the history narrates."
+  }
+ ]
+}

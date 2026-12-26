@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "bradford-john-writings-v1-townsend1848/bradford-s-prison-letters-farewells-and-his-examinations-and",
+ "file": "bradford-john_writings-v1_townsend1848.txt",
+ "title": "John Bradford's prison farewells, examinations and conferences (1555)",
+ "row_ids": [
+  "bradford-john_writings-v1_townsend1848--bradford-s-prison-letters-farewells-and-his-examinations-and-conferenc"
+ ],
+ "work_lines": [
+  23623,
+  30416
+ ],
+ "in_brief": "Farewell letters and reports of hearings and prison debates from John Bradford, condemned as a heretic in 1555. He defends his faith on scripture, the supper and the church against bishops and friars. It is his side of the quarrel, in an 1848 Parker Society text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The farewells are signed by John Bradford. The 1848 editor says the prison conferences too were penned, at least mostly, by Bradford himself, in the first person.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24018,
+     "words": "Your  brother  in  bonds  for  the  Lord's  sake."
+    },
+    {
+     "line": 25141,
+     "words": "they were penned,  at  least  for  the  most  part,  by  Bradford  himself"
+    },
+    {
+     "line": 25144,
+     "words": "The  'Prison-conferences'  are  also  written  throughout"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The three examinations are headed 22, 29 and 30 January 1555. The London and Lancashire farewells are dated 11 February, and the prison talks run on to April.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25225,
+     "words": "THE   22nd  OF  JANUARY"
+    },
+    {
+     "line": 25678,
+     "words": "SECOND  EXAMINATION  OF  JOHN  BRADFORD"
+    },
+    {
+     "line": 26183,
+     "words": "THE  30TH2  DAY  OF  JANUARY,   1555."
+    },
+    {
+     "line": 24016,
+     "words": "This  eleventh  of  February,  anno  1555."
+    },
+    {
+     "line": 30034,
+     "words": "Upon  the  fifth  day  of  April  came"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Bradford writes his farewells as a prisoner already condemned to be burned as a heretic, expecting to be executed at any time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23653,
+     "words": "most  unworthy  servant  of  the  Lord,  now  not  only"
+    },
+    {
+     "line": 24042,
+     "words": "Although  I  look  hourly  when  I  should  be  had  to  the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The farewells held here address believers in London, in the university and town of Cambridge, in Lancashire and Cheshire, and in Walden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23623,
+     "words": "FAREWELL  TO  THE  CITY  OF  LONDON"
+    },
+    {
+     "line": 24030,
+     "words": "being  in  the  university  and  town  of  Cambridge"
+    },
+    {
+     "line": 24394,
+     "words": "Saviour  Jcsus  Christ  in  Lancashire  and  Cheshire"
+    },
+    {
+     "line": 24768,
+     "words": "FAREWELL   TO  THE   TOWN   OF   WALDEN."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The work joins open farewell letters, reports of public examinations, and dialogues from prison in which Bradford answers visiting clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23671,
+     "words": "good  to  write  a  short  confession  of  my  faith"
+    },
+    {
+     "line": 25072,
+     "words": "PRISON-CONFERENCES,"
+    },
+    {
+     "line": 27260,
+     "words": "TALK  BETWEEN  DR  IIARPSFIELDi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a Protestant, condemned by his own account for denying the pope's headship and transubstantiation; he calls the pope of Rome antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23716,
+     "words": "antichrist  of  Rome  to  be  Christ's  vicar-general"
+    },
+    {
+     "line": 23719,
+     "words": "trous  doctrine  of  transubstantiation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The conferences are Bradford's side of adversarial encounters. His opponents' words reach us mostly as he reports them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27273,
+     "words": "To  the  which  long  oration  I  answered  briefly"
+    },
+    {
+     "line": 25654,
+     "words": "By  me,  John  Bradford"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is in English. Bradford says his talk with two Spanish friars was held entirely in Latin, so the English report of it does not give the words as spoken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28864,
+     "words": "Upon  Monday  which  was  the  twenty-fifth"
+    },
+    {
+     "line": 28875,
+     "words": "Latin  and  ask  in  Latin  (for  all  our  talk  was  in  Latin)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says Edmund Grindal sent the examinations in manuscript to Foxe in 1557, and Foxe printed them; a separate edition appeared in 1561.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25122,
+     "words": "[The  'Examinations'  of  Bradford  were  forwarded  in  MS."
+    },
+    {
+     "line": 25139,
+     "words": "The  'Examinations  and  conferences,'  printed  separately  by  Griffith"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This Parker Society text of 1848, edited by Aubrey Townsend, follows Griffith's 1561 edition for the examinations and conferences, noting other readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: John Bradford, martyr 1555 (Aubrey Townsend, editor"
+    },
+    {
+     "line": 25149,
+     "words": "The  present  follows  the  text  (unless  where  otherwise  noted)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The talk with a gentlewoman's servant comes from Foxe, 1570. The closing account of Bradford's burning speaks of him in the third person and is not his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25155,
+     "words": "loquy between  Bradford  and  a  gentlewoman's  servant"
+    },
+    {
+     "line": 30381,
+     "words": "Thus  still  in  prison  continued  Bradford"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This volume does not hold all his letters. The editor says about eighty-four others were to appear in a second part, which is not held here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 500,
+     "words": "The  remaining  letters  of  Bradford,  about  eighty-four  in"
+    },
+    {
+     "line": 8,
+     "words": "Content note: Volume I of two."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor reports that Bishop Ridley, a prisoner at Oxford, read the three examinations and warmly approved Bradford's line in them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25189,
+     "words": "in  his  three  Examinations  obtained  the  most  cordial  approbation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Foxe, quoted by the editor, says Bradford was sent to the Compter prison after his condemnation, and then wrote to London. Later talks, such as that with two Spanish friars, are set there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23679,
+     "words": "After  the  time  that  Master  Bradford  was  condemned,  and  sent"
+    },
+    {
+     "line": 28866,
+     "words": "there  came  to  the  Compter  where"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Bradford gives differing grounds for his condemnation. To London he names the pope's headship and the sacrament; to the friars, two points about the sacrament, his \"only\" grounds in the 1563 text, not in 1561.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23715,
+     "words": "being  condemned,  as  well  for  not  acknowledging  the"
+    },
+    {
+     "line": 28945,
+     "words": "but  now  am  I  condemned,  only^  because  I"
+    },
+    {
+     "line": 28964,
+     "words": "only,'  1563 :  not  in  1561."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A confession of faith to London",
+   "ref": "Farewell to the City of London",
+   "lines": [
+    23623,
+    24024
+   ],
+   "anchor": {
+    "line": 23707,
+    "words": "This  word  of  God,  written  by  the  prophets  and  apostles,"
+   },
+   "speaker": "John Bradford",
+   "questions": [
+    "C5.S1d",
+    "C7.S2"
+   ],
+   "establishes": "Before death Bradford states his faith: scripture holds all things needed for salvation; Christ is present in the supper to faith; believers must repent.",
+   "limit": "One condemned man's confession, written in haste in prison against the Roman teaching he rejects."
+  },
+  {
+   "id": "p2",
+   "label": "Last words to his home county",
+   "ref": "Farewell to Lancashire and Cheshire, 11 February 1555",
+   "lines": [
+    24384,
+    24757
+   ],
+   "anchor": {
+    "line": 24728,
+    "words": "God,  if  it  be  his  good^  will,  heartily  to  forgive,"
+   },
+   "speaker": "John Bradford",
+   "questions": [
+    "C9.S3",
+    "C7.S2"
+   ],
+   "establishes": "Explains why he is condemned, calls his countrymen to repent, asks God to forgive those who put him to death, and asks their pardon.",
+   "limit": "A pastor's farewell. He also says his blood will cry for vengeance against persecutors and the unrepentant."
+  },
+  {
+   "id": "p3",
+   "label": "Offered the queen's mercy",
+   "ref": "First examination, 22 January 1555",
+   "lines": [
+    25221,
+    25664
+   ],
+   "anchor": {
+    "line": 25356,
+    "words": "mercy ;  but  mercy  with  God's  wrath,  God  keep  me  from !"
+   },
+   "speaker": "John Bradford",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Bradford refuses a pardon on terms against his conscience, and will not answer under the pope's authority because he has sworn against it.",
+   "limit": "Bradford's own side of a hearing. The editor notes manuscripts that report it as heard from another person."
+  },
+  {
+   "id": "p4",
+   "label": "Where is the church?",
+   "ref": "Conference with Harpsfield, 15 February",
+   "lines": [
+    27260,
+    27612
+   ],
+   "anchor": {
+    "line": 27460,
+    "words": "essential  point  of  succession  of  bishops,"
+   },
+   "speaker": "John Bradford",
+   "questions": [
+    "C6.S4",
+    "C3.S7"
+   ],
+   "establishes": "Bradford says the church is known by God's word, denies succession of bishops is essential, and will not shut unbaptised infants out of Christ.",
+   "limit": "His report of a debate; Harpsfield's case appears as Bradford records it. The held Foxe volume VII prints 25 February for this talk, but dates the next day's talk the 16th."
+  },
+  {
+   "id": "p5",
+   "label": "How can you be certain?",
+   "ref": "Conference with Archbishop Heath and Bishop Day, 22nd (February)",
+   "lines": [
+    28181,
+    28830
+   ],
+   "anchor": {
+    "line": 28218,
+    "words": "thanked  them  for  their  good-will,)  \"  by  the  word  of  God,"
+   },
+   "speaker": "John Bradford",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Asked how he is sure, Bradford answers from scripture; the church helps people find it, but God's Spirit assures them it is true.",
+   "limit": "Bradford's account of a debate neither side yields. The archbishop doubts the text Bradford quotes as Chrysostom's; the 1848 editor says it is considered not his. Held Foxe volume VII dates this talk the 23rd."
+  },
+  {
+   "id": "p6",
+   "label": "Christ's presence in the bread",
+   "ref": "Talk with two Spanish friars, 25 February",
+   "lines": [
+    28861,
+    29325
+   ],
+   "anchor": {
+    "line": 28864,
+    "words": "Upon  Monday  which  was  the  twenty-fifth  of  February,"
+   },
+   "speaker": "John Bradford",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bradford holds that Christ is present to the faith of the worthy receiver, not enclosed in the bread, and argues from Augustine and Paul.",
+   "limit": "Held in Latin and reported by Bradford; the friars' conduct is described by their opponent."
+  },
+  {
+   "id": "p7",
+   "label": "Ready to die",
+   "ref": "Talk with a gentlewoman's servant",
+   "lines": [
+    30185,
+    30376
+   ],
+   "anchor": {
+    "line": 30217,
+    "words": "God,  the  nearer  I  would  be."
+   },
+   "speaker": "Bradford and a visiting servant, as reported in Foxe",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Bradford says believers must be ready to suffer and retells Basil's account of Julitta, a widow who chose death over false worship.",
+   "limit": "A third-person report taken from Foxe's 1570 edition, not Bradford's own writing."
+  }
+ ]
+}

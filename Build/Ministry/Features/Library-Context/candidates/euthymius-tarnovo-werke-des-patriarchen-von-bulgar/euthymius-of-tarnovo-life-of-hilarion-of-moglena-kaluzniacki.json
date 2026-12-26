@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "euthymius-tarnovo-werke-des-patriarchen-von-bulgar/euthymius-of-tarnovo-life-of-hilarion-of-moglena-kaluzniacki",
+ "file": "euthymius-tarnovo_werke-des-patriarchen-von-bulgarien-chu-deu_kaluzniacki1901.txt",
+ "title": "Euthymius of Tarnovo, Life of Hilarion of Moglena",
+ "row_ids": [
+  "euthymius-tarnovo_werke-des-patriarchen-von-bulgarien-chu-deu_kaluzniacki1901--euthymius-of-tarnovo-life-of-hilarion-of-moglena-kaluzniacki-1901"
+ ],
+ "work_lines": [
+  6961,
+  8397
+ ],
+ "in_brief": "Euthymius, patriarch of Trnovo, tells the life of Hilarion, bishop of Moglena, in Church Slavonic. Much of it is Hilarion's disputing with Manichees and Armenians, written from the Orthodox side. It ends with miracles, the move of the relics to Trnovo and a prayer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading says the Life was written by Euthymius, patriarch of Trnovo. The title page of the 1901 edition gives him the years 1375 to 1393.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6963,
+     "words": "впнскопа А егленскаго"
+    },
+    {
+     "line": 6967,
+     "words": "съинсано Судил Тема“) патр?тархо м"
+    },
+    {
+     "line": 1,
+     "words": "Werke des Patriarchen von Bulgarien Euthymius (1375-1393)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a saint's life of Hilarion, bishop of Moglena, with long set disputations, miracles, the moving of his relics and a closing prayer to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6961,
+     "words": "Житте и жизнъ пр ЪБподовнаго мтца нашего"
+    },
+    {
+     "line": 6965,
+     "words": "како пр \"Кнесенв свмстъ"
+    },
+    {
+     "line": 8307,
+     "words": "прЕподовнаго Идартона въземь"
+    },
+    {
+     "line": 8354,
+     "words": "арувредиив оудоврен"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Near the end the writer calls on his hearers to hold a feast today, gather round the shrine and sing over the tomb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8341,
+     "words": "О сей фуво и мъ д|ъ|несъ"
+    },
+    {
+     "line": 8342,
+     "words": "съставимъ анкь, овмЕлв ракж, въспоимв над грувнаа"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The speaker addresses a gathered company as 'we' at the saint's shrine. This suggests a text for reading at his commemoration, probably in Trnovo, where the relics lay.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8342,
+     "words": "съставимъ анкь, овмЕлв ракж, въспоимв над грувнаа"
+    },
+    {
+     "line": 8308,
+     "words": "къ свой славнъй град прЕнесе Тръновв"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "A head of the church writes in praise of an earlier Orthodox bishop. Manichees, Armenians and Bogomils appear as heretics, and the speeches of the first two reach us only as he presents them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8376,
+     "words": "статедства БРЕМА ВЛИКО тАЖКОо"
+    },
+    {
+     "line": 7233,
+     "words": "ако мнюжайша часть Ааннхейска ЕЪ и Ярменска"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The writer says he found the saint's deeds and life scattered here and there, and is trying to make them known.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7005,
+     "words": "житие, разсБанна#) же «ало нЕгде оБрЕтше"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The closing prayer speaks of the heavy burden of presiding, which fits writing during Euthymius's patriarchate. No year of composition was found.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8376,
+     "words": "статедства БРЕМА ВЛИКО тАЖКОо"
+    },
+    {
+     "line": 1,
+     "words": "Werke des Patriarchen von Bulgarien Euthymius (1375-1393)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Life is in Church Slavonic. The held scan reads the Slavonic in Cyrillic with many wrong and split letters, and the German introduction and notes cannot be read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "euthymius-tarnovo_werke-des-patriarchen-von-bulgarien-chu-deu_kaluzniacki1901.txt",
+     "line": 8,
+     "words": "The Church Slavonic texts are in real Cyrillic and can be followed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Emil Kaluzniacki edited it in Werke des Patriarchen von Bulgarien Euthymius, printed at Vienna in 1901, a collection the title says follows the best manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "nach den besten Handschriften herausgegeben von Emil Kaluzniacki"
+    },
+    {
+     "line": 3,
+     "words": "Wien: in Commission bei Carl Gerold's Sohn"
+    },
+    {
+     "line": 4,
+     "words": "1901 (title page"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The story links Hilarion to Eustathius, archbishop of the Bulgarians at Ohrid, who is told in a vision to make him bishop of Moglena.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7148,
+     "words": "Блъгарскомоу тогда арувпископоу"
+    },
+    {
+     "line": 7152,
+     "words": "того положи пастъфК"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The disputations are long, polished speeches in which the opponents end up silenced or converted. Read them as the author's case, not as a record of what was said.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7540,
+     "words": "стоуда мншга исплънше"
+    },
+    {
+     "line": 7631,
+     "words": "Са оуво мни гако слъишавше"
+    },
+    {
+     "line": 8068,
+     "words": "стоуда исплънше см нуъга, везгласни"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Life's account of the Armenian fast, as kept for a teacher's dog eaten by a wolf, is hostile polemic put in Hilarion's mouth. It is not an Armenian account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8016,
+     "words": "ако Сергте нЕкто, Йрменскъж вреси оучитедв"
+    },
+    {
+     "line": 8055,
+     "words": "Таковмй ву ваш”) поств никтоже"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The text names the Greek emperor of Hilarion's day in letters the scan garbles; they seem to read 'kyr Manuel'. Check the printed page before relying on the name.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8094,
+     "words": "курь Даншнлоу, царю Гръчьскомох"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Life, lines 6961-8397; the German introduction is unreadable in this scan"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "header lines 1-9 and the footnotes of the Life, lines 6961-8397, where manuscript variants are garbled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A vision makes Hilarion bishop, and his first teaching",
+   "ref": "Life of Hilarion, ch. IV",
+   "lines": [
+    7142,
+    7229
+   ],
+   "anchor": {
+    "line": 7152,
+    "words": "того положи пастъфК"
+   },
+   "speaker": "Euthymius as narrator",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The Life tells that the Virgin directed the archbishop to ordain Hilarion for Moglena. He then taught the Trinity, veneration of relics, and curses on named heretics.",
+   "limit": "A later saint's life: the vision and the list of heresies are the author's presentation, not an ordination record."
+  },
+  {
+   "id": "p2",
+   "label": "Dispute with Manichees over who made the earth",
+   "ref": "Life of Hilarion, ch. VI",
+   "lines": [
+    7271,
+    7427
+   ],
+   "anchor": {
+    "line": 7277,
+    "words": "Како оуво!) мм, влагаго Бога"
+   },
+   "speaker": "Manichees (as reported) and Hilarion",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Opponents hold that a good God made heaven but another, evil maker the earth. Hilarion answers from the Gospels and Paul that one God made heaven, earth and every creature.",
+   "limit": "Both sides are written by an Orthodox author; it shows how he pictured and refuted dualists, not their own statement of belief."
+  },
+  {
+   "id": "p3",
+   "label": "Why the cross is honoured",
+   "ref": "Life of Hilarion, ch. VI",
+   "lines": [
+    7428,
+    7524
+   ],
+   "anchor": {
+    "line": 7467,
+    "words": "раз Е кръ|стомь съмрът” оупразни сл"
+   },
+   "speaker": "Hilarion, as written by Euthymius",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The speech holds that through the cross death was abolished, sin destroyed and resurrection given. What is venerated, it says, is not the material but the shape of the cross, as an image of Christ.",
+   "limit": "A defence against opponents said to blaspheme the cross; it is one author's Orthodox case. The scan needs care."
+  },
+  {
+   "id": "p4",
+   "label": "Stoned, Hilarion forbids his people to strike back",
+   "ref": "Life of Hilarion, ch. VIII",
+   "lines": [
+    7641,
+    7694
+   ],
+   "anchor": {
+    "line": 7681,
+    "words": "Ни. чада, ни; нж полминайте"
+   },
+   "speaker": "Euthymius, with Hilarion's words to his flock",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The Life says Armenian opponents stoned Hilarion nearly to death. When the Orthodox rose against them, he restrained them with Christ's word to Peter about the sword.",
+   "limit": "An ideal picture of a saint. Read it with chapters XI and XIII, which tell of banishment for those who would not submit."
+  },
+  {
+   "id": "p5",
+   "label": "Leavened bread and water in the cup",
+   "ref": "Life of Hilarion, ch. IX",
+   "lines": [
+    7769,
+    7916
+   ],
+   "anchor": {
+    "line": 7880,
+    "words": "не приносите вино съ БодоЖ"
+   },
+   "speaker": "Hilarion disputing with Armenians",
+   "questions": [
+    "C7.S2",
+    "C7.S8"
+   ],
+   "establishes": "Hilarion defends leavened bread from the practice of the apostles, even if Christ's own bread was unleavened. He faults Armenians for unmixed wine, which he ties to their teaching of one nature in Christ.",
+   "limit": "Polemic from the writer's own side. The Armenian replies come only as he words them, and the history of practice is part of his argument."
+  },
+  {
+   "id": "p6",
+   "label": "A hostile account of an Armenian fast",
+   "ref": "Life of Hilarion, ch. IX",
+   "lines": [
+    7953,
+    8063
+   ],
+   "anchor": {
+    "line": 7953,
+    "words": "Пакм въпрашаж вас: Ради чвсо постите"
+   },
+   "speaker": "Hilarion, with Armenian replies as written",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Hilarion challenges the Artsivur fast, says no prophet, apostle or saint gave it, and derives it from a heresiarch's dog killed by a wolf.",
+   "limit": "Polemical legend. It is evidence for what was said against Armenians, not for how or why they fasted."
+  },
+  {
+   "id": "p7",
+   "label": "Emperor's order against Bogomils, and banishments",
+   "ref": "Life of Hilarion, ch. X-XIII",
+   "lines": [
+    8066,
+    8201
+   ],
+   "anchor": {
+    "line": 8194,
+    "words": "разаичнълми нзгнани н заточенми"
+   },
+   "speaker": "Euthymius as narrator",
+   "questions": [
+    "C6.S5",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "An emperor, said to have nearly left the faith until Hilarion confirmed him, orders that Bogomils be received if they submit and driven away if not. Many convert; Hilarion banishes and confines the unyielding.",
+   "limit": "Told with approval by a later churchman. It shows what he thought right; it is not an independent record of any decree."
+  },
+  {
+   "id": "p8",
+   "label": "Miracles at the tomb and the move to Trnovo",
+   "ref": "Life of Hilarion, ch. XV-XVI",
+   "lines": [
+    8280,
+    8332
+   ],
+   "anchor": {
+    "line": 8307,
+    "words": "прЕподовнаго Идартона въземь"
+   },
+   "speaker": "Euthymius as narrator",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "The Life reports healings at the tomb and myrrh flowing from the saint's eyes, then says the tsar Kaliman carried the relics to Trnovo.",
+   "limit": "Hagiography: the wonders are the writer's report. The scan garbles the name of the receiving church."
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "garcilaso-de-la-vega-comentarios-reales-de-los-inc/garcilaso-comentarios-reales-de-los-incas-primera-parte-libr",
+ "file": "garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt",
+ "title": "Garcilaso de la Vega, Royal Commentaries of the Incas, First Part, Books I-III (Lima, 1918)",
+ "row_ids": [
+  "garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918--comentarios-reales-primera-parte-libros-i-iii"
+ ],
+ "work_lines": [
+  1995,
+  11434
+ ],
+ "in_brief": "A native of Cuzco, Indian and Catholic, writes in Spanish on the Incas' origins, religion and rule, drawing on relatives, what he saw and Spanish historians. This 1918 Lima volume holds Books I to III, with later notes and a eulogy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title of the work names Garcilaso de la Vega, the Inca, as its author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2003,
+     "words": "GARCILASO  DE  LA  VEGA"
+    },
+    {
+     "line": 2000,
+     "words": "EOS  COMENTARIOS  REALES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "He writes as a native of Cuzco and as an Indian, and as a Catholic Christian, grateful that God brought these nations out of idolatry into the Roman church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2014,
+     "words": "natural  de  la  ciudad  del  Cozco"
+    },
+    {
+     "line": 2079,
+     "words": "me  sea  lícito,  pues  soy  indio"
+    },
+    {
+     "line": 5330,
+     "words": "indio' cristiano  católico"
+    },
+    {
+     "line": 2035,
+     "words": "para  que  se  den  gracias"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "He says he was born eight years after the Spaniards won his land, was raised there until twenty, and saw some of the old religion himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4269,
+     "words": "Yo  nací  ocho  años  después"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "He writes that seventy-one years have passed since the Spaniards entered Peru.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3728,
+     "words": "con  haber  setenta  y  un  años  que"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The 1918 eulogy by Riva Agüero says the First Part was published in 1609.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1359,
+     "words": "Publicada  ta  «Primera  Parle»  en  1609"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says love of his homeland moved him, because Spanish writers had told of Peru so briefly that even things well known to him were hard to recognise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2019,
+     "words": "Por  lo  cual  forzado  del  amor  natural  de  la"
+    },
+    {
+     "line": 2016,
+     "words": "Verdad  es  que  tocan"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "He calls the work Commentaries: a gloss on the Spanish historians and an interpreter of Indian words, meant to serve them rather than contradict them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2030,
+     "words": "que  mi  intención  no  es  contradecirles"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He offers it to the reader to serve the Christian commonwealth, and elsewhere points curious mestizos and creoles to the beginnings of their own language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2034,
+     "words": "con  pretensión  de  otro  interés"
+    },
+    {
+     "line": 2100,
+     "words": "las  cuales  notarán  los  mes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "He says he writes from Spain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2102,
+     "words": "en  señalarles  con  el  dedo  desde  España"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He draws on what relatives told him, what he saw, accounts sent through old school companions, the Spanish historians, and the papers of the Jesuit Blas Valera, which he quotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4279,
+     "words": "relaciones  de  las  conquistas  y  hechos"
+    },
+    {
+     "line": 4280,
+     "words": "escribí  a  los  condiscípulos"
+    },
+    {
+     "line": 4272,
+     "words": "Sin  la  relación  que  mis  parientes"
+    },
+    {
+     "line": 4315,
+     "words": "alegaré  las  mismas  palabras"
+    },
+    {
+     "line": 5811,
+     "words": "EN  los  papeles  del  P.  M.  Blas  Valera"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Spanish, with many words of the general language of Peru, whose sounds and spelling he explains before beginning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2057,
+     "words": "bres de  la  lengua  general  de  los  indios  del  Perú"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is volume one, printed in Lima in 1918 by Sanmartí, with notes by Horacio Urteaga and a eulogy by José de la Riva Agüero.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Horacio    H.  Urteaga"
+    },
+    {
+     "line": 54,
+     "words": "IMP.  y  LIBRERIA  SANMARTI"
+    },
+    {
+     "line": 12096,
+     "words": "Se  termino  de  imprimir"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "When he wrote the preface, two more books, on events among the Spaniards in Peru up to 1560, were still being written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2046,
+     "words": "Otros  dos  libros  se  quedan"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He keeps some tales that seem fabulous because Indians build greater accounts on them, and promises not to let affection for kin hide the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4303,
+     "words": "fabulosas,  me  pareció  no  dejar  de  escribirlas"
+    },
+    {
+     "line": 4311,
+     "words": "afición  dellos  no  sea  parte"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The numbered footnotes are the 1918 edition's, not Garcilaso's, and sometimes dispute him: one doubts that people of that region had lived in the savagery his uncle describes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Horacio    H.  Urteaga"
+    },
+    {
+     "line": 3841,
+     "words": "tal  estado  de  salvajismo  hubiera  existido"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "His reliability was disputed. The 1918 eulogist rejects a recent charge of plagiarism and defends him, but grants that he has real gaps and errors on native religion.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1465,
+     "words": "tenso plagio  que  contra"
+    },
+    {
+     "line": 1513,
+     "words": "mento sus  efectivos  pero  tan  disculpables"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title leaves (lines 1-130), preface and Advertencias (lines 1995-2130), colophon"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface: why and how he writes",
+   "ref": "Preface to the reader",
+   "lines": [
+    2007,
+    2048
+   ],
+   "anchor": {
+    "line": 2019,
+    "words": "Por  lo  cual  forzado  del  amor  natural"
+   },
+   "speaker": "Garcilaso",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He gives his aim and method: to set out Inca religion and government from fuller knowledge, supporting great matters with Spanish historians, and to serve the church.",
+   "limit": "His stated intention, not proof that he kept it."
+  },
+  {
+   "id": "p2",
+   "label": "The Inca kings as preparation for the gospel, and his uncle's account",
+   "ref": "Book I, ch. 15",
+   "lines": [
+    3706,
+    3880
+   ],
+   "anchor": {
+    "line": 3713,
+    "words": "permitió  Dios  nuestro  Señor"
+   },
+   "speaker": "Garcilaso, then an elderly Inca relative",
+   "questions": [
+    "C4.S6",
+    "C16.S1"
+   ],
+   "establishes": "He reads the Incas as God's dawn star teaching natural law before the faith came, then tells how an elder kinsman recounted the dynasty's origin.",
+   "limit": "A Christian son of an Inca mother interpreting his own people. Both he and his kinsman paint earlier peoples as savage; the 1918 editor doubts it.",
+   "read_with": "Book I, ch. 19, on his sources"
+  },
+  {
+   "id": "p3",
+   "label": "His protest about his sources",
+   "ref": "Book I, ch. 19",
+   "lines": [
+    4241,
+    4372
+   ],
+   "anchor": {
+    "line": 4309,
+    "words": "yo  protesto  decir  llanamente  la  relación"
+   },
+   "speaker": "Garcilaso",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He lists his witnesses, promises neither to remove the bad nor add to the good, and says Spaniards often misunderstood because of the language.",
+   "limit": "An author vouching for himself. It does not test the accounts he received."
+  },
+  {
+   "id": "p4",
+   "label": "Pachacamac: the Incas traced the true God",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    5219,
+    5371
+   ],
+   "anchor": {
+    "line": 5231,
+    "words": "rastrearon  con  lumbre  natural"
+   },
+   "speaker": "Garcilaso",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "He argues the Incas reached by natural reason toward the true God, the unseen giver of life, though they also worshipped the sun; he rejects Spaniards calling the name demonic.",
+   "limit": "His own reading, argued against named Spanish writers, as a Christian who calls Pachacamac God's proper name in his language. He also says a demon spoke in that temple under the name."
+  },
+  {
+   "id": "p5",
+   "label": "Immortal soul and resurrection among the Incas",
+   "ref": "Book II, ch. 7",
+   "lines": [
+    5938,
+    6068
+   ],
+   "anchor": {
+    "line": 5950,
+    "words": "y  que  el  cuerpo  era  hecho"
+   },
+   "speaker": "Garcilaso, reporting what Indians told him",
+   "questions": [],
+   "establishes": "He says the Incas held the soul immortal, with reward and punishment, and expected bodies to rise to earthly life, shown in their care for hair and nails.",
+   "limit": "His report and terms, partly Christian ones; he says he does not know how they came to hold the resurrection."
+  }
+ ]
+}

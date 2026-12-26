@@ -1,0 +1,18 @@
+{"file":"jessup_fifty-three-years-in-syria-v1_1910.txt","sha256":"b7506876bcce77b80f9671f4b0b6167bab054285daa784566278580f9a2a1424","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":152789,"covered":0.965,"families":{"heading":{"n":14,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":8857,"ok":true}},"contents_lines":[[674,715],[676,715],[761,904],[2195,2216],[2329,2367],[2686,2704]]},"sections":[
+["introduction",1,"Introduction",307,666,2424,1,"31cd9d636c3d"],
+["contents",1,"Contents",670,1247,2659,1,"e0f8caa91095"],
+["the-field-in-its-condition",1,"The Field in 1856 — Its Condition and Problems",1249,1862,3982,0,"671285214c34"],
+["the-seuen-pioneers-of-syria",1,"The Seven Pioneers of Syria Mission Work",1864,3904,12952,0,"70c944403da0"],
+["the-arabic-bible-its-translation",1,"The Arabic Bible— Its Translation and the Trans-",3906,5537,10564,0,"77b9194ba686"],
+["educational-foundation-stones",1,"Educational Foundation Stones",5539,8881,24618,0,"d3b5a4070df7"],
+["the-massacre-summer-of",1,"The Massacre Summer of i860",8883,11973,22446,0,"f59e21f85a49"],
+["light-after-darkness",1,"Light After Darkness",11975,12905,6342,0,"a771dedb3b70"],
+["after-the-massacres",1,"After the Massacres",12909,15178,16039,0,"b44f403bfeef"],
+["obstacles-to-success",1,"Obstacles to Success",15180,16377,8857,0,"c8155b5e25de"],
+["the-sirrian-protestant-college",1,"The Sjrrian Protestant College",16379,16904,3241,0,"b6168ee391c1"],
+["progress-and-reuiual",1,"Progress and Revival",16906,20042,22730,0,"fee4b98b881c"],
+["furloughs",1,"364 Furloughs",20046,20475,3388,0,"1e2c63bc4617"],
+["critical-year",1,"A Critical Year",20477,21125,4850,0,"6e3a849a5e78"],
+["antonius-yanni-sketch",1,"Antonius Yanni — ^A Sketch",21127,21635,3975,0,"97b4bbad9381"],
+["sundry-notes-and-incidents",1,"Sundry Notes and Incidents",21637,22290,3445,0,"9d29477d21a7"]
+]}

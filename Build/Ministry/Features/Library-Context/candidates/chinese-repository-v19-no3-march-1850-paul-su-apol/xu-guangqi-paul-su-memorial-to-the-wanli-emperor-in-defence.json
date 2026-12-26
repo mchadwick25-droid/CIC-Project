@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "chinese-repository-v19-no3-march-1850-paul-su-apol/xu-guangqi-paul-su-memorial-to-the-wanli-emperor-in-defence",
+ "file": "chinese-repository_v19-no3-march-1850-paul-su-apology.txt",
+ "title": "Xu Guangqi's (Paul Su's) memorial to the Wanli emperor in defence of the Jesuits",
+ "row_ids": [
+  "chinese-repository_v19-no3-march-1850-paul-su-apology--xu-guangqi-paul-su-memorial-to-the-wanli-emperor-in-defence-of-the-jesuits-in-english-chinese-repository-march-1850"
+ ],
+ "work_lines": [
+  1305,
+  2214
+ ],
+ "in_brief": "A Chinese court minister asks the Wanli emperor to protect Jesuit missionaries whom the Board of Rites had impeached. He praises their teaching and offers ways to test and supervise them. The English translation and the note on its source appeared in 1850.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The memorial is presented by Sii Kwangki (Xu Guangqi, Paul Su), guardian and tutor of sons of the imperial house and Chancellor of the National Institute, as this translation styles him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1336,
+     "words": "Sii  Kwdngki,  guardian  and  tutor  of  the  sons"
+    },
+    {
+     "line": 1311,
+     "words": "Art.  II.  Paul  Sit's  Apology,  addressed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to the Wanli emperor, asking him to issue a manifesto in the foreigners' behalf.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1311,
+     "words": "Art.  II.  Paul  Sit's  Apology,  addressed"
+    },
+    {
+     "line": 1341,
+     "words": "your  majesty’s  humble  servant  earnestly  begs"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Xu had seen in the government gazette a Board of Rites report impeaching Pantoya and other European courtiers, and wrote to defend them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1345,
+     "words": "in  the  Governmental  Gazette,  the  report"
+    },
+    {
+     "line": 1532,
+     "words": "Hence  he  has  been  so"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1850 heading dates the Board's report to A.D. 1617. Havret, in 1897, puts the first denunciation at Nanjing in May 1616 and the emperor's approval of the Board's decisions in February 1617.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1314,
+     "words": "port dated  the  AAth year,  1th  month"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 2181,
+     "words": "C'cst  de  Nanking  quo  partit  le  premier  coup.  En  mai  1616"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 2336,
+     "words": "Fdvrier  1617,  l'Empereur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A petition to the throne that praises the missionaries and their teaching, then proposes three ways to examine them and three ways to keep watch over them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1340,
+     "words": "Knowing  full  well  that  the  arts  and  sciences"
+    },
+    {
+     "line": 1554,
+     "words": "jesty’s servant,  therefore,  would  respectfully  suggest"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a court minister who has discussed religion with the foreigners, believes their books, and says he would share their guilt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1353,
+     "words": "failed  to  give  the  names  of  individuals.  Now"
+    },
+    {
+     "line": 1370,
+     "words": "“ discoursed  about  astronomy.”  If"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The English is a translation; the editor's note speaks of a Chinese copy of the memorial and refers readers to the original to compare.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1316,
+     "words": "[For  the  Chinese  copy  of  this  memorial"
+    },
+    {
+     "line": 1323,
+     "words": "“Like  priest,  like  people.”  Sii’s  memorial"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "It appears as article II in the Chinese Repository, volume XIX, for 1850, printed at Canton, with a Chinese text following the English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "^CHINESE  REPOSITORY."
+    },
+    {
+     "line": 77,
+     "words": "PRINTED  FOR  THE  PROPRIETORS."
+    },
+    {
+     "line": 1323,
+     "words": "“Like  priest,  like  people.”  Sii’s  memorial"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The 1850 editor says the Chinese copy came from William Lockhart, and believes it an exact transcript of a marble slab at the Jesuits' church at Shanghai.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1316,
+     "words": "we  are  indebted  to  Wm.  Lockhart"
+    },
+    {
+     "line": 1318,
+     "words": "from  one  engraved  on  a marble  slab"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor names Pantoya among Ricci's ablest immediate successors and calls Xu 'his most illustrious pupil'; the wording leaves open whose pupil.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1321,
+     "words": "the  I7th  century,  and  died  there"
+    },
+    {
+     "line": 1322,
+     "words": "ablest  of  his  immediate  sucessors"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The 1850 editor will not venture to say how far Xu had the spirit of a Christian, and notes that he received divine honours in a Shanghai temple.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1324,
+     "words": "How  much  of  the  principle  and  spirit"
+    },
+    {
+     "line": 1330,
+     "words": "there  is  an  image  of  him"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The case is framed for a Confucian court: the foreigners' teaching is said to agree with the literati and to be able to strengthen them and correct Buddhism.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1446,
+     "words": "then  the  knowledge  of  serving  Heaven"
+    },
+    {
+     "line": 1580,
+     "words": "2rf.  The  words  of  the  courtiers  agreeing"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Its picture of Christian Europe, with no liars, theft or rebellion for over a thousand years, is an advocate's claim and not evidence about Europe.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1456,
+     "words": "there  have  been  no  deceivers  nor  liars"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Havret, in 1897, says the Christian scholars at Beijing tried in vain to avert the persecution, and that one of the defence memorials Xu gave the emperor survives. He gives its Chinese title.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 2187,
+     "words": "Vainement  les  Docteurs"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 2227,
+     "words": "justiftcatifsnue  remit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who made the English translation: the article heading, editor's note and index entry, lines 779-783 and 1311-1334"
+  },
+  {
+   "field": "place",
+   "looked_in": "where Xu wrote it: the memorial and editor's note, lines 1311-1790"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the memorial itself: the English text, lines 1334-1790, and Havret's study of the Xi'an stele, lines 2181-2235; the Chinese pages after the English are too garbled in the scan to read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who the foreigners are and what they teach",
+   "ref": "Opening of the memorial",
+   "lines": [
+    1334,
+    1408
+   ],
+   "anchor": {
+    "line": 1340,
+    "words": "Knowing  full  well  that  the  arts"
+   },
+   "speaker": "Xu Guangqi (Sii Kwangki), quoting the Board's report in part",
+   "questions": [],
+   "establishes": "He declares himself involved, vouches for the missionaries' character and sums up their teaching: serving the High Ruler, saving the soul, repentance, reward and punishment.",
+   "limit": "One convert official's summary, written to win the emperor's tolerance; the English is an 1850 translation."
+  },
+  {
+   "id": "p2",
+   "label": "Why Buddhism has failed and this teaching can succeed",
+   "ref": "Middle of the memorial",
+   "lines": [
+    1410,
+    1523
+   ],
+   "anchor": {
+    "line": 1433,
+    "words": "do  good.  Why  then  is  it  that"
+   },
+   "speaker": "Xu Guangqi",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "He argues that laws reach only conduct, judges Buddhism and other teachings inadequate, praises Europe under this religion and asks equal favour.",
+   "limit": "His polemic and an idealised report of countries he describes to persuade. It is not a neutral account of Buddhists or Europe."
+  },
+  {
+   "id": "p3",
+   "label": "Three ways to test the teaching",
+   "ref": "The three modes of examination",
+   "lines": [
+    1551,
+    1610
+   ],
+   "anchor": {
+    "line": 1557,
+    "words": "three  modes  of  examination  are"
+   },
+   "speaker": "Xu Guangqi",
+   "questions": [],
+   "establishes": "He proposes translating Western books for judgement, a debate with Buddhists and Taoists, or a compendium for the emperor, offering to share the punishment.",
+   "limit": "A proposal to the throne. These lines do not show whether any of it was done."
+  },
+  {
+   "id": "p4",
+   "label": "Answering suspicions, and how to supervise converts",
+   "ref": "The three modes of surveillance",
+   "lines": [
+    1610,
+    1727
+   ],
+   "anchor": {
+    "line": 1613,
+    "words": "Regarding  the  item  of  expenditure"
+   },
+   "speaker": "Xu Guangqi",
+   "questions": [],
+   "establishes": "He answers suspicions about the missionaries' money, proposes Chinese support in place of funds from Europe, and offers sureties, registers and reports to magistrates for teachers and followers.",
+   "limit": "What a defender offered in order to be allowed to stay; a proposed system, not a record of practice."
+  },
+  {
+   "id": "p5",
+   "label": "His own earlier suspicion",
+   "ref": "Close of the memorial",
+   "lines": [
+    1729,
+    1769
+   ],
+   "anchor": {
+    "line": 1745,
+    "words": "As  to  the  things  which  ministers"
+   },
+   "speaker": "Xu Guangqi",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "He says he once heard the same charges and was suspicious, and that years of inquiry made him confident.",
+   "limit": "His own short account, given in a plea; it tells little about how his belief began."
+  }
+ ]
+}

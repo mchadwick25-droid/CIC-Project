@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "hus-sebrane-spisy-ceske-v01-ces-erben1865/mistra-jana-husi-sebran-spisy-esk-vol-1-hus-s-czech-expositi",
+ "file": "hus_sebrane-spisy-ceske-v01-ces_erben1865.txt",
+ "title": "Jan Hus, Collected Czech Works, volume 1: the expositions of the Creed, Commandments and Lord's Prayer, and On Simony (Erben, 1865)",
+ "row_ids": [
+  "hus_sebrane-spisy-ceske-v01-ces_erben1865--mistra-jana-husi-sebrane-spisy-ceske-vol-1-hus-s-czech"
+ ],
+ "work_lines": [
+  66,
+  23827
+ ],
+ "in_brief": "Erben's 1865 edition of two main Czech works by Jan Hus. One teaches simple readers to believe, act and pray, through the Creed, Commandments and Lord's Prayer (finished 1412). The other attacks simony, the trade in holy things (finished 1413). The held text is an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Karel Jaromir Erben's 1865 Prague edition preferred older manuscripts to later ones, kept the writer's language forms, and marked corrected errors below the columns and supplied words in brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "Mezi  prameny  dána  starším"
+    },
+    {
+     "line": 149,
+     "words": "Zjevné  chyby  starého"
+    },
+    {
+     "line": 152,
+     "words": "dolov^iti,  učinili  sme  to  v  závorkách"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Erben, who says he admitted only what was reliably established as from Hus's pen, gives these as works of Master Hus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "sbírky  Iclo  jeu  veci  takové"
+    },
+    {
+     "line": 155,
+     "words": "důležitější  spisy  upáleného  mistra"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The exposition of Creed, Commandments and Lord's Prayer ends with a note that it was finished in 1412, before Saint Martin's day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17158,
+     "words": "čtyřstého   dvanadstého  před  svatým"
+    },
+    {
+     "line": 14905,
+     "words": "přede  dnem  11  Listop",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The tract on simony closes by saying it was completed on Candlemas, the day of Christ's presentation in the temple, in 1413.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23517,
+     "words": "čtyrstého  třinadctého,  na  den  jeho  v  chrámě"
+    },
+    {
+     "line": 23519,
+     "words": "knížky  tyto  sú  dokonány"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Hus says that, being a priest and hoping he was sent by God to teach, he wants to explain faith, commandments and prayer briefly to simple people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "Protož  že  jsem  knězem"
+    },
+    {
+     "line": 222,
+     "words": "chci  krátce  ty  tři  věci  sprostným  lidičkům  vyložiti"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Hus says simony has multiplied, and he writes so that the faithful will reject and avoid it, and perhaps some simoniacs will repent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19513,
+     "words": "Svatokupectví,  jenž  se  rozmnožilo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Hus describes the first work as one book in three parts, teaching right belief, right action and right prayer through expositions of Creed, Commandments and Lord's Prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17149,
+     "words": "v  nichž  jsú  tři  stránky"
+    },
+    {
+     "line": 17150,
+     "words": "druhá  výkladem  desatera  božieho  přikázanie"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Besides simple readers, the simony tract speaks to rulers: it calls on kings, princes and lords to stop priests from trading in holy things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23329,
+     "words": "kdyby  králi,  kniežata,  páni"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is Hus's own voice against clergy of his day: at the end of On Simony he expects no praise or favour from greedy priests or others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23498,
+     "words": "T)to  sem  kniežky  napsal"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works are in older Czech. Hus explains that he did not spell as Czechs commonly did with the Latin alphabet, and put marks above some letters instead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17165,
+     "words": "Ktož  budeš  čísti  v  tčchto  knihách"
+    },
+    {
+     "line": 17167,
+     "words": "hitinskú  abecedu  chtie  pinč  česku  řeč  psáti"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Hus says he put references in the margins so that a doubting Latin reader could find them; he cites Scripture and writers such as Augustine and Gregory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17177,
+     "words": "psal  sem  na  meziech"
+    },
+    {
+     "line": 331,
+     "words": "A  tak  řkú  svatý  Augustin  a"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The edition prints the exposition from a parchment manuscript of the earlier fifteenth century at Bautzen; Erben also records a paper copy at Mikulov and a 1520 print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "Z  rukopUu  pergamenového  ve  fol."
+    },
+    {
+     "line": 14180,
+     "words": "Jiný  rukopis  téhož  „Výkladu,\"",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    },
+    {
+     "line": 14184,
+     "words": "Tiskem  vyšel  spis  tento  pod  titulem",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Erben says Hus thought much of this exposition, to judge by his many mentions of it in later writings, including the end of On Simony and the Czech sermon collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14229,
+     "words": "Ostatně  jak  mnoho  sobe  Hus  na  tomto  svém  výkladu",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Hus states as fact that a woman, called Johannes, was held by all to be pope for over two years, showing believers can be mistaken about who is truly pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "jako  je  bylo,  když  jest  jedna  žena  byla"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is a scan with many garbled letters, headings and references; check any Czech wording against the page image before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "Z  rukopUu  pergamenového"
+    },
+    {
+     "line": 19501,
+     "words": "iukui>ibu  iKi  luipii"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "On Simony comes from a different and later copy: Erben prints it from a Bautzen manuscript he dates to the end of the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19501,
+     "words": "z  konce  XV   Vťkii.  v  bibliotéce"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface, contents, the two closing notes and the editor's list of works in volume 3 (lines 100-190, 17140-17200, 23490-23523; volume 3, lines 14840-14930)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What every Christian who would be saved must do",
+   "ref": "Exposition of the Creed, chapter 1",
+   "lines": [
+    206,
+    236
+   ],
+   "anchor": {
+    "line": 220,
+    "words": "Protož  že  jsem  knězem"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "To be saved a person must believe, keep God's commandments and pray; faith comes by hearing and teaching, so Hus undertakes to explain all three.",
+   "limit": "Hus's opening to his own teaching book; a summary, not a full account of grace or works."
+  },
+  {
+   "id": "p2",
+   "label": "Three degrees of belief, and why not to believe in the pope",
+   "ref": "Exposition of the Creed, chapters 5-6",
+   "lines": [
+    415,
+    563
+   ],
+   "anchor": {
+    "line": 503,
+    "words": "nemáš  věřiti  v  papeže"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S2",
+    "C5.S1d"
+   ],
+   "establishes": "Scripture claims belief unto death; papal letters lacking its support are believed only on supposition; one believes in God, not in the pope, who is a sinful man.",
+   "limit": "One reformer's argument in 1412. It includes the story of a woman pope, which he treats as fact."
+  },
+  {
+   "id": "p3",
+   "label": "Should Christians pray to images?",
+   "ref": "Exposition of the Commandments, on the first commandment",
+   "lines": [
+    3352,
+    3511
+   ],
+   "anchor": {
+    "line": 3385,
+    "words": "lidé  obrazóm  modliti"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Hus denies that images should be prayed to; they may teach the simple and stir memory, but harm when they lead people to speak to them or seek help from them.",
+   "limit": "His teaching, which also shows that some priests were urging prayer to images; how common the practice was is not measured here."
+  },
+  {
+   "id": "p4",
+   "label": "When, if ever, may a Christian make war?",
+   "ref": "Exposition of the Commandments, on killing, chapter 46",
+   "lines": [
+    7751,
+    7941
+   ],
+   "anchor": {
+    "line": 7753,
+    "words": "Proti  této  řeči  mnozí"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Secular estates may fight only for faith, truth and justice, in love, after seeking peace; spiritual combat is surer; wars are commonly unjust, usually with both sides in the wrong.",
+   "limit": "A moral argument answering objectors, whose points Hus states first; not an account of any particular war."
+  },
+  {
+   "id": "p5",
+   "label": "The Lord's Prayer briefly, for busy and simple people",
+   "ref": "Shorter exposition of the Lord's Prayer and close of the book",
+   "lines": [
+    17084,
+    17159
+   ],
+   "anchor": {
+    "line": 17088,
+    "words": "Pro  sprostné  a  neprázdné  v  i»ráci"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Each petition gets a short gloss, such as daily bread as bodily food, God's word and Christ's body; Hus recalls his mother teaching him to say Amen.",
+   "limit": "A brief teaching summary. The dedication and finishing note after it cover the whole three-part book."
+  },
+  {
+   "id": "p6",
+   "label": "What heresy is, and who is really a heretic",
+   "ref": "On Simony, chapter 1",
+   "lines": [
+    19512,
+    19641
+   ],
+   "anchor": {
+    "line": 19528,
+    "words": "protož  k  rozumu  lehčejšímu  diem"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Heresy is stubborn holding of error against Holy Scripture, in word or deed; no one can be made a heretic without their own consent.",
+   "limit": "Hus's definition, drawing on Augustine, written while he says good people are being called heretics by bad ones."
+  },
+  {
+   "id": "p7",
+   "label": "Kings should drive out simony, but Hus advises no killing",
+   "ref": "On Simony, chapter 10 and conclusion",
+   "lines": [
+    23318,
+    23523
+   ],
+   "anchor": {
+    "line": 23394,
+    "words": "aby  koho  zabili,  neb  by  snad"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Lords should expel simony and withhold income from those who persist; Hus will not advise killing, lest the innocent die; Christ's commands measure who is nearer him.",
+   "limit": "Hus's counsel on clerical trading, argued with objections; it is not a general statement about treating every heresy."
+  },
+  {
+   "id": "p8",
+   "label": "Proud masters, and Hus's own past fear",
+   "ref": "On Simony, chapter 9",
+   "lines": [
+    22513,
+    22676
+   ],
+   "anchor": {
+    "line": 22609,
+    "words": "také  sem  měl  ty  taparty"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Hus attacks masters, above all the pope's lawyers, for pride and for excusing simony; he admits he wore their robes and once dared not preach truth openly.",
+   "limit": "Hus's self-report and polemic. He says poor priests, poor lay people and women defend truth more steadfastly than doctors."
+  }
+ ]
+}

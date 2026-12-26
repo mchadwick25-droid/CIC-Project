@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/caesarius-of-arles-regula-ad-monachos-and-regula-ad-virgines",
+ "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+ "title": "Caesarius of Arles, the Rule for monks and the Rule for virgins",
+ "row_ids": [
+  "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865--caesarius-rules"
+ ],
+ "work_lines": [
+  84432,
+  86242
+ ],
+ "in_brief": "Two Latin monastic rules under the name of Caesarius of Arles: a short one for monks and a long one for a women's community he founded. They order property, reading, prayer, work, food, discipline and enclosure. A note in the edition says the last two chapters of the women's rule are by another hand.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A heading on the monks' rule says Tetradius, Caesarius's nephew, passed it on when asked, saying Caesarius dictated it; it also says it went to various monasteries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84555,
+     "words": "A S. TETRADIO PRESBYTERO, NEPOTE BEATJE MEMORLE"
+    },
+    {
+     "line": 84564,
+     "words": "DIXIT IPSE DICTATAM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The prologue of the virgins' rule speaks as bishop Caesarius to the sisters of the monastery he says he founded.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85049,
+     "words": "Sanctis et plurimum in Christo venerandis sorori-"
+    },
+    {
+     "line": 85051,
+     "words": "eoustitutis C:esarius episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor reads Tetradius's words as placing the monks' rule before Caesarius became bishop. Warren (1895) dates it about 527; Dalton (1927) has him issue rules for monasteries and nunneries as bishop.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 84547,
+     "words": "teslatur hanc regulam. (uisse diclatam ante initum"
+    },
+    {
+     "line": 84548,
+     "words": "scopatum, adeoque quando S. Caesarius adhuc erat"
+    },
+    {
+     "file": "antiphonary-of-bangor-pt2-lat_warren1895.txt",
+     "line": 9408,
+     "words": "according to the Rule of St. Caesarius of Arles (c. A.D."
+    },
+    {
+     "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+     "line": 29534,
+     "words": "from this point of vantage issued Rules for"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor reports a signed manuscript note under the consul Paulinus, used to date the virgins' rule. The scan's 554 cannot stand: he puts Caesarius's death in 542. Krusch (1896) dates the last edition 534.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 76920,
+     "words": "rexit οἱ scripsit sub die x calendas Julii"
+    },
+    {
+     "line": 76943,
+     "words": "anno nimirum 554, sub consulatu Paulini"
+    },
+    {
+     "line": 76784,
+     "words": "die 27 Augusti anno 542"
+    },
+    {
+     "file": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896.txt",
+     "line": 39622,
+     "words": "Novissimam regulae editionem Caesarius a. 534. instituerat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The monks' rule addresses men living under an abbot. The virgins' rule addresses the women of one monastery and their superiors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84567,
+     "words": "Incipit in Christi nomine Regula, qualis debeat esse in"
+    },
+    {
+     "line": 85050,
+     "words": "bus in monasterio quod Deo inspirante et juvante"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Caesarius says that, having founded a monastery for them, he made rules for how the sisters should live there, following the statutes of the ancient Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85055,
+     "words": "rium conderemus, quomodo in ipso monzsterio vi-"
+    },
+    {
+     "line": 85056,
+     "words": "vere debeatis secundum statula antiquorum Patrum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "A passage the editor quotes from Caesarius's Life says he built the women's house for his sister Caesaria, whom he had sent to a Marseilles convent to learn.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84947,
+     "words": "Cyprianus, lib. 1 de Vita S. Cxsarii"
+    },
+    {
+     "line": 84953,
+     "words": "sorore sua C:esaria, quam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Both are numbered rules of conduct. The virgins' rule is much the longer and ends with a recapitulation that Caesarius says he wrote with his own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85900,
+     "words": "fecerimus, vacuas esse volumus : hanc vero, in qua"
+    },
+    {
+     "line": 85901,
+     "words": "manu mea Recapitulationem scripsi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "These are a founder's and superior's commands, stating how life ought to be lived. Caesarius says he revised the virgins' rule many times, testing what the sisters could fulfil.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 85898,
+     "words": "angelis ejus contestamur, ut nihil ibi ultra mutetur"
+    },
+    {
+     "line": 84598,
+     "words": "XII. Lites inter vos non habeatis"
+    },
+    {
+     "line": 85846,
+     "words": "vicibus ibi aliquid addidimus vel"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A note in the edition says the last two chapters after the recapitulation are not Caesarius's but were added by another, apparently from Benedict's Rule.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86189,
+     "words": "(Postrema hiec duo capitula non sunt."
+    },
+    {
+     "line": 86190,
+     "words": "ez liegula S. Benedicti.)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The rules are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84598,
+     "words": "XII. Lites inter vos non habeatis : sie enim Vici"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Migne's Patrologia Latina 67 prints the rules from Holstenius's Codex of rules, adding notes drawn from Cointius. The held copy is uncorrected scan text in two columns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76889,
+     "words": "monachos et moniales subdidimus ex codice"
+    },
+    {
+     "line": 76890,
+     "words": "larum llolsteniano descriptas"
+    },
+    {
+     "line": 76979,
+     "words": "Cointium (Kk), quas nos compendio usi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor says the Bollandist collection arranges the virgins' rule very differently, with two extra long chapters, on the office and on fasting. The text here has a shorter fasting chapter (Recapitulation XV).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85038,
+     "words": "nam Bollandus in suis sancto-"
+    },
+    {
+     "line": 85039,
+     "words": "longe diversam ejus-"
+    },
+    {
+     "line": 85041,
+     "words": "prolixa capita eam dividens, addensque insuper duo"
+    },
+    {
+     "line": 86115,
+     "words": "XV. Jejunium a Pentecoste usque ad"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editor thinks Caesarius wrote the virgins' rule after becoming bishop, since it adapts the monks' discipline to women, adding the recapitulation later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 85026,
+     "words": "Hanc vero Regulam scripsisse videtur S."
+    },
+    {
+     "line": 85027,
+     "words": "Caesarius post adeptum episcopatum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The editor supposes the monks' rule carries the discipline of Lerins, where Caesarius had been trained from youth, into the monastery at Arles.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 84527,
+     "words": "Lirinensi ab adolescentia educatus"
+    },
+    {
+     "line": 84530,
+     "words": "ponere possumus illum haud aliam"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Gregory of Tours, quoted by the editor, says Radegund went with her abbess to Arles, from where they took up the rule of Caesarius and Caesaria.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85000,
+     "words": "instituerat, Arelatensem urbem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each rule was written down: the two rules and their prefatory notes, lines 84432-86242"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Entering a monks' house: lifelong stay, goods given up, shared life",
+   "ref": "Rule for monks, ch. I-XIII",
+   "lines": [
+    84552,
+    84672
+   ],
+   "anchor": {
+    "line": 84572,
+    "words": "Imprimis si quis ad conversionem"
+   },
+   "speaker": "Caesarius, as passed on by Tetradius",
+   "questions": [
+    "C10.S3",
+    "C14.S5"
+   ],
+   "establishes": "An entrant stays until death, disposes of property and shares everything. Lying, oaths and quarrels are forbidden, and the angry must seek pardon before prayer and communion.",
+   "limit": "One short rule, stating requirements, not practice. The scan interleaves two columns: chapter I continues at line 84606, chapter XIII at 84649; the end of chapter IX stands at 84567 and 84587."
+  },
+  {
+   "id": "p2",
+   "label": "Monks' night office, reading, work, fasting and food",
+   "ref": "Rule for monks, ch. XIV-XXVI",
+   "lines": [
+    84673,
+    84883
+   ],
+   "anchor": {
+    "line": 84776,
+    "words": "XXII. A saneto Pascha usque ad mensem Septem"
+   },
+   "speaker": "Caesarius, as passed on by Tetradius",
+   "questions": [
+    "C7.S3",
+    "C7.S4",
+    "C7.S5",
+    "C7.S6",
+    "C12.S1"
+   ],
+   "establishes": "Reading until the third hour, then work; night psalms and Sunday readings; fasting by season, never on Sunday; no fowl or meat for the healthy.",
+   "limit": "The timetable of monks under this rule, not of ordinary Christians. Scan damage affects some numbers."
+  },
+  {
+   "id": "p3",
+   "label": "A woman enters: trial year, property, no private maid",
+   "ref": "Rule for virgins, ch. I-VII",
+   "lines": [
+    85189,
+    85259
+   ],
+   "anchor": {
+    "line": 85208,
+    "words": "IV. Q x autem. vidus"
+   },
+   "speaker": "Caesarius, bishop, to the sisters",
+   "questions": [
+    "C8.S1",
+    "C8.S7"
+   ],
+   "establishes": "Lifelong entry after an adjustable trial year. Widows, women who left husbands and virgins surrender goods, minors at maturity. Not even abbesses have maids. Girls from six or seven, never just for raising or teaching.",
+   "limit": "A man's rule for one women's community; the women do not speak here."
+  },
+  {
+   "id": "p4",
+   "label": "Reading, work, meals and goods in common",
+   "ref": "Rule for virgins, ch. XIII-XXI",
+   "lines": [
+    85301,
+    85404
+   ],
+   "anchor": {
+    "line": 85327,
+    "words": "XVII. Omnes liiteras discant"
+   },
+   "speaker": "Caesarius, bishop, to the sisters",
+   "questions": [
+    "C8.S1",
+    "C5.S6a",
+    "C10.S3",
+    "C7.S3"
+   ],
+   "establishes": "All are to learn letters and read two hours daily, hear reading at table, hold all things in common as in Acts, and not let former wealth make them proud.",
+   "limit": "A rule for enclosed women; it cannot show how well women outside the house could read."
+  },
+  {
+   "id": "p5",
+   "label": "Quarrels, apology, forgiveness and obedience",
+   "ref": "Rule for virgins, ch. XXXI-XXXII",
+   "lines": [
+    85603,
+    85664
+   ],
+   "anchor": {
+    "line": 85603,
+    "words": "XXXI. Lites nullas habeatis"
+   },
+   "speaker": "Caesarius, bishop, to the sisters",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Sisters who wound one another must ask and give pardon; one who refuses is removed from communion. Superiors who overstep in rebuke ask God's pardon, not the subject's.",
+   "limit": "Discipline inside one house. The limit on a superior's apology is deliberate and belongs to that setting."
+  },
+  {
+   "id": "p6",
+   "label": "A plain house: simple cloth, little silver, no wall pictures",
+   "ref": "Rule for virgins, ch. XL-XLII",
+   "lines": [
+    85760,
+    85830
+   ],
+   "anchor": {
+    "line": 85811,
+    "words": "Nam nee vela cerata appendi"
+   },
+   "speaker": "Caesarius, bishop, to the sisters",
+   "questions": [
+    "C7.S4",
+    "C8.S1"
+   ],
+   "establishes": "No secret gifts from family; plain clothes and bedding; silver only for the oratory; embroidery only on napkins and towels; no painted panels or wall pictures.",
+   "limit": "A rule of plainness for one monastery. The same chapter lets donated ornaments be sold or passed to the basilica of St Mary, so it is not evidence that churches were kept plain."
+  },
+  {
+   "id": "p7",
+   "label": "Choosing an abbess, and resisting one who relaxes the rule",
+   "ref": "Recapitulation, ch. XII-XIV",
+   "lines": [
+    86008,
+    86106
+   ],
+   "anchor": {
+    "line": 86078,
+    "words": "illad etiam, quod non credo"
+   },
+   "speaker": "Caesarius, bishop, to the sisters",
+   "questions": [
+    "C6.S1",
+    "C8.S1"
+   ],
+   "establishes": "The sisters are to choose a new abbess together, without favour for birth; they are to resist, respectfully, an abbess who tries to loosen the rule or submit to the city's bishop.",
+   "limit": "One founder's instruction to one house, which he also rests on a letter of the pope. It cannot show what other monasteries in Gaul did. The scan is damaged in these lines."
+  }
+ ]
+}

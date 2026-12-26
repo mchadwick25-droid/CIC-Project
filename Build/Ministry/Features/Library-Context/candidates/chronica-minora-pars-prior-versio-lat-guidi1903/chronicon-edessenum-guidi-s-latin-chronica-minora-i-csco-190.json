@@ -1,0 +1,510 @@
+{
+ "schema_version": 1,
+ "work_key": "chronica-minora-pars-prior-versio-lat-guidi1903/chronicon-edessenum-guidi-s-latin-chronica-minora-i-csco-190",
+ "file": "chronica-minora-pars-prior-versio-lat_guidi1903.txt",
+ "title": "The Chronicle of Edessa, in Guidi's Latin",
+ "row_ids": [
+  "chronica-minora-pars-prior-versio-lat_guidi1903--chronicon-edessenum-latin-for-syriac-edessa-nisibis"
+ ],
+ "work_lines": [
+  542,
+  1465
+ ],
+ "in_brief": "A Syriac city chronicle of Edessa by an unnamed author, here in Guidi's 1903 Latin. Short entries dated by the Seleucid era record floods, bishops, church buildings, councils and wars. Guidi says its Edessa material came from the city archive. Entries are not always in date order, and some Latin readings need checking against Cowper's English.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A city chronicle in short entries, mostly dated by year, under a heading that calls them narratives of events put briefly: floods, rulers, bishops, buildings, councils, wars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "NARRATIONES FACTORUM IN BREVITATEM COACTAE"
+    },
+    {
+     "line": 764,
+     "words": "iecit fundamenta ecclesiae Edessenae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The author's name is unknown. Guidi, the 1903 editor, thinks it very probable that he belonged to the clergy of the church of Edessa.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 558,
+     "words": "Auctoris nomen nos latet, sed eum ad"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Guidi judges the author orthodox yet not hostile to the Nestorians. Assemani, translated by Cowper, calls him a follower of the Catholic faith who admits four councils.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "clerum ecclesiae edessenae"
+    },
+    {
+     "line": 560,
+     "words": "thodoxum itidem neque tamen Nestorianis infensum"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 32,
+     "words": "he followed the Catholic faith"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Guidi dates the writing shortly after a year the scan garbles, evidently 540, or, following Hallier, late in a century also garbled, probably the sixth. Assemani, translated by Cowper, puts the author about 550.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 552,
+     "words": "paullo post annum 5Ao"
+    },
+    {
+     "line": 553,
+     "words": "vel si Hallier assentimur, sub finem saeculi"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 32,
+     "words": "He seems, indeed, to have lived about the year of Christ 550"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 32,
+     "words": "for he brought down his history to the year 540"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Guidi says the Edessa material was certainly taken from the city's archive. Assemani, translated by Cowper, says the author copied from the archives of the church of Edessa.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 554,
+     "words": "Quae ad Edessam spectant e tabulario urbis"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 32,
+     "words": "That he copied it out of the archives of the Edessene church"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Guidi says the chronicle survives only in one Vatican Syriac manuscript, probably of about the seventh century (the scan of the numeral is damaged).",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 562,
+     "words": "Chronicon tantum in Codice Vatie. Syr."
+    },
+    {
+     "line": 563,
+     "words": "fere vir asservatur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Syriac. What is read here is Guidi's Latin translation; in this scanned file the Syriac text he also edited is not recovered.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "EDIDIT ET INTERPRETATUS EST"
+    },
+    {
+     "line": 568,
+     "words": "Textum ad codicis fidem ita expressimus"
+    },
+    {
+     "line": 9,
+     "words": "the Syriac is not recovered by the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Guidi's 1903 text follows the manuscript. He says the first editor, Assemani, modernised the script and rearranged the order of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "ediderunt primum"
+    },
+    {
+     "line": 565,
+     "words": "textum diverso ordine disposuit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Cowper's held English translates the chronicle as Assemani printed it, with events moved into date order. Its numbering and order therefore need not match Guidi's Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 28,
+     "words": "we propose to give a version of Assemani's introduction"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 36,
+     "words": "I shall first restore the events to their own place and order"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Years follow the Seleucid era. Cowper subtracts 311, or 312 for events from September to December, and notes irregularities. The chronicle's own year for Christ's birth, 309, is not the figure to convert by.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 390,
+     "words": "The year A.D. may of course be ascertained by deducting 311"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 390,
+     "words": "when an event belongs to the four last months we must deduct 312"
+    },
+    {
+     "line": 696,
+     "words": "Dominus noster natus est"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 34,
+     "words": "must be later than the era of the Greeks 311 years, and not 309"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Entries do not always run in date order: one for year 850 stands before those for 837 and 839. Assemani, translated by Cowper, blames the copyist rather than the author.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1378,
+     "words": "qui fuit annus 850"
+    },
+    {
+     "line": 1382,
+     "words": "Anno 837, die 29"
+    },
+    {
+     "line": 1386,
+     "words": "Anno 839, die 15"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 36,
+     "words": "I think this is to be attributed rather to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "For the dead in the first flood this scan of Guidi reads 9000, while Cowper's English reads more than two thousand. The 9 may be a scanning error; check the printed page.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 636,
+     "words": "Hoc facto plus quam"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 53,
+     "words": "more than two thousand men"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The entry on the third flood names Honorius and Arcadius; the closing summary of floods names Honorius and Theodosius. Cowper's note prefers Theodosius, since Arcadius was already dead.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1008,
+     "words": "sub Honorio et Arcadio"
+    },
+    {
+     "line": 1462,
+     "words": "simili sub Honorio et Theodosio"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 386,
+     "words": "the name of Theodosius properly substituted for that of Arcadius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Guidi reports Hallier's list of the author's other sources: a chronicle wrongly ascribed to Joshua the Stylite, a history of the Persians now lost, and some writings composed at Antioch.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "Ceteros libros quibus auctor usus est, recenset Hallier"
+    },
+    {
+     "line": 556,
+     "words": "chronicon nomini Josuae Stylitae falso addictum"
+    },
+    {
+     "line": 557,
+     "words": "Persarum nunc deperditam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The entry for 739 calls it heresy to say sin is implanted in nature. Cowper reports that Assemani thought this wording showed the writer favouring Theodore of Mopsuestia and Pelagius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1018,
+     "words": "innotuit haeresis asserentium peccatum naturae"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 320,
+     "words": "thinks the writer favoured him and Pelagius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Guidi's Latin shares readings that Cowper, checking the Syriac, corrects or queries in Assemani's Latin: an added penalty of exile, October for December, and two pounds of gold for two centenaria (two hundred pounds).",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1263,
+     "words": "exilio mulctavit"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 350,
+     "words": "Assemani appends the words"
+    },
+    {
+     "line": 1282,
+     "words": "(octobris), statim a sua inauguratione"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 354,
+     "words": "Assemani has \"October\" by mistake"
+    },
+    {
+     "line": 1448,
+     "words": "acceptis duobus auri pondo"
+    },
+    {
+     "file": "chronicle-of-edessa_cowper.txt",
+     "line": 366,
+     "words": "Assemani writes \"duobus auri pondo,\""
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Guidi's preface, lines 551-600; the chronicle's opening, lines 604-690, and closing entries, lines 1440-1465"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Guidi's preface, lines 551-600; the chronicle's opening, lines 604-690, and closing entries, lines 1440-1465"
+  },
+  {
+   "field": "place",
+   "looked_in": "Guidi's preface, lines 551-600; Cowper's introduction in chronicle-of-edessa_cowper.txt"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The great flood under Abgar and the archive record",
+   "ref": "Year 513",
+   "lines": [
+    607,
+    690
+   ],
+   "anchor": {
+    "line": 636,
+    "words": "aedis sacrae Christianorum irruperunt"
+   },
+   "speaker": "The chronicler, reproducing a record attributed to two Edessan notaries",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Water wrecked the royal palace and broke into a Christian sacred building; the king ordered safeguards and tax relief. Two notaries wrote it down and archive officers filed it.",
+   "limit": "An official civic account as the chronicle gives it, set centuries before the chronicle was written. The death figure differs between the Latin scan and Cowper.",
+   "read_with": "c12"
+  },
+  {
+   "id": "p2",
+   "label": "Church building, bishops, Ephrem, and exile from the church",
+   "ref": "Years 624 to 689 and after",
+   "lines": [
+    764,
+    932
+   ],
+   "anchor": {
+    "line": 816,
+    "words": "Ephrem sapientissimus"
+   },
+   "speaker": "The unnamed chronicler",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Bishops began and finished the church and built a cemetery; a great baptistery went up; Ephrem died; the people left the church under Arian persecution, and the orthodox later recovered it.",
+   "limit": "Bare notices by a later writer who sides with those he calls orthodox. They give dates and builders, not how worship was held inside."
+  },
+  {
+   "id": "p3",
+   "label": "A Sabbath house turned into St Stephen's by imperial order",
+   "ref": "Year 723",
+   "lines": [
+    1004,
+    1006
+   ],
+   "anchor": {
+    "line": 1004,
+    "words": "Hic aedificavit aedem"
+   },
+   "speaker": "The unnamed chronicler",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Bishop Rabbula built a house of St Stephen where a Sabbath house had stood, on the emperor's order. The Latin calls it a synagogue of the Jews, with a queried alternative.",
+   "limit": "One short notice; it does not say how the building was taken or what its people thought. Guidi's queried '(Audianorum?)' doubts it was Jewish; Cowper's English simply says 'of the Jews'."
+  },
+  {
+   "id": "p4",
+   "label": "Second Ephesus, Ibas, and the buildings of Nonnus",
+   "ref": "Years 756 to 769",
+   "lines": [
+    1038,
+    1163
+   ],
+   "anchor": {
+    "line": 1058,
+    "words": "nosocomium in domo pauperum"
+   },
+   "speaker": "The unnamed chronicler",
+   "questions": [
+    "C10.S4",
+    "C6.S3"
+   ],
+   "establishes": "At a second Ephesus synod Dioscorus anathematised Ibas and others. Nonnus replaced Ibas for two years, then succeeded him at his death. He built a lepers' hospice outside a city gate, monasteries and bridges.",
+   "limit": "Brief notices; the synod is recorded with no verdict on it. Assemani, in Cowper's notes, dates it 760, not 756. Cowper's English has 'poor invalids' where Guidi has lepers."
+  },
+  {
+   "id": "p5",
+   "label": "Emperor, bishop and monks over the four councils",
+   "ref": "Years 830 to 834",
+   "lines": [
+    1261,
+    1285
+   ],
+   "anchor": {
+    "line": 1266,
+    "words": "adegitque hominem ut alterutrum"
+   },
+   "speaker": "The unnamed chronicler",
+   "questions": [
+    "C6.S5",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Justin expelled Severus and Xenaia and those refusing the four councils. Bishop Paul, refusing the synod, was removed, recalled, then exiled; his successor Asclepius ejected monks who rejected Chalcedon.",
+   "limit": "Told by a writer Guidi judges orthodox; the dissenters' own account is not given here. Cowper's notes suggest Assemani's Latin supplied the general penalty of exile, which Guidi's Latin repeats.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "Paul submits and returns; Justinian enters the four councils",
+   "ref": "Years 837 to 838 and after",
+   "lines": [
+    1358,
+    1376
+   ],
+   "anchor": {
+    "line": 1373,
+    "words": "Imperator autem lustinianus Dei amans"
+   },
+   "speaker": "The unnamed chronicler",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "After Asclepius died, Paul repented, wrote to Justinian the patrician, gave the patriarch a written statement and was restored. The chronicler praises Emperor Justinian for entering the four councils in the church's lists.",
+   "limit": "The praise is the chronicler's own, and shows his side. The content of Paul's statement is not given in these lines.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "Persia breaks the peace; Edessa is spared",
+   "ref": "Years 843 to 851",
+   "lines": [
+    1440,
+    1449
+   ],
+   "anchor": {
+    "line": 1447,
+    "words": "Dei autem eam protegentis gratia"
+   },
+   "speaker": "The unnamed chronicler",
+   "questions": [],
+   "establishes": "Khosrow broke the peace, ravaged Sura, Aleppo and Antioch, took Apamea and came to Edessa. The chronicler credits God's protection, and says leading citizens paid gold and the king went home.",
+   "limit": "A local, devout reading of events. Cowper notes that the Syriac has a far larger sum than this Latin wording suggests, so do not quote the amount from the Latin."
+  }
+ ]
+}

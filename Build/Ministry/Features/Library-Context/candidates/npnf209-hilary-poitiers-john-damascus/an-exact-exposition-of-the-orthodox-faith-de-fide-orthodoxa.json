@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf209-hilary-poitiers-john-damascus/an-exact-exposition-of-the-orthodox-faith-de-fide-orthodoxa",
+ "file": "npnf209_hilary-poitiers-john-damascus.xml",
+ "title": "An Exact Exposition of the Orthodox Faith (John of Damascus)",
+ "row_ids": [
+  "npnf209_hilary-poitiers-john-damascus--an-exact-exposition-of-the-orthodox-faith-de-fide-orthodoxa"
+ ],
+ "work_lines": [
+  27452,
+  37540
+ ],
+ "in_brief": "John of Damascus sets out Christian doctrine in short chapters, gathered largely from earlier Fathers. It confesses one God in Trinity and Christ in two natures, and one chapter argues against Jews. Notes in Migne's edition place the larger work in the 740s or later.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives the Exposition as the work of John of Damascus, translated by S. D. F. Salmond.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27455,
+     "words": "John of Damascus."
+    },
+    {
+     "line": 27470,
+     "words": "In the difficult task of translating the De"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "A notice in the Migne volume says John seems to have died no earlier than 756. Another held volume says he died about 760.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 617,
+     "words": "mo. Diem obiisse videtur non ante a. C. 756"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 18423,
+     "words": "who died about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "An essay by Leo Allatius, printed in the 1860 Migne edition, says John was born in Damascus, went to Jerusalem, and spent the rest of his life in Sabas's monastery.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 7086,
+     "words": "namque Damasci nascitur"
+    },
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 7090,
+     "words": "Hierosolymas profectus, in Sabee monasterio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "One note in the Migne edition says the three-part work was not published before 745, when Cosmas became bishop of Maiuma. Another says its first part was written after 743.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 34308,
+     "words": "epistola nuncupatoria ad eumdem"
+    },
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 34309,
+     "words": "non est ante annum 745, quo Cosmam Petro"
+    },
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 943,
+     "words": "adeoque scripta post a. c. 743"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A note in the Migne edition says Cosmas of Maiuma prompted the three-part work, as John's dedicatory letter to him states.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 34307,
+     "words": "Majumensis auctor fait, uti Joannes ipse testatur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The larger three-part work opens with a dedicatory letter to Cosmas, bishop of Maiuma, as the Migne edition's notes report and quote.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 7667,
+     "words": "Audi ipsum Damascenum epistola ad Cosmam"
+    },
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 34308,
+     "words": "epistola nuncupatoria ad eumdem"
+    },
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 38026,
+     "words": "ad Cosmam Majume"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "John named his three-part work, on dialectic, heresies and the orthodox faith, the Fount of Knowledge, according to a note in Migne. This Exposition is its last part.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 34293,
+     "words": "nes ipse Damascenus tripartitum opus"
+    },
+    {
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+     "line": 34295,
+     "words": "tractavit, voluit appellari"
+    },
+    {
+     "line": 27488,
+     "words": "After the rules of Christian"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The prologue, from Michael Lequien's Latin edition, calls it a concise storehouse of tradition, collecting earlier Fathers' opinions rather than new ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27499,
+     "words": "brevity, and forming an unexhausted storehouse of tradition in which"
+    },
+    {
+     "line": 27519,
+     "words": "soundest doctrine. For his aim was, not to strike out views of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The prologue says John follows chiefly Gregory of Nazianzus, and also uses Basil, Gregory of Nyssa, Nemesius, Cyril, Leo, Maximus and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27503,
+     "words": "He followed, indeed, chiefly Gregory of Nazianzus, who,"
+    },
+    {
+     "line": 27512,
+     "words": "further made use of Basil the great, of Gregory of Nyssa, and"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The prologue treats Greek manuscripts as the original form of the work, and reports later translations of it into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27565,
+     "words": "found in no Greek codex, nor in the Greek edition of Verona"
+    },
+    {
+     "line": 27530,
+     "words": "the Latins: all the more so after the translation into Latin of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The division into four books is not in the Greek manuscripts; the prologue's writer thinks the Latins introduced it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27563,
+     "words": "The customary division among the Latins of the"
+    },
+    {
+     "line": 27574,
+     "words": "mode of division was devised and introduced by the Latins in imitation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Salmond's 1898 English translation. He says the condition of the text at times made the task harder, and that some passages remain doubtful in meaning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27470,
+     "words": "In the difficult task of translating the De"
+    },
+    {
+     "line": 27474,
+     "words": "still remain passages of doubtful interpretation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The work confesses Christ as one person in two natures, born of Mary, Mother of God, and the Spirit as proceeding from the Father, not from the Son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27740,
+     "words": "Holy Spirit, and became of her perfect Man; and that the Same is at"
+    },
+    {
+     "line": 28879,
+     "words": "of the Father. And we do not speak of the Spirit as from the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The chapter on the Sabbath argues against the Jews, speaking of the Israelites' \"denseness\" and \"carnal love\". The chapter on Antichrist calls the Jews impious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36940,
+     "words": "Against the Jews on the question of the Sabbath"
+    },
+    {
+     "line": 36954,
+     "words": "begin with inferior and more dense things, God, knowing the denseness"
+    },
+    {
+     "line": 37261,
+     "words": "will come to refute the impious Jews"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The prologue says a great part of the first book also stands, under Cyril of Alexandria's name, among Cyril's works, which it blames on a careless copyist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27637,
+     "words": "great part of the first book, as they say, of the work"
+    },
+    {
+     "line": 27640,
+     "words": "name, a result to be doubtless attributed to the carelessness of some"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What can be known of God, and proof that he is",
+   "ref": "Book I, chs. 1-3",
+   "lines": [
+    27655,
+    27866
+   ],
+   "anchor": {
+    "line": 27671,
+    "words": "God, however, did not leave us in absolute"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C2.S6",
+    "C2.S1"
+   ],
+   "establishes": "God is beyond comprehension, yet knowledge that he exists is implanted by nature. John argues from changeable, ordered things to an uncreated maker, and trusts what Scripture reveals.",
+   "limit": "The opening of a doctrinal summary, drawing on earlier Fathers; its reasoning is that of its time and school."
+  },
+  {
+   "id": "p2",
+   "label": "Unity, Trinity and the procession of the Spirit",
+   "ref": "Book I, ch. 8 (part)",
+   "lines": [
+    28842,
+    28903
+   ],
+   "anchor": {
+    "line": 28879,
+    "words": "of the Father. And we do not speak of the Spirit as from the"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "The Son and Spirit come from the Father; the Spirit is not from the Son, though given to us through the Son.",
+   "limit": "Part of a long chapter; one Greek writer's statement. It does not report a council's decision."
+  },
+  {
+   "id": "p3",
+   "label": "Providence, suffering and foreknowledge",
+   "ref": "Book II, chs. 29-30",
+   "lines": [
+    31788,
+    32058
+   ],
+   "anchor": {
+    "line": 31847,
+    "words": "Providence often permits the just man to encounter misfortune in order"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C14.S1",
+    "C4.S3"
+   ],
+   "establishes": "Providence permits misfortune for several ends. Wicked acts are a concession to free will. God foreknows all things but does not predetermine what is in our power.",
+   "limit": "A theological account, not comfort written to a sufferer. A note reports a break in some copies where kinds of permission are listed."
+  },
+  {
+   "id": "p4",
+   "label": "The holy Mysteries: bread and wine",
+   "ref": "Book IV, ch. 13",
+   "lines": [
+    35613,
+    35908
+   ],
+   "anchor": {
+    "line": 35800,
+    "words": "The bread and the wine are not merely figures of"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bread and wine become Christ's body and blood by the Spirit's invocation, and are not mere figures; heretics are not to share.",
+   "limit": "John's teaching and argument; the manner of the change, he says, cannot be searched out."
+  },
+  {
+   "id": "p5",
+   "label": "Honouring the saints and their remains",
+   "ref": "Book IV, ch. 15",
+   "lines": [
+    36095,
+    36222
+   ],
+   "anchor": {
+    "line": 36150,
+    "words": "The Master Christ made the remains of the saints"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Saints are to be honoured as friends of Christ; their remains pour out blessings and healing, and they intercede with God for people.",
+   "limit": "Advocacy for practice in his church; miracles are asserted, not examined."
+  },
+  {
+   "id": "p6",
+   "label": "Images and the unwritten tradition",
+   "ref": "Book IV, ch. 16",
+   "lines": [
+    36226,
+    36319
+   ],
+   "anchor": {
+    "line": 36262,
+    "words": "But besides this who can make an imitation of the"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "God cannot be pictured, but God made man can; honour to an image passes to the one pictured.",
+   "limit": "A defence of images; he reports the story of a portrait sent to Augarus as a tale."
+  },
+  {
+   "id": "p7",
+   "label": "The books of Scripture",
+   "ref": "Book IV, ch. 17",
+   "lines": [
+    36321,
+    36431
+   ],
+   "anchor": {
+    "line": 36376,
+    "words": "Observe, further"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "Scripture is inspired. John lists the books of both Testaments, and calls the Wisdom of Solomon and the Wisdom of Jesus noble but not counted.",
+   "limit": "One writer's list; it includes the Canons of the apostles by Clement. A note says one manuscript lacks the chapter."
+  },
+  {
+   "id": "p8",
+   "label": "The Sabbath, against the Jews",
+   "ref": "Book IV, ch. 23",
+   "lines": [
+    36940,
+    37062
+   ],
+   "anchor": {
+    "line": 37041,
+    "words": "What belongs to us"
+   },
+   "speaker": "John of Damascus, against Jews",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "John argues that the Sabbath was given for the carnal, that Christians serve God at all times, and that the Sabbath is rest from sin.",
+   "limit": "A polemic with harsh words about Jews; it is not their own account of the Sabbath."
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-et-scripta-wirtembergensium-jeremias-ii-corre/the-wirtemberg-theologians-letters-augsburg-confession-and-a",
+ "file": "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584.txt",
+ "title": "The Württemberg theologians' letters and answers to Patriarch Jeremias II on the Augsburg Confession",
+ "row_ids": [
+  "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584--the-wirtemberg-theologians-letters-augsburg-confession-and-2",
+  "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584--the-wirtemberg-theologians-letters-augsburg-confession-and"
+ ],
+ "work_lines": [
+  20,
+  57119
+ ],
+ "in_brief": "Lutheran theologians of Württemberg send the Augsburg Confession to Patriarch Jeremias II, answer his replies three times, and publish the exchange in 1584 against a Catholic critic. It gives their side. The Latin is usable, but the scan is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A printed exchange about the Augsburg Confession. The Lutheran side holds prefaces, letters, the Confession and three answers to Patriarch Jeremias; his replies alternate with theirs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "de Avgvstana Confessione inter se miserunt"
+    },
+    {
+     "line": 23148,
+     "words": "RESPONSVM AD PRIMVM"
+    },
+    {
+     "line": 39756,
+     "words": "RESPONSVM AD II."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Lutheran writers are Württemberg theologians of Tübingen and Stuttgart. Signers include Jacob Andreae, Martin Crusius, Lucas Osiander, Jacob Heerbrand and Stephan Gerlach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39695,
+     "words": "lacobus Andrea jThelisgie Doctor"
+    },
+    {
+     "line": 39714,
+     "words": "Lucas Ofiander , Theologia Dodlor"
+    },
+    {
+     "line": 39723,
+     "words": "CMartinus Cru[ius , in Tybing. Academia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Lucas Osiander signed the first answer, with Crusius, in place of Andreae, who was then occupied in Saxony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30792,
+     "words": "loco D. lacobi. Andree"
+    },
+    {
+     "line": 30794,
+     "words": "boc tempore in Saxonia occupati"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The first printed letter is dated September 1574, its year partly garbled; a compendium's cover letter October 1577; the second answer's cover letter June 1580; and the preface September 1583.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1847,
+     "words": "Tybingz, z5. Septemb."
+    },
+    {
+     "line": 55967,
+     "words": "Tybingà Calendis OGob"
+    },
+    {
+     "line": 39514,
+     "words": "Die S, loanmis Baptiffe"
+    },
+    {
+     "line": 1731,
+     "words": "Scriptum Tubinga Calend, Septembr."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editors say they printed the whole exchange because Socolovius, theologian to Poland's king, had published the Patriarch's reply in Latin as a censure, with charges against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "Sranislaws Socolouiaa"
+    },
+    {
+     "line": 570,
+     "words": "vifum eff omnia [criptayvltrà citrod, mi[fa euulgare"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preface says they sent the Confession because Lutherans had been defamed at Constantinople, using the chance of Gerlach's going there with the imperial ambassador, David Ungnad.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "Conffantinopoli Lutberanas d'ffamatos"
+    },
+    {
+     "line": 524,
+     "words": "Dómino Dauidi Fngnad"
+    },
+    {
+     "line": 518,
+     "words": "vno pint docto Magiffro tum, Stephano"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters and answers address Patriarch Jeremias II of Constantinople; the preface addresses the candid reader, against their Catholic critics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1813,
+     "words": "CONSTANTINOPOLEOS,"
+    },
+    {
+     "line": 88,
+     "words": "sud copo Lectori"
+    },
+    {
+     "line": 1140,
+     "words": "Sed quid te adeo turpiter mentiri"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is a Lutheran party's case. It takes God's word in the Old and New Testaments as the surest rule for judging every teaching and ceremony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23346,
+     "words": "certifsima Regula, ad quam dogmata"
+    },
+    {
+     "line": 23360,
+     "words": "quàm verbum Dei omni"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Answering Socolovius, the preface denies they made the Greeks judges or sought admission to their communion. Yet their first two printed letters ask the Patriarch for his judgement on the Confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 491,
+     "words": "vt Indices consii"
+    },
+    {
+     "line": 493,
+     "words": "mendaciter) fFudiasé petimus"
+    },
+    {
+     "line": 1841,
+     "words": "um de his capitibus iudicium"
+    },
+    {
+     "line": 2130,
+     "words": "fapiens, & pium maxime"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editors say they had held back publication partly to spare the Patriarch, who was then in great danger.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 562,
+     "words": "vit parceremus ipfe"
+    },
+    {
+     "line": 562,
+     "words": "quód tum in [umma ver[aretur periculo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The title says Greek and Latin, but only the Latin is readable in this scan. Crusius put the Patriarch's replies into Latin, so they are read here in a Lutheran's translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "inter se miserunt Graece"
+    },
+    {
+     "line": 6,
+     "words": "so the Greek columns are not recovered"
+    },
+    {
+     "line": 9690,
+     "words": "à Martino Crufio"
+    },
+    {
+     "line": 30821,
+     "words": "à Martino Crufio"
+    },
+    {
+     "line": 51256,
+     "words": "Martino Crüfio, Tybing"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Printed at Wittenberg in 1584. The scan is badly garbled in places, the Greek especially, so check page images before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "Witebergae 1584"
+    },
+    {
+     "line": 55,
+     "words": "Haredum Tobannis. Cratoniz"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The preface is sharply polemical against Rome and calls the pope Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "amu Antichriftum Pontificem Rom"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The answers argue from Scripture and also cite church fathers, such as Epiphanius and Basil, holding the fathers' teaching as far as it agrees with Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29138,
+     "words": "Sic-etiam Epiphanius"
+    },
+    {
+     "line": 55532,
+     "words": "Scriptura facra conueniunt"
+    },
+    {
+     "line": 55533,
+     "words": "Ipfo Bafilio"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "In 1577 Heerbrand and Crusius also sent the Patriarch Heerbrand's theology compendium, which Crusius had put into Greek, for a fuller account of their teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55914,
+     "words": "Libellum ego quidem Iacobus Heerbran"
+    },
+    {
+     "line": 55928,
+     "words": "Crufius eundem , qui"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The third answer, denying any dealings with Jews, says its princes expel them and allow them no place to live, and praises Luther's writings against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55408,
+     "words": "aai Principibus"
+    },
+    {
+     "line": 55410,
+     "words": "habitandi. detur. Eorum impietatem"
+    },
+    {
+     "line": 55411,
+     "words": "publicis fcriptis D. D. Lutherus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why they sent the Confession, and what they deny",
+   "ref": "Preface to the reader",
+   "lines": [
+    440,
+    571
+   ],
+   "anchor": {
+    "line": 507,
+    "words": "Conffantinopoli Lutberanas d'ffamatos"
+   },
+   "speaker": "The Württemberg theologians, preface",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "They deny asking to join the Greek church, say opponents East or West must come to their teaching to be saved, and explain why they sent the Confession to Constantinople.",
+   "limit": "A 1583 party defence against a Catholic critic, written after years of exchange."
+  },
+  {
+   "id": "p2",
+   "label": "Presenting the Confession as the ancient faith",
+   "ref": "Second letter to Jeremias",
+   "lines": [
+    1870,
+    2189
+   ],
+   "anchor": {
+    "line": 2090,
+    "words": "noflri compendium quoddam anti"
+   },
+   "speaker": "Andreae and Crusius to Jeremias",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "They call the Confession a summary of ancient faith, hope that they change nothing in the chief points of salvation though some rites differ, and claim the faith handed down by seven councils.",
+   "limit": "Courteous self-presentation to a patriarch. The letter's year is damaged in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture as the rule for judging disputes",
+   "ref": "First answer to Jeremias",
+   "lines": [
+    23340,
+    23500
+   ],
+   "anchor": {
+    "line": 23346,
+    "words": "certifsima Regula, ad quam dogmata"
+   },
+   "speaker": "The Württemberg theologians",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Where they differ, God's word given through prophets, Christ and apostles should judge, as old documents with seals settle civil disputes.",
+   "limit": "The Lutheran rule of judgement, put to a church that also appeals to councils and tradition.",
+   "read_with": "The Patriarch's first reply, from line 9677"
+  },
+  {
+   "id": "p4",
+   "label": "Justification by faith, with good works urged",
+   "ref": "First answer to Jeremias",
+   "lines": [
+    26400,
+    26757
+   ],
+   "anchor": {
+    "line": 26513,
+    "words": "hominem fola fide , absq; me"
+   },
+   "speaker": "The Württemberg theologians",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A person is justified by faith alone without the merit of works. Yet they say they press good works on their hearers, and warn that sinning against conscience brings God's anger unless one repents.",
+   "limit": "One side's statement in a dispute; the Patriarch's view must be read in his own replies."
+  },
+  {
+   "id": "p5",
+   "label": "No calling on saints or adoring images",
+   "ref": "First answer to Jeremias",
+   "lines": [
+    28962,
+    29473
+   ],
+   "anchor": {
+    "line": 29089,
+    "words": "cedant apud Deum pro nobis"
+   },
+   "speaker": "The Württemberg theologians",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Saints should be honoured in speech and imitated, but not called on or adored, nor their images. They may wish the church well and intercede for it in general; Christ is the one mediator.",
+   "limit": "The Lutheran position, quoting Epiphanius, Basil, Chrysostom and Scripture; not the Greek church's account of its own practice."
+  },
+  {
+   "id": "p6",
+   "label": "The Spirit proceeding from the Son",
+   "ref": "First answer to Jeremias",
+   "lines": [
+    24864,
+    25000
+   ],
+   "anchor": {
+    "line": 24868,
+    "words": "fanum procedere poem"
+   },
+   "speaker": "The Württemberg theologians",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "They defend procession from Father and Son, saying the Nicene creed's silence does not count against it, since that was not then disputed.",
+   "limit": "Their argument only. The scan has errors, and the Greek column is lost.",
+   "read_with": "Second answer on the same question, from line 40621"
+  },
+  {
+   "id": "p7",
+   "label": "Vows of celibacy and monastic life",
+   "ref": "First answer to Jeremias",
+   "lines": [
+    30002,
+    30421
+   ],
+   "anchor": {
+    "line": 30198,
+    "words": "Quod ad Monafticam vitam attinet"
+   },
+   "speaker": "The Württemberg theologians",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "They release people from rash vows of celibacy, as better to marry than burn. Old houses of study they accept, but they call lifelong monastic vows unwise and not commanded by God.",
+   "limit": "A Lutheran judgement on vows; it says what they advise, not how Greek monks lived. The Latin is interleaved with garbled Greek."
+  },
+  {
+   "id": "p8",
+   "label": "The last word of the third answer",
+   "ref": "End of the third answer",
+   "lines": [
+    55477,
+    55684
+   ],
+   "anchor": {
+    "line": 55649,
+    "words": "Etfi autem poftulatis"
+   },
+   "speaker": "The Württemberg theologians",
+   "questions": [
+    "C6.S5",
+    "C5.S1d"
+   ],
+   "establishes": "They reject the name of heretics, would yield if shown from Scripture, note the Patriarch's request that they write no more, and still offer friendship.",
+   "limit": "Their closing statement; it does not show how the Patriarch received it."
+  }
+ ]
+}

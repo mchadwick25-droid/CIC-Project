@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "palmer-way-of-holiness-1843/the-way-of-holiness-with-notes-by-the-way-being-a-narrative",
+ "file": "palmer_way-of-holiness_1843.txt",
+ "title": "Mrs. P. Palmer, The Way of Holiness (1843)",
+ "row_ids": [
+  "palmer_way-of-holiness_1843--the-way-of-holiness-with-notes-by-the-way-being-a-narrative"
+ ],
+ "work_lines": [
+  19,
+  8085
+ ],
+ "in_brief": "Mrs. Palmer, a Methodist, tells how a believer, evidently herself, found a \"shorter way\" to holiness: God requires it now, and faith takes him at his word. Book II adds \"Notes by the Way\", with diary entries condensed for print.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the author as Mrs. P. Palmer. Wheatley's 1876 Life identifies her as Phoebe Palmer and calls this her first published work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "BY  MRS.  P:  PALMER."
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21823,
+     "words": "Mrs.  Palmer's  first  published  work"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The \"sister\" or \"traveller\", mostly called \"she\", is the author. Wheatley's Life names Mrs. Palmer as the speaker of the opening reply, and her diary entries in Book II say \"I\".",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "veller the  Bible  was  the  all-commanding  chart"
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21839,
+     "words": "brother,\"  replied  IMrs.  Palmer"
+    },
+    {
+     "line": 4288,
+     "words": "July  27.  The  Lord  reigns  unrivalled"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page gives New York and the year 1843.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "NEW- YORK :"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1843"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Her diary entries leave the year blank. She says more than five years had passed since her resolve to testify to holiness; Wheatley's Life puts the experience told under 27 July in 1837.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4053,
+     "words": "Feb.  23,  18"
+    },
+    {
+     "line": 1543,
+     "words": "pilgrimage  of  m.orc  than  live  succeeding  yearis"
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 1569,
+     "words": "Uuder  the  date  of  July  27tli,  1837"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Introduction offers the narrative to the Christian public, praying that it may help the reader see the importance and excellence of the Scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "Christian  public  will  not  deem  an  apology"
+    },
+    {
+     "line": 145,
+     "words": "the  fervent  prayer  that  its  perusal  may  be  helpful"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Book I starts from a fellow believer's question whether there is a shorter way into holiness, and the sister's reply that there is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 401,
+     "words": "whether  there  is  not  a  shorter  way  of"
+    },
+    {
+     "line": 407,
+     "words": "there is  a  shorter  way"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a narrative of religious experience with teaching: Book I on a \"shorter way\", Book II \"Notes by the Way\" including diary entries, then closing verse pieces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "NARRATIVE    OF    EXPERIENCE"
+    },
+    {
+     "line": 2359,
+     "words": "NOTES  BY  THE  WAY."
+    },
+    {
+     "line": 8013,
+     "words": "TRAVELLER'S  SONG"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author holds that God requires holiness now, as a state every redeemed believer should live in, not an attainment beyond reach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 463,
+     "words": "God  requires  present  holiness"
+    },
+    {
+     "line": 988,
+     "words": "She  now  saw  that  holiness,  instead  of  being"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "She teaches that faith takes God at his word, is distinct from feeling, and must be exercised continually, one act not being enough.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1139,
+     "words": "Faith  is  taking  God  at  his  word"
+    },
+    {
+     "line": 2254,
+     "words": "Yet  she  also  found  that  one  act  of  faith  is"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Her stated rule is the Bible above the experience and traditions of others; she calls the Word of God a sufficient rule for faith and practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1751,
+     "words": "a  proneness  to  follow^  the  traditions"
+    },
+    {
+     "line": 7223,
+     "words": "Word  of  God.  I  do  indeed  regard  it  as  a"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "A Methodist, she holds God gave this doctrine through Wesley and others. Yet asterisks hide the group's name in the opening, and she wants to serve Christ's kingdom alone, \"irrespective of name, sect, or party\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7455,
+     "words": "on  the  ear  and  heart  of  every  Methodist"
+    },
+    {
+     "line": 403,
+     "words": "our  *  *  *  brethren  apprehend"
+    },
+    {
+     "line": 7912,
+     "words": "which  alone,  irrespective  of  name,  sect,  or  party"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Wheatley says many met her picture of sanctification as an offering on the altar, the \"altar phraseology\", \"with variant feelings\". He credits her with its \"distinct application\" in her century, if not its discovery.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 24207,
+     "words": "yet  of  distinct  application,  in  the  present  century"
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 24209,
+     "words": "variant  feelings,  have"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The book is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 393,
+     "words": "Be  always  ready  to  give  an  answer"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The copy held is a New York printing by Piercy and Reed. Wheatley's Life says the book was first issued anonymously, then given a new title page with her name; this copy has the name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "PIERCY     AND     REED,     PRINTERS,"
+    },
+    {
+     "line": 35,
+     "words": "BY  MRS.  P:  PALMER."
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21990,
+     "words": "ume prepared,  its  issuance"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The text is a scan with many misread letters and figures; check exact wording against a page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "RESULTIXG  FROM  A  DETERMINATION"
+    },
+    {
+     "line": 1543,
+     "words": "m.orc  than  live"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "In a June 1843 letter she says her \"Shorter Way\" articles were already in print and favourably noticed; to fill the volume, she condensed notes from her first two or three years in this way.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21864,
+     "words": "the  March  number  of  the  Repository"
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21896,
+     "words": "condensed  the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A \"shorter way\": ask for holiness now",
+   "ref": "Book I, section I",
+   "lines": [
+    388,
+    555
+   ],
+   "anchor": {
+    "line": 457,
+    "words": "On  looking  at  the  requirements  of  the  w^ord"
+   },
+   "speaker": "The author, narrating as \"the writer\" about \"that sister\"",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Long struggle to prepare is unnecessary: God commands holiness now, knowledge of the command is enough, and the response is entire consecration.",
+   "limit": "One writer's account of her own path, offered as a pattern; the opening words allow that others teach a longer struggle."
+  },
+  {
+   "id": "p2",
+   "label": "Faith is not feeling",
+   "ref": "Book I, section V",
+   "lines": [
+    1089,
+    1194
+   ],
+   "anchor": {
+    "line": 1139,
+    "words": "Faith  is  taking  God  at  his  word"
+   },
+   "speaker": "The author, about herself in the third person",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "She resolves to rest on the written promise that God receives her, whatever she feels, and names her earlier demand for feeling as an error.",
+   "limit": "A first-hand spiritual account; it shows how one believer sought assurance, not a church's defined teaching."
+  },
+  {
+   "id": "p3",
+   "label": "The altar that makes the gift holy",
+   "ref": "Book I, section IX",
+   "lines": [
+    1929,
+    2285
+   ],
+   "anchor": {
+    "line": 2010,
+    "words": "The  altar,  thus  provided  by  the  conjoint"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Christ is the altar; what is laid wholly on it becomes holy, the believer is bound to believe this, and must keep the offering there.",
+   "limit": "Her own reading of Exodus, Matthew, Romans and Hebrews, told as her experience, and not received by all without question. She says good intentions without action are not enough."
+  },
+  {
+   "id": "p4",
+   "label": "Household cares under \"Holiness to the Lord\"",
+   "ref": "Book II, section IV",
+   "lines": [
+    2933,
+    3248
+   ],
+   "anchor": {
+    "line": 3159,
+    "words": "From  that  time  she  felt  that  the  honor  of"
+   },
+   "speaker": "The author, about herself; hymn verses are quoted",
+   "questions": [
+    "C8.S1",
+    "C7.S3"
+   ],
+   "establishes": "Early rising, prayer for each of the household, family worship, and ordering domestic work so that nothing is too small to take to God.",
+   "limit": "One married woman's practice as she reports it; it does not show how common this was."
+  },
+  {
+   "id": "p5",
+   "label": "Trials accepted in advance",
+   "ref": "Book II, section V",
+   "lines": [
+    3263,
+    3417
+   ],
+   "anchor": {
+    "line": 3322,
+    "words": "O  Lord,  I  now  renewedly  give  myself"
+   },
+   "speaker": "The author, about herself",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "She calls trials God's way of teaching his children, then weighs her prayer to be made a monument of saving grace and assents, even at great cost.",
+   "limit": "Her own view of her own trials, which she describes mostly as inward and does not detail; not an answer to every sufferer."
+  },
+  {
+   "id": "p6",
+   "label": "A woman speaks for holiness in a meeting",
+   "ref": "Book II, diary entry 28",
+   "lines": [
+    7026,
+    7109
+   ],
+   "anchor": {
+    "line": 7073,
+    "words": "After  joining  in  prayer,  I  told  them"
+   },
+   "speaker": "The author, in the first person",
+   "questions": [
+    "C8.S2",
+    "C8.S1"
+   ],
+   "establishes": "She tells a small meeting how a revival of holiness might begin, and a man present confesses he has lost the blessing and asks for prayer.",
+   "limit": "One meeting recorded by the speaker herself; it shows what she did, not a rule about women speaking."
+  },
+  {
+   "id": "p7",
+   "label": "A grieving mother's assurance questioned",
+   "ref": "Book II, a \"peculiar case\"",
+   "lines": [
+    7122,
+    7214
+   ],
+   "anchor": {
+    "line": 7153,
+    "words": "There  are  unalterable  principles  laid"
+   },
+   "speaker": "The author, answering a question about another woman",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "Asked about a mother sure that her son, who had left no sign of new birth, was safe, she disagrees: prayer must keep to the written Word, and Satan may answer prayers that do not.",
+   "limit": "Her opinion, given at a supper table, about one reported case; the account says others of real piety have claimed such answers.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "The Bible as rule, and dreams tested by it",
+   "ref": "Book II, after the \"peculiar case\"",
+   "lines": [
+    7215,
+    7385
+   ],
+   "anchor": {
+    "line": 7263,
+    "words": "But  are  we  to  reject  all  manifestations  from"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C5.S1",
+    "C5.S1d",
+    "C2.S4"
+   ],
+   "establishes": "The Word is a sufficient rule for faith and practice. God still may speak in dreams, but the subject is open to abuse, and she searches the plain Scriptures first.",
+   "limit": "One lay writer's counsel, argued from biblical examples; she reads other helps afterward and does not reject them.",
+   "read_with": "p7"
+  }
+ ]
+}

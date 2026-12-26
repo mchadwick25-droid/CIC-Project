@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/theophilus-to-autolycus",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "To Autolycus, by Theophilus of Antioch",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--theophilus-to-autolycus"
+ ],
+ "work_lines": [
+  7738,
+  11175
+ ],
+ "in_brief": "Three books in which Theophilus answers Autolycus, a pagan friend who mocked the name Christian. Writing as a convert, he defends the Christians' God, attacks idols, reads the Genesis account, answers slanders and argues that the Christians' writings are older.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work speaks as Theophilus writing to Autolycus. The annotator of Eusebius says its genuineness has been attacked, in his view without sufficient reason.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10150,
+     "words": "Theophilus to Autolycus, greeting"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25218,
+     "words": "The genuineness of the work has been attacked"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The introductory notice, following Eusebius, makes Theophilus sixth bishop of Antioch in Syria. The annotator of Eusebius says this rests on Eusebius alone, but sees no good ground to doubt it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7698,
+     "words": "declares that he was the sixth bishop of Antioch in Syria"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25168,
+     "words": "We have only Eusebius"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25171,
+     "words": "there is no good ground for"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The introductory notice, citing Eusebius, makes him bishop in 168, and passes on reports of his death in 181 or 188. The annotator of Eusebius has him alive at least until 181 or 182.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7701,
+     "words": "writer, that Theophilus succeeded to the bishopric of Antioch"
+    },
+    {
+     "line": 7703,
+     "words": "a.d. 181, or in a.d. 188"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25282,
+     "words": "Theophilus must have lived at least as late as 181 or 182"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Book III counts to the death of 'Aurelius Verus', which a footnote dates 169. The annotator of Eusebius says it quotes a source mentioning Marcus Aurelius's death in 180, so dates it 181 or later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11076,
+     "words": "the death of the Emperor Aurelius Verus"
+    },
+    {
+     "line": 11079,
+     "words": "As Verus died"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25164,
+     "words": "quotes from a work in which the death of Marcus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Book II follows a conversation in which Autolycus thought the teaching foolish, then asked for more. The notice calls the occasion doubtful, but prefers spoken remarks to a published attack.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8242,
+     "words": "formerly some conversation"
+    },
+    {
+     "line": 8248,
+     "words": "you then afterwards urged me to do"
+    },
+    {
+     "line": 7713,
+     "words": "occasion which called these forth is somewhat doubtful"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Autolycus is addressed as a friend who worships gods of wood and stone and treats \"Christian\" as a shameful name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7758,
+     "words": "you have assailed me with empty words"
+    },
+    {
+     "line": 7761,
+     "words": "you call me a Christian, as if this were a"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The third book answers Autolycus's continuing opinion that the Christians' \"word of truth\" is an idle tale and their writings recent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10155,
+     "words": "are still of opinion that the word of truth is an idle tale"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Three books of argument to one reader: they defend the Christians' God, attack idols, read Genesis, answer slanders and argue that the Christians' writings are older.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7759,
+     "words": "your gods of wood and stone, hammered and cast"
+    },
+    {
+     "line": 8250,
+     "words": "this tractate, the vain labour and empty worship"
+    },
+    {
+     "line": 9279,
+     "words": "The Truth of the Account in Genesis"
+    },
+    {
+     "line": 10241,
+     "words": "falsely accuse us, who are worshippers of God"
+    },
+    {
+     "line": 11092,
+     "words": "one can see the antiquity of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Theophilus writes as a convert: he once disbelieved in the resurrection, and speaks of meeting the Scriptures of the prophets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8171,
+     "words": "myself also used to disbelieve that this would take place"
+    },
+    {
+     "line": 8173,
+     "words": "with the sacred Scriptures"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The volume's notes quote Theophilus's Greek wording; the text here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8087,
+     "words": "The Greek of Theophilus has"
+    },
+    {
+     "line": 7632,
+     "words": "Translated by the Rev. Marcus Dods"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Marcus Dods's English translation, printed in volume 2 of the Ante-Nicene Fathers with added introductory notes and footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7632,
+     "words": "Translated by the Rev. Marcus Dods"
+    },
+    {
+     "line": 7692,
+     "words": "The following is the original Introductory Notice"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The introductory notice calls these three books his only surviving writing. Otto in 1861 knew just three manuscripts of them, the Paris one holding only Book III.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7711,
+     "words": "the sole remaining specimen of his writings consists of"
+    },
+    {
+     "file": "theophilus_ad-autolycum-grc-lat_otto1861.txt",
+     "line": 506,
+     "words": "Reperiuntur hodie, ut investigando cognovi, tres"
+    },
+    {
+     "file": "theophilus_ad-autolycum-grc-lat_otto1861.txt",
+     "line": 509,
+     "words": "lectiones suppeditat et ultimus, h. e. Parisinus, non"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "He says the Tigris and Euphrates border on \"our own regions\". That would fit the report that he was bishop of Antioch in Syria.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9325,
+     "words": "for these border on our own regions"
+    },
+    {
+     "line": 7698,
+     "words": "declares that he was the sixth bishop of Antioch in Syria"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "For his dating he appeals to other records and writers, naming Manetho the Egyptian, Menander of Ephesus and Josephus, as well as the years given in Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10869,
+     "words": "our chronology given by the writers Manetho the Egyptian"
+    },
+    {
+     "line": 10897,
+     "words": "I will then begin first with the recorded genealogies"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Theophilus allows that his count of years may be wrong by as much as 200 years, though not by thousands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11119,
+     "words": "For if even a chronological error has been committed by us"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The introductory notice judges him somewhat fond of fanciful interpretations of Scripture. Footnotes also correct some of his references, such as a Plato quotation credited to the wrong book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7721,
+     "words": "somewhat fond of fanciful interpretations of Scripture"
+    },
+    {
+     "line": 10653,
+     "words": "The following quotation is"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the work was written: introductory notes and notice, lines 7626-7737; Book III, chapters 27-30, lines 11022-11175"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Show me your God: who can see God",
+   "ref": "Book I, ch. 2-3",
+   "lines": [
+    7778,
+    7845
+   ],
+   "anchor": {
+    "line": 7780,
+    "words": "Show me thy God"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C2.S6",
+    "C2.S2"
+   ],
+   "establishes": "Theophilus answers that sin clouds the soul's sight of God. God cannot be described; he is angry with wrongdoers and merciful to those who love and fear him.",
+   "limit": "One apologist's reply to one challenger. \"Show me thy God\" is the challenge he attributes to Autolycus; the answer is Theophilus's."
+  },
+  {
+   "id": "p2",
+   "label": "God unseen but known by his works",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    7876,
+    7906
+   ],
+   "anchor": {
+    "line": 7878,
+    "words": "For as the soul in man is not seen"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C2.S1",
+    "C2.S6"
+   ],
+   "establishes": "God cannot be seen but is perceived through providence and works, as a pilot is inferred from a ship under sail or a king from his laws.",
+   "limit": "An argument from likenesses, made to persuade an outsider. It shows how this author argued, not how all Christians of his time did."
+  },
+  {
+   "id": "p3",
+   "label": "Honour the king, worship God only",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    8069,
+    8092
+   ],
+   "anchor": {
+    "line": 8071,
+    "words": "Wherefore I will rather honour the king"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "He will honour and pray for the king, who is a man appointed by God to judge justly, but will not worship him.",
+   "limit": "A statement of principle to a pagan reader. It does not describe what happened to Christians who refused."
+  },
+  {
+   "id": "p4",
+   "label": "Why believe the dead will be raised",
+   "ref": "Book I, ch. 13-14",
+   "lines": [
+    8120,
+    8212
+   ],
+   "anchor": {
+    "line": 8122,
+    "words": "as to your denying that the dead are"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C3.S6",
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "He argues resurrection from seasons, seeds, the moon and recovery from sickness, tells of his own change of mind, and warns of everlasting punishment and promises eternal life.",
+   "limit": "The quoted demand to see one raised is Autolycus's. The warning is one author's appeal to an unbeliever."
+  },
+  {
+   "id": "p5",
+   "label": "The first three days as types of the Trinity",
+   "ref": "Book II, ch. 15",
+   "lines": [
+    8973,
+    9021
+   ],
+   "anchor": {
+    "line": 8993,
+    "words": "are types of the Trinity"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C2.S3",
+    "C5.S2",
+    "C5.S4"
+   ],
+   "establishes": "Theophilus reads the fourth day of creation as figures: sun for God, moon for man, the three earlier days for God, his Word and his wisdom.",
+   "limit": "A figurative reading made in passing; it names the three without explaining how they are one. A footnote calls this the earliest use of the word \"Trinity\"; that is the editor's claim."
+  },
+  {
+   "id": "p6",
+   "label": "Adam, disobedience, free choice and death",
+   "ref": "Book II, ch. 25-27",
+   "lines": [
+    9345,
+    9437
+   ],
+   "anchor": {
+    "line": 9347,
+    "words": "The tree of knowledge itself was good"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C4.S3",
+    "C4.S2",
+    "C2.S7"
+   ],
+   "establishes": "The tree was good; disobedience brought pain and death. Adam was as an infant. Man was made neither mortal nor immortal, but free. Expulsion was a kindness, and the obedient can gain everlasting life.",
+   "limit": "One early author's reading of Genesis. These lines tell what Adam's disobedience brought and what each person's obedience can gain; read them as that, not as a full teaching on inherited guilt."
+  },
+  {
+   "id": "p7",
+   "label": "Christian conduct set against the slanders",
+   "ref": "Book III, ch. 13-15",
+   "lines": [
+    10558,
+    10640
+   ],
+   "anchor": {
+    "line": 10560,
+    "words": "And concerning chastity, the holy word teaches us"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C9.S1",
+    "C8.S4",
+    "C12.S1"
+   ],
+   "establishes": "He cites Solomon, Isaiah and the Gospel on chastity, divorce and love of enemies, then denies charges of loose living and eating human flesh. Christians may not watch gladiators or the other shows.",
+   "limit": "A defence of Christians by one of them, stating what they are taught and claim to do. The charges he answers are reported in chapter 4."
+  },
+  {
+   "id": "p8",
+   "label": "Christians' writings are old; why Greeks ignore them",
+   "ref": "Book III, ch. 29-30",
+   "lines": [
+    11089,
+    11175
+   ],
+   "anchor": {
+    "line": 11156,
+    "words": "yes, and they persecuted"
+   },
+   "speaker": "Theophilus, addressing Autolycus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He claims the prophets are older than Greek writers, says his count may err, and says the Greeks have persecuted and daily persecute those who worship God.",
+   "limit": "A polemical summing up. The charge of stoning, killing and torture is general, with no names or places."
+  }
+ ]
+}

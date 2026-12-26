@@ -1,0 +1,319 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/a-declaration-of-faith",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "A Declaration of Faith (a short creed on the Trinity under Gregory Thaumaturgus's name)",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--a-declaration-of-faith"
+ ],
+ "work_lines": [
+  909,
+  1035
+ ],
+ "in_brief": "A short creed on Father, Son and Holy Spirit, printed under the name of Gregory, bishop of Neocaesarea. Its authorship is disputed. The volume's Elucidation doubts it; Harnack in 1904 thought it probably genuine. A title addition and a story in Gregory of Nyssa say he received it by revelation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The text is a brief creed. It confesses one God the Father, one Lord the Son and one Holy Spirit, and ends by affirming a perfect Trinity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 924,
+     "words": "There is one God, the"
+    },
+    {
+     "line": 959,
+     "words": "There is a perfect Trinity, in glory"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The creed insists that nothing in the Trinity is created or in servitude, or added later as though it had once not existed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 960,
+     "words": "Wherefore there is nothing either"
+    },
+    {
+     "line": 974,
+     "words": "as if at some former"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator's notice lists it among Gregory's well-accredited works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 891,
+     "words": "Of his well-accredited works we have the following"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The added Elucidation calls its genuineness very doubtful and prefers Lardner, who thinks it a fourth-century fabrication; Cave judged more favourably.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1001,
+     "words": "But it is very doubtful whether"
+    },
+    {
+     "line": 1011,
+     "words": "Lardner thinks it a fabrication of the fourth"
+    },
+    {
+     "line": 1013,
+     "words": "judgment is more favourable"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The notice dates Gregory's ordination about 240 and his death perhaps about 270. If Lardner is right, the creed is later, from the fourth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 843,
+     "words": "ordination as bishop at about 240"
+    },
+    {
+     "line": 850,
+     "words": "soon after that he died, perhaps about 270"
+    },
+    {
+     "line": 1011,
+     "words": "Lardner thinks it a fabrication of the fourth"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The translator reports Gregory of Nyssa's story that John and Mary appeared to Gregory before he accepted office, and that he wrote down John's teaching as this creed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 864,
+     "words": "One strange story told of"
+    },
+    {
+     "line": 873,
+     "words": "of these supernatural communications being written down"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The printed title carries an addition saying Gregory had the creed by revelation from John the evangelist through the Virgin Mary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 916,
+     "words": "A Declaration of Faith."
+    },
+    {
+     "line": 917,
+     "words": "which he had by revelation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The NPNF editor of Basil says Gregory of Nyssa's Life of Gregory gives it at length, and that it is also found in a Latin Psalter Charlemagne gave to Adrian I.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 37647,
+     "words": "is given at length in the"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 37648,
+     "words": "is found in the Latin Psalter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Basil says his grandmother Macrina taught him the words of the blessed Gregory. The introduction to the NPNF Gregory of Nyssa takes this to mean that she taught him this creed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 37062,
+     "words": "I mean the celebrated Macrina who taught me the words"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 564,
+     "words": "tells us that as a child she taught him a Creed"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English text in volume 6, translated by S. D. F. Salmond; the title note cites Gallandi's 1766 collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 596,
+     "words": "[Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 919,
+     "words": "Gallandi, Veterum Patrum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text here is English. Its notes give the Greek behind key words and report a suspected gloss and an addition found in one codex.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 942,
+     "words": "are suspected by some to be a gloss"
+    },
+    {
+     "line": 977,
+     "words": "In one codex we find the following addition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Later held scholars favour it. The NPNF editor of Eusebius treats its authenticity as established by Caspari's defence; Harnack (1904) finds genuineness more probable, though the early testimony is not free from doubt.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36637,
+     "words": "since Caspari’s defense of it"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5982,
+     "words": "nicht ohne Bedenken"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5994,
+     "words": "Die Echtheit scheint"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Harnack reports that Caspari dated the creed between 260 and 270, and calls his reasons not decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5987,
+     "words": "Die Gründe aber, die Caspari dafür beibringt"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5989,
+     "words": "sind nicht durchschlagend"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gregory of Nazianzus quotes 'one of the wise' as saying that nothing in the Trinity is servile or created. The notes in both volumes link this to Gregory and this creed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 39196,
+     "words": "there is nothing servile in the Trinity"
+    },
+    {
+     "line": 963,
+     "words": "with reference apparently to our author"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "The creed, its notes and the Elucidation, lines 909-1035, and the translator's notice, lines 774-904"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The creed in full",
+   "ref": "A Declaration of Faith",
+   "lines": [
+    916,
+    993
+   ],
+   "anchor": {
+    "line": 924,
+    "words": "There is one God, the"
+   },
+   "speaker": "The creed itself, printed under Gregory's name",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C2.S4"
+   ],
+   "establishes": "How this creed words the one-and-three: God the Father, the Son as God of God, the Spirit from God and made manifest by the Son, one undivided Trinity.",
+   "limit": "One short formula, not an argument. Its date and author are disputed, so it cannot by itself show third-century belief.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Who wrote it: the editor's doubts",
+   "ref": "Elucidation",
+   "lines": [
+    995,
+    1033
+   ],
+   "anchor": {
+    "line": 1001,
+    "words": "But it is very doubtful whether"
+   },
+   "speaker": "The ANF editor's Elucidation",
+   "questions": [],
+   "establishes": "That the added Elucidation doubts the creed, reports Lardner and Cave on opposite sides, and prints Cave's translation of the text in Gregory of Nyssa.",
+   "limit": "One old editor's judgment and his report of older scholars. The translator's notice in the same volume lists the creed as well accredited, and later held scholars defend it."
+  }
+ ]
+}

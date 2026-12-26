@@ -1,0 +1,19 @@
+{"file":"jesuit-relations_thwaites-v57-fra-eng_1896-1901.txt","sha256":"148b2eb1d27fdbcdd013f50700f33e9ed4cf64bbd6422516430091df99cd0001","extractor":"1.0","language":["fra","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":93759,"covered":0.777,"families":{"chapter-eng":{"n":12,"missing":0,"resets":1,"quality":0.99,"clean":1.0,"median_words":4251,"ok":true},"chapter-fra":{"n":5,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":5860,"ok":true}},"contents_lines":[[133,184]]},"sections":[
+["chapter-fra1",1,"CHAPITRE I ER . / DE LA MISSION DE SAINTE MARIE CHES LES IROQUOIS / INFERIEURS.",3008,3047,281,0,"9b8826b412f3"],
+["chapter-eng1",1,"CHAPTER i. / OF THE MISSION OF SAINTE MARIE AMONG THE / LOWER IROQUOIS.",3051,3287,1706,0,"a547000d423c"],
+["chapter-fra2",1,"CHAPITRE 2 D . / DE LA MISSION DE GANDAOUAGUE OU DE SAINT / PIERRE DANS LE PAIS D AGNIE.",3291,3325,273,0,"fcd7ab096dbc"],
+["chapter-eng2",1,"CHAPTER 2. / OF THE MISSION OF GANDAOUAGUE, OR OF SAINT / PIERRE, IN THE COUNTRY OF AGNIE.",3329,4238,6868,0,"e98db0d3fcd7"],
+["chapter-fra3",1,"CHAPITRE. 3* / DE LA MISSION DE S T . FRANCOIS XAUIER. CH^S LES / IROQUOIS D ONNEIOUT",4242,4277,269,0,"5f2ec68f7586"],
+["chapter-eng3",1,"CHAPTER 3. / OF THE MISSION OF ST. FRANgOIS XAVIER AMONG THE / IROQUOIS OF ONNEIOUT.",4281,4833,4251,0,"4c5d9b77c968"],
+["chapter-eng4",1,"CHAPTER 4. / OF THE MISSION OF ST. JEAN BAPTISTE AT ONNON- / TAGUE.",4837,5838,8151,0,"d9f13c328858"],
+["chapter-eng5",1,"CHAPTER 5. / OF THE BAPTISM OF SOME ADULTS.",5842,6770,7708,0,"5f83fd7161f4"],
+["chapter-eng6",1,"CHAPTER 6. / OF THE MISSION OF ST. JOSEPH AT GOIOGOUEN.",6774,7376,4046,0,"49a37df24920"],
+["chapter-eng7",1,"CHAP. 7. / DES MISSIONS DE LA CONCEPTION ET DE S T . MICHEL / A TSONNONTOUAN",7380,7856,3217,0,"ead8a4e0e290"],
+["chapter-eng1~2",1,"CHAP. I ER .",7858,8002,818,0,"5bbf54f5725a"],
+["chapter-eng2~2",1,"CHAPTER 2. / OF THE MISSION OF STE. MARIE DU SAULT.",8006,9300,9690,0,"25e226da50a8"],
+["chapter-eng3~2",1,"CHAPTER 3. / OF THE MISSION OF THE APOSTLES ON LAKE HURON.",9304,9652,2517,0,"d080c0c3a891"],
+["chapter-fra4",1,"CHAPITRE 4. / DE LA MISSION DE S T . IGNACE DES TIONNONTATE- / ROSJONS.",9656,9706,224,0,"fbf9d606247a"],
+["chapter-eng4~2",1,"CHAPTER 4. / OF THE MISSION OF ST. IGNACE AMONG THE TION- / NONTATERONNONS.",9710,10379,4355,0,"94f6b642cc9e"],
+["chapter-fra5",1,"CHAPITRE 5* / DE LA MISSION DE S T . FRANCOIS XAUIER DANS LA / GRANDE BAYE DES PUANTS",10383,10429,268,0,"984f221b3f91"],
+["chapter-eng5~2",1,"CHAPTER 5. / OF THE MISSION OF ST. FRANCOIS XAVIER IN THE / GREAT BAY DES PUANTS.",10433,12789,18213,0,"148ec4e9693c"]
+]}

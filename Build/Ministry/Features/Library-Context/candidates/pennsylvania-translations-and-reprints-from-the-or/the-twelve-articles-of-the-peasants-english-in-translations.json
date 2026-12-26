@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "pennsylvania-translations-and-reprints-from-the-or/the-twelve-articles-of-the-peasants-english-in-translations",
+ "file": "pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt",
+ "title": "The Twelve Articles of the Peasants, 1525 (English translation)",
+ "row_ids": [
+  "pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb--the-twelve-articles-of-the-peasants-english-in-translations"
+ ],
+ "work_lines": [
+  9214,
+  9505
+ ],
+ "in_brief": "A 1525 statement of peasant demands, argued from the Gospel: communities choosing pastors, tithes, serfdom, game, woods, services and rents. Who wrote it is disputed. This English version was published by the University of Pennsylvania; its heading differs from a German print.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The text presents itself as the chief articles of all the peasants and of those subject to lords, speaking as \"we\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9249,
+     "words": "The  fundamental  and  correct  chief  articles  of  all  the  peasants  and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Who wrote it is disputed. A 1931 editor links it with Schappeler and Lotzer, notes Stolze's suggestion of Hubmaier's circle, and doubts it will be solved.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 9724,
+     "words": "Their authorship presents a"
+    },
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 9729,
+     "words": "the basis of extensive research, Wilhelm Stolze"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Boehmer, in 1910, says Memmingen peasants used the articles in a petition at the end of February 1525, and they were on sale in Ulm on 19 March.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 180,
+     "words": "wurden  schon  ende  Febraar  1525  von  den  bauem"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 181,
+     "words": "Am  19.  März"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The 1931 editor says the articles were first adopted by peasants of the neighbourhood of Memmingen.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 9720,
+     "words": "They were adopted originally by the peasants of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface answers writers who blamed the Gospel for the peasants' assembling, and aims to give a Christian excuse for their disobedience or revolt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9267,
+     "words": "There  are  many  evil  writings  put  forth  of  late"
+    },
+    {
+     "line": 9289,
+     "words": "Christian  excuse  for  the  disobedience  or  even  the  revolt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface addresses the \"Christian Reader\" and asks him to read the articles with care and then judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9265,
+     "words": "Peace  to  the  Christian  Reader  and  the  Grace  of  God"
+    },
+    {
+     "line": 9311,
+     "words": "read  the  following  articles  with  care"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The volume's editors call these articles the sober manifesto of the conservative party, unlike more radical schemes then drafted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9234,
+     "words": "The  articles  given  below  are  the  sober  manifesto"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The peasants rest their demands on the Gospel and Scripture, and offer to drop any article shown by clear Scripture to be against God's word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9496,
+     "words": "resolution,  that  if  any  one  or  more  of  the  articles"
+    },
+    {
+     "line": 9499,
+     "words": "against  the  word  of  God  by  a  clear  explanation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is an English translation from a German text printed by Oechsle in 1830, using Gieseler's partial translation where possible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9242,
+     "words": "In  the  translation  the  editors  have  availed  themselves"
+    },
+    {
+     "line": 9246,
+     "words": "From  the  German  of  the  period,  in  Oechsle;"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "It appears in the University of Pennsylvania's Translations and Reprints, volume II, number 6, edited by James Harvey Robinson and Merrick Whitcomb.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Department of History of the University of Pennsylvania; No. 6"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The articles spread fast in print in 1525: Boehmer counts at least 25 printings by the end of May, and seven handwritten copies besides.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 185,
+     "words": "Bis  ende  Mai  erschienen  im  ganzen  mindestens  25  dnicke"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 187,
+     "words": "Außerdem  sind  noch  sieben"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Luther answered with An Admonition to Peace. He calls some articles fair and just, yet says almost all serve the peasants' own interest.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 10566,
+     "words": "The peasants have put forth twelve articles, some of which"
+    },
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 10569,
+     "words": "contempt upon princes. Nevertheless, almost all of them are"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This heading names only \"ecclesiastical lords\"; a footnote says Bensen's version adds lay lords. Baumann's German print and a 1931 English version name both spiritual and temporal authorities.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9250,
+     "words": "of  those  subject  to  ecclesiastical"
+    },
+    {
+     "line": 9273,
+     "words": "The  version  printed  in  Bensen"
+    },
+    {
+     "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+     "line": 5751,
+     "words": "der  gaistlichen  und  weltlichen  oberkayten,"
+    },
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 9894,
+     "words": "and subjects of spiritual and temporal lords"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Boehmer reports a second version of the text, known from only two printings, and leaves open which version is older. He prints the one that spread most widely.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 197,
+     "words": "andere  rezension,  die  nur  durch  zwei"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 201,
+     "words": "der  beiden  fassungen  die  ältere  sei"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Baumann, in 1896, withdrew his earlier view that Schappeler wrote the preface. From its style he gave it to Lotzer, field clerk of the Baltringen troop.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+     "line": 5722,
+     "words": "5ugefd)riebcn,  aber  oi)ne"
+    },
+    {
+     "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+     "line": 5729,
+     "words": "Icitung  finb  to^erifd)"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Gospel is not the cause of revolt",
+   "ref": "Preface",
+   "lines": [
+    9265,
+    9312
+   ],
+   "anchor": {
+    "line": 9290,
+    "words": "Peasantry.  In  the  first  place  the  Gospel  is  not  the  cause"
+   },
+   "speaker": "The peasants' preface, speaking about the peasants",
+   "questions": [],
+   "establishes": "Argues that the Gospel teaches love and peace and is not the cause of revolt; the devil stirs opposition, and God will save those who cry to him.",
+   "limit": "The peasants' own side's case, meant to answer critics. It does not show how all peasants acted."
+  },
+  {
+   "id": "p2",
+   "label": "Choosing pastors and using the tithe",
+   "ref": "Articles 1 and 2",
+   "lines": [
+    9314,
+    9361
+   ],
+   "anchor": {
+    "line": 9316,
+    "words": "and  authority  so  that  each  community  should  choose"
+   },
+   "speaker": "The peasant articles, as \"we\"",
+   "questions": [
+    "C6.S1",
+    "C10.S2",
+    "C10.S6"
+   ],
+   "establishes": "Each community should choose and may depose its pastor; the grain tithe should support him and the poor, and the small tithe is refused.",
+   "limit": "A demand put to lords in 1525, not a report of church practice. The English is one translation."
+  },
+  {
+   "id": "p3",
+   "label": "Serfdom and Christian freedom",
+   "ref": "Article 3",
+   "lines": [
+    9363,
+    9391
+   ],
+   "anchor": {
+    "line": 9364,
+    "words": "hold  us  as  their  own  property,  which  is  pitiable"
+   },
+   "speaker": "The peasant articles, as \"we\"",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Because Christ redeemed all, the peasants ask to be free from serfdom, while obeying their elected and regular authorities in proper things.",
+   "limit": "A petition about peasants held by lords, which the translation calls serfdom. A footnote calls two sentences here obscure in the original."
+  },
+  {
+   "id": "p4",
+   "label": "Scripture as the test of every demand",
+   "ref": "Conclusion (the twelfth article)",
+   "lines": [
+    9494,
+    9507
+   ],
+   "anchor": {
+    "line": 9496,
+    "words": "resolution,  that  if  any  one  or  more  of  the  articles"
+   },
+   "speaker": "The peasant articles, as \"we\"",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "The peasants will drop any article proved from Scripture to be against God's word, and reserve the right to add further complaints grounded in Scripture.",
+   "limit": "A pledge about these demands, made by one side. It is not a full teaching on the Bible's authority."
+  }
+ ]
+}

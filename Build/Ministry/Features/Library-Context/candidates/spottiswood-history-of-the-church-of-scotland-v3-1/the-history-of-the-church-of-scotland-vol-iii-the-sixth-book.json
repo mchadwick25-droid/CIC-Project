@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "spottiswood-history-of-the-church-of-scotland-v3-1/the-history-of-the-church-of-scotland-vol-iii-the-sixth-book",
+ "file": "spottiswood_history-of-the-church-of-scotland-v3-1596-1625_russell-napier1850.txt",
+ "title": "Spottiswood's History of the Church of Scotland, volume III (1596 to 1625)",
+ "row_ids": [
+  "spottiswood_history-of-the-church-of-scotland-v3-1596-1625_russell-napier1850--the-history-of-the-church-of-scotland-vol-iii-the-sixth-book-continued"
+ ],
+ "work_lines": [
+  205,
+  14556
+ ],
+ "in_brief": "John Spottiswood, Archbishop of St Andrews, narrates Scottish church and state affairs from 1596 to the death of James VI. He writes as a supporter of the king and of bishops. The nineteenth-century edition adds editors' notes, which are not his words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the author as John Spottiswoode, Archbishop of St Andrews and Lord Chancellor of Scotland. It credits the edition's notes to Bishop M. Russell.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "RIGHT  REV.  JOHN  SPOTTISWOODE,"
+    },
+    {
+     "line": 171,
+     "words": "ARCHBISHOP  OP  ST  ANDREWS,"
+    },
+    {
+     "line": 181,
+     "words": "M.  RUSSELL,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The narrator sometimes speaks in his own person, for example recalling what William Cowper, then minister at Perth, told him about the Earl of Gowrie.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4425,
+     "words": "ber  myself  that  meeting  with  Mr  William  Cowper"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The author includes himself among those who had often heard King James discuss policy and divinity, and counts it happiness to have lived in his days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13282,
+     "words": "We  that  have  had"
+    },
+    {
+     "line": 13284,
+     "words": "of  the  most  weighty  matters,  as  well  of  policy  as  divinity,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The closing pages were written after King James died and after William Forbes, mentioned in them, had become bishop of Edinburgh.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13263,
+     "words": "died  at  Theobalds,  the  twenty-seventh  of  March"
+    },
+    {
+     "line": 13195,
+     "words": "who  was  afterwards  preferred"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A year-by-year narrative of church and state, which moves between political events and church affairs and quotes letters, speeches and acts at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7893,
+     "words": "But  leaving  the  matter  of  State"
+    },
+    {
+     "line": 12429,
+     "words": "presented  his  majesty's  letter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author writes for royal authority and bishops: he calls separatists mutinous and writes of the puritan sect, and praises James as the Solomon of his age.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13185,
+     "words": "greatly  vexed  by  a  sort  of  mutinous  people"
+    },
+    {
+     "line": 11258,
+     "words": "usual  practices  of  the"
+    },
+    {
+     "line": 13276,
+     "words": "He  was  the  Solomon  of  this  age"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The history is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7893,
+     "words": "let  us  now  see  how  things"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This printing was made for the Spottiswoode Society in Edinburgh, completing a republication under Mark Napier. Its title leaves carry the dates 1850 and 1851.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "A  letter  from  the  Secretary  of  the  Spottiswoode  Society"
+    },
+    {
+     "line": 145,
+     "words": "completing  the  republication"
+    },
+    {
+     "line": 123,
+     "words": "EDINBURGH:   M.DCCC.L,"
+    },
+    {
+     "line": 192,
+     "words": "PRINTED  FOR  THK  SPOTTISWOODE  SOCIETY"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Notes printed after each book, and footnotes initialled E., are editorial, not the author's words. The volume's own list gives the notes to volumes II and III to Mark Napier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5479,
+     "words": "[Our  author's  account"
+    },
+    {
+     "line": 9983,
+     "words": "[See  Note  at  the  end  of  this  Book.— E.]"
+    },
+    {
+     "line": 13624,
+     "words": "We  now  return  to  the  text  of  our  author"
+    },
+    {
+     "line": 18093,
+     "words": "NOTES  BY  MR  NAPIER  TO  THE  SECOND  AND  THIRD  VOLUMES"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "An editor's note says the author, with Hume, Robertson, Scott and Tytler, recorded the manner of Queen Mary's beheading, told in volume II, imperfectly and erroneously.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5497,
+     "words": "the  precise  mode  of  the  decapitation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The author says George Sprot's confession about the Gowrie conspiracy seemed 'a very fiction'. An editor adds that Spottiswood himself sat as an assessor at Sprot's trial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9935,
+     "words": "It  seemed  a  very  fiction"
+    },
+    {
+     "line": 13625,
+     "words": "His  name  stands  third"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "On the 1605 Aberdeen Assembly the history says the king's commissioner had it discharged, and also records James Melville denying before the king that such a discharge was given.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7944,
+     "words": "discharge  the  Assembly  at  the  market-cross"
+    },
+    {
+     "line": 8901,
+     "words": "no  such  discharge  given  to  those  ministers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For proceedings at the 1618 Perth Assembly the author refers readers to a published defence written against a pamphlet attacking its conclusions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12553,
+     "words": "you  may  learn  by  the  defence  afterwards  published"
+    },
+    {
+     "line": 12554,
+     "words": "lying  and  seditious  pamphlet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The author took part in events he narrates, and here writes of himself in the third person: the archbishop of Glasgow, translated to St Andrews in 1615, is Spottiswood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7090,
+     "words": "The  king  having  destinated  Mr  John  Spottiswoode  for  his"
+    },
+    {
+     "line": 11269,
+     "words": "as  of  the  archbishop  of  Glasgow  to  St"
+    },
+    {
+     "line": 17855,
+     "words": "iii.  205  ;  consecrated  at  London"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "this volume's title leaves and publishing minutes, lines 100-200, the opening of the narrative, lines 205-215, and the close, lines 13240-13356"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "this volume's title leaves and publishing minutes, lines 100-200, the opening, lines 205-215, and the close, lines 13240-13356; volumes I and II are not held"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Edinburgh tumult of 17 December 1596",
+   "ref": "Book VI, 1596",
+   "lines": [
+    1403,
+    1568
+   ],
+   "anchor": {
+    "line": 1428,
+    "words": "So  when  the  hour  of  sermon  came"
+   },
+   "speaker": "The author narrating, quoting ministers, lords and the king",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He tells how a false report led ministers to rouse hearers, a crowd threatened to force the doors where the king was, and petitions against court policy followed.",
+   "limit": "The account of a later archbishop who calls the affair a sedition. The causes he assigns, such as a counterfeit letter from courtiers, are his telling."
+  },
+  {
+   "id": "p2",
+   "label": "Ministers admitted to sit in parliament",
+   "ref": "Book VI, 1597-1598",
+   "lines": [
+    3420,
+    3506
+   ],
+   "anchor": {
+    "line": 3423,
+    "words": "by  the  commissioners  of  the  Church"
+   },
+   "speaker": "The author, quoting the act of parliament and the Assembly's resolutions",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "An act gave ministers appointed as prelates a voice in parliament, and an Assembly at Dundee agreed ministers might lawfully sit there, leaving other points for later.",
+   "limit": "The author's report of an act and votes. The act left the prelates' office in church government to be settled later with the Assembly, and the size of the vote is not given here."
+  },
+  {
+   "id": "p3",
+   "label": "The king's officers and the Aberdeen Assembly",
+   "ref": "Book VII, 1605",
+   "lines": [
+    7893,
+    7996
+   ],
+   "anchor": {
+    "line": 7894,
+    "words": "The  General  Assembly,"
+   },
+   "speaker": "The author narrating, quoting the commissioner and the ministers",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The Assembly was put off by the king's order; a few ministers met anyway, claiming legal right, and were charged, with several imprisoned after refusing to admit fault.",
+   "limit": "The episcopal side's account of a disputed meeting. The ministers' reasons appear briefly and through the author."
+  },
+  {
+   "id": "p4",
+   "label": "Scottish ministers examined before the king",
+   "ref": "Book VII, 1606",
+   "lines": [
+    8868,
+    9028
+   ],
+   "anchor": {
+    "line": 8901,
+    "words": "no  such  discharge  given"
+   },
+   "speaker": "King James, James Melville, Andrew Melville and others, as the author reports them",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "James asks about public prayer for convicted men and his power to call meetings and judge offenders; the bishops condemn the Aberdeen meeting, while the Melvilles decline to condemn it.",
+   "limit": "Speeches as reported by a writer on the king's side, who gives the king's opening words only 'to this effect'."
+  },
+  {
+   "id": "p5",
+   "label": "Consecrating Scottish bishops in England",
+   "ref": "Book VII, 1610",
+   "lines": [
+    10364,
+    10418
+   ],
+   "anchor": {
+    "line": 10406,
+    "words": "must  first  be  ordained  presbyters"
+   },
+   "speaker": "The author, reporting King James, the archbishop of Glasgow (the author himself), Andrewes and Bancroft",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "James denies he can make bishops; Andrewes argues the Scots must first be ordained presbyters; Bancroft answers that presbyters' ordination is lawful where bishops cannot be had.",
+   "limit": "The author was the archbishop of Glasgow in this scene, one of the three consecrated. It is a participant's report, not a neutral record."
+  },
+  {
+   "id": "p6",
+   "label": "James claims power over outward church order",
+   "ref": "Book VII, 1617",
+   "lines": [
+    12118,
+    12201
+   ],
+   "anchor": {
+    "line": 12125,
+    "words": "speak  to  them  to  this  purpose"
+   },
+   "speaker": "King James speaking to bishops and ministers at St Andrews, and their replies, as reported",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "James asks for reasons against his articles, claims Christian kings may order external church matters by the bishops' advice, and the ministers ask for a General Assembly.",
+   "limit": "A speech reported by the author. It shows the royal claim; the ministers' inner views are not given here."
+  },
+  {
+   "id": "p7",
+   "label": "The Five Articles of Perth and the response",
+   "ref": "Book VII, 1618",
+   "lines": [
+    12423,
+    12670
+   ],
+   "anchor": {
+    "line": 12577,
+    "words": "upon  their  knees."
+   },
+   "speaker": "The king's letter, the Assembly's articles, and the author on the aftermath",
+   "questions": [
+    "C7.S2",
+    "C7.S6",
+    "C7.S1",
+    "C7.S4"
+   ],
+   "establishes": "The king's letter presses acceptance. The Assembly agreed to kneeling at communion, communion and baptism at home in need, catechising with bishops' blessing, and holy days; many in Edinburgh then left conforming ministers.",
+   "limit": "The articles are quoted as concluded. The author, then archbishop of St Andrews, urged the Assembly to accept them; the account of why people withdrew is his."
+  },
+  {
+   "id": "p8",
+   "label": "Edinburgh's church order after the 1624 conventicles",
+   "ref": "Book VII, 1624",
+   "lines": [
+    13184,
+    13226
+   ],
+   "anchor": {
+    "line": 13216,
+    "words": "the  popular  elec"
+   },
+   "speaker": "The author narrating",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "After a dispute over communion, popular election of ministers was ended in favour of presentation by the town magistrates, and the people's censure of ministers before communion was forbidden.",
+   "limit": "One town, told by an opponent of the protesters, whom he calls mutinous and base."
+  }
+ ]
+}

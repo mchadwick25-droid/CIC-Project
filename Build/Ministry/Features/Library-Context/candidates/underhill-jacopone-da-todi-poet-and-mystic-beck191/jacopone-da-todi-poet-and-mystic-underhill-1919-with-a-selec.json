@@ -1,0 +1,470 @@
+{
+ "schema_version": 1,
+ "work_key": "underhill-jacopone-da-todi-poet-and-mystic-beck191/jacopone-da-todi-poet-and-mystic-underhill-1919-with-a-selec",
+ "file": "underhill_jacopone-da-todi-poet-and-mystic_beck1919.txt",
+ "title": "Jacopone da Todi, Poet and Mystic: Evelyn Underhill's biography with a selection of his songs",
+ "row_ids": [
+  "underhill_jacopone-da-todi-poet-and-mystic_beck1919--jacopone-da-todi-poet-and-mystic-underhill-1919-with-a"
+ ],
+ "work_lines": [
+  61,
+  23973
+ ],
+ "in_brief": "Evelyn Underhill's 1919 life of Jacopone, a Franciscan poet who fought for strict poverty and was imprisoned by Boniface VIII. Selected songs follow in Italian with English verse. Much about his life rests on his poems and a late legend.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Evelyn Underhill wrote the biography. Mrs. Theodore Beck translated into English verse the selection of Jacopone's Italian spiritual songs, called laude.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "EVELYN UNDERHILL"
+    },
+    {
+     "line": 73,
+     "words": "SPIRITUAL SONGS"
+    },
+    {
+     "line": 81,
+     "words": "Mrs. THEODORE BECK"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The book is a study of Jacopone's life and mysticism, followed by chosen poems arranged to suggest his artistic and spiritual growth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "This undertaking consists first of a detailed"
+    },
+    {
+     "line": 162,
+     "words": "of a selection from his poems, chosen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Italian and English are printed together. The Italian follows Ferri's 1915 reprint of the 1490 Florentine edition, and Ferri corrected the Italian proofs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "the great service of correcting the proofs"
+    },
+    {
+     "line": 228,
+     "words": "edition of his work has been used, as the"
+    },
+    {
+     "line": 286,
+     "words": "LAUDE: TEXT AND TRANSLATION"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The English is a rhymed verse rendering. It can be freer than the Italian: where the poem to Celestine speaks of a mouthful, the English says bribes of empery.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19336,
+     "words": "perder Dio per tal boccone"
+    },
+    {
+     "line": 19378,
+     "words": "Losing God, for bribes of empery"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Underhill reports that Bonaccorsi's 1490 edition prints 102 laude, based mainly on old Todi manuscripts since lost. She holds the first ninety-three certainly authentic and the last one apocryphal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 840,
+     "words": "prints one hundred and two laude"
+    },
+    {
+     "line": 851,
+     "words": "in all the best manuscripts, and are certainly authentic"
+    },
+    {
+     "line": 875,
+     "words": "last poem in the collection"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Underhill dates Jacopone's birth about 1228 or 1230. She follows what she calls the best authorities in placing his death on Christmas Eve 1306.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 496,
+     "words": "Born about 1228 or 1230"
+    },
+    {
+     "line": 9986,
+     "words": "According to the best authorities, Jacopone died on"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The story of his conversion comes only from a legendary Life. Underhill dates its present form to the mid-fifteenth century and finds it wrong in important details.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 908,
+     "words": "present form a composition of the mid-fifteenth century"
+    },
+    {
+     "line": 937,
+     "words": "It is the only known source of the celebrated"
+    },
+    {
+     "line": 938,
+     "words": "demonstrably wrong in several important details"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Underhill reads Jacopone as a great Christian mystic, and compares other mystics' lives to explain how his poems relate to his inner development.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "a great Christian mystic"
+    },
+    {
+     "line": 607,
+     "words": "lives and works of other mystics"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Underhill places Jacopone among the Spiritual Franciscans, who fought for the strict Rule of poverty. He signed the Colonna cardinals' manifesto of 1297 against Pope Boniface VIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "in history, and activities as a leader of the"
+    },
+    {
+     "line": 8875,
+     "words": "Jacopone — \" Frate Jacobo Benedicti de Tuderto"
+    },
+    {
+     "line": 623,
+     "words": "denouncing as invalid the abdication of Pope"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Some songs answer public events. Underhill prints poetic epistles to Popes Celestine V and Boniface VIII, the second written while Jacopone was excommunicated.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19300,
+     "words": "EPISTOLA A CELESTINO PAPA QUINTO"
+    },
+    {
+     "line": 19667,
+     "words": "EPISTOLA A PAPA BONIFAZIO OTTAVO"
+    },
+    {
+     "line": 19710,
+     "words": "Thy ban is heavy on my hope"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The book is meant for English readers: those drawn to Christian mysticism, lovers of poetry, and those interested in the Italy of Saint Francis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "The object of this book is to give English readers"
+    },
+    {
+     "line": 124,
+     "words": "Three types of mind should find pleasure"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Underhill thinks the first singers of Jacopone's songs were probably singing guilds, especially those attached to the Franciscan Third Order.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10442,
+     "words": "Probably the laud"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Underhill says students agree the songs cannot be put in firm time order. Her chronology of them is offered as tentative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22696,
+     "words": "impossibility of fixing"
+    },
+    {
+     "line": 22698,
+     "words": "must be regarded merely as tentative"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Whether Jacopone wrote the Stabat Mater is disputed. Underhill says positive evidence is scant both for him and for Pope Innocent III.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9684,
+     "words": "This noble hymn has been given to"
+    },
+    {
+     "line": 9688,
+     "words": "is little positive evidence in favour of either candidate"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Underhill says Boniface VIII had Jacopone condemned to perpetual imprisonment, and that he stayed in prison from October 1298 to October 1303.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9067,
+     "words": "Jacopone was seized, and by the order of Boniface"
+    },
+    {
+     "line": 9073,
+     "words": "from October, 1298, to October, 1303"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Underhill thinks the most virulent verses in the attack on Boniface, Lauda LVIII, are probably later additions, not Jacopone's, but that a good case can be made for the rest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8968,
+     "words": "strong probability that the most virulent"
+    },
+    {
+     "line": 8971,
+     "words": "later interpolations, and must not be charged"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 61-250"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Weighing the legendary Life of Jacopone",
+   "ref": "Chapter I, Introductory",
+   "lines": [
+    901,
+    1175
+   ],
+   "anchor": {
+    "line": 937,
+    "words": "It is the only known source of the celebrated"
+   },
+   "speaker": "Evelyn Underhill",
+   "questions": [
+    "C16.S1",
+    "C16.S2"
+   ],
+   "establishes": "How one biographer sorts legend from record: the Life shows temperament and tradition, but she does not trust it on matters of fact.",
+   "limit": "A 1919 scholar's judgment, which reports that earlier and contemporary students disagree about how much the Life holds."
+  },
+  {
+   "id": "p2",
+   "label": "The 1297 manifesto against Boniface VIII",
+   "ref": "Chapter V, The Spiritual Party",
+   "lines": [
+    8744,
+    8896
+   ],
+   "anchor": {
+    "line": 8844,
+    "words": "upon May loth a manifesto was issued"
+   },
+   "speaker": "Evelyn Underhill, reporting the Colonna manifesto",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "How one friar took a political side: Jacopone, first of three Spiritual friars, signed the Colonna rejection of Boniface and seems to have stayed with them when war followed.",
+   "limit": "A modern narrative. The motives given for each side are partly Underhill's reading; the manifesto is reported, not printed here."
+  },
+  {
+   "id": "p3",
+   "label": "Prison, excommunication and pleas for absolution",
+   "ref": "Chapter V, The Spiritual Party",
+   "lines": [
+    9067,
+    9323
+   ],
+   "anchor": {
+    "line": 9071,
+    "words": "from his own account that his prison was a narrow"
+   },
+   "speaker": "Evelyn Underhill, quoting Jacopone's prison poems",
+   "questions": [
+    "C12.S6",
+    "C7.S2"
+   ],
+   "establishes": "Underhill's account of five years in prison, without the habit or sacraments, and of Jacopone's pleas to Boniface to absolve him.",
+   "limit": "One man's case, drawn chiefly from his own poems; the account of his inner state is Underhill's interpretation."
+  },
+  {
+   "id": "p4",
+   "label": "A warning to the new Pope Celestine V",
+   "ref": "Lauda LIV",
+   "lines": [
+    19300,
+    19464
+   ],
+   "anchor": {
+    "line": 19347,
+    "words": "PiERO DA Morron"
+   },
+   "speaker": "Jacopone, to Pope Celestine V",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The poet tells a hermit made pope that office will test him, and warns him of greedy cardinals, benefice hunters and cheats.",
+   "limit": "A partisan friar's poem, here in Italian and a free English verse. Its attack on the cardinals is his view."
+  },
+  {
+   "id": "p5",
+   "label": "The Church weeps over its leaders",
+   "ref": "Lauda LIII",
+   "lines": [
+    19470,
+    19661
+   ],
+   "anchor": {
+    "line": 19525,
+    "words": "my Spouse, my Father, lying dead"
+   },
+   "speaker": "The Church, personified, in Jacopone's poem",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "A lament that poverty is scorned, money and pomp pursued, and prelates, teachers and religious no longer what earlier generations were.",
+   "limit": "A poem of protest, not a survey of the church. Underhill links it to his time with the Colonna rebels."
+  },
+  {
+   "id": "p6",
+   "label": "An excommunicated friar writes to Boniface",
+   "ref": "Lauda LVI",
+   "lines": [
+    19667,
+    19819
+   ],
+   "anchor": {
+    "line": 19709,
+    "words": "O Boniface, who art the Pope"
+   },
+   "speaker": "Jacopone, to Pope Boniface VIII",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "He asks the pope to say the words of absolution, accepting other penalties, and describes two shields: love of God with self-scorn, and love of neighbour.",
+   "limit": "His own plea and defiance in verse. Underhill's narrative says the Jubilee of 1300 left him still under the ban."
+  },
+  {
+   "id": "p7",
+   "label": "In praise of holy poverty",
+   "ref": "Lauda LX",
+   "lines": [
+    18960,
+    19298
+   ],
+   "anchor": {
+    "line": 19005,
+    "words": "O Love of Holy Poverty"
+   },
+   "speaker": "Jacopone",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Poverty is praised as peace and freedom: whoever craves things is owned by them, and riches, learning and repute for holiness must be given up.",
+   "limit": "One friar's mystical poem in a rigorist cause; its later stanzas speak in paradox. Read the Italian beside the English."
+  },
+  {
+   "id": "p8",
+   "label": "Who wrote the Stabat Mater?",
+   "ref": "Chapter V, The Spiritual Party",
+   "lines": [
+    9675,
+    9795
+   ],
+   "anchor": {
+    "line": 9676,
+    "words": "at Todi, ascribes to this period the writing"
+   },
+   "speaker": "Evelyn Underhill",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "A manuscript legend credits Jacopone with the hymn; Underhill weighs Latin style and devotion and leaves the attribution doubtful.",
+   "limit": "A 1919 discussion, resting partly on judgments of style and inner development."
+  }
+ ]
+}

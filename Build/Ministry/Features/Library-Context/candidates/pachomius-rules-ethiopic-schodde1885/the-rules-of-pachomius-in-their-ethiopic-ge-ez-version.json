@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "pachomius-rules-ethiopic-schodde1885/the-rules-of-pachomius-in-their-ethiopic-ge-ez-version",
+ "file": "pachomius_rules-ethiopic_schodde1885.txt",
+ "title": "The Rules of Pachomius in the Ethiopic version (Schodde's English, 1885)",
+ "row_ids": [
+  "pachomius_rules-ethiopic_schodde1885--ethiopic-rules-aksumite-transmission",
+  "pachomius_rules-ethiopic_schodde1885--ethiopic-rules-aksumite-transmission--voice"
+ ],
+ "work_lines": [
+  132,
+  250
+ ],
+ "in_brief": "Schodde's 1885 English of an Ethiopic monastic rule in three parts: an angel's ordinance, a second ordinance under Pachomius' name, and a symbolical homily. He judges them different in origin and date. The Ethiopic was printed in 1866 from one manuscript compared with a copy in the British Museum.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work has three parts: the angel's ordinance, a second ordinance under Pachomius' name, and a third that Schodde calls a symbolical homily rather than a collection of rules.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "The Ethiopic rules consist of three distinct parts"
+    },
+    {
+     "line": 162,
+     "words": "really no collection of rules at all, but only a kind of symbolical homily"
+    },
+    {
+     "line": 188,
+     "words": "An ordinance and command of the holy Abba Pachomius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schodde judges the parts different in origin and date, and holds the first authentic enough. Ladeuze (1898) derives it from Palladius and denies that the angel's rule is the first form of Pachomius' rule.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "which are undoubtedly different in origin and date"
+    },
+    {
+     "line": 162,
+     "words": "if not verbatim from his pen, are yet authentic enough"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14439,
+     "words": "sur l'œuvre de Pallade"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14634,
+     "words": "ne représente pas la forme primitive de la"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Schodde says the first part's form reaches almost to Pachomius' days and thinks the third probably later. He reports Mangold finding it ancient; Basset, quoted by Ladeuze (1898), calls it the latest, composed in Ethiopia.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "which reaches up almost to the days of Pachomius himself"
+    },
+    {
+     "line": 162,
+     "words": "recentioris utique sed scite compositae"
+    },
+    {
+     "line": 162,
+     "words": "while Mangold says it has an"
+    },
+    {
+     "line": 162,
+     "words": "Dillmann's opinion concerning its age is probably correct"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14750,
+     "words": "plus récente (2), et même qu'elle a été composée en Ethiopie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The English is by George H. Schodde, printed in The Presbyterian Review in 1885, and presented by him as the first English version of the Ethiopic rules.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "George H. Schodde.] The Presbyterian Review, vol. 6 (1885)"
+    },
+    {
+     "line": 158,
+     "words": "which are here for the first time presented in an English dress"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Dillmann published the Ethiopic in 1866 from a manuscript owned by d'Abbadi, compared with a copy in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "were published by Prof. Dillmann, in his Chrestomathia Aethiopica, 1866"
+    },
+    {
+     "line": 162,
+     "words": "compared with a copy in the British Museum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Schodde translates from Ethiopic. He identifies Part I with a Greek form, reports a Greek and a Latin for Part II, and says no copy of Part III in another language is known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "The Ethiopic versions of the rules of Pachomius"
+    },
+    {
+     "line": 162,
+     "words": "the same as the Greek form"
+    },
+    {
+     "line": 162,
+     "words": "The original Greek of the second part has not yet been printed"
+    },
+    {
+     "line": 162,
+     "words": "of it no copy in any other language is known to exist"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Schodde says a longer Latin rule circulates under Pachomius' name, which he could not consult, and a shorter list in Palladius and Sozomen matching the first Ethiopic part in leading features.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "The longest list embraces 194 articles"
+    },
+    {
+     "line": 148,
+     "words": "corresponds in all the leading features, though not verbally, to the first part"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Schodde says the long Latin rule cannot be Jerome's translation of Pachomius' original rules, since it names two pupils as helpers. A preface in Jerome's name says he translated precepts of Pachomius, Theodore and Orsiesius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "But this cannot be the case, as Orsiesius and Theodorus"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 4343,
+     "words": "quo Pachomii et Theodori et Orsiesii precepta"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 4353,
+     "words": "nostro sermone dictavi"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 4318,
+     "words": "TRANSLATIO LATINA"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The parts address monks living together: the angel's ordinance is for those with no advisers, and the third part closes by addressing the brethren.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "these things I have ordained for those who have no advisers"
+    },
+    {
+     "line": 250,
+     "words": "May it be very well with you, O brethren"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Schodde offers the rules to Christian readers in general and church historians in particular, as among the oldest documentary evidence of the inner life of monasticism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "accessible to the Christian reader in general and to the Church historian"
+    },
+    {
+     "line": 164,
+     "words": "oldest documentary evidences we have concerning the inner life"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is damaged or disordered in places; for example, one sentence about leaving the cloister is split, its ending printed two sentences into the next paragraph.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "And let no one go outside of the"
+    },
+    {
+     "line": 200,
+     "words": "cloister without the knowledge of the prior. And let no one converse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Schodde reports that some German scholars had tried to make these rules in substance a reproduction of the order kept by the priests of Serapis in Egypt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "the attempt has been made to make these very Rules of Pachomius in substance a reproduction"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Schodde, relying on Mangold, thinks the long Latin rules enlarge the shorter list in Palladius and Sozomen. Ladeuze (1898) denies that list was the first form and calls Jerome's Latin the fullest, most faithful recension.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "from the statements of Prof. Mangold"
+    },
+    {
+     "line": 146,
+     "words": "they are evidently enlarged forms of the shorter list"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14634,
+     "words": "ne représente pas la forme primitive de la"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14970,
+     "words": "la recension la plus complète et la"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Schodde notes an earlier German translation from the Ethiopic by Dr. König, printed in 1878.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "A German translation from the Ethiopic was made by Dr. König"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Schodde's introduction, lines 136-164, for why the Ethiopic translation was made"
+  },
+  {
+   "field": "date",
+   "looked_in": "Schodde's introduction and translation, lines 132-250, for when the Ethiopic version itself was made"
+  },
+  {
+   "field": "place",
+   "looked_in": "Schodde's introduction, lines 158-162, for where the Ethiopic version was made"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The angel's command and the iron tablet",
+   "ref": "Part I, opening",
+   "lines": [
+    166,
+    170
+   ],
+   "anchor": {
+    "line": 170,
+    "words": "And he handed him a tablet of iron"
+   },
+   "speaker": "The rule's narrator, quoting the angel of the Lord",
+   "questions": [
+    "C6.S9",
+    "C13.S4"
+   ],
+   "establishes": "The rule presents itself as given by an angel, who sends Pachomius from his cave to gather and teach less advanced young men.",
+   "limit": "This is the text's own account of its origin, not independent evidence of how the community began."
+  },
+  {
+   "id": "p2",
+   "label": "Pachomius' sister and the women's house",
+   "ref": "Part II, end",
+   "lines": [
+    206,
+    206
+   ],
+   "anchor": {
+    "line": 206,
+    "words": "And his sister in the flesh loved monasticism"
+   },
+   "speaker": "The narrator of Part II",
+   "questions": [
+    "C8.S1",
+    "C12.S5"
+   ],
+   "establishes": "Part II tells of a separate dwelling for Pachomius' sister across the river, women gathering there, strict separation of sight, and burial by the brethren.",
+   "limit": "A third-person account about the women, not their own words; its numbers differ from those in Part I."
+  },
+  {
+   "id": "p3",
+   "label": "Vision of five evil and five good companies",
+   "ref": "Part III",
+   "lines": [
+    224,
+    250
+   ],
+   "anchor": {
+    "line": 224,
+    "words": "and I saw five associations of evil ones"
+   },
+   "speaker": "A first-person voice, and the one who appeared to him and explains the vision",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "The homily sorts monks into animal likenesses, faulting fornication, hoarding, slander and eating alone, and praising unity, gentleness, psalm-singing and service.",
+   "limit": "A symbolic sermon. Schodde thinks it late, and reports Mangold's view that it has an ancient character. It shows ideals and feared failings, not how many monks did either."
+  },
+  {
+   "id": "p4",
+   "label": "The tablet's rules for daily life",
+   "ref": "Part I, the ordinance",
+   "lines": [
+    174,
+    174
+   ],
+   "anchor": {
+    "line": 174,
+    "words": "Suffer each one to eat and to drink"
+   },
+   "speaker": "The angel's tablet, in the rule's story",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "Work is fitted to each one's eating; neither fasting nor eating is forbidden. Rules follow on housing, sleep, dress, lettered groups, strangers, three years' service before entry, silent meals and daily prayers.",
+   "limit": "A rule saying what should be done, not a record of practice; one bracketed line comes from the Greek."
+  },
+  {
+   "id": "p5",
+   "label": "Receiving a newcomer; what a monk owns",
+   "ref": "Part II",
+   "lines": [
+    196,
+    196
+   ],
+   "anchor": {
+    "line": 196,
+    "words": "any one who comes out of the world"
+   },
+   "speaker": "The second ordinance, under Pachomius' name",
+   "questions": [
+    "C7.S1",
+    "C10.S3",
+    "C12.S2"
+   ],
+   "establishes": "A newcomer learns the Gospel prayer and psalms, is tried in the vestibule, then hands over worldly clothes and goods. Monks may accumulate only listed clothing and what superiors give them.",
+   "limit": "A rule for entering a monastery, not for joining the church at large; it shows what was ordered, not what was done."
+  }
+ ]
+}

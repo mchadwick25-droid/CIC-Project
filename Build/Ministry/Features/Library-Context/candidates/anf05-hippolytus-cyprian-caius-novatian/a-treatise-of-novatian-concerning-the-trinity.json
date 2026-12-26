@@ -1,0 +1,505 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/a-treatise-of-novatian-concerning-the-trinity",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Novatian, On the Trinity",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--a-treatise-of-novatian-concerning-the-trinity"
+ ],
+ "work_lines": [
+  60425,
+  63678
+ ],
+ "in_brief": "A Latin treatise by the Roman presbyter Novatian, expounding belief in Father, Son and Holy Spirit. It argues from Scripture against those who deny Christ's real flesh, make him only a man, or make him the Father. Its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is by Novatian, a Roman presbyter. The 1909 editor reports that Jerome, the earliest authority, assigns it to him against claims for Tertullian or Cyprian.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 60258,
+     "words": "Novatian, a Roman Presbyter"
+    },
+    {
+     "line": 60401,
+     "words": "by some to Tertullian, by others to Cyprian; but now on all hands"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 734,
+     "words": "pronounces  this  a  twofold  falsehood"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 735,
+     "words": "work  is  neither  Cyprian's  nor  Tertullian's  but  Novatian's"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Jerome says Novatian tried to seize Cornelius's bishop's chair and established the Novatians' teaching against receiving penitent apostates, though he names Novatus as its author.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40887,
+     "words": "presbyter of Rome, attempted to usurp the sacerdotal chair occupied by Cornelius"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40890,
+     "words": "by refusing to receive penitent apostates"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40890,
+     "words": "Novatus, author of this doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The held editors disagree. Cave, cited here, gives about 257; the 1919 translator says probably well before 250; the 1909 editor reports the usual view: before Novatian's schism of 251.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60319,
+     "words": "is said by Cave to have been written about"
+    },
+    {
+     "file": "novatian_treatise-on-the-trinity_moore1919.txt",
+     "line": 377,
+     "words": "of  his  treatises  are  unknown,  but  De  Trinitate  was"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 869,
+     "words": "to  most  writers,  that  it  was  written  before  Novatian's"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a doctrinal treatise in thirty-one chapters. It expounds the Rule of Truth (belief in the Father, then the Son, then the Holy Spirit) and argues from the Old and New Testaments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60432,
+     "words": "Novatian’s treatise concerning the Trinity is divided into thirty-one chapters"
+    },
+    {
+     "line": 60434,
+     "words": "considers those words of the Rule of Truth or Faith"
+    },
+    {
+     "line": 63425,
+     "words": "since the whole of the Old and New Testaments"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The 1919 translator places the writing at Rome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "novatian_treatise-on-the-trinity_moore1919.txt",
+     "line": 406,
+     "words": "Novatian  decided  to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Jerome called it a sort of epitome of Tertullian's work. The 1909 editor says only Tertullian's Against Praxeas could be meant, and this treatise is distinctly longer.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "novatian_treatise-on-the-trinity_moore1919.txt",
+     "line": 365,
+     "words": "volume,  On  the  Trinity,  a  sort  of  epitome  of  the  work  of"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 739,
+     "words": "Some  perplexity  has  been  created  by  Jerome's"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The work answers several errors: that Christ had no true flesh, that he was only man, and that he is himself the Father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61274,
+     "words": "could have done nothing real, if he himself was a phantasm"
+    },
+    {
+     "line": 61317,
+     "words": "lest, from the fact of asserting that our Lord"
+    },
+    {
+     "line": 62901,
+     "words": "breaking forth, contrive to impair the religious"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author speaks for what he calls the Church's faith and calls rival views heresy; his opponents' arguments appear here as he reports them in order to refute them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 61012,
+     "words": "figments of heretics, the Church knows and worships"
+    },
+    {
+     "line": 63438,
+     "words": "moreover they who would have Him to be only man"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He calls the Son God yet second to the Father, obedient, and having a beginning in being born, though before all time. Editors suspect alterations in chapter XXXI, where he says most of this.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 62911,
+     "words": "acknowledge that the person of the Son is second after the Father"
+    },
+    {
+     "line": 63570,
+     "words": "assigned to Him who is before all time"
+    },
+    {
+     "line": 63618,
+     "words": "gathered His beginning by being born of Him who is one God"
+    },
+    {
+     "line": 63590,
+     "words": "God, causing a person second to the Father"
+    },
+    {
+     "line": 63625,
+     "words": "obeys all His Father’s commands"
+    },
+    {
+     "file": "novatian_treatise-on-the-trinity_moore1919.txt",
+     "line": 5966,
+     "words": "The  whole  chapter  bears  signs  of  alterations"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 12319,
+     "words": "some  liberties  have  been  taken  with"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The 1909 editor knew no good manuscript and suspected, especially in the last chapter, a later hand preferring an orthodox text to a pure one.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 849,
+     "words": "can  be  made  in  the  text,  until  some  fortunate  scholar"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 851,
+     "words": "we  trace  (especially  in  the  last  chapter)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The 1909 editor says it survived under Tertullian's name, printed in early editions of him from 1545, though no manuscript of Tertullian he knew of contains it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 778,
+     "words": "although  no  extant  MS  of  Tertullian  contains  it2"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 779,
+     "words": "was  printed  in  early  editions  of  that  father"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The treatise is in Latin; the Latin text is held in Fausset's 1909 edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 9,
+     "words": "then the Latin text of De Trinitate, 31 chapters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This English version is by Robert Ernest Wallis in volume five of the Ante-Nicene Fathers, with an American editor's notes. A 1919 English translation by Moore is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60250,
+     "words": "[Translated by the Rev. Robert Ernest Wallis.]"
+    },
+    {
+     "file": "novatian_treatise-on-the-trinity_moore1919.txt",
+     "line": 2,
+     "words": "Novatian; translated by Herbert Moore"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1909 editor says 'Trinity' is in the title but not the text, and Novatian never calls the Holy Spirit 'third person' or 'God', though he clearly held the Spirit to be personal.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 958,
+     "words": "this term occurs nowhere in"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 970,
+     "words": "Unquestionably Novatian never speaks of Him"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Edinburgh translator warns that much of what is known of Novatian and his dispute with Cornelius comes only from his enemies.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60361,
+     "words": "the facts of the controversy and much of our information in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1909 editor says pages were displaced in an early manuscript, so old editions number and order the middle chapters differently; Welchman restored the order.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 979,
+     "words": "strange dislocation of pages occurred"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 990,
+     "words": "Welchman's (who restored the right order)"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the English preface and introductory notice, XML lines 60245-60460; chapter I opening; chapter XXXI ending; Fausset introduction by search"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Creator, human freedom, and where souls go",
+   "ref": "Chapter I",
+   "lines": [
+    60461,
+    60558
+   ],
+   "anchor": {
+    "line": 60549,
+    "words": "place whither the souls of the just and the unjust are taken"
+   },
+   "speaker": "Novatian",
+   "questions": [
+    "C3.S5",
+    "C4.S3"
+   ],
+   "establishes": "God made the world and made man free under a command; death returns through disobedience. Souls of just and unjust go beneath the earth, already aware of the judgment to come.",
+   "limit": "One Roman presbyter's exposition of the first article of the faith. The remark on the dead is brief and made in passing."
+  },
+  {
+   "id": "p2",
+   "label": "God is greater than thought or speech",
+   "ref": "Chapter II",
+   "lines": [
+    60559,
+    60645
+   ],
+   "anchor": {
+    "line": 60603,
+    "words": "Moreover, we can in some degree be conscious"
+   },
+   "speaker": "Novatian",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "No mind or speech can contain God; names such as Light or Strength describe his creature or power, not himself. We can be conscious of him in silence.",
+   "limit": "A theologian's reflection on God's greatness, not a report of how ordinary believers prayed or experienced God."
+  },
+  {
+   "id": "p3",
+   "label": "What Scripture means by God's anger",
+   "ref": "Chapter V",
+   "lines": [
+    60825,
+    60862
+   ],
+   "anchor": {
+    "line": 60842,
+    "words": "arises from no vice in Him. But He is so for our advantage"
+   },
+   "speaker": "Novatian",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "God's anger and hatred are not human vices. God cannot be corrupted; his threats are medicine that recalls people to what is right.",
+   "limit": "One author's way of reading the biblical language; it does not show how all Christians of his time heard it."
+  },
+  {
+   "id": "p4",
+   "label": "Christ had real flesh and rose in it",
+   "ref": "Chapter X",
+   "lines": [
+    61227,
+    61311
+   ],
+   "anchor": {
+    "line": 61292,
+    "words": "sharer in our body by dying according to the laws"
+   },
+   "speaker": "Novatian, against those who deny Christ's true flesh",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He rejects a phantom Christ: the Word took our flesh, bled, and rose in the same body, giving the pattern of our resurrection.",
+   "limit": "Polemic against opponents he describes as rejecting the Old Testament's authority; their views appear only as he states them."
+  },
+  {
+   "id": "p5",
+   "label": "Did God die when Christ died?",
+   "ref": "Chapter XXV",
+   "lines": [
+    62821,
+    62891
+   ],
+   "anchor": {
+    "line": 62849,
+    "words": "not that in Christ that died which is God"
+   },
+   "speaker": "Novatian, answering an objection",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "To the argument that God must have died, he answers that in Christ the man died, not the divine Word, which cannot be slain.",
+   "limit": "This is Novatian's answer in one dispute; later teaching on the point should not be read back into it."
+  },
+  {
+   "id": "p6",
+   "label": "The Father is one person, the Son another",
+   "ref": "Chapters XXVI-XXVII",
+   "lines": [
+    62893,
+    63096
+   ],
+   "anchor": {
+    "line": 63016,
+    "words": "And since He said “ one ” thing"
+   },
+   "speaker": "Novatian, against those who say Christ is the Father",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He marshals sayings, among them 'greater than I', showing the Son sent by and obeying the Father, and reads 'I and the Father are one' as agreement and love between two persons.",
+   "limit": "His side of the controversy. The opponents' case is given only as far as he answers it."
+  },
+  {
+   "id": "p7",
+   "label": "What the Holy Spirit does in the Church",
+   "ref": "Chapter XXIX",
+   "lines": [
+    63255,
+    63411
+   ],
+   "anchor": {
+    "line": 63325,
+    "words": "This is He who places prophets in the Church"
+   },
+   "speaker": "Novatian",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The one Spirit of prophets and apostles gives prophets, teachers, tongues and healings, effects the second birth with water, restrains desires and guards the Church's faith.",
+   "limit": "A Roman presbyter's account drawn from Scripture; it does not show how often such gifts were seen in his own congregation."
+  },
+  {
+   "id": "p8",
+   "label": "Why two called God are not two Gods",
+   "ref": "Chapters XXX-XXXI",
+   "lines": [
+    63413,
+    63676
+   ],
+   "anchor": {
+    "line": 63591,
+    "words": "taking from the Father that characteristic that He is one God"
+   },
+   "speaker": "Novatian",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "The Son is God, born of the Father, obeys him and returns all to him; having his source in the one unbegotten Father, he does not make a second God.",
+   "limit": "One third-century Latin writer's solution, its date disputed. The 1909 and 1919 editors both find chapter XXXI altered, so the exact wording may not be his. Do not read later councils into it."
+  }
+ ]
+}

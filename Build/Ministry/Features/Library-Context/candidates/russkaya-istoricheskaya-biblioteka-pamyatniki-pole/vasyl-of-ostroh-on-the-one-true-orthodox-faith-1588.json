@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/vasyl-of-ostroh-on-the-one-true-orthodox-faith-1588",
+ "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt",
+ "title": "Vasyl of Ostroh, On the one true Orthodox faith (1588)",
+ "row_ids": [
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--vasyl-of-ostroh-on-the-one-true-orthodox-faith-1588",
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--vasyl-of-ostroh-on-the-one-true-orthodox-faith-1588-2"
+ ],
+ "work_lines": [
+  36837,
+  54395
+ ],
+ "in_brief": "An Orthodox defence against Roman teaching, signed by a man calling himself Vasyl; the 1882 editors call him a priest of Ostroh. It argues about the Spirit, the pope, purgatory, married clergy, the calendar and images. The held scan is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "An address to readers in the work is signed by 'the poor Vasylei', who calls himself very sinful and the least among Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54386,
+     "words": "убогый Василей."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1882 editors call the author Vasyl, a priest of Ostroh, and describe the book as an old print of 1588.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "Старопечалная книга 1588 года"
+    },
+    {
+     "line": 190,
+     "words": "священника Василя приведены"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The calendar section ends with a note dating its writing to year 7097 from creation, 1588 by Roman reckoning, the fifth year after the Latins parted from the Orthodox over feasts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53001,
+     "words": "НАПИСАСЯ СТА ВЪ ЛЪТО"
+    },
+    {
+     "line": 53004,
+     "words": "ПО ОТЩЕПЕНСТВВ ЖЕ ИХЪ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The opening preface says these things were written for faithful Orthodox Christians, so that none, through ignorance, be caught by the deceiver.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36945,
+     "words": "ди присныхъь въ в$рЪ православныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In his address the author grieves that many, once of one mind with the Orthodox, broke away and now press many into their wrong belief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54311,
+     "words": "и не сожалитси о отпадени"
+    },
+    {
+     "line": 54320,
+     "words": "нушася, и доднееь"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A polemical treatise in sections, defending the Orthodox faith from scripture and church writers, on topics such as the Spirit's procession, the Roman primacy, married clergy, purgatory, the calendar and images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36843,
+     "words": "?О ЕДИНОЙ ИСТИННОЙ"
+    },
+    {
+     "line": 42882,
+     "words": "О первенотвз Римстьмъ"
+    },
+    {
+     "line": 49252,
+     "words": "ПРЕЗВИТЕРЪ И ДТАКОНОВЪ"
+    },
+    {
+     "line": 53325,
+     "words": "О оБРАЗОХЪ, РЕКШЕ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks as an Orthodox writer against the Latins, and also attacks those moving from Lutheran to Calvinist and Arian teaching. Calling such heretics a shield for local Christians is, he says, inexperience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54235,
+     "words": "пахомъ глаголющыхь: яко еретикове"
+    },
+    {
+     "line": 54264,
+     "words": "Люторское въ Калвинскую"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The address asks readers not to be disturbed if some things are written harshly and roughly, and to correct his errors gently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54347,
+     "words": "Ащели же оныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The section on the Spirit draws on the monk Maximus of Mount Athos, who wrote against one Nicholas the German while with the grand prince of Moscow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38669,
+     "words": "Аеонскыа Горы сожителя"
+    },
+    {
+     "line": 38673,
+     "words": "государя великаго князя Московскаго"
+    },
+    {
+     "line": 38674,
+     "words": "написаль противъ таковаго суемудра"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The work also reproduces a letter of Varlaam of Calabria on the pope's rule and an account from a chronicle of how the Latins fell away from the Orthodox patriarchs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43707,
+     "words": "ВАРЛАМА КАЛАВЕРСКАГО"
+    },
+    {
+     "line": 46028,
+     "words": "ОТЪ ЛЪТОПИСЦА, СИРВЧЬ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A passage says the Eastern patriarchs sent Prince Konstantin of Ostrog a letter with a table for reckoning Easter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53137,
+     "words": "скому, съ епистомею принесена бысть"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Written in Cyrillic, in Ruthenian written language mixed with Church Slavonic; the volume as a whole also holds Polish and Latin texts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Ruthenian chancery language and Church Slavonic"
+    },
+    {
+     "line": 36945,
+     "words": "ди присныхъь въ в$рЪ православныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Held in volume 7 of the Russian Historical Library (St Petersburg, 1882), reprinted from an old printed copy in the Imperial Public Library. The scan has many errors and interleaved columns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54392,
+     "words": "Издано по старопечатному экземпляру, хранящемуся въ Императорской"
+    },
+    {
+     "line": 9,
+     "words": "reads with many OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The calendar section names a printed sermon it writes against, preached by one Stanislav Mlodecki in 1587 in St John's church, Vilnius. It says it writes to strengthen its own people, not convert Latins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49908,
+     "words": "Станислава Млодецкого"
+    },
+    {
+     "line": 49911,
+     "words": "ленскомъ въ костел светого Яна"
+    },
+    {
+     "line": 49912,
+     "words": "ижь быхмо Латинь на благочесте"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1882 editors say Vasyl answers arguments found in two Uniate pamphlets they also print, without naming either. They date those pamphlets 1595 and 1608, later than his book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Хотя Острожеый евященникъ и не упоминаеть"
+    },
+    {
+     "line": 126,
+     "words": "Старопечатная брошюра 1595"
+    },
+    {
+     "line": 138,
+     "words": "бронпора 1608 года"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editors say the 1603 manuscript printed first in their volume, questions and answers of an Orthodox to a papist, has some passages word for word the same as Vasyl's book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "буквально-сходныя"
+    },
+    {
+     "line": 112,
+     "words": "относящаяся къ 1603"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the work was written or printed: editors' preface lines 90-230, work's preface lines 36837-37000, colophon lines 52990-53010 and end lines 54290-54395"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The rock and the church's first home in Jerusalem",
+   "ref": "Opening section, on one faith and one church",
+   "lines": [
+    37056,
+    37300
+   ],
+   "anchor": {
+    "line": 37113,
+    "words": "Не рече бо Христосъь Петрови"
+   },
+   "speaker": "Vasyl",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He argues that Christ built the church on Peter's confession, not on Peter, and that true faith and the church began in Jerusalem and spread from there.",
+   "limit": "An Orthodox answer to Roman claims, made from scripture; the OCR needs checking against page images."
+  },
+  {
+   "id": "p2",
+   "label": "The Spirit proceeds from the Father alone",
+   "ref": "On the procession of the Holy Spirit",
+   "lines": [
+    38522,
+    38800
+   ],
+   "anchor": {
+    "line": 38536,
+    "words": "Сына исхожден1е Духу Святому"
+   },
+   "speaker": "Vasyl, using Maximus the monk",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He holds that the Spirit proceeds from the Father alone and calls adding 'from the Son' an invention of human minds and the root of other errors.",
+   "limit": "One side of the dispute over the creed, stated sharply; it is not the Latin account of their own doctrine."
+  },
+  {
+   "id": "p3",
+   "label": "The pope's seniority denied",
+   "ref": "On the primacy of Rome and its bishop",
+   "lines": [
+    42882,
+    43142
+   ],
+   "anchor": {
+    "line": 42882,
+    "words": "О первенотвз Римстьмъ"
+   },
+   "speaker": "Vasyl",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "James was first bishop of Jerusalem; Peter took no rank above the other apostles, who decided together; and no writing gives Rome's bishop such seniority.",
+   "limit": "His reading of Acts and the Gospels for the controversy; claims about early history are his own."
+  },
+  {
+   "id": "p4",
+   "label": "Against purgatory, with prayer for the dead",
+   "ref": "On the purgatory the Romans name",
+   "lines": [
+    49322,
+    49729
+   ],
+   "anchor": {
+    "line": 49326,
+    "words": "НигдЪже убо отнюдь Вь святыхь"
+   },
+   "speaker": "Vasyl",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Scripture, he says, shows no cleansing of sins after death; yet memorials on the third, ninth and fortieth days and yearly, with alms, are to be kept for the faithful departed.",
+   "limit": "An Orthodox position against Rome, which closes with hostile words about Jews as well as Latins. Two columns are run together in part of the scan, so follow each separately."
+  },
+  {
+   "id": "p5",
+   "label": "Married priests and deacons",
+   "ref": "On marriage of presbyters and deacons",
+   "lines": [
+    49251,
+    49321
+   ],
+   "anchor": {
+    "line": 49255,
+    "words": "презвитеръ или маконъ своея"
+   },
+   "speaker": "Vasyl",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "He cites the fifth apostolic canon and the Sixth Council to hold that a priest or deacon may not put away his wife, against the Roman rule.",
+   "limit": "His reading of the canons for a dispute with Rome; it says what the rules require, not how clergy lived."
+  },
+  {
+   "id": "p6",
+   "label": "The new calendar and the date of Easter",
+   "ref": "On the changing of days and feasts",
+   "lines": [
+    49732,
+    49938
+   ],
+   "anchor": {
+    "line": 49732,
+    "words": "ПРЕМВНЕН!1Ю ДНЕЙ И"
+   },
+   "speaker": "Vasyl",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He complains that the Latins of his day changed feast days, above all Easter, recounts how popes left apostolic tradition, down to the council of Florence, and names the 1587 Vilnius sermon he opposes.",
+   "limit": "The opening of a long calendar section; only the opening is covered here."
+  },
+  {
+   "id": "p7",
+   "label": "Images are not idols",
+   "ref": "On images or icons",
+   "lines": [
+    53325,
+    53487
+   ],
+   "anchor": {
+    "line": 53328,
+    "words": "Не ново, но изначала, еще самимъ"
+   },
+   "speaker": "Vasyl",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "He argues that God himself commanded Moses to make cherubim for his house, so images that honour God are not idols; whoever honours an image honours the one painted on it.",
+   "limit": "A defence against those who call the church an idol house; it gives the Orthodox case only. The scan runs two columns together in the second half."
+  },
+  {
+   "id": "p8",
+   "label": "The author's plea to readers",
+   "ref": "Address to readers, near the end of the print",
+   "lines": [
+    54292,
+    54390
+   ],
+   "anchor": {
+    "line": 54386,
+    "words": "убогый Василей."
+   },
+   "speaker": "Vasyl",
+   "questions": [],
+   "establishes": "He says he wrote out of Christian duty, not guile or vainglory, adding chronicle and Roman writers' testimony on the split, and asks for gentle correction.",
+   "limit": "The author's own account of his purpose. These unnumbered pages stand at the end in this reprint."
+  }
+ ]
+}

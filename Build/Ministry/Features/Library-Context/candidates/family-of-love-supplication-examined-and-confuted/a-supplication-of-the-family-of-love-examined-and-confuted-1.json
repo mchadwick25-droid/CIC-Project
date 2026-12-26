@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "family-of-love-supplication-examined-and-confuted/a-supplication-of-the-family-of-love-examined-and-confuted-1",
+ "file": "family-of-love_supplication-examined-and-confuted_1606.txt",
+ "title": "A petition of the Family of Love to King James, printed with a hostile answer (1606)",
+ "row_ids": [
+  "family-of-love_supplication-examined-and-confuted_1606--a-supplication-of-the-family-of-love-examined-and-confuted-1606",
+  "family-of-love_supplication-examined-and-confuted_1606--a-supplication-of-the-family-of-love-examined-and-confuted-1606-2"
+ ],
+ "work_lines": [
+  61,
+  3507
+ ],
+ "in_brief": "Members of the Family of Love ask the King to read the books of their author, H. N., and to free their members in prison. An unnamed opponent prints the petition in sections and answers each one. The petition is read here inside an attack, in a badly scanned copy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work prints the petition in sections headed The Family of Love. Each is followed by a section headed The Examination, in which an opponent answers it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1355,
+     "words": "The Family of Loue"
+    },
+    {
+     "line": 1262,
+     "words": "he Examination."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The petition sections speak for the people of the Family of Love, or of God, as loyal subjects of the King. The host file calls the examiner anonymous.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "thepeople of theFamilic #f Loue, or of God, aoet-"
+    },
+    {
+     "line": 163,
+     "words": "as true, faithful, loyal"
+    },
+    {
+     "line": 2,
+     "words": "the anonymous examiner"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The petition addresses the King directly and asks him to read H. N.'s books himself; the examiner also addresses the Christian reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "at your Princely feete"
+    },
+    {
+     "line": 2611,
+     "words": "our humble uite onto your Hig"
+    },
+    {
+     "line": 1981,
+     "words": "stian Reader, that their words"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The petitioners answer the King's book to his son, which called the Family of Love a vile sect among the Anabaptists and gave them the name of Puritans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "the Kings Maiestichimsclfe, for thatin his booke"
+    },
+    {
+     "line": 111,
+     "words": "hee tearmeththe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The petition cites a late gracious Sovereign, and the examiner speaks of the late Queen Elizabeth, so both were written under her successor. The host file dates the print 1606.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1360,
+     "words": "our late gratious Souereigne"
+    },
+    {
+     "line": 1387,
+     "words": "forme of abiuration offered byrhe Lords ofthe"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1606"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The examiner is hostile. He calls H. N.'s writings erroneous and detestable, and those who favour his aims a plague to sound religion. His answers are an opponent's case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3014,
+     "words": "his erroneous and detestable writinges"
+    },
+    {
+     "line": 2385,
+     "words": "and the verie plague,and bane of sound religion"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The petition calls H. N. a German author whose books they have read. The examiner, citing letters sent to him from Emden, says he was a mercer of Amsterdam by trade.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1068,
+     "words": "bookes , brought forth by aGermane Author"
+    },
+    {
+     "line": 1098,
+     "words": "byradea Mercerof"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The held text is in English. The petitioners offer to fetch H. N.'s books out of Germany, and learned men there who could explain unusual words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2647,
+     "words": "to procure somuny of the bookes as we ean out of Germa"
+    },
+    {
+     "line": 2658,
+     "words": "to procure some-of the learned: men"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The examiner prints a form of abjuration that he says Queen Elizabeth's Privy Council offered to suspected followers of H. N., and dates it to 1580.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1387,
+     "words": "forme of abiuration offered byrhe Lords ofthe"
+    },
+    {
+     "line": 1475,
+     "words": "vi. Anno. 1580. (for inthat yeare"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The petitioners point to an earlier confession of theirs, which the examiner says was published in 1575 and that he never saw.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3337,
+     "words": "he confession here mentioned, and rendered"
+    },
+    {
+     "line": 3339,
+     "words": "waspublished inthe yeare of our Lord, 1575"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is badly damaged, with broken words and garbled running heads and margins. Check any wording against a page image before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Header prepended; the OCR text follows unchanged"
+    },
+    {
+     "line": 8,
+     "words": "Quotable once each wording is checked against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "How many the Family were is disputed: the petition says few and mostly poor, while the examiner holds they are many and mostly rich.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2978,
+     "words": "For we are 4 people but fewe in number"
+    },
+    {
+     "line": 3054,
+     "words": "both the number of them is great"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The petitioners ask the King to read H. N.'s books himself, and to free on bail their members in prison until he and learned men he appoints have judged the matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2629,
+     "words": "the bookes your self"
+    },
+    {
+     "line": 2946,
+     "words": "may be released vpon such bayle"
+    },
+    {
+     "line": 2974,
+     "words": "as your Highnesse shall appoint thereto"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title-page noise and opening, lines 9-106, and the closing pages, lines 3337-3507, for the examiner's name"
+  },
+  {
+   "field": "edition",
+   "looked_in": "file header, lines 1-8, and title-page noise, lines 9-60, for printer or place"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The complaint and the disclaimer of Anabaptists, Browne, Penry and Puritans",
+   "ref": "opening sections",
+   "lines": [
+    69,
+    330
+   ],
+   "anchor": {
+    "line": 168,
+    "words": "terly disclaime and detest all the said absurd"
+   },
+   "speaker": "The petitioners, and the examiner answering",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The Family denies the errors the King's book charged and professes obedient loyalty; the examiner says their protest shows they blame the King.",
+   "limit": "A petition written to win the King's favour, set inside an attack. It shows what they chose to disclaim, not all they believed."
+  },
+  {
+   "id": "p2",
+   "label": "Do they depart from the established church?",
+   "ref": "sections on religion now established",
+   "lines": [
+    810,
+    1060
+   ],
+   "anchor": {
+    "line": 813,
+    "words": "doe varie,or swarne from the now efta"
+   },
+   "speaker": "The petitioners briefly, then the examiner at length with quotations from H. N.",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The petition takes up whether they swerve from the established religion; the examiner answers that they attend church outwardly but in their hearts reject its services, preferring their own meetings.",
+   "limit": "The charge of outward conformity is the opponent's. His quotations are chosen to convict and should be checked against H. N.'s own books."
+  },
+  {
+   "id": "p3",
+   "label": "No law against reading H. N.? The abjuration form of 1580",
+   "ref": "middle sections",
+   "lines": [
+    1354,
+    1526
+   ],
+   "anchor": {
+    "line": 1359,
+    "words": "nor knew any law established in this realm"
+   },
+   "speaker": "The petitioners, then the examiner quoting a Privy Council form",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The petitioners say they knew no law against reading the books. The examiner prints a form in which suspects abjured teachings of H. N. as heresy, and says some who abjured were still at court.",
+   "limit": "The form is given here as the examiner copied it from a paper in his study, to win his argument. The scan is rough."
+  },
+  {
+   "id": "p4",
+   "label": "Their complaint of prison and sworn articles",
+   "ref": "later sections",
+   "lines": [
+    2483,
+    2590
+   ],
+   "anchor": {
+    "line": 2502,
+    "words": "framed diners subtle Articles"
+   },
+   "speaker": "The petitioners, with the examiner's answer",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "They say accusations never proved have put some in prison, and that they are pressed to answer on oath or renounce what they do not wilfully hold.",
+   "limit": "Their own account of their treatment, told as petitioners. The examiner says he does not know what the magistrates did, but is persuaded they were always mild and just."
+  },
+  {
+   "id": "p5",
+   "label": "Plea to release prisoners, and the examiner's terms",
+   "ref": "closing petition",
+   "lines": [
+    2937,
+    3062
+   ],
+   "anchor": {
+    "line": 2946,
+    "words": "may be released vpon such bayle"
+   },
+   "speaker": "The petitioners, then the examiner",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "They ask bail for imprisoned members and no further trouble until the matter is judged. The examiner says they need fear nothing if they join the established worship and give up H. N.",
+   "limit": "Shows the choice offered by one opponent in print. It is not a record of what the King or courts did."
+  }
+ ]
+}

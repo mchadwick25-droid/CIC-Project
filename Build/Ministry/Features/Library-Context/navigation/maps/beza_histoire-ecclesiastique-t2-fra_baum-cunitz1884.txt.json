@@ -1,0 +1,22 @@
+{"file":"beza_histoire-ecclesiastique-t2-fra_baum-cunitz1884.txt","sha256":"dab270523fc5af2837d66f4268e3d39c4e8beabbebe14a0dd049a19eaf34ec94","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["article",1,1,13352]],"evidence":{"words":430759,"covered":0.73,"families":{"article":{"n":20,"missing":1,"resets":1,"quality":0.94,"clean":0.8,"median_words":90,"ok":true}},"contents_lines":[[222,233],[284,302],[330,355],[401,452],[482,585],[634,700],[718,947],[1284,1628],[1376,1384],[1506,1567],[1667,2211],[2613,3697],[2696,2740],[2775,2911],[3644,3750],[4266,7527],[4665,4926],[5021,7473],[5320,5684],[5727,6020]]},"sections":[
+["article2",1,"Article II.",13352,13365,68,0,"ba252707e974"],
+["article3",1,"Article III.",13367,13403,267,0,"2717f02e6ad7"],
+["article4",1,"Article IV. / « **. Paris & la Banlieue en feront du tout exemptés & exceptés.",13405,13419,90,0,"28059d6555b1"],
+["article5",1,"Article V.",13421,13425,19,0,"c4ae0d3942f0"],
+["article6",1,"Article VI.",13427,13449,101,0,"87e7e9007b29"],
+["article7",1,"Article VII.",13451,13458,31,0,"c68177abb46c"],
+["article8",1,"Article VIII.",13460,13477,104,0,"aeefb1f12472"],
+["article9",1,"Article IX.",13479,13485,23,0,"6176f66b0594"],
+["article10",1,"Article X.",13487,13503,63,0,"e652f18ae0a5"],
+["article1",1,"Article L",13505,13521,120,2,"3ba086440e3a"],
+["article2~2",1,"Article IL",13523,13535,63,0,"c66cb05ed104"],
+["article3~2",1,"Article III.",13537,13556,143,0,"93977dc02d40"],
+["article4~2",1,"Article IV.",13558,13573,104,0,"b103fbfbbdb9"],
+["article5~2",1,"Article V.",13575,13594,84,0,"56693388a8e0"],
+["article6~2",1,"Article VI.",13596,13612,104,0,"78a7b7abd589"],
+["article7~2",1,"Article VIL",13614,13628,93,0,"f7cbae90e82f"],
+["article8~2",1,"Article VIII.",13630,13640,49,0,"7b989d2b5ebc"],
+["article9~2",1,"Article IX.",13642,13658,111,0,"9832d6ff6ca3"],
+["article10~2",1,"Article X.",13660,13673,75,0,"02540895fd1e"],
+["article11",1,"Article XL",13675,50363,312828,6,"0c60c6ca61e5"]
+]}

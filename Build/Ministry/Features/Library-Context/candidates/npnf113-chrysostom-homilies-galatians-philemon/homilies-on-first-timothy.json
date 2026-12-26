@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-first-timothy",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "Chrysostom's homilies on the First Letter to Timothy",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-first-timothy"
+ ],
+ "work_lines": [
+  39352,
+  45646
+ ],
+ "in_brief": "Eighteen sermons and an introduction by John Chrysostom on 1 Timothy. They treat prayer for rulers, women, bishops and deacons, wealth, monks and slaves. The 1843 preface places them at Antioch, against an older view that put them at Constantinople.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition attributes these sermons to John Chrysostom. Its heading calls him archbishop of Constantinople, which does not by itself show where this series was preached.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39357,
+     "words": "homilies of St. John"
+    },
+    {
+     "line": 39292,
+     "words": "The remark of Photius, that St. Chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "An argument, or introduction, and eighteen homilies go through 1 Timothy. Homilies explain verses of the letter and commonly end in a moral exhortation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39376,
+     "words": "1. Timothy too"
+    },
+    {
+     "line": 39708,
+     "words": "Let us not then give heed to questions."
+    },
+    {
+     "line": 45347,
+     "words": "1 Timothy vi. 13–16"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The 1843 preface reports that Tillemont supposed these homilies were preached at Constantinople, while Montfaucon placed them at Antioch. The preface writer sides with Antioch.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39295,
+     "words": "Tillemont appears to have been misled by it"
+    },
+    {
+     "line": 39297,
+     "words": "Montfaucon, however, alleges two"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The case for Antioch is that he speaks much of monks and never calls himself a bishop. The preface adds a likely allusion, in a 2 Timothy homily, to Daphne's burnt temple.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39300,
+     "words": "1. That he speaks much of the"
+    },
+    {
+     "line": 39303,
+     "words": "2. That in speaking of Timothy"
+    },
+    {
+     "line": 39305,
+     "words": "In Hom. viii. on 2 Tim."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Another held edition gives Chrysostom's years as priest and preacher at Antioch as 381 to 398. If the series belongs there, it falls within those years.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "as priest and preacher at Antioch, 381–398.",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He speaks to a church congregation that includes women, parents and slave owners, and he calls them his flock.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41852,
+     "words": "Bear with me, I beseech you, for"
+    },
+    {
+     "line": 42111,
+     "words": "Hear this, ye fathers and mothers"
+    },
+    {
+     "line": 44857,
+     "words": "If in no other way then, let us render Him service at least as"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "His Argument explains that Paul wrote to give a teacher the instruction a teacher needs. The homilies draw lessons from the letter for the hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39448,
+     "words": "that which was suited to a disciple, but that which was proper for a"
+    },
+    {
+     "line": 41327,
+     "words": "These things I wish you not only"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He reads the letter as Paul's own, written to Timothy, who had already been given charge of churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39419,
+     "words": "he write only to Titus and Timothy? It is because he"
+    },
+    {
+     "line": 39393,
+     "words": "The affection of Paul for him is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is Greek, read here in English. The preface names Greek text editions and manuscripts, and the notes quote Greek words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39334,
+     "words": "The text of the New Paris edition has been chiefly used"
+    },
+    {
+     "line": 39339,
+     "words": "differences are, however, slight, and affect the Greek more than the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Oxford translation, edited by Schaff. James Tweed is credited with translation and notes; the new Paris Greek text was chiefly used, compared with Savile's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39279,
+     "words": "The Oxford Translation Edited,"
+    },
+    {
+     "line": 39332,
+     "words": "For the Translation and some"
+    },
+    {
+     "line": 39335,
+     "words": "improved from the Benedictine. Savile"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "On women teaching he speaks sharply: he calls the female sex weak, fickle and talkative, and says women must be silent in church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41993,
+     "words": "To such a degree should women be"
+    },
+    {
+     "line": 42006,
+     "words": "For the sex is naturally somewhat"
+    },
+    {
+     "line": 42041,
+     "words": "concerns them; for the sex is weak and fickle"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "how these sermons were taken down and passed on: the Timothy volume preface, lines 39286-39349, and the Argument, lines 39352-39455"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praying for all, even for heathen rulers",
+   "ref": "Homily 6, 1 Timothy 2:1-4",
+   "lines": [
+    41166,
+    41239
+   ],
+   "anchor": {
+    "line": 41198,
+    "words": "in the daily Service; and the"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C9.S3",
+    "C7.S3"
+   ],
+   "establishes": "He says the church prays every evening and morning for the world and its rulers, that prayer removes hatred, and that soldiers' safety in war protects Christians.",
+   "limit": "One preacher's account of his church's prayers and his reasons for them. His remark about persecutors looks back to earlier times."
+  },
+  {
+   "id": "p2",
+   "label": "Why women may not teach",
+   "ref": "Homily 9, 1 Timothy 2:11-15",
+   "lines": [
+    41963,
+    42093
+   ],
+   "anchor": {
+    "line": 42038,
+    "words": "The woman taught once, and"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He forbids women to speak or teach in church, grounds this in Eve's part in the fall, and says women are saved through bringing up children in virtue.",
+   "limit": "One preacher's interpretation. His complaint that women talk in church shows what he wished to stop, and does not report their own view."
+  },
+  {
+   "id": "p3",
+   "label": "Bringing up sons and daughters",
+   "ref": "Homily 9, moral",
+   "lines": [
+    42110,
+    42192
+   ],
+   "anchor": {
+    "line": 42133,
+    "words": "Let us take wives for them early"
+   },
+   "speaker": "Chrysostom, exhorting parents",
+   "questions": [
+    "C8.S7",
+    "C8.S4"
+   ],
+   "establishes": "Parents must train children early, seek a guardian for a son's morals, marry sons early for chastity's sake, and raise daughters modest and indifferent to ornament.",
+   "limit": "Advice from the pulpit. He says the practice around him was the very reverse, so it does not show how families behaved."
+  },
+  {
+   "id": "p4",
+   "label": "What a bishop must be, and may be married",
+   "ref": "Homily 10, 1 Timothy 3:1-7",
+   "lines": [
+    42198,
+    42337
+   ],
+   "anchor": {
+    "line": 42315,
+    "words": "there was need of many Bishops"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "A bishop must be blameless, vigilant and able to teach; one wife forbids a second without requiring any. Paul asked moderate virtue because every city needed a bishop.",
+   "limit": "His reading of Paul's list. He reports other readings of 'husband of one wife', and a note says the sense there is hard."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops, presbyters, deacons and deaconesses",
+   "ref": "Homily 11, 1 Timothy 3:8-12",
+   "lines": [
+    42529,
+    42592
+   ],
+   "anchor": {
+    "line": 42542,
+    "words": "between Presbyters and Bishops there was no great"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C6.S1",
+    "C8.S2",
+    "C6.S6"
+   ],
+   "establishes": "He says bishops differ from presbyters only in the power to ordain, and reads the verse on women as speaking of deaconesses, an order he calls necessary and honourable.",
+   "limit": "His interpretation of Paul. It does not describe what deaconesses did in his church."
+  },
+  {
+   "id": "p6",
+   "label": "Wealth, injustice and things held in common",
+   "ref": "Homily 12, moral",
+   "lines": [
+    43129,
+    43248
+   ],
+   "anchor": {
+    "line": 43170,
+    "words": "The root and origin of it must have been injustice."
+   },
+   "speaker": "Chrysostom, arguing with an imagined objector",
+   "questions": [
+    "C10.S1",
+    "C10.S3"
+   ],
+   "establishes": "He argues that great riches go back to injustice, that God left the earth free to all, and that a rich person is good only in giving wealth away.",
+   "limit": "A sermon argument he says he will not press too closely; he allows that an heir is not to blame for a father's plunder."
+  },
+  {
+   "id": "p7",
+   "label": "Giving with your own hand, and the monks' day",
+   "ref": "Homily 14, moral",
+   "lines": [
+    43898,
+    44095
+   ],
+   "anchor": {
+    "line": 44057,
+    "words": "performed their morning prayers and hymns, proceed to the reading of"
+   },
+   "speaker": "Chrysostom, commending monastic houses",
+   "questions": [
+    "C10.S2",
+    "C12.S1",
+    "C7.S3"
+   ],
+   "establishes": "He tells hearers to give alms themselves, not through church leaders, to visit holy men, and describes their night singing, fixed hours of prayer, plain food and shared goods.",
+   "limit": "An admiring sketch meant to stir the hearers, not a rule or a neutral record of any one community."
+  },
+  {
+   "id": "p8",
+   "label": "Learn from slaves, who are free by nature",
+   "ref": "Homily 16, moral",
+   "lines": [
+    44854,
+    44960
+   ],
+   "anchor": {
+    "line": 44949,
+    "words": "For this slavery is not from nature"
+   },
+   "speaker": "Chrysostom, exhorting slave owners",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He holds up slaves' endurance as a model for serving God, admits owners' violence and scant food, and says slaves are free by nature and slavery comes from circumstances.",
+   "limit": "He speaks to owners about slaves, not to slaves. He says he does not mean to make servants remiss, and his aim is to shame free hearers into serving God."
+  }
+ ]
+}

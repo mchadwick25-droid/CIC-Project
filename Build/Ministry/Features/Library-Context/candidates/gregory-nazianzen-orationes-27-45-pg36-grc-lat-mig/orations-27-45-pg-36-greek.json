@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nazianzen-orationes-27-45-pg36-grc-lat-mig/orations-27-45-pg-36-greek",
+ "file": "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858.txt",
+ "title": "Gregory of Nazianzus, Orations 27 to 45, in Greek (Migne, Patrologia Graeca 36)",
+ "row_ids": [
+  "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858--orations-27-45-pg-36-greek-2",
+  "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858--orations-27-45-pg-36-greek"
+ ],
+ "work_lines": [
+  164,
+  55690
+ ],
+ "in_brief": "Gregory's Orations 27 to 45 in Greek, including the five Theological Orations, the first headed against the Eunomians, and his farewell to the bishops in 381. They give one preacher's side. The scan is rough, with garbled Latin and some repeated pages, so quotations need checking against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume's Greek title page gives these works to Gregory the Theologian, archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "ΤΟΥ ΕΝ ΑΓΙΟΙ͂Σ ΠΑΤΡῸΣ ἩΜΩΝ"
+    },
+    {
+     "line": 226,
+     "words": "ΑΡΧΙΕΠΙΣΚΟΠΟΥ͂ ΚΩΝΣΤΑΝΤΙΝΟΥΜΟΛΕΩΣ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "These are numbered orations, 27 to 45. Their headings include theological discourses, a farewell address, a sermon on baptism and one on Easter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6844,
+     "words": "ΘΕΟΛΟΓΙΚΟΣ ΤΡΙΤΟΣ."
+    },
+    {
+     "line": 31220,
+     "words": "Εἰς τὸ ἅγιον βάπτισμα."
+    },
+    {
+     "line": 38919,
+     "words": "Συγταχτήριος (31), εἰς τὴν τῶν"
+    },
+    {
+     "line": 52338,
+     "words": "Εἰς τὸ ἅγιον (45) Πάσχα."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The first Theological Oration is headed as a preliminary discourse against the Eunomians, and opens by addressing people clever in argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 486,
+     "words": "Κατὰ Εὐγνομιαγῶν (11) προδιάμλεξις."
+    },
+    {
+     "line": 489,
+     "words": "Πρὸς τοὺς ἐν λόγῳ χομψοὺς ὁ λόγος."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Where these orations touch church quarrels, they give one preacher's side. His opponents and critics are heard as he describes and answers them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "Πρὸς τοὺς ἐν λόγῳ χομψοὺς ὁ λόγος."
+    },
+    {
+     "line": 18192,
+     "words": "Ποῦ ποτέ εἰσιν, οἱ τὴν πενίαν ἡμῖν ὀνειδί"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Oration 42 is headed as given in the bishops' presence, and opens by addressing 'dear shepherds and fellow shepherds'. The English translators Browne and Swallow say Gregory's own Constantinople flock was listening too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38925,
+     "words": "ὦ φίλοι ποιμένες καὶ"
+    },
+    {
+     "line": 38919,
+     "words": "Συγταχτήριος (31), εἰς τὴν τῶν"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 40118,
+     "words": "own flock, the orthodox Christians of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The English translators Browne and Swallow say Oration 42 was given at the Council of Constantinople in 381, when Gregory felt bound to resign his office to restore peace.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 40113,
+     "words": "delivered during the Second Œcumenical Council, held at"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 40130,
+     "words": "resign his high office, and endeavour by this personal sacrifice to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The English translators Browne and Swallow say the five Theological Orations, 27 to 31, were preached in the church called Anastasia at Constantinople, between 379 and 381.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 30522,
+     "words": "preached in the Church called Anastasia,"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 30524,
+     "words": "between 379 and 381, and have gained for their author"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The same translators say Oration 45 was delivered at Arianzus near Nazianzus, where Gregory withdrew after resigning Constantinople.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 43348,
+     "words": "The Second was delivered in the Church of Arianzus, a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Two passages of Oration 45 repeat the Nativity sermon, Oration 38, word for word. The translators report that the Benedictine editors could not tell whether Gregory or a copyist caused this.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 43359,
+     "words": "Two passages are"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 43363,
+     "words": "Benedictine Editors profess themselves unable to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The orations are in Greek. Beside the Greek the edition prints a Latin translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the parallel Latin translation column is garbled into Greek-looking glyphs"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Migne's Paris printing, volume 36 of the Greek Fathers, which reprints the Benedictine edition. The 1858 date comes from the archive catalogue; the title-page year is not legible.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Patrologiae cursus completus, Series Graeca, Tomus XXXVI"
+    },
+    {
+     "line": 4,
+     "words": "the title-page year is not legible in this OCR"
+    },
+    {
+     "line": 246,
+     "words": "ΜΟΝΑΟΒΟΆΌΜ ΟἈΘΙΝΙΒ 58. ΒΕΝΈΡΙΟΤΙ"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 23427,
+     "words": "It has been reprinted in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "In Oration 28 Gregory quotes a Greek theologian: God is hard to conceive, impossible to express. He corrects this: conceiving God is even less possible. The editors' note quotes Plato's Timaeus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1917,
+     "words": "ὥς τις τῶν (Ὁ) παρ᾽"
+    },
+    {
+     "line": 1921,
+     "words": "φράσαι μὲν, ἀδύνατον, ὡς ὁ ἐμὸς λόγος"
+    },
+    {
+     "line": 1976,
+     "words": "Τὸν μὲν οὖν ποιητὴν καὶ π"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors' footnotes record different readings found in other copies, for example on the words about baptising infants in Oration 40.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34417,
+     "words": "(98) Τῶν ἔτι νηπίων."
+    },
+    {
+     "line": 34420,
+     "words": "(99) Βαπτίσομεν."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is rough: Latin is garbled, kappa and chi are confused, and footnotes break into the text. Check any quotation against the page image.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR confuses kappa and chi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In this scan long stretches of Oration 28 and of Orations 38 and 39 appear twice, so a search may find the same passage in two places.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27632,
+     "words": "Α΄. Πάλιν Ἰησοῦς ὁ ἐμὸς"
+    },
+    {
+     "line": 29235,
+     "words": "Α΄. Πάλιν Ἰησοῦς ὁ ἐμὸς"
+    },
+    {
+     "line": 3266,
+     "words": "οὐ γὰρ δὴ τῷ αὐτομάτῳ δοτέον τοσαύτην"
+    },
+    {
+     "line": 4838,
+     "words": "οὐ γὰρ δὴ τῷ αὐτομάτῳ δοτέον τοσαύτην"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "After Oration 45 the volume goes on to an appendix, including a paraphrase of Ecclesiastes, and to later commentators such as Nonnus. These are not the orations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56106,
+     "words": "ΜΕΤΑΦΡΑΣΙΣ ΕΙΣ ΤΟΝ ΕΚΚΛΗΣΙΑΣΤΗΝ."
+    },
+    {
+     "line": 84193,
+     "words": "ΝΟΝΝΟΥ ΣΥΝΑΓΩΓῊ ΚΑΙ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "whether any single oration's authorship has been questioned: the editors' Latin notices before the orations, such as lines 21485-21530 before Oration 35, too garbled in this scan to rely on"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "That God exists can be seen; what God is cannot be grasped",
+   "ref": "Oration 28.4-6",
+   "lines": [
+    1914,
+    2160
+   ],
+   "anchor": {
+    "line": 1914,
+    "words": "Θεὸν νοῆδαι μὲν"
+   },
+   "speaker": "Gregory, preaching",
+   "questions": [
+    "C2.S1",
+    "C2.S6"
+   ],
+   "establishes": "Gregory corrects a Greek theologian: God cannot be expressed, and still less conceived. Yet sight and natural law teach that God exists, as a fine lyre points to its maker.",
+   "limit": "One preacher's argument in a controversy. It claims knowledge that God is, not of what God is."
+  },
+  {
+   "id": "p2",
+   "label": "Human and divine side by side in Christ",
+   "ref": "Oration 29.19-20",
+   "lines": [
+    8884,
+    9039
+   ],
+   "anchor": {
+    "line": 8918,
+    "words": "Ἐδαπτίσθη μὲν ὡς ἄνθρωπος"
+   },
+   "speaker": "Gregory, answering opponents who belittle the Son",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "He sets Christ's hunger, thirst, tiredness, tears and death beside divine acts: feeding thousands, giving rest, raising Lazarus, destroying death.",
+   "limit": "A polemical list built to answer objections, drawing on Gospel scenes. It is Gregory's Nicene reading of them, not the opponents' own case."
+  },
+  {
+   "id": "p3",
+   "label": "Why the Spirit's deity was made clear only later",
+   "ref": "Oration 31.25-27",
+   "lines": [
+    13850,
+    14131
+   ],
+   "anchor": {
+    "line": 13965,
+    "words": "ἐχήρνσσε φανερῶς ἣ"
+   },
+   "speaker": "Gregory, preaching",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "He says the Old Testament proclaimed the Father openly and the Son dimly; the New showed the Son and hinted the Spirit's deity, which is now made plainer.",
+   "limit": "Gregory's own account of how teaching unfolded, offered against those who deny the Spirit's deity. It is theological argument, not a history."
+  },
+  {
+   "id": "p4",
+   "label": "One law for husband and wife",
+   "ref": "Oration 37.6-7",
+   "lines": [
+    24014,
+    24210
+   ],
+   "anchor": {
+    "line": 24049,
+    "words": "οἱ νομοθετοῦντες, διὰ τοῦτο κατὰ γυναιχῶν"
+   },
+   "speaker": "Gregory, preaching on Matthew 19",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "He rejects laws that punish a wife's adultery and excuse a husband's: men made them. God made man and woman alike, and Christ saves both.",
+   "limit": "One bishop's preaching against law and custom. It shows the unequal practice he attacks, not that hearers changed it."
+  },
+  {
+   "id": "p5",
+   "label": "When to baptise a child",
+   "ref": "Oration 40.28",
+   "lines": [
+    34340,
+    34384
+   ],
+   "anchor": {
+    "line": 34356,
+    "words": "περὶ τῶν ἕτι νηπίων"
+   },
+   "speaker": "Gregory, preaching on baptism",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptise infants at once if there is danger; otherwise he advises waiting about three years, until a child can hear and answer something of the mystery.",
+   "limit": "He offers it as his own opinion, so it is one bishop's advice."
+  },
+  {
+   "id": "p6",
+   "label": "Accused of living too plainly for a great bishop",
+   "ref": "Oration 42.24",
+   "lines": [
+    41356,
+    41429
+   ],
+   "anchor": {
+    "line": 41377,
+    "words": "Ἠγνόουν γὰρ,"
+   },
+   "speaker": "Gregory, taking leave before the bishops",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "With irony he answers reproaches that he lacked a rich table, fine dress and processions: he had not known bishops must rival consuls on the goods of the poor.",
+   "limit": "A self-defence by a man resigning amid conflict. It reports his critics' expectations only through him."
+  },
+  {
+   "id": "p7",
+   "label": "Basil's house for the sick",
+   "ref": "Oration 43.63",
+   "lines": [
+    48772,
+    48949
+   ],
+   "anchor": {
+    "line": 48776,
+    "words": "Μιχοὺν ἀπὸ τῆς πόλεως πρόελθε"
+   },
+   "speaker": "Gregory, in praise of the dead Basil",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "He describes a 'new city' outside the town where the rich gave their surplus, the sick were cared for, and Basil greeted lepers as brothers.",
+   "limit": "A friend's praise in a memorial speech, which compares the work to the wonders of the world. It is one foundation in one place."
+  },
+  {
+   "id": "p8",
+   "label": "To whom was Christ's blood paid?",
+   "ref": "Oration 45.22",
+   "lines": [
+    54804,
+    54844
+   ],
+   "anchor": {
+    "line": 54808,
+    "words": "Τίνι γὰρ τὸ ὑπὲρ ἡμῶν αἷμα"
+   },
+   "speaker": "Gregory, preaching at Easter",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "He refuses a ransom paid to the evil one and questions how it could be paid to the Father. The Father receives it, unasked and unneeded, for the saving plan and to make humanity holy.",
+   "limit": "Gregory calls this a question most people pass over. It is his own inquiry, and he leaves the rest to silence."
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-ecclesiastical-history-part3-paynesmi/the-third-part-of-the-ecclesiastical-history-of-john-bishop",
+ "file": "john-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+ "title": "The Third Part of the Church History of John, bishop of Ephesus",
+ "row_ids": [
+  "john-ephesus_ecclesiastical-history-part3_paynesmith1860--the-third-part-of-the-ecclesiastical-history-of-john-bishop"
+ ],
+ "work_lines": [
+  88,
+  18407
+ ],
+ "in_brief": "John of Ephesus records the persecution of the opponents of Chalcedon, their own splits, action against pagans, and wars of his day. He wrote partly under pressure and as a participant. This 1860 English version rearranges, condenses and links a text with losses.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is John of Ephesus, on the side opposed to Chalcedon. He says he was himself in the struggle and suffered persecution and imprisonment with the rest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3359,
+     "words": "the writer of all these details was no stranger to"
+    },
+    {
+     "line": 3365,
+     "words": "manfully endured these"
+    },
+    {
+     "line": 3378,
+     "words": "opposed to the two na"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The translator reports that the outbreak of persecution under Justin II led John to add this third part to his earlier church history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1662,
+     "words": "It was, however, the breaking out of this per"
+    },
+    {
+     "line": 1664,
+     "words": "part to his Church History"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Parts carry their own dates. A chapter of Book VI speaks of 895 as the present year, and Book IV closes in 896; the translator gives these as A.D. 584 and 585.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17725,
+     "words": "even to this day, being the year 895"
+    },
+    {
+     "line": 14152,
+     "words": "ment down to the present year, 896"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A church history in six books, telling of persecution, church quarrels and trials of pagans. John says he attaches a short account of the wars of his day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7699,
+     "words": "End of the Second Book of the Narratives of the"
+    },
+    {
+     "line": 9365,
+     "words": "In the second year of Tiberius"
+    },
+    {
+     "line": 15268,
+     "words": "alien from our purpose to attach to these eccle"
+    },
+    {
+     "line": 1377,
+     "words": "BOOK THE SIXTH"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "John says much was written during persecution; friends hid the leaves, sometimes for years, so some events are told more than once, out of order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7662,
+     "words": "most of these histories"
+    },
+    {
+     "line": 7668,
+     "words": "conceal them in various"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The translator says Cureton found it among British Museum manuscripts from a monastery in the desert of Scete and printed the Syriac in 1853. Parts are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "was discovered by Dr. Cureton"
+    },
+    {
+     "line": 247,
+     "words": "frequent loss of leaves"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The translator says John wrote in Syriac for his countrymen. The held text is R. Payne Smith's English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "Syriac was the"
+    },
+    {
+     "line": 101,
+     "words": "consent, been undertaken by myself"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The 1860 English is not word for word: the translator adds linking lines, gathers scattered chapters, breaks long sentences and cuts synonyms and some repetitive sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "inserting a few lines here and there"
+    },
+    {
+     "line": 265,
+     "words": "compelled to break"
+    },
+    {
+     "line": 1594,
+     "words": "DURING the reign of Justinian"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "John writes from the anti-Chalcedonian side, which he calls orthodox. Of the debates he reports in Book I, he claims to have kept strict neutrality and served truth alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3377,
+     "words": "with words without end. And though ranged on"
+    },
+    {
+     "line": 3380,
+     "words": "served a strict neutrality"
+    },
+    {
+     "line": 1803,
+     "words": "two natures in Christ was authoritatively decreed"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator says the party refused Chalcedon yet anathematised Eutyches, so it should not be confused with Eutyches's followers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "may be necessary to add, that he was a Monophysite"
+    },
+    {
+     "line": 227,
+     "words": "lowers of Eutyches"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "In Book II John says what came before was seen or suffered by him, but takes the Armenian events from the Catholicus of Dovin and his bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5958,
+     "words": "which we neither saw, nor learnt of our own"
+    },
+    {
+     "line": 5964,
+     "words": "Dovin, the capital of Persarmenia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "He says he records these events because he would have people know them during what he believes is the world's short remaining time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1681,
+     "words": "times of the world are on the wane"
+    },
+    {
+     "line": 1683,
+     "words": "I would have men know them during the period"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "This is the last of three parts. The translator says the first began with Julius Caesar, and that extracts from the second are preserved in the chronicle of Dionysius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "parts, of which the first"
+    },
+    {
+     "line": 133,
+     "words": "the extracts from it preserved"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Editors differ on when John was born: the 1860 translator says probably about A.D. 516, while Brooks in 1923 says about 507.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "born at Amid, a city"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 243,
+     "words": "was born about 507"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The ending is nearly all lost. Of the last thirteen chapters of Book VI, the translator had only a fragment and the headings, and he summarises them in his own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18311,
+     "words": "Of the remaining thirteen chapters of the book"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The translator admires John's moderation but warns that he shared the fanaticism of his time and thought it a Christian duty to persecute heretics and heathens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15252,
+     "words": "that is disfigured by much of the fanaticism of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement of where the whole work was written: preface, lines 88-280; Book I introduction, lines 1594-1700; Book II ch. 50, lines 7656-7698"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the history was written",
+   "ref": "Book II, ch. 50",
+   "lines": [
+    7656,
+    7698
+   ],
+   "anchor": {
+    "line": 7662,
+    "words": "most of these histories"
+   },
+   "speaker": "John, about his own work",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Chapters were written under persecution, hidden by friends and never put in order, so accounts repeat without notes to check them.",
+   "limit": "John's own explanation of the disorder, covering most of these chapters. The closing example is the translator's."
+  },
+  {
+   "id": "p2",
+   "label": "Forced communion and reordination",
+   "ref": "Book I, chs. 10-12",
+   "lines": [
+    1793,
+    2014
+   ],
+   "anchor": {
+    "line": 1988,
+    "words": "that they be deposed from their"
+   },
+   "speaker": "John, as translated and summarised by Payne Smith; the patriarch's order is quoted",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "John says convents were stormed and some nuns and monks were made to receive communion by force; the patriarch had clergy who submitted deposed and ordained again.",
+   "limit": "An opponent's account of patriarch John of Constantinople. Some linking passages are the translator's."
+  },
+  {
+   "id": "p3",
+   "label": "Imprisoned bishops give way",
+   "ref": "Book I, chs. 24-25",
+   "lines": [
+    2958,
+    3183
+   ],
+   "anchor": {
+    "line": 3102,
+    "words": "submitted them"
+   },
+   "speaker": "John narrating; speeches of the bishops, the patriarch and the king's officers reported",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "After long pressure the bishops took communion twice on a promise that Chalcedon would be removed. The promise was not kept; they grieved, protested and were exiled.",
+   "limit": "John's report of a debate from his own side; the speeches are his summary.",
+   "read_with": "Book I, ch. 30, lines 3346-3391, where John says he took part and defends his account"
+  },
+  {
+   "id": "p4",
+   "label": "Lay care for the sick and poor",
+   "ref": "Book II, chs. 15-16",
+   "lines": [
+    5787,
+    5922
+   ],
+   "anchor": {
+    "line": 5802,
+    "words": "diaconates gave an opportunity to pious laymen"
+   },
+   "speaker": "The translator's introduction, then John as translated by Payne Smith",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "In Constantinople, diaconates let lay men and women tend the sick and poor. Of two in John's party, one had to send its clergy away and the other was closed.",
+   "limit": "Two institutions in the capital, seen through John's party. The opening general remarks and the footnote on the Virgin's robe are the translator's."
+  },
+  {
+   "id": "p5",
+   "label": "Inquiry into pagan worship",
+   "ref": "Book III, chs. 27-29",
+   "lines": [
+    9365,
+    9574
+   ],
+   "anchor": {
+    "line": 9422,
+    "words": "found a feast of Zeus actually being celebrated"
+   },
+   "speaker": "John, with depositions reported",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Officials arrested, tortured and executed people accused of pagan worship at Heliopolis, and pursued others to Edessa and Antioch.",
+   "limit": "A hostile account: John calls the accused worshippers of Satan. Names were given under torture or threat of death, including the charge against two churchmen."
+  },
+  {
+   "id": "p6",
+   "label": "Riot over the trials",
+   "ref": "Book III, chs. 30-32",
+   "lines": [
+    9579,
+    9862
+   ],
+   "anchor": {
+    "line": 9629,
+    "words": "more than a hundred thousand men"
+   },
+   "speaker": "John narrating, with the crowd's cries",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "A crowd accusing the judges of bribery broke into court and prisons and burned two people. Jews, Samaritans and Manichees were then scourged, and some killed; Christian rioters were treated gently and pardoned.",
+   "limit": "John's telling, which approves the unequal punishment. The confessions came under the scourge, and the crowd size is his figure."
+  },
+  {
+   "id": "p7",
+   "label": "A mission among pagans in Asia",
+   "ref": "Book III, chs. 36-37",
+   "lines": [
+    10118,
+    10271
+   ],
+   "anchor": {
+    "line": 10156,
+    "words": "made this temple the first object"
+   },
+   "speaker": "John, telling of himself in the third person",
+   "questions": [
+    "C9.S5",
+    "C13.S3"
+   ],
+   "establishes": "Under Justinian and with his money, John converted many thousands near Tralles, razed a temple and built churches and monasteries. A mason, he says, was thrown down a cliff by devils and barely hurt.",
+   "limit": "The missionary's own report of his work, including a miracle."
+  },
+  {
+   "id": "p8",
+   "label": "Refusing both sides in the split",
+   "ref": "Book IV, ch. 46",
+   "lines": [
+    13174,
+    13246
+   ],
+   "anchor": {
+    "line": 13242,
+    "words": "take no part either with one side or the other"
+   },
+   "speaker": "John, quoting his own letters",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He blames both parties of his own communion and says he will not join either's anathemas or depositions without a synod's examination.",
+   "limit": "His own account of his neutrality. The scan is damaged in places here."
+  }
+ ]
+}

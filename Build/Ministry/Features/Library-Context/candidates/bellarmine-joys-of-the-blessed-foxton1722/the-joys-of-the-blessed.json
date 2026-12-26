@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "bellarmine-joys-of-the-blessed-foxton1722/the-joys-of-the-blessed",
+ "file": "bellarmine_joys-of-the-blessed_foxton1722.txt",
+ "title": "The Joys of the Blessed (Bellarmine on the happiness of the saints in heaven)",
+ "row_ids": [
+  "bellarmine_joys-of-the-blessed_foxton1722--the-joys-of-the-blessed"
+ ],
+ "work_lines": [
+  1,
+  9174
+ ],
+ "in_brief": "Cardinal Bellarmine's meditation on heaven as God's kingdom, city and house, in Thomas Foxton's English of 1722. It covers only part of a longer work, and one chapter ends without the purgatory teaching another translation has. An essay not by Bellarmine is bound in, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Cardinal Bellarmine's, in English by Thomas Foxton, who signs the dedication and calls the author the learned Cardinal Bellarmin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 372,
+     "words": "the Learned Cardinal Bellarmin,"
+    },
+    {
+     "line": 544,
+     "words": "Tnomas Fox ron,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Foxton's translation was published in 1722. A held 1925 translator's list dates Bellarmine's work on the eternal happiness of the saints to 1616.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Publisher: 1722"
+    },
+    {
+     "file": "bellarmine_minds-ascent-to-god_1925.txt",
+     "line": 213,
+     "words": "of the Saints), 1616"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Bellarmine's preface, in the held Dalton translation, says that in old age, a year after writing on the mind's ascent to God, he wished to meditate on the heavenly country.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+     "line": 94,
+     "words": "LAST  year,  for  my  own  spiritual  benefit"
+    },
+    {
+     "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+     "line": 98,
+     "words": "to  prolong  my  old  age  a  little  longer,  I  wish"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Foxton hoped the translation would soften melancholy thoughts that harm youthful hopes, and offers it as a companion for a lady's devout retirement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 435,
+     "words": "By tranſlating this Diſcourſe,"
+    },
+    {
+     "line": 503,
+     "words": "Retirements of 2 Lady, in whoſe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Foxton says he translated only one part. This copy stops after Book III, chapter 5; the held Dalton translation of the work has five books, with fourteen chapters in Book III.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 558,
+     "words": "at gone through but one Part"
+    },
+    {
+     "line": 9059,
+     "words": "Concerning the Hall of the Houſe"
+    },
+    {
+     "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+     "line": 321,
+     "words": "14.  The    Necessity   of   entering  this   Gate,"
+    },
+    {
+     "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+     "line": 364,
+     "words": "BOOK  V. 1.  On  the  Treasure  hidden"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a devotional work on the happiness of the saints in heaven, taken under biblical names for that place: Kingdom of God, City of God, House of the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1468,
+     "words": "under the\nN. ame of the Kingdom of"
+    },
+    {
+     "line": 4852,
+     "words": "Concerning the Beauty of the City"
+    },
+    {
+     "line": 8254,
+     "words": "under the Name of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Bellarmine speaks directly to a Christian reader, urging him to meditate on heaven and to serve God and the poor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8728,
+     "words": "ditate, O Chriſtian, on the Nature of this"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English translation. The held Dalton volume prints Bellarmine's preface to the work in Latin beside its own English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+     "line": 70,
+     "words": "ANNO  superiore,  ad  meam  prsecipue"
+    },
+    {
+     "line": 435,
+     "words": "By tranſlating this Diſcourſe,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A general essay on happiness after death, citing Dr. Tillotson, stands before Book I. The file's header names an essay by Joseph Addison, which is not Bellarmine's voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "with an essay by Joseph Addison"
+    },
+    {
+     "line": 1071,
+     "words": "Dr. Tillotſon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held copy is an uncorrected scan of the 1722 print, with long s and many errors; some preliminary pages are badly damaged and unreadable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "Provenance note: Body text unaltered including its own OCR errors."
+    },
+    {
+     "line": 1476,
+     "words": "euer g Extent oy 4 King."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The author writes as a controversialist too: he notes that in controversial writings he has defended wars undertaken on just grounds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1806,
+     "words": "controverſial Writings have. defended Wars"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He holds that saints in heaven can hear and help those who call on them, giving a story from Gregory's Dialogues of a man saved by calling on St John.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3451,
+     "words": "Soldiers. St. Gregory tells us in his"
+    },
+    {
+     "line": 3462,
+     "words": "ready begun. Such is the Power of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He teaches that heaven has higher and lower mansions and brighter and fainter crowns according to merits, yet all there are happy and full of love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8363,
+     "words": "in Heaven there are divers Manſions, ſome"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says Revelation's gold and precious stones are not to be taken literally; they show that the heavenly city far excels earthly ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4972,
+     "words": "Theſe Expreſſions are not to be taken"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Foxton writes from outside Bellarmine's communion. He speaks of \"palpable errors\" in the cardinal's polemical works, yet praises their sharp argument and expects much of his practical writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "palpaple Errors, we are"
+    },
+    {
+     "line": 608,
+     "words": "our oꝛon Commnunion"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The translations differ. Dalton's Book II, chapter 11 closes with a warning about purgatory; Foxton's closes with a sentence on torments in the future world. Compare them before citing Foxton for Bellarmine's teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7818,
+     "words": "ſhort Tribulation in this Life, than to"
+    },
+    {
+     "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+     "line": 3992,
+     "words": "that  thou  suffer  in  this  life  or  in  purgatory,"
+    },
+    {
+     "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+     "line": 4001,
+     "words": "Despise  not  the  purgatorial  punishments"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Foxton's dedication and introduction, lines 360-700, and Bellarmine's preface in the Dalton translation, lines 40-200"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God's vast kingdom, and war over small towns",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    1468,
+    1860
+   ],
+   "anchor": {
+    "line": 1806,
+    "words": "controverſial Writings have. defended Wars"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Heaven's kingdom is so vast that fighting for a town is folly. He does not call war by Christian princes in defence of their countries unlawful, but urges arbitration as better.",
+   "limit": "One cardinal's counsel within a meditation, not a full treatment of just war; he points to other writings for that."
+  },
+  {
+   "id": "p2",
+   "label": "The crowded kingdom: angels, saints and their company",
+   "ref": "Book I, ch. 2",
+   "lines": [
+    1861,
+    2215
+   ],
+   "anchor": {
+    "line": 1921,
+    "words": "Probably infer, that there are Nine Orders"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C13.S4",
+    "C3.S6"
+   ],
+   "establishes": "Heaven holds angels, whom most learned divines probably rank in nine orders, and the saints. Every person has a guardian angel. The joy of seeing and conversing with this company should draw the Christian.",
+   "limit": "His devotional picture, leaning on Scripture and Bernard; he presents the nine orders as an inference, and the scan is rough in places."
+  },
+  {
+   "id": "p3",
+   "label": "Saints as kings who can help from heaven",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    3423,
+    3535
+   ],
+   "anchor": {
+    "line": 3451,
+    "words": "Soldiers. St. Gregory tells us in his"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The blessed have power without weakness; a story from Gregory shows St John saving a man who called on him; even devils honour the saints.",
+   "limit": "Rests on a story he takes from Gregory's Dialogues; it is illustration, not an argument answering objections."
+  },
+  {
+   "id": "p4",
+   "label": "Poor in spirit: a heart free from love of money",
+   "ref": "Book I, ch. 8 (second path)",
+   "lines": [
+    4125,
+    4329
+   ],
+   "anchor": {
+    "line": 4138,
+    "words": "Bleſſed are the poor in Spi,"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Poverty of spirit does not require empty coffers but freedom from attachment and readiness to help; kings and wealthy women serve as examples.",
+   "limit": "His reading of one beatitude, with saints' lives as examples he does not test."
+  },
+  {
+   "id": "p5",
+   "label": "The freedom of the heavenly citizens",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    5156,
+    5535
+   ],
+   "anchor": {
+    "line": 5171,
+    "words": "ly Citizens are free, and Jeruſalem, which"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The blessed are free from sin, death, bodily need and the constraint of law, being unable to sin because confirmed in charity.",
+   "limit": "A theological account of heaven, drawing on Augustine. Its close contrasts this freedom with the torments of the lost, and says everyone must enter one state or the other."
+  },
+  {
+   "id": "p6",
+   "label": "The Lord waits on his servants at table",
+   "ref": "Book III, ch. 3",
+   "lines": [
+    8651,
+    8808
+   ],
+   "anchor": {
+    "line": 8677,
+    "words": "the King himſelf waits at Table"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Christ's girding himself to serve at the heavenly banquet is an honour to his friends, with their rest secure and himself their food; the reader is urged to help poor brethren.",
+   "limit": "A figurative meditation on Luke 12. Its subject is the banquet in heaven, though it calls Christ the Bread of Life."
+  },
+  {
+   "id": "p7",
+   "label": "Praise that is duty now and reward then",
+   "ref": "Book III, ch. 5",
+   "lines": [
+    9059,
+    9174
+   ],
+   "anchor": {
+    "line": 9117,
+    "words": "of God in this Life, is a Work and Duty;"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C3.S6",
+    "C7.S4"
+   ],
+   "establishes": "Some find hours of singing in church a burden; he answers that praise is work now, mixed with weariness and distraction, but in heaven will be joy.",
+   "limit": "His pastoral answer to weariness in church praise; this copy ends with this chapter."
+  },
+  {
+   "id": "p8",
+   "label": "Leaving the earthly city to belong to the heavenly",
+   "ref": "Book II, last chapter",
+   "lines": [
+    7829,
+    8250
+   ],
+   "anchor": {
+    "line": 7841,
+    "words": "the chiet of which. is, that we renounce"
+   },
+   "speaker": "Bellarmine, in Foxton's English",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "To be citizens of heaven one must give up attachment to this world while living in it; he weighs Augustine's view that the world Christ did not pray for means reprobates.",
+   "limit": "One author's exhortation; he prefers another explanation of Christ's prayer to Augustine's as he reports it."
+  }
+ ]
+}

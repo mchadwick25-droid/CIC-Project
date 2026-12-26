@@ -1,0 +1,343 @@
+{
+ "schema_version": 1,
+ "work_key": "assemani-bibliotheca-orientalis-tomus3-pars1-de-sc/bibliotheca-orientalis-iii-1-assemani-1725-the-malabar-bisho",
+ "file": "assemani_bibliotheca-orientalis-tomus3-pars1-de-scriptoribus-syris-nestorianis-lat_1725.txt",
+ "title": "The Malabar bishops' history and their letter of 1504 to the patriarch, in Assemani's Latin (Bibliotheca Orientalis III.1, 1725)",
+ "row_ids": [
+  "assemani_bibliotheca-orientalis-tomus3-pars1-de-scriptoribus-syris-nestorianis-lat_1725--bibliotheca-orientalis-iii-1-assemani-1725-the-malabar"
+ ],
+ "work_lines": [
+  97025,
+  98105
+ ],
+ "in_brief": "Assemani prints in Latin an account of how Church of the East bishops were sent to India from 1490, and their letter of 1504 reporting on the Malabar Christians and the newly arrived Portuguese. The scan is very rough, so names and figures need checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Assemani's chapter gives a short Latin notice, then a history of how bishops were sent to India, then a letter from them to their patriarch, with Syriac printed alongside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97042,
+     "words": "rum  1815.  Chrifii  1 504.  Epiflolam"
+    },
+    {
+     "line": 97089,
+     "words": "Indorum  benediBorim  Hi  floriam"
+    },
+    {
+     "line": 97415,
+     "words": "Epillola,  quam  mid-runt  Patres"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letter speaks in the name of Mar Jaballaha, Mar Thomas, Mar Jacob and Denha, bishops sent to India by the patriarch of the East.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97434,
+     "words": "Ainen . Servi  veftri  exigui"
+    },
+    {
+     "line": 97435,
+     "words": "puli  imperfefli , Mar  Jaballaha , &"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letter is dated as sent from India in the year of the Greeks 1815, which Assemani gives as 1504. The history before it opens in 1490.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97042,
+     "words": "rum  1815.  Chrifii  1 504.  Epiflolam"
+    },
+    {
+     "line": 98099,
+     "words": "ftola  i regione  Indii  anno"
+    },
+    {
+     "line": 97052,
+     "words": "rum,  fbciorumquehifloria  ab  anno"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Assemani says the letter stands in Vatican Syriac manuscript 5, copied in 1533, with the history of these bishops placed before it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97048,
+     "words": "gnificant  . Exftat  in  Cod.  Syr.  5."
+    },
+    {
+     "line": 97050,
+     "words": "anno  Graicorum  1 844.  Chrifii  1 53"
+    },
+    {
+     "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+     "line": 16349,
+     "words": "welcher 1533 gefchrieben ift"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letter is addressed to Mar Elias, patriarch of the East. The history says he died before he received it and was succeeded by Mar Simeon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97358,
+     "words": "Sequenti  anno  literas  ad  Mar"
+    },
+    {
+     "line": 97362,
+     "words": "tamen  eas  non  accepit"
+    },
+    {
+     "line": 97367,
+     "words": "Mar  Si  mcon  Catholicus"
+    },
+    {
+     "line": 97428,
+     "words": "ELLE  Catholico  Patriarcha"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The bishops write to report their safe arrival, the state of the Christians and churches, and the coming of the Portuguese to their coast.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97046,
+     "words": "rantium  referunt,  adventumque"
+    },
+    {
+     "line": 97554,
+     "words": "confundit . Hic  porr6  it  Cliriftianis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writers are bishops of the Church of the East. They call the Portuguese their brethren, and blame Muslims in Calicut for turning its king against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97674,
+     "words": "fratres  noflri  * Franci."
+    },
+    {
+     "line": 97715,
+     "words": "nere.  IliiiaelitarumJiais  fidem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The documents were written in Syriac. What can be read here is Assemani's Latin; the scan turns the Syriac columns into noise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97043,
+     "words": "Syriacam  dederunt , in  qua"
+    },
+    {
+     "line": 9,
+     "words": "Syriac  and  Arabic  garbled"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the first part of Assemani's third volume, printed in Rome in 1725 by the press of the Congregation for the Propagation of the Faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "ROMAE, MDCCXXV"
+    },
+    {
+     "line": 3,
+     "words": "Typis Sacrae Congregationis de Propaganda Fide"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan is very rough: long s reads as f and words and numbers break up. Check names and figures against the page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR reads the printed long s as f"
+    },
+    {
+     "line": 9,
+     "words": "The OCR is noisy"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Mingana in 1926 printed an English translation of this history and letter. The source he cites for it is Assemani's page 590.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mingana_early-spread-of-christianity-in-india_mingana1926.txt",
+     "line": 1808,
+     "words": "3  Assemani,  Bibl.  Orient .,  iii.,  590."
+    },
+    {
+     "file": "mingana_early-spread-of-christianity-in-india_mingana1926.txt",
+     "line": 1899,
+     "words": "still  alive  and  hale  and  sends  thee  his  greetings."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The history dates the second consecration to 1814 of the Greeks. A note by bishop Jacob in a Paris manuscript, as Mingana translates it, gives 1815.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 97328,
+     "words": "oaingentefimo  decimo  quarto."
+    },
+    {
+     "file": "mingana_early-spread-of-christianity-in-india_mingana1926.txt",
+     "line": 2061,
+     "words": "the  East.  And  this  Father  Mar  Elijah  ordained  the  following"
+    },
+    {
+     "file": "mingana_early-spread-of-christianity-in-india_mingana1926.txt",
+     "line": 2066,
+     "words": "Easter,  in  the  year  1815  of  the  Greeks"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Latin and Mingana's English differ in places. In the Latin the monk George becomes Denha, in Mingana Jacob; the Latin puts gunners in the Cochin fort, Mingana archers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97311,
+     "words": "cravit , & Mar Dcnham"
+    },
+    {
+     "line": 97785,
+     "words": "deputabantur , alii fclopetarii erant"
+    },
+    {
+     "file": "mingana_early-spread-of-christianity-in-india_mingana1926.txt",
+     "line": 1847,
+     "words": "brother George, he ordained bishop, and re-named Mar Jacob"
+    },
+    {
+     "file": "mingana_early-spread-of-christianity-in-india_mingana1926.txt",
+     "line": 1982,
+     "words": "others archers."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "a named writer of the history placed before the letter, lines 97025-97370"
+  },
+  {
+   "field": "place",
+   "looked_in": "the town in India where the letter was written, lines 97406-98105"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How bishops were fetched for India, 1490-1503",
+   "ref": "Caput LVIII, history before the letter",
+   "lines": [
+    97089,
+    97369
+   ],
+   "anchor": {
+    "line": 97096,
+    "words": "mo  primo  venerunt  tres"
+   },
+   "speaker": "The history's narrator, who writes as 'we'",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Indians ask the patriarch for bishops; monks are consecrated and received with gospel book, cross and psalms; a later patriarch consecrates three more, one as metropolitan, and sends four to India.",
+   "limit": "One Church of the East account of its own appointments, read here through Assemani's Latin. Its narrator writes as we, with no name at the opening."
+  },
+  {
+   "id": "p2",
+   "label": "The bishops' report of the Christians in Malabar",
+   "ref": "Caput LVIII, letter to the patriarch",
+   "lines": [
+    97406,
+    97652
+   ],
+   "anchor": {
+    "line": 97559,
+    "words": "tem hic  triginta  feri  millia"
+   },
+   "speaker": "The four bishops",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "They report about thirty thousand Christian families of their own faith, new churches, prosperity, work restoring the house of Thomas at Meliapor, and some twenty towns in Malabar.",
+   "limit": "Newly arrived leaders reporting to their superior; the family figure is their round estimate, not a count."
+  },
+  {
+   "id": "p3",
+   "label": "The Portuguese arrive; the bishops' mass among them",
+   "ref": "Caput LVIII, letter to the patriarch",
+   "lines": [
+    97667,
+    98105
+   ],
+   "anchor": {
+    "line": 98000,
+    "words": "celebraremus . Et  quidem  aptum"
+   },
+   "speaker": "The four bishops",
+   "questions": [],
+   "establishes": "They narrate the fighting at Calicut and Cochin, then say the Portuguese at Cananore welcomed them and admitted them to celebrate after the Portuguese priest.",
+   "limit": "A first friendly meeting as these bishops saw it in about 1504. The war news is their report; it is one early moment, so do not read later relations into it."
+  }
+ ]
+}
