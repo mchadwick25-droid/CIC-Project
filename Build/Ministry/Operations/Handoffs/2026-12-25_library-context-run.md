@@ -41,7 +41,7 @@ Ruled, not waiting: today's search stays. The question C14-15 and its group C14.
 
 Mark's order, 2026-12-25: (1) improve automated detection of conflicting historical evidence; (2) show whether the Library improves an actual story and a conversation world; (3) measure quality, production time and cost; (4) resume larger-scale production only once those results justify it.
 
-Start with (1). Take from `Audit/ledger.json` the audit errors whose kind speaks of a dispute: 59 serious, 273 minor. Each has the fault, the proving lines and the fix. Split them by a fixed seed before designing anything, and hold part back. The records themselves are already mended, so take the faulty wording from the ledger's `what`, or from the record's earlier version in git. Build a step that, for one claim, searches the other held texts for a differing view, and measure catches and false alarms on the held-back part. Add claims that audits found sound as the control.
+(1) is done, on branch `claude/exciting-feynman-egiyd3`: `Build/Ministry/Features/Library-Context/conflicts/Report.md`. (2) waits for Mark to name the story and the world.
 
 Not kept outside the session's container: evidence packs (`packs.py` makes them again), the search index, vectors and models (`Sandbox/library-search`, commands in `search/Report.md`), and the agents' transcripts (`batches.py added` needs those of its own run).
 

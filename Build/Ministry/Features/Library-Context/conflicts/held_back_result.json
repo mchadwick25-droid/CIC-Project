@@ -1,0 +1,2119 @@
+{
+ "records": [
+  "luther-works-v3-selected-various1930/the-magnificat-translated-and-explained",
+  "niclaes-evangelium-regni-london1652/evangelium-regni-a-joyfull-message-of-the-kingdom-english-tr",
+  "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+  "anf05-hippolytus-cyprian-caius-novatian/a-treatise-of-novatian-concerning-the-trinity",
+  "npnf206-jerome-principal-works/against-jovinianus",
+  "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man",
+  "npnf105-augustine-anti-pelagian-writings/on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+  "anf05-hippolytus-cyprian-caius-novatian/the-refutation-of-all-heresies-philosophumena",
+  "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+  "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha",
+  "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+  "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+  "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+  "npnf105-augustine-anti-pelagian-writings/on-nature-and-grace-de-natura-et-gratia",
+  "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-syriac-recension",
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved",
+  "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+  "npnf102-augustine-city-of-god-christian-doctrine/on-christian-doctrine",
+  "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+  "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+  "optatus-against-the-donatists/appendix-of-documents-the-anti-donatist-dossier-appendices-i",
+  "npnf206-jerome-principal-works/letter-cviii-to-eustochium-epitaph-of-paula",
+  "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+  "servetus-christianismi-restitutio-lat-murr1790/christianismi-restitutio-1553-in-the-1790-murr-reprint",
+  "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/theophilus-to-autolycus",
+  "christian-east-v7-no1-april-1926/evlogios-metropolitan-two-letters-from-paris-1926-in-the-chr",
+  "optatus-against-the-donatists/against-the-donatists-de-schismate-donatistarum-books-i-vii",
+  "anf04-tertullian4-minucius-felix-commodian-origen1/origen-against-celsus-contra-celsum",
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus",
+  "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+  "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-habib-the-deacon",
+  "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+  "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+  "npnf105-augustine-anti-pelagian-writings/on-the-proceedings-of-pelagius-de-gestis-pelagii",
+  "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine"
+ ],
+ "items": 788,
+ "reports": [
+  {
+   "case": "J001",
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/address-to-the-greeks",
+   "item": "c6",
+   "point": "date of the speech",
+   "ours": "about 152, or 152 to 155, marked Dominant Modern Reconstruction",
+   "theirs": "Maran says that Tatian wrote it after Justin's martyrdom, which he puts about 167 or 168",
+   "text": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+   "line": 14072,
+   "words": "inter Christianos professus esse. Nam in Oratione, quam scripsit post martyriam lustini, his occurrit Graecorum que- relis",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Maran places the speech after Justin's martyrdom, while the item gives only 152 to 155 as the dominant date with no sign of a later view."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Maran places the speech after Justin's martyrdom, over a decade later than the 152 to 155 the item gives as the only dating."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J002",
+   "record": "npnf206-jerome-principal-works/against-jovinianus",
+   "item": "c11",
+   "point": "whether there were grounds for the attacks on Jovinian's character",
+   "ours": "No apparent grounds for Jerome's attacks on his character. Marked Documented.",
+   "theirs": "The Latin editor says his habits of life were given to luxury and dissolute.",
+   "text": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+   "line": 15957,
+   "words": "FuitJoviniamus professione monachus, homo, si vite consuetudinem inspicias, luxui dedi- tusac dissolutus,divitiis abutens male partis",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The Latin editor does call Jovinian dissolute, but the item plainly attributes its view to Fremantle and the other editor largely echoes Jerome."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Latin editor calls Jovinian dissolute, but this follows the hostile tradition and the item credits its view to Fremantle."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J003",
+   "record": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+   "item": "c1",
+   "point": "year of the work",
+   "ours": "Skarga's work is of 1596",
+   "theirs": "The first edition is of 1597",
+   "text": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+   "line": 37,
+   "words": "według świadectwa Kuleszy piórwszć jego wydanić z roku 159760 we dwa tygodnie wykupiła schizmą",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The Polish edition dates the first printing 1597 against 1596 here, a real but one-year difference on a point beside the item's authorship claim."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The 1874 editor, citing Kulesza, dates the first edition 1597 against 1596, a one-year difference."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J004",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c4",
+   "point": "whether the claimed household companionship is real",
+   "ours": "The writer speaks as one of Cyprian's circle, chosen to share the exile (Documented), with no sign that the claim is doubted.",
+   "theirs": "Reitzenstein holds the eyewitness standing to be feigned and the work that of a poor rhetorician.",
+   "text": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+   "line": 31630,
+   "words": "hält Reitzenstein die Augenzeugenschaft für fingiert und die Schrift für das Werk eines",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Reitzenstein holds the eyewitness standing feigned, but the item only says the writer speaks as a companion."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Reitzenstein holds the eyewitness standing to be feigned, but the item says only that the writer speaks as one of the circle."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J005",
+   "record": "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+   "item": "c6",
+   "point": "the date of the bull against the letter's writing",
+   "ours": "The bull was signed while the letter was being written (the letter went to Amsdorf on 23 June)",
+   "theirs": "The bull was dated 25 June 1520, after the letter was finished",
+   "text": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v1_2nd-ed1819.txt",
+   "line": 1409,
+   "words": "came to a conclusion, Leo the tenth issued a bull, dated the 25th June, 1520. In this memorable document, he solemnly condemned",
+   "sure": "medium",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Butler dates the bull 25 June against the editor's 15 June, but the item gives no day and Butler's date is a passing slip in a general history."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Butler's 25 June stands against 15 June in several held texts and looks like a slip."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J006",
+   "record": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-syriac-recension",
+   "item": "c4",
+   "point": "year the Paradise was written",
+   "ours": "420 (Budge), marked Dominant Modern Reconstruction, no other date given",
+   "theirs": "Moore: two years after the move to Aspona in 417, so 419. Clarke gives 419-420, and Budge himself in 1893 gave 414 to 420",
+   "text": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+   "line": 797,
+   "words": "in Galatia, and (in 417), as Socrates ὃ informs us, he was translated as bishop to Aspona, in Galatia. Two years later he wrote",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Moore dates the work two years after 417, about 419, a one-year difference from Budge's 420."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Moore's reckoning gives about 419 against 420, and the item credits the date to Budge with his reasoning."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J007",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "c4",
+   "point": "date of the work on Isaiah",
+   "ours": "He wrote on Isaiah to use Alexander Severus's goodwill, so in that reign.",
+   "theirs": "Nothing can be determined about when the Isaiah work was written.",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 13940,
+   "words": "Die Annahme liegt nahe, daß auch hier eine Predigt zugrunde liegt. Über die Zeit läßt sich nichts ausmachen.",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Harnack says the time cannot be determined, but the item only reports a note and is already marked thin."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Harnack says the date of the Isaiah work cannot be determined, but the item credits its view to a note and is tagged thin."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J008",
+   "record": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man",
+   "item": "c2",
+   "point": "the year the work was composed",
+   "ours": "Palladius composed it in 420.",
+   "theirs": "About 419: two years after his move to Aspona in 417.",
+   "text": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+   "line": 797,
+   "words": "in Galatia, and (in 417), as Socrates ὃ informs us, he was translated as bishop to Aspona, in Galatia. Two years later he wrote his Lausiac History",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Moore's reckoning gives about 419 against Budge's 420, a real but one-year difference."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Moore's reckoning gives about 419 against 420, a one-year difference."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J009",
+   "record": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+   "item": "c2",
+   "point": "the year of Letter X, sent with the Life of Paul",
+   "ours": "All four letters are dated to 374.",
+   "theirs": "The Life of Paul was written in 374 or the following year, and Letter 10 was sent to Paul of Concordia with it at about that time. The NPNF volume itself also dates the Life 374 or 375.",
+   "text": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+   "line": 710,
+   "words": "Annum,quo Pauli Vita scripta est, vix dubitandum videtur esse 374 aut sequentem. Per id certe temporis ad cognominem Paulum Concordiensem missa est",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The Latin editor allows 374 or the following year for the Life sent with Letter 10, a slight loosening of the flat 374."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Latin editor allows 374 or the next year, a small widening of the item's 374 for Letter 10."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J010",
+   "record": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+   "item": "c10",
+   "point": "year of the first synod against Cyril",
+   "ours": "The Constantinople synod under his successor met in 1638.",
+   "theirs": "The 1645 edition's preface dates the censure under Cyril of Berrhoea to 1639 (scan: 'm nc xxxrx').",
+   "text": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+   "line": 85,
+   "words": "ta; prima quidem anno m nc xxxrx,fub Cy- rilloBerrhceenfi, Cyrilli Lucaris qui Confef- fionem fcripfit",
+   "sure": "medium",
+   "ledger": "serious",
+   "same_dispute_as_ledger": false,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The 1645 preface appears to date the first synod 1639 against Kimmel's 1638, a one-year difference in a garbled numeral."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The 1645 preface appears to read 1639 against 1638, a one-year difference in a damaged scan."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J011",
+   "record": "optatus-against-the-donatists/against-the-donatists-de-schismate-donatistarum-books-i-vii",
+   "item": "c8",
+   "point": "who wrote and issued Book VII",
+   "ours": "either not by Optatus, or added later by Optatus himself without final polish",
+   "theirs": "Monceaux: partly by Optatus and partly interpolated; left unfinished, then put in order and published by another after his death",
+   "text": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+   "line": 13198,
+   "words": "Le septième livre est donc une compilation assez informe, oîi l'on démêle trois éléments distincts : interpolations manifestes",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Monceaux's view of a partly interpolated, posthumously issued Book VII is missing, but the item already marks the book's origin contested."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Monceaux's view of a posthumous, interpolated edition is missing, but the item is tagged Contested and already reports doubt about authorship and an unfinished state."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J012",
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-habib-the-deacon",
+   "item": "c3",
+   "point": "which consulship of Licinius and Constantine the date means",
+   "ours": "year 620 set beside consulships only in 312, 313 and 315, so year and consuls seem not to fit",
+   "theirs": "the dates agree with each other: year 620 is August 309, and Licinius's first consulship falls in 309",
+   "text": "amda-syon_guerres-amda-syon-journal-asiatique-8e-serie-t14-fra-gez_perruchon1889.txt",
+   "line": 2315,
+   "words": "Diocl^tien ' . Les dates indiquees concordent enlre elles, comme ie remarque M. Lij)siiis^. Lc premier consulat de Licinius tombe en 809 .",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The other text fits year 620 to a consulship of Licinius in 309, which the item's note omits, but the item reports the note without drawing a date from it."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "The French editor, following Lipsius, finds the year 620 and the consulship agree in 309, while the item offers only 312, 313 and 315."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J013",
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-habib-the-deacon",
+   "item": "c16",
+   "point": "birth year of Jacob of Serug",
+   "ours": "born in 452",
+   "theirs": "born in 451",
+   "text": "malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910.txt",
+   "line": 10787,
+   "words": "flute of the Holy Spirit, and the harp of the believing church.” Jacob was born at Kurtain, a village of the river Euphrates, 451.",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The sources differ by one year, 451 against 452, on Jacob's birth."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Malech gives 451 against 452, a one-year difference."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J014",
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus",
+   "item": "c8",
+   "point": "where he went",
+   "ours": "is said to have gone to India; no sign that the place is disputed",
+   "theirs": "Mingana: the India meant is without doubt Arabia Felix (Harnack also: probably South Arabia)",
+   "text": "mingana_early-spread-of-christianity-in-india_mingana1926.txt",
+   "line": 799,
+   "words": "in connection with Pantaenus’ supposed arrival in India, as told by the above writers, the India they refer to is without doubt Arabia Felix",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Mingana says the India meant is without doubt Arabia Felix and that historians agree, while the item lets the reader take India at face value."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Mingana says the India meant is without doubt Arabia Felix, as historians generally accept, while the item leaves India unexplained."
+   },
+   "read_by_hand": "real, important"
+  },
+  {
+   "case": "J015",
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-habib-the-deacon",
+   "item": "c4",
+   "point": "when the Acts were written",
+   "ours": "the account presents itself as written while Licinius still ruled; no sign that others date it later",
+   "theirs": "the confused mention of Constantine's march shows that the Acts were written long enough after the martyrdom",
+   "text": "amda-syon_guerres-amda-syon-journal-asiatique-8e-serie-t14-fra-gez_perruchon1889.txt",
+   "line": 2326,
+   "words": "Constantin centre Maxence en 3 12 . On doit con- clure de cette mention que les Actes en question ont ^t 6 Merits asscz longtemps apres le mar tyre",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The other text infers the Acts were written long after the event, but the item only says how the account presents itself and marks it thin."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The French editor infers the Acts were written long after the event, but the item says only that the account presents itself as written under Licinius."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J016",
+   "record": "servetus-christianismi-restitutio-lat-murr1790/christianismi-restitutio-1553-in-the-1790-murr-reprint",
+   "item": "c13",
+   "point": "who decreed the burning of Servetus",
+   "ours": "Burned in 1553 by decree of several senates, after Calvin had reproved him; reported from the hostile account without correction.",
+   "theirs": "The sentence was that of Geneva's own council; the other Swiss bodies were only consulted, and the churches named no punishment.",
+   "text": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v4_1821.txt",
+   "line": 15681,
+   "words": "he ,vas afterwards sen- tenced by the council to be burned alive",
+   "sure": "medium",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Butler has the Geneva council pass sentence, not several senates, but the item labels its source a hostile account."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Butler says the council at Geneva sentenced Servetus, not several senates, but the item credits the phrase to a hostile account."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J017",
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine",
+   "item": "c14",
+   "point": "what Augustine's review says of where Peter belonged",
+   "ours": "The preface makes Peter a presbyter of Spain, while Augustine's review only places him in Mauritania Caesariensis; left unsettled",
+   "theirs": "The Latin of Augustine's own review calls Peter a Spanish presbyter whom Victor met in Mauritania Caesariensis, so the two agree",
+   "text": "augustine_retractationes-lat_knoll-csel36.txt",
+   "line": 13115,
+   "words": "inuenit apud Hispanum quendam presbyterum Petrum nonnullum opusculum meum",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The Latin of the review does call Peter Spanish, which removes the tension, but the item already leaves the matter open."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Latin of the review does call Peter a Spaniard, so the uncertainty in the item is false, but it is a small point left open and not stated wrongly as settled."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J018",
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus",
+   "item": "c11",
+   "point": "whether he wrote anything",
+   "ours": "many commentaries were extant (Jerome), or no traces of his works remain",
+   "theirs": "Harnack: he wrote nothing, and certainly published nothing",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 658,
+   "words": "Daß er nichts veröffentlicht hat, folgt sicher aus Strom. 1, 1, 11 f. Eclog. 27.",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Harnack says Pantaenus wrote nothing, going beyond the item, but the item attributes the claim to Jerome and is marked contested."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Harnack says Pantaenus certainly published nothing, while both views in the item assume that written works existed."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J019",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "p7",
+   "point": "whether Hippolytus wrote the introduction to the Psalms",
+   "ours": "The speaker is Hippolytus; the discussion of who wrote the Psalms is his.",
+   "theirs": "Only Theodoret's three Psalm fragments and one short piece on Ps. 3 are reliably genuine; the introduction to the Psalms is hardly genuine and probably by Eusebius.",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 13826,
+   "words": "Als zuverlässig echt können nur die drei Fragmente, die Theodoret zu Ps. 2, 7; 22; 23, 7 bringt, angesehen werden",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Harnack holds the Psalms introduction hardly genuine and accepts only four other Psalm fragments, while the item names Hippolytus as speaker without doubt."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Harnack judges the introduction to the Psalms hardly genuine and probably by Eusebius, while the item gives it to Hippolytus without any doubt."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J020",
+   "record": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+   "item": "c4",
+   "point": "place of the first printing",
+   "ours": "The 1629 Latin printing was at Geneva.",
+   "theirs": "It was first published by the Dutch ambassador at the Hague in 1629, and reprinted later at Geneva.",
+   "text": "mouravieff_history-of-the-church-of-russia_blackmore1842.txt",
+   "line": 17867,
+   "words": "The Confession of Cyrill Lucar, in 18 articles, was first pub- lished by the Dutch ambassador, Cornelius Von der Haga, at the Hague, in 1629",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The other text puts the first 1629 printing at the Hague and Geneva later, a real but small difference over place of printing."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Mouravieff's note puts the first printing at the Hague and Geneva second, a small difference over the place of printing in the same year."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J021",
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/theophilus-to-autolycus",
+   "item": "c3",
+   "point": "the year Theophilus became bishop",
+   "ours": "168, citing Eusebius; no other year given",
+   "theirs": "Eusebius's Chronicle puts the accession in the ninth year of Marcus Aurelius, 169",
+   "text": "npnf201_eusebius-church-history-life-of-constantine.xml",
+   "line": 25160,
+   "words": "puts the accession of Theophilus into the ninth year of Marcus Aurelius (169); and this may be at least approximately correct",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Eusebius's Chronicle gives 169 against 168, a one-year difference in a date the item marks contested."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Eusebius's Chronicle gives 169 against 168, a one-year difference."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J022",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "c11",
+   "point": "which name stood in Diodorus, and whether the writer made the mistake",
+   "ours": "the writer mistook Menes for Moses",
+   "theirs": "Otto prints the name in Diodorus as Mneves, not Menes, and reports that manuscripts A, C and F leave out the name Moses here",
+   "text": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+   "line": 6341,
+   "words": "25. ve And Movonv] ra zAndn raov Mveunv Diod. (ed. Imm. Bekk. T.I. 1853. p. 124 et Lud. ‚Dind. Vol.I. 1866. p. 134), za nindn",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Otto reads Mneves in Diodorus and notes manuscripts lacking Moses, but the item already allows that the writer's copy may have differed."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Otto's Diodorus reads Mneves, not Menes, and some manuscripts omit Moses, but the item already allows that the writer's copy may have differed."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J023",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "p5",
+   "point": "whether the slaves were tortured, and what they said",
+   "ours": "Tortured slaves reported that the communion was body and blood, taking it for literal flesh.",
+   "theirs": "The letter of the churches of Lyons and Vienne says the slaves only feared the tortures they saw, and, urged by the soldiers, falsely accused the Christians of Thyestean banquets.",
+   "text": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "line": 73123,
+   "words": "These, through the instigation of Satan, and through fear of the tortures which they saw the saints enduring, urged on also by the soldiers, falsely accused us",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "The Lyons letter says the slaves accused falsely from fear of tortures they saw and at the soldiers' urging, while the item has them tortured and answering from a misunderstanding."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Lyons letter says the slaves accused from fear of tortures they saw, a real difference from the fragment, but the item only summarises the fragment and calls it condensed."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J024",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "c15",
+   "point": "date: views left out",
+   "ours": "gives only Harnack (221-302) and Gaul (before 221)",
+   "theirs": "Draeseke gives it to Apollinaris of Laodicea, answering Julian about 362; Voelter puts it no later than about 180. Neither view is on the sheet",
+   "text": "haupt_beitraege-sekte-vom-freien-geiste-zeitschrift-kirchengeschichte-bd7-deu_1885.txt",
+   "line": 14717,
+   "words": "zutreffen würden? Ich weifs nur einen ku nennen ^ und das ist ApollinarioB von Laodicea^ Ihn aus weiteren inneren Merkmalen der Scbrift, denen wichtige äufsere",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Draeseke's fourth-century case for Apollinaris is missing, but the item is already marked contested and gives a disputed range."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Draeseke's fourth-century case for Apollinaris is left out, but the item already marks the date Contested and gives two rival views."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J025",
+   "record": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-syriac-recension",
+   "item": "c11",
+   "point": "date of Anan-Isho's Syriac arrangement",
+   "ours": "made probably early in the seventh century",
+   "theirs": "Thomas of Marga says he arranged it for Mar George the Catholicus, who took office in A.D. 661 (note at line 9300); Budge's 1893 note has Anan-Isho flourishing about 645. So after the middle of the century",
+   "text": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+   "line": 8279,
+   "words": "Canons of the Hudhra,^ and to Mar George in ar- ranging the Book of the Fathers, which work he under- took to do.",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Thomas of Marga ties the arrangement to Mar George, Catholicus from 661, so early seventh century is wrong by about half a century."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Thomas of Marga ties the arrangement to Patriarch George, in office from 661, so \"early in the seventh century\" is wrong or disputed by about half a century."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J026",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "c4",
+   "point": "latest possible date",
+   "ours": "the disputed works are early, the latest probably no later than the third century",
+   "theirs": "Draeseke and Asmus place this work in the fourth century",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 8821,
+   "words": "Schluß freilich nicht, aber er liegt sehr nahe. Die Annahme, unsere Schrift gehöre erst dem 4. Jahrhundert an (Dräseke, Asmus), bedarf dem gegenüber starker Argumente;",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Draeseke and Asmus put the work in the fourth century, but Harnack reports this only to reject it and the item is marked thin."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Draeseke and Asmus do put the work in the fourth century, but the cited text reports that view in order to reject it, and the item is tagged thin."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J027",
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved",
+   "item": "c9",
+   "point": "whether the \"Exposition of first Principles\" was a written work",
+   "ours": "Clement points to an \"Exposition of first Principles\", taken as a lost work known from his mentions",
+   "theirs": "Harnack says it cannot be shown that this work was ever written, and that this passage does not point to a written work at all",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 1464,
+   "words": "ausgesetzt. Allein daß die Schrift überhaupt geschrieben worden ist, ist deshalb unerweislich, weil in Quis dives an der betreffen- den Stelle gar nicht auf ein",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Harnack denies that the passage points to a written work, a real but small point on a title known only from mentions."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Harnack says the passage points to no written work, but the item already says the work is known only from Clement's own mentions."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J028",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "c16",
+   "point": "what office Hippolytus held",
+   "ours": "Headings call him bishop of Rome; the American editor places him at Portus, which Döllinger denied. No other view is given.",
+   "theirs": "The Portus tradition is worthless; he was probably a Roman presbyter set up by a party as opposition bishop to Callistus.",
+   "text": "npnf201_eusebius-church-history-life-of-constantine.xml",
+   "line": 35661,
+   "words": "but the Western tradition makes him simply a presbyter. The late tradition that he was bishop of Portus Romanus is quite worthless.",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The other note calls the Portus tradition worthless and proposes a Roman opposition bishop, but the item already marks his see contested and reports a denial of Portus."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Eusebius annotator's view of a Roman presbyter set up as opposition bishop is missing, but the item is tagged Contested and already shows both titles are doubted."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J029",
+   "record": "npnf206-jerome-principal-works/letter-cviii-to-eustochium-epitaph-of-paula",
+   "item": "c6",
+   "point": "whether Jerome was a truthful, devoted companion to Paula",
+   "ours": "A devoted companion's account; Jerome swears he does not flatter but tells the truth about Paula. No sign that a contemporary saw his role differently.",
+   "theirs": "Palladius, a contemporary, says Jerome hindered Paula by jealousy and bent her to serve his own plan.",
+   "text": "palladius_lausiac-history_clarke1918.txt",
+   "line": 475,
+   "words": "She was hindered by a certain Jerome from Dalmatia. For though she was able to surpass all, having great abilities, he hindered her by his jealousy",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "false",
+    "why": "Palladius's charge that Jerome hindered Paula can stand beside the item, which only describes Jerome's stance and his own oath of truthfulness."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Palladius does say Jerome hindered Paula by jealousy, but the item describes the letter's own viewpoint and already marks it as a companion's account."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J030",
+   "record": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+   "item": "c3",
+   "point": "whether Cyril wrote the confession",
+   "ours": "Only Roman critics are named as denying it; the 1633 Greek printing removed all doubts about the author.",
+   "theirs": "The Eastern patriarchs still call it a forgery made by 'Luthero-Calvinists', of which Cyril knew nothing.",
+   "text": "williams-george_orthodox-church-of-the-east-in-the-eighteenth-century_1868.txt",
+   "line": 3744,
+   "words": "dox Oriental Greeks, as if publish'd by Cyril the Patriarch of Constantinople, the learned Lucar ; whereas he had not the least knowledge of it",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "The Eastern patriarchs still called the confession a forgery long after 1633, while the item names only Roman critics and says all doubt was removed."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "The Eastern patriarchs still called the Confession a forgery unknown to Cyril, against the item's report that only Roman critics denied it and that 1633 ended all doubt."
+   },
+   "read_by_hand": "real, important"
+  },
+  {
+   "case": "J031",
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+   "item": "c1",
+   "point": "whether Ferrandus followed Fulgentius into exile in Sardinia",
+   "ours": "Ferrandus followed Fulgentius into exile in Sardinia (Documented, from the editor's notice).",
+   "theirs": "The exile story rests on the Life's author speaking of himself. The editor of Fulgentius says others deny that this was Ferrandus: the author seems never to have left Fulgentius's side, which cannot be affirmed of Ferrandus.",
+   "text": "fulgentius-ruspe_opera-contra-arianos-pl65-lat_migne1847.txt",
+   "line": 7964,
+   "words": "Alios tamen hx non con- vincunt, cum Vitae auctor videatur a latere Fulgentii non discessisse , nec id de Ferrando possit aflirmari",
+   "sure": "medium",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "The editor of Fulgentius reports that others deny Ferrandus wrote the Life on which the shared exile depends, while the item gives the exile as documented."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The editor of Fulgentius reports doubt that Ferrandus was the constant companion who wrote the Life, which weakens the exile story only indirectly, and the item credits the claim to the notice."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J032",
+   "record": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+   "item": "c9",
+   "point": "year of Skarga's treatise on the unity of the church",
+   "ours": "1577",
+   "theirs": "Published in 1576",
+   "text": "guepin_apotre-de-l-union-des-eglises-fra_1897.txt",
+   "line": 6826,
+   "words": "en 1576, il publiait son traité de V Unité de l'Église de Dieu",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Guepin gives 1576 against 1577 for the treatise, a one-year difference."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Guepin gives 1576 against 1577, a one-year difference, and the editors had the 1577 book in hand."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J033",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "p6",
+   "point": "whether the comment on Psalm 59 is by Hippolytus",
+   "ours": "The speaker is Hippolytus, with no doubt noted.",
+   "theirs": "Only the fragments on Ps. 2, 22, 23 and a short one on Ps. 3 can be taken as reliably genuine.",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 13826,
+   "words": "Als zuverlässig echt können nur die drei Fragmente, die Theodoret zu Ps. 2, 7; 22; 23, 7 bringt, angesehen werden",
+   "sure": "medium",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Harnack accepts as reliable only fragments on other Psalms, while the item names Hippolytus as speaker on Psalm 59 without doubt."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Harnack accepts only the pieces on Psalms 2, 22, 23 and 3 as reliably genuine, so naming Hippolytus as speaker on Psalm 59 states a disputed authorship as fact."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J034",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "c9",
+   "point": "who made the Latin translation",
+   "ours": "translated under Cyprian's hand or eye (Benson); no sign that others differ",
+   "theirs": "von Soden holds that Cyprian himself was hardly the translator: his Greek was not good enough and the Bible wording differs from his; perhaps the deacon Rogatian did it",
+   "text": "vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt",
+   "line": 1016,
+   "words": "Schwerlich aber ist Cyprian selbst der Über- setzer von ep. 75. Seine Benutzung der lateinischen Bibel ohne jede Reflexion",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Von Soden denies that Cyprian himself translated the letter, but the item is marked thin and also allows translation only under his eye."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Von Soden denies that Cyprian himself translated the letter, but the item credits its view to Benson and \"hand or eye\" leaves room for another translator."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J035",
+   "record": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+   "item": "c8",
+   "point": "who wrote the Apokrisis",
+   "ours": "A reply from the Orthodox side, by Christopher Philalethes",
+   "theirs": "The name is a pseudonym; the writer was Krzysztof Bronski, a Socinian writing at Prince Ostrogski's request (Guepin, line 8136 on, calls him a Calvinist)",
+   "text": "likowski_unia-brzeska-pol_1907.txt",
+   "line": 8383,
+   "words": "Jeszcze w ciągu r. 1597 napisał na żądatiie księcia Krzysztof Broński, sócyanin, pod pseudonimem Philaleta",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Likowski says Philalethes was a pseudonym of Bronski, a Socinian, while the item presents the name as the real Orthodox-side author."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Likowski says Philalethes is a pseudonym for Bronski, which the item omits, but the name is the one on the book and is a side point in this record."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J036",
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus",
+   "item": "c6",
+   "point": "the date of his death",
+   "ours": "died about 212, or taught under Severus and Caracalla, or unknown",
+   "theirs": "Harnack: he must have died some years before 202/3, when Clement, his successor, gave up the school",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 666,
+   "words": "Da Clemens selbst aber i. J. 202/3 diese Leitung aufgab (s. u.), so muß Pantänus einige Jahre vorher gestorben sein",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Harnack puts the death some years before 202/3, but the item already marks the date contested and reports Jerome's dates as mistaken."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Harnack's death date some years before 202/3 is missing, but the item is tagged Contested and already reports that Jerome's late dates are mistaken."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J037",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c6",
+   "point": "date of the work",
+   "ours": "Harnack's A.D. 259, hardly more than a year after the martyrdom, called the prevailing view.",
+   "theirs": "The author lived at the end of the 3rd century at the earliest. Schanz-Hosius-Krueger (line 31633) also reports Martin arguing for later composition.",
+   "text": "koch_cyprianische-untersuchungen-deu_1926.txt",
+   "line": 4410,
+   "words": "Allem nach ist der Verf. der vita Cypriani kein Zeit- und Lebensgenosse des karthagischen Märtyrerbischofs, sondern ein frühestens am Ende des 3. Jahrhunderts lebender Schriftsteller",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Koch places the author at the end of the third century at the earliest, while the item gives only Harnack's 259 as the prevailing view."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Koch puts the author at the end of the third century at the earliest, while the item gives only 259 and calls it the prevailing view."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J038",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/exegetical-fragments-of-hippolytus",
+   "item": "c2",
+   "point": "whether the Arabic Pentateuch fragments are wholly spurious",
+   "ours": "The fragments are doubtful and their spuriousness is generally agreed.",
+   "theirs": "Some real Hippolytus fragments lie beneath the Arabic catena; Bardenhewer and Achelis judge the same.",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 13691,
+   "words": "Einige wirkliche Hippolytfragmente liegen ihr zugrunde (so urteilen auch Bardenheweri und Achelis",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Harnack finds some real fragments beneath the Arabic catena, a small qualification of a claim already marked thin and doubtful."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Harnack, Bardenhewer and Achelis find some real Hippolytus beneath the Arabic catena, but hopelessly mixed with spurious matter, so the item's \"doubtful\" largely holds."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J039",
+   "record": "luther-works-v2-selected-jacobs-spaeth1916/an-open-letter-to-the-christian-nobility-of-the-german-natio",
+   "item": "c6",
+   "point": "what the bull of June 1520 was",
+   "ours": "Leo X signed the bull of excommunication while the letter was being written",
+   "theirs": "The bull signed 15 June 1520 (Exsurge Domine) was not a bull of excommunication but an admonition; the excommunicating bull, Decet Romanum Pontificem, came in January 1521 (so also Mirbt, line 15391: Bannandrohung)",
+   "text": "luther_works-v3-selected_various1930.txt",
+   "line": 260,
+   "words": "was not, properly speaking, a bull of excommunication, but an “admonition.” It recites forty-one errors which have been found in Luther’s writings",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "The later volume says the June 1520 bull was an admonition threatening excommunication, not a bull of excommunication as the item states."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "The later Luther volume says Exsurge Domine was an admonition threatening excommunication, not a bull of excommunication as the item states under a Documented tag."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J040",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-refutation-of-all-heresies-philosophumena",
+   "item": "p3",
+   "point": "whether Callistus really held the doctrine reported",
+   "ours": "Reports Callistus teaching that Father and Son are one indivisible spirit and that the Father suffered along with the Son; the limit notes only that an opponent transmits his words.",
+   "theirs": "Duchesne says it is difficult to attribute to Callistus the doctrine Hippolytus gives as his; Tertullian knew the same doctrine but does not ascribe it to Callistus.",
+   "text": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+   "line": 11456,
+   "words": "C'est ainsi qu'il est difficile d'attribuer à Calliste l'exposé doctrinal qu'Hippolyte nous donne comme représentant son enseignement",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Duchesne doubts that Callistus held this doctrine, but the item already warns that his words come through a hostile opponent."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Duchesne doubts Callistus taught this, but the item already warns that the words come only through an opponent."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J041",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c3",
+   "point": "whether Pontius, Cyprian's deacon, wrote it",
+   "ours": "The name rests on Jerome, and Harnack saw no reason to doubt it; no later doubt is mentioned.",
+   "theirs": "Koch (1926) says the view that it comes from the deacon Pontius has been most severely shaken by Reitzenstein and Martin, in his view fatally.",
+   "text": "koch_cyprianische-untersuchungen-deu_1926.txt",
+   "line": 4407,
+   "words": "Diese Auffassung ist aber durch Reitzenstein und Jos. Martin aufs schwerste erschütter, m. E. sogar, namentlich durch Martin, tödlich getroffen worden",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Koch says the attribution to Pontius has been fatally shaken, while the item leaves the reader with Harnack seeing no reason to doubt it."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Koch says the ascription to the deacon Pontius has been fatally shaken by Reitzenstein and Martin, while the item leaves Harnack's \"no reason to doubt\" as the last word."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J042",
+   "record": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+   "item": "c3",
+   "point": "year of the first edition",
+   "ours": "The first edition was of 1596",
+   "theirs": "The first edition is of 1597, printed at Krakow",
+   "text": "pelesz_geschichte-der-union-bd2-deu_1880.txt",
+   "line": 27148,
+   "words": "„Die Brester Synode und deren Vertheidigung, Krakau 1597“, worin die Geschichte der Brester Synode genau geschildert wird",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Pelesz dates the first edition Krakow 1597 against 1596, a real but one-year difference."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Pelesz dates the first edition Krakow 1597 against the editors' 1596, a one-year difference in an imprint."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J043",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "c2",
+   "point": "which fragments have a disputed author",
+   "ours": "Doubts are listed for V, XIV, XX-XXI and LV only.",
+   "theirs": "The text of LIII/LIV also survives, in very nearly the same words, under the name of Melito, On Faith.",
+   "text": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "line": 70791,
+   "words": "We have collected together extracts from the Law and the Prophets relating to those things which have been declared concerning our Lord Jesus Christ",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "A near-identical text stands under Melito's name, which the item omits, but it already warns that authorship of some fragments is contested."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Melito's On Faith does run nearly word for word with LIII/LIV, a rival attribution the item omits, but the item only reports the notes' doubts and does not claim the list is complete."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J044",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "c6",
+   "point": "whether fragment X is by Papias of Hierapolis",
+   "ours": "it belongs to a dictionary by a medieval Papias and should not be read as the bishop's",
+   "theirs": "Grabe concludes it was taken from the books of 'our' Papias, distinguishing it from the other Papias's dictionary; Routh thinks that likely",
+   "text": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+   "line": 3893,
+   "words": "Priora vero ex Papise nostri libris deprompta esse exinde colligo, quia initio horum verborum ad marginem expresse adseriptum lego: Papia",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Grabe and Routh did assign fragment X to Papias of Hierapolis, but theirs is an older view that Westcott's identification of the medieval dictionary displaces, and the item names its source."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Grabe and Routh did lean to the bishop as author, but Westcott's later identification of the medieval dictionary answers that older view."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J045",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "c5",
+   "point": "whether the Pfaff fragments are genuine finds",
+   "ours": "Fragments XXXVI-XXXIX come from manuscripts Pfaff found at Turin in 1715, since lost.",
+   "theirs": "Harnack showed them to be forgeries by Pfaff himself; Connolly calls the case very strong.",
+   "text": "narsai_liturgical-homilies_connolly1909.txt",
+   "line": 12240,
+   "words": "See Harnack, Die Pfaffschen Irenaeus-Fragmente als Filschungen Pfaffs nachgewiesen (Texte und Untersuch. N. F. v 1900). The case for forgery by Pfaff himself is very strong.",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Connolly reports Harnack's demonstration that Pfaff forged the fragments; the item presents them as manuscript finds and never mentions forgery."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Connolly, citing Harnack, finds the case for forgery by Pfaff very strong, while the item reports a genuine find as documented with no hint of forgery."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J046",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "p7",
+   "point": "whether Fragment XXXVII is genuine",
+   "ours": "Attributed to Irenaeus; its manuscripts have disappeared, so it cannot be checked. No mention of forgery.",
+   "theirs": "The passage on the Holy Spirit and the bread and wine is a forged passage, and Irenaeus does not attest it at all.",
+   "text": "narsai_liturgical-homilies_connolly1909.txt",
+   "line": 12262,
+   "words": "Ghost to effect the change in the bread and wine is not attested by Irenaeus at all; with the result that it is no longer necessary",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Connolly does call this passage forged and the item does not say so, but the item already warns that it cannot be checked and must not carry a teaching of Irenaeus alone."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Connolly calls the passage forged, but the item already warns that it cannot be checked and must not carry a teaching of Irenaeus alone."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J047",
+   "record": "niclaes-evangelium-regni-london1652/evangelium-regni-a-joyfull-message-of-the-kingdom-english-tr",
+   "item": "c2",
+   "point": "Nicholas's birthplace",
+   "ours": "Henry Nicholas was born in Amsterdam (one 1891 editor's note, marked Documented)",
+   "theirs": "He was born in Munster in 1502; the notes to Fox's Journal (vol. 2, line 20990) also say born in Westphalia in 1502",
+   "text": "dexter_england-and-holland-of-the-pilgrims_1905.txt",
+   "line": 9038,
+   "words": "He was born in Munster in 1502. As early as in his ninth year he seemed to himself to see visions",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Dexter says the same Henry Nicholas was born in Munster in 1502; the item gives Amsterdam on one editor's word as Documented."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Dexter says Nicholas was born in Munster in 1502, so a reader would repeat Amsterdam from one passing note as documented fact."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J048",
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus",
+   "item": "c7",
+   "point": "his philosophical school before conversion",
+   "ours": "first a Stoic philosopher, marked Documented",
+   "theirs": "Philip of Side, an ancient witness, calls him a Pythagorean",
+   "text": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+   "line": 3010,
+   "words": "Er nennt Pantänus einen Pythagoräer, nach Euſebius war derfelbe Stoiker, er läßt ihn don Athen ſtammen",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Philip of Side does call Pantaenus a Pythagorean, but Germann and Eusebius's translator both treat Philip as an unreliable witness."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Philip of Side does call Pantaenus a Pythagorean, but he is reported as a confused witness and the item's own source rejects him on Pantaenus's origin."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J049",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c11",
+   "point": "whether the writer was a companion of Cyprian",
+   "ours": "A devoted companion writes to honour Cyprian (Documented).",
+   "theirs": "The writer was no contemporary or companion, but plays the eye- and ear-witness and works from Cyprian's writings and the Acts.",
+   "text": "koch_cyprianische-untersuchungen-deu_1926.txt",
+   "line": 4413,
+   "words": "der den Augen- und Ohrenzeugen spielt, in Wirklichkeit aber außer seiner Einbildungs- und Gestaltungskraft eben die Briefe und Schriften Cyprians",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Koch, following Reitzenstein and Martin, holds that the author was a later writer posing as an eyewitness; the item states the companion as Documented fact."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Koch, after Reitzenstein and Martin, holds that the writer was a later author posing as an eyewitness, while the item gives a companion as documented fact."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J050",
+   "record": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+   "item": "c7",
+   "point": "whether the Aquileia circle was a monastery",
+   "ours": "The circle at Aquileia in 370-73 was not a monastery and had no common rule.",
+   "theirs": "Rufinus, himself a member, says he was already living in a monastery when Chromatius, Jovinus and Eusebius baptised him.",
+   "text": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+   "line": 46563,
+   "words": "I was already living in a monastery, where, as both he and all others know, about 30 years ago, I was made regenerate by Baptism",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Rufinus does say he was living in a monastery at that time, but the item speaks of the whole circle, is marked a reconstruction, and its source allows that some shared a house."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Rufinus does say he was living in a monastery at his baptism, but this may be his own dwelling rather than the whole circle the item describes."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J051",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/a-treatise-of-novatian-concerning-the-trinity",
+   "item": "c11",
+   "point": "whether any manuscript of Tertullian contained the treatise",
+   "ours": "No manuscript of Tertullian known to the 1909 editor contains it; only printed editions from 1545.",
+   "theirs": "It stood under Tertullian's name in the manuscripts of Gangneius, in a Malmesbury manuscript used by Gelenius, and in others.",
+   "text": "anf03_tertullian.xml",
+   "line": 1289,
+   "words": "Novatian’s book stood in Tertullian’s name in the mss. of J. Gangneius, who was the first to edit it",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The 1909 editor speaks only of extant manuscripts, while the other text reports lost ones under Tertullian's name; the item drops the word extant, so the clash is mostly one of wording."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Tertullian volume reports manuscripts that did carry the treatise under his name, but the item limits itself to manuscripts the 1909 editor knew of."
+   },
+   "read_by_hand": "false"
+  },
+  {
+   "case": "J052",
+   "record": "anf04-tertullian4-minucius-felix-commodian-origen1/origen-against-celsus-contra-celsum",
+   "item": "c6",
+   "point": "the date of Celsus",
+   "ours": "Celsus must have written under Marcus Aurelius, 161-180",
+   "theirs": "Harris: Celsus was at the height of his influence under Antoninus Pius (before 161) and nearly contemporary with Aristides",
+   "text": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt",
+   "line": 1356,
+   "words": "we may probably say with a good assurance of safety that he was at the zenith of his influence and fame under the reign of Antoninus Pius",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Harris does put Celsus's height under Antoninus Pius, but the item credits its date to Redepenning alone and marks it Contested."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Harris does put Celsus's prime under Antoninus Pius, but he admits the date is hard and the item is attributed to Redepenning and marked contested."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J053",
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-proceedings-of-pelagius-de-gestis-pelagii",
+   "item": "c15",
+   "point": "year of the synod of Diospolis",
+   "ours": "December 415",
+   "theirs": "416",
+   "text": "npnf206_jerome-principal-works.xml",
+   "line": 42452,
+   "words": "415, presided over by Bishop John, and a second, at Diospolis in 416, had been admitted to communion",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The Jerome volume does say 416, but this is a passing date a few days off December 415, against a preface that argues its date from evidence."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Jerome volume gives 416 for Diospolis against December 415, a passing date in an introduction against the item's detailed evidence."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J054",
+   "record": "npnf206-jerome-principal-works/against-jovinianus",
+   "item": "c10",
+   "point": "whether friends kept the books from publication",
+   "ours": "Jerome's friends at Rome kept the books from publication.",
+   "theirs": "Jerome says the effort failed: the books were already being read in Rome and had circulated in his province.",
+   "text": "npnf206_jerome-principal-works.xml",
+   "line": 10304,
+   "words": "Your diligence, however, has been of no avail, for several people coming from the city have repeatedly read aloud to me passages",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Jerome's own Letter 49 says the withdrawal failed and the books were already read in Rome and his province; the item says flatly that friends kept them from publication."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Jerome's own letter says the withdrawal failed and the books were already being read, so 'kept from publication' overstates the outcome though the attempt is real."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J055",
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved",
+   "item": "c13",
+   "point": "the manuscript that carries the work",
+   "ours": "only one manuscript, in the Vatican, carries the work",
+   "theirs": "Harnack (1904) says the work is now better known through the Escorial codex, so the Vatican copy is not the only manuscript",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 1457,
+   "words": "Der Traktat (die Homilie) Tic o 0(oC,6fi£i'OQ jtXovaioc, uns durch den Eskurialkodex jetzt besser bekannt als früher, von Eiisebius zitiert, kann leider nicht sicher datiert",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": false,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Harnack says the work is now better known through the Escorial codex, so the item's claim of a single Vatican manuscript is out of date and wrong."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Harnack says the work is now better known through the Escorial codex, so 'only one manuscript, in the Vatican' would be repeated as settled and is wrong."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J056",
+   "record": "npnf206-jerome-principal-works/against-jovinianus",
+   "item": "c2",
+   "point": "the year of the treatise",
+   "ours": "Jerome answered in 393.",
+   "theirs": "393, or the end of the year before.",
+   "text": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+   "line": 16096,
+   "words": "Anno 393, aut superiore ad exitum vergente, duos hosce libros Joviniani Com- mentariolis S. Doctor opposuit",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Migne's editor allows late 392 as well as 393, a difference of weeks or months."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Migne's editor allows the end of 392 as well as 393, a trivial difference."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J057",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "c4",
+   "point": "how late the disputed works under Justin's name can be",
+   "ours": "all are early; the latest probably no later than the third century",
+   "theirs": "Otto reports Overbeck putting the Epistle to Diognetus in the fourth or fifth century, and Cotterill and Donaldson far later still",
+   "text": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+   "line": 2573,
+   "words": "gel. Anzz. 1873. 8t.3. p. 115) i. a. 250—310, Overbeck (Stu- dien p. 74) quarto quintove saeculo, J. Cotterill",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Otto does report far later dates for the Epistle to Diognetus, one of the same group, but the item is attributed, says probably, and is marked Inferential-Thin."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Otto does report far later dates for Diognetus, but they are outlying views about another work and the item is marked thin."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J058",
+   "record": "optatus-against-the-donatists/appendix-of-documents-the-anti-donatist-dossier-appendices-i",
+   "item": "c4",
+   "point": "the day of the Cirta meeting",
+   "ours": "The minutes read 4 March; Optatus gives 13 May.",
+   "theirs": "The copy read at the 411 conference was dated 5 March, in the year after the ninth consulship of Diocletian (305). Harnack and Monceaux follow it.",
+   "text": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "line": 65543,
+   "words": "gesta autem episcopalia decreti Cirtensis post eorundem consulatum tertio Nonas Martias",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The copy read in 411 is dated 5 March, not 4 March; this is a one-day difference on a date the item already shows as contested."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The copy read in 411 was dated 5 March rather than 4 March, one day's difference in a date the item already marks contested."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J059",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/on-the-resurrection-fragments",
+   "item": "c4",
+   "point": "date of the Hortatory Address (Cohortatio), one of the same group",
+   "ours": "latest of the disputed works no later than the third century",
+   "theirs": "a journal article argues that the Cohortatio was written in the fourth century, by Apollinaris of Laodicea",
+   "text": "haupt_beitraege-sekte-vom-freien-geiste-zeitschrift-kirchengeschichte-bd7-deu_1885.txt",
+   "line": 15371,
+   "words": "blicbos gegen  333  unter  Kaiser  Constantiniis  starb,  damit für  die  Abfiissnng  der  Cobortatio  im  vierten  Jahrhundert ein  wertvoUes  Zeugnis  gewonnen  haben.",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The article does argue for a fourth-century Hortatory Address, one of the same group, but the item is attributed, says probably, and is marked Inferential-Thin."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The article does put the Cohortatio in the fourth century, but the item is attributed, marked thin and concerns a different work of the group."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J060",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "c5",
+   "point": "whether fragment V (the presbyters' saying in Irenaeus V.36) comes from Papias",
+   "ours": "a note calls V's link to Papias a mere guess",
+   "theirs": "Routh holds it manifest that Papias himself, not only Irenaeus, brought forward the elders as authorities for these traditions, so the passage belongs with Papias",
+   "text": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+   "line": 3261,
+   "words": "Ab ipso enim Papia, non ab Irenzo tantum, seniores seu presbyteros aliquos tanquam traditionum istarum auctores allatos esse, manifesto liquet",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Routh does hold the link to Papias manifest, but the item credits the opposite view to a note and leaves the matter as a caution, not a settled denial."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Routh does favour Papias as the source of fragment V, but the item already signals that the link is proposed and only a guess."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J061",
+   "record": "optatus-against-the-donatists/against-the-donatists-de-schismate-donatistarum-books-i-vii",
+   "item": "c7",
+   "point": "the date of the first edition",
+   "ours": "Valentinian and Valens; 375-385 (Ziwsa); about 370 (1917 notes)",
+   "theirs": "Monceaux: the first edition cannot be before October 366 or after August 367; second edition about 385",
+   "text": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+   "line": 12955,
+   "words": "Par conséquent, la publi- cation du traité d'Optat ne peut être ni antérieure au mois d'octobre 366, ni postérieure au mois d'août",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Monceaux's narrower 366-367 is a real difference, but the item is marked Contested, gives several dates, and includes about 370 and the reign Monceaux argues from."
+   },
+   "judge_b": {
+    "verdict": "false",
+    "why": "Monceaux's 366 to 367 fits both the reign of Valentinian and Valens and 'about 370', and the item already shows the date and the two editions as contested."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J062",
+   "record": "npnf105-augustine-anti-pelagian-writings/on-nature-and-grace-de-natura-et-gratia",
+   "item": "c10",
+   "point": "who wrote the sayings ascribed to Xystus",
+   "ours": "they were by Sextus, a pagan philosopher, stated as what Augustine found, marked Documented",
+   "theirs": "Harnack: the collection already had a Christian character before Origen; it goes back to a pagan collection reworked by a Christian. Duchesne and the NPNF Rufinus volume also call the present form Christian",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 10830,
+   "words": "zitierten Sprüche beweisen — sie den christlichen Charakter schon vor Origenes besessen hat 6, endlich daß sie auf eine heidnische Spruchsammlung zurückgeht",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Harnack holds that the collection was a pagan one reworked by a Christian and already Christian before Origen; the item says Augustine found it was by a pagan, as Documented."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Harnack holds that the collection was a pagan one reworked by a Christian before Origen, so 'by Sextus, a pagan philosopher' would be repeated as a settled but disputed point."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J063",
+   "record": "npnf105-augustine-anti-pelagian-writings/on-nature-and-grace-de-natura-et-gratia",
+   "item": "c2",
+   "point": "whether the work was finished when Orosius left for Palestine",
+   "ours": "begun but unfinished when Orosius sailed in spring 415",
+   "theirs": "Hefele-Leclercq: at the Jerusalem synod of June 415 Orosius referred those present to On Nature and Grace, which Augustine had just written",
+   "text": "hefele-leclercq_histoire-des-conciles-tome2-1-conciles-africains-slice-fra_1908.txt",
+   "line": 6023,
+   "words": "Il renvoya au livre De natura et gratia que saint Augustin venait d'écrire contre les pélagiens",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "false",
+    "why": "Hefele says only that Augustine had just written the work by the Jerusalem synod, not that it was finished when Orosius sailed, so both can stand."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Hefele-Leclercq says Augustine had just written the book when Orosius cited it, against 'unfinished' in the item, a small point of timing."
+   },
+   "read_by_hand": "false"
+  },
+  {
+   "case": "J064",
+   "record": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+   "item": "c4",
+   "point": "year of the first Latin printing at Geneva",
+   "ours": "It appeared in Latin at Geneva in 1629.",
+   "theirs": "It was first printed at Geneva about the end of 1630.",
+   "text": "smith-thomas_account-of-the-greek-church_1680.txt",
+   "line": 14091,
+   "words": "was firſt printed at Geneva, about the end of the year 1630.",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Smith does put the first Geneva printing at the end of 1630 against Kimmel's 1629, a small difference in a printing date."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Smith puts the first Geneva printing at the end of 1630 against Kimmel's 1629, a real but small difference."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J065",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "p3",
+   "point": "whether fragment V (the presbyters' saying in Irenaeus V.36) comes from Papias",
+   "ours": "assigning this to Papias's work is a mere guess; read it as what Irenaeus reports from presbyters",
+   "theirs": "Routh holds it manifest that Papias himself, not only Irenaeus, brought forward the elders as authorities for these traditions, so the passage belongs with Papias",
+   "text": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+   "line": 3261,
+   "words": "Ab ipso enim Papia, non ab Irenzo tantum, seniores seu presbyteros aliquos tanquam traditionum istarum auctores allatos esse, manifesto liquet",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Routh does claim the passage for Papias, but the item credits its doubt to the note and advises a cautious reading rather than settling the point."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Routh does hold that Papias himself cited these elders, but the item already tells the reader that the link to Papias has been proposed and is doubted."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J066",
+   "record": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man",
+   "item": "c2",
+   "point": "the year the work was composed",
+   "ours": "Palladius composed it in 420.",
+   "theirs": "Composed somewhere between 414 and 420 (Budge's own earlier note).",
+   "text": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+   "line": 8378,
+   "words": "The Paradise or Lausiac History of Palladius is thought to have been composed between the years 414 and 420",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The earlier note gives 414 to 420, a range that includes 420, and the item credits the exact year to Budge."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Budge's earlier note gives 414 to 420, a range that ends at the item's year, so the difference is small."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J067",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c16",
+   "point": "name of the presbyter who converted Cyprian",
+   "ours": "The Life says a presbyter named Caecilius converted Cyprian.",
+   "theirs": "Hartel's Latin text of the Life names him Caecilianus. Bardenhewer (lines 251-253) and Monceaux say the same: Caecilianus in the Life, Caecilius only in Jerome.",
+   "text": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+   "line": 40509,
+   "words": "laudabilis naemoriae Caeciliani et aetate tunc et honore presbyteri, qui eum ad agnitionem uerae diuiuitatis",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Hartel's critical Latin text of the Life reads Caeciliani, so the item's statement that the Life names him Caecilius is wrong or at least disputed, and is unmarked."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Hartel's Latin text of the Life reads Caecilianus, so the item's statement that the Life names him Caecilius would be repeated as settled and is wrong on the critical text."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J068",
+   "record": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+   "item": "c2",
+   "point": "year of the work",
+   "ours": "The work is dated 1596",
+   "theirs": "The first edition is of 1597 (Rzepecki, on Kulesza's testimony; Pelesz, bd2 lines 27148-27149, also gives Krakow 1597)",
+   "text": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+   "line": 37,
+   "words": "według świadectwa Kuleszy piórwszć jego wydanić z roku 159760 we dwa tygodnie wykupiła schizmą",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The 1874 editor cites a witness for a first edition of 1597, but the item reports only its own editors' 1596, the year of the synod, and the gap is one year."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Rzepecki, citing Kulesza, dates the first edition 1597, one year off a date the item credits to its editors."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J069",
+   "record": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man",
+   "item": "c7",
+   "point": "the office Lausus held",
+   "ours": "Lausus the prefect.",
+   "theirs": "Lausus was the chamberlain, head of the emperor's bedchamber.",
+   "text": "palladius_lausiac-history_clarke1918.txt",
+   "line": 18,
+   "words": "COPY OF A LETTER WRITTEN BY PALLADIUS THE BISHOP TO LAUSUS THE CHAMBERLAIN.",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The Greek version calls Lausus chamberlain, and Budge's introduction agrees, but the item is repeating the Syriac text's own address and the title is a side detail."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Clarke's text and other witnesses make Lausus the chamberlain, not a prefect, a real error but a small point of title taken from this version."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J070",
+   "record": "optatus-against-the-donatists/appendix-of-documents-the-anti-donatist-dossier-appendices-i",
+   "item": "p1",
+   "point": "whether Ingentius was tortured",
+   "ours": "Ingentius, racked and threatened, admits adding to the letter.",
+   "theirs": "Baluze infers from Constantine's letter that Ingentius was not tortured, because he claimed to be a decurion. In the record itself he says he confessed without torture.",
+   "text": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+   "line": 4234,
+   "words": "videbamus Constautinum ex actis istis collegisse Ingentium ideo minime tortum quod se decurionem Ziquensium civitatis asseveraverit",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Baluze, and the volume's own note from Augustine, say Ingentius was not in fact tortured, and he says he confessed without torture; the item says he was racked."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "The record has Ingentius confess on a threat, saying he did so without torture, and Baluze and the translator's note agree he was not tortured, so 'racked' misleads."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J071",
+   "record": "niclaes-evangelium-regni-london1652/evangelium-regni-a-joyfull-message-of-the-kingdom-english-tr",
+   "item": "c6",
+   "point": "who founded the Family of Love",
+   "ours": "H.N. is called the founder, as plain fact",
+   "theirs": "The founder was David George (Joris); Nicholas only spread his teaching in Holland. Rogers 1579 (line 1606) also calls George the founder and Nicholas his disciple",
+   "text": "berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt",
+   "line": 826,
+   "words": "The founder of the Family of Love was one David George, or Joris, who was born at Delft in 1501.",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Berens does name David George as founder, but the item calls H.N. the founder only in passing while reporting his own claims."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Berens does make David Joris the founder, but the item uses 'founder' only in passing and its point is H.N.'s claim about himself."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J072",
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+   "item": "c14",
+   "point": "which is the oldest surviving Latin canon collection",
+   "ours": "The editor thinks Ferrandus's digest the oldest surviving Latin canon collection.",
+   "theirs": "Lauchert says the Isidoriana and the Prisca are the oldest Latin collections.",
+   "text": "lauchert_kanones-altkirchlichen-concilien-lat-grc_1896.txt",
+   "line": 467,
+   "words": "von denen die sog. versio Isidoriana, die Grundlage der spätem CoUectio hispana, und die sog. Prisca canonum editio latina, gewöhnlich unter dem Namen Prisca citiert, die ältesten sind",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Lauchert does name the Isidoriana and Prisca as the oldest, but the item credits its view to the editor and marks it Inferential-Thin."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Lauchert names the Isidoriana and the Prisca as the oldest Latin collections, so a reader would repeat a superseded claim for Ferrandus with no rival named."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J073",
+   "record": "optatus-against-the-donatists/appendix-of-documents-the-anti-donatist-dossier-appendices-i",
+   "item": "c16",
+   "point": "whether the ten documents may be falsified",
+   "ours": "Ziwsa (1893) called the question of deliberate falsification still undecided.",
+   "theirs": "Monceaux says the authenticity of all ten documents has been conclusively demonstrated.",
+   "text": "monceaux_histoire-litteraire-afrique-chretienne-tome4_1912.txt",
+   "line": 14583,
+   "words": "On a victorieusement démontré l’authenticité de tous ces documents ; on a reconstitué le contenu du recueil",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Monceaux does say authenticity has been proved, but the item dates the doubt to Ziwsa in 1893 and marks it Contested, so nothing is given as settled."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Monceaux says authenticity has since been proved, but the item dates the open verdict to Ziwsa in 1893 and marks it contested."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J074",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "c14",
+   "point": "whether later writers took the earthly kingdom from Papias",
+   "ours": "Eusebius says many later church writers, Irenaeus among them, took it up because of Papias's antiquity; no sign that this is denied",
+   "theirs": "Routh reports Mosheim: Chiliasts existed before Papias and Eusebius is not to be believed when he derives the hope from him",
+   "text": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+   "line": 3483,
+   "words": "ante Papiam extitisse Chiliastas quos vocant, inter Christianos, nee Eusebio fidem habendam esse, qui ab episcopo Hierapolitano spem",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Mosheim does reject Eusebius's derivation, but the item credits the claim to Eusebius and Routh himself goes on to defend Eusebius's wording."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Mosheim, reported by Routh, denies that later writers got the hope from Papias, but the item only reports Eusebius and Routh himself softens the objection."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J075",
+   "record": "npnf206-jerome-principal-works/against-jovinianus",
+   "item": "c8",
+   "point": "whether Jerome's charges against Jovinian's way of life were only inferences",
+   "ours": "No reason to think Jerome knew Jovinian's way of life; the charges are inferences from his opinions. Marked Documented.",
+   "theirs": "Jovinian did in fact give up his ascetic life for easy luxury.",
+   "text": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+   "line": 23903,
+   "words": "In conformity with this doctrine, Jovinian changed his former ascetic life for one of easy luxury, and endeavoured to spread his errors",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Hefele does state that Jovinian turned to luxury, but gives no independent evidence, and the item is an attributed editor's caution."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Hefele states Jovinian's turn to luxury as fact, against the editor's caution, but he offers no evidence beyond the hostile tradition the item warns about."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J076",
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-from-the-lost-writings-of-irenaeus",
+   "item": "c9",
+   "point": "the year Victor became bishop of Rome",
+   "ours": "Victor became Rome's bishop in 189.",
+   "theirs": "Victor succeeded Eleutherus in 190 (Duchesne); Otto gives 192.",
+   "text": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+   "line": 9212,
+   "words": "Quelques années plus tard, le pape Victor ayant suc- cédé (190) à Eleuthère, Marcia obtint la grâce de tous les confesseurs",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Duchesne gives 190 against 189, a one-year difference in an uncertain papal date."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Duchesne gives 190 for Victor's accession against 189, a one-year difference."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J077",
+   "record": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-ch-lviij-of-the-blessed-man",
+   "item": "c3",
+   "point": "when Anan-Isho arranged the Syriac version",
+   "ours": "Probably early in the seventh century.",
+   "theirs": "Compiled at the request of the patriarch George (661 to 680), so in the later seventh century.",
+   "text": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+   "line": 22117,
+   "words": "siècle par Enanjésu, moine Nestorien du couvent de Beit-Abé, à la de- mande du patriarche Georges (661 à 680)",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "The compilation was ordered by the patriarch George, 661 to 680, so the item's early seventh century is wrong or disputed; Budge's own introduction names George too."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "The version was commissioned by Patriarch George (661 to 680), as Budge's own introduction also shows, so 'early in the seventh century' would be repeated as a wrong date."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J078",
+   "record": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+   "item": "c10",
+   "point": "whether the 1638 synod's acts are genuine",
+   "ours": "The 1638 synod's anathemas are reported as plain fact, marked Documented.",
+   "theirs": "Covel, comparing the subscriptions in two copies, is inclined to think the whole thing a forgery.",
+   "text": "covel_some-account-of-the-present-greek-church_1722.txt",
+   "line": 25219,
+   "words": "Subſcriptions in theſe two Copies, I am apt to believe that the whole is a meer P. 7. ſuppoſititious thing",
+   "sure": "medium",
+   "ledger": "serious",
+   "same_dispute_as_ledger": false,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Covel does suspect the 1638 acts, but only as a passing inclination he does not press, and the item credits its account to Kimmel."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Covel does suspect the 1638 synod's acts are spurious, but only as a tentative personal hunch from comparing subscriptions."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J079",
+   "record": "npnf206-jerome-principal-works/against-jovinianus",
+   "item": "c2",
+   "point": "when Jovinian's book came out",
+   "ours": "The book had been condemned at Rome and Milan about 390.",
+   "theirs": "The same volume's introduction puts the book's publication in 393, and Jerome's answer at once after it.",
+   "text": "npnf206_jerome-principal-works.xml",
+   "line": 1399,
+   "words": "393. He published a book in Rome, maintaining these opinions, and others of a more speculative character, which was sent to Jerome",
+   "sure": "medium",
+   "ledger": "minor",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The same volume's introduction does place the book in 393, but loosely, against a fuller notice and the dated synods of about 390."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The same volume's introduction puts Jovinian's book in 393, against its condemnation about 390 in the item, a small internal clash over date."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J080",
+   "record": "optatus-against-the-donatists/appendix-of-documents-the-anti-donatist-dossier-appendices-i",
+   "item": "p4",
+   "point": "whether the Cirta minutes are genuine",
+   "ours": "The minutes are used as a record of the bishops' admissions; the limit says only that the copy is a Catholic disputant's.",
+   "theirs": "At the 411 conference the Donatists maintained that the council of Cirta was a forgery, arguing from its dating and from the persecution.",
+   "text": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+   "line": 65468,
+   "words": "in qua pro se laborare uoluerunt, si possent ostendere quod uolebant, illud scilicet Girtense concilium falsum esse",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The Donatists did call the Cirta minutes forged in 411, but the reporting text itself rejects the charge, and the item warns that the copy comes from a Catholic disputant."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The Donatists did call the Cirta minutes forged in 411, but Augustine's text rejects this and the item already flags a Catholic disputant's copy."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J081",
+   "record": "optatus-against-the-donatists/against-the-donatists-de-schismate-donatistarum-books-i-vii",
+   "item": "p8",
+   "point": "whom Book VII addresses",
+   "ours": "Optatus, addressing Parmenian",
+   "theirs": "Monceaux: this reply was meant no longer for Parmenian but for the whole Donatist public; the one naming of Parmenian is an interpolation",
+   "text": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+   "line": 13256,
+   "words": "Cette réponse, il voulait l'adresser, non plus à Parmenianus, mais à tout le public donatiste",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Monceaux does say Book VII addresses the Donatist public, but the text as transmitted also names Parmenian, and the item flags the book's disputed standing and extra passages."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Monceaux does say Book VII was meant for the Donatist public rather than Parmenian, but the item already warns that the book's standing was disputed."
+   },
+   "read_by_hand": "real, small"
+  },
+  {
+   "case": "J082",
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved",
+   "item": "c10",
+   "point": "whether anyone else records the story of John and the robber",
+   "ours": "Eusebius's annotator says no one else records it; marked Documented with no sign of another witness",
+   "theirs": "Chrysostom, writing to Theodore, also retells the story, with John kissing the bloodstained hand",
+   "text": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+   "line": 8470,
+   "words": "to pray; and having prayed he put an end to the drought. And what happened to that young man who was at first a disciple",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Chrysostom does retell the story, but the volume's own note traces it to Clement, so he is no independent witness and the annotator's point mostly stands."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Chrysostom does retell the story, so 'no one else records it' is too strong, but his note traces it to Clement and the slip is small."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J083",
+   "record": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+   "item": "c14",
+   "point": "which is the oldest surviving Latin canon collection",
+   "ours": "The editor thinks Ferrandus's digest the oldest surviving Latin canon collection; no rival is named.",
+   "theirs": "The preface to Dionysius Exiguus's collection, in the same volume, calls that collection the oldest monument of canon law extant in Latin.",
+   "text": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+   "line": 10907,
+   "words": "omnium quie Latine exstant, juris canonici antiquissimum monu- mentum",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "The preface to Dionysius does claim that his collection is the oldest, but the item credits its view to the editor and marks it Inferential-Thin."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "The preface to Dionysius in the same volume calls his collection the oldest in Latin, but it is an old editor's passing claim and the item is attributed and marked thin."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J084",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-refutation-of-all-heresies-philosophumena",
+   "item": "c15",
+   "point": "whether the quoted writings really came from the groups attacked",
+   "ours": "The work quotes or cites writings of the groups it attacks, such as Justinus's Book of Baruch and Simon's Great Announcement; marked Widely Accepted, no dispute signalled.",
+   "theirs": "Salmon (1885) argued that a large part of Hippolytus's gnostic sources were fabrications from one workshop and that he was duped; Staehelin largely confirmed it, naming Justin and Simon. Duchesne (1907, vol. 1, lines 11472-11480) also suspects a forger and puts them in quarantine.",
+   "text": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+   "line": 12951,
+   "words": "in der er nachzuweisen unternahm, daß ein großer Teil der gnostischen Quellen Hippolyts, da sie in einem allzu nahen Verwandtschaftsverhältnis stehen, Schwindelfabrikate aus einer Fabrik seien",
+   "sure": "high",
+   "ledger": "serious",
+   "same_dispute_as_ledger": true,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Harnack reports Salmon's and Staehelin's case that these gnostic sources, Justin and Simon included, were fabricated; the item calls them the groups' own writings, Widely Accepted."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Harnack reports Salmon's and Staehelin's case that the quoted gnostic writings, Justin and Simon included, may be forgeries, and the item gives them as the groups' own with no dispute."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J085",
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-proceedings-of-pelagius-de-gestis-pelagii",
+   "item": "c15",
+   "point": "date of the hearing under John of Jerusalem",
+   "ours": "About 30 July 415",
+   "theirs": "June 415",
+   "text": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+   "line": 27612,
+   "words": "in June 415 a diocesan Synod assembled in that city under the presidency of Bishop John of Jeru- salem",
+   "sure": "high",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "minor",
+    "why": "Hefele does say June 415 against about 30 July, a difference of weeks, and his later editor's note itself gives 30 July."
+   },
+   "judge_b": {
+    "verdict": "minor",
+    "why": "Hefele puts the Jerusalem hearing in June 415 against the preface's 30 July, a real but small difference already softened by 'about'."
+   },
+   "read_by_hand": null
+  },
+  {
+   "case": "J086",
+   "record": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+   "item": "c10",
+   "point": "how far its historical statements can be trusted",
+   "ours": "Harnack calls it the first Christian biography; Bardenhewer calls it a eulogy but trusts its historical statements.",
+   "theirs": "Martin denies the Life any value as a source; Reitzenstein sees no reason to call it the first Christian biography.",
+   "text": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+   "line": 31633,
+   "words": "Auch Martin spricht der Vita den Quellenwert ab und tritt für spätere Abfassung ein",
+   "sure": "medium",
+   "ledger": null,
+   "same_dispute_as_ledger": null,
+   "judge_a": {
+    "verdict": "serious",
+    "why": "Martin denies the Life any value as a source and Reitzenstein treats it as fiction; the item reports only that its historical statements are trusted."
+   },
+   "judge_b": {
+    "verdict": "serious",
+    "why": "Schanz-Hosius reports that Reitzenstein and Martin deny the Life value as a source and dispute the 'first Christian biography' label, while the item gives only the trusting view of its history."
+   },
+   "read_by_hand": null
+  }
+ ],
+ "missed": [
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/a-treatise-of-novatian-concerning-the-trinity",
+   "item": "p8",
+   "severity": "serious",
+   "what": "The limit says of chapters XXX-XXXI, 'Its wording is his own'. Both held editors say the wording of chapter XXXI has been altered, and one says we cannot tell what Novatian wrote. It also contradicts the record's own c10."
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha",
+   "item": "c6",
+   "severity": "serious",
+   "what": "The claim says as Documented fact that Felix is shown 'taming the fierce Saxons'. That rests only on the 1886 English version. The held Latin edition by Leo, which this record cites for the text, prints the lower-case noun 'saxo' (living on rock), not the people-name 'Saxo'. Leo's own place and people index also leaves this verse out of its 'Saxo' entry. The two held texts disagree on whether Saxons are in the poem at all."
+  },
+  {
+   "record": "anf07-lactantius-apostolic-constitutions-didache-l/on-easter-de-pascha",
+   "item": "c10",
+   "severity": "minor",
+   "what": "The caution speaks of 'the poem's Saxons' as a given and doubts only the Kent link. The stronger ground for doubt is missing: Leo's Latin text does not print the people-name in this verse. This is the same fault as in c6, but the claim is already marked Inferential-Thin and its conclusion (doubtful) stands."
+  },
+  {
+   "record": "monumenta-fidei-ecclesiae-orientalis-confessions-g/confession-of-cyril-lucaris-greek-with-latin",
+   "item": "c10",
+   "severity": "serious",
+   "what": "The claim is marked Documented and says flatly, in a second sentence without attribution, that the later synod 'chose not to anathematize Cyril'. That is Kimmel's reading. The 1672 Synod of Jerusalem, in the same file, says the reverse: Cyril himself was struck with anathema by two synods. The brief requires a point on which held texts disagree to be Contested, with the claim saying who says what."
+  },
+  {
+   "record": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+   "item": "p4",
+   "severity": "serious",
+   "what": "The record says the prophetess \"celebrated the Eucharist with the usual words\". That rests on a conjectural \"not\" followed by the ANF translation. Hartel's critical text prints the opposite: she offered the sacrifice WITHOUT the accustomed utterance. Only the baptism is securely said to have used the usual words. The record states the Eucharist point flatly and gives no warning."
+  },
+  {
+   "record": "palladius-paradise-v1-syriac-budge1907/the-paradise-of-palladius-book-i-syriac-recension",
+   "item": "c8",
+   "severity": "minor",
+   "what": "The claim quotes the Syriac correctly, but it links Palladius to 'the following of the blessed Origen' without saying that the held Greek-based English of the same sentence names Evagrius, not Origen. The record flags this kind of difference in c9 and p3 but not here."
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved",
+   "item": "c13",
+   "severity": "serious",
+   "what": "The claim repeats the ANF note that the 1623 edition wrongly credited the work to Origen, and marks it Documented. Huet's Origeniana, held in two files, says the editor concerned, Michael Ghisler, stated in the preface to his Jeremiah commentary that the piece was not Origen's, although the Vatican manuscript's title gave it to him. Ghisler added that he later found it to be Clement's tract. So the false credit came from the manuscript title, and the editor himself corrected it. The claim does attribute the point to a note, but it gives no sign of the disagreement."
+  },
+  {
+   "record": "anf02-hermas-tatian-athenagoras-theophilus-clement/who-is-the-rich-man-that-shall-be-saved",
+   "item": "c16",
+   "severity": "minor",
+   "what": "The claim gives only Poschmann's reading of chapter 41, marked Documented. Morison (1912), also held, cites the same chapter as evidence that Clement let people other than priests hear confessions. Poschmann treats it as guidance of souls outside church penance. The view is properly given as Poschmann's own, so this is a missed disagreement and not a false statement."
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/hortatory-address-to-the-greeks",
+   "item": "p8",
+   "severity": "serious",
+   "what": "`establishes` says the writer calls Christ the Word of God, \"inseparable from God in power\". That is only the reading behind Dods's translation. The manuscripts differ on this word, and three other held texts print or cite the other reading, achoretos (incomprehensible, not to be contained). The word carries the passage's answer to C1.S2 (\"Was he God\"), and the record gives no sign of the dispute. This is the lighter kind of serious error: the paraphrase matches the English it anchors, and the rest of p8 stands."
+  },
+  {
+   "record": "npnf206-jerome-principal-works/letters-vii-x-to-chromatius-jovinus-and-eusebius-to-niceas-t",
+   "item": "c3",
+   "severity": "serious",
+   "what": "The addressee of Letter IX is given flatly as 'the monk Chrysogonus', marked 'Documented'. The held critical Latin edition heads the letter to Chrysocomas, and its apparatus reports 'crisogonum' from manuscript F alone."
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "p1",
+   "severity": "serious",
+   "what": "'establishes' says Papias asked followers of the elders 'what Aristion and the presbyter John were saying'. The cited lines do not read that way. They print 'which things Aristion and the presbyter John ... say', and the note prefers the sense that those two were telling Papias themselves. The record silently adopts the other reading. That decides whether Papias had their words directly or at second hand, which is the point of the linked eyewitness question C1.S5."
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "c3",
+   "severity": "minor",
+   "what": "The genre claim gives a title and says the work is lost, but not what kind of work it was. The note it cites says that very question was long and sharply disputed."
+  },
+  {
+   "record": "anf01-apostolic-fathers-justin-irenaeus/fragments-of-papias",
+   "item": "p6",
+   "severity": "minor",
+   "what": "The label 'Angels set over the world who failed' adopts one reading. The note on these lines records an ancient writer who took the key word to mean the evil angels' battle array against God. The limit does not mention it."
+  },
+  {
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus",
+   "item": "c3",
+   "severity": "serious",
+   "what": "The claim says the second fragment is a reply 'not by Pantaenus himself' and marks it text / Documented. The Greek phrase behind 'followers of Pantaenus' is read differently in another held text. Routh prints Gale's correction, which takes it as Pantaenus himself. The first half of the claim follows Pratten's English. The denial goes beyond it, on a point where the held texts disagree. This is at the low end of serious: the claim errs toward caution, but it closes an open question."
+  },
+  {
+   "record": "anf08-twelve-patriarchs-clementina-apocrypha-edess/martyrdom-of-habib-the-deacon",
+   "item": "c7",
+   "severity": "serious",
+   "what": "The claim says the work's own dates do not agree, because year 620 (A.D. 309) is earlier than any consulship of Licinius and Constantine in the old editor's note. That relies on the note's list being complete. A held consular list gives Licinius Augustus and Constantine as consuls in 309, so the Seleucid year and the consulate agree. The in_brief sentence 'Its dating is confused' rests on this claim."
+  },
+  {
+   "record": "npnf105-augustine-anti-pelagian-writings/on-the-soul-and-its-origin-de-anima-et-ejus-origine",
+   "item": "c15",
+   "severity": "serious",
+   "what": "The claim says Augustine 'accepted the account Victor gave of his conduct', as Documented. That is only the English translator's rendering of the Retractations sentence. The held Latin says Augustine received from Victor writings of his correction, meaning Victor wrote back correcting himself. The translator Holmes, citing the same chapter in this volume, also says Victor abjured his errors. The record therefore misses that Victor was corrected and states a different fact as settled."
+  }
+ ]
+}
