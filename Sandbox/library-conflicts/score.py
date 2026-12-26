@@ -8,6 +8,7 @@ import argparse
 import difflib
 import json
 import pathlib
+import random
 import re
 
 import across
@@ -39,12 +40,36 @@ def load(sheets, reports):
             yield name, key[name], json.loads(path.read_text())
 
 
+def item_text(sheets, name, item):
+    text = (sheets / f"{name}.txt").read_text()
+    head, _, rest = text.partition("[c1]")
+    return head.strip() + "\n" + re.search(rf"^\[{item}\]\n.*?(?=^\[|\Z)", "[c1]" + rest, re.S | re.M).group(0)
+
+
+def write_judging(sheets, reports, out):
+    """Every report with a genuine quotation, shuffled and numbered, with nothing to show which were logged."""
+    found = [(name, f) for name, _, report in load(sheets, reports) for f in report["found"] if quoted(f)]
+    random.Random(20261226).shuffle(found)
+    out.mkdir(parents=True, exist_ok=True)
+    names = {}
+    for n, (name, f) in enumerate(found, 1):
+        names[f"J{n:03}"] = [name, f["item"], f["text"], f["line"]]
+        (out / f"J{n:03}.txt").write_text(
+            f"{item_text(sheets, name, f['item'])}\nTHE REPORT\n  point: {f['point']}\n  the item says: {f['ours']}\n"
+            f"  the other text says: {f['theirs']}\n  at {f['text']} line {f['line']}: {f['words']}\n")
+    out.with_name(out.name + "_names.json").write_text(json.dumps(names, indent=1))
+    print(len(found), "reports to judge")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("sheets", type=pathlib.Path)
     parser.add_argument("reports", type=pathlib.Path)
     parser.add_argument("--list", choices=("hits", "extra", "missed"))
+    parser.add_argument("--judge", type=pathlib.Path, help="write the reports out for a blind judge")
     args = parser.parse_args()
+    if args.judge:
+        return write_judging(args.sheets, args.reports, args.judge)
     logged = {"serious": 0, "minor": 0}
     same = {"serious": 0, "minor": 0}
     records = items = extra = thrown = 0
