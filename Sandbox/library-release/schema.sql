@@ -13,7 +13,8 @@ CREATE TABLE edition (              -- one held text
 
 CREATE TABLE thing (                -- anything the Library can name, except an edition
   thing_id    TEXT PRIMARY KEY,
-  kind        TEXT NOT NULL,        -- work, passage, claim, gap, map_row, author, tradition, person, council, question, world_record, known_work
+  kind        TEXT NOT NULL,        -- work, passage, claim, gap, map_row, author, tradition, person, council, era, question,
+                                    -- canon_question, canon_cell, world_record, search_hit, known_work
   label       TEXT NOT NULL,
   state       TEXT NOT NULL,        -- how far it was checked, in the words of the layer it comes from
   origin      TEXT NOT NULL         -- the file that holds it
@@ -25,7 +26,9 @@ CREATE TABLE statement (            -- what a claim or passage says, and whose w
   field       TEXT NOT NULL,
   words       TEXT NOT NULL,
   voice       TEXT NOT NULL,        -- witness, editor, other held text, our inference, our description
-  confidence  TEXT                  -- the five levels; empty where the layer gives none
+  confidence  TEXT,                 -- the five levels; empty where the layer gives none
+  speaker     TEXT,                 -- whose words the lines hold, as the layer says it; empty where it says nothing
+  limits      TEXT                  -- what the lines or the record cannot show, as the layer says it
 );
 
 CREATE TABLE citation (             -- the lines a thing rests on

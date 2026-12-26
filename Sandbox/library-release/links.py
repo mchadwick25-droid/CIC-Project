@@ -39,10 +39,10 @@ class Links:
     def said(self) -> dict[str, tuple[set[str], str, str]]:
         """Every statement: its words as keys, its own text, and whose word it is."""
         out = {t: (keys(f"{s} {about}"), s, voice) for t, s, voice, about in self.all(
-            "SELECT s.thing_id, s.words, s.voice, t.label FROM statement s JOIN thing t ON t.thing_id = s.about_id "
-            "JOIN thing own ON own.thing_id = s.thing_id WHERE own.kind <> 'gap'")}
+            "SELECT s.thing_id, s.words || coalesce(' ' || s.limits, ''), s.voice, t.label FROM statement s JOIN thing t ON t.thing_id = s.about_id "
+            "JOIN thing own ON own.thing_id = s.thing_id WHERE own.kind IN ('claim', 'passage')")}
         out |= {t: (keys(label), label, "our description") for t, label in self.all(
-            "SELECT thing_id, label FROM thing WHERE kind IN ('tradition_link', 'world_record')")}
+            "SELECT thing_id, label FROM thing WHERE kind = 'tradition_link' OR (kind = 'world_record' AND thing_id IN (SELECT thing_id FROM citation))")}
         return out
 
     @functools.cached_property
@@ -74,7 +74,8 @@ class Links:
                 f"JOIN relation i ON i.from_id = o.from_id AND i.type = 'in edition' WHERE w.type = 'written by' AND w.from_id IN ({marks})", *mine):
             found[edition][AUTHOR] = 1
         for name, line in lines:
-            for (thing,) in self.all("SELECT DISTINCT thing_id FROM citation WHERE edition_id = ? AND first_line <= ? AND last_line >= ?",
+            for (thing,) in self.all("SELECT DISTINCT thing_id FROM citation WHERE edition_id = ? AND first_line <= ? AND last_line >= ? "
+                                     "AND thing_id NOT LIKE 'HIT:%'",      # an unreviewed search hit adds no weight
                                      self.edition[name], line + NEAR, line - NEAR):
                 if not (hide and thing.startswith(hide + "/")):
                     for edition in {e for e, _, _ in self.cited[thing]}:

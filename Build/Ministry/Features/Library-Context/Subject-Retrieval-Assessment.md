@@ -33,7 +33,7 @@ Asked by the project lead. Inventory and diagnosis only; nothing was built, chan
 ## What is missing (observed)
 
 1. **Depth on a thin shelf.** Context records name about seven passages a work, whatever its size. On the Donatist questions they offer 0 to 44 passages each, and reach 9 of the 130 used.
-2. **Voices kept inside an opponent's book.** Passage-finding searches only `tradition` rows. The Donatist bishops' words survive largely inside Augustine and Optatus. No row on the Donatist shelf uses `voice_of`, the field made for this, though 25 of its 57 rows are context. The finder as ruled would miss much of Petilian.
+2. **Voices kept inside an opponent's book.** The Donatist bishops' words survive largely inside Augustine and Optatus. `voice_of`, the shelf field made for this, is empty on every real shelf. Passage-finding searches only `tradition` rows. That leaves out Optatus and the 411 acts, which are `context`. Augustine's fifteen books against the Donatists are shelved as the Donatists' own, so it would reach Petilian there, but nothing on the shelf warns that the author is the opponent.
 3. **Languages.** The multilingual index covers the Donatist texts only, and was built for these tests.
 
 ## Reading
@@ -44,7 +44,7 @@ Asked by the project lead. Inventory and diagnosis only; nothing was built, chan
 
 Confidence: high on what exists and is not joined, which was counted. Moderate on how much joining would help, since only the Donatist questions were measured, and those were chosen for being gaps.
 
-## Smallest next steps, none begun
+## Next steps
 
-1. Let the lookup tool answer by sub-question, from links already in the release. No new records, no index.
-2. Then run the existing passage-finding step on one thin world. For the Donatists this needs a ruling first: may it search an opponent's book for the world's own quoted words, with `voice_of` filled?
+1. Done on 2026-12-26: the lookup answers by question (`Subject-Lookup/README.md`).
+2. Open: run the existing passage-finding step on a thin world. For the Donatists two rulings come first: how Augustine's books against them should be shelved, and whether the step may search an opponent's book for the world's own quoted words.

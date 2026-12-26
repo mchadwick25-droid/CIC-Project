@@ -29,7 +29,11 @@ CONTEXT = store.REPO / "Build" / "Ministry" / "Features" / "Library-Context"
 MAP = store.REPO / "cic" / "corpus-map"
 CENSUS = store.REPO / "cic-website" / "data" / "world-census.json"
 QUESTIONS = store.REPO / "Build" / "Ministry" / "Features" / "Question-Coverage" / "Repository"
+COVERAGE = store.REPO / "Build" / "Ministry" / "Features" / "Question-Coverage" / "Coverage-Maps"
+CANON = store.REPO / "engine" / "canon" / "records" / "canon_question"
 WORLDS = store.REPO / "records"
+SIDECARS = store.REPO / "Build" / "worlds"
+RESERVED = "C14.S9"        # the safety question: never linked, never answered from here
 VOICE = {"text": "witness", "editor": "editor", "other_source": "other held text", "inference": "our inference"}
 CENSUS_KIND = {"person": "person", "major-council": "council"}
 NAME = re.compile(r"[A-Za-z0-9][\w\-.]*\.(?:txt|xml)")
@@ -144,30 +148,55 @@ def add_context(out: Release, register: dict) -> None:
         for c in record["claims"]:
             cid = f"{wid}/{c['id']}"
             out.thing(cid, "claim", f"{c['field']} of {record['title']}", state, path)
-            out.rows["statement"].append((cid, wid, c["field"], c["statement"], VOICE[c["basis"]], c["confidence"]))
+            out.rows["statement"].append((cid, wid, c["field"], c["statement"], VOICE[c["basis"]], c["confidence"], None, None))
             for a in c["anchors"]:
                 out.cite(cid, a.get("file", record["file"]), a["line"], a["line"] + 2)
         for n, g in enumerate(record["gaps"], 1):
             gid = f"{wid}/gap-{g['field']}"
             out.thing(gid, "gap", f"{g['field']} of {record['title']}", state, path)
             if n == 1 or g["field"] not in {x["field"] for x in record["gaps"][:n - 1]}:
-                out.rows["statement"].append((gid, wid, g["field"], f"Not found. Looked in: {g['looked_in']}", "our description", None))
+                out.rows["statement"].append((gid, wid, g["field"], f"Not found. Looked in: {g['looked_in']}", "our description", None, None, None))
         for p in record["passages"]:
             pid = f"{wid}/{p['id']}"
             out.thing(pid, "passage", p["label"], state, path)
-            out.rows["statement"].append((pid, wid, "passage", f"{p['establishes']} {p['limit']}", "our description", None))
+            out.rows["statement"].append((pid, wid, "passage", p["establishes"], "our description", None, p["speaker"], p["limit"]))
             out.cite(pid, record["file"], *p["lines"])
             for q in p.get("questions", []):
                 out.relate(pid, "bears on", f"Q:{q}", path)
 
 
+def _plain(text: str) -> str:
+    return re.sub(r"\W+", " ", text.lower()).strip()
+
+
 def add_questions(out: Release) -> None:
+    """The founding questions and their cells, the sub-questions, and where a wording of one is the other."""
+    canon = {}
+    for path in sorted(CANON.glob("*.md")):
+        head = yaml.load(path.read_text(encoding="utf-8").split("---")[1], Loader=yaml.CSafeLoader)
+        cid = f"CQ:{head['id'].rsplit('.', 1)[-1]}"
+        out.thing(cid, "canon_question", head["text"], head["canon_status"], path)
+        out.thing(f"CELL:{head['cell']}", "canon_cell", head["cell"], "held", path)
+        out.relate(cid, "in cell", f"CELL:{head['cell']}", path)
+        canon[_plain(head["text"])] = cid
+    asked = defaultdict(list)
     for path in sorted(QUESTIONS.glob("0[78]-*.yaml")):
         held = read_yaml(path)
         for q in held.get("subquestions") or held.get("splits"):
             out.thing(f"Q:{q['id']}", "question", q["label"], "held", path)
             if q.get("parent"):
                 out.relate(f"Q:{q['id']}", "part of", f"Q:{q['parent']}", path)
+            for wording in q.get("ids") or []:
+                asked[wording].append(q["id"])
+    for path in sorted(QUESTIONS.glob("0[1-6]-*.yaml")):
+        held = read_yaml(path)
+        for w in held.get("questions") or held.get("additions") or []:
+            cell = re.match(r"CANON ([CF]\d?-[IEPT])", str(w.get("ref") or ""))
+            for q in asked.get(w["id"], []):
+                if cell and q != RESERVED:
+                    out.relate(f"Q:{q}", "touches cell", f"CELL:{cell[1]}", path, w["id"])
+                if (cid := canon.get(_plain(str(w.get("t"))))) and q != RESERVED:
+                    out.relate(cid, "asked within", f"Q:{q}", path, w["id"])
 
 
 def _cited(value):
@@ -187,6 +216,8 @@ def add_census(out: Release) -> None:
     for m in census["movements"]:
         tid = f"CFT:{m['id']}"
         out.thing(tid, CENSUS_KIND.get(m.get("kind"), "tradition"), m["name"], str(m.get("reviewStatus") or m["status"]), CENSUS)
+        out.thing(f"ERA:{m['era']}", "era", f"Era {m['era']}", "held", CENSUS)
+        out.relate(tid, "in era", f"ERA:{m['era']}", CENSUS, str(m.get("dates") or ""))
         for name, first, last in _cited(m):
             out.cite(tid, name, first, last)
         if m.get("toldWithin"):
@@ -201,19 +232,80 @@ def add_census(out: Release) -> None:
 
 
 def add_worlds(out: Release) -> None:
+    heads, held_in = [], {}
     for path in sorted(WORLDS.rglob("*.md")):
         if path.relative_to(WORLDS).parts[0] in ("fix", "worlds"):
             continue
         text = path.read_text(encoding="utf-8", errors="replace")
-        head = re.search(r"^id: (\S+)$.*?^record_type: (\S+)$.*?^status: (\S+)$", text, re.M | re.S)
-        if not head:
+        parts = text.split("\n---", 1)
+        head = yaml.load(parts[0].removeprefix("---"), Loader=yaml.CSafeLoader) if text.startswith("---") and len(parts) == 2 else {}
+        if not all(head.get(k) for k in ("id", "record_type", "status")):
             continue
-        places = [(m[0], n) for m in NAME.finditer(text) if m[0] in out.editions
-                  if (n := LINES.search(text[m.end():m.end() + 90]))]
-        if places:
-            out.thing(head[1], "world_record", f"{head[2]}: {head[1].rsplit('.', 1)[-1].replace('-', ' ')}", head[3], path)
-            for name, n in places:
-                out.cite(head[1], name, int(n[1]), int(n[2] or n[1]))
+        named = [(m[0], LINES.search(text[m.end():m.end() + 90])) for m in NAME.finditer(text) if m[0] in out.editions]
+        if head["record_type"] == "source":
+            held_in[head["id"]] = {name for name, _ in named}
+        heads.append((path, head, [(name, n) for name, n in named if n]))
+    census = {w["world_id"]: w["census_id"] for w in map(read_yaml, sorted((WORLDS / "worlds").glob("*.yaml")))}
+    for path, head, places in heads:
+        rid = head["id"]
+        out.thing(rid, "world_record", f"{head['record_type']}: {rid.rsplit('.', 1)[-1].replace('-', ' ')}", head["status"], path)
+        for name, n in places:
+            out.cite(rid, name, int(n[1]), int(n[2] or n[1]))
+        note, sure = head.get("use_note") or {}, head.get("confidence")
+        level = str((sure if isinstance(sure, dict) else {}).get("formation_confidence") or "").strip(". ")
+        out.rows["statement"].append((rid, rid, head["record_type"], " ".join(str(note.get("means") or "").split()), "our description",
+                                      level or None, None, "; ".join(str(x) for x in note.get("not_for") or []) or None))
+        out.relate(rid, "of tradition", f"CFT:{census.get(head.get('world_id'))}", path)
+        for cell in head.get("canon_cells") or []:
+            out.relate(rid, "answers", f"CELL:{cell}", path)
+        for source in head.get("sources") or []:
+            if isinstance(source, dict):
+                for name in sorted(held_in.get(source.get("source_id"), ())):
+                    out.relate(rid, "rests on", out.editions[name], path, " ".join(str(source.get("locus") or "").split()))
+
+
+def _hits(value):
+    """Every place a coverage cell names as file and line, with the words it kept."""
+    if isinstance(value, dict):
+        if value.get("file") and re.search(r"\d", str(value.get("line") or value.get("lines") or "")):
+            yield (str(value["file"]).split("/")[-1], [int(n) for n in re.findall(r"\d+", str(value.get("line") or value["lines"]))[:2]],
+                   " ".join(str(value.get("snippet") or value.get("text") or "").split()))
+        for v in value.values():
+            yield from _hits(v)
+    elif isinstance(value, list):
+        for v in value:
+            yield from _hits(v)
+
+
+def add_coverage(out: Release) -> None:
+    """What the coverage maps and the reviewed answer lists already say of each tradition and sub-question."""
+    tradition = {p.name: next((r[2] for r in out.rows["relation"] if r[1] == "of tradition" and r[0].startswith(p.name + ".")), None)
+                 for p in WORLDS.iterdir() if p.is_dir()}
+    for path in sorted(COVERAGE.glob("C*-coverage.json")):
+        cluster, held = path.name.split("-")[0], json.loads(path.read_text(encoding="utf-8"))
+        for code, world in (held.get("worlds") or {}).items():
+            cells = world.get("cells", world) if isinstance(world, dict) else {}
+            for part, cell in cells.items() if isinstance(cells, dict) else ():
+                q = f"{cluster}.{part}"
+                if f"Q:{q}" not in out.things or q == RESERVED or not isinstance(cell, dict) or not tradition.get(code):
+                    continue
+                layer = str(cell.get("layer") or cell.get("layer_best") or "not stated")
+                out.relate(tradition[code], "coverage of", f"Q:{q}", path, f"{layer}. {' '.join(str(cell.get('note') or '').split())}".strip())
+                for rid in sorted(set(re.findall(rf"\b{code}\.[a-z\-]+\.[a-z0-9\-]+", json.dumps(cell.get("records") or [])))):
+                    out.relate(rid, "bears on", f"Q:{q}", path, "coverage map", None, "coverage map")
+                for n, (name, lines, words_kept) in enumerate(_hits(cell), 1):
+                    if name in out.editions:
+                        hit = f"HIT:{code}.{q}.{n}"
+                        out.thing(hit, "search_hit", words_kept[:300] or f"{name} line {lines[0]}", "coverage map", path)
+                        out.cite(hit, name, lines[0], lines[-1] if lines[0] <= lines[-1] <= lines[0] + 400 else lines[0])
+                        out.relate(hit, "bears on", f"Q:{q}", path, "", None, "coverage map")
+                        out.relate(hit, "found for", tradition[code], path, "", None, "coverage map")
+    for path in sorted(SIDECARS.glob("*/build/*_Answers_Sidecar.yaml")):
+        held = read_yaml(path)
+        for q, cell in held["subquestions"].items():
+            for rid in cell.get("records") or []:
+                if q != RESERVED:
+                    out.relate(rid, "bears on", f"Q:{q}", path, "answer list", None, "reviewed" if held.get("reviewed") else "held")
 
 
 def add_sections(out: Release) -> None:
@@ -232,6 +324,7 @@ def build(target: Path) -> dict[str, int]:
     add_map(out)
     add_context(out, register)
     add_worlds(out)
+    add_coverage(out)
     add_sections(out)
     known = out.things | set(out.editions.values())
     loose = [r for r in out.rows["relation"] if r[0] not in known or r[2] not in known]
