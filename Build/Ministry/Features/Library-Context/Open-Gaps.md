@@ -25,9 +25,9 @@ Paused by the project lead as designed. The release, its links and the lookup ar
 
 ## 3. Passage-finding cannot see an opponent's book, or a later one — built, not proven with readers (2026-12-26)
 
-**Built 2026-12-26** on `claude/library-integration`, tests first (`cic/engine/passage_finding/tests/test_testimony.py`). Finding is `net.py`: every row, with role and date as labels. Assessing is `gate.py`: the reader names one of seven kinds of testimony, a charge and an outside description kept apart as the ruling asks. Permission is `permission.py`, by the records gate's own `voicing-pair` rule. A passage a Representative may not use now ends as `evidence`, with its reasons, and is not dropped. On the Donatist shelf 57 rows go to the search where 7 did; gap 10 says which of them it can read.
+**Built 2026-12-26** on `claude/library-integration`, tests first (`cic/engine/passage_finding/tests/test_testimony.py`). Finding is `net.py`: every row, with role and date as labels. Assessing is `gate.py`: the reader names one of seven kinds of testimony, a charge and an outside description kept apart as the ruling asks. Permission is `permission.py`, by the records gate's own `voicing-pair` rule. A passage a Representative may not use now ends as `evidence`, with its reasons, and is not dropped. A tradition's own writer may still charge, retell and describe in his own voice, as before. Three things are stricter than before: someone quoted in a tradition's own book must be known as one of its people; a date earlier than the book is held, because only the proposal gives it; and dates may not run past the book. On the Donatist shelf 57 rows go to the search where 7 did; gap 10 says which of them it can read.
 
-**Not proven.** The readers' instructions changed, so the stored 95% proof no longer counts and the gate refuses to run. It needs a new proof with readers, and the proof needs plants it does not have yet: a charge, a paraphrase and an editor's note passed off as testimony. The text below is the design as approved; its line numbers are of the old code.
+**Not proven.** The readers' instructions changed, so the stored 95% proof no longer counts and the gate refuses to run. It needs a new proof with readers, and code now refuses any proof that did not plant a charge, a paraphrase and an editor's note passed off as testimony. The draw does not make those plants yet. The text below is the design as approved; its line numbers are of the old code.
 
 **Verified.** Two lines in one component impose it: `cic/engine/passage_finding/net.py:23` searches only rows with role `tradition`, and `gate.py:138` accepts only those. Two more stop a later book: `net.py:27` drops a row dated outside the world's window, and `gate.py:162` fails testimony whose years miss the book's own. Nothing else in the engine stops discovery. The question lookup (`Sandbox/library-release/ask.py`) already finds such passages.
 
@@ -103,7 +103,7 @@ A context record names about seven passages a work, however long. The lookup rea
 
 ## 9. Passage-finding: what more books on the shelf do to the twenty — open (2026-12-26)
 
-The net still hands on twenty passages for a question, now drawn from every row. Outside books may push out a passage of the tradition's own that the old net showed. The 19 passages the Latin Pastoral run accepted still pass every rule, but nobody has measured whether the wider net still shows them. Code alone can: cast the old and new nets for that world and compare. Do it before the first production run.
+The net still hands on twenty passages for a question, now drawn from every row. Outside books may push out a passage of the tradition's own that the old net showed. The 19 passages the Latin Pastoral run accepted still pass on dates and permission, but nobody has measured whether the wider net still shows them. Code alone can: cast the old and new nets for that world and compare. Do it before the first production run.
 
 ## 10. Passage-finding still cannot read Latin, or a file whose rows name no divisions — open (2026-12-26)
 

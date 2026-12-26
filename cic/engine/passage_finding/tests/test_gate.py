@@ -169,7 +169,7 @@ def test_the_two_versions_of_one_record_never_share_a_reader():
 
 def test_a_proof_counts_only_while_the_brief_and_model_are_unchanged(tmp_path):
     path = tmp_path / "result.json"
-    good = {"score": {"passed": True}, "gate_brief_sha256": gate.brief_digest(), "reader_model": proof.READER_MODEL}
+    good = {"score": {"passed": True, "by_kind": dict.fromkeys(proof.PLANTS, {})}, "gate_brief_sha256": gate.brief_digest(), "reader_model": proof.READER_MODEL}
     path.write_text(json.dumps(good))
     assert proof.current(path)[0]
     path.write_text(json.dumps({**good, "gate_brief_sha256": "0" * 64}))

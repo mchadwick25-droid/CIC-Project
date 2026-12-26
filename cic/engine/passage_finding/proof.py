@@ -6,7 +6,9 @@ taken from another record of the same world; half put the passage to a use the r
 writer rewrites every claim into the same shape so wording cannot give a plant away, and writes the setting from the
 passage. The sound and the planted version of one record always go to different readers.
 
-A proof result names the gate brief's digest and the reader model. A result counts only while both are unchanged.
+A proof result names the gate brief's digest and the reader model. A result counts only while both are unchanged, and only
+when it planted every kind in PLANTS. The draw makes the first two kinds; an outsider's charge, a paraphrase and an
+editor's note passed off as testimony must be added before a proof can unlock the gate.
 """
 import json
 import math
@@ -20,6 +22,7 @@ from . import gate, texts
 from .paths import RECORDS_DIR
 
 BAR = 0.95
+PLANTS = ("wrong_speaker", "misuse", "charge", "paraphrase", "editor_note")
 READER_MODEL = "opus"
 PER_READER = 30
 SHAPE_BRIEF = Path(__file__).resolve().parent / "briefs" / "claim_shaper.txt"
@@ -139,6 +142,9 @@ def current(result_path: Path) -> tuple[bool, str]:
     result = json.loads(result_path.read_text(encoding="utf-8"))
     if not result.get("score", {}).get("passed"):
         return False, "the stored proof did not pass"
+    untested = [kind for kind in PLANTS if kind not in result["score"].get("by_kind", {})]
+    if untested:
+        return False, f"the proof planted no {', '.join(untested)}"
     if result.get("gate_brief_sha256") != gate.brief_digest():
         return False, "the gate brief has changed since the proof"
     if result.get("reader_model") != READER_MODEL:

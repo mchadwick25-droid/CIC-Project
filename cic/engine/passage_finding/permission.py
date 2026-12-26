@@ -3,6 +3,8 @@
 Finding and assessing never depend on this module. It answers only the last question, and a "no" keeps the passage as
 evidence with the reasons. An outside book opens by the same ruling the records gate uses (`voicing-pair`, engine/m9).
 """
+import re
+import unicodedata
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -10,6 +12,7 @@ from pathlib import Path
 from .paths import RECORDS_DIR
 
 OWN_WORDS, QUOTED = "own words", "quoted"
+TOLD = ("retold", "charge", "outside description")
 
 
 @dataclass(frozen=True)
@@ -39,25 +42,46 @@ def rules_for(world: str) -> Rules:
     return Rules(entry["time_window"], entry["census_id"], pair_rulings(read_pairs()[0]), *people(world))
 
 
+def _name(text: str) -> frozenset[str]:
+    plain = unicodedata.normalize("NFKD", text.casefold())
+    return frozenset(re.findall(r"[a-z0-9]+", plain)) - {"of", "the", "st", "saint", "bishop", "and", "emperor", "pope"}
+
+
+def _outsider(speaker: str, rules: Rules) -> bool:
+    """The name is, or could be, that of someone the world keeps as an outsider."""
+    named = _name(speaker)
+    return any(named and (named <= other or other <= named) for other in map(_name, rules.outsiders) if other)
+
+
+def _own(speaker: str, row: dict, rules: Rules) -> bool:
+    """One of the world's own people, or the writer of the tradition's own book."""
+    names = set(rules.figures) | ({str(row.get("author") or "").replace("-", " ")} if row.get("role") == "tradition" else set())
+    return any(known and known <= _name(speaker) for known in map(_name, names))
+
+
 def held_for(testimony: str, speaker: str, years: dict, row: dict, rules: Rules) -> list[str]:
-    """Every reason a Representative may not use the passage; empty when it may."""
+    """Every reason a Representative may not use the passage; empty when it may. A tradition's own writer may charge,
+    retell and describe in his own voice; an outside writer who does so gives an outside view."""
     from engine.m9.confinement import exchange_problem
 
-    why = []
-    if testimony not in (OWN_WORDS, QUOTED):
+    why, inside = [], row.get("role") == "tradition"
+    if testimony not in (OWN_WORDS, QUOTED, *(TOLD if inside else ())):
         why.append("the words are not the tradition's own testimony")
     if not years:
         why.append("the testimony is undated")
     elif years["from"] < rules.window["start"] or years["to"] > rules.window["end"]:
         why.append(f"years {years['from']}-{years['to']} fall outside the world's window {rules.window['start']}-{rules.window['end']}")
-    if speaker.casefold() in {name.casefold() for name in rules.outsiders}:
-        why.append(f"{speaker} is an outsider to this world")
-    if row.get("role") != "tradition":
+    began = (row.get("date") or {}).get("start")
+    if years and isinstance(began, int) and years["to"] < began:
+        why.append("the date is earlier than the book and rests on the proposal alone")
+    if _outsider(speaker, rules):
+        why.append(f"{speaker} is, or may be, an outsider to this world")
+    elif (testimony == QUOTED or not inside) and not _own(speaker, row, rules):
+        why.append(f"{speaker or 'the speaker'} is not known as one of the world's own people")
+    if not inside:
         if testimony == OWN_WORDS:
             why.append("an outside author speaks for himself")
         problem = exchange_problem(row, rules.census_id, rules.pairs)
         if problem:
             why.append("the outside book" + problem)
-        if speaker.casefold() not in {name.casefold() for name in rules.figures}:
-            why.append(f"{speaker or 'the speaker'} is not one of the world's own people")
     return why

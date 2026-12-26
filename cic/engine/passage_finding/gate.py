@@ -187,8 +187,8 @@ def _dates(p: Proposal, rows: dict) -> Check:
     carrier = carrier_date(shelf_row(p, rows))
     if carrier is None:
         return Check("dates", True, "the book that carries it is undated")
-    if start > carrier["end"]:
-        return Check("dates", False, f"years {start}-{end} are later than the book that carries them, {carrier['start']}-{carrier['end']}")
+    if end > carrier["end"]:
+        return Check("dates", False, f"years {start}-{end} run later than the book that carries them, {carrier['start']}-{carrier['end']}")
     return Check("dates", True, f"no later than its carrier, {carrier['start']}-{carrier['end']}")
 
 
@@ -256,14 +256,14 @@ def decide(p: Proposal, checks: list[Check], verdict: Verdict | None) -> Decisio
     return Decision(p.proposal_id, outcome, [asdict(c) for c in checks], asdict(verdict) if verdict else None)
 
 
-def _attribution(testimony: str, speaker: str, author: str) -> str:
+def _attribution(testimony: str, speaker: str, said_by: str, author: str) -> str:
     carrier = author or "an unnamed author"
     if testimony == CANNOT_TELL:
         return f"speaker not certain, in a work catalogued under {carrier}"
     if testimony == permission.QUOTED:
         return f"{speaker}, as quoted by {carrier}"
     if testimony == "retold":
-        return f"as retold by {speaker}"
+        return said_by if said_by and said_by != speaker else f"as retold by {carrier}"
     return speaker
 
 
@@ -284,7 +284,7 @@ def settle(p: Proposal, decision: Decision, verdict: Verdict | None, row: dict, 
     evidence = {
         "kind": kind,
         "speaker": "" if doubtful else p.speaker,
-        "attribution": _attribution(verdict.testimony, p.speaker, author),
+        "attribution": _attribution(verdict.testimony, p.speaker, (p.setting or {}).get("said_by", ""), author),
         "setting": {} if doubtful else p.setting,
         "doubt": (verdict.note or "the reader could not settle who speaks") if doubtful else "",
         "own_words_survive": verdict.testimony in (permission.OWN_WORDS, permission.QUOTED),

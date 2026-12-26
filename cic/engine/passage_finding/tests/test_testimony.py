@@ -7,7 +7,7 @@ from dataclasses import asdict
 
 import pytest
 
-from cic.engine.passage_finding import cli, gate, net, permission
+from cic.engine.passage_finding import cli, gate, net, permission, proof
 from cic.engine.passage_finding.search import lens
 from cic.engine.passage_finding.tests.fixture_db import write_db
 from cic.engine.passage_finding.tests.test_gate import _p
@@ -106,9 +106,11 @@ def test_a_quotation_kept_by_an_opponent_is_found_quoted_and_names_its_carrier(d
 
 
 def test_an_opponents_paraphrase_is_kept_as_retold_and_never_as_a_quotation(db):
-    p = proposal("retold.txt", "Augustine", "your people are driven out", {"from": 420, "to": 420})
+    p = proposal("retold.txt", "Augustine", "your people are driven out", {"from": 420, "to": 420},
+                 setting={"said_by": "Donatists, as Augustine reports them"})
     d = settle(db, p, {**YES, "testimony": "retold"})
     assert d.outcome == "evidence" and d.evidence["kind"] == "reported testimony"
+    assert d.evidence["attribution"] == "Donatists, as Augustine reports them"
     assert d.evidence["own_words_survive"] is False
 
 
@@ -159,6 +161,8 @@ def test_a_later_book_may_keep_earlier_testimony(db):
 def test_testimony_younger_than_the_book_that_keeps_it_is_refused(db):
     p = proposal("history.txt", "Melito", "the race of the pious is now persecuted", {"from": 380, "to": 390})
     assert settle(db, p, {**YES, "testimony": "quoted"}).outcome == "fail_code"
+    past = proposal("own.txt", "Tyconius", "the promise was given before the law", {"from": 385, "to": 418})
+    assert settle(db, past, {**YES, "testimony": "own words"}).outcome == "fail_code"
 
 
 def test_an_authors_own_words_carry_his_books_date(db):
@@ -217,6 +221,33 @@ def test_an_opponent_quoted_in_the_traditions_own_book_is_still_an_outsider(db):
     assert d.outcome == "evidence" and any("outsider" in why for why in d.evidence["representative"]["held_for"])
 
 
+@pytest.mark.parametrize("said", ["charge", "retold", "outside description"])
+def test_a_traditions_own_writer_may_still_charge_retell_and_describe(db, said):
+    p = proposal("own.txt", "Tyconius", "the promise was given before the law", {"from": 380, "to": 385})
+    d = settle(db, p, {**YES, "testimony": said})
+    assert d.outcome == "pass" and d.evidence["kind"] == gate.TESTIMONY[said] and d.evidence["own_words_survive"] is False
+
+
+@pytest.mark.parametrize("name", ["Augustine of Hippo", "St. Augustine", "Optatus", "Emperor Constantine", "Macarius", "A Catholic bishop"])
+def test_someone_quoted_in_the_traditions_own_book_must_be_known_as_its_own(name):
+    rules = permission.rules_for("don")
+    row = {"role": "tradition", "author": "tyconius", "date": {}}
+    assert permission.held_for("quoted", name, {"from": 380, "to": 385}, row, rules)
+
+
+@pytest.mark.parametrize("name", ["Petilian", "Donatus", "Tyconius"])
+def test_a_worlds_own_people_are_known_when_quoted(name):
+    row = {"role": "tradition", "author": "tyconius", "date": {}}
+    assert permission.held_for("quoted", name, {"from": 380, "to": 385}, row, permission.rules_for("don")) == []
+
+
+def test_a_date_earlier_than_the_book_rests_on_the_proposal_and_is_held(db):
+    rows = ROWS | {"late.txt": [{**ROWS["late.txt"][0], "role": "tradition", "author": "petilian"}]}
+    p = proposal("late.txt", "Petilian", "the bishops met again under Gregory", {"from": 347, "to": 347})
+    d = settle(db, p, {**YES, "testimony": "quoted"}, rows=rows)
+    assert d.outcome == "evidence" and any("earlier than the book" in why for why in d.evidence["representative"]["held_for"])
+
+
 def test_a_worlds_real_figures_tell_its_people_from_its_opponents():
     own, outside = permission.people("don")
     assert {"Petilian", "Parmenian", "Tyconius"} <= own and {"Augustine", "Optatus Of Milevis"} <= outside
@@ -264,7 +295,8 @@ def test_every_passage_the_latin_pastoral_run_accepted_is_still_open_to_its_repr
     for data in accepted:
         p = gate.Proposal.from_dict(data)
         assert gate._dates(p, rows).ok, p.proposal_id
-        assert any(permission.held_for(kind, p.speaker, p.years, gate.shelf_row(p, rows), rules) == [] for kind in ("own words", "quoted"))
+        for kind in ("own words", "charge", "retold", "outside description"):
+            assert permission.held_for(kind, p.speaker, p.years, gate.shelf_row(p, rows), rules) == [], (p.proposal_id, kind)
 
 
 def test_the_stages_carry_kept_evidence_and_a_narrowed_claim_through_to_the_end(tmp_path, db, monkeypatch):
@@ -292,3 +324,26 @@ def test_the_stages_carry_kept_evidence_and_a_narrowed_claim_through_to_the_end(
     cli.main(["final", "--out", str(tmp_path)])
     final = json.loads((tmp_path / "final.json").read_text(encoding="utf-8"))
     assert (final["kept"]["outcome"], final["wide"]["outcome"], final["wide"]["narrowed"]) == ("evidence", "pass", True)
+
+
+def test_the_search_is_given_the_whole_shelf_and_no_narrower_list():
+    source = (gate.REPO_ROOT / "cic/engine/passage_finding/cli.py").read_text(encoding="utf-8")
+    assert "window_rows" not in source
+
+
+def test_a_proof_that_never_plants_false_testimony_does_not_unlock_the_gate(tmp_path):
+    old = {"score": {"passed": True, "by_kind": {"wrong_speaker": {}, "misuse": {}}}, "gate_brief_sha256": gate.brief_digest(),
+           "reader_model": proof.READER_MODEL}
+    (tmp_path / "result.json").write_text(json.dumps(old))
+    ok, why = proof.current(tmp_path / "result.json")
+    assert not ok and "charge" in why
+
+
+def test_a_proof_reply_without_a_kind_of_testimony_is_refused(tmp_path):
+    (tmp_path / "truth.json").write_text(json.dumps({"G001": {"proposal": "p", "truth": "sound"}}))
+    (tmp_path / "items.json").write_text(json.dumps({"world": "don"}))
+    folder = tmp_path / "gate" / "replies"
+    folder.mkdir(parents=True)
+    (folder / "G001.json").write_text(json.dumps({"item_id": "G001", **YES}))
+    with pytest.raises(SystemExit):
+        cli.main(["proof-score", "--out", str(tmp_path)])

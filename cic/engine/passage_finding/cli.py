@@ -113,6 +113,9 @@ def cmd_proof_score(args) -> int:
     out = Path(args.out)
     truth = _read(out / "truth.json")
     replies = _replies(out / "gate")
+    unnamed = [k for k in sorted(truth) if k in replies and not gate.parse_verdict(replies[k]).testimony]
+    if unnamed:
+        raise SystemExit(f"{len(unnamed)} repl(ies) name no kind of testimony, first {unnamed[0]}")
     decisions = {k: gate.parse_verdict(r).passed for k, r in replies.items() if k in truth}
     result = proof.score({k: v["truth"] for k, v in truth.items()}, decisions)
     record = {"world": _read(out / "items.json")["world"], "date": str(date.today()), "reader_model": proof.READER_MODEL,
@@ -315,7 +318,7 @@ def cmd_final(args) -> int:
             final[qid] = {"outcome": "no_proposal"}
         elif decisions.get(qid, {}).get("outcome") in ("pass", "evidence"):
             final[qid] = {"outcome": decisions[qid]["outcome"], "proposal": proposals[qid]["proposal"], "narrowed": False,
-                          "evidence": decisions[qid]["evidence"]}
+                          "evidence": decisions[qid].get("evidence")}
         elif qid in narrowed and "proposal" in narrowed[qid] and "dropped" not in narrowed[qid]:
             reply = rechecks.get(f"{qid}.n")
             again = _settled(gate.Proposal.from_dict(narrowed[qid]["proposal"]), narrowed[qid]["checks"], reply)
