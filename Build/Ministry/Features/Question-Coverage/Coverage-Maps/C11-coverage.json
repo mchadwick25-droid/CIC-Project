@@ -1105,11 +1105,26 @@
       "file": "cic/texts/optatus_against-the-donatists.txt",
       "line": 97,
       "snippet": "Optatus I: 'Circumcision availed for the salvation of the people of the Jews' - the other side's voice"
+     },
+     {
+      "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "line": 17638,
+      "snippet": "Petilian: the Jews forced on Pontius Pilate that he should crucify the Lord Jesus"
+     },
+     {
+      "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "line": 17648,
+      "snippet": "Petilian: You urge on emperors, even as Pilate, whom the Jews urged on"
+     },
+     {
+      "file": "cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+      "line": 31297,
+      "snippet": "Petilian, Latin: Pontium Pilatum Iudaei sic coegerunt"
      }
     ],
     "identified": [],
     "other": [],
-    "note": "[Jews] Nothing of the Donatists' own on Jews; only Optatus. [Jewish practices / Jewish Christians]",
+    "note": "[Jews] No record. Petilian, a Donatist bishop quoted in Augustine's Answer to Petilian (II.93), blames the Jews for forcing Pilate to crucify Jesus and turns the charge on the Catholics. The English gives the wish for vengeance to Pilate; the Latin gives it to the Jews. Optatus is the other side's voice. [Jewish practices / Jewish Christians]",
     "verified": []
    },
    "S2": {

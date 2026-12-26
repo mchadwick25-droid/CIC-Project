@@ -7,7 +7,7 @@ Made by `Sandbox/library-release/coverage.py` from links already held. It counts
 | Era | Traditions | With a linked passage of their own | Reached only from outside | No linked passage | Middle tradition reaches, of 148 | Era's questions reached | Thin questions |
 |---|---|---|---|---|---|---|---|
 | 1 | 20 | 18 | 2 | 0 | 47 | 127 | 13 |
-| 2 | 23 | 20 | 1 | 2 | 36 | 126 | 26 |
+| 2 | 23 | 20 | 1 | 2 | 33 | 126 | 26 |
 | 3 | 19 | 18 | 1 | 0 | 41 | 112 | 34 |
 | 4 | 25 | 21 | 1 | 3 | 23 | 99 | 31 |
 | 5 | 27 | 20 | 0 | 7 | 15 | 106 | 39 |
@@ -23,7 +23,7 @@ A question is thin in an era with fewer than 5 linked passages from that era's o
 
 | name | era | described works, own | passages linked, own | questions reached, own | questions reached, any role | world records | world records with a line | questions with a world record |
 |---|---|---|---|---|---|---|---|---|
-| Donatism | 2 | 24 | 124 | 38 | 56 | 238 | 16 | 78 |
+| Donatism | 2 | 7 | 39 | 28 | 56 | 238 | 16 | 78 |
 | Gallic Monastic-Ascetic Christianity | 2 | 17 | 114 | 67 | 67 | 304 | 117 | 94 |
 | Hieronymian Ascetic-Literary Christianity | 2 | 22 | 133 | 74 | 82 | 163 | 34 | 87 |
 | Desert Monasticism | 2 | 25 | 170 | 76 | 86 | 186 | 80 | 93 |

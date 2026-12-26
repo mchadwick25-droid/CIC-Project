@@ -50,7 +50,7 @@ Verification: 30 quote records cited as RENDERED were re-searched in their vendo
 
 **desert.** The model honest limit on outsiders (`desert.limit.outsiders-condemned`). Nothing on Jews or pagans except the heathen-priest sayings, loaded and unrendered.
 
-**don.** Refuses to answer for the one-way question (`don.dw.the-line-we-actually-drew`). Pagans enter only as persecutors the Donatists did not die under. Nothing on Jews.
+**don.** Refuses to answer for the one-way question (`don.dw.the-line-we-actually-drew`). Pagans enter only as persecutors the Donatists did not die under. No record on Jews, though Petilian blames them for the crucifixion in words Augustine quotes (npnf104 line 17638).
 
 **gallic.** Fullest pagans cell: temples burned, the devil as Jupiter, church-or-circus. Its `heathen-rustics` not_for forbids judging the burning as intolerance. Nothing on Jews or a good pagan's fate.
 
@@ -76,7 +76,7 @@ Records only; no answer is written. "Guard" is the record's `not_for`.
 
 **cappadocian.** `story.basil-death-funeral`. Guard holds (the encomiast's claim). Bare, Jews mourning would look like proof of good relations. Nyssa and Nazianzen on Jews are unread.
 
-**desert, don, gallic, lpc, rzg.** No record. Hostile text is mapped for four: lpc (Cyprian, Ad Quirinum; Augustine's witness-people), don (Augustine, npnf104 line 5203), rzg (Calvin: "whose blindness is well known"), gallic (npnf211). Desert maps none at work level.
+**desert, don, gallic, lpc, rzg.** No record. Hostile text is mapped for four: lpc (Cyprian, Ad Quirinum; Augustine's witness-people), don (Petilian, npnf104 lines 17638 and 17648; Augustine, npnf104 line 5203), rzg (Calvin: "whose blindness is well known"), gallic (npnf211). Desert maps none at work level.
 
 **hal.** `quote.oea-tumult`, `story.oea-gourd`, `quote.no-one-preferred-to-the-seventy`, Hebrew-teacher records. Guard fails on the story: it says the Jewish residents answered "whether from ignorance or spite" (Augustine, Ep. 71.5, line 32546) and its not_for does not stop that. Jerome's own lines (npnf206 line 8405) are unrendered.
 

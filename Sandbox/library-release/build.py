@@ -105,6 +105,7 @@ def add_editions(out: Release, register: dict) -> None:
 
 def add_map(out: Release) -> None:
     authors: dict[str, list] = defaultdict(list)
+    placed: dict[tuple, str] = {}
     for path in sorted(MAP.glob("*.yaml")):
         if path.name[0].isupper():
             continue
@@ -117,6 +118,9 @@ def add_map(out: Release) -> None:
                 out.thing(f"author:{row['author']}", "author", row["author"].replace("-", " "), "assigned", path)
                 out.relate(rid, "in edition", out.editions[file], path, str(row.get("locus") or "")[:300])
                 out.relate(rid, "written by", f"author:{row['author']}", path)
+                first = placed.setdefault((file, row["work"], row["author"], str(row.get("locus"))), rid)
+                if first != rid:
+                    out.relate(rid, "same work placed again", first, path)
                 authors[row["author"]].append((rid, (file, title_words(row["work"], row["author"]))))
             out.relate(rid, "stands to tradition", f"CFT:{path.stem}", path, row["role"], None)
     for rows in authors.values():

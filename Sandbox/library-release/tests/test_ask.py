@@ -60,11 +60,31 @@ def test_filters_narrow_and_say_which_shelf_matched(held):
     assert len(held.ask("C6.S2", limit=3)["passages"]) == 3 and every["found"]["passages"] > 3
 
 
-def test_testimony_in_an_opponents_book_is_not_given_to_its_author(held):
-    found = held.ask("C9.S3", speaker="Petilian", limit=None)["passages"]
-    assert found and all(p["work"]["author"] == "augustine" and p["speaker is"] != ask.OWN for p in found)
-    told = held.ask("C9.S3", tradition="donatism")["cannot tell"]
-    assert any("another tradition's shelf also calls its own" in c for c in told) and any("own tradition is not recorded" in c for c in told)
+def test_testimony_in_an_opponents_book_stays_findable_and_is_not_given_to_its_author(held):
+    found = held.ask("C9.S3", tradition="donatism", speaker="Petilian", limit=None)["passages"]
+    assert found and all(p["work"]["author"] == "augustine" and p["speaker is"] != ask.OWN and p["form"] == ask.QUOTED for p in found)
+    assert all(p["speaker's tradition"] == "not recorded" and p["outside view of"] == ["Donatism"] for p in found)
+    assert any("own tradition is not recorded" in c for c in held.ask("C9.S3", tradition="donatism")["cannot tell"])
+
+
+def test_augustine_stays_on_the_donatist_shelf_as_an_outside_view(held):
+    under = [p for q, k in held.kind.items() if k == "question" and q != ask.RESERVED for p in held.ask(q[2:], tradition="donatism", limit=None)["passages"]]
+    his = [p for p in under if p["work"]["author"] == "augustine"]
+    assert len({p["work"]["id"] for p in his}) >= 15 and all({s["role"] for s in p["matched shelves"]} == {"context"} for p in his)
+    assert any("Latin Pastoral" in name for p in his for name in p["work"]["shelved as its own by"])
+    assert all(p["caution"] for p in his if p["speaker is"] == ask.OWN) and not any(p["caution"] for p in his if p["speaker is"] != ask.OWN)
+
+
+def test_a_shelf_that_claims_an_opponents_book_is_flagged(held):
+    assert any("another tradition's shelf also calls its own" in c for c in held.ask("C4.S3", tradition="pelagianism")["cannot tell"])
+
+
+@pytest.mark.parametrize("speaker, author, how", [
+    ("Petilian quoted at length, then Augustine", "augustine", ask.QUOTED), ("Augustine, reporting Emeritus", "augustine", ask.TOLD),
+    ("The editor, Boretius", "capitulatio partibus saxoniae", ask.SCHOLAR), ("The tract's writer, taken by the editor to be Hus", "hus", ask.PLAIN),
+    ("Hubmaier, answering an objection", "hubmaier", ask.PLAIN), ("Hincmar", "prudentius troyes", ask.UNSTATED)])
+def test_how_the_words_reach_us_is_read_from_the_record_or_left_open(speaker, author, how):
+    assert ask.form(speaker, ask.whose(speaker, author)) == how
 
 
 @pytest.mark.parametrize("speaker, author, reading", [

@@ -27,6 +27,12 @@ OWN, CARRIES, GIVEN, BOTH, OTHER, UNNAMED, UNSETTLED = (
     "the document's author", "the document's author, reporting, quoting or answering others", "the document's author, as another gives the words",
     "someone else, with the document's author named too", "someone other than the document's author", "an unnamed writer or narrator",
     "not settled by the held data")
+QUOTED, TOLD, SCHOLAR, PLAIN, UNSTATED = (
+    "quotes words directly, as the record names it", "reports or retells another in the speaker's own words", "an editor's or scholar's words",
+    "the speaker's own words", "the record does not say whether the words are quoted or retold")
+QUOTING = re.compile(r"\bquot|\bcit(?:es|ing|ed)\b|\bin (?:his|her|their) own words", re.I)
+TELLING = re.compile(r"report|summar|paraphras|retell|recount|relat(?:es|ing) |voicing|as .{0,40}(?:tells|gives|reports|records)", re.I)
+EDITING = re.compile(r"^(?:the |its |their )?(?:modern |volume |nineteenth-century )?(?:editors?|translators?)\b|^[^,;]+, (?:the |its |an )?(?:modern )?(?:editor|translator)\b", re.I)
 CARRYING = re.compile(r"\b(?:quot|report|summar|cit(?:es|ing|ed)\b|record|relat(?:es|ing)|retell|recount|paraphras|reproduc|cop(?:y|ies)|giv(?:es|ing)"
                       r"|tell(?:s|ing) |words? of|in the (?:name|voice|mouth) of|under the name|speaking (?:as|within)|with |answering|then |voicing)|; ", re.I)
 GIVEN_BY = re.compile(r"\bas (?:(?-i:[A-Z])\w+ )?(?:quoted|given|gives|reported|reports|told|tells|recorded|records|translated|printed)|\battributed|\binfers", re.I)
@@ -60,6 +66,19 @@ def whose(speaker: str | None, author: str | None) -> str:
     if GENERIC.match(speaker):
         return CARRIES if CARRYING.search(speaker) else UNNAMED
     return UNSETTLED
+
+
+def form(speaker: str | None, stands: str) -> str:
+    """How the words reach us, where the record's own phrase says so."""
+    if not speaker:
+        return UNSTATED
+    if EDITING.search(speaker):
+        return SCHOLAR
+    if QUOTING.search(speaker):
+        return QUOTED
+    if TELLING.search(speaker):
+        return TOLD
+    return PLAIN if stands in (OWN, UNNAMED) or stands == CARRIES and re.search(r"answering|narrat", speaker, re.I) else UNSTATED
 
 
 class Subjects:
@@ -116,23 +135,33 @@ class Subjects:
         return {"sub_questions": sorted(set(subs) - {RESERVED}), "cells": sorted(set(cells)), "canon": sorted(set(canon))}
 
     # -- what stands behind one passage --------------------------------------------------------------------------------
+    def rows(self, work: str) -> set[str]:
+        """The shelf rows of a work, with every row that places the same work again."""
+        own = {row for row, _, _ in self.out[work, "catalogued as"]}
+        first = own | {b for row in own for b, _, _ in self.out[row, "same work placed again"]}
+        return first | {a for row in first for a, _, _ in self.into[row, "same work placed again"]}
+
     def shelves(self, work: str) -> list[dict]:
-        rows = {(t, role) for row, _, _ in self.out[work, "catalogued as"] for t, role, _ in self.out[row, "stands to tradition"]}
+        rows = {(t, role) for row in self.rows(work) for t, role, _ in self.out[row, "stands to tradition"]}
         return [{"tradition": t, "name": self.label[t], "role": role, "means": ROLE.get(role, role),
                  "era": next((int(e[4:]) for e, _, _ in self.out[t, "in era"]), None),
                  "dates": next((d for _, d, _ in self.out[t, "in era"]), "")} for t, role in sorted(rows)]
 
     def author(self, work: str) -> str | None:
-        names = {self.label[a] for row, _, _ in self.out[work, "catalogued as"] for a, _, _ in self.out[row, "written by"]}
+        names = {self.label[a] for row in self.rows(work) for a, _, _ in self.out[row, "written by"]}
         return names.pop() if len(names) == 1 else None
 
     def passage(self, pid: str) -> dict:
         work, _, says, voice, sure, speaker, limits = self.said[pid]
-        author = self.author(work)
+        author, shelves = self.author(work), self.shelves(work)
+        stands = whose(speaker, author)
+        outside = [s["name"] for s in shelves if s["role"] == "context"]
         return {"id": pid, "label": self.label[pid], "says": says, "whose word": voice, "limit": limits,
-                "work": {"id": work, "title": self.label[work], "author": author},
-                "speaker": speaker, "speaker is": whose(speaker, author),
-                "places": self.places[pid], "shelves": self.shelves(work),
+                "work": {"id": work, "title": self.label[work], "author": author, "shelved as its own by": [s["name"] for s in shelves if s["role"] == "tradition"]},
+                "speaker": speaker, "speaker is": stands, "speaker's tradition": "not recorded", "form": form(speaker, stands),
+                "outside view of": outside,
+                "caution": f"The author speaking of {', '.join(outside)} from outside. Not that tradition's own testimony." if outside and stands == OWN else None,
+                "places": self.places[pid], "shelves": shelves,
                 "questions": sorted(q for q, _, _ in self.out[pid, "bears on"]),
                 "checked": self.state[pid], "confidence": sure, "work cautions": self.cautions.get(work, []), "record": self.origin[pid]}
 
@@ -227,7 +256,8 @@ def text(found: dict) -> str:
     for p in found["passages"]:
         shelf = "; ".join(f"{s['name']} ({s['role']}, era {s['era']})" for s in (p["matched shelves"] or p["shelves"])[:3])
         out += ["", f"{p['id']}  {p['work']['title']}, by {p['work']['author'] or 'author not settled'}",
-                f"  speaker: {p['speaker']} [{p['speaker is']}]", f"  says ({p['whose word']}): {p['says']}", f"  limit: {p['limit']}",
+                f"  speaker: {p['speaker']} [{p['speaker is']}; {p['form']}]",
+                *([f"  caution: {p['caution']}"] if p["caution"] else []), f"  says ({p['whose word']}): {p['says']}", f"  limit: {p['limit']}",
                 f"  at: {'; '.join(f'''{x['file']}:{x['lines'][0]}-{x['lines'][1]}''' for x in p['places'])}  shelf: {shelf}",
                 f"  also bears on: {', '.join(q[2:] for q in p['questions'])}  record: {p['checked']}"]
     for r in found["world records"]:

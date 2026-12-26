@@ -7,9 +7,10 @@ assignments:
     locus: "whole file"
     atlas_ids:
       - donatism
-    role: tradition
+    role: context
     confidence: provisional
     note: >
+      The work argues against the Donatists from the Catholic side, so on this shelf it is a contemporary opponent's view.
       Maurist Latin of the anti-Donatist works that follow the Petschenig text (CSEL 53,
       Registry row 214). The Petschenig staging file gives this entry only four of the works,
       so the works here are assigned to donatism alone, and Registry row 230 records the

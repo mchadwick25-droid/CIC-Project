@@ -57,7 +57,7 @@ works:
 
     '
   source_file: optatus_libri-vii-critical_ziwsa1893.txt
-- row_id: npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist
+- row_id: npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist-2
   work: Answer to the Letters of Petilian, the Donatist
   author: augustine
   locus: div2 5.5 — Answer to the Letters of Petilian (3 books, ~102k words)
@@ -270,7 +270,7 @@ works:
   - v.v.v.lvii
   - v.v.v.lviii
   - v.v.v.lix
-  role: tradition
+  role: context
   confidence: assigned
   language: eng
   date:
@@ -279,10 +279,11 @@ works:
     source: 'npnf104_augustine-anti-manichaean-anti-donatist.xml div2 5.5 heading: circa a.d.
       400, second book c. 401; P1: about 400'
     formation_confidence: Widely Accepted
-  note: 'Book-by-book reply that quotes Petilian of Constantine''s letters clause by clause
-    — the most extensive surviving Donatist voice in the vendored corpus, preserved inside
-    its refutation. For the donatism entry this is the nearest thing to primary Donatist text
-    on hand.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Book-by-book reply that quotes Petilian of Constantine''s
+    letters clause by clause — the most extensive surviving Donatist voice in the vendored
+    corpus, preserved inside its refutation. For the donatism entry this is the nearest thing
+    to primary Donatist text on hand.
 
     '
   source_file: npnf104_augustine-anti-manichaean-anti-donatist.xml
@@ -291,15 +292,17 @@ works:
     Ad Donatistas post collationem, Sermo ad Caesariensis, De gestis cum Emerito, Contra Gaudentium'
   author: augustine
   locus: whole file
-  role: tradition
+  role: context
   confidence: provisional
-  note: 'Maurist Latin of the anti-Donatist works that follow the Petschenig text (CSEL 53,
-    Registry row 214). The Petschenig staging file gives this entry only four of the works,
-    so the works here are assigned to donatism alone, and Registry row 230 records the overlap.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Maurist Latin of the anti-Donatist works that follow
+    the Petschenig text (CSEL 53, Registry row 214). The Petschenig staging file gives this
+    entry only four of the works, so the works here are assigned to donatism alone, and Registry
+    row 230 records the overlap.
 
     '
   source_file: augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--breviculus-collationis-cum-donatistis
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--breviculus-collationis-cum-donatistis-2
   work: Breviculus Collationis cum Donatistis
   author: augustine
   locus: Pars III (CSEL 53); file line 62770 (heading 'BREVICVLVS', 'COLLATIONIS CVM DONATISTIS'
@@ -390,7 +393,7 @@ works:
   - breviculus-collationis-dies3/line66340
   - breviculus-collationis-dies3/line66386
   - breviculus-collationis-dies3/line66441
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
@@ -400,19 +403,20 @@ works:
       id iv.4, Schaff''s list of Augustine''s works): Breviculus collationis cum Donatistis
       (411)'
     formation_confidence: Widely Accepted
-  note: 'Augustine''s summary of the three-day Conference of Carthage of 411, held on the
-    emperor Honorius''s order between Catholic and Donatist bishops, cut down from the very
-    long acts and numbered to match their parts. It gives this world the Catholic side''s
-    own short account of the conference at which the Donatist bishops were judged defeated.
-    No English translation is vendored. The editor writes that no manuscript has been found
-    since the Amerbach edition, so the text rests on the printed editions. PRIMARY ORIGINAL
-    per cic/texts/INTAKE.md: Petschenig''s critical text (CSEL 53, Vienna, 1910). The scan
-    is raw, uncorrected OCR of a dense critical edition with the apparatus interleaved (the
-    file''s own header and registry notes say so; about 88 to 90 percent of its word forms
-    match the vocabulary of the clean TEI files, against 93 to 97 percent for those). So this
-    row is primary for authorship and content, and a second witness for exact wording: each
-    quote is checked against the printed page or a clean witness before it is used, and the
-    English a Representative speaks is rendered from the verified Latin.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Augustine''s summary of the three-day Conference of
+    Carthage of 411, held on the emperor Honorius''s order between Catholic and Donatist bishops,
+    cut down from the very long acts and numbered to match their parts. It gives this world
+    the Catholic side''s own short account of the conference at which the Donatist bishops
+    were judged defeated. No English translation is vendored. The editor writes that no manuscript
+    has been found since the Amerbach edition, so the text rests on the printed editions.
+    PRIMARY ORIGINAL per cic/texts/INTAKE.md: Petschenig''s critical text (CSEL 53, Vienna,
+    1910). The scan is raw, uncorrected OCR of a dense critical edition with the apparatus
+    interleaved (the file''s own header and registry notes say so; about 88 to 90 percent
+    of its word forms match the vocabulary of the clean TEI files, against 93 to 97 percent
+    for those). So this row is primary for authorship and content, and a second witness for
+    exact wording: each quote is checked against the printed page or a clean witness before
+    it is used, and the English a Representative speaks is rendered from the verified Latin.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
@@ -421,17 +425,19 @@ works:
   author: augustine
   locus: Pars III (CSEL 53), Appendix II; file line 78985 (heading 'LIBELLVS ADVERSVS FVLGENTIVM
     DONATISTAM')
-  role: tradition
+  role: context
   confidence: provisional
-  note: 'A short reply to a Donatist named Fulgentius, printed in Petschenig''s Appendix among
-    the two opuscula he prints as spurious, not Augustine''s (the Appendix''s own Praefatio,
-    file lines 60842-60857). The manuscript title is "Libellus adversus Fulgentium Donatistam".
-    The author slug is augustine because no other slug exists for the work; the ascription
-    does not hold in the edition itself, so the confidence is provisional.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. A short reply to a Donatist named Fulgentius, printed
+    in Petschenig''s Appendix among the two opuscula he prints as spurious, not Augustine''s
+    (the Appendix''s own Praefatio, file lines 60842-60857). The manuscript title is "Libellus
+    adversus Fulgentium Donatistam". The author slug is augustine because no other slug exists
+    for the work; the ascription does not hold in the edition itself, so the confidence is
+    provisional.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-cresconium-libri-quattuor
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-cresconium-libri-quattuor-2
   work: Contra Cresconium (libri quattuor)
   author: augustine
   locus: Pars II (CSEL 52); file line 41778 (heading 'CONTRA CRESCONIVM GRAMMATICVM ET DONATISTAM
@@ -752,7 +758,7 @@ works:
   - contra-cresconium-liber4/sectio81
   - contra-cresconium-liber4/sectio82
   - contra-cresconium-liber4/sectio83
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
@@ -761,17 +767,18 @@ works:
     source: 'NPNF 1 Prolegomena ''The Writings of St. Augustin'' (npnf101_augustine-confessions-letters.xml,
       id iv.4, Schaff''s list of Augustine''s works): Contra Cresconium (406)'
     formation_confidence: Widely Accepted
-  note: 'No English translation vendored anywhere in this corpus — primary content, not a
-    second witness. Augustine''s reply to the Donatist grammarian Cresconius, who had himself
-    answered Contra Epistulam Parmeniani; a documented three-way exchange (Parmenian to Tyconius/
-    Petilian''s circle, Cresconius''s reply, Augustine''s counter-reply) this entry can now
-    trace more of than before. Double-placed to latin-pastoral-congregational-christianity
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. No English translation vendored anywhere in this corpus
+    — primary content, not a second witness. Augustine''s reply to the Donatist grammarian
+    Cresconius, who had himself answered Contra Epistulam Parmeniani; a documented three-way
+    exchange (Parmenian to Tyconius/ Petilian''s circle, Cresconius''s reply, Augustine''s
+    counter-reply) this entry can now trace more of than before. Double-placed to latin-pastoral-congregational-christianity
     (see this file''s own header note): genuine new primary Augustine content for that world
     too, reachable from no other file it holds.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-epistulam-parmeniani-libri-tres
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-epistulam-parmeniani-libri-tres-2
   work: Contra Epistulam Parmeniani (libri tres)
   author: augustine
   locus: Pars I (CSEL 51); file line 2086 (heading 'CONTRA EPISTULAM PARMENIANI LIBRI III')
@@ -872,7 +879,7 @@ works:
   - contra-epistulam-parmeniani-liber3/sectio27
   - contra-epistulam-parmeniani-liber3/sectio28
   - contra-epistulam-parmeniani-liber3/sectio29
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
@@ -882,16 +889,17 @@ works:
       id iv.4, Schaff''s list of Augustine''s works): Contra epistolam Parmeniani, written
       in 400'
     formation_confidence: Widely Accepted
-  note: 'Latin critical text (CSEL 51) of Augustine''s reply to Parmenian''s own letter —
-    no English translation vendored elsewhere in this corpus, so this is primary content on
-    the "no English rendering exists" limb of the second-witness rule, not merely a check
-    on an existing one. Double-placed to latin-pastoral-congregational-christianity (see this
-    file''s own header note): genuine new primary Augustine content for that world too, reachable
-    from no other file it holds.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Latin critical text (CSEL 51) of Augustine''s reply
+    to Parmenian''s own letter — no English translation vendored elsewhere in this corpus,
+    so this is primary content on the "no English rendering exists" limb of the second-witness
+    rule, not merely a check on an existing one. Double-placed to latin-pastoral-congregational-christianity
+    (see this file''s own header note): genuine new primary Augustine content for that world
+    too, reachable from no other file it holds.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-gaudentium-donatistarum-episcopum-libri-ii
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-gaudentium-donatistarum-episcopum-libri-ii-2
   work: Contra Gaudentium Donatistarum Episcopum (libri II)
   author: augustine
   locus: Pars III (CSEL 53); file line 73262 (heading 'CONTRA GAVDENTIVM DONATISTARVM EPISCOPVM',
@@ -1000,7 +1008,7 @@ works:
   - contra-gaudentium-liber2/sectio12
   - contra-gaudentium-liber2/sectio13
   - contra-gaudentium-liber2/sectio14
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
@@ -1010,23 +1018,24 @@ works:
       id iv.4, Schaff''s list of Augustine''s works): Contra Gaudentium, the last anti-Donatist
       work (420)'
     formation_confidence: Widely Accepted
-  note: 'Augustine''s reply, about 420, to Gaudentius, the Donatist bishop of Thamugadi, who
-    threatened to burn himself and his congregation in their church rather than yield to the
-    tribune Dulcitius. Book I answers his two letters sentence by sentence, quoting them;
-    book II answers his reply. Gaudentius''s words survive quoted inside it: embedded voice,
-    the work itself is Augustine''s. One manuscript survives, with a large gap in book I (chapters
-    20 to 36). No English translation is vendored. PRIMARY ORIGINAL per cic/texts/INTAKE.md:
-    Petschenig''s critical text (CSEL 53, Vienna, 1910). The scan is raw, uncorrected OCR
-    of a dense critical edition with the apparatus interleaved (the file''s own header and
-    registry notes say so; about 88 to 90 percent of its word forms match the vocabulary of
-    the clean TEI files, against 93 to 97 percent for those). So this row is primary for authorship
-    and content, and a second witness for exact wording: each quote is checked against the
-    printed page or a clean witness before it is used, and the English a Representative speaks
-    is rendered from the verified Latin.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Augustine''s reply, about 420, to Gaudentius, the
+    Donatist bishop of Thamugadi, who threatened to burn himself and his congregation in their
+    church rather than yield to the tribune Dulcitius. Book I answers his two letters sentence
+    by sentence, quoting them; book II answers his reply. Gaudentius''s words survive quoted
+    inside it: embedded voice, the work itself is Augustine''s. One manuscript survives, with
+    a large gap in book I (chapters 20 to 36). No English translation is vendored. PRIMARY
+    ORIGINAL per cic/texts/INTAKE.md: Petschenig''s critical text (CSEL 53, Vienna, 1910).
+    The scan is raw, uncorrected OCR of a dense critical edition with the apparatus interleaved
+    (the file''s own header and registry notes say so; about 88 to 90 percent of its word
+    forms match the vocabulary of the clean TEI files, against 93 to 97 percent for those).
+    So this row is primary for authorship and content, and a second witness for exact wording:
+    each quote is checked against the printed page or a clean witness before it is used, and
+    the English a Representative speaks is rendered from the verified Latin.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-litteras-petiliani-libri-tres
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-litteras-petiliani-libri-tres-2
   work: Contra Litteras Petiliani (libri tres)
   author: augustine
   locus: Pars II (CSEL 52); file line 24749 (heading 'CONTRA LITTERAS PETILIANI', 'LIBRI TRES.'
@@ -1430,7 +1439,7 @@ works:
   - contra-litteras-petiliani-liber3/sectio70
   - contra-litteras-petiliani-liber3/sectio71
   - contra-litteras-petiliani-liber3/sectio72
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
@@ -1439,24 +1448,26 @@ works:
     source: 'npnf104_augustine-anti-manichaean-anti-donatist.xml div2 5.5 heading: circa a.d.
       400, second book c. 401; P1: about 400'
     formation_confidence: Widely Accepted
-  note: 'Augustine''s reply to the Donatist bishop Petilian of Cirta, whose letters on baptism
-    and the true church accused the Catholics of being traitors and persecutors. Book I is
-    Augustine''s short letter to Catholics answering the first part of Petilian''s letter,
-    book II answers the whole letter point by point, and book III answers Petilian''s angry
-    second letter (the editor''s Praefatio). The Latin original of \"Answer to the Letters
-    of Petilian\" in the vendored npnf104, so a cross-check on that English. Petilian''s own
-    words survive quoted inside Augustine''s replies: embedded voice, the work itself is Augustine''s.
-    PRIMARY ORIGINAL per cic/texts/INTAKE.md: Petschenig''s critical text (CSEL 52, Vienna,
-    1909). The scan is raw, uncorrected OCR of a dense critical edition with the apparatus
-    interleaved (the file''s own header and registry notes say so; about 88 to 90 percent
-    of its word forms match the vocabulary of the clean TEI files, against 93 to 97 percent
-    for those). So this row is primary for authorship and content, and a second witness for
-    exact wording: each quote is checked against the printed page or a clean witness before
-    it is used, and the English a Representative speaks is rendered from the verified Latin.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Augustine''s reply to the Donatist bishop Petilian
+    of Cirta, whose letters on baptism and the true church accused the Catholics of being
+    traitors and persecutors. Book I is Augustine''s short letter to Catholics answering the
+    first part of Petilian''s letter, book II answers the whole letter point by point, and
+    book III answers Petilian''s angry second letter (the editor''s Praefatio). The Latin
+    original of \"Answer to the Letters of Petilian\" in the vendored npnf104, so a cross-check
+    on that English. Petilian''s own words survive quoted inside Augustine''s replies: embedded
+    voice, the work itself is Augustine''s. PRIMARY ORIGINAL per cic/texts/INTAKE.md: Petschenig''s
+    critical text (CSEL 52, Vienna, 1909). The scan is raw, uncorrected OCR of a dense critical
+    edition with the apparatus interleaved (the file''s own header and registry notes say
+    so; about 88 to 90 percent of its word forms match the vocabulary of the clean TEI files,
+    against 93 to 97 percent for those). So this row is primary for authorship and content,
+    and a second witness for exact wording: each quote is checked against the printed page
+    or a clean witness before it is used, and the English a Representative speaks is rendered
+    from the verified Latin.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-partem-donati-post-gesta
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-partem-donati-post-gesta-2
   work: Contra Partem Donati post Gesta
   author: augustine
   locus: Pars III (CSEL 53); file line 66508 (heading 'CONTRA PARTEM DONATI', 'POST GESTA'
@@ -1556,30 +1567,32 @@ works:
   - contra-partem-donati-post-gesta/sectio56
   - contra-partem-donati-post-gesta/sectio57
   - contra-partem-donati-post-gesta/sectio58
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
     formation_confidence: unknown
     checked: P1 lists the anti-Donatist works only as 'between the years 393 and 420' and
       does not list this one; Source_Registry gives no date
-  note: 'Augustine''s address, soon after the 411 conference, to the Donatist laity, warning
-    them not to be led on by their bishops. It answers the charge that the judge Marcellinus
-    had been bribed, and argues that the Donatist bishops had themselves brought scripture
-    testimonies against their own side. The editor keeps the title ''Contra partem Donati
-    post gesta'' and notes that the Retractationes (II 66) word it differently. Five manuscripts,
-    all French, from one old exemplar with gaps. No English translation is vendored. PRIMARY
-    ORIGINAL per cic/texts/INTAKE.md: Petschenig''s critical text (CSEL 53, Vienna, 1910).
-    The scan is raw, uncorrected OCR of a dense critical edition with the apparatus interleaved
-    (the file''s own header and registry notes say so; about 88 to 90 percent of its word
-    forms match the vocabulary of the clean TEI files, against 93 to 97 percent for those).
-    So this row is primary for authorship and content, and a second witness for exact wording:
-    each quote is checked against the printed page or a clean witness before it is used, and
-    the English a Representative speaks is rendered from the verified Latin.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Augustine''s address, soon after the 411 conference,
+    to the Donatist laity, warning them not to be led on by their bishops. It answers the
+    charge that the judge Marcellinus had been bribed, and argues that the Donatist bishops
+    had themselves brought scripture testimonies against their own side. The editor keeps
+    the title ''Contra partem Donati post gesta'' and notes that the Retractationes (II 66)
+    word it differently. Five manuscripts, all French, from one old exemplar with gaps. No
+    English translation is vendored. PRIMARY ORIGINAL per cic/texts/INTAKE.md: Petschenig''s
+    critical text (CSEL 53, Vienna, 1910). The scan is raw, uncorrected OCR of a dense critical
+    edition with the apparatus interleaved (the file''s own header and registry notes say
+    so; about 88 to 90 percent of its word forms match the vocabulary of the clean TEI files,
+    against 93 to 97 percent for those). So this row is primary for authorship and content,
+    and a second witness for exact wording: each quote is checked against the printed page
+    or a clean witness before it is used, and the English a Representative speaks is rendered
+    from the verified Latin.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--de-baptismo-libri-septem
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--de-baptismo-libri-septem-2
   work: De Baptismo (libri septem)
   author: augustine
   locus: Pars I (CSEL 51); file line 8474 (heading 'DE BAPTISMO LIBRI VII')
@@ -1926,7 +1939,7 @@ works:
   - de-baptismo-liber7/line20260
   - de-baptismo-liber7/line20316
   - de-baptismo-liber7/line20368
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
@@ -1945,16 +1958,17 @@ works:
     source: 'augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt line 24:
       Vol. LI (Pars I, 1908)'
     formation_confidence: Documented
-  note: 'Latin critical text (CSEL 51) of the same work already vendored in English as "On
-    Baptism, Against the Donatists" (npnf104). Second witness for cross-checking specific
-    renderings. Double-placed to latin-pastoral-congregational-christianity (see this file''s
-    own header note): the Latin original of that world''s own already-vendored English npnf104
-    row, the same same-work-different-language pairing already used there for Cyprian/ Hartel
-    and six other Augustine works.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Latin critical text (CSEL 51) of the same work already
+    vendored in English as "On Baptism, Against the Donatists" (npnf104). Second witness for
+    cross-checking specific renderings. Double-placed to latin-pastoral-congregational-christianity
+    (see this file''s own header note): the Latin original of that world''s own already-vendored
+    English npnf104 row, the same same-work-different-language pairing already used there
+    for Cyprian/ Hartel and six other Augustine works.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--de-unico-baptismo-contra-petilianum
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--de-unico-baptismo-contra-petilianum-2
   work: De Unico Baptismo contra Petilianum
   author: augustine
   locus: Pars III (CSEL 53); file line 60949 (heading 'DE VNICO BAPTISMO')
@@ -1998,22 +2012,23 @@ works:
   - de-vnico-baptismo/sectio30
   - de-vnico-baptismo/sectio31
   - de-vnico-baptismo/sectio32
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
     formation_confidence: unknown
     checked: P1 lists the anti-Donatist works only as 'between the years 393 and 420' and
       does not list this one; Source_Registry gives no date
-  note: 'No English translation vendored anywhere in this corpus. Companion to the already-vendored
-    "Answer to the Letters of Petilian" (npnf104) — a further, shorter round in the same Augustine-Petilian
-    exchange. Double-placed to latin-pastoral-congregational-christianity (see this file''s
-    own header note): the material behind that world''s own already-vendored English npnf104
-    "Answer to the Letters of Petilian" row.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. No English translation vendored anywhere in this corpus.
+    Companion to the already-vendored "Answer to the Letters of Petilian" (npnf104) — a further,
+    shorter round in the same Augustine-Petilian exchange. Double-placed to latin-pastoral-congregational-christianity
+    (see this file''s own header note): the material behind that world''s own already-vendored
+    English npnf104 "Answer to the Letters of Petilian" row.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--epistula-ad-catholicos-de-secta-donatistarum
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--epistula-ad-catholicos-de-secta-donatistarum-2
   work: Epistula ad Catholicos de Secta Donatistarum
   author: augustine
   locus: Pars II (CSEL 52); file line 36698 (heading 'EPISTVLA AD CATHOLICOS', 'DE SECTA DONATISTARVM.'
@@ -2106,7 +2121,7 @@ works:
   - epistula-ad-catholicos-de-secta-donatistarum/sectio73
   - epistula-ad-catholicos-de-secta-donatistarum/sectio74
   - epistula-ad-catholicos-de-secta-donatistarum/sectio75
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
@@ -2116,25 +2131,26 @@ works:
       id iv.4, Schaff''s list of Augustine''s works): Ad Catholicos epistola contra Donatistas
       (402)'
     formation_confidence: Widely Accepted
-  note: 'A pastoral letter to Catholic congregations on where the true church is, taught from
-    the law, the prophets, the psalms, the gospel and the apostles; the editor takes it as
-    an appendix to book II of the reply to Petilian. Older editions title it ''De unitate
-    ecclesiae''. No English translation is vendored, so this is new primary content for both
-    entries. Authorship: the Maurists doubted that it is Augustine''s; Petschenig answers
-    their arguments in his Praefatio and finds nothing against it, and notes that Augustine''s
-    Retractationes do not mention it. Assigned on the editor''s judgment, and the doubt is
-    recorded here so a later quote record carries it. PRIMARY ORIGINAL per cic/texts/INTAKE.md:
-    Petschenig''s critical text (CSEL 52, Vienna, 1909). The scan is raw, uncorrected OCR
-    of a dense critical edition with the apparatus interleaved (the file''s own header and
-    registry notes say so; about 88 to 90 percent of its word forms match the vocabulary of
-    the clean TEI files, against 93 to 97 percent for those). So this row is primary for authorship
-    and content, and a second witness for exact wording: each quote is checked against the
-    printed page or a clean witness before it is used, and the English a Representative speaks
-    is rendered from the verified Latin.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. A pastoral letter to Catholic congregations on where
+    the true church is, taught from the law, the prophets, the psalms, the gospel and the
+    apostles; the editor takes it as an appendix to book II of the reply to Petilian. Older
+    editions title it ''De unitate ecclesiae''. No English translation is vendored, so this
+    is new primary content for both entries. Authorship: the Maurists doubted that it is Augustine''s;
+    Petschenig answers their arguments in his Praefatio and finds nothing against it, and
+    notes that Augustine''s Retractationes do not mention it. Assigned on the editor''s judgment,
+    and the doubt is recorded here so a later quote record carries it. PRIMARY ORIGINAL per
+    cic/texts/INTAKE.md: Petschenig''s critical text (CSEL 52, Vienna, 1909). The scan is
+    raw, uncorrected OCR of a dense critical edition with the apparatus interleaved (the file''s
+    own header and registry notes say so; about 88 to 90 percent of its word forms match the
+    vocabulary of the clean TEI files, against 93 to 97 percent for those). So this row is
+    primary for authorship and content, and a second witness for exact wording: each quote
+    is checked against the printed page or a clean witness before it is used, and the English
+    a Representative speaks is rendered from the verified Latin.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--gesta-cum-emerito-donatista
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--gesta-cum-emerito-donatista-2
   work: Gesta cum Emerito Donatista
   author: augustine
   locus: Pars III (CSEL 53); file line 72781 (the text's opening, heading 'GESTA CUM EMERITO
@@ -2161,27 +2177,28 @@ works:
   - gesta-cum-emerito/line73026
   - gesta-cum-emerito/line73108
   - gesta-cum-emerito/line73176
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
     formation_confidence: unknown
     checked: P1 lists the anti-Donatist works only as 'between the years 393 and 420' and
       does not list this one; Source_Registry gives no date
-  note: 'The record of the 418 debate at Caesarea in Mauretania between Augustine and the
-    Donatist bishop Emeritus, before the bishops of the province and the congregation, with
-    Augustine''s own introduction. The editor cites the Retractationes (II 77) for it, and
-    notes that its opening words differ between the Retractationes and the manuscript, which
-    he follows; the one late manuscript is the same as for the Sermo. It gives this world
-    a face-to-face exchange with a Donatist bishop, as far as the Catholic side reports it.
-    No English translation is vendored. PRIMARY ORIGINAL per cic/texts/INTAKE.md: Petschenig''s
-    critical text (CSEL 53, Vienna, 1910). The scan is raw, uncorrected OCR of a dense critical
-    edition with the apparatus interleaved (the file''s own header and registry notes say
-    so; about 88 to 90 percent of its word forms match the vocabulary of the clean TEI files,
-    against 93 to 97 percent for those). So this row is primary for authorship and content,
-    and a second witness for exact wording: each quote is checked against the printed page
-    or a clean witness before it is used, and the English a Representative speaks is rendered
-    from the verified Latin.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. The record of the 418 debate at Caesarea in Mauretania
+    between Augustine and the Donatist bishop Emeritus, before the bishops of the province
+    and the congregation, with Augustine''s own introduction. The editor cites the Retractationes
+    (II 77) for it, and notes that its opening words differ between the Retractationes and
+    the manuscript, which he follows; the one late manuscript is the same as for the Sermo.
+    It gives this world a face-to-face exchange with a Donatist bishop, as far as the Catholic
+    side reports it. No English translation is vendored. PRIMARY ORIGINAL per cic/texts/INTAKE.md:
+    Petschenig''s critical text (CSEL 53, Vienna, 1910). The scan is raw, uncorrected OCR
+    of a dense critical edition with the apparatus interleaved (the file''s own header and
+    registry notes say so; about 88 to 90 percent of its word forms match the vocabulary of
+    the clean TEI files, against 93 to 97 percent for those). So this row is primary for authorship
+    and content, and a second witness for exact wording: each quote is checked against the
+    printed page or a clean witness before it is used, and the English a Representative speaks
+    is rendered from the verified Latin.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
@@ -2204,7 +2221,7 @@ works:
     not `tradition`: Augustine is the Catholic opponent, per the role normalisation already
     applied to his anti-Donatist treatises.'
   source_file: npnf101_augustine-confessions-letters.xml
-- row_id: npnf104_augustine-anti-manichaean-anti-donatist--on-baptism-against-the-donatists
+- row_id: npnf104_augustine-anti-manichaean-anti-donatist--on-baptism-against-the-donatists-2
   work: On Baptism, Against the Donatists
   author: augustine
   locus: div2 5.4 — On Baptism, Against the Donatists (7 books)
@@ -2414,7 +2431,7 @@ works:
   - v.iv.ix.lii
   - v.iv.ix.liii
   - v.iv.ix.liv
-  role: tradition
+  role: context
   confidence: assigned
   language: eng
   date:
@@ -2434,10 +2451,11 @@ works:
     source: 'npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June,
       1887.'
     formation_confidence: Inferential-Thin
-  note: 'The central treatise (c. 400) on the validity of schismatic baptism. Also a major
-    conduit for Cyprian: it argues through the acts of Cyprian''s baptismal councils at length,
-    and Cyprian''s Carthage belongs to this same Latin pastoral entry — one bucket carries
-    both sides of that inheritance.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. The central treatise (c. 400) on the validity of schismatic
+    baptism. Also a major conduit for Cyprian: it argues through the acts of Cyprian''s baptismal
+    councils at length, and Cyprian''s Carthage belongs to this same Latin pastoral entry
+    — one bucket carries both sides of that inheritance.
 
     '
   source_file: npnf104_augustine-anti-manichaean-anti-donatist.xml
@@ -2476,17 +2494,17 @@ works:
   author: augustine
   locus: Pars I (CSEL 51); file line 1254 (heading 'PSALMUS', followed by 'CONTRA PARTEM DONATI'
     at 1255)
-  role: tradition
+  role: context
   confidence: assigned
-  note: 'Augustine''s own abecedarian song against the Donatists, written for ordinary Catholic
-    congregations to sing/recite — his most directly popular-register anti-Donatist composition,
-    no English translation vendored elsewhere in this corpus. Tradition per this entry''s
-    own standing rule for Augustine''s anti-Donatist corpus: preserves and answers Donatist
-    argument directly, the nearest thing to a documented exchange this entry has.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Augustine''s own abecedarian song against the Donatists,
+    written for ordinary Catholic congregations to sing/recite — his most directly popular-register
+    anti-Donatist composition, no English translation vendored elsewhere in this corpus. It
+    answers Donatist argument directly.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--sermo-ad-caesariensis-ecclesiae-plebem
+- row_id: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--sermo-ad-caesariensis-ecclesiae-plebem-2
   work: Sermo ad Caesariensis Ecclesiae Plebem
   author: augustine
   locus: Pars III (CSEL 53); file line 71496 (heading 'SERMO' at 71494, 'AD CAESARIENSIS ECCLESIAE
@@ -2502,32 +2520,33 @@ works:
   - sermo-ad-caesariensis-ecclesiae-plebem/sectio7
   - sermo-ad-caesariensis-ecclesiae-plebem/sectio8
   - sermo-ad-caesariensis-ecclesiae-plebem/sectio9
-  role: tradition
+  role: context
   confidence: assigned
   language: lat
   date:
     formation_confidence: unknown
     checked: P1 lists the anti-Donatist works only as 'between the years 393 and 420' and
       does not list this one; Source_Registry gives no date
-  note: 'Augustine''s sermon to the congregation of Caesarea in Mauretania in 418, given with
-    the Donatist bishop Emeritus present, to persuade him to become Catholic (the editor''s
-    Praefatio). It gives this world a pastoral sermon in the middle of the dispute, on the
-    Maximianist schism inside Donatism (the Gesta cum Emerito say it dealt with the Maximianists
-    only). The editor remarks that by style alone one would hardly take it for Augustine''s
-    and still prints it as his own. One late manuscript, which the editor calls of little
-    value and which he shares with the Gesta cum Emerito, so the text is less secure than
-    the others here. No English translation is vendored. PRIMARY ORIGINAL per cic/texts/INTAKE.md:
-    Petschenig''s critical text (CSEL 53, Vienna, 1910). The scan is raw, uncorrected OCR
-    of a dense critical edition with the apparatus interleaved (the file''s own header and
-    registry notes say so; about 88 to 90 percent of its word forms match the vocabulary of
-    the clean TEI files, against 93 to 97 percent for those). So this row is primary for authorship
-    and content, and a second witness for exact wording: each quote is checked against the
-    printed page or a clean witness before it is used, and the English a Representative speaks
-    is rendered from the verified Latin.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Augustine''s sermon to the congregation of Caesarea
+    in Mauretania in 418, given with the Donatist bishop Emeritus present, to persuade him
+    to become Catholic (the editor''s Praefatio). It gives this world a pastoral sermon in
+    the middle of the dispute, on the Maximianist schism inside Donatism (the Gesta cum Emerito
+    say it dealt with the Maximianists only). The editor remarks that by style alone one would
+    hardly take it for Augustine''s and still prints it as his own. One late manuscript, which
+    the editor calls of little value and which he shares with the Gesta cum Emerito, so the
+    text is less secure than the others here. No English translation is vendored. PRIMARY
+    ORIGINAL per cic/texts/INTAKE.md: Petschenig''s critical text (CSEL 53, Vienna, 1910).
+    The scan is raw, uncorrected OCR of a dense critical edition with the apparatus interleaved
+    (the file''s own header and registry notes say so; about 88 to 90 percent of its word
+    forms match the vocabulary of the clean TEI files, against 93 to 97 percent for those).
+    So this row is primary for authorship and content, and a second witness for exact wording:
+    each quote is checked against the printed page or a clean witness before it is used, and
+    the English a Representative speaks is rendered from the verified Latin.
 
     '
   source_file: augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt
-- row_id: npnf104_augustine-anti-manichaean-anti-donatist--the-correction-of-the-donatists-de-correctione-donatistarum
+- row_id: npnf104_augustine-anti-manichaean-anti-donatist--the-correction-of-the-donatists-de-correctione-donatistarum-3
   work: The Correction of the Donatists (De Correctione Donatistarum, Letter 185)
   author: augustine
   locus: div2 5.6 — The Correction of the Donatists
@@ -2543,7 +2562,7 @@ works:
   - v.vi.xi
   - v.vi.xii
   - v.vi.xiii
-  role: tradition
+  role: context
   confidence: assigned
   language: eng
   date:
@@ -2563,9 +2582,11 @@ works:
     source: 'npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June,
       1887.'
     formation_confidence: Inferential-Thin
-  note: 'Letter-treatise (c. 417) to the tribune Boniface justifying the imperial laws against
-    the Donatists after the events at Carthage — the classic defense of state correction of
-    schism ("compel them to come in"). Also assigned to imperial-juridical-christianity below.
+  note: 'The work argues against the Donatists from the Catholic side, so on this shelf it
+    is a contemporary opponent''s view. Letter-treatise (c. 417) to the tribune Boniface justifying
+    the imperial laws against the Donatists after the events at Carthage — the classic defense
+    of state correction of schism ("compel them to come in"). Also assigned to imperial-juridical-christianity
+    below.
 
     '
   source_file: npnf104_augustine-anti-manichaean-anti-donatist.xml
