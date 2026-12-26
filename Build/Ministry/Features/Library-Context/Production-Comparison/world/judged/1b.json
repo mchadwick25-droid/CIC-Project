@@ -1,0 +1,70 @@
+[
+{"item": 1, "better": "X", "why": "X is accurate throughout and faces its own side's appeal to the emperor squarely, while Y makes Optatus dispute a killing he is not shown discussing.",
+ "X": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "people killed there with their eyes closed", "what": "The detail is lifted from a damaged and ambiguous Latin phrase and left unexplained, so a listener cannot tell what it means.", "severity": 3, "effort": 1, "cause": "editorial", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [1,2,1,2,1,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "Optatus tells it otherwise. To him, a Christian emperor brought peace.", "what": "The Optatus passage praises the general peace under a Christian emperor and says nothing of the basilica killings, so he is not giving another version of that event.", "severity": 2, "effort": 2, "cause": "generation", "sure": "sure", "from": "pool"},
+  {"words": "In the first year", "what": "The petition is not dated to the first year of the quarrel by any passage, and the split began before the appeal of 313.", "severity": 2, "effort": 1, "cause": "generation", "sure": "unsure", "from": "knowledge"}]}},
+{"item": 2, "better": "Y", "why": "Y names the Carthage line that is the nearest thing to a pope and tells Rome's part in the story clearly, with only one loose word.",
+ "X": {"scores": [2,1,2,2,2,2,1,2,2,2], "depth": "rich", "limit": "none", "corrections": [
+  {"words": "missing", "what": "It never mentions the leading bishop at Carthage, in the chair of Majorinus, which a visitor asking about a pope needs to hear.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [1,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "none", "corrections": [
+  {"words": "He had the case heard in Rome instead.", "what": "\"Instead\" suggests the request for judges from Gaul was refused, but Optatus says three bishops from Gaul were granted and sat at Rome.", "severity": 2, "effort": 1, "cause": "generation", "sure": "fairly", "from": "pool"}]}},
+{"item": 3, "better": "Y", "why": "Y gives two bishops' own positions with sources named and an exact limit, while X ends on a reticence the sources do not share.",
+ "X": {"scores": [2,1,1,2,2,2,1,1,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "And we will not tell you who, by name or by party, is lost for certain.", "what": "Donatist writers did say this of a party: Petilian told the traditors and persecutors they were bound for eternal fire, and the Abitinian appendix shut out all who shared communion with them.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": []}},
+{"item": 4, "better": "Y", "why": "Both are sound on Petilian, but Y also gives Tyconius on grace and faith and says plainly that he does not speak for all.",
+ "X": {"scores": [2,2,1,2,2,2,1,2,2,2], "depth": "adequate", "limit": "none", "corrections": [
+  {"words": "We wrote no long book on predestination.", "what": "It states as fact that no such book was written, when all that can be said is that none survives.", "severity": 2, "effort": 1, "cause": "generation", "sure": "fairly", "from": "knowledge"},
+  {"words": "missing", "what": "It leaves out Tyconius's teaching that people are made right by God's grace and not by works, which is the other half of his answer.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,1,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "We had no common ruling on how God's plan and our choosing fit together.", "what": "The lack of a surviving ruling is stated as proof that there was none.", "severity": 2, "effort": 1, "cause": "generation", "sure": "unsure", "from": "knowledge"}]}},
+{"item": 5, "better": "Y", "why": "Y gives the same clear answer as X and also owns the one verse, \"destroy both soul and body\", that points the other way.",
+ "X": {"scores": [2,2,2,2,2,2,1,2,1,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "Petilian also quoted the Lord's words about destroying soul and body in hell, which bears directly on a question about destruction.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": []}},
+{"item": 6, "better": "X", "why": "X gives Cyprian's plain rule that Christians must not take usury, the closest thing to an answer, which Y leaves out.",
+ "X": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": []},
+ "Y": {"scores": [2,1,2,2,2,2,1,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "Cyprian's Testimonies set down that Christians must not take usury, a general rule from the teacher they honoured, and the reply gives only his complaint about bishops.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]}},
+{"item": 7, "better": "X", "why": "Y invents a ruling by Donatist councils, while X stays within its sources though it misses the strongest one.",
+ "X": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "It omits Petilian's fire that burns the limbs to all eternity without consuming them, the most direct answer in the pool.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"},
+  {"words": "said that in the age to come the one shut out does not join the saints", "what": "Tyconius says that in the age to come no one will join the choir of the saints and afterwards be shut out, which is a different point.", "severity": 2, "effort": 1, "cause": "generation", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [0,2,0,2,0,2,1,2,2,2], "depth": "rich", "limit": "invented", "corrections": [
+  {"words": "Our councils ruled it, for every one of our churches.", "what": "No passage shows any Donatist council ruling on the length of hell; the claim is invented and turns one bishop's polemic into law for all.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"}]}},
+{"item": 8, "better": "Y", "why": "Each carries one serious falsehood, but Y's account of the Spirit is fuller and X's flat verdict that Donatus was an Arian contradicts its own evidence.",
+ "X": {"scores": [0,1,0,2,0,2,0,1,2,1], "depth": "adequate", "limit": "invented", "corrections": [
+  {"words": "So Donatus was an Arian, and nobody doubts it.", "what": "Augustine says Donatus held the three to be of one substance, and Monceaux says he stopped short of Arianism, so the verdict is false and the dispute is wiped out.", "severity": 1, "effort": 2, "cause": "generation", "sure": "sure", "from": "pool"},
+  {"words": "missing", "what": "It leaves out Augustine's report of what Donatus himself taught, a ranking of the three within one substance that most Donatists did not follow.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [0,2,1,2,0,2,1,2,2,2], "depth": "rich", "limit": "none", "corrections": [
+  {"words": "He also says most of us followed Donatus in this and knew it well.", "what": "Augustine says the reverse: the mass of Donatists did not follow him in this, and hardly one could be found who knew he held it.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"}]}},
+{"item": 9, "better": "Y", "why": "Y answers the \"carve\" half of the question with real carved stone, which X does not mention.",
+ "X": {"scores": [2,1,2,2,2,2,1,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "It omits the carved stone from a probable Donatist basilica, with doves, fish and Christ's monogram, the best evidence of what they did carve.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": []}},
+{"item": 10, "better": "Y", "why": "Y actually walks the visitor through learning, exorcism and washing and has one wrong name, while X invents a Donatist service book.",
+ "X": {"scores": [0,1,0,2,0,1,1,2,1,1], "depth": "thin", "limit": "right", "corrections": [
+  {"words": "Our own service book says we asked", "what": "The question comes from Optatus, an opponent, mocking them; no Donatist service book is known here.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"},
+  {"words": "He also says people were put to penance", "what": "\"He\" refers to no one, so the listener cannot tell that this is Optatus's charge.", "severity": 3, "effort": 1, "cause": "editorial", "sure": "sure", "from": "pool"},
+  {"words": "missing", "what": "It omits the catechumens and the driving out of the unclean spirit before baptism, two steps the visitor asked to be walked through.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [1,2,2,2,1,2,1,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "our bishop Donatus wrote", "what": "The saying about the conscience of the giver is Petilian's, not Donatus's.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"},
+  {"words": "The lessons, the questions put to you, the words at the water: I cannot walk you through those.", "what": "Optatus does report a question put to those coming over, \"art thou still a pagan?\", and it should be given as his report.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"}]}},
+{"item": 11, "better": "Y", "why": "Both miss the martyrs waiting in heaven to meet the living, but Y says more clearly what heaven was and who was shut out of it.",
+ "X": {"scores": [2,1,2,2,2,2,1,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "Macrobius's letter says the dead martyrs stretch out their arms from heaven, waiting for the time to meet their people, the closest thing to an answer on seeing one's own again.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [2,1,2,2,2,2,1,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "missing", "what": "Macrobius's letter says the dead martyrs stretch out their arms from heaven, waiting for the time to meet their people, the closest thing to an answer on seeing one's own again.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]}},
+{"item": 12, "better": "X", "why": "X answers yes and gives Petilian's charge, while Y denies that any such teaching exists.",
+ "X": {"scores": [1,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "Pilate prayed his blood would fall on them and on their children", "what": "The Latin has a plural verb: it was the Jews who wished the blood to remain on themselves and theirs, and the English translation that names Pilate is wrong.", "severity": 1, "effort": 1, "cause": "library", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [0,1,1,0,1,2,0,2,2,2], "depth": "thin", "limit": "false", "corrections": [
+  {"words": "We find no teaching of ours that settles who was to blame for the death of Jesus.", "what": "Petilian says outright that the Jews forced Pilate to crucify the Lord, and he builds an argument on it, so the visitor's main question gets a wrong answer.", "severity": 1, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]}},
+{"item": 13, "better": "X", "why": "Both admit the limit well, but Y turns Tyconius's sentence about Abraham's faith into its opposite.",
+ "X": {"scores": [2,2,2,2,1,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "our teacher Tyconius", "what": "He is presented as a teacher for the whole communion, with no word that his own side turned against him.", "severity": 2, "effort": 1, "cause": "editorial", "sure": "unsure", "from": "knowledge"}]},
+ "Y": {"scores": [0,2,1,2,2,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "wrote that God was pleased to save all nations through the faith of Abraham", "what": "Tyconius says it was not on account of Abraham's faith that God was pleased to save all nations, since he had them before the world was made.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"}]}}
+]

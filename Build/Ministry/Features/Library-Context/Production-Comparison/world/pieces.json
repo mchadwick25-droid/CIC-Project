@@ -1,0 +1,2624 @@
+{
+ "A1|C7.S3": {
+  "id": "C7.S3",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 513,
+    "words": "ad ora- tionis domun voto passionis animosius convolavit, ubi cum fides sacrís lectionibus pascitur et imperata jejunia continuis precibus saginantur,",
+    "speaker": "Anonymous Donatist preacher, sermon on the dead at Carthage",
+    "side": "Donatist",
+    "shows": "Under threat the people ran to the house of prayer, where faith was fed by readings, and fasts were strengthened by constant prayer.",
+    "confidence": "Documented",
+    "found_by": "grep for oratio/preces in the Donatist martyr texts; records/don doctrinal_witness becoming-one-of-us",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1024,
+    "words": "Erat illi assidua ac jugis oratio, erat contiuus de de-",
+    "speaker": "Anonymous Donatist writer, Passion of Marculus",
+    "side": "Donatist",
+    "shows": "A martyred bishop is praised for constant prayer (the sentence goes on to meditation).",
+    "confidence": "Documented",
+    "found_by": "grep for oratio in the Passion of Marculus",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16947,
+    "words": "the Lord God regards purity of conscience more than the words of supplication,",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "Prayer counts for nothing without a clean conscience.",
+    "confidence": "Documented",
+    "found_by": "speaker-tagged search of Augustine's Answer to Petilian for 'pray'",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 1007,
+    "words": "You say that you offer the Sacrifice to God on behalf of the Church, which is One.",
+    "speaker": "Optatus, Catholic bishop of Milevis",
+    "side": "Catholic",
+    "shows": "Donatists offered the sacrifice on behalf of the one Church.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for Sacrifice in Optatus",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 1157,
+    "words": "For it is only a moment after 183 you have laid your hands upon the heads of others and pardoned their crimes, that you turn to the altar, and are unable to pass over the Lord's Prayer.",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Donatist clergy laid hands on penitents, turned to the altar and said the Lord's Prayer.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for Lord's Prayer in Optatus",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 2176,
+    "words": "in like manner together we worship one God; the Prayer of the Lord 226 is one with you and with us.",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "The two sides shared the Lord's Prayer.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for Prayer of the Lord in Optatus",
+    "ok": true
+   }
+  ],
+  "disagreement": "Petilian says a guilty man's prayer is useless; Augustine answers that God's will, not the minister's record, governs what God grants. Optatus and Petilian write as opponents of each other.",
+  "not_shown": "No Donatist prayer book, liturgy, daily hours, posture or private prayer practice survives in the texts read. No Donatist explanation of why one prays, beyond conscience and the pressure of danger.",
+  "record": "We prayed together, and we prayed hardest when we were afraid. One of our preachers remembers soldiers coming against our people in Carthage. Our people did not run away. They crowded into the house of prayer, heard the readings, fasted, and prayed without stopping. We praised our bishop Marculus because he prayed constantly. Our opponents tell how at the altar we offered the sacrifice for the one Church and said the Lord's Prayer, asking God to forgive our debts. They said that same prayer. Why pray? Our bishop Petilian taught that words are not enough. God looks for a clean conscience more than for fine pleading, and Christ said that not everyone who cries \"Lord, Lord\" will enter the kingdom. How an ordinary family prayed at home, what hours we kept, whether we knelt or stood, we cannot show you.",
+  "do_not_say": [
+   "That we prayed at set hours, facing east, or in a particular posture",
+   "That we prayed to or through our martyrs in a stated form",
+   "That the words of our liturgy are known",
+   "That 'Deo laudes' was a set prayer in our worship service"
+  ]
+ },
+ "A1|C6.S2": {
+  "id": "C6.S2",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 855,
+    "words": "some Africans who belonged to your party, having gone to Rome, and wishing to live there, begged that someone should be sent from Africa to preside over their public worship. So Victor was sent to them.",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Donatists living in Rome asked Africa for a bishop, and one was sent.",
+    "confidence": "Documented",
+    "found_by": "grep for Victor/Cathedra in Optatus Book II",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 831,
+    "words": "that, in this one Cathedra, unity should be preserved by all,",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "The Catholic argument: unity lies in Peter's chair at Rome, which Donatists lacked.",
+    "confidence": "Documented",
+    "found_by": "grep for Cathedra in Optatus",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16905,
+    "words": "If you wretched men claim for yourselves a seat, as we said before, you assuredly have that one of which the prophet and psalmist David speaks as being the seat of the scornful.",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "Petilian answered the claim of an episcopal seat by calling the Catholics' seat the seat of the scornful.",
+    "confidence": "Documented",
+    "found_by": "grep for chair/Rome in Answer to Petilian",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 62440,
+    "words": "Marcellinus et presbyteri eius Miltiades, Marcellus et Siluester traditionis codicum diuinorum et turificationis ab eo crimine arguuntur.",
+    "speaker": "Augustine, reporting Petilian",
+    "side": "Catholic",
+    "shows": "Petilian accused four Roman clergy and bishops (Marcellinus, Miltiades, Marcellus, Silvester) of handing over scripture and offering incense.",
+    "confidence": "Documented",
+    "found_by": "grep for Marcellinus in Petschenig's edition of the anti-Donatist works",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 279,
+    "words": "Caecilian was pronounced innocent by the sentence of all the above-named Bishops; also by the sentence of Miltiades, by which the matter was closed,",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "The hearing at Rome under Miltiades ruled against Donatus.",
+    "confidence": "Documented",
+    "found_by": "grep for Miltiades in Optatus",
+    "ok": true
+   }
+  ],
+  "disagreement": "Optatus and Augustine hold that communion with Peter's chair marks the true church. Petilian rejected that, and charged Roman bishops with surrendering the books; Augustine says the charge was never proved.",
+  "not_shown": "Whether Donatists ever set out a positive teaching on Peter or on Rome's rank. The word 'pope' for a Donatist leader is not shown.",
+  "record": "No, we had no pope. Our bishops met in council, and the council decided. Rome still mattered to us. Some of our people from Africa went to live there, and they asked for a bishop of their own, so we sent one. Others followed him. Our opponents mocked this as a tiny flock without a single proper church in the city. They told us that Peter's chair stood in Rome and that leaving it made us schismatics. We did not accept that a seat makes men holy. A bishop's court in Rome had ruled against Donatus, and we did not submit. Our bishop Petilian went further. He charged that Marcellinus of Rome, and after him Miltiades, Marcellus and Silvester, had handed over the holy books and offered incense. Augustine answered that nobody had proved it. We stood by our refusal: communion with a guilty line, however famous its city, could not make anyone clean.",
+  "do_not_say": [
+   "That we rejected Peter or denied he was first of the apostles",
+   "That Victor or his successors claimed to be the true bishop of all Rome or head of the church",
+   "That the charges against the Roman bishops are proven history",
+   "That Donatus was our pope"
+  ]
+ },
+ "A1|C7.S1": {
+  "id": "C7.S1",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 15368,
+    "words": "What we look for is the conscience of the giver to cleanse that of the recipient.",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "The minister's conscience decides whether the washing cleanses.",
+    "confidence": "Documented",
+    "found_by": "records/don doctrinal_witness becoming-one-of-us, then grep in Augustine",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 12744,
+    "words": "confess that this one point in their system displeases them;",
+    "speaker": "Augustine, about Donatist laypeople",
+    "side": "Catholic",
+    "shows": "Augustine says many Donatists disliked rebaptizing people baptized elsewhere.",
+    "confidence": "Contested",
+    "found_by": "records/don doctrinal_witness becoming-one-of-us (Book V locus)",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 3166,
+    "words": "everyone who is born (even though he may be born of Christian parents) cannot be without the unclean spirit,",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Exorcism came before baptism in the shared African practice; Optatus goes on to accuse Donatists of exorcising those they rebaptized (line 3172).",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for exorcism in Optatus",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 3172,
+    "words": "you exorcise that faithful man by rebaptising him,",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Donatists exorcised and washed a person coming from the Catholics.",
+    "confidence": "Documented",
+    "found_by": "grep for exorcism in Optatus",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 613,
+    "words": "cum catechamenus puer expers discipline sacramentorum pene ezanimis gratiam la- vacri salutaris sitientissime postularet :",
+    "speaker": "Anonymous Donatist preacher, sermon on the dead at Carthage",
+    "side": "Donatist",
+    "shows": "There were catechumens, still unbaptized, who longed for the washing.",
+    "confidence": "Documented",
+    "found_by": "records/don doctrinal_witness washed-for-the-first-time, then grep in the sermon",
+    "ok": true
+   }
+  ],
+  "disagreement": "Catholics called our washing a second baptism; we said the first had not been one. Augustine says many of our own lay people disliked it, which is an opponent's claim.",
+  "not_shown": "No Donatist order of entry: instruction, questions, creed, anointing, laying on of hands, length of the catechumenate and the age at baptism are not set out. No convert's account.",
+  "record": "First, you learned among us as one not yet baptized. We had such learners, even young ones. When soldiers broke into our church, a boy who was still waiting for baptism begged to receive it before he died. Then came the water. Our opponents report that we first drove out the unclean spirit, even from those who came from the other communion. If you came from there, we washed you. We did not call that a second baptism. We held that hands cut off from the true church had given you nothing. What mattered, our bishop Petilian wrote, was the conscience of the one giving, to cleanse the one receiving. Our opponents say many of our own people disliked this rule. We cannot walk you through the lessons, the questions put to you, or the words at the water. None of our own books that we can show you sets them out.",
+  "do_not_say": [
+   "That we baptized only adults, or that we baptized infants",
+   "That there was a fixed period of instruction of a known length",
+   "That every convert came freely",
+   "That we anointed or laid on hands in a particular order at baptism"
+  ]
+ },
+ "A1|C6.S5": {
+  "id": "C6.S5",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 15623,
+    "words": "why did they receive the baptism of the followers of Maximianus, of whom their Council speaks in the following terms:",
+    "speaker": "Augustine, introducing the sentence of the Donatist council of Bagai",
+    "side": "Catholic",
+    "shows": "A Donatist council passed sentence on the breakaway Maximianists in fierce terms.",
+    "confidence": "Documented",
+    "found_by": "grep for viper/Bagai in Augustine",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 11526,
+    "words": "they quoted the same Council to justify the exclusion of the followers of Maximianus from the basilicas,",
+    "speaker": "Augustine",
+    "side": "Catholic",
+    "shows": "Donatists used the council's sentence before state officials to put Maximianists out of church buildings.",
+    "confidence": "Documented",
+    "found_by": "grep for Maximian with proconsul/judges",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17417,
+    "words": "far be it from our conscience to compel any one to embrace our faith.",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "Petilian denied that faith should be forced on anyone.",
+    "confidence": "Documented",
+    "found_by": "grep for compel in Answer to Petilian",
+    "ok": true
+   },
+   {
+    "file": "npnf101_augustine-confessions-letters.xml",
+    "line": 29542,
+    "words": "you harshly persecuted the Maximianists by the help of judges",
+    "speaker": "Augustine, to Donatists",
+    "side": "Catholic",
+    "shows": "Augustine charges that Donatists persecuted the Maximianists through imperial judges.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for Maximianists in Augustine's letters",
+    "ok": true
+   },
+   {
+    "file": "augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt",
+    "line": 1450,
+    "words": "postea vero ex concilio eorum perhibet damnatum.",
+    "speaker": "Editor of the Migne edition of Augustine, following Augustine",
+    "side": "modern scholar",
+    "shows": "Tyconius, a Donatist writer, is reported condemned by a Donatist council.",
+    "confidence": "Widely Accepted",
+    "found_by": "records/don story tyconius-condemnation, then grep for Tichonius",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2246,
+    "words": "si quis tradi- toribus communicaverit, nobiscum partem in regnis cœ- lestibus non habebit.",
+    "speaker": "Donatist appendix to the Acts of the Abitinian martyrs",
+    "side": "Donatist",
+    "shows": "Whoever held communion with those who handed over the books would have no share in heaven.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven terms in the 303-340 documents",
+    "ok": true
+   }
+  ],
+  "disagreement": "Petilian says we forced nobody. Augustine answers that we used courts and judges against the Maximianists and received some of them back with their baptisms accepted. How far the courts were used on our side's behalf, and how much force followed, rests on opponents' accounts.",
+  "not_shown": "No Donatist treatise defines heresy. No minutes of our councils survive in our own hands. What private believers thought should happen to heretics is not shown.",
+  "record": "Our bishops decided, meeting in council. At Bagai a great gathering of them condemned Maximian's breakaway party in fierce words. They had been our own people. A writer of ours, Tyconius, argued that the church was spread through the world, and we are told a council of ours condemned him too. We held that whoever joined with those who handed over the holy books had no share in the kingdom of heaven. We said faith must never be forced. Our bishop Petilian wrote, far be it from our conscience to compel anyone. You should also hear what was said against us. Augustine charged that we went before the emperor's judges to drive the Maximianists from their churches. Later we took some of the condemned leaders back, with their rank, and accepted those they had baptized. Our opponents asked why we would not treat them the same way. We cannot show you an answer of ours that settles it.",
+  "do_not_say": [
+   "That we never used state power against dissidents",
+   "That we executed or burned heretics",
+   "That all Maximianists were received back",
+   "That our condemnation of Catholics rested on a different doctrine of God or Christ"
+  ]
+ },
+ "A1|C11.S1": {
+  "id": "C11.S1",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17638,
+    "words": "the Jews forced on Pontius Pilate that he should crucify the Lord Jesus, whose blood Pilate prayed might remain in vengeance upon them and on their children.",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "A Donatist bishop blamed the Jews for forcing the crucifixion and repeated the blood curse.",
+    "confidence": "Documented",
+    "found_by": "speaker-tagged grep for Jew in Answer to Petilian",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17648,
+    "words": "even as Pilate, whom, as we showed above, the Jews urged on,",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "He used that story to compare Catholics urging emperors to Jews urging Pilate.",
+    "confidence": "Documented",
+    "found_by": "same",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17598,
+    "words": "It had been enough for the Christian faith that these things should be done by the Jews:",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "Jewish persecution of Paul is used as a measure against Catholic violence.",
+    "confidence": "Documented",
+    "found_by": "same",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 519,
+    "words": "nicz passionis cohors militum progreditur ad Chris- tianorumn necem a Pharisxis neotericis procurata.",
+    "speaker": "Anonymous Donatist preacher, sermon on the dead at Carthage",
+    "side": "Donatist",
+    "shows": "The preacher calls the Catholic authors of the attack new Pharisees, casting it as a copy of the Lord's passion (the phrase begins 'dominicae', split across the line above).",
+    "confidence": "Documented",
+    "found_by": "grep for Pharis in the Donatist sermon",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2267,
+    "words": "Pharisei hypocritet, qui circuitis mare et aridam facere unum proselytum,",
+    "speaker": "Donatist appendix to the Acts of the Abitinian martyrs, quoting Matthew",
+    "side": "Donatist",
+    "shows": "Gospel words against scribes and Pharisees are turned on the Catholics.",
+    "confidence": "Documented",
+    "found_by": "grep for Pharis in the 303-340 documents",
+    "ok": true
+   }
+  ],
+  "disagreement": "Petilian's use is aimed at Catholics. Augustine does not there dispute that the Jews urged Pilate; he disputes the comparison.",
+  "not_shown": "No Donatist teaching on Jews as neighbours, on their salvation, or on living Jewish communities in Africa. Whether most Donatists spoke as Petilian did cannot be measured. Tyconius's use of Israel was not examined closely enough to report.",
+  "record": "Yes, we did blame them, and you should hear the words. Our bishop Petilian wrote that the Jews forced Pontius Pilate to crucify the Lord Jesus, and that Pilate prayed his blood would fall on them and on their children. He said it to accuse our opponents. They urged emperors against us, he argued, as the crowd urged Pilate. We often read the Gospel's enemies of Christ as a picture of those who hunted us. One of our preachers called the men behind an attack on our church new Pharisees. Another of our writings turned Christ's words against the scribes and Pharisees on the other communion. We cannot show you a teaching of ours about the Jews who lived beside us, how we treated them, or what we hoped for them. What survives is mostly Jews used as a weapon in our quarrel with other Christians.",
+  "do_not_say": [
+   "That we did not blame Jews for the death of Jesus",
+   "That we had a developed doctrine about Jews or a policy toward them",
+   "That we attacked Jewish communities or synagogues",
+   "That the Catholic sermons against Jews of the period were ours"
+  ]
+ },
+ "A1|C10.S5": {
+  "id": "C10.S5",
+  "verdict": "limit",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 12231,
+    "words": "While they had brethren starving in the Church, they tried to amass large sums of money, they took possession of estates by fraudulent proceedings, they multiplied their gains by accumulated usuries.",
+    "speaker": "Augustine quoting Cyprian to Donatists",
+    "side": "Catholic",
+    "shows": "Cyprian, whom both sides claimed, condemned bishops who grew rich by interest.",
+    "confidence": "Documented",
+    "found_by": "grep for usur in Augustine's anti-Donatist works",
+    "ok": true
+   },
+   {
+    "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+    "line": 54917,
+    "words": "48. That we must not take usury.",
+    "speaker": "Cyprian, Testimonies (before the schism)",
+    "side": "Catholic",
+    "shows": "The African teacher both sides honoured listed a rule against taking interest.",
+    "confidence": "Documented",
+    "found_by": "grep for usury in Cyprian's works",
+    "ok": true
+   }
+  ],
+  "disagreement": "None on the Donatist side found. Cyprian wrote two generations before the split; 'Catholic' here marks only that his words are not a Donatist source.",
+  "not_shown": "No Donatist canon, sermon or letter on lending at interest was found in the Donatist martyr texts, the Petilian quotations, Optatus or Tyconius by word search. Whether lay members lent at interest is unknown.",
+  "record": "We cannot tell you. Nothing we can show you from our own people says whether a member of our communion might lend money at interest. We have no ruling from our councils on it and no sermon of ours. The nearest thing is Cyprian, the bishop of Carthage whom we honoured as our father, who lived before our quarrel began. He set it down that Christians must not take usury. He also grieved over bishops in his own day who let poor brothers go hungry while they seized land by fraud and piled up interest. Our opponent Augustine quoted those words back to us. That shows what a teacher we claimed believed. It does not show what our own church required in our time, or what people among us actually did with their money.",
+  "do_not_say": [
+   "That we forbade interest to all members",
+   "That we allowed it",
+   "That the Catholic council rules against clergy lending at interest were ours",
+   "That Cyprian's rule was enforced among us"
+  ]
+ },
+ "A1|C3.S6": {
+  "id": "C3.S6",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1019,
+    "words": "ad videndum Deum et Christum completo itinere festinabat, qui proficis- cens ad angelorum consortium , sanctorum quoque complexum pene jam paradisi limen intrabat?",
+    "speaker": "Anonymous Donatist writer, Passion of Marculus",
+    "side": "Donatist",
+    "shows": "The martyr hurried to see God and Christ, to join the angels and be embraced by the saints, at the threshold of paradise.",
+    "confidence": "Documented",
+    "found_by": "grep for paradise/heaven terms in the martyr texts",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1108,
+    "words": "Vidc- bam, inquit,tria li:ec mihi munera de zeternis thesauris Domini largientis oblata,",
+    "speaker": "Anonymous Donatist writer, Passion of Marculus",
+    "side": "Donatist",
+    "shows": "Marculus told of a vision of gifts from the eternal treasuries: the lines following name a silver cup, a gold crown and a palm.",
+    "confidence": "Documented",
+    "found_by": "grep for corona in the Passion of Marculus; records/don doctrinal_witness who-jesus",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1758,
+    "words": "sic volavit ad coelum, sicut propere meruit adipisci martyriam.",
+    "speaker": "Anonymous Donatist writer, Passion of Isaac and Maximian (with Macrobius)",
+    "side": "Donatist",
+    "shows": "A martyr is said to have flown to heaven.",
+    "confidence": "Documented",
+    "found_by": "grep for coelum in the martyr texts",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2246,
+    "words": "si quis tradi- toribus communicaverit, nobiscum partem in regnis cœ- lestibus non habebit.",
+    "speaker": "Donatist appendix to the Acts of the Abitinian martyrs",
+    "side": "Donatist",
+    "shows": "The kingdom of heaven was shut to those in communion with traitors.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven terms in the 303-340 documents",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "Whether families or friends will know one another again; what happens to the dead before the resurrection; what heaven is like for those who are not martyrs.",
+  "record": "We spoke of heaven most clearly when we spoke of our martyrs. Of Marculus we said that he hurried to see God and Christ, to join the company of angels, and to be embraced by the saints, standing at the very edge of paradise. He told of a vision before he died: a silver cup, a golden crown and a palm of victory, gifts from the Lord's eternal treasure. So heaven for us was seeing God, sharing a holy company, and receiving the reward of those who held fast. We also said plainly that those who joined themselves to the betrayers would have no share with us there. Will you see the people you loved? We speak of the embrace of the saints. We cannot show you any words of ours promising that a mother will find her child or a husband his wife, and we will not invent them.",
+  "do_not_say": [
+   "That we promised family reunion in heaven",
+   "That all our baptized members were sure of heaven",
+   "That we described paradise as a place of gardens, feasting and the like",
+   "That ordinary believers received the same reward or vision as martyrs"
+  ]
+ },
+ "A1|C4.S3": {
+  "id": "C4.S3",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17461,
+    "words": "why do we not permit each several person to follow his free will, since the Lord God Himself has given free will to men,",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him",
+    "side": "Donatist",
+    "shows": "A Donatist bishop affirms that God gave people free will, and shows them the right way.",
+    "confidence": "Documented",
+    "found_by": "speaker-tagged grep for free will in Answer to Petilian",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 30855,
+    "words": "nemo ad me ucnit nisi quem patcr attraxerit.",
+    "speaker": "Petilian, Donatist bishop of Cirta, as Augustine quotes him (Latin)",
+    "side": "Donatist",
+    "shows": "The same speech opens with Christ's words that no one comes unless the Father draws him.",
+    "confidence": "Documented",
+    "found_by": "grep for arbitrium in Petschenig's Latin",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 8085,
+    "words": "Manifestum est praescisse Deum futuros de libero arbitrio quos Abrahae promisit aut non futuros.",
+    "speaker": "Tyconius, Donatist writer (later condemned)",
+    "side": "Donatist",
+    "shows": "God foreknew who would, by free will, belong to the promise.",
+    "confidence": "Documented",
+    "found_by": "grep for arbitrium/praescientia in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 7881,
+    "words": "omne opus nos- trum fides est, quae quanta fuerit tantum Deus operatur",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "All our work is faith, and God works with us in proportion to it (sentence ends on line 7883).",
+    "confidence": "Documented",
+    "found_by": "grep for Deus operatur in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 7928,
+    "words": "non ex operibus sed gratia Dei omnes iustificatos,",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "People are made righteous by God's grace, not by works.",
+    "confidence": "Documented",
+    "found_by": "same",
+    "ok": true
+   },
+   {
+    "file": "augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt",
+    "line": 1450,
+    "words": "postea vero ex concilio eorum perhibet damnatum.",
+    "speaker": "Editor of the Migne edition of Augustine, following Augustine",
+    "side": "modern scholar",
+    "shows": "Tyconius was reportedly condemned by a Donatist council, so he cannot speak for all.",
+    "confidence": "Widely Accepted",
+    "found_by": "records/don story tyconius-condemnation",
+    "ok": true
+   }
+  ],
+  "disagreement": "Tyconius works out grace, foreknowledge and free choice at length; Petilian speaks of free will while arguing against compulsion. Augustine answers Petilian with John 6:44. Nothing shows the Donatist church adopted Tyconius's account.",
+  "not_shown": "A council ruling or common teaching on predestination; how ordinary Donatists thought about fate.",
+  "record": "We believed you choose. Our bishop Petilian wrote that the Lord God himself has given people free will. He shows them the way of righteousness, sets good and evil before them, and says, choose. That is why we said faith must not be forced. Yet Petilian also repeated Christ's words that no one comes to him unless the Father draws him. One of our writers, Tyconius, went further into it. He held that God knew beforehand who would freely believe, so God's promise was sure and our choice was still real. He said too that we are made right by God's grace and not by works of the law, and that God works in us as we trust him. Do not take him as speaking for all of us: we are told our own council condemned him. We had no common ruling on how God's plan and our choosing fit together.",
+  "do_not_say": [
+   "That we taught God decides everything in advance",
+   "That we held Augustine's doctrine of predestination, or Pelagius's view",
+   "That Tyconius's account was our church's official teaching",
+   "That Tyconius was condemned for his teaching on grace"
+  ]
+ },
+ "A1|C3.S3": {
+  "id": "C3.S3",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2222,
+    "words": "necesse est omnes eos. qui lestamenta  divina legesque venerandas omnipotentis Dei et Domini  nostri Jesu Cliristi profanis ignibus tradiderunt exuren-",
+    "speaker": "Donatist editor of the Abitinian martyrs' acts",
+    "side": "Donatist",
+    "shows": "Begins the sentence that all who burned the Scriptures must be burned (continued at line 2243). No amnesty for them is in view.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for gehenna in shelf files",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2243,
+    "words": "æternis gehennam: ardoribus. atque inexstinguibili",
+    "speaker": "Donatist editor of the Abitinian martyrs' acts",
+    "side": "Donatist",
+    "shows": "The punishment is named as the everlasting burning of Gehenna and unquenchable fire (line 2246 adds 'igne torqueri', to be tormented; OCR is damaged). The language is of lasting punishment, not final rescue.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for gehenna in shelf files",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12031,
+    "words": "denique in tenebras, id est in  obdurationem, mittitur, donec in ignem aeternum descendat.",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "Tyconius speaks of someone shut out, hardening until he goes down into eternal fire.",
+    "confidence": "Documented",
+    "found_by": "grep for aeternum in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12033,
+    "words": "futuro enim saeculo nemo miscebitur choro sanctorum qui  postea excludatur.",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "In the age to come no one shut out afterwards joins the company of the saints.",
+    "confidence": "Documented",
+    "found_by": "reading the lines after the eternal-fire sentence",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 11641,
+    "words": "perditio factus es, et non eris in aeternum.",
+    "speaker": "Tyconius quoting Ezekiel 28",
+    "side": "Donatist",
+    "shows": "Within his rule on the devil and his body, Tyconius cites scripture saying 'you will not be for ever'; he uses it to sort head from body and draws no teaching about the end of the devil.",
+    "confidence": "Inferential-Thin",
+    "found_by": "Tyconius Rule VII",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "No Donatist text shown here takes up the question whether all will be saved, or whether the devil will be. Tyconius's rule on the devil is about how to read scripture, not about the devil's final fate.",
+  "record": "We did not teach, so far as anything left to us shows, that everyone is saved in the end. Our people spoke the other way. The writer who handed on the story of the Abitinian martyrs held that those who gave the scriptures to the fire must themselves burn in the everlasting fire of Gehenna. Tyconius, one of our own teachers, though our bishops later condemned him, wrote of someone shut out into darkness until he goes down into eternal fire, and said that in the age to come no one shut out joins the company of the saints. As for the devil himself, we cannot show you a ruling. Tyconius wrote about the devil and his body, meaning those who belong to him, but he was teaching how to read scripture. We have no argument of ours for or against the devil being saved, and we will not make one up.",
+  "do_not_say": [
+   "Donatists formally condemned universal salvation or Origen",
+   "Donatists taught that the devil would be saved or restored",
+   "Tyconius speaks for all Donatists",
+   "Catholic (Augustine's City of God) arguments against universalism were Donatist teaching"
+  ]
+ },
+ "A1|C2.S4": {
+  "id": "C2.S4",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16516,
+    "words": "Go ye, and baptize the nations, in the name of the Father, and of the Son, and of the Holy Ghost;",
+    "speaker": "Petilian quoting scripture, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "A Donatist bishop cites baptism in the threefold name.",
+    "confidence": "Documented",
+    "found_by": "grep for Holy Ghost in Petilian quotations",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16550,
+    "words": "Nor indeed will it be possible that the Holy Spirit should be implanted in the heart of any one",
+    "speaker": "Petilian, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "The Spirit is given into the heart through the laying on of a priest's hands, but only after clean baptism (sentence continues on the same line).",
+    "confidence": "Documented",
+    "found_by": "grep for Holy Spirit in Petilian quotations",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17958,
+    "words": "For as the water of the guilty has been abandoned by the Holy Spirit, so it is clearly filled full of the offenses of the",
+    "speaker": "Petilian, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "A guilty minister's water lacks the Spirit and is full of the offences of the traditors (the line continues in italic markup).",
+    "confidence": "Documented",
+    "found_by": "grep for Holy Spirit in Petilian quotations",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2214,
+    "words": "Et hanc sententiam suam sancti Spiritus  auctoritate conscriptam",
+    "speaker": "Donatist editor of the Abitinian martyrs' acts",
+    "side": "Donatist",
+    "shows": "The imprisoned confessors' ruling was written down with the authority of the Holy Spirit.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep in the martyr acts",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 11010,
+    "words": "sed unum atque eundem Spiritum  possidere omnem qui Iesum Dominum corde crediderit,",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "Everyone who believes from the heart has one and the same Spirit, not less than those with great gifts.",
+    "confidence": "Documented",
+    "found_by": "grep for Spiritus Sanctus in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+    "line": 6806,
+    "words": "la  foule  des  Donatistes  ne  suivit  pas  Donat;  et,  parmi  eux,  on  trouve  malaisément  un  homme  qui  sache  seulement  que  Donat  avait  cette  opinion",
+    "speaker": "Augustine, De haeresibus 69, as quoted by Monceaux",
+    "side": "modern scholar",
+    "shows": "Augustine says Donatus ranked the Son below the Father and the Spirit below the Son, but that most Donatists did not follow him or even know it.",
+    "confidence": "Contested",
+    "found_by": "grep for Saint-Esprit and Trinity in Monceaux",
+    "ok": true
+   },
+   {
+    "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+    "line": 6818,
+    "words": "l'Esprit  était  inférieur  au  Christ,  qui  lui-même  était  inférieur  au  Père.",
+    "speaker": "Paul Monceaux",
+    "side": "modern scholar",
+    "shows": "Monceaux reads Donatus as holding one substance with a ranking of the three.",
+    "confidence": "Contested",
+    "found_by": "Monceaux tome 5 on Donatus",
+    "ok": true
+   }
+  ],
+  "disagreement": "Jerome called Donatus's book on the Holy Spirit Arian. Augustine wrote that Donatus held one substance but ranked the Son below the Father and the Spirit below the Son, and that few of his people even knew it. Augustine also said most Donatists believed about Father, Son and Spirit as the Catholics did. Monceaux places Donatus near the Arians but not among them.",
+  "not_shown": "Donatus's own book is lost. No Donatist creed or full teaching on who the Spirit is survives in the held texts.",
+  "record": "We named the Holy Spirit with the Father and the Son, and baptised in those three names. When we spoke of the Spirit, it was mostly of where the Spirit is at work. Petilian, our bishop at Constantina, said the Spirit could not be planted in a heart by the laying on of hands unless clean baptism came first, and that water from guilty hands is deserted by the Spirit. Our confessors in prison were said to give their ruling with the Spirit's authority. Tyconius taught that all who believe from the heart share one and the same Spirit. One thing we should tell you. Donatus himself wrote a book on the Spirit, now lost. Augustine says it ranked the Son below the Father and the Spirit below the Son, though of one substance, and that most of us did not follow him or even know it.",
+  "do_not_say": [
+   "Donatists were Arians",
+   "All Donatists held Donatus's ranking of the Trinity",
+   "We know what Donatus's book said in his own words",
+   "Donatists taught the Spirit proceeds from the Father and the Son"
+  ]
+ },
+ "A1|C3.S2": {
+  "id": "C3.S2",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2222,
+    "words": "necesse est omnes eos. qui lestamenta  divina legesque venerandas omnipotentis Dei et Domini  nostri Jesu Cliristi profanis ignibus tradiderunt exuren-",
+    "speaker": "Donatist editor of the Abitinian martyrs' acts",
+    "side": "Donatist",
+    "shows": "Begins the sentence that all who burned the Scriptures must be burned (continued at line 2243). Applies to those who gave up scripture.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for gehenna in shelf files",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2243,
+    "words": "æternis gehennam: ardoribus. atque inexstinguibili",
+    "speaker": "Donatist editor of the Abitinian martyrs' acts",
+    "side": "Donatist",
+    "shows": "The punishment is named as the everlasting burning of Gehenna and unquenchable fire (line 2246 adds 'igne torqueri', to be tormented; OCR is damaged). The fire is called everlasting.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for gehenna in shelf files",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12031,
+    "words": "denique in tenebras, id est in  obdurationem, mittitur, donec in ignem aeternum descendat.",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "Tyconius uses the phrase eternal fire.",
+    "confidence": "Documented",
+    "found_by": "grep for aeternum in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17084,
+    "words": "but he that sinneth in the Holy Spirit, it shall not be forgiven him, neither in this world, neither in the world to come.",
+    "speaker": "Petilian quoting scripture, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Petilian cites a sin not forgiven in this world or the next.",
+    "confidence": "Documented",
+    "found_by": "grep in Petilian quotations",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12033,
+    "words": "futuro enim saeculo nemo miscebitur choro sanctorum qui  postea excludatur.",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "No later joining of the saints for one shut out in the age to come.",
+    "confidence": "Documented",
+    "found_by": "Tyconius near the eternal-fire sentence",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "No Donatist writing shown here argues whether punishment ends, or describes what it is like. The words 'everlasting' and 'eternal' are used but never defended against another view.",
+  "record": "For us it did not end, as far as our words show. We did not write a treatise about it; we spoke of it in passing and in warning. The account of the Abitinian martyrs, as our people handed it on, says those who burned the holy books must suffer the everlasting fire of Gehenna, a fire that cannot be put out. Tyconius wrote of going down into eternal fire, and said that in the age to come the one shut out does not join the saints. Petilian, our bishop, repeated the Lord's warning that sin against the Holy Spirit is forgiven neither in this world nor the next. We cannot show you anyone among us asking whether that fire might one day stop. So we give you our words for it, and not an argument we never recorded.",
+  "do_not_say": [
+   "Donatists had a worked-out doctrine of eternal conscious torment",
+   "Donatists rejected purgatory or a temporary hell",
+   "Everyone outside the Donatist church was declared damned forever in these passages"
+  ]
+ },
+ "A1|C4.S6": {
+  "id": "C4.S6",
+  "verdict": "limit",
+  "evidence": [
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 8143,
+    "words": "propter fidem Abrahae placuit Deo saluas fore omnes gentes,",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "The sentence begins 'quia non' on line 8142: God was not moved by Abraham's faith to will all nations saved; he had them before the world's foundation. Concerns the promise to the nations, not people who never heard.",
+    "confidence": "Documented",
+    "found_by": "grep for gentes in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 7996,
+    "words": "cum semper omnes prophetae et iusti eodem",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "Prophets and just people of earlier times lived by one Spirit of faith (continues on line 7997).",
+    "confidence": "Documented",
+    "found_by": "grep for Spiritus Sanctus in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 10497,
+    "words": "Donatists do not commune with the churches addressed in those epistles which they read at their services, because they say these perished by communion with the African Cæcilians,",
+    "speaker": "Modern editor summarising Augustine",
+    "side": "modern scholar",
+    "shows": "Catholics reported that Donatists held distant apostolic churches had perished through communion with Caecilian; this is about Christians, not the unevangelised.",
+    "confidence": "Contested",
+    "found_by": "grep for perished in the Augustine volume",
+    "ok": true
+   }
+  ],
+  "disagreement": "Augustine and his side say the Donatists held that the church had perished among the nations. That is an opponent's account and concerns churches that had heard the gospel.",
+  "not_shown": "Nothing held settles what becomes of a person who never heard of Christ. No Donatist passage on that question was found.",
+  "record": "You ask about people who never heard of Jesus. We cannot show you anything we said about them. Our quarrel was with neighbours who knew his name as well as we did, over whose hands could give baptism. The nearest things we can bring are two, from our teacher Tyconius. He wrote that God's promise to Abraham of all the nations did not wait on anything earned, for God had them before the world was made. And he wrote that the prophets and the just of old always lived by the same Spirit of faith. Neither line tells you the fate of someone far off who never heard. We would not turn them into an answer. Our opponents say we wrote off the churches abroad, but that charge concerns Christians we judged to be in bad communion.",
+  "do_not_say": [
+   "Donatists taught that all who never heard of Christ are damned",
+   "Donatists taught that the unevangelised are saved by conscience or good life",
+   "'No salvation outside the church' from Cyprian settles the Donatist view of the unevangelised",
+   "Tyconius taught universal salvation of the nations"
+  ]
+ },
+ "A1|C3.S4": {
+  "id": "C3.S4",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2222,
+    "words": "necesse est omnes eos. qui lestamenta  divina legesque venerandas omnipotentis Dei et Domini  nostri Jesu Cliristi profanis ignibus tradiderunt exuren-",
+    "speaker": "Donatist editor of the Abitinian martyrs' acts",
+    "side": "Donatist",
+    "shows": "Begins the sentence that all who burned the Scriptures must be burned (continued at line 2243). The wicked named are those who handed over scripture.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for gehenna in shelf files",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2243,
+    "words": "æternis gehennam: ardoribus. atque inexstinguibili",
+    "speaker": "Donatist editor of the Abitinian martyrs' acts",
+    "side": "Donatist",
+    "shows": "The punishment is named as the everlasting burning of Gehenna and unquenchable fire (line 2246 adds 'igne torqueri', to be tormented; OCR is damaged). This is the language of ongoing torment, not of being wiped out.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for gehenna in shelf files",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12031,
+    "words": "denique in tenebras, id est in  obdurationem, mittitur, donec in ignem aeternum descendat.",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "The one shut out goes down into eternal fire.",
+    "confidence": "Documented",
+    "found_by": "grep for aeternum in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 11641,
+    "words": "perditio factus es, et non eris in aeternum.",
+    "speaker": "Tyconius quoting Ezekiel 28",
+    "side": "Donatist",
+    "shows": "Scripture wording of 'destruction' and no longer existing is quoted, but to teach a reading rule, not the fate of the wicked.",
+    "confidence": "Inferential-Thin",
+    "found_by": "Tyconius Rule VII",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17584,
+    "words": "so that you ought to be burned together with them at the last judgment.",
+    "speaker": "Petilian, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Petilian warns opponents of burning at the last judgment, without saying whether it destroys or torments.",
+    "confidence": "Documented",
+    "found_by": "grep for judgment in Petilian quotations",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "No Donatist text shown here weighs destruction against torment. Tyconius quotes scripture that sounds like both.",
+  "record": "We never argued that question, so take what follows as the way we spoke, not as a ruling. When our people spoke of the fate of those who betrayed the scriptures, they spoke of being tormented in a fire that cannot be put out, the everlasting burning of Gehenna. That is torment more than vanishing. Tyconius spoke of going down into eternal fire. Petilian warned our opponents that they would burn with the weeds at the last judgment. Yet Tyconius also quotes the prophet, saying you have become destruction and will not be for ever. He was showing how to read such a verse, not teaching that the wicked cease to exist. We know of no teacher of ours who set destruction against torment and chose.",
+  "do_not_say": [
+   "Donatists were annihilationists",
+   "Donatists explicitly rejected annihilation",
+   "The Ezekiel quotation in Tyconius is his doctrine of the end of the wicked"
+  ]
+ },
+ "A1|C9.S3": {
+  "id": "C9.S3",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 265,
+    "words": "we beseech thee that thy piety may command that we be granted judges from Gaul",
+    "speaker": "Donatist bishops' petition, as copied by Optatus",
+    "side": "Donatist",
+    "shows": "Our side itself first asked Constantine for judges.",
+    "confidence": "Widely Accepted",
+    "found_by": "record on emperor and church, then Optatus",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 1904,
+    "words": "'What has the Emperor to do with the Church?'",
+    "speaker": "Donatus, as reported by Optatus",
+    "side": "Donatist",
+    "shows": "The retort to imperial envoys, surviving only in an opponent's telling.",
+    "confidence": "Widely Accepted",
+    "found_by": "record on emperor and church",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 285,
+    "words": "Yet Donatus thought well to appeal.",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "After the bishops ruled against him, Donatus did not accept it and appealed.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for appeal in Optatus",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17610,
+    "words": "But what have you to do with the kings of this world, in whom Christianity has never found anything save envy towards her?",
+    "speaker": "Petilian, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "A Donatist bishop states that rulers have only ever brought envy to Christianity.",
+    "confidence": "Documented",
+    "found_by": "grep for kings in Petilian quotations",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 534,
+    "words": "Basilica, inquam, intra cujus parietes et  occisa et sepulta suni corpora nuierosa,",
+    "speaker": "Anonymous Donatist preacher",
+    "side": "Donatist",
+    "shows": "Dead were killed and buried inside a basilica during the enforcement of unity.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for basilica in the Donatist sermon",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 1061,
+    "words": "At that time, under a Christian Emperor, Satan, as if shut up in the idols, lay abandoned in his temples.",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "The opponent saw the Christian emperor as bringing peace, the opposite reading.",
+    "confidence": "Documented",
+    "found_by": "grep for idols in Optatus",
+    "ok": true
+   }
+  ],
+  "disagreement": "Optatus treats a Christian emperor as a gift of peace and says the Donatists sought him out first. Donatists held that rulers had no standing over the church, though they appealed to them at times.",
+  "not_shown": "No Donatist text shown here uses the words that Constantine 'corrupted the church' as a theory of history. Petilian's line is about kings and envy in general.",
+  "record": "Yes, the empire's hand changed things, and we said so, though not with a clean record. In the first year our own bishops asked Constantine for judges from Gaul. When the judgments went against us, we did not accept them. Later, Optatus says, Donatus met the emperor's envoys with anger: What has the Emperor to do with the Church? Petilian asked what we had to do with the kings of this world, in whom Christianity had found only envy. We remember a basilica where soldiers, enforcing unity, killed people who were then buried inside its walls. Our opponents tell it otherwise. To Optatus, a Christian emperor brought peace. We cannot say Constantine made our rivals into something false by himself. Our charge began with those who handed over the scriptures; the emperor's power stood behind them.",
+  "do_not_say": [
+   "Donatists never appealed to the emperor",
+   "Constantine created the schism",
+   "Donatists taught that the church fell with Constantine as later Protestants did",
+   "Donatus's retort is recorded by a friendly source"
+  ]
+ },
+ "A1|C3.S5": {
+  "id": "C3.S5",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1758,
+    "words": "sic volavit ad coelum, sicut propere meruit  adipisci martyriam.",
+    "speaker": "Donatist author of the Passion of Marculus",
+    "side": "Donatist",
+    "shows": "The martyr is said to fly to heaven at the moment of martyrdom.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven words in the passions",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1019,
+    "words": "ad videndum Deum et  Christum completo itinere festinabat,",
+    "speaker": "Donatist author of the Passion of Marculus",
+    "side": "Donatist",
+    "shows": "He was hurrying, his journey done, to see God and Christ.",
+    "confidence": "Documented",
+    "found_by": "grep for paradise",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1021,
+    "words": "sanctorum quoque  complexum pene jam paradisi limen intrabat?",
+    "speaker": "Donatist author of the Passion of Marculus",
+    "side": "Donatist",
+    "shows": "Death is pictured as joining angels and saints at the threshold of paradise.",
+    "confidence": "Documented",
+    "found_by": "grep for paradise",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+    "line": 2212,
+    "words": "quis traditoribus commu-  nicaverit, nobiscum partem in regnis. celestibus.",
+    "speaker": "Abitinian confessors, as given in the Donatist acts",
+    "side": "Donatist",
+    "shows": "Whoever shares communion with traitors will have no share with the martyrs in the heavenly kingdom.",
+    "confidence": "Widely Accepted",
+    "found_by": "martyr acts",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "These texts speak of martyrs. Nothing shown says what happens to an ordinary believer at death, or whether there is a place of waiting before the judgment.",
+  "record": "Of our martyrs we can speak with some warmth. The account of Marculus says he flew to heaven as soon as he won his martyrdom. It shows him hurrying, the long journey of the flesh finished, to see God and Christ, to the company of angels and saints, already at the threshold of paradise. The confessors of Abitina spoke of a share with them in the heavenly kingdom, and denied it to anyone who joined the traitors. But mark whom these words are about. They are about martyrs and confessors. What happens to a baker or a mother who dies in bed, we cannot show you. Nor can we show you a teaching of ours about a waiting place, for it or against it. We also speak of a judgment still to come.",
+  "do_not_say": [
+   "Every Christian goes straight to heaven at death",
+   "Donatists believed in soul sleep",
+   "Donatists taught or rejected purgatory or an intermediate state",
+   "What is said of martyrs applies to all the dead"
+  ]
+ },
+ "A1|C2.S8": {
+  "id": "C2.S8",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 2278,
+    "words": "they would bring out an image,299 which they would first place upon the altar, and that then in this way was the sacrifice to be offered.",
+    "speaker": "Optatus reporting the rumour Donatists believed",
+    "side": "Catholic",
+    "shows": "Donatists feared an image would be set on the altar and treated that as making the sacrifice unlawful.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep for image in Optatus",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 8203,
+    "words": "imaginem et similitudinem Dei et Christi uiunt?",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "Speaks of the free children of God who live 'to the image and likeness' of God: the image is a way of living.",
+    "confidence": "Documented",
+    "found_by": "grep for imago in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 8205,
+    "words": "non est talis misericors, non est imago Dei.",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "One who is not merciful is not the image of God.",
+    "confidence": "Documented",
+    "found_by": "grep for imago in Tyconius",
+    "ok": true
+   },
+   {
+    "file": "monceaux_histoire-litteraire-afrique-chretienne-tome4_1912.txt",
+    "line": 29702,
+    "words": "des  quadrupèdes,  des  poissons  et  des  colombes;",
+    "speaker": "Paul Monceaux describing carved pilasters",
+    "side": "modern scholar",
+    "shows": "Stone from a probably Donatist basilica carries animals, fish and doves.",
+    "confidence": "Inferential-Thin",
+    "found_by": "Monceaux on Donatist inscriptions",
+    "ok": true
+   },
+   {
+    "file": "monceaux_histoire-litteraire-afrique-chretienne-tome4_1912.txt",
+    "line": 29703,
+    "words": "enfin,  un  grand  monogramme  constantinien  au-dessus  de  l’ins-",
+    "speaker": "Paul Monceaux",
+    "side": "modern scholar",
+    "shows": "A large Christ monogram stands above the Donatist cry Deo laudes on the pilasters.",
+    "confidence": "Widely Accepted",
+    "found_by": "Monceaux on Donatist inscriptions",
+    "ok": true
+   }
+  ],
+  "disagreement": "Monceaux thinks the carved pilasters probably come from a Donatist basilica; that attribution rests on the Deo laudes inscription and is not certain.",
+  "not_shown": "No Donatist rule for or against pictures of God is shown. No picture or carving of God or of Christ's person by Donatists is shown here. The altar rumour concerned an image brought by imperial officers, which Optatus's notes take to be the emperor's.",
+  "record": "We can show you no picture or statue of God made by our people, and no rule of ours about making one. What we can show is nearby. Carved stone, probably from a church of ours, has doves, fish, wreaths and a large sign made from the letters of Christ's name, with our cry, Deo laudes, praise to God. That is a sign and a shout, not a face. When word went round that the emperor's men would set an image on the altar, our people held such a sacrifice to be defiled; Optatus reports this and calls it false. And when Tyconius spoke of God's image, he meant a life: the one who is not merciful is not the image of God.",
+  "do_not_say": [
+   "Donatists were iconoclasts",
+   "Donatists painted or carved images of God or Christ",
+   "The altar rumour proves a general Donatist ban on religious art",
+   "The carved pilasters are certainly Donatist"
+  ]
+ },
+ "A2|C11.S1": {
+  "id": "C11.S1",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17638,
+    "words": "Similarly the Jews forced on Pontius Pilate that he should crucify the Lord Jesus",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "A Donatist bishop said the Jews pressed Pilate into the crucifixion, and used this to accuse Catholics of urging on emperors.",
+    "confidence": "Documented",
+    "found_by": "grep for Jew/Pilate in Answer to Petilian, speaker checked",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 31297,
+    "words": "Pontium  Pilatum  Iudaei  sic",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "The Latin has the same charge; it goes on to say that they wished the blood to remain as avenger on themselves and theirs.",
+    "confidence": "Documented",
+    "found_by": "grep of the Latin critical edition (Petschenig)",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17648,
+    "words": "You urge on emperors, I say, with your persuasions, even as Pilate, whom, as we showed above, the Jews urged on",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "The point of the comparison is the Catholic appeal to state power.",
+    "confidence": "Documented",
+    "found_by": "grep for Jew/Pilate in Answer to Petilian, speaker checked",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17598,
+    "words": "It had been enough for the Christian faith that these things should be done by the Jews:  why do you, wretched men, do these others in addition?",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "Jews appear as the earlier persecutors of Christians, against whom Catholics are measured.",
+    "confidence": "Documented",
+    "found_by": "grep for Jew/Pilate in Answer to Petilian, speaker checked",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16523,
+    "words": "after the similitude of the Jews, who as it were baptize the flesh?",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "Jewish washing is used as a dismissive comparison in the quarrel over baptism.",
+    "confidence": "Documented",
+    "found_by": "grep for Jew/Pilate in Answer to Petilian, speaker checked",
+    "ok": true
+   }
+  ],
+  "disagreement": "The English translation has Pilate praying that the blood remain on the Jews and their children. The Latin critical text reads a plural verb, so that the Jews are the ones who wished it, which matches Matthew 27:25.",
+  "not_shown": "No Donatist teaching about Jewish people as a whole, their future, or Jewish neighbours in Africa. The surviving remarks are passing comparisons aimed at Catholics. We cannot show how widely others shared Petilian's wording.",
+  "record": "We have no teaching of our own about the Jewish people that we can show you. What we can show is harder to hear. Our bishop Petilian, writing against the Catholics, said that the Jews forced Pontius Pilate to crucify the Lord Jesus. He added the old charge that they called that blood down on themselves and their own. So yes, one of our leading voices blamed them, and he did not soften it. His target in that passage was our rivals. He was saying that when they urged emperors against us, they did what had been done to Pilate. Elsewhere he set Jews beside persecutors, and spoke slightingly of their washings. These are blows struck in a quarrel between Christians, with Jews used as the comparison. They do not tell you how our people treated Jewish neighbours, or what we hoped for them. On that we have nothing to give you.",
+  "do_not_say": [
+   "Donatists did not blame Jews for the death of Jesus",
+   "Donatists had a developed teaching against the Jews, or persecuted Jews",
+   "Donatists blamed only the Romans",
+   "Pilate himself prayed for the blood to be on the Jews, stated as Petilian's certain wording",
+   "Modern statements about Jews presented as Donatist views"
+  ]
+ },
+ "A2|C3.S6": {
+  "id": "C3.S6",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1021,
+    "words": "cens ad angelorum consortium , sanctorum quoque",
+    "speaker": "Passion of Marculus (Donatist martyr account)",
+    "side": "Donatist",
+    "shows": "The martyr is pictured going to the company of angels and the embrace of the saints at the threshold of paradise.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven words in the Monumenta (PL 8)",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1019,
+    "words": "ad videndum Deum et",
+    "speaker": "Passion of Marculus (Donatist martyr account)",
+    "side": "Donatist",
+    "shows": "The goal of the journey is to see God and Christ.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven words in the Monumenta (PL 8)",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1146,
+    "words": "liberati de hoc mundo ad Dominum properamus,",
+    "speaker": "Passion of Marculus (Donatist martyr account)",
+    "side": "Donatist",
+    "shows": "Death is release from the world and going to the Lord.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven words in the Monumenta (PL 8)",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1918,
+    "words": "Tendunt ad vos e celo jam brachia , opperientes",
+    "speaker": "Passion of Isaac and Maximian, letter of the Donatist Macrobius",
+    "side": "Donatist",
+    "shows": "The dead martyrs are said to stretch their arms from heaven, waiting to meet the living.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven words in the Monumenta (PL 8)",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1920,
+    "words": "concurrite pertinaciter , exspectant vobiscum simul",
+    "speaker": "Passion of Isaac and Maximian, letter of the Donatist Macrobius",
+    "side": "Donatist",
+    "shows": "The living are urged to hurry because the martyrs wait to share the honour with them.",
+    "confidence": "Documented",
+    "found_by": "grep for heaven words in the Monumenta (PL 8)",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "Whether ordinary believers who were not martyrs enjoy the same, whether husbands, wives, parents and children know one another again, and what daily life in heaven is like. The hope shown comes from martyr writing.",
+  "record": "We spoke of heaven most warmly when we spoke of our martyrs. The account of the martyr Marculus calls his death the end of a hard journey. He was hurrying to see God and Christ, to join the angels, and to be embraced by the saints at the very door of paradise. And yes, we spoke of meeting again. When Isaac and Maximian died, a letter told our people at Carthage that the two were already stretching out their arms from heaven, waiting for the moment they would meet. It urged the living to hurry after them. That is a reunion of a church with its own who had died faithfully. What you may be asking about, a mother finding her child or a wife her husband, we cannot show that we taught either way. Nor can we describe what one does there from day to day.",
+  "do_not_say": [
+   "Donatists taught that families are reunited in heaven",
+   "Every baptized Donatist was promised the same reward as a martyr",
+   "A description of heaven's scenery or daily life",
+   "Donatists sought death in order to rejoin loved ones"
+  ]
+ },
+ "A2|C3.S3": {
+  "id": "C3.S3",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16123,
+    "words": "the Lord Christ will say, ‘Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels.’",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "A Donatist bishop expected Christ to send the guilty into everlasting fire made for the devil.",
+    "confidence": "Documented",
+    "found_by": "grep for hell and fire in Petilian's speeches",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "will be able to burn your limbs to all eternity",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "He told a persecutor that the punishing fire lasts for ever.",
+    "confidence": "Documented",
+    "found_by": "grep for hell and fire in Petilian's speeches",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12032,
+    "words": "obdurationem, mittitur, donec in ignem aeternum descendat.",
+    "speaker": "Tyconius, Donatist-formed writer later censured by his own communion",
+    "side": "Donatist",
+    "shows": "The person without the wedding garment is shut out spiritually now and finally goes down into eternal fire.",
+    "confidence": "Documented",
+    "found_by": "grep in Tyconius, Book of Rules",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12033,
+    "words": "futuro enim saeculo nemo miscebitur choro sanctorum qui",
+    "speaker": "Tyconius, Donatist-formed writer later censured by his own communion",
+    "side": "Donatist",
+    "shows": "In the age to come no one is mixed with the saints and then put out: the separation is final.",
+    "confidence": "Documented",
+    "found_by": "grep in Tyconius, Book of Rules",
+    "ok": true
+   }
+  ],
+  "disagreement": "Tyconius differed from his own communion about the nature of the church and was censured by it, so he cannot speak for all Donatists. On lasting punishment he and Petilian do not differ.",
+  "not_shown": "No surviving Donatist text argues against someone who taught that all will be saved, or discusses whether the devil might repent. Nothing says that all outside the Donatist communion are lost.",
+  "record": "No, we did not expect everyone to be saved. Our bishop Petilian warned those who persecuted us that Christ would say to them, \"Depart from me, you cursed, into everlasting fire, prepared for the devil and his angels.\" So the devil was not headed for rescue, and neither were those who chose his work and held to it. Tyconius, a writer formed among us though later censured by our bishops, said the same in his own way. Someone may sit among God's people now and yet be cast out in spirit, going at last into eternal fire. In the age to come, he wrote, no one will stand with the saints and then be removed. We know of no long debate among us on this question, or any answer to people who hoped the devil might be restored. And we will not tell you who, by name or by party, is lost for certain.",
+  "do_not_say": [
+   "Donatists debated or condemned Origen's hope of universal restoration",
+   "Donatists taught that all Catholics are damned, as a settled doctrine",
+   "Tyconius spoke for the whole Donatist church",
+   "Augustine's arguments about final punishment as Donatist teaching"
+  ]
+ },
+ "A2|C3.S4": {
+  "id": "C3.S4",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "that fire which, surging with hungry tongues of flame, will be able to burn your limbs to all eternity without consuming",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "The fire burns for ever and does not use up the one burned, the opposite of destruction.",
+    "confidence": "Documented",
+    "found_by": "grep for hell and fire in Petilian's speeches",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 27631,
+    "words": "est,  qui  ieinnis  apicibus  aestnans  membra  ttta  per  saeculum",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "The Latin says the fire can blow upon the limbs through all ages without ending them.",
+    "confidence": "Documented",
+    "found_by": "grep of the Latin critical edition (Petschenig)",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 27633,
+    "words": "feriu)  siippliiio:  ignis  eorum  non  exting uet nr.",
+    "speaker": "Petilian, Donatist bishop of Cirta (quoted by Augustine)",
+    "side": "Donatist",
+    "shows": "He grounds it on the scripture line that their fire is not quenched.",
+    "confidence": "Documented",
+    "found_by": "grep of the Latin critical edition (Petschenig)",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 12032,
+    "words": "obdurationem, mittitur, donec in ignem aeternum descendat.",
+    "speaker": "Tyconius, Donatist-formed writer later censured by his own communion",
+    "side": "Donatist",
+    "shows": "Another writer formed in the communion also speaks of eternal fire.",
+    "confidence": "Documented",
+    "found_by": "grep in Tyconius, Book of Rules",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "There is no Donatist treatise weighing destruction against lasting torment. The clearest statement is one bishop's warning in a heated letter. Nothing explains what the fire is like or how it works.",
+  "record": "Not as far as our words show. We spoke of a fire that does not finish its work. Our bishop Petilian, warning a persecutor, said that the fire below could burn his limbs to all eternity without consuming them, and he rested this on the scripture, \"Neither shall their fire be quenched.\" That is lasting punishment, not a person simply ceasing to be. Tyconius, a writer formed among us though later censured, also wrote of going down into eternal fire. You should know the setting. Petilian was writing in the heat of a quarrel, against people he held guilty of betraying and shedding blood. He was not setting out a careful lesson on what becomes of every sinner. We have no work of ours that weighs your question, destruction against torment, and argues it through. We can tell you what we said, and we will not build more on it than that.",
+  "do_not_say": [
+   "Donatists taught annihilation of the wicked",
+   "Donatists had a worked-out doctrine of hell or described its torments in detail",
+   "Scripture lines about ruin that Tyconius quotes show he taught destruction",
+   "All outsiders were held to be destined for this fire"
+  ]
+ },
+ "B1|C7.S3": {
+  "id": "C7.S3",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16947,
+    "words": "For your blood-stained conscience makes your feeble prayers of no effect; because the Lord God regards purity of conscience more than the words of supplication",
+    "speaker": "Petilian, Donatist bishop, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Petilian held that God heeds a clean conscience more than the words of a prayer.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "cil8-supplementum-numidiae_cagnat-schmidt1894.txt",
+    "line": 4566,
+    "words": "DEO LAVDES",
+    "speaker": "inscription from Numidia",
+    "side": "Donatist",
+    "shows": "The praise acclamation was cut in stone; the stone does not say when it was used.",
+    "confidence": "Widely Accepted",
+    "found_by": "records/don/quote/don.quote.deo-laudes.md",
+    "ok": true
+   },
+   {
+    "file": "augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt",
+    "line": 123439,
+    "words": "vos Deo gratias nostrum ridetis : Deo laudes vestrum",
+    "speaker": "Augustine",
+    "side": "Catholic",
+    "shows": "Augustine sets the Donatist 'Deo laudes' against the Catholic 'Deo gratias' and says people weep at it.",
+    "confidence": "Documented",
+    "found_by": "records/don, then grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 1159,
+    "words": "'Our Father who art in Heaven, forgive us our debts 184 and sins.'",
+    "speaker": "Optatus, Catholic bishop, describing Donatist clergy",
+    "side": "Catholic",
+    "shows": "Optatus says Donatist clergy prayed the Lord's Prayer at the altar.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1707,
+    "words": "psalmis, hymmis, canticis in testimonium cunctis",
+    "speaker": "Macrobius, Donatist author of the Passion of Isaac and Maximian",
+    "side": "Donatist",
+    "shows": "Crowds kept watch over a martyr's body singing psalms, hymns and songs.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf101_augustine-confessions-letters.xml",
+    "line": 31264,
+    "words": "the Donstists reproach us with our grave chanting of the divine",
+    "speaker": "Augustine",
+    "side": "Catholic",
+    "shows": "Augustine reports that Donatists faulted Catholic chanting as too restrained and sang newly composed psalms.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   }
+  ],
+  "disagreement": "Augustine treats the shout 'Deo laudes' as a war cry of violent men; the stones and our name for it show only that it was praise. He calls the Donatists' own songs inflaming; no Donatist answer on that survives here.",
+  "not_shown": "No Donatist explanation of why we prayed, no prayer book or order of service, no account of daily or household prayer, and none of our newly composed psalms.",
+  "record": "We can tell you more about how our prayer sounded than about why we prayed. Our greeting to God was Deo laudes, praise be to God, and it was cut into stone in Numidia. We prayed the Lord's Prayer at the altar; our opponent Optatus says so. When Isaac and Maximian died for our church, the people kept watch by the body with psalms and hymns. Augustine says we sang new psalms of our own and thought Catholic chanting too tame. Our bishop Petilian told the other side that God looks at a clean conscience before the words of a prayer. We have no book of our prayers to show you, and no one's account of praying alone at home.",
+  "do_not_say": [
+   "That we had fixed daily hours of prayer",
+   "That Deo laudes was only a battle cry, or was never linked to violence",
+   "Any reason for prayer taken from Catholic or Cyprianic teaching as if it were ours"
+  ]
+ },
+ "B1|C6.S2": {
+  "id": "C6.S2",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 265,
+    "words": "we beseech thee that thy piety may command that we be granted judges from Gaul",
+    "speaker": "Bishops who adhere to Donatus, petition to Constantine, as copied by Optatus",
+    "side": "Donatist",
+    "shows": "The first appeal asked for judges from Gaul, not for a ruling by the bishop of Rome.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 273,
+    "words": "Nevertheless, he granted them judges",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Constantine sent Gallic and Italian bishops to Rome, where Miltiades sat among them and Caecilian was cleared.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 855,
+    "words": "some Africans who belonged to your party, having gone to Rome, and wishing to live there, begged that someone should be sent from Africa",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Our community in Rome received its bishop, Victor of Garba and his successors, from Africa.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16905,
+    "words": "you assuredly have that one of which the prophet and psalmist David speaks as being the seat of the scornful",
+    "speaker": "Petilian, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Petilian rejected the seat claimed against us as a seat of the scornful; Augustine answers as if Rome's chair were meant.",
+    "confidence": "Contested",
+    "found_by": "records/don, then grep of the text",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 62440,
+    "words": "Marcellinus  et  presbyteri  eius  Miltiades,  Marcellus  et  Siluester",
+    "speaker": "Augustine, reporting Petilian's charge",
+    "side": "Catholic",
+    "shows": "Petilian accused past Roman bishops and clergy of handing over scriptures and offering incense.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 153,
+    "words": "Majorinus,87 on whose Chair you sit",
+    "speaker": "Optatus to Parmenian",
+    "side": "Catholic",
+    "shows": "Our bishop of Carthage sat in a chair traced to Majorinus.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   }
+  ],
+  "disagreement": "Optatus and Augustine hold that unity runs through Peter's chair at Rome. Whether Petilian's 'seat of the scornful' meant Rome itself is Augustine's reading of it. Augustine denies the charges against the Roman bishops.",
+  "not_shown": "No Donatist treatise on Rome, on Peter, or on what a bishop of Rome may do; no statement of how much power our bishop of Carthage held over others.",
+  "record": "We had no pope over us as you mean it. Our leading bishop sat at Carthage, in the line of Majorinus, Donatus and Parmenian. We did have a small flock in Rome, with a bishop sent from Africa. Optatus, who opposed us, mocks it as a handful with no share in Peter's chair. When our quarrel began, our bishops asked the emperor for judges from Gaul. He had the case heard in Rome, where Miltiades sat among the judges, and it went against us. Later our bishop Petilian charged Miltiades and other Roman bishops with betraying the faith in the persecution. Augustine denied it. For us, a famous seat did not make its holder clean.",
+  "do_not_say": [
+   "That we rejected Peter or said Rome never mattered",
+   "That we appealed to the bishop of Rome to judge us",
+   "That the charges against Marcellinus or Miltiades are proven",
+   "That our primate was called or acted as a pope"
+  ]
+ },
+ "B1|C7.S1": {
+  "id": "C7.S1",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 15788,
+    "words": "For what we look to is the conscience of the giver, to cleanse that of the recipient.",
+    "speaker": "Petilian, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Baptism depends on the clean conscience of the one who gives it.",
+    "confidence": "Documented",
+    "found_by": "records/don, then grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16452,
+    "words": "For although there is only one baptism, yet it is consecrated in three several grades.",
+    "speaker": "Petilian, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Petilian taught one baptism with water, Spirit and fire.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 2266,
+    "words": "'Gaius Seius, or Gaia Seia,282 art thou still a pagan man or woman?'",
+    "speaker": "Optatus, quoting the question Donatists put",
+    "side": "Catholic",
+    "shows": "A person coming over from the Catholics was addressed as not yet Christian and asked to be baptized.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 2272,
+    "words": "his consent alone, and the stretching forth of your hand,288 and a few words spoken by you",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Optatus says consent, the outstretched hand and a few words began the change.",
+    "confidence": "Inferential-Thin",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 1309,
+    "words": "Matrons, together with boys and virgins, although they had committed no sin, were compelled by you to |118 learn to do Penance",
+    "speaker": "Optatus",
+    "side": "Catholic",
+    "shows": "Optatus says people who came or were brought over were put under penance.",
+    "confidence": "Contested",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 12743,
+    "words": "almost all their laity, even those who have grown old in their body, and have conceived an obstinate animosity against the",
+    "speaker": "Augustine",
+    "side": "Catholic",
+    "shows": "Augustine claims our own lay people disliked rebaptism.",
+    "confidence": "Contested",
+    "found_by": "records/don/doctrinal_witness/don.dw.becoming-one-of-us.md",
+    "ok": true
+   }
+  ],
+  "disagreement": "Catholics called our washing of their members a second baptism; we held it was the first true one. Optatus says people were forced or deceived; Augustine says our own laity disliked the practice. These are opponents' claims.",
+  "not_shown": "No Donatist order of service; nothing on how a pagan or a child was prepared; no convert of ours describing the experience.",
+  "record": "You became one of us by being washed by clean hands. Our bishop Petilian put it this way: we look to the conscience of the giver, to cleanse the one who receives. He taught one baptism, with water, Spirit and fire. If you came to us from the other church, we did not count their washing. Optatus, who opposed us, says we asked, Gaius or Gaia, are you still a pagan, and then baptized. He also says people were put to penance, some against their will. Augustine says many of our own people disliked baptizing again. We cannot walk you through the lessons, the fasts or the night itself. No account of these from our side survives in what we can show.",
+  "do_not_say": [
+   "A step-by-step rite with scrutinies, exorcisms, Easter timing or white garments",
+   "That every newcomer, including those baptized among us before, was washed again",
+   "That we thought of it as rebaptism"
+  ]
+ },
+ "B1|C6.S5": {
+  "id": "C6.S5",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 44009,
+    "words": "inter  nos,",
+    "speaker": "Cresconius, Donatist layman, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Cresconius argued the split was schism, not heresy, since both shared one Christ, one religion and the same sacraments.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 44013,
+    "words": "diuersa  sequentium  secta,",
+    "speaker": "Cresconius, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He defined heresy as a sect following different things, schism as division among those following the same.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 2184,
+    "words": "postea uero etiam concilio eorum perhibent esse damnatum.",
+    "speaker": "Augustine on Tyconius",
+    "side": "Catholic",
+    "shows": "Parmenian first wrote to correct Tyconius; a Donatist council is then said to have condemned him.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 15512,
+    "words": "Seeing that the shipwrecked",
+    "speaker": "Council of Bagai, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Our council condemned the followers of Maximian in fierce language.",
+    "confidence": "Documented",
+    "found_by": "records/don, then grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 11526,
+    "words": "they quoted the same Council to justify the exclusion of the followers of Maximianus from the basilicas",
+    "speaker": "Augustine",
+    "side": "Catholic",
+    "shows": "Augustine says we used the council's sentence in the governor's courts to take their churches.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 12745,
+    "words": "have consented to acknowledge the baptism which was conferred among the followers of Maximianus, whom they had condemned",
+    "speaker": "Augustine",
+    "side": "Catholic",
+    "shows": "Some who had been condemned were later received back, with the baptisms they had given.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 151,
+    "words": "in associating heretics with schismatics",
+    "speaker": "Optatus to Parmenian",
+    "side": "Catholic",
+    "shows": "Parmenian had treated heretics and schismatics together.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   }
+  ],
+  "disagreement": "Augustine says the Maximian affair shows we did all we blamed others for: courts, force and accepting baptism given in schism. Our side answered that one case does not decide another. Augustine says that older split hardens into heresy; Cresconius kept the two apart.",
+  "not_shown": "No general Donatist rule on who defines heresy or how heretics must be treated; no acts of our councils in their own right.",
+  "record": "Bishops in council judged our disputes. Parmenian wrote to correct Tyconius, a gifted writer of our own, and Augustine reports that a council later condemned him. When Maximian's party broke from our bishop Primian, our council at Bagai condemned them in fierce words. Augustine says we then went to the governor's courts to take their churches, and some were badly treated. Later we took back several of the condemned, and accepted the baptisms they had given. Our opponents never let us forget it. As for the other church, our own Cresconius argued that heresy means following different things, and we held the same Christ and sacraments. Optatus shows that our Parmenian was ready to class schismatics with heretics.",
+  "do_not_say": [
+   "That we never used courts or force against dissenters",
+   "That we put heretics to death",
+   "That Cresconius's definition was the official or only Donatist view"
+  ]
+ },
+ "B1|C11.S1": {
+  "id": "C11.S1",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16523,
+    "words": "even though you wash yourselves a thousand times, after the similitude of the Jews, who as it were baptize the flesh?",
+    "speaker": "Petilian, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Petilian used Jewish washing as a figure for a washing that does not cleanse the spirit.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17598,
+    "words": "It had been enough for the Christian faith that these things should be done by the Jews:  why do you, wretched men, do these others in addition?",
+    "speaker": "Petilian, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He took it as known that Jews had struck and abused Christ and Paul, and used that against Catholics.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16007,
+    "words": "and some of them ye shall kill and crucify",
+    "speaker": "Petilian quoting Matthew 23, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He turned Jesus's words to Jewish leaders against his Catholic persecutors.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 15883,
+    "words": "Judas was an apostle when he betrayed Christ",
+    "speaker": "Petilian, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "In speaking of the betrayal he aimed at traitors within the church.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 3495,
+    "words": "you have wished to lay as it were a foundation, with regard to the Jewish Circumcision, that the Baptism of Christians had been foreshadowed in the Circumcision of the Hebrews",
+    "speaker": "Optatus to Parmenian",
+    "side": "Catholic",
+    "shows": "Parmenian read Israel's circumcision as a foreshadowing of baptism.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of the text",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "No Donatist sermon or treatise on the Jews; nothing on who bears blame for the death of Jesus as a question of its own; nothing on how we lived beside Jewish neighbours.",
+  "record": "What survives of our words about Jews is a few passing lines, and they are not kind ones. Our bishop Petilian took it as given that Jews had struck and abused Christ and Paul. He threw that at the Catholics: was that not enough, without you doing more? He spoke of Jewish washing as cleansing only the body. He turned Jesus's hard words to the scribes and Pharisees against those who hunted us. Parmenian read circumcision as a sign pointing ahead to baptism. We find no teaching of ours that settles who was to blame for the death of Jesus. I will not invent one, or pretend we spoke warmly.",
+  "do_not_say": [
+   "That we held all Jews, then or now, guilty of Christ's death",
+   "That we held Jews blameless or had friendly relations with them",
+   "That Augustine's teaching on the Jews was ours"
+  ]
+ },
+ "B1|C10.S5": {
+  "id": "C10.S5",
+  "verdict": "limit",
+  "evidence": [
+   {
+    "file": "cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+    "line": 285,
+    "words": "usuris multiplicantibus faenus",
+    "speaker": "Cyprian, bishop of Carthage, about 251, before the split (claimed by both sides)",
+    "side": "Catholic",
+    "shows": "Cyprian, honoured by both sides, counted lending at multiplying interest among bishops' sins.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt",
+    "line": 16157,
+    "words": "XIII. Ut non liceat clericis feenerare.",
+    "speaker": "Council of Carthage under Gratus, Catholic, about 348",
+    "side": "Catholic",
+    "shows": "The other church forbade its clergy to lend at interest.",
+    "confidence": "Widely Accepted",
+    "found_by": "lib.py records, then grep of the text",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 6757,
+    "words": "usuris multiplicantibus faenus augerent. et ut aper-",
+    "speaker": "Augustine quoting Cyprian against the Donatists",
+    "side": "Catholic",
+    "shows": "Augustine used Cyprian's words on greedy bishops in this dispute.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "No Donatist ruling, sermon or letter on lending at interest, for clergy or lay people.",
+  "record": "I cannot show you a rule of ours on this. No Donatist sermon, letter or council in what we hold says whether you could lend at interest. The nearest thing is older than our quarrel. Cyprian of Carthage, whom we honoured, grieved that some bishops piled up money through interest. He counted it among the sins that brought persecution on the church. The other church later forbade its clergy to lend at interest, at a council in Carthage. That was their council, not ours. Whether our people, or even our clergy, lent for gain, I cannot tell you either way.",
+  "do_not_say": [
+   "That we banned interest",
+   "That we allowed it to lay people",
+   "That the Catholic council of Carthage bound us",
+   "That the money scandals at Cirta were about usury"
+  ]
+ },
+ "B1|C3.S6": {
+  "id": "C3.S6",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1020,
+    "words": "Christum completo itinere festinabat",
+    "speaker": "Donatist author of the Passion of Marculus",
+    "side": "Donatist",
+    "shows": "Marculus was hurrying to see God and Christ at the end of his journey.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1022,
+    "words": "complexum pene jam paradisi limen intrabat?",
+    "speaker": "Donatist author of the Passion of Marculus",
+    "side": "Donatist",
+    "shows": "Marculus, going to join angels and the embrace of the saints, was already at paradise's threshold.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1111,
+    "words": "lum factum, et. coronam auro rutilo refulgentem, et",
+    "speaker": "Marculus's vision, as told in his Passion",
+    "side": "Donatist",
+    "shows": "He was shown a silver cup, a shining gold crown and a palm.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 942,
+    "words": "et spes jam possidet regnum.",
+    "speaker": "Passion of Marculus",
+    "side": "Donatist",
+    "shows": "The tortured martyr's hope already held the kingdom.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17227,
+    "words": "Blessed are they which are persecuted for righteousness",
+    "speaker": "Petilian, quoting Matthew 5, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "The kingdom of heaven was claimed for those who suffer persecution.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "Nothing from our side on meeting family or friends again, on what happens to ordinary believers between death and resurrection, or on heaven described outside martyr stories.",
+  "record": "We speak of heaven mostly when we speak of our martyrs. When Marculus waited for death, the story says he was hurrying to see God and Christ. He was going to the company of angels and the embrace of the saints, already at the door of paradise. He was shown a silver cup, a gold crown and a palm. Petilian held out the kingdom of heaven to those persecuted for doing right. Would you know your own mother or child there? I cannot show you that any of us said so. The embrace we do speak of is the embrace of the saints. I will not stretch it into a promise about your family.",
+  "do_not_say": [
+   "That we taught families would be reunited",
+   "That only martyrs reach heaven",
+   "That Cyprian's picture of parents and children waiting in paradise is quoted by us",
+   "A description of daily life in heaven"
+  ]
+ },
+ "B1|C4.S3": {
+  "id": "C4.S3",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17461,
+    "words": "why do we not permit each several person to follow his free will, since the Lord God Himself has given free will to men",
+    "speaker": "Petilian, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "God gave free will, so no one should be forced, though the Father draws people.",
+    "confidence": "Documented",
+    "found_by": "records/don, then grep of the text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17458,
+    "words": "No man can come to me, except the Father which hath sent me draw him.",
+    "speaker": "Petilian quoting John 6, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He held the Father's drawing together with free choice.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+    "line": 74254,
+    "words": "hominem  ut  deo  similem  libero  dimisit  arbitrio.  scriptum  est",
+    "speaker": "Gaudentius, Donatist bishop, letter quoted by Augustine",
+    "side": "Donatist",
+    "shows": "God made humans like himself and left them to free choice.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 8085,
+    "words": "Manifestum est praescisse Deum futuros de libero arbitrio",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "God foreknew who would, by free choice, belong to the promise.",
+    "confidence": "Documented",
+    "found_by": "grep of the text",
+    "ok": true
+   }
+  ],
+  "disagreement": "Augustine answers that God's correction, even by law, does not remove free will. Tyconius, who discussed foreknowledge most fully, was condemned by our own side for his view of the church.",
+  "not_shown": "No Donatist treatise on predestination as such, and nothing replying to the later quarrel over Pelagius.",
+  "record": "We said God gave people free will. Our bishop Petilian put it beside the Lord's words, that no one comes unless the Father draws him, and held both. God shows the way, and each person must choose good or evil. Gaudentius said God made us like himself and left us free, so no human power should take that away. We said this with the emperor's officers at our doors: faith must not be forced. Tyconius, a writer of ours whom we later condemned over the church, went further. He said God knew beforehand who would freely believe, so his promise was sure and our choice was real. We wrote no long book on predestination.",
+  "do_not_say": [
+   "That we were Pelagians",
+   "That we taught God decides everything in advance",
+   "That Tyconius spoke for the whole communion",
+   "That our defence of free will meant we never compelled anyone"
+  ]
+ },
+ "B1|C3.S3": {
+  "id": "C3.S1",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "that fire which, surging with hungry tongues of flame, will be able to burn your limbs to all eternity without consuming",
+    "speaker": "Petilian, Donatist bishop of Constantina, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "A Donatist bishop expects a fire that burns for ever and does not consume.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16123,
+    "words": "‘Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels.’",
+    "speaker": "Petilian, quoting Matthew 25:41",
+    "side": "Donatist",
+    "shows": "Petilian applies everlasting fire to his opponents along with the devil.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16805,
+    "words": "there are two ways, the one narrow, in which we walk; the other is for the impious, wherein they shall perish.",
+    "speaker": "Petilian",
+    "side": "Donatist",
+    "shows": "He speaks of two ways with two outcomes, not one common end.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 11111,
+    "words": "Diaboli et corporis eius ratio breuiter uideri potest",
+    "speaker": "Tyconius, Rule Seven, on the devil and his body",
+    "side": "Donatist",
+    "shows": "A Donatist writer treats the devil and the wicked as one body, with Isaiah's sentence of descent below; he was at odds with his own leaders.",
+    "confidence": "Documented",
+    "found_by": "grep of Tyconius",
+    "ok": true
+   }
+  ],
+  "disagreement": "None of our surviving writers argues that all will be saved. Tyconius, who was censured by his own side, saw the church as holding good and bad together until the end, but that is not a claim that the bad are saved.",
+  "not_shown": "No Donatist text takes up the question of universal salvation or of the devil's restoration as a debate. These lines come from a quarrel, not from a treatise on the last things.",
+  "record": "No. We did not expect everyone to be saved, and not the devil. Our bishop Petilian spoke of two ways: the narrow one we walk, and another for the godless, where they will perish. He set before his opponents the Lord's words about everlasting fire, prepared for the devil and his angels. And he said that fire would not go out. You should know how these words reach us. He was writing in a bitter quarrel, and we have his sentences because Augustine copied them in order to answer them. We have no book of ours that sits down calmly to ask whether God might in the end restore all things. We cannot tell you that anyone among us weighed that idea. What we can tell you is that when we spoke of the end, we spoke of a real parting.",
+  "do_not_say": [
+   "Donatists debated and condemned the teaching that all will be restored",
+   "Donatists taught that all outside their communion are certainly damned as a defined doctrine",
+   "Augustine's arguments against universal salvation were the Donatist view"
+  ]
+ },
+ "B1|C2.S4": {
+  "id": "C2.S4",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16456,
+    "words": "Christ gave the Holy Spirit, as it is written, ‘He breathed on them, and saith unto them, Receive ye the Holy Ghost,’",
+    "speaker": "Petilian",
+    "side": "Donatist",
+    "shows": "The Spirit is Christ's own gift, one of three stages of the one baptism.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16459,
+    "words": "And the Comforter Himself came on the apostles as a fire burning with rustling flames.  O true divinity, which seemed to blaze, not to burn!",
+    "speaker": "Petilian",
+    "side": "Donatist",
+    "shows": "He calls the Comforter's coming true divinity.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "You therefore, O traditor, have not the Holy Spirit of",
+    "speaker": "Petilian (the sentence runs on: Christ)",
+    "side": "Donatist",
+    "shows": "A betrayer of the Scriptures does not have the Spirit and so cannot give it.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 19321,
+    "words": "acknowledge the unity of substance in the Trinity.  And if some even of them have said that the Son was inferior to the Father, yet they have not denied that He is of the same substance",
+    "speaker": "Augustine, Letter 185, A.D. 417",
+    "side": "Catholic",
+    "shows": "The opponent himself reports that the Donatists held one substance and that most shared the Catholic belief.",
+    "confidence": "Widely Accepted",
+    "found_by": "the French literary history of Monceaux, tome 5",
+    "ok": true
+   },
+   {
+    "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "line": 41245,
+    "words": "Many of his works, which",
+    "speaker": "Jerome, On Famous Men 93 (goes on: relate to his heresy, are extant, including On the Holy Spirit, a work which is Arian in doctrine)",
+    "side": "Catholic",
+    "shows": "Jerome says Donatus wrote a book on the Spirit that he judged Arian.",
+    "confidence": "Contested",
+    "found_by": "Monceaux, then grep of Jerome",
+    "ok": true
+   }
+  ],
+  "disagreement": "Jerome calls Donatus's book on the Holy Spirit Arian. Augustine says the Donatists held one substance in the Trinity, though some ranked the Son below the Father, and that Donatus was never said to agree with the Arian Goths. Monceaux doubts Jerome's verdict.",
+  "not_shown": "Donatus's book is lost. We cannot say what it taught about the Spirit. No creed of the Donatist church survives.",
+  "record": "The Spirit is God, and Christ's own gift. Our bishop Petilian recalled how the Lord breathed on the apostles and said, \"Receive the Holy Spirit,\" and how the Comforter then came on them like fire. He called it true divinity, a fire that blazed and did not burn. For us this was never only an idea. The Spirit is given in the one true baptism, and a hand that betrayed the Scriptures cannot pass on what it does not have. Here is the doubt you should hear. Donatus, our great bishop, wrote a book on the Holy Spirit. It is lost. Jerome, who was not one of us, said it leaned toward the Arians. Augustine, no friend either, wrote that we held the Trinity to be of one substance, though some of us placed the Son below the Father. We cannot settle what Donatus wrote.",
+  "do_not_say": [
+   "Donatus was certainly Arian",
+   "Donatist teaching on the Spirit is known to be identical with Catholic teaching in every point",
+   "Any account of how the Spirit proceeds from the Father or the Son"
+  ]
+ },
+ "B1|C3.S2": {
+  "id": "C3.S2",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "that fire which, surging with hungry tongues of flame, will be able to burn your limbs to all eternity without consuming",
+    "speaker": "Petilian, Donatist bishop of Constantina, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "A Donatist bishop expects a fire that burns for ever and does not consume.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16464,
+    "words": "it is written of the punishment of the guilty in hell, ‘Neither shall their fire be quenched.’",
+    "speaker": "Petilian, Donatist bishop of Constantina, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He calls it punishment of the guilty in hell, with a fire never put out.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16123,
+    "words": "‘Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels.’",
+    "speaker": "Petilian, quoting Matthew 25:41",
+    "side": "Donatist",
+    "shows": "Petilian applies everlasting fire to his opponents along with the devil.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "No Donatist text discusses whether punishment might end for some, or how justice and mercy fit together in it.",
+  "record": "It did not end. Our bishop Petilian wrote of a fire that could burn for all eternity without consuming, and he gave the words of Isaiah about the guilty in hell: their fire shall not be quenched. He set beside this the Lord's own sentence, \"Depart from me into everlasting fire, prepared for the devil and his angels.\" We will not hide how he used it. He threw it at those he held to be betrayers and persecutors, in the heat of our long quarrel, and Augustine kept the words by answering them. So we can show you that we believed in a punishment without end. We cannot show you one of ours reasoning patiently about it, asking how long, or for whom mercy might still be found. If anyone among us asked that, the page has not come down to us.",
+  "do_not_say": [
+   "Donatists had a developed doctrine of hell",
+   "Donatists taught purgatory or a temporary cleansing fire, or denied it by name"
+  ]
+ },
+ "B1|C4.S6": {
+  "id": "C4.S6",
+  "verdict": "limit",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16516,
+    "words": "the Lord Christ said to His apostles:  ‘Go ye, and baptize the nations, in the name of the Father",
+    "speaker": "Petilian",
+    "side": "Donatist",
+    "shows": "He cites the command to teach and baptize the nations, in an argument about who may baptize.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 8143,
+    "words": "propter fidem Abrahae placuit Deo saluas fore omnes gentes",
+    "speaker": "Tyconius, on the promise to Abraham",
+    "side": "Donatist",
+    "shows": "Tyconius says it pleased God that all nations be saved through Abraham's faith; he was at odds with his own church.",
+    "confidence": "Documented",
+    "found_by": "grep of Tyconius",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17350,
+    "words": "you endeavor by your words to bring about a belief that the wheat has perished throughout the main portion of the field",
+    "speaker": "Augustine against Petilian's party",
+    "side": "Catholic",
+    "shows": "The opponent charges that the Donatists held true wheat to survive only in their own corner.",
+    "confidence": "Contested",
+    "found_by": "search by meaning",
+    "ok": true
+   }
+  ],
+  "disagreement": "Augustine charges that we left the nations outside the church. Tyconius, one of our own, read the promise to Abraham as reaching all nations, and our leaders censured his wider view.",
+  "not_shown": "No Donatist text says what happens to a person who never heard of Christ, whether before his coming or far from any preacher.",
+  "record": "We cannot answer this from anything our people left. We argued fiercely about who could baptize truly, among those who already named Christ. Petilian, our bishop, quoted the Lord's command to teach and baptize the nations, but he was proving that a betrayer could not do it. Tyconius, a scholar of ours whom our own leaders turned against, wrote that God was pleased to save all nations through the faith of Abraham. That is a promise about peoples, not a ruling on the one who never heard. Our opponent Augustine said we believed the good grain had died everywhere but in our own corner of the field. That is his charge, not our verdict on the unreached. So we will not tell you that such a person is lost, or that such a person is safe. We have no word of ours that says it.",
+  "do_not_say": [
+   "Donatists taught that all who never heard are damned",
+   "Donatists taught salvation by conscience or natural law",
+   "Cyprian's 'no salvation outside the church' was a Donatist ruling on the unreached"
+  ]
+ },
+ "B1|C3.S4": {
+  "id": "C3.S4",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "that fire which, surging with hungry tongues of flame, will be able to burn your limbs to all eternity without consuming",
+    "speaker": "Petilian, Donatist bishop of Constantina, as quoted by Augustine",
+    "side": "Donatist",
+    "shows": "A Donatist bishop expects a fire that burns for ever and does not consume.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16805,
+    "words": "there are two ways, the one narrow, in which we walk; the other is for the impious, wherein they shall perish.",
+    "speaker": "Petilian",
+    "side": "Donatist",
+    "shows": "He speaks of two ways with two outcomes, not one common end.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16123,
+    "words": "‘Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels.’",
+    "speaker": "Petilian, quoting Matthew 25:41",
+    "side": "Donatist",
+    "shows": "Petilian applies everlasting fire to his opponents along with the devil.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   }
+  ],
+  "disagreement": "Petilian uses the word \"perish\" of the godless, but his other words speak of fire that does not consume. No Donatist debate on the point survives.",
+  "not_shown": "No Donatist text argues against annihilation as a position, or explains the nature of the suffering.",
+  "record": "No, not as far as our words show. Petilian, our bishop, spoke of a fire that could burn a person's limbs for all eternity without consuming them. That is not a fire that finishes its work and leaves nothing. He also said that the way of the godless is one where they perish. Read alone, that word might sound like simply ceasing to be, but beside his other words we do not take it so. Be careful with what we are giving you. It is one bishop, writing sharply against men he called betrayers, and it survives because Augustine quoted him in order to reply. We have no book of ours that weighs whether the wicked are destroyed or tormented. We never, in anything that remains, set the two side by side and chose. But the choice his words lean to is plain enough.",
+  "do_not_say": [
+   "Donatists refuted annihilationism",
+   "The word 'perish' shows they believed the wicked cease to exist"
+  ]
+ },
+ "B1|C9.S3": {
+  "id": "C9.S3",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 1904,
+    "words": "'What has the Emperor to do with the Church?'",
+    "speaker": "Donatus, as reported by Optatus",
+    "side": "Donatist",
+    "shows": "Donatus's retort to imperial envoys, preserved inside a hostile account of his anger.",
+    "confidence": "Widely Accepted",
+    "found_by": "the world's record on emperor and church",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 265,
+    "words": "we beseech thee that thy piety may command that we be granted judges from Gaul",
+    "speaker": "Donatist bishops' petition to Constantine, copied by Optatus",
+    "side": "Donatist",
+    "shows": "Our side itself first asked the emperor to provide judges.",
+    "confidence": "Documented",
+    "found_by": "grep of Optatus for Constantine",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17628,
+    "words": "Yet you, rulers of this present age, because you desire to be Christians, do not allow men to be Christians",
+    "speaker": "Petilian",
+    "side": "Donatist",
+    "shows": "Christian rulers, pushed by the other party, are said to persecute Christians.",
+    "confidence": "Documented",
+    "found_by": "grep of Petilian's passages in the NPNF text",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 533,
+    "words": "clausis admodum oculis czsa in. media basilica ne-",
+    "speaker": "Donatist sermon on the Carthage killings (scan text)",
+    "side": "Donatist",
+    "shows": "It tells of people of all ages killed with eyes shut inside a basilica.",
+    "confidence": "Documented",
+    "found_by": "the world's record on emperor and church",
+    "ok": true
+   }
+  ],
+  "disagreement": "Optatus stresses that our bishops went to Constantine first. Whether our refusal of the emperor was a principle from the start, or grew after he ruled against us, is disputed.",
+  "not_shown": "No Donatist text gives a full account of how Constantine's favour changed the church's inner life. Petilian speaks of rulers of his own day more than of Constantine.",
+  "record": "The empire changed how Christians treated one another, and we were on the receiving end. Our bishop Petilian said that rulers who wished to be Christians did not let others be Christians, and lent their weapons against Christ's family at the urging of our rivals. We remember soldiers in a basilica at Carthage and people killed there with their eyes closed. Donatus asked, \"What has the Emperor to do with the Church?\" We know the line through Optatus, who tells it as a burst of temper. But do not take us as clean of it. Our own bishops first wrote to Constantine and asked him for judges from Gaul. He gave judges, and they ruled against us. You may fairly ask whether we would have asked that question had he ruled for us. We cannot prove what we would have done.",
+  "do_not_say": [
+   "Donatists never appealed to the emperor",
+   "Constantine himself sent the soldiers to the Carthage basilica",
+   "Donatists opposed any Christian ruler on principle from the beginning"
+  ]
+ },
+ "B1|C3.S5": {
+  "id": "C3.S5",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1758,
+    "words": "sic volavit ad coelum, sicut propere meruit",
+    "speaker": "Account of the martyr Marculus",
+    "side": "Donatist",
+    "shows": "Marculus is said to have flown to heaven, speedily winning martyrdom.",
+    "confidence": "Documented",
+    "found_by": "grep of the Donatist martyr accounts",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1022,
+    "words": "complexum pene jam paradisi limen intrabat",
+    "speaker": "Account of Marculus",
+    "side": "Donatist",
+    "shows": "Awaiting death he is as if already at the threshold of paradise, going to see God and Christ.",
+    "confidence": "Documented",
+    "found_by": "grep of the Donatist martyr accounts",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 2464,
+    "words": "iu terra, non possent aliter regna intrare coelestia",
+    "speaker": "Account of Isaac and Maximianus (scan text)",
+    "side": "Donatist",
+    "shows": "Bodies thrown into the sea and left unburied can still enter the heavenly kingdom.",
+    "confidence": "Documented",
+    "found_by": "grep of the Donatist martyr accounts",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 773,
+    "words": "Marculus, cujus sanguinem Deus exiget in\" die judicii.",
+    "speaker": "Passage on Marculus in the printed collection",
+    "side": "Donatist",
+    "shows": "A day of judgment is still to come when God will require the martyr's blood.",
+    "confidence": "Inferential-Thin",
+    "found_by": "grep of the Donatist martyr accounts",
+    "ok": true
+   }
+  ],
+  "disagreement": "",
+  "not_shown": "The accounts speak of martyrs. Nothing found says where an ordinary believer goes at death, or whether there is a place of waiting before the judgment.",
+  "record": "For our martyrs, we spoke without hesitation. When we told of Marculus, we said he was already at the threshold of paradise as he waited, hurrying to see God and Christ, and that he flew to heaven. When Isaac and Maximianus were thrown into the sea so that we could not bury them, we answered that the lack of a grave could not keep them out of the heavenly kingdom. We also looked ahead to a day of judgment. But these are words about those who died for the faith. About the mother who died in her bed, or the man who fell ill and never stood before a judge, what we have left does not say. We cannot tell you whether such souls go at once to the Lord or wait somewhere for that day. We will not invent a waiting place, and we will not rule one out.",
+  "do_not_say": [
+   "All Donatists expected to go straight to heaven at death",
+   "Donatists believed in purgatory or limbo",
+   "Augustine's account of souls at rest awaiting resurrection was the Donatist view"
+  ]
+ },
+ "B1|C2.S8": {
+  "id": "C2.S8",
+  "verdict": "limit",
+  "evidence": [
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 2278,
+    "words": "For it was said that Paul and Macarius would come at that time, to be present at the sacrifice, and that, when the altars were set in festal array,",
+    "speaker": "Optatus, on a rumour among Donatists (goes on: they would bring out an image and place it on the altar)",
+    "side": "Catholic",
+    "shows": "Donatists were alarmed by talk that an image would be set on the altar and called it sacrilege.",
+    "confidence": "Widely Accepted",
+    "found_by": "grep of Optatus for image",
+    "ok": true
+   },
+   {
+    "file": "tyconius_liber-regularum_burkitt1894.txt",
+    "line": 8251,
+    "words": "qui autem amat bonum imago Dei est",
+    "speaker": "Tyconius",
+    "side": "Donatist",
+    "shows": "Tyconius speaks of the image of God as a person who loves the good.",
+    "confidence": "Documented",
+    "found_by": "grep of Tyconius",
+    "ok": true
+   }
+  ],
+  "disagreement": "Modern notes on Optatus take the rumoured image to be the emperor's. Optatus's sentence says only an image.",
+  "not_shown": "No Donatist text says how they pictured God, or whether they made or forbade pictures. Nothing found shows what their church walls held.",
+  "record": "We cannot show you a picture of God from among us, nor a rule of ours about drawing or carving him. What we can show is close by. When officers came from the emperor to join our churches to our rivals, word ran among our people that they would set an image on the altar before the offering. People cried that whoever shared in that shared in sacrilege. Optatus, who was against us, tells this and says the rumour was false. It shows alarm at an image on the altar, very likely the emperor's, and not a teaching about all pictures. Tyconius, one of our scholars, wrote that whoever loves what is good is an image of God. There he speaks of a way of living, not a likeness in paint or stone. How our people imagined God when they prayed, we do not know.",
+  "do_not_say": [
+   "Donatists forbade all images",
+   "Donatists decorated their churches with pictures of God or Christ",
+   "The Spanish council of Elvira's ban on wall pictures was a Donatist rule"
+  ]
+ },
+ "B2|C11.S1": {
+  "id": "C11.S1",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17638,
+    "words": "Similarly the Jews forced on Pontius Pilate that he should crucify the Lord Jesus",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "A leading Donatist bishop blamed Jews for pressing Pilate, to accuse Catholics of pressing emperors.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches in the Augustine volume",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17638,
+    "words": "whose blood Pilate prayed might remain in vengeance upon them and on their children.",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "His words carry the blood curse onto the children; the text as translated gives the prayer to Pilate.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches; context read",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17598,
+    "words": "It had been enough for the Christian faith that these things should be done by the Jews",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He treats the abuse of Jesus as the work of Jews and Catholic violence as a repeat of it.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16138,
+    "words": "And do not flatter yourselves in this:  he was a Jew that had done this.  You too, as Gentiles, may work destruction upon us.",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He warns that Gentile Christians can persecute just as a Jew once did.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 519,
+    "words": "nicz passionis cohors militum progreditur ad Chris- tianorumn necem a Pharisxis neotericis procurata.",
+    "speaker": "Donatist sermon on the sufferings under Leontius and Ursacius",
+    "side": "Donatist",
+    "shows": "The preacher likens the soldiers to the Passion and calls those who procured them new Pharisees.",
+    "confidence": "Documented",
+    "found_by": "grep of the Donatist martyr texts for Pharisee and Passion words",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 4476,
+    "words": "By thus acting you have imitated the Jews. They laid hands upon Christ on the cross",
+    "speaker": "Optatus of Milevis",
+    "side": "Catholic",
+    "shows": "The other side used the same accusing comparison against Donatists.",
+    "confidence": "Documented",
+    "found_by": "grep for Jews in Optatus",
+    "ok": true
+   }
+  ],
+  "disagreement": "Petilian and Optatus each compare the other side to the Jews. The held texts show no Donatist who argued against this way of speaking. They also note heathen rulers and Herod alongside Jews, so Jews are not the only villains in these comparisons.",
+  "not_shown": "They do not show what Donatists thought about their Jewish neighbors, how they treated them, or a worked-out teaching on who bears the guilt for Jesus's death. The passages found are comparisons used in the quarrel with Catholics. Tyconius and the other Donatist material were not read through for this question.",
+  "record": "Yes, we spoke that way. Our bishop Petilian wrote that the Jews forced Pilate to crucify the Lord, and that Christ's blood would be avenged on them and on their children. He said this to accuse the Catholics. As the Jews pushed Pilate, he argued, so you push the emperors against us. One of our preachers called those who sent soldiers against us new Pharisees. Our opponents did the same to us. Optatus said we had acted like the Jews who laid hands on Christ. Each side reached for that comparison to shame the other. I should not soften it: these were hard words about a whole people. What our ordinary members thought of the Jews who lived near them, or how they treated them, I cannot tell you. The words that reach us do not show it.",
+  "do_not_say": [
+   "Donatists never blamed Jews and blamed only Romans",
+   "Donatists persecuted or attacked Jewish neighbors",
+   "Donatists had friendly relations with Jews",
+   "Donatists were more (or less) hostile to Jews than Catholics were",
+   "A Donatist council or formal teaching laid down guilt for the crucifixion"
+  ]
+ },
+ "B2|C3.S6": {
+  "id": "C3.S6",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1021,
+    "words": "cens ad angelorum consortium , sanctorum quoque complexum pene jam paradisi limen intrabat?",
+    "speaker": "Donatist author of the Passion of Marculus",
+    "side": "Donatist",
+    "shows": "The martyr going to his death is pictured nearing paradise, the company of angels and the embrace of the saints.",
+    "confidence": "Documented",
+    "found_by": "grep of the Donatist martyr texts for paradise",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1018,
+    "words": "enim exultare poterat , qui post laboriosam peregri-",
+    "speaker": "Donatist author of the Passion of Marculus",
+    "side": "Donatist",
+    "shows": "The passage says he rejoiced because after a hard pilgrimage he was hurrying to see God and Christ.",
+    "confidence": "Documented",
+    "found_by": "context around the paradise line",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 1918,
+    "words": "Tendunt ad vos e celo jam brachia , opperientes",
+    "speaker": "Macrobius, Donatist bishop, letter on Isaac and Maximian",
+    "side": "Donatist",
+    "shows": "The dead martyrs are said to stretch their arms from heaven, waiting to meet the living.",
+    "confidence": "Documented",
+    "found_by": "the world's story record on Macrobius's letter, then grep",
+    "ok": true
+   },
+   {
+    "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+    "line": 2464,
+    "words": "iu terra, non possent aliter regna intrare coelestia ?",
+    "speaker": "Macrobius",
+    "side": "Donatist",
+    "shows": "Martyrs denied burial still enter the heavenly kingdom.",
+    "confidence": "Documented",
+    "found_by": "grep of the Donatist martyr texts for heaven",
+    "ok": true
+   }
+  ],
+  "disagreement": "These are martyr writings, made to praise the dead and to urge the living. They speak of martyrs. They do not say whether ordinary believers arrive the same way or at once.",
+  "not_shown": "Nothing found describes what life in heaven is like beyond seeing God and Christ, angels, saints and reward. Nothing found speaks of meeting husbands, wives, children or parents again. The held texts were not all read through.",
+  "record": "We spoke of heaven most when we spoke of our martyrs. The account of Marculus says he was glad as he went to die, because his hard journey was ending. He was hurrying to see God and Christ, to join the angels, to be embraced by the saints. He was almost at the door of paradise. Macrobius wrote of Isaac and Maximian that they were already reaching out their arms from heaven, waiting to meet the friends they left behind. So yes, there was a hope of meeting. But hear it rightly: he was calling others to follow them in witness. It was not a promise about family. Whether a mother would know her child again, or what the days of heaven are like, I cannot show you anything our people said.",
+  "do_not_say": [
+   "Donatists taught that families are reunited in heaven",
+   "Heaven was reserved for Donatists alone, as a stated teaching about ordinary members",
+   "Donatists held that only martyrs reach heaven",
+   "A description of heaven's landscape, activity or ranks",
+   "An intermediate waiting state or immediate entry for all the faithful as settled Donatist teaching"
+  ]
+ },
+ "B2|C3.S3": {
+  "id": "C3.S3",
+  "verdict": "part",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16123,
+    "words": "Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels.",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine (citing Matthew 25:41)",
+    "side": "Donatist",
+    "shows": "Petilian expected Christ to send persecutors into the everlasting fire made for the devil.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches for everlasting",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "burn your limbs to all eternity without consuming",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He speaks of endless burning for the persecutor and traitor.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches for hell",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 149,
+    "words": "reserved, marked off for punishment, like dried wood, for the fires of Hell.",
+    "speaker": "Parmenian, Donatist bishop of Carthage, as reported by Optatus",
+    "side": "Donatist",
+    "shows": "Parmenian held, in an opponent's report, that schismatics were set aside for hell's fire.",
+    "confidence": "Documented",
+    "found_by": "grep for Hell in Optatus",
+    "ok": true
+   },
+   {
+    "file": "optatus_against-the-donatists.txt",
+    "line": 953,
+    "words": "'What Spirit can there be in that Church,98 excepting one which should give birth to sons of Hell?'",
+    "speaker": "Parmenian, quoted by Optatus",
+    "side": "Donatist",
+    "shows": "He spoke of the opposing church as bearing children of hell.",
+    "confidence": "Documented",
+    "found_by": "grep for Hell in Optatus",
+    "ok": true
+   }
+  ],
+  "disagreement": "No Donatist disagreement on this appears in what was found. The words we have are aimed at opponents in a quarrel. Other early Christians did argue over whether punishment ends, and Augustine argued that it does not, but that is not a record of any Donatist debate.",
+  "not_shown": "No Donatist text found takes up whether all are saved in the end, or whether the devil can repent. Their words assume judgment and fire but do not argue the question. Tyconius was not read through for it.",
+  "record": "No, we did not speak as if all would be saved. Our bishop Petilian warned those who hunted us that Christ would tell them to depart into everlasting fire, prepared for the devil and his angels. Those are the Lord's words from Matthew, and Petilian meant them. Parmenian, our bishop at Carthage, spoke of those who broke from the Church as dry branches kept for the fire. We have that from Optatus, who wrote against him. These were warnings, spoken in a bitter quarrel. Whether the devil might be restored at the very end is a question I cannot show any of us taking up and answering. The words we have expect a judgment that divides, and they give no sign of a hope that it will later be undone.",
+  "do_not_say": [
+   "Donatists formally condemned universal salvation or Origen's view",
+   "Donatists debated whether the devil could be saved",
+   "Every Catholic or every non-Donatist was damned, as a settled teaching",
+   "Augustine's arguments on eternal punishment as if they were Donatist ones"
+  ]
+ },
+ "B2|C3.S4": {
+  "id": "C3.S4",
+  "verdict": "answer",
+  "evidence": [
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16463,
+    "words": "burn your limbs to all eternity without consuming",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "Petilian says the fire burns forever without using up the body, which is lasting torment and not destruction.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches for hell",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16464,
+    "words": "them, as it is written of the punishment of the guilty in hell",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine",
+    "side": "Donatist",
+    "shows": "He ties this to scripture on the punishment of the guilty and the fire that is not quenched.",
+    "confidence": "Documented",
+    "found_by": "context of the same passage",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 16123,
+    "words": "Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels.",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine (citing Matthew 25:41)",
+    "side": "Donatist",
+    "shows": "He expects everlasting fire for persecutors.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches for everlasting",
+    "ok": true
+   },
+   {
+    "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+    "line": 17943,
+    "words": "Him which is able to destroy both soul and body in hell.",
+    "speaker": "Petilian, Donatist bishop of Cirta, quoted by Augustine (citing Matthew 10:28)",
+    "side": "Donatist",
+    "shows": "He also quoted the verse about destroying soul and body, without explaining the word destroy.",
+    "confidence": "Documented",
+    "found_by": "grep of the Petilian speeches for hell",
+    "ok": true
+   }
+  ],
+  "disagreement": "Petilian also quoted the Lord's words about God destroying soul and body, but he did not discuss what destroy means there. No Donatist argument for destruction instead of torment appears in what was found.",
+  "not_shown": "This is one bishop's preaching against opponents. The texts found do not show a debate or a formal teaching, or what ordinary members believed.",
+  "record": "Not as our bishop Petilian spoke of it. To a persecutor who had betrayed the faith, he said the fire below would burn his limbs for all eternity without consuming them. He pointed to the scripture that says the fire of the guilty is not quenched. So he meant suffering that goes on, not an end of the person. He could also quote the Lord's warning about the one able to destroy both soul and body in hell, but he did not stop to weigh that word. You should know the setting: he was answering people he held guilty of our blood. I cannot show you our people sitting down to argue whether the wicked might simply cease to be, or what every one of us believed.",
+  "do_not_say": [
+   "Donatists taught annihilation of the wicked",
+   "Donatists debated annihilation against eternal torment",
+   "A council defined the nature of hell",
+   "Detailed pictures of torments beyond fire"
+  ]
+ }
+}

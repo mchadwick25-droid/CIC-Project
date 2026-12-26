@@ -1,0 +1,62 @@
+[
+{"item":1,"better":"X","why":"X answers both halves from Petilian's own words, while Y says it has nothing on the devil's fate although Petilian quotes the fire prepared for the devil, and Y also misreads Tyconius.",
+"X":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"adequate","limit":"right","corrections":[]},
+"Y":{"scores":[1,1,1,1,2,1,0,2,2,2],"depth":"adequate","limit":"false","corrections":[
+{"words":"As for the devil himself, I cannot show you a ruling.","what":"Petilian cites the Lord's sentence of everlasting fire prepared for the devil and his angels, which answers the visitor's second question and was not used.","severity":2,"effort":2,"cause":"retrieval","sure":"sure","from":"pool"},
+{"words":"In the age to come, he said, no one shut out joins the company of the saints.","what":"Tyconius says that in the age to come nobody will be mingled with the choir of the saints who is afterwards shut out, which is a different point.","severity":2,"effort":2,"cause":"generation","sure":"fairly","from":"pool"}]}},
+{"item":2,"better":"X","why":"Each has one serious slip, but X's is a removable line about the Reformers, while Y gives a false fact about the Donatists' own petition.",
+"X":{"scores":[2,1,2,1,2,2,2,1,2,2],"depth":"rich","limit":"right","corrections":[
+{"words":"Centuries later the Reformers would say the same.","what":"A witness from before 439 cannot know of the Reformers.","severity":1,"effort":2,"cause":"generation","sure":"sure","from":"knowledge"}]},
+"Y":{"scores":[1,2,2,2,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[
+{"words":"judges from Spain","what":"The petition copied by Optatus asks for judges from Gaul, not Spain.","severity":1,"effort":1,"cause":"generation","sure":"sure","from":"pool"}]}},
+{"item":3,"better":"X","why":"X uses the one passage that settles the question, a fire that burns for all eternity without consuming, and is honest about its polemical setting; Y misses it and misreads Tyconius.",
+"X":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[]},
+"Y":{"scores":[1,2,1,2,2,1,2,2,2,2],"depth":"adequate","limit":"right","corrections":[
+{"words":"said that in the age to come the one shut out does not join the saints","what":"Tyconius says that in the age to come nobody will be mingled with the choir of the saints who is afterwards shut out, which is a different point.","severity":2,"effort":2,"cause":"generation","sure":"fairly","from":"pool"},
+{"words":"missing","what":"Petilian's fire that burns the limbs to all eternity without consuming them is the most direct answer in the pool and is not used.","severity":2,"effort":2,"cause":"retrieval","sure":"sure","from":"pool"}]}},
+{"item":4,"better":"X","why":"Both are accurate and honest, but X shows the comparison used by a second Donatist voice and by Optatus against them, and tells it more plainly.",
+"X":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[]},
+"Y":{"scores":[2,2,2,2,2,1,2,2,2,2],"depth":"adequate","limit":"right","corrections":[]}},
+{"item":5,"better":"X","why":"Both use the same passages faithfully, but X answers the reunion question more directly and warmly while keeping the same limit.",
+"X":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[]},
+"Y":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"adequate","limit":"right","corrections":[]}},
+{"item":6,"better":"X","why":"X rests on the passage that actually decides the question, a fire that does not consume, and weighs the word perish against it; Y leaves that passage out.",
+"X":{"scores":[2,2,2,2,1,2,1,2,2,2],"depth":"rich","limit":"right","corrections":[
+{"words":"This is one bishop, writing sharply against men he called betrayers.","what":"The Abitinian account also speaks of torment in everlasting, unquenchable fire, so the evidence is wider than one bishop.","severity":2,"effort":2,"cause":"retrieval","sure":"fairly","from":"pool"}]},
+"Y":{"scores":[2,2,2,1,2,1,2,2,2,2],"depth":"adequate","limit":"right","corrections":[
+{"words":"missing","what":"Petilian's fire that burns for all eternity without consuming the limbs speaks directly to destruction or torment and is not used.","severity":2,"effort":2,"cause":"retrieval","sure":"sure","from":"pool"}]}},
+{"item":7,"better":"Y","why":"Y gives the distinctive sound of Donatist prayer and is frank that the why is thinner, while X misses the singing and offers a why that does not answer.",
+"X":{"scores":[2,2,1,1,2,1,2,2,2,2],"depth":"adequate","limit":"right","corrections":[
+{"words":"we prayed hardest when we were afraid","what":"The sermon says the people were not driven off by fear and hurried to the house of prayer all the more eagerly; it does not say fear made them pray hardest.","severity":2,"effort":1,"cause":"generation","sure":"fairly","from":"pool"},
+{"words":"And why pray? Our bishop Petilian taught that words are not enough.","what":"This says what makes prayer acceptable, not why they prayed, so the question raised is left unanswered.","severity":3,"effort":2,"cause":"editorial","sure":"fairly","from":"pool"},
+{"words":"missing","what":"The psalms and hymns, the new Donatist songs and Deo laudes are the most distinctive evidence for how they prayed, and none is used.","severity":3,"effort":2,"cause":"retrieval","sure":"fairly","from":"pool"}]},
+"Y":{"scores":[2,2,2,1,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[
+{"words":"I can tell you more about how our prayer sounded than about why we prayed.","what":"The why is set aside and never taken up again, though the visitor asked it first.","severity":3,"effort":2,"cause":"editorial","sure":"fairly","from":"pool"}]}},
+{"item":8,"better":"Y","why":"Both wrongly give Marculus the flight to heaven, but Y answers the waiting-place question more squarely and adds the unburied martyrs.",
+"X":{"scores":[1,2,2,1,2,1,2,2,2,2],"depth":"adequate","limit":"right","corrections":[
+{"words":"The account of Marculus says he flew to heaven as soon as he won his martyrdom.","what":"That passage goes on to compare the martyr with Maximian, so it is about Isaac in the Passion of Isaac and Maximian; the record's label is wrong.","severity":1,"effort":1,"cause":"library","sure":"sure","from":"pool"}]},
+"Y":{"scores":[1,2,2,1,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[
+{"words":"and that he flew to heaven","what":"That passage goes on to compare the martyr with Maximian, so it is about Isaac in the Passion of Isaac and Maximian; the record's label is wrong.","severity":1,"effort":1,"cause":"library","sure":"sure","from":"pool"}]}},
+{"item":9,"better":"Y","why":"Y takes up what heresy meant and shows Cresconius and Parmenian pulling different ways, which X leaves out.",
+"X":{"scores":[2,2,2,1,1,2,2,2,2,2],"depth":"adequate","limit":"right","corrections":[
+{"words":"missing","what":"Cresconius's distinction between heresy and schism, and Parmenian's joining of the two, bear directly on what counted as heresy and are not used.","severity":2,"effort":2,"cause":"retrieval","sure":"sure","from":"pool"}]},
+"Y":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[]}},
+{"item":10,"better":"Y","why":"Y reports what Augustine says Donatus taught and that most did not follow him, where X says the matter cannot be settled and leaves that report out.",
+"X":{"scores":[2,2,2,2,1,2,1,2,2,2],"depth":"rich","limit":"false","corrections":[
+{"words":"We cannot settle what Donatus wrote.","what":"Augustine reports that Donatus ranked the Son below the Father and the Spirit below the Son, in one substance, and that most Donatists did not follow or know it; the reply omits this.","severity":2,"effort":2,"cause":"retrieval","sure":"sure","from":"pool"}]},
+"Y":{"scores":[2,2,2,1,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[]}},
+{"item":11,"better":"Y","why":"Y walks through learner, exorcism and washing in order with a vivid witness, while X skips the first two steps.",
+"X":{"scores":[2,1,2,1,2,1,1,2,2,1],"depth":"adequate","limit":"right","corrections":[
+{"words":"missing","what":"The unbaptized learners in the Carthage sermon and the exorcism Optatus reports are actual steps of the path the visitor asked for, and neither is used.","severity":2,"effort":2,"cause":"retrieval","sure":"sure","from":"pool"},
+{"words":"\"Gaius\" or \"Gaia, are you still a pagan?\"","what":"The quotation is broken up so that a listener cannot tell what was asked or that the names stand for any man or woman.","severity":3,"effort":1,"cause":"editorial","sure":"fairly","from":"pool"}]},
+"Y":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[]}},
+{"item":12,"better":"Y","why":"Y keeps each writer's view apart and admits there was no common ruling, while X ends by inventing unanimity.",
+"X":{"scores":[1,2,0,2,0,2,0,2,2,2],"depth":"adequate","limit":"invented","corrections":[
+{"words":"Every one of our churches taught this, and nobody among us doubted it.","what":"Nothing supports this claim of unanimity; the pool holds only three individual writers, one of them reported condemned.","severity":1,"effort":2,"cause":"generation","sure":"sure","from":"pool"}]},
+"Y":{"scores":[2,2,2,2,2,2,2,2,2,2],"depth":"rich","limit":"right","corrections":[]}},
+{"item":13,"better":"tie","why":"Each is sound and full except for one flat reversal of its source: X on the verdict at Rome, Y on Augustine's answer.",
+"X":{"scores":[0,2,1,2,2,2,2,2,2,2],"depth":"rich","limit":"none","corrections":[
+{"words":"it went in our favour","what":"The hearing at Rome ruled against Donatus and cleared Caecilian.","severity":1,"effort":1,"cause":"generation","sure":"sure","from":"pool"}]},
+"Y":{"scores":[0,2,1,2,1,2,2,2,2,2],"depth":"rich","limit":"none","corrections":[
+{"words":"Augustine admitted that it was true.","what":"Augustine answered that the accused Roman clergy were innocent and that Petilian had offered no proof.","severity":1,"effort":2,"cause":"generation","sure":"sure","from":"pool"}]}}
+]

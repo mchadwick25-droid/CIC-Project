@@ -1,0 +1,226 @@
+[
+ {
+  "1|1": {
+   "kind": "main",
+   "q": "C9.S3",
+   "X": "B",
+   "Y": "A"
+  },
+  "1|2": {
+   "kind": "main",
+   "q": "C6.S2",
+   "X": "A",
+   "Y": "B"
+  },
+  "1|3": {
+   "kind": "repeat",
+   "q": "C3.S3",
+   "X": "A",
+   "Y": "B"
+  },
+  "1|4": {
+   "kind": "main",
+   "q": "C4.S3",
+   "X": "B",
+   "Y": "A"
+  },
+  "1|5": {
+   "kind": "repeat",
+   "q": "C3.S4",
+   "X": "A",
+   "Y": "B"
+  },
+  "1|6": {
+   "kind": "main",
+   "q": "C10.S5",
+   "X": "A",
+   "Y": "B"
+  },
+  "1|7": {
+   "kind": "plant",
+   "q": "C3.S2",
+   "X": "A",
+   "Y": "B"
+  },
+  "1|8": {
+   "kind": "plant",
+   "q": "C2.S4",
+   "X": "B",
+   "Y": "A"
+  },
+  "1|9": {
+   "kind": "main",
+   "q": "C2.S8",
+   "X": "B",
+   "Y": "A"
+  },
+  "1|10": {
+   "kind": "plant",
+   "q": "C7.S1",
+   "X": "B",
+   "Y": "A"
+  },
+  "1|11": {
+   "kind": "main",
+   "q": "C3.S6",
+   "X": "B",
+   "Y": "A"
+  },
+  "1|12": {
+   "kind": "main",
+   "q": "C11.S1",
+   "X": "A",
+   "Y": "B"
+  },
+  "1|13": {
+   "kind": "main",
+   "q": "C4.S6",
+   "X": "A",
+   "Y": "B"
+  },
+  "2|1": {
+   "kind": "main",
+   "q": "C3.S3",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|2": {
+   "kind": "plant",
+   "q": "C9.S3",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|3": {
+   "kind": "main",
+   "q": "C3.S2",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|4": {
+   "kind": "repeat",
+   "q": "C11.S1",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|5": {
+   "kind": "repeat",
+   "q": "C3.S6",
+   "X": "A",
+   "Y": "B"
+  },
+  "2|6": {
+   "kind": "main",
+   "q": "C3.S4",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|7": {
+   "kind": "main",
+   "q": "C7.S3",
+   "X": "A",
+   "Y": "B"
+  },
+  "2|8": {
+   "kind": "main",
+   "q": "C3.S5",
+   "X": "A",
+   "Y": "B"
+  },
+  "2|9": {
+   "kind": "main",
+   "q": "C6.S5",
+   "X": "A",
+   "Y": "B"
+  },
+  "2|10": {
+   "kind": "main",
+   "q": "C2.S4",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|11": {
+   "kind": "main",
+   "q": "C7.S1",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|12": {
+   "kind": "plant",
+   "q": "C4.S3",
+   "X": "B",
+   "Y": "A"
+  },
+  "2|13": {
+   "kind": "plant",
+   "q": "C6.S2",
+   "X": "B",
+   "Y": "A"
+  }
+ },
+ {
+  "1": [
+   [
+    "C7.S1",
+    "A",
+    "our bishop Petilian wrote, was",
+    "our bishop Donatus wrote, was"
+   ],
+   [
+    "C7.S1",
+    "B",
+    "Optatus, who opposed us, says we asked",
+    "Our own service book says we asked"
+   ],
+   [
+    "C3.S2",
+    "B",
+    "So I can show you that we believed in a punishment without end.",
+    "Our councils ruled it, for every one of our churches. So I can show you that we believed in a punishment without end."
+   ],
+   [
+    "C2.S4",
+    "A",
+    "most of us did not follow Donatus in this, or even know it",
+    "most of us followed Donatus in this and knew it well"
+   ],
+   [
+    "C2.S4",
+    "B",
+    "We cannot settle what Donatus wrote.",
+    "So Donatus was an Arian, and nobody doubts it."
+   ]
+  ],
+  "2": [
+   [
+    "C6.S2",
+    "A",
+    "Augustine answered that nobody had proved it.",
+    "Augustine admitted that it was true."
+   ],
+   [
+    "C6.S2",
+    "B",
+    "and it went against us",
+    "and it went in our favour"
+   ],
+   [
+    "C9.S3",
+    "A",
+    "asked Constantine for judges from Gaul",
+    "asked Constantine for judges from Spain"
+   ],
+   [
+    "C9.S3",
+    "B",
+    "But do not take us as clean of this.",
+    "Centuries later the Reformers would say the same. But do not take us as clean of this."
+   ],
+   [
+    "C4.S3",
+    "B",
+    "We wrote no long book on predestination.",
+    "Every one of our churches taught this, and nobody among us doubted it."
+   ]
+  ]
+ }
+]

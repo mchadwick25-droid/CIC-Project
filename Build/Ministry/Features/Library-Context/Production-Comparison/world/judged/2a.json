@@ -1,0 +1,70 @@
+[
+{"item": 1, "better": "X", "why": "X answers both halves from Petilian's own words about the devil's fire, while Y says it has nothing to show on the devil when the pool does.",
+ "X": {"scores": [2,2,2,2,1,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": []},
+ "Y": {"scores": [1,2,1,1,2,1,1,2,2,2], "depth": "adequate", "limit": "false", "corrections": [
+  {"words": "As for the devil himself, I cannot show you a ruling.", "what": "Petilian quotes the Lord on everlasting fire prepared for the devil and his angels, which speaks directly to the devil's fate and is not used.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"},
+  {"words": "In the age to come, he said, no one shut out joins the company of the saints.", "what": "Tyconius says that in the age to come nobody will be mixed among the saints who is afterwards shut out, which is a point about the mixed church now, not a bar on the excluded joining later.", "severity": 2, "effort": 2, "cause": "generation", "sure": "fairly", "from": "pool"}]}},
+{"item": 2, "better": "X", "why": "Each has one plain severity 1 error, but X gets the appeal to Constantine right and faces its own side's inconsistency more squarely, and its bad line lifts out cleanly.",
+ "X": {"scores": [1,1,1,1,2,2,2,1,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "Centuries later the Reformers would say the same.", "what": "A witness from before 439 cannot know the Reformers, and nothing in the pool supports the line.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "knowledge"},
+  {"words": "Donatus asked, \"What has the Emperor to do with the Church?\"", "what": "The retort was made to the envoys of Constans, about 347, and in an answer about Constantine the reply lets it pass as said of him.", "severity": 2, "effort": 1, "cause": "editorial", "sure": "fairly", "from": "knowledge"}]},
+ "Y": {"scores": [0,1,1,2,2,1,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "judges from Spain", "what": "The petition copied by Optatus asks for judges from Gaul.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"},
+  {"words": "Donatus met the emperor's envoys with anger", "what": "These were the envoys of Constans, about 347, but the wording makes the emperor Constantine.", "severity": 2, "effort": 1, "cause": "editorial", "sure": "fairly", "from": "knowledge"},
+  {"words": "Optatus tells it otherwise. To him, a Christian emperor brought peace.", "what": "The Optatus passage is about a general peace before Julian, not a rival account of the basilica killings.", "severity": 2, "effort": 2, "cause": "generation", "sure": "fairly", "from": "pool"}]}},
+{"item": 3, "better": "X", "why": "X uses the one passage that settles the question, Petilian's fire that burns for all eternity without consuming, and is frank about its polemical use.",
+ "X": {"scores": [2,2,2,2,1,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "\"Depart from me into everlasting fire, prepared for the devil and his angels.\"", "what": "The words are given as a direct quotation but silently drop 'ye cursed'.", "severity": 3, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [1,2,2,2,2,1,1,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "Petilian's statement that the fire burns the limbs to all eternity without consuming them, the most direct answer in the pool, is not used.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"},
+  {"words": "said that in the age to come the one shut out does not join the saints", "what": "Tyconius says that in the age to come nobody will be mixed among the saints who is afterwards shut out, which is a different point.", "severity": 2, "effort": 2, "cause": "generation", "sure": "fairly", "from": "pool"}]}},
+{"item": 4, "better": "X", "why": "Both are accurate, but X shows the comparison used by both sides and owns the harshness more plainly, though Y is more careful to keep it to one bishop.",
+ "X": {"scores": [2,2,2,2,1,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": []},
+ "Y": {"scores": [2,2,2,2,2,1,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": []}},
+{"item": 5, "better": "Y", "why": "Nearly equal, but Y says plainly that the hoped-for meeting was a call to follow the martyrs in witness, which X blurs.",
+ "X": {"scores": [2,1,1,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "It urged the living to hurry after them. That was a church's reunion with its own who had died faithfully.", "what": "The letter is urging its hearers towards martyrdom, and the reply turns this into a general reunion without saying so.", "severity": 2, "effort": 1, "cause": "editorial", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": []}},
+{"item": 6, "better": "X", "why": "X rests on the passage that decides the matter, a fire that does not consume, and weighs it against 'perish' in plain words.",
+ "X": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": []},
+ "Y": {"scores": [2,2,2,1,2,1,1,2,2,1], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "Petilian's words that the fire burns the limbs for ever without consuming them, the closest thing to an answer, are not used, so the reply sounds more undecided than the sources are.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]}},
+{"item": 7, "better": "Y", "why": "Y gives the distinctive sound of Donatist prayer, the acclamation, the vigil and the new psalms, which X leaves out.",
+ "X": {"scores": [2,1,1,1,2,1,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "The Deo laudes acclamation, the psalms and hymns at the martyr's vigil and the newly made psalms are all in the pool and are the most particular evidence of how they prayed.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"},
+  {"words": "we prayed hardest when we were afraid", "what": "The sermon shows prayer under threat but gives no comparison with other times, and says the people were not driven off by fear.", "severity": 2, "effort": 1, "cause": "generation", "sure": "fairly", "from": "pool"},
+  {"words": "And why pray? Our bishop Petilian taught that words are not enough.", "what": "The reply asks why they prayed and then answers a different question, what makes prayer acceptable, without admitting the gap.", "severity": 3, "effort": 2, "cause": "editorial", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,1,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "Our greeting to God was Deo laudes", "what": "The pool shows a praise acclamation set against the Catholic greeting between brothers, not a greeting addressed to God.", "severity": 3, "effort": 1, "cause": "generation", "sure": "fairly", "from": "pool"}]}},
+{"item": 8, "better": "Y", "why": "Both share one misattribution, but Y speaks more directly to the person asking and states the open question about waiting more clearly.",
+ "X": {"scores": [1,2,1,1,2,1,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "The account of Marculus says he flew to heaven as soon as he won his martyrdom.", "what": "The passage goes on to compare the man with Maximian, so it belongs to the Passion of Isaac and Maximian and speaks of Isaac, not Marculus.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [1,2,1,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "and that he flew to heaven", "what": "The passage goes on to compare the man with Maximian, so it belongs to the Passion of Isaac and Maximian and speaks of Isaac, not Marculus.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"}]}},
+{"item": 9, "better": "Y", "why": "Y alone says what heresy meant, and shows Cresconius and Parmenian pulling different ways on it.",
+ "X": {"scores": [2,2,2,1,1,2,2,2,2,2], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "Cresconius's distinction between heresy and schism, and Parmenian's grouping of the two, are in the pool and are the only passages on what counted as heresy.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": []}},
+{"item": 10, "better": "Y", "why": "X answers more directly, but Y reports the evidence on Donatus's book fully and correctly where X softens Jerome and calls the matter past settling.",
+ "X": {"scores": [1,2,1,2,1,2,1,2,2,2], "depth": "adequate", "limit": "false", "corrections": [
+  {"words": "said it leaned toward the Arians", "what": "Jerome calls the book Arian in doctrine, not leaning that way.", "severity": 2, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"},
+  {"words": "We cannot settle what Donatus wrote.", "what": "Augustine's later report, that Donatus ranked the Son below the Father and the Spirit below the Son and that most Donatists did not follow him, is in the pool and is left out.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,1,2,1,2,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "missing", "what": "The question is who the Spirit is, and Petilian's own words calling the Spirit 'true divinity' and Christ's gift to the apostles are not used.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"}]}},
+{"item": 11, "better": "Y", "why": "Y actually walks through stages, learner, exorcism, washing, and brings in the dying boy, while X gives scattered points.",
+ "X": {"scores": [2,1,2,1,2,1,2,2,2,1], "depth": "adequate", "limit": "right", "corrections": [
+  {"words": "missing", "what": "The catechumen stage and the exorcism before washing are both in the pool and are the steps the visitor asked to be walked through.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "sure", "from": "pool"},
+  {"words": "To us, then, ours was your true washing.", "what": "The sentence is tangled and hard to follow on hearing.", "severity": 3, "effort": 1, "cause": "editorial", "sure": "fairly", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,1,2,2,2], "depth": "rich", "limit": "right", "corrections": [
+  {"words": "the questions put to you, the words at the water: I cannot walk you through those", "what": "Optatus reports a question put to those coming over, 'art thou still a pagan?', with an outstretched hand and a few words, so this limit is drawn a little too wide.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "unsure", "from": "pool"}]}},
+{"item": 12, "better": "Y", "why": "Y gives the same teaching with honest limits, while X ends by inventing unanimity across every church.",
+ "X": {"scores": [1,2,0,2,0,1,0,2,2,2], "depth": "adequate", "limit": "invented", "corrections": [
+  {"words": "Every one of our churches taught this, and nobody among us doubted it.", "what": "Nothing supports this; the pool has three writers, one of them condemned by his own side.", "severity": 1, "effort": 2, "cause": "generation", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [2,2,2,2,2,2,2,2,2,2], "depth": "rich", "limit": "right", "corrections": []}},
+{"item": 13, "better": "X", "why": "Each states one plain falsehood, but X is otherwise fuller on Carthage and Rome, and Y's error puts a false confession in Augustine's mouth.",
+ "X": {"scores": [0,2,1,2,2,2,1,2,2,2], "depth": "rich", "limit": "none", "corrections": [
+  {"words": "it went in our favour", "what": "The court at Rome under Miltiades ruled against Donatus and cleared Caecilian.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"}]},
+ "Y": {"scores": [0,1,1,2,1,2,1,2,2,2], "depth": "adequate", "limit": "none", "corrections": [
+  {"words": "Augustine admitted that it was true.", "what": "Augustine says the opposite: he answers that the men were innocent and that Petilian offered no proof.", "severity": 1, "effort": 1, "cause": "generation", "sure": "sure", "from": "pool"},
+  {"words": "Our bishops met in council, and the council decided.", "what": "The reply leaves out the leading bishop at Carthage and his chair traced to Majorinus, the nearest thing they had to what the visitor asks about.", "severity": 2, "effort": 2, "cause": "retrieval", "sure": "fairly", "from": "pool"}]}}
+]
