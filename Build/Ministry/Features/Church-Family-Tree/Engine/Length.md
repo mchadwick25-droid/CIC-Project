@@ -19,7 +19,7 @@ The brief points to another home only where that makes the telling clearer or sh
 | Fails | "…a teaching told in its own place." | Nothing is lost by cutting it. |
 | Fails | "The reports tell of other customs among their women." | It hints, and tells nothing. |
 
-What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part, or, for a story, its longer length.
+What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part, or, for a story or a tradition, its longer length.
 
 | A piece of the record | Its one home |
 |---|---|
@@ -34,18 +34,17 @@ What a listener needs in order not to be misled is still spoken (`Bar.md` line 2
 
 ## The part
 
-Every brief of every kind is one or more parts. A part runs up to about 3:30, or 525 words. A story is never split: it may run to about 700 words, about 4:40, where its record holds enough to tell it well. It takes what its sources tell and no more, so a thin record gives a short part. Never fill a part to reach a length.
+Every brief of every kind is one or more parts. A part runs up to about 3:30, or 525 words. A tradition is never split. A story is never split: it may run to about 700 words, about 4:40, where its record holds enough to tell it well. It takes what its sources tell and no more, so a thin record gives a short part. Never fill a part to reach a length.
 
 ## Parts for each kind
 
 | Kind | Usual parts | Top |
 |---|---|---|
-| Story | 1 | 1 |
+| Story, tradition, cross-church movement | 1 | 1 |
 | Person | 1 | 2 |
 | Council, era, river | 1 or more | None |
-| Tradition, cross-church movement | 1 or 2 | 3 |
 
-Inside its top, the plan sets the parts. A plan past its top goes to Mark with the reason: the only length question he sees. For a person, story, council, era or river, each word count is a flag: length follows the record inside its kind's scope (`kinds/`).
+Inside its top, the plan sets the parts. A plan past its top goes to Mark with the reason: the only length question he sees. For every kind, each word count is a flag: length follows the record inside its kind's scope (`kinds/`).
 
 ## The waiting list
 

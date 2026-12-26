@@ -7,8 +7,8 @@ A folder named for its slug holds `<slug>.brief.txt`, or `<slug>.part1.txt`,
 
 Exit 1 when a hard limit is broken: reading grade past 10 or reading ease
 under 60, names left out (standard/accessibility.md, Reading level). Each
-sentence past 25 words is listed for the source checker (standard/telling.md,
-Sentences). Each likely tell (standard/craft.md, Nothing machine-made) is listed
+sentence past 25 words is listed; it is a finding only where it loses the listener
+(standard/telling.md, Sentences). Each likely tell (standard/craft.md, Nothing machine-made) is listed
 for the claims check to rule on (steps/claims-check.md). A grade under 8 or an
 average sentence under 12 words is an alarm (standard/accessibility.md, The floor). Each word on the
 research file's Words to explain that a part uses with no plain word near its first use there is
@@ -340,13 +340,16 @@ def run(target: Path) -> tuple[bool, list[str]]:
     kind = json.loads(record.read_text(encoding="utf-8")).get("kind") if record and record.exists() else None
     story = kind == "story"
     top = STORY_WORDS if story else PART_WORDS
+    told_whole = kind == "tradition" and len(parts) == 1
     failed = False
     lines: list[str] = []
     for label, text in parts:
         failures, alarms, looks = check(text)
         failed = failed or bool(failures)
         lines.append(f"{label}: {looks[0]}")
-        if len(text.split()) > top and kind in SCOPED:
+        if told_whole:
+            lines.append(f"look  {label} has {len(text.split())} words: a tradition told whole, its length a flag that follows the record (Length.md)")
+        elif len(text.split()) > top and kind in SCOPED:
             lines.append(f"look  {label} has {len(text.split())} words, past the flag of about {top}: each part shows it earns its place, and nothing is cut to fit (Length.md)")
         elif len(text.split()) > top:
             lines.append(f"look  {label} has {len(text.split())} words ({'a story' if story else 'a part'} runs up to about {top})")

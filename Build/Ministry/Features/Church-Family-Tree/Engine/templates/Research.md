@@ -22,7 +22,7 @@ Each shelf lead that held when read, or "none".
 
 ## Rows
 
-Put the source's own words in quotation marks. Before each run of lines, give its file in backticks, so that `checks/check_record.py` can open it.
+For a tradition, order this one table in time order, generation by generation (`kinds/tradition.md`). Put the source's own words in quotation marks. Before each run of lines, give its file in backticks, so that `checks/check_record.py` can open it.
 
 | Row | The source's own lines, word for word | Rendering, where the lines are not modern English | The place and time it speaks of | Source id, file and lines | Confidence (Documented, Widely Accepted, Dominant Modern Reconstruction, Contested, Inferential-Thin) | Theme | Home | Told elsewhere on the tree |
 |---|---|---|---|---|---|---|---|---|

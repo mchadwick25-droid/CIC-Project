@@ -1,8 +1,8 @@
 # Plan: <subject>
 
-Kind: · Parts: <n> of a top of <n> (or none)
+Kind: · Parts: <n> of a top of <n> (or none) · Length: about <n> words (a tradition)
 
-A plan runs to 1,200 words at most. It names rows by number and does not retell them.
+Past about 1,200 words a plan is flagged. It names rows by number and does not retell them.
 
 **The center** (one line, as they would say it):
 
@@ -16,11 +16,11 @@ A plan runs to 1,200 words at most. It names rows by number and does not retell 
 
 ## Part 1
 
-**Told short** (about 110 words, a story 145, and at most 110 for a tradition; the people as the subject):
+**Told short** (about 110 words, a story 145, a tradition about 110 for each 525 words of its length; the people as the subject):
 
-**Rows** (numbers only):
+**Rows** (numbers only; for a tradition, generation by generation in time order, only the rows the time flow tells; a happening or person with its own brief gets a row or two here, and the rest go under Where each find goes):
 
-## Part 2
+## Part 2 (not for a story or a tradition)
 
 **Told short:**
 
@@ -34,9 +34,9 @@ A plan runs to 1,200 words at most. It names rows by number and does not retell 
 
 **Ending** (in a line, with row numbers):
 
-**Out, and where it goes**
+**Where each find goes**
 
-| A piece of the record (a few words, with row numbers) | Its one home | Home exists? |
+| A find in `Discovery.md` (a few words, with row numbers) | Told here, its own story or person, or the card | Home exists? |
 |---|---|---|
 
 **To the card** (a few words each, with row numbers):
