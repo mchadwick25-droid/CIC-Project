@@ -33,7 +33,7 @@ Asked by the project lead. Inventory and diagnosis only; nothing was built, chan
 ## What is missing (observed)
 
 1. **Depth on a thin shelf.** Context records name about seven passages a work, whatever its size. On the Donatist questions they offer 0 to 44 passages each, and reach 9 of the 130 used.
-2. **Voices kept inside an opponent's book.** The Donatist bishops' words survive largely inside Augustine and Optatus. `voice_of`, the shelf field made for this, is empty on every real shelf. Passage-finding searches only `tradition` rows. That leaves out Optatus and the 411 acts, which are `context`. Augustine's fifteen books against the Donatists are shelved as the Donatists' own, so it would reach Petilian there, but nothing on the shelf warns that the author is the opponent.
+2. **Voices kept inside an opponent's book.** The Donatist bishops' words survive largely inside Augustine and Optatus. `voice_of`, the shelf field made for this, is empty on every real shelf. Passage-finding searches only `tradition` rows. That leaves out Optatus and the 411 acts, which are `context`. Augustine's seventeen works against the Donatists are shelved as the Donatists' own, so it would reach Petilian there, but nothing on the shelf warns that the author is the opponent.
 3. **Languages.** The multilingual index covers the Donatist texts only, and was built for these tests.
 
 ## Reading

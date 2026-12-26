@@ -35,7 +35,7 @@ The speaker is shown exactly as the record names them. Beside it stands a readin
 
 ## Data faults found, not changed
 
-1. Fifteen of Augustine's works against the Donatists are on the Donatist shelf as the tradition's own (`cic/corpus-map/donatism.yaml`, role `tradition`). The map's own README calls a contemporary opponent `context`. The lookup warns when another shelf also claims a work; 313 described works are claimed so by two or more, many rightly.
+1. Seventeen of Augustine's works against the Donatists are on the Donatist shelf as the tradition's own (`cic/corpus-map/donatism.yaml`, role `tradition`). The map's own README calls a contemporary opponent `context`. The lookup warns when another shelf also claims a work; 313 described works are claimed so by two or more, many rightly.
 2. The coverage note for the Donatists on the Jews (C11.S1) says the Library holds nothing of their own. Petilian speaks of it plainly (`npnf104_augustine-anti-manichaean-anti-donatist.xml` 17638).
 3. 20 of the 98 founding questions have no sub-question in the same words, and 83 of 148 sub-questions name no founding cell. Those questions reach world records, not passages.
 
@@ -59,7 +59,7 @@ So the links serve questions across the Library. They do not deepen a thin world
 
 | Tool | What it adds | What stands in the way |
 |---|---|---|
-| Passage-finding (`cic/engine/passage_finding/`) | Searches a world's shelf by sub-question. Its gate already makes a blind reader say who speaks, and accepts a person the passage quotes | It searches and accepts only `tradition` rows (`net.py`, `gate.py`). Optatus, the 411 acts and the dossier are `context`, so they are left out. For Augustine's fifteen, only the reader stands between his words and the Donatists' |
+| Passage-finding (`cic/engine/passage_finding/`) | Searches a world's shelf by sub-question. Its gate already makes a blind reader say who speaks, and accepts a person the passage quotes | It searches and accepts only `tradition` rows (`net.py`, `gate.py`). Optatus, the 411 acts and the dossier are `context`, so they are left out. For Augustine's seventeen, only the reader stands between his words and the Donatists' |
 | Its 95% proof | Guards a world's gate | It draws from the world's own reviewed quotes. The Donatists have 5; Latin Pastoral had 81 to draw from |
 | Signposts | Finds the passages scholars cite | Set up for Cyprian's works only |
 | Multilingual search | Found both Carthage passages | Two hours of machine time for a shelf of Latin |
