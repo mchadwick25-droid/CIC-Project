@@ -29,7 +29,7 @@ def test_every_accepted_open_entry_still_describes_a_real_finding():
 def test_unlisted_finding_is_red():
     assert "m9:a-check-nobody-has-waived/don" not in enforce.ACCEPTED_OPEN
     by_world = {"don": {"m9:a-check-nobody-has-waived": ["a new, unwritten-up finding"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("unwaived" in p for p in problems)
 
 
@@ -37,28 +37,44 @@ def test_count_must_match_exactly_fewer_is_stale_more_is_new_drift():
     accepted_count = enforce.ACCEPTED_OPEN["m1:reciprocity/don"].count
 
     fewer = {"don": {"m1:reciprocity": ["x"] * (accepted_count - 1)}}
-    problems = enforce.hygiene_problems(fewer, today="2026-09-15")
+    problems = enforce.hygiene_problems(fewer)
     assert any("stale" in p for p in problems)
 
     more = {"don": {"m1:reciprocity": ["x"] * (accepted_count + 1)}}
-    problems = enforce.hygiene_problems(more, today="2026-09-15")
+    problems = enforce.hygiene_problems(more)
     assert any("new drift" in p for p in problems)
 
 
-def test_expired_deadline_is_red():
-    accepted = enforce.ACCEPTED_OPEN["m1:reciprocity/don"]
-    by_world = {"don": {"m1:reciprocity": ["x"] * accepted.count}}
-    problems = enforce.hygiene_problems(by_world, today="2099-01-01")
-    assert any("deadline" in p and "passed" in p for p in problems)
+def test_a_waiver_holds_by_its_count_and_never_by_a_date():
+    """Known findings at exactly their waived counts pass, and the gate
+    reads no calendar to decide it."""
+    assert "deadline" not in enforce.Waiver.__dataclass_fields__
+    by_world: dict[str, dict[str, list[str]]] = {}
+    for key, waiver in enforce.ACCEPTED_OPEN.items():
+        name, world_key = key.rsplit("/", 1)
+        by_world.setdefault(world_key, {})[name] = ["x"] * waiver.count
+    assert enforce.hygiene_problems(by_world) == []
+
+
+def test_one_new_finding_beyond_any_waiver_is_red():
+    """Every waiver in the list, one at a time: one finding more than its
+    count is refused, and only that key is named."""
+    for key, waiver in enforce.ACCEPTED_OPEN.items():
+        by_world: dict[str, dict[str, list[str]]] = {}
+        for other, held in enforce.ACCEPTED_OPEN.items():
+            name, world_key = other.rsplit("/", 1)
+            by_world.setdefault(world_key, {})[name] = ["x"] * (held.count + (other == key))
+        problems = enforce.hygiene_problems(by_world)
+        assert len(problems) == 1 and problems[0].startswith(f"{key}: ") and "new drift" in problems[0], problems
 
 
 def test_waiver_naming_a_non_grandfathered_world_is_red(monkeypatch):
     assert "zzz" not in enforce.GRANDFATHERED_WORLDS
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {
-        "m9:source-kind/zzz": enforce.Waiver(count=1, deadline="2099-01-01", owner="test - a waiver naming an un-grandfathered world"),
+        "m9:source-kind/zzz": enforce.Waiver(count=1, owner="test - a waiver naming an un-grandfathered world"),
     })
     by_world = {"zzz": {"m9:source-kind": ["a finding"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("not grandfathered" in p for p in problems)
 
 
@@ -83,37 +99,37 @@ def test_every_waiver_on_a_new_world_carries_an_owner_and_the_project_leads_appr
 
 def test_new_world_waiver_without_approved_by_is_red(monkeypatch):
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {
-        "m9:source-kind/zzz": enforce.Waiver(count=1, deadline="2099-01-01", owner="a finding and its thread"),
+        "m9:source-kind/zzz": enforce.Waiver(count=1, owner="a finding and its thread"),
     })
     by_world = {"zzz": {"m9:source-kind": ["a finding"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("approved_by" in p for p in problems)
 
 
 def test_new_world_waiver_without_owner_is_red(monkeypatch):
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {
-        "m9:source-kind/zzz": enforce.Waiver(count=1, deadline="2099-01-01", owner=" ", approved_by=enforce.PROJECT_LEAD),
+        "m9:source-kind/zzz": enforce.Waiver(count=1, owner=" ", approved_by=enforce.PROJECT_LEAD),
     })
     by_world = {"zzz": {"m9:source-kind": ["a finding"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("owning finding" in p for p in problems)
 
 
 def test_new_world_waiver_naming_someone_else_as_approver_is_red(monkeypatch):
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {
-        "m9:source-kind/zzz": enforce.Waiver(count=1, deadline="2099-01-01", owner="a finding", approved_by="a build thread"),
+        "m9:source-kind/zzz": enforce.Waiver(count=1, owner="a finding", approved_by="a build thread"),
     })
     by_world = {"zzz": {"m9:source-kind": ["a finding"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("approved_by" in p for p in problems)
 
 
 def test_new_world_waiver_with_owner_and_lead_approval_is_accepted(monkeypatch):
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {
-        "m9:source-kind/zzz": enforce.Waiver(count=1, deadline="2099-01-01", owner="a finding and its thread", approved_by=enforce.PROJECT_LEAD),
+        "m9:source-kind/zzz": enforce.Waiver(count=1, owner="a finding and its thread", approved_by=enforce.PROJECT_LEAD),
     })
     by_world = {"zzz": {"m9:source-kind": ["a finding"]}}
-    assert enforce.hygiene_problems(by_world, today="2026-09-15") == []
+    assert enforce.hygiene_problems(by_world) == []
 
 
 def test_fixture_is_never_grandfathered_no_special_case_needed(monkeypatch):
@@ -121,10 +137,10 @@ def test_fixture_is_never_grandfathered_no_special_case_needed(monkeypatch):
     exactly the drift this gate exists to catch, with no carve-out for it."""
     assert "fix" not in enforce.GRANDFATHERED_WORLDS
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {
-        "m9:source-kind/fix": enforce.Waiver(count=1, deadline="2099-01-01", owner="test - fix must never be waived"),
+        "m9:source-kind/fix": enforce.Waiver(count=1, owner="test - fix must never be waived"),
     })
     by_world = {"fix": {"m9:source-kind": ["should never happen"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("not grandfathered" in p for p in problems)
 
 
@@ -135,7 +151,7 @@ def test_voicing_pair_carve_out_demotes_new_world_findings_to_report_only(monkey
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {})
     assert "zzz" not in enforce.GRANDFATHERED_WORLDS
     by_world = {"zzz": {"m9:voicing-pair": ["a", "b"]}}
-    assert enforce.hygiene_problems(by_world, today="2026-09-15") == []
+    assert enforce.hygiene_problems(by_world) == []
     observed = enforce.report_only(by_world)
     assert any("zzz" in line for line in observed)
 
@@ -146,14 +162,14 @@ def test_voicing_pair_carve_out_never_shields_a_grandfathered_world(monkeypatch)
     still governed by the normal waiver mechanism."""
     monkeypatch.setattr(enforce, "ACCEPTED_OPEN", {})
     by_world = {"don": {"m9:voicing-pair": ["a new, unwaived finding"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("unwaived" in p for p in problems)
 
 
 def test_voicing_pair_carve_out_ends_itself_once_a_real_pair_exists(monkeypatch):
     monkeypatch.setattr(enforce, "_voicing_pair_carve_out_active", lambda: False)
     by_world = {"zzz": {"m9:voicing-pair": ["a real, blocking finding now"]}}
-    problems = enforce.hygiene_problems(by_world, today="2026-09-15")
+    problems = enforce.hygiene_problems(by_world)
     assert any("unwaived" in p for p in problems)
 
 
@@ -173,5 +189,5 @@ def test_a_new_non_question_retrieve_when_line_is_unwaived_drift():
     from engine.m9.enforce import hygiene_problems
 
     by_world = {"don": {"m1:retrieve-when-question": ["don.quote.x: retrieve_when line 'conversation reaches x' describes the conversation"] * 20}}
-    problems = hygiene_problems(by_world, today="2026-10-28")
+    problems = hygiene_problems(by_world)
     assert any(p.startswith("m1:retrieve-when-question/don: waiver says 19, this run found 20") for p in problems)

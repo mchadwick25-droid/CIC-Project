@@ -1471,10 +1471,9 @@ HAND_LABELS: list[tuple[str, int, str]] = [
     # _is_decision_log rule.
     ("Build/worlds/hal/hal_Decision_Log.md", 88, "PROTECTED"),
     ("engine/m4/reports/live-table-battery-seat-identity-guard-2026-09-22.json", 5817, "PROTECTED"),
-    # Refreshed 2026-09-25 (fleet-checks-widening PR round 2: review
-    # findings applied): line 109 shifted to 120 once the eleven
-    # m1:readability waivers were added above it in the file.
-    ("engine/m9/enforce.py", 138, "KEEP"),
+    # Re-pinned 2026-12-27: enforce.py's waivers carry no date any more, so
+    # this entry moved to another bare date passed as a keyword argument.
+    ("engine/api/tests/test_usage_summary.py", 116, "KEEP"),
     ("engine/m4/reports/live-table-battery-monologue-fix-2026-09-05.json", 300, "PROTECTED"),
     # Refreshed 2026-09-25 (fleet-checks-widening PR round 2: review
     # findings applied): the comment block this entry pinned ("the five
