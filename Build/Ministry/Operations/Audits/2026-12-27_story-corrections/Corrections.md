@@ -84,7 +84,7 @@ Line numbers are lines of the text files in `cic/texts/`.
 
 ## 12. Pamphilus and the Boy Who Asked for the Bodies (`palestinian-church-pre-constantinian#2`)
 
-- **text.** Was: "Another member of the household, Seleucus, who came to congratulate him, was executed too." Now: "Seleucus, a former soldier who had become a protector of orphans and widows, brought the news to Pamphilus and was executed too."
+- **text.** Was: "Another member of the household, Seleucus, who came to congratulate him, was executed too." Now: "Seleucus, a former soldier, looked after orphans and widows. He brought the news to Pamphilus and was executed too."
 - **Why.** Seleucus was not of the household, and it was Pamphilus he came to. Porphyry was already dead.
 - **Source.** Eusebius, Martyrs of Palestine, lines 47246–47280.
 
