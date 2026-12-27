@@ -32,7 +32,9 @@ pilot launches, starting with desert. Nothing here is built yet.
 `python cic/engine/source_usage.py` answers both ways round. Give it a text's file name, or
 words of its title or author, and it lists what we hold, whose voice it is and every record
 and page known to use it. Give it a page, a story, a record or a world, and it lists the
-known sources and the ones named in words only. `--counts` totals both. It reads the live
+known sources and the ones named in words only. It keeps texts that back a claim apart from
+texts that are only listed, shelved or mentioned, and reports every file or record named that
+does not exist (`--list broken`). `--counts` totals it all. It reads the live
 files each time, so there is nothing to rebuild, and it never guesses a file from a title.
 
 The project-level record is the 2026-10-14 entry in

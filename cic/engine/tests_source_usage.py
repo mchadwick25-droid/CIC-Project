@@ -39,17 +39,21 @@ CENSUS = {
              {"title": "The Bridge", "sources": [{"work": "Life of Mara", "type": "primary"}]},
              {"title": "The Mill", "sources": [{"work": "Life of Mara", "type": "primary", "file": f"cic/texts/{MARA}", "lines": "5-9"}]}]},
         {"id": "mara-of-lyon", "kind": "person", "name": "Mara of Lyon", "card": {
-            "sources": {"about": [{"title": "Life", "file": f"cic/texts/{MARA}"}]},
+            "sources": {"about": [{"title": "Life", "file": f"cic/texts/{MARA}"},
+                                  {"title": "Two prints", "file": f"cic/texts/{MARA}", "originalFile": "cic/texts/lost_1700.txt"}]},
             "quotationOriginals": [{"work": "Letters", "file": f"cic/texts/{ODO}", "lines": "3-4",
                                     "originalFile": f"cic/texts/{ODO_LATIN}", "originalLines": "30-31",
                                     "uncertain": f"The reading differs in {SPARE}, lines 7-8."}],
             "timeline": [{"when": "1170", "lines": [
                 {"when": "1170", "text": "x", "reference": f"Life 1, cic/texts/{MARA} lines 10-12, 20-21"},
                 {"when": "1171", "text": "x", "reference": "Life 2"},
-                {"when": "1172", "text": "x", "reference": "Life 3, cic/texts/gone_1800.txt lines 1-2"}]}]}},
+                {"when": "1172", "text": "x", "reference": "Life 3, cic/texts/gone_1800.txt lines 1-2"},
+                {"when": "1173", "text": "x", "reference": f"Odo 4, cic/texts/{ODO} lines 40-41; Life 4, cic/texts/gone_1801.txt lines 1-2",
+                 "note": "See also cic/texts/gone_1802.txt."}]}]}},
     ],
     "edges": [{"id": "a--b", "from": "valley-brethren", "to": "mara-of-lyon", "sources": [
-        {"kind": "primary", "work": "Letters", "file": None, "source_id": "val.source.odo"}]}],
+        {"kind": "primary", "work": "Letters", "file": None, "source_id": "val.source.odo"},
+        {"kind": "primary", "work": "Letters", "file": f"cic/texts/{ODO}", "lines": "8", "source_id": "val.source.vanished"}]}],
 }
 
 SOURCES = {
@@ -59,7 +63,8 @@ SOURCES = {
 }
 ROWS = [("val.source.odo", f"Letter 1; cic/texts/{ODO}, lines 11-12"), ("val.source.odo", "Letter 2"),
         ("val.source.two", "Letter 3"), ("val.source.lost", "all"), ("val.quote.one", "used directly"),
-        ("val.source.nowhere", "x"), ("val.search.log", "nothing found")]
+        ("val.source.nowhere", "x"), ("val.search.log", "nothing found"),
+        ("val.source.odo", f"cic/texts/{ODO}, lines 50-51; cic/texts/gone_1803.txt, line 9")]
 
 
 def record(rid, rtype, extra):
@@ -78,6 +83,8 @@ def build(root: Path) -> None:
         "records/val/quote/val.quote.one.md": record("val.quote.one", "quote", ""),
         "records/val/story/val.story.a.md": record(
             "val.story.a", "story", "sources:\n" + "".join(f"- source_id: {s}\n  locus: {json.dumps(l)}\n" for s, l in ROWS)),
+        "records/val/honest_limit/val.limit.a.md": record("val.limit.a", "honest_limit", f"sources:\n- source_id: val.source.odo\n  locus: silent on it, cic/texts/{ODO_LATIN}, line 1\n"),
+        "records/val/voice_craft/val.craft.a.md": record("val.craft.a", "voice_craft", f"sources:\n- source_id: val.source.odo\n  locus: his turns of phrase\n"),
         "Build/worlds/val/build/records/search_record/val.search.log.md": record("val.search.log", "search_record", ""),
         "cic/corpus-map/valley-brethren.yaml": f"works:\n- row_id: odo--letters\n  work: Letters of Odo\n  author: odo\n  role: tradition\n  source_file: {ODO}\n",
         "Build/Ministry/Batch/mara-of-lyon/Source_Sheet.md": f"read {SPARE}\n",
@@ -97,7 +104,8 @@ with tempfile.TemporaryDirectory() as tmp:
     u = su.Usage(Path(tmp))
 
     print("record rows")
-    got = [(r.status, r.file, r.lines) for r in u.record_rows]
+    story = [r for r in u.record_rows if r.owner.id == "val.story.a"]
+    got = [(r.status, r.file, r.lines) for r in story]
     check("a file named in the row is known, with its lines", got[0] == (su.LIBRARY, ODO, "11-12"))
     check("a source record with one text is known", got[1] == (su.LIBRARY, ODO, ""))
     check("a source record with two texts is known in part", got[2:4] == [(su.PART, ODO_LATIN, ""), (su.PART, ODO, "")]
@@ -106,11 +114,42 @@ with tempfile.TemporaryDirectory() as tmp:
     check("another record is not followed as a use", got[5][0] == su.RECORD)
     check("an id nobody has is broken", got[6][0] == su.BROKEN)
     check("an id kept with a world's searches is not broken", got[7][0] == su.RECORD)
-    first = u.record_rows[1]
+    first = story[1]
     path, line = first.where.split(" ")[0].rsplit(":", 1)
     check("the place given is the line the row opens on",
           (Path(tmp) / path).read_text().splitlines()[int(line) - 1] == "- source_id: val.source.odo" and first.where.endswith("sources[1]"))
     check("a mention outside the sources is a note, not a use", u.record_notes[SPARE] == ["val.source.lost"])
+
+    print("missing references")
+    check("a record row reports a missing file beside a valid one",
+          got[8] == (su.LIBRARY, ODO, "50-51") and got[9][:2] == (su.BROKEN, "gone_1803.txt"))
+
+    def tree(status, name):
+        return [r for r in u.tree_rows if r.status == status and r.file == name]
+    check("a page row reports a missing file beside a valid one",
+          len(tree(su.BROKEN, "gone_1801.txt")) == 1 and any(r.lines == "40-41" for r in tree(su.LIBRARY, ODO)))
+    check("a missing file in a note is reported", tree(su.BROKEN, "gone_1802.txt")[0].where.endswith(".note"))
+    check("a missing original is reported beside a valid file", len(tree(su.BROKEN, "lost_1700.txt")) == 1)
+    check("a missing record is reported beside a valid file",
+          [r.via for r in u.tree_rows if r.status == su.BROKEN and r.owner.kind == "link"] == ["val.source.vanished"]
+          and any(r.lines == "8" and r.owner.kind == "link" for r in tree(su.LIBRARY, ODO)))
+    check("the page's own answer lists what is missing", "gone_1801.txt" in su.show(u, "mara-of-lyon").split("BROKEN")[1])
+    check("--list broken gives them all", all(n in su.show_list(u, "broken") for n in
+                                              ("gone_1800.txt", "gone_1801.txt", "gone_1802.txt", "gone_1803.txt", "lost_1700.txt", "val.source.vanished")))
+
+    print("what a text is there for")
+
+    def basis(owner, name, label=""):
+        return {r.basis for r in u.rows if r.owner.name == owner and r.file == name and r.status == su.LIBRARY and label in r.label}
+    check("a timeline line is evidence", basis("Mara of Lyon", MARA, "timeline") == {su.EVIDENCE})
+    check("a quotation is evidence", basis("Mara of Lyon", ODO, "quotation") == {su.EVIDENCE})
+    check("a story's source with its lines is evidence", basis("The Mill", MARA) == {su.EVIDENCE})
+    check("a page's reading list is only listed", basis("Mara of Lyon", MARA, "listed") == {su.LISTED})
+    check("a voice joined by its shelf row is only a shelf link", basis("The Valley Brethren", ODO) == {su.SHELF})
+    check("a note beside a claim is unclassified", basis("Mara of Lyon", SPARE) == {su.UNCLASSIFIED})
+    check("a record's source row is evidence", basis("val.story.a", ODO) == {su.EVIDENCE})
+    check("a record of what the sources don't say is unclassified", basis("val.limit.a", ODO_LATIN) == {su.UNCLASSIFIED})
+    check("a record that shapes a voice is a mention", basis("val.craft.a", ODO) == {su.MENTION})
 
     print("tree rows")
     rows = {(r.owner.name, r.status, r.file, r.lines) for r in u.tree_rows}
@@ -142,7 +181,11 @@ with tempfile.TemporaryDirectory() as tmp:
     page = su.show(u, "mara-of-lyon")
     check("a page's answer keeps known and unknown apart", page.index("KNOWN SOURCES") < page.index("NOT KNOWN") and "Life 2" in page.split("NOT KNOWN")[1])
     t = su.tally(u)
-    check("every text is counted once", t["known"] + t["part"] + t["papers"] + len(t["none"]) == t["texts"] == 4)
+    check("every text is counted once", sum(map(len, t["groups"].values())) == t["texts"] == 4)
+    check("a text with evidence and a list counts as evidence", MARA in t["groups"][su.EVIDENCE] and SPARE in t["groups"][su.UNCLASSIFIED])
+    answer = su.show(u, ODO)
+    check("a text's answer keeps evidence apart from a shelf link",
+          answer.index("EVIDENCE FOR A CLAIM") < answer.index("val.story.a") < answer.index("SHELF LINK ONLY") < answer.index("[valley-brethren.html]"))
 
 if "--live" in sys.argv[1:]:
     print("live files")
