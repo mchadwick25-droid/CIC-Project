@@ -69,3 +69,12 @@
 
 - The Church Family Tree's own recordings of the Imperial Church say "The empire stopped hunting the church", which is right.
 - Every file stays reachable at its direct web address, even where no page plays it.
+
+## Rebuilding the sites
+
+Both sites were rebuilt with the repository's own tools on 2026-12-27: the world data, the map, the tree pages, the Imperial Church page and the assembled tree site. The 43 recordings were then looked for on the rebuilt pages and in the map's own check.
+
+- **Before the fix,** rebuilding the Imperial Church page put both of its removed players back, because the page is built from `cic-website/audio/worlds/manifest.json`.
+- **The fix.** Both entries now carry `withheld`, with the reason, and the page builder and the map show no player for a withheld recording. Nothing else in the entries changed. Recording a piece again writes a new entry without the mark.
+- **After the fix,** none of the 43 came back. On the unchanged `main`, the same search finds the 35 that play there, which shows that it can find them.
+- The rebuilt Imperial Church page is not part of this change: rebuilding it also brings in other wording from the December record revision.

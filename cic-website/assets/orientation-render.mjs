@@ -260,7 +260,8 @@ export function renderPullQuotes(compiled) {
 
 export function narrationUrls(entry, base) {
   if (!entry) return null;
-  const url = (k) => (entry[k] ? base + entry[k].file : null);
+  // A recording its manifest marks withheld gets no player. Recording the piece again writes a new entry without the mark.
+  const url = (k) => (entry[k] && !entry[k].withheld ? base + entry[k].file : null);
   const documented = {};
   for (const k of Object.keys(entry)) {
     const m = /^docstory-(.+)$/.exec(k);

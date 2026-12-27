@@ -850,3 +850,11 @@ test('a map story shows its player only when its recording exists: a story with 
   for (const id of outdated) assert.ok(recorded.has(id) && !listed.has(id) && census.stories.some(s => s.id === id), `${id}: a story corrected since its recording is in the census and has that recording`);
   assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)||STORIES_RECORDED_BEFORE_CORRECTION.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story, or one corrected since its recording, opens its text on the card with no player');
 });
+
+test('a Church in Conversation recording marked withheld has no player, on its page or on a rebuilt one', async () => {
+  const { narrationUrls } = await import('../../cic-website/assets/orientation-render.mjs');
+  const urls = narrationUrls({ story: { file: 'w/story.mp3', withheld: 'reason' }, legacy: { file: 'w/legacy.mp3' }, 'docstory-a': { file: 'w/a.mp3', withheld: 'reason' }, 'docstory-b': { file: 'w/b.mp3' } }, 'audio/');
+  assert.deepEqual(urls, { story: null, legacy: 'audio/w/legacy.mp3', documented: { a: null, b: 'audio/w/b.mp3' } });
+  const page = fs.readFileSync(path.join(root, 'cic-website/traditions/imperial-juridical-christianity.html'), 'utf8');
+  for (const file of ['story.mp3', 'docstory-ijc.story.vision-and-alliance.mp3']) assert.ok(!page.includes(`imperial-juridical-christianity/${file}`), `${file} speaks a corrected sentence`);
+});

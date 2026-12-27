@@ -174954,7 +174954,7 @@ function openPanelNow(m){
   h+=shortDescHTML(m.shortDescription||m.teaser);
   if(isTraditionCard(m))h+=lineageLineHTML(m,lineageParts(m,inbound,outbound),'Show the whole family line on the map');
   const worldPlayer=()=>{
-    const tw=treeWorldOf(m.id), wa=tw?tw.story:worldAudio&&worldAudio[m.id]&&worldAudio[m.id].story;
+    const tw=treeWorldOf(m.id), ws=worldAudio&&worldAudio[m.id]&&worldAudio[m.id].story, wa=tw?tw.story:ws&&!ws.withheld?ws:null;
     return wa?briefPlayerHTML((tw?'audio/worlds-tree/':'audio/worlds/')+wa.file,'').replace('<div class="brief"','<div class="brief" data-world-narration'):'';
   };
   if(isBuiltWorld&&!BRIEF_WORLD_IDS.has(m.id))h+=worldPlayer()||'<div class="orient-slot" data-orient="brief"></div>';
