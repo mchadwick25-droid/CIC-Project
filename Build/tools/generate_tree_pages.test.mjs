@@ -846,5 +846,7 @@ test('a map story shows its player only when its recording exists: a story with 
   const recorded = new Set(fs.readdirSync(path.join(root, 'cft-website/audio/stories')).filter(f => f.endsWith('.mp3')).map(f => f.slice(0, -4)));
   for (const s of census.stories) assert.ok(recorded.has(s.id) !== listed.has(s.id), `${s.id}: a story has a recording or is listed without one, never both and never neither`);
   for (const id of listed) assert.ok(census.stories.some(s => s.id === id), `${id}: a listed story is in the census`);
-  assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story opens its text on the card');
+  const outdated = [...map.match(/const STORIES_RECORDED_BEFORE_CORRECTION=new Set\(\[([^\]]*)\]\)/)[1].matchAll(/'([^']+)'/g)].map(m => m[1]);
+  for (const id of outdated) assert.ok(recorded.has(id) && !listed.has(id) && census.stories.some(s => s.id === id), `${id}: a story corrected since its recording is in the census and has that recording`);
+  assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)||STORIES_RECORDED_BEFORE_CORRECTION.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story, or one corrected since its recording, opens its text on the card with no player');
 });
