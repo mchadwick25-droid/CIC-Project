@@ -27,6 +27,14 @@ pilot launches, starting with desert. Nothing here is built yet.
 - **`HANDOVER-batch4.md`** — how the Library thread runs a batch, and what is left, for the session
   that takes up batch 4.
 
+## Where a text is used
+
+`python cic/engine/source_usage.py` answers both ways round. Give it a text's file name, or
+words of its title or author, and it lists what we hold, whose voice it is and every record
+and page known to use it. Give it a page, a story, a record or a world, and it lists the
+known sources and the ones named in words only. `--counts` totals both. It reads the live
+files each time, so there is nothing to rebuild, and it never guesses a file from a title.
+
 The project-level record is the 2026-10-14 entry in
 `Build/Ministry/Technology/CiC_FrontEnd_Decision_Log.md`.
 

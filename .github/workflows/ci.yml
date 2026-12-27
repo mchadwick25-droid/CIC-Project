@@ -793,6 +793,7 @@ jobs:
       - run: python cic/engine/tests_passage_index.py
       - run: python cic/engine/tests_corpus_map.py
       - run: python cic/engine/tests_shelf_leads.py
+      - run: python cic/engine/tests_source_usage.py
       - run: python cic/engine/tests_texts_registry.py
       - run: pip install numpy
       - run: python -m pytest cic/engine/passage_finding/tests -q
