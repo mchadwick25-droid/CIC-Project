@@ -348,3 +348,12 @@ Thirty waivers in `engine/m9/enforce.py` carried the deadline 2026-12-14. None o
   - lpc's OG-97 content batch, about 66;
   - gallic's two absence records.
 - A waiver that reaches 2027-01-15 unchanged fails the gate again, as designed. Any further extension is Mark's call.
+
+## 24. Change order CO-6: waivers carry no expiry date (2026-12-27)
+
+Mark, 2026-12-27, on the plan that closed the architectural review: "Prepare a draft PR removing the artificial January 15 and March 15 expiry dates while preserving the underlying fault counts and necessary technical protections."
+
+- All 66 waivers in `engine/m9/enforce.py` lose their date: 29 dated 2027-01-15, covering 628 findings, and 37 dated 2027-03-15, covering 935. The date field and the check that read it are gone. Every count, owner and approval is unchanged.
+- The gate still refuses a finding no waiver names, a count that rises, a count that falls without its waiver being lowered in the same change, a waiver for something already fixed, and a waiver on a new world without an owner and the project lead's approval.
+- This replaces the "with a deadline" part of entry 5 and the last bullet of entry 23. The requests entry 23 sent to each owner for a real count stay open, without a date. The entries in each world's `Open_Gaps_Tracking.md` that say an unchanged waiver fails again on 2027-01-15 no longer hold.
+- The dates were the only thing that would have forced these repairs. Six waivers, 284 findings, are `voicing-pair`: records in a world's own voice that cite a book on a context row, with nothing on file saying whose voice it is. They need rulings in corpus-map. This change settles none of them. They stay counted and unruled.
