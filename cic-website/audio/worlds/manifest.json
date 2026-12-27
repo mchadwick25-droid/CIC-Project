@@ -1505,7 +1505,8 @@
     "similarity_boost": 0.8,
     "style": 0,
     "use_speaker_boost": true
-   }
+   },
+   "withheld": "Speaks a sentence the page has corrected."
   },
   "docstory-ijc.story.callinicum-synagogue": {
    "file": "imperial-juridical-christianity/docstory-ijc.story.callinicum-synagogue.mp3",
@@ -1594,7 +1595,8 @@
     "similarity_boost": 0.8,
     "style": 0,
     "use_speaker_boost": true
-   }
+   },
+   "withheld": "Speaks a sentence the page has corrected."
   },
   "docstory-ijc.story.emperor-builds-another-basilica": {
    "file": "imperial-juridical-christianity/docstory-ijc.story.emperor-builds-another-basilica.mp3",
