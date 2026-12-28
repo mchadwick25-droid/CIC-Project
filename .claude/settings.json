@@ -4,12 +4,7 @@
   "permissions": {
     "deny": [
       "Skill",
-      "mcp__memory",
-      "mcp__Cloudflare",
-      "mcp__Render",
-      "mcp__Gmail",
-      "mcp__Tally",
-      "mcp__plugin_aws-core_aws-mcp",
+      "mcp__*",
       "Edit(/library/**)",
       "Bash(git push * main*)",
       "Bash(git push * live*)",
