@@ -1,0 +1,122 @@
+{
+ "syriac-orthodox": {
+  "file": "syriac-orthodox.mp3",
+  "bytes": 5234355,
+  "chars": 8399,
+  "text_sha256": "d57d2a4021ae75bab1950c4a4bd4b6318f0f217d2e1d8c0bf948bb6f42cc9153",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "kj521q27Ey5USADSeWJG",
+  "attempts": 1,
+  "credits": 3762,
+  "gainDb": 0.3,
+  "targetLufs": -23.5,
+  "seconds": 654.3,
+  "narrative": "work/syriac-orthodox/narrative.md",
+  "textCommit": "c39f2078",
+  "take": 1,
+  "respellings": {}
+ },
+ "john-of-ephesus": {
+  "file": "john-of-ephesus.mp3",
+  "bytes": 7133771,
+  "chars": 6384,
+  "text_sha256": "9a0a57e2f901d3779dc2609a29b8e784911f8b93fcdee72a54bb1d6b2b3e619c",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "ERzJteAN2ABNmxJZYmdQ",
+  "attempts": 1,
+  "credits": 2841,
+  "gainDb": -1,
+  "targetLufs": -23.5,
+  "charsSent": 6456,
+  "openTag": null,
+  "closingTag": null,
+  "seconds": 445.8,
+  "narrative": "work/john-of-ephesus/narrative.md",
+  "textCommit": "c39f2078",
+  "take": 2,
+  "respellings": {
+   "Diyarbakır": "Diyarbakeer"
+  }
+ },
+ "tower-of-constance": {
+  "file": "tower-of-constance.mp3",
+  "bytes": 7862692,
+  "chars": 7063,
+  "text_sha256": "54a3db1d0d09256f82f96a9428f25116af573bc10539c532ba428eea708b547a",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "hIK9vYbxAB7Z5GKruf88",
+  "attempts": 1,
+  "credits": 3179,
+  "gainDb": -1.1,
+  "targetLufs": -23.5,
+  "charsSent": 7224,
+  "openTag": null,
+  "closingTag": null,
+  "seconds": 491.4,
+  "narrative": "work/tower-of-constance/narrative.md",
+  "textCommit": "c39f2078",
+  "take": 2,
+  "respellings": {
+   "Goutès": "Gootess",
+   "Jullian": "Zhoolyan",
+   "Aigues-Mortes": "Egg Mort"
+  }
+ },
+ "synod-of-dort": {
+  "file": "synod-of-dort.mp3",
+  "bytes": 5115446,
+  "chars": 8566,
+  "text_sha256": "30244af7f8a4f5b7d4eae51f0aa554e6e8a0d694f09b621addb8816092185307",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "pMUqlKNQooUn6lqlvDIJ",
+  "attempts": 1,
+  "credits": 3799,
+  "gainDb": 0.3,
+  "targetLufs": -23.5,
+  "seconds": 639.4,
+  "narrative": "work/synod-of-dort/narrative.md",
+  "textCommit": "c39f2078",
+  "take": 2,
+  "respellings": {
+   "Exite": "Exeetay"
+  }
+ }
+}
