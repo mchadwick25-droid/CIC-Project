@@ -163,3 +163,66 @@ I changed no files. Files checked:
 - `/home/user/CIC-Project/work/synod-of-dort/narrative.md`
 - `/home/user/CIC-Project/work/synod-of-dort/reference-brief.md`
 - `/home/user/CIC-Project/work/synod-of-dort/research.md`
+
+---
+
+# Preparation for recording: check of the changed wording
+
+The reviewer's two reports on this piece, unedited apart from heading levels. The same reviewer checked three pieces together.
+
+## First check
+
+**Verdict: the narrative is ready. The Brief needs one figure corrected (minor), and one source described more exactly (minor).**
+
+#### Changed narrative sentences
+
+| Sentence | Verdict | Evidence |
+|---|---|---|
+| "Beside them were theologians from Britain, Switzerland and the German lands, invited so that whatever was decided might stand as the common judgment of the Reformed churches." | Accurate. It states the organizers' purpose, not an achievement, and drops the unsupported superlative. | Official preface, Scott p. 67: foreign theologians were invited so that the controversies, discussed "as it were by the common judgment of all the reformed churches, might be composed so much the more certainly". |
+| "The synod had already ordered a new Dutch translation of the Bible." | Accurate. Naming the synod avoids "they" being heard as the foreign guests. | Brandt 3, line 4102 ff.; Hales p. 5. |
+
+"About two hundred ministers lost their pulpits" is unchanged and now better supported.
+
+**Nearby and aloud.** The new sentence is long but clear when spoken. Moving from "the synod" to "they had ruled" is natural. It also prepares for Episcopius's later challenge about judges.
+
+#### Number of ministers deposed
+
+- **Bouwman (1918), p. 46:** confirmed. "Ruim 200" lost their office, about 80 were banished, nearly 70 signed the promise of silence, and some forty were restored after subscribing. The Brief reports this correctly and identifies his sympathies.
+- **Calder, p. 397:** confirmed. "Nearly two hundred", counting ejected and banished together.
+- **Van Lieburg (2018):** the page is under his name and says "werden er 200 predikanten afgezet". My reading of the page places the sentence in the caption to a print.
+- **The conclusion is right:** keep the figure as an approximation, with no published list found behind it.
+
+#### Corrections suggested in the Brief
+
+**1. The Dutch membership figure (minor).**
+- **Wording:** "The foreigners were 28 at most, against 58 Dutch church members and professors."
+- **Source:** Brandt 3 p. 8 (lines 2313–2316) lists "five Professors, six and thirty Ministers, and twenty Elders, making together fifty-eight persons". Those parts add up to 61, and our own `research.md` gives the same parts. The total is an error in Brandt or in the scan. I did not check the page image.
+- **Suggested wording:** "The foreigners were 28 at most, against about sixty Dutch ministers, elders and professors, and Brandt observes that the Dutch could outvote them whenever they liked."
+
+**2. Van Lieburg (minor).**
+- **Wording:** "Fred van Lieburg, a historian of the synod, gives 200."
+- **Suggested wording:** "A 2018 magazine article by Fred van Lieburg, a historian of the synod, gives 200, in a picture caption."
+- **Reason:** a caption is lighter evidence than the present wording suggests, and an editor may have written it. The narrative is unaffected.
+
+**Other changed wording.** The new "international membership" paragraph is otherwise accurate. The request for a general council, the "as it were an oecumenical and general" reply and the right of appeal are all in Scott, pp. 67–68. "That was the organizers' claim" is the right qualification.
+
+**Not verified:** the Meeter Center timeline cited in the research. The address I tried returned a 404, though a search summary reports about two hundred deposed. I also did not check Israel's *Dutch Republic* or Tideman's 1847 list; the research says openly that neither was checked for a count.
+
+## Second check
+
+**Corrections: verified, nothing further needed.**
+- **Membership figure:** "about sixty Dutch ministers, elders and professors" fits Brandt's own parts, 36, 20 and 5.
+- **Van Lieburg:** now described exactly.
+- **Meeter Center timeline:** the new address works, and I have now confirmed the entry: "1619 around two hundred Remonstrant pastors deposed". That closes the item I could not verify before.
+
+**Pronunciation: one entry to correct (minor).**
+- **Exite:** the respelling "ek-SEE-tay" ends in a different vowel from the IPA /ɛkˈsiːtɛ/. The stress is right.
+- **Suggested:** "dih-MIT-toh. ek-SEE-teh."
+
+**Balcanquhall:** rightly marked unsure. My search found no published pronunciation either. In Scottish names "quh" often does not sound as spelled (Kilconquhar is given as "Kin-uck-ar"), so checking with a Scottish speaker before recording is worthwhile.
+
+**Notes to the reader:** true to the text. *Bogerman* and *Gomarus* are rightly marked unsure.
+
+## Action taken
+
+Both corrections to the Brief were made before the second check. The respelling of *Exite* was then corrected. The narrative did not change after the first check.

@@ -2,7 +2,7 @@
 
 For three weeks there had been an empty table in the middle of the room.
 
-It was an upstairs hall in the Dutch town of Dordrecht, which the English called Dort. Around the table sat ministers, elders and professors of the Dutch Reformed Church, with commissioners from the government. Beside them were theologians from Britain, Switzerland and the German lands, the nearest the Reformed churches ever came to a general council. They had already ordered a new Dutch translation of the Bible. Only the day before, they had ruled on children from the East Indies who had been taken into Christian households, many of them, by one report, as slaves. The infants among them were not to be baptized until they were old enough to be taught the faith and ask for it.
+It was an upstairs hall in the Dutch town of Dordrecht, which the English called Dort. Around the table sat ministers, elders and professors of the Dutch Reformed Church, with commissioners from the government. Beside them were theologians from Britain, Switzerland and the German lands, invited so that whatever was decided might stand as the common judgment of the Reformed churches. The synod had already ordered a new Dutch translation of the Bible. Only the day before, they had ruled on children from the East Indies who had been taken into Christian households, many of them, by one report, as slaves. The infants among them were not to be baptized until they were old enough to be taught the faith and ask for it.
 
 But this was not why they had come. On the sixth of December, 1618, the doors opened, and about a dozen ministers were shown in and told to sit down at the table.
 

@@ -6,6 +6,8 @@ Companion to `narrative.md`. Source locations in full are in `research.md`.
 
 A national synod of the Dutch Reformed Church, called by the States General (the assembly of the seven provinces) and attended by invited theologians from Britain, the Palatinate, Hesse, Switzerland, Geneva, Bremen, Emden and Nassau-Wetterau. It opened on 13 November 1618. Sessions with the foreigners ended on 9 May 1619 after 154 meetings; the Dutch members then sat on for church-order business. Proceedings were in Latin. A bench was kept for French delegates, who did not come.
 
+It was a national synod with an international membership. The official preface says that foreign theologians were invited so that the controversies might be settled "as it were by the common judgment of all the reformed churches". When the Remonstrants asked for a general council instead, they were told that this synod would be "as it were an oecumenical and general" one, with an appeal to a true general council still open. That was the organizers' claim. The foreigners were 28 at most, against about sixty Dutch ministers, elders and professors, and Brandt observes that the Dutch could outvote them whenever they liked.
+
 It was both a church council and a hearing. Its defenders stress that it was lawfully convened, that members swore to judge by Scripture, and that a church must be able to decide what it teaches. Its critics stress that nearly all the Dutch members already held the view under dispute, and that Remonstrant members from Utrecht had to leave their seats and join the accused. Both descriptions are accurate.
 
 ## What each side taught
@@ -45,7 +47,7 @@ The Amsterdam church asked whether children of non-Christian parents, taken into
 
 ## Aftermath
 
-- About 200 ministers were deposed, mostly by provincial synods. Modern counts of those banished run from about 70 to about 80.
+- About 200 ministers were deposed, mostly by provincial synods. A 2018 magazine article by Fred van Lieburg, a historian of the synod, gives 200, in a picture caption. H. Bouwman (1918) gives "a good 200", of whom about 80 were banished and nearly 70 signed the promise of silence, while some forty were restored after subscribing to the confession. Frederick Calder (1838), writing from the Remonstrant side, reaches "nearly two hundred". We have not found a published list behind the figure, so it should be kept as an approximation. Other counts of those banished go as low as about 70.
 - Of the ministers who had been cited, or had joined them, Henricus Leo alone signed the promise to cease ministry; fourteen were banished on 5 July 1619 and left the next day.
 - Remonstrant worship was banned. A provisional placard of 29 May 1619, issued by a committee of the States of Holland and read at Alkmaar and nearby, forbade meetings in houses, gardens, barns and fields, with fines of 100 guilders for preachers and 200 for organizers and hosts. Brandt also reports that on 10 March soldiers at Hoorn fired on a crowd obstructing the removal of the minister Sapma, killing six or seven.
 - Toleration grew under Maurice's half-brother Frederick Henry, from 1625. The Amsterdam church dates from about 1630 and the seminary, under Episcopius, from 1634.
@@ -65,6 +67,12 @@ The Amsterdam church asked whether children of non-Christian parents, taken into
 - How many Dutch church members, as opposed to ministers and magistrates, held either view.
 - The exact number banished.
 - Oldenbarnevelt's last words, which circulate in several forms and are left out.
+
+## Sources for the number deposed
+
+- Fred van Lieburg, ["400 jaar geleden: Synode van Dordrecht"](https://geschiedenismagazine.nl/400-jaar-geleden-synode-van-dordrecht), *Geschiedenis Magazine* (2018).
+- H. Bouwman, [*De betekenis van de synode van Dordrecht*](https://www.bijbelsetoerusting.nl/bibliotheek/Bouwman_H_-_De_betekenis_van_de_synode_van_dordrecht.pdf) (1918), p. 46 of the online edition. Bouwman taught at the Reformed theological school in Kampen and wrote in the synod's favour.
+- Frederick Calder, *Memoirs of Simon Episcopius* (1838), p. 397.
 
 ## Reading further
 

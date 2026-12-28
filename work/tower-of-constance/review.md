@@ -155,3 +155,61 @@ I changed no files. Reviewed: work/tower-of-constance/narrative.md, work/tower-o
 ---
 
 *After this verification, the two small fixes to the Reference Brief were made as recommended. The narrative was not changed again.*
+
+---
+
+# Preparation for recording: check of the changed wording
+
+The reviewer's two reports on this piece, unedited apart from heading levels. The same reviewer checked three pieces together.
+
+## First check
+
+**Verdict: ready. All changed narrative sentences are accurate and proportionate. No correction is required.**
+
+#### Changed narrative sentences
+
+| Sentence | Verdict | Evidence |
+|---|---|---|
+| "Her brother was a preacher in hiding, and that counted against her." | Accurate. No longer implies a sole cause. | Sagnier p. 71 ("parce que son frère était pasteur"). Her 1754 list in Coquerel I, no. 5: "par rapport au ministère de son frère… par lettre de cachet". Markham p. 115. |
+| "So did her engagement." | Accurate. "Engagement" is the right word. | A marriage contract was signed on 26 April 1730. Markham (pp. 111–14) finds no evidence of a pastor's blessing. The 1739 list has "fiancée avec Matthieu Serret" (*Bulletin* 28, p. 82, no. 18). |
+| "A local official said that locking up the couple would teach Protestants not to make such marriages, outside the Catholic Church." | Accurate paraphrase. | Markham p. 114, quoting La Devèze through Benoît, p. 36: "pour désabuser les religionnaires de faire de pareils mariages". "Outside the Catholic Church" is the writer's explanation. Markham supports it ("for not marrying before a priest"), and the comma lets it be heard as a gloss. |
+| "Then they went home, and some of those who had renounced their faith went back to the Desert." | Accurate and well limited. It reports conduct and no longer claims a welcome. | Susanne remarried in the Desert on 18 Dec. 1746 (Sagnier p. 22). Marguerite Maury "continua de suivre les assemblées", and her daughter was married by Paul Rabaut on 9 Nov. 1748 (Sagnier p. 46). |
+
+**Nearby and aloud**
+- "They kept her anyway" still works after her brother's execution, since the hostage motive had ended.
+- Putting the brother first is right. He is the ground given in Marie's own lists.
+- "Some of those who had renounced their faith" does not commit the piece on Isabeau herself, for whom there is no such evidence.
+- The two examples that follow support the sentence directly. The official's remark about insincere conversions still follows naturally.
+
+#### Birth record
+
+- **The transcription matches Markham's p. 107 word for word:** "Le 15e Juillet 1711 est née et a esté baptizée les 17e desdits mois et an fille légitime à ettienne et claudine gammonet du lieu du Bouschet." His translation (n. 309) agrees with it.
+- **The dates are reconciled correctly.** She was born on 15 July 1711 and baptized on 17 July, so she was nineteen on entering the tower on 25 August 1730. The narrative's "a girl in her teens" and "nearly thirty-eight years" both hold.
+- **The Brief is properly candid** that this rests on Markham's transcription of a facsimile.
+
+#### Brief and research
+
+- **Grounds of imprisonment:** correct. The 1739 list, the royal dispatch freeing Serres (Coquerel II) and La Devèze's order all say what is reported. "Entangled" is a fair judgment.
+- **Krumenacker:** confirmed online. He gives 1715, an arrest on 14 July, and imprisonment "pour avoir été la sœur d'un pasteur".
+- **"Went back to the Desert" paragraph:** correct, including the marriage of Isabeau's son before Pradel on 4 July 1747 (Sagnier p. 37 n. 1). It separates what the women did from how their communities received them.
+- **Dispatch date (trivial):** the Library's scan of Coquerel reads "18 mai 1760". The research's May 1750 must be right, because the text says Serres had been held twenty years, and Markham dates his release to 30 May 1750. A brief note in the research would save a later reader confusion.
+
+**Not verified:** the facsimile of the baptismal record; Benoît's book, so I cannot say whether the phrase attributed to La Devèze is his exact wording or Benoît's report of it. The narrative's indirect speech is safe either way.
+
+## Second check
+
+**Correction: verified.** The Coquerel note in the research is right. The scan reads "1760", and twenty years' detention from 1730 gives 1750.
+
+**Pronunciation: one entry to correct (minor).**
+- **Jullian:** the respelling "zhoo-lee-AHN" has three syllables, but the IPA /ʒyˈljɑ̃/ has two. The IPA is the normal French form.
+- **Suggested:** "ahn-TWAHN zhool-YAHN".
+
+**Optional:** *commandant* is given in a British form. Wiktionary's first American form is /ˈkɒməndænt/, KOM-un-dant. Choose whichever suits the narrator.
+
+**Notes to the reader:** all true to the text. *Goutès* and *Goutet* are indeed different women (Anne Goutès, entered 1742; Marie Goutet, in the tower since 1737). The note separating the two officials is correct and useful.
+
+**Unsure names:** *Daumezon* and *Goutès* are rightly marked.
+
+## Action taken
+
+The note on the dispatch's date was added to the research before the second check. The respelling of *Jullian* was then corrected, an American form of *commandant* added, and the IPA for *Goutet* matched to its respelling. The narrative did not change after the first check.

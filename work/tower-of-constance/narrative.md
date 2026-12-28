@@ -12,13 +12,13 @@ Isabeau Michel was twenty-nine, the wife of a cloth finisher named Antoine Julli
 
 Trust in Providence, Antoine wrote to Isabeau that winter: the moment we least expect it will be the moment you are freed. In the spring he was still writing. Tomorrow, God willing, he was going to see the little one.
 
-By then another prisoner had arrived, a girl in her teens from the hill country to the north. Marie Durand had been given no trial. Her brother was a preacher in hiding, and that was enough. In 1732 her brother was caught and hanged. They kept her anyway.
+By then another prisoner had arrived, a girl in her teens from the hill country to the north. Marie Durand had been given no trial. Her brother was a preacher in hiding, and that counted against her. So did her engagement. A local official said that locking up the couple would teach Protestants not to make such marriages, outside the Catholic Church. In 1732 her brother was caught and hanged. They kept her anyway.
 
 There was a way out. A woman who went before the parish priest and renounced the errors of Luther and Calvin had a good chance of being released. The king's chief official in the province did not think he was punishing anyone's beliefs. When the King of Prussia asked about the prisoners, he answered that nobody was forcing them to behave as Catholics. They had broken the law by going to assemblies.
 
 Isabeau was inside for twelve years. Toward the end, petitions went out for her, pleading her poor health and the children who needed her. In September 1742 she renounced her faith, and five weeks later the king signed her release. Susanne had done the same twelve days before her. Her husband had died while she was inside.
 
-Then they went home, and the Desert took them back. Susanne remarried in front of an outlawed pastor. Another of the nine, freed the same year, had her daughter married by one, to Isabeau's nephew. The official would not have been surprised. Women who converted in good faith, he had written, were very rare.
+Then they went home, and some of those who had renounced their faith went back to the Desert. Susanne remarried in front of an outlawed pastor. Another of the nine, freed the same year, had her daughter married by one, to Isabeau's nephew. The official would not have been surprised. Women who converted in good faith, he had written, were very rare.
 
 Marie Durand stayed. About fifty of her letters survive, and a surprising number are about clothes. She had a niece in Geneva, her dead brother's child, whom she had never met, and she sewed for her and sent her shirts, stockings, a green and white satin dress. She wrote receipts for the food and money that came from a French-speaking church in Amsterdam, shared out equally among the prisoners. She fell ill, and into debt. God had seen fit to afflict her from every side, she wrote, and she asked him for the strength "to suffer everything with a holy patience." For nine years she nursed the niece's grandmother, a prisoner like herself, and she warned the girl in private that the old woman didn't care a cent for her. "Burn my letter," she added.
 

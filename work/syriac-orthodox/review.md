@@ -110,3 +110,65 @@ If items 1–3 are corrected, only those sentences and the matching lines in the
 Every correction in the first report was made before the second. Both corrections in the second report were then made in the reviewer's own wording, along with the brackets it noted in the Gorgias dictionary's translation. The reviewer did not see the piece again after that.
 
 John of Ephesus's imprisonment, which the reviewer had not traced, is in his *Ecclesiastical History*, Part 3, Book I (Library file lines 3405–3424). The location is now in `research.md`.
+
+---
+
+# Preparation for recording: check of the changed wording
+
+The reviewer's two reports on this piece, unedited apart from heading levels. The same reviewer checked three pieces together.
+
+## First check
+
+**Verdict: the narrative is ready. One statement in the Brief and one in the research are wrong and need local correction (moderate).**
+
+#### Changed narrative sentences
+
+| Sentence | Verdict | Evidence |
+|---|---|---|
+| "Early in the seventh century Persian armies conquered Roman Syria." | Accurate. Rightly left unattributed. | Michael the Syrian (Chabot II, 379), and Phil Booth, "From Alexandria to Dvin" (Brill, 2022, open access), p. 83. |
+| "The church's own later historians say that the Persians expelled the bishops who supported Chalcedon, and gave their churches to its opponents." | Accurate, and properly attributed. | Michael X.25, library file lines 29295–29325: "tous les évêques chalcédoniens furent chassés… Les églises et les monastères furent donnés aux Jacobites." The plural is justified: Booth (p. 87 n. 21) cites the parallel in Bar Hebraeus, *Ecclesiastical Chronicle* I, 263–265. I did not open Bar Hebraeus. |
+| "According to the same historians, he attended the church's worship on a feast day, and came forward for communion." | Accurate. | Michael XI.3, lines 31905–31945. The Brief also cites the *Chronicle of 1234*. |
+
+**Nearby and aloud.** "Its opponents" clearly refers to Chalcedon. "The same historians" picks up naturally from two sentences earlier. The refusal, Heraclius's anger and the loss of the cathedral still read as part of the attributed story.
+
+#### Correction needed: an earlier witness exists, and we hold it
+
+- **Brief wording:** "The narrative attributes this to the church's later historians because our evidence is theirs… We have not found a contemporary witness to the measure or its extent."
+- **Research wording:** "no contemporary source found, so attribute."
+
+**What the sources say**
+- **A near-contemporary text is in our own Library file:** `/home/user/CIC-Project/library/cic/texts/john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt`, lines 32920–32995. It is the piece on the relics of Jacob Baradaeus under the name of Cyriac of Amida (Brooks, printed pp. [614]–[615]; Booth cites p. 268).
+- **What it reports:** Khosrow, with Queen Shirin's advice, "expelled the bishops of Chalcedon from the cities east of the Euphrates, and appointed orthodox bishops in their places". It names Samuel at Amida, Isaiah at Edessa, Addai at Rhesaina and Zakkai at Tella, and adds "and so in every district and city". (Obvious scan errors are restored; check the page image before quoting.)
+- **Its date:** Booth (pp. 88–89) calls the author "Ps.-Cyriacus" and dates the text to about 629–634. He treats its claim that all agreed with the patriarch as an after-the-fact apology.
+- **A second early witness:** the chronicle of Jacob of Edessa, who died in 708, has a damaged entry: "The bishops are expelled…", followed by Isaiah's being sent to Edessa "from the realm of the Persians" (Booth, p. 90).
+- **What remains late:** I found the general transfer of churches and monasteries only in Michael and, per Booth, Bar Hebraeus. The early text speaks only of cities east of the Euphrates, not of all Syria.
+- **A useful complication:** Michael and Booth (p. 88) show that some villagers refused the new bishops, because a metropolitan in Persia had ordained them and not their own patriarch.
+
+**Effect on the narrative.** The sentence remains true, and I do not recommend changing it. The later historians do say this, and they are the source for the full claim, including the churches.
+
+**Suggested Brief wording:**
+> "**The Persian redistribution of churches.** The narrative attributes this to the church's later historians because the full account is theirs. Michael the Syrian (died 1199) says that Khosrow II ordered all the Chalcedonian bishops of Mesopotamia and Syria expelled, and that the churches and monasteries went to the 'Jacobites'. He presents part of this as a return: Domitian of Melitene had taken churches from them under the emperor Maurice. The replacement of bishops has earlier support. A text under the name of Cyriac of Amida, dated by Phil Booth to about 629–634, says that Khosrow expelled the Chalcedonian bishops from the cities east of the Euphrates and names four of their successors. It too comes from within the church. We have not found an early witness to the general transfer of churches. Nor was it a simple triumph: Michael says that some villagers refused the new bishops, because their own patriarch had not ordained them."
+
+Correct the research line to match, and add Booth to the Brief's modern sources: https://ora.ox.ac.uk/objects/uuid:6359191b-b213-472a-ae21-fd5f0692271e/files/r3484zj19w
+
+**Other changed wording.** The Domitian detail, the "Nestorian" bishop first sent to Edessa, and Yonan are all correct in Michael. "This story too comes from historians of the church itself" is sound.
+
+**Not verified:** Bar Hebraeus, Jacob of Edessa's chronicle and the *Chronicle of 1234* directly.
+
+## Second check
+
+**Corrections: verified, nothing further needed.**
+- **Persian redistribution entry:** accurate and proportionate. The Cyriac text, Booth's date (c. 629–634) and the limit "east of the Euphrates" are correct.
+- **Refusal by villagers:** correct in Michael, p. 380: the bishops "n'avaient point été ordonnés par le patriarche d'Antioche".
+- **Booth source and research line:** correct, including pages 88–90. The caution to check the page image before quoting is right.
+
+**Pronunciation: one note to correct (minor).**
+- **Wording:** "Two men are called John. The text distinguishes them as John of Tella and John of Ephesus."
+- **Problem:** the opening introduces the first only as "a bishop named John" of Tella, then says "John usually examined". Later, "John says" always means John of Ephesus.
+- **Suggested:** "Two men are called John. In the opening scene, 'John' is the bishop, John of Tella. After that, 'John' alone, as in 'John says', is John of Ephesus, the writer. Give the full names their weight where they appear."
+
+**Unsure names:** *Amida*, *Philoxenus* and *Qenneshre* are rightly marked.
+
+## Action taken
+
+The Brief and research were corrected as the first check recommended, with the wording of the villagers' refusal made more exact, before the second check. The one pronunciation note was then corrected in the reviewer's wording. The narrative did not change after the first check.
