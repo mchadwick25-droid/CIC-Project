@@ -10,7 +10,7 @@ Good work here is all three at once:
 
 - **Rigor:** trustworthy. Never invent. Say what we don't know.
 - **Craft:** beautiful and clear.
-- **Accessible:** anyone can follow it.
+- **Accessible:** understood without specialist knowledge.
 
 It is for scholars, pastors and teachers, people reassessing faith, general seekers, and a skeptical scholarly AI critic.
 

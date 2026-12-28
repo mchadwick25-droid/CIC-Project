@@ -11,7 +11,7 @@ Discover the story within the historical evidence. Understand the people, their 
 
 Allow the subject itself to determine how it is best told. Exercise the judgment of an accomplished historical documentary writer rather than following a predetermined narrative formula.
 
-Engage an intelligent general audience, offer meaningful understanding to pastors and teachers, respect people reassessing faith, and earn the appreciation of historians.
+We are writing for intelligent adults who may have little prior knowledge of church history. We want mature, beautiful, natural documentary storytelling that makes sophisticated historical and theological ideas understandable. Accessibility means understanding without specialist knowledge. It is not simplification.
 
 Keep the story immersed in its historical world, continuing beyond it where the legacy of the subject warrants doing so. Preserve the relationship between historical claims and their evidence, and verify the finished work.
 
@@ -25,10 +25,8 @@ Develop both from the same research, connect the Reference Brief directly to the
 
 ## What you need to hand
 
-- **The listener** hears it once and can't look back.
 - **Strong examples:** `examples.md`, beside this page. Learn from them without reproducing their structure.
 - **Research already done:** the subject's folder under `Build/Ministry/Features/Church-Family-Tree/`, and the Library.
 - **Verifying:** note which source lines hold each passage as you write. The `source-reader` checks the finished words, story and Reference Brief alike, against them.
 - **Old quotations in modern English:** work from the original where we hold it, keep every clause, add nothing.
-- **Who writes:** a Fable agent where you can. Mark has twice chosen the telling written on it.
-- **Publishing:** refused above grade 10 or below reading ease 60, names left out (`python -m engine.m1.profile_readability <file>`). The forms are in `Build/Ministry/Features/Church-Family-Tree/Engine/templates/`.
+- **Who writes:** a Fable agent where you can. Narration is its own craft, so set aside the habits of short, plain messages.
