@@ -32,9 +32,8 @@
  },
  "alexandria": {
   "file": "alexandria.mp3",
-  "bytes": 5977696,
+  "bytes": 6203394,
   "chars": 9463,
-  "text_sha256": "befd0ba5b511e9745ba8dc35393f6c9e30da7341ce3fa62ea13fb8b9a2d0f97c",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -50,15 +49,27 @@
   "credits": 4191,
   "gainDb": 0.5,
   "targetLufs": -23.5,
-  "seconds": 747.1,
+  "seconds": 775.4,
   "narrative": "work/alexandria/narrative.md",
   "narrativeBranch": "claude/narrative-alexandria",
-  "textCommit": "8b4d6f11",
+  "textCommit": "1ed9f766",
   "respellings": {
    "Leonides": "Leonnideez",
    "Herais": "Herah iss"
   },
-  "fileSha256": "cf1b2124256bf4b7a50e7636c3ee0bda7e5087e9d1b6422c063804ca393b70cc"
+  "fileSha256": "12fdd7dc9c3060fbe5278ddcae9210765c9f1efbeba31db555da5ed0f62586c8",
+  "passagesRerecorded": [
+   {
+    "passage": "the Arsinoe paragraph",
+    "at": "7:29 to 8:43",
+    "requestId": "f9KX98v8pf2iD7yPYlSn",
+    "credits": 435,
+    "respelling": {
+     "Arsinoe": "Arsinoey"
+    }
+   }
+  ],
+  "textSha256OfNarrative": "d08ff8973d368a22c5a1b96aed5abc4d9f10db316f8fd82b4710a4d281983391"
  },
  "syriac-edessa-nisibis": {
   "file": "syriac-edessa-nisibis.mp3",
@@ -112,7 +123,7 @@
   "gainDb": 0.3,
   "targetLufs": -23.5,
   "pausesLengthened": [
-   "after \"peace, were barred from communion for seven years\", 1 second",
+   "after \"barred from communion for seven years\", 1 second",
    "after \"I do not know whom to worship\", 1 second"
   ],
   "seconds": 724.1,
