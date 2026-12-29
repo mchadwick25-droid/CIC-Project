@@ -27,7 +27,7 @@ At 0:29
 Library of Congress, Matson Collection · no known restrictions · <https://www.loc.gov/resource/matpc.00671/>  
 The temple was already old when the letter came.
 
-**4. First Clement, a second-century church letter, the only early copy, in the Codex Alexandrinus, 5th century, photographed by Roger Fenton, 1856**  
+**4. Rome’s letter to Corinth, known as First Clement. The one early copy in Greek, in the Codex Alexandrinus, 5th century, photographed by Roger Fenton in 1856**  
 At 0:37, 9:23  
 Metropolitan Museum of Art · CC0 · <https://commons.wikimedia.org/wiki/File:Photographic_Facsimiles_of_the_Remains_of_the_Epistles_of_Clement_of_Rome._Made_from_the_Unique_Copy_Preserved_in_the_Codex_Alexandrinus._MET_DP212802.jpg>
 
