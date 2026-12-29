@@ -95,3 +95,9 @@ I checked against the Library texts. In `research.md` I only searched for its no
 Once items 1 to 7 are dealt with, I would expect the piece to be ready, subject to a check of the changed wording.
 
 Files reviewed: /home/user/CIC-Project/work/alexandria/narrative.md and /home/user/CIC-Project/work/alexandria/reference-brief.md. I changed nothing.
+
+## Fresh readers, of the corrected draft
+
+Three readers, each given only the text: a listener with no religious background, a pastor who teaches adults, and a Coptic Christian. None found it slanted, preachy or machine-made. All would miss most the dying Serapion, the plague letter and the man in tears. All would miss least the quarrel between Origen and Demetrius, and the lines on rival teachers.
+
+Changed as a result: the Demetrius quarrel shortened; one example given of the deeper meaning Origen sought; those who stood firm after 303 added; the outcome at Nicaea added; unclear uses of "he" repaired; the rule about women placed where Dionysius is introduced. The Arsinoe debate and Ambrose's copyists moved to the Reference Brief for length.

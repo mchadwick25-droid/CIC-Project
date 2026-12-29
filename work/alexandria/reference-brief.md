@@ -14,7 +14,7 @@ The Christians of Alexandria, Egypt, about 180 to 311.
 | Thanks before eating and sleeping | *Instructor* II.4 | Firm |
 | "We keep our whole life as a festival" | *Miscellanies* (*Stromata*) VII.7 (ANF 2) | Firm. It belongs to a portrait of the mature believer, whom Clement calls the "gnostic", one who truly knows God |
 | How the faith arrived is not known; Mark | HE II.16.1: "they say" | See "Before Clement" |
-| Basilides taught in Alexandria two generations earlier | HE IV.7.3; Clement dates him to Hadrian's reign, 117–138, *Miscellanies* VII.17 | Good. Both writers opposed him |
+| Christian teachers did not all agree | *Miscellanies* VII.15–17; Basilides taught in Alexandria, HE IV.7.3, in Hadrian's reign, 117–138, *Miscellanies* VII.17 | Good. Both writers opposed him |
 | The objection about disagreement, and the reply | *Miscellanies* VII.15 | Firm. Clement attributes the objection to Greeks and Jews. He adds that the faithful must not depart from the church's rule because others do, and in VII.17 he calls Basilides' teaching a late invention |
 | Christ the Word: maker, voice of the prophets, made human, teacher | *Exhortation to the Greeks* 1 and 11 (ANF 2) | Firm |
 | Women and men; the husband as head | *Instructor* I.4; *Miscellanies* IV.8 | Firm. The two statements are in different works; IV.8 holds both ideas together |
@@ -26,22 +26,22 @@ The Christians of Alexandria, Egypt, about 180 to 311.
 | Women pupils; Herais | HE VI.8.1; VI.4.3 | Good; Eusebius cites Origen for the saying |
 | Demetrius put him in charge; crowds all day | HE VI.3.8; VI.15 | Good. See "Was there a school?" |
 | Two levels of meaning in Scripture | *First Principles*, preface 8 (ANF 4) | Good. This part survives in Rufinus's Latin. Origen presents it as the whole church's belief |
+| The gold of Egypt | Origen, *Letter to Gregory* 1–2 (ANF 4), on Exodus 11–12 | Firm. Written after he had left Alexandria, to a former pupil. He says "perhaps", and warns that few who go to Greek learning bring back something useful to God |
 | Hebrew; Jewish scholars; debates | HE VI.16.1; *First Principles* I.3.4; *Letter to Africanus* 5–7 (ANF 4) | Good. How well he knew Hebrew is debated. The *Letter* was written later, and he does not say where each meeting took place |
-| Ambrose's secretaries and copyists | HE VI.18.1; VI.23.1–2 | Good. Ambrose had followed the teaching of Valentinus |
-| Demetrius against Origen | HE VI.19.16–19; VI.8.4–5; VI.23.4 | Good for events. Demetrius's case survives only through opponents. On the preaching, the bishops of Jerusalem and Caesarea called his claim "plainly untrue" and gave examples. Origen then came home and resumed his work; the ordination was years later, about 231. Eusebius, who defends Origen, says that Demetrius had admired and encouraged him after the castration, and later had nothing else to accuse him of. He blames "human weakness". The narrative reports the charge, not the motive. Some scholars doubt that the castration happened |
-| "Brought us out of Egypt" | *Commentary on John* VI.1 (ANF 9) | Firm. About 231 |
-| Two pupils became bishops | Heraclas and Dionysius: HE VI.3.2; VI.26; VI.29.4; VI.35 | Good |
+| Demetrius against Origen | HE VI.19.16–19; VI.8.4–5; VI.23.4 | Good for events. Demetrius's case survives only through opponents. An earlier quarrel is left out: when Palestinian bishops let Origen preach before he was a priest, Demetrius said that this was unheard of. They called that "plainly untrue" and gave examples, and Origen came home and resumed his work (VI.19). The ordination was years later. Eusebius, who defends Origen, says that Demetrius had admired and encouraged him after the castration, and later had nothing else to accuse him of. He blames "human weakness". The narrative reports the charge, not the motive. Some scholars doubt that the castration happened |
+| His pupils went on teaching there; Dionysius as bishop | Heraclas and Dionysius both taught and then became bishop: HE VI.3.2; VI.26; VI.29.4; VI.35 | Good |
 | Scripture and teaching on Wednesdays and Fridays | Socrates, *Church History* V.22, writing about 440 | Good. He calls it an ancient custom and says Origen usually taught on those days. The published English adds "in Passion week"; the Greek does not say this (ed. R. Hussey, 1853) |
 | The fasts, and Sunday without kneeling | Peter of Alexandria, canon 15 (ANF 6), about 306; fasts also in *Miscellanies* VII.12 | Firm |
 | The man who asked to be baptized again | HE VII.9 | Firm: Dionysius's own letter, asking the bishop of Rome for advice |
 | Women's exclusion from the table | Dionysius, *Letter to Basilides*, canon 2 (ANF 6) | Firm. This Basilides was a bishop, not the earlier teacher |
-| The debate at Arsinoe | HE VII.24 | One witness, the winning side. The book was by Nepos, a bishop who had died. Dionysius praised his faith and his hymns. The place was a district (today's Fayum) |
 | The sacrifices of 250 | HE VI.41.9–23 | Good: a participant. Mob attacks on Christians had begun the year before |
 | Serapion | HE VI.44 | Good; Dionysius's letter |
 | Plague | HE VII.22 | One Christian witness, praising his own. The contrast with pagans should be read with that in mind |
+| Crowds put to death up the Nile, singing | HE VIII.9.1–5: Eusebius says he was there | Good for the killings. He writes to honour the martyrs, and his numbers vary from ten to a hundred in a day |
+| Prisoners in Alexandria | Phileas, bishop of Thmuis in the Nile delta, letter in HE VIII.10; his death, VIII.9.7–8 | Good; he wrote from prison |
 | Peter's rules, and the masters and slaves | Canons 1, 6 and 7 (ANF 6) | Firm. The first canon dates itself to the fourth Easter of the persecution, 306 |
 | Peter beheaded | HE VII.32.31 | Firm; November 311. The long *Acts* of his death are later legend |
-| The dispute over the Son | Socrates I.5–6 (NPNF 2) | Firm. This is the Arian controversy, from about 318. Arius's sentence is as Socrates reports it; Alexander's reply is in his own letter, and refers to John 1:1 |
+| The dispute over the Son | Socrates I.5–6 (NPNF 2) | Firm. This is the Arian controversy, from about 318. Arius's sentence is as Socrates reports it, writing over a century later and against him; Alexander's reply is in his own letter, and quotes John 1:1. The council: Socrates I.8. Arius reasoned that a son who is begotten must have a beginning. Alexander replied that the Word through whom all things were made cannot be one of the things made |
 | Didymus | Palladius, *Lausiac History* 4 (tr. W. K. L. Clarke, 1918) | Good. Palladius visited four times in ten years, late in the 300s. The blindness and the lack of schooling are what Didymus told him, and so is Antony's visit |
 
 ## Older translations put into present-day English
@@ -54,8 +54,6 @@ These are our modernizations, checked against the Greek unless noted.
 | "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns." | "Holding festival, then, in our whole life… we cultivate our fields, praising; we sail the sea, hymning" (ANF 2) |
 | "The Lord was laid low, and humanity rose up" | "The Lord was laid low, and man rose up" (ANF 2) |
 | "as children are afraid of goblin masks" | "as children are at masks" (ANF 2). The Greek word is for bogey-masks |
-| "brought us out of Egypt" | "we were brought out of Egypt, that God delivering us who led His people forth from there" (ANF 9; English only checked) |
-| "If an argument persuaded us… we were not ashamed to change our minds" | "if the reason given satisfied us, we were not ashamed to change our opinions" (NPNF 1) |
 | "Do quickly what he told you, and let me go" | "do quickly what he directed, and let me depart" (NPNF 1) |
 | "Every place where we suffered became for us a place of festival: a field, a desert, a ship, an inn, a prison" | "every place of affliction was to us a place of festival: field, desert, ship, inn, prison" (NPNF 1) |
 | "caring for them in Christ" | "serving them in Christ" (NPNF 1) |
@@ -74,9 +72,16 @@ Birger Pearson held that the first missionaries and converts were Jews. Jews had
 
 Eusebius describes "a school of sacred learning" from ancient times, with Pantaenus, Clement and Origen as successive heads (HE V.10; VI.6). Many scholars doubt this. Roelof van den Broek called the idea of such a succession "completely false, at least until the second decade of the third century" (quoted by C. Kyriacou, *Religions* 14, 2023, of which we were able to read only part). Independent teachers with pupils are certain. From Demetrius's time there was teaching under the bishop's authority. The narrative speaks of teachers and teaching, not of a school.
 
+## Left out of the narrative
+
+- **The villages of Arsinoe.** In this district, today's Fayum, whole churches had split over a book by Nepos, a bishop who had died. He had taught that Christ would reign on this earth. Dionysius, who loved Nepos for his faith and his hymns, went through the book with the village teachers for three days, from morning until evening, and wrote that "we were not ashamed to change our opinions". The leader of the other side gave up his view (HE VII.24). We have only Dionysius's account.
+- **Origen's helpers.** Ambrose, whom Origen had won from the followers of Valentinus, paid for more than seven secretaries and for copyists, among them girls trained in fine writing (HE VI.18.1; VI.23.1–2).
+- **Origen on leaving.** He wrote that he had come through a storm and that God had brought him out of Egypt (*Commentary on John* VI.1, ANF 9).
+- **Preaching in exile.** Sent to a village near the desert in 257, Dionysius and his companions were stoned at first, and then "not a few" turned to God. They had not heard the word before, he says (HE VII.11.12–13).
+
 ## The Melitian division
 
-Peter's rules for the fallen did not settle the matter. Melitius, a bishop in Upper Egypt, broke with him, and his followers formed a separate church throughout Egypt. Socrates, who is hostile to them, says that Peter had deposed Melitius for sacrificing during the persecution, that Melitius said he had been wronged, and that his followers later joined forces with the Arians (I.6). The usual modern view is that Melitius thought Peter too lenient and had ordained clergy in other bishops' territories. We have not checked that view in the documents themselves. The division belongs mainly to the Egyptian churches outside the city, and the narrative leaves it out.
+Peter's rules for the fallen did not settle the matter. Melitius, a bishop in Egypt, broke with him, and his followers formed a separate church throughout Egypt. Socrates, who is hostile to them, says that Peter had deposed Melitius for sacrificing during the persecution, that Melitius said he had been wronged, and that his followers later joined forces with the Arians (I.6). The usual modern view is that Melitius thought Peter too lenient and had ordained clergy in other bishops' territories. We have not checked that view in the documents themselves. The division belongs mainly to the Egyptian churches outside the city, and the narrative leaves it out.
 
 ## Neighbours, rivals and critics
 
@@ -108,7 +113,7 @@ The narrative says little about Egyptian-speaking Christians, because these writ
 ## Where the narrator interprets
 
 - **The title, and the thread of teaching,** are our choice. Clement calls Christ the teacher throughout the *Instructor*. That teaching mattered in this way to all the city's Christians is our reading of the sources that survive, most of which were written by teachers.
-- **The order of scenes is partly by subject.** The man who asked to be baptized again belongs to the later 250s, after the sacrifices of 250. The date of the Arsinoe debate is not known.
+- **The order of scenes is partly by subject.** The man who asked to be baptized again belongs to the later 250s, after the sacrifices of 250.
 
 ## Connected pieces
 
@@ -121,4 +126,4 @@ From published dictionaries, respelled here:
 - Origen: *OR-i-jen* (Merriam-Webster; Dictionary.com)
 - Dionysius: *dye-uh-NISH-ee-us* or *dye-uh-NISS-ee-us* (Dictionary.com, for the name in general)
 
-We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Herais, *heh-RAH-iss*; Basilides, *bas-i-LYE-deez*; Arsinoe, *ar-SIN-oh-ee*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
+We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Herais, *heh-RAH-iss*; Phileas, *FIL-ee-as*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
