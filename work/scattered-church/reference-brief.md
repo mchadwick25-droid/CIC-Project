@@ -16,7 +16,7 @@ Christian communities of the Roman world, about 90 to 195. It accompanies the na
 | Who could share the bread | 1 Apol. 66, checked in Greek: no one but "the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins ... and who is so living as Christ has enjoined". *Didache* 9.5 names baptism alone | Strong for Justin's community |
 | Baptism: persuasion, prayer, fasting, water, new birth | 1 Apol. 61, checked in Greek: "that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed"; the name of Jesus Christ "who was crucified under Pontius Pilate" | Strong as Justin's account and explanation |
 | What had changed in them | 1 Apol. 14, checked in Greek: "we who valued above all things the acquisition of wealth and possessions, now bring what we have into a common stock, and communicate to every one in need; we who hated and destroyed one another, and on account of their different manners would not live with men of a different tribe, now, since the coming of Christ, live familiarly with them, and pray for our enemies". The Greek speaks of sharing hearths (*hestias*) and of a shared way of living and eating (*homodiaitoi*) | A defender's claim to the emperor, not a neutral report. We omit his mentions of sexual conduct and magic |
-| Prayer, the kiss, and bread not taken as ordinary | 1 Apol. 65-66, checked in Greek: "not as common bread and common drink"; "the flesh and blood of that Jesus who was made flesh" | Strong as Justin's teaching. Later churches differ over how to understand it |
+| Prayer, the kiss, the name Eucharist, and bread not taken as ordinary | 1 Apol. 65-66, checked in Greek: "this food is called among us" *eucharistia*; "not as common bread and common drink"; "the flesh and blood of that Jesus who was made flesh" | Strong as Justin's teaching. Later churches differ over how to understand it |
 | Christians who said Christ only seemed to suffer; Ignatius's reply | Ignatius, *Smyrnaeans* 1-7 (ANF 1, 86-89); 4.2 and 6-7 checked in Greek: "then am I also only in appearance bound"; "They have no regard for love; no care for the widow, or the orphan, or the oppressed; of the bond, or of the free; of the hungry, or of the thirsty. They abstain from the Eucharist and from prayer". *Romans* 5 for the soldiers and beasts | His opponents survive here only in his hostile report, and his charge that they neglected the needy cannot be tested. "Prisoner" renders "the bond". On date and authenticity see below |
 | Pliny's inquiry | Pliny, *Letters* 10.96, read in Latin: *carmenque Christo quasi deo dicere*; *ex duabus ancillis, quae ministrae dicebantur ... per tormenta quaerere*; *superstitionem pravam et immodicam* | Strong; an official's letter to the emperor Trajan. *Carmen* may be a hymn or a set form of words. He asked each person three times, threatening death, before executing those who persisted (10.96.3-4). Roman citizens were marked to be sent to Rome (10.96.4). Those who had left had also cursed Christ and venerated the images of the gods and the emperor, and said they had stopped the common meal after his edict against associations (10.96.6-7) |
 | Bodily resurrection and judgement | Justin, 1 Apol. 18 (ANF 1, 169): "we expect to receive again our own bodies, though they be dead and cast into the earth, for we maintain that with God nothing is impossible". (Brief only) Judgement: 1 Apol. 12 (ANF 1, 166): "each man goes to everlasting punishment or salvation according to the value of his actions" | Strong as Justin's teaching. The narrative's "some who were called Christians denied it" is Dial. 80; Justin adds that they should not be thought Christians |
@@ -67,6 +67,15 @@ Separation was uneven and long. Believers in Jesus who kept the Law, and Asian c
 - **Slavery.** They owned slaves, and no source we read calls for its abolition. 1 Clement 55 says some sold themselves to feed others.
 - **Money and quarrels.** Hermas's deacons; Valens, an elder at Philippi rebuked by Polycarp (*Philippians* 11); the elders removed at Corinth.
 - **Outsiders' charges.** Celsus: secret, lawless, preying on the ignorant (Origen, *Against Celsus* 1.1; 3.49, 55). At Lyons, about 177, frightened slaves accused Christians of incest and eating human flesh. An enslaved Christian, Blandina, answered under torture: "there is nothing vile done by us" (EH 5.1).
+
+## Words that carry more than their English
+
+- **Eucharist** (*eucharistia*): "thanksgiving". Justin gives it as the Christians' own name for the food over which thanks were given. The narrative keeps it.
+- **Pascha:** one Greek word for the Jewish Passover and for the Christian feast now called Easter. The churches disagreed about when to keep Pascha. The narrative keeps it.
+- **"In the place of God":** *Didache* 4.11 has slaves obey masters "as to a type of God" (ANF; the Greek word is *typos*): a figure that stands for God. It is not the phrase in Genesis for people made in God's image.
+- **Ministers:** Pliny's Latin is *ministrae*, women who serve. The Greek behind it may have been *diakonos*, the word also translated "deacon", but he does not give it.
+- **Superstition:** Pliny's *superstitio* meant religion that was improper, excessive or foreign, not simply silly beliefs.
+- **Bishop** (*episkopos*) first meant "overseer", and **elder** (*presbyteros*) an older man or senior leader. Later meanings should not be read back into every text here.
 
 ## The dates
 
@@ -119,6 +128,8 @@ Established English forms. Capitals mark the stress.
 | Dionysius | dy-uh-NISH-ee-us, or dy-uh-NISH-us | Merriam-Webster; Dictionary.com |
 | Marcion | MAR-shun, or MAR-shee-un | Dictionary.com |
 | Polycarp | POL-ee-karp | Merriam-Webster; Dictionary.com |
+| Eucharist | YOO-kuh-rist | Dictionary.com |
+| Pascha | PAH-skuh | Merriam-Webster, under *Pasch* |
 | Smyrna | SMUR-nuh | Merriam-Webster; Dictionary.com |
 | Sardis | SAR-dis | Merriam-Webster; Dictionary.com |
 | Ephesus | EF-uh-sus | Merriam-Webster; Dictionary.com |
