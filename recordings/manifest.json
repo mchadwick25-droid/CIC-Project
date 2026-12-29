@@ -1,0 +1,29 @@
+{
+ "syriac-orthodox-profile": {
+  "file": "the-potters-songs.mp3",
+  "bytes": 4926737,
+  "chars": 8023,
+  "text_sha256": "ac6cb1fc62419036b06decb5f123c6b6c11aa587202cce5648319de5ff321afb",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "gQl4OeibLKY0TnbEkCRQ",
+  "attempts": 1,
+  "credits": 3552,
+  "gainDb": 0.3,
+  "targetLufs": -23.5,
+  "seconds": 615.8,
+  "narrative": "work/syriac-orthodox-profile/narrative.md",
+  "textCommit": "8dc84b05",
+  "respellings": {
+   "Qenneshre": "Kenneshray"
+  }
+ }
+}
