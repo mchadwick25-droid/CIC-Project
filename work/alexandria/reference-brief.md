@@ -44,7 +44,7 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | The fasts and Sunday; "suffered for us" | Peter of Alexandria, canon 15 (ANF 6), about 306; fasts also in *Miscellanies* VII.12 | Firm. Peter adds that they did not kneel on Sundays. Other churches kept these customs too. Socrates, writing about 440, says that at Alexandria the Scriptures were read and explained on these two days, by ancient custom (V.22; the published English adds "in Passion week", which the Greek does not say) |
 | Redeemed by Christ's blood; the cup, and the Lord's immortality | *Instructor* II.2 | Firm. Clement calls the blood of the Lord "twofold": the blood of his flesh, "by which we are redeemed from corruption", and the spiritual. He does not explain here how the two are related in the cup |
 | Women and the table | Dionysius, *Letter to Basilides*, canon 2 (ANF 6) | Firm |
-| The debate at Arsinoe | HE VII.24 | One witness, the winning side. The district is today's Fayum. Nepos's own book, *Refutation of the Allegorists*, is lost. Eusebius says that Nepos promised "bodily luxury", and Dionysius calls the hope "small and mortal". These are opponents' words |
+| The debate at Arsinoe | HE VII.24.1–9; the deeper meaning of Revelation, VII.25.4–5 | One witness, the winning side. The district is today's Fayum. Nepos's book is lost. See "The hope at Arsinoe" |
 | The order of 250; those who refused and those who gave way | HE VI.41.9–23 | Good: a participant |
 | Serapion | HE VI.44 | Good; Dionysius's letter |
 | Plague | HE VII.22 | One Christian witness, praising his own |
@@ -115,6 +115,13 @@ Birger Pearson held that the first missionaries and converts were Jews. Jews had
 ## Was there a school?
 
 Eusebius describes "a school of sacred learning" from ancient times, with Pantaenus, Clement and Origen as successive heads (HE V.10; VI.6). Many scholars doubt this. C. Kyriacou reviews the question (*Religions* 14, 2023); we were able to read only part of the article. Independent teachers with pupils are certain. From Demetrius's time there was teaching under the bishop's authority. The narrative speaks of teachers and teaching, not of a school.
+
+## The hope at Arsinoe
+
+- **What Nepos taught.** Eusebius says that he promised "a certain millennium of bodily luxury upon this earth" (HE VII.24.1). Dionysius says that teachers who relied on his book led simple believers to hope for "small and mortal things in the kingdom of God, and for things such as exist now" (VII.24.5). Both were opponents. "Small and passing things, like the things of this life" is our modern English for the second.
+- **What Dionysius hoped for.** In the same sentence he names "the glorious and truly divine appearing of our Lord, and our resurrection from the dead, and our being gathered together unto him, and made like him". He did not deny the kingdom of God. He disputed the hope of an earthly reign as Nepos's readers held it.
+- **How to read Scripture.** Nepos called his book *Refutation of Allegorists*, so the quarrel was also about reading. Of Revelation Dionysius wrote: "I suspect that a deeper sense lies beneath the words" (VII.25.4). He accepted it as the work of a holy and inspired man, but doubted that this was the apostle John.
+- **Revelation 20, and Revelation 21–22.** The thousand years is the language of Revelation 20. How Nepos related it to the new heaven and new earth of Revelation 21–22 is not known, and in what Eusebius preserves Dionysius does not discuss the new earth. Earlier Christians differed. Irenaeus placed the earthly kingdom first and the new Jerusalem after it (*Against Heresies* V.35). Justin joined the thousand years to Isaiah's new heaven and new earth, and said that some right-minded Christians did not share his view (*Dialogue with Trypho* 80–81).
 
 ## Left out of the narrative
 
