@@ -101,7 +101,7 @@ Genesis says God made humanity in his image, and Scripture speaks of his eyes an
 
 **Everyday English forms chosen for this recording, not found in a source; Mark approved their use:** Nitria, NIT-ree-uh; Tabennisi, tah-ben-EE-see; Horsiesius, hor-see-EE-see-us; Oxyrhynchus, ok-see-RINK-us; Antinoë, an-TIN-oh-ee; Talis, TAH-lis; Scetis, SEE-tis; Cassian, KASH-un; Evagrius, eh-VAG-ree-us; Arsenius, ar-SEE-nee-us; Paphnutius, paf-NOO-shus; Macarius, muh-KAIR-ee-us; Wadi Natrun, WAH-dee nah-TROON.
 
-**Kept terms, suggested forms, not found in a source:** abba, AB-uh; amma, AM-uh; logismoi, loh-giz-MOY; acedia, uh-SEE-dee-uh; apatheia, ah-puh-THAY-uh.
+**Kept terms, forms chosen for this recording, not found in a source; Mark approved their use:** abba, AB-uh; amma, AM-uh; logismoi, loh-giz-MOY; acedia, uh-SEE-dee-uh; apatheia, ah-puh-THAY-uh.
 
 ## Afterwards
 

@@ -1,6 +1,6 @@
 # Audio notes: Psalms at the Ninth Hour
 
-For this piece only. The text to record is `narrative.md`, from "About the year 390". The title and subtitle are for the page unless Mark wants them read. Pronunciations are in the Reference Brief. Mark has approved the names as given. The five kept terms (abba, amma, logismoi, acedia, apatheia) were added afterwards, with suggested forms. Say *apatheia* clearly, so that it is not heard as "apathy".
+For this piece only. The text to record is `narrative.md`, from "About the year 390". The title and subtitle are for the page unless Mark wants them read. Pronunciations are in the Reference Brief. Mark has approved using all of them as given, including the five kept terms (abba, amma, logismoi, acedia, apatheia). Say *apatheia* clearly, so that it is not heard as "apathy".
 
 - **Delivery.** Natural documentary narration, at a conversational pace. Quoted words are read simply, without character voices.
 - **Difficult passages.** Emotional restraint for the whips, the insult to Moses, the two women's deaths, the threat against the bishop and the attack on the monks of Nitria.
