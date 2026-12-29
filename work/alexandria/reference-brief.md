@@ -13,7 +13,7 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | Clement's advice on food, sleep, clothes and rings | *Instructor* II–III; rings at III.11 (ANF 2) | Firm for what he taught. It is advice, mostly to people with money, not a report of what everyone did. His full list adds a lyre, an anchor and a fisherman |
 | *Paidagogos*: a servant, usually a slave, who took a boy to school and watched over his behaviour | Liddell–Scott–Jones, *Greek-English Lexicon*, and W. Smith, *Dictionary of Greek and Roman Antiquities*, under the word | Firm. Our citations use the usual English title, *The Instructor* |
 | The paidagogos is Christ, the Logos | *Instructor* I.1–3, I.7 | Firm |
-| *Logos*: "word", and also "reason"; John's Gospel | John 1:1–3. Origen plays on both senses, *First Principles* I.2.4 | Firm |
+| *Logos*: "word", and also "reason"; John's Gospel | John 1:1–3, quoted from the World English Bible, British Edition. Origen plays on both senses, *First Principles* I.2.4 | Firm. The narrative says "the Word" here, as English Bibles do, so that the listener can join the two terms |
 | The Logos as musician, tuning the world | *Exhortation to the Greeks* 1 | Firm. Clement contrasts Christ's "new song" with Orpheus and the singers of Greek legend |
 | The Logos spoke through Moses and the prophets | *Exhortation* 1; Origen says the same, *First Principles*, preface 1 | Firm; widely shared among Christians |
 | "How a human being may become God" | *Exhortation* 1 | Firm. See "What did 'become God' mean?" |
@@ -25,9 +25,9 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | Faith as foundation; faith, knowledge, love | *Miscellanies* VII.10 | Firm. He ends the series with "the inheritance" |
 | "We keep our whole life as a festival" | *Miscellanies* VII.7 | Firm. It belongs to his portrait of the mature believer, whom he calls the "gnostic", one who truly knows God. An ideal, not a description of most Christians |
 | Basilides in Alexandria; his followers on faith | HE IV.7.3; dated to Hadrian's reign, 117–138, *Miscellanies* VII.17; faith as natural, II.3 | Clement's report of opponents. They also spoke of choice, he says. No answer from them survives here |
-| Followers of Valentinus on faith and knowledge | *Miscellanies* II.3 | Clement's report. Valentinus taught in Rome; later writers connect his education with Alexandria. Whether his followers really held that people are saved by nature is debated |
+| Followers of Valentinus on faith and knowledge | *Miscellanies* II.3 | Clement's report, and marked as his in the narrative. Valentinus taught in Rome; later writers connect his education with Alexandria. Whether his followers really held that people are saved by nature is debated |
 | Clement's objection; the Logos persuades and does not compel | *Miscellanies* II.3; VII.2 | Firm. The objection is made against the followers of Basilides |
-| The Greek Scriptures | *Miscellanies* I.22, "it is said"; Philo, *Life of Moses* II.5–7 (tr. C. D. Yonge) | That Jews made the translation is certain, and for the Law an Alexandrian origin is widely accepted. The story of seventy translators who agreed word for word is legend |
+| The Greek Scriptures; the Law first, at Alexandria | *Miscellanies* I.22, "it is said"; Philo, *Life of Moses* II.5–7 (tr. C. D. Yonge) | That Jews made these translations is certain. For the Law of Moses an Alexandrian origin, in the third century BC, is widely accepted. The other books followed over a long period, and not all need have been translated there. Philo writes of the Law; Clement repeats the story for the Law and the Prophets together. That seventy translators agreed word for word is legend |
 | The festival on Pharos | Philo, *Life of Moses* II.7 | Good; Philo writes of his own day. That it continued after 115 is not known |
 | Philo on the Logos as God's image | *On the Confusion of Tongues* 28 | Firm. Philo did not say that the Word became a human being |
 | Clement read Philo | HE VI.13.7; *Miscellanies* I.15. Origen praises him too, *Against Celsus* IV.51, VI.21 | Firm |
@@ -54,7 +54,7 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | Peter beheaded | HE VII.32.31 | Firm; November 311. The long *Acts* of his death are later legend |
 | What Arius taught | His letter to Eusebius of Nicomedia, in Theodoret, *Church History* I.5 (NPNF 3); his letter to Alexander, in Athanasius, *On the Councils* 16 (NPNF 4); Socrates I.5 (NPNF 2) | Good: his own letters, though preserved by opponents |
 | Alexander's answer | His letter, in Socrates I.6 | Firm |
-| Nicaea; "light from light" | Socrates I.8; Dionysius's "Light of Light", *Refutation and Defence*, fragment 4 (ANF 6) | Firm that both used the words. That the council took them from Dionysius is not known; they were also in the creed of Eusebius's church at Caesarea |
+| Nicaea; "begotten, not made"; "light from light" | Socrates I.8, which gives the creed; Dionysius's "Light of Light", *Refutation and Defence*, fragment 4 (ANF 6) | Firm that the creed has both phrases, and that Dionysius used the second. That the council took it from him is not known; it was also in the creed of Eusebius's church at Caesarea. The published English is "Light of light" |
 | Didymus | Palladius, *Lausiac History* 4 (tr. W. K. L. Clarke, 1918) | Good. Palladius visited four times in ten years. The blindness, the lack of schooling and Antony's visit are what Didymus told him |
 
 ## Older translations put into present-day English
@@ -79,7 +79,7 @@ These are our modernizations. Those marked G were checked against the Greek.
 
 **"Gnosis".** This is the ordinary Greek word for knowledge. Clement and the followers of Valentinus both claimed it. He calls his own mature Christian "the gnostic", and speaks of others, there the followers of Prodicus, as "falsely called" by that name (*Miscellanies* VII.7). "Gnosticism", as a name for a whole religious movement, is modern, and many scholars now avoid it for teachers such as Valentinus and Basilides (Litwa, *Early Christianity in Alexandria*, pp. 3–4).
 
-**"Logos" and "Word".** The narrative uses the Greek *Logos* where it is a title for Christ, or for God's Word in Philo. The published translations we quote have "Word" in these places. This Brief uses the two interchangeably.
+**"Logos" and "Word".** The narrative says "the Word" in quoting the opening of John's Gospel, and after that uses the Greek *Logos* where it is a title for Christ, or for God's Word in Philo. In the quotation from *Exhortation* 1, and in paraphrases of Clement, Origen, Dionysius, Alexander and Philo, the published translations have "Word"; the Greek word is *logos*. Dionysius's comparison of a mind and its word keeps the ordinary English. This Brief uses "Word" and "Logos" interchangeably.
 
 ## What did "become God" mean?
 
@@ -167,9 +167,14 @@ Clement; Origen; Dionysius; Peter of Alexandria; Basilides and Valentinus; the p
 
 ## For the reader's voice
 
-From published dictionaries, respelled here:
+**The three Greek terms.** Give each a little space the first time, and let its explanation follow without hurry.
 
-- Origen: *OR-i-jen* (Merriam-Webster; Dictionary.com)
-- Dionysius: *dye-uh-NISH-ee-us* or *dye-uh-NISS-ee-us* (Dictionary.com, for the name in general)
+| Term | Say | Source |
+|---|---|---|
+| Logos | *LOH-goss* (*LOG-oss* is also printed; keep to one) | Merriam-Webster; Dictionary.com |
+| paidagogos | *pie-da-go-GOSS*, stress on the last syllable | Strong's Greek 3807 prints *pahee-dag-o-gos'* |
+| gnosis | *NOH-sis*, silent g | Merriam-Webster; Dictionary.com |
 
-We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Logos, *LOG-oss* or *LOH-goss*; paidagogos, *pie-da-go-GOSS*; gnosis, *NOH-sis*; Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Valentinus, *val-en-TYE-nus*; Philo, *FYE-loh*; Pharos, *FAIR-oss*; Nepos, *NEE-poss*; Arsinoe, *ar-SIN-oh-ee*; Herais, *heh-RAH-iss*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
+**Names, from published dictionaries:** Origen, *OR-i-jen*; Dionysius, *dye-uh-NISH-ee-us* or *dye-uh-NISS-ee-us*; Philo, *FYE-loh*; Valentinus, *val-en-TYE-nus*; Pharos, *FAIR-oss*; Arius, *AIR-ee-us*, or *uh-RYE-us*; Nicaea, *nye-SEE-a*.
+
+**Names for which we found no dictionary entry.** These are our suggestions, to be confirmed: Clement, *KLEM-ent*; Basilides, *bas-i-LYE-deez*; Leonides, *lee-ON-i-deez*; Herais, *heh-RAH-iss*; Arsinoe, *ar-SIN-oh-ee*; Nepos, *NEE-poss*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
