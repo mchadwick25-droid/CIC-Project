@@ -68,3 +68,5 @@ Small edits only: Rome's help to distant churches and Hermas's dishonest deacons
 # Revision after Mark listened
 
 Mark asked for the Didache, by name, with its teaching before baptism, and for the perspective of other communities. Added: the Didache's community in three paragraphs; Corinth reading Rome's letter; Speratus and his companions in North Africa; Blandina in Gaul. An independent reviewer checked the new wording: sound. Two phrases tightened; Brief gaps filled. The earlier recorded text is commit 51f5a0f. Awaiting Mark's approval.
+
+Also at Mark's request: the 1 Timothy sentence removed, and more of the tradition's own voices used beside Justin. Rome's old letter to Corinth (1 Clement) now carries the hope of resurrection, a prayer for those in trouble, and its praise of obedient wives. Independently checked; all corrections made.
