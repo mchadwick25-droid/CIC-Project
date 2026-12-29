@@ -56,3 +56,5 @@ Not independently verified: Adams, Lampe, Dura-Europos, dating ranges, pronuncia
 Small edits only: Rome's help to distant churches and Hermas's dishonest deacons restored; Grapte and Ammia added to the passage on women; Pilate named before Justin's and Melito's accusations; the differing accounts of leadership made plain. Changed wording checked by an independent reviewer: no misquotation; four small corrections, all made. One was worded more plainly than suggested ("The churches spoke of their leaders in different ways").
 
 **Approved by Mark as the final version, 29 December 2026.** Not recorded or published. Pronunciations and some modern dating to be confirmed before recording.
+
+**Checks before recording.** The dates spoken in the narrative hold as worded, so the approved text is unchanged. Thirteen pronunciations confirmed in published sources; six rest on rule or a related name. See the Reference Brief.

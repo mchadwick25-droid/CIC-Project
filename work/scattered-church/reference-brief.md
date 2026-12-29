@@ -68,12 +68,28 @@ Separation was uneven and long. Believers in Jesus who kept the Law, and Asian c
 - **Money and quarrels.** Hermas's deacons; Valens, an elder at Philippi rebuked by Polycarp (*Philippians* 11); the elders removed at Corinth.
 - **Outsiders' charges.** Celsus: secret, lawless, preying on the ignorant (Origen, *Against Celsus* 1.1; 3.49, 55). At Lyons, about 177, frightened slaves accused Christians of incest and eating human flesh. An enslaved Christian, Blandina, answered under torture: "there is nothing vile done by us" (EH 5.1).
 
-## Uncertain dates
+## The dates
+
+**Spoken in the narrative**
+
+| Date | Basis | Result |
+|---|---|---|
+| Around 155, Justin's account of Sunday | The *First Apology* mentions Felix as a recent prefect of Egypt, which points to about 155-157 | "Around" is right |
+| Paul "a hundred years before him" | Paul's letters to these house churches belong to the 50s and early 60s; Justin's trial fell under the prefect Rusticus, between 162 and 168, usually given as about 165 | Sound as a round figure |
+| About 112, Pliny | He governed from about 109-111; the letter is placed between 110 and 112. The Dickinson chronology gives 112 with a question mark | "About" is right |
+| About 190, the Easter dispute | Victor was bishop from about 189 to 198 or 199. The dispute falls within those years; the exact year is not known | "About" is right |
+
+**Not spoken, and less certain**
 
 - ***Didache*:** proposals run from about 50 into the second century.
-- **Ignatius:** traditionally about 110. Some scholars place the letters later, or doubt that he wrote them.
-- **Hermas:** first half or middle of the second century, perhaps in stages.
-- **Melito and Lucian:** both in the second half of the century.
+- **1 Clement:** generally placed in the 90s.
+- **Ignatius:** most often placed under Trajan (98-117), traditionally about 110. Some scholars place the letters later, or doubt that he wrote them.
+- **Hermas:** proposals run from the 90s to the 140s, perhaps in stages.
+- **Aristides:** Eusebius says he addressed Hadrian, about 125; the Syriac text addresses Antoninus Pius, emperor from 138.
+- **Melito's sermon:** usually about 160-170. **Lucian's satire:** after 165.
+- **Polycarp's visit to Rome:** in the time of Anicetus, about 155. His death is placed about 155-156 or, following Eusebius, 166-167.
+
+Sources for the ranges: the introduction to *The Cambridge Companion to the Apostolic Fathers* (publisher's excerpt) for the *Didache*, 1 Clement, Ignatius and Hermas; the Dickinson College chronology of Pliny; and general reference works for the others. These are ranges in common use, not settled results.
 
 ## Whose Christianity is this?
 
@@ -91,4 +107,35 @@ Justin; Ignatius; Polycarp; Irenaeus; Blandina and the martyrs of Lyons; Pliny a
 
 ## For the reader's voice
 
-Usual English pronunciations, to be confirmed before recording: Didache (Brief only), *DID-uh-kee*; Ignatius, *ig-NAY-shus*; Pliny, *PLIN-ee*; Aristides, *a-ris-TY-deez*; Lucian (Brief only), *LOO-shun*; Hermas, *HER-mas*; Tatian (Brief only), *TAY-shun*; Marcion, *MAR-shun*; Ammia, *AM-ee-a*; Maximilla, *mak-si-MIL-a*; Montanus, *mon-TAY-nus*; Euelpistus, *yoo-el-PIS-tus*; Grapte, *GRAP-tee*; Trypho, *TRY-foh*; Melito, *MEL-i-toh*; Sardis, *SAR-dis*; Dionysius, *dy-uh-NISH-us*; Polycarp, *POL-ee-karp*; Smyrna, *SMUR-na*; Irenaeus, *eye-ruh-NEE-us*; Anicetus, *an-i-SEE-tus*. We have not yet found a published source for each.
+Established English forms. Capitals mark the stress.
+
+**Confirmed in a published source**
+
+| Name | Say | Source |
+|---|---|---|
+| Ignatius | ig-NAY-shus | Merriam-Webster; Dictionary.com |
+| Pliny | PLIN-ee | Merriam-Webster; Dictionary.com |
+| Aristides | air-uh-STY-deez | Merriam-Webster; Dictionary.com |
+| Dionysius | dy-uh-NISH-ee-us, or dy-uh-NISH-us | Merriam-Webster; Dictionary.com |
+| Marcion | MAR-shun, or MAR-shee-un | Dictionary.com |
+| Polycarp | POL-ee-karp | Merriam-Webster; Dictionary.com |
+| Smyrna | SMUR-nuh | Merriam-Webster; Dictionary.com |
+| Sardis | SAR-dis | Merriam-Webster; Dictionary.com |
+| Ephesus | EF-uh-sus | Merriam-Webster; Dictionary.com |
+| Anicetus | an-uh-SEE-tus | Dictionary.com; Walker |
+| Irenaeus | eye-ruh-NEE-us | Wikipedia, which also gives ir-uh-NAY-us; Walker stresses the same syllable |
+| Montanus | mon-TAY-nus | Wikipedia; Walker |
+| Hermas | HER-mas | Walker |
+
+**By rule or near relative; no entry found for the name itself**
+
+| Name | Say | Reason |
+|---|---|---|
+| Trypho | TRY-foh | From Walker's *Tryphon*, TRY-fon |
+| Melito | MEL-ih-toh | From Walker's *Melitus*, MEL-ih-tus |
+| Maximilla | mak-sih-MIL-uh | The double *l* draws the stress |
+| Ammia | AM-ee-uh | Short *i*, so the stress falls earlier |
+| Euelpistus | yoo-el-PIS-tus | The *-pist-* syllable is long |
+| Grapte | GRAP-tee | Two syllables, Greek final *e* sounded |
+
+Walker is John Walker, *A Key to the Classical Pronunciation of Greek, Latin, and Scripture Proper Names*. Names used only in this Brief: Didache, DID-uh-kee; Lucian, LOO-shun; Tatian, TAY-shun (not checked).
