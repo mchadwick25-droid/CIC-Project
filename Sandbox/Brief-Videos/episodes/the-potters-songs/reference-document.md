@@ -58,15 +58,15 @@ At 1:09
 Library of Congress, Underwood & Underwood · no known restrictions · <https://www.loc.gov/pictures/item/2022645445/>  
 Part of one half of a stereograph. Contrast raised.
 
-**11. Syriac Orthodox church in the Mardin area**  
-At 1:18  
-Photo: sharbm75 · CC BY 2.0 · <https://www.flickr.com/photos/193889134@N07/51974873062/>  
-We have not confirmed which church it is.
+**11. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
+At 1:18, 5:33  
+Public domain · <https://archive.org/details/amurathtoamurath00bell>  
+Bell, Amurath to Amurath, fig. 197. By the monastery’s record the emperor Anastasius had its main church built in 512. See Andrew Palmer, “Gabriel, Monastery of Mor”, Gorgias Encyclopedic Dictionary.
 
 **12. Syriac Orthodox church of St Mary, Diyarbakır, published 1910**  
 At 1:23, 7:28  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
-Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house.
+Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house. The sanctuary goes back to a 6th-century church; the rest is mostly later.
 
 **13. Page of a Syriac Bible copied at Amida in 464. British Library, Add. 14425**  
 At 1:29, 2:59  
@@ -91,7 +91,7 @@ Not the hermit’s own mountains.
 **17. Mardin, above the Mesopotamian plain**  
 At 2:40  
 Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665901704/>  
-The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain.
+The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The town seen is later than this story.
 
 **18. The Council of Chalcedon, Vasily Surikov, 1876**  
 At 3:23  
@@ -117,74 +117,75 @@ The museum does not say where it was made. It comes from the Cesnola Collection,
 At 5:24  
 Public domain · <https://www.metmuseum.org/art/collection/search/330152>
 
-**23. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
-At 5:33  
-Public domain · <https://archive.org/details/amurathtoamurath00bell>  
-Bell, Amurath to Amurath, fig. 197. By the monastery’s record the emperor Anastasius had its main church built in 512. See Andrew Palmer, “Gabriel, Monastery of Mor”, Gorgias Encyclopedic Dictionary.
-
-**24. Antakya, ancient Antioch**  
+**23. Antakya, ancient Antioch**  
 At 5:38  
 Photo: Panegyrics of Granovetter · CC BY-SA 2.0 · <https://www.flickr.com/photos/sarah_c_murray/4871581820/>  
 Date not given.
 
-**25. Women musicians, floor mosaic from Maryamin, Syria**  
+**24. Women musicians, floor mosaic from Maryamin, Syria**  
 At 5:41  
 Photo: Hellenic Society for Near Eastern Studies · Public domain · <https://commons.wikimedia.org/wiki/File:Mosaic_of_the_Female_Musicians.jpg>  
 Dates given for it run from the late 4th to the early 6th century. They are entertainers, not a church choir.
 
-**26. The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134**  
+**25. The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134**  
 At 5:44, 5:55, 10:34  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
 Wright’s catalogue, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film.
 
-**27. Dry country, Tur Abdin**  
+**26. Dry country, Tur Abdin**  
 At 5:47  
 Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665718912/>  
 The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain.
 
-**28. Church of St Simeon Stylites, Syria, 5th century**  
+**27. Church of St Simeon Stylites, Syria, 5th century**  
 At 6:20  
 Photo: Arian Zwegers · CC BY 2.0 · <https://www.flickr.com/photos/azwegers/6362488079/>  
 The monks’ letter of 517 says they were attacked on the road to St Simeon’s. We have only the accusers’ account.
 
-**29. Copper coin of Justin I or Justinian I, 6th century. Art Institute of Chicago 1923.1413**  
+**28. Copper coin of Justin I or Justinian I, 6th century. Art Institute of Chicago 1923.1413**  
 At 6:25  
 Public domain · <https://www.artic.edu/artworks/10368>  
 The museum does not decide between the two emperors.
 
-**30. City walls of Amida, now Diyarbakır**  
+**29. City walls of Amida, now Diyarbakır**  
 At 6:40, 7:53  
-Photo: D-Stanley · CC BY 2.0 · <https://www.flickr.com/photos/davidstanleytravel/6526104771/>
+Photo: D-Stanley · CC BY 2.0 · <https://www.flickr.com/photos/davidstanleytravel/6526104771/>  
+The walls were built in the 300s and much rebuilt in the Middle Ages. We have not confirmed the date of the round tower shown.
 
-**31. Amida above the Tigris, published 1910**  
+**30. Amida above the Tigris, published 1910**  
 At 6:44  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
 Van Berchem and Strzygowski, Amida, plate I.
 
-**32. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
+**31. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
 At 6:49  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
 Not the monastery John of Ephesus lived in, which has not survived.
 
-**33. A monastery at night, Tur Abdin**  
+**32. Bronze standing lamp with a cross, 5th century, possibly made in Syria. Metropolitan Museum of Art 61.114.1**  
 At 6:53  
-Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665936442/>  
-The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. Probably Mor Gabriel.
+Public domain · <https://www.metmuseum.org/art/collection/search/468573>  
+The museum gives Syria as a possible place of making.
 
-**34. Bell tower and hills, Tur Abdin**  
+**33. Church at Qalb Loze, northern Syria, late 5th century**  
 At 6:59  
-Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7667649432/>  
-The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The tower is modern.
+Photo: jfgornet · CC BY-SA 2.0 · <https://www.flickr.com/photos/jfgornet/3115884958/>  
+Not one of the monasteries near Amida, which have not survived. Nothing we have read says which side of the quarrel its people took.
 
-**35. Mardin Gate, Amida, photographed by Gertrude Bell in 1909**  
+**34. Mardin Gate, Amida, photographed by Gertrude Bell in 1909**  
 At 7:08, 8:12  
 Public domain · <https://archive.org/details/amurathtoamurath00bell>  
-Bell, Amurath to Amurath, fig. 206.
+Bell, Amurath to Amurath, fig. 206. The gate was rebuilt in 909, with older parts reused.
 
-**36. Old city, Diyarbakır**  
+**35. Square of woven wool and linen from a garment, Egypt, 5th–7th century. Metropolitan Museum of Art 90.5.151**  
 At 7:13  
-Photo: Adam Jones · CC BY 2.0 · <https://www.flickr.com/photos/adam_jones/5780912270/>  
-Cropped to leave out the people in the street.
+Public domain · <https://www.metmuseum.org/art/collection/search/443636>  
+Of Euphemia’s age but not from Amida.
+
+**36. Ruined houses at Serjilla, northern Syria**  
+At 7:16  
+Photo: illustir · CC BY 2.0 · <https://www.flickr.com/photos/alper/1285516946/>  
+Village houses of about the 5th and 6th centuries. Not Amida.
 
 **37. A street in snow, Jerusalem, 1900–20**  
 At 7:22  
@@ -205,14 +206,15 @@ At 8:29
 Photo: Arian Zwegers · CC BY 2.0 · <https://www.flickr.com/photos/azwegers/6362422503/>  
 The city of the shrine of St Sergius. It stands here for the lands Jacob crossed. No source we used puts him at this church.
 
-**41. The Tigris near Diyarbakır**  
+**41. Silver chalices, censers and other church vessels from Attarouthi, Syria, 500–650. Metropolitan Museum of Art 1986.3.1–.15**  
 At 8:43  
-Photo: D-Stanley · CC BY 2.0 · <https://www.flickr.com/photos/davidstanleytravel/6526105001/>  
-The bridge is medieval, later than this story.
+Public domain · <https://www.metmuseum.org/art/collection/search/474390>  
+Nothing tells us which side its church took.
 
 **42. Walls of Constantinople, 5th century**  
 At 9:05, 10:12  
-Photo: Following Hadrian · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/37905276401/>
+Photo: Following Hadrian · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/37905276401/>  
+Repaired many times since.
 
 **43. Church of Sts Sergius and Bacchus, Constantinople, 6th century, now a mosque**  
 At 9:21  

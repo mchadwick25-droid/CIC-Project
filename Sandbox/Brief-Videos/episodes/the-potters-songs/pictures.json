@@ -59,17 +59,17 @@
   "source": "https://www.loc.gov/pictures/item/2022645445/",
   "note": "Part of one half of a stereograph. Contrast raised."
  },
- "mardinchurch.jpg": {
-  "caption": "Syriac Orthodox church in the Mardin area",
-  "credit": "Photo: sharbm75 · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/193889134@N07/51974873062/",
-  "note": "We have not confirmed which church it is."
+ "gabriel-narthex.jpg": {
+  "caption": "Mor Gabriel monastery, photographed by Gertrude Bell in 1909",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/amurathtoamurath00bell",
+  "note": "Bell, Amurath to Amurath, fig. 197. By the monastery’s record the emperor Anastasius had its main church built in 512. See Andrew Palmer, “Gabriel, Monastery of Mor”, Gorgias Encyclopedic Dictionary."
  },
  "mary-amida.jpg": {
   "caption": "Syriac Orthodox church of St Mary, Diyarbakır, published 1910",
   "credit": "Public domain",
   "source": "https://archive.org/details/amidamateriauxpo00bercuoft",
-  "note": "Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house."
+  "note": "Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house. The sanctuary goes back to a 6th-century church; the rest is mostly later."
  },
  "amida-bible.jpg": {
   "caption": "Page of a Syriac Bible copied at Amida in 464. British Library, Add. 14425",
@@ -99,7 +99,7 @@
   "caption": "Mardin, above the Mesopotamian plain",
   "credit": "Photo: Maarten Dirkse · CC BY 2.0",
   "source": "https://www.flickr.com/photos/superchango/7665901704/",
-  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain."
+  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The town seen is later than this story."
  },
  "chalcedon-surikov.jpg": {
   "caption": "The Council of Chalcedon, Vasily Surikov, 1876",
@@ -129,12 +129,6 @@
   "caption": "Gold coin of the emperor Anastasius, 491–518. Metropolitan Museum of Art",
   "credit": "Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/330152"
- },
- "gabriel-narthex.jpg": {
-  "caption": "Mor Gabriel monastery, photographed by Gertrude Bell in 1909",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/amurathtoamurath00bell",
-  "note": "Bell, Amurath to Amurath, fig. 197. By the monastery’s record the emperor Anastasius had its main church built in 512. See Andrew Palmer, “Gabriel, Monastery of Mor”, Gorgias Encyclopedic Dictionary."
  },
  "antakya.jpg": {
   "caption": "Antakya, ancient Antioch",
@@ -175,7 +169,8 @@
  "walls.jpg": {
   "caption": "City walls of Amida, now Diyarbakır",
   "credit": "Photo: D-Stanley · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/davidstanleytravel/6526104771/"
+  "source": "https://www.flickr.com/photos/davidstanleytravel/6526104771/",
+  "note": "The walls were built in the 300s and much rebuilt in the Middle Ages. We have not confirmed the date of the round tower shown."
  },
  "amida-panorama.jpg": {
   "caption": "Amida above the Tigris, published 1910",
@@ -189,29 +184,35 @@
   "source": "https://archive.org/details/amidamateriauxpo00bercuoft",
   "note": "Not the monastery John of Ephesus lived in, which has not survived."
  },
- "gabrielnight.jpg": {
-  "caption": "A monastery at night, Tur Abdin",
-  "credit": "Photo: Maarten Dirkse · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/superchango/7665936442/",
-  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. Probably Mor Gabriel."
+ "bronze-lamp.jpg": {
+  "caption": "Bronze standing lamp with a cross, 5th century, possibly made in Syria. Metropolitan Museum of Art 61.114.1",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/468573",
+  "note": "The museum gives Syria as a possible place of making."
  },
- "bell-tower.jpg": {
-  "caption": "Bell tower and hills, Tur Abdin",
-  "credit": "Photo: Maarten Dirkse · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/superchango/7667649432/",
-  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The tower is modern."
+ "qalb-loze.jpg": {
+  "caption": "Church at Qalb Loze, northern Syria, late 5th century",
+  "credit": "Photo: jfgornet · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/jfgornet/3115884958/",
+  "note": "Not one of the monasteries near Amida, which have not survived. Nothing we have read says which side of the quarrel its people took."
  },
  "mardin-gate.jpg": {
   "caption": "Mardin Gate, Amida, photographed by Gertrude Bell in 1909",
   "credit": "Public domain",
   "source": "https://archive.org/details/amurathtoamurath00bell",
-  "note": "Bell, Amurath to Amurath, fig. 206."
+  "note": "Bell, Amurath to Amurath, fig. 206. The gate was rebuilt in 909, with older parts reused."
  },
- "street.jpg": {
-  "caption": "Old city, Diyarbakır",
-  "credit": "Photo: Adam Jones · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/adam_jones/5780912270/",
-  "note": "Cropped to leave out the people in the street."
+ "woven-wool.jpg": {
+  "caption": "Square of woven wool and linen from a garment, Egypt, 5th–7th century. Metropolitan Museum of Art 90.5.151",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/443636",
+  "note": "Of Euphemia’s age but not from Amida."
+ },
+ "serjilla-houses.jpg": {
+  "caption": "Ruined houses at Serjilla, northern Syria",
+  "credit": "Photo: illustir · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/alper/1285516946/",
+  "note": "Village houses of about the 5th and 6th centuries. Not Amida."
  },
  "snow.jpg": {
   "caption": "A street in snow, Jerusalem, 1900–20",
@@ -236,16 +237,17 @@
   "source": "https://www.flickr.com/photos/azwegers/6362422503/",
   "note": "The city of the shrine of St Sergius. It stands here for the lands Jacob crossed. No source we used puts him at this church."
  },
- "tigris.jpg": {
-  "caption": "The Tigris near Diyarbakır",
-  "credit": "Photo: D-Stanley · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/davidstanleytravel/6526105001/",
-  "note": "The bridge is medieval, later than this story."
+ "attarouthi.jpg": {
+  "caption": "Silver chalices, censers and other church vessels from Attarouthi, Syria, 500–650. Metropolitan Museum of Art 1986.3.1–.15",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/474390",
+  "note": "Nothing tells us which side its church took."
  },
  "cwalls.jpg": {
   "caption": "Walls of Constantinople, 5th century",
   "credit": "Photo: Following Hadrian · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/carolemage/37905276401/"
+  "source": "https://www.flickr.com/photos/carolemage/37905276401/",
+  "note": "Repaired many times since."
  },
  "sergius.jpg": {
   "caption": "Church of Sts Sergius and Bacchus, Constantinople, 6th century, now a mosque",
