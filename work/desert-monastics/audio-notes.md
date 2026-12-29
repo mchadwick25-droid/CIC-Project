@@ -1,6 +1,6 @@
 # Audio notes: Psalms at the Ninth Hour
 
-For this piece only. The text to record is `narrative.md`, from "About the year 390". The title and subtitle are for the page unless Mark wants them read. Pronunciations are in the Reference Brief; thirteen are marked there to be confirmed first.
+For this piece only. The text to record is `narrative.md`, from "About the year 390". The title and subtitle are for the page unless Mark wants them read. Pronunciations are in the Reference Brief. Mark has approved using all of them as given.
 
 - **Delivery.** Natural documentary narration, at a conversational pace. Quoted words are read simply, without character voices.
 - **Difficult passages.** Emotional restraint for the whips, the insult to Moses, the two women's deaths, the threat against the bishop and the attack on the monks of Nitria.

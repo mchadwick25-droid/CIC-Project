@@ -91,7 +91,7 @@ Genesis says God made humanity in his image, and Scripture speaks of his eyes an
 
 **From a dictionary or encyclopedia** (Dictionary.com, except Serapion, from Wikipedia): Palladius, puh-LAY-dee-us; Athanasius, ath-uh-NAY-shus; Pachomius, puh-KOH-mee-us; Theophilus, thee-OFF-uh-lus; Origen, OR-ih-jen; Serapion, suh-RAY-pee-un.
 
-**Suggested everyday English forms, not found in a source, to be confirmed before recording:** Nitria, NIT-ree-uh; Tabennisi, tah-ben-EE-see; Horsiesius, hor-see-EE-see-us; Oxyrhynchus, ok-see-RINK-us; Antinoë, an-TIN-oh-ee; Talis, TAH-lis; Scetis, SEE-tis; Cassian, KASH-un; Evagrius, eh-VAG-ree-us; Arsenius, ar-SEE-nee-us; Paphnutius, paf-NOO-shus; Macarius, muh-KAIR-ee-us; Wadi Natrun, WAH-dee nah-TROON.
+**Everyday English forms chosen for this recording, not found in a source; Mark approved their use:** Nitria, NIT-ree-uh; Tabennisi, tah-ben-EE-see; Horsiesius, hor-see-EE-see-us; Oxyrhynchus, ok-see-RINK-us; Antinoë, an-TIN-oh-ee; Talis, TAH-lis; Scetis, SEE-tis; Cassian, KASH-un; Evagrius, eh-VAG-ree-us; Arsenius, ar-SEE-nee-us; Paphnutius, paf-NOO-shus; Macarius, muh-KAIR-ee-us; Wadi Natrun, WAH-dee nah-TROON.
 
 ## Afterwards
 
