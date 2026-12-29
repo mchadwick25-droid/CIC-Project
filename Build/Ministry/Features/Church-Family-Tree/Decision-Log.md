@@ -9371,3 +9371,13 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Why.** The first take of the Syriac Orthodox profile, "The Potters' Songs" (Daniel, `eleven_multilingual_v2`), said four names differently from its pronunciation guide. The second take used these respellings, and a sound-by-sound transcript showed the change: Serugh "Seroog", Baradaeus "Baradeeus", Qenneshre "Ken Neshray" (two words, for the stress), quqoye "kukoyay".
 
 **What it touches.** `Build/tools/tree-narration-pronunciations.json` gains the four entries, for both voices. Of the four, only Baradaeus stands in the live texts: the West Syriac tradition, John of Ephesus, Theodosius of Alexandria, Jacob Baradaeus and the story "The Bishop in the Horse-Blanket". No live recording is replaced and no fingerprint changes; a new recording of any of these would use the respelling. Alice has not been heard saying it.
+
+## 2026-12-29 — The five new tradition profiles go on the tree without the brief engine; The Potters' Songs is built first (Mark)
+
+**Mark (2026-12-29), asked whether the five pieces run the engine's steps:** "no the old engine is broken and we need to stay clear from it". This covers The Potters' Songs, Called by One Name, Taught by the Logos, Psalms at the Ninth Hour and A Portion for the Absent. Their own reviews stand. The site's build and tests still apply.
+
+**Mark (2026-12-29), on the preview of the Syriac Orthodox page:** "Build it as shown".
+
+**What changed.** `syriac-orthodox-west-syriac-christianity` carries The Potters' Songs as its brief, with Daniel's recording (11:05). Its teaser is the first sentence of the approved film description. An entry can now hold a `briefTitle`, shown in the player and above the text on the page and the map card. The Reference Brief, without its pronunciation notes, is the brief's sources-and-notes page, made from `Build/tools/brief_sources/`. The people, stories, voices, connections and older source list are unchanged. The census is release 70.
+
+**What left the page.** Jacob Baradaeus finishing a district in a day and a night and moving on thirty or forty miles.

@@ -243,6 +243,14 @@ def test_stories_out_of_sync():
     assert stories_out_of_sync({}, []) is False
 
 
+def test_brief_title_syncs_and_leaves_when_gone():
+    census = {"movements": [{"id": "b", "status": LIVE_STATUS, "briefTitle": "Told"}]}
+    new_movements, _ = sync_atlas(census, [{"id": "b", "status": LIVE_STATUS}])
+    assert new_movements[0]["briefTitle"] == "Told"
+    emptied, _ = sync_atlas({"movements": [{"id": "b", "status": LIVE_STATUS}]}, new_movements)
+    assert "briefTitle" not in emptied[0]
+
+
 def test_brief_parts_sync_for_every_kind_and_leave_when_gone():
     parts = [{"title": "How it began", "paragraphs": 2}, {"title": "What it became", "paragraphs": 3}]
     census = {"movements": [{"id": "t", "status": "Pre-Survey Candidate", "briefParts": parts},

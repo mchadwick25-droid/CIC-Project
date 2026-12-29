@@ -21,6 +21,7 @@ import { fileURLToPath } from 'url';
 import { createRequire } from 'module';
 import { narrationTextFor, recordingMatchesText, BRIEF_WORLD_IDS } from './generate_tree_narration.mjs';
 import { fingerprint as docStoryFingerprint } from './generate_docstory_narration.mjs';
+import { sourcesHtml } from './sources_markdown.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..', '..');
@@ -600,7 +601,8 @@ body.bp-docked{padding-bottom:6.5rem}
 </style>`;
 const BRIEF_PLAYER_SCRIPT = fs.readFileSync(path.join(__dirname, 'brief_player.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
-// A released brief's sources-and-notes page, built at release by the engine's checks/build_notes.py into tree/notes/.
+// A released brief's sources-and-notes page in tree/notes/: made below from Build/tools/brief_sources/<id>.md, or by
+// the engine's checks/build_notes.py.
 const notesDir = argAt('--notes') || path.join(rootDir, 'cft-website/tree/notes');
 const notesLinkHtml = movement => fs.existsSync(path.join(notesDir, `${movement.id}.html`))
   ? `<p class="notes-link"><a href="notes/${movement.id}.html">Open the sources and notes for this brief</a></p>` : '';
@@ -772,12 +774,12 @@ ${siteHeader('../')}
   <section>
     <h2>About This ${isCouncil ? 'Council' : isPerson ? 'Person' : 'Tradition'}</h2>
     ${video ? videoHtml(movement, video) + '\n    ' : ''}${narrated ? `
-    <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
+    <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.briefTitle || movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
       <p class="bp-label">The brief · ${escapeHtml(movement.name)}</p>
       <audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? partListHtml(briefParts) : ''}${keepListeningHtml(movement, movement.name)}
     </div>
     ` : ''}
-    ${movement.longDescription ? `${narrated ? '<details class="read-along"><summary>Read along</summary>' : ''}<div class="reading">${readingHtml(paras, briefParts)}</div>${quotesHtml(parts.card)}${briefSourcesHtml(parts.card.briefSources)}${notesLinkHtml(movement)}${narrated ? '</details>' : ''}` : (movement.sourcing ? `<p>${escapeHtml(movement.sourcing)}</p>` : '')}
+    ${movement.longDescription ? `${narrated ? '<details class="read-along"><summary>Read along</summary>' : ''}<div class="reading">${movement.briefTitle ? `<h3>${escapeHtml(movement.briefTitle)}</h3>` : ''}${readingHtml(paras, briefParts)}</div>${quotesHtml(parts.card)}${briefSourcesHtml(parts.card.briefSources)}${notesLinkHtml(movement)}${narrated ? '</details>' : ''}` : (movement.sourcing ? `<p>${escapeHtml(movement.sourcing)}</p>` : '')}
   </section>
 
   ${section('Timeline', parts.timelineHead + timelineHtml(parts.card.timeline), 'timeline')}
@@ -996,6 +998,52 @@ ${siteFooter('/')}
 </html>`;
 }
 fs.writeFileSync(path.join(outRoot, 'cft-website', 'license.html'), licensePage(), 'utf-8');
+
+// A brief's sources-and-notes page, at /tree/notes/<id>, from Build/tools/brief_sources/<id>.md. Its first line is the title.
+const NOTES_STYLE = `<style>
+.notes-scroll{overflow-x:auto;margin:0 0 1.5rem}
+.notes table{border-collapse:collapse;font-size:.98rem;line-height:1.5;min-width:36rem}
+.notes th,.notes td{border-bottom:1px solid var(--rule);padding:.6rem .8rem .6rem 0;vertical-align:top;text-align:left}
+.notes th{font-family:var(--sans);font-size:.9rem;color:var(--muted)}
+</style>`;
+function briefSourcesPage(movement, markdown) {
+  const [, title, body] = markdown.match(/^# (.+)\n\n([\s\S]+)$/);
+  const html = sourcesHtml(body).replaceAll('<table class="sources-table">', '<div class="notes-scroll"><table>').replaceAll('</table>', '</table></div>');
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources and notes: ${escapeHtml(title)} — Church Family Tree</title>
+<meta name="description" content="The sources and notes behind ${escapeHtml(title)}, the brief on ${escapeHtml(movement.name)}.">
+<link rel="canonical" href="https://www.churchfamilytree.com/tree/notes/${movement.id}">
+${siteHead('../../')}
+${PAGE_STYLE}
+${NOTES_STYLE}
+<link rel="stylesheet" href="../../assets/feedback.css">
+${FEEDBACK_GOLD}
+${analyticsTag}</head>
+<body>
+${siteHeader('../../')}
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../${movement.id}.html">← ${escapeHtml(movement.name)}</a></p>
+<p class="ident">Sources and notes</p>
+<h1>${escapeHtml(title)}</h1>
+${html}
+</main>
+${siteFooter('../../')}
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>
+`;
+}
+const briefSourcesDir = path.join(rootDir, 'Build/tools/brief_sources');
+for (const file of fs.readdirSync(briefSourcesDir).filter(f => f.endsWith('.md')).sort()) {
+  const movement = movementMap.get(file.slice(0, -3));
+  if (!movement) throw new Error(`brief_sources/${file}: no entry has this id`);
+  fs.mkdirSync(path.join(outRoot, 'cft-website/tree/notes'), { recursive: true });
+  fs.writeFileSync(path.join(outRoot, 'cft-website/tree/notes', `${movement.id}.html`), briefSourcesPage(movement, fs.readFileSync(path.join(briefSourcesDir, file), 'utf-8')), 'utf-8');
+}
 
 // The page Cloudflare serves for any address that has no file (wrangler.cft.jsonc, not_found_handling).
 // It can be served at any depth, so every link and asset it uses is absolute.

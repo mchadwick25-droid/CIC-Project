@@ -349,6 +349,13 @@ function checkBriefParts(m) {
   if (m.briefParts.every(part => isObj(part) && Number.isInteger(part.paragraphs) && part.paragraphs > 0) && total !== count)
     errs.push(`${at("")} counts ${total} paragraphs, but longDescription has ${count} (paragraphs are split on a blank line)`);
 }
+// A brief may carry a title of its own. It shows in the player and above the brief's text.
+function checkBriefTitle(m) {
+  if (m.briefTitle === undefined) return;
+  if (!plain(m.longDescription)) errs.push(`${m.id}: briefTitle needs the brief itself in longDescription`);
+  if (!plain(m.briefTitle)) errs.push(`${m.id}: briefTitle must be a non-empty string`);
+  else if (m.briefTitle !== m.briefTitle.trim() || /[\n\r\t<>*_`#|]/.test(m.briefTitle)) errs.push(`${m.id}: briefTitle "${m.briefTitle}" must be plain text on one line, with no markup or surrounding spaces`);
+}
 // How a documented story stands against its primary text, as the reader is told.
 const STORY_VERIFICATION = ["checked directly against the primary text", "checked against the primary text in translation", "from reference summaries; primary text not yet read"];
 const ENTRY_LAYOUT_KEYS = ["shortDescription", "briefSources", "timeline", "uncertain", "quotationOriginals"];
@@ -648,6 +655,7 @@ function finishQuotes() {
   if (m.card !== undefined) checkCard(m);
   checkEntryLayout(m);
   checkBriefParts(m);
+  checkBriefTitle(m);
   checkModernWorks(m);
   (m.documentedStories ?? []).forEach((s, i) => {
     if (!STORY_VERIFICATION.includes(s?.verification)) errs.push(`${m.id}: documentedStories[${i}].verification must be one of: ${STORY_VERIFICATION.map(v => `"${v}"`).join(", ")}`);

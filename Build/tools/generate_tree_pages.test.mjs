@@ -722,6 +722,23 @@ test('the brief splits into paragraphs on a blank line only, as the map card and
   assert.match(fs.readFileSync(path.join(root, 'Build/tools/align_tree_narration.py'), 'utf8'), /return text\.split\("\\n\\n"\)/);
 });
 
+test('a brief with a title of its own shows it in the player and above the text', () => {
+  const c = structuredClone(census), m = c.movements.find(x => x.id === partsEntry.id);
+  m.briefTitle = 'A Told Title';
+  const page = generate(c, recordedAudio(partsEntry))(`tree/${m.id}.html`);
+  assert.match(page, /<div class="bp" data-brief-id="[^"]+" data-name="A Told Title"/);
+  assert.match(page, /<div class="reading"><h3>A Told Title<\/h3><p>/);
+});
+
+test('every file in brief_sources makes its notes page, without markup left over', () => {
+  const read = generate(census);
+  for (const f of fs.readdirSync(path.join(root, 'Build/tools/brief_sources'))) {
+    const page = read(`tree/notes/${f.replace('.md', '.html')}`);
+    assert.equal(page, fs.readFileSync(path.join(root, 'cft-website/tree/notes', f.replace('.md', '.html')), 'utf8'));
+    assert.doesNotMatch(page.slice(page.indexOf('<main')), /\*|\|---|^#/m);
+  }
+});
+
 test('the notes switch shows at the end of the read-along only when the brief has a notes page', () => {
   const notes = tempDir('tree-notes-');
   const page = () => generate(census, recordedAudio(partsEntry), ['--notes', notes])(`tree/${partsEntry.id}.html`);
