@@ -22,7 +22,7 @@ About the year 310 the Roman emperors were ordering everyone to sacrifice to the
 
 Within a few years the persecution ended. In 325 Jacob, bishop of Nisibis, a city to the east on the frontier with Persia, went to the great council at Nicaea. Some were teaching that the Son of God had been created. The council declared that he was "begotten, not made."
 
-In Nisibis lived a deacon named Ephrem, who taught this faith in hymns. He sang of the child born at Bethlehem: "While he lay in his mother's bosom, in his bosom lay all creation." The bread that Christ had broken was never used up, Ephrem said, and it was "the medicine of life." On the feast of Christ's birth the women sang. "To you, Lord," he prayed, "may the voice of chaste women be sweet!"
+In Nisibis lived a deacon named Ephrem, who taught this faith in hymns called *madrashe*, teaching songs. He sang of the child born at Bethlehem: "While he lay in his mother's bosom, in his bosom lay all creation." The bread that Christ had broken was never used up, Ephrem said, and it was "the medicine of life." On the feast of Christ's birth the women sang. "To you, Lord," he prayed, "may the voice of chaste women be sweet!"
 
 In another hymn Ephrem picks up a pearl. He turns it in his hand, and it has a face on every side. It is a daughter of the sea, the pearl tells him. "Search out the sea," it says, "but do not search out the Lord of the sea!"
 

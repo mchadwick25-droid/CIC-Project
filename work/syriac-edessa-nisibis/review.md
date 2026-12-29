@@ -16,3 +16,5 @@ A separate reviewer checked the cuts and asked for two wordings to be restored. 
 
 ## Finishing edit: quotations
 Eight older translations were put into present-day English or replaced by a clearer published one. A reviewer checked each against its source: **the narrative is ready, with no wording to change**. Its small corrections to the Brief were made. The published wording of every changed quotation is in the Brief.
+
+**Later addition, approved by Mark:** the word *madrashe*, with its meaning, where Ephrem's hymns first appear. Checked against Harvey and GEDSH; not separately reviewed.

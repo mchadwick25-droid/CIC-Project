@@ -22,6 +22,7 @@ The Syriac Christians of Edessa and Nisibis, about 200 to 410.
 | Jacob of Nisibis at Nicaea; what was at issue | GEDSH, "Nisibis"; Russell, pp. 221–222. The creed and its condemnations: Socrates I.8, NPNF 2 | Good |
 | "While he lay in his mother's bosom"; the bread; "the medicine of life"; women's voices | *Nativity* III, NPNF 13, pp. 230–233 | Ephrem's words, in translation |
 | Women sang in the churches where he taught | Same, p. 230; S. A. Harvey, *Hugoye* 8.2 (2005), pp. 131–132 | Good. That Ephrem founded the choirs is a later claim, by Jacob of Serugh |
+| *Madrashe*, teaching songs | S. A. Harvey, *Hugoye* 8.2 (2005): "the doctrinal hymns (*madrashe*) of the church"; GEDSH, "Ephrem", lists nearly 400 by him | Good. "Teaching songs" is our gloss |
 | The pearl | *Pearl* I.1–3, NPNF 13, p. 293 | Ephrem's words. These belong to his *Hymns on Faith*, probably written in Edessa (GEDSH, "Ephrem"); most of his hymns cannot be dated closely |
 | Three sieges; 363 | *Nisibene Hymns* I–III, XIII; Ammianus XXV.8–9, tr. Yonge, pp. 394–400 | Certain |
 | Most settled on the Roman side; the people of Singara | Zosimus III, end; Ammianus XX.6.7 | Good. Ammianus says that all were ordered out |
@@ -122,6 +123,7 @@ These are Syriac names. The forms follow the spelling given by scholars; the str
 - **Palut**, pah-LOOT, with a long *u* (Rücker's "Palût"). **Palutians**, pah-LOO-shunz, is an English form made from it.
 - **Habib**, hah-BEEB. Burkitt spells it "Habbib", with a doubled *b*.
 - **Avida**, ah-VEE-dah. Known to us only from the spelling.
+- **Madrashe**, mahd-rah-SHAY, the plural of *madrasha*. Our form, from the spelling *madrāše* (GEDSH).
 - **Addai**, AD-eye. Known to us only from the spelling.
 
 *Century Cyclopedia of Names*, ed. B. E. Smith (New York, 1903 scan, archive.org), read in its text layer.
