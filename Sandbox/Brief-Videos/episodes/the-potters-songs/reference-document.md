@@ -107,157 +107,147 @@ The manuscript’s own note dates it to 586, at the monastery of Beth Zagba. Whi
 At 5:24  
 Public domain · <https://www.metmuseum.org/art/collection/search/330152>
 
-**21. Sanctuary of the main church, Mor Gabriel monastery, Tur Abdin**  
-At 5:27  
-PENDING · <PENDING>  
-By the monastery’s record the emperor Anastasius had this church built in 512, and scholars date the mosaics to that time. The altar and its canopy are modern.
-
-**22. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
+**21. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
 At 5:33  
 Public domain · <https://archive.org/details/amurathtoamurath00bell>  
-Bell, Amurath to Amurath, fig. 197. For the date 512 see Andrew Palmer, “Gabriel, Monastery of Mor”, Gorgias Encyclopedic Dictionary.
+Bell, Amurath to Amurath, fig. 197. By the monastery’s record the emperor Anastasius had its main church built in 512. See Andrew Palmer, “Gabriel, Monastery of Mor”, Gorgias Encyclopedic Dictionary.
 
-**23. Antakya, ancient Antioch**  
+**22. Antakya, ancient Antioch**  
 At 5:38  
 Photo: Panegyrics of Granovetter · CC BY-SA 2.0 · <https://www.flickr.com/photos/sarah_c_murray/4871581820/>  
 Date not given.
 
-**24. Women musicians, floor mosaic from Maryamin, Syria**  
+**23. Women musicians, floor mosaic from Maryamin, Syria**  
 At 5:41  
 Photo: Hellenic Society for Near Eastern Studies · Public domain · <https://commons.wikimedia.org/wiki/File:Mosaic_of_the_Female_Musicians.jpg>  
 Dates given for it run from the late 4th to the early 6th century. They are entertainers, not a church choir.
 
-**25. The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134**  
+**24. The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134**  
 At 5:44, 5:55, 10:34  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
 Wright’s catalogue, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film.
 
-**26. Dry country, Tur Abdin**  
+**25. Dry country, Tur Abdin**  
 At 5:47  
 Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665718912/>  
 The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain.
 
-**27. Church of St Simeon Stylites, Syria, 5th century**  
+**26. Church of St Simeon Stylites, Syria, 5th century**  
 At 6:20  
 Photo: Arian Zwegers · CC BY 2.0 · <https://www.flickr.com/photos/azwegers/6362488079/>  
 The monks’ letter of 517 says they were attacked on the road to St Simeon’s. We have only the accusers’ account.
 
-**28. Copper coin of Justin I or Justinian I, 6th century. Art Institute of Chicago 1923.1413**  
+**27. Copper coin of Justin I or Justinian I, 6th century. Art Institute of Chicago 1923.1413**  
 At 6:25  
 Public domain · <https://www.artic.edu/artworks/10368>  
 The museum does not decide between the two emperors.
 
-**29. City walls of Amida, now Diyarbakır**  
+**28. City walls of Amida, now Diyarbakır**  
 At 6:40, 7:53  
 Photo: D-Stanley · CC BY 2.0 · <https://www.flickr.com/photos/davidstanleytravel/6526104771/>
 
-**30. Amida above the Tigris, published 1910**  
+**29. Amida above the Tigris, published 1910**  
 At 6:44  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
 Van Berchem and Strzygowski, Amida, plate I.
 
-**31. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
+**30. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
 At 6:49  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
 Not the monastery John of Ephesus lived in, which has not survived.
 
-**32. A monastery at night, Tur Abdin**  
+**31. A monastery at night, Tur Abdin**  
 At 6:53  
 Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665936442/>  
 The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. Probably Mor Gabriel.
 
-**33. At prayer, Tur Abdin**  
+**32. At prayer, Tur Abdin**  
 At 7:02  
 Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665941354/>  
 The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. Probably Mor Gabriel.
 
-**34. Mardin Gate, Amida, photographed by Gertrude Bell in 1909**  
+**33. Mardin Gate, Amida, photographed by Gertrude Bell in 1909**  
 At 7:08, 8:12  
 Public domain · <https://archive.org/details/amurathtoamurath00bell>  
 Bell, Amurath to Amurath, fig. 206.
 
-**35. Old city, Diyarbakır**  
+**34. Old city, Diyarbakır**  
 At 7:13  
 Photo: Adam Jones · CC BY 2.0 · <https://www.flickr.com/photos/adam_jones/5780912270/>  
 Cropped to leave out the people in the street.
 
-**36. A street in snow, Jerusalem, 1900–20**  
+**35. A street in snow, Jerusalem, 1900–20**  
 At 7:22  
 Library of Congress, Matson Collection · no known restrictions · <https://www.loc.gov/pictures/item/2019695402/>  
 Not Amida. We found no free picture of Amida in snow.
 
-**37. Syriac Orthodox church of St Mary, Diyarbakır, published 1910**  
+**36. Syriac Orthodox church of St Mary, Diyarbakır, published 1910**  
 At 7:28  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
 Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house.
 
-**38. Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957**  
+**37. Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957**  
 At 7:38  
 Public domain · <https://www.artic.edu/artworks/62088>
 
-**39. Silver communion plate from Beth Misona, Syria, about 500. Cleveland Museum of Art 1950.381**  
+**38. Silver communion plate from Beth Misona, Syria, about 500. Cleveland Museum of Art 1950.381**  
 At 7:57, 9:10  
 CC0 · <https://clevelandart.org/art/1950.381>  
 Nothing tells us which side its church took.
 
-**40. Church at Resafa, Syria, 6th century**  
+**39. Church at Resafa, Syria, 6th century**  
 At 8:29  
 Photo: Arian Zwegers · CC BY 2.0 · <https://www.flickr.com/photos/azwegers/6362422503/>  
 The city of the shrine of St Sergius. It stands here for the lands Jacob crossed. No source we used puts him at this church.
 
-**41. Lintel of the shrine of St Sergius at Zabad, Syria, 512, in Greek, Syriac and Arabic**  
-At 8:33  
-PENDING · <PENDING>  
-One of the earliest dated Arabic inscriptions. It shows Arabic-speaking Christians in Syria. It does not say which side of the quarrel they took.
-
-**42. Mar Mattai monastery, Iraq**  
+**40. Mar Mattai monastery, Iraq**  
 At 8:41  
 Photo: Crane in Prague · CC BY 2.0 · <https://www.flickr.com/photos/jcrane66/44803346915/>  
 A Syriac Orthodox monastery. The buildings seen are mostly later than this story.
 
-**43. Crossing the Tigris below Diyarbakır, photographed by Gertrude Bell in 1909**  
+**41. Crossing the Tigris below Diyarbakır, photographed by Gertrude Bell in 1909**  
 At 8:46  
 Public domain · <https://archive.org/details/amurathtoamurath00bell>  
 Bell, Amurath to Amurath, fig. 205.
 
-**44. Walls of Constantinople, 5th century**  
+**42. Walls of Constantinople, 5th century**  
 At 9:05, 10:12  
 Photo: Following Hadrian · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/37905276401/>
 
-**45. Church of Sts Sergius and Bacchus, Constantinople, 6th century, now a mosque**  
+**43. Church of Sts Sergius and Bacchus, Constantinople, 6th century, now a mosque**  
 At 9:21  
 Photo: fusion-of-horizons · CC BY 2.0 · <https://www.flickr.com/photos/fusion_of_horizons/47995991471/>  
 The painted decoration is much later. No source names it as one of the women’s convents.
 
-**46. A Syriac Orthodox nun at Hah, Tur Abdin, photographed by Gertrude Bell in 1909**  
+**44. A Syriac Orthodox nun at Hah, Tur Abdin, photographed by Gertrude Bell in 1909**  
 At 9:57  
 Public domain · <https://archive.org/details/amurathtoamurath00bell>  
 Bell, Amurath to Amurath, fig. 196. She belonged to this church thirteen centuries after the convent women. Bell does not give her name. A second person beside her is cropped out.
 
-**47. Gold coin of the emperor Tiberius II, 574–582. Art Institute of Chicago 1940.15**  
+**45. Gold coin of the emperor Tiberius II, 574–582. Art Institute of Chicago 1940.15**  
 At 10:06  
 Public domain · <https://www.artic.edu/artworks/36634>  
 The emperor who disapproved of the patriarch’s attempt.
 
-**48. Silver coin of Khosrow II, king of Persia**  
+**46. Silver coin of Khosrow II, king of Persia**  
 At 10:15  
 Photo: dynamosquito · CC BY-SA 2.0 · <https://www.flickr.com/photos/dynamosquito/5374491495/>
 
-**49. Edessa, now Şanlıurfa, early 1900s**  
+**47. Edessa, now Şanlıurfa, early 1900s**  
 At 10:19  
 Library of Congress, Underwood & Underwood · no known restrictions · <https://www.loc.gov/pictures/item/2022644949/>  
 One half of a stereograph. Contrast raised.
 
-**50. The Euphrates near Dura-Europos, Syria**  
+**48. The Euphrates near Dura-Europos, Syria**  
 At 10:30  
 Photo: isawnyu · CC BY 2.0 · <https://www.flickr.com/photos/isawnyu/5532991132/>  
 Far downstream of Qenneshre. The monastery’s site is debated; the likelier one is on the east bank opposite Jarablus.
 
-**51. Gold coin of the emperor Heraclius and his son, 613–616. Art Institute of Chicago 1940.13**  
+**49. Gold coin of the emperor Heraclius and his son, 613–616. Art Institute of Chicago 1940.13**  
 At 10:44  
 Public domain · <https://www.artic.edu/artworks/36629>
 
-**52. Leaf from a Syriac prayer book. Miami University Libraries**  
+**50. Leaf from a Syriac prayer book. Miami University Libraries**  
 At 10:59  
 No known copyright restrictions · <https://www.flickr.com/photos/muohio_digital_collections/12906482323/>  
 Date not given. We do not know that it holds any of the potters’ songs.
