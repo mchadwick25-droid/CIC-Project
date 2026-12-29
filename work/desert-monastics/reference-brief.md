@@ -12,7 +12,7 @@ The Desert Monastics of Egypt, about 320–430. Quotations marked "modernized" b
 | "You can stand and hear the psalms…" (modernized) | *LH* 7.5: "at the ninth hour it is possible to stand and hear how the strains of psalmody rise from each habitation so that one believes that one is high above the world in Paradise" | Strong |
 | Fasting, prayer, handwork, unmarried life | *LH* 7–8, 32; *Life* 3, 44; Cassian, *Institutes* 10.22 | Strong as the shared ideal |
 | Antony's call, land, money, sister, teachers, withdrawal | *Life* 2–4, 11–14. The verse is Matthew 19:21. Ellershaw: the passage seemed "read on his account"; the sister went to "known and faithful virgins" | One admiring source, written soon after Antony died. The preface offers him to monks as "a sufficient pattern of discipline". The date rests on Athanasius's figure of 105 years at death (356) |
-| Three ways people were called | Antony, Letter 1, tr. D. Chitty: souls "be they male or female"; those called "by the law of love"; those who hear "the written Law" on torments and promises; those "hard of heart" until "the chastisement of affliction" | Good that the letter is early. Antony's authorship is widely but not universally accepted. The letter says "souls which draw near to the love of God"; it does not count how many came each way |
+| Three ways people were called | Antony, Letter 1, tr. D. Chitty: souls "be they male or female"; those called "by the law of love"; those who hear "the written Law" on torments and promises; those "hard of heart" until "the chastisement of affliction" | Good that the letter is early. Jerome knew seven letters under Antony's name; see "Using the sources" on the debate. The letter says "souls which draw near to the love of God"; it does not count how many came each way |
 | Pachomius fed in prison | Bohairic (northern Coptic) *Life of Pachomius*, tr. É. Amélineau (French, 1889), pp. 5–7. He was about twenty | Later community tradition |
 | Tabennisi; household, rule, shared goods; other houses | Same, pp. 25–35; *LH* 32; Jerome's preface to the Rule, PL 23 | Strong for the communities. The *Life* says a voice told him to build; Palladius says an angel gave him the rule on a tablet |
 | "Let us be equal…" (our translation) | Horsiesius, *Doctrina* 23, PL 103: "aequales simus, a minimo usque ad maximum, tam dives quam pauper" | Strong; Latin version of a Coptic work |
@@ -36,7 +36,7 @@ The Desert Monastics of Egypt, about 320–430. Quotations marked "modernized" b
 | The quarrel over God's form | Socrates, *Ecclesiastical History* 6.7; Sozomen, *Ecclesiastical History* 8.11–13, NPNF II.2; Cassian, *Conferences* 10.2 | Strong for the events. All three oppose the view that God has a human form, and Socrates and Sozomen are hard on Theophilus. Those who held it left no account of their own |
 | Serapion (modernized) | Cassian, *Conferences* 10.3: "they have taken away my God from me, and I have now none to lay hold of; and whom to worship and address I know not" | Cassian says he was present. He thought Serapion had been in error |
 | "When I see you…"; his promise about Origen | Sozomen 8.11: "When I look upon you, it is as if I beheld the face of God"; Socrates 6.7 | Both historians have both |
-| Four brothers; why they left; the attack; eighty companions | Socrates 6.7: they saw the bishop "greedily intent on the acquisition of wealth"; he wrote that God has eyes, ears, hands and feet and that they denied it; he "armed the monks"; they were "in danger of losing their lives". Sozomen 8.12–13 for the eighty | Strong for the expulsion. The motives come from historians hostile to Theophilus. Sozomen traces the enmity to a priest, Isidore, who by one account would not hand over money meant for the poor. They went to Palestine, then Constantinople |
+| Four brothers; why they left; the attack; eighty companions | Socrates 6.7: they saw the bishop "greedily intent on the acquisition of wealth"; he wrote that God has eyes, ears, hands and feet and that they denied it; he "armed the monks"; they were "in danger of losing their lives". Sozomen 8.12–13 for the eighty. Socrates places the attack at Nitria; Sozomen counts the brothers among the monks of Scetis. One of them, Dioscorus, Theophilus had made a bishop | Strong for the expulsion. The motives come from historians hostile to Theophilus. Sozomen traces the enmity to a priest, Isidore, who by one account would not hand over money meant for the poor. They went to Palestine, then Constantinople |
 | Augustine, 409 | Letter 111.1, tr. NPNF I.1: "even in those deserts of Egypt" | Contemporary. He does not name Scetis |
 | Moses's death | *Sayings* II.45, quoting Matthew 26:52: seven brothers with him; one hid and lived | Remembered later. Scholars usually date a raid on Scetis to 407–408; no source we opened dates Moses's death |
 | The Rule in Latin | Jerome, preface, PL 23, for Latin speakers in the Thebaid and at Canopus | Strong; dated 404 |
@@ -49,7 +49,7 @@ The Desert Monastics of Egypt, about 320–430. Quotations marked "modernized" b
 
 Prayer, fasting, almsgiving and lives of virginity were already found among Christians. What was new was the settled, large-scale forms: loose settlements such as Nitria and Scetis, and households under a rule.
 
-Women's lives are real in the record but thinly reported, almost always by men. Amma Sarah's sayings survive: "I pray to God especially that my heart may be pure with Him and with every man" (*Sayings* II.75). The *Life of Syncletica* is usually dated to the middle of the fifth century, just after our period.
+Women's lives are real in the record but thinly reported, almost always by men. A few sayings of Amma Sarah survive (see the table). The *Life of Syncletica* is usually dated to the middle of the fifth century, just after our period.
 
 ## Using the sources
 
@@ -77,7 +77,7 @@ Suggested everyday English forms, not separately sourced: Pachomius, puh-KOH-mee
 
 ## Afterwards
 
-Monastic life in Egypt did not end with this period. It continues in the Coptic Orthodox Church, including at Wadi Natrun, the ancient Scetis.
+(General knowledge, not separately sourced here.) Monastic life in Egypt did not end with this period. It continues in the Coptic Orthodox Church, including at Wadi Natrun, the ancient Scetis.
 
 ## Connected pieces
 
