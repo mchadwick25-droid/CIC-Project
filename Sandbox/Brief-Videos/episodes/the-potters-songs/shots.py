@@ -3,6 +3,7 @@ from briefvideo import *
 SERIES = 'The Potters’ Songs'
 AUDIO = 'Sandbox/Brief-Videos/episodes/the-potters-songs/audio/the-potters-songs.mp3'
 DURATION = 674.0
+END_NOTE = 'Credits are in the description · sources are in the reference document'
 
 map_region(5, 50, 27, 46, 12600)
 CITY.update({

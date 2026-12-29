@@ -451,10 +451,13 @@ def STRANDS(*strands):
     return fn
 
 
+END_NOTE = 'Picture credits and full captions are in the description'
+
+
 def END(tl, dur):
     fr = Image.new('RGB', (W, H), (14, 14, 14)); a = ease((tl - 0.3) / 1.0)
     return text_layer(fr, [(W / 2, H / 2 - 40, SERIES, FCH, (240, 234, 222), 'mm'),
-                           (W / 2, H / 2 + 40, 'Picture credits and full captions are in the description',
+                           (W / 2, H / 2 + 40, END_NOTE,
                             FCHS, (200, 194, 180), 'mm')], a)
 
 
@@ -485,11 +488,12 @@ def frame_at(t):
 
 def load_episode(folder):
     """Runs the episode's shots.py; returns its namespace (AUDIO, DURATION, ...)."""
-    global PICTURES, KEYS, SERIES
+    global PICTURES, KEYS, SERIES, END_NOTE
     folder = os.path.abspath(folder)
     PICTURES = os.path.join(folder, 'pictures')
     KEYS = json.load(open(os.path.join(folder, 'framings.json')))
     ns = {'__name__': 'episode'}
     exec(open(os.path.join(folder, 'shots.py')).read(), ns)
     SERIES = ns['SERIES']
+    END_NOTE = ns.get('END_NOTE', END_NOTE)
     return ns
