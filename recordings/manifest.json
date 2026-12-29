@@ -1,9 +1,9 @@
 {
  "scattered-church": {
   "file": "scattered-church.mp3",
-  "bytes": 6231815,
-  "chars": 10212,
-  "text_sha256": "84f41aaef02a1d439ec5750c3cbd48724279ec835e4abe033e499c727b4dd00e",
+  "bytes": 5995250,
+  "chars": 9757,
+  "text_sha256": "e2f221457c4949a98e395a5e774a6888ff17e0cb9fca0e9d88c476024bb09ecf",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -14,21 +14,24 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "mp3_44100_192",
-  "requestId": "hh9LnfofS5Gv9gPlNdYx",
+  "requestId": "vxwJABKKFt4BNFdGuc6e",
   "attempts": 1,
-  "credits": 4507,
+  "credits": 4319,
   "gainDb": 0.3,
   "targetLufs": -23.5,
-  "seconds": 778.9,
+  "seconds": 749.3,
   "narrative": "work/scattered-church/narrative.md",
   "narrativeBranch": "claude/narrative-scattered-church",
-  "textCommit": "ecc4a2d6",
+  "textCommit": "8927b5cd",
   "respellings": {
-   "Grapte": "Graptee",
    "Melito": "Mellitoe",
-   "Montanus": "Montaynus"
+   "Montanus": "Montaynus",
+   "Didache": "Diddakee",
+   "Ephebus": "Efeebus",
+   "Bito": "By Toe",
+   "Fortunatus": "Fortunnaytus"
   },
-  "fileSha256": "4f53bf2dbda30d519127ebc12eac026fc7b36cba82183f1d9d90fb63c5965f0d"
+  "fileSha256": "27483858cf624d80a7e82abaa4cb44f2c0b7c6c4fb53e09e4350cc7c15b130dc"
  },
  "alexandria": {
   "file": "alexandria.mp3",
