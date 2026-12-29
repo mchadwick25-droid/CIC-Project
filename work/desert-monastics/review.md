@@ -283,3 +283,32 @@ Many short declaratives in a row become a monotone in the middle.
 
 **Overall:** I'd keep listening, and I'd use the Moses and Serapion passages in class. The main weakness is connection: vivid pieces, with not enough "because."
 
+
+---
+
+# Reviewer, report 3 (final wording)
+
+**Ready to go to Mark.** I checked every change since ecc0621 in both files. I found no remaining error of fact and no sentence that fails Mark's rule. I changed nothing.
+
+**Narrative changes, checked against the sources**
+- **"The monks did not marry. They fasted and prayed."** Supported by the brief's existing row (*LH* 7–8, 32; *Life* 3). The gap I reported is closed.
+- **Mary; Antinoë.** The cuts lose nothing of substance.
+- **"repeat it all day long, until they said it even in their sleep."** This is close to Cassian's own words, "let it follow you about all day long" (*Conferences* 10.10).
+- **Serapion.** The restored "I do not know whom to worship" is faithful to *Conferences* 10.3.
+- **"Origen, who had taught that God has no body."** Supported by Socrates 6.7.
+- **"Some of them had left his service…"** Now exact, and the motive is still attributed to "one historian" (Socrates 6.7).
+- **"Now he wrote to the other monks that Scripture gives God eyes, ears, hands and feet, and that these four blasphemed by denying it. He came to Nitria and armed the monks against them."** This matches Socrates 6.7 in content and order.
+- **"how the Egyptians sang their psalms."** Correct.
+
+**Brief changes**
+- The Dioscorus and Nitria/Scetis note, the cross-reference for Sarah, the note on Antony's name, and the "not separately sourced" label on "Afterwards" are accurate or honestly marked. The rows still match the narrative.
+
+**Optional, not a condition of readiness**
+- "The monks did not marry. They fasted and prayed." comes straight after the whips and sounds abrupt there. It would sit more naturally at the end of the first paragraph, after "high above the world", or as its own short paragraph.
+
+**For Mark to know**
+- The narrative is still about 1,350 words, roughly nine minutes at 150 words a minute, against the 5–8 minute guide. I see no further cut that is needed for truth or proportion. If it must be shorter, the whips sentence (30 words) is the first candidate, and its row in the brief would then need changing.
+- The items I listed earlier as not verified, all in the brief, remain so.
+
+
+After this report, the two sentences on marriage and fasting were moved to the first paragraph, as it suggested. No other wording changed.

@@ -2,9 +2,9 @@
 
 *The Desert Monastics of Egypt, about 320–430*
 
-About the year 390, a traveller named Palladius crossed the lake south of Alexandria, in Egypt, and came to Nitria, a settlement of monks at the edge of the great desert. Some five thousand men lived there, by his count, alone, in pairs, or in larger groups, and wove linen for a living. At the ninth hour, the middle of the afternoon, he says, "you can stand and hear the psalms rising from every dwelling, until you believe you are in Paradise, high above the world."
+About the year 390, a traveller named Palladius crossed the lake south of Alexandria, in Egypt, and came to Nitria, a settlement of monks at the edge of the great desert. Some five thousand men lived there, by his count, alone, in pairs, or in larger groups, and wove linen for a living. They did not marry. They fasted and prayed. At the ninth hour, the middle of the afternoon, he says, "you can stand and hear the psalms rising from every dwelling, until you believe you are in Paradise, high above the world."
 
-Beside the church stood three palm trees, with a whip hanging on each: one for monks who did wrong, one for robbers, and one for any visitor who did wrong. The monks did not marry. They fasted and prayed.
+Beside the church stood three palm trees, with a whip hanging on each: one for monks who did wrong, one for robbers, and one for any visitor who did wrong.
 
 More than a century before, in an Egyptian village, a young man named Antony, who had lately lost his parents, walked into church and heard Jesus say to a rich man, "Go, sell what you have and give to the poor, and come, follow me." It was, to Antony, as though the passage had been read for him. He gave his land to the villagers and money to the poor, and placed his young sister in the care of Christian women who lived unmarried. Later he went to live alone in the desert. So says Athanasius, the bishop of Alexandria, who knew him, and who wrote his life as a pattern for other monks.
 
