@@ -15,11 +15,11 @@ Tests: did they return to it themselves, in more than one kind of source; would 
 | **A life under Christ's law,** self-control above all | Bardaisan, Ephrem, the martyr accounts, the Addai story | Bardaisan's circle; the vowed men and women of Nisibis, "a fourth yea a third" of the flock in one hymn | The ideal is shared. Vowed people living among their neighbours are characteristic here |
 | **Christ the healer** | The Abgar letter ("the Good Physician"), Addai's preaching, the martyrs, Ephrem | King Abgar, briefly, as Edessa's own story | Shared image; the story is theirs |
 | **Scripture read, and faith sung** | Addai, Habib, Ephrem | Habib reading in villages; Ephrem's hymns, women's voices | Teaching through hymns is strongly theirs |
-| **Holding fast** | Martyr accounts, hymns, church buildings | Habib, about 310; Jews and pagans helped wrap and bury him. *Unusual: most of those arrested were released* | Shared |
+| **Holding fast** | Martyr accounts, hymns, church buildings | Habib, about 310; Jews and pagans helped wrap and bury him. *Not typical: the account of Shmona and Guria says others arrested with them were released* | Shared |
 | **Disaster read as God's correction and rescue** | Ephrem's hymns on the sieges and on the loss of the city | Nisibis, 338 to 363 | Biblical and shared; the frontier city is theirs |
 | **Who is the true church?** | Ephrem, the emperor Julian's letter, the Chronicle | Ephrem against Bardaisan, Marcion, Mani and the "Arians" | Shared; unusually crowded in Edessa |
 | **Hostility to Jews** | Addai, Ephrem | Ephrem's warning against a neighbour's Passover bread | Shared, and severe here |
-| **Care for the poor and sick** | Bardaisan, Addai, Ephrem on his bishops | Ephrem's beds in the famine. *Unusual in scale* | Shared |
+| **Care for the poor and sick** | Bardaisan, Addai, Ephrem on his bishops | Ephrem's beds in the famine. *A single reported episode* | Shared |
 
 **Ending, 410:** a letter carrying the name of Edessa's bishop is read to the bishops of Persia, and the bishop of Nisibis signs among them.
 
