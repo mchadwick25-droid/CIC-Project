@@ -98,3 +98,14 @@ Articles read: Syriac Christianity, Edessa, Nusaybin (Nisibis), Ephrem, Aphrahat
 - Jesus's letter inscribed on Edessa's walls in Egeria's day. Her text has it read at the gate (pp. 33-35).
 
 **Lead not yet followed:** Bardaisan questioning Indian holy men at Edessa (Porphyry, *On Abstinence* IV.17).
+
+## 7. Sources added for this piece
+Saved in `sources/` because the Library lacks them. All are public domain by date in the US. Scanning errors remain; check quotations against page images.
+- **Burkitt 1913:** Shmona and Guria, and Habbib, in English.
+- **Burkitt 1904, pp. 142-150: canons of Rabbula**, bishop 411-435, partly translated. Canons 1, 3, 11, 16, 17, 19: know the true faith; do not compel Daughters of the Covenant to weave garments against their will; care for the poor and just treatment of the oppressed; a house for the poor at every church, and diviners and charm-writers driven out; Daughters not to go to church alone by night; Sons learn psalms, Daughters hymns also. A full German version (Bickell 1874) is on de.wikisource.org; it also orders heretics' books handed in or burned. **These fall just after 410.** They forbid what was happening, so they are good evidence of recent practice, but date them openly.
+- **Zosimus III, end** (pp. 91-92 of the 1814 translation), a later pagan historian: the citizens plead; after time to prepare, "the greater part of them retired to Amida, and a few fixed their abode in other towns." He agrees with Ammianus that the city emptied, but not on the haste. Ephrem, *Against Julian* II.26, still stands apart. Report all three; do not explain the difference away.
+- **Ephrem, *Against Julian* II-III**, German, 1919.
+
+**Read, not saved:** Porphyry, *On Abstinence* IV.17 (tertullian.org): Bardaisan knew Indian envoys sent to the emperor and reported on their holy men. Interesting only; Brief.
+
+**Still not obtained:** Wright's English of the Syriac *Acts of Thomas* (the archive.org scans tried were the Syriac volume or unreadable); a complete English of *Against Julian*, *Against Heresies* and *Unleavened Bread*. None is needed for a core claim.

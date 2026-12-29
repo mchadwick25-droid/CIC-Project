@@ -32,8 +32,8 @@ Tests: did they return to it themselves, in more than one kind of source; would 
 |---|---|---|
 | Ordinary life | Both cities lived by trade with Persia, says a traveller of the time; village churches, sieges, hunger; Ephrem admits divination and charms | Home and children; hardly any ordinary voice |
 | Worship, teaching | Sunday gathering, fasts, psalms, daily Scripture, hymns | A full service |
-| Women | Vowed "Daughters of the Covenant," singers, Habib's mother | Nothing written by a woman |
-| Care | A bishop who ransomed captives; Ephrem's three hundred beds in the famine | The beds are reported about 50 years later, by admirers |
+| Women | Vowed "Daughters of the Covenant" (rules made in Edessa soon after 411 have them learn hymns, and forbid clergy to make them weave against their will), Habib's mother | Nothing written by a woman |
+| Care | The same rules want a house for the poor at every church; a bishop who ransomed captives; Ephrem's three hundred beds in the famine | The beds are reported about 50 years later, by admirers |
 | Learning | Bardaisan's debate; Ephrem's poetry | How schools worked |
 | Rivals | Followers of Marcion, Bardaisan and Mani; "Arians" | Mostly their opponents' words |
 | **Against them** | Ephrem's vicious language about Jews; an attack by Edessa's "Arian" church on other Christians | The victims' side |
@@ -43,7 +43,7 @@ Tests: did they return to it themselves, in more than one kind of source; would 
 
 ## How firm it is
 - **Certain:** Christians in Edessa by about 200; the sieges; Nisibis surrendered in 363; Ephrem's hymns; the synod of 410.
-- **Disputed:** whether the flood entry's words about a church are original (Walter Bauer argued they were added later); details and dates of Habib's trial; **who left Nisibis.** The soldier Ammianus says everyone was ordered out in three days. Ephrem says God did not scatter them. Paul Russell's study says most of the Christians had to go west, but does not discuss the conflict. The line about wives and sisters is in the Syriac text but not in Eusebius's Greek extract.
+- **Disputed:** whether the flood entry's words about a church are original (Walter Bauer argued they were added later); details and dates of Habib's trial; **who left Nisibis.** The soldier Ammianus says everyone was ordered out in three days. The historian Zosimus says most went to Amida and a few to other towns. Ephrem says God did not scatter them. The line about wives and sisters is in the Syriac text but not in Eusebius's Greek extract.
 - **Legend:** Abgar's letters with Jesus, and Addai's first-century mission. We say, "Edessa told this story," and never use it as a first-century record.
 - **On Wikipedia, not confirmed, so not used:** that Ephrem founded or led schools at Nisibis and Edessa; that he died nursing plague victims (the oldest account says famine); that King Abgar was converted about 200; that Jesus's letter was written on Edessa's walls when Egeria came (she says the bishop read it to her at the gate).
 
