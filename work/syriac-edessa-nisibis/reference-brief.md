@@ -1,0 +1,67 @@
+# Reference Brief: Called by One Name
+
+The Syriac Christians of Edessa and Nisibis, 201–410.
+
+**Short titles.** *ANF 8*: Ante-Nicene Fathers, vol. 8 (1886). *NPNF*: Nicene and Post-Nicene Fathers, second series. *Nisibene Hymns*: Ephrem's hymns, by hymn and stanza, in NPNF 13. *Addai*: The Doctrine of Addai, tr. G. Phillips (1876). *Burkitt*: F. C. Burkitt, *Euphemia and the Goth* (1913), which has the best English of the Edessan martyr accounts. *Russell*: Paul S. Russell, "Nisibis as the Background to the Life of Ephrem the Syrian", *Hugoye* 8.2 (2005). *GEDSH*: Gorgias Encyclopedic Dictionary of the Syriac Heritage, online.
+
+## What the piece claims, and how firmly
+
+| In the narrative | Basis | Confidence |
+|---|---|---|
+| The conversation; Avida's question; "I cannot believe unless I be convinced" | *Book of the Laws of Countries*, ANF 8, pp. 723–724, written by a pupil, Philip | A literary dialogue from Bardaisan's circle, not a transcript. Bardaisan lived 154 to about 222 |
+| The harp; freedom; what anyone can do | Same, pp. 724–725 | Close paraphrase |
+| The stars and wealth, sickness and wrongdoing | Same, pp. 727–729 | Close paraphrase of a longer argument |
+| Edessan custom on adultery | Same, "Laws of the Racami, and of the Edessæans, and of the Arabians" | Bardaisan's statement; no independent check |
+| Christians of Edessa do not kill wives or sisters; first day; fasts; "one name of Christ" | Same, p. 733 | In the one Syriac manuscript. Eusebius's Greek extract (*Preparation for the Gospel* VI.10) has the passage on Christians without the line on Edessa |
+| Abgar, the letter, the healing | *Addai*, pp. 1–8; Eusebius, *Church History* I.13, NPNF 1, pp. 100–102 | Legend. The quotations are from *Addai*, early 5th century in its present form |
+| No one forced; daily prayer and Scripture; the Diatessaron | *Addai*, pp. 33–34. Use of the Diatessaron: GEDSH, "Diatessaron" | The story's picture of the early church. Use of the Diatessaron in Syriac churches is well established |
+| Shmona and Guria; others released; Daughters of the Covenant | Burkitt, pp. 90–93 and following | Real martyrs; details debated. One version adds that many others were killed (p. 92, note) |
+| Habib, his mother, the officer, the burial | Burkitt, pp. 112–128; ANF 8, pp. 690–695 | As above. Theophilus presents himself as an eyewitness; Burkitt accepts an authentic core, later edited |
+| 309 and 310 | Burkitt's reckoning, pp. 29–34 | Probable; the texts' own dates conflict |
+| The bishop laid the foundations of a church | *Chronicle of Edessa* 12, tr. Cowper: year 624 of the Greeks, 312–313 | Good |
+| Sieges of 338, 346, 350; the river and the wall | *Nisibene Hymns* I–III; Theodoret, *Church History* II.26, NPNF 3 | The sieges are certain. How the river was used is debated (Russell, p. 216) |
+| "He has saved us without wall"; "In the evening we exalted Him" | *Nisibene Hymns* II.2 and II.8 | Ephrem's words, in translation |
+| Divination and charms; correction | *Nisibene Hymns* IX.12; II.9; III.8 | Ephrem's words, paraphrased |
+| Three days; doorposts; roads | Ammianus Marcellinus XXV.9, tr. Yonge, pp. 398–400 | Eyewitness |
+| Julian's idol; the Persian king and the church; God did not scatter them | Ephrem, *Against Julian* II.20, 22, 26. II.22 in K. McVey's English is quoted by Russell, p. 200; the rest read in German (1919) | Eyewitness, writing to teach. See "Who left Nisibis?" |
+| Marcion's teaching | Ephrem's *Prose Refutations*; summary of common scholarship | Good |
+| "Palutians"; named for Christ alone | Ephrem, *Against Heresies* 22.5–7, read in German (Rücker, 1928) | Paraphrase |
+| Bardaisan's songs, "poison in sweet food"; eternal beings; resurrection; prayer for him | *Against Heresies* 53.4–5; 55.11, read in German | Paraphrase of an opponent, more than a century later. Bardaisan's own words here: ANF 8, p. 727 |
+| "Let the voice of chaste women please" | Nativity hymn III, NPNF 13, p. 230 | Ephrem's words |
+| One church attacked another | Julian, Letter 40, tr. Wright: "the followers of the Arian church… have attacked the followers of Valentine" | One hostile witness. He seized the church's funds |
+| Unleavened bread | *Hymns on Unleavened Bread* 19.16, in English at jnjr.div.ed.ac.uk (University of Edinburgh) | Ephrem's words |
+| The famine | Palladius, *Lausiac History* 40, tr. Budge, *Paradise*, ch. 58; Sozomen III.16 | One admiring report, about 420, not in Ephrem's own works |
+| The meeting of 410, the letter, Hosea's signature | *Synodicon Orientale*, ed. Chabot (1902), pp. 253–260 and the signatures; our English from his French | Strong. The bishops were called for January; the first session was on 1 February |
+| Pakida's name on the letter | Same, p. 255 | Strong. He had died in August 409 (*Chronicle of Edessa* 49), so the letter was older |
+
+## Questions that remain
+
+**The church of 201.** The *Chronicle of Edessa* says that the flood of November 201 destroyed "the temple of the church of the Christians", which gives the piece its opening date. Walter Bauer argued that these words were added later, since the same chronicle has a church founded in 313. GEDSH accepts the notice. The narrative leaves it out for length.
+
+**Was Edessa's king a Christian?** The Syriac text of Bardaisan's book says that a King Abgar "became a believer". Eusebius's extract lacks those words. GEDSH thinks the conversion of any king of Edessa very unlikely.
+
+**Who left Nisibis?** Ammianus says all were ordered out. Zosimus says that most went to Amida and a few to other towns. Ephrem says that God did not drive the people into exile or scatter them. We have not found a study that settles this, so the narrative gives both eyewitnesses.
+
+**Who were the Daughters of the Covenant?** Women, with men called Sons of the Covenant, who lived a vowed life among their neighbours and not in monasteries. The rules of Rabbula, bishop of Edessa from 411, have the Daughters learn hymns, forbid clergy to make them weave against their will, and ask for a house for the poor at every church (Burkitt, *Early Eastern Christianity*, 1904, pp. 143–146). Scholars differ on how unusual Syriac Christians were in their regard for celibacy (Russell, pp. 226–227). Later writers say that Ephrem founded the women's choirs; the narrative says only that women sang.
+
+## What is recorded against them
+
+- **Ephrem on the Jews.** The hymns on Unleavened Bread go further than the narrative quotes, comparing the Jewish people to animals. *Addai* calls Jews "crucifiers" and warns believers not to befriend them (p. 41). Christine Shepardson argues that Ephrem was trying to impose a sharp line on communities that were in fact close. That some Jews helped to bury Habib is told by a Christian witness.
+- **Violence between Christians,** in Julian's letter.
+- **Not told here:** in 411 or 412 the *Chronicle of Edessa* (51) records that a synagogue was made into a church by the emperor's order. The reading "synagogue" has been questioned.
+
+## What the sources do not show
+
+No writing by a woman survives, and hardly any ordinary voice. The rivals of Ephrem's church are known mostly from their opponents, except Bardaisan. A traveller of the time says that both cities lived by trade with Persia (*Expositio totius mundi* 22, in Russell, p. 216).
+
+## Edessa, Nisibis and the church in Persia
+
+Until 363 Nisibis was a Roman city. After that its Christians belonged to the church under Persia, whose martyrs and whose teacher Aphrahat have their own story. In 410 Nisibis was ranked among that church's chief sees.
+
+## Also of interest
+
+The emperor Valens and the woman who ran with her child to a forbidden assembly in Edessa (Socrates IV.18); Egeria, a pilgrim shown Abgar's palace in the 380s; the *Acts of Thomas*; Bardaisan's meeting with holy men from India (Porphyry, *On Abstinence* IV.17).
+
+## Names
+
+Sourced: **Ephrem**, EE-frem or EF-rem; **Edessa**, eh-DESS-uh; **Mesopotamia**, mess-uh-puh-TAY-mee-uh (Wikipedia pronunciation keys). Working suggestions, still to be checked against a recorded or published source before any recording: **Bardaisan**, bar-day-SAHN; **Avida**, ah-VEE-dah; **Abgar**, AB-gar; **Diatessaron**, dye-uh-TESS-uh-ron; **Shmona**, SHMO-nah; **Guria**, GOOR-yah; **Habib**, hah-BEEB; **Nisibis**, NISS-ih-biss; **Ammianus**, am-ee-AH-nus; **Marcion**, MAR-shun; **Palut**, pah-LOOT; **Palladius**, puh-LAY-dee-us; **Pakida**, pah-KEE-dah.
