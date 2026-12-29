@@ -1,0 +1,152 @@
+# Reference Brief: A Portion for the Absent
+
+Christian communities of the Roman world, about 90 to 195. It accompanies the narrative and says what each statement rests on, how firm it is, and what is disputed.
+
+**Short titles.** ANF = *Ante-Nicene Fathers*; NPNF = *Nicene and Post-Nicene Fathers*, second series (both nineteenth-century English translations). EH = Eusebius, *Church History* (early fourth century), which preserves many earlier letters we would otherwise have lost. *Didache* is the usual name of the *Teaching of the Twelve Apostles*. 1 Apol. and Dial. = Justin's *First Apology* and *Dialogue with Trypho*. **All quotations are modernized** from the published wording given below.
+
+## What the piece claims, and how firmly
+
+| In the narrative | Basis | Confidence |
+|---|---|---|
+| The Sunday gathering; the portion for the absent; the collection | Justin, 1 Apol. 67 (ANF 1, 185-186); quoted phrase checked in Greek: "as long as time permits" | Strong for the gatherings Justin knew. He is a participant writing a defence. The date, about 155, is the usual one |
+| Written to the emperor, asking that Christians not be put to death; why Sunday | 1 Apol. 67-68: "do not decree death against those who have done no wrong" | Strong |
+| Paul greeted churches in people's houses | Romans 16:5; 1 Corinthians 16:19; Colossians 4:15; Philemon 2 | Strong for the 50s and 60s. Paul's authorship of Colossians is disputed |
+| "Wherever each one chooses, and is able..." | *Acts of Justin* 2 (ANF 1, 305): "Where each one chooses and can: for do you fancy that we all meet in the very same place?" (Brief only) He then says he lives "above one Martinus, at the Timiotinian Bath", and is "unaware of any other meeting than his" | A record of the trial, about 165, surviving in more than one version |
+| The *Teaching*: reconciliation; the prayer; the reason for sharing | *Didache* 14.2, 9.4 and 4.8, checked in Greek (ANF 7, 378-381): "Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom"; "for if ye are partakers in that which is immortal, how much more in things which are mortal?" | Strong for the text. Its date and place are uncertain, and it was not every church's practice. It also gives directions for baptism (7) and has the Lord's Prayer said three times a day (8) |
+| Who could share the bread | 1 Apol. 66, checked in Greek: no one but "the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins ... and who is so living as Christ has enjoined". *Didache* 9.5 names baptism alone | Strong for Justin's community |
+| Baptism: persuasion, prayer, fasting, water, new birth | 1 Apol. 61, checked in Greek: "that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed"; the name of Jesus Christ "who was crucified under Pontius Pilate" | Strong as Justin's account and explanation |
+| What had changed in them | 1 Apol. 14, checked in Greek: "we who valued above all things the acquisition of wealth and possessions, now bring what we have into a common stock, and communicate to every one in need; we who hated and destroyed one another, and on account of their different manners would not live with men of a different tribe, now, since the coming of Christ, live familiarly with them, and pray for our enemies". The Greek speaks of sharing hearths (*hestias*) and of a shared way of living and eating (*homodiaitoi*) | A defender's claim to the emperor, not a neutral report. We omit his mentions of sexual conduct and magic |
+| Prayer, the kiss, the name Eucharist, and bread not taken as ordinary | 1 Apol. 65-66, checked in Greek: "this food is called among us" *eucharistia*; "not as common bread and common drink"; "the flesh and blood of that Jesus who was made flesh" | Strong as Justin's teaching. Later churches differ over how to understand it |
+| Christians who said Christ only seemed to suffer; Ignatius's reply | Ignatius, *Smyrnaeans* 1-7 (ANF 1, 86-89); 4.2 and 6-7 checked in Greek: "then am I also only in appearance bound"; "They have no regard for love; no care for the widow, or the orphan, or the oppressed; of the bond, or of the free; of the hungry, or of the thirsty. They abstain from the Eucharist and from prayer". *Romans* 5 for the soldiers and beasts | His opponents survive here only in his hostile report, and his charge that they neglected the needy cannot be tested. "Prisoner" renders "the bond". On date and authenticity see below |
+| Pliny's inquiry | Pliny, *Letters* 10.96, read in Latin: *carmenque Christo quasi deo dicere*; *ex duabus ancillis, quae ministrae dicebantur ... per tormenta quaerere*; *superstitionem pravam et immodicam* | Strong; an official's letter to the emperor Trajan. *Carmen* may be a hymn or a set form of words. He asked each person three times, threatening death, before executing those who persisted (10.96.3-4). Roman citizens were marked to be sent to Rome (10.96.4). Those who had left had also cursed Christ and venerated the images of the gods and the emperor, and said they had stopped the common meal after his edict against associations (10.96.6-7) |
+| Bodily resurrection and judgement | Justin, 1 Apol. 18 (ANF 1, 169): "we expect to receive again our own bodies, though they be dead and cast into the earth, for we maintain that with God nothing is impossible". (Brief only) Judgement: 1 Apol. 12 (ANF 1, 166): "each man goes to everlasting punishment or salvation according to the value of his actions" | Strong as Justin's teaching. The narrative's "some who were called Christians denied it" is Dial. 80; Justin adds that they should not be thought Christians |
+| Aristides on hope, judgement, burial, strangers and fasting | *Apology* 15, from the Syriac, tr. J. Rendel Harris (1893), 48-49: "if any righteous person of their number passes away from the world they rejoice and give thanks to God, and they follow his body, as if he were moving from one place to another"; over one who died "in his sins" they "weep bitterly ... as over one who is about to go to punishment"; they keep the commandments "in the hope and expectation of the world to come" | An advocate's portrait, second century. It shows the ideal, and what he thought could be claimed in public |
+| (Brief only) Lucian's mockery | *The Death of Peregrinus* 11-13, tr. Fowler (1905), vol. 4: they "start with the general conviction that they are immortal for all time" | A hostile comic writer, after 165. He is describing Peregrinus, a real person who had joined the Christians for a time and was, Lucian says, enriched by them in prison |
+| Hermas and the dishonest deacons | *Shepherd* of Hermas, Similitude 9.26 (ANF 2): deacons who "plundered widows and orphans of their livelihood". ANF prints "servants" and notes the Greek is the word for deacons. That he had been sold: Vision 1.1, though one Latin version says it was a young woman | Strong for the text. It is told as part of a vision about kinds of believers; those who repent may live |
+| Slaves called brothers "without distinction" | Aristides 15: "they call them without distinction brethren". He says masters persuaded them "for the love that they have towards them" | An advocate's claim |
+| They were still slaves; what they were told | Athenagoras, *Plea* 35: "we have slaves, some more and some fewer"; *Didache* 4.10-11; Ignatius, *Polycarp* 4: "that they be not found slaves to their own desires". He adds that they may obtain "from God a better liberty" | Strong |
+| Euelpistus | *Acts of Justin* 3-5: "I too am a Christian, having been freed by Christ; and by the grace of Christ I partake of the same hope". The sentence was for refusing "to sacrifice to the gods and to yield to the command of the emperor" | As for the *Acts* above; about 165. Asked if he supposed he would go up to heaven, Justin said, "I do not suppose it, but I know and am fully persuaded of it". That belongs to his own story |
+| A woman may not teach | 1 Timothy 2:12 | Many scholars doubt that Paul wrote it; the narrative says only that it bears his name |
+| Grapte | *Shepherd* of Hermas, Vision 2.4 (ANF 2): "Grapte will admonish the widows and the orphans" | Strong for the text. Her office, if any, is not stated |
+| Jesus kept the Law; some believers still did; Christians divided over them | Justin, Dial. 67 and 47 | Strong as Justin's testimony. He says Jesus kept it to complete God's plan, not to be justified by it. He would share life with those who did not press Gentile believers to do the same; he calls their wish to keep the Law "weak-mindedness" |
+| Israel's God and Scriptures; Trypho's question and Justin's answers; Jerusalem | Dial. 10, 11 and 16 (ANF 1, 199-203); Dial. 29: "your Scriptures, or rather not yours, but ours"; 1 Apol. 47 on the city laid waste and closed to Jews | A literary dialogue, written by the Christian side. Jerusalem was destroyed in 70, and Jews were barred after the revolt of 132-135 |
+| Pilate put Jesus to death | Tacitus, *Annals* 15.44, tr. Church and Brodribb: "suffered the extreme penalty ... at the hands of one of our procurators, Pontius Pilatus"; Mark 15:15; Justin, 1 Apol. 13: "crucified under Pontius Pilate, procurator of Judaea" | Strong, from Roman and Christian writers alike |
+| "By the right hand of Israel" | Melito, *On the Passover* 96: "God has been murdered, the King of Israel has been destroyed by the right hand of Israel" | Strong. See "What is recorded against them" |
+| Communities choose bishops and deacons | *Didache* 15 | See "Who led" |
+| Ammia of Philadelphia, honoured on both sides | EH 5.17.2-4 (NPNF 1, 234): the opponent of Montanus names her with the daughters of Philip among true prophets; the followers of Montanus claimed to have received the gift after her | Good. Little else is known of her |
+| Women prophets, in Phrygia in Asia Minor; Maximilla's words | EH 5.14 and 5.16.9-17 (NPNF 1, 229-232): "I am driven away from the sheep like a wolf. I am not a wolf. I am word and spirit and power" | The words reach us from an opponent, who quotes them to refute them. He says the faithful in Asia met often, judged the prophecy false, and expelled its followers. He says he takes them from a work by Asterius Urbanus. The followers held that the Spirit spoke through Montanus, Maximilla and Priscilla |
+| Marcion | Justin, 1 Apol. 26 and 58 (ANF 1, 171, 182): he teaches "some other god greater than the Creator", "and likewise another son"; "all who take their opinions from these men, are ... called Christians" | Strong for Justin's report, which is hostile. Marcion's own writings are lost |
+| Aristides on the Jews | *Apology* 14 (Harris, 48): "they have compassion on the poor and ransom the captive and bury the dead"; "nevertheless they too have gone astray" | Strong for the text |
+| (Brief only) Tatian; what Rome told Corinth | Tatian, *Address to the Greeks* 33, answers critics who scoffed at the women in Christian gatherings. 1 Clement 44 (ANF 1, 17): Rome tells Corinth it was wrong to remove elders who had served blamelessly | Strong for the texts |
+| Elders, several together, at Corinth | 1 Clement 44 (ANF 1, 17) and 57 | Strong. The letter also uses "bishops", apparently of the same men |
+| One bishop, and nothing without him | Ignatius, *Smyrnaeans* 8; *Magnesians* 7 ("without the bishop and presbyters"); *Philadelphians* 4 ("one bishop, along with the presbytery and deacons") | Strong for the letters |
+| Rome's help to others | Dionysius of Corinth, about 170, EH 4.23.9-10 (NPNF 1, 201): "from the beginning it has been your practice to do good to all the brethren in various ways, and to send contributions to many churches in every city ... and making provision for the brethren in the mines" | Good. Praise, in a letter to those praised. Eusebius quotes the letter |
+| The dispute over the feast | EH 5.23-25 (NPNF 1, 241-244) | Good. Polycrates names Philip and John (5.24.2-6); the bishops of Palestine also claimed a tradition from the apostles (5.25.1). "Asia" is the Roman province, now western Turkey. Eusebius quotes Polycrates of Ephesus and Irenaeus; the framing is his. Polycrates wrote that he was not frightened by threats. Irenaeus also noted that before the feast some fasted one day, some two, some more, and all lived in peace: "the disagreement in regard to the fast confirms the agreement in the faith". Eusebius heads his next chapter "How All came to an Agreement", but does not describe how the dispute with Asia was settled |
+| Irenaeus had listened to Polycarp as a boy | His letter to Florinus, EH 5.20 | Strong |
+| "As if it lived in one house" | Irenaeus, *Against Heresies* 1.10.2 (ANF 1, 331): "although scattered throughout the whole world, yet, as if occupying but one house, carefully preserves it" | His words, in a work against Marcion, Valentinus and others. It is a claim about the churches he counted as the church, not a description of all who called themselves Christians |
+
+## Where did they meet?
+
+"House churches" is the usual phrase, and for Paul's generation it is well founded. For the period here, few texts name the place. The *Acts of Paul and Thecla*, a late second-century story, pictures a church in a house, with prayer and broken bread. The critic Celsus, about 178, complains of teaching in private houses and workshops. Ignatius greets households without saying that churches met in them. Edward Adams has argued that the evidence for houses is thinner than usually supposed and that other places are plausible; we know his book through Sarah Harris's review (*Pacific Journal of Baptist Research*, 41-43). The building at Dura-Europos in Syria, adapted for Christian use in the third century, is the earliest securely identified, and falls after this story.
+
+## Who led?
+
+The *Didache* has bishops and deacons, chosen by the community, beside prophets and teachers. 1 Clement speaks of bishops and elders apparently as the same men. Ignatius wants one bishop, with elders and deacons, but his letter to Rome mentions no bishop there. By about 170 Dionysius names single bishops in several cities. Irenaeus gives one line of bishops in Rome back to the apostles (*Against Heresies* 3.3.3); many modern scholars, Peter Lampe among them, think a single bishop came later there. We know Lampe's work only through summaries. The change was uneven, and no single date marks it.
+
+## Women
+
+Pliny's two *ministrae* are the clearest outside evidence of women with a recognized role; the Greek word behind it may have been *diakonos*, which Paul uses of Phoebe (Romans 16:1). Women also prophesied: the daughters of Philip (Acts 21:9) and Maximilla and Priscilla (EH 5.14-19). Against this stand 1 Timothy and 1 Clement 1, which praises wives kept "in the rule of obedience". The sources show both.
+
+## Jews and Christians
+
+Separation was uneven and long. Believers in Jesus who kept the Law, and Asian churches that kept the Jewish date, are evidence of closeness as well as of quarrel. Justin also accuses Jews of cursing Christians in synagogues (Dial. 16); how early any such formal prayer existed is disputed.
+
+## What is recorded against them
+
+- **Words about Jews.** Justin calls the ruin of Judaea deserved. Melito charges Israel with the murder of God. That the Jews as a people were to blame was these writers' interpretation; the execution was carried out by Rome. The charge had a long and terrible later history.
+- **Slavery.** They owned slaves, and no source we read calls for its abolition. 1 Clement 55 says some sold themselves to feed others.
+- **Money and quarrels.** Hermas's deacons; Valens, an elder at Philippi rebuked by Polycarp (*Philippians* 11); the elders removed at Corinth.
+- **Outsiders' charges.** Celsus: secret, lawless, preying on the ignorant (Origen, *Against Celsus* 1.1; 3.49, 55). At Lyons, about 177, frightened slaves accused Christians of incest and eating human flesh. An enslaved Christian, Blandina, answered under torture: "there is nothing vile done by us" (EH 5.1).
+
+## Words that carry more than their English
+
+- **Eucharist** (*eucharistia*): "thanksgiving". Justin gives it as the Christians' own name for the food over which thanks were given. The narrative keeps it.
+- **Pascha:** one Greek word for the Jewish Passover and for the Christian feast now called Easter. The churches disagreed about when to keep Pascha. The narrative keeps it.
+- **"In the place of God":** *Didache* 4.11 has slaves obey masters "as to a type of God" (ANF; the Greek word is *typos*): a figure that stands for God. It is not the phrase in Genesis for people made in God's image.
+- **Ministers:** Pliny's Latin is *ministrae*, women who serve. The Greek behind it may have been *diakonos*, the word also translated "deacon", but he does not give it.
+- **Superstition:** Pliny's *superstitio* meant religion that was improper, excessive or foreign, not simply silly beliefs.
+- **Bishop** (*episkopos*) first meant "overseer", and **elder** (*presbyteros*) an older man or senior leader. Later meanings should not be read back into every text here.
+
+## The dates
+
+**Spoken in the narrative**
+
+| Date | Basis | Result |
+|---|---|---|
+| Around 155, Justin's account of Sunday | The *First Apology* mentions Felix as a recent prefect of Egypt, which points to about 155-157 | "Around" is right |
+| Paul "a hundred years before him" | Paul's letters to these house churches belong to the 50s and early 60s; Justin's trial fell under the prefect Rusticus, between 162 and 168, usually given as about 165 | Sound as a round figure |
+| About 112, Pliny | He governed from about 109-111; the letter is placed between 110 and 112. The Dickinson chronology gives 112 with a question mark | "About" is right |
+| About 190, the Easter dispute | Victor was bishop from about 189 to 198 or 199. The dispute falls within those years; the exact year is not known | "About" is right |
+
+**Not spoken, and less certain**
+
+- ***Didache*:** proposals run from about 50 into the second century.
+- **1 Clement:** generally placed in the 90s.
+- **Ignatius:** most often placed under Trajan (98-117), traditionally about 110. Some scholars place the letters later, or doubt that he wrote them.
+- **Hermas:** proposals run from the 90s to the 140s, perhaps in stages.
+- **Aristides:** Eusebius says he addressed Hadrian, about 125; the Syriac text addresses Antoninus Pius, emperor from 138.
+- **Melito's sermon:** usually about 160-170. **Lucian's satire:** after 165.
+- **Polycarp's visit to Rome:** in the time of Anicetus, about 155. His death is placed about 155-156 or, following Eusebius, 166-167.
+
+Sources for the ranges: the introduction to *The Cambridge Companion to the Apostolic Fathers* (publisher's excerpt) for the *Didache*, 1 Clement, Ignatius and Hermas; the Dickinson College chronology of Pliny; and general reference works for the others. These are ranges in common use, not settled results.
+
+## Whose Christianity is this?
+
+Mostly that of Justin, Ignatius, Irenaeus and the *Teaching*: writers whose works were copied by the churches that later called themselves catholic. They were not all alike, and they did not speak for everyone who used the Christian name. Marcion, Valentinus and the New Prophecy (the movement of Montanus, Maximilla and Priscilla) gathered Christians of their own, and most of what survives about them was written by opponents. Marcion's followers claimed martyrs too (EH 5.16.21). When Irenaeus speaks of one faith, he is arguing that these others stood outside it. The narrative lets the claim be heard as his.
+
+How belief and conduct were joined is told here only where a source joins them: Justin (baptism and a changed life), the *Teaching* (what is immortal and what is owned), Ignatius (the suffering of Christ and care for the suffering), Aristides (hope and burial). These are ideals and defences. How far most people lived up to them we cannot measure; Hermas and Polycarp record some who did not.
+
+## What we do not know
+
+How many they were, how large a meeting was, what their songs sounded like, the names of the two women, and what most ordinary members thought.
+
+## People with stories of their own
+
+Justin; Ignatius; Polycarp; Irenaeus; Blandina and the martyrs of Lyons; Pliny and the trials; Marcion; the New Prophecy; Thecla; the Easter controversy.
+
+## For the reader's voice
+
+Established English forms. Capitals mark the stress.
+
+**Confirmed in a published source**
+
+| Name | Say | Source |
+|---|---|---|
+| Ignatius | ig-NAY-shus | Merriam-Webster; Dictionary.com |
+| Pliny | PLIN-ee | Merriam-Webster; Dictionary.com |
+| Aristides | air-uh-STY-deez | Merriam-Webster; Dictionary.com |
+| Dionysius | dy-uh-NISH-ee-us, or dy-uh-NISH-us | Merriam-Webster; Dictionary.com |
+| Marcion | MAR-shun, or MAR-shee-un | Dictionary.com |
+| Polycarp | POL-ee-karp | Merriam-Webster; Dictionary.com |
+| Eucharist | YOO-kuh-rist | Dictionary.com |
+| Pascha | PAH-skuh | Merriam-Webster, under *Pasch* |
+| Smyrna | SMUR-nuh | Merriam-Webster; Dictionary.com |
+| Sardis | SAR-dis | Merriam-Webster; Dictionary.com |
+| Ephesus | EF-uh-sus | Merriam-Webster; Dictionary.com |
+| Anicetus | an-uh-SEE-tus | Dictionary.com; Walker |
+| Irenaeus | eye-ruh-NEE-us | Wikipedia, which also gives ir-uh-NAY-us; Walker stresses the same syllable |
+| Montanus | mon-TAY-nus | Wikipedia; Walker |
+| Hermas | HER-mas | Walker |
+
+**By rule or near relative; no entry found for the name itself**
+
+| Name | Say | Reason |
+|---|---|---|
+| Trypho | TRY-foh | From Walker's *Tryphon*, TRY-fon |
+| Melito | MEL-ih-toh | From Walker's *Melitus*, MEL-ih-tus |
+| Maximilla | mak-sih-MIL-uh | The double *l* draws the stress |
+| Ammia | AM-ee-uh | Short *i*, so the stress falls earlier |
+| Euelpistus | yoo-el-PIS-tus | The *-pist-* syllable is long |
+| Grapte | GRAP-tee | Two syllables, Greek final *e* sounded |
+
+Walker is John Walker, *A Key to the Classical Pronunciation of Greek, Latin, and Scripture Proper Names*. Names used only in this Brief: Didache, DID-uh-kee; Lucian, LOO-shun; Tatian, TAY-shun (not checked).

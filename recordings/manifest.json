@@ -1,0 +1,135 @@
+{
+ "scattered-church": {
+  "file": "scattered-church.mp3",
+  "bytes": 6231815,
+  "chars": 10212,
+  "text_sha256": "84f41aaef02a1d439ec5750c3cbd48724279ec835e4abe033e499c727b4dd00e",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "hh9LnfofS5Gv9gPlNdYx",
+  "attempts": 1,
+  "credits": 4507,
+  "gainDb": 0.3,
+  "targetLufs": -23.5,
+  "seconds": 778.9,
+  "narrative": "work/scattered-church/narrative.md",
+  "narrativeBranch": "claude/narrative-scattered-church",
+  "textCommit": "ecc4a2d6",
+  "respellings": {
+   "Grapte": "Graptee",
+   "Melito": "Mellitoe",
+   "Montanus": "Montaynus"
+  },
+  "fileSha256": "4f53bf2dbda30d519127ebc12eac026fc7b36cba82183f1d9d90fb63c5965f0d"
+ },
+ "alexandria": {
+  "file": "alexandria.mp3",
+  "bytes": 5977696,
+  "chars": 9463,
+  "text_sha256": "befd0ba5b511e9745ba8dc35393f6c9e30da7341ce3fa62ea13fb8b9a2d0f97c",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "dQReP7iNQJrfIJHK3vCL",
+  "attempts": 1,
+  "credits": 4191,
+  "gainDb": 0.5,
+  "targetLufs": -23.5,
+  "seconds": 747.1,
+  "narrative": "work/alexandria/narrative.md",
+  "narrativeBranch": "claude/narrative-alexandria",
+  "textCommit": "8b4d6f11",
+  "respellings": {
+   "Leonides": "Leonnideez",
+   "Herais": "Herah iss"
+  },
+  "fileSha256": "cf1b2124256bf4b7a50e7636c3ee0bda7e5087e9d1b6422c063804ca393b70cc"
+ },
+ "syriac-edessa-nisibis": {
+  "file": "syriac-edessa-nisibis.mp3",
+  "bytes": 4739074,
+  "chars": 7637,
+  "text_sha256": "3ccc5912aff056266617bf9733c0c5e59b32e59441420cfa85c41729fb0e4900",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "kjxW8VWTwCNtQGSuT3yo",
+  "attempts": 1,
+  "credits": 3388,
+  "gainDb": 0.3,
+  "targetLufs": -23.5,
+  "seconds": 592.3,
+  "narrative": "work/syriac-edessa-nisibis/narrative.md",
+  "narrativeBranch": "claude/narrative-syriac-edessa-nisibis",
+  "textCommit": "b449193d",
+  "respellings": {
+   "Bardaisan": "Bardai Sahn",
+   "Palutians": "Palooshuns",
+   "madrashe": "madrashay"
+  },
+  "fileSha256": "d382421988bbe9d69f718095fb7368d1da59adc5735f740ad414a45e1010edcb"
+ },
+ "desert-monastics": {
+  "file": "desert-monastics.mp3",
+  "bytes": 5793376,
+  "chars": 9353,
+  "text_sha256": "2edc569e2c48af70dd7f56ef8883fa2c1474d16ee42a43e70be6d81b88eff22a",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "Kb3xppY6ZlXoT7E1HX8d",
+  "attempts": 1,
+  "credits": 4124,
+  "gainDb": 0.3,
+  "targetLufs": -23.5,
+  "pausesLengthened": [
+   "after \"peace, were barred from communion for seven years\", 1 second",
+   "after \"I do not know whom to worship\", 1 second"
+  ],
+  "seconds": 724.1,
+  "narrative": "work/desert-monastics/narrative.md",
+  "narrativeBranch": "claude/narrative-desert-monastics",
+  "textCommit": "b6a3966f",
+  "respellings": {
+   "Pachomius": "Pacomius",
+   "Scetis": "Seetis",
+   "Cassian": "Cashun",
+   "Evagrius": "Evaggrius",
+   "logismoi": "logizmoy",
+   "Paphnutius": "Pafnooshus",
+   "Natrun": "Natroon",
+   "Talis": "Tahlis",
+   "Antinoë": "An Tinnowee"
+  },
+  "fileSha256": "3913caa4d375d4dcf2b012b06be2566953ba082fc7f88a0c5a75621d033dbd47"
+ }
+}
