@@ -29,7 +29,24 @@ sources:
   locus: LC 2967-2975 (Creed over Commandments); LC 3916-3921 (re-fenced against the 'new spirits')
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: 'AC IV, 234-261: justification by faith articled and confessed before the Emperor'
+  locus: 'AC IV, 234-261: justification by faith articled and confessed before the Emperor; V, 244-247: ''That we
+    may obtain this faith, the Ministry''; 552-553: the doctrine referred to the terrified conscience'
+  license: public-domain
+- source_id: witt.source.luther-babylonian-captivity-of-the-church
+  locus: 'v2 7790-7792: the mass given ''to such men as receive it by faith alone, without any works or merits'''
+  license: public-domain
+- source_id: witt.source.luther-eight-wittenberg-sermons
+  locus: 'v2 14660-14666: ''you are more learned herein than I'' (1522)'
+  license: public-domain
+- source_id: witt.source.luther-argument-in-defense-of-all
+  locus: 'v3 2852-2858: the Tenth Article, no one''s sins are forgiven unless he believes they are forgiven'
+  license: public-domain
+- source_id: witt.source.luther-deutsche-geistliche-lieder-the-hymns
+  locus: 'Hy 1284-1286: ''My good works could avail me naught'' (Nun freut euch)'
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 19400 (1536): ''a sinner and yet justified''; 26574-26575 (1546): ''We are sinners, but He is our
+    righteousness'''
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: 'Ap IV, 561-562, 1118-1120: ''the chief topic of Christian doctrine'''
@@ -93,25 +110,26 @@ name: Justified by faith alone [PRIMARY]
 classification: primary
 description: 'The sinner is ''freely justified for Christ''s sake, through faith'' (AC IV, 234-239). Works and merit are refused as the ground: ''faith alone, without works, justifies, makes free and saves'' (Treatise on Christian Liberty, v2 11780-11781); ''the promises of God give what the commands of God ask... He alone commands. He also alone fulfils'' (v2 11817-11820).
 
-  Its first, limited form is the target of the 1517 disputation: ''The true treasure of the Church is the Most Holy Gospel of the glory and the grace of God'' (Th. 62). That thesis answers the claim that giving to the poor is ''a better work than buying pardons'' (Th. 43).
+  Its first, limited form shows in the 1517 disputation: ''The true treasure of the Church is the Most Holy Gospel of the glory and the grace of God'' (Th. 62). The same theses teach that he who gives to the poor does ''a better work than buying pardons'' (Th. 43).
 
   The doctrine runs through disputation, treatise, sermon, catechism teaching, and hymn, along with the sustained argument of The Bondage of the Will and Melanchthon''s confession. That confession calls it ''the chief topic of Christian doctrine'' (Ap IV, 561-562).
 
-  Promise and sign approaches the sacrament "with faith alone," and the terrified and comforted conscience refers the whole doctrine to the conscience (AC 552-553). Estate, office, and calling redefines works by faith, while vows, chastity, and marriage refuses vows as merit.
+  Promise and sign approaches the sacrament "by faith alone," and the terrified and comforted conscience refers the whole doctrine to the conscience (AC 552-553). Estate, office, and calling redefines works by faith, while vows, chastity, and marriage refuses vows as merit.
 
-  It shapes people as a doctrine prescribed and preached. It is the one gravity the founder says his own congregation already held, in 1522: ''you are more learned herein than I'' (v2 14665-14666). That any wider congregation held it, we cannot say.
+  It shapes people as a doctrine prescribed and preached. In 1522 the founder says his own congregation already held it: ''you are more learned herein than I'' (v2 14665-14666). That any wider congregation held it, we cannot say.
 
   Much of the movement''s shape follows from it, including the target of the 1517 protest and the structure of the 1520 treatises. It also explains why the catechism puts the Creed over the Commandments, and why the Confession''s own order sets Article IV before Article V.
 
-  It persists from 1517 to 1531 in every kind of writing, but by the 1540s it thins to hymn and Table Talk only.
+  It runs from 1517 to 1531 in many kinds of writing. Later it is carried in hymn, in Table Talk and in Luther''s
+  letters, as late as 1546: "We are sinners, but He is our righteousness."
 
-  It arose from the friar''s founding conviction and from the laity''s need for assurance. The papal bull and the Leipzig dispute then turned an argument into the movement''s identity. That papal pressure, in its early and its ongoing form, held and intensified it.
+  It arose from the friar''s founding conviction and from the laity''s need for assurance. The papal bull then condemned its articles, among them that no one''s sins are forgiven unless he believes they are forgiven. That papal pressure, in its early and its ongoing form, held and intensified it.
 
   The imperial force intensified it again into a confessional definition at Augsburg: Article IV of the Augsburg Confession in 1530, and the Apology''s "chief topic" in 1531.
 
   Then the reform''s own "new spirits", the internal radical force, used the formula for a purpose it was not built for. The doctrine was fenced again rather than broken, and by 1529 the Large Catechism answers that faith ''must have something which it believes... upon which it stands and rests'' (LC 3916-3921).
 
-  After 1531 it is carried only in hymn and Table Talk.'
+  After 1531 it is carried in hymn, Table Talk and letters.'
 manifestations:
 - '"freely justified for Christ''s sake, through faith... This faith God imputes for righteousness" (AC
   IV, 234-239)'
@@ -131,12 +149,5 @@ use_note:
     - "the contest over 'accounted' and 'made'"
     - "the certainty of conscience"
   years: {from: 1517, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-CONTESTED-CLAIM LINKAGE (closed at B-6): two records hold claims against this gravity --
-witt.contested.justification-accounted-and-made (the term's own [CT] meaning contest) and
-witt.contested.theses-door-posting (the founding-story historiographical contest, per Doc_09 witt-S01's
-own connection to G1) -- reciprocal edges declared above, on the pattern B-5's own FEC/gravity linkage
-established.
-
-Re-derived from the approved Doc_04 (§2.1 candidate G1 -> §3 G1 -> §7 row G1; PRIMARY). Interaction Matrix (Doc_04 §5, row/col G1): G2 (R), G3 (R), G4 (R), G5 (R), G6 (S), G7 (S), G8 (R), G9 (R), G10 (R(t)), G11 (R(t)), G12 (R), G13 (C) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: none -- every other candidate shows a demonstrated relationship. Forces-connection (Doc_08 §5): witt.force.friars-conviction (enabled-by), witt.force.laitys-need-for-assurance (enabled-by), witt.force.papal-force-initiating (associated-with), witt.force.papal-force-ongoing (associated-with), witt.force.imperial-force-ongoing (associated-with), witt.force.internal-radical-force (associated-with), witt.force.transmission-at-the-windows-edge (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

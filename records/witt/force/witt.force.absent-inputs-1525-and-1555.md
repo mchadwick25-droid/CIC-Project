@@ -113,7 +113,7 @@ description: 'Two outside events decided this world''s boundaries. The first was
   magistrates. Subjects of either faith who wished to move might sell their estates, pay the local taxes, and
   go.
 
-  We name 1525 because the teaching on the two governments met its hardest test there. We name 1555 because
+  We name 1525 because the teaching on the two governments was tested there. We name 1555 because
   the confession that princes signed in 1530 was there protected in the Empire''s law. What either event did to
   our people over the years, we do not say.'
 manifestations:

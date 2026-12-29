@@ -24,7 +24,8 @@ sources:
 - source_id: witt.source.luther-large-catechism
   locus: >-
     the Large Catechism -- 'temptation, however, or (as our Saxons in olden times used to call it) Bekoerunge,
-    is of three kinds'
+    is of three kinds' (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 3632-3634); the young
+    from the flesh, middle life and old age from the world, strong Christians from the devil (lines 3675-3680)
   license: public-domain
 - source_id: witt.source.luther-small-catechism
   locus: the Small Catechism -- praying against 'the Devil, the world and our bodily desires'
@@ -55,8 +56,9 @@ relations:
   target: witt.term.death
 - type: associated-with
   target: witt.term.faith
-plain_meaning: 'Our catechism names three kinds of temptation: the flesh, the world, and the devil. Every
-  age faces its own kind. Need itself, we say, teaches us to pray.'
+plain_meaning: 'Our catechism names three kinds of temptation: the flesh, the world, and the devil. The
+  young feel the flesh most, those in middle life and old age the world, and strong Christians the devil. Need itself, we say,
+  teaches us to pray.'
 world_word: 'temptation -- Bekoerunge, three kinds: of the flesh, the world, and the devil'
 false_friend:
 - '''temptation'' heard narrowly as the urge toward one specific sin'
@@ -66,10 +68,9 @@ senses:
     from the flesh... they that attain to middle life and old age, from the world... strong Christians,
     from the devil.'' ''Without trouble, trials, and vexations, prayer cannot rightly be made... the common
     saying is "need teacheth to pray."'' Faith ''is nourished in a manifold way in temptations.'''
-  evidential: Attested at both catechisms, the founder's own original-language gloss for this word, and
-    the Apology, read this pass.
-  personal: A lifelong, age-graded assault in which faith and prayer are actually formed -- 'every one
-    must fight his own battle.'
+  evidential: Both catechisms teach it. Our founder gives the old Saxon word, and the Apology speaks of
+    it too.
+  personal: A lifelong, age-graded assault in which faith and prayer are formed.
   translational: Do not hear 'temptation' as one specific urge to sin; we mean a lifelong threefold assault
     -- flesh, world, devil -- expected at every age, in which faith and prayer are formed.
 quick_meaning: 'Three kinds we name: flesh, world, devil. Need itself teaches us to pray.'
@@ -80,8 +81,5 @@ use_note:
     - "temptation as the urge toward one specific sin"
     - "the devil as an agent"
   years: {from: 1520, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 9.2 (temptation / trial, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none -- both voices. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

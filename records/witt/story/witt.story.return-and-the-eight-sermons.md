@@ -23,6 +23,15 @@ sources:
     Capernaum," "I see no signs of love among you," and "God does not want hearers and repeaters of words,
     but doers and followers"; Kessler's eyewitness report, cited in Steimle's introduction to the same
     volume, and the note that the printed text omits the sermon's opening exposition
+    (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14410-14520 editor's introduction
+    with Kessler's words, 14625-14695 the First Sermon)
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: >-
+    Luther's fragment to the Wittenbergers (LXXI; the translator dates it perhaps December 1521) on the
+    attacks on the mass and pictures, "no matter how many Carlstadts approve of it" (cic/texts/luther_letters-of-martin-luther_currie1908.txt,
+    lines 7147-7215); letter LXXVI to Elector Frederick, Borna, 5 March 1522, "seeing I decline to follow
+    your Grace" (lines 7505-7600)
   license: public-domain
 retrieval:
   tier: 1
@@ -61,7 +70,7 @@ text: >-
   under his colleague Karlstadt and others. Wittenberg had fallen into disorder over how fast the old
   forms of worship should be swept away.
 
-  Luther preached eight days running after his return. The first sermon survives, though not from its
+  Luther preached eight days running after his return. We have the first sermon, though not from its
   very beginning. A witness named Kessler, who was present, reported that Luther first explained the day's
   Gospel, then "dropped the text and took up the present affair." The printed text begins already inside
   that address.
@@ -75,17 +84,16 @@ text: >-
   the faith that worketh by love." A faith without love, he told them, was not faith at all - "a counterfeit
   of faith."
 
-  That sermon, and the seven that followed it in the same week, show Luther restraining his own movement's
-  fastest wing rather than driving it forward. He returned, against the Elector's instruction, to slow
+  That sermon, and the seven that followed it day by day, show Luther restraining his own movement's
+  fastest wing rather than driving it forward. He came back, against the Elector's instruction, and slowed
   down a change he himself had set in motion.
 telling: "In March of 1522, Luther left the Wartburg, where he had been hidden since Worms. The Elector had told him to stay, and he came back to Wittenberg anyway.\n\nWhile he was away, the reform had run ahead of him under his colleague Karlstadt and others. The town had fallen into disorder over how fast the old forms of worship should be swept away.\n\nLuther preached eight days running. A witness named Kessler was there, and he said Luther first explained the day's Gospel. Then he \"dropped the text and took up the present affair.\"\n\n\"And here, dear friends,\" Luther said, \"have you not grievously failed? I see no signs of love among you.\" They had learned the doctrine, he told them plainly, without living it. \"Let us beware lest Wittenberg become Capernaum.\"\n\nThe kingdom of God, he said, lies in deeds and works. \"God does not want hearers and repeaters of words, but doers and followers,\" he said. They were to practice the faith that works by love. A faith without love, he told them, was no faith at all. It was \"a counterfeit of faith.\""
 absent_detail: The printed sermon text we hold begins mid-address, missing its own opening
   exposition - Kessler's own eyewitness note is what tells us that omission exists, not the sermon text
   itself. We do not hold Karlstadt's own account of the same events.
 modern_contrast: 'A modern reader might expect the founder of a reform movement to keep pushing it forward
-  as fast and as far as it will go. This story shows the opposite instinct at the movement''s own most
-  documented turning point: Luther returning, against his prince''s wishes, specifically to slow his own
-  followers down, and rebuking his own congregation - not his enemies - for having learned to repeat doctrine
+  as fast and as far as it will go. This story shows the opposite instinct at one of the movement''s own
+  turning points: Luther returning, against his prince''s wishes, and slowing his own followers down, and rebuking his own congregation - not his enemies - for having learned to repeat doctrine
   without yet living it.'
 use_note:
   means: "In March 1522 Luther returned unbidden from the Wartburg and preached eight days in disordered Wittenberg, saying they had reform's words but not its love."
@@ -95,6 +103,5 @@ use_note:
     - "the Peasants' War of 1525, a different episode which no story covers (Luther's 1525 writings are given only in his own words)"
     - "the teaching on 'must' and 'free' in full"
   years: {from: 1522, to: 1522}
-  status: reviewed
+  status: provisional
 ---
-Quotations are from cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14670-14690 (First Sermon). Source Registry R15 (primary) and R46 (Kessler, secondary, as cited in the editor's introduction). Quoted sermon material is attributed to Luther's own spoken voice. Gravity links: associated-with G2 (the Word), G3 (promise and sign) and G7 (estate, office and calling).

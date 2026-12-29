@@ -41,8 +41,8 @@ senses:
   evidential: The Paedagogus is built on it (Christ the Instructor); the Philocalia's chapters on God's
     threats as healing carry it into the hardest cases.
   personal: "Hardship was never meaningless to us: God was training the soul even through it."
-  translational: '''Why does God allow suffering?'' - this world''s first answer is a teacher''s answer:
-    to heal and to train, never to destroy.'
+  translational: '''Why does God allow suffering?'' - this world gave a teacher''s answer: to heal and
+    to train, never to destroy.'
 quick_meaning: God's patient training of the soul, in all of life.
 distortion_risk: medium
 use_note:
@@ -51,8 +51,5 @@ use_note:
     - "describing it as punishment for its own sake"
     - "treating it as classroom pedagogy"
   years: {from: 180, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Modern hearing: 'pedagogy' as classroom technique. World hearing: the
-shape of providence. Ties the divine-pedagogy gravity to the F6
-suffering cells.

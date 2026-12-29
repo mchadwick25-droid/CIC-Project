@@ -26,7 +26,7 @@ use_note:
     - "a claim that it was an organizing force of its own and not the medium formation was taught through"
     - "a claim that the creed was taught after the water"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-via-authority
@@ -44,10 +44,15 @@ sources:
   locus: the creedal works, teaching catechumens the baptismal creed directly; On the Creed, a sermon to the catechumens, 'Receive, my children, the Rule of Faith' through 'to rehearse and to repeat in answer'; verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 30467-30478
   license: public-domain
 - source_id: lpc.source.augustine-confessions
-  locus: the Confessions, narrating a catechumenate and baptism from the inside
+  locus: the Confessions, narrating a catechumenate and baptism from the inside; VIII.2.4-5, Victorinus
+    'gave in his name' and, before baptism, made 'profession of his faith', which those about to approach
+    grace deliver 'in a set form of words learnt by heart'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml,
+    lines 12052-12061
   license: public-domain
 - source_id: lpc.source.cyprian-minor-pastoral-treatises
-  locus: On the Lord's Prayer, catechetical exposition of the church's own set prayer
+  locus: On the Lord's Prayer, an exposition of the church's own set prayer, addressed to 'beloved brethren'
+    (section 1); verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines
+    44621-44660
   license: public-domain
 - source_id: lpc.source.augustine-the-enchiridion
   locus: Chapter 52, baptism reaching "not adults only, but infants as well" -- verified directly against
@@ -73,13 +78,12 @@ senses:
     you are joining before you join it, and you say it back before anyone washes you. There is enough
     of this work that a manual gets written for the people who do it -- not a record of one instance but
     a book about how to do it at all, including what to do when the person in front of you is bored, or
-    clever, or frightened. Catechesis is the other half of our formation medium, distinguished from preaching
-    by audience. It is where the creed enters, which makes it the practical route by which our own boundary
-    questions and our own account of grace first reach a person.'
+    clever, or frightened. It is where the creed enters. It is handed over to those about to be baptized.
+    They keep it in memory and give it back aloud.'
   evidential: On the Catechising of the Uninstructed is a manual for the practice itself, not merely an
     instance of it; the creedal works teach the baptismal creed to catechumens directly; the Confessions
-    narrate a catechumenate and baptism from the inside; On the Lord's Prayer is catechetical exposition
-    of our own set prayer. This term is attested through dedicated treatises rather than raw headword
+    narrate a catechumenate and baptism from the inside; On the Lord's Prayer explains our own set prayer
+    to the brethren. This term is attested through dedicated treatises rather than raw headword
     recurrence -- a manual written to instruct instructors is stronger evidence of centrality than word-frequency
     would be.
   translational: A modern listener may hear a children's catechism -- rote question-and-answer, memorized
@@ -98,4 +102,3 @@ senses:
 quick_meaning: For us, catechesis means teaching people before they are baptized. We teach them the creed,
   and the basics of belief, before the water, not after it.
 ---
-Relations: five terms per this term's own Related-Terms line. Enchiridion Chapter 52 answers the cell's baptism-mode question directly and is cited above.

@@ -24,7 +24,14 @@ sources:
   locus: 'the sermon''s own words on the anniversary day kept for the dead (IX), with Mabillon''s note on the yearly commemoration'
   license: public-domain
 - source_id: don.source.passio-marculi
-  locus: whole work - commemorative text produced by the practice and feeding it
+  locus: whole work - commemorative text produced by the practice and feeding it; its opening, on accounts of
+    martyrs always read aloud in church (monumenta-vetera-donatistarum_migne-pl8.txt, lines 878-882); its heading
+    giving Marculus's day (line 875); the plan of the traditores that no grave should be left for the martyr's
+    memory to be honored (lines 1298-1305)
+  license: public-domain
+- source_id: don.source.passio-isaac-et-maximiani
+  locus: 'the heading giving the day of Isaac and Maximianus (monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    1380-1381)'
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: CIL VIII 17732, with 20482, 17368, 18669 - the acclamation cut in stone, requiring no manuscript
@@ -43,29 +50,15 @@ name: Martyr-cult and confessor memory sustaining identity [2B - ongoing/interna
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  Every year, we commemorated our martyrs at the grave. The martyr texts we kept adding to were read there. Both shaped us again and again throughout our life.
+  Every year, we commemorated our martyrs at the grave. The martyr texts we kept adding to were read there. Both shaped us again and again.
 
   To gather at a martyr's grave on the appointed day and hear the account read again is not to remember something finished. It is to be shown, once more, what we believe ourselves to be. We are the church that suffers, goes on suffering, and is proved true by it.
 
-  This practice keeps our identity as a church of martyrs alive without a break. It is also how the Macarian repression, a sharp episode of persecution, became lasting formation. Through this ongoing practice, a single act of repression became a permanent fact of worship.
+  This practice kept alive our identity as a church of martyrs. It is also how the Macarian repression, a sharp time of persecution, became lasting formation. Through this practice, the dead of that time gained their own days in our year of worship.
 manifestations:
 - the annual commemoration at the grave on the appointed day, the account read aloud
 - the anniversary day the Passio Donati sermon describes, kept "with devout observance" (anniversalis dies religiosa devotione celebratur)
 - the growing body of martyr texts the practice itself produced
 - the Deo laudes acclamation, cut in stone and requiring no manuscript custodian to survive
-- an acute persecution episode converted into a permanent liturgical fact
+- an acute persecution episode converted into a yearly liturgical fact, the martyrs' own days
 ---
-Re-derived from the cleared Doc_08 (Cell 2B, Force 2B-3, all three layers). CROSS-CELL CONNECTION
-(Doc_08 SS4, Connection 4, incoming): '2A-2 -> 2B-3 - the repression is the direct trigger for new
-commemorative text production; the two best-attested Passiones follow it in close succession,
-converting an acute persecution episode into an ongoing liturgical practice.' Carried as enabled-by
-don.force.macarian-repression, reciprocal precondition-for declared there. GRAVITY LINKAGE (Doc_08
-SS5, Force Index row 2B-3): G3 martyr-cult only, carried as associated-with - Doc_08's own
-description of this force is 'the ongoing commemorative practice this gravity operates through', a
-sustaining relation rather than a founding one. THREE LIMITS CARRIED FORWARD, NOT RESOLVED
-(world_core cautions 5 and 6, and its own thin_topics): Mabillon and Monceaux disagree about the
-Passio Donati's date and preacher and neither is adopted, so no settled date or author is cited; the
-Passiones do not date themselves, the Passio Marculi's own heading giving a day and no year; and
-Numidian basilica archaeology is honestly undone, with no site report named anywhere in this world's
-source ecology - the room this practice happened in is less well known than the acclamation spoken
-in it. Canon_cells left empty, matching this world's gravity and force records generally.

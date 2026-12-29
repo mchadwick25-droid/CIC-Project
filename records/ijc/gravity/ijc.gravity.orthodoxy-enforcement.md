@@ -19,7 +19,7 @@ confidence:
     at Widely Accepted / Dominant Modern Reconstruction - see ijc.contested.homoian-content.'
 sources:
 - source_id: ijc.source.sozomen-he
-  locus: VII.4 (the Thessalonica law's heretic clause)
+  locus: "VII.4 (the Thessalonica law's heretic clause; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 40609-40625)"
   license: public-domain
 - source_id: ijc.source.socrates-he
   locus: II (the Homoian councils and depositions); IV (exiles under Valens)
@@ -39,31 +39,16 @@ relations:
 - {type: illustrated-by, target: ijc.quote.secular-ruler-ecclesiastical-cause}
 name: Orthodoxy-Enforcement Through Imperial Power [PRIMARY]
 classification: primary
-description: "State power keeps policing the church's line of belief. This mechanism outlives every belief it enforces. Under Constantius II and Valens, it backed the Homoian confession against Nicenes. It used removal from office and exile. Under Theodosius, it backed the Nicene confession. The law itself named who may be called the Catholic Church. The reversal speaks for the mechanism, not against it. That is what lasts. It serves two strands only. They are the Roman strand and the Constantinople strand. The Ambrosian strand defends right belief against the emperor, not through him. So the state is not the only route."
+description: "State power keeps policing the church's line of belief. The mechanism lasts while the belief it enforces changes. Under Constantius II and Valens, it backed the Homoian confession against Nicenes. It used removal from office and exile. Under Theodosius, it backed the Nicene confession. The law itself named who may be called the Catholic Church. The reversal speaks for the mechanism, not against it. That is what lasts. It serves two strands only. They are the Roman strand and the Constantinople strand. The Ambrosian strand defends right belief against the emperor, not through him. So the state is not the only route."
 manifestations:
 - the twin councils of 359 and the Constantinople creed of 360 - a confession pressed empire-wide
 - pro-Nicene bishops deposed and exiled under Constantius II and Valens
 - the Thessalonica law (380) reversing the direction with the same machinery
 - Chalcedon's settlement backed by imperial convening and enforcement
 use_note:
-  means: "State power recurrently polices the church's confessional boundary, a mechanism that outlives its content: Homoian under Constantius II and Valens, Nicene under Theodosius."
+  means: "State power recurrently polices the church's confessional boundary, a mechanism that lasts while its content changes: Homoian under Constantius II and Valens, Nicene under Theodosius."
   not_for:
     - "a claim that the Ambrosian strand's orthodoxy-defense ran through imperial power"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Derived from Doc_04 Candidate 3 (Primary; passes all six
-tests; the one gravity with a REAL Confidence/Gravity Cross-Check
-divergence, carried in the confidence block's divergence_note above
-exactly as Doc_04/Doc_08 flagged it forward - never resolved by
-upgrading). Cross-strand: A and B only (Doc_04 SS5's own
-finding); the Strand C relationship is the reshaping edge to
-ijc.gravity.episcopal-independence - encoded as tension-with, not the
-flattened associated-with, which would re-introduce the ambiguity this
-document's own matrix removes. Forces: directly IS Cell 2A-1's
-recurring content; intensifies under Constantius II/Valens and again,
-reversed, under Theodosius. canon_cells: F3-P ("Your church used power
-against Christians who disagreed. Defend that.") - this gravity is that
-question's direct factual ground, in both directions of enforcement;
-the F1-I argument-content lives on ijc.term.homoios and
-ijc.term.homoousios rather than double-tagged here.

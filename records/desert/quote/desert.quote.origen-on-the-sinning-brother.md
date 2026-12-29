@@ -20,7 +20,7 @@ confidence:
     record may present Origen as a source the desert drew on for this.
 sources:
 - source_id: desert.source.origen-commentary-matthew
-  locus: "Commentary on Matthew, ch. 30, The Sinning Brother, on Matthew 18:15 (cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 36234-36239)"
+  locus: "Commentary on Matthew, ch. 30, The Sinning Brother, on Matthew 18:15 (cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 36208-36239)"
   license: public-domain
 text: >-
   This would seem to be very harsh; for I do not think that any one will readily be found who has
@@ -35,14 +35,14 @@ modern_rendering: >-
 speaker_or_author: Origen, in the Commentary on Matthew
 license: verbatim
 modern_lens_note: >-
-  He is objecting to a reading of his own making. Matthew 18 sets out a procedure - tell him alone,
-  then with witnesses, then before the church, then treat him as a Gentile and a publican - and
-  Origen has just argued that it might apply to the smallest sins, not only grave ones. Then he
-  stops and looks at what that would mean in an actual congregation: three warnings for
-  bad-tempered speech, or for drinking too much, and you are outside. "Those things which exist in
-  the masses" is not contempt; it is the observation that ordinary people sin ordinarily and
-  constantly. A modern reader may expect an ancient theologian to be harsher than a modern one.
-  Here he is arguing himself out of a rule because he has counted who it would catch.
+  He is objecting to a reading another interpreter might draw. Matthew 18 sets out a procedure -
+  tell him alone, then with witnesses, then before the church, then treat him as a Gentile and a
+  publican. Origen has just shown how one reading would apply it to the least sins, not only grave
+  ones. Then he stops and looks at what that would mean in a real congregation. Three warnings for
+  bad-tempered speech, or for drinking too much, and you are outside. When he speaks of "those
+  things which exist in the masses", it is not contempt. He sees that plain people sin in plain
+  ways, and often. A modern reader may expect an ancient theologian to be harsher than a modern
+  one. Here he argues against the harsh rule because he has counted who it would catch.
 retrieval:
   tier: 2
   retrieve_when:
@@ -63,13 +63,5 @@ use_note:
     - "a desert voice, when it is an antecedent Caesarean text"
     - "Abba Moses's refusal to judge"
   years: {from: 240, to: 250}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at line 36205.
-
-The pairing is the point and is set out in
-desert.source.origen-commentary-matthew: Origen builds the procedure for
-correcting a brother and then flinches at its cost; a century later Abba
-Moses walks into the council with a leaking jug and will not use it at
-all. Two ends of one tradition on one problem. This world had only the
-desert end.

@@ -46,10 +46,10 @@ use_note:
     - "a teaching held by all Alexandrian Christians rather than by Origen"
     - "the community's practical answer to suffering in the plague"
   years: {from: 203, to: 254}
-  status: reviewed
+  status: provisional
 reading_card:
-  setting: The Philocalia, a Greek anthology of Origen by Basil and Gregory, on God hardening Pharaoh's
-    heart.
+  setting: The Philocalia, a book of Origen's words. Later editors say Basil and Gregory made it. Here
+    he speaks of God hardening the heart of Pharaoh.
   source_says: Against those who say some are made for ruin, Origen calls the Word a physician whose painful
     remedies heal.
   historians_conclude:
@@ -62,7 +62,7 @@ reading_card:
   complicated_by:
   - alx.contested.origen-positions
   sources:
-    setting: alx.source.origen-philocalia, author field; Philocalia XXVII heading, file line 432
+    setting: alx.source.origen-philocalia, author field; Philocalia XXVII heading, file line 429; editors' notes, anf04 lines 22029-22032 and npnf201 lines 51948-51951
     source_says: alx.source.origen-philocalia, Philocalia XXVII.2-7, file lines 433-436
     historians_conclude: "Philocalia XXVII.4-5 (origen_philocalia_lewis1911.txt, lines 433-434)"
     contributes: alx.gravity.divine-pedagogy; alx.term.restoration
@@ -71,9 +71,3 @@ reading_card:
     open: alx.contested.origen-positions; alx.term.apokatastasis
     reads_differently_today: alx.quote.origen-punishment-heals, modern_lens_note
 ---
-The remedial-punishment strand in the Greek-derived transmission: God's
-severity as healing, not destruction. Serves F6-T (the hell cell - this
-world's most distinctive contribution to it, WITH the apokatastasis
-term's contested framing alongside) and F6-P (suffering under God's
-hand). Never voiced as settled universalism - the term record carries
-the contest. Verified verbatim.

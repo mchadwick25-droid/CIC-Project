@@ -1,0 +1,2 @@
+Sentences read: 14 | supported+fair: 14 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; text matches NPNF 108 lines 3289-3295 and PL 36 lines 12992-13000; section 1 (line 3284, 'sustaining also the person of the old man') carries modern_lens_note, and the PL 36 variants note at line 1156 ('Hebr. verba rugitus mei') shows the Latin Psalter differs from the Hebrew reading. No change.

@@ -27,6 +27,9 @@ sources:
 - source_id: witt.source.luther-that-doctrines-of-men-are
   locus: That Doctrines of Men Are to Be Rejected -- the treatise's own title and rule
   license: public-domain
+- source_id: witt.source.luther-eight-wittenberg-sermons
+  locus: the Eight Wittenberg Sermons, first sermon ('Must' and 'Free') and fourth sermon (Moses and Images) -- a 'must' made of what is free is refused from either side
+  license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
     the Augsburg Confession -- traditions 'instituted to propitiate God, to merit grace... are opposed
@@ -63,7 +66,7 @@ relations:
 - type: associated-with
   target: witt.term.images
 plain_meaning: Doctrines of men are rules people made up and then bound on the conscience. We do not reject
-  every human custom. We reject only the ones that claim to earn grace, or that force belief.
+  every human custom. We reject only the ones that claim to earn grace, or that make a free thing a must.
 world_word: doctrines of men -- human traditions, refused only when made a merit or a 'must'
 false_friend:
 - assuming we rejected all tradition and ceremony, rather than only what claims to merit or compel
@@ -72,25 +75,23 @@ senses:
     Its rule: ''it is wicked to make a necessity and a commandment of that which is free.'' Our confession
     draws the line exactly at the conscience: ''human traditions instituted to propitiate God, to merit
     grace, and to make satisfaction for sins, are opposed to the Gospel.'' The Apology adds: ''no tradition
-    was instituted by the holy Fathers with the design that it should merit the remission of sins... but
-    for the sake of good order in the Church''; we ''cheerfully maintain the old traditions'' and observe
+    was instituted by the holy Fathers with the design that it should merit the remission of sins...'' but ''for
+    the sake of good order in the Church''; we ''cheerfully maintain the old traditions'' and observe
     them ''without superstition as civil customs.'''
-  evidential: Attested at the treatise's own title and the Apology's defense of Article XV, read entire
-    this pass.
+  evidential: Our founder's treatise says it in its title. The Apology says it too, in its defense of
+    Article XV.
   personal: 'This is where we draw our boundary against the papacy and, from the other side, against those
-    who would refuse all order: kept for order, refused only as a merit or a ''must.'''
+    who would force changes on others: kept for order, refused only as a merit or a ''must.'''
   translational: Do not assume we rejected all tradition and ceremony; we mean tradition kept for order
     and cheerfully, refused only where it is made a mediator, a merit, or a 'must' on the conscience.
-quick_meaning: Human rules bound on the conscience. Rejected only when they claim to earn grace.
+quick_meaning: Human rules bound on the conscience. Rejected only when they claim to earn grace or make
+  a free thing a must.
 distortion_risk: high
 use_note:
-  means: "Doctrines of men meant human traditions bound on the conscience, rejected only where they claimed to earn grace or compelled belief."
+  means: "Doctrines of men meant human traditions bound on the conscience, rejected only where they claimed to earn grace or made a free thing binding as necessary."
   not_for:
     - "a claim that Wittenberg rejected all tradition and ceremony"
     - "one specific instance such as fasting, vows or images"
   years: {from: 1517, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 3.4 (doctrines of men / human traditions, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][TC][DR][RT]. Author Gravity: none; the Apology XV read entire this pass. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

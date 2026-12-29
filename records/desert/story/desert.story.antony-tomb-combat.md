@@ -37,10 +37,10 @@ relations:
   target: desert.quote.antony-not-worsted
 narrative_tier: 3
 narrative_tier_justification: "Tier 3 (Attributed Tradition): the tradition's own portrait of a formed life at its most extreme, not verified incident report, distinguished from Tier 1 material in the same Vita by its own hagiographic genre markers (physically embodied demons, a beast-form combat scene, a climactic vision of light)."
-tellable_as: "shut in a tomb, beaten by demons in the shape of beasts, and rising each time still standing"
+tellable_as: "shut in a tomb, beaten by demons in the shape of beasts, and not overcome"
 text: >-
-  The tradition shows Antony shutting himself inside an abandoned tomb, to face what total
-  combat against the interior enemy could mean at its furthest edge. Demons came to him there in
+  We tell how Antony, tightening his hold on himself, went out to the tombs some way from his
+  village. He went into one of them, the door was shut on him, and he stayed there alone. Demons came to him there in
   the night, in a crowd, and beat him until he lay on the ground unable to speak. A friend found
   him and carried him to the village church, where people sat around him as around a corpse. But
   at midnight Antony revived, and asked to be carried back to the same tomb. The demons came
@@ -53,7 +53,7 @@ text: >-
   always be your help.
 telling: "Athanasius writes that Antony went to the tombs, which lay some distance from the village. He asked an acquaintance to bring him bread at long intervals. Then he entered a tomb, and the man shut the door on him.\n\nOne night, he says, the enemy came with a crowd of demons and beat him until he lay speechless. Next day the acquaintance found him lying as though dead and carried him to the village church. Kinsfolk and villagers sat around him as around a corpse.\n\nAbout midnight Antony came to himself. Everyone else was asleep, so he motioned to the acquaintance and asked to be carried back to the tombs.\n\nAlone again, he lay unable to stand. That night the demons seemed to break through the walls in the likeness of lions, bears, leopards, serpents and wolves. Antony mocked them: \"If you had any real power, it would have been enough for just one of you to come. But the Lord has made you weak. So you try to frighten me with your numbers.\"\n\nThen the roof seemed to open, and a ray of light came down. The demons vanished and the pain stopped. Antony asked, \"Where were you? Why did you not appear at the start, to end my pain?\" A voice answered: \"Antony, I was here, but I waited to see your fight. You have endured and have not given way. So I will always help you, and I will make your name known everywhere.\""
 absent_detail: "Antony was alone inside the tomb, so no one else saw what he fought there. Athanasius writes that the demons only took the shapes of beasts, and Antony called those shapes a proof of their weakness. What another eye would have seen in that tomb, we cannot say."
-modern_contrast: "A modern reader may hear a man alone in a tomb, beaten until he cannot speak, refusing care and returning to the same place, and reach for a mental-health frame (a psychiatric crisis, self-harm) rather than this world's own frame. This world's own record holds it as the most extreme instance of spiritual combat against the interior enemy (desert.gravity.spiritual-combat), the same struggle that replaced martyrdom once dying for the faith was no longer possible (desert.force.martyrdom-unavailable) - not a crisis to be treated, but total combat willingly sought. It is not a neutral incident report."
+modern_contrast: "A modern reader may hear a man alone in a tomb, beaten until he cannot speak, refusing care and returning to the same place, and reach for a mental-health frame (a psychiatric crisis, self-harm) rather than this world's own frame. Athanasius tells it as a fight with demons that Antony chose to face. He asked to be carried back to the tomb, and there the Lord came to help him. It is not a neutral incident report."
 use_note:
   means: "The Vita portrays Antony shut in a tomb, beaten by demons in beast form, and relieved by a light, evidencing how this world pictured total combat."
   not_for:
@@ -61,18 +61,5 @@ use_note:
     - "Claiming to know what specifically happened in the tomb"
     - "Generalizing it to the ordinary experience of desert monks"
   years: {from: 270, to: 286}
-  status: reviewed
+  status: provisional
 ---
-SS8-9 are verified directly against the vendored file (passages
-desert.force.martyrdom-unavailable also cites). S9 carries the
-beast-form combat and Antony's own taunts; S10 carries the light vision's
-own exchange; both are quoted here close to the vendored file's own
-wording.
-
-Formation significance: this world's own paradigmatic portrait of
-desert.gravity.spiritual-combat, and the concrete narrative form
-desert.force.martyrdom-unavailable's own vocabulary of "total
-confrontation relocated from an external persecutor to the interior
-life" takes. The promise this story makes is not that the struggle ends,
-but that help arrives once the struggle itself has been sufficiently
-borne.

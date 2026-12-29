@@ -24,6 +24,12 @@ sources:
 - source_id: desert.source.palladius-paradise-syriac
   locus: "Book I, ch. xxxvj, Of our Blessed Mother Talida, the Old Woman of Antinoe, in Budge's English (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1129)"
   license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. LIX, Amma Talis, no key fixed on the outer wall as in other monasteries, in Clarke's translation (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 569-571)"
+  license: public-domain
+- source_id: desert.source.evagrius-praktikos
+  locus: "Praktikos ch. 81, apatheia the flower of the ascetical life, in Luke Dysinger's English (cic/texts/evagrius_praktikos_dysinger.txt, line 497)"
+  license: cc-by-4.0
 text: >-
   And there lived with her sixty virgins who followed the path and rule of the ascetic life in
   purity, and they led a life of happiness under the teaching of this good old woman, whom they
@@ -39,20 +45,19 @@ modern_rendering: >-
   They poured out such great affection on her that the key was never taken away from any one of
   them. Taking it away is the custom in other religious houses for women. Through her divine
   teaching she changed them into a state of incorruptibility. This old woman reached such a state of
-  impassibility, freedom from the passions, that she did this. When I came into her presence and sat
-  down by her side, she stretched out her hands and laid them on my shoulders. She did it with the
-  boldness and freedom that she had gained in Christ.
+  impassibility that, when I came into her presence and sat down by her side, she stretched out her
+  hands and laid them on my shoulders. She did it with the boldness and freedom that she had gained
+  in Christ.
 speaker_or_author: Palladius, on Mother Talida of Antinoe
 license: verbatim
 modern_lens_note: >-
   Two things here that a modern reader will pass over. The KEY is a lock: Palladius is saying, in
   passing and as though it were unremarkable, that women's houses were normally locked and this one
-  was not, and he credits the difference to affection for the woman who ran it. That is a fact
-  about the ordinary practice of this world that survives only because it is being used as praise
-  for an exception. And the LAYING ON OF HANDS is the chapter's point, not a gesture of warmth -
-  "impassibility" (apatheia) is the technical achievement this world names as the goal of the
-  ascetic life, and Palladius' evidence that she had reached it is that she could touch a visiting
-  man without either of them being disturbed by it. A modern reader hears an old woman being
+  was not, and he credits the difference to affection for the woman who ran it. He tells this fact
+  about the ordinary practice of this world only in passing, as praise for an exception. And the
+  LAYING ON OF HANDS is the chapter's point, not a gesture of warmth - "impassibility" (apatheia) is
+  the state Evagrius calls the flower of the ascetic life, and Palladius' sign that she had reached
+  it is that she could lay her hands on a visiting man's shoulders with boldness and freedom. A modern reader hears an old woman being
   affectionate. His readers would have heard a claim about her spiritual state.
 retrieval:
   tier: 2
@@ -74,16 +79,5 @@ use_note:
     - "Palladius's aside that other women's houses took the key away as a general practice many wrote of"
     - "Talida's house as typical of women's communities as a whole"
   years: {from: 388, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file.
-
-The most useful single passage in this file for this world. It carries an
-amma running a house of sixty under her own teaching, a named informant
-chain, a first-hand scene, an incidental fact about how OTHER women's
-houses were run, and a technical claim about apatheia attached to a
-woman - all in one paragraph.
-
-The text field carries the source's sentence in full past "for women," including the clause "and
-through her divine doctrine she changed them into a state of incorruptibility" - a natural
-continuation of the same point about her teaching.

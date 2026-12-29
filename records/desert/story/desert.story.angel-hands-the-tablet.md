@@ -26,6 +26,11 @@ sources:
     Ethiopic recension, Part I opening, pp. 681-682, in Schodde's English
     (cic/texts/pachomius_rules-ethiopic_schodde1885.txt)
   license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: >-
+    ch. XXXII, 1-7, the angel, the cave and the brass tablet, then the rule
+    (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 397-405)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -68,43 +73,21 @@ text: >-
   for men who have no one to advise them - the perfect do not ask for a rule.
 telling: "The rule handed down under Pachomius's name begins by saying where it came from. Its first words are: \"In the name of the holy Trinity. This is the rule which the angel of the Lord gave to Abba Pachomius as a command.\"\n\nThen the text tells a story. In a place called Tabennesis, in the province of Thebes, there was a man named Pachomius, one of those who lived a clean life. Knowledge was given to him, and also the sight of angels. As he sat in his cave, the angel of the Lord appeared to him. The angel said that Pachomius had become perfect in his own life, and that living on in the cave was now needless. He should go out, gather the less perfect young men, and live with them. As the angel gave him a rule, so he should teach them.\n\nThen the angel handed him a tablet of iron, with the rule written on it. At the end of the rule's commands, Pachomius answered the angel: \"These prayers are few.\" The angel said he had commanded it so that the weak also might keep the rule without grieving themselves. The perfect do not desire a rule for themselves. These things, he said, he had ordained for those who have no advisers."
 absent_detail: >-
-  We do not claim the angel's visit as known history; the story shows how the rule tells of its own beginning. No text of ours dates that opening against the commands, or shows whether the rule was ever passed on without it. Jerome's Latin rule is not the text described.
+  We do not claim the angel's visit as known history; the story shows how the rule tells of its own beginning. No text of ours dates that opening against the commands. Jerome's Latin rule is not the text described.
 modern_contrast: >-
-  A modern reader is used to the origin story being told ABOUT a document by other people - a
-  preface, a biography, a founder's myth that grew afterwards. Palladius and Sozomen can be read
-  as wrapping the angel and the tablet around a plain rule they knew from outside. The Ethiopic
-  text shows the frame inside the document, as its first words. The consequence is not that the
-  vision is more likely true. It is that this federation wrote its legislation as something
-  received rather than drafted, and a modern reader who takes the frame for later decoration will
-  misread what kind of authority the house thought it had.
+  A modern reader is used to an origin story being told about a document by other people, as a
+  preface or a founder's legend. Palladius tells the angel and the tablet as the start of the
+  rule's story. The Ethiopic rule opens with the same telling, though its tablet is iron where his
+  is brass. In both, the rule comes as something received, not drafted. The point is not that the
+  vision is more likely true. A reader who takes the frame for later decoration will miss what
+  kind of authority the rule was given.
 use_note:
   means: "The rule handed down under Pachomius's name opens with an angel handing Pachomius an iron tablet, which evidences how the text framed itself, not that a vision occurred."
   not_for:
     - "Presenting the vision or the tablet as an incident that happened to Pachomius"
-    - "Dating the framing relative to the provisions, or claiming the rule ever circulated without it"
+    - "Dating the framing relative to the provisions, or claiming from this text that the rule ever circulated without it"
     - "Merging it with Palladius's brass-tablet account"
     - "Treating Jerome's Latin Praecepta as the text described"
   years: {from: 318, to: 346}
-  status: reviewed
+  status: provisional
 ---
-This record draws on
-cic/texts/pachomius_rules-ethiopic_schodde1885.txt.
-
-On the evidence of the Ethiopic recension, the angel-tablet frame opens
-the received legislation; it does not belong only to the reports of the
-rule, as a hagiographic frame attached by Palladius and Sozomen. The
-correction, and the earlier description it replaces, are carried in
-desert.source.pachomian-corpus.
-
-Kept separate from desert.story.pachomius-founding rather than folded
-into it. That record tells the founding as history, from Palladius, at
-one remove, with the brass tablet and the population figures. This one
-tells a narrower and different thing: how the document itself opens. A
-participant asking "did it happen" wants the first; a participant asking
-"why would anyone obey this" wants the second.
-
-The record's own opening superscription is paraphrased above rather than
-quoted directly; its verbatim wording, source locus, and modern-English
-rendering are carried in full by
-desert.quote.pachomian-rule-opening-superscription, already declared in
-this record's own relations.

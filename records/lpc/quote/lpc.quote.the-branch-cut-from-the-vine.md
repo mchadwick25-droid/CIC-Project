@@ -14,7 +14,7 @@ use_note:
     - "a claim that Augustine used the word valid"
     - "a claim that the sermon shows a formal ordination or a dispute between bishops"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -26,6 +26,11 @@ sources:
   locus: Sermon 21 (NPNF numbering; Maurist 71), section 32; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml,
     lines 12936-12937; Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 32254-32262
     (the sermon starts at line 30996)
+  license: public-domain
+- source_id: lpc.source.augustine-on-baptism-against-the-donatists
+  locus: On Baptism, Against the Donatists, Book III, chapter 18, section 23 (those baptized outside the
+    Church are not freed from sins on coming to unity by a repetition of baptism); English at
+    cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 11896
   license: public-domain
 retrieval:
   tier: 2
@@ -53,8 +58,8 @@ text: For the visible form of the branch may exist even when separated from the 
   does not accompany a man’s limb, when it is amputated from the body.
 speaker_or_author: lpc.figure.augustine
 license: verbatim
-modern_lens_note: A modern listener may hear 'schismatic sacraments are empty', which is close to the
-  Donatist position Augustine is arguing against. His claim in the same section is narrower. The washing
+modern_lens_note: A modern listener may hear 'schismatic sacraments are empty'. That is close to the
+  Donatist view, which Augustine rejected. His claim in the same section is narrower. The washing
   given outside the Church's unity is not repeated when a person comes in; what comes only inside is the
   unity of the Spirit and the life of godliness. A branch cut from the vine keeps its shape but not its
   life.
@@ -64,4 +69,3 @@ modern_rendering: The visible form of a branch can exist even when it is separat
   But the unseen, spiritual power of godliness cannot be in them at all. In the same way, feeling does
   not stay with a person's limb when it is cut off from the body.
 ---
-Augustine, Sermon 21 in the NPNF numbering (71 in the Maurist numbering), section 32. English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 12936-12937. Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 32254-32262 (OCR text; the sermon starts at line 30996). 'Wherefore' points back to the sentence at lines 12926-12932 about baptisms among schismatics and heretics. That sentence and the next read: 'the washing of the flesh is not repeated in their case. For "this form of godliness" was not wanting to them even when they were without; but there is added to them "the Unity of the Spirit in the bond of peace," which cannot be given but within.' Translators' notes break the first of them, and another sentence and a note stand between them and the passage, so they are not part of it. In the Latin, forma pietatis and virtus pietatis are the form and the power of godliness (2 Timothy 3:5), and corporalia Sacramenta are the bodily sacraments. 'In them' (in eis) could mean the separated people or the sacraments, and both the English and the rendering keep that open. The sermon carries the gravity lpc.gravity.sacramental-ordination-validity.

@@ -23,18 +23,18 @@ confidence:
     named for what they are - two hostile books and an imperial law.
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: seven books describing our practice in order to condemn it - the fullest outside account of us
-    that exists
+  locus: seven books describing our practice in order to condemn it
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: 16.5.52 and the suppression legislation - the state's own description of what we were doing
   license: public-domain
 - source_id: don.source.passio-marculi
-  locus: the fast, the vision of cup, crown and palm, and the death told as the completion of a life already
-    underway
+  locus: the passions recited to the church, the turn from the law courts and worldly learning, the fast,
+    the vision of cup, crown and palm, and the death told as the completion of a life already underway
+    (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 876-906 and 1040-1121)
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: Macrobius's closing, where the two wait with arms stretched out from heaven and the readers are urged to hurry after them
+  locus: Macrobius's closing (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1913-1931), where the two wait with arms stretched out from heaven and the readers are urged to hurry after them
   license: public-domain
 - source_id: don.core.donatism
   locus: 'the ideal is settled readiness rather than literal death; the Circumcellion portrait is shaped by polemic while their existence is not'
@@ -45,22 +45,22 @@ retrieval:
   - participant asks what the clearest outside account of our worship is
   - participant challenges the martyr ideal as a death wish dressed up as faith
 text: >-
-  The clearest outside account of how we worshipped is a book written to
+  A full outside account of how we worshipped is a book written to
   destroy us, and we would still hand it to you first. Seven books by a
   Catholic bishop of Milevis describe what we did in order to condemn
-  it, and the imperial law describes what we did in order to price it.
-  Those are the outside witnesses. There is no neutral one. The only
-  account that comes from inside with nobody in between is two words cut
+  it, and an imperial law sets a price on us.
+  Those are outside witnesses. There is no neutral one. From inside,
+  beside our accounts of our own martyrs, we can show you two words cut
   into stone.
 
 
   The harder charge is that wanting to die as a martyr is a death wish
   in religious clothing. We want to answer it properly rather than
   defend ourselves, and we answer it from what our own texts actually
-  hold up. One of ours had already given away every worldly advantage
-  before persecution ever came near him. The account says his virtues
+  hold up. One of ours had already turned his back on the law courts and
+  worldly learning before persecution ever came near him. The account says his virtues
   are too many to tell, but a few must be told. The cliff is the last four days
-  of his story. While he fasted there, he was shown a cup, a crown and a palm. The account calls them gifts that gave him confidence of coming
+  of his story. While he fasted there, he told the brothers he was shown a cup, a crown and a palm. The account calls them gifts that gave him confidence of coming
   glory: the cup he would drink in his passion, the crown owed him when
   the martyrdom was done, and the palm of victory. We read in them what
   finishing looked like. What the texts praise is a man who was
@@ -68,7 +68,7 @@ text: >-
   becomes visible.
 
 
-  And the letter one of our bishops wrote to the church at Carthage ends by calling the living to follow the two. It says they are waiting with their arms stretched out from heaven, and it tells the readers to hurry. We will not pretend that sounds like a man talking anyone out of dying.
+  And the letter Macrobius wrote to the church at Carthage ends by calling the living to follow the two. It says they are waiting with their arms stretched out from heaven, and it tells the readers to hurry. We will not pretend that sounds like a man talking anyone out of dying.
 
 
   We will not pretend nobody among us went further. Our country members
@@ -80,19 +80,17 @@ text: >-
   neither repeat that portrait as fact nor produce a better one, and
   saying so is more honest than doing either.
 positions:
-- 'there is no neutral outside account of our worship: the fullest description of our practice is a polemic
-  written to condemn it, and the other outside witness is imperial legislation'
+- there is no neutral outside account of our worship. A full one is a polemic written to condemn us. An imperial
+  law is another outside witness
 - our own martyr texts hold up a formed life rather than a death - the narrative weight falls on what
   the man already was, with the killing as the point where that becomes visible
-- the pastoral letter one of our bishops wrote about two martyrs prepares its readers for what may be
-  asked of them rather than urging them to seek it
+- the letter Macrobius wrote about two martyrs ends by telling those who read it to hurry after them
 tensions:
-- the charge that some among us courted death attaches chiefly to our rural members, whose existence is
-  independently attested and whose conduct is known almost entirely through polemic written to make them
-  look dangerous
+- the charge that some among us courted death falls chiefly on our rural members. An imperial law shows that
+  they existed. Their conduct is known almost entirely through polemic written to make them look dangerous
 - reading the martyr ideal as settled readiness rather than appetite is an interpretation of a genre and
   not a rule anyone among us set down
-- the martyr texts were written to be read aloud at a graveside, so what they hold up is what a community
+- the martyr texts were written to be read aloud in church. So what they hold up is what a community
   wanted to become, which is not the same as a record of how people actually behaved
 relations: []
 use_note:
@@ -103,22 +101,5 @@ use_note:
     - "a claim about the eternal fate of any person who died by suicide"
     - "a claim about which Donatist texts escape hostile hands"
   years: {from: 311, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Closes F6-E. Both variants are answered. The first is answered by naming
-the outside accounts honestly - `don.source.optatus-against-the-donatists`
-and `don.source.codex-theodosianus-book-16` - rather than pretending a
-neutral observer exists, which is the same discipline
-`don.dw.written-by-our-opponents` applies at F2-E.
-
-The death-wish challenge is answered from the martyr texts' own narrative
-weight (`don.story.passio-marculi`: "not as a man who died, but as a man
-shown, in advance, what completing his own formation would look like";
-`don.story.macrobius-letter`'s closing turn) and from
-`don.core.donatism`'s formation_logic, which names the ideal as "the
-settled readiness the martyr narratives hold up," explicitly not
-necessarily literal death.
-
-The final paragraph refuses to win the argument: the Circumcellion
-charge is neither repeated as fact nor denied, holding `cautions` item 4's
-existence/characterisation split in the voice.

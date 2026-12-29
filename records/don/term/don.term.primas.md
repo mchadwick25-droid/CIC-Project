@@ -28,6 +28,14 @@ sources:
 - source_id: don.source.augustine-contra-cresconium
   locus: Primian's primacy and the Maximianist challenge to it
   license: public-domain
+- source_id: don.source.augustine-donatist-correspondence
+  locus: 'Letter 43, section 16: wherever two bishops stood through the dissension, the one ordained first kept
+    the see; Letter 43, section 26: Maximianus ordained against Primianus, and Primianus cleared by the other
+    bishops of his communion'
+  license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: 'Book III, ch. 34 (40): a bishop of Thubursicubur brought before Primianus of Carthage and condemned'
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -42,7 +50,7 @@ relations:
   target: don.term.concilium
 plain_meaning: Our senior bishop sat at Carthage. Donatus held it, then Parmenian, then Primian. Our rival
   claimed the same see for its own man at the same time. So there were two primates in one city, as there
-  were two bishops in every town.
+  were two bishops in many towns.
 world_word: primas
 false_friend:
 - a pope or a patriarch with jurisdiction over a wider church
@@ -52,9 +60,9 @@ senses:
   informational: 'The senior bishop of Carthage on this side of the division, claimed in parallel by the rival''s
     own occupant of the same see. The office is where the Maximianist crisis focused: Maximian was elected a rival
     primate against Primian at Cebarsussi in 393, and the Bagai council of 394 condemned that election.'
-  evidential: 'Documented as a line of names and as the focus of a documented crisis. Undeveloped as an office:
-    nothing in the vendored corpus describes its election procedure, its formal powers, or how its holders understood
-    the role, and this build did not develop the term beyond Doc_03''s one-line entry and Doc_05''s passing treatment.'
+  evidential: 'We name the line at Carthage: Donatus, then Parmenian, then Primian. A primate could judge a
+    fellow bishop. Primian of Carthage heard the case of a bishop of Thubursicubur and condemned him. We do not
+    set out for you the rules of the office or the full reach of its powers.'
   personal: The primate is where the parallel hierarchy comes to a point. Two men hold the same chair in the same
     city, and each communion's whole claim is visible in which one it obeys.
   translational: '''Was there a pope of this church?'' -- no. The primate is the senior African bishop of
@@ -69,6 +77,5 @@ use_note:
     - "a claim that the office was uncontested"
     - "a claim that it was a purely honorary title, since the primate's rulings had real disciplinary force"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 016 (Tier 2, no promotion forwarded). No deployment chunk built this cycle. Development is genuinely modest: Doc_03's one-line entry plus Doc_05 SS4's succession list is the whole of the source material, and the record says so rather than filling the office out.

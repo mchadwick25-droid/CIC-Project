@@ -24,6 +24,9 @@ sources:
 - source_id: ijc.source.sozomen-he
   locus: VII.4 (the Thessalonica law)
   license: public-domain
+- source_id: ijc.source.ambrose-sermo-contra-auxentium
+  locus: '36 (the emperor is within the church, not above it; cic/texts/npnf210_ambrose-select-works-letters.xml, lines 42659-42664)'
+  license: public-domain
 relations:
 - type: illustrated-by
   target: ijc.quote.no-power-but-of-god
@@ -43,7 +46,7 @@ relations:
 - {type: associated-with, target: ijc.force.imperial-policy-oscillation}
 name: Church-State Alliance and Its Limits [PRIMARY]
 classification: primary
-description: "This is the standing fact every other force in this world moves within. From Constantine's victory and the Milan agreement onward, church office is a form of power close to the state. It is patronized, consulted, and legislated for. It is never again simply private. All three strands take it for granted. Rome and Constantinople both claim rank WITHIN an alliance strong enough to be worth claiming rank in. The Ambrosian strand exists precisely as the alliance's asserted LIMIT. The alliance does not hold in a stable form. The beliefs it favors shift with the reigning emperor. That instability is why the policing of orthodoxy is a matter of its own. It is not a restatement of this one."
+description: "This is the standing fact every other force in this world moves within. From Constantine's victory and the Milan agreement onward, church office is a form of power close to the state. It is patronized, consulted, and legislated for. It is never again simply private. All three strands take it for granted. Rome and Constantinople both claim rank WITHIN an alliance strong enough to be worth claiming rank in. The Ambrosian strand asserts the alliance's LIMIT from inside it. The alliance does not hold in a stable form. The beliefs it favors shift with the reigning emperor. That instability is why the policing of orthodoxy is a matter of its own. It is not a restatement of this one."
 manifestations:
 - the Milan agreement's own text - toleration, restitution, and imperial favor in legal form
 - Constantine convening Nicaea and calling himself a bishop of those outside
@@ -54,19 +57,5 @@ use_note:
   not_for:
     - "a claim that the alliance held in a stable form regardless of the reigning emperor"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Derived from Doc_04 Candidate 2 (Primary; passes all six
-tests; Documented; the ONLY gravity confirmed cross-strand to all three
-strands - Doc_04 SS5, carried precisely: not overstated for any other
-gravity). Encoded as precondition-for the two other Primary gravities
-(the interaction matrix's own "2 is 1's precondition" and "3 is a
-recurring specific use of 2"). The relation to the Ambrosian
-gravity is encoded as tension-with, not the symmetric,
-undifferentiated associated-with: the matrix states this as
-"reshaped by" (4 demonstrates 2's real limits), which tension-with fits
-better. Forces connections per
-Doc_08: produced jointly by 1A-1 and 1B-1; fractured and re-formed
-repeatedly under 2A-1. canon_cells: F3-E (did Constantine corrupt the
-church - did the empire change what you were: this gravity IS that
-question's factual ground, held with its limits) and F3-I.

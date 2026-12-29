@@ -85,6 +85,13 @@ SONNET_4_6_PRICE_TABLE = PriceTable(
     cache_read_per_token=0.30 / 1_000_000,
     source=AWS_PRICE_LIST_SOURCE.format(offer="AmazonBedrockFoundationModels", published="2026-12-16T18:36:10Z"),
 )
+HAIKU_5_5_PRICE_TABLE = PriceTable(
+    input_per_token=0.10 / 1_000_000,
+    output_per_token=0.50 / 1_000_000,
+    cache_write_per_token=0.125 / 1_000_000,  # 5-minute cache write
+    cache_read_per_token=0.01 / 1_000_000,
+    source=AWS_PRICE_LIST_SOURCE.format(offer="AmazonBedrockFoundationModels", published="2026-12-22T18:22:39Z"),
+)
 ERGO_1_0_PRICE_TABLE = PriceTable(
     input_per_token=1.00 / 1_000_000,
     output_per_token=3.00 / 1_000_000,
@@ -127,6 +134,7 @@ _PRICE_BY_MODEL_FAMILY: dict[str, PriceTable] = {
     "claude-opus-5-5": OPUS_5_5_PRICE_TABLE,
     "deepseek.v3.2": DEEPSEEK_V3_2_PRICE_TABLE,
     "claude-sonnet-4-6": SONNET_4_6_PRICE_TABLE,
+    "claude-haiku-5-5": HAIKU_5_5_PRICE_TABLE,
     "amazon.ergo-1.0": ERGO_1_0_PRICE_TABLE,
 }
 

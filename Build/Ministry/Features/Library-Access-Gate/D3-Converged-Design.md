@@ -57,7 +57,7 @@ a pair relationship only makes voicing *possible*: the specific row still
 needs its own explicit tag confirming it was actually part of the documented
 exchange, not merely produced by an aware party (§1.4, §3 CM-8). A CI job asserts, for every real
 world, that the M1 gate battery and the M9 confinement battery are clean
-except for findings named in a waiver list with counts and deadlines (Q3).
+except for findings named in a waiver list with exact counts (Q3; CO-6).
 The runtime is untouched: no loader refusal, no per-turn role cut — the
 package remains the seal exactly as today (I6), and the attestation inside
 it is what `engine/m7` can audit offline.
@@ -317,7 +317,7 @@ change (§6.3) and does three things, in order:
    uses), run `engine.m1.gates.run_all` **and** `engine.m9.confinement.run_all`
    from records on disk (no `restore` step needed — same reasoning as the
    staleness job), then evaluate every finding against `ACCEPTED_OPEN`;
-3. exit 1 on any un-waived finding, any stale waiver, any expired waiver, or
+3. exit 1 on any un-waived finding, any stale waiver, or
    any waiver naming a world that is not grandfathered.
 
 `ACCEPTED_OPEN` follows the *spirit* of `engine/m1/cross_world.py`'s existing
@@ -325,8 +325,8 @@ waiver dict — a dict in code, each entry owned by a named finding and thread �
 but is not that same registry, and does not claim to be (**RF-10**): it lives
 in `engine/m9/enforce.py`, keyed `<layer>:<check>/<world>` rather than
 `<check>/<world>` (so an M1 finding and an M9 finding on the same world never
-collide), and its values are a `Waiver` object (count, deadline, owner)
-rather than a bare string, because Q3 needs count-exactness and dated expiry
+collide), and its values are a `Waiver` object (count, owner)
+rather than a bare string, because Q3 needs the count-exactness
 the existing registry doesn't carry. This makes two `ACCEPTED_OPEN` lists in
 two modules; the relationship, stated rather than assumed: `engine/m9/enforce.py`'s
 list is authoritative for everything M9's `check` command evaluates — every
@@ -338,9 +338,9 @@ list actually owns its check, never both and never neither:
 
 ```python
 ACCEPTED_OPEN: dict[str, Waiver] = {
-    "m1:reciprocity/don":        Waiver(count=52, deadline="YYYY-MM-DD", owner="… the finding and thread that own it"),
-    "m1:voice-perspective/syr":  Waiver(count=1,  deadline="YYYY-MM-DD", owner="…"),
-    "m9:voicing-pair/don":       Waiver(count=192, deadline="YYYY-MM-DD", owner="CM-2/CM-3 (corpus-map); don thread"),
+    "m1:reciprocity/don":        Waiver(count=52, owner="… the finding and thread that own it"),
+    "m1:voice-perspective/syr":  Waiver(count=1, owner="…"),
+    "m9:voicing-pair/don":       Waiver(count=192, owner="CM-2/CM-3 (corpus-map); don thread"),
     ...
 }
 GRANDFATHERED_WORLDS = frozenset({"alx", "cappadocian", "desert", "don", "gallic", "hal", "ijc", "pahc", "syr"})
@@ -354,8 +354,9 @@ spirit as `test_cross_world.py`'s two hygiene tests:
   Fewer means a repair landed and the waiver was not lowered — stale, red
   ("a stale waiver for something already fixed also fails — remove it").
   More means new drift under an old excuse — red.
-- **Deadline passed → red.** The waiver stops suppressing. A deadline is a
-  date, not a comment.
+- **No expiry date (change order CO-6, `Decision-Log.md` entry 24).** A waiver
+  holds until its findings are repaired and its count comes down. The passing
+  of a date never fails the run.
 - **Grandfathering is closed.** A waiver key whose world is not in
   `GRANDFATHERED_WORLDS` fails the hygiene test. That is what "new worlds must
   pass clean before admission" means mechanically: the tenth world can never
@@ -381,14 +382,6 @@ spirit as `test_cross_world.py`'s two hygiene tests:
   findings are already governed by the normal waiver mechanism above.
 - **Fixture is exempt from waivers and never grandfathered**: `fix` must be
   clean by construction (it is the selftest's own baseline).
-
-`deadline` values are Mark's to set at freeze, per world, with the owning
-thread. **[extrapolation]** Recommended default: 90 days from the landing of
-increment 4 for record-side classes (`source-kind`, `shelf-row`,
-`emic-vendored-only`), because those are per-world thread work with no
-external dependency; and "30 days after CM-2/CM-3 land" for `voicing-pair`,
-because no world thread can clear those before corpus-map rules. A deadline
-that the enforcing thread cannot meet on its own is not a deadline.
 
 ### 4.3 What the waiver list looks like on day one
 
@@ -491,7 +484,7 @@ states ("requiredness beyond the floor is the field-completion gate's job").
 `COMPLETION_REQUIRED["source"]` is **not** changed: making `kind` required
 there would fail every existing source record (398 across the nine worlds,
 400 with the fixture's two) at the schema layer on day one, which is the
-same finding `source-kind` already reports with a waiver and a deadline. New
+same finding `source-kind` already reports with a waiver. New
 worlds' source records are born with all three fields because `source-kind`
 and `shelf-row` fire on them un-waivable.
 
@@ -720,8 +713,7 @@ for them. **Corrected dependency statement (RF-6):** increment 7's
 `shelf_row` half cannot complete until CM-1 lands (only its `kind` half can
 proceed before then), and increment 8 cannot ship until CM-4 exists —
 increment 8 is not the *only* one waiting on corpus-map, as an earlier draft
-of this section said. `voicing-pair` becomes clearable — and its waiver
-deadline becomes real — only after CM-2/CM-3/CM-8; until then, R-4's carve-out
+of this section said. `voicing-pair` becomes clearable only after CM-2/CM-3/CM-8; until then, R-4's carve-out
 (§4.2) is what keeps new-world admission from being hostage to that timeline.
 
 ---

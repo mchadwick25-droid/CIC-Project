@@ -20,7 +20,7 @@ confidence:
     the position this world's commitment was argued against, never as an adjudication of it.
 sources:
 - source_id: hal.source.augustine-city-of-god
-  locus: "City of God XVIII.43 (cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 36730-36743)"
+  locus: "City of God XVIII.43 (cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 36721-36755)"
   license: public-domain
 text: >-
   Our times, however, have enjoyed the advantage of the presbyter Jerome, a man most learned, and
@@ -40,13 +40,13 @@ speaker_or_author: Augustine of Hippo, in the City of God
 license: verbatim
 modern_lens_note: >-
   Read what he actually concedes before he refuses. Jerome is learned; Jerome has all three
-  languages; the Jews themselves grant his work is faithful; the Septuagint translators erred in
-  many places. Augustine gives away every point of scholarship and then declines the conclusion,
-  because for him the question was never which text is more accurate but which text the churches
-  have received. A modern reader, trained to think accuracy settles it, will read this as evasion.
-  It is a different account of what a translation is for - and it is the account that won, in the
-  sense that the Latin churches went on using the old version for generations after Jerome's was
-  finished.
+  languages; the Jews themselves grant his work is faithful, and they say the Septuagint
+  translators erred in many places. Augustine gives away every point of scholarship and then
+  declines the conclusion. For him the question turns on the authority of the seventy, who he
+  holds were moved by one divine Spirit, and on the version the churches have received. A modern
+  reader, trained to think accuracy settles it, will read this as evasion. It is a different
+  account of what a translation is for. In his own day, he says, the Latin churches used a Latin
+  version made from the Septuagint.
 retrieval:
   tier: 2
   retrieve_when:
@@ -60,22 +60,4 @@ relations:
 - type: tension-with
   target: hal.gravity.hebraica-veritas
 ---
-Verified verbatim against the vendored file at line 36715.
-DISCLOSED: the NPNF prints a bracketed editorial note by Philip Schaff
-after "not from the Greek, but from the Hebrew", giving Jerome's dates and
-the Vulgate's later standing; it is excised here as nineteenth-century
-apparatus and is not part of Augustine's text.
-
-Declared `tension-with` hal.gravity.hebraica-veritas rather than
-`illustrates` anything. This is the position that gravity was formed
-against, stated at full strength by someone who admired the man he was
-overruling.
-
-The quote ends at "high priest" marked with a trailing ellipsis: the
-source's sentence continues with a semicolon into a further, separate
-argument (that a sign of divinity appearing in the seventy translators,
-not just scholarly consensus, validates them) - a different theological
-point modern_lens_note doesn't address, so the ellipsis marks the
-truncation honestly rather than restoring it. The record's gloss is
-specifically about the concession-then-refusal structure, complete at
-"high priest".
+The text is City of God XVIII.43, at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 36730-36743.

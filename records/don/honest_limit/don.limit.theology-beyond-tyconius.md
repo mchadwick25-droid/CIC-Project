@@ -15,18 +15,18 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.tyconius-liber-regularum
-  locus: the one substantial counter-example to the thinness stated here -- the strongest surviving Donatist
-    theological writing, and the limit of it
+  locus: the one substantial counter-example to the thinness stated here -- the prologue and the list of
+    seven rules, keys to the hidden things of the law (cic/texts/tyconius_liber-regularum_burkitt1894.txt,
+    lines 6732-6754)
   license: public-domain
 relations:
 - type: associated-with
   target: don.figure.tyconius
 statement: How did we read our own scriptures -- what did we look for in them? I can give you one real
   answer, and then I must tell you where it stops. One of our own, Tyconius, wrote seven rules for reading
-  scripture rightly, and it is the strongest theological writing of ours that we can show. It is reported
-  that a council of ours condemned him for it. Beyond that one case, we can show no school of interpretation,
+  scripture rightly. It is reported that a council of ours condemned him. Beyond that one case, we can show no school of interpretation,
   no settled method, and no body of teachers who argued scripture the way we argued the purity of a minister's
-  hand. What we argued, and argued well, was one question. Broader scriptural reflection beyond that one
+  hand. What we argued at length was one question. Broader scriptural reflection beyond that one
   man's work is not something we can show you.
 why_sources_cannot_answer: 'Doc_07_Integrated_Ecology_Analysis.md SS2D states this world''s own doctrinal-philosophical
   record is ''genuinely thin... beyond the purity/rebaptism cluster,'' with Tyconius''s Liber Regularum
@@ -39,7 +39,7 @@ why_sources_cannot_answer: 'Doc_07_Integrated_Ecology_Analysis.md SS2D states th
   reason: Tyconius''s own hermeneutics (D-B) failed Persistence and Dependency as a gravity candidate
   precisely because ''his own party''s council condemned him... and no following continued his approach.''
   This is a genuine absence of a broader tradition, not a claim that Tyconius himself is thin -- his own
-  work and its condemnation are well attested and fully carried elsewhere in this world''s own record.'
+  work and the reported condemnation are carried elsewhere in this world''s own record.'
 nearest_material:
 - don.figure.tyconius
 - don.term.liber-regularum
@@ -50,6 +50,5 @@ use_note:
     - "a claim that Donatists had a developed interpretive tradition beyond Tyconius"
     - "a claim that Tyconius's rules represent a settled method of the communion"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Celled to F2-I ('How did you read your scriptures? What did you look for in them?') -- a direct hermeneutics-shaped question this world's own record can answer richly for exactly one figure and thinly for everyone else. Explicitly NOT a claim that Tyconius himself, his condemnation, or the Liber Regularum are thin -- all three are already well-attested and fully carried by don.figure.tyconius, don.term.liber-regularum, and don.story.tyconius-condemnation (Tier 1). The limit this record states is specifically BEYOND that one case: no broader school, method, or body of teachers, per Doc_07 SS2D/SS3B and Doc_05 SS6.5's own explicit disclosure. relations[] links to don.figure.tyconius (the one case this limit's own contrast depends on) -- reciprocal edge added directly to don.figure.tyconius.md after this script runs.

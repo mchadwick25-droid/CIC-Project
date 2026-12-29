@@ -23,10 +23,12 @@ sources:
   locus: the whole record - the Lucilla material and the unnamed woman paralleled to her
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
-  locus: Against the Donatists I.16 - the quarrel of Lucilla against Caecilian
+  locus: Against the Donatists I.16 - the quarrel of Lucilla against Caecilian (cic/texts/optatus_against-the-donatists.txt,
+    lines 197-199; it was said that she kissed a bone of some martyr before communion)
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
-  locus: the Gesta apud Zenophilum - the four hundred pieces of silver traced in court
+  locus: the Gesta apud Zenophilum - the four hundred pieces of money traced in court (cic/texts/optatus_against-the-donatists.txt,
+    lines 6198, 6576, 6776)
   license: public-domain
 names:
 - name: Lucilla
@@ -38,7 +40,7 @@ dates:
     named in the 320 proceedings before Zenophilus as the source of the money. Birth, death and family
     unrecorded.
 narratable: true
-bridge_line: A rich woman of Carthage who kissed a martyr's bone before communion. She was rebuked
+bridge_line: A rich woman of Carthage who, it was said, kissed a martyr's bone before communion. She was rebuked
   for it. Optatus says her money paid for the bishop set up against the man who rebuked her.
 relations:
 - type: associated-with
@@ -46,26 +48,3 @@ relations:
 - type: associated-with
   target: don.story.gesta-apud-zenophilum
 ---
-THE ONE NAMED WOMAN IN THIS WHOLE WORLD'S RECORD, and she survives only
-inside the founding hostile narrative's explanation for why the schism
-happened at all. That is the Article 20 situation this world's own
-source ecology names, and the discharge it makes is this: the accusation
-against her only lands if her agency and standing were real. A hostile
-source that needs a woman's power in order to blame her has attested
-that power, whatever it meant to do. That is an against-the-grain
-textual trace, not an absence - and it is also the whole of what can be
-claimed.
-
-A SECOND WOMAN, NEVER NAMED, STANDS BEHIND THE MAXIMIANIST SCHISM.
-Augustine draws the parallel to Lucilla himself, by name, in the same
-paragraph, and does not name the other woman at all. She has no figure
-record here because she has no name and no attested act beyond that
-parallel; the source record don.source.lucilla-and-the-second-unnamed-
-woman carries her, and don.story.bagai-reconciliation's body note
-points back to it. Naming a figure record after an unnamed woman would
-put a false address on a real absence.
-
-READ HER STORY AND THE COURT PROCEEDING TOGETHER. don.story.lucilla-
-affair is Optatus's narration; don.story.gesta-apud-zenophilum is the
-transcript that follows the same money into a courtroom seven years
-later and is the harder, better-attested half of the pair.

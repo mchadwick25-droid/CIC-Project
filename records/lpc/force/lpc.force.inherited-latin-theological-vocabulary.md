@@ -21,14 +21,23 @@ sources:
   locus: Letter CCIX §3, a Punic-speaking bishop sought for Fussala ('acquainted with the Punic language')
     -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 54466-54469
   license: public-domain
+- source_id: lpc.source.optatus-against-the-donatists
+  locus: Against Parmenian I.9, heretics confuted in their time by Tertullian of Carthage and other champions
+    of the Catholic Church; cic/texts/optatus_against-the-donatists.txt, lines 137-139
+  license: public-domain
+- source_id: lpc.source.augustine-reply-to-faustus-the-manichaean
+  locus: Reply to Faustus XIII.4, this heresy began not only after Tertullian, but after Cyprian; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 5571
+  license: public-domain
 relations:
 - type: associated-with
   target: lpc.gravity.preaching-and-catechesis
 name: The Inherited Latin Theological Vocabulary
 kind: initiating
 description: >-
-  Before our years begin, North African Latin Christianity already had a lively local literary culture.
-  It had a Latin theological vocabulary too, already at work in Tertullian's writings at Carthage.
+  Before our years begin, North African Latin Christianity already had a writer of its own, Tertullian of
+  Carthage. He wrote before Cyprian, and argued against the heretics of his day. A Latin theological vocabulary
+  was already at work in his writings.
 
 
   The words were already to hand. What had to be argued could be argued in Latin, the church's own language
@@ -36,14 +45,10 @@ description: >-
   bishop who knew Punic.
 
 
-  This made preaching and teaching possible as the main way of forming people. That work needs a language
-  able to carry the content.
-
-
-  The vocabulary does not shape what we hold. It shapes only how we say it.
+  Preaching and teaching in Latin could carry the work of forming people. That work needs a language able
+  to carry the content.
 manifestations:
-- the Latin theological vocabulary Tertullian is credited with forging, already available to this world's
+- the Latin theological vocabulary already at work in Tertullian's writings, available to this world's
   bishops without needing to be invented
 matrix_cell: 1B
 ---
-Taken from Doc_08 §3 Force 1B-3 (Cell 1B, Initiating/Internal). relations[] carries the gravity<->force edge (G4) named above. sources[] cites only Letter CCIX §3, for the Punic sentence. The Tertullian corpus is excluded from this world, so no Tertullian source record exists to cite, and none is invented.

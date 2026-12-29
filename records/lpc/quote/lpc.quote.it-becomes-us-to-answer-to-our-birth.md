@@ -15,7 +15,7 @@ use_note:
     - "a claim that 'aliens' means beings from elsewhere or that 'degenerate' means depraved"
     - "a claim that the critical Latin text names strangers, which only older editions print"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -29,7 +29,7 @@ confidence:
 sources:
 - source_id: lpc.source.pontius-life-and-passion-of-cyprian
   locus: Life of Cyprian, section 9; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
-    lines 27967-27975; Latin at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt,
+    lines 27967-27975 (the sermon to the people gathered in one place is introduced at lines 27957-27962); Latin at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt,
     lines 40837-40843
   license: public-domain
 retrieval:
@@ -42,8 +42,8 @@ retrieval:
   - participant asks what the people then did -- lpc.quote.good-done-to-all-not-only-the-household gives
     that
 claim_guards:
-- The words are Pontius's report of a sermon he heard, not a text of Cyprian's own; the speaker must not
-  present them as a sermon Cyprian wrote down.
+- Pontius reports a sermon Cyprian gave to the people gathered in one place. It is not a text of Cyprian's
+  own. The speaker must not present it as a sermon Cyprian wrote down.
 - The passage does not say the persecutors themselves were helped; the speaker must not supply that.
 relations:
 - type: associated-with
@@ -68,4 +68,3 @@ modern_rendering: God makes His sun rise without ceasing. From time to time He g
   live up to our birth. Those who are clearly born of God should not fall short of their birth. Instead,
   the good Father's line should be proved in His children, as they strive to match His goodness.”
 ---
-Pontius, Life and Passion of Cyprian, section 9. English in the ANF translation at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27967-27975. Latin in Hartel's edition at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 40837-40843 (OCR text). The sentences before it, in which Cyprian urges love of enemies after the pattern of Matthew v. 44-45, are left out. The passage carries the story lpc.story.the-plague-and-the-enemies.

@@ -34,6 +34,8 @@ sources:
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
     the Augsburg Confession -- 'the exalted title of being the spiritual life and the perfect life'
+    (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 974-984); works 'in every calling be
+    pleasing to God' (lines 497-500)
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: the Apology
@@ -59,33 +61,27 @@ relations:
 - type: associated-with
   target: witt.term.marriage
 plain_meaning: We mock the old claim that monks and clergy hold a special 'spiritual' status. Every calling,
-  we say, is equally holy in God's eyes.
-world_word: '''spiritual'' -- Geysterey, a claimed status mocked in our own scare-quotes'
+  we say, can please God.
+world_word: '''spiritual'' -- Geysterey, a claimed status we mock'
 false_friend:
 - '''spiritual'' heard as inward, devout, or non-material, rather than a claimed status we mock'
 senses:
   informational: '''Few people will become monks and "spiritual," because the Gospel is beginning to shine,
-    and it reveals that "spirituality"'' -- our own translator supplies the German lemma from the text
-    itself, Geysterey. ''This one saying of Christ mightily condemns all orders and spiritual rules.''
+    and it reveals that "spirituality"'' -- in our founder''s German, Geysterey. ''This one saying of Christ mightily condemns all orders and spiritual rules.''
     Our confession names the claim: ''the exalted title of being the spiritual life and the perfect life''
     -- and the works such a life produces, we say, are not ''as noble and good as if God should pick up
     a straw.'''
-  evidential: Attested at the founder's own text, whose translator supplies the German lemma directly
-    from what the text itself carries.
-  personal: We mock this claimed status openly, in scare-quotes, against which every calling stands equally
-    holy.
-  translational: Do not hear 'spiritual' as inward devotion or non-materiality; we mean a claimed status
-    over other Christians, mocked by us in scare-quotes.
-quick_meaning: A claimed clergy status we mock. Every calling is equally holy.
+  evidential: Our founder mocks the claim in his own letter, and our confession names it.
+  personal: We mock this claimed status openly, and hold that every calling can please God.
+  translational: Do not hear 'spiritual' as inward devotion or as something not bodily. We mean a status
+    some claimed over other Christians, and we mock it.
+quick_meaning: A claimed clergy status we mock. Every calling can please God.
 distortion_risk: high
 use_note:
-  means: "'Spiritual' as Geysterey meant a status claimed by monks and clergy and mocked in scare-quotes, since every calling is equally holy in God's eyes."
+  means: "'Spiritual' as Geysterey meant a rank that monks and clergy claimed and we mock, since each calling can please God."
   not_for:
     - "'spiritual' as inward, devout or non-material"
     - "the structural pairing of estates"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 8.4 ('spiritual' / 'spirituality', Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [AS][DR][TC]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

@@ -25,9 +25,10 @@ modern_rendering: >-
 speaker_or_author: ijc.figure.constantine
 license: verbatim
 modern_lens_note: >-
-  'Bishop' here is Constantine's own self-applied metaphor for his administrative oversight role,
-  not a claim to priestly or sacramental office - the word's plain modern reading (an ordained
-  church officer) would mislead.
+  'Bishop' here is a word Constantine applied to himself, for oversight of what lies outside the
+  Church. It is not a claim to priestly or sacramental office, and the word's plain modern reading
+  (an ordained church officer) would mislead. Eusebius ties it to his care that his subjects lead a
+  godly life.
 retrieval:
   tier: 2
   retrieve_when:
@@ -41,11 +42,5 @@ use_note:
     - "a claim that Constantine claimed priestly or sacramental office"
     - "a claim that the saying's meaning is settled, when it rests on Eusebius's single report in a posthumous panegyric"
   years: {from: 337, to: 340}
-  status: reviewed
+  status: provisional
 ---
-Text verified verbatim against the vendored file. Reported
-by Eusebius from table-talk ("addressing them in my hearing") in a
-posthumous panegyric - single-source, meaning contested; the full
-contest is ijc.contested.bishop-of-those-outside. The scholarly
-shorthand "bishop of those outside" is a rendering of the same Greek;
-this edition's wording is what is quotable here.

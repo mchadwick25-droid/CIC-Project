@@ -1,0 +1,2 @@
+Sentences read: 24 | supported+fair: 24 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf108, Psalm CXXXVII section 12 (lines 27121-27122); modern_rendering and modern_lens_note faithful; guards checked: the passage names no audience, does not say the desire dies, and the Babylon/verse material sits before it in sections 11-12 (lines 27110-27120).

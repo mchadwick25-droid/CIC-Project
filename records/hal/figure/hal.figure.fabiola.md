@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep77
-  locus: whole letter (the sole substantial account)
+  locus: "whole letter (the sole substantial account); sec. 6, she sold her property and founded a hospital for sufferers from the streets (cic/texts/npnf206_jerome-principal-works.xml, lines 17539-17544); sec. 7, a short stay as Jerome's guest (cic/texts/npnf206_jerome-principal-works.xml, lines 17586-17589); sec. 8, she went back to her native land (cic/texts/npnf206_jerome-principal-works.xml, lines 17662-17668)"
   license: public-domain
 names:
 - name: Fabiola
@@ -32,14 +32,5 @@ narratable: true
 bridge_line: >-
   the Roman woman who divorced and married again, did public penance, and then
   spent her fortune bringing the sick in from the streets. She founded that
-  work in Rome and never lived at Bethlehem
+  work in Rome. She stayed with us only a short time, then went home to Rome
 ---
-Time-limited and Rome-based by the record's own finding: a genuine node in
-the network's patronage and charitable dimension, never smoothed into
-equivalence with Paula's or Eustochium's Bethlehem residency. Everything
-rests on Ep. 77 (the hospital included - later tradition depends on
-Jerome). Her divorce-and-remarriage history, and the community's reception
-of her after public penance, is this world's most direct material for the
-divorce/remarriage identity-collision cell - handled at
-hal.dw.marriage-ending. Death year contested
-(hal.contested.chronology).

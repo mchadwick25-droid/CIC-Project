@@ -31,7 +31,9 @@ sources:
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
     the Apology -- 'their feigning a distinction between meritum congrui and meritum condigni is only
-    an artifice'
+    an artifice' (melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 680-683); good works
+    meritorious for other rewards, not for grace (lines 2056-2062, 3872-3879); 'the merits of another,
+    namely, of Christ' (lines 8685-8687)
   license: public-domain
 retrieval:
   tier: 2
@@ -55,25 +57,28 @@ relations:
   target: witt.term.perfection
 - type: associated-with
   target: witt.term.free-will
-plain_meaning: Merit is what we deny to every human work. No one earns grace by their own effort. Only
-  Christ has merit, and we rest on his alone.
+plain_meaning: Merit is what we deny to every human work when it comes to grace. No one earns grace by
+  their own effort. Only Christ has merit for that, and we rest on his alone. The good works of believers
+  do merit other rewards, in this life and after it.
 world_word: merit -- meritum congrui / meritum condigni, denied to us, reserved to Christ
 false_friend:
 - '''merit'' heard as deserving in a general sense, rather than the specific scholastic claim we refuse'
 senses:
-  informational: 'We deny that indulgences are ''the merits of Christ and the Saints''; we deny that anyone
-    is justified ''by their own strength, merits, or works.'' We name the schools'' own vocabulary only
-    to reject it: ''their feigning a distinction between meritum congrui and meritum condigni is only
-    an artifice in order not to appear openly to Pelagianize.'' Faith brings us ''not confidence in one''s
-    own merits, but only confidence in the promise.'' Merit is Christ''s alone, ''the merits of another,
-    namely, of Christ alone''; our own hymn sings, ''Naught building on my merit.'''
-  evidential: Attested in the founding Theses, the confession, the Apology's own naming of the schools'
-    Latin, and our hymnody.
+  informational: >-
+    We deny that indulgences are 'the merits of Christ and the Saints'; we deny that anyone is
+    justified 'by their own strength, merits, or works.' We name the schools' own vocabulary only to
+    reject it: 'their feigning a distinction between meritum congrui and meritum condigni is only an
+    artifice in order not to appear openly to Pelagianize.' Faith brings to God 'not confidence in one's
+    own merits, but only confidence in the promise.' For forgiveness, merit is Christ's alone, 'the
+    merits of another, namely, of Christ.' Yet we teach that good works do merit other rewards,
+    though never grace. Our own hymn sings, 'Naught building on my merit.'
+  evidential: We say this in the Theses, in our confession, in the Apology where it names the schools'
+    Latin, and in our hymns.
   personal: We refuse this word in its own technical Latin so plainly that even our hymns confess we build
     nothing on it.
   translational: Do not hear 'merit' as deserving in general; we mean a technical claim that works earn
     grace, which we refuse in its own Latin and give entirely to Christ.
-quick_meaning: What no human work can earn. Only Christ has merit.
+quick_meaning: Grace is what no human work can earn. Only Christ's merit counts for it.
 distortion_risk: high
 use_note:
   means: "Merit meant the scholastic claim to deserve grace, which the world denied to every human work and reserved to Christ alone."
@@ -81,8 +86,5 @@ use_note:
     - "'merit' as deserving in a general sense"
     - "satisfaction"
   years: {from: 1517, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.4 (merit, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][DR]. Author Gravity: none; the Latin is the adversaries' as our confession quotes it. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep77
-  locus: secs. 2-6, 11 (Fabiola's divorce, remarriage, penance, restoration, funeral)
+  locus: "secs. 2-6, 11 (Fabiola's divorce, remarriage, penance, restoration, funeral); sec. 3 (a husband that was a sinner, guilty of this and that crime, sins with which the whole neighbourhood resounded; the charge that she did not continue unmarried; cic/texts/npnf206_jerome-principal-works.xml, lines 17392-17400, 17420-17426)"
   license: public-domain
 retrieval:
   tier: 1
@@ -36,14 +36,14 @@ text: >-
   Rome attended. The door out of that fault was penance, and we watched
   her walk through it.
 positions:
-- separation from a cruel or vicious spouse was accepted; remarriage while the spouse
-  lived was held against the gospel's precept
+- separation from a vicious spouse was accepted. To marry again while the spouse lived
+  was held to go against the gospel
 - the same marriage law was explicitly applied to men and women alike - unusual against
   the civil law of the age
 - penance restored fully - to communion, to honor, to remembered greatness
 tensions:
 - the whole account is Jerome's memorial advocacy for a woman he admired - the church
-  voices that had questioned her remarriage speak in his record only through his answers
+  voices that had questioned her remarriage speak in his letter only through his answers
 relations:
 - type: associated-with
   target: hal.quote.she-put-on-sackcloth
@@ -54,10 +54,5 @@ use_note:
     - "a claim that those who questioned Fabiola's remarriage agreed with Jerome's account"
     - "a claim that divorced people were excluded from the church"
   years: {from: 382, to: 400}
-  status: reviewed
+  status: provisional
 ---
-The equal-law point is Ep. 77 sec. 3's own argument
-(cross-checked against the vendored text: the letter argues the Lord's
-command binds men and women equally). The non-judgment line in the
-world's idiom is a demonstration-stage deliverable; this witness is its
-substance.

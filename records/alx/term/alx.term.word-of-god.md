@@ -24,6 +24,9 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 1-5
   license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: "V, preface fragment (all the sacred books are one book; Christ written about in the Pentateuch, the Prophets and the Psalms; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 24553-24561)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,9 +48,9 @@ false_friend:
 - a synonym for the Bible
 - an ancient document with religious authority
 senses:
-  informational: John's Gospel opens not with Scripture but with the Word - the one through whom
-    everything was made, who then "became flesh." Scripture is where that same Word speaks most
-    directly to the soul now, not what the Word is.
+  informational: John's Gospel opens not with Scripture but with the Word, the one through whom
+    everything was made, who then "became flesh." Scripture is where that same Word speaks to the
+    soul now. It is not what the Word is.
   evidential: Clement locates the Word's address in creation, philosophy, and now Christ and Scripture
     together; Origen traces the Word's modes of address across creation, text, and soul; Athanasius
     reads the Word who creates as the same Word who restores.
@@ -64,11 +67,5 @@ use_note:
     - "treating it as a synonym for the Bible"
     - "describing it as an ancient document with religious authority"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex024, "Word of God") at Mark's direction, as a
-draft, not a final version.
-
-The evidential claim's philosophy strand is Protrepticus Chapter VI ("By
-Divine Inspiration Philosophers Sometimes Hit on the Truth", anf02 line
-17067); locus is "I, VI".

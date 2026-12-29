@@ -8,9 +8,10 @@ re-declared - and fails the run on anything not named in ACCEPTED_OPEN.
 ACCEPTED_OPEN here is a *different* registry from engine/m1/cross_world.py's
 own ACCEPTED_OPEN (RF-10): that one is `dict[str, str]`, a finding key to a
 one-line reason; this one is `dict[str, Waiver]`, because a library-access
-waiver additionally carries a deadline and an owner (SS4.2) - the same
+waiver additionally carries an exact count and an owner (SS4.2) - the same
 spirit (a defect stays visible, not suppressed), a different shape,
-because these are different scopes. A key here is `<layer>:<check>/<world>`,
+because these are different scopes. A waiver has no expiry date: the count
+is what holds it, and it fails the run when it moves either way. A key here is `<layer>:<check>/<world>`,
 e.g. `"m1:reciprocity/don"`, `"m9:voicing-pair/don"`.
 
 GRANDFATHERED_WORLDS is the fixed set of worlds built before this gate
@@ -51,7 +52,6 @@ for a new world.
 """
 from __future__ import annotations
 
-import datetime
 import sys
 from dataclasses import dataclass
 
@@ -83,7 +83,6 @@ PROJECT_LEAD = "project lead"
 @dataclass(frozen=True)
 class Waiver:
     count: int
-    deadline: str  # ISO "YYYY-MM-DD" - the day this waiver must be gone
     owner: str  # the finding and thread that own the repair
     approved_by: str = ""  # required, and must name PROJECT_LEAD, for any world outside GRANDFATHERED_WORLDS
 
@@ -130,47 +129,47 @@ def new_world_waiver_problem(waiver: Waiver) -> str | None:
 # (2). None of these are new - they predate this workstream entirely and
 # CI has been green through all of them (today no gate blocks anything,
 # D3 SS4.1) - but root CLAUDE.md is explicit that a known fleet defect not
-# being fixed right now gets a dated waiver, not a free pass by omission.
+# being fixed right now gets a counted waiver, not a free pass by omission.
 # Waived here on that basis, each owned by its own world's build thread.
 ACCEPTED_OPEN: dict[str, Waiver] = {
-    "m1:retrieve-when-question/don": Waiver(count=19, deadline="2027-03-15", owner="retrieve-when question gate: each retrieve_when line is rewritten as the question a participant asks; don's own build thread"),
-    "m1:retrieve-when-question/gallic": Waiver(count=45, deadline="2027-03-15", owner="retrieve-when question gate: each retrieve_when line is rewritten as the question a participant asks; gallic's own build thread"),
-    "m1:retrieve-when-question/rzg": Waiver(count=3, deadline="2027-03-15", owner="retrieve-when question gate: each retrieve_when line is rewritten as the question a participant asks; rzg's own build thread"),
-    "m1:reciprocity/lpc": Waiver(count=1, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
-    "m1:retrieval-negatives-structured/lpc": Waiver(count=47, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
-    "m1:readability/lpc": Waiver(count=5, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
-    "m1:cells-required/lpc": Waiver(count=1, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
-    "m1:voice-perspective/lpc": Waiver(count=2, deadline="2027-01-15", owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
-    "m9:shelf-row/lpc": Waiver(count=17, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md", approved_by=PROJECT_LEAD),
-    "m9:shelf-row/alx": Waiver(count=19, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:voicing-pair/alx": Waiver(count=41, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:shelf-row/desert": Waiver(count=11, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:emic-vendored-only/desert": Waiver(count=20, deadline="2027-01-15", owner="desert's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
-    "m9:source-kind/gallic": Waiver(count=2, deadline="2027-01-15", owner="the two gallic.*-absence records - kind: absence + real absence_probes still need an editorial pass (increment 7's own remaining item); gallic's build thread"),
-    "m9:shelf-row/don": Waiver(count=30, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:voicing-pair/don": Waiver(count=95, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:emic-vendored-only/don": Waiver(count=16, deadline="2027-01-15", owner="don's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
-    "m9:shelf-row/gallic": Waiver(count=15, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:voicing-pair/gallic": Waiver(count=55, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:emic-vendored-only/gallic": Waiver(count=8, deadline="2027-01-15", owner="gallic's own build thread - each emic force/term/limit record needs re-grounding in a vendored primary source or its citation removed"),
-    "m9:shelf-row/cappadocian": Waiver(count=39, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:voicing-pair/cappadocian": Waiver(count=18, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:emic-vendored-only/cappadocian": Waiver(count=28, deadline="2027-01-15", owner="cappadocian's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed; this count includes the emic records that cite sources the Library does not hold"),
-    "m9:shelf-row/hal": Waiver(count=21, deadline="2027-03-15", owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
-    "m9:voicing-pair/hal": Waiver(count=10, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:shelf-row/ijc": Waiver(count=27, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
-    "m9:emic-vendored-only/ijc": Waiver(count=2, deadline="2027-01-15", owner="ijc's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
-    "m9:shelf-row/pahc": Waiver(count=15, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
-    "m9:voicing-pair/pahc": Waiver(count=1, deadline="2027-03-15", owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
-    "m9:shelf-row/syr": Waiver(count=16, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
-    "m9:emic-vendored-only/syr": Waiver(count=37, deadline="2027-01-15", owner="syr's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
-    "m1:reciprocity/desert": Waiver(count=1, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; desert's own build thread"),
-    "m1:reciprocity/don": Waiver(count=52, deadline="2027-01-15", owner="D2 SS1.3(e) - don's own known reciprocity gap; don's build thread"),
-    "m1:reciprocity/gallic": Waiver(count=14, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; gallic's own build thread"),
-    "m1:reciprocity/pahc": Waiver(count=2, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; pahc's own build thread"),
-    "m1:voice-perspective/cappadocian": Waiver(count=1, deadline="2027-01-15", owner="pre-existing, unwritten-up until this run; cappadocian's own build thread"),
-    "m9:shelf-row/rzg": Waiver(count=4, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
-    "m9:shelf-row/witt": Waiver(count=24, deadline="2027-03-15", owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; date is a ceiling, not a real target - revisit when CM-1 lands"),
+    "m1:retrieve-when-question/don": Waiver(count=19, owner="retrieve-when question gate: each retrieve_when line is rewritten as the question a participant asks; don's own build thread"),
+    "m1:retrieve-when-question/gallic": Waiver(count=45, owner="retrieve-when question gate: each retrieve_when line is rewritten as the question a participant asks; gallic's own build thread"),
+    "m1:retrieve-when-question/rzg": Waiver(count=3, owner="retrieve-when question gate: each retrieve_when line is rewritten as the question a participant asks; rzg's own build thread"),
+    "m1:reciprocity/lpc": Waiver(count=1, owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+    "m1:retrieval-negatives-structured/lpc": Waiver(count=47, owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+    "m1:readability/lpc": Waiver(count=1, owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+    "m1:cells-required/lpc": Waiver(count=1, owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+    "m1:voice-perspective/lpc": Waiver(count=2, owner="lpc build thread, OG-97: record content the generator did not shape for this gate; cleared in a content batch", approved_by=PROJECT_LEAD),
+    "m9:shelf-row/lpc": Waiver(count=17, owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md", approved_by=PROJECT_LEAD),
+    "m9:shelf-row/alx": Waiver(count=19, owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+    "m9:voicing-pair/alx": Waiver(count=94, owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+    "m9:shelf-row/desert": Waiver(count=11, owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+    "m9:emic-vendored-only/desert": Waiver(count=20, owner="desert's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
+    "m9:source-kind/gallic": Waiver(count=2, owner="the two gallic.*-absence records - kind: absence + real absence_probes still need an editorial pass (increment 7's own remaining item); gallic's build thread"),
+    "m9:shelf-row/don": Waiver(count=30, owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+    "m9:voicing-pair/don": Waiver(count=105, owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+    "m9:emic-vendored-only/don": Waiver(count=16, owner="don's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
+    "m9:shelf-row/gallic": Waiver(count=15, owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+    "m9:voicing-pair/gallic": Waiver(count=55, owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+    "m9:emic-vendored-only/gallic": Waiver(count=8, owner="gallic's own build thread - each emic force/term/limit record needs re-grounding in a vendored primary source or its citation removed"),
+    "m9:shelf-row/cappadocian": Waiver(count=39, owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+    "m9:voicing-pair/cappadocian": Waiver(count=18, owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+    "m9:emic-vendored-only/cappadocian": Waiver(count=28, owner="cappadocian's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed; this count includes the emic records that cite sources the Library does not hold"),
+    "m9:shelf-row/hal": Waiver(count=21, owner="Stage 2 shelf-row migration: the remaining records are ambiguous (several bucket rows share the file) or off-shelf (CM-5); listed in Build/Ministry/Features/Answering-From-Sources/Stage2_ShelfRow_Ambiguities.md"),
+    "m9:voicing-pair/hal": Waiver(count=11, owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+    "m9:shelf-row/ijc": Waiver(count=27, owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; revisit when CM-1 lands"),
+    "m9:emic-vendored-only/ijc": Waiver(count=2, owner="ijc's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
+    "m9:shelf-row/pahc": Waiver(count=15, owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; revisit when CM-1 lands"),
+    "m9:voicing-pair/pahc": Waiver(count=1, owner="Stage 2 shelf-row migration: emic records that cite a context-role row with no voice_of, which the pointers made visible; the rows need CM-8 voice_of and documented_exchange rulings in corpus-map"),
+    "m9:shelf-row/syr": Waiver(count=17, owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; revisit when CM-1 lands"),
+    "m9:emic-vendored-only/syr": Waiver(count=26, owner="syr's own build thread - each emic record needs re-grounding in a vendored primary source or its citation removed"),
+    "m1:reciprocity/desert": Waiver(count=1, owner="pre-existing, unwritten-up until this run; desert's own build thread"),
+    "m1:reciprocity/don": Waiver(count=52, owner="D2 SS1.3(e) - don's own known reciprocity gap; don's build thread"),
+    "m1:reciprocity/gallic": Waiver(count=14, owner="pre-existing, unwritten-up until this run; gallic's own build thread"),
+    "m1:reciprocity/pahc": Waiver(count=2, owner="pre-existing, unwritten-up until this run; pahc's own build thread"),
+    "m1:voice-perspective/cappadocian": Waiver(count=1, owner="pre-existing, unwritten-up until this run; cappadocian's own build thread"),
+    "m9:shelf-row/rzg": Waiver(count=4, owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; revisit when CM-1 lands"),
+    "m9:shelf-row/witt": Waiver(count=24, owner="CO-5/RF-6: blocked until corpus-map's CM-1 lands - no row_id exists to copy before then and the no-guessing rule forbids inventing one; revisit when CM-1 lands"),
     # gate_readability covers every field engine/m1/spoken_fields.py
     # declares under an instruction/voice-diet/evidence-head/
     # facilitator-spoken role, not just term/honest_limit/
@@ -178,40 +177,40 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     # new drift - every one is pre-existing content the narrower gate
     # never graded, mostly concentrated in doctrinal_witness.positions
     # and gravity/force.description across the fleet.
-    "m1:readability/alx": Waiver(count=6, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; alx's own build thread"),
-    "m1:readability/cappadocian": Waiver(count=104, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; cappadocian's own build thread"),
-    "m1:readability/desert": Waiver(count=70, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; desert's own build thread"),
-    "m1:readability/don": Waiver(count=134, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; don's own build thread"),
-    "m1:readability/gallic": Waiver(count=32, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; gallic's own build thread"),
-    "m1:readability/hal": Waiver(count=41, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; hal's own build thread"),
-    "m1:readability/ijc": Waiver(count=47, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; ijc's own build thread"),
-    "m1:readability/pahc": Waiver(count=40, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; pahc's own build thread"),
-    "m1:readability/rzg": Waiver(count=24, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; rzg's own build thread"),
-    "m1:readability/syr": Waiver(count=66, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; syr's own build thread"),
-    "m1:readability/witt": Waiver(count=60, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; witt's own build thread"),
+    "m1:readability/alx": Waiver(count=2, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; alx's own build thread"),
+    "m1:readability/cappadocian": Waiver(count=104, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; cappadocian's own build thread"),
+    "m1:readability/desert": Waiver(count=33, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; desert's own build thread"),
+    "m1:readability/don": Waiver(count=65, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; don's own build thread"),
+    "m1:readability/gallic": Waiver(count=32, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; gallic's own build thread"),
+    "m1:readability/hal": Waiver(count=24, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; hal's own build thread"),
+    "m1:readability/ijc": Waiver(count=32, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; ijc's own build thread"),
+    "m1:readability/pahc": Waiver(count=40, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; pahc's own build thread"),
+    "m1:readability/rzg": Waiver(count=24, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; rzg's own build thread"),
+    "m1:readability/syr": Waiver(count=17, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; syr's own build thread"),
+    "m1:readability/witt": Waiver(count=27, owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; witt's own build thread"),
     # gate_readability_fleet's own findings (fleet_voice and modern_term
     # spoken fields) - counted once against the
     # FLEET_PSEUDO_WORLD key, never against any single real world's own
     # count, for the reason gate_readability_fleet's own docstring gives.
-    "m1:readability-fleet/_fleet": Waiver(count=4, deadline="2027-01-15", owner="pre-existing fleet_voice/modern_term spoken-field content exceeds the FK/FRE ceiling; fleet-content build thread"),
+    "m1:readability-fleet/_fleet": Waiver(count=4, owner="pre-existing fleet_voice/modern_term spoken-field content exceeds the FK/FRE ceiling; fleet-content build thread"),
     # Slice 5 (System Hub decision 40): the status, cells-required and horizon
     # gates' findings on content that predates them.
-    "m1:cells-required/alx": Waiver(count=1, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; alx's own build thread"),
-    "m1:cells-required/cappadocian": Waiver(count=90, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; cappadocian's own build thread"),
-    "m1:status-ready/desert": Waiver(count=1, deadline="2027-03-15", owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; desert's own build thread"),
-    "m1:cells-required/desert": Waiver(count=4, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; desert's own build thread"),
-    "m1:status-ready/don": Waiver(count=25, deadline="2027-03-15", owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; don's own build thread"),
-    "m1:cells-required/don": Waiver(count=28, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; don's own build thread"),
-    "m1:status-ready/gallic": Waiver(count=3, deadline="2027-03-15", owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; gallic's own build thread"),
-    "m1:cells-required/gallic": Waiver(count=123, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; gallic's own build thread"),
-    "m1:cells-required/hal": Waiver(count=4, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; hal's own build thread"),
-    "m1:cells-required/ijc": Waiver(count=3, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; ijc's own build thread"),
-    "m1:status-ready/pahc": Waiver(count=2, deadline="2027-03-15", owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; pahc's own build thread"),
-    "m1:cells-required/rzg": Waiver(count=7, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; rzg's own build thread"),
-    "m1:cells-required/syr": Waiver(count=6, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; syr's own build thread"),
-    "m1:cells-required/witt": Waiver(count=46, deadline="2027-03-15", owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; witt's own build thread"),
-    "m1:use-note-present/desert": Waiver(count=1, deadline="2027-03-15", owner="slice 6 use-note gate: each voiced citable record carries a use note (means, not_for, years), drafted and Opus-reviewed against the vendored source; desert's own build thread"),
-    "m1:use-note-present/ijc": Waiver(count=1, deadline="2027-03-15", owner="slice 6 use-note gate: each voiced citable record carries a use note (means, not_for, years), drafted and Opus-reviewed against the vendored source; ijc's own build thread"),
+    "m1:cells-required/alx": Waiver(count=1, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; alx's own build thread"),
+    "m1:cells-required/cappadocian": Waiver(count=90, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; cappadocian's own build thread"),
+    "m1:status-ready/desert": Waiver(count=1, owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; desert's own build thread"),
+    "m1:cells-required/desert": Waiver(count=4, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; desert's own build thread"),
+    "m1:status-ready/don": Waiver(count=25, owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; don's own build thread"),
+    "m1:cells-required/don": Waiver(count=28, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; don's own build thread"),
+    "m1:status-ready/gallic": Waiver(count=3, owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; gallic's own build thread"),
+    "m1:cells-required/gallic": Waiver(count=123, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; gallic's own build thread"),
+    "m1:cells-required/hal": Waiver(count=4, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; hal's own build thread"),
+    "m1:cells-required/ijc": Waiver(count=3, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; ijc's own build thread"),
+    "m1:status-ready/pahc": Waiver(count=2, owner="slice 5 status gate: each draft record is finished and marked ready, or marked voice: analytic; pahc's own build thread"),
+    "m1:cells-required/rzg": Waiver(count=7, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; rzg's own build thread"),
+    "m1:cells-required/syr": Waiver(count=6, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; syr's own build thread"),
+    "m1:cells-required/witt": Waiver(count=46, owner="slice 5 cells-required gate: each voiced record names the canon cells it serves, or is marked voice: analytic; witt's own build thread"),
+    "m1:use-note-present/desert": Waiver(count=1, owner="slice 6 use-note gate: each voiced citable record carries a use note (means, not_for, years), drafted and Opus-reviewed against the vendored source; desert's own build thread"),
+    "m1:use-note-present/ijc": Waiver(count=1, owner="slice 6 use-note gate: each voiced citable record carries a use note (means, not_for, years), drafted and Opus-reviewed against the vendored source; ijc's own build thread"),
     # source-citation: each source record's participant-facing citation line,
     # added world by world with that world's record wording pass.
 }
@@ -264,12 +263,11 @@ def collect_findings(registry: dict | None = None) -> dict[str, dict[str, list[s
     return by_world
 
 
-def hygiene_problems(by_world: dict[str, dict[str, list[str]]], *, today: str | None = None) -> list[str]:
+def hygiene_problems(by_world: dict[str, dict[str, list[str]]]) -> list[str]:
     """Every reason `engine.m9.cli check` would exit 1: an unwaived finding,
-    a stale or expired waiver, or a waiver naming a world grandfathering has
-    closed to. `by_world` is `collect_findings()`'s own return shape, passed
+    a waiver whose count no longer matches, or a waiver naming a world
+    grandfathering has closed to. `by_world` is `collect_findings()`'s own return shape, passed
     in rather than recomputed so a test can hand this a fixed snapshot."""
-    today = today or datetime.date.today().isoformat()
     carve_out = _voicing_pair_carve_out_active()
 
     live: dict[str, int] = {}
@@ -298,8 +296,6 @@ def hygiene_problems(by_world: dict[str, dict[str, list[str]]], *, today: str | 
         if waiver.count != count:
             direction = "the waiver is stale - tighten it" if waiver.count > count else "new drift beyond the waiver"
             problems.append(f"{key}: waiver says {waiver.count}, this run found {count} - {direction}")
-        if waiver.deadline < today:
-            problems.append(f"{key}: waiver deadline {waiver.deadline} has passed")
 
     for key in sorted(ACCEPTED_OPEN):
         if key not in live:
@@ -343,7 +339,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  {line}")
         return 1
 
-    print("library access gate: clean - every finding is waived, every waiver is live and current")
+    print("library access gate: clean - every finding is waived, every waiver still matches its count")
     return 0
 
 

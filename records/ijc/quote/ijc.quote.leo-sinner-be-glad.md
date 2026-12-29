@@ -37,17 +37,9 @@ relations:
 use_note:
   means: "In a Christmas sermon Leo invites saint, sinner, and gentile alike to rejoice, as each is drawn to victory, pardon, or life."
   not_for:
-    - "a claim that such direct personal invitation is typical of what this world wrote rather than its closest approach to it"
+    - "a claim that such a direct, personal call is typical of what this world wrote"
     - "a claim that 'gentile' carries any sense but non-Jew"
     - "a claim that this sermon can be dated to a particular year"
   years: {from: 440, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Text verified verbatim against the vendored file. Already
-named, but not previously given its own citable record, in
-ijc.limit.jesus-to-you's own body as this world's closest approach
-to a direct, personal-register invitation - added at the step-5 review
-so the lament demonstration built from that limit could quote it
-properly rather than paraphrase it.
-
-This quote is spoken by ijc.demo.want-to-believe; its rendering follows the register bar, and the original stays as text for Level 3.

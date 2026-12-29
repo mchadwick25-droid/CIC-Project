@@ -49,7 +49,7 @@ use_note:
     - "a neutral description of the groups he attacks, when the parenthesis is polemic against name-only rivals"
     - "a claim that 'banish themselves' means literal exile"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Clement, in Book IV of the Stromateis, on what true martyrdom is.
   source_says: He rejects heretics who call dying for the faith suicide, and name-only Christians who
@@ -57,9 +57,9 @@ reading_card:
   historians_conclude:
     text: "Clement says a true martyr bears witness 'by life and word', in whatever way he leaves the body. He denies the name martyr to those who rush on death from hatred of the Creator."
     confidence: Documented
-  contributes: It shows witness as holding fast under trial, not seeking death.
-  whose_view: A teacher's judgment; martyrs' own inner view survives only through others.
-  open: The rivals he attacks are described only by him, in polemic.
+  contributes: "It shows witness as a whole life of faith, not a rush to death."
+  whose_view: "A teacher's judgment, not the martyrs' own words."
+  open: "Here the rivals he attacks are described only by him, in polemic."
   reads_differently_today: '''Banish themselves'' is a figure: they put themselves outside true martyrdom.
     It does not mean exile.'
   complicated_by:
@@ -74,14 +74,3 @@ reading_card:
     open: alx.quote.clement-rash-martyrdom, use_note.not_for
     reads_differently_today: alx.quote.clement-rash-martyrdom, modern_lens_note
 ---
-The world's own answer to the 'martyrdom is a death wish' charge (F6-E):
-its greatest teacher CENSURED rushing on death - witness is not
-volunteering to die, and the tradition itself drew that line. The
-parenthesis targets rigorist/heterodox groups; the polemical edge is
-part of the record, not smoothed. Verified verbatim.
-
-The vendored text (anf02 line 37827) reads in full: "...but give
-themselves up to a vain death, as the Gymnosophists of the Indians to
-useless fire." The text field matches this full sentence verbatim. (The
-word "Demiurgus" attached mid-sentence to "the Creator" is a separate
-editor's footnote, not primary text, and is excluded.)

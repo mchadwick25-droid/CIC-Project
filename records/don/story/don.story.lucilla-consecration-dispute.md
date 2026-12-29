@@ -18,10 +18,15 @@ confidence:
     Justification).
 sources:
 - source_id: don.source.optatus-against-donatists
-  locus: Optatus, Against the Donatists I.16-20
+  locus: Optatus, Against the Donatists I.16-20 (I.19 - nothing could be raised against Caecilian except
+    the charge that his consecrator was a traditor)
   license: public-domain
 - source_id: don.source.lucilla-and-second-woman-maximianist
   locus: Lucilla herself, cross-referenced
+  license: public-domain
+- source_id: don.source.augustine-donatist-correspondence
+  locus: Augustine, Letter 43 (397), sections 17-18 - bishops said to be bribed by Lucilla's money, and
+    a small faction urged on by a woman's spite
   license: public-domain
 retrieval:
   tier: 1
@@ -62,8 +67,8 @@ text: >-
   woman who did not forget it.
 
 
-  Lucilla, a wealthy laywoman of Carthage, had a habit before receiving
-  the chalice: she would kiss the bone of a martyr she kept with her. The
+  Lucilla, a wealthy laywoman of Carthage, was said to kiss the bone of
+  a martyr she kept with her before receiving the chalice. The
   archdeacon Caecilian rebuked her for it. The dead man had not yet been
   formally acknowledged as a martyr, Optatus adds, if he was one at all.
   Optatus records that Lucilla left "full of wrath."
@@ -86,24 +91,24 @@ text: >-
   grievance, found they had a common cause.
 
 
-  At a crowded assembly in the Carthage basilica, Caecilian demanded that
+  From a crowded assembly in the Carthage basilica, Caecilian demanded that
   his accusers step forward and say plainly what they charged him with.
   One of them, Purpurius, mocked him openly rather than answer. No proof
-  was ever produced. What followed instead was a rival consecration --
+  was produced. What followed instead was a rival consecration --
   Majorinus, a member of Lucilla's own household, was made bishop in
   Caecilian's place, Optatus writes, "at her instigation, and through her
   bribes."
-absent_detail: Optatus's own characterization of personal spite as Lucilla's true motive is his own hostile
-  framing, not something anyone else tells; no account of ours tells these events, to back it or to set it right.
-modern_contrast: A modern reader tends to assume a church schism begins over abstract doctrine debated
-  by theologians in a council hall. This world's own founding dispute began with a personal rebuke over
-  an unauthorized relic-kiss, a mishandled treasury, and two men passed over for an office they wanted
-  -- the doctrine came after, to explain a rupture that had already happened for entirely human reasons.
+absent_detail: Optatus gives personal spite as Lucilla's true motive, and Augustine later says much the
+  same. Both wrote against us. We tell little of these events in our own words, to back that charge or to
+  set it right.
+modern_contrast: A modern reader tends to think a church split begins over doctrine, argued by theologians
+  in a council hall. As Optatus tells it, our own split began with a rebuke over a kissed bone, a mishandled
+  treasury, and two men passed over for an office they wanted. From the start, though, Caecilian's foes
+  also said that the man who made him bishop had given up the scriptures.
 use_note:
   means: "As Optatus tells it, a rebuke of Lucilla, a mishandled treasury and a rival consecration started the schism; her spite as motive is his hostile framing."
   not_for:
-    - "a claim that Lucilla's personal spite as motive is told by anyone but Optatus"
+    - "a claim that anyone on our own side tells Lucilla's personal spite as her motive"
   years: {from: 311, to: 312}
-  status: reviewed
+  status: provisional
 ---
-Mapped directly from Story-Chunks/donstory004_lucilla-consecration-dispute.md.

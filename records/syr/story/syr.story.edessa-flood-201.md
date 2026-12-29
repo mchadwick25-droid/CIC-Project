@@ -17,6 +17,9 @@ sources:
 - source_id: syr.source.chronicle-of-edessa
   locus: the year-513 entry
   license: public-domain
+- source_id: syr.source.chronicle-of-edessa
+  locus: 'The year 513 (in November the Daisan breaks the western wall, overthrows the king''s palace and destroys the temple of the church of the Christians; the city''s scribes record it and the archivists keep it; cic/texts/chronicle-of-edessa_cowper.txt, lines 53-59)'
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -32,39 +35,34 @@ relations:
 narrative_tier: 2
 narrative_tier_justification: 'Tier 2 (collected/archival tradition): the Chronicle was compiled c. 540s
   from civic archives, ~340 years after the event - archival-derived collection, not eyewitness. The church-destruction
-  detail carries a real named scholarly dispute (Bauer''s interpolation argument vs Barnard''s rebuttal),
-  held open and never resolved either way.'
+  line is told as the chronicle''s own line; whether it stood in the first writing is held open, and no
+  text vendored for this world takes up that question.'
 tellable_as: the city chronicle's account of the great flood and the church it destroyed - our
-  earliest hard trace
+  first hard trace of a church here, if that line stood in the first writing
 text: >-
-  The Chronicle of Edessa records that in the year 513 of the Greeks - the
-  year 201 - in the month of November, the river Daisan rose against the city
-  in the night. King Abgar watched from the great tower by torchlight as the
-  waters beat on the western wall. The wall gave way. The flood swept through
-  and destroyed the king's palace, and more than two thousand people died in
-  the water, many in their sleep. And among the losses, the chronicle sets
-  down one line that matters most to our memory: the waters destroyed
-  the temple of the church of the Christians. There was a church building
-  standing in Edessa to be destroyed. That short line is the oldest hard fact
-  of our existence.
-telling: "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe city's chronicle sets down this account, drawn from the archives where the royal scribes had filed it. No bishop or believer is named in it.\n\nOne line among the losses matters most to us. \"And they destroyed the temple of the church of the Christians.\" Whether the line stood in the first writing, we cannot say. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.\n\n\"More than two thousand men were killed in that event. The waters came upon many of them suddenly as they slept in the night, and they drowned. The city was filled with the sound of mourning.\""
-absent_detail: 'No Christian voice speaks in the account: no bishop or believer is named, and we hold nothing of the community''s own experience of the disaster. The account was filed by the royal court''s own scribes, and we cannot say whether the church-destruction line stood in the first writing - the telling keeps ''the chronicle sets down'' audible.'
+  A later chronicle of our city tells that in the year 513 of the Greeks,
+  about the year 201, in the month of November, the river Daisan rose
+  against the city in the night. King Abgar watched from the great tower
+  by torchlight as the waters beat on the western wall. The wall gave way.
+  The flood swept through and destroyed the king's palace, and more than
+  two thousand men died in the water, many in their sleep. And among
+  the losses, the chronicle sets down one line that matters most to our
+  memory: the waters destroyed the temple of the church of the Christians.
+  Whether the line stood in the first writing, we cannot say. If it is
+  original, a church building stood in Edessa to be destroyed, and that
+  short line is the oldest hard trace of a church building in our city.
+telling: "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe city's chronicle sets down this account, drawn from the archives, where the city's scribes wrote it down and its archive keepers stored it. No bishop or believer is named in it.\n\nOne line among the losses matters most to us. \"And they destroyed the temple of the church of the Christians.\" Whether the line stood in the first writing, we cannot say. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace of a church building in the city.\n\nMore than two thousand men were killed in that event. The waters came on many of them suddenly as they slept in the night, and they drowned. The chronicle says that the city was filled with the sound of lamentation."
+absent_detail: 'No Christian voice speaks in the account: no bishop or believer is named, and we hold nothing of the community''s own experience of the disaster. The account was written by the city''s own scribes and kept in its archives, and we cannot say whether the church-destruction line stood in the first writing - the telling keeps ''the chronicle sets down'' audible.'
 modern_contrast: 'A modern reader might take this chronicle entry as a straightforward
-  eyewitness civic record. This world''s own record is more careful: it is an archival compilation made about 340 years later, and the detail that this world''s
-  earliest church building was destroyed in the flood carries a real, unresolved
-  scholarly dispute this record holds open rather than smoothing over.'
+  eyewitness civic record. We hold it more carefully: it is an archival compilation made about 340 years later, and the detail that this world''s
+  earliest church building was destroyed in the flood may not have stood in the
+  first writing. We hold that open rather than smoothing it over.'
 use_note:
-  means: "The city's chronicle, drawn from its archives, records a flood in 201 that destroyed a church building, the earliest hard trace of Edessene Christians."
+  means: "The city's chronicle says a flood about the year 201 destroyed a church, our first hard trace of a church here if the line was in the first writing."
   not_for:
     - "a claim that the city's chronicle is an eyewitness account"
     - "a claim that the church-destruction line is certainly original"
     - "a claim that the date is certainly 201"
   years: {from: 201, to: 201}
-  status: reviewed
+  status: provisional
 ---
-Tier 2; the Bauer-vs-Barnard dispute is carried. The entry is verified
-verbatim against the vendored Cowper text. Dating note: Seleucid 513 +
-November = 201 CE; the vendored edition's own footnote computes 202
-(an era-convention difference).
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.

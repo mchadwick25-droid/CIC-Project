@@ -14,11 +14,12 @@ confidence:
   divergence_note: Documented at the narrative level, on the best footing available for a martyr in this
     record - a named bishop writing to a named congregation in the immediate aftermath of what he describes.
     The interpretive framing is his and is marked as his; the reading of Isaac's own name as a sign is
-    Macrobius's, not an independent fact about the man. The Latin of his cry to his floggers was checked
+    Macrobius's, not an independent fact about the man. The Latin of his cry to the traditores was checked
     against the vendored text but is rendered as indirect speech, not as a certified translation.
 sources:
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: Macrobius's own letter to the Carthage congregation
+  locus: Macrobius's own letter to the Carthage congregation (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt;
+    Isaac's cry from the crowd, lines 1636-1650; the judge turns from Maximianus to Isaac, lines 1546-1548)
   license: public-domain
 names:
 - name: Isaac
@@ -30,25 +31,9 @@ dates:
     during the Macarian repression of 347-348, and dead of the beating; his body thrown into the sea with
     Maximianus and recovered by the congregation
 narratable: true
-bridge_line: Flogged beside Maximianus. Macrobius says he called out to the traditores, the men who
+bridge_line: Flogged after Maximianus, before the same judge. Macrobius says he called out to the traditores, the men who
   gave up the scriptures, and told them to come and heal their madness of unity.
 relations:
 - type: associated-with
   target: don.story.macrobius-letter
 ---
-THE ONE MARTYR IN THIS RECORD WHOSE OWN WORDS ARE REPORTED BY A NAMED
-WITNESS. What Isaac is remembered saying is not a pious formula but the
-argument itself, thrown back at the men enforcing it: that the people
-holding the whips were the traditores, and that the unity being imposed
-was madness. That is the doctrine and the persecution meeting in one
-sentence, and it is why this letter functions as formation material
-rather than only as commemoration.
-
-MACROBIUS READS HIS NAME AS A SIGN - a victim's name given to a victim -
-and that reading is the bishop's, offered to a congregation who knew the
-Genesis story, not a fact about Isaac. A Representative may report it as
-Macrobius's reading and should not present it as more.
-
-PAIRED, ALWAYS, WITH don.figure.maximianus-martyr. They are flogged
-together, killed together, sunk together and buried together, and the
-letter never treats either alone.

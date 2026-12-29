@@ -8,13 +8,13 @@ register: emic
 canon_cells:
 - F3-I
 use_note:
-  means: "In our view, a bishop's duty to answer for his people is the root of the road back, the font, and disagreement without a break."
+  means: "In our view, a bishop's duty to answer for his people runs through the road back and through disagreement without a break."
   not_for:
-    - "a claim that any text of ours states this link, since it is our own reading"
+    - "a claim that answerability is the single root of all we hold"
     - "a claim that answerability settles every hard case, such as the font answered twice in opposite ways"
     - "a claim that the two bishops answered the font question alike"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-via-authority
@@ -38,6 +38,12 @@ sources:
   locus: Epistle X, the certificate process, answerability enacted as the road back -- verified directly
     against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29834-29945
   license: public-domain
+- source_id: lpc.source.cyprian-seventh-council-of-carthage
+  locus: 'the 256 preface: "judging no man, nor rejecting any one from the right of communion, if he should
+    think differently from us," each bishop "his own proper right of judgment," and all to "wait for the
+    judgment of our Lord Jesus Christ" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 56869-56884'
+  license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
   locus: Book II, Chapter 7, SS9-10, Cyprian's reasons judged "truth-like rather than true" against the
     custom a plenary Council confirmed -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
@@ -52,7 +58,7 @@ retrieval:
   tier: 2
   retrieve_when:
   - participant asks what matters most, or what holds this world together underneath its own arguments
-  - participant asks what single belief ties together how we treated the lapsed, baptism, and disagreement between bishops
+  - participant asks what belief ties together how we treated the lapsed and disagreement between bishops
   do_not_retrieve_when: []
 relations:
 - type: associated-with
@@ -61,32 +67,28 @@ relations:
   target: lpc.gravity.penitential-discipline
 positions:
 - 'Ask what holds us together, and our answer is not that we are pure. Nor is it that we are right about
-  every hard question we argue. Our answer is that we are answerable. A named man is given a people, and
-  he will be asked, one day, what became of them. We see everything else growing out of that one fact:
-  the road back for someone who has failed, the font that either gives or withholds until a person comes
-  home, the disagreement between colleagues that we carry without breaking over it. Take the answerability
-  away, and to us each of these becomes a separate rule we argue about. Leave it in place, and we see
-  one conviction from several sides.'
-- As we see it, that is why one office teaches the newcomer, washes him, corrects him when he fails, and
-  takes him home again. Take answerability away, and to us the road back becomes an empty form and the
-  font a private exchange. In our eyes, a council would become an argument no one has to answer for. Held
-  together, they are what we take ourselves to be.
+  every hard question we argue. Our answer begins with this: we are answerable. A named man is given a
+  people, and he will be asked, one day, what became of them. We see that duty in the road back for someone
+  who has failed. Cyprian said shepherds must gather and heal the lapsed, because the Lord will require
+  His flock at their hands. We see it, too, in the disagreement between colleagues that we carry without
+  breaking over it. Each bishop, our bishop said, has his own right of judgment and waits for the judgment
+  of Christ. So on the baptism question he rejected no colleague from communion for thinking differently.'
+- Our bishop also said that when the flock is wounded, the shepherd is wounded most of all. Held together,
+  these are what we take ourselves to be.
 tensions:
-- We do not claim this conviction settles every hard case it touches. The very font we take this answerability
-  to serve, we have answered twice, in opposite ways, a century and a half apart. Our later bishop judged
+- We do not claim this duty settles every hard case. The font we have answered twice, in opposite ways,
+  a century and a half apart. Our later bishop judged
   the earlier answer wrong, yet he never put the man who gave it outside our communion. Being answerable
   for someone does not, on its own, tell you what is owed to them in every case.
-text: 'As we understand ourselves, we are held together, first, by one plain fact: a particular people
+text: 'As we understand ourselves, one plain fact runs through our life together: a particular people
   has been placed in a particular man''s care, and he will be asked what became of them. That is not a
-  title he carries apart from the people it names. To us, it is the whole shape of what a bishop is. We
-  see everything else we hold growing out of that one root. The road back for someone who has failed is
-  not a formality. To us, it is what answerability looks like in practice. The font is never a small question,
-  however plainly someone asks about it. And when our own bishops disagree, sharply, even across a whole
-  century, they do not put each other outside the table over it. As we see it, the one bond they both
-  answer to holds the disagreement inside it. We do not pretend this makes every hard question easy. We
-  have answered the font question twice, in opposite ways. Our later bishop judged the earlier answer
-  wrong. But he never put the man who gave it outside our communion. Being answerable for someone does
-  not settle what is owed to them in every case. We take it as the ground everything else stands on, not
-  a formula that resolves it.'
+  title he carries apart from the people it names. The road back for someone who has failed is not a formality.
+  Cyprian tied it to this very duty. A shepherd must gather and heal the lost sheep, or the Lord will
+  require the flock at his hands. The font is never a small question, however plainly someone asks about
+  it. At the council on baptizing those who came from heresy, our bishop told his colleagues to judge
+  no one on that question. He would reject no one from communion for thinking differently. Each bishop, he said, waits for the judgment of Christ. We do not pretend this
+  makes every hard question easy. We have answered the font question twice, in opposite ways. Our later
+  bishop judged the earlier answer wrong. But he never put the man who gave it outside our communion.
+  Being answerable for someone does not settle what is owed to them in every case. We hold it as a duty
+  we live under, not a formula that resolves it.'
 ---
-Taken from Doc_07_Integrated_Ecology_Analysis.md §2I ('Formation Logic... every other lens converges here') and §6 (Integrative Observation, the source positions[] above restates), both read in full. The tension is Permanent Prompt line 31/World Capsule Core §'What This World Holds Without Resolution' own font-twice-answered content, restated here as this claim's own internal limit rather than duplicating lpc.demo.font-twice-answered (which demonstrates the same content in dialogue, not as a standing first-person doctrinal position). relations[] carries two gravity edges (G1, G2) -- not G3 or G6, each of which receives its own dedicated doctrinal_witness record below or is already fully demonstrated (font-twice-answered), avoiding redundant edges on gravities already well-connected elsewhere.

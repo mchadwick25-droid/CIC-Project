@@ -14,10 +14,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.canons-constantinople-381
-  locus: Canon 3
+  locus: "Canon 3 (the prerogative of honour after the Bishop of Rome, because Constantinople is New Rome; npnf214 lines 14398-14400)"
   license: public-domain
 - source_id: ijc.source.chalcedon-acts
-  locus: Canon 28
+  locus: "Canon 28 (old Rome granted privileges because it was the royal city; New Rome, honoured with the Sovereignty and the Senate, to rank next after her; npnf214 lines 22215-22230)"
   license: public-domain
 retrieval:
   tier: 2
@@ -36,12 +36,13 @@ false_friend:
 - honorific flattery with no operative claim behind it
 - a claim to replace old Rome's church outright (the canons rank it after Rome, not over it)
 senses:
-  informational: Constantine dedicated the city as his capital in 330; within two generations its bishops'
-    claimed rank was being argued from the name itself - "because Constantinople is New Rome" is Canon 3's
-    own stated reason in 381; Canon 28 of 451 extends the same reasoning on the different ground that old
-    Rome's own privileges rested on its having been "the royal city."
-  evidential: The name and the reasoning survive in the conciliar record's own words - the rare case where
-    a claim's premise is written into the instrument making the claim.
+  informational: 'Constantine dedicated the city as his capital in 330. Within two generations, the rank of
+    its bishop was argued from the name itself. Canon 3 in 381 gives the reason in so many words: "because
+    Constantinople is New Rome." Canon 28 of 451 carries the reasoning further. Old Rome, it says, was given
+    its privileges because it was the royal city. So New Rome, honored with the sovereignty and the senate,
+    should rank next after her in the church too.'
+  evidential: The canons themselves give the name and the reason. The ground of the claim is written into
+    the very canon that makes it.
   personal: "To its own church the name said what was true: the empire's weight had really moved, and the name said so out loud."
   translational: Closer to a legal recital than a nickname - the "whereas" clause of a claim to rank.
 quick_meaning: Constantinople's name for itself - the empire's new capital, "New Rome."
@@ -51,14 +52,5 @@ use_note:
     - "a claim that the name was honorific flattery with no operative claim behind it"
     - "a claim that the canons ranked Constantinople over old Rome rather than after it"
   years: {from: 381, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 2;
-Lexicon-Chunks/ijclex010_nea_rhome.md). canon_cells deliberately empty:
-no canon question asks about the city's designation itself; the
-participant-facing questions this material serves are carried by
-ijc.term.presbeia (F3-I, F6-I), which this term supports rather than
-stands independently of - forcing a cell here would be the kind of
-loose association the canon-cells discipline warns against. The legacy
-chunk's CT cross-reference (the contested use of the name's underlying
-fact) lives at ijc.contested.canon-28-meaning via presbeia.

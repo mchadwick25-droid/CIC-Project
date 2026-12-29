@@ -31,7 +31,7 @@ use_note:
   years:
     from: 256
     to: 256
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -52,6 +52,12 @@ sources:
     bishop... has his own proper right of judgment'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 56871-56884; Latin at cic/texts/cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt, lines 140-147
   license: public-domain
+- source_id: lpc.source.augustine-on-baptism-against-the-donatists
+  locus: On Baptism, Against the Donatists II.2-3 -- Augustine quotes Cyprian's 'no one of us sets himself
+    up as a bishop of bishops' and calls it 'the holy humility of this address', then sets out that provincial
+    Councils yield to plenary Councils; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 11291-11303
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -69,16 +75,16 @@ false_friend:
 - an early anti-papal manifesto
 - a modern constitutional principle about the separation of powers among equal branches of government
 senses:
-  informational: 'Said out loud by the man presiding, before the voting begins, at the council that will
-    rule on the sharpest question in the room: no one of us sets himself up as a bishop of bishops, and
+  informational: 'Said out loud by the man presiding, before each bishop gives his view, at the council
+    on the baptism of heretics: no one of us sets himself up as a bishop of bishops, and
     none compels a colleague by tyrannical terror, since every bishop holds his own proper right of judgment.
     It is a statement about what a council is -- not a tribunal handing down a verdict that binds the
     unwilling, but a gathering of men each of whom says what he holds and answers for it to Christ, not
-    to the man in the chair. Together with plenary Council, this forms our own conciliar-authority pair,
-    and the two are incompatible. It underwrites communion''s own capacity to survive disagreement: if
+    to the man in the chair. Augustine later quotes these words with praise. He calls them holy humility,
+    just before he says that local councils yield to plenary Councils. It underwrites communion''s own capacity to survive disagreement: if
     no one can compel a colleague, disagreement need not mean separation.'
-  evidential: The 256 Council preface is directly quoted and re-verified at source, and re-quoted across
-    nine independent review rounds. The vendored text prints an editor's remark inside this passage reading
+  evidential: The 256 Council preface is directly quoted and re-verified at source.
+    The vendored text prints an editor's remark inside this passage reading
     it as a rebuke of Stephen of Rome; that is the 19th-century editor's own reading of motive, not Cyprian's
     words, and nothing here rests on it. Doc_04 finds no evidence this question formed ordinary believers,
     catechumens, or most clergy in either phase. Some heard it, since the preface records presbyters, deacons
@@ -95,4 +101,3 @@ senses:
     of ranks.
 quick_meaning: For us, no bishop stands over the others. Each one judges for himself, and answers to Christ.
 ---
-Re-derived from Doc_06 SS2.2 (lpclex012, down-tiered to Tier 2 -- no evidence that ordinary believers were formed by this question) and Lexicon-Chunks/lpclex012_bishop-of-bishops.md. AUTHORED call, not chunk-stated: evidentiary_weight set to load-bearing despite Tier 2. The chunk itself never uses the term; this script infers it because the formula is the principal textual ground of the Cyprianic pole of a real, Documented Supporting gravity (the conciliar-authority axis), which Doc_04 SS7 item 2 forbids suppressing -- Tier and evidentiary_weight are independent axes, the same rule don's own script states. Relations: five terms per this term's own Related-Terms line.

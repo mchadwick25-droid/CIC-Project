@@ -74,8 +74,7 @@ senses:
     'nothing that varies from the Scriptures, or from the Church Catholic, or from the Church of Rome
     as known from its writers.'
   evidential: >-
-    The sharp form is the founder's own, single-register; the confession attests a milder, additive form
-    separately.
+    Our founder says it sharply. Our confession says it more gently, in its own words.
   personal: We test the Fathers by Scripture and do not treat them as authorities in their own right.
   translational: >-
     Do not hear 'Scripture alone' as a fixed slogan dismissing every other voice; we state the rule two
@@ -89,8 +88,5 @@ use_note:
     - "Luther's sharp wording as the Confession's own gentler position"
     - "the Word's broader power"
   years: {from: 1520, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 3.3 (Scripture against Fathers, Councils and pope, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: Luther-only, cross-register, for the sharp form; Melanchthon attests the milder, additive form. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

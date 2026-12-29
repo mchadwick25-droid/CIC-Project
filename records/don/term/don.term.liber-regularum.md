@@ -34,7 +34,8 @@ sources:
   locus: the 'Tyconius' chapter -- the characterisation this record actually rests on
   license: public-domain
 - source_id: don.source.augustine-de-doctrina-christiana-iii
-  locus: the later reception of the rules in the rival's own hermeneutics
+  locus: the later reception of the rules in the rival's own hermeneutics; Augustine sets out the seven rules and
+    commends them (Book III, ch. 30, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 53014-53045)
   license: public-domain
 retrieval:
   tier: 2
@@ -49,23 +50,19 @@ plain_meaning: Tyconius, one of ours, wrote seven rules for reading scripture. I
   have followed him. 
 world_word: Liber Regularum (the Book of Rules)
 false_friend:
-- a representative statement of how this communion read scripture -- its author was condemned by his own side
+- a representative statement of how this communion read scripture -- its author is reported to have been condemned
+  by his own side
 - a school or tradition of interpretation, when no following is attested at all
 - a systematic theology, rather than a hermeneutical handbook of seven rules
 senses:
   informational: A substantially complete hermeneutical treatise by a Donatist whom Monceaux calls a layman, setting out seven rules
     for reading scripture, later influential on Augustine's own De doctrina christiana III. Monceaux characterizes
-    Tyconius as a layman writing theology where only the primate normally spoke in the party's name, a polemicist
-    who pursued an argument even against his own side's interest, and the author of a system original enough to
-    impose itself on both rival churches.
-  evidential: The strongest possible provenance and the weakest possible engagement, together. The work survives
-    independently and is vendored; this build has not read it in depth, and rests on Monceaux's chapter, which
-    is itself an early-twentieth-century secondary account. Doc_05 SS6.5 confirms the wider interpretive ecology
-    is a genuine, disclosed thinness rather than a gap in searching -- Tyconius is the sole counter-example, and
-    his atypicality is exactly why he cannot stand for the communion's ordinary reading practice.
-  personal: A movement shows what it is by how it treats a thinker it produced and did not accept. Here
-    the answer was a reported condemnation and a congregation of perhaps one. Yet the book outlived the
-    church said to have condemned its author, and lived on inside the church that defeated it.
+    Tyconius as a layman writing theology where only the primate normally spoke in the party's name.
+  evidential: "We can show Tyconius's own book of seven rules, in his own words. Augustine, our rival's bishop,
+    sets out the seven rules and commends them as keys to the secrets of scripture. We cannot show that others
+    among us read by his rules."
+  personal: "A people shows what it is by how it treats a thinker of its own. Here the
+    answer was a reported condemnation. Yet Augustine, our rival's bishop, took up his book."
   translational: '''So there was a Donatist theology of interpretation?'' There is one book of interpretation
     that we can show, by one man. His own side is reported to have condemned him. To present it as the movement''s
     hermeneutic would misrepresent both the book and the movement.'
@@ -74,10 +71,9 @@ distortion_risk: low
 use_note:
   means: "Tyconius, a Donatist, wrote seven rules for reading scripture, the one work of interpretation of ours that we can show; his side is reported to have condemned him, and no following is known."
   not_for:
-    - "a claim that it represents how this communion read scripture, since its author was condemned by his own side"
+    - "a claim that it represents how this communion read scripture, since its author is reported to have been condemned by his own side"
     - "a claim that it founded a school of interpretation, when no following is known"
     - "a claim that it is a systematic theology rather than a handbook of seven rules"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 021 (Tier 2; Tyconius's hermeneutics tested at Doc_04 SS2 and not advanced as a gravity). FLAGGED: the vendored primary text has not been read in depth by this build (Doc_02 SS2), so content rests on Monceaux's secondary chapter. relations is deliberately empty -- Doc_05 SS6.5's finding is that this term stands outside the gravity spine, and a cross-term claim here would assert an integration the build explicitly did not find.

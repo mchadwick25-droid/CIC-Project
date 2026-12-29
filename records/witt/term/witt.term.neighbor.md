@@ -63,8 +63,7 @@ senses:
     ''wife, servant, maid, animals.'' In the sermons the neighbor is the rule of our own pace of reform:
     ''we must not look upon ourselves... but upon our neighbor,'' and a change made ''with offence to
     your neighbor'' is disordered however right in itself.'
-  evidential: Attested in the household catechism and, for the specific 1522 sense, the founder's own
-    sermons.
+  evidential: We say it in the household catechism and, for the 1522 sense, in the founder's own sermons.
   personal: This is the object our liberty is measured against -- the specific other whom my freedom must
     not destroy.
   translational: Do not hear 'neighbor' as the person next door in general; we mean the specific other
@@ -78,8 +77,5 @@ use_note:
     - "good works broadly"
     - "Christian liberty as a whole, the 'must' and 'free' distinction"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.6 (neighbor, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][RT][DR]. Author Gravity: none for the word; the 1522 measure-of-liberty sense is the founder's own. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

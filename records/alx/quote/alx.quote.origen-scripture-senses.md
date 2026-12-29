@@ -19,7 +19,7 @@ sources:
   locus: "I.11 (cic/texts/origen_philocalia_lewis1911.txt, line 76)"
   license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: IV.1.11 (the same doctrine via Rufinus's Latin)
+  locus: "IV.1.11 (the same doctrine, in a chapter the ANF heading says is translated from the Greek; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 33474-33486)"
   license: public-domain
 text: As man consists of body, soul, and spirit, so too does Scripture which has been granted by God for
   the salvation of men.
@@ -29,7 +29,7 @@ modern_rendering: >-
 speaker_or_author: alx.figure.origen
 license: verbatim
 modern_lens_note: >
-  Real risk: 'body, soul, and spirit' names this world's own technical three-
+  Real risk: 'body, soul, and spirit' names Origen's own technical three-
   part reading scheme (echoing 1 Thessalonians 5:23), not the modern
   therapeutic 'mind-body-spirit' framing a contemporary reader may project
   onto it.
@@ -45,7 +45,7 @@ use_note:
     - "a dismissal of the plain sense, when the doctrine meets simple readers at their own level"
     - "Origen's scheme generalized as every Alexandrian reader's method"
   years: {from: 203, to: 254}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Origen, in the Philocalia's first chapter, the Greek text of On First Principles IV.
   source_says: "The plain sense builds up simple believers; deeper senses serve the advanced."
@@ -56,21 +56,16 @@ reading_card:
   whose_view: "Origen's scheme: a systematized method of his own, not every reader's."
   open: Allegory was disputed in Egypt. Here Origen also blames Jewish and heretical errors on bare-letter
     reading.
-  reads_differently_today: "'Body, soul and spirit' is this world's own three-level reading scheme, echoing 1 Thessalonians 5:23, not modern 'mind-body-spirit'."
+  reads_differently_today: "'Body, soul and spirit' is Origen's three-level reading. It echoes 1 Thessalonians 5:23, not modern 'mind-body-spirit'."
   complicated_by:
   - alx.contested.allegory-from-within
   sources:
     setting: alx.source.origen-philocalia, work field; Philocalia I, file line 76
     source_says: alx.source.origen-philocalia, Philocalia I.11-13, file lines 76-78
-    historians_conclude: "Philocalia I.11 (origen_philocalia_lewis1911.txt, line 76); De Principiis IV.1.11, in Rufinus's Latin (anf04 lines 33480-33490)"
+    historians_conclude: "Philocalia I.11 (origen_philocalia_lewis1911.txt, line 76); De Principiis IV.1.11, translated from the Greek (anf04 lines 33474-33486; heading line 33010)"
     contributes: alx.gravity.scripture-formative; alx.term.interpretation
     whose_view: alx.gravity.scripture-formative, body (systematized method Origen-concentrated); Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.1
     open: alx.contested.allegory-from-within; Philocalia I.8-9, file lines 73-74
     reads_differently_today: alx.quote.origen-scripture-senses, modern_lens_note
 ---
-The multi-sense reading doctrine in the GREEK-derived transmission (the
-Philocalia), preferred over the Rufinus-mediated ANF text per the
-associated-with relation between those source records. Serves F2-I (how
-they read) and F2-P ('what am I missing?' - the doctrine's own point is
-that the text meets the simple reader at the level they can receive).

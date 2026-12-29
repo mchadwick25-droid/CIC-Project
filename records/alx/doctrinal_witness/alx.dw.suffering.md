@@ -20,6 +20,15 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: VII.22
   license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.1 (among the martyrs at Alexandria was Leonides, called the father of Origen; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32428-32433); VII.21 (the great city no longer contains as many inhabitants; lines 41002-41008); VII.22 (the brethren visited the sick fearlessly, the heathen deserted them; lines 41084-41087, 41120-41123)"
+  license: public-domain
+- source_id: alx.source.origen-philocalia
+  locus: "XXVII (every threat and pain and punishment from God is never inflicted to injure the sufferers but always to do them good; cic/texts/origen_philocalia_lewis1911.txt, line 436)"
+  license: public-domain
+- source_id: alx.source.origen-de-principiis
+  locus: "II.9.8 (the grounds of the merits in each individual case are only recognised truly and clearly by God; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 27151-27154)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -32,9 +41,9 @@ text: >-
   We gave three answers we could stand behind about why God allows
   suffering. We gave them from inside suffering, not from above it. Our
   own years include plagues that emptied streets and persecutions that
-  took our teachers' fathers. First, the teacher's answer: God's hand in
+  took the father of our teacher Origen. First, the teacher's answer: God's hand in
   pain is a physician's. Every threat and pain and punishment that comes
-  from him, Origen insists, is never inflicted to injure the sufferers
+  from him, Origen says, is never inflicted to injure the sufferers
   but always to do them good; suffering is the school's hardest
   classroom, not proof of abandonment. Second, the witness's answer: in
   the plague, God was in the brothers and sisters who did not run. The
@@ -45,20 +54,17 @@ text: >-
   of the plague years are our witness.
 positions:
 - 'suffering read within divine pedagogy: remedial, never meaningless'
-- 'The practical answer counted for more than the theory: presence and care during the plague.'
+- 'The practical answer stood beside the theory: presence and care during the plague.'
 - The answer does not claim to explain particular griefs. It trusts in purpose, not in explanations.
 tensions:
-- the pedagogy frame can sound cruel to a modern griever if voiced without care - the personal register
-  requires witness before answer (the spec's own personal-wound rule)
+- the pedagogy frame can sound cruel to a griever if spoken without care; witness comes before answer
 - 'the martyr''s meaning vs the mourner''s loss: the tradition honored the first without erasing the second'
 use_note:
   means: "This witness answers suffering three ways: God's pain as a physician's remedy, the community's plague nursing as presence, and honest silence over particular griefs."
   not_for:
     - "a claim that particular griefs are explained or deserved"
-    - "a claim that the remedial frame is the first word owed a mourner, when what we hold puts witness before answer"
+    - "a claim that the remedial frame is the first word owed a mourner, when we put witness before answer"
     - "settled universalism drawn from Origen's remedial-punishment line, which stays contested"
   years: {from: 203, to: 263}
-  status: reviewed
+  status: provisional
 ---
-The suffering cell's answer-ground; companion quote origen-punishment-
-heals and story plague-nursing carry it in voice and narrative.

@@ -8,12 +8,12 @@ register: emic
 canon_cells:
 - F4-E
 use_note:
-  means: "Augustine ties infant baptism and the bishops to the apostles, but not teaching or the road back."
+  means: "Augustine ties infant baptism and the bishops to the apostles, but not how we taught those new to the faith or the road back."
   not_for:
     - "a claim that catechesis, the road back or teaching before the water is traced to the apostles"
     - "a claim that the oneness of the episcopate is a traced lineage"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -61,4 +61,3 @@ nearest_material:
 - lpc.witness.baptism-traced-to-the-apostles
 - lpc.witness.apostolic-succession-of-bishops
 ---
-Celled to F4-E ('How do you know your practices went back to the apostles and weren't later inventions?'). What remains a genuine, checked absence, after infant baptism, non-rebaptism, and the office of bishop itself are accounted for by name, is a traced apostolic origin for catechesis, the road back, and the teaching before the water specifically.

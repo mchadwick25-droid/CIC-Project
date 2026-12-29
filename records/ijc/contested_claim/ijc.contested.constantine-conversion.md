@@ -15,10 +15,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.eusebius-vita-constantini
-  locus: I.28-31 (the mid-day vision, told at second hand, decades later)
+  locus: I.28-31 (the mid-day vision, told at second hand, decades later); I.31 (the standard with the
+    Christ monogram; npnf201 lines 61294-61330); IV.61-62 (baptism at the end of his life; npnf201 lines
+    67742-67830)
   license: public-domain
 - source_id: ijc.source.lactantius-de-mortibus
-  locus: '44 (the dream, written within a few years)'
+  locus: '44 (the dream, written within a few years; the sign marked on the shields, anf07 line 10620);
+    48 (the Milan decree, "the supreme Divinity", anf07 line 10684)'
   license: public-domain
 claim: Constantine genuinely converted to Christianity at the Milvian Bridge, on the strength of a
   heaven-sent sign - the vision of a cross of light with the words "Conquer by this."
@@ -26,13 +29,14 @@ held_against:
 - 'The two earliest accounts do not agree: Lactantius, writing close to the events, reports a DREAM before battle; Eusebius, writing after Constantine''s death, reports a mid-day VISION seen by
   the whole army - told to him by Constantine "long afterwards" and confirmed by oath. The details are
   not reconcilable into one clean story, and the vendored edition''s own notes say as much'
-- What Constantine himself believed, and when, is not directly recoverable - his religious language stays
-  capacious for years afterward, and his baptism waits until his deathbed
+- What Constantine himself believed, and when, is not directly recoverable - the decree agreed at
+  Milan in the names of Constantine and Licinius, as Lactantius gives it, still speaks broadly of "the supreme Divinity", and his baptism waits
+  until his deathbed
 - The story's later tellings grow in the telling - the fully-formed conversion narrative is the
   tradition's own construction, built on divergent seeds
-concedes: 'What is Documented: the victory itself, the toleration that followed, the chi-rho standard''s
-  adoption on real coinage, decades of consistent imperial favor, church-building, and council-convening.
-  Constantine''s alliance with the church is as well-attested as anything in this world; it is the inner
+concedes: 'What is Documented: the victory itself, the toleration that followed, the Christ sign marked on
+  the soldiers'' shields (Lactantius) and set on the standard (Eusebius), decades of consistent imperial favor, church-building, and council-convening.
+  Constantine''s alliance with the church is well attested; it is the inner
   experience behind it that the sources cannot settle.'
 divergence_partners: []
 use_note:
@@ -43,12 +47,3 @@ use_note:
   years: {from: 312, to: 312}
   status: reviewed
 ---
-Rebuilt from the reviewed Doc_02 SS4/SS8 (Contested tier: "the exact
-content and intent behind Constantine's conversion vision"). Both
-accounts verified directly in the vendored corpus (VC I.28 at npnf201
-line 61185; DMP 44 at anf07 line 10612). The divergence is carried as
-first-class world content, never harmonized - per Article 17 as the
-legacy Doc_02 applied it. Barnes (1981) is the referenced modern
-treatment. canon_cells: F3-E (did Constantine corrupt the church /
-evidential questions about the alliance's founding story - a
-participant pressing "did that really happen?" meets this record).

@@ -208,7 +208,12 @@ def test_the_person_claim_flag_cuts_nothing():
 
 def test_the_person_claim_flags_over_both_runs():
     flagged = live11_replay.person_claim_flags_over_runs()
-    assert len(flagged) == 12
+    # the retest's syr Q4 sentence on Bardaisan and Mani is not among them:
+    # its tagged record, syr.dw.god, carries what it credits to Bardaisan.
+    # Nor is the first run's ijc Q6 sentence on Constantius and Valens: its
+    # tagged record, ijc.term.homoousios, cites Socrates IV.2, where Valens
+    # drives out those who held the homoousion
+    assert len(flagged) == 10
     assert {(f["run"], f["world"], f["q"]) for f in flagged} >= {("retest", "pahc", 2), ("retest", "ijc", 5)}
 
 
@@ -290,7 +295,8 @@ def test_a_counted_number_or_a_reference_is_not_a_year(text):
 
 def test_alx_offers_the_bee_teacher_as_unnamed_by_clement_and_named_by_eusebius():
     means = load_world_records("alx")["alx.quote.clement-bee"]["use_note"]["means"]
-    assert "whom he does not name here and Eusebius names as Pantaenus" in means
+    assert "but not by name" in means
+    assert "Eusebius thinks it was Pantaenus" in means
 
 
 def test_desert_apophthegma_guard_carries_no_modern_word_the_voice_can_echo():

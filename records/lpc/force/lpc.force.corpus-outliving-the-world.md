@@ -18,7 +18,18 @@ confidence:
     only, which this record''s own top-line rating reflects.'
 sources:
 - source_id: lpc.source.knoll-augustine-retractationes-csel36
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Retractationes, Prologus, written as an old man ('cum sim senex') to put the books already issued
+    into readers' hands with corrections, lines 1609-1640; II, closing note, the review issued before he
+    had begun on the letters and the sermons to the people, lines 13724-13732; cic/texts/augustine_retractationes-lat_knoll-csel36.txt
+  license: public-domain
+- source_id: lpc.source.cyprian-epistles
+  locus: Epistle XIV 2, these thirteen letters sent forth at various times, which I have transmitted to
+    you; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 30185-30190
+  license: public-domain
+- source_id: lpc.source.possidius-vita-augustini-weiskotten1919
+  locus: Vita Augustini ch. XXXI, he repeatedly ordered that the library of the church and all the books
+    be carefully preserved for future generations; cic/texts/possidius_vita-augustini_weiskotten1919.txt
+    lines 4984-4987
   license: public-domain
 relations:
 - type: associated-with
@@ -30,9 +41,8 @@ relations:
 name: The Corpus Outliving the World
 kind: ending
 description: >-
-  Augustine's writing grew out of our own pastoral pressures. A bishop writing against a live error writes
-  for the people in front of him and the case at hand. He does not write for a tradition he expects to
-  found.
+  Augustine's writing grew out of our own pastoral pressures. He wrote against live errors, for the people
+  in front of him and the case at hand.
 
 
   Yet we did take our own writings seriously as something that would stand after us. Cyprian gathered
@@ -42,10 +52,9 @@ description: >-
   answer for them. What he could not know, and what no one among us could know, was which of it would
   matter, or to whom.
 manifestations:
-- Augustine's theological corpus, which became the foundational inheritance of the later Western theological
-  tradition
+- Augustine's books, homilies and letters, with the church's library, which he ordered kept with care for
+  future generations
 - Augustine's Retractationes, reviewing his own books near the end of his life, though not his letters
   and sermons (our own corpus holds no English translation of it)
 matrix_cell: 3B
 ---
-Taken from Doc_08 §3 Force 3B-1 (Cell 3B, Ending/Internal). relations[] carries the gravity<->force edge (G7) and the force<->force edges (2A-4, 3A-1) named above.

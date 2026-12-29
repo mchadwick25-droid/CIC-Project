@@ -51,35 +51,15 @@ text: >-
   about tomorrow - and he gave away the rest as well. He placed his sister with women he
   trusted, women already given to a life of virginity. Then he began the discipline himself,
   close to home at first, seeing and copying an old man who was already living that way nearby.
-telling: "Athanasius tells us that Antony was about eighteen or twenty when his parents died. That left him with a little sister and the care of the house.\n\nLess than six months later, he was going into church as he always did. He was thinking of how the apostles had left everything to follow the Savior. The Gospel was being read. He heard the Lord say to the rich man: \"If you want to be perfect, go and sell what you have and give to the poor. Then come and follow me, and you will have treasure in heaven.\"\n\nAntony went out of the church at once, as though the passage had been read on his account. He gave the villagers his family's land, three hundred Egyptian field measures of good ground. He sold everything else he could move and gave the money to the poor, keeping back a little for his sister.\n\nLater he went into church again and heard the Lord say, \"Do not be anxious about tomorrow.\" He could stay no longer. He went out and gave the rest to the poor as well. He placed his sister with known and faithful virgins to be brought up. From then on he gave himself to a life of discipline outside his house, training himself with patience.\n\nIn the next village lived an old man who had been a hermit from his youth. After Antony had seen him, he copied his devotion."
-absent_detail: "Antony's own interior experience of that moment - what he felt hearing the words, what settled the decision in him beyond the words themselves - is not recorded; Athanasius reports the act and its occasion, not Antony's own account of his own mind. Anything further would invent an interiority Athanasius does not give."
-modern_contrast: "A modern reader often hears \"sell what you have and give to the poor, follow me\" through the lens of contemporary minimalism or values-driven downsizing - a lifestyle choice, and typically a reversible one. This world's own record frames it as the opposite: a total, irrevocable renunciation taken as a direct personal address from Scripture (desert.gravity.scriptural-engagement), not a change of address but the whole work of formation (desert.gravity.withdrawal's own description) - Antony never went back for what he gave away."
+telling: "Athanasius tells us that Antony was about eighteen or twenty when his parents died. That left him with a little sister and the care of the house.\n\nLess than six months later, he was going into church as he always did. He was thinking of how the apostles had left everything to follow the Savior. The Gospel was being read. He heard the Lord say to the rich man: \"If you want to be perfect, go and sell what you have and give to the poor. Then come and follow me, and you will have treasure in heaven.\"\n\nAntony went out of the church at once, as though the passage had been read on his account. He gave the villagers his family's land, three hundred acres of good ground. He sold everything else he could move and gave the money to the poor, keeping back a little for his sister.\n\nLater he went into church again and heard the Lord say, \"Do not be anxious about tomorrow.\" He could stay no longer. He went out and gave the rest to the poor as well. He placed his sister with known and faithful virgins to be brought up. From then on he gave himself to a life of discipline outside his house, training himself with patience.\n\nIn the next village lived an old man who had been a hermit from his youth. After Antony had seen him, he copied his devotion."
+absent_detail: "Athanasius tells what Antony was pondering as he walked to church, and that he took the passage as read on his account. He goes no further into Antony's mind than that. Anything more would invent an inner life Athanasius does not give."
+modern_contrast: "A modern reader often hears the call to sell all and give to the poor as a kind of minimalism. That is a lifestyle choice, and one that can be undone. Athanasius tells it as the opposite. Antony took the Gospel as spoken to him and gave everything away. He set his purpose never to return to his father's house."
 use_note:
   means: "Athanasius reports that Antony, hearing the Gospel read aloud, gave away his inheritance and began formation near home, evidencing scripture heard as personal address."
   not_for:
-    - "Supplying what Antony felt or thought in that moment, which Athanasius does not tell"
+    - "Supplying feelings or reasons for Antony beyond what Athanasius tells"
     - "Presenting incident-level detail as settled history, since its reliability is contested"
     - "Presenting it as how every monk entered this life"
   years: {from: 268, to: 274}
-  status: reviewed
+  status: provisional
 ---
-Verified directly against desert.source.athanasius-vita-antonii (Vita
-SS2-3, the passage desert.force.scriptural-address and
-desert.force.village-ascetic-culture also cite). The second Gospel
-hearing ("do not be anxious about tomorrow") and the placement of
-Antony's sister come from the same passage (SS3); they keep the story's
-closing action (entering formation near an old man already living that
-way nearby) connected to desert.force.village-ascetic-culture's own
-trace.
-
-Formation significance: this is this world's own founding instance of
-the interpretive posture desert.gravity.scriptural-engagement's own
-description names - scripture heard as direct personal address, not
-general instruction - and the act that generates
-desert.gravity.withdrawal in its first, concrete form.
-
-The text matches both the Vita ("imitated him in piety," SS3) and
-desert.force.village-ascetic-culture's own registered wording ("sought
-out and modeled himself on"). The Matthew 19:21 clause order matches
-the vendored Ellershaw text's own "...and come follow Me and thou
-shalt have treasure in heaven."

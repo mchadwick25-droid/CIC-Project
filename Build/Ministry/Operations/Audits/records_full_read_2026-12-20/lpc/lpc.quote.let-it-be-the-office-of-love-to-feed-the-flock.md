@@ -1,0 +1,2 @@
+Sentences read: 16 | supported+fair: 16 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, Tractate CXXIII section 5 (line 13429); Latin 'Sit amoris officium' confirmed at the Migne file line 46148; guard checked: 'Lovest thou me? Feed my sheep' follows the passage (lines 13429-13432).

@@ -22,6 +22,15 @@ sources:
 - source_id: don.source.deo-laudes-acclamation-cil8
   locus: 'CIL VIII 17732, with 20482, 17368 and 18669: the Deo laudes inscriptions'
   license: public-domain
+- source_id: don.source.passio-marculi
+  locus: 'the passion written after the Macarian repression: its heading giving Marculus''s day, and its opening
+    on accounts of martyrs read aloud in church and on joining recent martyrs to the old (monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 874-893)'
+  license: public-domain
+- source_id: don.source.passio-isaac-et-maximiani
+  locus: 'the heading giving the day of Isaac and Maximianus (monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    1380-1381)'
+  license: public-domain
 relations:
 - type: associated-with
   target: don.gravity.martyr-cult-identity
@@ -30,16 +39,15 @@ relations:
 name: Martyr-Cult and Confessor Memory Sustaining Identity
 kind: ongoing
 description: >-
-  Each year, martyrs were remembered at their graves. The martyr texts we kept adding to were read there. Both worked on us again and again throughout our life.
+  Each year, martyrs were remembered at their graves. The martyr texts we kept adding to were read there. Both worked on us again and again.
 
   To gather at a martyr's grave on the day appointed and hear the account read again is not to remember something finished. It is to be shown, again, what we believe ourselves to be. We are the church that suffers, goes on suffering, and is proved true by it.
 
-  This practice keeps our identity as a church of martyrs alive at all times. It is the means by which the Macarian repression, a sharp episode of persecution, turned into lasting formation. Through this ongoing practice, a single act of repression became a permanent fact of worship.
+  This practice kept alive our identity as a church of martyrs. It is how the Macarian repression, a sharp time of persecution, turned into lasting formation. Through this practice, the dead of that time gained their own days in our year of worship.
 
   The link runs directly from that repression. The repression triggered the writing of new texts of remembrance. In this way, a sharp episode of persecution became an ongoing practice of worship.
 manifestations:
-- the annual reading of the Passio Donati sermon, every twelfth of March, at the martyrs' own grave ("in
-  solemni et anniversaria commemoratione")
+- the yearly day kept for the dead that the Passio Donati sermon describes (IX), at which, by Mabillon's note,
+  the sermon was preached on the twelfth of March ("in solemni et anniversaria commemoratione")
 matrix_cell: 2B
 ---
-Re-derived from the approved Doc_08 Force 2B-3 (Cell 2B, Ongoing/Internal). relations[] carries the gravity<->force edge (G3) and the force<->force edge (2A-2, Connection 4) named above.

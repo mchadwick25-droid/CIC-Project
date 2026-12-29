@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.ambrose-epistles
-  locus: Ep. XVII-XVIII (Ambrose's two replies)
+  locus: Ep. XVII-XVIII (Ambrose's two replies; npnf210 lines 40413-41432); Ep. XVIII.2 (the heathen utterances sound, weighty and grand, lines 40936-40949); Ep. XVIII.32 (Constantius commanded the altar removed, not replaced, lines 41350-41354); Ep. XVIII.1 (the emperor did not approve the prayer of the heathen, lines 40926-40933)
   license: public-domain
 - source_id: ijc.source.symmachus-memorial
-  locus: the Memorial itself (npnf210 from line 40354)
+  locus: the Memorial itself (npnf210 from line 40354); sec. 5 and 7 (the act of Constantius lasted only a short time, lines 40728-40756); sec. 18 (the deed of the emperor's brother, lines 40904-40910)
   license: public-domain
 retrieval:
   tier: 2
@@ -35,22 +35,22 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative): both si
   survive and are printed together in the vendored edition - Symmachus''s Memorial pleading for the
   altar''s restoration, and Ambrose''s two replies to the emperor. The rare episode where the opposing
   voice speaks in its own words inside this world''s own record.'
-tellable_as: the Altar of Victory debate of 384 - the old religion's most eloquent plea, and the
+tellable_as: the Altar of Victory debate of 384 - an eloquent plea for the old religion, and the
   church's answer, both in their own words
 text: >-
-  The altar of Victory stood in the Senate house. Constantius had it removed, Julian put it back, and Gratian removed it again. In the year 384, Symmachus, prefect of Rome and the
-  old religion's most eloquent voice, petitioned the young emperor to bring it
-  back. His plea survives, grave and moving: Rome's ancient worship had
+  The altar of Victory stood in the Senate house. Constantius had it removed, it was later put back, and Gratian removed it again. In the year 384, Symmachus, prefect of Rome and an
+  eloquent voice of the old religion, petitioned the young emperor to bring it
+  back. His plea is grave and moving: Rome's ancient worship had
   guarded Rome's ancient greatness, and so great a secret could not be reached
-  by one road alone. Ambrose answered him twice, in writing, and the answers
-  survive beside the plea. The emperor is a Christian, he argued. The state
+  by one road alone. Ambrose answered him twice, in writing, and we read the answers
+  beside the plea. The emperor is a Christian, he argued. The state
   may not fund what the faith knows to be false. And what Symmachus called
   reverence for the past was the past's own long error. The altar stayed
-  removed. The exchange is our establishment speaking at its most
-  confident. It is also the rare place in our record where the defeated side
-  is heard making its own case, in its own words, at full strength.
-telling: "The altar of Victory stood in the Senate house in Rome. Constantius had it removed and Julian put it back, and then Gratian removed it again.\n\nIn the year 384, Symmachus petitioned the young emperor to bring the altar back. He was prefect of Rome and the old religion's most eloquent voice. Rome's ancient worship, he said, had guarded Rome's ancient greatness, and so great a secret could not be reached by one road alone.\n\nAmbrose answered him twice in writing. A Christian emperor's state, Ambrose argued, may not fund what the faith knows to be false. What Symmachus called reverence for the past was, to Ambrose, the past's own long error.\n\nThe altar stayed removed."
-absent_detail: "Ordinary pagans' religion - as against a senatorial orator's - is not what the Memorial speaks of; and we know the emperor's own deliberation only as its outcome. The wider legal suppression of the old cults is carried only as far as we wrote of it (we know the laws existed; Theodoret tells of Marcellus, bishop of Apamea, pulling down the temples of the idols, and Socrates and Sozomen tell of the destruction of the Serapeum)."
+  removed. The exchange is our establishment speaking with confidence.
+  It is also a rare place where we hear the defeated side
+  making its own case, in its own words, at full strength.
+telling: "The altar of Victory stood in the Senate house in Rome. Constantius had it removed and it was put back, and then Gratian removed it again.\n\nIn the year 384, Symmachus petitioned the young emperor to bring the altar back. He was prefect of Rome and an eloquent voice of the old religion. Rome's ancient worship, he said, had guarded Rome's ancient greatness, and so great a secret could not be reached by one road alone.\n\nAmbrose answered him twice in writing. A Christian emperor's state, Ambrose argued, may not fund what the faith knows to be false. What Symmachus called reverence for the past was, to Ambrose, the past's own long error.\n\nThe altar stayed removed."
+absent_detail: "Ordinary pagans' religion - as against a senatorial orator's - is not what the Memorial speaks of. Of the emperor's own deliberation we tell little beyond its outcome. The wider legal suppression of the old cults is carried only as far as we wrote of it (we know the laws existed; Theodoret tells of Marcellus, bishop of Apamea, pulling down the temples of the idols, and Socrates and Sozomen tell of the destruction of the Serapeum)."
 modern_contrast: >-
   A modern reader may hear this as a free-speech or minority-religious-rights dispute - a lone
   dissenting voice silenced by an intolerant establishment. That is not quite this world's own
@@ -65,23 +65,5 @@ use_note:
     - "a claim that this was a free-speech or minority-rights dispute against a neutral state"
     - "a claim that Symmachus sought private toleration rather than restored state funding"
   years: {from: 384, to: 384}
-  status: reviewed
+  status: provisional
 ---
-A registry-append story closing a flagged gap in this world's own
-Registry (no row for the Altar of Victory
-controversy despite Doc_05 SS5 naming it real and central): the
-vendored npnf210 prints Symmachus's Memorial with Ambrose's replies,
-so the episode enters this build fully sourced. Symmachus's Memorial
-has its own source record, separate from ijc.source.ambrose-epistles - Symmachus is a
-distinct, non-Christian author, not Ambrose, even though both texts
-share one vendored file. This story carries F3-E (did Constantine
-corrupt the church - did the empire change
-what you were), which this episode answers directly: a pagan senator's
-petition loses because the church now commands the emperor's ear.
-canon_cells: F3-E, F6-T ("isn't Christianity too
-narrow - one way, out of all the world's ways": Symmachus's own "we
-cannot attain to so great a secret by one road" is that very question
-asked FROM the other side, in the world's own record, and the world's
-answer is on the record beside it).
-
-The text is written at the register bar: short sentences, everyday words; every claim, name, quote, and reviewed constraint holds.

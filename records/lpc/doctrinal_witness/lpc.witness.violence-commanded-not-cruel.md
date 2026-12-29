@@ -16,7 +16,7 @@ use_note:
   years:
     from: 391
     to: 430
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -58,7 +58,7 @@ positions:
   alone.
 tensions:
 - We do not claim this settles the question for a modern reader, or that it will not still trouble you.
-  We hold a deeper answer as well. Christ's command to turn the other cheek asks for an inward disposition,
+  Augustine gave a further answer as well. Christ's command to turn the other cheek asks for an inward disposition,
   not a bodily action. The earthly wars and earthly kingdoms of the old order were themselves a kind of
   picture, given for a time. Our own martyrs were later to enter a different kingdom, by patient suffering
   rather than by the sword. What a modern reader may miss is that distinction between two orders, not
@@ -76,4 +76,3 @@ text: Augustine says the violence in some of our older Scriptures once troubled 
   suffering rather than by the sword. And Christ's command to turn the other cheek asks for an inward
   disposition, not a bodily action. It does not claim God never rightly commanded the sword at all.
 ---
-Grounded directly in Reply to Faustus XXII.71-79 and Confessions III.vii.12 -- both verified against the vendored XML at the line numbers above. Answers F2-P's own question with this world's own corpus, which engages the violence of these texts at length and directly. Augustine's own youthful disturbance (Confessions III.vii.12) predates his conversion and is reported here rather than omitted -- a settled mature answer sits alongside a disclosed earlier trouble, not in place of it. Distinguished from lpc.term.preaching and lpc.gravity.preaching-and-catechesis, which state how this world read and taught scripture generally, not this specific, more difficult question.

@@ -488,7 +488,7 @@ const sevenEntries = SEVEN.map(([written, say]) => ({ written, say, form: 'respe
 
 test('pronunciation list: Eusebius and Caesarea in plain letters; the other five of the first seven are said as written', () => {
   const list = loadPronunciations();
-  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), [['Eusebius', 'Yoosebius'], ['Caesarea', 'Sesarea'], ['Gaul', 'Gaul'], ['Toledo', 'Tolaydo'], ['Melitius', 'Melishius']]);
+  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), [['Eusebius', 'Yoosebius'], ['Caesarea', 'Sesarea'], ['Gaul', 'Gaul'], ['Toledo', 'Tolaydo'], ['Melitius', 'Melishius'], ['Serugh', 'Seroog'], ['Baradaeus', 'Baradeeus'], ['Qenneshre', 'Ken Neshray'], ['quqoye', 'kukoyay']]);
   assert.ok(list.entries.every((e) => e.form === 'respelling' && !/[A-Z]{2,}|-/.test(e.say)), 'plain letters: no capitals, no hyphens');
   for (const n of ['Origen', 'Hexapla', 'Rufinus', 'Decius', 'Nazianzus']) assert.ok(list.asWritten.includes(n), n);
   assert.ok(list.paragraphPause);

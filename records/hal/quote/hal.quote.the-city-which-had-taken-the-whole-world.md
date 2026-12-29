@@ -27,7 +27,7 @@ modern_rendering: >-
 speaker_or_author: Jerome, Letter CXXVII to Principia
 license: verbatim
 modern_lens_note: >-
-  This is the closest thing this world has to a dated turning point, which is why it answers a question about being born again or made new: the conversion this world can date is not an individual's but an age's. A reader should notice Jerome is dictating, and hears himself doing it - the sob is written into the sentence.
+  Jerome heard this as news from the West. For him it was the fall of the city that had taken the whole world. It was a turn for a whole age, not for one soul. A reader should notice Jerome is dictating, and hears himself doing it - the sob is written into the sentence.
 retrieval:
   tier: 1
   retrieve_when:
@@ -43,12 +43,5 @@ use_note:
     - "an eyewitness account; Jerome wrote from news of a sack he did not see"
     - "a statement about individual conversion; the dated turn here is a city's fall, not a soul's"
   years: {from: 410, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Opened for F4-T, served by hal.dw.practices alone, which cites this locus for "the
-fall of Rome heard as judgment" and had nothing quotable.
-
-The cell's canon question is "were you born again - is that how you'd put what happened to you?"
-and this world's own answer is oblique: the sharply dated turn it actually records is the sack of
-a city, not a change in a soul. That obliqueness is the answer and the record says so rather than
-supplying a tidier one.

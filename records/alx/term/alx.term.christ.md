@@ -16,10 +16,16 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: I.5
+  locus: "I.5; V.6 (the worthiest chosen to be high priests, and those elected to the kingly office and to prophecy anointed; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 41928-41930)"
   license: public-domain
 - source_id: alx.source.origen-comm-john
-  locus: I
+  locus: "I; I.30 (anointing a symbol of entering on the kingship and sometimes the priesthood; it is as a man, in respect of his soul, that he is Christ, and king in respect of the divine in him; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 21720-21742)"
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "I.3.7-9 (priests, kings and prophets anointed as types; the true Christ the only high priest of all, the only King of every creature, and the Father's only supreme prophet of prophets; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 7479-7500)"
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.7 (our Instructor is the holy God Jesus, the Word, who is the guide of all humanity; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19998-20000)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 1-3, 54
@@ -43,13 +49,12 @@ false_friend:
 - Christ used as Jesus's last name
 - a vague title of general holiness
 senses:
-  informational: In Israel's practice, anointing was a commission - priests were anointed to mediate,
-    kings to govern, prophets to speak God's word. To confess Jesus as the Christ is to confess that he
-    is commissioned as all three at once, in their fullness, and not as an honor added afterward.
+  informational: "In Israel the high priests were anointed, and so were those chosen to be kings and prophets. Origen calls anointing a sign of entering on kingship, and sometimes on priesthood. He says Jesus is the Christ as a man, in his human soul, and King by the divine in him. Eusebius, a later teller, calls him the only high priest, the only King, and the chief prophet of the Father."
   evidential: Clement reads Christ as the one the whole scriptural and philosophical inquiry was moving
-    toward; Origen reads the Christ as the Logos incarnate, meeting each soul according to its need;
+    toward; Origen reads the Christ as the Logos made man,
+    Christ in his human soul and King by the divine in him, meeting each soul according to its need;
     Athanasius reads Christ's death and resurrection as what actually reverses sin and death.
-  personal: "The catechumen was formed toward a person, not an idea. That person was confessed as the Anointed One. Reading, prayer, and shared life all centered on him."
+  personal: "The catechumen was formed toward a person, not an idea. That person was confessed as the Anointed One. Clement calls Jesus our Instructor. He is the Word who guides all people."
   translational: "Isn't \"Christ\" just how Jesus's name is usually said in full? This world heard a confession staked on a claim: that this is the Anointed One, sent by God, and that a life is now organized around him, not merely informed about him."
 quick_meaning: "Not Jesus's last name. It is the confession that he is the Anointed One."
 distortion_risk: high
@@ -60,9 +65,5 @@ use_note:
     - "reducing it to a vague title of general holiness"
     - "presenting Clement, Origen, and Athanasius as holding one identical reading of Christ"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex022, "Christ") at Mark's direction, as a draft,
-not a final version. The old record also carried the Homoousios contest (already governed at
-alx.term.homoousios) since the Christ confession itself asserts the Son's consubstantiality; that
-material is not repeated here to avoid duplicating a contest already stated at its governing record.

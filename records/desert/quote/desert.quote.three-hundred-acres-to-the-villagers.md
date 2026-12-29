@@ -13,7 +13,7 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Contested
   divergence_note: >-
-    Contested for incident-level attribution, the standing bound on this Vita: reported narrative inside a bishop-author's own constructed exemplar, written for his own purposes. The wording is verbatim from the vendored file.
+    Contested for incident-level attribution, the standing bound on this Vita: reported narrative inside a bishop-author's own constructed exemplar, written for his own purposes. The wording is verbatim from the vendored file. The translator's endnote gives a second reading of the final clause, after Neander: that the land went to the villagers on condition of future immunity from taxes, which would make it a transaction rather than a gift.
 sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "Vita Antonii SS2 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31246-31255)"
@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Athanasius, Life of Antony
 license: verbatim
 modern_lens_note: >-
-  The three hundred acres are the point. This world is often imagined as peasants fleeing poverty; the founding act in its own account is a substantial landowner disposing of a working estate. The translator's note in the vendored edition records a second reading of the final clause - that the land went to the villagers on condition of future immunity from taxes - which would make it a transaction rather than a gift.
+  The three hundred acres are the point. This world is often imagined as peasants fleeing poverty. In its own account, Antony begins by giving away his family's working estate.
 retrieval:
   tier: 1
   retrieve_when:
@@ -42,17 +42,7 @@ use_note:
   means: "Athanasius narrates that Antony, after hearing the Gospel read, left church and gave the villagers his family's three hundred fertile acres."
   not_for:
     - "Antony as a poor peasant fleeing poverty"
-    - "a pure gift, when one reading of the text makes it a transaction for tax immunity"
     - "a known incident rather than part of Athanasius's constructed exemplar"
   years: {from: 269, to: 275}
-  status: reviewed
+  status: provisional
 ---
-This record fills canon cell F3-E. desert.dw.strangest alone serves this cell, citing SS2-3 for
-"giving away a substantial inheritance over two separate church visits" without a quotable line.
-
-The lens note carries the edition's own alternative reading rather than choosing silently between
-them. A cell asking what is hard to believe about this world should not be handed a version of the
-story with its ambiguity quietly resolved.
-
-The text field carries the source's own spaces before two punctuation marks ("acres , productive"
-and "his sister ."), matching the source exactly.

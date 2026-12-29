@@ -29,10 +29,10 @@ sources:
   locus: the ecclesial-unity argument this world's founders read themselves as continuing
   license: public-domain
 - source_id: don.source.seventh-council-of-carthage-256-anf05
-  locus: the Carthaginian conciliar precedent for the rebaptism position
+  locus: 'the Carthaginian conciliar precedent for the rebaptism position; Cyprian recalling what the bishops had once and again decided (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56856-56864)'
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: 'Cyprian is named 306 times in this one work'
+  locus: 'Book I ch. 1: the Donatists use the authority of Cyprian as a prop (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10809-10824)'
   license: public-domain
 relations:
 - type: precondition-for
@@ -45,9 +45,9 @@ matrix_cell: 1B
 description: >-
   In the third century Cyprian of Carthage taught that baptism outside the true church is no baptism at all. He held this against Stephen, bishop of Rome. This was our inheritance, in teaching and in the shape of our church. We did not invent it in 311 or 312.
 
-  Cyprian came before the split and was not ours alone: he was the authority both sides argued from. Augustine names him again and again in his books On Baptism.
+  Cyprian came before the split and was not ours alone: he was the authority both sides argued from. In On Baptism, Augustine names him as the authority our side leaned on.
 
-  As we saw it, this was no new teaching made up to justify anything. It was what the whole African church already held: a baptism given outside the one true church washes nothing. What changed was the pressure, as persecution sharpened the old conviction to answer a question Cyprian never had to ask. What happens when the minister who baptizes has himself handed over the scriptures?
+  As we saw it, this was no new teaching made up to justify anything. It was what the African bishops had already decided, again and again: a baptism given outside the one true church washes nothing. What changed was the pressure, as persecution sharpened the old conviction to answer a new case. What happens when the minister who baptizes has himself handed over the scriptures?
 
   This inheritance grounds two of our commitments: one is that a sacrament depends on the minister's unbroken purity, and the other is rebaptism, the rite that marks our boundary. Because they sharpen what we inherited, our founders could hold them as faithfulness, not novelty.
 manifestations:
@@ -56,19 +56,5 @@ manifestations:
 - the Seventh Council of Carthage (256) as the conciliar precedent for that position
 - the founders' own reading of themselves as continuous with the North African inheritance, not departing
   from it
-- Cyprian named 306 times in Augustine's On Baptism alone - the authority both sides argued from
+- Cyprian named by Augustine in On Baptism as the authority our side leaned on, the authority both sides argued from
 ---
-Re-derived from the cleared Doc_08 (Cell 1B, Force 1B-1, all three layers). CROSS-CELL CONNECTIONS:
-none. Doc_08 SS4's eight named connections do not include this force, and its own Force Index row
-carries an em-dash in the Cross-Cell Connections column. No connection is manufactured here to fill
-that column. GRAVITY LINKAGE (Doc_08 SS5, Force Index row 1B-1): G1 ministerial purity and G2
-rebaptism, both carried as precondition-for (Doc_08's own verb is 'grounds both G1 and G2 ...
-directly'), reciprocal enabled-by declared on each gravity record. Doc_08 SS5's own G2 entry adds a
-disambiguation this record keeps: it is this force, and NOT 1B-2, that grounds the rebaptism rite -
-1B-2 grounds the parallel hierarchy's institutional form instead. AN EXCLUSION THIS RECORD PRESERVES
-(world_core's own closing note): Registry row 29, Novatian's De Trinitate and Novatianist material
-generally, is an excluded Named Comparandum and is NOT cited here, even though it sits in the same
-vendored volume as the Cyprianic corpus and shares the surface feature of an earlier rigorist schism
-practicing rebaptism. Novatianism arose independently and earlier over a different dispute; citing
-it on this force would assert exactly what the Registry row exists to deny. Canon_cells left empty,
-matching this world's gravity and force records generally.

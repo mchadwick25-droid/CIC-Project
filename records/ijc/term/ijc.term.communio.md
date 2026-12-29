@@ -17,10 +17,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.leo-letters
-  locus: Ep. XXVIII and CIV-CVI (communion-standing as the operative category)
+  locus: "Ep. XXVIII and CIV-CVI (communion-standing as the operative category); Ep. LXXX.2 (npnf212 lines 8047-8083), penitent bishops received back into full communion, which must neither be harshly withheld nor rashly granted"
   license: public-domain
 - source_id: ijc.source.ambrose-epistles
-  locus: Ep. LI (exclusion from the offering as episcopal leverage)
+  locus: "Ep. LI (exclusion from the offering as episcopal leverage); LI.13 (npnf210 lines 44179-44186), Ambrose dares not offer the sacrifice if the emperor means to be present"
   license: public-domain
 retrieval:
   tier: 1
@@ -45,13 +45,11 @@ false_friend:
 - communion as only the private reception of the bread and cup
 - a merely social or emotional sense of fellowship
 senses:
-  informational: 'The operative mechanism of church authority in this world: claims bind through who is
+  informational: 'A working mechanism of church authority in this world: claims bind through who is
     received into fellowship and who is placed outside it. Whole sees, whole regions, and once an emperor
     himself stood inside or outside communion, and the difference carried real force.'
-  evidential: 'Leo''s letters use communion-standing as their working category throughout; Ambrose''s letter
-    to Theodosius shows a bishop suspending an emperor''s access to the offering as real leverage. The
-    record shows the mechanism from both directions: wielded, and refused.'
-  personal: "To be put outside meant losing the altar and the other churches' recognition at once. The record shows people writing long letters to avoid it or undo it. That shows how much it weighed. The same recognition also tied far-apart congregations together."
+  evidential: "Leo teaches the word in his letters again and again. He writes that communion with Rome must not be harshly withheld or rashly granted. Ambrose's letter to Theodosius shows a bishop who would not offer the sacrifice with an emperor present, as real leverage. So we show it from both sides: given back to bishops who repent, and held back from an emperor."
+  personal: "To be put outside meant losing the altar and the other churches' recognition at once. We see men writing long letters to avoid it or undo it. That shows how much it weighed. The same recognition also tied far-apart congregations together."
   translational: "\"Excommunication\" here is not a private note on a membership list. It is closer to losing your standing as a citizen. Recognition made claims real. It was still a sacramental fact."
 quick_meaning: Standing with a church - to be received at its altar and counted as its own, or cut off from both.
 use_note:
@@ -60,17 +58,5 @@ use_note:
     - "a claim that communion meant only the private reception of the bread and cup"
     - "a claim that communion meant a merely social or emotional fellowship"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 1;
-Lexicon-Chunks/ijclex004_communio.md). Source discipline carried from
-the chunk: the contested Damasine decretal block is not cited; Leo's
-securely-attested letters anchor the term, with Ambrose Ep. 51 added by
-this build as the mechanism's clearest single exercised instance
-(registry-supported; the legacy chunk's own Related-Terms already tied
-communio to the Ambrosian material). canon_cells: F3-I (who held
-authority and how it was enforced), F4-I (when someone wronged the
-community, how was it handled - and could they come back: exclusion and
-restoration is this world's documented answer-shape), and F5-P (what held distant
-believers together) - the same communion-standing mechanism that
-excludes also connects.

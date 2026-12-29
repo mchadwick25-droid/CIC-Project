@@ -17,7 +17,21 @@ sources:
   locus: 'Letter to Archbishop Albrecht of Mainz, dated ''the Vigil of All Saints, MDXVII'' (31 October
     1517), full text; the Theses'' own heading; the 1915 editor''s introduction and its posting narrative,
     ''It was not night, but mid-day'' (v1 473-474), read and marked as the editor''s own claim, not
-    Luther''s'
+    Luther''s (its footnote [3], v1 853, is only a cross-reference to Weimar Ed. I, 229); the letter to Albrecht, v1 990-1098,
+    with "to the shame of your Most Illustrious Sublimity" at 1076-1077; the letter to Leo X, v1 1892-1896:
+    "this single Disputation of mine should ... have gone out into very nearly the whole land. It was made
+    public at our University and for our University only"'
+  license: public-domain
+- source_id: witt.source.henry-introduction-to-selections-from-the-table
+  locus: 'Morley''s introduction, cic/texts/luther_table-talk_bell1886.txt, lines 100-103: "on the 31st of October,
+    1517, he had nailed his ninety-five propositions against indulgences to the church door at the castle"
+    - a later editor''s telling, with no period account'
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie''s own headnotes, 3109-3112 and 3400-3402 ("On this day Luther nailed the ninety-five theses
+    on the door") - a later editor''s telling, with no period account; Luther to Christoph Scheurl, 5 March
+    1518, 3683-3690: "I did not wish to have them widely circulated" and "now they are being spread abroad
+    and translated everywhere"'
   license: public-domain
 - source_id: witt.source.erwin-theses-were-not-posted-luther-between
   locus: 'Existence and general argument (title only) verified by search at Doc_02''s drafting; not read.
@@ -39,21 +53,28 @@ held_against:
   This library's own text for the posting narrative is not a period document at all. The Source Registry's
   own entry for the letter records that the posting account - "It was not night, but mid-day when the
   Theses were nailed up" (v1 473-474) - is "the editor's, 1915": a twentieth-century editorial narrative
-  assertion introducing the volume, carrying no primary citation of its own, written roughly four centuries
-  after the events it describes.
+  assertion introducing the volume, written roughly four centuries after the events it describes. It gives
+  no period account of the posting; its footnote is only a bare cross-reference to the Weimar edition (vol. I,
+  p. 229). Two earlier editors in this library, Morley in his introduction to the Table Talk (1886) and Currie
+  in the headnotes to the letters (1908), also say Luther nailed up the theses, and neither gives a period
+  account either.
 - >-
   Luther's own dated document from the same days says nothing of the kind. The letter to Albrecht, "the
   Vigil of All Saints, MDXVII" (31 October 1517), is directly attested, signed, and complete in this
   library's own text - and it is a private letter, addressed upward through the church's own channels to an
   ecclesiastical superior, enclosing the Theses for his own reading and for university debate. It mentions
-  no door, no hammer, and no public act of any kind (Doc_09 witt-S01).
+  no door, no hammer, and no public act of any kind (Doc_09 witt-S01). Luther's own later words on how
+  the Theses first went out name no door either. To Leo X he wrote that the Disputation was made public at
+  his university and for it only (v1 1895-1896). To Christoph Scheurl, on 5 March 1518, he wrote that he had
+  meant to submit the theses only to a few learned men, but that they were now "spread abroad and
+  translated everywhere" (Currie 3683-3690).
 - >-
   The modern historiographical argument this library's "Contested" tag ultimately rests on is itself unread
   by this build. Erwin Iserloh's The Theses Were Not Posted: Luther between Reform and Reformation, which
   argues the posting is legend, is recorded in the Source Registry only as verified to exist, at confidence
   B, by a search of its reviews and citations - not as an argument this library has actually read (Source
   Registry row 76). "Contested" here therefore means, precisely: an unread secondary source is understood to
-  dispute a modern editor's own unsourced narrative claim, not that two primary accounts stand in tension.
+  dispute what later editors tell, a telling that gives no period account, not that two primary accounts stand in tension.
   That is a materially thinner evidentiary situation than "a documented scholarly dispute over a specific
   event" can sound like on its own, and this record states it directly rather than leaving a reader to infer
   it.
@@ -62,13 +83,15 @@ held_against:
   the detail "a modern reader most often knows this story" by (witt.story.letter-to-albrecht-and-theses-circulation),
   a single dramatic image of public defiance - and it stands in real tension with what the letter itself
   actually records: a university teacher writing privately and deferentially, upward, asking a superior to
-  correct a problem quietly, before it became a public scandal "to the Archbishop's own shame." Whichever
+  correct a problem quietly, before someone should publish writings against it, "to the shame of your Most
+  Illustrious Sublimity." Whichever
   way the posting question is eventually settled, the letter's own tone is not evidence for or against it,
   and this record does not treat it as though it were.
 concedes: >-
   Not contested: that Luther wrote and dated the letter to Archbishop Albrecht on 31 October 1517, enclosing
   the Ninety-Five Theses for debate - a directly attested, signed, Tier 1 document in this library's own
-  text, requiring no qualification; that the Theses did circulate afterward, in print, and became this
+  text, requiring no qualification; that the Theses did go out afterward into very nearly the whole land, as
+  Luther himself told Leo X, and became this
   world's own founding act of protest, however their first public form actually occurred; and that this
   world's own founding self-understanding is one of "loyal correction, not rebellion" (Doc_09 witt-S01's own
   formation-ecology connection to G1), a reading the letter itself supports regardless of how the door
@@ -84,32 +107,5 @@ use_note:
     - "the dated letter to Albrecht, which we hold in full, signed and dated"
     - "an argument against the posting that we know only by its title"
   years: {from: 1517, to: 1517}
-  status: reviewed
+  status: provisional
 ---
-Not unparked from a Doc_06 [CT] tag - Doc_06 tags only two terms (justification, the two governments; SS2)
-- but found by the check the process document's own B-6 row requires beyond those tags: whether Doc_04,
-Doc_08, or Doc_09 name any further genuinely contested item sitting on one of this world's five Primary
-gravities. This one does, plainly and repeatedly across three approved build documents: Doc_02 SS10 first
-flags the posting as "[Contested] since Iserloh (1961)," Doc_04's own Layer-1 forces entry (SS0, 1A-2) names
-it again, Doc_08 SS5 and SS7 carry it as "named tension 1," and Doc_09's own witt-S01 entry states the
-evidentiary basis for the tag most fully. This record's own held_against paragraph 3 carries that same disclosed weakness
-forward rather than letting a contested_claim record's own etic weight make the contest sound sturdier than
-Doc_09 already found it to be.
-
-This claim is held for witt.gravity.justified-by-faith-alone, classified PRIMARY (Doc_04 SS3 G1) - the same
-gravity witt.contested.justification-accounted-and-made is held for, making two claims on this world's own
-richest gravity, on the pattern the Cappadocian and Gallic builds both used for their own richest gravities.
-The connection is witt-S01's own, not invented for this record: "connects to G1 (Doc_04) as the movement's
-earliest self-understanding of its own protest as loyal correction, not rebellion" (Doc_09 witt-S01,
-"Formation ecology connection"), carried into witt.story.letter-to-albrecht-and-theses-circulation's own
-relations[] as illustrates -> G1 at B-5. This record is that same connection's contested-claim treatment,
-not a new reading of the story.
-
-Sourcing honesty. The letter's own text and the 1915 editor's posting narrative were read and cross-checked
-verbatim against the vendored file (cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt) by
-witt.story.letter-to-albrecht-and-theses-circulation's own authoring pass, not independently re-opened here;
-this record carries those loci at verified-via-authority rather than re-reading the primary file itself, per
-this task's own instruction not to re-open primary sources fresh. Iserloh (row 76) is named exactly as the
-Registry names it - existence and general argument verified by search, not read - and is cited in this
-record's own sources[] only to disclose that limit, never as a read argument. canon_cells left empty,
-matching this world's gravity and force records and the fleet's own precedent for this record type.

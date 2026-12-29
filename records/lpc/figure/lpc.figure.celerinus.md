@@ -28,8 +28,8 @@ dates:
     confessor in prison, asking that his own sister and two other women be received back to communion
     (Ep. XX)
 narratable: true
-bridge_line: A confessor who wrote to another confessor in prison. He wept for his sister, who had sacrificed,
-  and asked him to help restore her.
+bridge_line: A confessor who wrote to another confessor in prison. He wept for his sister, who he believed had
+  sacrificed, and asked him to help restore her.
 relations:
 - type: associated-with
   target: lpc.story.celerinus-writes-to-lucian
@@ -38,4 +38,3 @@ relations:
 - type: associated-with
   target: lpc.figure.lucian
 ---
-One of two named confessors (with Lucian) whose own letters carry Doc_04's own Tensional gravity -- confessor-authority against episcopal-regulated peace -- in operation rather than in description, in the participants' own hands. His letter is preserved only because it survived inside Cyprian's own dossier, the bishop whose authority it in effect bypasses.

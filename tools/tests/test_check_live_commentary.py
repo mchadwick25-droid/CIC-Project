@@ -1471,10 +1471,9 @@ HAND_LABELS: list[tuple[str, int, str]] = [
     # _is_decision_log rule.
     ("Build/worlds/hal/hal_Decision_Log.md", 88, "PROTECTED"),
     ("engine/m4/reports/live-table-battery-seat-identity-guard-2026-09-22.json", 5817, "PROTECTED"),
-    # Refreshed 2026-09-25 (fleet-checks-widening PR round 2: review
-    # findings applied): line 109 shifted to 120 once the eleven
-    # m1:readability waivers were added above it in the file.
-    ("engine/m9/enforce.py", 138, "KEEP"),
+    # Re-pinned 2026-12-27: enforce.py's waivers carry no date any more, so
+    # this entry moved to another bare date passed as a keyword argument.
+    ("engine/api/tests/test_usage_summary.py", 116, "KEEP"),
     ("engine/m4/reports/live-table-battery-monologue-fix-2026-09-05.json", 300, "PROTECTED"),
     # Refreshed 2026-09-25 (fleet-checks-widening PR round 2: review
     # findings applied): the comment block this entry pinned ("the five
@@ -1486,8 +1485,12 @@ HAND_LABELS: list[tuple[str, int, str]] = [
     # logos-unity description was rewritten in plain language on
     # 2026-10-04 and no longer carries a hit (the intended outcome), so
     # this entry moved to a cappadocian force record whose Doc_08 cell
-    # tag is still unremediated.
-    ("records/alx/term/alx.term.agape.md", 57, "REWRITE"),
+    # tag is still unremediated. Re-pinned again 2026-12-20: the full read
+    # of the alx records emptied the body of alx.term.agape (kept word for
+    # word in the relocated-notes file), so its line 57 no longer carries
+    # a hit; this entry moved to a source record, which the full reads do
+    # not touch.
+    ("records/ijc/source/ijc.source.optatus-imperial-dossier.md", 28, "REWRITE"),
     ("engine/m4/reports/live-table-battery-seat-identity-guard-2026-09-22.json", 4464, "PROTECTED"),
     ("fixtures/seeded_defects.yaml", 300, "PROTECTED"),
     ("fixtures/seeded_defects.yaml", 162, "PROTECTED"),

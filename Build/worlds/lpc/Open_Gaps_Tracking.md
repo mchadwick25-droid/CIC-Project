@@ -2917,3 +2917,58 @@ Status: OPEN. Owner: this world's build thread.
 ## OG-178. The record-talk sweep of this world's voice, 2026-12-17.
 
 Under Mark's ruling of 2026-12-16 (rigor comparison, option 3, "a"), record-talk is a horizon breach: the Representative never speaks of its evidence as an archivist would ("our record", "what survives", "our sources"), and states its limits in its own people's words. Mark's reconciling ruling of 2026-12-16 ("Yes follow the recomondation that has always been the rule") makes "has (not) come down to you" record-talk too, and keeps the N1 rule that a gap in our Library is never voiced as the tradition's own absence. Every voiced record, guard line and voice-craft note of this world was swept; Sonnet drafted and Opus reviewed every round within the cap, and the merge with the N1 absence rule (#2017) was reviewed again as a new cycle. The change log is `Build/Ministry/Features/Horizon-Guard/sweep/record-talk/lpc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/lpc_recordtalk_*` and `lpc_n1merge_*`. The M1 horizon gate finds no record-talk in this world, the absence gate passes, and the package is rebuilt and repinned. The detector also misses "reaches you" (it catches "reaches us"); that is logged fleet-wide in the System Hub Decision Log.
+
+## OG-179. A sentence-by-sentence read of the witness records against their sources, 2026-12-19.
+
+After the Ergo trial traced most Stretch-graded sentences to the built records, Mark asked for a no-spend check of the other worlds' records against their sources, starting with this one. Opus readers read all 27 witness records (577 spoken sentences) and 8 gravity and term records against the vendored passages they cite. Nothing was edited. The reports are `Build/Ministry/Operations/Audits/records_stretch_reach_check_2026-12-19/lpc_part1.md` and `lpc_part2.md`, with the summary in that folder's `README.md`.
+
+What it found. About nine sentences in ten are supported or fair synthesis; the quotations are word-exact and the witness loci resolve. In the witness records: 35 stretches, 5 unsupported specifics, 8 false limits or contradicted sentences, 3 that could not be checked. The faults are concentrated: `lpc.witness.confessor-claim-vs-regulated-peace` (3 false limits against De Lapsis 18), `answerability-as-ground` (13 stretches), `baptism-as-new-birth` (a false limit that one of its own claim guards forces), `tradition-tested-by-apostolic-warrant` and `scripture-above-councils` (both say Cyprian and Augustine wrote on different disputes; it is the same baptism dispute), and `the-pattern-we-are-modelled-on` (a false limit). The 8 gravity and term records carry 24 stretches, and their loci are vague under A and verified marks.
+
+Status: OPEN. The findings are reported, not fixed; the approved rewrite covered fifteen syr and alx records. Owner: this world's build thread, on Mark's word.
+
+## OG-180. The faulty sentences found by the read of 2026-12-19, fixed, 2026-12-20.
+
+OG-179 reported the read and left its findings unfixed. Mark's word on that report, on 2026-12-20, was "Fix". This pass fixed the 25 records the read found faulty: 17 witness records, the 4 gravity records and the 4 term records. Every sentence the read graded as stretch, unsupported, contradicted or false limit was checked again against its passage and rewritten, in every field where it stood; sentences the read found sound were left alone.
+
+The main corrections. All the false limits are gone: `confessor-claim-vs-regulated-peace` now gives De Lapsis 18; `baptism-as-new-birth` no longer denies the laying on of hands that Epistle LXXI joins to baptism, and the claim guard that forced the denial is fixed; `the-pattern-we-are-modelled-on` states what Augustine does say; `blamed-for-the-worlds-troubles` is narrowed to what Cyprian says. `scripture-above-councils` and `tradition-tested-by-apostolic-warrant` now both say Cyprian and Augustine stand on opposite sides of one baptism dispute. `answerability-as-ground` keeps only the two links Cyprian himself states and limits the 256 ruling to the baptism question. Rankings and causal links came out of the gravity records, and their loci and the term records' loci now give exact lines.
+
+Each changed record's body is empty; the old bodies are kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20.md`. No confidence mark was raised. Each changed record's `use_note.status` is provisional. One notes file per record is in `Build/Ministry/Operations/Audits/records_stretch_fix_2026-12-20/`.
+
+Reviews. Opus, two rounds. Round 1: revise, 7 blocking across the two files; all applied. Round 2: no blocking. The files are `Build/Ministry/Operations/Audits/lpc_stretch_fix_review_round1_part1_2026-12-20.md`, `..._part2_...`, and `lpc_stretch_fix_recheck_round2_part1_2026-12-20.md`, `..._part2_...`, each with its disposition. The 25 records stand at Cleared review.
+
+Still open, for Mark (the round 1 files list each under "For the project lead"):
+
+- "A century and a half" between Cyprian and Augustine still stands in at least nine other records; no passage read dates On Baptism. One ruling should cover them all.
+- "The council of 256" rests on an editor's date.
+- The divergence notes of `answerability-as-ground` and `confessor-claim-vs-regulated-peace` no longer match their spoken fields.
+- Whether gravity descriptions should speak of how one concern leans on another, and whether `senses.evidential` is a voiced field.
+- The read covered the witness records and 8 gravity and term records; the other record types have had no sentence-by-sentence read.
+
+Status: OPEN. Owner: this world's build thread; the items above wait on Mark.
+
+## OG-181. The full read of the rest of this world's records against their sources, 2026-12-20.
+
+OG-180 closed with the note that only the witness records and 8 gravity and term records had been read sentence by sentence. Mark's word on that report, on 2026-12-20, was "Fix". This pass read the other 177 voiced records of this world, every sentence in every spoken field, against the vendored texts, and fixed what stretched. With OG-179 and OG-180, all 212 voiced records of this world have now had that read.
+
+What changed. 94 records were changed: 92 of the 177, and 2 witness records from OG-180 touched again for one review finding. The other 85 were read and left as they were. By type: 33 quote records (their verbatim text untouched; only the words around the quote and the loci), 16 force, 15 term, 9 honest limit, 5 story, 4 gravity, 4 contested claim, 2 demonstration, 2 ambient, 2 witness, 1 figure and the world core. The faults were the same kinds as before: a limit a vendored text contradicts, a ranking or "always", a link the passage does not make, a specific no passage gives, a locus naming the wrong letter, section or lines. The review also found the opposite fault, and it was put right: claims the pass took out that a vendored text supports were put back (the 411 conference record, Harnack's dating, von Soden on Chapman, the translator's reading of Augustine's warrant, the certificates bought without sacrifice).
+
+Dates. The first pass took out 52 years and spans that rest only on a modern editor's or the standard dating ("the council of 256", "c. 249-262", "a century and a half", "At Hippo in 411"). Whether the voice may say such a year is a methodology question and is Mark's. Until he rules, every one of the 52 stands again exactly as it stood before the pass. Nothing was decided for him.
+
+Each changed record's body is empty; the old bodies are kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_lpc_full_read.md` (93 bodies). No confidence mark was raised. A changed record whose `use_note.status` was reviewed is now provisional. One notes file per record, changed or not, is in `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/lpc/`.
+
+Reviews. Opus, three rounds, each saved as a file with its disposition. Round 1, nine files `Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md` to `..._part9_...`: 8 revise, 1 pass; 20 blocking findings; all applied except those that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field. Round 2, nine files `lpc_full_read_recheck_round2_part1_2026-12-20.md` to `..._part9_...`: 7 pass, 2 revise with one blocking finding each (an order-of-events contradiction in one force description; a locus naming the wrong chapter); all findings applied. Round 3, `lpc_full_read_recheck_round3_2026-12-20.md`: pass, no blocking finding; its two non-blocking items change no claim and were applied directly. The records stand at Cleared review.
+
+Still open, for Mark (each round 1 file lists its own under "For the project lead"):
+
+- The dates rule. May the voice say an AD year or a span of years when no ancient vendored text gives it and only an editor or the standard chronology does? The two vendored editors disagree on the year of Cyprian's baptism council: the record says 256, an ANF heading says 258, an NPNF heading is reported as 257. "391" for Augustine's ordination rests on a translator's notes. Naming a persecution for an emperor ("Decian") is the same question. One ruling should cover all of it, and the figures' `dates` fields with it.
+- One `name` field ranks a concern as "Primary" where no passage ranks it (round 1 part 3, finding B1). `name`, `names`, `dates` and `years` fields were not touched in this pass.
+- Divergence notes that no longer match the spoken fields they sit beside (parts 2, 4 and 5 list them).
+- Etic force and gravity records speak in "we". Whether that stays is a voice question.
+- Vendored texts with no source record in this world, each of which would settle or widen a claim: Augustine's Sermo 355, Jerome's Lives (for "deacon" of Pontius), Pelagius's Letter to Demetrias, Morin 1917, the Donatist monumenta, Bruns's councils.
+- The 411 Gesta: one contested record now rests on three short lines of the Migne printing, which the world's own limit treats as not validly read. Whether that use fits the limit is his call.
+- The Acta Proconsularia is "the official trial record" in its source record and "an early compilation with an unnamed compiler" in two quote guards. Which governs.
+- Method and count sentences in `senses.evidential` fields; whether that field is voiced.
+- Whether a quote's first word may be capitalized when it is lower case mid-sentence in the source; whether a guard may forbid giving a date.
+- Letter CCIX rests on one manuscript; whether that matters for voicing.
+
+Status: OPEN. Owner: this world's build thread; the items above wait on Mark.

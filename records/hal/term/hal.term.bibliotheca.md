@@ -19,7 +19,10 @@ confidence:
     has not been re-verified here.
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: "(the manuscripts and texts cited in translating and defending each book)"
+  locus: "(the manuscripts and texts cited in translating and defending each book; the Gospels preface, revised 'by a comparison of the Greek manuscripts', cic/texts/npnf206_jerome-principal-works.xml, lines 46714-46716; the Job preface, 'our poor pages and copies which are less remarkable for beauty than for accuracy', lines 47078-47082)"
+  license: public-domain
+- source_id: hal.source.jerome-ep22
+  locus: "sec. 30, the library he had formed at Rome and could not give up on his way to Jerusalem (cic/texts/npnf206_jerome-principal-works.xml, lines 6460-6465)"
   license: public-domain
 retrieval:
   tier: 2
@@ -36,28 +39,22 @@ false_friend:
 - a large modern library or public institution
 - a collection separate from his own working scholarship
 senses:
-  informational: A scholar's standing here was inseparable from the books he could access, copy, and
-    cite - his reputation rested visibly on what he had gathered and could produce from it, not on a
-    title or position.
+  informational: A scholar's standing here was bound up with the books he could reach, copy, and cite.
+    Jerome answered his critics by pointing to the copies he had gathered and compared, which he prized
+    more for accuracy than for beauty.
   evidential: Jerome's prefaces to his translations repeatedly cite the specific Hebrew and Greek texts
     he worked from, defending his renderings by appeal to what he had actually consulted.
   personal: "When a reader questioned his translation, Jerome pointed to the Hebrew or Greek text he had checked."
-  translational: "Doesn't \"library\" suggest a big public place? This world's bibliotheca was a working scholar's own books. No source gives its size. Its part in his name as a scholar was real and plain to see."
+  translational: "Doesn't \"library\" suggest a big public place? This world's bibliotheca was a working scholar's own books. We do not tell its size. Its part in his name as a scholar was real and plain to see."
 quick_meaning: The books Jerome gathered and worked from, which his standing as a scholar rested
   on.
 distortion_risk: medium
 use_note:
-  means: "The books Jerome gathered and worked from, which his reputation as a learned man visibly rested on, though his own use of this word for his collection is unconfirmed."
+  means: "The books Jerome's work leaned on, like the library he made at Rome and took with him on his way to Jerusalem."
   not_for:
     - "presenting bibliotheca as the word Jerome himself used for his Bethlehem collection"
     - "picturing a large library or public institution"
     - "stating the collection's size or holdings"
   years: {from: 386, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's fuller lexicon development document (hal_Doc_06, Tier-2 entry 6,
-"Bibliotheca"). The old record's citation of a
-modern secondary source (Megan Hale Williams, "The Monk and the Book") is omitted here since the new
-source registry carries only primary texts; the old record's own verification caveat - that Jerome's
-direct self-reference to this specific term for his Bethlehem collection was not independently pinned
-down - is carried forward rather than resolved.

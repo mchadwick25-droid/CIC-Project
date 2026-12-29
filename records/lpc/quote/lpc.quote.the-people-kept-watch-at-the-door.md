@@ -13,7 +13,7 @@ use_note:
     - "a claim about how many kept watch"
     - "a claim that Cyprian spent the night in a prison cell"
   years: {from: 258, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -47,10 +47,9 @@ speaker_or_author: lpc.figure.pontius
 license: verbatim
 modern_lens_note: A modern listener may picture a prison cell. Cyprian spent his last night in an officer's
   house, under a light guard, with his friends around him. 'The whole people' is the Christian congregation
-  of Carthage, keeping watch in the street.
+  of Carthage, keeping watch before the officer's door.
 modern_rendering: He was taken and placed for one night in the officer's house, but a gentle guard kept
   him there. So we, his companions and friends, were with him as usual. Meanwhile the whole people kept
   watch before the officer's door. They were anxious that nothing should be done during the night without
   their knowing.
 ---
-Pontius, Life and Passion of Cyprian, section 15. English in the ANF translation at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28181-28186. Latin in Hartel's edition at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41246-41250 (OCR text). 'The officer' is the princeps of the Latin. The passage carries the story lpc.story.the-death-of-cyprian.

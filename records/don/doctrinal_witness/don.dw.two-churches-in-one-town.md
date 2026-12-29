@@ -32,6 +32,20 @@ sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: the Bagai council of 394 and its three hundred and ten bishops
   license: public-domain
+- source_id: don.source.passio-donati-sermon
+  locus: VI-IX, people at prayer with hands stretched out and eyes closed, clubbed to death and buried within
+    the basilica, and the yearly day kept for them (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 520-545)
+  license: public-domain
+- source_id: don.source.optatus-against-the-donatists
+  locus: I.18, Caecilian chosen by the vote of the whole people and consecrated by a bishop (cic/texts/optatus_against-the-donatists.txt,
+    line 207); VII.1, the Catholic Church in Africa in few places (line 4843)
+  license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: I.10.11, Felicianus of Musti and Praetextatus of Assura condemned with Maximianus by a plenary council
+    (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15502-15512); III.39.45, the council
+    of 310 and the condemned received back (lines 18842-18845)
+  license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: CIL VIII 17732 and three further stones - the acclamation that identified whose gathering it
     was
@@ -49,8 +63,9 @@ text: >-
   Bishops held authority, and councils held the bishops. That is the
   short answer, and the size of it is the part people get wrong. In the
   summer of 411 an imperial officer had both communions counted in one
-  room, and the roll was read name by name: two hundred and seventy-nine
-  of ours stood up, against two hundred and eighty-six of theirs. That
+  room, and the roll was read name by name: by one count two hundred and
+  seventy-nine of ours answered, against two hundred and eighty-six of
+  theirs. That
   was one whole church facing another whole church, see for see, down to
   towns you have never heard of.
 
@@ -66,22 +81,21 @@ text: >-
 
   That we spread far and fast is not what happened to us. We did not travel
   out and win Africa. The split ran straight down through a church
-  already there. In Numidia we were not the minority meeting quietly; we
-  were simply the church of the village. Our own councils were large
+  already there. In much of Africa we were not the minority meeting
+  quietly; in many places we were simply the church of the village. Our own councils were large
   enough to be governments: three hundred and ten bishops met at Bagai
-  in one year, condemned a rival primate, and later received two of his
+  in one year and condemned a rival bishop. Later we received two of his
   bishops back.
 
 
   We can show less of our gatherings than you would think. We know the
-  sound of it: where the other church said thanks to God, we said praise
-  to God, and we cut those two words into stone near Bagai where anyone
+  sound of it: we said praise to God, and we cut those two words into stone near Bagai where anyone
   could read them. We know one day of the year in detail - the day we
   stood at a martyr's grave and heard the account of the death read out
   again. And we know what a gathering looked like when it was
-  interrupted, because we read that aloud too: people on their knees
-  with their eyes closed, clubbed where they knelt. Of the ordinary
-  Sunday between those things, we have almost nothing.
+  interrupted, because we told of it on a day we kept each year: people with their hands
+  stretched out to the Lord and their eyes closed, clubbed to death. Of the ordinary
+  Sunday between those things, we can tell you almost nothing.
 
 
   The danger was a standing condition. From 405 every see we held was
@@ -90,49 +104,31 @@ text: >-
   legislation, and every so often the pressure came to a point and
   troops arrived. You lived knowing it could tip, because it had.
 positions:
-- 'authority ran through bishops and through councils with real disciplinary force, and the structure was a
-  complete duplicate hierarchy: 279 of our bishops against 286 of theirs, counted by name in one room'
+- 'authority ran through bishops and through councils with real force. We were a whole second hierarchy: by
+  one count 279 of our bishops against 286 of theirs, named in one room'
 - a bishop was made by the people and the bishops together; a congregation's shouted objection could be
   overridden but not ignored
-- we did not spread across Africa so much as the division ran through a church already there, and in Numidia
-  we were the ordinary church of the village rather than a minority
+- we did not spread across Africa so much as the division ran through a church already there. In many places
+  we were the ordinary church of the village, not a minority
 - danger was a standing legal condition rather than a daily terror - confiscation, exile, fines by name
   in imperial law - punctuated by episodes when troops arrived
 tensions:
-- what happened at an ordinary gathering is largely lost; no liturgical text of ours survives, and what
-  is known comes from an acclamation on stone, one annual graveside reading, and one account of a gathering
-  being broken up
-- how a bishop was made is described from two scenes preserved by opponents, so it records what happened
-  twice rather than a procedure we set down
-- the imperial legislation naming our country members is independent evidence that they existed and were
-  legislated against, and not evidence for the character the polemic gives them
+- we can show little of an ordinary gathering. What we can show is an acclamation on stone, a yearly reading
+  at a grave, and one account of a gathering broken up
+- how a bishop was made is told from two scenes our opponents set down. So it shows what happened twice,
+  not a procedure we wrote
+- the imperial law naming our country members shows that they existed and that the law struck at them.
+  It does not show the character our opponents give them
 relations:
 - type: associated-with
   target: don.quote.deo-laudes
 use_note:
-  means: "Donatists formed a whole rival church, 279 bishops against 286 in 411, made by people and bishops together, the ordinary church in Numidia, gathering under standing legal jeopardy."
+  means: "Donatists formed a whole rival church, by one count 279 bishops against 286 in 411, made by people and bishops together, in many places the ordinary church of the village, gathering under standing legal jeopardy."
   not_for:
     - "a claim about an ordinary Donatist service, as no liturgical text of ours can be shown"
     - "a claim that anyone can show a Donatist procedural rule for making bishops"
     - "a claim that the Donatists spread across Africa by mission"
     - "a claim about councils rejecting state-convened rulings or keeping procedure at 411"
   years: {from: 320, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Closes F3-I. Four of the cell's five variants are answered from
-documented material; the fifth ("what actually happened when you
-gathered") is answered partially and the partiality is stated in the
-voice, which is the honest handling given that no liturgical text of this
-communion survives.
-
-The "spread so far, so fast" variant is answered by refusing its premise,
-which is what `don.term.ecclesia` and `don.core.donatism`'s own thinness
-field require: "Donatism was, for substantial regions and periods, the
-numerically dominant church, not an elite minority current." A generic
-missionary-expansion answer here would invert the world's own finding.
-
-The election material comes from `don.story.gesta-apud-zenophilum`
-(Victor's deposition and the crowd at Silvanus's ordination); the counts
-from `don.story.conference-of-carthage-411` and
-`don.story.bagai-reconciliation`. Paired with `don.quote.deo-laudes`;
-reciprocal relation declared there.

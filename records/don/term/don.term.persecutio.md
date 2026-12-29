@@ -25,10 +25,15 @@ sources:
   locus: the 304 Diocletianic persecution, whether a Donatist or a Catholic hand passed the text on is unsettled
   license: public-domain
 - source_id: don.source.passio-marculi
-  locus: the Macarian repression of 347-348
+  locus: the Macarian repression of 347-348; the old martyrs sent to heaven by pagan cruelty, the new by the rage
+    of the traditores (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 886-893)
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
   locus: the same repression, in Macrobius's letter
+  license: public-domain
+- source_id: don.source.passio-donati-sermon
+  locus: soldiers sent against the Carthage basilicas while Caecilian pressed the action, and the persecution named
+    after Caecilian (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 326-328 and 532-539)
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: the later legal suppression, from the 405 Edict of Unity onward
@@ -47,38 +52,36 @@ relations:
   target: don.term.refusal-of-imperial-legitimacy
 - type: associated-with
   target: don.term.agonistici
-plain_meaning: We held two persecutions in memory, and we did not let them blur into one. The first came
-  from the empire, and our eventual rival suffered it beside us. The second came at that rival's own urging,
-  through the emperor whose favor they had and we did not.
+plain_meaning: "We remember the empire's persecution and the ones after it, and we do not let them blur into
+  one. The first came from the empire, and our eventual rival suffered it beside us. The later ones came at that
+  rival's own urging, through the emperors whose favor they had and we did not."
 world_word: persecutio
 false_friend:
 - persecution of Christians by pagan Rome, the story most readers already have
-- a single continuous experience of suffering, rather than two kept deliberately distinct
+- a single continuous experience of suffering, rather than the empire's and our rival's kept deliberately distinct
 - state repression understood as religious neutrality gone wrong, rather than as one church using the state on
   another
 senses:
-  informational: The Diocletianic persecution from 303 produced the traditio crisis and so the schism itself;
-    it was suffered in common, before there were two churches. The Macarian repression of 347-348, when the commissioners
-    Paul and Macarius came to enforce unity, was suffered by this communion specifically and at the rival's instigation.
-    Sustained legal suppression follows from the 405 Edict of Unity through the 411 Conference and after.
-  evidential: Documented per episode. The dual structure is well grounded in the texts' own occasions -- each
-    repression produced its own commemorative literature, and the two strata are visible in what got written when.
-    Holding them apart as a deliberate act of memory is the build's reading of that pattern rather than a claim
-    any single text makes.
-  personal: The difference between the two is the whole case in small. We suffered once alongside the rival,
-    and later because of the rival. Blurring them would remove the point.
-  translational: '''The Romans persecuted the Christians'' -- true of the first, and it is the second that
-    formed this communion. Christians using imperial force against Christians was the center of the story
-    here.'
-quick_meaning: 'Two persecutions, kept apart: one from the empire, one at our rival''s urging.'
+  informational: "The Diocletianic persecution from 303 brought the charge of handing over the scriptures, and
+    from that came the split itself. We all suffered it together, before there were two churches. Later, in
+    Caecilian's time, soldiers seized our churches at Carthage. Our preacher names that persecution after
+    Caecilian. Then Paul and Macarius came in 347-348 to force unity. That blow fell on us, and our rival urged
+    it on. The law pressed on us again from the Edict of Unity in 405, through the Conference of 411 and after."
+  evidential: "The writer of Marculus's passion sets the two kinds side by side. Pagan cruelty sent the old martyrs to heaven, and the
+    rage of the traditores sent the new ones."
+  personal: "The difference between the two kinds is the whole case in small. We suffered once alongside the
+    rival, and later because of the rival. Blurring them would remove the point."
+  translational: "'The Romans persecuted the Christians' is true of the first. What came later was Christians
+    using imperial force against Christians. That is what our sermon on the Carthage dead tells, and so do
+    Marculus's passion and Macrobius's letter."
+quick_meaning: "Two kinds, kept apart: the old one from the empire, and later ones our rival urged on."
 distortion_risk: medium
 use_note:
-  means: "Donatists held two persecutions distinct: the empire's, suffered beside their rival, and a later one at that rival's urging."
+  means: "Donatists kept apart the old blow from the empire and the later ones their rival urged on."
   not_for:
     - "a claim that persecution here means only persecution by pagan Rome"
     - "a claim that it was a single continuous experience of suffering"
     - "a claim that the state repression was religious neutrality gone wrong rather than one church using the state on another"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 020 (Tier 2; the dual-persecution content is carried inside the Martyr/Martyrdom and Refusal of Imperial Legitimacy Tier-1 entries). No deployment chunk built this cycle. Content drawn from Doc_05 SS6.2 (Memory Ecology) and Doc_01 SS5.

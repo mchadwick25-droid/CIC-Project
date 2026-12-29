@@ -16,13 +16,19 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.canons-nicaea
-  locus: the Creed (npnf214 line 2394)
+  locus: the Creed and its anathema on those who say there was a time when the Son of God was not (npnf214 lines 2394-2427)
   license: public-domain
 - source_id: ijc.source.leo-letters
   locus: Ep. XXVIII (the settlement assumed and built on)
   license: public-domain
 - source_id: ijc.source.socrates-he
-  locus: I.8 (Eusebius's letter to his church on his hedged subscription)
+  locus: "I.8 (Eusebius's letter to his church on his hedged subscription, npnf202 lines 2971-3153); II.37 (the creed of Ariminum abolishing substance, enforced by ejection from sees, lines 8581-8590, 8925-8936); IV.2 (Valens against all who acknowledged the homoousion, lines 12300-12308)"
+  license: public-domain
+- source_id: ijc.source.canons-constantinople-381
+  locus: "Canon I (the faith of the Fathers at Nice shall not be set aside, npnf214 lines 13969-13976)"
+  license: public-domain
+- source_id: ijc.source.chalcedon-acts
+  locus: "the Definition of Faith (the Nicene exposition shall be pre-eminent, npnf214 lines 20200-20222)"
   license: public-domain
 retrieval:
   tier: 2
@@ -44,15 +50,16 @@ false_friend:
 - a formula that was settled and uncontested from the moment Nicaea spoke it
 - a word taken directly from scripture (its absence from scripture was the objection)
 senses:
-  informational: The word the council of Nicaea confessed in 325 against subordinationist formulas, later
-    contested by a rival party-word, "like" (homoios), that crystallized decades afterward - the doctrinal
-    center every later council in this window defends, refines, or - for two imperial reigns - sets aside.
-  evidential: 'The creed''s text survives in the conciliar record; so does the hesitation: Eusebius of
-    Caesarea, present at Nicaea, wrote home explaining the caution with which he signed - contemporary
-    evidence that the word''s meaning was contested at the moment of its adoption, not only later.'
+  informational: 'The word the council of Nicaea confessed in 325, against those who said there was a time
+    when the Son was not. Decades later a rival party-word, "like" (homoios), took shape against it. For
+    two imperial reigns the empire set the word aside. The council at Constantinople ruled that the faith
+    of Nicaea must not be set aside, and Chalcedon declared it pre-eminent.'
+  evidential: 'Nicaea''s creed sets this word down plainly. Yet Eusebius of Caesarea, who was at the council,
+    wrote home to his church to explain the care with which he signed. Socrates gives his letter. So the
+    word was argued over at the very moment it was taken up, not only later.'
   personal: "For bishops exiled once the Homoian settlement became imperial policy (357 onward), this word was what exile was for. They held it to be the line between saying the Son is God and saying less. Athanasius was exiled earlier, many times from 335. Those exiles came under a wider anti-Nicene group, not yet a Homoian one."
   translational: '"Do you believe in the Trinity?" - this word is the working heart of this world''s answer:
-    Father and Son of one being, the Spirit worshiped with them; the century''s whole argument was over
+    Father and Son of one being, the Spirit worshiped with them; much of the century''s argument turned on
     exactly this.'
 quick_meaning: The Nicene word saying the Son shares the Father's own being - truly God, not just like God.
 use_note:
@@ -61,14 +68,5 @@ use_note:
     - "a claim that the formula was settled and uncontested from the moment Nicaea spoke it"
     - "a claim that the word was taken directly from scripture"
   years: {from: 325, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 2;
-Lexicon-Chunks/ijclex006_homoousios.md). The Eusebius hedged-subscription
-point is now source-anchored beyond the legacy chunk: his letter to his
-own church survives quoted in Socrates I.8 (vendored). CT (Meaning)
-content carried in the evidential sense and at
-ijc.contested.homoian-content's margins rather than a separate claim
-record. canon_cells: C-T (was Jesus God / the Trinity - this world's
-most direct answer-ground), F1-I (what the councils decided and why it
-mattered).

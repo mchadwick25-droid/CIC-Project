@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: secs. 1, 3-4 (Paula's rank and household)
+  locus: "secs. 1, 3-4 (Paula's rank and household); sec. 3, her mother 'a descendant of the Scipios and the Gracchi' (cic/texts/npnf206_jerome-principal-works.xml, lines 20869-20874)"
   license: public-domain
 - source_id: hal.source.jerome-ep127
-  locus: secs. 1-2 (Marcella's family and standing)
+  locus: "secs. 1-2 (Marcella's family and standing); sec. 1, he will not 'trace her pedigree through a line of consuls and prætorian prefects' (cic/texts/npnf206_jerome-principal-works.xml, lines 25964-25967)"
   license: public-domain
 retrieval:
   tier: 2
@@ -36,9 +36,9 @@ senses:
   informational: 'To be a matrona of this rank was to command real household authority before any
     turn to asceticism: the capacity to direct great resources, to receive and be received by the
     highest ranks, to be a person whose decisions mattered materially to many others.'
-  evidential: The rank claims come through Jerome's commemorations (Paula's claimed descent from
-    the Scipios and Gracchi is his report); the general social background of senatorial household
-    wealth is independently well established.
+  evidential: We know the women's rank from Jerome's memorial letters. Paula's descent from the Scipios
+    and the Gracchi is his report. So is Marcella's line of consuls and prefects, which he names even
+    as he says he will not trace it.
   personal: 'This standing did not vanish at renunciation - it was precisely what made renunciation
     on this scale possible: a monastery, a hostel, a hospital, all from household fortunes their
     owners chose to unmake.'
@@ -52,7 +52,5 @@ use_note:
     - "reading it as housewife or as an empty title of nobility"
     - "presenting Paula's ancestry as backed by any other teller"
   years: {from: 382, to: 410}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 10 (hal_lex10). The
-no-flattening caution is carried in false_friend.

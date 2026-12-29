@@ -19,6 +19,9 @@ sources:
 - source_id: syr.source.eusebius-historia-ecclesiastica
   locus: IV.30
   license: public-domain
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: "III.16 and III.6 (learned men who flourished in Osroene, Bardasanes among them; Edessa a city of Osroene; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32078-32080 and 31063)"
+  license: public-domain
 - source_id: syr.source.ephrem-prose-refutations
   locus: the anti-Bardaisan discourses
   license: public-domain
@@ -49,14 +52,5 @@ dates:
   floruit: courtier and philosopher at the court of Abgar VIII 'the Great' (r. 177-212); Julius Africanus
     met him there (195)
 narratable: false
-bridge_line: the court thinker at Edessa whose teaching our great poet argued against for years
+bridge_line: the learned man of Osroene, Edessa's land, whose teaching our great poet argued against
 ---
-NAMED COMPARANDUM (Doc_01 SS5-6, the Step 0 Section A task,
-discharged): excluded as a founding voice, included as the documented
-contemporary Ephrem's own program is built against. The full
-determination lives in syr.contested.bardaisan-nicene-floor. Everything
-about him is mediated (Philip's dialogue; hostile Ephrem; late
-Epiphanius) - narratable FALSE: no story may stage him beyond the
-attested frame (court, dialogues, his school's persistence). The
-relations to the heresiological gravity are carried on the gravity
-record.

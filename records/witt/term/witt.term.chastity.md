@@ -18,6 +18,11 @@ sources:
 - source_id: witt.source.luther-to-the-knights-of-the-teutonic
   locus: To the Knights of the Teutonic Order -- 'give up your unchaste chastity and to marry'
   license: public-domain
+- source_id: witt.source.luther-open-letter-to-the-christian-nobility
+  locus: >-
+    Christian Nobility, Proposals for Reform -- greed 'a cause of this wretched unchaste chastity' of the
+    priesthood (luther_works-v2-selected_jacobs-spaeth1916.txt, lines 3685-3694)
+  license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: >-
     the Large Catechism -- 'where nature has its course... it is not possible to remain chaste without
@@ -60,8 +65,8 @@ senses:
     chaste without marriage,'' with ''some exceptions (although few).'' Our confession: ''it is not unknown
     to what extent perpetual chastity is in the power of man''; the Apology: ''all do not have the gift
     of continence.'''
-  evidential: The exact coinage 'unchaste chastity' is single-register (the knights' exhortation); the
-    broader argument is both voices.
+  evidential: Our founder uses the phrase 'unchaste chastity' in his open letter to the nobility and again
+    in his letter to the knights; the broader argument is in both his voice and our confession's.
   personal: True chastity, for us, is marriage for all but the few with a special gift -- the monastic
     vow of the rest is what we call 'unchaste chastity.'
   translational: 'Do not hear ''chastity'' as celibacy or our argument as lowering a standard: we mean
@@ -75,8 +80,5 @@ use_note:
     - "vows in general"
     - "marriage as the noblest estate"
   years: {from: 1523, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 8.2 (chastity, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [AS][DR][RT]. Author Gravity: none for the argument; Luther-only, single-register for the coinage. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

@@ -21,7 +21,7 @@ confidence:
     as desert.quote.taor-not-compelled-to-market.
 sources:
 - source_id: desert.source.palladius-paradise-syriac
-  locus: "Book I, ch. xxxv, Of Piamon the Virgin, in Budge's English (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1125)"
+  locus: "Book I, ch. xxxv, Of Piamon the Virgin, in Budge's English (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, lines 1123-1125)"
   license: public-domain
 text: >-
   Now the elders of the village were afraid, and they fell down at her feet and made supplication
@@ -46,10 +46,10 @@ license: verbatim
 modern_lens_note: >-
   The quarrel is over Nile water - which village gets it - and men were being beaten to death over
   it. This is not a story about withdrawal from the world; it is a story about an ascetic woman
-  living with her mother in a village, spinning linen, who is the person the church elders come to
-  when the village is about to be attacked. A modern reader looking for desert solitaries will miss
-  what this shows about where most ascetics actually were: in villages, embedded in local disputes,
-  with the standing to be asked and to refuse. Note that she does refuse - she will not go out to
+  living with her mother in a village, spinning linen, who sends for the church elders when the
+  village is about to be attacked. A modern reader looking for desert solitaries will miss what this
+  shows: an ascetic in a village, caught up in a local quarrel, with the standing to be begged and to
+  refuse. Note that she does refuse - she will not go out to
   meet them - and does what she will do instead.
 retrieval:
   tier: 2
@@ -70,26 +70,5 @@ use_note:
     - "a claim that she obeyed the elders, when she refused to go out to the attackers"
     - "her own written words, when this is speech reported by Palladius"
   years: {from: 419, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file.
-
-The square brackets around "[the enemy]" are Budge's.
-
-The text field marks its ending with a trailing ellipsis rather than a period after "wherein they
-are": the source's sentence continues with a semicolon into the narrative outcome (the attackers
-fettered three miles off), which this record's own divergence_note already says is deliberately not
-what the record carries ("this world does not adjudicate that... What the quote carries is not the
-outcome but the position"). modern_rendering marks the same stop.
-
-Registered against desert.gravity.economic-embeddedness rather than
-against any of this world's withdrawal material, deliberately. The
-gravity's own case is that this world's ascetics were materially and
-socially entangled rather than removed, and it has rested on excavated
-settlement remains and a documentary letter archive. This is a narrative
-witness to the same thing, from inside the tradition's own literature,
-and it happens to be about a woman.
-
-The modern_rendering is a modern-English translation of the text field, not a summary; the original wording stays as the text field, shown at Level 3. This desert pass is quotes-only: the world's dw prose and limits already carry the plain register.
-
-The rendering follows the desert register: short sentences, everyday words, with translation fidelity kept; the original stays as the text field for Level 3.

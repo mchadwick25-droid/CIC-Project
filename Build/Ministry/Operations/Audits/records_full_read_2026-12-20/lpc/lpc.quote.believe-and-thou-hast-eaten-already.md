@@ -1,0 +1,2 @@
+Sentences read: 13 | supported+fair: 13 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; no change (text, speaker_or_author, license untouched; body left in place). Text matches cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 4496-4497 (Tractate XXV, 12). Checked: the claim guard that the next sentences say faith is 'distinguished from works' stands at line 4497; modern_lens_note and modern_rendering checked. All supported.

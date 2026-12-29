@@ -1,0 +1,2 @@
+Sentences read: 15 | supported+fair: 15 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches anf05, Epistle XX section 2 (lines 30569-30575); 'She was alive' is fair: the letter goes on to ask that her shipwreck be pardoned through the martyrs (lines 30575-30588); '(spiritual)' is the translator's word, as the divergence_note says; guards true.

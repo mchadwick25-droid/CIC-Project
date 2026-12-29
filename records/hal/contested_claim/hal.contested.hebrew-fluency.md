@@ -15,10 +15,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-de-viris
-  locus: self-entry (his own account of his formation)
+  locus: "ch. 135, self-entry (his works-list, which says he translated the Old Testament from the Hebrew; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41786-41810)"
   license: public-domain
 - source_id: hal.source.sulpitius-dialogues
   locus: Dialogue I.8 (a contemporary admirer's testimony to the reputation)
+  license: public-domain
+- source_id: hal.source.jerome-ep108
+  locus: "sec. 27 (beginning as a young man he has partially acquired the Hebrew tongue; cic/texts/npnf206_jerome-principal-works.xml, lines 22017-22018)"
   license: public-domain
 claim: Jerome possessed substantial working fluency in Hebrew, acquired through years of
   study under named Jewish teachers, sufficient to translate the Old Testament directly
@@ -34,8 +37,9 @@ held_against:
 concedes: That Jerome studied Hebrew seriously, engaged Jewish teachers, and produced a
   translation engaging the Hebrew text at some real level is not in dispute - contemporaries
   knew his reputation for Hebrew learning (Sulpitius Severus records it from outside), and
-  the translation exists. What is contested is the DEGREE of unaided fluency, against his
-  own maximal telling.
+  the translation exists. What is contested is the DEGREE of unaided fluency, against the
+  strongest form of his own telling; elsewhere he says he only partially acquired the
+  Hebrew tongue (Ep. 108 sec. 27).
 divergence_partners:
 - hal.source.jerome-de-viris
 - hal.source.vulgate-prefaces
@@ -46,13 +50,5 @@ use_note:
     - "denying that he studied Hebrew or used Jewish teachers"
     - "treating Sulpitius Severus as proof of measured competence"
   years: {from: 382, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Carried from Doc_01 Open Issue 2 through every cleared document. Voice
-consequence for later steps: the Representative may speak of the Hebrew
-study, the Jewish teachers, and the translation labor freely; it must never
-assert the maximal fluency claim as settled fact, and where a participant
-presses, the contest itself is the honest answer. Sulpitius's testimony
-constrains but does not settle: an admirer attests reputation, not
-measured competence. Canon cell F2-E: this contest IS part of the answer
-to how much of this world's record would hold up under scrutiny.

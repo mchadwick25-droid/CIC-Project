@@ -23,7 +23,9 @@ sources:
   locus: the Papacy at Rome (1520), the pope and the Roman Church
   license: public-domain
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
-  locus: Christian Nobility -- 'the Romanists' and their 'three walls'
+  locus: >-
+    Christian Nobility -- 'the Romanists' and their 'three walls'; the name Antichrist laid on the pope's
+    doings (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 3358-3366, 4290-4296)
   license: public-domain
 - source_id: witt.source.luther-babylonian-captivity-of-the-church
   locus: Babylonian Captivity -- 'THE PAPACY IS THE MIGHTY HUNTING OF THE ROMAN BISHOP'
@@ -74,33 +76,34 @@ plain_meaning: >-
   We spoke of the pope in two ways. In our sharp preaching, we called him Antichrist. In our formal confession
   before the Emperor, we spoke courteously of the Church of Rome and claimed our teaching did not differ
   from that Church as its own writers showed it.
-world_word: the pope -- named at rising pitch, 'Antichrist' in polemic, 'the Church of Rome' in confession
+world_word: the pope -- 'Antichrist' in polemic; in the confession, no claimed difference in teaching from the Church of Rome
 false_friend:
-- '''Antichrist'' heard as a fixed doctrine about the papal office as such, rather than a conditional
-  charge'
+- '''Antichrist'' heard as a fixed doctrine about the papal office as such, rather than a charge laid
+  on what the pope teaches and does'
 - the confessional courtesy ('the Church of Rome') heard as a retraction of the polemical naming
 senses:
-  informational: 'Our polemics name him louder each year: ''the Romanists'' and their ''three walls'';
+  informational: 'Our polemics name him sharply: ''the Romanists'' and their ''three walls'';
     ''the papacy is the mighty hunting of the Roman bishop''; in the catechism he is the past -- ''under
     the Papacy, where faith was entirely put under the bench.'' At table: ''the Pope is a mere tormentor
-    of the conscience.'' Before the Emperor the same adversary is ''the Church of Rome as known from its
+    of the conscience.'' Before the Emperor our confession claims no difference in teaching from ''the Church of Rome as known from its
     writers'' -- and the Apology states the plainest test: ''the Papacy also will be a part of the kingdom
     of Antichrist if it thus defends human services as justifying.'''
-  evidential: Attested at every register, both voices -- the confessional register (1530) and the polemical
-    (1520-21, 1539-45) demonstrably differing on the adversary's own name.
+  evidential: Both our voices speak of him. Our polemics (1520-21, 1539-45) call him Antichrist. Our confession
+    (1530) does not use that name. It claims our teaching does not differ from the Church of Rome as its
+    writers show it.
   personal: We name one adversary two ways depending on the room we are speaking in -- neither register
     cancels the other, and neither should be flattened into the whole of what we mean.
   translational: 'Do not hear ''Antichrist'' as a fixed doctrine about the papal office in general, or
-    the confessional courtesy as a retraction: we mean one adversary named in two pitches, with the sharpest
-    test being conditional -- Antichrist''s kingdom if human traditions are made to justify.'
+    the confessional courtesy as a retraction: we mean one adversary named in two pitches, with our confession''s
+    own test conditional -- Antichrist''s kingdom if human traditions are made to justify.'
 quick_meaning: >-
   'Antichrist' in sharp preaching; a courteous tone toward the Church of Rome in the confession.
 distortion_risk: high
 use_note:
   means: >-
-    The pope meant one adversary named two ways: 'Antichrist' in sharp preaching, and in the formal confession
-    before the Emperor the Church of Rome, spoken of courteously with no claimed difference from that
-    Church as its own writers showed it.
+    The pope meant one adversary spoken of two ways: 'Antichrist' in sharp preaching, and in the formal
+    confession before the Emperor a courteous claim of no difference in teaching from the Church of Rome
+    as its own writers showed it.
   not_for:
   - '''Antichrist'' as a fixed doctrine about the papal office as such'
   - the confessional courtesy as a retreat from the sharper polemic
@@ -108,8 +111,5 @@ use_note:
   years:
     from: 1520
     to: 1546
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 6.7 (pope / papacy / 'Antichrist', Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][RT][PV]. Author Gravity: none -- every register, both voices. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

@@ -16,7 +16,7 @@ use_note:
     - "a claim that Possidius, Augustine's friend, writes as an uninvolved witness"
     - "a claim that it describes a sermon at Hippo or the years 258 to 391"
   years: {from: 391, to: 391}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -30,6 +30,9 @@ sources:
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
   locus: Vita Augustini IV; cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 1808-1817
   license: public-domain
+- source_id: lpc.source.pontius-life-and-passion-of-cyprian
+  locus: Life of Cyprian, section 5 (Cyprian chosen by the favour of the people; the crowd besieging the doors of his house); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27817-27838
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -40,7 +43,8 @@ retrieval:
   prefer_instead:
   - participant wants Augustine's own later account of the same event in his own words -- this quote is
     Possidius's own narration; Augustine's own first-person account survives separately (Sermo CCCLV)
-    and is named in this record's own body, not quoted here as the record's own text
+    and is quoted in the edition's endnote (cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines
+    5203-5204), not quoted here as the record's own text
 claim_guards: []
 relations:
 - type: associated-with
@@ -56,15 +60,10 @@ text: The Catholics, already acquainted with the life and teaching of the holy A
   with great zeal and clamor, while he wept freely.
 speaker_or_author: lpc.figure.possidius
 license: verbatim
-modern_lens_note: 'A modern listener may hear ''they demanded it with clamor'' and picture an orderly
-  election. Possidius describes something closer to a seizure: a congregation physically laying hands
-  on a man standing unaware among them and refusing to let him leave until the ordination was done, while
-  he wept -- the same congregational-acclamation pattern lpc.story.election-of-cyprian shows for Cyprian,
-  a century and a half earlier, recurring at Hippo for Augustine.'
+modern_lens_note: "A modern listener may hear 'they demanded it with great zeal and clamor' and picture an orderly election. Possidius describes something closer to a seizure. The people laid hands on a man who stood unaware among them and brought him to the bishop to be ordained, while he wept. Pontius tells of Cyprian at Carthage, a century and a half earlier, chosen by the favor of the people while crowds pressed at his door."
 modern_rendering: The Catholics already knew the life and teaching of the holy Augustine, and they seized
   him. He was standing there among the people, feeling safe and unaware of what was about to happen...
   So they seized him and, as is the custom in such cases, brought him to the bishop to be ordained. They
   did this because all of them, with one accord, wanted it done and carried through. They demanded it
   with great eagerness and loud shouting, while he wept freely.
 ---
-The passage is Vita Augustini IV, Augustine's ordination as presbyter in 391, at cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 1808-1817. The ellipsis marks the omitted sentence about Augustine avoiding churches that had no bishop. This chapter lies outside the passages lpc.story.the-psalms-on-the-wall cites (SSSS28-29 and SS31). The edition's endnote also quotes Augustine's own first-person account, Sermo CCCLV i 2: 'Apprehensus presbyter factus sum, et per hunc gradum perueni ad episcopatum' ('I was seized and made a presbyter, and through this step I arrived at the episcopate'), at lines 5203-5204. It corroborates Possidius but is not this record's text, which stays Possidius's own narration.

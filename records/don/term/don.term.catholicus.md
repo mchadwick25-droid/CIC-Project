@@ -21,13 +21,20 @@ confidence:
     did not, so the distinction is carried here in the record instead.'
 sources:
 - source_id: don.source.passio-donati-sermon
-  locus: the preacher's wordplay on 'catholic', via Mabillon's annotation
+  locus: 'ch. XI, the preacher''s own wordplay: the enemy made the rival commonly called catholica, where
+    whatever public law condemns is done unpunished; cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 645-651'
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: the rival's own claim to the unqualified title
   license: public-domain
 - source_id: don.source.monceaux-histoire-litteraire-tome5
   locus: the fuller modern analysis of the sermon
+  license: public-domain
+- source_id: don.source.optatus-appendix-of-documents
+  locus: 'Appendix XII, Anulinus''s report: the petition endorsed Libellus Ecclesiae Catholicae ... a parte
+    Maiorini; Appendix XVI, Constantine''s letter on the Catholic Church over which Caecilian presides
+    (cic/texts/optatus_against-the-donatists.txt, lines 7338, 7374)'
   license: public-domain
 retrieval:
   tier: 2
@@ -50,16 +57,14 @@ false_friend:
 - '''catholic'' as an agreed and uncontested title in the fourth-century West'
 - a purely doctrinal word, when the fight over it here is about legitimacy and law
 senses:
-  informational: 'Both hierarchies claimed universality, and the imperial administration consistently attached
-    the word to the rival. The counter-move preserved in the record is a pun rather than an argument: a Donatist
-    preacher, on Mabillon''s reading of the commemorative sermon, twisted ''catholic'' from universal into the
-    place where wrongdoing goes unpunished.'
-  evidential: Widely Accepted rather than Documented at citation level. The pun is reported by a modern editor
-    annotating a sermon whose own full Latin this build has not read, and Doc_02 SS9 item 12 names that gap explicitly.
-    The contest over the word itself is not in doubt; this particular witticism rests on editorial mediation and
-    should be attributed that way if it is used.
+  informational: Both sides claimed to be universal, and the emperor's letters gave the word to the rival.
+    One answer of ours was a pun, not an argument. The preacher of our sermon for the dead of Carthage turned
+    'catholic' from universal into the place where wrong goes unpunished.
+  evidential: Our sermon for the dead of Carthage teaches it. It says the enemy made people call the rival
+    catholic, though there whatever the law condemns goes unpunished. Our first party, under Majorinus, also
+    sent its charge to the emperor in the name of the Catholic Church.
   personal: Losing a word to one's opponents is a real loss when the state enforces the usage. The pun was
-    how we refused when the legal fact could not be changed.
+    one way we refused when the legal fact could not be changed.
   translational: '''Catholic just means the Roman Catholic Church, doesn''t it?'' -- not here, and not yet. In
     fourth-century Africa it is a contested adjective meaning universal, claimed by two rival bodies, with the
     law backing one of them.'
@@ -73,6 +78,5 @@ use_note:
     - "a claim that the fight over the word was purely doctrinal rather than about legitimacy and law"
     - "a claim about the 411 judge's ruling on the name"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 007 (Tier 2, no promotion forwarded). No deployment chunk built this cycle. Doc_03 SS6 names modern editorial mediation (Mabillon/Monceaux as a different kind of risk from ancient Author Gravity), and Doc_06 did not act on it; divergence_note holds that risk.

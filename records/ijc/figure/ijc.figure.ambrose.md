@@ -23,7 +23,7 @@ sources:
   locus: IX.7
   license: public-domain
 - source_id: ijc.source.paulinus-vita-ambrosii
-  locus: the hagiographic Vita (Tier 3 material only)
+  locus: the hagiographic Vita (Tier 3 material only); ch. 5-6 and 8-9 (governor of Liguria and Aemilia, the people's cry for him, a report to the emperor and a time in hiding, consecrated on the eighth day after his baptism; cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt, lines 3108-3114, 3190-3200, 3306-3328)
   license: referenced-only
 relations:
 - {type: associated-with, target: ijc.story.bees-of-milan}
@@ -40,38 +40,5 @@ dates:
     enough to be recorded, not a general rule); the Altar of Victory exchange 384; the basilica standoff
     386; Callinicum 388; Thessalonica and the emperor''s penance 390'
 narratable: true
-bridge_line: "He went from governor to bishop in about a week, by his Vita's telling. Later, in a church the court wanted taken, he told the people that the emperor is within the Church, not above it."
+bridge_line: "He was a governor when the people called him to be their bishop. By his Vita's telling, he was made bishop on the eighth day after his baptism. Later, in a church the court wanted taken, he told the people that the emperor is within the Church, not above it."
 ---
-Strand C's whole documented substance. Author Gravity per the reviewed
-Doc_02 SS2, carried on every use: self-authored accounts of his own
-confrontations, with independent corroboration (Augustine) for the 386
-standoff only; McLynn (1994) is the referenced skeptical corrective to
-his self-presentation. The competency-transfer point is carried with
-Doc_05 SS1's own correction: his civil-to-episcopal path was
-exceptional, not a world-level rule - what generalizes is that the
-skills this world's authority structures reward are administrative and
-rhetorical. The bee-swarm infancy legend is Paulinus's (Tier 3, told
-only as attributed tradition - ijc.story.bees-of-milan). His
-predecessor at Milan, Auxentius, held the see as a Homoian appointee
-for roughly two decades - the Homoian establishment was local history,
-not rumor, for his congregation.
-
-TWO Auxentii, not three. (1) Auxentius, the elder Homoian bishop of Milan
-(d. 374), Ambrose's own predecessor in the see. (2) Mercurinus Auxentius
-of Durostorum, Ulfila's own pupil and the author of the Ulfila letter
-(ijc.source.auxentius-letter-ulfila) - on the dominant scholarly
-identification (Meslin; Gryson; Hanson 1988; McLynn 1994; Williams
-1995), this same man is the Homoian bishop Ambrose confronts in the 386
-Sermo, who had taken the elder Auxentius's own name on arriving at
-Milan. Ambrose's sermon says so directly (Sermo c. Auxentium 22,
-verified in the vendored text): "He is called by one name in the parts
-of Scythia, he is called by another here" ("the parts of Scythia" is a
-loose lower-Danube reference in Ambrose's own words, not literally
-Durostorum's own province - Durostorum itself sat in Moesia Secunda) -
-Ambrose's own words are this record's warrant for treating the 386
-opponent and the Ulfila letter's
-author as one man, at dominant-not-
-unanimous confidence. This changes the Absent Stories accounting
-(ijc.core.imperial-juridical): the Homoian side of the 386 confrontation
-is not a nameless court bishop but a named theologian whose own letter
-partly survives, elsewhere in this world's registry.

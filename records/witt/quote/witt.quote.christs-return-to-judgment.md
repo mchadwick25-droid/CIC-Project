@@ -52,8 +52,8 @@ modern_lens_note: >-
   further positions -- that the punishment eventually ends, and that the godly will rule this present world
   before any resurrection -- and rejects both. What this article does NOT do, on its own words, is name
   which people count as "the ungodly," beyond the general contrast with "the godly and elect"; it is a
-  judgment doctrine, not a census of who is outside. Nothing here characterizes any other living tradition,
-  and nothing here should be read as this world's own answer to who specifically is saved -- that is a
+  judgment doctrine, not a census of who is outside. It names the Anabaptists. It also names others who
+  spread what it calls certain Jewish opinions. It names no other group. Nothing here should be read as this world's own answer to who specifically is saved -- that is a
   different question, argued elsewhere (witt.term.justification, witt.term.faith), not settled by this
   article's own words.
 modern_rendering: >-
@@ -79,22 +79,5 @@ use_note:
     - "a claim that the article rejects any view of the end beyond the two it names: an end to the torments of the condemned, and an earthly rule of the godly before the resurrection"
     - "the one-way and outsiders answer in the world's voice"
   years: {from: 1530, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim at this step (Answer-the-Canon pass, inserted between B-7a and B-8) directly against
-the vendored cic/texts/melanchthon_augsburg-confession_anon-pg275.txt. `grep -n "Article XVII\|tormented
-without end\|Article XVIII"` returns the article heading at line 433, "devils He will condemn to be
-tormented without end." at line 438, and the following Article XVIII heading at line 450 (confirming
-Article XVII's own close). `sed -n '433,449p'` confirms the whole article: heading at 433, the judgment
-teaching at 435-438 (opening "Also they teach that at the Consummation of the World" at 435, closing
-"tormented without end." at 438), the first condemnation at 440-441, and the second condemnation at
-443-446 (closing "the ungodly being everywhere suppressed." at 446). No word added, dropped, substituted,
-or reordered.
-
-This is the harshest single passage cited in this world's whole store as of this authoring pass, and it
-is carried in full, unsoftened, per this project's own accessible-and-rigorous discipline against
-flattening a hard claim into something gentler than the source states. Ground for
-witt.dw.a-narrow-word-plainly-spoken (F6-T: outsiders and hell, one way among many) and, via its own
-opening clause ("at the Consummation of the World Christ will appear for judgment"), for
-witt.dw.a-death-begun-that-a-child-receives (F4-T: the end of the world question, alongside infant
-baptism). Reciprocal associated-with declared on both.

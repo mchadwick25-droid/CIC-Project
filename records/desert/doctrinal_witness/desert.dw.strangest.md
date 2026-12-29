@@ -14,7 +14,7 @@ confidence:
   divergence_note: "Widely Accepted, matching desert.gravity.withdrawal's own basis - this witness is a first-person framing of already-established material, not a new claim."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS2-3 - giving away a substantial inheritance over two separate church visits, not one; SS12-13 - years inside an abandoned fort with its entrance built up, seen by almost no one"
+  locus: "SS2-3 - giving away a substantial inheritance over two separate church visits, not one; SS12-13 - years inside an abandoned fort with its entrance built up, seen by almost no one; SS47 - when the persecution ceased he withdrew to his cell and was there daily a martyr to his conscience (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32396-32401)"
   license: public-domain
 retrieval:
   tier: 2
@@ -35,37 +35,20 @@ text: >-
   outside his house to discipline, confirmed in his purpose not to return to the abode of his fathers. And then the disappearing: years spent inside an old fort with its entrance walled up,
   seen by almost no one, while acquaintances kept coming and spent days and nights outside the
   wall. To most people that would look like throwing a life away. We understood it as the
-  opposite: a way to give the whole of a life rather than a part of it. Athanasius reads Antony's life as martyrdom's
-  successor, once dying for the faith was no longer asked.
+  opposite: a way to give the whole of a life rather than a part of it. Athanasius says that once the persecution ended, Antony went back to his cell
+  and was daily a martyr to his own conscience.
 positions:
 - "total renunciation of property, given away in two distinct steps rather than a single act"
 - "years of near-total physical seclusion, sought rather than avoided"
 - "renunciation and seclusion understood, from inside, as total offering rather than as loss"
 tensions:
-- "what looks from outside like loss reads, from inside, as gain - we do not soften the strangeness; we say plainly what the strangeness itself is evidence of"
+- "what looks from outside like loss reads, from inside, as gain. We do not soften the strangeness. We say plainly what the strangeness itself points to"
 use_note:
-  means: "This witness names Antony's giving away his inheritance over two church visits and his years walled in an old fort as what outsiders found strangest."
+  means: "This witness names what an outsider might find strangest in Antony: he gave his land away in two church visits, then lived for years in a walled fort."
   not_for:
     - "the two separate givings as one act"
     - "Antony's sealed fort as ordinary monastic life"
     - "the fort entrance as a locked door, when it was built up"
   years: {from: 269, to: 313}
-  status: reviewed
+  status: provisional
 ---
-First-person framing of desert.story.antony-call and desert.story.antony-
-withdrawal, both already independently verified; no new claim beyond
-what those two records already carry.
-
-The text matches the vendored text directly: "built up the entrance
-completely" (S12) is a sealed entrance, not a locked door, and the two
-separate church visits (SS2-3) are stated with no interval between them
-- S2 dates the first giving ("not six months after the death of his
-parents"); S3 opens "And again as he went into the church," with no
-interval given. The tensions field uses first-person phrasing,
-matching the register used across doctrinal_witness records. The
-compiled text opens "An outsider, we think, would have found...",
-matching the fleet's own we-voice for the tradition's perspective
-(fleet-voice/EXEMPLAR-TRANSCRIPT.md v4, restated in
-desert.voice.craft's own flavor_notes).
-
-The text follows the desert register: short sentences, everyday words; every claim, name, quote, hedge, and reviewed constraint is kept.

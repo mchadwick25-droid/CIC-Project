@@ -28,9 +28,13 @@ sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: the Bagai sentence of 394, quoted at length against us
   license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: Book I, ch. 10, §11 - the plenary council's sentence on the followers of Maximianus, and
+    Felicianus and Praetextatus drawn back afterwards; Book III, ch. 39, §45 - the council of 310 bishops
+  license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
   locus: the 411 acts - Emeritus holding the court to the order of the day, the mandate, the persons,
-    the cause
+    the cause; the summary of the acts, notaries from both sides taking down what was said
   license: public-domain
 - source_id: don.source.code-of-canons-african-church-419
   locus: the African conciliar canon tradition both communions worked inside
@@ -49,14 +53,14 @@ text: >-
   A council of bishops decided, and among us that was never a formality.
   Our councils deposed men, restored men, and shut down a rival primate.
   Three hundred and ten of our bishops sat at Bagai and condemned a
-  breakaway party in one sentence, and the same body later took two of
-  the condemned back into office. That was not an advisory board. That
+  breakaway party in one sentence, and later two of the condemned were
+  taken back into office. That was not an advisory board. That
   was a church governing itself.
 
 
-  You can check a good deal of it, which is rarer than you think. Some of the proceedings are in our hands, though only as our opponents quoted or kept them. We cannot show you our own councils' minutes in our own words. What we can show you are the acts of the council at Cirta, the sentences from
-  Cebarsussi and Bagai, and above all the transcript of the great
-  conference at Carthage, where imperial notaries took down every word
+  You can check a good deal of it, which is rarer than you think. Some of the proceedings are in our hands, though only as our opponents quoted or kept them. We cannot show you a single council's minutes as our own side kept them. What we can show you are the acts of the council at Cirta, the sentence from
+  Bagai, and above all the transcript of the great
+  conference at Carthage, where notaries took down every word
   for three days. Read that one and you will see how we thought a case
   ought to be handled: our own bishop of Caesarea would not let the
   court touch the merits until it had settled, in order, the day, the
@@ -77,7 +81,7 @@ text: >-
 
 
   And no, no council voted Jesus into being God. Not among us. The great
-  eastern councils of that century are not our fight and never come up in anything of ours; every council of ours that we can see was about one
+  eastern councils of that century are not our fight; every council of ours that we can see was about one
   question, which was who the true church is. None of them was about who
   Christ is. What we would say is narrower and worse: councils in our
   own day were used to settle which church the law would recognize, and
@@ -86,12 +90,12 @@ text: >-
 positions:
 - decision among us ran through councils of our own bishops, with real disciplinary force - deposition,
   condemnation and restoration
-- "we know how it worked because the proceedings are in our hands. They are the Cirta acts, the Cebarsussi and Bagai sentences, and the full 411 conference transcript."
+- "we know how it worked because the proceedings are in our hands. They are the Cirta acts, the Bagai sentence, and the 411 conference transcript."
 - "our own procedural instinct, as the transcript shows, was to settle standing and warrant before merits. The order was the day, the mandate, the persons, then the cause."
 - we rejected the Rome and Arles rulings not on the ground that councils cannot decide, but on the ground
   that a council convened and enforced by a state already favoring the rival is not the church judging
   itself
-- "the councils our bishops sat in decided who the true church was, never who Christ was. The doctrinal councils of that century do not appear in anything of ours at all."
+- "the councils our bishops sat in decided who the true church was, never who Christ was. The doctrinal councils of that century were not our quarrel."
 tensions:
 - every one of those documents reaches us either inside an opponent's own appended dossier or inside a
   quotation made against us, so what survives is the machinery our opponents found useful to display
@@ -104,21 +108,7 @@ use_note:
     - "a claim that anyone can show Donatist conciliar acta on their own terms"
     - "a claim that any Donatist council ruled on who Christ is"
     - "a claim that the council documents we can show are free of opponents' selection"
-    - "a claim about persecution, petitions to the emperor or the three recourses"
+    - "a claim about persecution, petitions to the emperor or the recourses to imperial judgment"
   years: {from: 313, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F1-E. Both of the cell's variants are answered, and the second one
-("a council basically voted Jesus into being God") is answered by
-declining ownership of it rather than by giving a fleet-generic Nicaea
-answer: nothing in `records/don/` documents this communion's presence at
-or view of the eastern doctrinal councils, and asserting one would be
-exactly the kind of plausible-sounding synthesis this build's own
-`cautions` warn against.
-
-The procedural material is drawn straight from
-`don.story.conference-of-carthage-411` (Emeritus's ordering of the day,
-the mandate, the persons, the cause; Marcellinus conceding the principle
-and citing the rescript) and `don.story.bagai-reconciliation` (310
-bishops, condemnation, later reception). The refusal of Rome and Arles is
-`don.term.refusal-of-imperial-legitimacy`'s own informational field.

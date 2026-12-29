@@ -24,7 +24,7 @@ modern_rendering: >-
   Britain learned in the summer what Egypt and Parthia knew in the spring.
 speaker_or_author: hal.figure.jerome
 license: verbatim
-modern_lens_note: '"Strangers" here means travelers and pilgrims in need of hospitality, not people generally unknown to the household.'
+modern_lens_note: '"Strangers" here means travelers and voyagers in need of hospitality, not people generally unknown to the household.'
 retrieval:
   tier: 2
   retrieve_when:
@@ -35,17 +35,7 @@ use_note:
   not_for:
     - "a claim that this home was the same institution as Fabiola's hospital for the sick"
     - "a literal measure of the hospice's fame rather than eulogy"
-    - "a claim that 'strangers' means the general public rather than travelers and pilgrims"
+    - "a claim that 'strangers' means the general public rather than travelers and voyagers"
   years: {from: 395, to: 400}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored npnf206 (Ep. 77, the
-Fabiola-and-Pammachius hospice at Rome's harbor). Note: the NPNF editor's
-headnote to this letter loosely calls this 'the hospital established by
-her at Portus' - the letter's own text keeps the two institutions
-distinct (the hospital of sec. 6 gathering the sick from the streets; the
-home for strangers at Portus in sec. 10, founded with Pammachius), and
-this corpus follows the text, not the headnote. Serves F5-T (what
-renounced wealth was for).
-
-This quote is spoken by a demonstration; its spoken form is rendered at the register bar, and the original stays as text for Level 3.

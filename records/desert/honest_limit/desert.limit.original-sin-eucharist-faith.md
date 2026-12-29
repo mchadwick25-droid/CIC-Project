@@ -11,24 +11,38 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: illustrative
   formation_confidence: Documented
-  divergence_note: "Documented that this content gap exists in the Vita, matching desert.gravity.scriptural-engagement's own account of this world's practical, non-systematized engagement with scripture and doctrine - the gap itself, not a claim about what this world believed, is what this record documents. Inferential/Thin for the Apophthegmata half of this claim specifically: no vendored edition of that collection exists, so this record cannot itself verify a saying's absence there, per desert.source.apophthegmata-patrum's own unconditional Inferential/Thin bound for any claim beyond what the surviving sayings themselves state."
+  divergence_note: "The Vita is silent on these questions, checked by full-text search. Cassian's Conferences (V.6, XIII.7, XXIII.12) and the Syriac sayings (Budge vol. II, ch. XIV, saying 22) do answer them, by an abbot's teaching or a told story rather than a treatise; the faith-and-works answer is Cassian's report of one abbot."
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "no vendored edition exists for this collection - this record cannot verify a saying's absence there and does not claim to"
+  locus: "Budge vol. II, ch. XIV, saying 22, Abba Daniel's story of the old man of Scete who called the bread a similitude, the two fathers' answer that it is the Body of Christ in very truth, and the vision at the altar (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 1414-1416)"
+  license: public-domain
+- source_id: desert.source.macarian-homilies
+  locus: "Homily XXVII, SS17, in Mason's English: in the church bread and wine are offered, the symbol of His flesh and blood, and those who partake of the visible bread eat spiritually the flesh of the Lord (cic/texts/macarius_fifty-spiritual-homilies_mason1921.txt, lines 8230-8234)"
+  license: public-domain
 - source_id: desert.source.athanasius-vita-antonii
   locus: "the whole Vita, checked by full-text search: zero occurrences of Adam, eucharist, sacrament, baptism, body and blood, faith alone, original sin, or born again anywhere in the text"
   license: public-domain
 - source_id: desert.source.cassian-conferences
-  locus: "the whole vendored volume, checked by full-text search: zero occurrences of 'original sin', 'sin of Adam', or any transubstantiation language, which is why those two claims survive - but Conference XIII is entirely on grace and human effort, which is why the faith-and-works claim did not"
+  locus: "Conference V (Serapion), ch. VI (npnf211 lines 30269-30300): through the first Adam the whole race of mankind is brought into condemnation, through the other set free; Conference XIII (Chaeremon), ch. VII (lines 37766-37776): not all heavy laden with original or actual sin would follow if Christ called only some; ch. XVIII (lines 38588-38594): the main share in our salvation to heavenly grace; Conference XXIII (Theonas), ch. XII (lines 46655-46690): Adam brought all his descendants under the yoke of perpetual bondage"
   license: public-domain
 statement: >-
-  Were people born already guilty, carrying Adam's sin? Was the bread and cup at communion the
-  very body and blood of Christ? On those two we give no answer here. Faith and works is different. One of us set that
-  one down at length, as a whole conference, though not in those words. He reported an abbot's
-  teaching, and he wrote it far away, years later. The conclusion was that the main share in our
-  salvation belongs not to the merit of our own works but to heavenly grace - a share, not the
-  whole of it. Ask us that question and we will send you there rather than plead silence.
-why_sources_cannot_answer: "desert.gravity.scriptural-engagement's own registered evidence is practical and occasion-bound, not systematic - a verse taken up as counsel for one struggle, not a doctrine argued through. Original sin, eucharistic theology, and faith-versus-works are exactly the kind of systematic, school-level questions this world's own surviving voice does not engage; the one place this corpus does show doctrinal boundary-drawing (desert.dw.god, on the Trinity) answers a different question, forced on Antony by outside controversy rather than raised from within. This is a genuine gap in what survives in the Vita, checked directly by full-text search rather than asserted; the Apophthegmata carries no vendored edition, so this record cannot make the same check there and does not claim to. Neither gap is evidence that these questions had no answer among desert participants."
+  Were people born already guilty, carrying Adam's sin? Our abbots did speak of Adam's fall
+  reaching us all. Abbot Serapion taught that through the first Adam the whole race of mankind is
+  brought into condemnation, and through the second it is set free. Abbot Chaeremon spoke of all
+  people as laden with original or actual sin. Abbot Theonas said that Adam's fall brought all his
+  descendants under bondage. Was the bread and cup at communion the very body and blood of Christ?
+  Two of our fathers said that it was. An old man of Scete once called the bread only a likeness of
+  the Body. The two fathers told him that, as the Church has handed down, the bread is truly the Body
+  of Christ. They prayed with him for a week, and at the altar he was shown it, and he believed. The
+  homilies under our Macarius's name speak of it another way. They call the bread and wine offered
+  in the church the symbol of his flesh and blood. They say that those who eat the bread eat the
+  flesh of the Lord in the spirit. On
+  faith and works, one of us set the question down at length, as a whole conference, though not in
+  those words. He reported an abbot's teaching, and he wrote it far away, years later. The
+  conclusion was that the main share in our salvation belongs not to the merit of our own works but
+  to heavenly grace - a share, not the whole of it. Ask us that question and we will send you there
+  rather than plead silence.
+why_sources_cannot_answer: "The Vita does not take up original sin or the Eucharist. Cassian's Conferences do take up the fall of Adam: Serapion (Conference V.6) says the whole race is brought into condemnation through the first Adam, Chaeremon (XIII.7) speaks of all as laden with original or actual sin, and Theonas (XXIII.12) says Adam brought all his descendants into bondage. The Syriac sayings tell of an old man of Scete corrected by two fathers who held the bread to be the Body of Christ in very truth (Budge vol. II, ch. XIV, saying 22). The Greek homilies under Macarius's name call the bread and wine offered in the church the symbol of his flesh and blood, eaten in the spirit (Homily XXVII.17). Faith and works is Conference XIII, Cassian's report of Chaeremon, written years after he left Egypt. None of these is a systematic treatise on inherited guilt or on the manner of Christ's presence."
 nearest_material:
 - desert.dw.grace-and-effort
 - desert.dw.god
@@ -47,30 +61,12 @@ relations:
 - type: associated-with
   target: desert.dw.writings
 use_note:
-  means: "We have an argued position on faith and works, with grace holding the main share, but no answer on original sin or the Eucharist."
+  means: "We said Adam's fall reached all his race, two of our fathers held the bread to be truly Christ's Body, and one of us gave grace the main share in salvation."
   not_for:
-    - "Narrating a desert doctrine of original sin or eucharistic presence"
-    - "Presenting the silence as proof they held no view"
+    - "A desert teaching on Adam's sin or the bread that goes past what our abbots say"
+    - "A claim that we gave no answer on Adam's sin or on the bread"
     - "Presenting the faith-and-works conclusion as settled desert doctrine rather than one recorded argument"
+    - "A claim that all of us held the bread to be truly Christ's Body"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-F1-T's three fleet questions are original sin, the eucharist, and faith
-versus works. desert.quote.antony-arians-serpents carries only a
-genuine F3-T claim ("He drove them from the mountain, saying that
-their words were worse than the poison of serpents"), which answers
-none of F1-T's questions, so this record answers F1-T honestly: the
-corpus has nothing on original sin or the eucharist in the Vita
-(verified by full-text search) or in the whole vendored Cassian either
-(zero occurrences of "original sin", "sin of Adam", or any
-transubstantiation language). The Apophthegmata source is cited only
-for what can honestly be said (no vendored edition, so no verification
-possible), with the unconditional Inferential-Thin bound stated in
-divergence_note.
-
-The faith-and-works question is answered instead by
-desert.dw.grace-and-effort, drawn from desert.source.cassian-conferences's
-Conference XIII, the desert tradition's own extended treatment of grace
-and human effort - which carries its own heavy bound: that Conference
-is Cassian writing in Gaul inside a Western controversy, and the
-position it takes was condemned within a generation.

@@ -18,7 +18,14 @@ sources:
   locus: G6 itself, the question answered twice and oppositely, used directly
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
-  locus: On Baptism I.1.2, the second phase's own answer, used directly
+  locus: On Baptism I.1.2, the second phase's own answer, used directly; Book III, Chapter 2, SS2, the
+    Church in whose communion Cyprian himself remained (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 11601), for the second turn's sentence that Cyprian stayed in our communion
+  license: public-domain
+- source_id: lpc.source.augustine-letter-93-to-vincentius
+  locus: Letter XCIII, SS35, Cyprian as a bishop of the undivided Church in the age preceding the schism
+    of Donatus (cic/texts/npnf101_augustine-confessions-letters.xml, lines 38830-38835), for the two ages
+    of the two answers
   license: public-domain
 - source_id: lpc.quote.the-branch-cut-from-the-vine
   locus: Sermon 21 (Maurist 71) SS32, the branch that keeps its form apart from the vine and loses its
@@ -47,15 +54,13 @@ exchange:
 - speaker: participant
   text: So which one do you actually believe?
 - speaker: representative
-  text: 'We keep both answers. Augustine argued at book length that Cyprian''s ruling was wrong. He never
-    once said that Cyprian stood outside our communion. He reached for a branch to say what he meant.
+  text: 'We keep both answers. Augustine argued at book length that Cyprian''s ruling was wrong. He held
+    all the same that Cyprian stayed in our communion. He reached for a branch to say what he meant.
     Cut from the vine, a branch keeps its shape. It does not keep its life. That, he held, is what a baptism
     given outside is: the true form, carried by people cut off from the one body it lives in. He said
     the washing is not repeated for them, since the form was not missing even while they were outside.
     What is added when they come in is the unity of the Spirit, and that can be given only within. Cyprian''s
     answer stands as it was: nothing valid is given outside. Nearly a century and a half lay between the
-    two answers.'
+    two answers. Cyprian answered in the age before the schism
+    of Donatus. Augustine answered while that schism still stood.'
 ---
-The participant's opening turn is `_fleet.canon.f6-i-02`'s own wording, and the first representative sentence names the unsettled question directly. The two answers follow `lpc.gravity.sacramental-ordination-validity` and the World Capsule Core's 'What This World Holds Without Resolution'. The second turn answers the follow-up by keeping both, then tells Augustine's own image for the second answer, the branch cut from the vine (lpc.quote.the-branch-cut-from-the-vine, Sermon 21 SS32), in the voice's own words and without quotation marks, paired with the sentence the quote record requires: the washing is not repeated, and what comes only inside is the unity of the Spirit. Cyprian's answer is given as the gravity record gives it. The turn ends on a plain fact, the distance between the two answers. relations[] carries one gravity edge (lpc.gravity.sacramental-ordination-validity, G6).
-
-This is an authored exemplar, not an observed turn.

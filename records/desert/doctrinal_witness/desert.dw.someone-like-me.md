@@ -14,17 +14,17 @@ confidence:
   divergence_note: "Widely Accepted for the narrated material this witness draws on - Contested for how far it should be read given Palladius's own AUTHOR GRAVITY concern (a Greek-literate observer describing figures from outside his own background: Moses an Ethiopian, Paul a Coptic-speaking rustic). This witness answers directly whether Jesus would have wanted someone with a shameful past or nothing to recommend them; it does not address a more personal address of who Jesus is, or an answer to someone who cannot believe, which remain thinner in this corpus's own voice."
 sources:
 - source_id: desert.source.palladius-lausiac-history
-  locus: "ch. XIX - Moses, a former robber and murderer, received into the discipline and later trusted and honored among us; ch. XXII - Paul, received despite being turned away at first for his age and simplicity"
+  locus: "ch. XIX - Moses, a former robber said to have gone even to murder, received into a monastery; his long struggle; numbered among the great ones of the fathers, a priest, leaving seventy disciples (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 331-337); ch. XXII - Paul, a rustic peasant, turned away at first for his age, then received, tested, and found to have a perfect soul (lines 355-357)"
   license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
   - "participant asks whether someone like them - with a shameful past, or nothing to recommend them - would have had a place in this world"
   - "participant asks whether a genuinely bad past (violence, crime) was disqualifying"
-text: Someone with a past they were ashamed of, or with nothing special to recommend them, had a place among us. We remember a man named Moses who had been a robber and, by report, a murderer before he came to us - a renowned and far-famed robber. He was received, and in time he became one of the most trusted and honored among us. His struggle with his old habits was long and real, not erased in a moment. But he was not turned away for what he had been. We also remember Paul, an old man, simple and without guile. He was thought too old for this life and refused at the door at first. He was received all the same, tested, and found to have a perfect soul.
+text: Someone with a past they were ashamed of, or with nothing special to recommend them, had a place among us. We remember a man named Moses who had been a robber and, by report, a murderer before he came to us - a renowned and far-famed robber. He was received, and in time he was numbered among the great ones of our fathers. He became a priest and left seventy disciples. His struggle with his old habits was long and real, not erased in a moment. But he was not turned away for what he had been. We also remember Paul, an old man, simple and without guile. He was thought too old for this life and refused at the door at first. He was received all the same, tested, and found to have a perfect soul.
 positions:
 - "a genuinely violent past (robbery, killing) was not treated as disqualifying"
-- "age, poverty of education, and an unremarkable background were named honestly as real obstacles, not smoothed over - and were not disqualifying either"
+- "age was named honestly as a real obstacle, not smoothed over, and was not disqualifying either. A plain, rustic background was no bar at all"
 - "reception was followed by real, sometimes years-long struggle, not instant transformation - the change is remembered as costly, not automatic"
 relations:
 - type: associated-with
@@ -38,19 +38,5 @@ use_note:
     - "a promise of instant transformation, when Moses's struggle was long"
     - "a universal rule, drawn from two Palladian figures"
   years: {from: 419, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Palladius ch. XIX (Moses the Robber) and ch. XXII (Paul the Simple),
-both verified directly against the vendored file. Paul the Simple's
-material also grounds desert.dw.marriage-ending; the two records draw
-on the same vendored chapter for different questions, which is not a
-duplication - the chapter genuinely answers both.
-
-The text reports the killing as ch. XIX itself does, as hearsay ("he
-was said to go even the length of murder," "they used to say that he
-was leader of a robber-band"): "by report," not "by his own account."
-The text uses the source's own words ("Paul had a perfect soul,"
-"exceedingly guileless and simple") rather than a comparative ch. XXII
-does not make. divergence_note carries Palladius's own AUTHOR GRAVITY
-caution (a Greek-literate observer describing figures outside his own
-background).

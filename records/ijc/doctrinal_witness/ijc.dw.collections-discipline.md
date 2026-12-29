@@ -15,22 +15,19 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.leo-sermons
-  locus: "Sermon IX (\"Upon the Collections, IV\"); Sermon X (\"On the Collections, V\"); the edition's editors identify the day of Apostolic institution as early July (the octave of SS. Peter and Paul), replacing a pagan festival - their dating, not Leo's own claim"
+  locus: "Sermon IX (\"Upon the Collections, IV\"; npnf212 lines 13503-13706, giving according to means and willingness at chap. III); Sermon X (\"On the Collections, V\"; npnf212 lines 13707-13858; stewardship, God alone discerns what each can do, the needier-than-the-needy rich, at chaps. I-III); the edition's editors identify the day of Apostolic institution as early July (the octave of SS. Peter and Paul), replacing a pagan festival - their dating, not Leo's own claim"
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
-text: "We had a real giving discipline, but not a fixed tenth. It was preached at least twice in the sermons we have. It was tied to a yearly day Leo calls only 'the day of Apostolic institution.' That day, he says, the fathers had cleansed of wicked superstitions and given to deeds of mercy. The teaching behind the giving was this: what we possess is not our own. It is committed to our stewardship, and an account of it will be asked. The measure was a proportion each conscience owed. Only God, who knows what he has given to each, can judge how much a person can and cannot do. Leo said that rich men whose wealth ransomed no captive, comforted no stranger, and relieved no exile were 'needier than all the needy.' Giving was preached as required, matched to means, and part of ordinary faithfulness."
+text: "We had a real giving discipline, but not a fixed tenth. Leo preached it in at least two sermons. It was tied to a yearly day Leo calls only 'the day of Apostolic institution.' That day, he says, the fathers had cleansed of wicked superstitions and given to deeds of mercy. The teaching behind the giving was this: what we possess is not our own. It is committed to our stewardship, and an account of it will be asked. The measure was a proportion each conscience owed. Only God, who knows what he has given to each, can judge how much a person can and cannot do. Leo said that rich men whose wealth ransomed no captive, comforted no stranger, and relieved no exile were 'needier than all the needy.' Giving was preached as required, matched to means, and part of ordinary faithfulness."
 positions:
 - "giving to the poor was preached as a binding discipline, not a counsel of perfection - a rich man who withholds it is condemned in the same breath as one who denies the faith outright"
 - "the standard was proportional to individual means. God alone judged it. It was not a fixed public tenth that we set down as law"
 - "the giving was tied to a yearly collection day. Leo calls it \"the day of Apostolic institution\" and does not date it. That gave the giving an institutional shape, not only a private one"
 tensions:
-- the record does not use the word "tithe" as a fixed obligatory fraction the way later church law
-  states it - what survives is proportional almsgiving preached on a particular collection day, not a
-  tenth codified as due
-- only two sermons on this theme survive in this build's licensed corpus; how widely or how literally
-  the preached standard was kept is not something the sermons themselves can tell us
+- Leo does not ask for a tithe, a fixed tenth owed as law, the way later church law sets it down. He preaches giving matched to each one's means, on a set collection day.
+- Leo preaches this giving in his sermons on the collections. Those sermons cannot show how widely or how closely the standard was kept.
 use_note:
   means: "Leo preached giving to the poor as a binding duty, proportioned to each person's means and judged by God, tied to a yearly collection day."
   not_for:
@@ -39,18 +36,5 @@ use_note:
     - "a claim about how widely or literally the preached standard was kept"
     - "a claim that these sermons can be dated to a particular year"
   years: {from: 440, to: 451}
-  status: reviewed
+  status: provisional
 ---
-
-Leo's own preached corpus (file lines 13503 and 13707) states a real, if
-proportional rather than fixed, giving discipline. The collection day is
-the octave of SS. Peter and
-Paul (early July, a day repurposed from a pagan festival), per the
-file's own note (line ~13612), not the autumn fast (Sermons on "the Fast
-of the Seventh Month") - a separate, unrelated occasion with no
-Collections content. Leo's own words name the day
-only as "the day of Apostolic institution"; the specific date and its
-link to the Ludi Apollinares are Feltoe's report of the Ballerini's
-scholarship, attributed as such in text and positions, rather than the
-edition's own hedged reconstruction ("probably
-began on the 6th of July," per note 6) stated as flat fact.

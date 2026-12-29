@@ -16,13 +16,16 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.ephrem-prose-refutations
-  locus: whole work
+  locus: 'whole work; Discourses to Hypatius (they of Bardaisan say the Will is light; he who prays with the Marcionites (?), with the followers of Bardaisan (?), with the Manichaeans; cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt, lines 632 and 1205); Against Marcion I (the scattered groups of the followers of Marcion; the Marcionites pray more than Daniel, as they say; same file, line 1585)'
   license: public-domain
 - source_id: syr.source.eusebius-historia-ecclesiastica
-  locus: IV.30 (Bardaisan's dialogues against the Marcionists)
+  locus: IV.30 and VII.31 (Bardesanes composed dialogues against Marcion's followers; Mani chose twelve disciples and swept his doctrines from Persia to our part of the world; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26633-26636 and 42480-42496)
+  license: public-domain
+- source_id: syr.source.socrates-historia-ecclesiastica
+  locus: I.22 (Manes withdrew into the regions of Persia, later fled into Mesopotamia; the Manichaeans sprang up a little before the time of Constantine; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 4572-4576, 4602-4604 and 4633-4635)
   license: public-domain
 - source_id: syr.source.sozomen-historia-ecclesiastica
-  locus: III.16 (Harmonius's songs)
+  locus: III.16 (Harmonius son of Bardasanes set songs to meters that the Syrians still sing; Ephraim composed similar poems in the same meters; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32078-32102)
   license: public-domain
 relations:
 - type: associated-with
@@ -38,15 +41,9 @@ relations:
 name: 'Sustained Doctrinal Rivalry: Bardaisan''s Circle, Marcion''s Currents, Mani''s Mission [2A-2 -
   ongoing/external]'
 kind: ongoing
-description: 'The rivals are not far-off heresy leaders. They are neighbors we remember. Bardaisan''s following lasts in Edessa into Ephrem''s day. Marcionite congregations live near us throughout. Mani''s new religion rises out of nearby Mesopotamia in the third century. Its missionaries travel the same lands. To hold the faith rightly here is to tell truth from a neighbor who sounds right, and to do it again and again. We can show the steady answering across Ephrem''s whole career.'
+description: 'The rivals are not far-off heresy leaders. They are neighbors we remember. Bardaisan''s following lasts in Edessa into Ephrem''s day. Marcion''s followers were here when Bardaisan wrote against them. In Ephrem''s day they were still here, in scattered groups. They said they prayed more than Daniel. Mani''s new religion rose in Persia, close by us, in the third century. Later tellers say Mani chose twelve disciples and carried his teaching from Persia into the Roman lands. To hold the faith rightly here is to tell truth from a neighbor who sounds right, and to do it again and again. Ephrem answered them in prose and in song.'
 manifestations:
-- the Prose Refutations, composed across a career, not at one moment
-- Bardaisanite hymnody still sung - answered in kind, in the same meters of popular song
-- Rabbula still moving against Bardaisanite and Marcionite communities a generation past the window's
-  close
+- the Prose Refutations, written against Mani, Marcion and Bardaisan
+- Bardaisanite hymnody still sung, answered in kind in the same meters
 matrix_cell: 2A
 ---
-Re-derived from Doc_08 2A-2. Intensifies C1 and directly produces C3
-(precondition-for) - with C3's Ephrem-concentration preserved: the
-boundary-work is substantially one figure's rhetorical achievement,
-not an even world-wide practice (Layer 2's own caveat, kept).

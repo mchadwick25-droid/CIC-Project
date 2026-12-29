@@ -9724,3 +9724,10 @@ All six seats heard a story told once and in order, where under the old first mi
 | M42 (a tradition on three levels) | M44 |
 
 **Kept.** No page's wording changed in the merge, and main's M36 and M37 stand as main has them. `Engine/steps/changes.md` is locked under M36, as main has it, and `Engine/steps/release.md` under M39, the branch's change to it, since the lock takes only a ruling new beside main. 150 rows hold their line; 128 locked files match; both standards replay as locked; 79 checks pass; the judged set reaches the same verdicts.
+## 2026-12-29 — Four names respelled in the shared pronunciation table (Mark)
+
+**Mark (2026-12-29):** "add the four names to the pronunciation file".
+
+**Why.** The first take of the Syriac Orthodox profile, "The Potters' Songs" (Daniel, `eleven_multilingual_v2`), said four names differently from its pronunciation guide. The second take used these respellings, and a sound-by-sound transcript showed the change: Serugh "Seroog", Baradaeus "Baradeeus", Qenneshre "Ken Neshray" (two words, for the stress), quqoye "kukoyay".
+
+**What it touches.** `Build/tools/tree-narration-pronunciations.json` gains the four entries, for both voices. Of the four, only Baradaeus stands in the live texts: the West Syriac tradition, John of Ephesus, Theodosius of Alexandria, Jacob Baradaeus and the story "The Bishop in the Horse-Blanket". No live recording is replaced and no fingerprint changes; a new recording of any of these would use the respelling. Alice has not been heard saying it.

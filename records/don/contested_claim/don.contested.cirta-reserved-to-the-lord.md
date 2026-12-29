@@ -21,6 +21,11 @@ sources:
   locus: the Acts of the Council of Cirta (305) themselves, part of Optatus's own Appendix, the documentary
     layer the narration in Book I draws on
   license: public-domain
+- source_id: don.source.augustine-donatist-correspondence
+  locus: 'Letter XLIII, sections 3, 10 and 11: Secundus of Tigisis left those who confessed themselves traditors
+    to the judgment of God, and Augustine denies he did it for peace (npnf101_augustine-confessions-letters.xml,
+    lines 27601-27626 and 27823-27886)'
+  license: public-domain
 relations:
 - type: associated-with
   target: don.gravity.ministerial-purity
@@ -37,14 +42,15 @@ held_against:
   judgment and specifically the ones who recommended reservation -- a structural detail at least as consistent
   with a considered judicial choice (no untainted judge present felt able to rule on an unverifiable charge)
   as with collective evasion by the interested parties themselves.'
-- The only surviving account of this council is Optatus's own (Against the Donatists I.14) -- this world's
-  own later opponent, telling the story specifically to argue that the movement's founders were traditores
-  absolving one another. No Donatist-authored or Donatist-voiced account of this specific council survives
-  to confirm any alternative reading of the ruling's own meaning directly.
+- Every account of this council in this world's texts is brought forward by the movement's later opponents. They are Optatus's
+  narration (Against the Donatists I.14), the Acts he says he subjoined as proof (printed in his Appendix),
+  and Augustine's retelling in Letter 43 (sections 3, 10-11), each brought forward to argue that the movement's
+  founders were traditores absolving one another. No Donatist-authored or Donatist-voiced account of this
+  specific council is held to confirm any alternative reading of the ruling's own meaning directly.
 concedes: 'The bare facts of what happened at Cirta are Documented and not in dispute: the council met;
   the traditor question was put to those gathered; several admitted responsibility; Purpurius''s counter-taunt
   against Secundus; the nephew''s advice to remit the matter to God; the three unaccused bishops'' own
-  judgment that the case ought to be reserved to the Lord; Secundus''s ''Sit down, all''; the assembly''s
+  judgment that the case ought to be reserved to the Lord; Secundus''s ''Sit down all''; the assembly''s
   ''Thanks be to God'' in response; no verdict either way. What is genuinely contested is not any of this
   sequence but its own MEANING -- evasion, as Optatus''s own hostile frame has it, or principled restraint,
   as this world''s own plausible alternative reading has it -- and this record does not resolve that question,
@@ -62,4 +68,3 @@ use_note:
   years: {from: 305, to: 305}
   status: reviewed
 ---
-Re-derived from Story-Chunks/donstory007_council-of-cirta.md, read in full this session -- its own Formation Ecology Connection section already ties this material directly to G1 ('Ministerial Purity / Traditor-Free Sacramental Validity... but as a complicating case rather than a simple illustration'), and its own Usage Guidance already states this exact contest ('Optatus's own characterization... should not be adopted uncritically... while being honest that no surviving Donatist-authored account of this specific council exists to confirm that alternative reading directly') -- this record gives that already-argued contest its own dedicated contested_claim treatment rather than leaving it inside a story chunk's own Usage Guidance prose, per this step's own launch brief. relations[] carries one gravity edge (G1) named in this script's own docstring under RECIPROCITY. Distinct from don.contested.circumcellion-character: a different council, a different sole source (Optatus alone, no CTh 16.5.52 or Registry-row-24 material involved), and a different kind of contest (what a specific ruling MEANT, not a group's own character and scale) -- not a duplicate treatment of the same underlying material. Does not touch Article 29 Limb 2: Optatus is not one of the two figures (Cyprian, Augustine) that gate names, and the ruling's own meaning is not a present-day-tradition-mediation question.

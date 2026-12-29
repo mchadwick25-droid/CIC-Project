@@ -18,7 +18,7 @@ sources:
   locus: Sermon III
   license: public-domain
 - source_id: ijc.source.hilary-de-synodis
-  locus: De Synodis
+  locus: De Synodis (the Sirmium creed says homoousion and homoiousion are not contained in the divine Scriptures, npnf209 lines 7957-7964; Hilary on those who grant from Scripture that the Son is like the Father, lines 8149-8153)
   license: public-domain
 - source_id: ijc.source.canons-nicaea
   locus: Canon 6
@@ -32,14 +32,13 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
-text: "We read our scriptures the way we read everything else: as binding authority. We read them to settle questions of office, law, and boundary. Rome read Christ's words to Peter, that he would build his church on that rock, as a standing grant of office. It was more than a blessing. The century's deepest fight was over scriptural words. Was the Son 'like the Father,' language scripture could carry? Or was he 'of one being' with the Father, a phrase scripture nowhere uses? Which wording kept scripture's meaning better was the whole fight. Both sides argued it from the same texts, at councils, with office and exile riding on the outcome. Past council rulings were read the way a court reads precedent: 'let the ancient customs prevail.' Which books counted as scripture we leave aside; we say nothing on it. We barely said how someone who could not read received all this. What we do tell is the channels: confessing the creed and singing hymns and psalms together."
+text: "We read our scriptures as binding authority. We read them to settle questions of office, law, and boundary. Rome read Christ's words to Peter, that he would build his church on that rock, as a standing grant of office. It was more than a blessing. Our century's fight over the Son was a fight over scriptural words. Was the Son 'like the Father,' language scripture could carry? Or was he 'of one being' with the Father, a phrase scripture nowhere uses? At issue was which wording kept scripture's meaning better. Both sides argued it from the same texts, at councils, with office and exile riding on the outcome. Past council rulings were read the way a court reads precedent: 'let the ancient customs prevail.' Which books counted as scripture we leave aside here. We barely said how someone who could not read received all this. What we do tell is the channels: confessing the creed and singing hymns and psalms together."
 positions:
 - scripture read juridically - for warrant, office, and boundary - is this world's characteristic habit
 - the Nicene argument was an argument about how to be faithful to scripture's own words, on both sides
 - conciliar precedent functioned as a second, growing body of binding text
 tensions:
-- reading for warrant and reading for devotion are different postures - this world's record preserves
-  the first abundantly and the second thinly
+- Reading for warrant and reading for devotion are different postures. We tell much of the first and less of the second.
 - the claim that an unwritten word (homoousios) best guards the written ones was contested precisely
   as a scripture question
 relations:
@@ -48,15 +47,10 @@ relations:
 use_note:
   means: "We read scripture and council rulings as binding authority for office, law, and boundary, and both sides in the fight over the Son argued from the same scripture."
   not_for:
-    - "a claim that our texts take up the fixing of the biblical canon"
+    - "a claim about which books counted as scripture"
     - "a claim that devotional reading was absent rather than thinly recorded"
     - "a claim that only one side of the Nicene dispute argued from scripture"
     - "a claim about how the unlettered received scripture beyond the channels we tell of"
   years: {from: 325, to: 451}
-  status: reviewed
+  status: provisional
 ---
-
-Grounded on vendored instances: Leo's Petrine reading, Hilary's both-sides
-scriptural argument, Canon 6's precedent language. The canon-list point
-is stated honestly: fixing the biblical canon is not this world's own
-documented business, and no claim about it is made beyond that.

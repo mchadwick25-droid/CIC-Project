@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Jerome, Letter CVII to Laeta
 license: verbatim
 modern_lens_note: >-
-  The child is an infant, and the life is being chosen for her before she can choose it - which is the honest answer to a question about being born again or coming to faith in this world. 'Let her suppose that all human beings are like herself' is not naivety recommended but ignorance engineered, and a modern reader should see it plainly rather than have it softened.
+  The child is an infant, and the life is being chosen for her before she can choose it. That is one plain answer to how a person came into this life here. 'Let her suppose that all human beings are like herself' is not naivety recommended but ignorance engineered, and a modern reader should see it plainly rather than have it softened.
 retrieval:
   tier: 1
   retrieve_when:
@@ -39,17 +39,11 @@ relations:
 - type: associated-with
   target: hal.dw.sin-grace
 use_note:
-  means: "Jerome advises Laeta, around 403, to raise her infant daughter in a monastery among virgins, ignorant of the world and living the angelic life."
+  means: "Around 403, Jerome tells Laeta that if Rome makes his rules too hard, she should send her infant girl to her grandmother and aunt to grow up in a monastery among virgins."
   not_for:
     - "a claim that this plan was carried out as written; it is prescription"
     - "a claim that the girl chose this life; it was chosen for her as an infant"
     - "a description of how all children in this world were raised"
   years: {from: 403, to: 403}
-  status: reviewed
+  status: provisional
 ---
-Opened for F1-T. hal.dw.sin-grace cites this letter for "a child raised toward
-baptism and consecration" and had nothing quotable behind it.
-
-Kept deliberately uncomfortable. The cell's canon question asks whether a person was born again,
-and this world's most concrete answer is a program written for a baby - which is a real answer,
-and a harder one than a doctrine of conversion would be.

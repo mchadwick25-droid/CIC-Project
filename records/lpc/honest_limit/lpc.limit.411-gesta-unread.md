@@ -9,8 +9,8 @@ canon_cells:
 - F1-E
 use_note:
   means: >-
-    We know when the 411 meeting took place, but its transcript has not been properly read, so we cannot
-    say how the other bishops argued.
+    We know when the 411 meeting took place, but we do not retell its long account bishop by bishop or
+    say how they argued.
   not_for:
   - a claim that the transcript shows how widely conciliar theory spread
   - a claim about what was argued bishop by bishop
@@ -18,7 +18,7 @@ use_note:
   years:
     from: 411
     to: 411
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -29,15 +29,19 @@ sources:
 - source_id: lpc.source.lancel-actes-de-la-conference-de-carthage-411
   locus: consulted for orientation on what the acts contain, not as a substitute for reading them
   license: in-copyright-consultation
+- source_id: lpc.source.augustine-donatist-correspondence
+  locus: Letter CLXXIII SS7, to Donatus, the conference at Carthage that had repeated meetings, was largely
+    attended, and whose proceedings were written down with our signatures attached (cic/texts/npnf101_augustine-confessions-letters.xml,
+    lines 53021-53026)
+  license: public-domain
 relations:
 - type: associated-with
   target: lpc.gravity.conciliar-authority-theory
 statement: >-
-  A conference was held in 411, between our own bishops and the rival communion's own. It is the largest
-  single gathering of argument between bishops that our own later years produced. We rest its date on
-  the ordinary, undisputed account of when it happened. We do not draw on its own transcript of what was
-  actually argued there, bishop by bishop. We have not properly read that transcript. So we cannot tell
-  you how our own bishops, beyond Cyprian and Augustine, argued authority.
+  In 411 our own bishops and the bishops of the rival communion met at Carthage in a conference. It sat
+  more than once, and many bishops came. What was said there was written down, and our bishops signed
+  it. We know when it met. But that written account is long, and we do not retell it here, bishop by
+  bishop. So we do not tell you how our own bishops, beyond Cyprian and Augustine, argued about authority.
 why_sources_cannot_answer: 'The Gesta Collationis Carthaginiensis -- the acts of the 411 Conference -- survives
   in a Migne printing that has not been validly read in full. It
   is closed as a persistence question: it is kept for narrow, independently checkable facts only, and it
@@ -47,4 +51,3 @@ nearest_material:
 - lpc.gravity.conciliar-authority-theory
 - lpc.contested.de-unitate-recensions
 ---
-Grounded in Doc_07 §7 and §8 item 6. relations[] carries one gravity edge (G5, lpc.gravity.conciliar-authority-theory), the gravity whose evidence this reading gap touches. Distinguished from lpc.contested.de-unitate-recensions (a live scholarly contest over textual priority) -- this record states a build-side reading gap, not a scholarly dispute.

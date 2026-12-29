@@ -18,8 +18,14 @@ sources:
 - source_id: alx.source.clement-stromateis
   locus: IV, VI
   license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.1 (the all-benignant Word, desiring to perfect us by a gradation conducive to salvation, first exhorts, then trains, and finally teaches; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18726-18729)"
+  license: public-domain
+- source_id: alx.source.athanasius-contra-arianos
+  locus: "II.75 (allusion to the Economy according to the flesh; it beseemed not that God should counsel concerning us afterwards; He prepared beforehand in His own Word the Economy of our salvation; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 49984-50000)"
+  license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: II.6
+  locus: "II.6 (of all the marvellous and mighty acts related of Him, this altogether surpasses human admiration, that the Word of the Father existed within the limits of that man; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 26103-26111)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 1-5
@@ -43,11 +49,11 @@ senses:
   informational: Oikonomia literally means household management. Here it names God's single, ongoing
     arrangement for creation and its restoration - not devised in response to an emergency, but the plan
     the Logos was always carrying out.
-  evidential: Clement treats this arrangement as unfolding through graduated divine teaching; Origen and
-    Athanasius both locate the Incarnation as its central, pivotal act rather than an isolated event
-    (Origen's Incarnation chapter is De Principiis II.6, "On the Incarnation of Christ" - not I.6, "On
-    the End or Consummation," which is eschatological restoration material quarantined at
-    alx.term.apokatastasis).
+  evidential: 'Clement says the Word leads us by a gradation fitted to salvation: he first exhorts, then
+    trains, and finally teaches. Athanasius calls the Word''s coming in the flesh the Economy. He says God
+    did not plan for us afterward. God prepared the economy of our salvation in his Word, before the world
+    was made. Origen says that, of all the mighty acts told of Christ, his coming within the limits of a
+    man most surpasses our wonder.'
   personal: "A person's own formation, in reading Scripture, praying and gathering for the Eucharist, was no private project alongside God's plan. It was that plan at work in one life."
   translational: "Doesn't \"economy\" just mean money and markets? This world meant something else by the word: God's whole plan for restoring creation, never made up as he went."
 quick_meaning: God's whole plan for saving creation, not a last-minute rescue.
@@ -58,8 +64,5 @@ use_note:
     - "using the financial sense of economy"
     - "describing it as a rescue made up after something went wrong"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex041, "Oikonomia").
-The old record's citation of Irenaeus of Lyon is omitted here since no corresponding
-source record exists yet in the new registry.

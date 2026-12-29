@@ -27,6 +27,18 @@ sources:
 - source_id: syr.source.aphrahat-demonstrations-parisot
   locus: XI (circumcision), XII (Passover), XIII (Sabbath), XV (foods), XVI, XVII, XVIII, XIX and XXI (the scope claim)
   license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: "XVII.1 and XXI.1-2 (the Jews' charge and a Jewish sage's questions come in the sage's own report, and he answers them; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27100-27106 and 27420-27440)"
+  license: public-domain
+- source_id: syr.source.ephrem-hymns-on-faith-pearl
+  locus: "The Pearl, Hymn II.1 (the pearl as a type is bidden to reproach the Jewish women who wear it; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, line 21868)"
+  license: public-domain
+- source_id: syr.source.ephrem-three-homilies
+  locus: "Homily On Our Lord 32 (Paul's ears had been closed by Jewish contentiousness; signs shown to the Jews profited them not; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 23115-23121 and 23150-23156)"
+  license: public-domain
+- source_id: syr.source.ephrem-epiphany-hymns
+  locus: "Hymn III.4 and III.25 (the people once set apart by the seal of circumcision, the peoples now by the seal of anointing; the steel circumcised the gainsayers and the sons of Hagar alike, so if circumcision is the sign of the sheep, the goats are signed by it too; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 20335-20339 and 20450-20455)"
+  license: public-domain
 - source_id: syr.source.koltun-fromm-dialogue
   locus: "(the reconstructed-conversation framing and the scope claim)"
   license: in-copyright-consultation
@@ -69,30 +81,11 @@ quick_meaning: A real case against Jewish practice, held only from our side - na
   re-argued.
 distortion_risk: high
 use_note:
-  means: "Our argument with the Jews names a real, one-sided thread of argument against Jewish practice in Aphrahat's Demonstrations and Ephrem, answered by no Jewish voice we hold."
+  means: "In Aphrahat and Ephrem we argue against Jewish practice from one side, and the Jews in it speak only as our writers tell them."
   not_for:
     - "a claim that our polemic is a verdict on Jewish people or practice"
     - "a re-argued case for the polemic, or an invented Jewish reply that was never kept"
     - "a claim that nine is the full count of the sage's letters that argue against the Jews; there may be more"
   years: {from: 336, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's lexicon (syrlex010, "Aphrahat's Anti-Jewish Demonstrations") at Mark's
-direction, drafted after deeper research into what the corpus actually supports directly.
-
-Corrected from the old record in two ways. First, sourcing: the old record cited only modern scholarship
-(Koltun-Fromm, Lehto) with no primary-text anchor. This record anchors its evidential claim to a
-directly verified primary-source quote already in the corpus (syr.quote.aphrahat-anti-jewish-frame,
-Dem XVII.1, verbatim and voiceable, presented honestly in historical context), and cites
-Koltun-Fromm only at corroborating confidence
-for the broader scope claim - the same confidence-tiering discipline already used throughout this
-project, not a new precedent. Second, scope: world_core caution 4 says the material fills "at least nine of Aphrahat's
-Demonstrations", four of them against Jewish practice, and adds that strands of Ephrem carry it too - wider than the old record's Aphrahat-only framing -
-and this record follows caution 4's own fuller scope.
-
-This material is already substantially carried elsewhere in the new system, independent of this record:
-world_core caution 4 states the one-sidedness plainly; the voice_craft guard states it in Mar Yausep's
-own first-person voice; and two doctrinal_witness records (syr.dw.failures, syr.dw.unsettled) already
-speak this content, tied to real canon cells, as the world's own answer-ground for its hardest true
-things. This term record adds the one thing those don't provide: citation-anchored glossary retrieval
-(Track B) for when a participant's own question or wording calls for it specifically.

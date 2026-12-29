@@ -66,7 +66,7 @@ text: >-
   us, and the law itself is there to read.
 
 
-  And now and then it cost everything. A bishop of ours wrote to the
+  And now and then it cost everything. Macrobius, one of ours, wrote to the
   church at Carthage about two of their number who had been tortured and put to death, one in prison and one drowned alive, and whose bodies the proconsul had weighted and sunk in the sea so that nobody could venerate them. He ended it by turning
   to the people reading it. The two were waiting for them, he wrote, and
   they should hurry to follow.
@@ -75,23 +75,21 @@ text: >-
   What we cannot give you is the smaller ledger: what belonging cost
   inside one family or one street. Whether a man lost his brother over
   which font he walked to. Whether a household split. Whether the
-  neighbors stopped speaking. That much nobody among us wrote down, and the people who wrote about us were arguing with us and had no reason
-  to.
+  neighbors stopped speaking.
 
 
-  One piece of it we can give you, because we wrote it ourselves and
-  still read it aloud. After soldiers took a basilica at Carthage and
+  One piece of it we can give you, because we wrote it ourselves. After soldiers took a basilica at Carthage and
   killed people at prayer inside it, our own sermon does not stop at the
   killing. It says that afterward, running among the bodies of the
   slain, family devotion hastened to make out each dead face - and that
   children found their parents lying there, and parents their children.
   Nobody is named. We do not know how many, or which families, or what
   became of them after that day. But that is not the same gap as the one
-  above: this is family grief we set down in our own voice and kept
-  reading every year, not silence.
+  above: this is family grief we set down in our own voice, in a sermon
+  for a day we kept every year, not silence.
 
 
-  No text of ours says what held us together across distance. We can name three ordinary, physical things. We met: three hundred and ten
+  We cannot show you words of ours on what held us together across distance. We can name three ordinary, physical things. We met: three hundred and ten
   of our bishops in one place in one year, and by one count two hundred and
   seventy-nine of our bishops in another room seventeen years later,
   gathered from across the African provinces. We wrote: bishop to
@@ -99,21 +97,17 @@ text: >-
   read into a court record for you to see how the network worked. And we
   kept days. Our sermon was preached on the yearly day of the Carthage dead, the twelfth of
   March. For someone far from
-  everyone they love, that was a date, and something that happened on it
-  whether you were there or not.
+  everyone they love, that was a fixed day, kept every year.
 positions:
 - "the institutional cost is told from the state's own side. It lists confiscated buildings, exiled clergy and an edict of unity. Fines were graded by rank. Our own country members were assessed at ten pounds of silver."
-- at times the cost was death. Our own bishop's letter about it ends by urging the readers to follow the two, who waited for them
+- at times the cost was death. The letter of Macrobius, one of ours, ends by urging the readers to follow the two, who waited for them
 - "our own commemorative sermon speaks of grief within families. Kin search the dead for each other after the Carthage massacre. It names no one. It gives no number."
-- what held us together across distance was ordinary and physical - large councils, working correspondence
-  between bishops, and fixed commemorative dates observed simultaneously in towns with no other contact
+- what held us together across distance was ordinary. We met in large councils. Our bishops wrote to each other. We kept a fixed day each year for our dead.
 tensions:
 - most of the personal cost the question asks about - a household split, a brother lost over which font
   he walked to, neighbors who stopped speaking - is still nowhere recorded, and the legal record still
   cannot be transposed into a personal one
-- the one piece of family-level cost that is recorded comes from a sermon whose own author and date are
-  disputed by this world's own vendored authorities, and reaches only as far as grief after violence,
-  not the different question of a household divided by the schism itself
+- the one piece of family-level cost we can show comes from a sermon. Its author is not named, and later editors dispute its date. It reaches only as far as grief after violence. It does not reach a household divided by the schism itself
 - what held us together is inferred from three documented practices rather than from any statement of
   ours about what connection felt like
 relations:
@@ -123,33 +117,9 @@ use_note:
   means: "Belonging cost confiscation, exile, fines graded by rank and sometimes death, the commemorative sermon kept family grief in Donatist voice, and councils, letters and fixed commemoration days held scattered Donatists together."
   not_for:
     - "a claim that Donatist households are shown to have split by the schism"
-    - "a claim that the imperial laws show personal or family costs"
+    - "a claim that the imperial laws show what any Donatist household actually went through"
     - "a claim resting on the commemorative sermon's family grief as a certified translation"
     - "a claim about Donatist money, wealth or the goods of the poor"
   years: {from: 317, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Closes F5-P. The cell's first variant is answered from unusually clean
-evidence for this world: imperial legislation is non-adversarial in the
-relevant sense (it is not written to refute this communion's theology)
-and its critical text was checked directly for the ten-pounds-of-silver
-assessment (`don.term.agonistici`'s own directly verified reading of
-Mommsen-Meyer at XVI, 5, 52).
-
-The second variant is answered structurally rather than emotionally,
-because that is what the record supports: councils, correspondence and
-fixed days are documented; a statement about what distance felt like is
-not. The closing sentence makes that distinction explicit in the voice.
-
-The personal-cost refusal is important and is not softened - transposing
-the legal record into a record of broken families would be exactly the
-move `don.core.donatism`'s second `thin_topics` entry forbids.
-
-`don.story.passio-donati-sermon` chapter XIII (`cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt`
-lines 653-662) names kin searching the dead for each other after the Carthage massacre, added narrowly,
-preserving the original claim's real scope (a household split by the schism itself remains genuinely
-undocumented). The OCR/translation caveat this sermon already carries elsewhere in this world's build
-(`don.story.passio-donati-sermon`'s own `Contested` confidence) is carried into this record's own
-`confidence.divergence_note`, so it does not read as more settled than the source supports. *pietas* is
-rendered to keep the word's actual sense here (kin-duty, family devotion), the exact point the citation
-exists to make.

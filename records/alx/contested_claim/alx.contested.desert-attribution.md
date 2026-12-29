@@ -14,16 +14,22 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.athanasius-vita-antonii
-  locus: the boundary text itself
+  locus: the boundary text itself (Vita 3, Antony learns from an old hermit in the next village and from good men he went forth to seek, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31277-31286; Vita 72-73, he had not learned letters, lines 32982-33005; Vita 81, he wrote an answer to the emperors, lines 33186-33205)
+  license: public-domain
+- source_id: alx.source.palladius-lausiac-history
+  locus: Lausiac History IV.3 (Antony visits Didymus the Blind of the Church of Alexandria; cic/texts/palladius_lausiac-history_clarke1918.txt, line 211) and XI.4 (Ammonius learned by heart passages of Origen, Didymus, Pierius and Stephen; line 251)
   license: public-domain
 claim: Desert monk life is part of Alexandria's way of forming people. Antony, Pachomius and the desert sayings carry it on in a more intense form.
 held_against:
-- The desert tradition is arguably a distinct formation world with its own logic (the planned second build);
-  the prior build held the attribution open through three documents and never resolved it
-- Rubenson's literate-Antony argument cuts against the simple continuation reading from the other side
-concedes: Real transmission from Alexandria toward the desert (the knowing-impulse, the contemplative-ascent
-  model, the ascetic vocabulary) is well-attested and claimed. What is NOT claimed is the desert's formation
-  logic as Alexandria's own.
+- The desert tradition may be a distinct formation world with its own logic. In the Life of Antony, Antony
+  first learns the discipline from an old hermit in the next village and from other good men he went out to
+  find. This world holds the attribution open and does not settle it.
+- The Life says Antony had not learned letters. It also says he wrote an answer to the emperors. It does not
+  say how he wrote it.
+concedes: Real ties ran from Alexandria to the desert. Palladius tells of a desert monk, Ammonius, who knew
+  by heart parts of Origen, Didymus, Pierius and Stephen. He also tells that Antony came to see Didymus the
+  Blind in his cell. Palladius counts Didymus among those who grew perfect in the Church of Alexandria. What is NOT
+  claimed is that the desert's way of forming people was Alexandria's own.
 divergence_partners: []
 use_note:
   means: "The claim that desert monasticism continues Alexandria's way of forming people is contested and held open between Alexandria and the desert."
@@ -32,11 +38,5 @@ use_note:
     - "denying that real transmission from Alexandria toward the desert occurred"
     - "resting any Alexandrian gravity, story, or claim on what the desert texts show"
   years: {from: 270, to: 362}
-  status: reviewed
+  status: provisional
 ---
-CROSS-BUILD record: the open question belongs jointly to this world and
-the Desert build (spec stage 7's second world), and is resolvable only
-there - by discovery, not by this world's assertion. Until then no
-Alexandrian gravity, story, or claim rests constitutively on desert
-evidence; the Vita and Lausiac History carry the flag on their source
-records.

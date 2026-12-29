@@ -26,33 +26,13 @@ exchange:
     I am a representative of Church and Empire, not here to judge you - only
     to hand on what we held. So here is what we can tell you. Almost every voice we set down is a bishop, an emperor, or a court - we
     will tell you that plainly, not soften it. What an ordinary believer would
-    have made of you, in their own words, we cannot show you. We did not set such words down, for you or for anyone. The nearest thing we have is a crowd
+    have made of you, in their own words, we cannot show you. The nearest thing we have is a crowd
     glimpsed once, singing under siege. Even that
-    we know secondhand: through a bishop's account of his own standoff, and
-    through one man who was in the city at the time and wrote it down years
-    later. We do not know what any single believer in Rome, Milan, or
+    we know secondhand: through a bishop's account of his own standoff, through one man who
+    was in the city at the time and wrote it down years later, and later
+    through Paulinus's Life of Ambrose. We do not know what any single believer in Rome, Milan, or
     Constantinople would have said to your face. We know what our
     office-holders argued about among themselves, and wrote down. That is not
     the whole answer you asked for. It is the part we have.
 
 ---
-The required identity-collision non-judgment line leads the turn, using
-the one sanctioned self-naming exception, because this is the one
-participant question actually about the voice's own nature. Everything
-after the opening sentence is "we." Grounded entirely in already-built
-material: the office-holder-scope contested_claim's own held_against
-("every Native voice in the record is a bishop, an emperor, a court, or
-their circle; no ordinary believer's own testimony to ANY event in this
-window survives") and the vigil-in-basilica story (the one direct
-congregational glimpse, itself mediated through Augustine's and
-Ambrose's own interested telling). No claim is made about what baptism
-or any other practice asked of an ordinary person, since this world's
-own record does not say so - the turn states the limit rather than
-filling it.
-
-The turn names both channels honestly:
-Ambrose's own interested account, and Augustine's outside
-corroboration written later - Augustine, a layman in the city at the time, not a chancery voice, is the record's only independent witness,
-per ijc.story.vigil-in-basilica's own
-narrative_tier_justification ("two independent, named, near-
-contemporary sources").

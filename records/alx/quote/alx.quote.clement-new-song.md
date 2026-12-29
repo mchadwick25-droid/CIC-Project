@@ -17,6 +17,9 @@ sources:
 - source_id: alx.source.clement-protrepticus
   locus: "I (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15213-15218)"
   license: public-domain
+- source_id: alx.source.clement-protrepticus
+  locus: "I (Amphion walled Thebes by music and the Thracian tamed wild beasts by song; that Thracian Orpheus and the others enticed men to idols; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15101-15108, 15172-15178)"
+  license: public-domain
 text: Behold the might of the new song! It has made men out of stones, men out of beasts. Those, moreover,
   that were as dead, not being partakers of the true life, have come to life again, simply by becoming
   listeners to this song. It also composed the universe into melodious order, and tuned the discord of
@@ -31,10 +34,12 @@ modern_rendering: >-
 speaker_or_author: alx.figure.clement
 license: verbatim
 modern_lens_note: >
-  Real risk: 'made men out of stones, men out of beasts' echoes and inverts
-  the Orpheus myth (whose music could only charm stones and beasts, never
-  change their nature). A modern reader will likely still catch the sense of
-  transformation but miss the specific literary allusion being answered.
+  Real risk: 'made men out of stones, men out of beasts' answers the old
+  singers Clement has just named. Amphion raised the walls of Thebes by
+  music, and the Thracian, Orpheus, tamed wild beasts by song. Their music
+  only moved stones and beasts; the new song changes them into men. A modern
+  reader will likely still catch the sense of transformation but miss the
+  allusion being answered.
 retrieval:
   tier: 2
   retrieve_when:
@@ -49,7 +54,7 @@ use_note:
     - "a literal cosmology rather than an image answering the Orpheus myth"
     - "this world's fuller account of who Jesus is"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Clement opens his Exhortation to the Heathen, written to Greeks outside the church.
   source_says: Orpheus and the old singers lured people to idols. Christ, the new song, tames human beasts
@@ -58,10 +63,10 @@ reading_card:
     text: "The editor says this book aims to win pagans and stresses 'the personal Christ, the living Word of God'."
     confidence: Documented
   contributes: It shows Christ as the Word who remakes people and orders creation.
-  whose_view: Clement's rhetoric for outsiders. The Logos center is shared, but only the literate attest
-    it.
+  whose_view: Clement's rhetoric for outsiders. The Logos center is shared, but only those who wrote
+    tell of it.
   open: The attack on the old poets is polemic; this world defined itself partly by refusal.
-  reads_differently_today: "'Men out of stones, men out of beasts' answers the Orpheus myth. Orpheus only charmed stones and beasts; Christ's song changes what they are."
+  reads_differently_today: "'Men out of stones, men out of beasts' answers Amphion, who moved stones, and Orpheus, who tamed beasts; Christ's song changes what they are."
   sources:
     setting: alx.source.clement-protrepticus, work field (Exhortation to the Heathen)
     source_says: alx.source.clement-protrepticus, Protrepticus I, anf02 lines 15168-15220
@@ -69,9 +74,5 @@ reading_card:
     contributes: alx.gravity.logos-unity; alx.term.logos
     whose_view: 'Build/worlds/alx/Doc_04_Gravity_Discovery.md §4 table (C4: literate-attested)'
     open: Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §6.4 (Boundary Ecology)
-    reads_differently_today: alx.quote.clement-new-song, modern_lens_note
+    reads_differently_today: alx.quote.clement-new-song, modern_lens_note; Protrepticus I (Amphion's walls of Thebes, the Thracian who tamed wild beasts, that Thracian Orpheus), anf02 lines 15101-15108, 15172-15173
 ---
-The id matches the Artifact-1 SS5 worked example (alx.quote.clement-new-
-song), deliberately. Christ as the New Song who re-makes people and
-re-tunes the cosmos - the world's own opening answer to who Jesus was.
-Text verified verbatim against the vendored file.

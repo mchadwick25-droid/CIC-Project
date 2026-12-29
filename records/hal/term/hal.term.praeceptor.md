@@ -18,10 +18,10 @@ confidence:
     build's own reconstruction, not a documented self-application, per the old record's own caveat.
 sources:
 - source_id: hal.source.jerome-de-viris
-  locus: "ch. 135 (Jerome's own entry and works-list)"
+  locus: "ch. 135 (Jerome's own entry and works-list); ch. 117 (Gregory of Nazianzus, 'my instructor in the Scriptures'; npnf203 lines 41566-41568)"
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: "Book I, ch. 16 ('my master Donatus' on Virgil)"
+  locus: "Book I, ch. 16 ('my master Donatus' on Virgil; npnf203 line 51742); Book I, ch. 13 (lessons taken from a Jew, 'I never spoke of him as my master'; lines 51608-51619)"
   license: public-domain
 retrieval:
   tier: 2
@@ -35,11 +35,8 @@ false_friend:
 - a vague mentor or influence, loosely claimed
 - a modern classroom teacher with no personal bond implied
 senses:
-  informational: To call someone praeceptor was to name a specific, structured relationship - the
-    particular person under whom one learned grammar, or Hebrew, or scriptural method - not a general
-    influence but a named bond with a specific person.
-  evidential: Jerome refers to Donatus by name as his own praeceptor; the same word is applied, on
-    weaker evidence, to his own later direction of study at Bethlehem.
+  informational: "To call someone praeceptor, or master, was to name the particular person under whom one had learned, in grammar or in the scriptures. It named a bond with one person, not a general influence. Jerome called Donatus his master, and Gregory of Nazianzus his instructor in the scriptures. He took lessons in Hebrew from a Jew, but said he never spoke of him as his master."
+  evidential: "Jerome names Donatus as his own master. We cannot show that he gave himself that name for his teaching at Bethlehem."
   personal: "A student formed this way named the teacher. Years later, Jerome still called Donatus his master."
   translational: "Roughly consistent with a modern \"teacher\" or \"mentor,\" though the bond named by\
     \ praeceptor was more formal and more durable than either word usually implies."
@@ -51,7 +48,5 @@ use_note:
     - "presenting Jerome's use of praeceptor for his Bethlehem teaching as known"
     - "reading it as a vague mentor or a classroom teacher"
   years: {from: 382, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's fuller lexicon development document (Doc_06, Tier-2 entry 3,
-"Praeceptor / teacher-disciple formation bond").

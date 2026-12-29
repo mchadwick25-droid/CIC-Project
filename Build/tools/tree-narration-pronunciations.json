@@ -591,6 +591,42 @@
       "setBy": "Mark",
       "date": "2026-12-07",
       "note": "Plain spelling was heard as 'elelius'."
+    },
+    {
+      "written": "Serugh",
+      "say": "Seroog",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-12-29",
+      "note": "Daniel dropped the last letter as written. Guide: seh-ROOG."
+    },
+    {
+      "written": "Baradaeus",
+      "say": "Baradeeus",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-12-29",
+      "note": "Daniel said barra-DAY-us as written. Guide: barra-DEE-us. Not yet heard in Alice."
+    },
+    {
+      "written": "Qenneshre",
+      "say": "Ken Neshray",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-12-29",
+      "note": "Two words put the stress on the second syllable; Kenneshray kept it on the first. Guide: ken-NESH-ray."
+    },
+    {
+      "written": "quqoye",
+      "say": "kukoyay",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-12-29",
+      "note": "Daniel said koo-KOY-ee as written; kukoyay comes out near koo-KOH-yay. The class of hymns named for the potters."
     }
   ]
 }

@@ -76,7 +76,8 @@ senses:
     -- a power ''to preach the Gospel, to remit and retain sins, and to administer Sacraments'' -- and
     the Apology puts the stake plainly: ''if the power of the keys does not console us before God, what,
     then, will pacify the conscience?'''
-  evidential: Attested across the founder's polemics and both confessional documents alike.
+  evidential: Our founder teaches it in his theses, his letter to the nobility and his book on the captivity
+    of the Church. Our confession and its Apology teach it too.
   personal: We do not hold the keys as a power over us; we hold them as a promise that makes a terrified
     conscience sure -- which is why we say the pastor's absolving voice 'must be believed not otherwise
     than we would believe a voice from heaven.'
@@ -91,8 +92,5 @@ use_note:
     - "the keys as a papal or clerical power over people"
     - "confession's two parts"
   years: {from: 1517, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 1.6 (the keys / power of the keys, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][TC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

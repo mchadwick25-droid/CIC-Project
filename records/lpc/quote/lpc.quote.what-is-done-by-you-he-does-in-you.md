@@ -14,7 +14,7 @@ use_note:
     - "a claim that it replies to the Pelagians"
     - "a claim that the opening question was an objection raised by a hearer"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -40,7 +40,7 @@ retrieval:
 claim_guards:
 - 'The passage needs its lead-in: in the lines before it (PL 38 lines 26340-26351, from Fiet enim voluntas
   Dei in te, etsi non fit a te), ''in you'' is God''s will done in everyone, saved or lost, and ''by you''
-  is God''s will done by you as well. Without that lead-in, ''He does in you what is not done by you''
+  is God''s will done by you as well. Without that lead-in, ''He doeth in thee what is not done by thee''
   can be heard as compulsion, and the speaker must supply it.'
 - The sermon is to the Competentes, the people preparing for baptism, on the Lord's Prayer. It is not
   an argument with Pelagians and must not be read as a reply to them.
@@ -63,4 +63,3 @@ modern_rendering: Why then do I say, “Your will be done in heaven and on earth
   by you that He Himself does not do in you. Sometimes, indeed, He does in you what is not done by you.
   But nothing is ever done by you unless He does it in you.
 ---
-Augustine, Sermon 6 in the NPNF numbering (56 in the Maurist numbering), section 7. English in the NPNF translation at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 10700-10701. Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 26351-26356 (OCR text; the sermon starts at line 26159). The lines before the passage (NPNF lines 10693-10700) set out that God's will is done in the saved and in the lost; the passage opens in the middle of that argument ('Why do I say then'). In the Latin, a te and in te are exact and the whole argument rests on that pair; Augustine's form has no sicut ('as') in 'in coelo et in terra'. The NPNF English follows the Latin closely throughout, with nothing added or narrowed. The longest sentence is the opening question, made of two quoted petitions, and cannot be split without losing the contrast. The sermon carries the gravity lpc.gravity.grace-and-human-incapacity as catechesis on prayer.

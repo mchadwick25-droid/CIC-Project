@@ -18,10 +18,17 @@ confidence:
 sources:
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
   locus: >-
-    Christian Nobility, opening only -- 'through baptism all of us are consecrated to the priesthood'
+    Christian Nobility, opening only -- 'through baptism all of us are consecrated to the priesthood';
+    each 'by means of his own work or office must benefit and serve every other'
+    (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 2176-2177, 2250-2256)
   license: public-domain
 - source_id: witt.source.luther-babylonian-captivity-of-the-church
   locus: Babylonian Captivity
+  license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: >-
+    the Large Catechism, Short Preface -- 'the duty of every father of a family to question and examine
+    his children and servants' (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 241-244)
   license: public-domain
 - source_id: witt.source.luther-ein-neues-lied-wir-heben
   locus: the hymns, Hymn V -- 'true priests of God's own making'
@@ -65,7 +72,7 @@ relations:
 - type: associated-with
   target: witt.term.marriage
 plain_meaning: Baptism makes every one of us a priest. There is no rank among us, only different tasks.
-  A father is a priest in his own home. Still, no one may preach in public without being properly called.
+  A father teaches the faith in his own home. Still, no one may preach in public without being properly called.
 world_word: '''we are all priests'' -- consecrated in baptism, no estate difference, only office'
 false_friend:
 - '''the priesthood of all believers'' heard as a slogan for religious individualism or lay preaching
@@ -77,14 +84,16 @@ senses:
     is not seemly that every one should exercise the office.'' ''If we are all priests... why should we
     not also have the power to test and judge what is correct or incorrect in matters of faith?'' What
     remains among priests is office, not rank: ''a priest in Christendom is nothing else than an office-holder...
-    when deposed, he is a peasant or a townsman like the rest.'' The father is a priest in his house;
-    the temporal rulers ''are priests and bishops.'' But the public office has a fence, in our own voice:
+    when deposed, he is a peasant or a townsman like the rest.'' Each of us serves the others by his own
+    work or office, and the father teaches the faith in his own house; the temporal rulers ''are priests
+    and bishops.'' But the public office has a fence, in our own voice:
     ''no one must put himself forward... without our consent and election''; ''no one should publicly
     teach in the Church or administer the Sacraments unless he be regularly called.'''
-  evidential: Weighted to Luther for the exact formula 'we are all priests'; the Apology attests the same
-    substance in its own sacrifice argument.
-  personal: This is the claim from which every station of office, calling and estate draws for us -- one
-    priesthood, exercised where we stand, fenced only at the public pulpit.
+  evidential: The words 'we are all priests' are our founder's. Our Apology says the same when it speaks
+    of 'an holy priesthood' that offers spiritual sacrifices.
+  personal: This is the claim from which every station of office, calling and estate draws for us. It
+    is one priesthood, used where we stand, and fenced only where one would teach in public or give the
+    sacraments.
   translational: 'Do not hear this as a slogan for individualism or lay preaching without a call: we mean
     a consecration given to every Christian in baptism, exercised in one''s own house and station, with
     the public office reserved to those regularly called -- one priesthood, many offices, no higher estate.'
@@ -96,8 +105,5 @@ use_note:
     - "'the priesthood of all believers' as religious individualism or lay preaching without any call"
     - "the office's own definition apart from this claim"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 6.2 ('we are all priests', Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none, weighted to Luther for the formula. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

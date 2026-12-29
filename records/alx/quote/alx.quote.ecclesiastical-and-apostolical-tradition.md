@@ -18,6 +18,9 @@ sources:
 - source_id: alx.source.origen-de-principiis
   locus: "de Principiis, preface 2 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22432-22438)"
   license: public-domain
+- source_id: alx.source.origen-de-principiis
+  locus: "de Principiis, preface 3 (on some points the apostles stated only that things were so, leaving the manner and origin for their successors who are lovers of wisdom to examine; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22439-22453)"
+  license: public-domain
 text: >-
   so, seeing there are many who think they hold the opinions of Christ, and yet some of these think differently from their predecessors, yet as the teaching of the Church, transmitted in orderly succession from the apostles, and remaining in the Churches to the present day, is still preserved, that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition.
 modern_rendering: >-
@@ -30,7 +33,7 @@ modern_rendering: >-
 speaker_or_author: Origen of Alexandria, On First Principles, preface 2
 license: verbatim
 modern_lens_note: >-
-  The answer to 'was the Bible your only authority' is no, and this is the sentence that says why. Origen is about to speculate further than almost anyone in his century, and he opens by fixing a boundary he will not cross: what the churches have gone on teaching since the apostles. Scripture is read INSIDE that rule, not over it. Note also what the rule is not - it is not a book, not a council, and not an office; it is a continuity of teaching, and Origen's test for it is public and comparative: does this differ from what the churches hold?
+  The answer to 'was the Bible your only authority' is no, and this is the sentence that says why. Origen is about to inquire into questions the apostles left open. He opens by fixing a boundary he will not cross: what the churches have gone on teaching since the apostles. Scripture is read INSIDE that rule, not over it. Note also what the rule is not. It is not a book, not a council, and not an office; it is a continuity of teaching. Origen's test for it is public and comparative: whether a teaching differs from what the churches hold.
 retrieval:
   tier: 1
   retrieve_when:
@@ -47,7 +50,7 @@ use_note:
     - "a claim that the rule meant a council, an office or a fixed book"
     - "a claim that scripture lacked authority, rather than being read inside the rule"
   years: {from: 203, to: 254}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Origen opens On First Principles, his book of inquiry.
   source_says: 'Believers differ even on God, Christ and the Spirit, so he first fixes a rule: what the
@@ -69,9 +72,5 @@ reading_card:
     contributes: alx.term.kanon-pisteos; alx.gravity.speculative-doctrinal-tension
     whose_view: Build/worlds/alx/Doc_05_Ecological_Reconstruction.md §4 (inheritance and unease)
     open: alx.source.origen-de-principiis, work field and body (transmission caveat)
-    reads_differently_today: alx.quote.ecclesiastical-and-apostolical-tradition, modern_lens_note
+    reads_differently_today: alx.quote.ecclesiastical-and-apostolical-tradition, modern_lens_note; De Principiis preface 3 (the apostles left grounds to be examined by lovers of wisdom), anf04 lines 22439-22453
 ---
-The cell carries two quite different questions and
-three serving terms, and one sentence could not honestly answer both.
-
-alx.term.kanon-pisteos cites 'praef. (Rufinus-mediated)' and this is what stands there.

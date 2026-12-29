@@ -30,7 +30,7 @@ use_note:
     - "a claim to give a Donatist answer to it in the Donatists' own words, beyond what Augustine quotes of Gaudentius"
     - "a claim that an editor's verdict on Augustine's reading of the parable is part of the teaching"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -52,7 +52,8 @@ sources:
 - source_id: lpc.source.augustine-correction-of-the-donatists
   locus: Letter 185, SS24 (Chapter 6), the imperial-coercion defence; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
     lines 19616-19617; Latin at cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt,
-    lines 911-916
+    lines 911-916; SS25-26 (Chapter 7), the earlier, narrower request for protection, decreed in council,
+    that the envoys 'could not obtain', verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19624-19636
   license: public-domain
 - source_id: lpc.source.augustine-letter-93-to-vincentius
   locus: Letter XCIII, SS17, the retrospective account of the earlier, contrary opinion -- 'originally my opinion was, that no one should be coerced into the unity of Christ'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251
@@ -78,15 +79,13 @@ senses:
     and the servant is sent to the highways and hedges to compel them to come in, that the house may be
     filled. It was not said ''compel'' of those who came first, because the early church could not compel
     -- it was only growing toward the strength in which it could. The later church can, and so may. This
-    is the end of a three-phase development, and our own record does not permit compressing it into one
-    position: an early opinion, by later account, against any coercion at all; then a real but narrow
+    is the end of a change in three steps, and we will not fold those steps into one view: an early opinion, by later account, against any coercion at all; then a real but narrow
     solicitation of legal protection, argued and not granted; and only later the sustained defense of
-    broader compulsion, after an argued change of mind. Cyprian never solicits state power at all, and
+    broader compulsion, after he changed his mind because of cases his colleagues showed him. Cyprian never solicits state power at all, and
     nothing in his own phase corresponds to this. It is where our second phase meets the power available
-    to it, and the sharpest test of our own claim that communion is preserved rather than broken: the
+    to it, and a hard test of our own claim that communion is preserved rather than broken: the
     coercion is argued as recovering a separated party, not expelling one still inside. It is not an organizing
-    force of our own ecology, and that is a finding rather than an omission -- nothing in this ecology
-    organizes around it; the shift changes the instruments available to a bishop, not the thing a bishop
+    force of our own life. Nothing in our life organizes around it; the shift changes the instruments available to a bishop, not the thing a bishop
     is.'
   evidential: Letter 185, SS24, the imperial-coercion defense, and Letter XCIII, SS17, the retrospective
     account of the earlier opinion, are both directly quoted and re-verified. The parable exegesis is
@@ -108,4 +107,3 @@ senses:
 quick_meaning: For us, this is Augustine's late argument. He argued that a Christian ruler may use force
   to bring a separated group back into the one communion.
 ---
-Derived from Doc_06 §2.3 and Lexicon-Chunks/lpclex016_compel-them-to-come-in.md.

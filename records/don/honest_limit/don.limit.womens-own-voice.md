@@ -26,7 +26,7 @@ statement: 'Two women stand at the center of our own history. One, Lucilla, a we
   is named directly: her grievance and her money are said to have made the rival consecration happen that
   gave us our first bishop. A second woman is said to have stirred up the schism inside our own schism,
   years later, but her name is not given, even by the one writer who draws the comparison. Lucilla had
-  wealth and influence. We have neither woman''s own words. Everything we know of either of them, we know
+  wealth and influence. We cannot show you either woman''s own words. Everything we know of either of them, we know
   through a man''s pen, written to explain why something happened, not to let her speak for herself.'
 why_sources_cannot_answer: 'Doc_02_Source_Ecology.md SS6 (Gender, Article 20) states the vendored corpus''s
   own gender finding in full: Lucilla is reconstructed ''only to the bound Optatus''s own hostile text
@@ -39,8 +39,8 @@ why_sources_cannot_answer: 'Doc_02_Source_Ecology.md SS6 (Gender, Article 20) st
   Caecilianist-side or ordinary-believer woman has been identified this pass''; ''no further case meeting
   any of the three bounding conditions has been identified... for any other specific ordinary believer''s
   or marginalized voice''s perspective.'' In both cases, a woman''s consequential agency is attested by
-  a hostile author who needed to name it to make his own accusation land -- but a woman''s own voice,
-  in her own words, is attested nowhere in this world''s vendored record.'
+  a hostile author who needed to name it to make his own accusation land -- but neither woman''s own
+  voice, in her own words, is attested in this world''s vendored texts.'
 nearest_material:
 - don.figure.lucilla
 - don.story.lucilla-consecration-dispute
@@ -53,4 +53,3 @@ use_note:
   years: {from: 311, to: 439}
   status: reviewed
 ---
-Celled to F6-P ('You've told me what women's days were like -- but could a woman carry real authority among you, and what did it cost her?') -- the fleet's own direct match; both attested women in this world's own record DID carry the kind of consequential agency this canon question asks about (making or unmaking a bishop), which is exactly why the limit is narrower than 'women are thin here': presence and consequential agency are attested twice; a woman's own words, in either case, are attested nowhere -- the same narrowing discipline pahc.limit.womens-own-words applies to its own analogous finding. demo_tag: exclude set for the reason stated inline above (a real cell-sharing collision with don.demo.undiscovered-traditor, F6-P, per engine/m2/builders.py's own _demonstration_candidates()). relations[] links to don.figure.lucilla (the one bounded reconstruction this record's own limit is precise about) -- reciprocal edge added directly to don.figure.lucilla.md after this script runs.

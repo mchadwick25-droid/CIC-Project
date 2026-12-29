@@ -16,7 +16,8 @@ confidence:
     own gravity links depends on which side of the line is chosen.
 sources:
 - source_id: witt.source.luther-large-catechism
-  locus: 'LC 4327-4336: the old way remembered as a bodily habit of fear'
+  locus: 'LC 4305-4306: "we went from mere compulsion and fear"; LC 4327-4336: the old way remembered as a bodily
+    habit of fear'
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: 'TT 3063-3064: ''we always prayed... conditionally, and therefore uncertainly'''
@@ -26,6 +27,16 @@ sources:
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: 'AC 559-561: the desert and the monastery sought for merit'
+  license: public-domain
+- source_id: witt.source.luther-disputation-on-the-power-and-efficacy
+  locus: 'Th. 32, v1 1270-1272: those condemned "who believe themselves sure of their salvation because they have
+    letters of pardon"'
+  license: public-domain
+- source_id: witt.source.luther-small-catechism
+  locus: 'SC 51: "The Simple Way a Father Should Present Them to His Household"'
+  license: public-domain
+- source_id: witt.source.luther-eight-wittenberg-sermons
+  locus: 'v2 15718-15724: absolution and the sacrament given to make sure: "I cannot doubt I have a gracious God"'
   license: public-domain
 relations:
 - type: precondition-for
@@ -42,22 +53,22 @@ name: A laity taught to rely on indulgences, confession and the sacramental syst
   need the world answered
 kind: initiating
 matrix_cell: 1B
-description: '"The practical and pastoral problem... of a laity taught to rely on indulgences, private confession to a priest,
-  and the church''s own sacramental system for assurance of salvation". We count this among the pressures from inside this world, not those from outside, and the reason needs stating. The system that taught the laity
+description: 'Our people had been taught to rely on indulgences, private confession to a priest,
+  and the church''s own sacramental system for assurance of salvation. We count this among the pressures from inside this world, not those from outside, and the reason needs stating. The system that taught the laity
   this way came from outside the world: it was the inheritance this world refused, and the parent church in its
   first, papal pressure. But the need itself sat inside the community, whose own founder was a friar under vows
-  and whose own 1529 confession speaks of "we" who "went from mere compulsion and fear."
+  and whose own catechism of 1529 speaks of "we" who "went from mere compulsion and fear."
 
   Within the world itself, the old system was remembered not as an institution but as a bodily habit of fear. "The
   old way under the Pope, in which a person tortured himself to be so perfectly pure that God could not find the
-  least blemish in us... one week trails another, and one half year the other" (LC 4327-4336). "We always prayed
-  in Popedom conditionaliter, conditionally, and therefore uncertainly" (TT 3063-3064), though whether this line
-  is recorded word for word is contested. "If you should ask them whether they are sure that what they do pleases
+  least blemish in us... one week trails another, and one half year the other" (LC 4327-4336). Those who took down
+  the founder''s table talk report him saying, "We always prayed in Popedom conditionaliter, conditionally, and therefore
+  uncertainly" (TT 3063-3064). "If you should ask them whether they are sure that what they do pleases
   God, they say, ''No''" (v1 6845-6856).
 
-  Of all this world''s forces, this one gave rise to the most. Together with the friar''s conviction, it produced
-  justification by faith alone. It also produced the household catechism, which replaces the system of
-  indulgences, confession and sacraments as the way the laity are formed. It shaped the terrified and comforted
+  Together with the friar''s conviction, this force produced
+  justification by faith alone. It also produced the household catechism, the way the laity are now formed
+  at home. It shaped the terrified and comforted
   conscience into a positive organizing force. Joined with print, it gave rise to German for the people, with
   print as the medium and the laity as the audience. It set the world''s emotional story, terror then comfort, and
   it set the world''s hope in one sentence: "I cannot doubt I have a gracious God."'
@@ -65,10 +76,9 @@ manifestations:
 - '"the old way under the Pope, in which a person tortured himself to be so perfectly pure that God could
   not find the least blemish in us... one week trails another, and one half year the other" (LC 4327-4336)'
 - '"we always prayed in Popedom conditionaliter, conditionally, and therefore uncertainly" (TT 3063-3064,
-  Contested as verbatim)'
+  as his table talk was taken down)'
 - '"if you should ask them whether they are sure that what they do pleases God, they say, ''No''; they
   do not know, or they doubt" (v1 6845-6856)'
 - '"Some persons were driven by conscience into the desert, into monasteries hoping there to merit grace
   by a monastic life" (AC 559-561)'
 ---
-Re-derived from the approved Doc_08 (Cell 1B, Force 1B-2). Cross-cell connections (Doc_08 §4): witt.force.parishes-state-as-reported (precondition-for). Gravity linkage (Doc_08 §5): witt.gravity.justified-by-faith-alone (precondition-for), witt.gravity.household-catechism (precondition-for), witt.gravity.terrified-and-comforted-conscience (precondition-for), witt.gravity.german-for-the-people (precondition-for) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

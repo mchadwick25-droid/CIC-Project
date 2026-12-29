@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep127
-  locus: secs. 3-5 (her turn to ascetic life; the household's practice)
+  locus: "secs. 2-8 (her refusal of Cerealis; plain dress, train of virgins and widows; delight in scripture, moderate fasting; the life learned from priests of Alexandria and Athanasius; Sophronia and others following many years after; her questions to Jerome and their letters) (cic/texts/npnf206_jerome-principal-works.xml, lines 25971-25986, 26035-26045, 26047-26097, 26157-26170, 26203-26209)"
   license: public-domain
 relations:
 - type: associated-with
@@ -26,20 +26,13 @@ relations:
   target: hal.force.sack-of-rome
 name: Marcella's household reading practice, pre-Jerome [1B - initiating/internal]
 kind: initiating
-description: "A widow had already chosen, on her own, the discipline that became our shared practice. She dressed plainly, fasted, and studied scripture in her own house on the Aventine. No outside teacher had yet named it or put it in order for her. This was the seed from within: the household Jerome arrived in, not one he made."
+description: "A widow had already chosen the discipline that became our shared practice. She dressed plainly, fasted in moderation, and delighted in the scriptures. She had learned of this life from priests of Alexandria and from Athanasius, who had fled to Rome. This was the seed in our own circle: a life Jerome found when he came, not one he made."
 manifestations:
 - her refusal of remarriage to a man of consular rank, and the ascetic commitment that
   followed (dating to her early widowhood)
-- the household's growth into a gathering of like-minded women (its dating deliberately
-  imprecise - no source gives a year)
-- the scriptural seriousness that later filled a dozen of Jerome's answering letters
+- her train of serious virgins and widows, and her example followed many years after,
+  first by Sophronia and then by others (we give no year for it)
+- the scriptural seriousness that later filled her questions to Jerome and their constant
+  letters
 matrix_cell: 1B
 ---
-Re-derived from cleared Doc_08 cell 1B-1. Formation confidence Dominant
-Modern Reconstruction for the household's functioning multi-woman status
-(Doc_01's two-claim analysis: her PERSONAL commitment is Widely
-Accepted via Ep. 127; the household as formation site is best placed in
-the decades before 382, without false precision). Cross-connection: her initiative persists on its own terms -
-NOT routed through the praefatio/epistula apparatus - until terminated
-directly by the sack (3A-1). Canon_cells at authoring: F5-I (the women's
-daily life - this force's own content is the practice of that household).
