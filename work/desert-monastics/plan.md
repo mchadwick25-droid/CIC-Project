@@ -27,7 +27,7 @@ Prayer, fasting and care for the poor were shared with other Christians. The set
 
 ## What the sources support, and where they are silent
 
-- **Ordinary life and neighbours:** good. They traded, hired out for harvest and had taxpaying villages close by. Papyrus letters ask a monk named Paphnutius for prayer; Valeria, short of breath, asks for healing.
+- **Ordinary life and neighbours:** good. They traded, hired out for harvest, and were asked to help ransom a debtor's enslaved children. Papyrus letters ask a monk named Paphnutius for prayer; Valeria, short of breath, asks for healing.
 - **Women:** real but thinner. Mary's community; 400 women under the Pachomian rule; Amma Talis at Antinoë; Amma Sarah; two sisters at Oxyrhynchus letting rooms to a Jewish tenant in 400. Little survives in women's own words.
 - **Rivals:** Meletian monks, a separate church party, write in 335 of being beaten by soldiers with supporters of Athanasius. The *Life of Antony* says he would not share communion with Meletians.
 - **Recorded against them:** two deaths by suicide after a slander in a women's house; taunts at Moses for being Ethiopian; monks threatening to kill their bishop; beatings under Shenoute. The pagan writer Eunapius says they "led the lives of swine".
