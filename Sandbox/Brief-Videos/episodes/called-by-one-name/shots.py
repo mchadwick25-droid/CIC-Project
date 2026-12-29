@@ -15,17 +15,13 @@ NOW = {'Edessa': 'now Şanlıurfa, Turkey', 'Nisibis': 'now Nusaybin, Turkey', '
 ROME, PERSIA = ('Roman Empire', (36.6, 34.6)), ('Persian Empire', (44.6, 35.4))
 SEA_NOTE = ('Mediterranean Sea', (31.5, 34.2))
 EUPHRATES, TIGRIS = ('Euphrates', (39.6, 35.45)), ('Tigris', (43.1, 36.75))
-WIDE = ((38.0, 36.6), 32)
+WIDE = ((36.5, 36.6), 30)
 DARK = (26, 24, 22)
 
 
 def AREA(names, end, start=WIDE, **more):
     return PLACES(names, (start, end), now=NOW, **more)
 
-
-
-def WAIT(n, cap):
-    return NAME([(f'Picture {n}, still to come', 0)], sub=cap, bg=(60, 34, 30))
 
 
 ORPHEUS = 'Orpheus with his lyre · floor of a tomb, Edessa · dated 194'
@@ -52,9 +48,9 @@ timeline([
     (107.58, QUOTECARD('Wherever we are, we are all called by the one name of Christ.', 'Bardaisan', bg=DARK, width=1200)),
     (112.92, IMG('edessa-view.jpg', 'The later town on the site of Edessa · photographed 1911', key='view')),
     (118.1, IMG('nlr.jpg', 'Eusebius’s history, in Syriac · copied in 462', fit=(1.0, 1.04, 0.4))),
-    (127.02, WAIT(1, 'Coin of a later King Abgar of Edessa')),
+    (127.02, IMG('column.jpg', 'Column on the citadel of Edessa · about 200 · photographed 1911', key='column-2')),
     (134.66, QUOTECARD('I have a very small yet noble city, and it is enough for us both.', 'King Abgar’s letter, as Eusebius gives it', bg=DARK)),
-    (141.52, WAIT(2, 'Later imagining · King Abgar and the disciple · icon, Sinai, 10th century')),
+    (141.52, NAME([('King Abgar is healed', 0.8), ('a legend', 4.2)], sub='told in Edessa by the early 300s')),
     (150.06, IMG('edessa-411.jpg', 'Syriac writing · copied at Edessa, 411', key='edessa-411')),
     (162.78, IMG('boat-dura.jpg', 'Christ on the water · church at Dura-Europos, Syria · about 232', key='boat')),
     (170.06, IMG('palmyra-veil.jpg', 'Portrait of a woman · Palmyra, Syria · 2nd century', key='veil')),
@@ -65,16 +61,16 @@ timeline([
     (211.38, IMG('bowl.jpg', 'Silver bowl · perhaps Syria · 4th–5th century', key='bowl')),
     (216.1, IMG('wool.jpg', 'Woven wool · Dura-Europos, Syria · 3rd century', key='wool')),
     (221.94, IMG('sinaitic.jpg', 'The Gospels in Syriac · 4th–5th century, with later writing on top', fit=(1.0, 1.06, 0.4))),
-    (225.74, WAIT(3, 'A man reading from a scroll · synagogue at Dura-Europos, Syria · about 244')),
-    (232.92, WAIT(4, 'A leaf of the Gospel woven from four · in Greek · Dura-Europos, before 256')),
+    (225.74, IMG('moses.jpg', 'The child Moses · ' + SYNAGOGUE[0].lower() + SYNAGOGUE[1:], key='moses-2')),
+    (232.92, NAME([('Matthew', 3.0), ('Mark', 3.4), ('Luke', 3.8), ('John', 4.2)], sub='woven into one story')),
     (240.38, IMG('diocletian-coin.jpg', 'Diocletian, who began the persecution in 303 · gold coin, 293', key='coin')),
-    (247.84, WAIT(5, 'The plain near Nisibis · modern photograph')),
+    (247.84, IMG('edessa-view.jpg', 'The country around Edessa · photographed 1911', key='country')),
     (261.78, IMG('tombs.jpg', 'Rock tombs of the people of Edessa · modern photograph', key='tombs-2')),
     (264.62, IMG('women-dura.jpg', DURA_WOMEN, key='white')),
     (268.44, IMG('edessa-hills.jpg', 'Outside the walls of Edessa · photographed 1911', key='hills')),
     (278.24, AREA(['Nisibis', 'Nicaea'], ((35.5, 38.0), 19), label_at={'Nisibis': 2.4, 'Nicaea': 8.8}, line=('Nisibis', 'Nicaea', 7.3),
                   notes=[SEA_NOTE, ('Persian Empire', (43.4, 35.2))])),
-    (289.52, WAIT(6, 'Walls of Nicaea · 3rd century, rebuilt later · modern photograph')),
+    (289.52, NAME([('Had the Son of God been created?', 0.2)], sub='the question before the council')),
     (293.92, QUOTECARD('begotten, not made', 'The Council of Nicaea, 325', bg=DARK)),
     (298.34, IMG('jacob-arches.jpg', JACOB, key='arches')),
     (303.9, IMG('ephrem-1500s.jpg', 'Later imagining · Ephrem · Russian book painting, 16th century', fit=(1.0, 1.05, 0.4))),
@@ -85,7 +81,7 @@ timeline([
     (335.16, IMG('pearl.jpg', 'Pearl earring · Roman, 3rd century', key='pearl')),
     (346.86, QUOTECARD('Search out the sea, but do not search out the Lord of the sea!', 'The pearl, in Ephrem’s hymn', bg=DARK)),
     (352.58, IMG('shapur-head.jpg', 'Head of a Persian king · silver · 4th century', key='shapur')),
-    (358.08, IMG('julian-rock.jpg', 'Persian kings above a fallen Roman, probably Julian · rock carving, Iran · late 4th century', key='rock')),
+    (358.08, IMG('julian-rock.jpg', 'Persian kings and the god Mithra · rock carving, Iran · late 4th century', key='rock')),
     (364.8, IMG('jovian-coin.jpg', 'Jovian, the next emperor · gold coin, 363–364', fit=(0.96, 1.02, 0.35))),
     (369.32, IMG('jacob-door.jpg', JACOB, key='door')),
     (378.3, AREA(['Nisibis', 'Singara'], ((41.8, 36.0), 9), start=((41.4, 36.4), 12), label_at={'Singara': 2.6}, notes=[('Persia', (44.6, 34.9))])),
@@ -93,19 +89,19 @@ timeline([
                   below=('Nisibis',), line=('Nisibis', 'Amida', 0.4))),
     (389.44, IMG('nisibis-columns.jpg', 'Columns of Roman Nisibis · photographed 1911', key='columns')),
     (401.06, IMG('citadel.jpg', 'The citadel of Edessa · columns of about 200 · photographed 1911', key='citadel-2')),
-    (405.2, WAIT(7, 'Harvested fields near Nisibis · modern photograph')),
+    (405.2, IMG('urfa.jpg', 'The later town on the site of Edessa · early 1900s', key='urfa-2')),
     (417.42, QUOTECARD('What do you think of me?', 'Ephrem, as Palladius tells it', bg=DARK)),
     (423.22, IMG('bowl.jpg', 'Silver bowl · perhaps Syria · 4th–5th century', key='bowl-2')),
     (430.2, IMG('urfa.jpg', 'The later town on the site of Edessa · early 1900s', key='urfa')),
     (441.44, NAME([('Marcion', 0.5), ('Mani', 4.1), ('Bardaisan', 8.4)], sub='whose followers lived in Edessa')),
-    (454.72, NAME([('Palut', 4.8)], sub='an early bishop of Edessa')),
+    (454.72, NAME([('“Palutians”', 1.9)], sub='after Palut, an early bishop of Edessa')),
     (461.0, IMG('cross-mosaic.jpg', 'A cross in mosaic · northern Syria · 4th–5th century', fit=(1.04, 0.96, 0.35))),
     (465.62, IMG('orpheus.jpg', ORPHEUS, key='orpheus-2')),
     (474.22, IMG('edessa-411.jpg', 'Syriac writing · copied at Edessa, 411', key='edessa-411-c')),
     (487.12, IMG('fish.jpg', 'The old fish pool, Edessa · photographed 1911', key='fish')),
     (497.8, IMG('redsea.jpg', 'The crossing of the Red Sea · ' + SYNAGOGUE[0].lower() + SYNAGOGUE[1:], key='redsea')),
     (506.36, NAME([('Ephrem, against the Jews of his own day', 0)], sub='from his hymns on unleavened bread')),
-    (515.1, IMG('moses.jpg', 'Mothers and the child Moses · ' + SYNAGOGUE[0].lower() + SYNAGOGUE[1:], key='moses')),
+    (515.1, IMG('moses.jpg', 'Women and the child Moses · ' + SYNAGOGUE[0].lower() + SYNAGOGUE[1:], key='moses')),
     (523.44, AREA(['Seleucia-Ctesiphon'], ((43.2, 34.8), 13), label_at={'Seleucia-Ctesiphon': 3.6}, notes=[PERSIA, ('Tigris', (43.0, 36.3))])),
     (531.0, IMG('yazdgard.jpg', 'Yazdgard I, king in 410, hunting · silver plate', key='yazdgard')),
     (538.1, AREA(['Edessa', 'Seleucia-Ctesiphon'], ((41.4, 35.2), 14), label_at={'Seleucia-Ctesiphon': 0.4}, line=('Edessa', 'Seleucia-Ctesiphon', 1.4), notes=[ROME, ('Persian Empire', (46.0, 35.6))])),
