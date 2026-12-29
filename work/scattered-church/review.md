@@ -78,3 +78,5 @@ Also at Mark's request: the 1 Timothy sentence removed, and more of the traditio
 Mark asked for a rewrite: the letters that held the congregations together, Rome and Corinth heard from both ends (the quarrel told as Rome's account), the communities' own perspectives, the Didache by name, in order of time, and an opening that is not negative. Earlier texts: 51f5a0f (recorded wording), 5fd819b (last revision before the rewrite).
 
 Reviewed twice by an independent reviewer. First reading: local corrections (a clipped quotation, the manner of Polycarp's death, time order); all made. Second reading: ready. Awaiting Mark's approval.
+
+Tightened at Mark's request, to remove repetition: Polycarp's and Blandina's deaths shortened, Justin's account of baptism trimmed, repeated care for the needy reduced. Changes are cuts and small joins, checked by the writer against the sources.
