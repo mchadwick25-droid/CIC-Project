@@ -101,3 +101,69 @@ Files reviewed: /home/user/CIC-Project/work/alexandria/narrative.md and /home/us
 Three readers, each given only the text: a listener with no religious background, a pastor who teaches adults, and a Coptic Christian. None found it slanted, preachy or machine-made. All would miss most the dying Serapion, the plague letter and the man in tears. All would miss least the quarrel between Origen and Demetrius, and the lines on rival teachers.
 
 Changed as a result: the Demetrius quarrel shortened; one example given of the deeper meaning Origen sought; those who stood firm after 303 added; the outcome at Nicaea added; unclear uses of "he" repaired; the rule about women placed where Dionysius is introduced. The Arsinoe debate and Ambrose's copyists moved to the Reference Brief for length.
+
+## Verification of the final wording
+
+**VERDICT: ready for Mark, after one small wording fix in the closing lines (item 1).** No serious problem remains. I read the narrative whole and checked every new or changed sentence. Nothing in it is false to its source, and all seven earlier corrections are either made or fairly explained in the Brief.
+
+## Fix before it goes to him
+
+**1. "And yet" now points at the wrong thing. Minor, but it is the last line and is heard once.**
+- Wording: "Antony… had once come to his room and knelt there to pray. And yet, the visitor says, Didymus explained the Old Testament and the New, word by word."
+- "And yet" belongs with "had never learned to read". With Antony's visit in between, a listener hears a contrast with Antony praying, which makes no sense.
+- In Palladius 4 the order is blindness and no schooling, then the word-by-word interpretation, then Antony's visit.
+- Fix: put the Antony sentence before the blindness, or simply drop "And yet".
+- Antony's visit is also something Didymus told Palladius. The Brief says so, but the narrative states it as fact. "Didymus told him, too, that Antony…" would cover it.
+
+## Smaller points, for judgement; none blocks
+
+**2. Demetrius's earlier encouragement is stated as plain fact. Minor.**
+- Wording: "Demetrius had known of it for years, and had once told him to take heart and go on teaching."
+- This comes only from Eusebius, Origen's defender (HE VI.8.3), and it makes Demetrius look inconsistent. The sentence before is attributed to Eusebius; this one is not. "Eusebius adds that…" would settle it. The Brief handles this well.
+
+**3. Basilides and Athanasius are no longer named in the narrative. Minor.**
+- The assignment lists both among those to be introduced. Basilides was cut in this revision; Athanasius was already absent. The Brief covers Basilides, but gives Athanasius only as a connected piece.
+- Leaving them out makes nothing untrue. Mark should know it was a choice.
+
+**4. The balance has shifted slightly towards persecution. Minor.**
+- The Arsinoe debate and Origen's copyists went out, and the paragraph on 303 came in. From 250 onward, most paragraphs concern persecution or its aftermath.
+- It does not crowd out the rest, because Serapion, the plague letter and Peter's rules are chiefly about communion, care and return. But the cut removed the only scene of village Christians reasoning together. If anything is trimmed, the 303 paragraph is the place, not the worship or teaching.
+
+**5. Length. Minor.** The spoken text is now about 1,340 words, roughly 9 minutes, and slightly longer than before. The guide is 5 to 8 minutes and flexible.
+
+## Changed passages checked
+
+| Passage | Source | Result |
+|---|---|---|
+| Clement on disagreement; weeds among the wheat | *Miscellanies* VII.15 | Accurate, and no longer misleading |
+| Fear that philosophy would lead them astray | *Miscellanies* VI.10 | Accurate |
+| Gold of Egypt | Origen, *Letter to Gregory* 1–2 | Accurate; "perhaps" is his word. The Brief gives his warning and the later date |
+| Ordination, and the charge by Demetrius | HE VI.8.3–5 | Accurate, subject to item 2 |
+| "His pupils went on teaching there" | HE VI.26; VI.29.4 | Supported |
+| Wednesday and Friday readings, now attributed | Socrates V.22 | Accurate |
+| Dionysius as Origen's pupil; his rule on communion | HE VI.29.4; canon 2 | Accurate |
+| Crowds up the Nile, singing | HE VIII.9.3–5 | Accurate; Eusebius says he was there |
+| Prisoners offered freedom; Phileas beheaded | HE VIII.10.9–10; VIII.9.7–8 | Accurate |
+| Arius's sentence | Socrates I.5 | Published wording |
+| Alexander's reply from John | Alexander's letter, Socrates I.6 | Accurate. Each side is heard |
+
+I did not reopen Socrates I.8 for Nicaea. The sentence about the council is uncontroversial.
+
+## The Brief
+
+It matches the narrative as it now stands.
+- "Left out of the narrative" is accurate on Arsinoe (VII.24), the copyists (VI.23), the storm (*John* VI.1) and the stoning in 257 (VII.11.13).
+- The Melitian section matches Socrates I.6, marks him as hostile, and says openly that the modern view was not checked in the documents.
+- The slave saying I could not find last time is confirmed at *Instructor* III.11: "judges the slave not by buying and selling, but by a servile disposition."
+- The note on the order of scenes is right.
+- The pronunciation section is filled in and says which entries are only suggestions.
+
+## Not verified by me
+
+- Clement's Greek in Stählin. I did not open the Internet Archive scans. The modernised wording does keep the meaning of the published English.
+- The dictionary pronunciations.
+- As before: Van den Broek's phrase at first hand, and Pearson.
+
+Files reviewed: /home/user/CIC-Project/work/alexandria/narrative.md and /home/user/CIC-Project/work/alexandria/reference-brief.md. I changed nothing.
+
+**After this check:** items 1 and 2 were corrected as the reviewer proposed. Nothing else was changed.

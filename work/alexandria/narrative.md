@@ -20,7 +20,7 @@ When the boy was sixteen, his father was beheaded for his faith, and the family'
 
 The bishop, Demetrius, put him in charge of teaching newcomers to the faith, and pupils came from morning until evening. The words of Scripture, Origen taught, have one meaning that shows at first sight, and another that most people miss. When Israel left Egypt, says the book of Exodus, the people carried away Egyptian gold, and holy things were made from it for the worship of God. Perhaps, Origen wrote, this is a picture of what Christians should do with Greek learning. He learned Hebrew, consulted Jewish scholars, and debated with Jews.
 
-Around 231, bishops in Palestine made Origen a priest, and Demetrius wrote against him to bishops everywhere. His charge, says the historian Eusebius, was that Origen, when young, had taken a saying of Jesus literally and castrated himself. Demetrius had known of it for years, and had once told him to take heart and go on teaching. Origen left the city. His pupils went on teaching there.
+Around 231, bishops in Palestine made Origen a priest, and Demetrius wrote against him to bishops everywhere. His charge, says the historian Eusebius, was that Origen, when young, had taken a saying of Jesus literally and castrated himself. Demetrius had known of it for years, Eusebius adds, and had once told him to take heart and go on teaching. Origen left the city. His pupils went on teaching there.
 
 By an old custom, a later historian says, the Scriptures were read in church on Wednesdays and Fridays, and teachers explained them. Those were days of fasting: Wednesday for the plot against Jesus, Friday for his suffering. Sunday was a day of joy, because on it he rose, and on Sundays they did not even kneel.
 
@@ -40,4 +40,4 @@ Others gave way, and in 306 Peter, the bishop of Alexandria, set out how they mi
 
 Peace came soon afterwards. Then a priest of the city named Arius taught that the Son of God had a beginning: "There was a time when the Son was not." His bishop, Alexander, answered from the Gospel of John: "In the beginning was the Word." In 325 a great council of bishops, at Nicaea, rejected what Arius taught, but the dispute went on.
 
-Later in that century a visitor came four times to see an old man in Alexandria named Didymus. Didymus told him that he had been blind since he was four, and had never learned to read. Antony, the famous monk of the desert, had once come to his room and knelt there to pray. And yet, the visitor says, Didymus explained the Old Testament and the New, word by word.
+Later in that century a visitor came four times to see an old man in Alexandria named Didymus. Didymus told him that Antony, the famous monk of the desert, had once come to his room and knelt there to pray. Didymus had been blind since he was four, he said, and had never learned to read. And yet, the visitor says, he explained the Old Testament and the New, word by word.
