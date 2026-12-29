@@ -174,6 +174,7 @@ Established English forms. Capitals mark the stress.
 | Speratus | speh-RAY-tus | By rule; no entry found |
 | Eucharist | YOO-kuh-rist | Dictionary.com |
 | Pascha | PAH-skuh | Merriam-Webster, under *Pasch* |
+| Philippi | fih-LIP-eye, or FIL-uh-pie | Dictionary.com gives both, in that order; Merriam-Webster gives the second |
 | Smyrna | SMUR-nuh | Merriam-Webster; Dictionary.com |
 | Sardis | SAR-dis | Merriam-Webster; Dictionary.com |
 | Ephesus | EF-uh-sus | Merriam-Webster; Dictionary.com |
