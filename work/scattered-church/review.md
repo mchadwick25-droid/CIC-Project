@@ -60,3 +60,5 @@ Small edits only: Rome's help to distant churches and Hermas's dishonest deacons
 **Checks before recording.** The dates spoken in the narrative hold as worded, so the approved text is unchanged. Thirteen pronunciations confirmed in published sources; six rest on rule or a related name. See the Reference Brief.
 
 **Three wording changes approved by Mark after final approval:** Eucharist and Pascha kept as their own words; slaves to obey masters "as though they stood in the place of God", replacing "as an image of God". Notes on six terms added to the Brief.
+
+**Approved by Mark as the final version for recording**, with the three wording changes above. No recording has been made.
