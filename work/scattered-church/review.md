@@ -32,3 +32,19 @@ Still unchecked by the reviewer: printed page numbers, Lampe, Dura-Europos, mode
 ## Last check
 
 The reviewer confirmed the changed sentences: ready, apart from length (about 1,400 words, a little over 9 minutes). Its suggestion to say where the province of Asia lay was then adopted.
+
+---
+
+# Second pass: the middle recomposed at Mark's request
+
+## Fresh listeners (simulated; narrative only)
+
+A lapsed churchgoer and a Roman historian. Both heard one portrait in the first half and a string of sources from the women's paragraph to Easter. Both understood that Christians did not agree, and heard Irenaeus's "one house" as his claim. They heard an intermediate draft, not the final one.
+
+## Independent review, two rounds (a new reviewer)
+
+First round: history sound; no invented fact. Asked for forgiveness in baptism, the hope of bodily resurrection and judgement, the religious cause in Pliny, exact wording for Aristides, Maximilla and Melito, and a second half ordered by what was shared and disputed. All done.
+
+Second round: "now it does" read as a developing portrait. Three narrative corrections (who expected the resurrection; which hope Aristides names; Justin's name for forgiveness in baptism) and Brief citations. All made with the reviewer's wording, plus Justin's own statement that some called Christians denied the resurrection (Dial. 80).
+
+Not independently verified: Adams, Lampe, Dura-Europos, dating ranges, pronunciations.

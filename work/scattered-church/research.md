@@ -99,6 +99,18 @@ One God, maker of all; Jesus Christ, truly born, crucified, raised; the Spirit w
 
 Wikipedia ("House church", "Early Christianity", "Christianity in the ante-Nicene period", "Split of Christianity and Judaism", all read only in part) and Luke Drake, "Christianity in the Second Century" (BYU Religious Studies Center, 2019, read in part). They centre on diversity of belief, Sunday worship and baptism, leadership, women's contested roles, separation from Judaism, and persecution. Slaves and care for the poor get little space, though the sources return to care constantly. Drake says no second-century buildings used only for Christian worship are known. Population figures are modern models, not counts. Used for organization only, not as evidence.
 
-## Still to do before drafting
+## Added for the recomposed narrative: where sources join belief to life
 
-Open the scholarly works marked "not opened" or cite them only as reported; check Greek for quoted phrases; read overview footnotes; confirm the dates; check the verses flagged above.
+- **Justin, 1 Apol. 14** (Greek read, Rauschen 1911): from loving wealth to a common fund; from hatred, and refusing shared hearths with other peoples, to living and eating together "since the appearing of Christ"; prayer for enemies.
+- **Justin, 1 Apol. 61, 65, 66** (Greek read): persuasion, prayer and fasting, water, new birth, "children of choice and knowledge"; then prayer, the kiss and the meal. To share it one must believe, have been washed, and be living as Christ handed down.
+- **Didache 4.8** (Greek read, Lake's text at ccel.org): sharers in the immortal should share mortal things. Also 9.4 and 14.2.
+- **Ignatius, Smyrnaeans 6-7** (Greek read, Lake's text at ccel.org): those who deny Christ's suffering "have no care for love", for widow, orphan, prisoner or hungry, and abstain from the Eucharist. A hostile charge.
+- **Aristides 15:** hope of the world to come; thanksgiving at a death.
+
+**Rivals who used the Christian name:** Justin on Marcion, 1 Apol. 26 and 58; Eusebius's anonymous source on Maximilla, EH 5.16.9-17.
+
+**Better told elsewhere:** Justin's trial and his answers about heaven; the course of the Easter dispute; Marcion; the New Prophecy; Lyons; Hermas's dishonest deacons; Corinth's elders; Rome's aid to the mines; Tatian on women.
+
+## Still to do
+
+Open the scholarly works marked "not opened", or cite them only as reported; confirm the dates and page numbers; confirm pronunciations.
