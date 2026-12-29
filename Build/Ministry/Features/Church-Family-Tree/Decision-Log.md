@@ -9363,3 +9363,11 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **M37, `steps/release.md`.** A batch's pull request is merged on Mark's word once CI is green.
 
 `README.md` and `PM-Status.md` say the same. No brief, card, model or bar changed. The judged set was not run: neither order touches what a check reads. The Brief Kit is locked and unchanged; its `Launch_Template.md` still says a pull request is merged when CI is green, and `CLAUDE.md` holds over it on that point.
+
+## 2026-12-29 — Four names respelled in the shared pronunciation table (Mark)
+
+**Mark (2026-12-29):** "add the four names to the pronunciation file".
+
+**Why.** The first take of the Syriac Orthodox profile, "The Potters' Songs" (Daniel, `eleven_multilingual_v2`), said four names differently from its pronunciation guide. The second take used these respellings, and a sound-by-sound transcript showed the change: Serugh "Seroog", Baradaeus "Baradeeus", Qenneshre "Ken Neshray" (two words, for the stress), quqoye "kukoyay".
+
+**What it touches.** `Build/tools/tree-narration-pronunciations.json` gains the four entries, for both voices. Of the four, only Baradaeus stands in the live texts: the West Syriac tradition, John of Ephesus, Theodosius of Alexandria, Jacob Baradaeus and the story "The Bishop in the Horse-Blanket". No live recording is replaced and no fingerprint changes; a new recording of any of these would use the respelling. Alice has not been heard saying it.
