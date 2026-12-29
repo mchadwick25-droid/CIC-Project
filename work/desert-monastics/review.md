@@ -312,3 +312,175 @@ Many short declaratives in a row become a monotone in the middle.
 
 
 After this report, the two sentences on marriage and fasting were moved to the first paragraph, as it suggested. No other wording changed.
+
+---
+
+# Second round, after Mark's editorial review
+
+A new reviewer and two new simulated listeners.
+
+---
+
+# New reviewer
+
+# Independent review: Psalms at the Ninth Hour
+
+## Verdict
+**Needs local corrections; no redevelopment.** The structure works. The Scetis conversation (Cassian, *Conferences* 1.1–7) is now a real theological centre. Prayer, the thoughts, disclosure to an elder, grace, refusal to judge, and care for neighbours follow from it without reading as a list of doctrines. Women, towns, common life, looser settlements and ordinary people all appear naturally. Tragedy is proportionate, and the ending does not preach.
+
+The one passage that needs real repair is the dispute over God's form. Compression there has removed the monks' cause, their majority and the violence done to the losing side. The rest is small. I found no invented fact and no false quotation.
+
+Length: about 1,480 spoken words, or roughly 10 minutes at 145–150 words a minute. That is over the 5–8 minute guide, but reasonable under Mark's present instruction.
+
+## Problems
+
+### Should be fixed before it goes to Mark
+
+**1. "Other monks went to Alexandria, ready to kill the bishop."** (moderate to serious)
+- The cause is missing. On one hearing, a listener will not know why they wanted to kill him, or may think it was for Serapion's sake.
+- Sozomen 8.11 says they went because of what Theophilus had taught, "determined upon slaying the bishop as an impious man". Cassian, *Conferences* 10.2, says they held that he impugned Scripture.
+- Suggested: "Other monks, who called the bishop impious for denying that God has a human form, went to Alexandria ready to kill him."
+
+**2. "Many monks took those words as they stood."** (moderate)
+- Both sources say more than "many". Sozomen 8.11 has "most of the monks of that part of the world". Cassian 10.2 says the letter was bitterly received by "almost all the body of monks" in Egypt, and that at Scetis three of the four churches would not let it be read.
+- "Many… Others…" makes a majority view sound like an even split. This bears directly on fair representation of the parties.
+- Suggested: "Most of the monks, says one historian, took those words as they stood." The brief should also report both statements. At present it repeats "many" and does not mention the majority.
+
+**3. "He gave way, and then turned the monks against leading men of Nitria… They fled Egypt with about eighty others."** (moderate)
+- The gravest fact is lost. Socrates 6.7 says Theophilus went to Nitria with a crowd and "armed the monks" against them, and that, "in danger of losing their lives", they "made their escape with great difficulty".
+- Suggested: "He gave way. Then he armed monks against leading men of Nitria who taught what he himself had written. They barely escaped with their lives, and left Egypt with about eighty others."
+- The brief already has the arming and the narrow escape. The narrative should carry them too.
+
+**4. Brief, the slander and two deaths: "One source; told as a warning."** (moderate; factually wrong)
+- The Arabic *Life of Pachomius* also tells the story (Amélineau, pp. 383–384, in the volume the brief already cites). It differs in one way that matters: there Pachomius himself, not the priest, hears of it and imposes the penalties. He forbids naming the dead in prayer and offering Mass or alms for them, and excludes the sisters from communion for seven years.
+- The narrative is safe, because it says "Palladius tells". The brief must record the second version and the disagreement. Whether the Arabic is independent of Palladius should be left open.
+
+### Smaller corrections
+
+**5. "One stood and sang while the others sat on low seats and listened, through twelve psalms."** (minor)
+- This reads as one singer for all twelve. *Institutes* 2.11 says the twelve were divided among up to four brethren: two sing six each, three sing four, four sing three.
+- "One at a time stood and sang while the others sat…" fixes it. Add 2.11's division to the brief's row.
+
+**6. Remembered sayings told as plain events.** (minor to moderate; Mark asked for this distinction)
+- "Once, at Scetis, a monk had done wrong…", "Another time, some of the fathers said…" and "Arsenius… was heard from outside his cell" carry no marker. Only Antony's saying does ("is remembered as saying"). The brief itself says such sayings "cannot be checked as events".
+- One light phrase covers Moses: "They remembered that once, at Scetis, a monk had done wrong…". Another covers Arsenius: "It was told of Arsenius, a monk of Scetis, that he was heard…".
+- Pachomius's prison and Mary's story come from the community's later *Life*. A short "his followers told how…" would do the same there.
+
+**7. Ending: "Coptic monks live under the guidance of a spiritual father, and rise before dawn to sing."** (minor)
+- The present tense rests on the monastery's own account, written about fourteen years after 1969, when Shenouda III was patriarch. The brief admits it is "some decades old". Either attribute it ("by the community's own account") or confirm it from a current source.
+- "Coptic" is unexplained at its first and only use. "Monks of the Coptic Church, the ancient church of Egypt" would show the continuity the ending depends on.
+
+**8. Brief, Saturday and Sunday: "Strong", citing *LH* 32.3.** (minor)
+- For the houses of Pachomius, that passage is part of the rule Palladius says an angel delivered on a tablet. It is evidence of a prescribed pattern as Palladius reports it, not observation. Mark it so.
+
+**9. Brief, Benedict row.** (minor)
+- "Whose rule would guide monks across western Europe" has no support beyond the *Rule* itself. Add "general knowledge".
+
+## Verified against the sources
+- **Palladius:**
+  - Nitria: the number, ways of living, linen, whips, ninth hour and weekend church (7.1–5).
+  - Talis and the twelve houses (59.1). Moses as robber leader (19.1). Macarius's sixty years (17.2).
+  - Goods sent to prisons (32.9). The slander (33.2–4). Evagrius in Constantinople (38.2–8).
+- **Antony:** *Life* 2–3, the pattern for monks, and that Athanasius knew him. The Gospel quotation silently drops "if thou wouldest be perfect" and "treasure in heaven"; this is harmless.
+- **Pachomius:** fed in prison by Christians "for love of the God of heaven"; Mary in the Bohairic version (pp. 36–38) and the Arabic (pp. 380–382), including her weeping, her consent, and being mother until death.
+- **Horsiesius** 23. **Rule** 121, 126, 139–140 and 155.
+- **Cassian:**
+  - *Conferences* 1.1–4, 1.7 and 1.18; 2.11–13; 10.2–3 and 10.10.
+  - *Institutes* 2.4–6, 2.11–12, and the passage on disclosing thoughts.
+  - The modernized fasting and anger quotation is faithful, and "tools" is fair for "implements". The biscuit story and the elder's words are faithful.
+- **Evagrius,** *Praktikos* 6, 11, 14 and 84.
+- **Sayings** I.55, I.477, I.542, I.547, II.33, II.45, II.75 and II.669.
+- **Others:**
+  - Valeria's letter (P. Lond. 1926), and Paphnutius as an anchorite.
+  - Oxyrhynchus gate towers and the boats to Alexandria (*Historia Monachorum*).
+  - Socrates 6.7; Sozomen 8.11 and 8.13.
+  - Augustine, Letter 111.1. *Rule of Benedict* 42 and 73. Saint Macarius's account.
+- **Brief only:** P. Oxy. 3203 (the two nuns and the Jewish tenant), P. Lond. 1914 and the debtor's children, *Life* 68, Eunapius, and Antony's first letter on "male or female".
+
+**Not verified:** P. Col. VII 171; the scholarship named (Goehring, Rubenson, Krawiec); *Sayings* dating; *Doctrina* 50; Jerome's 404 date; and pronunciations.
+
+## Sentences that fail Mark's rule
+None contains a guessed motive or feeling, or a narrator's verdict. Linking sentences such as "They wanted to pray without ceasing", "And they did not all picture God in the same way" and "Some lived in towns" are supported. Three fall short of what the sources say:
+- "Many monks took those words as they stood." (item 2)
+- "Other monks went to Alexandria, ready to kill the bishop." (cause missing, item 1)
+- "He gave way, and then turned the monks against leading men of Nitria…" (gravest fact missing, item 3)
+
+## What a specialist would object to
+- **Misrepresentation:** only the God's-form passage, for the reasons in items 1–3. A specialist would notice at once that the literal reading was the majority position.
+- **Omission:** Shenoute's White Monastery is absent from the narrative. The brief explains why honestly, and I accept that for this length.
+- **Cassian's and Evagrius's prominence:** acceptable. The narrative shows that both came from elsewhere and ties the teaching to named speakers, and the brief says plainly that they do not speak for every community.
+
+## Cuts that would lose nothing
+Only small ones; I would not cut more.
+- "told his own to sit together in the evening and listen to Cassian's book, or the lives of the desert fathers, read aloud" could become "had Cassian's book, or the lives of the desert fathers, read aloud to his monks in the evening".
+- "Later he went to live alone in the desert. So says Athanasius…" could become "Later he went to live alone in the desert, says Athanasius…".
+- "The young woman, unable to bear it, drowned herself in the river" could lose "in the river".
+
+Keep the whips, both Moses episodes, Valeria, the slander and Serapion. They supply the balance.
+
+Files reviewed: /home/user/CIC-Project/work/desert-monastics/narrative.md and /home/user/CIC-Project/work/desert-monastics/reference-brief.md. I changed neither, and did not open review.md, plan.md or research.md.
+
+
+---
+
+# Listener: Priya
+
+Priya's response, after one read at speaking pace:
+
+**1. Retelling**
+In Egypt in the 300s, thousands of people left ordinary life to pray, fast and weave linen. Some lived alone, some in big shared households, some in towns, and there were women too. Antony heard Jesus say "sell what you have" and did it. Another man, fed by strangers while locked up, later started communities where everyone was equal. An elder explained that the point is a pure heart, which is love, and fasting is only a tool. They repeated psalms, watched their thoughts, and confessed them to an older monk. There was a man with a leaking basket of sand, a horrible story of two suicides, and an old monk who lost the God he could picture. Then a fight with a bishop, and the ideas travelled to Europe. Monks are still there.
+
+What they were trying to do: reach the kingdom of heaven by making the heart pure, meaning loving and free of anger. They did it through prayer, simplicity, watching their thoughts and trusting an elder, while believing they couldn't manage it without God's help.
+
+**2. Where I was lost**
+- "More than a century before": before what? I had to work back to 390.
+- Pachomius "taken for the army... locked up": was he a prisoner or a soldier? I wasn't sure.
+- The bishop paragraph was the worst. "Wrote that they were right": which "they"? Then "He gave way, and then turned the monks against leading men of Nitria who taught what he himself had written." I needed that twice. Gave way on what?
+- "Communion" is never explained, so I felt the seven-year punishment was heavy without knowing why.
+- Names piled up: Palladius, Cassian, Evagrius, Arsenius, Horsiesius. I kept Antony, Moses and Serapion.
+- Nitria and Scetis blurred together.
+
+**3. Connection**
+The middle connects very well. From "Why had they left?" through the single line of psalm, the mill, the biscuit and Moses, each practice serves the pure heart. The basket is "despising your brother" in action, and nobody has to say so. The repeated line felt familiar to me, like japa. The early part (Antony, Pachomius, Mary, Oxyrhynchus, Talis) is more a string of introductions, because the purpose comes only afterwards. The paragraph with the food boats, prisoners and Valeria is a bit of a list too.
+
+**4. Attention**
+It dropped at Oxyrhynchus and the towers, at the seating arrangements for the twelve psalms, and at the bishop's politics. I'd shorten the politics, and cut "A few years later came news that barbarians had killed monks", which arrives and vanishes. I'd miss the biscuit boy, Moses, the mill, Serapion and Talis's unlocked gate.
+
+**5. Dominance, slant, tone**
+Nothing preached at me, and I was trusted to make up my own mind. The suicides are the one thing that threatens to dominate: told flatly, then straight on to "And they did not all picture God in the same way." That jump is jarring. I respect its honesty, but I was still thinking about the young woman.
+
+Slightly stiff:
+- "It was, to Antony, as though the passage had been read for him."
+- "They were Christians, he was told, and did it for love of the God of heaven."
+- "The rule of Pachomius was put into Latin." This is abrupt, like a note.
+
+Nothing sounded machine-made, though many short, flat sentences in a row get a little clipped.
+
+The best line is "They have taken my God away from me." The ending, with monks rising before dawn to sing, quietly returns to the opening psalms, and I liked that it stopped there.
+
+---
+
+# Listener: Thomas
+
+**1. Retelling.** A traveller reaches Nitria and hears psalms from every dwelling, with whips hanging on palm trees by the church. Earlier, Antony hears "sell what you have" and goes. Pachomius, fed by Christians while a conscript, builds a shared household; his sister Mary leads the women. Some monks live in towns. At Scetis an elder tells Cassian that the end is the kingdom, the aim is a pure heart, and that heart is love; fasting is only a tool. They pray psalms constantly, watch their thoughts, and confess them to an elder (the biscuit boy). Moses comes with the leaking basket. They feed the poor. Then two suicides, a quarrel over whether God has a body, Serapion weeping, monks driven out. The way passes to Cassian, Benedict and today's Coptic monks.
+
+They were trying to reach God's kingdom by letting their hearts be made pure, meaning loving. They did it through renunciation, constant prayer, honesty about their thoughts and dependence on grace.
+
+**2. Where I was lost.**
+- "wrote that they were right": the last group named is "others", but by ear I had to work out which side that was.
+- "He gave way, and then turned the monks against leading men of Nitria who taught what he himself had written." The hardest sentence in the piece. My class would miss the reversal: what did he give way on?
+- Cassian's elder is unnamed, then returns as "Cassian's elder" with the mill. Followable, just.
+- "More than a century before" is a jump back from 390; I coped.
+- Nitria, Scetis, Tabennisi, Oxyrhynchus and Antinoë blur together. Scetis is "deep in the desert", but I never knew how it related to Nitria.
+
+**3. Beliefs and practices.** From the elder's conversation through Moses, they truly illuminate one another. "What you gain by fasting is less than what you lose by anger" prepares me for Evagrius on anger and for the basket. That is the heart, and it works. Before it, Antony, Pachomius, Mary and the towns are closer to a succession of witnesses. Differences are mostly respected ("in the houses of Pachomius", "in the communities Cassian knew"). The biscuit, the slander and the insult to Moses keep ideals from sounding universal.
+
+**4. Proportion.** About right; conflict no longer takes over. Ordinary life is thin: linen at the start, then almost no work, food or daily routine. Work as part of prayer is the omission I would most regret. Christ also nearly disappears after Antony's call. Neither makes it untrue. I would cut or join up "A few years later came news that barbarians had killed monks", which arrives and leaves without consequence. The suicides are powerful and should stay, but the shift from Valeria's letter is abrupt.
+
+**5. Sound and ending.** Nothing preachy or machine-made. Slightly stiff: "Other houses followed" and "And they did not all picture God in the same way", which is an odd "And" after the suicides. The listing of Evagrius's eight thoughts goes by quickly but is fine.
+
+Best lines: "I was afraid, but I said nothing"; "They have taken my God away from me"; "the gate needed no lock".
+
+The ending works. "Rise before dawn to sing" quietly answers the psalms at the ninth hour without a sermon. The Latin and Benedict paragraph before it is useful but a little textbook.
+
+I would use this in class, after fixing the Theophilus passage.

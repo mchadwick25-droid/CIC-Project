@@ -62,3 +62,6 @@ Wikipedia (Desert Fathers, Desert Mothers, Shenoute); summaries of Goehring on v
 | Monastery of Saint Macarius | stmacariusmonastery.org/old/eabout.htm | Self-description, undated |
 | Augustine, 409 | Letter 111.1, newadvent.org | |
 | Theodora and Tauris | P. Oxy. XLIV 3203, now read in the edition | |
+| Work and prayer together | *Institutes* 3.2 | |
+| Second version of the slander | Arabic *Life of Pachomius*, Amélineau pp. 382–384, ll. 22700–22745 | Pachomius, not the priest, sets the penalties |
+| How many monks took God's form plainly | Sozomen 8.11 ("most"); Cassian, *Conferences* 10.2 ("almost all") | |
