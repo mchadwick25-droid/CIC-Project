@@ -19,7 +19,7 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | "How a human being may become God" | *Exhortation* 1 | Firm. See "What did 'become God' mean?" |
 | Human beings made in the image of the Logos | *Exhortation* 10: "the image of God is His Word… and the image of the Word is the true man, the mind which is in man" | Firm |
 | "I want to restore you to the pattern" | *Exhortation* 12, spoken by the Word | Firm |
-| The soul sick; the Logos as doctor, then teacher; commands as gentle medicines | *Instructor* I.1–2; passion as an impulse that goes beyond reason, *Miscellanies* II.13 | Firm. The Greek *pathe* covers disordered impulses, not strong feeling in general |
+| The soul sick; the Logos as doctor, then teacher; commands as gentle medicines | *Instructor* I.1–2; passion as an impulse that goes beyond reason, *Miscellanies* II.13 | Firm. In II.13 the Greek *pathe* means impulses that go beyond reason. Of the perfected believer Clement goes further, and excludes even feelings such as courage and desire (VI.9) |
 | Women and men; the husband as head | *Instructor* I.4; *Miscellanies* (*Stromata*) IV.8 | Firm. The two statements are in different works; IV.8 holds both ideas together |
 | Life without death, and the knowledge of God | *Exhortation* 12, where the Word offers "the perfect boon of immortality" and "the knowledge of God" | Firm |
 | Faith as foundation; faith, knowledge, love | *Miscellanies* VII.10 | Firm. He ends the series with "the inheritance" |
@@ -77,7 +77,7 @@ These are our modernizations. Those marked G were checked against the Greek.
 | "There was never a time when God was not Father" | "There certainly was not a time when God was not the Father" (ANF 6) |
 | "Before he was begotten, he was not" | "before He was begotten, or created, or purposed, or established, He was not" (NPNF 3) |
 
-**"Gnosis".** This is the ordinary Greek word for knowledge. Clement and the followers of Valentinus both claimed it. He calls his own mature Christian "the gnostic", and speaks of others, there the followers of Prodicus, as "falsely called" by that name (*Miscellanies* VII.7). "Gnosticism", as a name for a whole religious movement, is modern, and many scholars now avoid it for teachers such as Valentinus and Basilides.
+**"Gnosis".** This is the ordinary Greek word for knowledge. Clement and the followers of Valentinus both claimed it. He calls his own mature Christian "the gnostic", and speaks of others, there the followers of Prodicus, as "falsely called" by that name (*Miscellanies* VII.7). "Gnosticism", as a name for a whole religious movement, is modern, and many scholars now avoid it for teachers such as Valentinus and Basilides (Litwa, *Early Christianity in Alexandria*, pp. 3–4).
 
 **"Logos" and "Word".** The narrative uses the Greek *Logos* where it is a title for Christ, or for God's Word in Philo. The published translations we quote have "Word" in these places. This Brief uses the two interchangeably.
 

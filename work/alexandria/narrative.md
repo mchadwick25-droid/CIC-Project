@@ -12,7 +12,7 @@ Human beings, he says, were made in the image of the Logos. "I want to restore y
 
 But the soul, Clement says, is sick, and the sick cannot study until they are well. So the Logos comes first as a doctor, to heal the soul of its passions, the impulses that run beyond reason, and only then as a teacher. His commands are gentle medicines. They are for women and men alike, who have one God, one teacher, and the same capacity for goodness. Clement also held that the husband is the head of the wife.
 
-Faith, he says, is the foundation. "To faith is added knowledge, and to knowledge, love." The word is *gnosis*, and by it he meant coming to know God. He describes the life of those who have grown into it. "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns."
+Faith, he says, is the foundation. "To faith is added knowledge, and to knowledge, love." His word for knowledge is *gnosis*, and by it he meant coming to know God. He describes the life of those who have grown into it. "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns."
 
 There were other Christian teachers. Basilides had taught in Alexandria two generations before, and his followers, Clement says, held that faith comes to people by nature. The followers of another teacher, Valentinus, left faith to simple believers, and said that they themselves had *gnosis*, from a better seed within them. If faith is ours by nature, Clement objected, then no one has chosen it. The Logos persuades those who are willing, he said. He does not compel.
 
