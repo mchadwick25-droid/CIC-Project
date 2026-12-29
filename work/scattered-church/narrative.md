@@ -34,7 +34,7 @@ About the year 165, Justin was put on trial in Rome. With him were others, among
 
 The Teaching told believers to choose bishops and deacons for themselves, and to honour their prophets and teachers. Ignatius urged churches to do nothing without their bishop. About the year 170, the bishop of Corinth praised the Christians of Rome for the help they had always sent to other churches, and to believers condemned to the mines.
 
-In Ephesus and other cities of the province of Asia, Christians kept Easter, the feast of Christ's Passover, on the day when Jews had been commanded to sacrifice the lamb. Other churches held that the resurrection should be celebrated only on a Sunday. Each side said it had its custom from the apostles. Around the year 190, Victor, the bishop of Rome, tried to cut off all the churches of Asia, and those that agreed with them.
+In Ephesus and other cities of Asia, a Roman province in Asia Minor, Christians kept Easter, the feast of Christ's Passover, on the day when Jews had been commanded to sacrifice the lamb. Other churches held that the resurrection should be celebrated only on a Sunday. Each side said it had its custom from the apostles. Around the year 190, Victor, the bishop of Rome, tried to cut off all the churches of Asia, and those that agreed with them.
 
 Irenaeus, a bishop in Gaul, kept the feast on Sunday, but he wrote to Victor to object. As a boy in Asia he had listened to Polycarp, the bishop of Smyrna, who kept the feast on the day of the Passover lamb. Polycarp had once come to Rome, he told Victor, and neither he nor Anicetus, who led the church there, could persuade the other to change. So they shared the bread, and Anicetus let Polycarp give the thanks over it, and they parted in peace.
 

@@ -28,3 +28,7 @@ Not addressed: how many Christians there were, and how the Easter dispute ended.
 Nearly ready. Two real errors: the judge's threat had been put after his order to sacrifice, and "the other day" was unclear. Both corrected with the reviewer's wording, slightly shortened. The Brief's *Didache*, Pliny, Easter and Dialogue 67 rows were corrected to match.
 
 Still unchecked by the reviewer: printed page numbers, Lampe, Dura-Europos, modern dating ranges, pronunciations. The writer checked Justin's *First Apology* 66-67 in Greek and *Against Heresies* 3.3.3.
+
+## Last check
+
+The reviewer confirmed the changed sentences: ready, apart from length (about 1,400 words, a little over 9 minutes). Its suggestion to say where the province of Asia lay was then adopted.
