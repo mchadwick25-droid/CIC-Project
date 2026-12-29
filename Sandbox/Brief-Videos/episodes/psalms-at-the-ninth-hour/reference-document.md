@@ -248,7 +248,7 @@ Coastlines and rivers come from Natural Earth (public domain). They are today’
 
 - **Nitria** and **Tabennisi** are placed roughly. Neither spot is marked by a standing monastery of the time.
 - **The lake** Palladius crossed, south of Alexandria, was much larger then. The map does not draw it.
-- **Evagrius’s journey** and **the monks’ march to Alexandria** are drawn as single lines. The sources name the places, not the routes.
+- **Evagrius’s journey** and **the monks’ march to Alexandria** are drawn as single lines. The sources name the places, not the routes. Palladius says that Evagrius stayed in Jerusalem on the way (*LH* 38).
 - **Marseille** is marked for Cassian. The narration says only Gaul; that he settled at Marseille is general knowledge.
 - **Monte Cassino** is marked for Benedict. The narration says only Italy.
 

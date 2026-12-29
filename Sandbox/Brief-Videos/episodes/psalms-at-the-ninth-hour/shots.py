@@ -73,7 +73,7 @@ timeline([
     (304.2, IMG('chalice.jpg', 'Bronze chalice · Egypt, 5th–6th century', fit=(1.0, 1.06, 0.5))),
     (311.98, IMG('letter-sherd.jpg', 'Writing on a piece of pottery · Thebes, 600s', key='sherd')),
     (319.16, QUOTECARD('O God, come to my help.', 'Psalm 70', bg=DARK)),
-    (325.16, AREA(['Constantinople', 'Nitria'], ((30, 35.6), 26), start=((30, 35.6), 30), line=('Constantinople', 'Nitria', 1.0))),
+    (325.16, AREA(['Constantinople', 'Nitria'], ((28, 36.2), 27), start=((28, 36.2), 29), line=('Constantinople', 'Nitria', 1.0))),
     (330.74, NAME([('gluttony · lust · love of money', 4.6), ('sadness · anger · vanity · pride', 7.6), ('acedia', 11.1)], sub='the tempting thoughts, as the narration gives them')),
     (345.2, IMG('window-light.jpg', 'Window from a monastery at Thebes · about 600', key='object')),
     (351.98, IMG('cell-wall.jpg', 'A room in a monastery at Thebes · about 600', key='land-out')),
