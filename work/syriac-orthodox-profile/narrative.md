@@ -2,13 +2,13 @@
 
 *Syriac Orthodox Christianity in Syria and Mesopotamia, 451–636*
 
-Around the year 500, in a village in the country near Antioch, there was a potter named Simeon who made up songs. Jacob of Serugh, the most celebrated Syriac poet of the age, came across him at his trade and recognized a gift.
+Around the year 500, in a village in the country near Antioch, there was a potter named Simeon who made up songs. Jacob of Serugh, one of the most celebrated Syriac poets, came across him at his trade and recognized a gift.
 
 In one of his Christmas songs the wise men arrive from Persia, go into the cave, and worship the child: "him, who had shaped Adam with his hands, who had become a suckling after his own will."
 
 Genesis tells of God forming Adam from the earth. Simeon worked clay for a living, and he sang that the one who shaped Adam had chosen to become a baby at the breast.
 
-This is what Christians like Simeon loved: a God who had come that close. They lived between Antioch and the river Tigris, on the eastern edge of the Roman Empire, and many of them spoke Syriac, a close relative of the language of Jesus. They called themselves simply the orthodox, the believers. They held that theirs was the church of Antioch, where the book of Acts says the followers of Jesus were first called Christians. Today it is known as the Syriac Orthodox Church.
+This was the faith they sang: a God who had come that close. These Christians lived between Antioch and the river Tigris, on the eastern edge of the Roman Empire, and many of them spoke Syriac, a close relative of the language of Jesus. They called themselves simply the orthodox, the believers. They held that theirs was the church of Antioch, where the book of Acts says the followers of Jesus were first called Christians. Today it is known as the Syriac Orthodox Church.
 
 Few of them could read, and much of what they knew of their faith they had heard sung. Preachers chanted the stories of Scripture as long poems, and across the Syriac churches, the hymns that taught what Christians believed were given to choirs of women.
 

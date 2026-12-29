@@ -22,6 +22,14 @@ Syriac Orthodox Christianity, Syria and Mesopotamia, 451–636. Locations for th
 | Forced communion | John of Ephesus | Contemporary and partisan; we have found no account from the other side |
 | The accusation that their side killed three hundred and fifty monks | Letter of the monks of Syria Secunda to Pope Hormisdas, 517 | An accusation by the injured party, against this church's own side; see "What was wrong on their own side" |
 
+## Where the narrator interprets
+
+These lines are our reading of the evidence. No source says them in these words.
+
+- **"This was the faith they sang: a God who had come that close."** It rests on the potter's songs (V.2, "who had become a suckling after his own will"; VI.2, God "born to redeem Adam and all his children"), the hymns of Severus's circle (no. 13: the Word came down "that he might be what we are", apart from sin), Philoxenus's creed ("upon the throne and … in the womb") and the convents' refusal to deny "our God, who was crucified and suffered and died for us". This shows what they proclaimed and defended. It does not show what individual believers felt, and of Simeon himself we know very little beyond his songs.
+- **"As if the maker of Adam were one and the baby another."** Our way of putting their fear in the potter's terms. Their own words are that the council "divides Christ our God into two natures after the union" (John of Ephesus, *Ecclesiastical History* III, I.10). The council's supporters denied doing so.
+- **"The Roman emperors could no longer decide what was sung there."** Our inference from the loss of Syria and the emperors' earlier attempts to control the hymn.
+
 ## Who they were
 
 They did not think they had left anything. They were the church of Antioch, keeping the faith of Nicaea (325) and Ephesus (431) and of Cyril of Alexandria. The council's supporters claimed the same church and had their own patriarchs there. Peter as first bishop is their tradition, shared by other churches of Antioch. Acts 11:26 names the city as the first place where disciples were called Christians. "Jacobite" and "Monophysite" were names given by others. The church rejects both; "Miaphysite", one nature, is acceptable.
