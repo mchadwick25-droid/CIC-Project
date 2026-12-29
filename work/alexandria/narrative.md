@@ -4,21 +4,21 @@
 
 Around the year 200, in Alexandria, the great seaport of Egypt, a Christian teacher named Clement wrote a book of advice on everyday life. It covers food, sleep, clothes, even the rings people used as seals. Clement suggests what a Christian might have carved on one: a dove, a fish, a ship running before the wind. Not the face of a god, he says, and not a sword or a bow, for "we follow peace."
 
-He called the book *The Instructor*. But the instructor is not Clement. It is Christ, whom he calls the Logos, the Word of God.
+He called the book *Paidagogos*. That was the servant, usually a slave, who walked a boy to school and watched over how he behaved. But the paidagogos of the title is not Clement. It is Christ, whom he calls the Logos, the Word of God.
 
 The name comes from the Gospel of John. In Greek, *logos* means "word", and it can also mean "reason". In the beginning, John says, the Logos was with God, and was God, and through him all things were made. Clement imagines the Logos as a musician, who tuned the sea and the land, the fire and the air, until the whole world was a harmony. He had spoken through Moses and the prophets. Now he had come himself. "The Logos of God became human," Clement writes, "so that you may learn from a human being how a human being may become God."
 
 Human beings, he says, were made in the image of the Logos. "I want to restore you to the pattern you were made from," he has Christ say, "so that you may become like me." What Christ offers them is life without death, and the knowledge of God.
 
-But the soul, Clement says, is sick, and the sick cannot study until they are well. So the Logos comes first as a doctor, to heal the soul of the passions that disturb it, and only then as a teacher. His commands are gentle medicines. They are for women and men alike, who have one God, one teacher, and the same capacity for goodness. Clement also held that the husband is the head of the wife.
+But the soul, Clement says, is sick, and the sick cannot study until they are well. So the Logos comes first as a doctor, to heal the soul of its passions, the impulses that run beyond reason, and only then as a teacher. His commands are gentle medicines. They are for women and men alike, who have one God, one teacher, and the same capacity for goodness. Clement also held that the husband is the head of the wife.
 
-Faith, he says, is the foundation. "To faith is added knowledge, and to knowledge, love." By knowledge he meant coming to know God, and he describes the life of those who have grown into it. "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns."
+Faith, he says, is the foundation. "To faith is added knowledge, and to knowledge, love." The word is *gnosis*, and by it he meant coming to know God. He describes the life of those who have grown into it. "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns."
 
-There were other Christian teachers. Basilides had taught in Alexandria two generations before, and his followers, Clement says, held that faith comes to people by nature. The followers of another teacher, Valentinus, left faith to simple believers, and said that they themselves had knowledge, from a better seed within them. If faith is ours by nature, Clement objected, then no one has chosen it. The Logos persuades those who are willing, he said. He does not compel.
+There were other Christian teachers. Basilides had taught in Alexandria two generations before, and his followers, Clement says, held that faith comes to people by nature. The followers of another teacher, Valentinus, left faith to simple believers, and said that they themselves had *gnosis*, from a better seed within them. If faith is ours by nature, Clement objected, then no one has chosen it. The Logos persuades those who are willing, he said. He does not compel.
 
 These Christians read the Scriptures in Greek, in a translation Jews had made long before, and made, it was said, at Alexandria. In the time of Jesus the Jewish philosopher Philo, who lived there, wrote that every year Jews, and many others with them, crossed to the island of Pharos to thank God for it and feast on the beach. Philo too had written of God's Logos, and had called it the image of God. Clement read his books. But between Philo's time and Clement's, in the war that began in 115, Jews in Egypt had risen against their Greek neighbours, and Greeks had imprisoned and killed the Jews of Alexandria.
 
-Philosophy, Clement said, had been given to the Greeks to lead them to Christ, as the Law had been given to the Jews. But most believers, he complained, feared that it would lead them astray. They were afraid of it "as children are afraid of goblin masks."
+Philosophy, Clement said, had been a paidagogos for the Greeks, bringing them to Christ, as the Law had been for the Jews. But most believers, he complained, feared that it would lead them astray. They were afraid of it "as children are afraid of goblin masks."
 
 In those years a Christian named Leonides was teaching his eldest son at home. Every day, before the boy's Greek lessons, he had him learn passages of Scripture and recite them. The boy kept asking what they really meant. His father told him not to ask beyond his years, and privately thanked God for him.
 

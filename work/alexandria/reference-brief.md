@@ -11,14 +11,15 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | In the narrative | Basis | Confidence |
 |---|---|---|
 | Clement's advice on food, sleep, clothes and rings | *Instructor* II–III; rings at III.11 (ANF 2) | Firm for what he taught. It is advice, mostly to people with money, not a report of what everyone did. His full list adds a lyre, an anchor and a fisherman |
-| The instructor is Christ, the Logos | *Instructor* I.1–3, I.7 | Firm |
+| *Paidagogos*: a servant, usually a slave, who took a boy to school and watched over his behaviour | Liddell–Scott–Jones, *Greek-English Lexicon*, and W. Smith, *Dictionary of Greek and Roman Antiquities*, under the word | Firm. Our citations use the usual English title, *The Instructor* |
+| The paidagogos is Christ, the Logos | *Instructor* I.1–3, I.7 | Firm |
 | *Logos*: "word", and also "reason"; John's Gospel | John 1:1–3. Origen plays on both senses, *First Principles* I.2.4 | Firm |
 | The Logos as musician, tuning the world | *Exhortation to the Greeks* 1 | Firm. Clement contrasts Christ's "new song" with Orpheus and the singers of Greek legend |
 | The Logos spoke through Moses and the prophets | *Exhortation* 1; Origen says the same, *First Principles*, preface 1 | Firm; widely shared among Christians |
 | "How a human being may become God" | *Exhortation* 1 | Firm. See "What did 'become God' mean?" |
 | Human beings made in the image of the Logos | *Exhortation* 10: "the image of God is His Word… and the image of the Word is the true man, the mind which is in man" | Firm |
 | "I want to restore you to the pattern" | *Exhortation* 12, spoken by the Word | Firm |
-| The soul sick; the Logos as doctor, then teacher; commands as gentle medicines | *Instructor* I.1–2 | Firm |
+| The soul sick; the Logos as doctor, then teacher; commands as gentle medicines | *Instructor* I.1–2; passion as an impulse that goes beyond reason, *Miscellanies* II.13 | Firm. The Greek *pathe* covers disordered impulses, not strong feeling in general |
 | Women and men; the husband as head | *Instructor* I.4; *Miscellanies* (*Stromata*) IV.8 | Firm. The two statements are in different works; IV.8 holds both ideas together |
 | Life without death, and the knowledge of God | *Exhortation* 12, where the Word offers "the perfect boon of immortality" and "the knowledge of God" | Firm |
 | Faith as foundation; faith, knowledge, love | *Miscellanies* VII.10 | Firm. He ends the series with "the inheritance" |
@@ -31,7 +32,7 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | Philo on the Logos as God's image | *On the Confusion of Tongues* 28 | Firm. Philo did not say that the Word became a human being |
 | Clement read Philo | HE VI.13.7; *Miscellanies* I.15. Origen praises him too, *Against Celsus* IV.51, VI.21 | Firm |
 | The war of 115 | HE IV.2 | Good. Eusebius is hostile to the Jewish side. He says Greeks who had fled to the city imprisoned and killed its Jews. The rising began in 115 and became open war the next year |
-| Philosophy given to the Greeks as the Law to the Jews | *Miscellanies* I.5 | Firm; he says "perhaps" of its being given directly. Our "Jews" is "Hebrews" in the text |
+| Philosophy as paidagogos to the Greeks, as the Law to the Jews | *Miscellanies* I.5 | Firm. The Greek verb is *epaidagogei*, "was their paidagogos", echoing Paul on the Law in Galatians 3:24. The published English has "schoolmaster". He says "perhaps" of philosophy's being given directly. Our "Jews" is "Hebrews" in the text |
 | Most believers feared it | *Miscellanies* VI.10 | Clement's own report of people he disagreed with, including the reason he gives for them. How many "the multitude" were cannot be known |
 | Leonides and his son; the beheading | HE VI.1–2 | Good for the outline; about 202. Eusebius heard the household details from others |
 | Origen teaching at seventeen; women pupils; Herais | HE VI.3.1–3; VI.8.1; VI.4.3 | Good; Eusebius cites Origen himself |
@@ -75,6 +76,8 @@ These are our modernizations. Those marked G were checked against the Greek.
 | "suffered for us" | "He Himself suffered for us" (ANF 6) |
 | "There was never a time when God was not Father" | "There certainly was not a time when God was not the Father" (ANF 6) |
 | "Before he was begotten, he was not" | "before He was begotten, or created, or purposed, or established, He was not" (NPNF 3) |
+
+**"Gnosis".** This is the ordinary Greek word for knowledge. Clement and the followers of Valentinus both claimed it. He calls his own mature Christian "the gnostic", and speaks of others, there the followers of Prodicus, as "falsely called" by that name (*Miscellanies* VII.7). "Gnosticism", as a name for a whole religious movement, is modern, and many scholars now avoid it for teachers such as Valentinus and Basilides.
 
 **"Logos" and "Word".** The narrative uses the Greek *Logos* where it is a title for Christ, or for God's Word in Philo. The published translations we quote have "Word" in these places. This Brief uses the two interchangeably.
 
@@ -169,4 +172,4 @@ From published dictionaries, respelled here:
 - Origen: *OR-i-jen* (Merriam-Webster; Dictionary.com)
 - Dionysius: *dye-uh-NISH-ee-us* or *dye-uh-NISS-ee-us* (Dictionary.com, for the name in general)
 
-We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Logos, *LOG-oss* or *LOH-goss*; Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Valentinus, *val-en-TYE-nus*; Philo, *FYE-loh*; Pharos, *FAIR-oss*; Nepos, *NEE-poss*; Arsinoe, *ar-SIN-oh-ee*; Herais, *heh-RAH-iss*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
+We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Logos, *LOG-oss* or *LOH-goss*; paidagogos, *pie-da-go-GOSS*; gnosis, *NOH-sis*; Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Valentinus, *val-en-TYE-nus*; Philo, *FYE-loh*; Pharos, *FAIR-oss*; Nepos, *NEE-poss*; Arsinoe, *ar-SIN-oh-ee*; Herais, *heh-RAH-iss*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
