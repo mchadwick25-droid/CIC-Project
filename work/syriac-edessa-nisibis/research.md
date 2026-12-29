@@ -75,3 +75,26 @@ Read online or not at all: Ephrem *Against Heresies*, *Against Julian* and *Unle
 - **Deliverance and correction.** Nis. I to III, XI; *Against Julian* II.
 - **Others arrested with Shmona and Guria** were in some cases punished or stripped of property and released (Burkitt pp. 91 to 92). One version of the text adds that countless others were killed (p. 92, note), so give no proportions.
 - **Overviews opened, for proportion only, not as evidence:** GEDSH entries on Edessa, Nisibis, Ephrem and the Bnay Qyama; Syriaca.org, "About Syriac"; EBSCO, "Syriac literature". Britannica, the Met and Iranica refused automated reading and were left alone. No long scholarly introduction was available to read in full.
+
+## 6. Leads from Wikipedia, and what became of them
+Articles read: Syriac Christianity, Edessa, Nusaybin (Nisibis), Ephrem, Aphrahat, Bardaisan, Diatessaron, Schools of Nisibis and Edessa, Chronicle of Edessa, Jacob of Nisibis, Abgar VIII, Odes of Solomon. Used for leads only.
+
+**Confirmed elsewhere**
+- **Paul S. Russell, "Nisibis as the Background to the Life of Ephrem the Syrian," *Hugoye* 8.2 (2005), 179-235** (hugoye.bethmardutho.org, PDF opened). The main gain.
+  - Baptistery inscription, in Greek, tr. S. Brock: "erected and completed in the year 671 [= A.D. 359/60] in the time of Bishop Vologeses through the zeal of the priest Akepsimas" (p. 223). It survives at least partly (p. 211; GEDSH "Nisibis").
+  - *Expositio totius mundi* 22, a traveller under Constantius: Nisibis and Edessa "very acute in business and good at hunting," buying from the Persians and selling through the Roman lands; no bronze or iron may be sold to the enemy (p. 216, Russell's translation). It describes the cities, not the Christians in particular.
+  - Jews were long established and prominent in Nisibis (pp. 193-195, following Neusner).
+  - McVey's English of *Against Julian* II.22, quoted p. 200, confirms the German: the conqueror honoured the sanctuary and cast down the pagan altars.
+  - He writes that the bulk of the community was forced west in 363 (p. 227). He does not address *Against Julian* II.26.
+  - He doubts that these Christians' reverence for celibacy was as unusual as often said (pp. 226-227).
+  - He warns that the Christian community of Nisibis may not have been large (p. 222).
+- **Diatessaron.** GEDSH, "Diatessaron" (W. Petersen): pre-eminent in the Syriac church for its first four centuries; Ephrem wrote a commentary on it; Theodoret removed more than 200 copies in the 5th century. *Addai* p. 34 names it.
+- **Eusebius II.1.7:** "the whole city of the Edessenes has been devoted to the name of Christ." An outsider's praise, resting on the Abgar story. The Habib account shows pagans and Jews there.
+
+**Not confirmed; do not use**
+- Ephrem as founder or head of schools at Nisibis and Edessa. Russell: he surely taught Scripture, but the setting is unknown (p. 227).
+- Ephrem dying of plague while nursing the sick. Palladius says famine, and gives no cause of death.
+- Conversion of Abgar VIII. GEDSH judges it very unlikely.
+- Jesus's letter inscribed on Edessa's walls in Egeria's day. Her text has it read at the gate (pp. 33-35).
+
+**Lead not yet followed:** Bardaisan questioning Indian holy men at Edessa (Porphyry, *On Abstinence* IV.17).
