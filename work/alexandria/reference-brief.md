@@ -79,7 +79,7 @@ These are our modernizations. Those marked G were checked against the Greek.
 
 **"Gnosis".** This is the ordinary Greek word for knowledge. Clement and the followers of Valentinus both claimed it. He calls his own mature Christian "the gnostic", and speaks of others, there the followers of Prodicus, as "falsely called" by that name (*Miscellanies* VII.7). "Gnosticism", as a name for a whole religious movement, is modern, and many scholars now avoid it for teachers such as Valentinus and Basilides (Litwa, *Early Christianity in Alexandria*, pp. 3–4).
 
-**"Logos" and "Word".** The narrative says "the Word" in quoting the opening of John's Gospel, and after that uses the Greek *Logos* where it is a title for Christ, or for God's Word in Philo. In the quotation from *Exhortation* 1, and in paraphrases of Clement, Origen, Dionysius, Alexander and Philo, the published translations have "Word"; the Greek word is *logos*. Dionysius's comparison of a mind and its word keeps the ordinary English. This Brief uses "Word" and "Logos" interchangeably.
+**"Logos" and "Word".** The narrative says "the Word" in quoting the opening of John's Gospel, and otherwise uses the Greek *Logos* where it is a title for Christ, or for God's Word in Philo. In the quotation from *Exhortation* 1, and in paraphrases of Clement, Origen, Dionysius, Alexander and Philo, the published translations have "Word"; the Greek word is *logos*. Dionysius's comparison of a mind and its word keeps the ordinary English. This Brief uses "Word" and "Logos" interchangeably.
 
 ## What did "become God" mean?
 

@@ -26,7 +26,7 @@ Faith, he says, is the foundation. "To faith is added knowledge, and to knowledg
 
 [longer pause]
 
-There were other Christian teachers. Basilides had taught in Alexandria two generations before, and his followers, Clement says, held that faith comes to people by nature. Another teacher was Valentinus. By Clement's account, his followers left faith to simple believers, and said that they themselves had *gnosis*, from a better seed within them. [breath] If faith is ours by nature, Clement objected, then no one has chosen it. The Logos persuades those who are willing, he said. He does not compel. [breath]
+There were other Christian teachers. Basilides had taught in Alexandria two generations before, and his followers, Clement says, held that faith comes to people by nature. Another teacher was Valentinus. His followers, by Clement's account, left faith to simple believers, and said that they themselves had *gnosis*, from a better seed within them. [breath] If faith is ours by nature, Clement objected, then no one has chosen it. The Logos persuades those who are willing, he said. He does not compel. [breath]
 
 These Christians read the Scriptures in Greek, in translations that Jews had made long before. The first was the Law of Moses, translated, it was said, in Alexandria itself. In the time of Jesus the Jewish philosopher Philo, who lived there, wrote that every year Jews, and many others with them, crossed to the island of Pharos to thank God for that translation, and to feast on the beach. Philo too had written of God's Logos, and had called it the image of God. Clement read his books. But between Philo's time and Clement's, in the war that began in 115, Jews in Egypt had risen against their Greek neighbours, and Greeks had imprisoned and killed the Jews of Alexandria. [breath]
 
@@ -41,8 +41,6 @@ When the boy was sixteen, his father was beheaded for his faith. The boy's name 
 Philosophers say that the highest good is to become like God, Origen wrote, but Moses said it before them. In Genesis God makes humankind in his image. That image, Origen taught, is given at the beginning. The likeness has to be grown into, by our own effort and with the help of Christ, and it is complete only at the end. [breath]
 
 The words of Scripture, he taught, have one meaning that shows at first sight, and another that most people miss. When Israel left Egypt, says the book of Exodus, the people carried away Egyptian gold, and holy things were made from it for the worship of God. Perhaps, Origen wrote, this is a picture of what Christians should do with Greek learning. He learned Hebrew, consulted Jewish scholars, and debated with Jews. But study was not enough. Knock at the door of the Scriptures, he told a former pupil, and above all, pray. [breath]
-
-[longer pause]
 
 He left Alexandria after a quarrel with his bishop, but his pupils went on teaching there. The church fasted on Wednesdays and Fridays, on Friday because on that day Christ "suffered for us." Sunday was a day of joy, because on it he rose. By Christ's blood, Clement had written, we are redeemed, and to drink it, in communion, is to share in the Lord's immortality. Women, wrote Dionysius, a pupil of Origen who became bishop, should not come to that table during their monthly bleeding, though they might always pray.
 

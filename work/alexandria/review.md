@@ -373,3 +373,7 @@ Two readers, given only the text. A listener with no religious background could 
 ## Check of the Greek terms (Logos, paidagogos, gnosis, passions)
 
 The same reviewer found all the new sentences accurate, and checked *paidagogos* directly in Liddell–Scott–Jones and in Smith's *Dictionary*. It asked for two corrections, both made: "The word is *gnosis*" followed "love" and could mislead the ear, so it now reads "His word for knowledge is *gnosis*"; and the Brief's note on *pathe* was too firm, and now adds *Miscellanies* VI.9. A citation was added to the note on "Gnosticism".
+
+## Final check before recording
+
+The same reviewer found no factual or theological error, confirmed the four finishing revisions against their sources, and confirmed that the narration copy has exactly the narrative's words. It asked for two fixes, made as worded: "His followers, by Clement's account…", so that "his" is Valentinus; and one pause removed before "He left Alexandria". A slip in the Brief's note on Logos was corrected.
