@@ -101,6 +101,12 @@
   "source": "https://www.flickr.com/photos/superchango/7665901704/",
   "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The town seen is later than this story."
  },
+ "syriac-gospels.jpg": {
+  "caption": "Page of the Gospels in Syriac, 5th century. British Library, Add. 14451",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/catalogueofsyria03brituoft",
+  "note": "Wright’s catalogue, plate III. From the Curetonian Gospels, an older Syriac version than the one these churches usually read. It stands here for the writing the children learned."
+ },
  "chalcedon-surikov.jpg": {
   "caption": "The Council of Chalcedon, Vasily Surikov, 1876",
   "credit": "Public domain",
@@ -142,17 +148,17 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mosaic_of_the_Female_Musicians.jpg",
   "note": "Dates given for it run from the late 4th to the early 6th century. They are entertainers, not a church choir."
  },
- "severus-hymns.jpg": {
-  "caption": "The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/catalogueofsyria03brituoft",
-  "note": "Wright’s catalogue, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film."
- },
  "dryland.jpg": {
   "caption": "Dry country, Tur Abdin",
   "credit": "Photo: Maarten Dirkse · CC BY 2.0",
   "source": "https://www.flickr.com/photos/superchango/7665718912/",
   "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain."
+ },
+ "severus-hymns-2.jpg": {
+  "caption": "Another page of the hymns of Severus in Syriac, 7th or early 8th century. British Library, Add. 17134",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/catalogueofsyria03brituoft",
+  "note": "Wright’s catalogue, plate VI, from the same volume as the page dated 675. Wright thought this part was written some years later. The page shown is not the hymn quoted in the film."
  },
  "simeon.jpg": {
   "caption": "Church of St Simeon Stylites, Syria, 5th century",
@@ -283,6 +289,12 @@
   "credit": "Photo: isawnyu · CC BY 2.0",
   "source": "https://www.flickr.com/photos/isawnyu/5532991132/",
   "note": "Far downstream of Qenneshre. The monastery’s site is debated; the likelier one is on the east bank opposite Jarablus."
+ },
+ "severus-hymns.jpg": {
+  "caption": "The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/catalogueofsyria03brituoft",
+  "note": "Wright’s catalogue, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film."
  },
  "heraclius.jpg": {
   "caption": "Gold coin of the emperor Heraclius and his son, 613–616. Art Institute of Chicago 1940.13",

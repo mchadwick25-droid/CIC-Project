@@ -69,7 +69,7 @@ Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>
 Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house. The sanctuary goes back to a 6th-century church; the rest is mostly later.
 
 **13. Page of a Syriac Bible copied at Amida in 464. British Library, Add. 14425**  
-At 1:29, 2:59  
+At 1:29  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
 Wright’s catalogue, plate II. The Greek vowels and some corrections were added later.
 
@@ -93,173 +93,183 @@ At 2:40
 Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665901704/>  
 The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The town seen is later than this story.
 
-**18. The Council of Chalcedon, Vasily Surikov, 1876**  
+**18. Page of the Gospels in Syriac, 5th century. British Library, Add. 14451**  
+At 2:59  
+Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
+Wright’s catalogue, plate III. From the Curetonian Gospels, an older Syriac version than the one these churches usually read. It stands here for the writing the children learned.
+
+**19. The Council of Chalcedon, Vasily Surikov, 1876**  
 At 3:23  
 Public domain · <https://commons.wikimedia.org/wiki/File:Fourth_ecumenical_council_of_chalcedon_-_1876.jpg>  
 A later imagining, painted for a cathedral of a church that accepts the council.
 
-**19. The Ascension, Rabbula Gospels, folio 13v. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56**  
+**20. The Ascension, Rabbula Gospels, folio 13v. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56**  
 At 4:17, 4:42, 6:07  
 Photo: Jennifer Mei · CC BY 2.0 · <https://www.flickr.com/photos/47357563@N06/8018452391/>  
 The manuscript’s own note dates it to 586, at the monastery of Beth Zagba. Which side of the quarrel over Chalcedon that monastery took is not known to us, and some of the paintings were later retouched or may have been bound in later. So we call it Syriac, not Syriac Orthodox.
 
-**20. The Crucifixion, Rabbula Gospels, folio 13r. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56**  
+**21. The Crucifixion, Rabbula Gospels, folio 13r. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56**  
 At 4:54  
 Photo: Gennadii Saus i Segura · Public Domain Mark (also listed as CC BY-SA 4.0) · <https://commons.wikimedia.org/wiki/File:Vangeli_di_Rabbula,_Biblioteca_Medicea_Laurenziana,_Cod._Plut._I,_56,_fol._13r.jpg>  
 The manuscript’s own note dates it to 586, at the monastery of Beth Zagba. Which side of the quarrel over Chalcedon that monastery took is not known to us, and some of the paintings were later retouched or may have been bound in later. So we call it Syriac, not Syriac Orthodox.
 
-**21. Clay oil lamp, late 5th or 6th century. Metropolitan Museum of Art 74.51.2048**  
+**22. Clay oil lamp, late 5th or 6th century. Metropolitan Museum of Art 74.51.2048**  
 At 5:16  
 Public domain · <https://www.metmuseum.org/art/collection/search/241601>  
 The museum does not say where it was made. It comes from the Cesnola Collection, which was formed on Cyprus.
 
-**22. Gold coin of the emperor Anastasius, 491–518. Metropolitan Museum of Art**  
+**23. Gold coin of the emperor Anastasius, 491–518. Metropolitan Museum of Art**  
 At 5:24  
 Public domain · <https://www.metmuseum.org/art/collection/search/330152>
 
-**23. Antakya, ancient Antioch**  
+**24. Antakya, ancient Antioch**  
 At 5:38  
 Photo: Panegyrics of Granovetter · CC BY-SA 2.0 · <https://www.flickr.com/photos/sarah_c_murray/4871581820/>  
 Date not given.
 
-**24. Women musicians, floor mosaic from Maryamin, Syria**  
+**25. Women musicians, floor mosaic from Maryamin, Syria**  
 At 5:41  
 Photo: Hellenic Society for Near Eastern Studies · Public domain · <https://commons.wikimedia.org/wiki/File:Mosaic_of_the_Female_Musicians.jpg>  
 Dates given for it run from the late 4th to the early 6th century. They are entertainers, not a church choir.
-
-**25. The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134**  
-At 5:44, 5:55, 10:34  
-Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
-Wright’s catalogue, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film.
 
 **26. Dry country, Tur Abdin**  
 At 5:47  
 Photo: Maarten Dirkse · CC BY 2.0 · <https://www.flickr.com/photos/superchango/7665718912/>  
 The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain.
 
-**27. Church of St Simeon Stylites, Syria, 5th century**  
+**27. Another page of the hymns of Severus in Syriac, 7th or early 8th century. British Library, Add. 17134**  
+At 5:55  
+Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
+Wright’s catalogue, plate VI, from the same volume as the page dated 675. Wright thought this part was written some years later. The page shown is not the hymn quoted in the film.
+
+**28. Church of St Simeon Stylites, Syria, 5th century**  
 At 6:20  
 Photo: Arian Zwegers · CC BY 2.0 · <https://www.flickr.com/photos/azwegers/6362488079/>  
 The monks’ letter of 517 says they were attacked on the road to St Simeon’s. We have only the accusers’ account.
 
-**28. Copper coin of Justin I or Justinian I, 6th century. Art Institute of Chicago 1923.1413**  
+**29. Copper coin of Justin I or Justinian I, 6th century. Art Institute of Chicago 1923.1413**  
 At 6:25  
 Public domain · <https://www.artic.edu/artworks/10368>  
 The museum does not decide between the two emperors.
 
-**29. City walls of Amida, now Diyarbakır**  
+**30. City walls of Amida, now Diyarbakır**  
 At 6:40, 7:53  
 Photo: D-Stanley · CC BY 2.0 · <https://www.flickr.com/photos/davidstanleytravel/6526104771/>  
 The walls were built in the 300s and much rebuilt in the Middle Ages. We have not confirmed the date of the round tower shown.
 
-**30. Amida above the Tigris, published 1910**  
+**31. Amida above the Tigris, published 1910**  
 At 6:44  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
 Van Berchem and Strzygowski, Amida, plate I.
 
-**31. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
+**32. Mor Gabriel monastery, photographed by Gertrude Bell in 1909**  
 At 6:49  
 Public domain · <https://archive.org/details/amidamateriauxpo00bercuoft>  
 Not the monastery John of Ephesus lived in, which has not survived.
 
-**32. Bronze standing lamp with a cross, 5th century, possibly made in Syria. Metropolitan Museum of Art 61.114.1**  
+**33. Bronze standing lamp with a cross, 5th century, possibly made in Syria. Metropolitan Museum of Art 61.114.1**  
 At 6:53  
 Public domain · <https://www.metmuseum.org/art/collection/search/468573>  
 The museum gives Syria as a possible place of making.
 
-**33. Church at Qalb Loze, northern Syria, late 5th century**  
+**34. Church at Qalb Loze, northern Syria, late 5th century**  
 At 6:59  
 Photo: jfgornet · CC BY-SA 2.0 · <https://www.flickr.com/photos/jfgornet/3115884958/>  
 Not one of the monasteries near Amida, which have not survived. Nothing we have read says which side of the quarrel its people took.
 
-**34. Mardin Gate, Amida, photographed by Gertrude Bell in 1909**  
+**35. Mardin Gate, Amida, photographed by Gertrude Bell in 1909**  
 At 7:08, 8:12  
 Public domain · <https://archive.org/details/amurathtoamurath00bell>  
 Bell, Amurath to Amurath, fig. 206. The gate was rebuilt in 909, with older parts reused.
 
-**35. Square of woven wool and linen from a garment, Egypt, 5th–7th century. Metropolitan Museum of Art 90.5.151**  
+**36. Square of woven wool and linen from a garment, Egypt, 5th–7th century. Metropolitan Museum of Art 90.5.151**  
 At 7:13  
 Public domain · <https://www.metmuseum.org/art/collection/search/443636>  
 Of Euphemia’s age but not from Amida.
 
-**36. Ruined houses at Serjilla, northern Syria**  
+**37. Ruined houses at Serjilla, northern Syria**  
 At 7:16  
 Photo: illustir · CC BY 2.0 · <https://www.flickr.com/photos/alper/1285516946/>  
 Village houses of about the 5th and 6th centuries. Not Amida.
 
-**37. A street in snow, Jerusalem, 1900–20**  
+**38. A street in snow, Jerusalem, 1900–20**  
 At 7:22  
 Library of Congress, Matson Collection · no known restrictions · <https://www.loc.gov/pictures/item/2019695402/>  
 Cropped to the ground. Not Amida. We found no free picture of Amida in snow.
 
-**38. Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957**  
+**39. Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957**  
 At 7:38  
 Public domain · <https://www.artic.edu/artworks/62088>
 
-**39. Silver communion plate from Beth Misona, Syria, about 500. Cleveland Museum of Art 1950.381**  
+**40. Silver communion plate from Beth Misona, Syria, about 500. Cleveland Museum of Art 1950.381**  
 At 7:57, 9:10  
 CC0 · <https://clevelandart.org/art/1950.381>  
 Nothing tells us which side its church took.
 
-**40. Church at Resafa, Syria, 6th century**  
+**41. Church at Resafa, Syria, 6th century**  
 At 8:29  
 Photo: Arian Zwegers · CC BY 2.0 · <https://www.flickr.com/photos/azwegers/6362422503/>  
 The city of the shrine of St Sergius. It stands here for the lands Jacob crossed. No source we used puts him at this church.
 
-**41. Silver chalices, censers and other church vessels from Attarouthi, Syria, 500–650. Metropolitan Museum of Art 1986.3.1–.15**  
+**42. Silver chalices, censers and other church vessels from Attarouthi, Syria, 500–650. Metropolitan Museum of Art 1986.3.1–.15**  
 At 8:43  
 Public domain · <https://www.metmuseum.org/art/collection/search/474390>  
 Nothing tells us which side its church took.
 
-**42. Walls of Constantinople, 5th century**  
+**43. Walls of Constantinople, 5th century**  
 At 9:05, 10:12  
 Photo: Following Hadrian · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/37905276401/>  
 Repaired many times since.
 
-**43. Church of Sts Sergius and Bacchus, Constantinople, 6th century, now a mosque**  
+**44. Church of Sts Sergius and Bacchus, Constantinople, 6th century, now a mosque**  
 At 9:21  
 Photo: fusion-of-horizons · CC BY 2.0 · <https://www.flickr.com/photos/fusion_of_horizons/47995991471/>  
 The painted decoration is much later. No source names it as one of the women’s convents.
 
-**44. Women at the tomb, with the angel, Rabbula Gospels, folio 13r. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56**  
+**45. Women at the tomb, with the angel, Rabbula Gospels, folio 13r. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56**  
 At 9:57  
 Photo: Gennadii Saus i Segura · Public Domain Mark (also listed as CC BY-SA 4.0) · <https://commons.wikimedia.org/wiki/File:Vangeli_di_Rabbula,_Biblioteca_Medicea_Laurenziana,_Cod._Plut._I,_56,_fol._13r.jpg>  
 From the same page as the Crucifixion. These are the Gospel women, not the convent women of Constantinople. The manuscript’s own note dates it to 586, at the monastery of Beth Zagba. Which side of the quarrel over Chalcedon that monastery took is not known to us, and some of the paintings were later retouched or may have been bound in later. So we call it Syriac, not Syriac Orthodox.
 
-**45. Gold coin of the emperor Tiberius II, 574–582. Art Institute of Chicago 1940.15**  
+**46. Gold coin of the emperor Tiberius II, 574–582. Art Institute of Chicago 1940.15**  
 At 10:06  
 Public domain · <https://www.artic.edu/artworks/36634>  
 The emperor who disapproved of the patriarch’s attempt.
 
-**46. Silver coin of Khosrow II, king of Persia**  
+**47. Silver coin of Khosrow II, king of Persia**  
 At 10:15  
 Photo: dynamosquito · CC BY-SA 2.0 · <https://www.flickr.com/photos/dynamosquito/5374491495/>
 
-**47. Edessa, now Şanlıurfa, early 1900s**  
+**48. Edessa, now Şanlıurfa, early 1900s**  
 At 10:19  
 Library of Congress, Underwood & Underwood · no known restrictions · <https://www.loc.gov/pictures/item/2022644949/>  
 Part of one half of a stereograph. Contrast raised.
 
-**48. The Euphrates near Dura-Europos, Syria**  
+**49. The Euphrates near Dura-Europos, Syria**  
 At 10:30  
 Photo: isawnyu · CC BY 2.0 · <https://www.flickr.com/photos/isawnyu/5532991132/>  
 Far downstream of Qenneshre. The monastery’s site is debated; the likelier one is on the east bank opposite Jarablus.
 
-**49. Gold coin of the emperor Heraclius and his son, 613–616. Art Institute of Chicago 1940.13**  
+**50. The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134**  
+At 10:34  
+Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
+Wright’s catalogue, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film.
+
+**51. Gold coin of the emperor Heraclius and his son, 613–616. Art Institute of Chicago 1940.13**  
 At 10:44  
 Public domain · <https://www.artic.edu/artworks/36629>
 
-**50. Rim of a clay bowl with a potter’s stamp, northern Syria, late 3rd or 4th century. Metropolitan Museum of Art 74.51.2428**  
+**52. Rim of a clay bowl with a potter’s stamp, northern Syria, late 3rd or 4th century. Metropolitan Museum of Art 74.51.2428**  
 At 10:51  
 Public domain · <https://www.metmuseum.org/art/collection/search/241982>  
 As the first stamp.
 
-**51. Clay jar with two handles, Egypt, 4th–7th century. Metropolitan Museum of Art 25.10.20.208**  
+**53. Clay jar with two handles, Egypt, 4th–7th century. Metropolitan Museum of Art 25.10.20.208**  
 At 10:55  
 Public domain · <https://www.metmuseum.org/art/collection/search/478436>  
 Of Simeon’s age but not from Syria.
 
-**52. Leaf from a Syriac prayer book. Miami University Libraries**  
+**54. Leaf from a Syriac prayer book. Miami University Libraries**  
 At 10:59  
 No known copyright restrictions · <https://www.flickr.com/photos/muohio_digital_collections/12906482323/>  
 Date not given. We do not know that it holds any of the potters’ songs.
