@@ -8,7 +8,7 @@ If this film raises something hard for you, please talk to someone you trust or 
 
 ## Part 1. The pictures
 
-No picture was made by AI. Many of the objects are from about 600, one or two centuries later than the monks in the film, because very little survives from their own time. “Copy of a wall painting” means a copy that excavators made in the early 1900s. Pictures are cropped, and move slowly on screen.
+No picture was made by AI, and no modern person appears in the film. “Modern photograph” means a colour photograph of recent decades. The last picture shows the present day. Many of the objects are from about 600, one or two centuries later than the monks in the film, because very little survives from their own time. “Copy of a wall painting” means a copy that excavators made in the early 1900s. Pictures are cropped, and move slowly on screen.
 
 **1. [The Nile in front of the Theban Hills], John Beasley Greene, 1853–54. Metropolitan Museum of Art 2005.100.63**  
 At 0:00, 6:09  
@@ -67,155 +67,180 @@ At 1:44
 Public domain · <https://archive.org/details/MIFAO12et13>  
 J. Clédat, Le monastère et la nécropole de Baouît (Cairo, 1904). Plate IV.
 
-**14. Storage jars in the monastery at Thebes**  
+**14. Roman paintings over older Egyptian carvings, Luxor temple**  
+At 2:00  
+Photo: Jocelyn Erskine-Kellie · CC BY-SA 2.0 · <https://www.flickr.com/photos/42201095@N03/4333420104/>  
+The temple became part of a Roman army camp about 300. We do not say that Pachomius was held here. A modern window frame is cropped out.
+
+**15. Storage jars in the monastery at Thebes**  
 At 2:06, 9:26  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate XIV.
 
-**15. Storage jars in the monastery at Thebes**  
+**16. Storage jars in the monastery at Thebes**  
 At 2:20  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate XIV.
 
-**16. [Island of Philae], John Beasley Greene, 1853–54. Metropolitan Museum of Art 2005.100.760**  
+**17. [Island of Philae], John Beasley Greene, 1853–54. Metropolitan Museum of Art 2005.100.760**  
 At 2:40, 9:19  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/286130>
 
-**17. Ruined towers, Monastery of Epiphanius, Thebes**  
+**18. Ruined towers, Monastery of Epiphanius, Thebes**  
 At 2:44, 8:32  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate VI B. A modern workman is cropped out.
 
-**18. Ostrakon from Maria and Susanna Jointly to Panachora, probably early 7th century. Metropolitan Museum of Art 12.180.151**  
+**19. Ostrakon from Maria and Susanna Jointly to Panachora, probably early 7th century. Metropolitan Museum of Art 12.180.151**  
 At 2:55  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/473404>
 
-**19. Tunic, 4th–7th century. Metropolitan Museum of Art 33.10.48**  
+**20. Tunic, 4th–7th century. Metropolitan Museum of Art 33.10.48**  
 At 3:13  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/475116>
 
-**20. Lock, key and latch, Thebes**  
+**21. Lock, key and latch, Thebes**  
 At 3:25  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate XVI. Paper toned darker.
 
-**21. Apa Pamoun, wall painting, Bawit, Chapel XXVIII**  
+**22. Apa Pamoun, wall painting, Bawit, Chapel XXVIII**  
 At 3:32  
 Public domain · <https://archive.org/details/MIFAO12et13>  
 J. Clédat, Le monastère et la nécropole de Baouît (Cairo, 1904). Plate XCIX. A copy made by the excavator. Paper toned darker.
 
-**22. Page of a Coptic manuscript on the death of the Virgin, from the Monastery of St Macarius**  
+**23. Page of a Coptic manuscript on the death of the Virgin, from the Monastery of St Macarius**  
 At 3:37, 11:35  
 Public domain · <https://archive.org/details/monasteriesofwdi01evel>  
 H. G. Evelyn White, The Monasteries of the Wadi ’n Natrûn, part 1 (New York, 1926). Frontispiece.
 
-**23. Hills at Thebes, near the Monastery of Epiphanius**  
+**24. Hills at Thebes, near the Monastery of Epiphanius**  
 At 3:45, 8:00  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate IV. A modern house is cropped out.
 
-**24. Room in the second tower, Monastery of Epiphanius, Thebes**  
+**25. Room in the second tower, Monastery of Epiphanius, Thebes**  
 At 3:58, 5:51, 10:21  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate VII B.
 
-**25. Underground granary, Cell B, Thebes**  
+**26. Underground granary, Cell B, Thebes**  
 At 4:07, 7:02  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate X.
 
-**26. Psalm 68:9–18 (numbered as in the book) in Coptic. British Library, Or. 5000**  
+**27. Psalm 68:9–18 (numbered as in the book) in Coptic. British Library, Or. 5000**  
 At 4:27  
 Public domain · <https://archive.org/details/earliestknowncop00budg>  
 E. A. Wallis Budge, The Earliest Known Coptic Psalter (London, 1898). Plate I. Budge dated the book to about 600.
 
-**27. Lamp, 4th century. Metropolitan Museum of Art 27.94.2**  
+**28. Lamp, 4th century. Metropolitan Museum of Art 27.94.2**  
 At 4:41  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/447975>
 
-**28. Row of monks, wall painting, Bawit, Chapel XXVIII**  
+**29. Row of monks, wall painting, Bawit, Chapel XXVIII**  
 At 4:49, 9:08  
 Public domain · <https://archive.org/details/MIFAO12et13>  
 J. Clédat, Le monastère et la nécropole de Baouît (Cairo, 1904). Plate CV. A photograph of the wall itself.
 
-**29. Plaited strips of palm leaf for basket making, Cell A, Thebes**  
+**30. Plaited strips of palm leaf for basket making, Cell A, Thebes**  
 At 4:55  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate XIX. Paper toned darker.
 
-**30. Psalm 73:2–10 (numbered as in the book) in Coptic. British Library, Or. 5000**  
+**31. Psalm 73:2–10 (numbered as in the book) in Coptic. British Library, Or. 5000**  
 At 4:59  
 Public domain · <https://archive.org/details/earliestknowncop00budg>  
 E. A. Wallis Budge, The Earliest Known Coptic Psalter (London, 1898). Plate II. Budge dated the book to about 600.
 
-**31. Chalice, 5th–6th century. Metropolitan Museum of Art 90.6.58a, b**  
+**32. Chalice, 5th–6th century. Metropolitan Museum of Art 90.6.58a, b**  
 At 5:04, 8:52  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/468972>
 
-**32. Ostrakon, 7th century. Metropolitan Museum of Art 12.180.154**  
+**33. Ostrakon, 7th century. Metropolitan Museum of Art 12.180.154**  
 At 5:11  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/474565>
 
-**33. Cross-shaped window light and cupboard door frame, Thebes**  
-At 5:42  
+**34. Cross-shaped window light and cupboard door frame, Thebes**  
+At 5:45  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate XVI A. Paper toned darker. The two were photographed together.
 
-**34. Ruined towers, Monastery of Epiphanius, Thebes**  
+**35. Roman aqueduct at the watermills of Barbegal, near Arles, France**  
+At 5:59  
+Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/41523983@N08/15206342852/>  
+Built in the 2nd century to drive a group of flour mills. It stands in the south of Gaul, where Cassian later wrote; nothing says he had it in mind. Modern houses are cropped out.
+
+**36. Ruined towers, Monastery of Epiphanius, Thebes**  
 At 6:24  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate VI A. A modern workman is cropped out.
 
-**35. Work baskets from Cell B and Grave 7, Thebes**  
+**37. Work baskets from Cell B and Grave 7, Thebes**  
 At 6:28  
 Public domain · <https://archive.org/details/gri_33125011991037>  
 H. E. Winlock and W. E. Crum, The Monastery of Epiphanius at Thebes, part 1 (New York, 1926). Plate XIX. Paper toned darker.
 
-**36. Oil Lamp, 4th–7th century. Metropolitan Museum of Art 25.10.20.69**  
+**38. Oil Lamp, 4th–7th century. Metropolitan Museum of Art 25.10.20.69**  
 At 6:36, 8:43  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/478705>
 
-**37. Ruins of the Monastery of Apa Jeremiah, Saqqara**  
+**39. Ruins of the Monastery of Apa Jeremiah, Saqqara**  
 At 6:53, 11:02  
 Public domain · <https://archive.org/details/cu31924028671265>  
 J. E. Quibell, Excavations at Saqqara, 1907–1908 (Cairo, 1909). A modern workman is cropped out.
 
-**38. Etude de Palmiers, Bords du Nil, Kalabschi, John Beasley Greene, 1853–54. Metropolitan Museum of Art 2005.100.759**  
+**40. Etude de Palmiers, Bords du Nil, Kalabschi, John Beasley Greene, 1853–54. Metropolitan Museum of Art 2005.100.759**  
 At 7:18  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/286131>
 
-**39. Ruined church, Monastery of Apa Jeremiah, Saqqara**  
+**41. Ruined church, Monastery of Apa Jeremiah, Saqqara**  
 At 7:31, 8:57  
 Public domain · <https://archive.org/details/cu31924028671265>  
 J. E. Quibell, Excavations at Saqqara, 1907–1908 (Cairo, 1909). Modern workmen are cropped out.
 
-**40. Basket, ca. 1st century BCE–4th century CE. Metropolitan Museum of Art 20.2.19**  
+**42. Basket, ca. 1st century BCE–4th century CE. Metropolitan Museum of Art 20.2.19**  
 At 7:44  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/545762>
 
-**41. Spindle Whorl, 3rd–5th century. Metropolitan Museum of Art 20.2.37**  
+**43. Spindle Whorl, 3rd–5th century. Metropolitan Museum of Art 20.2.37**  
 At 8:22  
 Public domain (Met Open Access) · <https://www.metmuseum.org/art/collection/search/475044>
 
-**42. Letter of Ausonius to Apa Paphnutius, papyrus, 4th century. P. Lond. VI 1924**  
+**44. Christ and Abbot Menas, painted wooden panel from the monastery of Bawit. Louvre, Paris, E 11565**  
+At 9:15  
+Photo: Draceane · public domain · <https://commons.wikimedia.org/wiki/File:Kristus_a_svat%C3%BD_Menas.jpg>  
+Dates given for it run from the 6th to the 8th century. The label calls Menas “Apa” and names him head of the monastery.
+
+**45. Letter of Ausonius to Apa Paphnutius, papyrus, 4th century. P. Lond. VI 1924**  
 At 9:32  
 Public domain · <https://archive.org/details/jewschristiansin00bell>  
 H. I. Bell, Jews and Christians in Egypt (London, 1924). Plate IV. The book prints it with the letters to Paphnutius, Valeria’s among them. It is not her letter.
 
-**43. Theophilus, bishop of Alexandria, on a papyrus world chronicle. Pushkin Museum, Moscow**  
+**46. Theophilus, bishop of Alexandria, on a papyrus world chronicle. Pushkin Museum, Moscow**  
 At 9:47, 10:42  
 Public domain · <https://archive.org/details/bub_gb_gdYsAAAAYAAJ>  
 A. Bauer and J. Strzygowski, Eine alexandrinische Weltchronik (Vienna, 1905). Plate VI verso. The pale lines beside the papyrus are the editors’ reconstruction. Usually dated to about the sixth century. Paper toned darker.
 
-**44. Christ enthroned, wall painting from a cell at the Monastery of Apa Jeremiah, Saqqara**  
+**47. Christ enthroned, wall painting from a cell at the Monastery of Apa Jeremiah, Saqqara**  
 At 10:02  
 Public domain · <https://archive.org/details/cu31924028671265>  
-J. E. Quibell, Excavations at Saqqara, 1907–1908 (Cairo, 1909). Frontispiece, a watercolour copy of the painting.
+J. E. Quibell, Excavations at Saqqara, 1907–1908 (Cairo, 1909). Frontispiece, a watercolour copy of the painting. It shows how later monks pictured Christ, not what the monks of 399 believed.
 
-**45. Church of the Monastery of St Bishoi, Wadi Natrun**  
+**48. Christ enthroned, above Mary and the apostles, painted niche from the monastery of Bawit. Coptic Museum, Cairo**  
+At 10:11  
+Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/41523983@N08/49764462077/>  
+6th or 7th century. It shows how later Egyptian monks pictured Christ. It does not show what the monks of 399 believed about God’s form.
+
+**49. Church of the Monastery of St Bishoi, Wadi Natrun**  
 At 11:46  
 Public domain · <https://archive.org/details/jstor-3252813>  
 The Coptic Monasteries of the Wadi Natrun, Bulletin of the Metropolitan Museum of Art (1911). Figure 2.
+
+**50. Painted walls under a brick dome, Monastery of St Macarius, Wadi Natrun, 2016**  
+At 11:56  
+Photo: Ibrahim El-Mezayen · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Macarius_the_Great_-_Wadi_El-Natroun.jpg>  
+The one picture in the film that shows the present day. The photographer does not say which part of the monastery it is.
 
 ## Part 2. The maps
 

@@ -26,10 +26,6 @@ def AREA(names, end, start=((31.0, 29.6), 17), **more):
     return PLACES(names, (start, end), now=NOW, **more)
 
 
-def WAIT(what):
-    return NAME([('Picture to come', 0)], sub=what, bg=(48, 40, 30))
-
-
 timeline([
     (0.0, OPENING(IMG('nile.jpg', '', key='nile'), 'Psalms at the Ninth Hour', 'The Desert Monastics of Egypt, about 320–430')),
     (4.4, AREA(['Alexandria', 'Nitria'], DELTA, label_at={'Nitria': 2.6}, below=('Nitria',))),
@@ -49,7 +45,7 @@ timeline([
     (98.04, IMG('hymn-sherd.jpg', 'A hymn on a piece of pottery · Thebes, about 600', key='sherd')),
     (104.6, IMG('village-fields.jpg', 'Village and fields near Bawit · photographed about 1902', key='pan')),
     (116.78, AREA(['Tabennisi', 'Alexandria'], EGYPT)),
-    (120.8, WAIT('Roman army fort at Luxor, painted about 300 · 2')),
+    (120.8, IMG('luxor.jpg', 'Roman wall painting, Luxor · an army camp from about 300 · modern photograph', key='object')),
     (126.78, IMG('store-bin.jpg', 'Storage jars in a monastery at Thebes · about 600', key='land-in')),
     (133.7, AREA(['Tabennisi'], ((32.4, 26.4), 6), start=EGYPT)),
     (140.04, IMG('storeroom-jars.jpg', 'Storage jars in a monastery at Thebes · about 600', key='land-in')),
@@ -78,10 +74,10 @@ timeline([
     (311.98, IMG('letter-sherd.jpg', 'Writing on a piece of pottery · Thebes, 600s', key='sherd')),
     (319.16, QUOTECARD('O God, come to my help.', 'Psalm 70', bg=DARK)),
     (325.16, AREA(['Constantinople', 'Nitria'], ((30, 35.6), 26), start=((30, 35.6), 30), line=('Constantinople', 'Nitria', 1.0))),
-    (330.74, NAME([('gluttony · lust · love of money', 3.4), ('sadness · anger · vanity · pride', 7.2), ('acedia', 11.0)], sub='the tempting thoughts, as the narration gives them')),
-    (342.88, IMG('window-light.jpg', 'Window from a monastery at Thebes · about 600', key='object')),
+    (330.74, NAME([('gluttony · lust · love of money', 4.6), ('sadness · anger · vanity · pride', 7.6), ('acedia', 11.1)], sub='the tempting thoughts, as the narration gives them')),
+    (345.2, IMG('window-light.jpg', 'Window from a monastery at Thebes · about 600', key='object')),
     (351.98, IMG('cell-wall.jpg', 'A room in a monastery at Thebes · about 600', key='land-out')),
-    (359.38, WAIT('Roman watermill at Barbegal, Gaul · 3')),
+    (359.38, IMG('barbegal.jpg', 'Aqueduct that fed the Roman watermills at Barbegal, Gaul · modern photograph', key='land-in')),
     (369.12, IMG('nile.jpg', 'The Nile · photographed 1853–54', key='land-out')),
     (375.64, NAME([('Love is its child', 0)], sub='Evagrius')),
     (378.68, IMG('three-monks.jpg', BAWIT, key='monks-out')),
@@ -108,7 +104,7 @@ timeline([
     (532.46, IMG('chalice.jpg', 'Bronze chalice · Egypt, 5th–6th century', fit=(1.06, 1.0, 0.5))),
     (537.57, IMG('saqqara-church.jpg', JEREMIAH, key='land-out')),
     (548.18, IMG('monks-wall.jpg', 'Monks painted on a wall at Bawit · 6th–8th century', key='wall-top')),
-    (555.22, WAIT('Christ and Abbot Menas, Bawit · 1')),
+    (555.22, IMG('menas.jpg', 'Christ and Abbot Menas · painted panel, Bawit · 6th–8th century', key='menas')),
     (559.4, IMG('nile-philae.jpg', 'The Nile · photographed 1853–54', key='land-in')),
     (566.78, IMG('store-bin.jpg', 'Storage jars in a monastery at Thebes · about 600', key='land-out')),
     (572.42, IMG('letter-paphnutius.jpg', 'Another letter to a monk Paphnutius · papyrus, 4th century', key='page')),
@@ -116,7 +112,7 @@ timeline([
     (587.24, IMG('theophilus.jpg', 'Theophilus, bishop of Alexandria · papyrus, about 6th century', fit=(1.0, 1.08, 0.4))),
     (593.8, NAME([('God has no body', 0.4)], sub='the letter of Theophilus')),
     (602.42, IMG('christ-saqqara.jpg', 'Christ · copy of a monk’s cell painting, Saqqara', key='hands')),
-    (611.26, WAIT('Christ enthroned, Bawit · 4')),
+    (611.26, IMG('christ-bawit.jpg', 'Christ enthroned · painted niche, Bawit · 6th–7th century', key='niche')),
     (615.34, AREA(['Scetis'], DELTA, start=EGYPT)),
     (621.58, IMG('cell-wall.jpg', 'A room in a monastery at Thebes · about 600', key='land-in')),
     (626.7, QUOTECARD('They have taken my God away from me, and I have no one to hold on to. I do not know whom to worship.', 'Serapion', bg=DARK, width=1200)),
@@ -130,6 +126,6 @@ timeline([
     (695.74, IMG('macarius-manuscript.jpg', 'Page from the library of St Macarius, Scetis · medieval', key='page-2')),
     (702.94, AREA(['Scetis'], DELTA, start=EGYPT)),
     (706.6, IMG('bishoi-domes.jpg', 'Monastery of St Bishoi, Wadi Natrun · photographed about 1911', key='land-in')),
-    (716.24, WAIT('St Macarius’s monastery today, buildings only · 5')),
+    (716.24, IMG('macarius-today.jpg', 'Inside St Macarius’s monastery, Wadi Natrun, today · photographed 2016', key='dome')),
     (724.4, END),
 ], DURATION)

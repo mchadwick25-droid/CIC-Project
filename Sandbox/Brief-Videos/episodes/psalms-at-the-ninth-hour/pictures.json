@@ -64,11 +64,6 @@
   "credit": "Public domain (Met Open Access)",
   "source": "https://www.metmuseum.org/art/collection/search/475044"
  },
- "comb.jpg": {
-  "caption": "Comb, 4th century. Metropolitan Museum of Art 31.8.39",
-  "credit": "Public domain (Met Open Access)",
-  "source": "https://www.metmuseum.org/art/collection/search/477774"
- },
  "tunic.jpg": {
   "caption": "Tunic, 4th–7th century. Metropolitan Museum of Art 33.10.48",
   "credit": "Public domain (Met Open Access)",
@@ -242,7 +237,7 @@
   "caption": "Christ enthroned, wall painting from a cell at the Monastery of Apa Jeremiah, Saqqara",
   "credit": "Public domain",
   "source": "https://archive.org/details/cu31924028671265",
-  "note": "J. E. Quibell, Excavations at Saqqara, 1907–1908 (Cairo, 1909). Frontispiece, a watercolour copy of the painting."
+  "note": "J. E. Quibell, Excavations at Saqqara, 1907–1908 (Cairo, 1909). Frontispiece, a watercolour copy of the painting. It shows how later monks pictured Christ, not what the monks of 399 believed."
  },
  "theophilus.jpg": {
   "caption": "Theophilus, bishop of Alexandria, on a papyrus world chronicle. Pushkin Museum, Moscow",
@@ -256,10 +251,34 @@
   "source": "https://archive.org/details/jstor-3252813",
   "note": "The Coptic Monasteries of the Wadi Natrun, Bulletin of the Metropolitan Museum of Art (1911). Figure 2."
  },
- "baramus.jpg": {
-  "caption": "Monastery of Baramus, Wadi Natrun",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/jstor-3254177",
-  "note": "H. G. Evelyn White, The Monasteries of the Wadi Natrun, Bulletin of the Metropolitan Museum of Art (1920)."
+ "menas.jpg": {
+  "caption": "Christ and Abbot Menas, painted wooden panel from the monastery of Bawit. Louvre, Paris, E 11565",
+  "credit": "Photo: Draceane · public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kristus_a_svat%C3%BD_Menas.jpg",
+  "note": "Dates given for it run from the 6th to the 8th century. The label calls Menas “Apa” and names him head of the monastery."
+ },
+ "luxor.jpg": {
+  "caption": "Roman paintings over older Egyptian carvings, Luxor temple",
+  "credit": "Photo: Jocelyn Erskine-Kellie · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/42201095@N03/4333420104/",
+  "note": "The temple became part of a Roman army camp about 300. We do not say that Pachomius was held here. A modern window frame is cropped out."
+ },
+ "barbegal.jpg": {
+  "caption": "Roman aqueduct at the watermills of Barbegal, near Arles, France",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/41523983@N08/15206342852/",
+  "note": "Built in the 2nd century to drive a group of flour mills. It stands in the south of Gaul, where Cassian later wrote; nothing says he had it in mind. Modern houses are cropped out."
+ },
+ "christ-bawit.jpg": {
+  "caption": "Christ enthroned, above Mary and the apostles, painted niche from the monastery of Bawit. Coptic Museum, Cairo",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/41523983@N08/49764462077/",
+  "note": "6th or 7th century. It shows how later Egyptian monks pictured Christ. It does not show what the monks of 399 believed about God’s form."
+ },
+ "macarius-today.jpg": {
+  "caption": "Painted walls under a brick dome, Monastery of St Macarius, Wadi Natrun, 2016",
+  "credit": "Photo: Ibrahim El-Mezayen · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Macarius_the_Great_-_Wadi_El-Natroun.jpg",
+  "note": "The one picture in the film that shows the present day. The photographer does not say which part of the monastery it is."
  }
 }
