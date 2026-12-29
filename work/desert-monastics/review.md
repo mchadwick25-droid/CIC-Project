@@ -484,3 +484,36 @@ Best lines: "I was afraid, but I said nothing"; "They have taken my God away fro
 The ending works. "Rise before dawn to sing" quietly answers the psalms at the ninth hour without a sermon. The Latin and Benedict paragraph before it is useful but a little textbook.
 
 I would use this in class, after fixing the Theophilus passage.
+
+---
+
+# New reviewer, final wording
+
+The final wording is **ready after a few one-line fixes**. No structural problem remains. The two paragraphs on God's form now have the majority, the cause, the arming of the monks and the narrow escape, and all of it matches Sozomen 8.11 and 8.13, Socrates 6.7 and Cassian, *Conferences* 10.2–3.
+
+**Narrative: two fixes, two refinements**
+1. **"He would not come out to her"** goes slightly beyond the source. Both *Lives* say only that he sent the porter, with word that she should not be sad at not having seen him (Amélineau, pp. 36 and 380). "Would not" supplies a refusal. Use "He did not come out to her, but sent word…".
+2. **"one of them standing to sing while the rest sat and listened"** still sounds like one singer for all twelve psalms. *Institutes* 2.11 has two to four brethren sharing them. Use "one at a time standing to sing…". The brief already has this right.
+3. **"By day, alone in their cells"**: drop "alone". *Institutes* 3.2 says only "in their cells", and 2.12 allows a cell to be shared with one companion. The rest of the sentence is supported by 3.2, and "by heart" by 2.15.
+4. **"They remembered, at Scetis, how a monk had done wrong"** says who remembered it and where, which *Sayings* I.542 does not. Use "It was remembered that once, at Scetis, a monk had done wrong…".
+
+**Brief**
+1. **Afterwards: "Moses the Ethiopian and seven others were killed"** is wrong. In *Sayings* II.45 there are seven brethren with Moses. One hides, and sees seven crowns come down on the slain. That makes Moses and six others. The error was in the version I first reviewed, and I missed it.
+2. **Apollo row:** mark the quotation "(modernized)".
+3. **Missing full stops:** "the communities Cassian knew They sang" and "Sixth century That it later guided".
+4. **"The place was settled again, and raided again"** and the 407–408 date have no source. Move them under the "general knowledge" note, or cite one.
+
+**Checked and sound**
+- **Apollo saying:** it matches the *Historia Monachorum* in Budge. Its new place, after the slander, adds no comment.
+- **The slander after Moses:** the narrative stays with Palladius, and the brief now records the Arabic version fairly.
+- **Pachomius:** "forced into the army" and the prison scene are supported, and "the followers of Pachomius told" is the right framing.
+- **Latin Rule:** "for Latin speakers were living in his houses" is supported by Jerome's preface.
+- **Raids:** moving them to the brief is acceptable. The violence among the monks themselves stays in the narrative.
+- **Ending:** it is now properly attributed to the monks' own account. A search summary of the monastery's website (https://stmacariusmonastery.org/?p=7326) supports about 120 monks, but I did not open the page, and it appears to be undated.
+- **Other brief rows:** apart from the points above, the changed rows match the narrative and their sources.
+
+**Mark's rule:** only narrative items 1 and 4 fail it, both slightly. Every other changed sentence passes. The piece runs to about 1,530 words, a little over 10 minutes.
+
+I changed no files. Reviewed: /home/user/CIC-Project/work/desert-monastics/narrative.md and /home/user/CIC-Project/work/desert-monastics/reference-brief.md. The diff I ran also displayed the few lines added to research.md; I did not rely on them.
+
+Every correction listed here was then made as the reviewer worded it.
