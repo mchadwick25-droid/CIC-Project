@@ -53,7 +53,7 @@ The Desert Monastics of Egypt, about 320–430. Quotations marked "modernized" b
 
 ## Words kept in their own form
 
-- **Abba, Amma.** Father and mother, titles for people whom others sought out for guidance. Palladius writes "Amma Talis" (*LH* 59.1), and says of a holy woman, "she is mother both of me and you", explaining that this is what they call spiritual women (*LH* 34.6). The sayings use *abba* throughout. Cassian's Latin has *abbas*, which Gibson translates "Abbot".
+- **Abba, Amma.** Father and mother, titles for people whom others sought out for guidance. Palladius writes "Amma Talis" (*LH* 59.1), and says of a holy woman, "she is mother both of me and you", explaining that this is what they call spiritual women (*LH* 34.6). The sayings use *abba* throughout. Cassian's Latin has both *abbas* and *abba* (*Institutes*, ed. M. Petschenig, CSEL 17), which Gibson translates "Abbot".
 - **Logismoi.** Literally "thoughts". Evagrius means tempting thoughts, which demons use (*Praktikos* 6); Dysinger translates "[tempting-]thoughts".
 - **Acedia.** Listlessness, restlessness and disgust with the place, the work and the life, "the noonday demon" (*Praktikos* 12). No one English word covers it.
 - **Apatheia.** Dysinger glosses it "dispassion". A person once "subject to passions" crosses over to it "by the mercy of Christ" (*Praktikos* 33). Its signs are tranquillity and looking at matters "calmly" (64), and remaining undisturbed even by the memory of things (67). It is not apathy: "Charity is the offspring of apatheia" (81), the line behind "Love, he said, is its child". Cassian's "purity of heart" is commonly understood as his way of putting the same idea in Latin (general knowledge).
