@@ -3,19 +3,29 @@
 **The question.** What did they love enough to live by, and what became of it? Their own answer, from Edessa: wherever Christians live, local laws "do not hinder them from obeying the law of their Sovereign, Christ."
 
 ## The way in
-1. **A conversation in Edessa, soon after 200 (recommended).** Young men are talking at a friend's house when the teacher Bardaisan walks in. One, Avida, asks why God did not make people unable to do wrong. His friends have told him to just believe. "I cannot believe," he says, "unless I be convinced." The answer leads to how Christians live: on the first day of the week they gather, and in Edessa they do not kill a wife or sister for adultery, as custom there did. It opens onto everything else. The risk: later Christians condemned Bardaisan. We say so, and it becomes part of the story.
+1. **A conversation in Edessa, soon after 200 (recommended).** Young men are talking at a friend's house when the teacher Bardaisan walks in. One, Avida, asks why God did not make people unable to do wrong. His friends have told him to just believe. "I cannot believe," he says, "unless I be convinced." The answer leads to how Christians live: on the first day of the week they gather, and in Edessa they do not kill a wife or sister for adultery, as custom there did. It opens onto everything else. The risks: his was a learned circle, not a typical one, and later Christians condemned him. We say both.
 2. **The flood of 201.** By night the river breaks the wall, kills over two thousand and destroys "the temple of the church of the Christians." Vivid, but it tells us nothing they believed. Better as one or two sentences.
 3. **Habib's mother,** dressed in white, walking out with her son to his burning. Very strong, but it would make this a story about martyrdom.
 
-## Essential, and what each part gives
-- **Bardaisan's circle:** belief, freedom, conduct, learning.
-- **King Abgar, briefly:** the story Edessa told about itself.
-- **Habib, a village deacon, about 310:** Scripture read in secret from village to village. His family and neighbours were jailed to draw him out. Some Jews and pagans helped wrap and bury him.
-- **Nisibis, the frontier city:** three Persian sieges, told by Ephrem, who lived through them; then Rome gives the city away in 363.
-- **Ephrem in Edessa:** hymns, women's voices, rival Christians, his words against Jews, and the famine.
-- **410:** the ending. A letter carrying the name of Edessa's bishop is read to the bishops of Persia, and the bishop of Nisibis signs among them.
+## What is core
+Tests: did they return to it themselves, in more than one kind of source; would the portrait be false without it; does it show belief lived out or changing; is it distinctive?
 
-**Interesting, not essential (Reference Brief):** the woman who ran with her child to the assembly the emperor Valens had banned; Egeria's visit; the Acts of Thomas; Thomas's bones; the miracle stories of the sieges.
+| Core | Where they return to it | Shown by | Distinctive? |
+|---|---|---|---|
+| **A life under Christ's law,** self-control above all | Bardaisan, Ephrem, the martyr accounts, the Addai story | Bardaisan's circle; the vowed men and women of Nisibis, "a fourth yea a third" of the flock in one hymn | The ideal is shared. Vowed people living among their neighbours are characteristic here |
+| **Christ the healer** | The Abgar letter ("the Good Physician"), Addai's preaching, the martyrs, Ephrem | King Abgar, briefly, as Edessa's own story | Shared image; the story is theirs |
+| **Scripture read, and faith sung** | Addai, Habib, Ephrem | Habib reading in villages; Ephrem's hymns, women's voices | Teaching through hymns is strongly theirs |
+| **Holding fast** | Martyr accounts, hymns, church buildings | Habib, about 310; Jews and pagans helped wrap and bury him. *Unusual: most of those arrested were released* | Shared |
+| **Disaster read as God's correction and rescue** | Ephrem's hymns on the sieges and on the loss of the city | Nisibis, 338 to 363 | Biblical and shared; the frontier city is theirs |
+| **Who is the true church?** | Ephrem, the emperor Julian's letter, the Chronicle | Ephrem against Bardaisan, Marcion, Mani and the "Arians" | Shared; unusually crowded in Edessa |
+| **Hostility to Jews** | Addai, Ephrem | Ephrem's warning against a neighbour's Passover bread | Shared, and severe here |
+| **Care for the poor and sick** | Bardaisan, Addai, Ephrem on his bishops | Ephrem's beds in the famine. *Unusual in scale* | Shared |
+
+**Ending, 410:** a letter carrying the name of Edessa's bishop is read to the bishops of Persia, and the bishop of Nisibis signs among them.
+
+**Only interesting (Reference Brief):** the woman who ran with her child to the assembly the emperor Valens had banned; Egeria's visit; the Acts of Thomas; Thomas's bones; the siege miracles.
+
+**Where published overviews differ.** The short reference entries I could open stress the Syriac language, literature, origins and doctrinal quarrels. The sources themselves return far more to chastity, healing and deliverance. My first draft of this plan had underplayed the vowed life. The sources decide, so it is now core.
 
 ## What the sources support
 | | They show | They are silent or thin |
@@ -29,12 +39,12 @@
 | **Against them** | Ephrem's vicious language about Jews; an attack by Edessa's "Arian" church on other Christians | The victims' side |
 
 ## Dates, and Persia
-201 to 410 is right: from the first dated mention of a church to the synod that places Nisibis in the Persian church. Nisibis is ours until 363. After that its Christians belong to the church under Persia, whose martyrs and teachers, including Aphrahat, we leave to that profile.
+201 to 410 is right: from the first dated, though disputed, mention of a church to the synod that places Nisibis in the Persian church. Nisibis is ours until 363. After that its Christians belong to the church under Persia, whose martyrs and teachers, including Aphrahat, we leave to that profile.
 
 ## How firm it is
 - **Certain:** Christians in Edessa by about 200; the sieges; Nisibis surrendered in 363; Ephrem's hymns; the synod of 410.
-- **Disputed:** the exact wording about the church in the flood; details and dates of Habib's trial; **who left Nisibis.** The soldier Ammianus says everyone was ordered out in three days. Ephrem says God did not scatter them. The line about wives and sisters is in the Syriac text but not in Eusebius's Greek extract.
+- **Disputed:** whether the flood entry's words about a church are original (Walter Bauer argued they were added later); details and dates of Habib's trial; **who left Nisibis.** The soldier Ammianus says everyone was ordered out in three days. Ephrem says God did not scatter them. The line about wives and sisters is in the Syriac text but not in Eusebius's Greek extract.
 - **Legend:** Abgar's letters with Jesus, and Addai's first-century mission. We say, "Edessa told this story," and never use it as a first-century record.
 
 ## Length
-**About 8 minutes, 1,100 to 1,200 words.** Two cities, two centuries and an honest account of the quarrels need the top of the range. For comparison, "The Potters' Songs" is 1,573 words, about 11 minutes at the same pace. If 8 is too long, Abgar shrinks first.
+**About 8 minutes, 1,100 to 1,200 words.** Two cities, two centuries and an honest account of the quarrels need the top of the range. For comparison, "The Potters' Songs" is 1,573 words, about 11 minutes at the same pace. Not every core theme needs its own scene.

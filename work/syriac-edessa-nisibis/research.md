@@ -7,7 +7,7 @@ Short forms: **ANF 8**, Ante-Nicene Fathers vol. 8 (1886). **NPNF**, Nicene and 
 ## 1. Evidence by subject
 
 ### Edessa about 200
-- **Flood, November 201.** Chron. Ed. 8 (Cowper). River Daisan breaks the west wall at night; over two thousand die; "they destroyed the temple of the church of the Christians." King Abgar watches by torchlight, remits taxes for five years, bans building by the river. The entry names the scribes who recorded it and the archivists who received it. The Chronicle itself was compiled about 540. The first dated notice of a church there. The phrase about the church has been questioned by some scholars; I have not yet opened that argument.
+- **Flood, November 201.** Chron. Ed. 8 (Cowper). River Daisan breaks the west wall at night; over two thousand die; "they destroyed the temple of the church of the Christians." King Abgar watches by torchlight, remits taxes for five years, bans building by the river. The entry names the scribes who recorded it and the archivists who received it. The Chronicle itself was compiled about 540. The first dated notice of a church there. W. Bauer, *Orthodoxy and Heresy in Earliest Christianity*, ch. 1 (English online, ccat.sas.upenn.edu, opened), argues the words about the church are a later addition: Chron. Ed. 12 has the church's foundations first laid in 313. GEDSH, "Edessa", accepts the notice.
 - **Bardaisan, Book of the Laws of Countries.** ANF 8, pp. 723–734. A dialogue written down by his pupil Philip. He lived 154 to about 222.
   - Setting: friends visiting "our brother Shemashgram"; Bardaisan comes in and asks what they were talking about (p. 723).
   - Avida: if God is one and made people, why did he not make them unable to do wrong? His friends say, "Only believe, and thou wilt then be able to know everything." Avida: "I cannot believe unless I be convinced" (pp. 723–724).
@@ -65,6 +65,13 @@ Read online or not at all: Ephrem *Against Heresies*, *Against Julian* and *Unle
 
 ## 4. Still to check before writing
 1. An English or Syriac check on every Ephrem line now known only in German.
-2. The argument over the church in the flood entry, and over Chron. Ed. 51.
+2. Replies to Bauer on the flood entry; the argument over Chron. Ed. 51.
 3. Modern scholarship on who left Nisibis in 363.
 4. Sourced pronunciations.
+
+## 5. What is core: evidence for the tests
+- **Self-control and vowed life.** Bardaisan (ANF 8, p. 733); Ephrem, *Nisibene Hymns*, where words for chastity recur constantly (for example XV, XIX.3 and 6, XXI.4 to 5); Daughters of the Covenant (Burkitt p. 90); *Doctrine of Addai* pp. 33, 47 to 48. The Syriac behind "sanctified" in XIX.6 needs checking.
+- **Healer.** *Addai* pp. 4 and 18; Shmona: "our Light and our Physician and our Life" (Burkitt p. 93); Ephrem, "Thou Healer of all" (Nis. IV.16).
+- **Deliverance and correction.** Nis. I to III, XI; *Against Julian* II.
+- **Others arrested with Shmona and Guria** were punished or fined and released (Burkitt pp. 91 to 92). So the martyrs are the exception.
+- **Overviews opened, for proportion only, not as evidence:** GEDSH entries on Edessa, Nisibis, Ephrem and the Bnay Qyama; Syriaca.org, "About Syriac"; EBSCO, "Syriac literature". Britannica, the Met and Iranica refused automated reading and were left alone. No long scholarly introduction was available to read in full.
