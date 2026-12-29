@@ -23,7 +23,6 @@ def AREA(names, end, start=WIDE, **more):
 
 
 DARK = (26, 24, 22)
-EPHREM = 'Later imagining · Ephrem · modern mosaic in a Syriac Orthodox cathedral'
 
 timeline([
     (0.0, OPENING(IMG('serjilla.jpg', '', key='serjilla'), 'The Potters’ Songs', 'Syriac Orthodox Christianity, 451–636')),
@@ -50,7 +49,7 @@ timeline([
     (99.4, IMG('rabbula-women.jpg', 'Women at the cross · Rabbula Gospels · Syriac, dated 586', fit=(0.92, 1.0, 0.3))),
     (106.74, NAME([('The apostle Paul, on women in church', 0)], sub='1 Corinthians 14:34')),
     (112.06, NAME([('Women “were not allowed to speak in church”', 0)], sub='Jacob of Serugh, on the time before Ephrem')),
-    (117.02, IMG('ephrem.jpg', EPHREM, key='ephrem')),
+    (117.02, IMG('rabbula-women.jpg', 'Women at the cross · Rabbula Gospels · Syriac, dated 586', fit=(1.0, 0.92, 0.3))),
     (123.24, QUOTECARD('…a new sight of women uttering the proclamation; and behold, they are called teachers among the congregations.',
                        'Jacob of Serugh, on Ephrem’s choirs', bg=DARK, width=1300)),
     (131.88, IMG('rabbula-canon.jpg', 'The baptism of Christ, at left · Rabbula Gospels · Syriac, dated 586', fit=(1.0, 1.05, 0.4))),
