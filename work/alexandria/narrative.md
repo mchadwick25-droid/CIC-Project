@@ -6,13 +6,13 @@ Around the year 200, in Alexandria, the great seaport of Egypt, a Christian teac
 
 Give thanks before you eat, he tells them, and again before you sleep. In another book he describes the life of a mature believer. "We keep our whole life as a festival," he writes. "We farm our fields giving praise. We sail the sea singing hymns."
 
-Who first brought the faith to Alexandria is not known. A tradition written down about a century after Clement names Mark, the writer of the Gospel. In Clement's day some Christians followed other teachers, such as Basilides, who had taught in the city two generations before. When people objected that Christians disagreed too much to be believed, Clement answered that Jews and philosophers had their sects too.
+Who first brought the faith to Alexandria is not known. A tradition written down about a century after Clement names Mark, the writer of the Gospel. In Clement's day some Christians followed other teachers, such as Basilides, who had taught in the city two generations before. When people objected that Christians disagreed too much to be believed, Clement answered that Jews and philosophers had their sects too, and that Jesus had said false teaching would grow up among the true, like weeds among the wheat.
 
 Clement called Christ the Word of God, who had made the world and spoken through the prophets, and who had now become human. "The Lord was laid low," he wrote, "and humanity rose up." There was no more need to go to Athens in search of learning. "The Word himself has come to us from heaven," the teacher "from whom all instruction comes."
 
 Women and men, Clement said, have the same God and the same teacher, and are capable of the same goodness. He also said that the husband is the head of the wife.
 
-He did not ask Greeks to throw their learning away. Philosophy, he said, had been given to them to lead them to Christ, as the Law had been given to the Jews. But most believers were afraid of it, he says, "as children are afraid of goblin masks."
+Philosophy, Clement said, had been given to the Greeks to lead them to Christ, as the Law had been given to the Jews. But most believers feared that it would lead them astray. They were afraid of it, he says, "as children are afraid of goblin masks."
 
 In those years a Christian named Leonides was teaching his eldest son at home. Every day, before the boy's Greek lessons, he had him learn passages of Scripture and recite them. The boy kept asking what they really meant. His father told him not to ask beyond his years, and privately thanked God for him.
 
@@ -20,9 +20,9 @@ When the boy was sixteen, his father was beheaded for his faith, and the family'
 
 The bishop, Demetrius, put him in charge of teaching newcomers to the faith, and pupils came from morning until evening. The words of Scripture, Origen taught, have one meaning that shows at first sight, and another that most people miss. He learned Hebrew. He consulted Jewish scholars, and he debated with Jews, studying their text of the Scriptures so that they would not laugh at Gentile believers for not knowing it. A friend named Ambrose paid for secretaries to take down his words, and for copyists, young women among them.
 
-But his own bishop turned against him. When bishops in Palestine invited Origen to preach, Demetrius protested that he was not a priest. Later they made him one, and Demetrius wrote to churches everywhere to condemn him. Origen left. He had come through a storm, he wrote, and God had "brought us out of Egypt." Two of his pupils became bishops of Alexandria, one after the other.
+When bishops in Palestine invited Origen to preach, Demetrius protested that this was unheard of, since he was not a priest. They answered that it was often done. Some years later they made him one, and Demetrius wrote against him to bishops everywhere. His charge, says the historian Eusebius, was something he had long known and once excused: that Origen, when young, had taken a saying of Jesus literally and castrated himself. Origen left the city. He had come through a storm, he wrote, and God had "brought us out of Egypt." Two of his pupils became bishops of Alexandria, one after the other.
 
-On Wednesdays and Fridays the Scriptures were read in church, and teachers explained them. Those were days of fasting: Wednesday for the plot against Jesus, Friday for his suffering. Sunday was a day of joy, because on it he rose, and on Sundays they did not even kneel.
+By an old custom, a later historian says, the Scriptures were read in church on Wednesdays and Fridays, and teachers explained them. Those were days of fasting: Wednesday for the plot against Jesus, Friday for his suffering. Sunday was a day of joy, because on it he rose, and on Sundays they did not even kneel.
 
 One man who had worshipped with them for years came in tears to Dionysius, the second of those bishops. He had just heard the questions and answers at a baptism. His own, long ago in another Christian group, had been nothing like it, and he begged to be baptized again. Dionysius did not dare. For years, he told him, you have heard the thanksgiving and joined in the Amen. You have stood at the table and held out your hands for the holy food, the body and blood of our Lord. Take courage, and come. But the man went on grieving.
 
@@ -38,4 +38,6 @@ Some thirteen years later, after civil war in the city, came plague. Dionysius w
 
 In 303 persecution began again. Three years into it another bishop, Peter, set out how those who had given way might return. Some masters had sent their Christian slaves to sacrifice in their place. The slaves were to do penance for a year, and the masters for three. They and their slaves, he reminded them, have one Master in heaven. In 311 Peter was beheaded.
 
-Peace came soon afterwards, and then a dispute that began in Alexandria, over how Christ is the Son of God, divided churches across the empire. But the teaching went on. Later in that century a visitor came four times to see an old man there named Didymus. He had been blind since he was four, and had never learned to read. The visitor says that he explained the Old Testament and the New, word by word.
+Peace came soon afterwards. Then a priest of the city named Arius taught that the Son of God had a beginning: "There was a time when the Son was not." His bishop, Alexander, answered from the Gospel of John: "In the beginning was the Word." The dispute divided churches across the empire.
+
+Later in that century a visitor came four times to see an old man in Alexandria named Didymus. He had been blind since he was four, he said, and had never learned to read. Antony, the famous monk of the desert, had once come to his room and knelt there to pray. And Didymus, the visitor says, explained the Old Testament and the New, word by word.

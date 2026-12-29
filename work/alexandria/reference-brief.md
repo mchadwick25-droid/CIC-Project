@@ -2,7 +2,7 @@
 
 The Christians of Alexandria, Egypt, about 180 to 311.
 
-**Abbreviations.** HE: Eusebius of Caesarea, *Church History*, cited by book, chapter and section (tr. A. C. McGiffert, 1890; Greek ed. E. Schwartz, 1908, for Books VI–VII). ANF: *Ante-Nicene Fathers*, a nineteenth-century series of English translations, by volume. NPNF: *Nicene and Post-Nicene Fathers*, second series. The English translations used are in the public domain.
+**Abbreviations.** HE: Eusebius of Caesarea, *Church History*, cited by book, chapter and section (tr. A. C. McGiffert, 1890; Greek ed. E. Schwartz, 1908, for Books VI–VII). Clement's Greek was checked in O. Stählin's edition (1905–1909), in the Internet Archive scans. ANF: *Ante-Nicene Fathers*, a nineteenth-century series of English translations, by volume. NPNF: *Nicene and Post-Nicene Fathers*, second series. The English translations used are in the public domain.
 
 **Our main witnesses.** Clement (active about 180–215), Origen (about 185–254) and Dionysius (bishop about 247–264) speak in their own words. Dionysius survives largely in letters copied out by Eusebius. Eusebius wrote in the early 300s, in Palestine, and admired Origen; for Origen's youth he used letters and people who had known him (HE VI.2.1).
 
@@ -15,11 +15,11 @@ The Christians of Alexandria, Egypt, about 180 to 311.
 | "We keep our whole life as a festival" | *Miscellanies* (*Stromata*) VII.7 (ANF 2) | Firm. It belongs to a portrait of the mature believer, whom Clement calls the "gnostic", one who truly knows God |
 | How the faith arrived is not known; Mark | HE II.16.1: "they say" | See "Before Clement" |
 | Basilides taught in Alexandria two generations earlier | HE IV.7.3; Clement dates him to Hadrian's reign, 117–138, *Miscellanies* VII.17 | Good. Both writers opposed him |
-| The objection about disagreement, and the reply | *Miscellanies* VII.15 | Firm. Clement attributes the objection to Greeks and Jews, and also says that Christ had foretold such divisions |
+| The objection about disagreement, and the reply | *Miscellanies* VII.15 | Firm. Clement attributes the objection to Greeks and Jews. He adds that the faithful must not depart from the church's rule because others do, and in VII.17 he calls Basilides' teaching a late invention |
 | Christ the Word: maker, voice of the prophets, made human, teacher | *Exhortation to the Greeks* 1 and 11 (ANF 2) | Firm |
 | Women and men; the husband as head | *Instructor* I.4; *Miscellanies* IV.8 | Firm. The two statements are in different works; IV.8 holds both ideas together |
 | Philosophy given to the Greeks as the Law to the Jews | *Miscellanies* I.5 | Firm; he says "perhaps" of its being given directly. Our "Jews" is "Hebrews" in the text |
-| Most believers feared it | *Miscellanies* VI.10 | Clement's own report of people he disagreed with. We do not have their side |
+| Most believers feared it | *Miscellanies* VI.10 | Clement's own report of people he disagreed with, including the reason he gives for them. We have nothing in their own words |
 | Leonides and his son | HE VI.2.2–15 | Good for the outline. Eusebius heard the household details from others |
 | Beheading, seizure of property, the wealthy woman | HE VI.1; VI.2.12–14 | Good; the date is about 202. She also housed Paul, a popular teacher Eusebius calls a heretic, with whom Origen would not pray |
 | Origen teaching at seventeen | HE VI.3.1–3 ("in his eighteenth year") | Good; Eusebius cites Origen himself |
@@ -28,7 +28,7 @@ The Christians of Alexandria, Egypt, about 180 to 311.
 | Two levels of meaning in Scripture | *First Principles*, preface 8 (ANF 4) | Good. This part survives in Rufinus's Latin. Origen presents it as the whole church's belief |
 | Hebrew; Jewish scholars; debates | HE VI.16.1; *First Principles* I.3.4; *Letter to Africanus* 5–7 (ANF 4) | Good. How well he knew Hebrew is debated. The *Letter* was written later, and he does not say where each meeting took place |
 | Ambrose's secretaries and copyists | HE VI.18.1; VI.23.1–2 | Good. Ambrose had followed the teaching of Valentinus |
-| Demetrius against Origen | HE VI.19.16–19; VI.8.4–5; VI.23.4 | Good for events. Demetrius's case survives only through opponents. The bishops of Jerusalem and Caesarea called his protest "plainly untrue". Eusebius blames envy; the narrative does not |
+| Demetrius against Origen | HE VI.19.16–19; VI.8.4–5; VI.23.4 | Good for events. Demetrius's case survives only through opponents. On the preaching, the bishops of Jerusalem and Caesarea called his claim "plainly untrue" and gave examples. Origen then came home and resumed his work; the ordination was years later, about 231. Eusebius, who defends Origen, says that Demetrius had admired and encouraged him after the castration, and later had nothing else to accuse him of. He blames "human weakness". The narrative reports the charge, not the motive. Some scholars doubt that the castration happened |
 | "Brought us out of Egypt" | *Commentary on John* VI.1 (ANF 9) | Firm. About 231 |
 | Two pupils became bishops | Heraclas and Dionysius: HE VI.3.2; VI.26; VI.29.4; VI.35 | Good |
 | Scripture and teaching on Wednesdays and Fridays | Socrates, *Church History* V.22, writing about 440 | Good. He calls it an ancient custom and says Origen usually taught on those days. The published English adds "in Passion week"; the Greek does not say this (ed. R. Hussey, 1853) |
@@ -41,8 +41,8 @@ The Christians of Alexandria, Egypt, about 180 to 311.
 | Plague | HE VII.22 | One Christian witness, praising his own. The contrast with pagans should be read with that in mind |
 | Peter's rules, and the masters and slaves | Canons 1, 6 and 7 (ANF 6) | Firm. The first canon dates itself to the fourth Easter of the persecution, 306 |
 | Peter beheaded | HE VII.32.31 | Firm; November 311. The long *Acts* of his death are later legend |
-| The dispute over the Son | Socrates I.5–6 (NPNF 2) | Firm. This is the Arian controversy, from about 318 |
-| Didymus | Palladius, *Lausiac History* 4 (tr. W. K. L. Clarke, 1918) | Good. Palladius visited four times in ten years, late in the 300s. "Never learned to read" is his report of what Didymus told him |
+| The dispute over the Son | Socrates I.5–6 (NPNF 2) | Firm. This is the Arian controversy, from about 318. Arius's sentence is as Socrates reports it; Alexander's reply is in his own letter, and refers to John 1:1 |
+| Didymus | Palladius, *Lausiac History* 4 (tr. W. K. L. Clarke, 1918) | Good. Palladius visited four times in ten years, late in the 300s. The blindness and the lack of schooling are what Didymus told him, and so is Antony's visit |
 
 ## Older translations put into present-day English
 
@@ -74,6 +74,10 @@ Birger Pearson held that the first missionaries and converts were Jews. Jews had
 
 Eusebius describes "a school of sacred learning" from ancient times, with Pantaenus, Clement and Origen as successive heads (HE V.10; VI.6). Many scholars doubt this. Roelof van den Broek called the idea of such a succession "completely false, at least until the second decade of the third century" (quoted by C. Kyriacou, *Religions* 14, 2023, of which we were able to read only part). Independent teachers with pupils are certain. From Demetrius's time there was teaching under the bishop's authority. The narrative speaks of teachers and teaching, not of a school.
 
+## The Melitian division
+
+Peter's rules for the fallen did not settle the matter. Melitius, a bishop in Upper Egypt, broke with him, and his followers formed a separate church throughout Egypt. Socrates, who is hostile to them, says that Peter had deposed Melitius for sacrificing during the persecution, that Melitius said he had been wronged, and that his followers later joined forces with the Arians (I.6). The usual modern view is that Melitius thought Peter too lenient and had ordained clergy in other bishops' territories. We have not checked that view in the documents themselves. The division belongs mainly to the Egyptian churches outside the city, and the narrative leaves it out.
+
 ## Neighbours, rivals and critics
 
 - **Jews.** Origen learned from Jewish scholars and defended their Scriptures against Christians who rejected them. He also taught that the church had inherited Israel's place, and Christian writers of the time often spoke of Jews with hostility. Peter's canon explains the Wednesday fast by saying that "the Jews took counsel for the betrayal of the Lord." The narrative says "the plot against Jesus". The Gospel account concerns particular leaders, and the wording has a harmful history.
@@ -83,15 +87,15 @@ Eusebius describes "a school of sacred learning" from ancient times, with Pantae
 
 ## What is recorded against them
 
-Masters sent Christian slaves to sacrifice for them. Peter condemned this, but he did not condemn slavery. Clement says a slave is known by a slavish character, not by being bought and sold, and he assumes that households have slaves. Many Christians sacrificed in 250. Clement complains of people who leave the lesson at the church door and go off to music and drinking (*Instructor* III.11). Dionysius writes of "hatred" towards Novatian, who refused reconciliation to those who had sacrificed (HE VII.8).
+Masters sent Christian slaves to sacrifice for them. Peter condemned this, but he did not condemn slavery. Clement says a slave is known by a slavish character, not by being bought and sold (*Instructor* III.11), and he assumes that households have slaves. Many Christians sacrificed in 250. Clement complains of people who leave the lesson at the church door and go off to music and drinking (*Instructor* III.11). Dionysius writes of "hatred" towards Novatian, who refused reconciliation to those who had sacrificed (HE VII.8).
 
 ## Later judgements on Origen
 
-Origen's speculations, on the soul before birth and the final restoration of all things among them, were disputed in his lifetime and long after. A later bishop of Alexandria, Theophilus, condemned his books around 400 (Socrates VI.7), and he was condemned again in the sixth century. Eusebius also says that he castrated himself as a young man (HE VI.8.1–3), a report some scholars doubt. His own profile is the place for these.
+Origen's speculations, on the soul before birth and the final restoration of all things among them, were disputed in his lifetime and long after. A later bishop of Alexandria, Theophilus, condemned his books around 400 (Socrates VI.7), and he was condemned again in the sixth century. His own profile is the place for these.
 
 ## Dates that are debated
 
-- **The plague letter.** Kyle Harper places it in 249–250. Sabine Huebner argues for Easter 263, the view she says most scholars hold (*Journal of Roman Archaeology* 34, 2021, pp. 151–174). The letter speaks of persecution, exile and civil war before the plague, which suits the later date, and we follow it.
+- **The plague letter.** Kyle Harper places it in 249–250. Sabine Huebner argues for Easter 263, in line, she says, with most scholars, who place it in the last years of Dionysius's life (*Journal of Roman Archaeology* 34, 2021, pp. 151–174). The letter speaks of persecution, exile and civil war before the plague, which suits the later date, and we follow it.
 - **The persecution of about 202.** Eusebius describes an attack on the churches by Severus. How far the emperor himself ordered it is doubted. The narrative does not say.
 - **250.** The order was for sacrifice to the gods. It was issued late in 249 or at the start of 250. Whether Decius had Christians chiefly in mind is debated. The narrative does not say.
 
@@ -104,7 +108,7 @@ The narrative says little about Egyptian-speaking Christians, because these writ
 ## Where the narrator interprets
 
 - **The title, and the thread of teaching,** are our choice. Clement calls Christ the teacher throughout the *Instructor*. That teaching mattered in this way to all the city's Christians is our reading of the sources that survive, most of which were written by teachers.
-- **"But the teaching went on"** rests on HE VII.32.30, which names Achillas as head of the school around 300, and on Palladius.
+- **The order of scenes is partly by subject.** The man who asked to be baptized again belongs to the later 250s, after the sacrifices of 250. The date of the Arsinoe debate is not known.
 
 ## Connected pieces
 
@@ -112,4 +116,9 @@ Clement; Origen; Dionysius; Peter of Alexandria; Basilides and Valentinus; the p
 
 ## For the reader's voice
 
-PRONUNCIATIONS
+From published dictionaries, respelled here:
+
+- Origen: *OR-i-jen* (Merriam-Webster; Dictionary.com)
+- Dionysius: *dye-uh-NISH-ee-us* or *dye-uh-NISS-ee-us* (Dictionary.com, for the name in general)
+
+We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Herais, *heh-RAH-iss*; Basilides, *bas-i-LYE-deez*; Arsinoe, *ar-SIN-oh-ee*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
