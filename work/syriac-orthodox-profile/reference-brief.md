@@ -15,9 +15,9 @@ Syriac Orthodox Christianity, Syria and Mesopotamia, 451–636. Locations for th
 | Severus gave the people of Antioch hymns because they loved songs | John of Beth Aphthonia, *Life of Severus* | An admirer's account; the hymns survive |
 | The hymn in the drought | *Hymns of Severus*, no. 253, PO 7, pp. 701–702; checked on the printed page | Strong for the text; ascribed to Severus's collection. A later hymn in the same set gives thanks for rain in January 515 (p. 703). The hymns survive in a Syriac translation that marks words the translator added. We quote only words it treats as original |
 | Euphemia | John of Ephesus, *Lives* 12, who knew her | One admiring witness. Her speeches are his report. His editor, E. W. Brooks, finds his dates for her confused, so we give none. She shows an ideal, not the average believer |
-| The travelling bishop | John of Ephesus, *Lives* 49. He is Jacob Baradaeus | Contemporary and admiring. John credits him and those with him with many bishops and two patriarchs (PO 18, p. 697). He was not the only one: John of Tella had ordained men by the hundred before him |
-| Hymns turned into Syriac in Cyprus | A note by Jacob of Edessa, 675; a manuscript note on Qenneshre | Good. The date 619–629 is Brooks's |
-| A new version of the New Testament | Notes in the manuscripts; *Gorgias Encyclopedic Dictionary*. The translator is Thomas of Harqel, about 616 | Strong |
+| Jacob Baradaeus | John of Ephesus, *Lives* 49 | Contemporary and admiring. John credits him and those with him with many bishops and two patriarchs (PO 18, p. 697). He was not the only one: John of Tella had ordained men by the hundred before him |
+| Paul of Edessa turned the hymns into Syriac in Cyprus | A note by Jacob of Edessa, 675; a manuscript note on Qenneshre | Good. The date 619–629 is Brooks's |
+| Thomas of Harqel's New Testament | Notes in the manuscripts; *Gorgias Encyclopedic Dictionary*, "Ḥarqlean Version" | Strong. Finished in 615/16 near Alexandria. It was a revision, not a first translation: it followed the version made for Philoxenus of Mabbug a century earlier, though how closely is debated, and it set out Greek variant readings |
 | The monks' singing | John of Ephesus, who was there as a boy | Eyewitness, written decades later to praise. He says "not less in number than a thousand" here, but 750 elsewhere. The nights he describes were also full of weeping and severe ascetic practice |
 | Forced communion | John of Ephesus | Contemporary and partisan; we have found no account from the other side |
 | The accusation that their side killed three hundred and fifty monks | Letter of the monks of Syria Secunda to Pope Hormisdas, 517 | An accusation by the injured party, against this church's own side; see "What was wrong on their own side" |
@@ -93,3 +93,7 @@ The 2011 Gorgias dictionary gives 400,000 to 500,000 members in the Middle East,
 - Sebastian Brock, *Bride of Light* (1994), with a direct translation of the potter's songs, which we were not able to consult.
 - *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, online edition.
 - Pauline Allen and C. T. R. Hayward, *Severus of Antioch* (2004).
+
+## For the reader's voice
+
+Approximate English pronunciations, to be confirmed with a Syriac speaker before recording: Serugh, *seh-ROOG*; Ephrem, *EF-rem*; Euphemia, *yoo-FEE-mee-a*; Chalcedon, *KAL-si-don*; Severus, *seh-VEER-us*; Amida, *AH-mi-da*; Baradaeus, *ba-ra-DEE-us*; Edessa, *eh-DESS-a*; Qenneshre, *ken-NESH-ray*; Harqel, *HAR-kel*; quqoye, *koo-KOH-yeh*.

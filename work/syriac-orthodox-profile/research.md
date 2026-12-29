@@ -49,6 +49,7 @@ John of Ephesus, *Lives* 12, PO 17, pp. 166–186, `…po17…` l. 9836–10841.
 - **The palace.** The empress Theodora housed about five hundred exiled monks in the palace of Hormisdas in Constantinople. "Many peoples and various local tongues"; "spiritual songs which were heard from all sides"; "marvellous canticles". Supporters of Chalcedon came too. *Lives* 47, PO 18, pp. 676–678, `…po18…` l. 38826 onward (singing at l. 38900–38910). John's figure and John's enthusiasm.
 - **Qenneshre.** Monks expelled from St Thomas at Seleucia settled there about 530 under John bar Aphthonia, a former lawyer from Edessa, who also wrote hymns. Zachariah VIII.5, pp. 208–210. GEDSH, "Qenneshre", "John bar Aphtonia".
 - **Moro, bishop of Amida.** Trained from boyhood by his sisters Shmuni and Morutho, then at St Thomas, fluent in Greek. In exile in Alexandria he formed a library, which went to the church of Amida after his death. Same passage, pp. 208–209.
+- **Thomas's work was a revision** (*turroso*) of an existing Syriac New Testament, with Greek variants noted; the exact role of the earlier Philoxenian version "remains ambiguous": GEDSH, "Ḥarqlean Version".
 - **The Bible versions.** A team of refugee Syrian scholars at the Enaton, near Alexandria, about 613–617. Thomas of Harqel (New Testament) had studied at Qenneshre; Paul of Tella (Old Testament) worked in the same project. GEDSH, "Pawlos of Tella", "Ḥarqlean Version", "Qenneshre". **The link with the monastery is through Thomas; I found none for Paul of Tella.**
 
 ## 6. How a protest became a church

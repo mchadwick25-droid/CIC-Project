@@ -108,3 +108,68 @@ Items 1 to 4 and the three minor points are resolved. I found nothing still wron
 
 - **Length.** The file is now 1,418 words with headings, a little over nine minutes at an ordinary pace. That is above the 5–8 minute guide, though the guide is flexible. I would not cut for length alone.
 - **Still unverified by me:** the items listed in my first report, chiefly the Brief's "seven patriarchs" from Qenneshre, the *Life of Ahudemmeh*, and the Moosa and Azize dispute. The narrative's only link to these is its brief mention of Christians under the king of Persia, which I did not check separately. The accusation of 350 deaths I saw only through a summary of the online English version.
+
+---
+
+# Check of the minor adjustments: "The Potters' Songs" (Syriac Orthodox profile)
+
+I compared the changes with `git diff HEAD`, read the paragraphs around them, and opened the sources you listed. I changed no files.
+
+## Verdict: ready for listening after two small wording fixes
+
+I recommend items 1 and 2. Items 3 and 4 are optional. No further review is needed if you use the wording given here.
+
+## Worth fixing
+
+**1. The accusation against Severus. Moderate, because it bears on Mark's own point.**
+- "accusing him of arming men who had ambushed them and killed three hundred and fifty" makes only the arming an accusation. The ambush and the deaths now sound like established fact, though they too rest on the monks' letter alone.
+- "Severus had bitter opponents" tilts the other way. It invites the listener to dismiss the charge as malice before hearing it.
+- The letter asks "who have armed them against us" and names Severus and Peter. It then says men lay in wait on the road and "killed three hundred and fifty men of ours" (section 2).
+- Suggested: "Severus also had determined opponents. Monks loyal to the council wrote to Rome that three hundred and fifty of their companions had been ambushed and killed, and they accused Severus of arming the attackers."
+
+**2. "with pursuers behind him. There were Arab tribes among them." Minor, but it misleads the ear.**
+- "Them" can be heard as the pursuers. This wording is older than today's changes, and I should have caught it before.
+- Suggested: "Arab tribes belonged to this church too, and so did Christians under the king of Persia."
+
+## Optional
+
+**3. "revised his church's Syriac New Testament with Greek copies before him."**
+- Calling it a revision is right, and so are the Greek copies. But "his church's Syriac New Testament" suggests the standard version, the Peshitta. The notes in the manuscripts link his work to the version made for Philoxenus about a century earlier. The dictionary says he "could have used" it as his starting point.
+- Suggested: "revised an earlier Syriac version of the New Testament, with Greek copies before him." This also matches the Brief.
+
+**4. "This is what these Christians loved."**
+- Only Simeon and Jacob have been mentioned so far, so "these Christians" has nothing to refer back to.
+- Suggested: "This is what Christians like Simeon loved."
+
+## The other changes: sound
+
+- **"many in Syria and Mesopotamia heard that one child being divided":** accurate, and better than before, since it does not claim everyone. "Their churches" in the next paragraph still follows.
+- **"For a time the emperor favoured those who rejected the council":** accurate and clear.
+- **Jacob Baradaeus:** no confusion with Jacob of Serugh. The full name is given, he is called a bishop, and the two are far apart.
+- **Paul, the bishop of Edessa:** no confusion with the apostle, who was introduced as "the apostle Paul" much earlier.
+- **Thomas of Harqel:** clear. He did study at Qenneshre and work as a refugee in Egypt.
+- **The patriarch and the hymn:** accurate (*Ecclesiastical History* III, III.19) and more natural than "to change a song".
+- **The Brief:** the rows on Jacob, Paul and Thomas are correct. The pronunciation list is rightly marked as unconfirmed. Euphemia and Ephrem could be added to it.
+
+## Now verified at source
+
+- **The accusation letter:** read in full in the site's AI-assisted English, apart from the long list of signatures, which I only skimmed. It supports the narrative and the Brief, including the date 517 and the naming of Peter with Severus.
+- ***Life of Ahudemmeh*** (PO 3, pp. 26–28, French): he visited the Arab camps and set a priest and a deacon in each tribe, and he named churches after tribal chiefs. It also mentions monasteries of the faithful in both Roman and Persian lands. The Brief is right.
+- **Christians under Persia:** the dictionary entry on Tagrit calls it a stronghold of this church by the mid-sixth century. The Brief rightly notes that the history of the bishops there is debated.
+- **Qenneshre:** founded about 530 by John bar Aphthonia, with monks from St Thomas. It was a centre of Greek study and supplied "no less than seven Patriarchs". Paul's hymns were translated "according to the tradition of Qenneshre". All of this agrees with the narrative and the Brief.
+- **Jacob of Serugh's couplets** (40–44 and 105–107, in Harvey's article): the quotation is exact. The lines on baptism, the cup and the loud voice are Jacob's verse, which Harvey reads as Ephrem calling the women to sing. "He said" is acceptable. Harvey's "we simply cannot know" is quoted correctly.
+- **The Harqlean version, Paul of Edessa and Jacob Baradaeus:** the dictionary entries agree with the text.
+
+## Still unverified by me
+
+- The dispute between Moosa and Azize over whether the letters are genuine.
+- Jacob's other homily, which stands behind "told his congregation to listen closely". It is known only through Harvey's second article, which I did not open.
+- Michael the Syrian, the 1984 declaration, and the figures for the church today.
+- The books by Tannous, Menze and Wood, Harvey's 1990 book, and Brock's direct translation of the potter's songs.
+- The pronunciations, which need a Syriac speaker.
+
+None of these needs to delay listening. Except for Jacob's other homily, the narrative does not depend on them.
+
+---
+
+*Production note, not the reviewer's: all four suggestions in the last report were adopted in the reviewer's wording, and the two names were added to the pronunciation list.*
