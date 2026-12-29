@@ -20,7 +20,7 @@ The Syriac Christians of Edessa and Nisibis, about 200 to 410.
 | Habib, his mother, the burial | *Martyrs*, pp. 112–128 | A real martyr; details debated. The writer, Theophilus, presents himself as an eyewitness. The date 310 is Burkitt's (pp. 29–34) |
 | The persecution ended | *Chronicle of Edessa* 12: the bishop laid the foundations of the church of Edessa in 312–313 | Good |
 | Jacob of Nisibis at Nicaea; what was at issue | GEDSH, "Nisibis"; Russell, pp. 221–222. The creed and its condemnations: Socrates I.8, NPNF 2 | Good |
-| "While He was lying"; the bread; "medicine of Life"; women's voices | *Nativity* III, NPNF 13, pp. 230–233 | Ephrem's words, in translation |
+| "While he lay in his mother's bosom"; the bread; "the medicine of life"; women's voices | *Nativity* III, NPNF 13, pp. 230–233 | Ephrem's words, in translation |
 | Women sang in the churches where he taught | Same, p. 230; S. A. Harvey, *Hugoye* 8.2 (2005), pp. 131–132 | Good. That Ephrem founded the choirs is a later claim, by Jacob of Serugh |
 | The pearl | *Pearl* I.1–3, NPNF 13, p. 293 | Ephrem's words. These belong to his *Hymns on Faith*, probably written in Edessa (GEDSH, "Ephrem"); most of his hymns cannot be dated closely |
 | Three sieges; 363 | *Nisibene Hymns* I–III, XIII; Ammianus XXV.8–9, tr. Yonge, pp. 394–400 | Certain |
@@ -34,9 +34,26 @@ The Syriac Christians of Edessa and Nisibis, about 200 to 410.
 | Bardaisan's songs; the prayer | *Against Heresies* 53.4–6; 55, read in German | An opponent, more than a century later. The denial of resurrection is charged to those who follow such teaching (53.4), not to the songs. "Demon" stands for "Legion" (Mark 5). GEDSH: Bardaisan's teaching has to be reconstructed from hostile sources. The editor's note in NPNF 1, p. 209, holds that Ephrem knew him only through later followers |
 | Unleavened bread offered and refused | *Hymns on Unleavened Bread* 18.11 and 19.16, in English at jnjr.div.ed.ac.uk (University of Edinburgh) | Ephrem's words |
 | Jews and Christians side by side | GEDSH, "Judaism, Syriac contacts with"; Russell, pp. 193–195 | Good |
-| The famine | Palladius, *Lausiac History* 40, tr. Budge, *Paradise*, ch. 58; Sozomen III.16 | One admiring report, about 420; not in Ephrem's own works. He died about a month later (Palladius) or a few days (Sozomen) |
+| The famine | Palladius, *Lausiac History* 40, tr. W. K. Lowther Clarke (1918), and tr. Budge, *Paradise*, ch. 58; Sozomen III.16 | One admiring report, about 420; not in Ephrem's own works. He died about a month later (Palladius) or a few days (Sozomen) |
 | The meeting of 410; the letter; feasts kept together; Hosea | *Synod*, pp. 253–260 and signatures | Strong. Pakida of Edessa, named on the letter, had died in August 409 |
 | The Nicene faith in Syriac | *Synod*, p. 262 | Strong. See below |
+
+## Quotations put into present-day English
+
+The narrative renders these older translations afresh, except the last, where it uses a different published translation. Each was checked against at least one other witness where we could open one. The published wording is given first.
+
+| Published wording | In the narrative | Checked against |
+|---|---|---|
+| "Only believe, and thou wilt then be able to know everything" (ANF 8, p. 724) | "Only believe, and then you will be able to know everything" | F. Nau's Latin from the Syriac (*Patrologia Syriaca* I.2, 1907, section 5): *Crede credendo, et omnia scire poteris* |
+| "I cannot believe unless I be convinced" (same) | "I cannot believe unless I am convinced" | Same: *non possum credere nisi mihi persuasum sit* |
+| "we are all called after the one name of Christ—Christians" (p. 733) | "we are all called by the one name of Christ" | Same, section 46: *solo nomine Christi christiani vocamur*. We stop before "Christians" |
+| "I have a very small yet noble city which is great enough for us both" (NPNF 1, p. 100) | "…and it is enough for us both" | The later Syriac form: "sufficient for both" (*Addai*, p. 4) |
+| "While He was lying on His Mother's bosom, in His bosom were all creatures lying" (NPNF 13, p. 233) | "While he lay in his mother's bosom, in his bosom lay all creation" | K. McVey (1989), quoted in P. S. Russell, *Hugoye* 5.1 (2002): "As again He dwelt in His mother's womb, in His womb dwells all creation." The translators differ between "bosom" and "womb"; "bosom" can be heard as either, and keeps the echo |
+| "to Thee, Lord, let the voice of chaste women be sweet!" (p. 230) | "To you, Lord, may the voice of chaste women be sweet!" | McVey's version of the same line: "May the chant of chaste women please You, my Lord" (Harvey, p. 132) |
+| "Search thou out the sea, but search not out the Lord of the sea!" (p. 293) | "Search out the sea, but do not search out the Lord of the sea!" | No second translation opened; only the grammar is changed |
+| "What manner of man do ye imagine that I am?" (Budge, ch. 58, from Syriac) | "What do you think of me?" They answered that he was a man of God | W. K. Lowther Clarke's translation from the Greek (1918), ch. 40: "What do you think of me?" … "We know you to be a man of God". The question is his wording. In Budge's Syriac the reply is printed "we know that thou art God" |
+
+Left as published: "withdraw from them… and give them over to the judgment of God"; "the medicine of life", except for a capital letter; "begotten, not made"; and the lines on unleavened bread, already in modern English. The words of the creed of 410 and of Hosea are our own English from Chabot's French.
 
 ## Three points weighed again
 

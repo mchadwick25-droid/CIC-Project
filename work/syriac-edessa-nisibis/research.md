@@ -120,3 +120,6 @@ Version 1 is kept in `version-1/`. Findings that changed the piece:
 - **Sung theology:** *Nativity* III (NPNF 13, pp. 230-233); *Pearl* I (p. 293).
 - **Jews:** *Unleavened Bread* 18.11, "they offer us some of their matza".
 - **Moved to the Brief:** Shmona and Guria, the siege narrative, divination, the Arian attack, Julian's idol.
+
+## 9. Quotations
+Published and rendered wordings are set side by side in the Brief, "Quotations put into present-day English". Witnesses opened: Nau's Latin of the *Laws of Countries* (*Patrologia Syriaca* I.2, sections 5 and 46); Clarke's Palladius (tertullian.org); McVey as quoted by Russell (*Hugoye* 5.1) and Harvey (*Hugoye* 8.2). Not seen: the Syriac of the Ephrem lines, or a second translation of the Pearl.

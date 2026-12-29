@@ -13,3 +13,6 @@ Neither found the piece slanted or machine-made, or dominated by persecution or 
 ## Final wording
 The same reviewer read the corrected text whole: **ready**. One small fix, giving Bardaisan's name to the sentence on the stars, was made. The text was then shortened by a few words in places, and those cuts were checked separately.
 A separate reviewer checked the cuts and asked for two wordings to be restored. Both were, exactly as it gave them, and it saw no need for a further review.
+
+## Finishing edit: quotations
+Eight older translations were put into present-day English or replaced by a clearer published one. A reviewer checked each against its source: **the narrative is ready, with no wording to change**. Its small corrections to the Brief were made. The published wording of every changed quotation is in the Brief.
