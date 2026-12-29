@@ -80,3 +80,9 @@ Mark asked for a rewrite: the letters that held the congregations together, Rome
 Reviewed twice by an independent reviewer. First reading: local corrections (a clipped quotation, the manner of Polycarp's death, time order); all made. Second reading: ready. Awaiting Mark's approval.
 
 Tightened at Mark's request, to remove repetition: Polycarp's and Blandina's deaths shortened, Justin's account of baptism trimmed, repeated care for the needy reduced. Changes are cuts and small joins, checked by the writer against the sources.
+
+---
+
+# Focused revision from the outside review Mark brought
+
+Recomposed for the faith the communities carried, a shared inheritance of writings, Irenaeus's resolution, and proportion. Previous draft f45b5fe, 2,244 words, about 15.5 minutes at the pace of our recording (1,876 words in 779 seconds). Independent review, two readings. First: local corrections, the most serious being words of Justin to Trypho presented as an answer to Marcion. Second: narrative ready after one sentence; Brief labels corrected. All made.
