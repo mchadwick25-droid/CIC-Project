@@ -130,6 +130,6 @@ timeline([
     (695.74, IMG('macarius-manuscript.jpg', 'Page from the library of St Macarius, Scetis · medieval', key='page-2')),
     (702.94, AREA(['Scetis'], DELTA, start=EGYPT)),
     (706.6, IMG('bishoi-domes.jpg', 'Monastery of St Bishoi, Wadi Natrun · photographed about 1911', key='land-in')),
-    (716.24, WAIT('The ending · Mark’s choice · 5')),
+    (716.24, WAIT('St Macarius’s monastery today, buildings only · 5')),
     (724.4, END),
 ], DURATION)
