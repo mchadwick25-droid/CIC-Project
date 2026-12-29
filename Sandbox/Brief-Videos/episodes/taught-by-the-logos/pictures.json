@@ -223,25 +223,31 @@
  },
  "orpheus.jpg": {
   "caption": "Orpheus with his lyre, floor mosaic, Miletus, about 200. Pergamon Museum, Berlin",
-  "credit": "Photo: Richard Mortel · CC BY 2.0",
+  "credit": "Photo: Prof. Mortel · CC BY 2.0",
   "source": "https://www.flickr.com/photos/prof_richard/39513987844/",
   "note": "Clement contrasts Christ’s “new song” with the singers of Greek legend, Orpheus among them."
  },
  "palestrina-arbour.jpg": {
   "caption": "A feast under an arbour, from the Nile mosaic of Palestrina, Italy, about 100 BC",
-  "credit": "Photo: Heleen Meijer · CC BY 2.0",
+  "credit": "Photo: moedermens · CC BY 2.0",
   "source": "https://www.flickr.com/photos/heleenmeijer/9881087453/",
   "note": "Made in Italy, about three centuries before Clement, to show life along the Nile. Restored in modern times."
  },
  "trajan.jpg": {
   "caption": "Marble bust of the emperor Trajan, 2nd century. Ny Carlsberg Glyptotek, Copenhagen",
-  "credit": "Photo: Jamie Heath · CC BY-SA 4.0",
+  "credit": "Photo: MumblerJamie · CC BY-SA 4.0",
   "source": "https://www.flickr.com/photos/mumblerjamie/50473908546/",
   "note": "He was emperor when the war of 115 began."
  },
+ "homer.jpg": {
+  "caption": "Fragment of Homer’s Iliad, book 5, on papyrus, Egypt, 2nd century. Nicholson Collection, Sydney",
+  "credit": "Photo: JC Merriman · CC BY 4.0",
+  "source": "https://www.flickr.com/photos/merryjack/7716721964/",
+  "note": "Homer was the first book of Greek learning. The date is the one given with the photograph."
+ },
  "tondo.jpg": {
   "caption": "The emperor Septimius Severus, his wife Julia Domna and their sons, painted panel, Egypt, about 200. Antikensammlung, Berlin",
-  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "credit": "Photo: Following Hadrian · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/carolemage/13543792233/",
   "note": "One face was scraped away in antiquity, usually taken to be the younger son, Geta, after his brother had him killed."
  },
@@ -269,21 +275,45 @@
   "source": "https://www.flickr.com/photos/12371736@N00/54979989241/",
   "note": "A village of the Arsinoe district, lived in from the 3rd century BC to about the 6th century. Dionysius does not say in which village he met the teachers."
  },
+ "nile-dusk.jpg": {
+  "caption": "Evening on the Nile",
+  "credit": "Photo: dungodung · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/dungodung/2714816259/",
+  "note": "A boatman at the bottom of the photograph is cropped out."
+ },
+ "nile-dawn.jpg": {
+  "caption": "Low sun over the Nile",
+  "credit": "Photo: apdk · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/62337512@N00/2991377073/",
+  "note": "A sailing boat at the right of the photograph is cropped out."
+ },
  "decius.jpg": {
   "caption": "Marble bust of the emperor Trajan Decius, about 250. Capitoline Museums, Rome",
-  "credit": "Photo: Jamie Heath · CC BY-SA 4.0",
+  "credit": "Photo: MumblerJamie · CC BY-SA 4.0",
   "source": "https://www.flickr.com/photos/mumblerjamie/49345817372/",
   "note": ""
  },
+ "oldman.jpg": {
+  "caption": "Mummy portrait of an old man, Fayum, Egypt, about 75–100",
+  "credit": "Photo: Gary Lee Todd · CC0",
+  "source": "https://www.flickr.com/photos/101561334@N08/28450747810/",
+  "note": "Painted to cover the face of the dead, in Egypt under Roman rule. Nothing says that this person was a Christian, or lived in Alexandria. It is not Serapion, who lived a century and a half later."
+ },
+ "bread.jpg": {
+  "caption": "Carbonized loaf of bread, Herculaneum, 79. National Archaeological Museum, Naples",
+  "credit": "Photo: TyB · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/tylerbell/51358291690/",
+  "note": "Italian, and nearly two centuries older. We found no free picture of a loaf from Roman Egypt."
+ },
  "terenouthis.jpg": {
-  "caption": "Funerary stele from Terenouthis, Egypt, late 3rd–early 4th century",
-  "credit": "Photo: Flickr user 101561334@N08 · CC0",
+  "caption": "Funerary stele from Terenouthis, Egypt, late 3rd–early 4th century. Michael C. Carlos Museum, Atlanta",
+  "credit": "Photo: Gary Lee Todd · CC0",
   "source": "https://www.flickr.com/photos/101561334@N08/10450136564/",
   "note": "The jackal is Anubis, guide of the dead: a grave of the city’s neighbours, not a Christian one."
  },
  "shoqafa-tomb.jpg": {
   "caption": "Tomb chamber, catacombs of Kom el-Shoqafa, Alexandria, 2nd century",
-  "credit": "Photo: Richard Stehn · CC BY-SA 2.0",
+  "credit": "Photo: Rüdiger Stehn · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/rstehn/32919021932/",
   "note": "A tomb of worshippers of the old gods. No Christian cemetery of these years is shown."
  },
@@ -295,9 +325,15 @@
  },
  "pillar-sphinx.jpg": {
   "caption": "The column of Diocletian and a sphinx, Alexandria",
-  "credit": "Photo: Dennis Jarvis · CC BY-SA 2.0",
+  "credit": "Photo: archer10 · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/archer10/2217544326/",
   "note": ""
+ },
+ "slave-papyrus.jpg": {
+  "caption": "Contract for the sale of the boy Abbas, papyrus, 166, found in the Fayum, Egypt. British Library",
+  "credit": "Photo: MumblerJamie · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/mumblerjamie/53606782940/",
+  "note": "He was seven, came from Mesopotamia, and was sold by one man of the Roman fleet to another. He is not one of the Christian slaves of the story, who lived 140 years later."
  },
  "desert.jpg": {
   "caption": "Mountains of the Eastern Desert, Egypt",
@@ -313,7 +349,7 @@
  },
  "isis-pharos.jpg": {
   "caption": "Coin of Antoninus Pius, Alexandria: Isis with a sail, and the lighthouse",
-  "credit": "Münzkabinett, Staatliche Museen zu Berlin · photo Reinhard Saczewski · Public Domain Mark",
+  "credit": "Münzkabinett, Staatliche Museen zu Berlin · photo Lübke und Wiedemann · Public Domain Mark",
   "source": "https://ikmk.smb.museum/object?id=18200455",
   "note": "The white ground behind the coin was made dark for the film."
  },
@@ -334,5 +370,89 @@
   "credit": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Libellus_scroll.jpg",
   "note": "Everyone was to sacrifice to the gods and get a certificate like this one. The ruler in the photograph is cropped out."
+ },
+ "p66.jpg": {
+  "caption": "Papyrus 66, John 1:1–14, Egypt, about 200. Bodmer Library, Geneva",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg",
+  "note": "Often dated about 200; some scholars put it later, even in the 4th century."
+ },
+ "hymn.jpg": {
+  "caption": "Papyrus Oxyrhynchus 1786, a Christian hymn with musical notes, late 3rd century. Oxford",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:POxy_1786.jpg",
+  "note": "The oldest Christian hymn known with its music."
+ },
+ "p47.jpg": {
+  "caption": "Papyrus 47, Revelation 13:16–14:4, Egypt, 3rd century. Chester Beatty Library, Dublin",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Dublin,_Chester_Beatty_Ms_Chester_Beatty_III_Papyrus_47_fol._7r_Rev_13,16-14.jpg",
+  "note": ""
+ },
+ "p90.jpg": {
+  "caption": "Papyrus 90, John 18:36–19:1, Oxyrhynchus, Egypt, late 2nd century. Oxford",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Oxford,_Sackler_Library_Ms_P._Oxy._3523_(Papyrus_90)_recto_John_18,_36-19,_1.jpg",
+  "note": ""
+ },
+ "fouad.jpg": {
+  "caption": "Papyrus Fouad 266, Deuteronomy in Greek, Egypt, 1st century BC. Cairo",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pap_266.jpg",
+  "note": "God’s name stands in Hebrew letters inside the Greek."
+ },
+ "nash.jpg": {
+  "caption": "Nash Papyrus, Egypt, 2nd century BC. Cambridge University Library",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:2nd_century_Hebrew_decalogue.jpg",
+  "note": ""
+ },
+ "deut.jpg": {
+  "caption": "Chester Beatty Papyrus VI, Numbers and Deuteronomy, Egypt, 2nd century",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:P._Chester_Beatty_VI_fragments,_recto.jpg",
+  "note": ""
+ },
+ "genesis.jpg": {
+  "caption": "Papyrus Oxyrhynchus 656, Genesis, Egypt, 2nd–3rd century. Oxford",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Oxyrhyncus_656.jpg",
+  "note": ""
+ },
+ "p75.jpg": {
+  "caption": "Papyrus 75, Luke 14:3–14, Egypt, 3rd century. Vatican Library",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Vatican,_Apostolic_Library_Ms_Hanna_Papyrus_1_-_Papyrus_Bodmer_XIV–XV_(Papyrus_75)_fol_1B9r_Luke_14,_3-14.jpg",
+  "note": ""
+ },
+ "p115.jpg": {
+  "caption": "Papyrus 115, Revelation 13, Oxyrhynchus, Egypt, 3rd century. Oxford",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Oxford,_Sackler_Library_Ms_LXIV_4499_(Papyrus_115)_Plate_3_verso_crop_Number_of_the_Beast_χιϛ_616.jpg",
+  "note": ""
+ },
+ "gmary.jpg": {
+  "caption": "The Gospel of Mary in Greek, papyrus, Egypt, 3rd century",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Gospel_of_Mary.jpg",
+  "note": "It stands for books that other Christians read. It is not known to come from the followers of Valentinus."
+ },
+ "nicaea-icon.jpg": {
+  "caption": "The First Council of Nicaea, icon by Michael Damaskinos, 1591. Collection of St Catherine, Heraklion, Crete",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Μιχαήλ_Δαμασκηνός_-_Α΄_Οικουμενική_Σύνοδος_7741.jpg",
+  "note": "Painted more than twelve centuries after the council, for a church that holds its creed."
+ },
+ "arius.jpg": {
+  "caption": "Arius, from the foot of the same icon",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Μιχαήλ_Δαμασκηνός_-_Α΄_Οικουμενική_Σύνοδος_7741.jpg",
+  "note": "The scroll names him as an enemy of God: this is how his opponents’ heirs pictured him. No portrait from his own time is known."
+ },
+ "p46.jpg": {
+  "caption": "Papyrus 46, 2 Corinthians 11:33–12:9, Egypt, about 200. University of Michigan",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_P.Mich.inv._6238_(Papyrus_46)_fol._142r_-_2_Corinthians_11,33-12,9.jpg",
+  "note": "Much older than Didymus. It stands for the Scriptures that he knew by heart."
  }
 }
