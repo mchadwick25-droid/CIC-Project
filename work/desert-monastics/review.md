@@ -517,3 +517,48 @@ The final wording is **ready after a few one-line fixes**. No structural problem
 I changed no files. Reviewed: /home/user/CIC-Project/work/desert-monastics/narrative.md and /home/user/CIC-Project/work/desert-monastics/reference-brief.md. The diff I ran also displayed the few lines added to research.md; I did not rely on them.
 
 Every correction listed here was then made as the reviewer worded it.
+
+---
+
+# Finishing pass, wording check
+
+**Ready once one sentence in the narrative is corrected.** The other changes are sound against the sources. Everything else below is optional or a typing slip.
+
+## Must fix
+**"The living, who had believed the lie, taken part in it, and not made peace, were barred from communion for seven years."**
+- By ear, "The living, who had…" means every surviving sister in the house. *Lausiac History* 33.4 limits the penalty to "those who had not kept the peace, since they had been accomplices of the calumniator and had believed the scandal".
+- "Not made peace" comes from the Arabic *Life*. Palladius, who is named as the source here, says "not kept the peace".
+- Use: "Those among the living who had believed the lie and taken part in it, and had not kept the peace, were barred from communion for seven years."
+
+## Changes checked and sound
+- **What was new:** faithful to *Life* 3. It makes the point through Athanasius, without a narrator's verdict. "Christians had long prayed, fasted and given to the poor" is supported in the brief.
+- **Seven thousand men:** *LH* 32.7 in Clarke's numbering, and correctly given as Palladius's count. The brief cites 32.8 in the new row; change it to 32.7 there and wherever else the figure is cited.
+- **Cassian:** "retold the conversation many years later, in a book for other monks" is accurate, and the brief explains it well.
+- **"Love of money" and "listlessness":** faithful to *Praktikos* 6 and 12. Section 12 says "hate the place" and has the monk "bounding out of his cell", so "hate his cell" is fair. The brief records the changed order.
+- **Sarah:** *Sayings* II.75, with "above the river" in I.203. The shortening is honest, and the brief gives the rest. She follows naturally after Arsenius and leads well into Moses.
+- **The two deaths:** the false accusation, the malice ("spitefully"), the accuser's recognition of what she had done, and the ruling on the Eucharist all match 33.2–4. Leaving out the methods loses nothing essential, and the brief keeps them.
+- **Apollo:** the bowing, the guests and the saying match the *Historia Monachorum*.
+- **Theophilus:** the letter, the older quarrels, the greed charge ("one historian says") and the arming of other monks match Socrates 6.7. No motive is supplied beyond the sources.
+
+**Mark's rule:** no changed sentence contains a guessed motive or narrator's judgement. Only the sentence above misstates its source.
+
+## By ear (optional)
+- "Now he turned on leading monks of Nitria…" After "He agreed to condemn the books", "Then he turned on…" is easier to follow.
+- "They taught what he himself had written" comes after "they thought him greedy" and "Some had left his service", so "They" is slightly loose. "These monks taught what he himself had written…" settles it.
+- "Origen, a teacher they blamed": "Origen, an earlier teacher they blamed" stops a listener taking him for one of the monks present. The brief dates him to the third century.
+
+## Words that could go without loss (optional)
+- "who led five hundred monks near the Nile," could go. "A monk named Apollo told his guests…" is enough.
+- "of the dead" in "on behalf of either of the dead" could become "on behalf of either woman".
+
+The piece is now about 1,710 words, between 11 and 12 minutes. I would not cut further for length alone.
+
+## Brief: slips
+- Evagrius row: a full stop is missing between "against heresies" and "Love of money".
+- Theophilus row ("The threat; Origen's books; the expulsion"): a full stop is missing between "for motives" and "Socrates reports".
+
+The earlier corrections to Mary, the psalm singers, "in their cells" and Moses with six others are in place. I changed no files.
+
+Reviewed: /home/user/CIC-Project/work/desert-monastics/narrative.md and /home/user/CIC-Project/work/desert-monastics/reference-brief.md.
+
+The required correction, the slips in the brief and the optional suggestions were then made. The only other wording changes were "He was told" shortened in the Pachomius paragraph, and "companions" for "others" at the end of the Theophilus paragraph.
