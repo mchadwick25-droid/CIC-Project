@@ -50,12 +50,15 @@ Same motif elsewhere: household of Elijah and Theodore at Melitene, PO 18, 576�
 - Severus, patriarch 512–518 (GEDSH). His hymns for a city that loved theatre song: John of Beth Aphthonia, `zacharias-scholasticus_vie-de-severe…1903.txt` l. 15690–15712.
 - **Violence by their side.** Letter of monks of Syria Secunda to Pope Hormisdas, 517, blaming men instigated by Severus and Peter of Apamea: 350 killed. English excerpt: J. Azize, http://www.josephazize.com/2017/04/02/the-350-martyrs-part-1/; discussion: Azize, *Religions* 15.5 (2024), 596. Accusers' account only. Authenticity disputed by M. Moosa, *The Maronites in History* (not consulted; known through Azize's reply). Evagrius III.33–34 on opposition to Severus and Anastasius's refusal of bloodshed.
 
+- **"Who was crucified for us" before the 570s.** Already customary in Syria, Asia and Cappadocia, used "from the first": *EH* III, II.52, p. 157. Section 7 below has Peter the Fuller.
+- **Their Scriptures.** GEDSH, "Diatessaron" (https://gedsh.bethmardutho.org/Diatessaron): in church use into the early fifth century, then replaced by the separate Gospels; Theodoret removed more than 200 copies. GEDSH, "Peshitta" (https://gedsh.bethmardutho.org/Peshitta): New Testament of twenty-two books, without 2 Peter, 2–3 John, Jude and Revelation.
+
 ## 5. The monks of Amida
 
 *Lives* 35, PO 18, 607–623; `…po18_brooks1924.txt` l. 35761–36420.
 
 - "not less in number than a thousand"; but 750 at PO 17, p. 214 (Brooks's note, PO 18, p. 608, l. 35845); expelled 521 (Brooks); various places, then five years at Hzyn (l. 35828–35841).
-- Winter and summer nights, "the thunder of their admirable voice" (l. 35889–35930). John was there as a boy (l. 35841–35878, 36053).
+- Winter and summer nights, "the thunder of their admirable voice" (l. 35889–35930). John was there as a boy (l. 35841–35878, 36053). Among the men at prayer in summer, some "lying alone upon their faces", with "rushing tears of weeping". He writes about 566 (Brooks, p. 607 n. 2), some forty years on.
 - Feeding strangers in a dearth, ready to keep "fasting vigil" (l. 36114–36250).
 - Return to demolished convents, rebuilding, second expulsion (l. 36326–36366); third dispersal 536/7 under Ephraim of Antioch.
 

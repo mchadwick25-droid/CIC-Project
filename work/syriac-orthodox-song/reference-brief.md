@@ -8,13 +8,14 @@ Syriac Orthodox Christianity, Syria and Mesopotamia, 451–636. Locations for th
 |---|---|---|
 | Jacob of Serugh discovered Simeon the Potter | Sebastian Brock's dictionary entry; medieval notices confirm the potter, village and region | Good for the man; the meeting is a brief report |
 | The Christmas songs are his | Manuscript of the 8th or 9th century, British Library Add. 14520 | Probable. Our English was made from a German version |
-| His trade gives the Adam line its force | Our reading | An interpretation; the songs never mention pottery |
+| His trade gives the Adam line its force | Our reading | An interpretation; the songs never mention pottery. That God formed Adam from the ground is Genesis 2:7 |
 | Women sang the teaching hymns | Church law from the 5th century; Jacob; Ephrem | Strong |
 | Jacob was answering objections | The shape of his argument; suggested by Kathleen McVey | Possible. Susan Harvey: "we simply cannot know" |
-| Simeon the Mountaineer's school | John of Ephesus, who knew him | One admiring witness. The deaths are his report; the cause cannot be known. The parents feared his curse; he denied having cursed anyone |
-| The monks' singing | John of Ephesus, who was there as a boy | Eyewitness, written decades later to praise. He says "not less than a thousand" here, but 750 elsewhere |
+| The hermit's school. He is Simeon the Mountaineer, unnamed in the narrative so that he is not confused with Simeon the Potter | John of Ephesus, who knew him | One admiring witness. The deaths are his report; the cause cannot be known. The parents feared his curse; he denied having cursed anyone |
+| The monks' singing | John of Ephesus, who was there as a boy | Eyewitness, written decades later to praise. He says "not less in number than a thousand" here, but 750 elsewhere. The nights he describes were also full of weeping and severe ascetic practice |
 | Forced communion and shared services | John of Ephesus | Contemporary and partisan; we have found no account from the other side. He says the women "were compelled to submit" to the shared services, or they would have been expelled |
-| Three hundred and fifty monks killed | Letter of the survivors to Pope Hormisdas, 517 | The accusers' account; the letter blames Severus of Antioch and Peter of Apamea. Matti Moosa has disputed the letters' authenticity; Joseph Azize defends them. We know Moosa's case only through Azize |
+| The accusation that their side killed three hundred and fifty monks | Letter of the monks of Syria Secunda to Pope Hormisdas, 517 | An accusation by the injured party, against this church's own side; see "What was wrong on their own side" |
+| Priests of their own, tested in reading and the psalms | John of Ephesus on John of Tella, an exiled bishop who ordained men by the hundred; unnamed in the narrative | Contemporary and admiring |
 
 ## Who they were
 
@@ -28,7 +29,7 @@ Chalcedon confessed one Christ "in two natures, unconfusedly, immutably, indivis
 
 In 1984 Pope John Paul II and Patriarch Ignatius Zakka I declared that the schisms arose "because of differences in terminology and culture" and touched no substance of the faith. Similar conclusions have come from talks with the Eastern Orthodox. Full communion has not been restored.
 
-**"Who was crucified for us."** The clause is linked with Peter the Fuller, patriarch of Antioch in the later fifth century. In Syria the hymn was addressed to Christ, and the words were natural. Where it was addressed to the Trinity, they seemed to crucify all three persons. A council in Constantinople condemned the addition in 692. The Syriac Orthodox still use it. In the narrative the critics' reason is supplied from this wider debate; John of Ephesus does not tell us what the patriarch Eutychius argued. He does say that the emperor Tiberius disapproved and that Eutychius "cooled down, and he kept quiet" towards these convents. Elsewhere he ordered bishops to suppress the words, and John says the strife outlived him.
+**"Who was crucified for us."** The clause is linked with Peter the Fuller, patriarch of Antioch in the later fifth century. In Syria the hymn was addressed to Christ, and the words were natural. Where it was addressed to the Trinity, they seemed to crucify all three persons. A council in Constantinople condemned the addition in 692. The Syriac Orthodox still use it. Many of their churches used the words, not all of Syriac Christianity. In the narrative the critics' reason is supplied from this wider debate; John of Ephesus does not tell us what the patriarch Eutychius argued. He does say that the emperor Tiberius disapproved and that Eutychius "cooled down, and he kept quiet" towards these convents. Elsewhere he ordered bishops to suppress the words. John says that people in cities and villages, "especially in Syria, Asia, and Cappadocia", were offended, that many places resisted, and that the strife outlived him.
 
 ## The emperors and the separation
 
@@ -48,6 +49,7 @@ No single date marks the separation. It hardened over a century.
 ## What was wrong on their own side
 
 - **Simeon the Mountaineer** used deception and fear on families, and the children did not choose. John tells it without criticism. Church rules of the early fifth century, according to Susan Harvey, already told clergy to set apart sons and daughters from families, so the aim was ordinary even if the method was not. Some parents accepted. Simeon denied having cursed anyone. The herders already called themselves Christians.
+- **The accusation of killing.** In 517, while Severus was patriarch of Antioch, monks of Syria Secunda who supported the council wrote to Pope Hormisdas that three hundred and fifty of their companions had been ambushed and killed. They blamed Severus and his ally Peter of Apamea. We have only the accusers' account. Matti Moosa has disputed the letters' authenticity; Joseph Azize defends them. We know Moosa's case only through Azize. The charge is serious and cannot be set aside because it is hostile, any more than John of Ephesus's charges against the other side can.
 - **Power.** When the emperor favoured them, they too used office against opponents.
 - **Division.** In the later sixth century they split bitterly among themselves, over rival patriarchs and over the doctrine of the Trinity. John of Ephesus laments it at length.
 - **Mission.** John himself led an imperially backed campaign against paganism in Asia Minor that claimed eighty thousand conversions. In the same sentence he counts "seven other churches transformed from Jewish synagogues." He records these things "for the glory of God."
@@ -55,6 +57,10 @@ No single date marks the separation. It hardened over a century.
 ## The change of rule
 
 Michael the Syrian wrote in the twelfth century that God brought the "sons of Ishmael" to deliver his people from the Romans. This is a later judgement and should not be read as how people felt in the 630s, when accounts also speak of plunder and fear. He adds that churches already handed to the council's supporters stayed with them.
+
+## Their Scriptures
+
+They heard the Scriptures read in church in Syriac or, among the Greek speakers, in Greek. By this period most of the Syriac-speaking churches probably read the four separate Gospels. The older Gospel woven from the four, the Diatessaron, had been largely displaced in the earlier fifth century. The usual Syriac New Testament, the Peshitta, had 22 books, without 2 Peter, 2 and 3 John, Jude and Revelation. The passages the narrative relies on, in Genesis, Acts and Paul, were all part of what they read.
 
 ## What is lost
 
