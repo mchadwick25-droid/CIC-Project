@@ -11,3 +11,5 @@ On the three historical points it found the treatment sound.
 Neither found the piece slanted or machine-made, or dominated by persecution or war. Both said that Ephrem fills much of the second half, and that the famine, coming straight after his words about Jews, sounded like a repair of his reputation. The famine now comes earlier. Ephrem is still the fullest witness we have, and still prominent. Added at their request: what Nicaea was answering, why the loss of Nisibis and Ephrem's thanks fit together, and how the churches in Persia ordered themselves.
 
 ## Final wording
+The same reviewer read the corrected text whole: **ready**. One small fix, giving Bardaisan's name to the sentence on the stars, was made. The text was then shortened by a few words in places, and those cuts were checked separately.
+A separate reviewer checked the cuts and asked for two wordings to be restored. Both were, exactly as it gave them, and it saw no need for a further review.

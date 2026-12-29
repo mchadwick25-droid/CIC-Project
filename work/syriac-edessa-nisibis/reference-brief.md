@@ -18,7 +18,7 @@ The Syriac Christians of Edessa and Nisibis, about 200 to 410.
 | Old Testament translated from Hebrew | GEDSH, "Peshitta" | Good: 2nd century. Whether the translators were Jews, Christians or Jewish Christians is debated |
 | The Diatessaron | *Addai*, p. 34; GEDSH, "Diatessaron" | Good: pre-eminent among Syriac Christians into the 5th century, though separate Gospels existed too |
 | Habib, his mother, the burial | *Martyrs*, pp. 112–128 | A real martyr; details debated. The writer, Theophilus, presents himself as an eyewitness. The date 310 is Burkitt's (pp. 29–34) |
-| Churches could be built | *Chronicle of Edessa* 12: the bishop laid the foundations of the church of Edessa in 312–313 | Good |
+| The persecution ended | *Chronicle of Edessa* 12: the bishop laid the foundations of the church of Edessa in 312–313 | Good |
 | Jacob of Nisibis at Nicaea; what was at issue | GEDSH, "Nisibis"; Russell, pp. 221–222. The creed and its condemnations: Socrates I.8, NPNF 2 | Good |
 | "While He was lying"; the bread; "medicine of Life"; women's voices | *Nativity* III, NPNF 13, pp. 230–233 | Ephrem's words, in translation |
 | Women sang in the churches where he taught | Same, p. 230; S. A. Harvey, *Hugoye* 8.2 (2005), pp. 131–132 | Good. That Ephrem founded the choirs is a later claim, by Jacob of Serugh |
@@ -69,4 +69,4 @@ After 363 the Christians of Nisibis belonged to the church under Persia, whose o
 
 ## Names
 
-Sourced: **Ephrem**, EE-frem or EF-rem; **Edessa**, eh-DESS-uh; **Mesopotamia**, mess-uh-puh-TAY-mee-uh (Wikipedia pronunciation keys). Working suggestions, to be checked before any recording: **Bardaisan**, bar-day-SAHN; **Avida**, ah-VEE-dah; **Eusebius**, yoo-SEE-bee-us; **Abgar**, AB-gar; **Addai**, ad-DYE; **Diatessaron**, dye-uh-TESS-uh-ron; **Habib**, hah-BEEB; **Nisibis**, NISS-ih-biss; **Nicaea**, nye-SEE-uh; **Ammianus**, am-ee-AH-nus; **Marcion**, MAR-shun; **Mani**, MAH-nee; **Palut**, pah-LOOT; **Palutians**, pah-LOO-shunz; **Palladius**, puh-LAY-dee-us; **Hosea**, hoh-ZAY-uh.
+Sourced: **Ephrem**, EE-frem or EF-rem; **Edessa**, eh-DESS-uh; **Mesopotamia**, mess-uh-puh-TAY-mee-uh (Wikipedia pronunciation keys). Working suggestions, to be checked before any recording: **Bardaisan**, bar-day-SAHN; **Avida**, ah-VEE-dah; **Eusebius**, yoo-SEE-bee-us; **Abgar**, AB-gar; **Addai**, ad-DYE; **Diatessaron**, dye-uh-TESS-uh-ron; **Theophilus**, thee-OFF-ih-lus; **Habib**, hah-BEEB; **Julian**, JOO-lee-un; **Nisibis**, NISS-ih-biss; **Nicaea**, nye-SEE-uh; **Ammianus**, am-ee-AH-nus; **Marcion**, MAR-shun; **Mani**, MAH-nee; **Palut**, pah-LOOT; **Palutians**, pah-LOO-shunz; **Palladius**, puh-LAY-dee-us; **Hosea**, hoh-ZAY-uh.
