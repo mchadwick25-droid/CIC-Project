@@ -46,3 +46,19 @@ Working foundation for the plan. "Read" means the passage was opened. Library te
 ## Used only to see what informed people treat as central
 
 Wikipedia (Desert Fathers, Desert Mothers, Shenoute); summaries of Goehring on villages and the literary "desert".
+
+## Added in the revision after Mark's review
+
+| Subject | Source and location | Notes |
+|---|---|---|
+| End, aim, tools; fasting and anger; purity of heart is love | Cassian, *Conferences* 1.1–8 | NPNF file. Chapter 6 cites 1 Corinthians 13 |
+| Elders and thoughts; the biscuit; harsh elders | *Institutes* 4.9; *Conferences* 2.10–13 | |
+| Six evening prayers in each house | Rule of Pachomius, Precepts 121, 125–126, 155, PL 23 file, ll. 5505–5545, 5765–5780 | Against Cassian's claim of one pattern for all Egypt (*Institutes* 2.3–4) |
+| Eight thoughts; anger; pride; love as the end; mercy | Evagrius, *Praktikos* 6, 11, 14, 33, 81, 84, 91, `evagrius_praktikos_dysinger.txt` | CC BY 4.0: credit Dysinger and the Guide |
+| Evagrius's life | *LH* 38 | |
+| Arsenius on grace; Antony on the neighbour | *Sayings* I.547 (l. 1170); II.33 (l. 1440) | |
+| Moses the robber | *LH* 19 | |
+| Benedict on reading the Conferences | *Rule* 42, 73, gutenberg.org ebook 50040 | |
+| Monastery of Saint Macarius | stmacariusmonastery.org/old/eabout.htm | Self-description, undated |
+| Augustine, 409 | Letter 111.1, newadvent.org | |
+| Theodora and Tauris | P. Oxy. XLIV 3203, now read in the edition | |
