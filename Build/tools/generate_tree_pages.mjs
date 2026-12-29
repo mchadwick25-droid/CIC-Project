@@ -997,6 +997,81 @@ ${siteFooter('/')}
 }
 fs.writeFileSync(path.join(outRoot, 'cft-website', 'license.html'), licensePage(), 'utf-8');
 
+// Each film's sources page, at /video/<slug>, built from Build/tools/video_sources/<slug>.md.
+// The text uses a small part of Markdown: headings, paragraphs, lists, tables, bold, italics,
+// <links> and two spaces at a line's end for a line break. Its first line is the page's title.
+function inlineHtml(text) {
+  return escapeHtml(text)
+    .replace(/&lt;(https:\/\/[^\s]+?)&gt;/g, (_, url) => `<a href="${url}">${new URL(url.replace(/&amp;/g, '&')).hostname.replace(/^www\./, '')}</a>`)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>');
+}
+export function sourcesHtml(markdown) {
+  const cells = row => row.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+  return markdown.trim().split(/\n{2,}/).map(block => {
+    const lines = block.split('\n');
+    const heading = block.match(/^(#{2,3}) (.+)$/);
+    if (heading) {
+      const id = heading[2].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      return `<h${heading[1].length} id="${id}">${inlineHtml(heading[2])}</h${heading[1].length}>`;
+    }
+    if (lines.every(l => l.startsWith('- '))) return `<ul>\n${lines.map(l => `  <li>${inlineHtml(l.slice(2))}</li>`).join('\n')}\n</ul>`;
+    if (lines[0].startsWith('|')) {
+      const head = cells(lines[0]);
+      const rows = lines.slice(2).map(l => `  <tr>${cells(l).map((c, i) => `<td data-label="${escapeHtml(head[i])}">${inlineHtml(c)}</td>`).join('')}</tr>`);
+      return `<table class="sources-table">\n  <thead><tr>${head.map(h => `<th scope="col">${inlineHtml(h)}</th>`).join('')}</tr></thead>\n  <tbody>\n${rows.join('\n')}\n  </tbody>\n</table>`;
+    }
+    return `<p>${lines.map(l => inlineHtml(l.trimEnd())).join(/ {2}\n/.test(block) ? '<br>\n' : '\n')}</p>`;
+  }).join('\n');
+}
+const SOURCES_STYLE = `<style>
+.sources h2{margin-top:2.6rem}.sources h3{font-size:1.2rem;margin-top:1.8rem}
+.sources-table{width:100%;border-collapse:collapse;font-size:.98rem;line-height:1.5;margin:1rem 0 1.5rem}
+.sources-table th{font-family:var(--sans);text-align:left;color:var(--action);padding:.5rem .8rem .5rem 0}
+.sources-table td{vertical-align:top;width:33%;padding:.7rem .8rem .7rem 0;border-top:1px solid var(--rule)}
+@media(max-width:640px){.sources-table thead{display:none}.sources-table tr{display:block;border-top:1px solid var(--rule);padding:.8rem 0}.sources-table td{display:block;width:auto;border:0;padding:.2rem 0}.sources-table td::before{content:attr(data-label);display:block;font-family:var(--sans);font-size:.85rem;color:var(--muted)}}
+</style>`;
+function videoSourcesPage(slug, markdown) {
+  const [, title, body] = markdown.match(/^# (.+)\n\n([\s\S]+)$/);
+  const parts = [...body.matchAll(/^## (.+)$/gm)].map(m => m[1]);
+  const anchor = h => h.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const intro = body.split('\n\n')[0].replace(/\*/g, '');
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${escapeHtml(title)} — Church Family Tree</title>
+<meta name="description" content="${escapeHtml(intro)}">
+<link rel="canonical" href="https://www.churchfamilytree.com/video/${slug}">
+${siteHead('../')}
+${PAGE_STYLE}
+${SOURCES_STYLE}
+<link rel="stylesheet" href="../assets/feedback.css">
+${FEEDBACK_GOLD}
+${analyticsTag}</head>
+<body>
+${siteHeader('/')}
+<main class="page sources" id="content">
+  <div class="titleblock"><p class="eyebrow">Film sources</p><h1>${escapeHtml(title)}</h1></div>
+  <nav aria-label="On this page"><ul>
+${parts.map(h => `    <li><a href="#${anchor(h)}">${escapeHtml(h)}</a></li>`).join('\n')}
+  </ul></nav>
+${sourcesHtml(body)}
+</main>
+${siteFooter('/')}
+<script src="../assets/feedback.js" defer></script>
+</body>
+</html>`;
+}
+const videoSourcesDir = path.join(rootDir, 'Build/tools/video_sources');
+const filmSlugs = fs.readdirSync(videoSourcesDir).filter(f => f.endsWith('.md')).map(f => f.slice(0, -3)).sort();
+fs.mkdirSync(path.join(outRoot, 'cft-website/video'), { recursive: true });
+for (const slug of filmSlugs) {
+  const markdown = fs.readFileSync(path.join(videoSourcesDir, `${slug}.md`), 'utf-8');
+  fs.writeFileSync(path.join(outRoot, 'cft-website/video', `${slug}.html`), videoSourcesPage(slug, markdown), 'utf-8');
+}
+
 // The page Cloudflare serves for any address that has no file (wrangler.cft.jsonc, not_found_handling).
 // It can be served at any depth, so every link and asset it uses is absolute.
 function notFoundPage() {
@@ -1090,6 +1165,7 @@ const treeSitemapUrls = [
   'https://www.churchfamilytree.com/',
   ...SITE_PAGES.map(key => `https://www.churchfamilytree.com/${key}`),
   'https://www.churchfamilytree.com/license',
+  ...filmSlugs.map(slug => `https://www.churchfamilytree.com/video/${slug}`),
   ...census.movements.map(m => `https://www.churchfamilytree.com/tree/${m.id}`)
 ];
 fs.writeFileSync(path.join(outRoot, 'cft-website/sitemap.xml'), sitemapXml(treeSitemapUrls), 'utf-8');

@@ -80,4 +80,5 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
   - Buildings later than the story are replaced, or their captions say so. No chandeliers or modern lighting.
   - The women's choirs are shown by the three women at the cross in the Rabbula Gospels, captioned as what they are.
 - **Approved to proceed (Mark, "Ready to upload"):** version 4. Mark uploads it to the Faithways Studio channel himself.
-- Still open: where the reference document lives publicly. The description and the end card both point to it.
+- **The reference document's home (Mark: "A page on our site").** The options were a page on churchfamilytree.com, a public Google Doc, or the copy on GitHub. It is built at `www.churchfamilytree.com/video/the-potters-songs`. The page goes public when it is merged into `main`, which needs Mark's separate go-ahead.
+- Still open: Mark asked whether the narration, video and reference page can replace the tree's current brief for `syriac-orthodox-west-syriac-christianity`.

@@ -19,6 +19,7 @@ Videos of the Church Family Tree audio briefs, for a YouTube channel of their ow
     - `pictures/` and `pictures.json`, the pictures with their source, credit and licence, and any change made to them;
     - `description.txt`, the YouTube description.
 - On the tree: `cft-website/video/manifest.json` and each video's still beside it. `Build/tools/generate_tree_pages.mjs` adds the player to the page.
+- A film's sources page: `Build/tools/video_sources/<slug>.md`. The same generator turns it into `www.churchfamilytree.com/video/<slug>`.
 - Decisions: `Decision-Log.md`.
 - Open gaps: `Open-Gaps.md`.
 - Reviews: `Reviews/`.

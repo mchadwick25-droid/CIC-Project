@@ -1,6 +1,6 @@
-# The Potters’ Songs: reference document
+# The Potters’ Songs: sources and pictures
 
-Syriac Orthodox Christianity in Syria and Mesopotamia, 451–636. This document goes with the film. Part 1 lists every picture, in order of appearance. Part 2 explains the maps. Part 3 gives the evidence for the history.
+Syriac Orthodox Christianity in Syria and Mesopotamia, 451–636. This page goes with the film *The Potters’ Songs*, by Faithways Studio. Part 1 lists every picture, in order of appearance. Part 2 explains the maps. Part 3 gives the evidence for the history.
 
 Content note: this film describes children taken from their families, the deaths of two children, violence between monks, and people forced to take communion. None of it is shown.
 
@@ -292,7 +292,7 @@ Coastlines and rivers come from Natural Earth (public domain). They are today’
 
 ## Part 3. The history
 
-Syriac Orthodox Christianity, Syria and Mesopotamia, 451–636. The main locations are given below. Fuller working notes are kept in the studio's project files. The dates in the chronology are standard ones and are not separately sourced.
+This part gives the sources for what the narration says. “The narrative” here means the words spoken in the film. The dates in the chronology are standard ones and are not separately sourced.
 
 Two short titles recur. *Lives* is the *Lives of the Eastern Saints* by John of Ephesus. PO is *Patrologia Orientalis*, the series of printed volumes in which the *Lives* (PO 17–19) and the hymns of Severus (PO 6–7) appear with English translations. John's other work, the *Ecclesiastical History*, is cited from its Part III, by book and chapter.
 
