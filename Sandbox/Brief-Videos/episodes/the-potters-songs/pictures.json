@@ -65,11 +65,11 @@
   "source": "https://archive.org/details/amurathtoamurath00bell",
   "note": "Bell, Amurath to Amurath, fig. 197. By the monastery’s record the emperor Anastasius had its main church built in 512. See Andrew Palmer, “Gabriel, Monastery of Mor”, Gorgias Encyclopedic Dictionary."
  },
- "mary-amida.jpg": {
-  "caption": "Syriac Orthodox church of St Mary, Diyarbakır, published 1910",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/amidamateriauxpo00bercuoft",
-  "note": "Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house. The sanctuary goes back to a 6th-century church; the rest is mostly later."
+ "qalb-loze-apse.jpg": {
+  "caption": "Church at Qalb Loze from the east, northern Syria, late 5th century",
+  "credit": "Photo: jfgornet · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/jfgornet/3118178034/",
+  "note": "Nothing we have read says which side of the quarrel its people took."
  },
  "amida-bible.jpg": {
   "caption": "Page of a Syriac Bible copied at Amida in 464. British Library, Add. 14425",
@@ -99,7 +99,7 @@
   "caption": "Mardin, above the Mesopotamian plain",
   "credit": "Photo: Maarten Dirkse · CC BY 2.0",
   "source": "https://www.flickr.com/photos/superchango/7665901704/",
-  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The town seen is later than this story."
+  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. Cropped to leave out the modern town."
  },
  "syriac-gospels.jpg": {
   "caption": "Page of the Gospels in Syriac, 5th century. British Library, Add. 14451",
@@ -135,12 +135,6 @@
   "caption": "Gold coin of the emperor Anastasius, 491–518. Metropolitan Museum of Art",
   "credit": "Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/330152"
- },
- "antakya.jpg": {
-  "caption": "Antakya, ancient Antioch",
-  "credit": "Photo: Panegyrics of Granovetter · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/sarah_c_murray/4871581820/",
-  "note": "Date not given."
  },
  "women-musicians.jpg": {
   "caption": "Women musicians, floor mosaic from Maryamin, Syria",
@@ -226,6 +220,18 @@
   "source": "https://www.loc.gov/pictures/item/2019695402/",
   "note": "Cropped to the ground. Not Amida. We found no free picture of Amida in snow."
  },
+ "serjilla-rooms.jpg": {
+  "caption": "Ruined houses at Serjilla, northern Syria",
+  "credit": "Photo: varunshiv · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/varunshiv/5349000722/",
+  "note": "Village houses of about the 5th and 6th centuries. Not Amida, and not Euphemia’s house."
+ },
+ "censer.jpg": {
+  "caption": "Silver censer from Attarouthi, Syria, 500–650. Metropolitan Museum of Art 1986.3.11",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/466131",
+  "note": "Nothing tells us which side its church took."
+ },
  "jug.jpg": {
   "caption": "Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957",
   "credit": "Public domain",
@@ -255,11 +261,11 @@
   "source": "https://www.flickr.com/photos/carolemage/37905276401/",
   "note": "Repaired many times since."
  },
- "sergius.jpg": {
-  "caption": "Church of Sts Sergius and Bacchus, Constantinople, 6th century, now a mosque",
+ "capital.jpg": {
+  "caption": "Carved marble capital, church of Sts Sergius and Bacchus, Constantinople, 6th century",
   "credit": "Photo: fusion-of-horizons · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/fusion_of_horizons/47995991471/",
-  "note": "The painted decoration is much later. No source names it as one of the women’s convents."
+  "source": "https://www.flickr.com/photos/fusion_of_horizons/48053657247/",
+  "note": "The church is now a mosque. No source names it as one of the women’s convents."
  },
  "rabbula-tomb.jpg": {
   "caption": "Women at the tomb, with the angel, Rabbula Gospels, folio 13r. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56",
