@@ -62,3 +62,9 @@ Small edits only: Rome's help to distant churches and Hermas's dishonest deacons
 **Three wording changes approved by Mark after final approval:** Eucharist and Pascha kept as their own words; slaves to obey masters "as though they stood in the place of God", replacing "as an image of God". Notes on six terms added to the Brief.
 
 **Approved by Mark as the final version for recording**, with the three wording changes above. No recording has been made.
+
+---
+
+# Revision after Mark listened
+
+Mark asked for the Didache, by name, with its teaching before baptism, and for the perspective of other communities. Added: the Didache's community in three paragraphs; Corinth reading Rome's letter; Speratus and his companions in North Africa; Blandina in Gaul. An independent reviewer checked the new wording: sound. Two phrases tightened; Brief gaps filled. The earlier recorded text is commit 51f5a0f. Awaiting Mark's approval.

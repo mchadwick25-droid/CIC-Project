@@ -12,7 +12,10 @@ Christian communities of the Roman world, about 90 to 195. It accompanies the na
 | Written to the emperor, asking that Christians not be put to death; why Sunday | 1 Apol. 67-68: "do not decree death against those who have done no wrong" | Strong |
 | Paul greeted churches in people's houses | Romans 16:5; 1 Corinthians 16:19; Colossians 4:15; Philemon 2 | Strong for the 50s and 60s. Paul's authorship of Colossians is disputed |
 | "Wherever each one chooses, and is able..." | *Acts of Justin* 2 (ANF 1, 305): "Where each one chooses and can: for do you fancy that we all meet in the very same place?" (Brief only) He then says he lives "above one Martinus, at the Timiotinian Bath", and is "unaware of any other meeting than his" | A record of the trial, about 165, surviving in more than one version |
-| The *Teaching*: reconciliation; the prayer; the reason for sharing | *Didache* 14.2, 9.4 and 4.8, checked in Greek (ANF 7, 378-381): "Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom"; "for if ye are partakers in that which is immortal, how much more in things which are mortal?" | Strong for the text. Its date and place are uncertain, and it was not every church's practice. It also gives directions for baptism (7) and has the Lord's Prayer said three times a day (8) |
+| The Didache: teaching before baptism | *Didache* 1.1-3, 2.2 and 7.1-4, checked in Greek (ANF 7, 377-379): "There are two ways, one of life and one of death; but a great difference between the two ways"; "Having first said all these things, baptize"; the person to be baptized fasts "one or two days before". The one who baptizes fasts too | Strong for the text. It is often held that the Two Ways first circulated separately; we have not traced this to a study |
+| Its community | *Didache* 13.3: first-fruits "of wine-press and threshing-floor, of oxen and of sheep" | That it was partly rural is a fair reading. Its place is unknown. We do not suggest that Justin knew the book |
+| Its prayers | *Didache* 8.2-3, 9.2-4, 10.6 and 14.1-2, checked in Greek (ANF 7, 379-381): "We thank thee, our Father, for the holy vine of David Thy servant"; "Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom"; "Let grace come, and let this world pass away" | Strong for the text. These prayers do not mention the Last Supper or call the bread Christ's body, as Justin does. Whether they belong to the Eucharist itself or to a shared meal is debated |
+| Sharing, and travelling apostles | *Didache* 4.8, 11.4-6, checked in Greek: "if ye are partakers in that which is immortal, how much more in things which are mortal?"; an apostle who stays three days, or asks for money, "is a false prophet" | Strong for the text. Here "apostle" means a travelling missionary, not one of the Twelve |
 | Who could share the bread | 1 Apol. 66, checked in Greek: no one but "the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins ... and who is so living as Christ has enjoined". *Didache* 9.5 names baptism alone | Strong for Justin's community |
 | Baptism: persuasion, prayer, fasting, water, new birth | 1 Apol. 61, checked in Greek: "that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed"; the name of Jesus Christ "who was crucified under Pontius Pilate" | Strong as Justin's account and explanation |
 | What had changed in them | 1 Apol. 14, checked in Greek: "we who valued above all things the acquisition of wealth and possessions, now bring what we have into a common stock, and communicate to every one in need; we who hated and destroyed one another, and on account of their different manners would not live with men of a different tribe, now, since the coming of Christ, live familiarly with them, and pray for our enemies". The Greek speaks of sharing hearths (*hestias*) and of a shared way of living and eating (*homodiaitoi*) | A defender's claim to the emperor, not a neutral report. We omit his mentions of sexual conduct and magic |
@@ -22,6 +25,9 @@ Christian communities of the Roman world, about 90 to 195. It accompanies the na
 | Bodily resurrection and judgement | Justin, 1 Apol. 18 (ANF 1, 169): "we expect to receive again our own bodies, though they be dead and cast into the earth, for we maintain that with God nothing is impossible". (Brief only) Judgement: 1 Apol. 12 (ANF 1, 166): "each man goes to everlasting punishment or salvation according to the value of his actions" | Strong as Justin's teaching. The narrative's "some who were called Christians denied it" is Dial. 80; Justin adds that they should not be thought Christians |
 | Aristides on hope, judgement, burial, strangers and fasting | *Apology* 15, from the Syriac, tr. J. Rendel Harris (1893), 48-49: "if any righteous person of their number passes away from the world they rejoice and give thanks to God, and they follow his body, as if he were moving from one place to another"; over one who died "in his sins" they "weep bitterly ... as over one who is about to go to punishment"; they keep the commandments "in the hope and expectation of the world to come" | An advocate's portrait, second century. It shows the ideal, and what he thought could be claimed in public |
 | (Brief only) Lucian's mockery | *The Death of Peregrinus* 11-13, tr. Fowler (1905), vol. 4: they "start with the general conviction that they are immortal for all time" | A hostile comic writer, after 165. He is describing Peregrinus, a real person who had joined the Christians for a time and was, Lucian says, enriched by them in prison |
+| Corinth reads Rome's letter | Dionysius, EH 4.23.11 (NPNF 1, 201): "To-day we have passed the Lord's holy day, in which we have read your epistle" | Strong |
+| The Christians on trial in North Africa | *Acts of the Scillitan Martyrs*, Latin, ed. J. A. Robinson (1891), 112-116: *Libri et epistulae Pauli uiri iusti*, "Books, and letters of Paul, a just man"; a delay of thirty days is offered and refused; the sentence is death by the sword (*gladio animaduerti placet*), and other Latin copies say outright that they were beheaded (*decollati sunt*) | Good: an early record of a trial at Carthage, 17 July 180. Our English |
+| Blandina | Letter of the churches of Vienne and Lyons to those of Asia and Phrygia, EH 5.1.3, 17-19, 53-56 (NPNF 1, 212-217): "I am a Christian, and there is nothing vile done by us" | Good. Written by her own side soon after |
 | Hermas and the dishonest deacons | *Shepherd* of Hermas, Similitude 9.26 (ANF 2): deacons who "plundered widows and orphans of their livelihood". ANF prints "servants" and notes the Greek is the word for deacons. That he had been sold: Vision 1.1, though one Latin version says it was a young woman | Strong for the text. It is told as part of a vision about kinds of believers; those who repent may live |
 | Slaves called brothers "without distinction" | Aristides 15: "they call them without distinction brethren". He says masters persuaded them "for the love that they have towards them" | An advocate's claim |
 | They were still slaves; what they were told | Athenagoras, *Plea* 35: "we have slaves, some more and some fewer"; *Didache* 4.10-11; Ignatius, *Polycarp* 4: "that they be not found slaves to their own desires". He adds that they may obtain "from God a better liberty" | Strong |
@@ -66,11 +72,13 @@ Separation was uneven and long. Believers in Jesus who kept the Law, and Asian c
 - **Words about Jews.** Justin calls the ruin of Judaea deserved. Melito charges Israel with the murder of God. That the Jews as a people were to blame was these writers' interpretation; the execution was carried out by Rome. The charge had a long and terrible later history.
 - **Slavery.** They owned slaves, and no source we read calls for its abolition. 1 Clement 55 says some sold themselves to feed others.
 - **Money and quarrels.** Hermas's deacons; Valens, an elder at Philippi rebuked by Polycarp (*Philippians* 11); the elders removed at Corinth.
-- **Outsiders' charges.** Celsus: secret, lawless, preying on the ignorant (Origen, *Against Celsus* 1.1; 3.49, 55). At Lyons, about 177, frightened slaves accused Christians of incest and eating human flesh. An enslaved Christian, Blandina, answered under torture: "there is nothing vile done by us" (EH 5.1).
+- **Outsiders' charges.** Celsus: secret, lawless, preying on the ignorant (Origen, *Against Celsus* 1.1; 3.49, 55). At Lyons, about 177, frightened slaves accused Christians of incest and eating human flesh (EH 5.1.14).
 
 ## Words that carry more than their English
 
 - **Eucharist** (*eucharistia*): "thanksgiving". Justin gives it as the Christians' own name for the food over which thanks were given. The narrative keeps it.
+- **Didache** (*didachē*): "teaching". The book's short name; its full title is the *Teaching of the Twelve Apostles*.
+- **Catechesis:** the later church word for instruction before baptism, from a Greek verb for teaching by word of mouth. A person being taught is a **catechumen**. The *Didache* shows such teaching but does not use these words for it, so they are kept here.
 - **Pascha:** one Greek word for the Jewish Passover and for the Christian feast now called Easter. The churches disagreed about when to keep Pascha. The narrative keeps it.
 - **"In the place of God":** *Didache* 4.11 has slaves obey masters "as to a type of God" (ANF; the Greek word is *typos*): a figure that stands for God. It is not the phrase in Genesis for people made in God's image.
 - **Ministers:** Pliny's Latin is *ministrae*, women who serve. The Greek behind it may have been *diakonos*, the word also translated "deacon", but he does not give it.
@@ -87,6 +95,8 @@ Separation was uneven and long. Believers in Jesus who kept the Law, and Asian c
 | Paul "a hundred years before him" | Paul's letters to these house churches belong to the 50s and early 60s; Justin's trial fell under the prefect Rusticus, between 162 and 168, usually given as about 165 | Sound as a round figure |
 | About 112, Pliny | He governed from about 109-111; the letter is placed between 110 and 112. The Dickinson chronology gives 112 with a question mark | "About" is right |
 | About 190, the Easter dispute | Victor was bishop from about 189 to 198 or 199. The dispute falls within those years; the exact year is not known | "About" is right |
+| About 177, Blandina | Eusebius sets the persecution in the seventeenth year of Marcus Aurelius (EH 5, introduction). His *Chronicle* has an earlier date, 167 | "About" is right |
+| 180, the trial in North Africa | The *Acts* open with the year's consuls and the day, 17 July | Firm |
 
 **Not spoken, and less certain**
 
@@ -102,9 +112,9 @@ Sources for the ranges: the introduction to *The Cambridge Companion to the Apos
 
 ## Whose Christianity is this?
 
-Mostly that of Justin, Ignatius, Irenaeus and the *Teaching*: writers whose works were copied by the churches that later called themselves catholic. They were not all alike, and they did not speak for everyone who used the Christian name. Marcion, Valentinus and the New Prophecy (the movement of Montanus, Maximilla and Priscilla) gathered Christians of their own, and most of what survives about them was written by opponents. Marcion's followers claimed martyrs too (EH 5.16.21). When Irenaeus speaks of one faith, he is arguing that these others stood outside it. The narrative lets the claim be heard as his.
+Mostly that of Justin, Ignatius, Irenaeus and the *Didache*: writers whose works were copied by the churches that later called themselves catholic. They were not all alike, and they did not speak for everyone who used the Christian name. Marcion, Valentinus and the New Prophecy (the movement of Montanus, Maximilla and Priscilla) gathered Christians of their own, and most of what survives about them was written by opponents. Marcion's followers claimed martyrs too (EH 5.16.21). When Irenaeus speaks of one faith, he is arguing that these others stood outside it. The narrative lets the claim be heard as his.
 
-How belief and conduct were joined is told here only where a source joins them: Justin (baptism and a changed life), the *Teaching* (what is immortal and what is owned), Ignatius (the suffering of Christ and care for the suffering), Aristides (hope and burial). These are ideals and defences. How far most people lived up to them we cannot measure; Hermas and Polycarp record some who did not.
+How belief and conduct were joined is told here only where a source joins them: Justin (baptism and a changed life), the *Didache* (what is immortal and what is owned), Ignatius (the suffering of Christ and care for the suffering), Aristides (hope and burial). These are ideals and defences. How far most people lived up to them we cannot measure; Hermas and Polycarp record some who did not.
 
 ## What we do not know
 
@@ -128,6 +138,9 @@ Established English forms. Capitals mark the stress.
 | Dionysius | dy-uh-NISH-ee-us, or dy-uh-NISH-us | Merriam-Webster; Dictionary.com |
 | Marcion | MAR-shun, or MAR-shee-un | Dictionary.com |
 | Polycarp | POL-ee-karp | Merriam-Webster; Dictionary.com |
+| Didache | DID-uh-kee | Wikipedia, which also gives DID-uh-kay |
+| Blandina | blan-DYE-nuh | Usual English form; check before recording |
+| Speratus | speh-RAY-tus | By rule; no entry found |
 | Eucharist | YOO-kuh-rist | Dictionary.com |
 | Pascha | PAH-skuh | Merriam-Webster, under *Pasch* |
 | Smyrna | SMUR-nuh | Merriam-Webster; Dictionary.com |
@@ -149,4 +162,4 @@ Established English forms. Capitals mark the stress.
 | Euelpistus | yoo-el-PIS-tus | The *-pist-* syllable is long |
 | Grapte | GRAP-tee | Two syllables, Greek final *e* sounded |
 
-Walker is John Walker, *A Key to the Classical Pronunciation of Greek, Latin, and Scripture Proper Names*. Names used only in this Brief: Didache, DID-uh-kee; Lucian, LOO-shun; Tatian, TAY-shun (not checked).
+Walker is John Walker, *A Key to the Classical Pronunciation of Greek, Latin, and Scripture Proper Names*. Names used only in this Brief: Lucian, LOO-shun; Tatian, TAY-shun (not checked).
