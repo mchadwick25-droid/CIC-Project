@@ -1,4 +1,4 @@
-# Reference Brief: Taught by the Word
+# Reference Brief: Taught by the Logos
 
 The Christians of Alexandria, Egypt, about 180 to 325.
 
@@ -155,7 +155,7 @@ The narrative says little about Egyptian-speaking Christians, because these writ
 
 ## Where the narrator interprets
 
-- **The title, and the thread of the Word as teacher and healer,** are our choice. They come from Clement and are supported by Origen, Dionysius and Alexander. That the thread mattered in this way to all the city's Christians is our reading of the sources that survive, most of which were written by teachers.
+- **The title, and the thread of the Logos as teacher and healer,** are our choice. They come from Clement and are supported by Origen, Dionysius and Alexander. That the thread mattered in this way to all the city's Christians is our reading of the sources that survive, most of which were written by teachers.
 - **The order of scenes is partly by subject.** The Arsinoe debate cannot be dated exactly. The dispute over the boat and the builder belongs to about 260, close to the plague letter. The narrative tells it later, beside Arius, so that the question of the Son can be followed in one place.
 
 ## Connected pieces

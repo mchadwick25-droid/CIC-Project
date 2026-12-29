@@ -1,4 +1,4 @@
-# Taught by the Word
+# Taught by the Logos
 
 *The Christians of Alexandria, in Egypt, about 180 to 325*
 
