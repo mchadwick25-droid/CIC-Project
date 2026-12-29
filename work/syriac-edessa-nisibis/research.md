@@ -70,7 +70,7 @@ Read online or not at all: Ephrem *Against Heresies*, *Against Julian* and *Unle
 4. Sourced pronunciations.
 
 ## 5. What is core: evidence for the tests
-- **Self-control and vowed life.** Bardaisan (ANF 8, p. 733); Ephrem, *Nisibene Hymns*, where words for chastity recur constantly (for example XV, XIX.3 and 6, XXI.4 to 5); Daughters of the Covenant (Burkitt p. 90); *Doctrine of Addai* pp. 33, 47 to 48. The Syriac behind "sanctified" in XIX.6 needs checking.
+- **Self-control and vowed life.** Bardaisan (ANF 8, p. 733); Ephrem, *Nisibene Hymns*, where words for chastity recur constantly (for example XV, XIX.3 and 6, XXI.4 to 5); Daughters of the Covenant (Burkitt p. 90); *Doctrine of Addai* pp. 33, 47 to 48. "Sanctified" in XIX.6 is disputed: it may mean vowed celibates or the baptized (Russell 2005, p. 226). Do not use it as a count of the vowed.
 - **Healer.** *Addai* pp. 4 and 18; Shmona: "our Light and our Physician and our Life" (Burkitt p. 93); Ephrem, "Thou Healer of all" (Nis. IV.16).
 - **Deliverance and correction.** Nis. I to III, XI; *Against Julian* II.
 - **Others arrested with Shmona and Guria** were in some cases punished or stripped of property and released (Burkitt pp. 91 to 92). One version of the text adds that countless others were killed (p. 92, note), so give no proportions.

@@ -12,7 +12,7 @@ Tests: did they return to it themselves, in more than one kind of source; would 
 
 | Core | Where they return to it | Shown by | Distinctive? |
 |---|---|---|---|
-| **A life under Christ's law,** self-control above all | Bardaisan, Ephrem, the martyr accounts, the Addai story | Bardaisan's circle; the vowed men and women of Nisibis, "a fourth yea a third" of the flock in one hymn | The ideal is shared, and scholars differ on how unusual they were in it |
+| **A life under Christ's law,** self-control above all | Bardaisan, Ephrem, the martyr accounts, the Addai story | Bardaisan's circle; the "Daughters of the Covenant" shamed in the persecution; Ephrem's praise of chastity. *His line that "a fourth yea a third" of the flock was "sanctified" may mean vowed or baptized, so we will not use it as a count* | The ideal is shared, and scholars differ on how unusual they were in it |
 | **Christ the healer** | The Abgar letter ("the Good Physician"), Addai's preaching, the martyrs, Ephrem | King Abgar, briefly, as Edessa's own story | Shared image; the story is theirs |
 | **Scripture read, and faith sung** | Addai, Habib, Ephrem | The Diatessaron, one Gospel woven from the four, which was their Gospel; Habib reading in villages; Ephrem's hymns, women's voices | The Diatessaron and teaching through hymns are strongly theirs |
 | **Holding fast** | Martyr accounts, hymns, church buildings | Habib, about 310; Jews and pagans helped wrap and bury him. *Not typical: the account of Shmona and Guria says others arrested with them were released* | Shared |
