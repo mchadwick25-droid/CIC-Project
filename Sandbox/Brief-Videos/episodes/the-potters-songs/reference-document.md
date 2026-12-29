@@ -269,6 +269,7 @@ Date not given. We do not know that it holds any of the potters’ songs.
 Coastlines and rivers come from Natural Earth (public domain). They are today’s, so reservoirs and shorelines differ from the sixth century.
 
 - **The hermit’s mountains** are approximate. John of Ephesus puts them by the Euphrates, on the edge of the territory of Claudias, and his editor adds that they were near Melitene.
+- **Ephesus** is marked because John of Ephesus is named for it: he became its bishop. He grew up among the monks of Amida, and much of what he tells in this film happened there or in Constantinople.
 - **Severus’s flight** and **Paul’s flight to Cyprus** are drawn as single lines. The sources name the destinations, not the routes.
 - **Jacob Baradaeus** has no route drawn, for the same reason.
 - **Qenneshre** is marked at its likelier site, which is debated.

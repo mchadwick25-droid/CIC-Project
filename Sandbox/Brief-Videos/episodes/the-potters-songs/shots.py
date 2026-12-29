@@ -9,11 +9,11 @@ map_region(5, 50, 27, 46, 12600)
 CITY.update({
     'Antioch': (36.16, 36.2), 'Serugh': (38.42, 36.98), 'Edessa': (38.79, 37.15), 'Amida': (40.23, 37.91),
     'Constantinople': (28.97, 41.01), 'Chalcedon': (29.03, 40.98), 'Alexandria': (29.9, 31.2), 'Rome': (12.5, 41.9),
-    'Cyprus': (33.2, 35.05), 'Qenneshre': (38.03, 36.83), 'St Simeon’s': (36.84, 36.33), 'Mar Mattai': (43.44, 36.49),
+    'Cyprus': (33.2, 35.05), 'Qenneshre': (38.03, 36.83), 'St Simeon’s': (36.84, 36.33), 'Mar Mattai': (43.44, 36.49), 'Ephesus': (27.34, 37.94),
 })
 NOW = {'Antioch': 'now Antakya, Turkey', 'Serugh': 'now Suruç, Turkey', 'Edessa': 'now Şanlıurfa, Turkey',
        'Amida': 'now Diyarbakır, Turkey', 'Constantinople': 'now Istanbul', 'Chalcedon': 'now Kadıköy, Istanbul',
-       'Mar Mattai': 'in Iraq', 'St Simeon’s': 'in Syria', 'Qenneshre': 'likely site, Syria'}
+       'Mar Mattai': 'in Iraq', 'Ephesus': 'near Selçuk, Turkey', 'St Simeon’s': 'in Syria', 'Qenneshre': 'likely site, Syria'}
 SEA_NOTE = ('Mediterranean Sea', (30.5, 34.2))
 EUPHRATES, TIGRIS = ('Euphrates', (38.9, 35.35)), ('Tigris', (43.2, 36.6))
 WIDE = ((33.5, 37.2), 33)
@@ -56,8 +56,9 @@ timeline([
                        'Jacob of Serugh, on Ephrem’s choirs', bg=DARK, width=1300)),
     (131.88, IMG('rabbula-canon.jpg', 'The baptism of Christ, at left · Rabbula Gospels · Syriac, dated 586', fit=(1.0, 1.05, 0.4))),
     (135.08, IMG('chalice.jpg', 'Silver chalice from a church in Syria · 500–650', key='chalice')),
-    (139.46, AREA(['Antioch', 'Amida'], ((38.8, 37.6), 9), region=('', (38.95, 38.35), 190),
-                  notes=[EUPHRATES, ('the hermit’s mountains, roughly', (36.95, 38.75))])),
+    (139.46, AREA(['Ephesus', 'Antioch', 'Amida'], ((34.4, 37.5), 20.5), label_at={'Ephesus': 0.1, 'Antioch': 1.6, 'Amida': 2.0},
+                  region=('', (38.95, 38.35), 95),
+                  notes=[SEA_NOTE, ('the hermit’s mountains, roughly', (37.6, 39.5))])),
     (146.16, IMG('hills.jpg', 'Hills of northern Mesopotamia · modern photograph', key='hills')),
     (152.98, NAME([('Told by John of Ephesus', 0)], sub='who knew the hermit and admired him')),
     (160.8, IMG('dusk.jpg', 'The Mesopotamian plain · the town of Mardin is later than this story', key='dusk')),
@@ -123,7 +124,7 @@ timeline([
                   notes=[('Persian Empire', (45.0, 35.0)), ('Roman Empire', (37.6, 34.6))])),
     (523.36, IMG('attarouthi.jpg', 'Church silver from one Syrian village · 500–650', key='attarouthi')),
     (532.7, NAME([('blows, and even murder', 3.6)], sub='John of Ephesus, lamenting his own church')),
-    (539.64, AREA(['Constantinople', 'Antioch', 'Amida'], ((35, 38.7), 18.5), notes=[SEA_NOTE])),
+    (539.64, AREA(['Constantinople', 'Ephesus', 'Antioch', 'Amida'], ((35, 38.7), 18.5), notes=[SEA_NOTE])),
     (545.34, IMG('cwalls.jpg', 'Walls of Constantinople · 5th century, later repairs · modern photograph', key='cwalls')),
     (550.44, IMG('paten.jpg', 'Communion plate · Syrian village church, about 500', key='paten-2')),
     (555.76, NAME([('Told by John of Ephesus', 0)], sub='we have found no account from the other side')),
