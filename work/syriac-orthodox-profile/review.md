@@ -377,3 +377,65 @@ I still have not opened the 517 monks' letter myself. For that one I relied on t
 ---
 
 *Production note, not the reviewer's: all corrections were adopted, including both optional ones (the second as "A few years later").*
+
+---
+
+# Review of the changes made after the second outside evaluation
+
+**Verdict: ready once two small local corrections are made, one in the narrative and one in the Brief.** I read each changed passage with its neighbours and checked it against the sources you listed.
+
+## Correct these
+
+**1. Paul of Edessa and Qenneshre (narrative; small, but it misleads by ear).**
+- Wording: "fled to Cyprus. There, in the tradition of Qenneshre, a monastery of exiles whose monks studied Greek, he turned the hymns…"
+- **It sounds as if the monastery was in Cyprus.** "There" is followed at once by a monastery "of exiles". Qenneshre was on the Euphrates.
+- **"A monastery of exiles" is loose for the 620s.** Monks who had left St Thomas's under imperial pressure founded it about 530. That describes its founders, not the house a century later.
+- "In the tradition of Qenneshre" is itself well supported. The manuscript note says so, and GEDSH quotes it under both entries. "Studied Greek" is also right. The trouble is the placing and the compression.
+- Simplest fix, since the Brief already covers Qenneshre: *There he turned the hymns of Severus from Greek into Syriac, the potter's language.* This also leads most directly into the ending, and "Qenneshre" could then come out of the pronunciation list.
+- If you want to keep the name: *There he turned the hymns of Severus from Greek into Syriac, the potter's language. He followed the tradition of Qenneshre, a monastery on the Euphrates whose monks studied Greek.*
+
+**2. The hermit row (Brief; small, factual).**
+- Wording: "The **other** parents begged him not to curse them too".
+- John does not say they were other parents. His "they" is loose, but the hermit's reply points to the bereaved ones: God took the children "that he might chastise you yourselves for your presumption" (p. 245).
+- Suggested: *Those who then came to him begged him not to curse them too; he denied having cursed anyone and said God had taken the children to chastise them for their presumption.*
+
+## Each passage
+
+**1. Hermit paragraph: accurate, attributed and in the right order.**
+- All of these are John's (pp. 242–247):
+  - the presents, the shut doors and the thirty children shaved
+  - the two who were taken back, and the warning about the next first day of the week
+  - the deaths within three days and the denial
+  - that no one afterwards opposed him
+  - the writing tablets, the psalms and the choirs
+  - the grown pupils teaching others
+- "Loud choirs were to be heard at the service" is exact.
+- John is named at the start and the end, and the paragraph hears as one report of his. It does not explain the deaths beyond what he and the hermit say.
+- "Knew a hermit" is right: John says "we were always receiving his blessing".
+
+**2. "Was dividing over Christ himself":** plain and accurate, and it leads well into Chalcedon.
+
+**3. The objection and reply: faithful.**
+- The source's objection is that people are urged "to go beyond the holy hymn of praise which the angels offer to the Trinity". "No one should add to it" is a fair plain version, and it is not presented as a quotation.
+- The shortened reply keeps the argument: Christ was crucified for us and not for the angels, because he became incarnate from us. "For He became incarnate from us" is exact.
+- Optional: the conclusion, that people may therefore sing what angels do not, is now left for the listener to infer. *He was crucified for us, "for He became incarnate from us," and so we may sing it* would close it, if you want that.
+
+**4. "The emperor disapproved of the patriarch's attempt, and the women were left alone":** accurate. The source says "the whole attempt met with his and general disapproval", and the patriarch "kept quiet". It can no longer be heard as disapproval of the women.
+
+**5. Edessa:** "a city in northern Mesopotamia" is correct. The Qenneshre clause is covered above.
+
+**6. Brief, Thomas of Harqel: accurate against GEDSH.**
+- It supports his study at Qenneshre, the date 615/16 near Alexandria, his being a refugee, the Greek variant readings, the debated relation to the earlier version, and Paul of Tella's Old Testament as part of the same project.
+- Moving him out of the narrative does not misrepresent the tradition.
+
+I changed no files.
+
+---
+
+**Ready. All three passages are accurate and clear by ear, and nothing is still wrong.** I read the two narrative passages with the paragraphs on either side, and compared all three with the sources I opened earlier.
+
+- **Hermit paragraph:** the trim lost nothing that matters. Every fact is in John's account (*Lives* 16) and in the right order, and "loud choirs were to be heard at the service" is exact. "The hermit, he says" and "John says" keep it as John's report. The deaths are not explained beyond the hermit's own words.
+- **Paul of Edessa:** Qenneshre is now clearly on the Euphrates and can no longer be heard as being in Cyprus. "Following the tradition of Qenneshre" matches the manuscript note quoted in the Gorgias dictionary, and "whose monks studied Greek" is supported there too. The sentence ends on "the potter's language", which leads well into the close.
+- **Hermit row in the Brief:** "Those who then came to him" no longer says which parents they were, which fits John's loose wording. The denial and "chastise them for their presumption" are faithful to p. 245.
+
+I changed no files.

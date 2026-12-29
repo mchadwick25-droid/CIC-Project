@@ -12,7 +12,7 @@ Syriac Orthodox Christianity, Syria and Mesopotamia, 451–636. Locations for th
 | Women sang the teaching hymns | Church law from the 5th century; Jacob; Ephrem | Strong |
 | Paul on women's silence; Jacob on women in church | 1 Corinthians 14:34. Jacob's homily on Ephrem, couplets 40–42, tr. J. Amar, quoted by Susan Harvey (2005) | Both are quoted or closely paraphrased. Jacob does not name Paul; Harvey notes the echo. Kathleen McVey thinks Jacob was answering an attack on the choirs; Harvey: "we simply cannot know". The narrative takes no position |
 | Ephrem founded the choirs | Jacob, more than a century later | Jacob's claim, reported as his. Ephrem's own hymns mention women singing |
-| A hermit took herders' children to teach them psalms | John of Ephesus on Simeon the Mountaineer, *Lives* 16 | One admiring witness. Unnamed so that he is not confused with Simeon the Potter. The full account, including the deaths of two children whose parents took them back, deserves its own telling and is in the earlier research |
+| The hermit and the children | John of Ephesus on Simeon the Mountaineer, *Lives* 16, PO 17, pp. 240–247 | One admiring witness, who knew him. Unnamed so that he is not confused with Simeon the Potter. The cause of the two deaths cannot be known. Those who then came to him begged him not to curse them too; he denied having cursed anyone and said God had taken the children to chastise them for their presumption. The fuller story deserves its own telling |
 | Severus gave the people of Antioch hymns because they loved songs | John of Beth Aphthonia, *Life of Severus* | An admirer's account; the hymns survive |
 | The hymn in the drought | *Hymns of Severus*, no. 253, PO 7, pp. 701–702; checked on the printed page | Strong for the text; ascribed to Severus's collection. A later hymn in the same set gives thanks for rain in January 515 (p. 703). The hymns survive in a Syriac translation that marks words the translator added. We quote only words it treats as original |
 | Euphemia | John of Ephesus, *Lives* 12, who knew her | One admiring witness. Her speeches are his report. His editor, E. W. Brooks, finds his dates for her confused, so we give none. She shows an ideal, not the average believer |
@@ -23,7 +23,6 @@ Syriac Orthodox Christianity, Syria and Mesopotamia, 451–636. Locations for th
 | The argument over the hymn | Zachariah, *Chronicle* VII.9, pp. 177–178, a sixth-century chronicle from this church's side. The reply about the angels is given to Marinus of Apamea, an adviser of the emperor Anastasius | Partisan, and it reports the opponents' objection as well as the answer. The council of 692 rejected the added words as "alien to piety" |
 | Jacob Baradaeus | John of Ephesus, *Lives* 49 | Contemporary and admiring. John credits him and those with him with many bishops and two patriarchs (PO 18, p. 697). He was not the only one: John of Tella had ordained men by the hundred before him |
 | Paul of Edessa turned the hymns into Syriac in Cyprus | A note by Jacob of Edessa, 675; a manuscript note on Qenneshre | Good. The date 619–629 is Brooks's |
-| Thomas of Harqel's New Testament | Notes in the manuscripts; *Gorgias Encyclopedic Dictionary*, "Ḥarqlean Version" | Strong. Finished in 615/16 near Alexandria. It was a revision, not a first translation: it followed the version made for Philoxenus of Mabbug a century earlier, though how closely is debated, and it set out Greek variant readings |
 | The monks' singing | John of Ephesus, who was there as a boy | Eyewitness, written decades later to praise. He says "not less in number than a thousand" here, but 750 elsewhere. The nights he describes were also full of weeping and severe ascetic practice |
 | Forced communion | John of Ephesus | Contemporary and partisan; we have found no account from the other side |
 | The accusation that their side killed three hundred and fifty monks | Letter of the monks of Syria Secunda to Pope Hormisdas, 517 | An accusation by the injured party, against this church's own side; see "What is recorded against their own side" |
@@ -78,6 +77,8 @@ No single date marks the separation. It hardened over a century.
 
 Qenneshre was founded about 530 by monks expelled from St Thomas at Seleucia, under John bar Aphthonia, a former lawyer who wrote hymns. It supplied seven patriarchs. Its best-known scholars, such as Jacob of Edessa, came after 636.
 
+Thomas of Harqel, who had studied there, finished a revision of the Syriac New Testament in 615/16 near Alexandria, as a refugee. It was a revision, not a first translation: it followed the version made for Philoxenus of Mabbug a century earlier, though how closely is debated, and it set out Greek variant readings. In the same project Paul of Tella put the Greek Old Testament into Syriac. (*Gorgias Encyclopedic Dictionary*, "Ḥarqlean Version" and "Pawlos of Tella".)
+
 Among the Arabs under Persian rule, the *Life of Ahudemmeh* describes a priest and deacon set in each tribe and churches named after chiefs. An Arab ally of Rome, Mundhir, brought this church's rival parties together in 580, but the peace failed. The history of the bishops in Iraq was later reshaped and is debated.
 
 Most Christians of the region were unlettered, and Jack Tannous has argued that the dividing lines were often hazy to them. We know his book through a review. Our witnesses are the committed, and "they" in the narrative means chiefly people like them.
@@ -109,4 +110,4 @@ The 2011 Gorgias dictionary gives 400,000 to 500,000 members in the Middle East,
 
 ## For the reader's voice
 
-Approximate English pronunciations, to be confirmed with a Syriac speaker before recording: Serugh, *seh-ROOG*; Ephrem, *EF-rem*; Euphemia, *yoo-FEE-mee-a*; Chalcedon, *KAL-si-don*; Severus, *seh-VEER-us*; Amida, *AH-mi-da*; Baradaeus, *ba-ra-DEE-us*; Edessa, *eh-DESS-a*; Qenneshre, *ken-NESH-ray*; Harqel, *HAR-kel*; quqoye, *koo-KOH-yeh*.
+Approximate English pronunciations, to be confirmed with a Syriac speaker before recording: Serugh, *seh-ROOG*; Ephrem, *EF-rem*; Euphemia, *yoo-FEE-mee-a*; Chalcedon, *KAL-si-don*; Severus, *seh-VEER-us*; Amida, *AH-mi-da*; Baradaeus, *ba-ra-DEE-us*; Edessa, *eh-DESS-a*; Qenneshre, *ken-NESH-ray*; quqoye, *koo-KOH-yeh*.
