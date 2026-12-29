@@ -86,4 +86,42 @@ After 363 the Christians of Nisibis belonged to the church under Persia, whose o
 
 ## Names
 
-Sourced: **Ephrem**, EE-frem or EF-rem; **Edessa**, eh-DESS-uh; **Mesopotamia**, mess-uh-puh-TAY-mee-uh (Wikipedia pronunciation keys). Working suggestions, to be checked before any recording: **Bardaisan**, bar-day-SAHN; **Avida**, ah-VEE-dah; **Eusebius**, yoo-SEE-bee-us; **Abgar**, AB-gar; **Addai**, ad-DYE; **Diatessaron**, dye-uh-TESS-uh-ron; **Theophilus**, thee-OFF-ih-lus; **Habib**, hah-BEEB; **Julian**, JOO-lee-un; **Nisibis**, NISS-ih-biss; **Nicaea**, nye-SEE-uh; **Ammianus**, am-ee-AH-nus; **Marcion**, MAR-shun; **Mani**, MAH-nee; **Palut**, pah-LOOT; **Palutians**, pah-LOO-shunz; **Palladius**, puh-LAY-dee-us; **Hosea**, hoh-ZAY-uh.
+Suggested forms for an English recording. Capitals mark the stress.
+
+**From a published source**
+
+| Name | Say | Source |
+|---|---|---|
+| Abgar | AB-gar | *Century Cyclopedia of Names* |
+| Aramaic | air-uh-MAY-ik | Merriam-Webster |
+| Diatessaron | dye-uh-TESS-uh-run | Merriam-Webster |
+| Edessa | ih-DESS-uh | Merriam-Webster; Wiktionary |
+| Ephrem | EF-rem (also EE-frem) | Wikipedia |
+| Eusebius | yoo-SEE-bee-us | Merriam-Webster; Wikipedia |
+| Hosea | hoh-ZAY-uh | Merriam-Webster |
+| Mani | MAH-nee | *Century Cyclopedia* |
+| Marcion | MAR-shee-un | Wiktionary; *Century Cyclopedia* |
+| matza | MAHT-suh | Merriam-Webster |
+| Mesopotamia | mess-uh-puh-TAY-mee-uh | Merriam-Webster |
+| Nicaea | nye-SEE-uh | Merriam-Webster |
+| Nisibis | NISS-ih-biss | *Century Cyclopedia* |
+| Palladius | puh-LAY-dee-us | Wiktionary; *Century Cyclopedia* |
+| Syriac | SEER-ee-ak | Merriam-Webster; Wiktionary |
+| Theophilus | thee-OFF-ih-lus | Wikipedia |
+| Tigris | TYE-griss | Merriam-Webster |
+
+**Stress sourced, one vowel uncertain**
+
+- **Ammianus**, am-ee-AY-nus. The *Century Cyclopedia* puts the stress there, but the mark on the vowel is lost in the scan we read. am-ee-AH-nus is the Latin-style alternative.
+
+**No published English pronunciation found**
+
+These are Syriac names. The forms follow the spelling given by scholars; the stress is our judgement and should be confirmed by someone who knows Syriac.
+
+- **Bardaisan**, bar-dye-SAHN. Syriac *Bar Daysan*, "son of the Daisan", with a long final vowel (Wikipedia, "Bardaisan").
+- **Palut**, pah-LOOT, with a long *u* (Rücker's "Palût"). **Palutians**, pah-LOO-shunz, is an English form made from it.
+- **Habib**, hah-BEEB. Burkitt spells it "Habbib", with a doubled *b*.
+- **Avida**, ah-VEE-dah. Known to us only from the spelling.
+- **Addai**, AD-eye. Known to us only from the spelling.
+
+*Century Cyclopedia of Names*, ed. B. E. Smith (New York, 1903 scan, archive.org), read in its text layer.
