@@ -11,7 +11,7 @@ Sound storyline; nearly every sentence traced to a source; no invented scenes or
 | "Many who called themselves Christians"; "They" called his church Palutians | Reworded to what Ephrem says |
 | The two accounts of Nisibis seemed a mistake; *Against Julian* II.21 omitted | Both statements given, and the disagreement stated |
 | "We practised divinations" turned into "they" | "We" restored by quotation |
-| Too long; vowed life thin | Rules on the Daughters added. Length still over: see below |
+| Too long; vowed life thin | Rules on the Daughters added. Length: see below |
 | Small wording points; gaps in the Brief, including the expulsion of 373 | Corrected |
 
 ## 2. Three fresh readers (seeker with English as a second language; person reassessing faith; skeptical historian)
@@ -24,7 +24,7 @@ Sound storyline; nearly every sentence traced to a source; no invented scenes or
 ## 3. Independent reviewer, second report: nearly ready, no serious problem remains
 Changed sentences checked against their sources. Three small wording fixes and six in the Brief: all made.
 
-**Open:** length, for Mark. The reviewer also could not check the Syriac behind the lines of Ephrem read in German; the narrative paraphrases these and does not quote them.
+**Length:** Mark chose to keep it at about 9 minutes. The reviewer also could not check the Syriac behind the lines of Ephrem read in German; the narrative paraphrases these and does not quote them.
 
 ## 4. Final wording check, by a second independent reviewer: the narrative is ready
 One misattribution in the Brief corrected. Its two optional suggestions for clarity by ear were taken: "In one hymn", and one "he said" the fewer.
