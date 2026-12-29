@@ -33,7 +33,7 @@ The Syriac Christians of Edessa and Nisibis, about 200 to 410.
 | Ten years in Edessa | GEDSH, "Ephrem"; died June 373 (*Chronicle of Edessa* 30) | Good |
 | Teachers and their flocks; "Palutians" | *Against Heresies* 22.2–7, read in German (Rücker, 1928) | Paraphrase of Ephrem's charge |
 | Bardaisan's songs; the prayer | *Against Heresies* 53.4–6; 55, read in German | An opponent, more than a century later. The denial of resurrection is charged to those who follow such teaching (53.4), not to the songs. "Demon" stands for "Legion" (Mark 5). GEDSH: Bardaisan's teaching has to be reconstructed from hostile sources. The editor's note in NPNF 1, p. 209, holds that Ephrem knew him only through later followers |
-| Unleavened bread offered and refused | *Hymns on Unleavened Bread* 18.11 and 19.16, in English at jnjr.div.ed.ac.uk (University of Edinburgh) | Ephrem's words |
+| Unleavened bread offered and refused | *Hymns on Unleavened Bread* 18.11 and 19.16, in English in A. Salvesen (2014); see "Credit" | Ephrem's words |
 | Jews and Christians side by side | GEDSH, "Judaism, Syriac contacts with"; Russell, pp. 193–195 | Good |
 | The famine | Palladius, *Lausiac History* 40, tr. W. K. Lowther Clarke (1918), and tr. Budge, *Paradise*, ch. 58; Sozomen III.16 | One admiring report, about 420; not in Ephrem's own works. He died about a month later (Palladius) or a few days (Sozomen) |
 | The meeting of 410; the letter; feasts kept together; Hosea | *Synod*, pp. 253–260 and signatures | Strong. Pakida of Edessa, named on the letter, had died in August 409 |
@@ -55,6 +55,14 @@ The narrative renders these older translations afresh, except the last, where it
 | "What manner of man do ye imagine that I am?" (Budge, ch. 58, from Syriac) | "What do you think of me?" They answered that he was a man of God | W. K. Lowther Clarke's translation from the Greek (1918), ch. 40: "What do you think of me?" … "We know you to be a man of God". The question is his wording. In Budge's Syriac the reply is printed "we know that thou art God" |
 
 Left as published: "withdraw from them… and give them over to the judgment of God"; "the medicine of life", except for a capital letter; "begotten, not made"; and the lines on unleavened bread, already in modern English. The words of the creed of 410 and of Hosea are our own English from Chabot's French.
+
+## Credit
+
+The line "Don't take that matza, brethren, from the People with blood-spattered hands", and the words "a deadly drug", are quoted from a modern English translation:
+
+> Alison Salvesen, "St Ephrem (Ephrem the Syrian, c. 306–373 CE): Anti-Jewish Hymns", *Jewish/non-Jewish Relations: Between Exclusion and Embrace. An Online Teaching Resource*, University of Edinburgh and Canterbury Christ Church University, published 15 October 2014. jnjr.div.ed.ac.uk. Translated from the edition of E. Beck (1964).
+
+The page is signed by Salvesen and names no other translator. We found no licence stated on it, so the use is limited to brief, credited quotation. This credit should appear wherever the narrative is published, including with a recording.
 
 ## Three points weighed again
 
