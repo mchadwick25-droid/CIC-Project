@@ -1,9 +1,9 @@
 {
  "syriac-orthodox-profile": {
   "file": "the-potters-songs.mp3",
-  "bytes": 4926737,
-  "chars": 8023,
-  "text_sha256": "ac6cb1fc62419036b06decb5f123c6b6c11aa587202cce5648319de5ff321afb",
+  "bytes": 5323172,
+  "chars": 8679,
+  "text_sha256": "dcf27ad12762cb7c362bfa473796cddb65170306db18fcee986184b63a616f01",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -14,16 +14,19 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "mp3_44100_192",
-  "requestId": "gQl4OeibLKY0TnbEkCRQ",
+  "requestId": "pxpVyAf0yvcCpNdUhlmC",
   "attempts": 1,
-  "credits": 3552,
+  "credits": 3841,
   "gainDb": 0.3,
   "targetLufs": -23.5,
-  "seconds": 615.8,
+  "seconds": 665.3,
   "narrative": "work/syriac-orthodox-profile/narrative.md",
-  "textCommit": "8dc84b05",
+  "textCommit": "a1f26e76",
   "respellings": {
-   "Qenneshre": "Kenneshray"
+   "Serugh": "Seroog",
+   "Baradaeus": "Baradeeus",
+   "Qenneshre": "Ken Neshray",
+   "quqoye": "kukoyay"
   }
  }
 }

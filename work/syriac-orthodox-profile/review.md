@@ -283,3 +283,210 @@ The other items I listed earlier as unverified are unchanged. None of them affec
 ---
 
 *Production note, not the reviewer's: the corrections in each report were adopted. The one grammatical fix in the last report was made afterwards.*
+
+---
+
+# Review of the changes made after the outside accessibility evaluation
+
+**Verdict: nearly ready. It needs two small local corrections for the ear and one slip fixed in the Brief. Nothing needs redeveloping, and I found no misquotation.**
+
+I read the narrative through first, then checked each changed passage against the printed sources you listed.
+
+## Corrections needed
+
+**1. Euphemia's prayer: "him" has no referent (small, but it is the key line).**
+- Wording: "She prayed to be delivered 'from communicating with those who divide him,' and she was imprisoned".
+- Christ is not named anywhere in the paragraph, so a listener cannot tell who "him" is. This is the sentence that explains why she refused.
+- The source names him. It is also a defiant answer to her captors, in what John calls "vehement language", rather than a private prayer (PO 17, p. 182): "may the Lord Jesus Christ deliver me from communicating with those who divide him, and with those who proclaim a quaternity…"
+- Suggested: *She answered, "May the Lord Jesus Christ deliver me from communicating with those who divide him." She was imprisoned, and then banished.*
+- If you keep the paraphrase, at least use: *She prayed that Christ would deliver her "from communicating with those who divide him"*.
+
+**2. "Nor did they teach that the divine nature suffers" (small; confuses by ear).**
+- This wording is unchanged, but it sits inside passage 2. The last plural "they" the listener has heard is the angels: "The angels do not say… but we 'rightly say…' Nor did they teach…"
+- Heard once, it can sound as if the angels did not teach it.
+- Suggested: *Nor did these churches teach that the divine nature suffers.*
+
+**3. Brief, row on the letter from Rome (trivial).**
+- The row says "'by the greatness of God' is our paraphrase of 'the dignity'". The narrative actually says "lost **in** the greatness of God". Make the two match.
+
+## Optional
+
+**"Then the patriarch, the chief bishop of the city, came himself."**
+- "Came himself" suggests that the man who sent the clergy with the guards now came in person. In John they are two different patriarchs. The first is the John of I.10–11, under Justin. The second is Eutychius (III.19), some years later.
+- The nuns' phrase "at your compulsion" does treat them as one authority, so this is not a serious error.
+- *Some years later another patriarch, the chief bishop of the city, came himself* would be exact. The Brief's chronology already separates the two periods.
+
+## Passage by passage
+
+**1. Council and "one nature": accurate.**
+- "In two natures", "divided into two persons" and "one and the same Son" are exact from the Definition.
+- The two dangers named, two Sons and a mixture, are the Definition's own.
+- "Not consumed" is exact from Leo's letter, and the Definition does formally receive that letter. "Not lost in the greatness of God" is a fair gloss and is outside the quotation marks.
+- "One nature of the incarnate Word" is exact on PO 7, p. 702, and is in roman type, so it is not one of the translator's additions.
+- The soul-and-body comparison is a fair shortening of Zachariah IX.15, p. 251.
+- The same bishops' statement supports "fully God and fully human" and "Mother of God" for their side. The Definition supports both for the council.
+
+**2. Hymn argument and drought hymn: accurate.**
+- The objection and "rightly say that He was crucified for us men, for He became incarnate from us" match Zachariah VII.9, p. 178. "From the churches that sang the words" is a clear and honest label.
+- The Anthimus quotation is exact.
+- "Call the one Christ two natures" and "one of the Trinity" are exact.
+- Removing the sentence leaves no gap, because the phrase now appears earlier, where it is explained.
+
+**3. Euphemia: accurate apart from correction 1.**
+- The source says those "who held power in the church" had her arrested and brought in to be made a communicant, using threats and blandishments. "Ordered" is a mild but fair summary.
+- The imprisonment and expulsion are on p. 183.
+
+**4. Convents: accurate.**
+- The bread, the guards, the cry about the synod, and "into the mouths of some, in spite of their screams" are in I.10, pp. 7–8.
+- "Some gave way, and some never did" matches III.19, and the closing quotation is exact.
+- "Chief bishop of the city" is a sound gloss.
+
+**5. New emperor and John as a boy: both accurate.**
+- "Sided with the council" is plain and correct.
+- John says he was "of the tender age of boyhood" (PO 18, p. 607). His editor puts him at 14 in 521.
+
+**6. Brief rows: quotations and page references are correct, apart from correction 3.**
+- The row on the Definition rightly discloses that it condemns those who confess only one nature after the union.
+
+## Your other questions
+
+- **What each side feared and wanted to say:** Yes, after one hearing. The council feared Christ being split into two Sons, or his humanity being swallowed up, and wanted to say one Son, truly both. The others feared that "two natures" itself split him, and wanted to say one, as a person is one. The closing sentence on what they shared helps.
+- **Why refusing that communion mattered:** Yes. "To share that bread was to side with the council" does the work, and the convents' cry reinforces it. Correction 1 would complete it by naming Christ.
+- **Who was accused of arming the attackers:** Yes, Severus. The deaths and the arming are both given as the monks' claim.
+- **Fairness:** I found nothing unfair to either side. The council now speaks in its own words, and the hostile "cleft asunder" line is gone. The forced communion is attributed to John, and the Brief says no account from the other side has been found.
+
+## Not checked directly
+
+I did not open the 517 monks' letter. I relied on the project's earlier review, which quotes it as asking "who have armed them against us" and naming Severus and Peter. I did not recheck unchanged passages beyond those mentioned here.
+
+I changed no project files.
+
+---
+
+**Ready. Nothing is still wrong in the four passages.** I read each with the paragraphs on either side and compared it with the sources I opened earlier.
+
+- **Euphemia's answer:** "May the Lord Jesus Christ deliver me from communicating with those who divide him" matches PO 17, p. 182. The source continues with a second clause about "a quaternity", and stopping before it does not change her meaning. "Him" is now clearly Christ, and her reason follows directly from "To share that bread was to side with the council." The next paragraph, "Her people would not take that communion", follows well.
+- **"Nor did these churches teach that the divine nature suffers":** this can no longer be heard as referring to the angels. It is accurate, and the bishop's sentence that follows supports it.
+- **"Some years later the patriarch of the day, the chief bishop of the city, came in person and told them to stop singing":** this is accurate to John III.19 and no longer implies that the same man sent the guards. The next sentences still follow, including "Under compulsion… already gone far enough" and "He sent them a long treatise."
+- **Brief, letter from Rome:** the paraphrase now matches the narrative's wording, and the quotation from Leo is correct.
+
+**Optional, a matter of taste:** "Some gave way, and some never did. Some years later…" puts three uses of "some" close together. "A few years later" would avoid it when read aloud. The meaning is clear either way.
+
+I still have not opened the 517 monks' letter myself. For that one I relied on the project's earlier review. I changed no files.
+
+---
+
+*Production note, not the reviewer's: all corrections were adopted, including both optional ones (the second as "A few years later").*
+
+---
+
+# Review of the changes made after the second outside evaluation
+
+**Verdict: ready once two small local corrections are made, one in the narrative and one in the Brief.** I read each changed passage with its neighbours and checked it against the sources you listed.
+
+## Correct these
+
+**1. Paul of Edessa and Qenneshre (narrative; small, but it misleads by ear).**
+- Wording: "fled to Cyprus. There, in the tradition of Qenneshre, a monastery of exiles whose monks studied Greek, he turned the hymns…"
+- **It sounds as if the monastery was in Cyprus.** "There" is followed at once by a monastery "of exiles". Qenneshre was on the Euphrates.
+- **"A monastery of exiles" is loose for the 620s.** Monks who had left St Thomas's under imperial pressure founded it about 530. That describes its founders, not the house a century later.
+- "In the tradition of Qenneshre" is itself well supported. The manuscript note says so, and GEDSH quotes it under both entries. "Studied Greek" is also right. The trouble is the placing and the compression.
+- Simplest fix, since the Brief already covers Qenneshre: *There he turned the hymns of Severus from Greek into Syriac, the potter's language.* This also leads most directly into the ending, and "Qenneshre" could then come out of the pronunciation list.
+- If you want to keep the name: *There he turned the hymns of Severus from Greek into Syriac, the potter's language. He followed the tradition of Qenneshre, a monastery on the Euphrates whose monks studied Greek.*
+
+**2. The hermit row (Brief; small, factual).**
+- Wording: "The **other** parents begged him not to curse them too".
+- John does not say they were other parents. His "they" is loose, but the hermit's reply points to the bereaved ones: God took the children "that he might chastise you yourselves for your presumption" (p. 245).
+- Suggested: *Those who then came to him begged him not to curse them too; he denied having cursed anyone and said God had taken the children to chastise them for their presumption.*
+
+## Each passage
+
+**1. Hermit paragraph: accurate, attributed and in the right order.**
+- All of these are John's (pp. 242–247):
+  - the presents, the shut doors and the thirty children shaved
+  - the two who were taken back, and the warning about the next first day of the week
+  - the deaths within three days and the denial
+  - that no one afterwards opposed him
+  - the writing tablets, the psalms and the choirs
+  - the grown pupils teaching others
+- "Loud choirs were to be heard at the service" is exact.
+- John is named at the start and the end, and the paragraph hears as one report of his. It does not explain the deaths beyond what he and the hermit say.
+- "Knew a hermit" is right: John says "we were always receiving his blessing".
+
+**2. "Was dividing over Christ himself":** plain and accurate, and it leads well into Chalcedon.
+
+**3. The objection and reply: faithful.**
+- The source's objection is that people are urged "to go beyond the holy hymn of praise which the angels offer to the Trinity". "No one should add to it" is a fair plain version, and it is not presented as a quotation.
+- The shortened reply keeps the argument: Christ was crucified for us and not for the angels, because he became incarnate from us. "For He became incarnate from us" is exact.
+- Optional: the conclusion, that people may therefore sing what angels do not, is now left for the listener to infer. *He was crucified for us, "for He became incarnate from us," and so we may sing it* would close it, if you want that.
+
+**4. "The emperor disapproved of the patriarch's attempt, and the women were left alone":** accurate. The source says "the whole attempt met with his and general disapproval", and the patriarch "kept quiet". It can no longer be heard as disapproval of the women.
+
+**5. Edessa:** "a city in northern Mesopotamia" is correct. The Qenneshre clause is covered above.
+
+**6. Brief, Thomas of Harqel: accurate against GEDSH.**
+- It supports his study at Qenneshre, the date 615/16 near Alexandria, his being a refugee, the Greek variant readings, the debated relation to the earlier version, and Paul of Tella's Old Testament as part of the same project.
+- Moving him out of the narrative does not misrepresent the tradition.
+
+I changed no files.
+
+---
+
+**Ready. All three passages are accurate and clear by ear, and nothing is still wrong.** I read the two narrative passages with the paragraphs on either side, and compared all three with the sources I opened earlier.
+
+- **Hermit paragraph:** the trim lost nothing that matters. Every fact is in John's account (*Lives* 16) and in the right order, and "loud choirs were to be heard at the service" is exact. "The hermit, he says" and "John says" keep it as John's report. The deaths are not explained beyond the hermit's own words.
+- **Paul of Edessa:** Qenneshre is now clearly on the Euphrates and can no longer be heard as being in Cyprus. "Following the tradition of Qenneshre" matches the manuscript note quoted in the Gorgias dictionary, and "whose monks studied Greek" is supported there too. The sentence ends on "the potter's language", which leads well into the close.
+- **Hermit row in the Brief:** "Those who then came to him" no longer says which parents they were, which fits John's loose wording. The denial and "chastise them for their presumption" are faithful to p. 245.
+
+I changed no files.
+
+---
+
+# Check of the changes to the Reference Brief
+
+**Verdict: ready once three small location errors are fixed. Only the first affects a claim.** I found no misquotation, and nothing unfair in the changed text.
+
+## Correct these
+
+**1. "The change of rule": Michael the Syrian's plunder passage has the wrong location.**
+- Wording: "Michael himself also describes captives taken and lands given over to plunder (*Chronicle* XI.4, … vol. 2, p. 413)."
+- Page 413 (XI.4) has captives and pillaging, but there Michael is describing Arab raids "pendant toute la vie de Mohammed", before the 630s.
+- The lands "livrés au pillage" are in **XI.5, p. 418**, after the Arab victory over the Roman army.
+- This matters because the sentence is offered as evidence about the 630s.
+- Suggested: *Michael himself also describes raids for captives and plunder in Muhammad's lifetime, and, after the Arab victories, lands "given over to plunder" (*Chronicle* XI.4–5, in J.-B. Chabot's French translation, vol. 2, pp. 413, 418).*
+
+**2. Harvey, "Music as Liturgy", "pp. 372–374".**
+- It should be **pp. 373–374**. The article prints its page numbers at the foot. "Few people could read" is on p. 373 and the chanted metrical homily is on p. 374. Nothing on p. 372 supports the row.
+
+**3. *Lives* 35, "PO 18, pp. 607–621".**
+- The history ends on **p. 623**, so the range should be 607–623. The singing itself is near the start.
+
+## Verified
+
+- **The convent women's answer (III.19, pp. 198–200):** the visit with his clergy, the threat, the joint answer, the treatise, "but women", the Eastern fathers and Tiberius's disapproval are all there.
+- **Forced communion (I.10, pp. 6–8):** correct.
+- **"Elsewhere the persecution went on" (III.20, p. 200):** seizure, plunder and imprisonment under Eutychius are all there.
+- **John's own imprisonment (II.41, pp. 157–158):** correct. Eutychius "arrested him, and cast him into prison". The dispute was over a monastery's property, but John's text sets it within the persecution, so the row is fair.
+- **Rival parties:** "mutual anathemas" is on p. 297 (IV.39). The blows and murders are on pp. 288–289 (IV.31).
+- **Severus as bishop (Evagrius III.32–33, pp. 164–166):** correct, and the date he gives fits 512.
+- **"Power" (Evagrius III.33, pp. 166–167):** faithful.
+  - "By force and compulsion" is exact.
+  - The anathema on the council and on all who affirmed two natures is there.
+  - Julian of Bostra and Peter of Damascus are named as having abandoned their churches.
+  - It is rightly labelled the opponents' account.
+- **Council of 553, canon 10:** the quotation is exact.
+- **Severus's hymns (PO 2, p. 244):** correct. The text says he saw that the people of Antioch loved songs, both those of the stage and those of the church's poets.
+- ***Lives* 12 (PO 17, pp. 166–186) and *Lives* 49 (PO 18, pp. 690–697):** both ranges are correct, as is *Lives* 24 for John of Tella.
+- **Brock's dictionary entry on Simeon the Potter:** the title is right, and it supports the row.
+- **The note on *Lives* and PO:** accurate and clear for a reader new to them.
+- **"Where the narrator interprets":** now correctly singular, with the last sentence standing alone.
+
+## Not checked at source
+
+The canons of Rabbula, 20 and 27. The numbers match the project's research notes, which take them from Harvey (2005), but I did not open the canons or that article.
+
+I changed no files.
+
+---
+
+*Production note, not the reviewer's: all three location errors were corrected as proposed.*
