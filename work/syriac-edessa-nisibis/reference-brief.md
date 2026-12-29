@@ -116,7 +116,7 @@ Suggested forms for an English recording. Capitals mark the stress.
 
 **No published English pronunciation found**
 
-These are Syriac names. The forms follow the spelling given by scholars; the stress is our judgement and should be confirmed by someone who knows Syriac.
+These are Syriac names. The forms follow the spelling given by scholars; the stress is our judgement, not confirmed by a Syriac reader. Mark has approved these forms for the recording.
 
 - **Bardaisan**, bar-dye-SAHN. Syriac *Bar Daysan*, "son of the Daisan", with a long final vowel (Wikipedia, "Bardaisan").
 - **Palut**, pah-LOOT, with a long *u* (Rücker's "Palût"). **Palutians**, pah-LOO-shunz, is an English form made from it.
