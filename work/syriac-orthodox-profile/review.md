@@ -439,3 +439,54 @@ I changed no files.
 - **Hermit row in the Brief:** "Those who then came to him" no longer says which parents they were, which fits John's loose wording. The denial and "chastise them for their presumption" are faithful to p. 245.
 
 I changed no files.
+
+---
+
+# Check of the changes to the Reference Brief
+
+**Verdict: ready once three small location errors are fixed. Only the first affects a claim.** I found no misquotation, and nothing unfair in the changed text.
+
+## Correct these
+
+**1. "The change of rule": Michael the Syrian's plunder passage has the wrong location.**
+- Wording: "Michael himself also describes captives taken and lands given over to plunder (*Chronicle* XI.4, … vol. 2, p. 413)."
+- Page 413 (XI.4) has captives and pillaging, but there Michael is describing Arab raids "pendant toute la vie de Mohammed", before the 630s.
+- The lands "livrés au pillage" are in **XI.5, p. 418**, after the Arab victory over the Roman army.
+- This matters because the sentence is offered as evidence about the 630s.
+- Suggested: *Michael himself also describes raids for captives and plunder in Muhammad's lifetime, and, after the Arab victories, lands "given over to plunder" (*Chronicle* XI.4–5, in J.-B. Chabot's French translation, vol. 2, pp. 413, 418).*
+
+**2. Harvey, "Music as Liturgy", "pp. 372–374".**
+- It should be **pp. 373–374**. The article prints its page numbers at the foot. "Few people could read" is on p. 373 and the chanted metrical homily is on p. 374. Nothing on p. 372 supports the row.
+
+**3. *Lives* 35, "PO 18, pp. 607–621".**
+- The history ends on **p. 623**, so the range should be 607–623. The singing itself is near the start.
+
+## Verified
+
+- **The convent women's answer (III.19, pp. 198–200):** the visit with his clergy, the threat, the joint answer, the treatise, "but women", the Eastern fathers and Tiberius's disapproval are all there.
+- **Forced communion (I.10, pp. 6–8):** correct.
+- **"Elsewhere the persecution went on" (III.20, p. 200):** seizure, plunder and imprisonment under Eutychius are all there.
+- **John's own imprisonment (II.41, pp. 157–158):** correct. Eutychius "arrested him, and cast him into prison". The dispute was over a monastery's property, but John's text sets it within the persecution, so the row is fair.
+- **Rival parties:** "mutual anathemas" is on p. 297 (IV.39). The blows and murders are on pp. 288–289 (IV.31).
+- **Severus as bishop (Evagrius III.32–33, pp. 164–166):** correct, and the date he gives fits 512.
+- **"Power" (Evagrius III.33, pp. 166–167):** faithful.
+  - "By force and compulsion" is exact.
+  - The anathema on the council and on all who affirmed two natures is there.
+  - Julian of Bostra and Peter of Damascus are named as having abandoned their churches.
+  - It is rightly labelled the opponents' account.
+- **Council of 553, canon 10:** the quotation is exact.
+- **Severus's hymns (PO 2, p. 244):** correct. The text says he saw that the people of Antioch loved songs, both those of the stage and those of the church's poets.
+- ***Lives* 12 (PO 17, pp. 166–186) and *Lives* 49 (PO 18, pp. 690–697):** both ranges are correct, as is *Lives* 24 for John of Tella.
+- **Brock's dictionary entry on Simeon the Potter:** the title is right, and it supports the row.
+- **The note on *Lives* and PO:** accurate and clear for a reader new to them.
+- **"Where the narrator interprets":** now correctly singular, with the last sentence standing alone.
+
+## Not checked at source
+
+The canons of Rabbula, 20 and 27. The numbers match the project's research notes, which take them from Harvey (2005), but I did not open the canons or that article.
+
+I changed no files.
+
+---
+
+*Production note, not the reviewer's: all three location errors were corrected as proposed.*
