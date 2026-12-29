@@ -11,24 +11,24 @@ The Christians of Alexandria, Egypt, about 180 to 325.
 | In the narrative | Basis | Confidence |
 |---|---|---|
 | Clement's advice on food, sleep, clothes and rings | *Instructor* II–III; rings at III.11 (ANF 2) | Firm for what he taught. It is advice, mostly to people with money, not a report of what everyone did. His full list adds a lyre, an anchor and a fisherman |
-| The instructor is Christ, the Word | *Instructor* I.1–3, I.7 | Firm |
-| "Word", and also "reason"; John's Gospel | John 1:1–3. Origen plays on both senses, *First Principles* I.2.4 | Firm |
-| The Word as musician, tuning the world | *Exhortation to the Greeks* 1 | Firm. Clement contrasts Christ's "new song" with Orpheus and the singers of Greek legend |
-| The Word spoke through Moses and the prophets | *Exhortation* 1; Origen says the same, *First Principles*, preface 1 | Firm; widely shared among Christians |
+| The instructor is Christ, the Logos | *Instructor* I.1–3, I.7 | Firm |
+| *Logos*: "word", and also "reason"; John's Gospel | John 1:1–3. Origen plays on both senses, *First Principles* I.2.4 | Firm |
+| The Logos as musician, tuning the world | *Exhortation to the Greeks* 1 | Firm. Clement contrasts Christ's "new song" with Orpheus and the singers of Greek legend |
+| The Logos spoke through Moses and the prophets | *Exhortation* 1; Origen says the same, *First Principles*, preface 1 | Firm; widely shared among Christians |
 | "How a human being may become God" | *Exhortation* 1 | Firm. See "What did 'become God' mean?" |
-| Human beings made in the image of the Word | *Exhortation* 10: "the image of God is His Word… and the image of the Word is the true man, the mind which is in man" | Firm |
+| Human beings made in the image of the Logos | *Exhortation* 10: "the image of God is His Word… and the image of the Word is the true man, the mind which is in man" | Firm |
 | "I want to restore you to the pattern" | *Exhortation* 12, spoken by the Word | Firm |
-| The soul sick; the Word as doctor, then teacher; commands as gentle medicines | *Instructor* I.1–2 | Firm |
+| The soul sick; the Logos as doctor, then teacher; commands as gentle medicines | *Instructor* I.1–2 | Firm |
 | Women and men; the husband as head | *Instructor* I.4; *Miscellanies* (*Stromata*) IV.8 | Firm. The two statements are in different works; IV.8 holds both ideas together |
 | Life without death, and the knowledge of God | *Exhortation* 12, where the Word offers "the perfect boon of immortality" and "the knowledge of God" | Firm |
 | Faith as foundation; faith, knowledge, love | *Miscellanies* VII.10 | Firm. He ends the series with "the inheritance" |
 | "We keep our whole life as a festival" | *Miscellanies* VII.7 | Firm. It belongs to his portrait of the mature believer, whom he calls the "gnostic", one who truly knows God. An ideal, not a description of most Christians |
 | Basilides in Alexandria; his followers on faith | HE IV.7.3; dated to Hadrian's reign, 117–138, *Miscellanies* VII.17; faith as natural, II.3 | Clement's report of opponents. They also spoke of choice, he says. No answer from them survives here |
 | Followers of Valentinus on faith and knowledge | *Miscellanies* II.3 | Clement's report. Valentinus taught in Rome; later writers connect his education with Alexandria. Whether his followers really held that people are saved by nature is debated |
-| Clement's objection; the Word persuades and does not compel | *Miscellanies* II.3; VII.2 | Firm. The objection is made against the followers of Basilides |
+| Clement's objection; the Logos persuades and does not compel | *Miscellanies* II.3; VII.2 | Firm. The objection is made against the followers of Basilides |
 | The Greek Scriptures | *Miscellanies* I.22, "it is said"; Philo, *Life of Moses* II.5–7 (tr. C. D. Yonge) | That Jews made the translation is certain, and for the Law an Alexandrian origin is widely accepted. The story of seventy translators who agreed word for word is legend |
 | The festival on Pharos | Philo, *Life of Moses* II.7 | Good; Philo writes of his own day. That it continued after 115 is not known |
-| Philo on the Word as God's image | *On the Confusion of Tongues* 28 | Firm. Philo did not say that the Word became a human being |
+| Philo on the Logos as God's image | *On the Confusion of Tongues* 28 | Firm. Philo did not say that the Word became a human being |
 | Clement read Philo | HE VI.13.7; *Miscellanies* I.15. Origen praises him too, *Against Celsus* IV.51, VI.21 | Firm |
 | The war of 115 | HE IV.2 | Good. Eusebius is hostile to the Jewish side. He says Greeks who had fled to the city imprisoned and killed its Jews. The rising began in 115 and became open war the next year |
 | Philosophy given to the Greeks as the Law to the Jews | *Miscellanies* I.5 | Firm; he says "perhaps" of its being given directly. Our "Jews" is "Hebrews" in the text |
@@ -63,7 +63,7 @@ These are our modernizations. Those marked G were checked against the Greek.
 | In the narrative | Published wording |
 |---|---|
 | "we follow peace" (G) | "following as we do, peace" (ANF 2) |
-| "The Word of God became human, so that you may learn from a human being how a human being may become God" (G) | "the Word of God became man, that thou mayest learn from man how man may become God" (ANF 2) |
+| "The Logos of God became human, so that you may learn from a human being how a human being may become God" (G) | "the Word of God became man, that thou mayest learn from man how man may become God" (ANF 2) |
 | "I want to restore you to the pattern you were made from, so that you may become like me" (G) | "I desire to restore you according to the original model, that ye may become also like Me" (ANF 2) |
 | "To faith is added knowledge, and to knowledge, love" (G) | "to faith, knowledge; and to knowledge, love; and to love, the inheritance" (ANF 2) |
 | "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns." (G) | "Holding festival, then, in our whole life… we cultivate our fields, praising; we sail the sea, hymning" (ANF 2) |
@@ -75,6 +75,8 @@ These are our modernizations. Those marked G were checked against the Greek.
 | "suffered for us" | "He Himself suffered for us" (ANF 6) |
 | "There was never a time when God was not Father" | "There certainly was not a time when God was not the Father" (ANF 6) |
 | "Before he was begotten, he was not" | "before He was begotten, or created, or purposed, or established, He was not" (NPNF 3) |
+
+**"Logos" and "Word".** The narrative uses the Greek *Logos* where it is a title for Christ, or for God's Word in Philo. The published translations we quote have "Word" in these places. This Brief uses the two interchangeably.
 
 ## What did "become God" mean?
 
@@ -167,4 +169,4 @@ From published dictionaries, respelled here:
 - Origen: *OR-i-jen* (Merriam-Webster; Dictionary.com)
 - Dionysius: *dye-uh-NISH-ee-us* or *dye-uh-NISS-ee-us* (Dictionary.com, for the name in general)
 
-We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Valentinus, *val-en-TYE-nus*; Philo, *FYE-loh*; Pharos, *FAIR-oss*; Nepos, *NEE-poss*; Arsinoe, *ar-SIN-oh-ee*; Herais, *heh-RAH-iss*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
+We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Logos, *LOG-oss* or *LOH-goss*; Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Valentinus, *val-en-TYE-nus*; Philo, *FYE-loh*; Pharos, *FAIR-oss*; Nepos, *NEE-poss*; Arsinoe, *ar-SIN-oh-ee*; Herais, *heh-RAH-iss*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
