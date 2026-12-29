@@ -5,17 +5,17 @@
   "source": "https://www.flickr.com/photos/varunshiv/5348998408/",
   "note": "A village of the 5th and 6th centuries. It is not Simeon’s own village, which one later source calls Geshir."
  },
- "potter-wheel.jpg": {
-  "caption": "A potter at his wheel, Jerusalem, 1920–23",
-  "credit": "Library of Congress, Matson Collection · no known restrictions",
-  "source": "https://www.loc.gov/pictures/item/2019700508/",
-  "note": "Not Simeon’s region or century. It shows the craft, not the man."
+ "potter-stamp.jpg": {
+  "caption": "Rim of a clay bowl with the potter’s stamp “of Hermogenes”, northern Syria, late 3rd or 4th century. Metropolitan Museum of Art 74.51.2426",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/241980",
+  "note": "Stamped with its maker’s name in Greek. Bowls of this kind were made around Ras el-Basit, on the coast near Antioch: J. W. Hayes, “North Syrian Mortaria”, Hesperia 36 (1967), which lists this stamp. It is one or two centuries older than Simeon. We found no free picture of a pot from his own time and district."
  },
- "potter-shop.jpg": {
-  "caption": "Shaping jars on the wheel, Jerusalem, 1920–23",
-  "credit": "Library of Congress, Matson Collection · no known restrictions",
-  "source": "https://www.loc.gov/pictures/item/2019696833/",
-  "note": "As above."
+ "clay-jug.jpg": {
+  "caption": "Clay jug, Egypt, 4th–7th century. Metropolitan Museum of Art 25.10.20.111",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/475755",
+  "note": "Of Simeon’s age but not from Syria."
  },
  "rabbula-canon.jpg": {
   "caption": "The birth and the baptism of Christ, beside a table of Gospel passages. Rabbula Gospels, folio 4v. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56",
@@ -28,6 +28,12 @@
   "credit": "CC0",
   "source": "https://clevelandart.org/art/1969.115",
   "note": "The Greek inscription is from Genesis 3:7. The film shows only the heads and the inscription."
+ },
+ "clay-jug-red.jpg": {
+  "caption": "Clay jug, Egypt, 4th–7th century. Metropolitan Museum of Art 25.10.20.152",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/477278",
+  "note": "Of Simeon’s age but not from Syria."
  },
  "rabbula-mary.jpg": {
   "caption": "Mary and the child, Rabbula Gospels. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56",
@@ -51,7 +57,7 @@
   "caption": "Antioch from the north-east, early 1900s",
   "credit": "Library of Congress, Underwood & Underwood · no known restrictions",
   "source": "https://www.loc.gov/pictures/item/2022645445/",
-  "note": "One half of a stereograph. Contrast raised."
+  "note": "Part of one half of a stereograph. Contrast raised."
  },
  "mardinchurch.jpg": {
   "caption": "Syriac Orthodox church in the Mardin area",
@@ -59,11 +65,11 @@
   "source": "https://www.flickr.com/photos/193889134@N07/51974873062/",
   "note": "We have not confirmed which church it is."
  },
- "aleppo.jpg": {
-  "caption": "Syriac Orthodox church in Aleppo",
-  "credit": "Photo: hovic · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/alep/128302811/",
-  "note": "Date not given. It is not a picture of a choir."
+ "mary-amida.jpg": {
+  "caption": "Syriac Orthodox church of St Mary, Diyarbakır, published 1910",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/amidamateriauxpo00bercuoft",
+  "note": "Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house."
  },
  "amida-bible.jpg": {
   "caption": "Page of a Syriac Bible copied at Amida in 464. British Library, Add. 14425",
@@ -112,6 +118,12 @@
   "credit": "Photo: Gennadii Saus i Segura · Public Domain Mark (also listed as CC BY-SA 4.0)",
   "source": "https://commons.wikimedia.org/wiki/File:Vangeli_di_Rabbula,_Biblioteca_Medicea_Laurenziana,_Cod._Plut._I,_56,_fol._13r.jpg",
   "note": "The manuscript’s own note dates it to 586, at the monastery of Beth Zagba. Which side of the quarrel over Chalcedon that monastery took is not known to us, and some of the paintings were later retouched or may have been bound in later. So we call it Syriac, not Syriac Orthodox."
+ },
+ "clay-lamp.jpg": {
+  "caption": "Clay oil lamp, late 5th or 6th century. Metropolitan Museum of Art 74.51.2048",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/241601",
+  "note": "The museum does not say where it was made. It comes from the Cesnola Collection, which was formed on Cyprus."
  },
  "anastasius.jpg": {
   "caption": "Gold coin of the emperor Anastasius, 491–518. Metropolitan Museum of Art",
@@ -183,11 +195,11 @@
   "source": "https://www.flickr.com/photos/superchango/7665936442/",
   "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. Probably Mor Gabriel."
  },
- "gabrielpray.jpg": {
-  "caption": "At prayer, Tur Abdin",
+ "bell-tower.jpg": {
+  "caption": "Bell tower and hills, Tur Abdin",
   "credit": "Photo: Maarten Dirkse · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/superchango/7665941354/",
-  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. Probably Mor Gabriel."
+  "source": "https://www.flickr.com/photos/superchango/7667649432/",
+  "note": "The photographer gave this picture no title. We placed it by its tags and by comparison, so the location is probable, not certain. The tower is modern."
  },
  "mardin-gate.jpg": {
   "caption": "Mardin Gate, Amida, photographed by Gertrude Bell in 1909",
@@ -205,13 +217,7 @@
   "caption": "A street in snow, Jerusalem, 1900–20",
   "credit": "Library of Congress, Matson Collection · no known restrictions",
   "source": "https://www.loc.gov/pictures/item/2019695402/",
-  "note": "Not Amida. We found no free picture of Amida in snow."
- },
- "mary-amida.jpg": {
-  "caption": "Syriac Orthodox church of St Mary, Diyarbakır, published 1910",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/amidamateriauxpo00bercuoft",
-  "note": "Van Berchem and Strzygowski, Amida, fig. 109. Not Euphemia’s house."
+  "note": "Cropped to the ground. Not Amida. We found no free picture of Amida in snow."
  },
  "jug.jpg": {
   "caption": "Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957",
@@ -230,17 +236,11 @@
   "source": "https://www.flickr.com/photos/azwegers/6362422503/",
   "note": "The city of the shrine of St Sergius. It stands here for the lands Jacob crossed. No source we used puts him at this church."
  },
- "mattai.jpg": {
-  "caption": "Mar Mattai monastery, Iraq",
-  "credit": "Photo: Crane in Prague · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/jcrane66/44803346915/",
-  "note": "A Syriac Orthodox monastery. The buildings seen are mostly later than this story."
- },
- "tigris-ford.jpg": {
-  "caption": "Crossing the Tigris below Diyarbakır, photographed by Gertrude Bell in 1909",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/amurathtoamurath00bell",
-  "note": "Bell, Amurath to Amurath, fig. 205."
+ "tigris.jpg": {
+  "caption": "The Tigris near Diyarbakır",
+  "credit": "Photo: D-Stanley · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/davidstanleytravel/6526105001/",
+  "note": "The bridge is medieval, later than this story."
  },
  "cwalls.jpg": {
   "caption": "Walls of Constantinople, 5th century",
@@ -253,11 +253,11 @@
   "source": "https://www.flickr.com/photos/fusion_of_horizons/47995991471/",
   "note": "The painted decoration is much later. No source names it as one of the women’s convents."
  },
- "nun.jpg": {
-  "caption": "A Syriac Orthodox nun at Hah, Tur Abdin, photographed by Gertrude Bell in 1909",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/amurathtoamurath00bell",
-  "note": "Bell, Amurath to Amurath, fig. 196. She belonged to this church thirteen centuries after the convent women. Bell does not give her name. A second person beside her is cropped out."
+ "rabbula-tomb.jpg": {
+  "caption": "Women at the tomb, with the angel, Rabbula Gospels, folio 13r. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56",
+  "credit": "Photo: Gennadii Saus i Segura · Public Domain Mark (also listed as CC BY-SA 4.0)",
+  "source": "https://commons.wikimedia.org/wiki/File:Vangeli_di_Rabbula,_Biblioteca_Medicea_Laurenziana,_Cod._Plut._I,_56,_fol._13r.jpg",
+  "note": "From the same page as the Crucifixion. These are the Gospel women, not the convent women of Constantinople. The manuscript’s own note dates it to 586, at the monastery of Beth Zagba. Which side of the quarrel over Chalcedon that monastery took is not known to us, and some of the paintings were later retouched or may have been bound in later. So we call it Syriac, not Syriac Orthodox."
  },
  "tiberius.jpg": {
   "caption": "Gold coin of the emperor Tiberius II, 574–582. Art Institute of Chicago 1940.15",
@@ -274,7 +274,7 @@
   "caption": "Edessa, now Şanlıurfa, early 1900s",
   "credit": "Library of Congress, Underwood & Underwood · no known restrictions",
   "source": "https://www.loc.gov/pictures/item/2022644949/",
-  "note": "One half of a stereograph. Contrast raised."
+  "note": "Part of one half of a stereograph. Contrast raised."
  },
  "euphrates.jpg": {
   "caption": "The Euphrates near Dura-Europos, Syria",
@@ -286,6 +286,18 @@
   "caption": "Gold coin of the emperor Heraclius and his son, 613–616. Art Institute of Chicago 1940.13",
   "credit": "Public domain",
   "source": "https://www.artic.edu/artworks/36629"
+ },
+ "potter-stamp-2.jpg": {
+  "caption": "Rim of a clay bowl with a potter’s stamp, northern Syria, late 3rd or 4th century. Metropolitan Museum of Art 74.51.2428",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/241982",
+  "note": "As the first stamp."
+ },
+ "clay-jar.jpg": {
+  "caption": "Clay jar with two handles, Egypt, 4th–7th century. Metropolitan Museum of Art 25.10.20.208",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/478436",
+  "note": "Of Simeon’s age but not from Syria."
  },
  "prayerbook.jpg": {
   "caption": "Leaf from a Syriac prayer book. Miami University Libraries",
