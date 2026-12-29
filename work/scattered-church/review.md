@@ -86,3 +86,5 @@ Tightened at Mark's request, to remove repetition: Polycarp's and Blandina's dea
 # Focused revision from the outside review Mark brought
 
 Recomposed for the faith the communities carried, a shared inheritance of writings, Irenaeus's resolution, and proportion. Previous draft f45b5fe, 2,244 words, about 15.5 minutes at the pace of our recording (1,876 words in 779 seconds). Independent review, two readings. First: local corrections, the most serious being words of Justin to Trypho presented as an answer to Marcion. Second: narrative ready after one sentence; Brief labels corrected. All made.
+
+**Accepted by Mark for recording, 29 December 2026.** Text: narrative.md as committed in 8927b5c. This replaces the earlier recorded text (ecc4a2d). Not yet recorded.
