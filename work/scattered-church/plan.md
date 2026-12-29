@@ -17,7 +17,7 @@
 | Christ worshipped, crucified and risen | Pliny's report, Ignatius, Justin, Irenaeus | Distinctive. Rivals disputed how he was human |
 | Gathering, Scripture, baptism, bread | Didache, Justin, Ignatius | Scripture shared with Jews |
 | Belonging that cost something: the poor, prisoners, strangers | Aristides, Justin, Hermas; mocked by Lucian | Aristides credits Jews with similar mercy |
-| Many churches, one people | Letters, visitors and money between cities; the Easter dispute | Distinctive in reach |
+| Many churches, one people | Letters, visitors and money between cities; the Easter dispute | Jews too were one people in many cities; here belonging was not by birth or nation |
 | Learning who leads | Didache, 1 Clement, Ignatius, Dionysius | Uneven from city to city |
 
 ## What the sources support, and where they are silent
