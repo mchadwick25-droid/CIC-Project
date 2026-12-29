@@ -69,3 +69,15 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 - Mark heard both in place and said: "Take 1 works".
 - Take 1 is `episodes/post-apostolic-house-church/audio/opening-sentence.mp3`. `AUDIO_PATCHES` in `shots.py` puts it in place of the recording's first 8.29 seconds, padded with silence to the same length, so nothing after it moves. It measures −23.5 LUFS, the same as the recording.
 - After the splice, the soundtrack matches the recording sample for sample from 8.29 seconds on.
+
+## 2026-12-29: The Potters' Songs, the second episode (`the-potters-songs`, 11:14)
+
+- **Mark's rulings while it was made:**
+  - Documentation goes in a reference document linked from the YouTube comments; captions on screen stay short.
+  - Use only pictures whose licence we are sure of. The Ephrem mosaic, the Mor Gabriel gold mosaic and the Zabad inscription were left out for this reason.
+  - No modern people. A modern photograph of a historical place is fine if nobody is in it. This took out the potters, the riders at the Tigris, a congregation and the 1909 nun.
+  - Maps show each place within the wider region. Each map opens wide and then moves in, with today's name under the ancient one.
+  - Buildings later than the story are replaced, or their captions say so. No chandeliers or modern lighting.
+  - The women's choirs are shown by the three women at the cross in the Rabbula Gospels, captioned as what they are.
+- **Approved to proceed (Mark, "Ready to upload"):** version 4. Mark uploads it to the Faithways Studio channel himself.
+- Still open: where the reference document lives publicly. The description and the end card both point to it.
