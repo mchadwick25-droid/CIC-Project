@@ -32,6 +32,10 @@ Four things stand out, and song runs through all of them. None is wholly theirs 
 - **Philoxenus of Mabbug, creed.** `philoxenus…budge1894.txt` l. 1026–1037 (Budge's introduction, pp. xxxii–xxxiii): "Who was upon the throne and was in the womb; Who was in the womb and was upon the throne". His thirteen *Discourses* are mostly on simplicity, poverty and self-discipline, not controversy. Simplicity is "the singleness of one thought", not stupidity (l. 13522–13527, p. 70).
 - **From belief to conduct.** Severus to the deaconess Jannia, *Select Letters* VII.2, l. 6612–6616: whoever earns bread by their own work can "give of it to a poor man, and … feed Christ when hungry".
 
+- **The council's stated reasons.** Definition of Chalcedon, `npnf214_seven-ecumenical-councils.xml` l. 20222–20290.
+- **"Cleft asunder the unity of God the Word".** Zachariah VII.8, l. 8750–8758, said of the men who set up the council.
+- **The argument over "who was crucified for us".** Zachariah VII.9, pp. 177–178, l. 8769–8830: the objection that it alters the angels' hymn to the Trinity, and the reply of Marinus of Apamea. Canon 81 of 692, `npnf214…` l. 29754–29770.
+
 ## 4. Euphemia of Amida
 
 John of Ephesus, *Lives* 12, PO 17, pp. 166–186, `…po17…` l. 9836–10841. Discussed by S. A. Harvey, *Asceticism and Society in Crisis* (1990), chapters 3 and 6 (UC Press online).

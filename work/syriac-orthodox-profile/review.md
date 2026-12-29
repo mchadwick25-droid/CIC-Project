@@ -172,4 +172,114 @@ None of these needs to delay listening. Except for Jacob's other homily, the nar
 
 ---
 
-*Production note, not the reviewer's: all four suggestions in the last report were adopted in the reviewer's wording, and the two names were added to the pronunciation list.*
+# Check against Mark's rule: "The Potters' Songs" (Syriac Orthodox profile)
+
+I checked the latest edits and the commits before them against the sources, then read the whole narrative against the rule. I changed no files.
+
+## Verdict: nearly ready
+
+The changes follow the rule well, and I found no misquotation. The Chalcedon and hymn paragraphs still need local repairs (items 1 to 5). Items 6 to 9 are smaller lines elsewhere that go slightly beyond their sources. One passage in the Brief is out of date.
+
+## 1. The Chalcedon paragraph
+
+**1. "torn in two over how to speak of Christ." Moderate.**
+- This is a judgement. It suggests that the quarrel was only about words. That is close to a modern view, such as the 1984 declaration on "terminology and culture". The parties themselves said they were defending the true faith about Christ.
+- Suggested: "torn in two over Christ himself."
+
+**2. "The makers of the council, one of their chronicles says, 'cleft asunder...'" Moderate.**
+- By ear, "their chronicles" means the council's own chronicles, which reverses the sense.
+- The quotation is exact (Zachariah VII.8, p. 177). It comes in the chronicle's report of a statement of faith sent to the emperor by Philoxenus ("Akhs'noyo").
+- Suggested: "A chronicle written by those who rejected the council says that its makers 'cleft asunder the unity of God the Word.'"
+
+**3. The paragraph ends on the accusation, with no word of the council's denial. Moderate, for fairness.**
+- The Definition itself says Christ is "not separated or divided into two persons, but one and the same Son".
+- The Brief says the council's supporters denied dividing him only in a line that has now been removed.
+
+**4. "The potter had sung of one and the same: the maker of Adam, who became a child." Minor to moderate.**
+- Placed here, it makes the potter a witness for one side. No source says his song bears on the council, and the Brief has to explain that it does not. "One and the same" is also the council's own phrase.
+- I would cut it. The next potter passage, on "the evil schisms", keeps the thread.
+
+A version that covers all four:
+
+> In those years the church across the empire was being torn in two over Christ himself. In 451, at Chalcedon, near Constantinople, a great council of bishops had declared that Christ is one person "in two natures," divine and human. They were answering, they said, those who would divide him into two Sons, and those who would mix his divinity and his humanity together. He was "not separated or divided into two persons," they said, but "one and the same Son." Many in Syria and Mesopotamia said that the words "two natures" did divide him. A chronicle from their side says that the makers of the council "cleft asunder the unity of God the Word." Yet both sides confessed him as fully God and fully human, and both called Mary the Mother of God.
+
+## 2. The hymn paragraph
+
+**5. The objection is hard to follow, and "he" has no name. Minor to moderate.**
+- "Their opponents objected that this was the hymn the angels sing to the Trinity" leaves the listener asking why that matters. The source is clearer: they are accused of going "beyond the holy hymn of praise which the angels offer to the Trinity" (VII.9, p. 178).
+- In "The angels do not say that he was crucified for them", "he" follows "the Trinity". That could suggest the very thing being denied.
+- Suggested: "Their opponents objected that this went beyond the hymn the angels offer to the Trinity. The same chronicle gives a reply. The angels do not say that Christ was crucified for them; but we 'rightly say that He was crucified for us men, for He became incarnate from us.'"
+- "A reply" is safer than "the reply": the chronicle credits it to one man, Marinus.
+- It is fair to both sides, though the objection is known here only from the other side's chronicle. The Brief says so.
+
+## 3. Other sentences that go beyond a source
+
+**6. "what he remembered was the sound." Minor.** This is a claim about John's memory. He also describes tears, fasting and labour. Suggested: "and he wrote of the sound."
+
+**7. "so Severus gave them hymns." Minor.** This is a motive. It does have a source, the *Life* by John of Beth Aphthonia, but the narrative states it as fact. Suggested: "The people of that city, says a man who wrote his life, loved songs, the theatre's as well as the church's, and so Severus gave them hymns."
+
+**8. "a people who had thought of themselves simply as the church became a separate one." Minor.** What they thought is our inference; what they called themselves is recorded. Suggested: "Little by little, those who called themselves simply the orthodox became a separate church."
+
+**9. "trembled at the thought of disobeying the old man." Very minor.** The source has "they trembled to commit any breach of order", for fear of being cut off or cursed. The paraphrase is fair. Quoting it would be closer still.
+
+**Already declared, for Mark to decide:** "This was the faith they sang: a God who had come that close." It is the narrator's summary. The Brief labels it so and gives the evidence. "God and human in one" in the drought hymn is likewise an explanation, and accurate.
+
+I found no other judgement, motive, feeling or supposed target. "Lamenting it", "The rich, he says, dreaded her visits" and "against the will of many" all rest on John's own account.
+
+## 4. The changed sentences that are sound
+
+- **The council "answering, they said":** matches the Definition ("a Duad of Sons"; "a mixture or confusion of the two natures").
+- **Both sides on Christ and on Mary:** the Definition for one side; Anthimus's letter for the other (Zachariah IX.21, "perfect God and perfect man", *Theotokos*).
+- **The hermit:** "loud choirs were to be heard at the service" is exact (*Lives* 16).
+- **Paul and Jacob:** Jacob's words "were not allowed to speak in church" are exact (couplet 40), and 41–42 and 105–107 support the rest. The narrative no longer says what Jacob was answering. Paul's sentence now stands as plain fact beside his.
+- **"Each side appealed to the emperors":** supported by Philoxenus's statement to Anastasius and by the monks' own failed appeal to the emperor.
+- **"expelled from their own", "lost their power there", "one of their leading teachers":** sound, and more neutral than before.
+
+## 5. The Reference Brief
+
+- **Out of date:** under "Who was crucified for us", it says "In the narrative the critics' reason is supplied from this wider debate". The reason now comes from Zachariah VII.9. The point that John does not report Eutychius's argument should stay.
+- **Worth adding:** the Definition also anathematizes those who speak of two natures before the union and "only one" after it. That bears directly on this church's "one nature" confession.
+- **If Mark's rule covers the Brief too:** some of its wording judges, such as the heading "What was wrong on their own side", "the words were natural", and "one of the best ways to see what they cared about".
+
+## Not verified
+
+"Told his congregation to listen closely to those women" rests on another homily, known only through Harvey's second article, which I have not opened. The other items listed in my last report are unchanged.
+
+If you use the wording above, a check of those sentences is enough.
+
+---
+
+# Final confirmation: "The Potters' Songs" (Syriac Orthodox profile)
+
+## Verdict: ready for Mark
+
+I found nothing wrong in the narrative. The Brief needs one small grammatical fix. I changed no files.
+
+## Still wrong
+
+- **Brief, "Who was crucified for us":** "Where it was addressed to the Trinity, they seemed to crucify all three persons." When "the words were natural" was removed, "they" was left with nothing to refer to. Change it to "the added words seemed to crucify all three persons."
+
+## Confirmed in the narrative
+
+- **Chalcedon paragraph.** Both new quotations are exact: "not separated or divided into two persons" and "one and the same Son" (Definition, `npnf214_seven-ecumenical-councils.xml`). "A chronicle from their side" is now clear by ear. The council's answer comes before the charge, and the paragraph ends on what both sides confessed. It is fair to both.
+- **Hymn paragraph.** The objection matches Zachariah VII.9, "Christ" is now named, and "a reply" is right. It is easier to follow than before.
+- **"he wrote of the sound":** sound.
+- **"says a man who wrote his life":** sound. The *Life of Severus* gives both the people's love of songs and the reason for the hymns.
+- **"those who called themselves simply the orthodox became a separate church":** sound.
+- **"trembled to commit any breach of order," for fear of the old man:** the quotation is exact, and the source gives the fear.
+
+## Confirmed in the Brief
+
+- The rows on the council and on Zachariah are correct, including the Definition's condemnation of "only one" nature after the union and the credit to Philoxenus and Marinus.
+- The heading "What is recorded against their own side" is neutral, and the cross-reference to it has been updated.
+- The source of the critics' objection is now stated correctly.
+
+## Jacob of Serugh and the women's choir
+
+This is now verified in Harvey, "Music as Liturgy", p. 377. In his homily "On the Partaking of the Holy Mysteries", she writes, Jacob "exhorted them to attend closely to the women's choir, 'with glorious voices'". "Told his congregation to listen closely to those women" is a fair paraphrase. I have read Harvey's account, not the homily itself.
+
+The other items I listed earlier as unverified are unchanged. None of them affects the narrative.
+
+---
+
+*Production note, not the reviewer's: the corrections in each report were adopted. The one grammatical fix in the last report was made afterwards.*
