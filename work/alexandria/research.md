@@ -66,3 +66,29 @@ Date of the plague letter; Greek of Socrates V.22, and of quotations to be moder
 
 ## Sources of orientation
 Wikipedia: School of Alexandria, Christianity in Egypt, Patriarch of Alexandria, Dionysius of Alexandria. Used only to see what is treated as central.
+
+# Added for the theological revision
+
+All opened in the Library texts named above unless noted. Greek of Clement: O. Stählin's edition (Internet Archive scans). Philo: tr. C. D. Yonge, vols. 2–3 (`philo_works-v2`, `-v3`). Arius's letter to Eusebius: `npnf203`.
+
+## Christ the Word
+- New song, tuning the elements; human being as instrument; "how a human being may become God": Clement, *Exhortation* 1. Image of God is the Word, image of the Word is the human mind: 10. "I desire to restore you according to the original model": 12.
+- Doctor before teacher; commands as gentle medicines: *Instructor* I.1–2. Human beings loved as God's own handiwork: I.3.
+- The Son as teacher and Saviour of all, who "does not compel": *Miscellanies* VII.2.
+- Son as Wisdom, Word, brightness of light, born without beginning: Origen, *First Principles* I.2.2–11. His light gently trains weak eyes: I.2.7. Greek of "Once the Son was not": Athanasius, *Defence of the Nicene Definition* 27 (NPNF 4).
+- The Incarnation as beyond understanding; the iron in the fire: *First Principles* II.6.2, II.6.6. Human and divine woven together, in all who live the life Jesus taught: *Against Celsus* III.28.
+
+## Faith, knowledge, freedom, growth
+- Faith, knowledge, love, inheritance: *Miscellanies* VII.10.
+- Valentinus's letter on the heart as an inn: *Miscellanies* II.20; his homily "ye are originally immortal": IV.13. "Saved by nature", and Clement's objection: II.3.
+- The mind's desire for truth planted by God, as the eye seeks light; a school of souls after death: *First Principles* II.11.4–6. Image given, likeness grown into: III.6.1.
+
+## Jewish inheritance
+- Festival on Pharos: Philo, *Life of Moses* II.7. Translation story: II.5–7; Clement, *Miscellanies* I.22.
+- The Word as first-born, and image of God: Philo, *On the Confusion of Tongues* 28.
+- Clement and Origen on Philo: *Miscellanies* I.15; HE VI.13.7; *Against Celsus* IV.51, VI.21.
+- War of 115: HE IV.2.
+
+## Father and Son, before and after Arius
+- Dionysius: Athanasius, *Defence of Dionysius* 4–5, 13–18 (NPNF 4); fragments, ANF 6.
+- Arius: to Alexander, Athanasius, *On the Councils* 16; to Eusebius of Nicomedia, Theodoret I.5; Socrates I.5. Alexander's letter: Socrates I.6. Nicaea: I.8.

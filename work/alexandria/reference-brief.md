@@ -1,6 +1,6 @@
 # Reference Brief: Taught by the Word
 
-The Christians of Alexandria, Egypt, about 180 to 311.
+The Christians of Alexandria, Egypt, about 180 to 325.
 
 **Abbreviations.** HE: Eusebius of Caesarea, *Church History*, cited by book, chapter and section (tr. A. C. McGiffert, 1890; Greek ed. E. Schwartz, 1908, for Books VI–VII). Clement's Greek was checked in O. Stählin's edition (1905–1909), in the Internet Archive scans. ANF: *Ante-Nicene Fathers*, a nineteenth-century series of English translations, by volume. NPNF: *Nicene and Post-Nicene Fathers*, second series. The English translations used are in the public domain.
 
@@ -11,54 +11,91 @@ The Christians of Alexandria, Egypt, about 180 to 311.
 | In the narrative | Basis | Confidence |
 |---|---|---|
 | Clement's advice on food, sleep, clothes and rings | *Instructor* II–III; rings at III.11 (ANF 2) | Firm for what he taught. It is advice, mostly to people with money, not a report of what everyone did. His full list adds a lyre, an anchor and a fisherman |
-| Thanks before eating and sleeping | *Instructor* II.4 | Firm |
-| "We keep our whole life as a festival" | *Miscellanies* (*Stromata*) VII.7 (ANF 2) | Firm. It belongs to a portrait of the mature believer, whom Clement calls the "gnostic", one who truly knows God |
-| How the faith arrived is not known; Mark | HE II.16.1: "they say" | See "Before Clement" |
-| Christian teachers did not all agree | *Miscellanies* VII.15–17; Basilides taught in Alexandria, HE IV.7.3, in Hadrian's reign, 117–138, *Miscellanies* VII.17 | Good. Both writers opposed him |
-| The objection about disagreement, and the reply | *Miscellanies* VII.15 | Firm. Clement attributes the objection to Greeks and Jews. He adds that the faithful must not depart from the church's rule because others do, and in VII.17 he calls Basilides' teaching a late invention |
-| Christ the Word: maker, voice of the prophets, made human, teacher | *Exhortation to the Greeks* 1 and 11 (ANF 2) | Firm |
-| Women and men; the husband as head | *Instructor* I.4; *Miscellanies* IV.8 | Firm. The two statements are in different works; IV.8 holds both ideas together |
+| The instructor is Christ, the Word | *Instructor* I.1–3, I.7 | Firm |
+| "Word", and also "reason"; John's Gospel | John 1:1–3. Origen plays on both senses, *First Principles* I.2.4 | Firm |
+| The Word as musician, tuning the world | *Exhortation to the Greeks* 1 | Firm. Clement contrasts Christ's "new song" with Orpheus and the singers of Greek legend |
+| The Word spoke through Moses and the prophets | *Exhortation* 1; Origen says the same, *First Principles*, preface 1 | Firm; widely shared among Christians |
+| "How a human being may become God" | *Exhortation* 1 | Firm. See "What did 'become God' mean?" |
+| Human beings made in the image of the Word | *Exhortation* 10: "the image of God is His Word… and the image of the Word is the true man, the mind which is in man" | Firm |
+| "I want to restore you to the pattern" | *Exhortation* 12, spoken by the Word | Firm |
+| The soul sick; the Word as doctor, then teacher; commands as gentle medicines | *Instructor* I.1–2 | Firm |
+| Women and men; the husband as head | *Instructor* I.4; *Miscellanies* (*Stromata*) IV.8 | Firm. The two statements are in different works; IV.8 holds both ideas together |
+| Faith, knowledge, love | *Miscellanies* VII.10 | Firm. He ends the series with "the inheritance" |
+| "We keep our whole life as a festival" | *Miscellanies* VII.7 | Firm. It belongs to his portrait of the mature believer, whom he calls the "gnostic", one who truly knows God. An ideal, not a description of most Christians |
+| Valentinus on the heart | A letter quoted by Clement, *Miscellanies* II.20 | Good: his own words, chosen by an opponent. He had taught in Rome. Later writers connect his education with Alexandria |
+| His followers' claim, and Clement's objection | *Miscellanies* II.3; "does not compel", VII.2 | Clement's report. No answer from them survives here. In the same passage he makes a like objection to followers of Basilides, who taught in Alexandria (HE IV.7.3). Whether Valentinians really held that people are saved by nature is debated |
+| The Greek Scriptures | *Miscellanies* I.22, "it is said"; Philo, *Life of Moses* II.5–7 (tr. C. D. Yonge) | That Jews made the translation is certain, and for the Law an Alexandrian origin is widely accepted. The story of seventy translators who agreed word for word is legend |
+| The festival on Pharos | Philo, *Life of Moses* II.7 | Good; Philo writes of his own day. That it continued after 115 is not known |
+| Philo on the Word as God's image | *On the Confusion of Tongues* 28 | Firm. Philo did not say that the Word became a human being |
+| Clement read Philo | HE VI.13.7; *Miscellanies* I.15. Origen praises him too, *Against Celsus* IV.51, VI.21 | Firm |
+| The war of 115 | HE IV.2 | Good. Eusebius is hostile to the Jewish side. He says Greeks who had fled to the city imprisoned and killed its Jews. Jewish fighters had killed Greeks before this |
 | Philosophy given to the Greeks as the Law to the Jews | *Miscellanies* I.5 | Firm; he says "perhaps" of its being given directly. Our "Jews" is "Hebrews" in the text |
-| Most believers feared it | *Miscellanies* VI.10 | Clement's own report of people he disagreed with, including the reason he gives for them. We have nothing in their own words |
-| Leonides and his son | HE VI.2.2–15 | Good for the outline. Eusebius heard the household details from others |
-| Beheading, seizure of property, the wealthy woman | HE VI.1; VI.2.12–14 | Good; the date is about 202. She also housed Paul, a popular teacher Eusebius calls a heretic, with whom Origen would not pray |
-| Origen teaching at seventeen | HE VI.3.1–3 ("in his eighteenth year") | Good; Eusebius cites Origen himself |
-| Women pupils; Herais | HE VI.8.1; VI.4.3 | Good; Eusebius cites Origen for the saying |
-| Demetrius put him in charge; crowds all day | HE VI.3.8; VI.15 | Good. See "Was there a school?" |
-| Two levels of meaning in Scripture | *First Principles*, preface 8 (ANF 4) | Good. This part survives in Rufinus's Latin. Origen presents it as the whole church's belief |
-| The gold of Egypt | Origen, *Letter to Gregory* 1–2 (ANF 4), on Exodus 11–12 | Firm. Written after he had left Alexandria, to a former pupil. He says "perhaps", and warns that few who go to Greek learning bring back something useful to God |
-| Hebrew; Jewish scholars; debates | HE VI.16.1; *First Principles* I.3.4; *Letter to Africanus* 5–7 (ANF 4) | Good. How well he knew Hebrew is debated. The *Letter* was written later, and he does not say where each meeting took place |
-| Demetrius against Origen | HE VI.19.16–19; VI.8.4–5; VI.23.4 | Good for events. Demetrius's case survives only through opponents. An earlier quarrel is left out: when Palestinian bishops let Origen preach before he was a priest, Demetrius said that this was unheard of. They called that "plainly untrue" and gave examples, and Origen came home and resumed his work (VI.19). The ordination was years later. Eusebius, who defends Origen, says that Demetrius had admired and encouraged him after the castration, and later had nothing else to accuse him of. He blames "human weakness". The narrative reports the charge, not the motive. Some scholars doubt that the castration happened |
-| His pupils went on teaching there; Dionysius as bishop | Heraclas and Dionysius both taught and then became bishop: HE VI.3.2; VI.26; VI.29.4; VI.35 | Good |
+| Most believers feared it | *Miscellanies* VI.10 | Clement's own report of people he disagreed with, including the reason he gives for them |
+| Leonides and his son; the beheading | HE VI.1–2 | Good for the outline; about 202. Eusebius heard the household details from others |
+| Origen teaching at seventeen; women pupils; Herais | HE VI.3.1–3; VI.8.1; VI.4.3 | Good; Eusebius cites Origen himself |
+| Likeness to God: Moses before the philosophers; image and likeness | *First Principles* III.6.1 (ANF 4) | Good. Written in Alexandria (HE VI.24.3). This part survives in Rufinus's Latin, which softened some passages. Clement also separates image from likeness (*Miscellanies* II.22) |
+| Two levels of meaning in Scripture | *First Principles*, preface 8 | Good. Origen presents it as the whole church's belief |
+| The gold of Egypt; knock, seek, and pray | Origen, *Letter to Gregory* 2–3 (ANF 4) | Firm. Written after he had left Alexandria, to a former pupil. He says "perhaps", and warns that few who go to Greek learning bring back something useful to God |
+| Hebrew; Jewish scholars; debates | HE VI.16.1; *First Principles* I.3.4; *Letter to Africanus* 5–7 | Good. How well he knew Hebrew is debated |
+| He left after a quarrel with his bishop; his pupils went on teaching | HE VI.8.4–5; VI.23.4; VI.26; VI.29.4 | Good. See "Left out of the narrative" |
 | Scripture and teaching on Wednesdays and Fridays | Socrates, *Church History* V.22, writing about 440 | Good. He calls it an ancient custom and says Origen usually taught on those days. The published English adds "in Passion week"; the Greek does not say this (ed. R. Hussey, 1853) |
 | The fasts, and Sunday without kneeling | Peter of Alexandria, canon 15 (ANF 6), about 306; fasts also in *Miscellanies* VII.12 | Firm |
-| The man who asked to be baptized again | HE VII.9 | Firm: Dionysius's own letter, asking the bishop of Rome for advice |
-| Women's exclusion from the table | Dionysius, *Letter to Basilides*, canon 2 (ANF 6) | Firm. This Basilides was a bishop, not the earlier teacher |
-| The sacrifices of 250 | HE VI.41.9–23 | Good: a participant. Mob attacks on Christians had begun the year before |
+| The cup, and the Lord's immortality | *Instructor* II.2 | Firm |
+| Women and the table | Dionysius, *Letter to Basilides*, canon 2 (ANF 6) | Firm |
+| The debate at Arsinoe | HE VII.24 | One witness, the winning side. The district is today's Fayum. Nepos's own book, *Refutation of the Allegorists*, is lost. "Pleasures" is Eusebius's and Dionysius's account of the hope |
+| The order of 250; those who refused and those who gave way | HE VI.41.9–23 | Good: a participant |
 | Serapion | HE VI.44 | Good; Dionysius's letter |
-| Plague | HE VII.22 | One Christian witness, praising his own. The contrast with pagans should be read with that in mind |
+| Plague | HE VII.22 | One Christian witness, praising his own |
+| The boat and the builder; the mind and its word | Dionysius's *Refutation and Defence*, quoted by Athanasius, *Defence of Dionysius* 4–5, 13–18 (NPNF 4); fragments in ANF 6 | Good. See "The Word and the Father" |
 | Crowds put to death up the Nile, singing | HE VIII.9.1–5: Eusebius says he was there | Good for the killings. He writes to honour the martyrs, and his numbers vary from ten to a hundred in a day |
-| Prisoners in Alexandria | Phileas, bishop of Thmuis in the Nile delta, letter in HE VIII.10; his death, VIII.9.7–8 | Good; he wrote from prison |
 | Peter's rules, and the masters and slaves | Canons 1, 6 and 7 (ANF 6) | Firm. The first canon dates itself to the fourth Easter of the persecution, 306 |
 | Peter beheaded | HE VII.32.31 | Firm; November 311. The long *Acts* of his death are later legend |
-| The dispute over the Son | Socrates I.5–6 (NPNF 2) | Firm. This is the Arian controversy, from about 318. Arius's sentence is as Socrates reports it, writing over a century later and against him; Alexander's reply is in his own letter, and quotes John 1:1. The council: Socrates I.8. Arius reasoned that a son who is begotten must have a beginning. Alexander replied that the Word through whom all things were made cannot be one of the things made |
-| Didymus | Palladius, *Lausiac History* 4 (tr. W. K. L. Clarke, 1918) | Good. Palladius visited four times in ten years, late in the 300s. The blindness and the lack of schooling are what Didymus told him, and so is Antony's visit |
+| What Arius taught | His letter to Eusebius of Nicomedia, in Theodoret, *Church History* I.5 (NPNF 3); his letter to Alexander, in Athanasius, *On the Councils* 16 (NPNF 4); Socrates I.5 (NPNF 2) | Good: his own letters, though preserved by opponents |
+| Alexander's answer | His letter, in Socrates I.6 | Firm |
+| Nicaea | Socrates I.8 | Firm |
+| Didymus | Palladius, *Lausiac History* 4 (tr. W. K. L. Clarke, 1918) | Good. Palladius visited four times in ten years. The blindness, the lack of schooling and Antony's visit are what Didymus told him |
 
 ## Older translations put into present-day English
 
-These are our modernizations, checked against the Greek unless noted.
+These are our modernizations. Those marked G were checked against the Greek.
 
 | In the narrative | Published wording |
 |---|---|
-| "we follow peace" | "following as we do, peace" (ANF 2) |
-| "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns." | "Holding festival, then, in our whole life… we cultivate our fields, praising; we sail the sea, hymning" (ANF 2) |
-| "The Lord was laid low, and humanity rose up" | "The Lord was laid low, and man rose up" (ANF 2) |
-| "as children are afraid of goblin masks" | "as children are at masks" (ANF 2). The Greek word is for bogey-masks |
-| "Do quickly what he told you, and let me go" | "do quickly what he directed, and let me depart" (NPNF 1) |
-| "Every place where we suffered became for us a place of festival: a field, a desert, a ship, an inn, a prison" | "every place of affliction was to us a place of festival: field, desert, ship, inn, prison" (NPNF 1) |
-| "caring for them in Christ" | "serving them in Christ" (NPNF 1) |
+| "we follow peace" (G) | "following as we do, peace" (ANF 2) |
+| "The Word of God became human, so that you may learn from a human being how a human being may become God" (G) | "the Word of God became man, that thou mayest learn from man how man may become God" (ANF 2) |
+| "I want to restore you to the pattern you were made from, so that you may become like me" (G) | "I desire to restore you according to the original model, that ye may become also like Me" (ANF 2) |
+| "To faith is added knowledge, and to knowledge, love" (G) | "to faith, knowledge; and to knowledge, love; and to love, the inheritance" (ANF 2) |
+| "We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns." (G) | "Holding festival, then, in our whole life… we cultivate our fields, praising; we sail the sea, hymning" (ANF 2) |
+| "as children are afraid of goblin masks" (G) | "as children are at masks" (ANF 2). The Greek word is for bogey-masks |
+| "we were not ashamed to change our minds" (G) | "we were not ashamed to change our opinions" (NPNF 1) |
+| "Do quickly what he told you, and let me go" (G) | "do quickly what he directed, and let me depart" (NPNF 1) |
+| "Every place where we suffered became for us a place of festival: a field, a desert, a ship, an inn, a prison" (G) | "every place of affliction was to us a place of festival: field, desert, ship, inn, prison" (NPNF 1) |
+| "caring for them in Christ" (G) | "serving them in Christ" (NPNF 1) |
+| "There was never a time when God was not Father" | "There certainly was not a time when God was not the Father" (ANF 6) |
+| "Before he was begotten, he was not" | "before He was begotten, or created, or purposed, or established, He was not" (NPNF 3) |
 
-"The Word himself has come to us from heaven" and "from whom all instruction comes" are the published words. Dionysius's advice to the grieving man is a paraphrase of HE VII.9.4–5.
+## What did "become God" mean?
+
+Clement's sentence sounds stranger now than it did then. Christians and Greek philosophers alike could call "gods" those who share in God's life and are free from death. Clement supports it from the psalm "I said, you are gods" (*Exhortation* 12). He does not mean that a creature turns into the Creator. In the same book the Word promises immortality, the knowledge of God, and restoration to the likeness in which people were made.
+
+Origen says something close. In Jesus the human and the divine "began" to be woven together, so that human nature might rise to be divine, "not in Jesus alone, but in all those who not only believe, but enter upon the life which Jesus taught" (*Against Celsus* III.28). Athanasius, in the next century, made the thought famous. It was not only Alexandrian: Irenaeus of Lyons had said much the same before Clement. It remains central to Coptic and other Eastern Christian teaching.
+
+## Whose theology was it?
+
+- **Shared by most Christians of the time:** one God, maker of all; Christ as God's Word, through whom the world was made, who spoke in the prophets and became human; free will; resurrection. Origen lists these as "the teaching of the Church" (*First Principles*, preface 4–8).
+- **Characteristic of Clement:** Christ as musician, doctor and teacher by turns; the path from faith through knowledge to love; philosophy as God's gift to the Greeks. He says himself that most believers did not follow him on philosophy.
+- **Characteristic of Origen:** growth toward the likeness of God as the whole purpose of human life; a method for finding the deeper sense of Scripture. Clement and Philo had read Scripture this way before him.
+- **What ordinary believers thought,** we mostly do not know. They fasted, prayed, sang, took communion and nursed the sick. The villagers of Arsinoe show that many hoped for a kingdom they could touch.
+
+## The Word and the Father
+
+**Origen.** He taught that the Son is born of the Father eternally, as brightness comes from light. The Greek of one passage survives in Athanasius: whoever dares to say "Once the Son was not" should understand that he is saying "Once Wisdom was not" (*Defence of the Nicene Definition* 27, NPNF 4). Yet Origen also ranked the Son below the Father. Both sides in the later dispute could find support in him. The narrative does not say this, for want of time.
+
+**Dionysius.** About 260 he wrote against Christians in Libya, called Sabellians, who made Father and Son one and the same. He compared the Father and Son to a boatbuilder and a boat, and to a gardener and a vine. Members of his own church complained to Dionysius, bishop of Rome. He replied that the comparisons were hasty, and offered others: light and its brightness, a spring and its river, a mind and its word. He was asked about the word *homoousios*, "of one being". He said it was not in Scripture, but that he agreed with its meaning. The council of 325 later put it in its creed. We know the exchange through Athanasius, who was defending him against followers of Arius, and who chose the extracts.
+
+**Arius.** He wanted to protect the belief that God alone has no beginning. He called the Son "perfect God" and "perfect creature of God, but not as one of the creatures", made before all time (letters above). He told Alexander, "Our faith from our forefathers, which also we have learned from thee, Blessed Pope, is this". Alexander denied it.
+
+**Should Clement, Origen or Dionysius be judged by Nicaea?** They wrote before its terms existed. The narrative reports what each said, and does not present the earlier teachers as Arians or as Nicenes.
 
 ## Before Clement
 
@@ -74,10 +111,11 @@ Eusebius describes "a school of sacred learning" from ancient times, with Pantae
 
 ## Left out of the narrative
 
-- **The villages of Arsinoe.** In this district, today's Fayum, whole churches had split over a book by Nepos, a bishop who had died. He had taught that Christ would reign on this earth. Dionysius, who loved Nepos for his faith and his hymns, went through the book with the village teachers for three days, from morning until evening, and wrote that "we were not ashamed to change our opinions". The leader of the other side gave up his view (HE VII.24). We have only Dionysius's account.
+- **Origen and Demetrius.** Bishops in Palestine let Origen preach before he was a priest. Demetrius said that this was unheard of; they called that "plainly untrue" and gave examples (HE VI.19.16–19). About 231 they ordained him, and Demetrius wrote against him to bishops everywhere. His charge, according to Eusebius, was that Origen as a young man had taken a saying of Jesus literally and castrated himself, which Demetrius had long known, and had excused (VI.8). Eusebius is defending Origen, and some scholars doubt the report. This belongs in Origen's profile.
+- **The man in tears.** A man who had worshipped for years heard a baptism and realized that his own, among heretics, had been nothing like it. He begged to be baptized again. Dionysius did not dare: the man had long heard the thanksgiving, joined in the Amen, stood at the table and held out his hands for the holy food. But he went on grieving (HE VII.9).
+- **Prisoners in Alexandria.** Phileas, bishop of Thmuis, wrote from prison that men who had survived torture were offered freedom if they would touch the sacrifice, and chose to die (HE VIII.10). He was beheaded.
 - **Origen's helpers.** Ambrose, whom Origen had won from the followers of Valentinus, paid for more than seven secretaries and for copyists, among them girls trained in fine writing (HE VI.18.1; VI.23.1–2).
-- **Origen on leaving.** He wrote that he had come through a storm and that God had brought him out of Egypt (*Commentary on John* VI.1, ANF 9).
-- **Preaching in exile.** Sent to a village near the desert in 257, Dionysius and his companions were stoned at first, and then "not a few" turned to God. They had not heard the word before, he says (HE VII.11.12–13).
+- **Preaching in exile.** Sent to a village near the desert in 257, Dionysius and his companions were stoned at first, and then "not a few" turned to God (HE VII.11.12–13).
 
 ## The Melitian division
 
@@ -85,7 +123,7 @@ Peter's rules for the fallen did not settle the matter. Melitius, a bishop in Eg
 
 ## Neighbours, rivals and critics
 
-- **Jews.** Origen learned from Jewish scholars and defended their Scriptures against Christians who rejected them. He also taught that the church had inherited Israel's place, and Christian writers of the time often spoke of Jews with hostility. Peter's canon explains the Wednesday fast by saying that "the Jews took counsel for the betrayal of the Lord." The narrative says "the plot against Jesus". The Gospel account concerns particular leaders, and the wording has a harmful history.
+- **Jews.** Origen learned from Jewish scholars and defended their Scriptures against Christians who rejected them. He also taught that the church had inherited Israel's place, and Christian writers of the time often spoke of Jews with hostility. Peter's canon explains the Wednesday fast by saying that "the Jews took counsel for the betrayal of the Lord." The Gospel account concerns particular leaders, and the wording has a harmful history. The narrative mentions the fast without this reason.
 - **Other Christians.** Followers of Basilides and Valentinus thought of themselves as Christians. "Heretic" is their opponents' word.
 - **Philosophers.** Porphyry, who had met Origen when young, said that he lived as a Christian "contrary to the laws" but was "like a Greek" in his opinions about God (HE VI.19.4–8).
 - **Critics of Christian teaching.** Celsus mocked wool-workers, leather-workers and fullers who taught children behind their fathers' backs. Origen quotes him in order to answer him (*Against Celsus* III.55–58). It is not known that he meant Alexandria.
@@ -112,8 +150,8 @@ The narrative says little about Egyptian-speaking Christians, because these writ
 
 ## Where the narrator interprets
 
-- **The title, and the thread of teaching,** are our choice. Clement calls Christ the teacher throughout the *Instructor*. That teaching mattered in this way to all the city's Christians is our reading of the sources that survive, most of which were written by teachers.
-- **The order of scenes is partly by subject.** The man who asked to be baptized again belongs to the later 250s, after the sacrifices of 250.
+- **The title, and the thread of the Word as teacher and healer,** are our choice. They come from Clement and are supported by Origen, Dionysius and Alexander. That the thread mattered in this way to all the city's Christians is our reading of the sources that survive, most of which were written by teachers.
+- **The order of scenes is partly by subject.** The Arsinoe debate cannot be dated exactly. The dispute over the boat and the builder belongs to about 260, close to the plague letter.
 
 ## Connected pieces
 
@@ -126,4 +164,4 @@ From published dictionaries, respelled here:
 - Origen: *OR-i-jen* (Merriam-Webster; Dictionary.com)
 - Dionysius: *dye-uh-NISH-ee-us* or *dye-uh-NISS-ee-us* (Dictionary.com, for the name in general)
 
-We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Herais, *heh-RAH-iss*; Phileas, *FIL-ee-as*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
+We found no published dictionary entry for these. They are our suggestions, to be confirmed before recording: Clement, *KLEM-ent*; Demetrius, *di-MEE-tree-us*; Leonides, *lee-ON-i-deez*; Valentinus, *val-en-TYE-nus*; Philo, *FYE-loh*; Pharos, *FAIR-oss*; Nepos, *NEE-poss*; Arsinoe, *ar-SIN-oh-ee*; Herais, *heh-RAH-iss*; Arius, *AIR-ee-us*; Nicaea, *nye-SEE-a*; Serapion, *seh-RAY-pee-on*; Didymus, *DID-i-mus*.
