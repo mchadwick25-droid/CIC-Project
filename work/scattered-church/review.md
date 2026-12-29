@@ -48,3 +48,9 @@ First round: history sound; no invented fact. Asked for forgiveness in baptism, 
 Second round: "now it does" read as a developing portrait. Three narrative corrections (who expected the resurrection; which hope Aristides names; Justin's name for forgiveness in baptism) and Brief citations. All made with the reviewer's wording, plus Justin's own statement that some called Christians denied the resurrection (Dial. 80).
 
 Not independently verified: Adams, Lampe, Dura-Europos, dating ranges, pronunciations.
+
+---
+
+# Finishing revision, from the outside review Mark brought
+
+Small edits only: Rome's help to distant churches and Hermas's dishonest deacons restored; Grapte and Ammia added to the passage on women; Pilate named before Justin's and Melito's accusations; the differing accounts of leadership made plain. Changed wording checked by an independent reviewer: no misquotation; four small corrections, all made. One was worded more plainly than suggested ("The churches spoke of their leaders in different ways").
