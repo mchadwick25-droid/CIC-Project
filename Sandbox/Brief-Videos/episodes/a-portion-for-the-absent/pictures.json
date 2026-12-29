@@ -1,0 +1,383 @@
+{
+ "road.jpg": {
+  "caption": "The Appian Way outside Rome, photographed about 1860–1870",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/c068f85f-67bd-44f6-b678-937d3eba3692",
+  "note": "The old road south from Rome, toward the ports for Greece. The sources do not say which way the three men went. The road surface and field walls are later."
+ },
+ "forum.jpg": {
+  "caption": "The Temple of Saturn in the Roman Forum, photographed about 1865",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/8a112933-fa9d-4631-87c6-96b4d987febf",
+  "note": "The columns standing today belong to a later rebuilding of the temple."
+ },
+ "house.jpg": {
+  "caption": "A house at Pompeii, the House of the Tragic Poet, buried in 79. Photographed by Giorgio Sommer about 1870",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/fa4cc744-d6c2-4892-8711-04f97ddf2080",
+  "note": "A Roman house of the time. No building of this period is securely identified as a Christian meeting place, and this one is not claimed to be."
+ },
+ "bakery.jpg": {
+  "caption": "A bakery at Pompeii, with its oven and flour mills, buried in 79. Photographed by Giorgio Sommer about 1870",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/a355c903-6c0f-4c25-bdca-fa32e8c28c96"
+ },
+ "smyrna.jpg": {
+  "caption": "The later town on the site of Smyrna, photographed about 1870",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/e4730287-ac9f-468a-9296-e611fbd6292b"
+ },
+ "ephesus-plain.jpg": {
+  "caption": "Ruins on the site of Ephesus, photographed in 1865",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/75f47450-5fa5-4c19-8ac7-5bcbba8eb95c"
+ },
+ "lion.jpg": {
+  "caption": "Mosaic of a lion attacking a wild ass, North Africa, 150–200. J. Paul Getty Museum 73.AH.75",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/2c880c99-5c3c-4b7d-a0d9-0c8a132b56c7",
+  "note": "It shows wild animals, not the arena."
+ },
+ "menorah.jpg": {
+  "caption": "Roman soldiers carrying off the treasures of the Jerusalem temple. Arch of Titus, Rome, soon after 81. Photographed by Jean-François-Charles-André Flachéron in 1852",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/bbbc1cbe-4a15-4bfa-83aa-8eb06ca7d8ef"
+ },
+ "woman-170.jpg": {
+  "caption": "Portrait of a young woman, Egypt, about 170–200. J. Paul Getty Museum 81.AP.29",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://data.getty.edu/museum/collection/object/cffd38ad-b663-4708-b2da-db2228efccab",
+  "note": "Painted for a burial. She is a person of the time, not known to be a Christian."
+ },
+ "corinth-temple.jpg": {
+  "caption": "Temple columns at Corinth, about 540 BC, with the Acrocorinth behind. 20th-century photograph",
+  "credit": "Library of Congress, Matson Collection · no known restrictions",
+  "source": "https://www.loc.gov/resource/matpc.00671/",
+  "note": "The temple was already old when the letter came."
+ },
+ "corinth-ruins.jpg": {
+  "caption": "Ruins of Roman Corinth. 20th-century photograph",
+  "credit": "Library of Congress, Matson Collection · no known restrictions",
+  "source": "https://www.loc.gov/resource/matpc.07406"
+ },
+ "bread-basket.jpg": {
+  "caption": "Basket of loaves with a fish. Wall painting, Crypt of Lucina, catacomb of Callixtus, Rome, early 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert, Die Malereien der Katakomben Roms, plate 28. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "bread-basket-2.jpg": {
+  "caption": "Basket of loaves with a fish. Wall painting, Crypt of Lucina, catacomb of Callixtus, Rome, early 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert, Die Malereien der Katakomben Roms, plate 28. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "baptism.jpg": {
+  "caption": "A baptism. Wall painting, Crypt of Lucina, catacomb of Callixtus, Rome, early 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Usually taken as the baptism of Christ. Wilpert, Die Malereien der Katakomben Roms, plate 29. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "bread-table.jpg": {
+  "caption": "A man reaching toward bread and fish on a table, beside a woman praying. Wall painting, catacomb of Callixtus, Rome, early 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "What it means is debated. Wilpert, Die Malereien der Katakomben Roms, plate 41. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "meal.jpg": {
+  "caption": "Seven people at a meal, with baskets of bread. Wall painting, catacomb of Callixtus, Rome, 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Whether it shows the Lord’s Supper, another meal or a Gospel story is debated. Wilpert, Die Malereien der Katakomben Roms, plate 41. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "meal-2.jpg": {
+  "caption": "Seven people at a meal, with baskets of bread. Wall painting, catacomb of Callixtus, Rome, 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Whether it shows the Lord’s Supper, another meal or a Gospel story is debated. Wilpert, Die Malereien der Katakomben Roms, plate 41. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "healing.jpg": {
+  "caption": "A woman touching Christ’s robe. Wall painting, catacomb of Praetextatus, Rome, early 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert’s reading: the woman healed in Mark 5. The painting is damaged. Wilpert, Die Malereien der Katakomben Roms, plate 20. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "prophet.jpg": {
+  "caption": "A mother and child, with a prophet pointing to a star. Wall painting, catacomb of Priscilla, Rome, 3rd century, sometimes dated earlier. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert named the prophet Isaiah. Others say Balaam. Wilpert, Die Malereien der Katakomben Roms, plate 22. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "orant.jpg": {
+  "caption": "A woman praying with open hands. Wall painting, catacomb of Domitilla, Rome, late 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert, Die Malereien der Katakomben Roms, plate 84. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "orant-veil.jpg": {
+  "caption": "A woman praying with open hands. Wall painting, catacomb of Domitilla, Rome, late 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert, Die Malereien der Katakomben Roms, plate 84. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "abraham.jpg": {
+  "caption": "Abraham and Isaac. Wall painting, catacomb of Priscilla, Rome, later 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert, Die Malereien der Katakomben Roms, plate 78. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "lazarus.jpg": {
+  "caption": "The raising of Lazarus. Wall painting, catacomb of Callixtus, Rome, 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Wilpert, Die Malereien der Katakomben Roms, plate 46. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "moses.jpg": {
+  "caption": "Moses at the rock. Wall painting, catacomb of Callixtus, Rome, 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "The meaning of this figure is Wilpert’s reading. Wilpert, Die Malereien der Katakomben Roms, plate 46. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
+ },
+ "didache-title.jpg": {
+  "caption": "The title and first words of the Didache: “Two ways there are, one of life and one of death.” The copy made in 1056",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/teachingofapostl00harruoft",
+  "note": "Photographed for J. Rendel Harris, The Teaching of the Apostles (1887). The manuscript is in Jerusalem."
+ },
+ "didache-1.jpg": {
+  "caption": "A page of the Didache, in the only complete Greek copy we have, made in 1056",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/teachingofapostl00harruoft",
+  "note": "Photographed for J. Rendel Harris, The Teaching of the Apostles (1887). The manuscript is in Jerusalem."
+ },
+ "didache-2.jpg": {
+  "caption": "A page of the Didache, in the only complete Greek copy we have, made in 1056",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/teachingofapostl00harruoft",
+  "note": "Photographed for J. Rendel Harris, The Teaching of the Apostles (1887). The manuscript is in Jerusalem."
+ },
+ "didache-3.jpg": {
+  "caption": "A page of the Didache, in the only complete Greek copy we have, made in 1056",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/teachingofapostl00harruoft",
+  "note": "Photographed for J. Rendel Harris, The Teaching of the Apostles (1887). The manuscript is in Jerusalem."
+ },
+ "didache-4.jpg": {
+  "caption": "A page of the Didache, in the only complete Greek copy we have, made in 1056",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/teachingofapostl00harruoft",
+  "note": "Photographed for J. Rendel Harris, The Teaching of the Apostles (1887). The manuscript is in Jerusalem."
+ },
+ "aristides.jpg": {
+  "caption": "A page of the Apology of Aristides in Syriac, from a manuscript at St Catherine’s Monastery, Sinai",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/apologyofaristid00arisrich",
+  "note": "Photographed for J. Rendel Harris’s edition of 1893. Aristides wrote in Greek."
+ },
+ "irenaeus.jpg": {
+  "caption": "Pieces of Irenaeus’s book Against Heresies, copied in Egypt about 200, close to his own lifetime. Papyrus Oxyrhynchus 405",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/oxyrhynchuspapyr03gren",
+  "note": "Grenfell and Hunt, The Oxyrhynchus Papyri, part 3 (1903), plate I. Dated to the late 2nd or early 3rd century."
+ },
+ "matthew.jpg": {
+  "caption": "The opening of Matthew’s Gospel, copied in Egypt in the 3rd century. Papyrus Oxyrhynchus 2",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/oxyrhynchuspapyr01gren",
+  "note": "Grenfell and Hunt, The Oxyrhynchus Papyri, part 1 (1898), frontispiece. Later than Justin."
+ },
+ "barley-coins.jpg": {
+  "caption": "Coins with an ear of barley, struck by Roman governors of Judaea, 6–11",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/catalogueofgreek00brit_1",
+  "note": "G. F. Hill, Catalogue of the Greek Coins of Palestine (1914), plate XXVIII."
+ },
+ "letter.jpg": {
+  "caption": "A letter on papyrus, in Greek, Egypt, early 3rd century. Metropolitan Museum of Art 25.8",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/251788",
+  "note": "An ordinary letter of the time. The three men’s own letter does not survive, only later copies of its words."
+ },
+ "inkwell.jpg": {
+  "caption": "Clay inkwell, 1st–2nd century. Metropolitan Museum of Art 26.60.34",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/252501"
+ },
+ "lantern-boy.jpg": {
+  "caption": "Marble figure of an enslaved boy with a lantern, waiting for his master, 1st or 2nd century. Metropolitan Museum of Art 23.160.82",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/251415"
+ },
+ "trajan-coin.jpg": {
+  "caption": "Bronze coin of the emperor Trajan, 103–111. Metropolitan Museum of Art 08.170.121",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/248043"
+ },
+ "antoninus-pius.jpg": {
+  "caption": "The emperor Antoninus Pius, marble, about 138–161. Metropolitan Museum of Art 33.11.3",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/253386"
+ },
+ "marcus-coin.jpg": {
+  "caption": "Silver coin of the emperor Marcus Aurelius, 176–177. Metropolitan Museum of Art 08.170.332",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/248048"
+ },
+ "lamp-1.jpg": {
+  "caption": "Glazed clay lamp, late 1st–2nd century. Metropolitan Museum of Art 42.11.47",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/254485"
+ },
+ "lamp-2.jpg": {
+  "caption": "Glazed clay lamp, late 1st–early 2nd century. Metropolitan Museum of Art 17.194.879",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/250105"
+ },
+ "lamp-3.jpg": {
+  "caption": "Clay lamp, 2nd century. Metropolitan Museum of Art 74.51.2082",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/241635"
+ },
+ "woman-wreath.jpg": {
+  "caption": "Portrait of a young woman, Egypt, 90–120. Metropolitan Museum of Art 09.181.6",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/547860",
+  "note": "Painted for a burial. A person of the time, not known to be a Christian."
+ },
+ "man-160.jpg": {
+  "caption": "Portrait of a man, Egypt, 160–180. Metropolitan Museum of Art 09.181.1",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/547856",
+  "note": "Painted for a burial. A person of the time, not known to be a Christian."
+ },
+ "older-woman.jpg": {
+  "caption": "Portrait of an older woman, Egypt, 100–125. Metropolitan Museum of Art 09.181.5",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/547859",
+  "note": "Painted for a burial. A person of the time, not known to be a Christian."
+ },
+ "man-130.jpg": {
+  "caption": "Portrait of a man, Egypt, 130–150. Metropolitan Museum of Art 09.181.2",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/547857",
+  "note": "Painted for a burial. A person of the time, not known to be a Christian."
+ },
+ "eutyches.jpg": {
+  "caption": "Portrait of a boy named Eutyches, Egypt, 100–150. Metropolitan Museum of Art 18.9.2",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/547951",
+  "note": "Painted for a burial. A person of the time, not known to be a Christian."
+ },
+ "diploma.jpg": {
+  "caption": "Bronze certificate of Roman citizenship, given to a soldier about 149. Metropolitan Museum of Art 23.160.32",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/251376"
+ },
+ "soldier-captive.jpg": {
+  "caption": "Bronze of a Roman soldier and a captive, about 200. Metropolitan Museum of Art 11.140.8",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/248494"
+ },
+ "jug.jpg": {
+  "caption": "Bronze jug, late 1st–2nd century. Metropolitan Museum of Art 96.18.3",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/246537"
+ },
+ "inscription.jpg": {
+  "caption": "Gravestone of a slave, Antoninus, who lived twelve years, set up by the woman who owned him. Early 3rd century. Metropolitan Museum of Art X.248.3",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/256773",
+  "note": "Our reading of the Latin: “Antoninus lived 12 years. Satria Epicharis made this for her house-born slave, who well deserved it.”"
+ },
+ "shepherd.jpg": {
+  "caption": "The Good Shepherd, marble, Asia Minor, about 280–290. Cleveland Museum of Art 1965.241",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.241"
+ },
+ "jonah.jpg": {
+  "caption": "Jonah cast up by the sea creature, marble, Asia Minor, about 280–290. Cleveland Museum of Art 1965.238",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.238",
+  "note": "Early Christians used Jonah as a picture of resurrection."
+ },
+ "first-clement.jpg": {
+  "caption": "First Clement, a second-century church letter · the only early copy, in the Codex Alexandrinus, 5th century · photographed by Roger Fenton, 1856",
+  "credit": "Metropolitan Museum of Art · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Photographic_Facsimiles_of_the_Remains_of_the_Epistles_of_Clement_of_Rome._Made_from_the_Unique_Copy_Preserved_in_the_Codex_Alexandrinus._MET_DP212802.jpg",
+  "from": "the Scattered Households video"
+ },
+ "fractio-panis.jpg": {
+  "caption": "A meal scene, often called \"Breaking the bread\" · Catacomb of Priscilla, Rome · 2nd–4th century",
+  "credit": "Photo: André Held · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Catacombe_di_Priscilla,_Rome_-_Fresco_of_a_Christian_Agape_feast_-_Fractio_panis_-_Greek_chapel_-_2nd_-_4th_century.jpg",
+  "note": "Scholars disagree about whether this scene shows the Lord's Supper, a funeral meal, or another meal.",
+  "from": "the Scattered Households video"
+ },
+ "hermas-sinaiticus.jpg": {
+  "caption": "The Shepherd of Hermas · Codex Sinaiticus, 4th century",
+  "credit": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beginn_Hermas_(Sinaiticus_Project).jpg",
+  "from": "the Scattered Households video"
+ },
+ "marcus-aurelius.jpg": {
+  "caption": "Marcus Aurelius, emperor at the time · marble head, 2nd century · Archaeological Museum, Heraklion",
+  "credit": "Photo: Jebulon · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Head_Marcus_Aurelius_archmus_Heraklion.jpg",
+  "from": "the Scattered Households video"
+ },
+ "glass-cup.jpg": {
+  "caption": "Roman glass cup · 1st–2nd century",
+  "credit": "Metropolitan Museum of Art · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Glass_cup_MET_DP118339.jpg",
+  "from": "the Scattered Households video"
+ },
+ "trajan.jpg": {
+  "caption": "The emperor Trajan, who reigned 98–117 · marble bust · National Archaeological Museum, Venice",
+  "credit": "Photo: Didier Descouens · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:(Venice)_Bust_of_Trajan_in_National_archeologic_museum.jpg",
+  "from": "the Scattered Households video"
+ },
+ "antioch.jpg": {
+  "caption": "Antioch from the north-east, early 1900s",
+  "credit": "Library of Congress, Underwood & Underwood · no known restrictions",
+  "source": "https://www.loc.gov/pictures/item/2022645445/",
+  "note": "Part of one half of a stereograph. Contrast raised.",
+  "from": "The Potters’ Songs video"
+ },
+ "loaf.jpg": {
+  "caption": "A loaf of bread from Pompeii, turned to carbon in 79. Boscoreale museum",
+  "credit": "Photo: Jebulon · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ancient_roman_bread_Pompeii_Museum_Boscoreale.jpg"
+ },
+ "bread-fresco.jpg": {
+  "caption": "Loaves handed across a counter. Wall painting, Pompeii, before 79. National Archaeological Museum, Naples",
+  "credit": "Photo: Marie-Lan Nguyen · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sale_of_bread_fresco_from_Pompeii_restored.jpg",
+  "note": "Either a baker’s shop or a gift of bread to the people."
+ },
+ "sowing.jpg": {
+  "caption": "Sowing. Mosaic calendar from Saint-Romain-en-Gal, near Lyons, early 3rd century",
+  "credit": "Photo: Louislegrand14 · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mosaic_depicting_a_rustic_calendar_(Mus%C3%A9e_d%27Arch%C3%A9ologie_Nationale,_Saint-Germain-en-Laye)_-_Ploughing_and_sowing_and_Grape_treading_(view_after_restauration).jpg"
+ },
+ "p46.jpg": {
+  "caption": "Paul’s first letter to Corinth, copied about 200. Papyrus 46, University of Michigan",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_P.Mich.inv._6238_(Papyrus_46)_fol._79v_1_Cor_2,_11%E2%80%933,_5.jpg"
+ },
+ "red-sea.jpg": {
+  "caption": "Israel leaving Egypt. Wall painting, synagogue at Dura-Europos, Syria, about 244–256",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Dura_Europos_fresco_Jews_cross_Red_Sea.jpg"
+ },
+ "pilate.jpg": {
+  "caption": "Stone naming Pontius Pilate, prefect of Judaea, from Caesarea, 26–36",
+  "credit": "Photo: BRBurton · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG"
+ },
+ "philippi.jpg": {
+  "caption": "Ruins at Philippi, Greece",
+  "credit": "Photo: Salwa Farwaneh Dameh · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ruins_at_the_Archaeological_Site_of_Philippi,_Greece.jpg"
+ }
+}
