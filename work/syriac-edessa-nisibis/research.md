@@ -109,3 +109,14 @@ Saved in `sources/` because the Library lacks them. All are public domain by dat
 **Read, not saved:** Porphyry, *On Abstinence* IV.17 (tertullian.org): Bardaisan knew Indian envoys sent to the emperor and reported on their holy men. Interesting only; Brief.
 
 **Still not obtained:** Wright's English of the Syriac *Acts of Thomas* (the archive.org scans tried were the Syriac volume or unreadable); a complete English of *Against Julian*, *Against Heresies* and *Unleavened Bread*. None is needed for a core claim.
+
+## 8. Revision after Mark's editorial direction
+Version 1 is kept in `version-1/`. Findings that changed the piece:
+- **Ephrem and Ammianus:** compatible. *Against Julian* II.26-27 with Ammianus XX.6.7 (people of Singara carried to the remotest parts of Persia, 360) and Zosimus III. Section 7's "stands apart" is withdrawn.
+- **Abgar:** Eusebius I.13 (letters, healing, citizens assembled; no promise for the city, no portrait) against *Addai*, about 420. GEDSH, "Addai, Teaching of".
+- **410:** *Synod* p. 262, "Definition of the faith of the 318 bishops", with the Son "consubstantial with the Father". Two recensions; Encyclopaedia Iranica ("Isaac") prefers the West Syriac, seen only in a search summary.
+- **Covenant:** *Addai* p. 47 reads *qyama* where Phillips has "chiefs" (Burkitt 1904, p. 130). Canons 3, 10, 16, 19, 24-26.
+- **Scripture:** GEDSH, "Peshitta": Old Testament from the Hebrew, 2nd century.
+- **Sung theology:** *Nativity* III (NPNF 13, pp. 230-233); *Pearl* I (p. 293).
+- **Jews:** *Unleavened Bread* 18.11, "they offer us some of their matza".
+- **Moved to the Brief:** Shmona and Guria, the siege narrative, divination, the Arian attack, Julian's idol.
