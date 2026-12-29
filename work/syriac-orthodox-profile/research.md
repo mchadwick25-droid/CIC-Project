@@ -33,6 +33,8 @@ Four things stand out, and song runs through all of them. None is wholly theirs 
 - **From belief to conduct.** Severus to the deaconess Jannia, *Select Letters* VII.2, l. 6612–6616: whoever earns bread by their own work can "give of it to a poor man, and … feed Christ when hungry".
 
 - **The council's stated reasons.** Definition of Chalcedon, `npnf214_seven-ecumenical-councils.xml` l. 20222–20290.
+- **Leo's letter, approved by the council.** `npnf214…` l. 19790–19797: "'Man' is not consumed by the dignity"; also `npnf212_leo-great-gregory-great.xml` l. 5370.
+- **Soul and body.** Zachariah IX.15, p. 251, l. 12463–12475: an ordinary man, made of soul and body, "is not divided into two natures".
 - **"Cleft asunder the unity of God the Word".** Zachariah VII.8, l. 8750–8758, said of the men who set up the council.
 - **The argument over "who was crucified for us".** Zachariah VII.9, pp. 177–178, l. 8769–8830: the objection that it alters the angels' hymn to the Trinity, and the reply of Marinus of Apamea. Canon 81 of 692, `npnf214…` l. 29754–29770.
 

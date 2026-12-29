@@ -283,3 +283,97 @@ The other items I listed earlier as unverified are unchanged. None of them affec
 ---
 
 *Production note, not the reviewer's: the corrections in each report were adopted. The one grammatical fix in the last report was made afterwards.*
+
+---
+
+# Review of the changes made after the outside accessibility evaluation
+
+**Verdict: nearly ready. It needs two small local corrections for the ear and one slip fixed in the Brief. Nothing needs redeveloping, and I found no misquotation.**
+
+I read the narrative through first, then checked each changed passage against the printed sources you listed.
+
+## Corrections needed
+
+**1. Euphemia's prayer: "him" has no referent (small, but it is the key line).**
+- Wording: "She prayed to be delivered 'from communicating with those who divide him,' and she was imprisoned".
+- Christ is not named anywhere in the paragraph, so a listener cannot tell who "him" is. This is the sentence that explains why she refused.
+- The source names him. It is also a defiant answer to her captors, in what John calls "vehement language", rather than a private prayer (PO 17, p. 182): "may the Lord Jesus Christ deliver me from communicating with those who divide him, and with those who proclaim a quaternity…"
+- Suggested: *She answered, "May the Lord Jesus Christ deliver me from communicating with those who divide him." She was imprisoned, and then banished.*
+- If you keep the paraphrase, at least use: *She prayed that Christ would deliver her "from communicating with those who divide him"*.
+
+**2. "Nor did they teach that the divine nature suffers" (small; confuses by ear).**
+- This wording is unchanged, but it sits inside passage 2. The last plural "they" the listener has heard is the angels: "The angels do not say… but we 'rightly say…' Nor did they teach…"
+- Heard once, it can sound as if the angels did not teach it.
+- Suggested: *Nor did these churches teach that the divine nature suffers.*
+
+**3. Brief, row on the letter from Rome (trivial).**
+- The row says "'by the greatness of God' is our paraphrase of 'the dignity'". The narrative actually says "lost **in** the greatness of God". Make the two match.
+
+## Optional
+
+**"Then the patriarch, the chief bishop of the city, came himself."**
+- "Came himself" suggests that the man who sent the clergy with the guards now came in person. In John they are two different patriarchs. The first is the John of I.10–11, under Justin. The second is Eutychius (III.19), some years later.
+- The nuns' phrase "at your compulsion" does treat them as one authority, so this is not a serious error.
+- *Some years later another patriarch, the chief bishop of the city, came himself* would be exact. The Brief's chronology already separates the two periods.
+
+## Passage by passage
+
+**1. Council and "one nature": accurate.**
+- "In two natures", "divided into two persons" and "one and the same Son" are exact from the Definition.
+- The two dangers named, two Sons and a mixture, are the Definition's own.
+- "Not consumed" is exact from Leo's letter, and the Definition does formally receive that letter. "Not lost in the greatness of God" is a fair gloss and is outside the quotation marks.
+- "One nature of the incarnate Word" is exact on PO 7, p. 702, and is in roman type, so it is not one of the translator's additions.
+- The soul-and-body comparison is a fair shortening of Zachariah IX.15, p. 251.
+- The same bishops' statement supports "fully God and fully human" and "Mother of God" for their side. The Definition supports both for the council.
+
+**2. Hymn argument and drought hymn: accurate.**
+- The objection and "rightly say that He was crucified for us men, for He became incarnate from us" match Zachariah VII.9, p. 178. "From the churches that sang the words" is a clear and honest label.
+- The Anthimus quotation is exact.
+- "Call the one Christ two natures" and "one of the Trinity" are exact.
+- Removing the sentence leaves no gap, because the phrase now appears earlier, where it is explained.
+
+**3. Euphemia: accurate apart from correction 1.**
+- The source says those "who held power in the church" had her arrested and brought in to be made a communicant, using threats and blandishments. "Ordered" is a mild but fair summary.
+- The imprisonment and expulsion are on p. 183.
+
+**4. Convents: accurate.**
+- The bread, the guards, the cry about the synod, and "into the mouths of some, in spite of their screams" are in I.10, pp. 7–8.
+- "Some gave way, and some never did" matches III.19, and the closing quotation is exact.
+- "Chief bishop of the city" is a sound gloss.
+
+**5. New emperor and John as a boy: both accurate.**
+- "Sided with the council" is plain and correct.
+- John says he was "of the tender age of boyhood" (PO 18, p. 607). His editor puts him at 14 in 521.
+
+**6. Brief rows: quotations and page references are correct, apart from correction 3.**
+- The row on the Definition rightly discloses that it condemns those who confess only one nature after the union.
+
+## Your other questions
+
+- **What each side feared and wanted to say:** Yes, after one hearing. The council feared Christ being split into two Sons, or his humanity being swallowed up, and wanted to say one Son, truly both. The others feared that "two natures" itself split him, and wanted to say one, as a person is one. The closing sentence on what they shared helps.
+- **Why refusing that communion mattered:** Yes. "To share that bread was to side with the council" does the work, and the convents' cry reinforces it. Correction 1 would complete it by naming Christ.
+- **Who was accused of arming the attackers:** Yes, Severus. The deaths and the arming are both given as the monks' claim.
+- **Fairness:** I found nothing unfair to either side. The council now speaks in its own words, and the hostile "cleft asunder" line is gone. The forced communion is attributed to John, and the Brief says no account from the other side has been found.
+
+## Not checked directly
+
+I did not open the 517 monks' letter. I relied on the project's earlier review, which quotes it as asking "who have armed them against us" and naming Severus and Peter. I did not recheck unchanged passages beyond those mentioned here.
+
+I changed no project files.
+
+---
+
+**Ready. Nothing is still wrong in the four passages.** I read each with the paragraphs on either side and compared it with the sources I opened earlier.
+
+- **Euphemia's answer:** "May the Lord Jesus Christ deliver me from communicating with those who divide him" matches PO 17, p. 182. The source continues with a second clause about "a quaternity", and stopping before it does not change her meaning. "Him" is now clearly Christ, and her reason follows directly from "To share that bread was to side with the council." The next paragraph, "Her people would not take that communion", follows well.
+- **"Nor did these churches teach that the divine nature suffers":** this can no longer be heard as referring to the angels. It is accurate, and the bishop's sentence that follows supports it.
+- **"Some years later the patriarch of the day, the chief bishop of the city, came in person and told them to stop singing":** this is accurate to John III.19 and no longer implies that the same man sent the guards. The next sentences still follow, including "Under compulsion… already gone far enough" and "He sent them a long treatise."
+- **Brief, letter from Rome:** the paraphrase now matches the narrative's wording, and the quotation from Leo is correct.
+
+**Optional, a matter of taste:** "Some gave way, and some never did. Some years later…" puts three uses of "some" close together. "A few years later" would avoid it when read aloud. The meaning is clear either way.
+
+I still have not opened the 517 monks' letter myself. For that one I relied on the project's earlier review. I changed no files.
+
+---
+
+*Production note, not the reviewer's: all corrections were adopted, including both optional ones (the second as "A few years later").*
