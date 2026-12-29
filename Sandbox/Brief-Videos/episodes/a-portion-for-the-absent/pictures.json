@@ -238,12 +238,6 @@
   "credit": "Metropolitan Museum of Art · Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/241635"
  },
- "woman-wreath.jpg": {
-  "caption": "Portrait of a young woman, Egypt, 90–120. Metropolitan Museum of Art 09.181.6",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/547860",
-  "note": "Painted for a burial. A person of the time, not known to be a Christian."
- },
  "man-160.jpg": {
   "caption": "Portrait of a man, Egypt, 160–180. Metropolitan Museum of Art 09.181.1",
   "credit": "Metropolitan Museum of Art · Public domain",
@@ -277,11 +271,6 @@
   "caption": "Bronze of a Roman soldier and a captive, about 200. Metropolitan Museum of Art 11.140.8",
   "credit": "Metropolitan Museum of Art · Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/248494"
- },
- "jug.jpg": {
-  "caption": "Bronze jug, late 1st–2nd century. Metropolitan Museum of Art 96.18.3",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/246537"
  },
  "inscription.jpg": {
   "caption": "Gravestone of a slave, Antoninus, who lived twelve years, set up by the woman who owned him. Early 3rd century. Metropolitan Museum of Art X.248.3",
@@ -349,16 +338,11 @@
   "credit": "Photo: Jebulon · CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Ancient_roman_bread_Pompeii_Museum_Boscoreale.jpg"
  },
- "bread-fresco.jpg": {
-  "caption": "Loaves handed across a counter. Wall painting, Pompeii, before 79. National Archaeological Museum, Naples",
-  "credit": "Photo: Marie-Lan Nguyen · Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Sale_of_bread_fresco_from_Pompeii_restored.jpg",
-  "note": "Either a baker’s shop or a gift of bread to the people."
- },
  "sowing.jpg": {
   "caption": "Sowing. Mosaic calendar from Saint-Romain-en-Gal, near Lyons, early 3rd century",
   "credit": "Photo: Louislegrand14 · CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Mosaic_depicting_a_rustic_calendar_(Mus%C3%A9e_d%27Arch%C3%A9ologie_Nationale,_Saint-Germain-en-Laye)_-_Ploughing_and_sowing_and_Grape_treading_(view_after_restauration).jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Mosaic_depicting_a_rustic_calendar_(Mus%C3%A9e_d%27Arch%C3%A9ologie_Nationale,_Saint-Germain-en-Laye)_-_Ploughing_and_sowing_and_Grape_treading_(view_after_restauration).jpg",
+  "changed": "Contrast raised."
  },
  "p46.jpg": {
   "caption": "Paul’s first letter to Corinth, copied about 200. Papyrus 46, University of Michigan",
