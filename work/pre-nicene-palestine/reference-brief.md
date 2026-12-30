@@ -24,7 +24,7 @@ There is also a gap. From Origen's death (about 254) to Pamphilus (active by the
 |---|---|---|
 | The preacher's complaint, and Rebecca at the well | *Genesis* hom. 10.1–3, pp. 93–97. **All of this is from one sermon** | Good. The year is approximate: the homilies are usually placed at Caesarea between about 238 and 250. The complaint is shortened; he also names the forum |
 | "Christ wants to be betrothed to you" | *Genesis* 10.2, p. 95: "vult et te Christus sibi despondere; ad te enim loquitur per prophetas", with Hosea 2:19 | Strong for the text |
-| "Do not allegorize … Keep to the wording" | **Other sermons,** on the Psalms, found in Greek at Munich in 2012. Quoted from R. L. Wilken, "Origen's Ladder", *First Things*, May 2021 | Good, but at second hand: we have not opened the Greek edition (Perrone, GCS, 2015) or Trigg's English |
+| "I am told, 'Do not allegorize …'" | **Another sermon,** *Ezekiel* hom. 6.8 (vol. 8, 1925, p. 386, in Jerome's Latin): "Dicitur mihi: noli allegorizari, noli per figuram exponere. Respondeant, quaeso" (*allegorizare* in the older edition of Delarue) | Strong for the words. Who said them is not stated; see "The objection to allegory" |
 | People who leave after the reading, or talk in far corners | **Another sermon,** *Exodus* hom. 12.2, pp. 263–264 | Strong |
 | The bread guarded, and the word | *Exodus* hom. 13.3, p. 274 | Strong. "Body of the Lord" is his phrase |
 | "Today also, in this gathering, the Lord speaks" | **Another sermon,** *Luke* hom. 32.2: "sed et hodie in hac congregatione Dominus loquitur" | Strong |
@@ -32,7 +32,7 @@ There is also a gap. From Origen's death (about 254) to Pamphilus (active by the
 | The kiss | *Commentary on the Song of Songs*, on 1:2, in R. B. Tollinton, *Selections* (1929): "the kiss, which at the hour of the Mysteries we give one to another in church" | Strong for the custom, stated generally. Origen wrote the earlier books of this work at Athens and the rest at Caesarea (HE VI.32) |
 | Infants baptized | *Luke* hom. 14.5, Latin and Greek. He says the brethren often ask why | Strong |
 | Wednesday and Friday fasts; fasting to feed the poor | *Leviticus* hom. 10.2, p. 445. He found the saying "in a certain booklet", as spoken by apostles | Strong. The same line mentions forty days of fasting; that may be Rufinus's addition, so it is left out |
-| Two revolts; Aelia; Jews excluded; a gentile church | HE IV.6, citing Aristo of Pella; V.12. The year 70 is standard history | Strong for the new city and the ban. **The order is disputed:** Eusebius puts the new city after the second revolt (132–135); Cassius Dio (69.12) puts its founding before, as the cause, and most historians now follow him, so the narrative states no order. How strictly the ban was kept is also debated |
+| Two revolts; Aelia; Jews excluded; a gentile church | HE IV.6, citing Aristo of Pella; V.12. The order of events follows Cassius Dio 69.12 | Strong for the new city, the war and the ban. On the order, see "Aelia and the second revolt" |
 | The meeting about Easter, about 190 | HE V.23 and 25: Theophilus of Caesarea and Narcissus of Jerusalem presided. They kept the feast on a Sunday, and asked that copies of their letter go to every church | Strong. The earliest firm document of these churches |
 | Alexander | HE VI.11; the Greek is "for prayer and investigation of the places". Library: VI.20 | Good. Eusebius says visions guided both sides. He became bishop beside the aged Narcissus, in or near 212 |
 | The Bethlehem cave | Cels. I.51, about 248 | Strong that it was shown. Whether it was the place cannot be known |
@@ -43,17 +43,18 @@ There is also a gap. From Origen's death (about 254) to Pamphilus (active by the
 | Weeping over Jerusalem | *Joshua* hom. 17.1 | Strong. He addresses "O Jew" in a sermon to Christians |
 | The city destroyed for what was done to Jesus | Cels. IV.22 | Strong; see "Jewish neighbours" |
 | Isaac's wells; the burning heart; God not in a place; the well within | **A further sermon,** *Genesis* hom. 13.2–4, pp. 117–119. Luke 24:32; John 4:21–23 | Strong. *Neque in terra* means "nor in a land". He says "perhaps" (*forte*) of the well in each soul. That Gerizim was the Samaritans' holy mountain is our explanation |
-| Gregory | *Address to Origen* V–VI (ANF 6); HE VI.30 | Good. Tradition calls him Gregory the Wonderworker; some scholars question the author's name |
+| Origen's columns | HE VI.16: he learned Hebrew, and set the versions "opposite each other, with the Hebrew text itself"; one had been found "in a jar in Jericho". This is the Hexapla, "sixfold" | Strong. The complete work is lost |
+| Why he compared: debates with Jews | *Letter to Africanus* 5 (ANF 4): "lest in my controversies with the Jews I should quote to them what is not found in their copies" | Strong |
+| "I have helped no one" and "I have owed no one" (Jeremiah 15:10) | **Two sermons:** *Jeremiah* hom. 14.3–4, on most copies and "the most accurate", which agree with the Hebrew; and hom. 15.5, "a scribal mistake", and "he forgave them all their debts" (vol. 3, pp. 107–109 and 129, Greek) | Strong. The Greek verbs are *ōphelēsa* and *ōpheilēsa* |
 | The Megiddo floor | See below | Text strong; date disputed |
-| Prayer, not weapons | Cels. VIII.73 | Strong for Origen's view |
 | Marinus | HE VII.15 | Good. Eusebius is the only source. The year is inferred from "when the peace of the churches had been everywhere restored", about 260–262 |
-| Origen tortured | HE VI.39, under Decius, 250–251. He survived, and died a few years later | Strong |
 | Pamphilus gave away his goods, and Scriptures to men and women | MP long p. 39; Eusebius, *Life of Pamphilus*, bk 3, quoted by Jerome, *Against Rufinus* I.9 (NPNF 2.3) | Good; a friend's praise |
 | The edicts; many sacrificed | HE VIII.2; MP long pp. 5–9 | Strong |
-| Greed for power; prisoners divided | MP short 12: "the lust of power on the part of many", unlawful ordinations, "schisms among the confessors themselves" | Strong: their own historian, against his own side. Separately, he says that before 303 bishops had attacked bishops with "jealousy and enmity and hatred" (HE VIII.1.7–8) |
-| "I, Pamphilus, corrected it, in prison" | Note after Esther in Codex Sinaiticus, copied there by a later corrector from an old book. Text and discussion: HAL 04384308; Lake's preface to the 1911 facsimile | Good. Some suspect that the wording was shaped by later reverence |
-| The five Egyptians; the man from "Jerusalem" | MP short 11.6–13; MP long pp. 40–41. They had gone with prisoners sent to the mines of Cilicia | Good. Eusebius says he meant "the Jerusalem which is above" (Galatians 4:26). Nothing shows that he had Aelia in mind |
-| Porphyry, Seleucus, the twelve | MP short 11.15–25; MP long pp. 36–44. The Greek of the long form calls Porphyry Pamphilus's true foster-child and skilled in fine writing; it does not say who taught him | Good; one witness, who loved them. The date is 16 February, 309 or 310 |
+| Pamphilus arrested in 307, two years in prison | MP short 7.4–6 (fifth year of the persecution) and 11.5 | Strong |
+| The volume corrected in prison | A note after Esther in Codex Sinaiticus. The Greek text and a translation are in the article at HAL 04384308; see "The note from prison" | Good. The first words name the Hexapla |
+| The five Egyptians; the man from "Jerusalem" | MP short 11.6–13; MP long pp. 40–41. They had gone with prisoners sent to the mines of Cilicia. Eusebius himself supplies the meaning, quoting Galatians 4:26 and Hebrews 12:22 | Good |
+| Porphyry | MP short 11.15–19; MP long pp. 37, 41–42. The Greek of the long form, in Schwartz, has "true foster-child of Pamphilus" and "skilled in calligraphy". Cureton, p. 37: "reckoned the slave of Pamphilus … considered rather as a beloved son". The Greek says that he seemed a slave, but was in disposition a brother, or rather a true son | Good; one witness, a friend. The date is 16 February, 309 or 310 |
+| The twelve as a congregation | MP long pp. 37–38. He adds catechumens, deacons and readers | His image; a friend's praise |
 | John | MP short 13.6–8 | Strong for the scene. **Place and date are unknown:** Eusebius says "once", "when I first saw the man", in "a large congregation". He does not place it at the mines |
 
 ## Wording made modern
@@ -66,7 +67,8 @@ Quotations from the Latin and Greek are our own English, checked against the ori
 | "Do you think these are only tales …" | "Haec fabulas putas esse et historias narrare in scripturis Spiritum sanctum?" |
 | "Tell me, you who come to church only on feast days …" | "Dicite mihi vos, qui tantummodo festis diebus ad ecclesiam convenitis, ceteri dies non sunt festi?" |
 | "The Word of God is here now …" | "Adest enim Verbum Dei et haec nunc eius est operatio, ut de anima uniuscuiusque vestrum removeat terram et aperiat fontem tuum" |
-| "Antoninus the confessor compared it …" | "Antoninus the confessor collated, I, Pamphilus, corrected the book in jail" |
+| "I, Pamphilus, corrected this volume, in prison" | "Πάμφιλος διώρθωσα τὸ τεῦχος ἐν τῇ φυλακῇ" |
+| "I am told, 'Do not allegorize' …" | "Dicitur mihi: noli allegorizari, noli per figuram exponere" |
 | "The God-loving Akeptous …" | "The God-loving Akeptous has offered the table to the God Jesus Christ as a memorial" (tr. L. Di Segni) |
 | "As long as I could only hear his voice …" | "While I only heard his voice, I thought that, according to the custom in the meetings, he was reading" (McGiffert) |
 
@@ -74,11 +76,33 @@ Quotations from the Latin and Greek are our own English, checked against the ori
 
 This was the centre of Origen's preaching, stated most directly on Luke 4. The narrative quotes it (*Luke* hom. 32.2). The same sermon ends by wishing that all present, "catechumens and faithful, women and men and infants", would look on Jesus with the eyes of the soul.
 
-His method was allegorical: beneath the story lay a meaning about Christ and the soul. He did not usually deny the story, though he thought some passages were never meant literally. Admirers found the Old Testament opened to them. Some in his own congregation objected. When Deuteronomy was read, some said it was "as though there were no Gospels to read" (Wilken, on a Psalm sermon). The philosopher Porphyry said that he read Greek ideas into Jewish books (HE VI.19). In sermon 13 the "Philistines" who choke the wells include bad teachers, scribes and Pharisees, and hostile powers, so the image carries polemic as well as promise.
+His method was allegorical: beneath the story lay a meaning about Christ and the soul. He did not usually deny the story, though he thought some passages were never meant literally. Admirers found the Old Testament opened to them. When Deuteronomy was read, some said it was "as though there were no Gospels to read" (Wilken, on a Psalm sermon). The philosopher Porphyry said that he read Greek ideas into Jewish books (HE VI.19). In sermon 13 the "Philistines" who choke the wells include bad teachers, scribes and Pharisees, and hostile powers, so the image carries polemic as well as promise.
 
 Pamphilus's *Defence of Origen*, written in prison, reports that critics accused his admirers of ranking him with the prophets and apostles.
 
 **Is this distinctive?** All churches read Scripture and believed that it spoke of Christ. What marks Palestine is the quantity of evidence for textual labour: Origen's six-column Bible (the Hexapla, HE VI.16), the libraries at Jerusalem and Caesarea, and the corrected copies.
+
+## The objection to allegory
+
+Origen reports this objection more than once, and answers it. We cannot tell whether he had heard it from his own congregation, from other teachers, or was raising it in order to reply, which was a usual device of preachers. "It is said to me … let them answer" names no one. In a sermon on the Psalms he gives a similar line, "they say … keep to the wording" (Wilken, from Trigg's translation). In the second sermon on wells he expects "friends of the letter" to accuse him (*Genesis* hom. 13.2, p. 116). The narrative therefore says only that he had critics, and gives the words as he reports them. It does not place the speakers in the room.
+
+## Comparing the Scriptures
+
+The churches read the Old Testament in Greek, chiefly in the old version called the Septuagint. Origen set the Hebrew, the Hebrew in Greek letters and four Greek versions in parallel columns, with others for some books. He marked where the church's copies had more or less than the Hebrew (*Letter to Africanus* 4). He did not mean to replace the church's text: he asks, with irony, whether Christians must now throw their copies away and beg the Jews for pure ones.
+
+Much of the work was probably done at Caesarea, though he may have begun at Alexandria. It was kept at Caesarea and used there by Jerome. What it gave later Christians was a habit of checking one copy against others, and a Greek text corrected from Origen's columns, which was copied and circulated. It did not always make the text purer: later copyists dropped his marks and mixed the versions.
+
+No unbroken school joins Origen to Pamphilus. The narrative says only that Pamphilus gathered his books towards the end of the century.
+
+## The note from prison
+
+The note stood in an old volume that ran from 1 Kingdoms (our 1 Samuel) to Esther. It read: "Copied and corrected from the Hexapla of Origen, as corrected by himself. Antoninus the confessor compared it. I, Pamphilus, corrected the volume in prison." A later corrector, usually dated to the sixth or seventh century, compared Codex Sinaiticus with that volume and copied the note after Esther. A shorter form stands after 2 Esdras, without the prison.
+
+A confessor was a Christian who had suffered for refusing to deny the faith, and had lived. Kirsopp Lake identified this Antoninus with a martyr of 13 November 309 (MP short 9.5). That is likely, not certain. The article cited above suggests that the note's wording may have been shaped by reverence for Pamphilus. The old volume itself is lost.
+
+## Aelia and the second revolt
+
+Our two ancient witnesses differ. Cassius Dio (69.12) says that Hadrian founded Aelia and that this brought on the war of 132–135. Eusebius (HE IV.6) puts the new city after the war. Coins of Aelia found together with coins of the rebels support Dio, and most historians now follow him, dating the foundation to about 130. The narrative does too: city, revolt, exclusion. It does not say that the city caused the revolt. The change in the church, from Jewish to gentile leaders, rests on Eusebius.
 
 ## The land
 
@@ -111,6 +135,12 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 ## What is left out
 
 - **Emmaus.** One Christian is known there: the scholar Julius Africanus, who went on an embassy to the emperor, after which the town was refounded as Nicopolis (Jerome, *Illustrious Men* 63). No congregation is described. That he was a bishop is a late report. He told a correspondent that no lie should be contrived for the glory of Christ (*Letter to Aristides* 1). Whether his town was Luke's Emmaus is disputed.
+- **Origen's torture** in prison under Decius, 250–251. He survived, and died a few years later (HE VI.39).
+- **Gregory,** a student who stayed for years with Origen, and in his farewell speech said that love had been kindled in him "like some spark", for the Word and for his teacher (*Address* VI). He was in the first draft, and gave way to the comparison of the Scriptures.
+- **Seleucus,** dismissed from the army for his faith, who became "a visitor … of lonely orphans, and of destitute widows", and was beheaded on the same day (MP long p. 43).
+- **The prophets' names.** The five Egyptians had been named after idols, and called themselves Elijah, Isaiah and the like (MP short 11.8).
+- **Prayer, not weapons.** Origen wrote that Christians fought for the emperor as "an army of piety", by prayer (Cels. VIII.73). Gaianus and Marinus show that some served.
+- **Divisions.** Eusebius admits greed for power, unlawful ordinations and "schisms among the confessors themselves" during the persecution (MP short 12), and attacks of bishop on bishop before it (HE VIII.1.7–8).
 - **The revelations** said to have guided Alexander and those who kept him at Jerusalem (HE VI.11).
 - **Wonders.** Narcissus turning water to lamp oil at Easter (HE VI.9); the sea giving back a martyr's body; pillars that wept (MP long pp. 17, 33).
 - **Most of the deaths,** and those who provoked arrest. Eusebius praises a young man of his own household who seized the governor's hand at the altar (MP long pp. 14–17).
@@ -130,16 +160,21 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 - **310 or 311** Bishop Silvanus and thirty-nine others beheaded, 4 May. MP does not say whether John was one of them
 - **311** Galerius ends the persecution, but Maximin renews pressure in the East until 313
 
-## Checks still open
+## What has been checked, and what has not
 
-- The Greek of the Psalm sermons, or Trigg's English, for the hearers' objections.
-- Tepper and Di Segni's 2006 report itself.
-- Taylor's book, known to us through a publisher's summary.
-- A published English translation for the *Genesis* sermons (R. E. Heine, 1982), for comparison only.
-- Cassius Dio 69.12 and the coin evidence on Aelia, known to us through a summary.
+**Read in the original or in a published translation for this piece:** every sermon quoted in the narrative (Latin or Greek); Eusebius, with the Greek for John, Porphyry and the man from "Jerusalem"; *Against Celsus*; the *Letter to Africanus*; Jerome; the Greek of the three Megiddo inscriptions, with Leah Di Segni's translations, in the Hebrew University corpus; the Greek of the prison note, as printed in the HAL article; Cassius Dio 69.12, in E. Cary's translation (at livius.org).
+
+**Known only at second hand:**
+- the Megiddo excavation report (Tepper and Di Segni, 2006) and the arguments for a later date;
+- the coin evidence on Aelia;
+- Joan Taylor's book;
+- Origen's sermons on the Psalms, now cited only in this Brief;
+- Codex Sinaiticus itself.
+
+**Not done:** our English of the *Genesis*, *Jeremiah* and *Ezekiel* sermons has not been compared with the published translations (Heine, Smith, Scheck).
 
 ## For the reader's voice
 
-To be confirmed before recording. Origen and Eusebius follow the usual dictionary forms; the rest are customary English and not yet sourced.
+**From dictionaries or encyclopedias** (Wiktionary, Wikipedia): Origen, *ORR-i-jen*; Caesarea, *sez-a-REE-a*; Eusebius, *yoo-SEE-bee-us*; Cappadocia, *kap-a-DOH-sha*; Gerizim, *GHERR-i-zim*; Megiddo, *me-GID-oh*; Emmaus, *e-MAY-us*; Hadrian, *HAY-dree-an*; Antoninus, *an-ta-NYE-nus*; Porphyry, *POR-fi-ree*.
 
-Origen, *ORR-i-jen*; Eusebius, *yoo-SEE-bee-us*; Caesarea, *sez-a-REE-a*; Aelia, *EE-lee-a*; Cappadocia, *kap-a-DOH-sha*; Megiddo, *me-GID-oh*; Gaianus, *guy-AH-nus*; Akeptous, *a-kep-TOOS*; Primilla, *pri-MILL-a*; Cyriaca, *si-RYE-a-ka*; Chreste, *KRES-tee*; Marinus, *ma-REE-nus*; Pamphilus, *PAM-fi-lus*; Antoninus, *an-to-NYE-nus*; Seleucus, *se-LOO-kus*.
+**Customary, no source found:** Aelia, *EE-lee-a*; Marinus, *ma-REE-nus*; Pamphilus, *PAM-fi-lus*; Gaianus, *guy-AH-nus*; Akeptous, *a-kep-TOOS*; Primilla, *pri-MILL-a*; Cyriaca, *si-RYE-a-ka*; Dorothea, *dor-o-THEE-a*; Chreste, *KRES-tee*. A classicist should confirm these before recording, above all the names on the floor.

@@ -126,3 +126,12 @@ Wikipedia: Caesarea Maritima, Library of Caesarea, Pamphilus, Alexander of Jerus
 4. Marinus's date and the *vitis* (vine-branch); Taylor's argument at first hand.
 5. Page references for the kiss passage and *Numbers* 2.1.
 6. Sourced pronunciations.
+
+## Added for the revision
+
+- *Ezekiel* hom. 6.8 (Werke 8, 1925, p. 386): "Dicitur mihi: noli allegorizari". Replaces the Psalm-sermon quotation known only through Wilken.
+- *Jeremiah* hom. 14.3–4 (pp. 107–109) and 15.5 (p. 129), Greek: *ōphelēsa* / *ōpheilēsa* at Jeremiah 15:10; most copies against the most accurate, which agree with the Hebrew; a scribal mistake; both explained.
+- HE VI.16 and *Letter to Africanus* 4–5: the columns, the marks, the debates with Jews, the churches' own copies kept.
+- Prison note after Esther: Greek in HAL 04384308.
+- Cassius Dio 69.12 (tr. Cary, livius.org): Aelia founded before the war. The narrative now follows this order.
+- Correction: the plan placed the scene with John at the copper mines about 310. MP short 13.8 gives neither place nor date.

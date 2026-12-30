@@ -20,3 +20,8 @@ After this check, the writer also cut the Deuteronomy objection and the clause a
 - The Psalm sermons rest on Robert Wilken's article, not the Greek or Joseph Trigg's translation.
 - The Megiddo excavation report, and Cassius Dio on Aelia, are known to us through summaries.
 - Pronunciations are not yet sourced.
+
+## 4. Revision after Mark's first editorial review
+Reviewed again in full by the independent reviewer: "ready after a few small word changes. I found no serious error." The last third "breathes". Every wording change it proposed was made: the Ezekiel quotation, "the words of Christ", the date of Pamphilus's arrest, the note and the later scribe, and four corrections to the Brief. The crowded paragraph on Pamphilus was divided.
+
+The open points listed above are superseded by "What has been checked, and what has not" in the Reference Brief.
