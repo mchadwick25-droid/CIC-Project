@@ -9378,10 +9378,18 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Mark (2026-12-29), on the preview of the Syriac Orthodox page:** "Build it as shown".
 
-**What changed.** `syriac-orthodox-west-syriac-christianity` carries The Potters' Songs as its brief, with Daniel's recording (11:05). Its teaser is the first sentence of the approved film description. An entry can now hold a `briefTitle`, shown in the player and above the text on the page and the map card. The Reference Brief, without its pronunciation notes, is the brief's sources-and-notes page, made from `Build/tools/brief_sources/`. The people, stories, voices, connections and older source list are unchanged. The census is release 70.
+**What changed.** `syriac-orthodox-west-syriac-christianity` carries The Potters' Songs as its brief, with Daniel's recording (11:05). Its teaser is the first sentence of the approved film description. An entry can now hold a `briefTitle`, shown in the player and above the text on the page and the map card. The Reference Brief, without its pronunciation notes, is the brief's sources-and-notes page, made from the history part of the film's sources text in `Build/tools/video_sources/`. The people, stories, voices, connections and older source list are unchanged. The census is release 70.
 
 **What left the page.** Jacob Baradaeus finishing a district in a day and a night and moving on thirty or forty miles.
 
 ## 2026-12-30 — The Potters' Songs keeps Peter Meditz's English, credited (Mark)
 
 **Mark (2026-12-30):** "Keep and credit Meditz". The lines quoted from the potter's songs are Peter Meditz's English of 1995, made from Sebastian Euringer's German of 1913. The options were to keep his wording with credit, or to make our own English and record those sentences again. No reuse terms were found on the site that holds his text, and Mark was told so. The narration and the recording do not change. The tree's notes page credits him for every line quoted from the songs. The film's sources page needs the same credit.
+
+## 2026-12-30 — The other four profiles are built, and the films go on all five pages (Mark)
+
+**Mark (2026-12-30):** "Prepare the Tree pages", for a preview with the films on. He also said "yes" to a pull request. Nothing is merged; that needs his word.
+
+**What changed.** A Portion for the Absent, Taught by the Logos, Called by One Name and Psalms at the Ninth Hour replace the briefs of `post-apostolic-house-church`, `alexandria-catechetical`, `syriac-edessa-nisibis` and `desert-monasticism`, text and recording unchanged. Each of the five pages plays its film. Its sources-and-notes page is the history part of the film's sources text, so there is one text to keep right.
+
+**What left the pages.** The old briefs, their recordings, chapter titles and lists of sources; the printed originals behind fifteen quotations; and three engine-made notes pages. `desert-monasticism` now plays its own brief on the page and the map card, in place of the world narration there. The timelines, people, stories, open questions and summaries are unchanged. The conversations do not read this text.

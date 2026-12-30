@@ -1,9 +1,42 @@
 {
+  "syriac-orthodox-west-syriac-christianity": {
+    "youtube": "g6oaY7kbs4k",
+    "poster": "syriac-orthodox-west-syriac-christianity.jpg",
+    "seconds": 674,
+    "text_sha256": "dcf27ad12762cb7c362bfa473796cddb65170306db18fcee986184b63a616f01",
+    "audio_bytes": 5323172,
+    "sources": "the-potters-songs"
+  },
   "post-apostolic-house-church": {
-    "youtube": "",
+    "youtube": "dYfB1FXtx-g",
     "poster": "post-apostolic-house-church.jpg",
-    "seconds": 790,
-    "text_sha256": "a62d634cb09547fd173940e9379498939ff4cf192c779f01ed50ccf1e34e3663",
-    "audio_bytes": 6266297
+    "seconds": 757,
+    "text_sha256": "e2f221457c4949a98e395a5e774a6888ff17e0cb9fca0e9d88c476024bb09ecf",
+    "audio_bytes": 5995250,
+    "sources": "a-portion-for-the-absent"
+  },
+  "alexandria-catechetical": {
+    "youtube": "1uR-LBTrEJg",
+    "poster": "alexandria-catechetical.jpg",
+    "seconds": 781,
+    "text_sha256": "81aa3f7355ca830972c01d871ff5d7193d967a5e5eea0d35d37dd45cc75f36c4",
+    "audio_bytes": 6203394,
+    "sources": "taught-by-the-logos"
+  },
+  "syriac-edessa-nisibis": {
+    "youtube": "Yb_bynat8SM",
+    "poster": "syriac-edessa-nisibis.jpg",
+    "seconds": 600,
+    "text_sha256": "3ccc5912aff056266617bf9733c0c5e59b32e59441420cfa85c41729fb0e4900",
+    "audio_bytes": 4739074,
+    "sources": "called-by-one-name"
+  },
+  "desert-monasticism": {
+    "youtube": "NTxhUmzEz3k",
+    "poster": "desert-monasticism.jpg",
+    "seconds": 731,
+    "text_sha256": "2edc569e2c48af70dd7f56ef8883fa2c1474d16ee42a43e70be6d81b88eff22a",
+    "audio_bytes": 5793376,
+    "sources": "psalms-at-the-ninth-hour"
   }
 }

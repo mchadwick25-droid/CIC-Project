@@ -21,7 +21,6 @@ import { fileURLToPath } from 'url';
 import { createRequire } from 'module';
 import { narrationTextFor, recordingMatchesText, BRIEF_WORLD_IDS } from './generate_tree_narration.mjs';
 import { fingerprint as docStoryFingerprint } from './generate_docstory_narration.mjs';
-import { sourcesHtml } from './sources_markdown.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..', '..');
@@ -601,8 +600,8 @@ body.bp-docked{padding-bottom:6.5rem}
 </style>`;
 const BRIEF_PLAYER_SCRIPT = fs.readFileSync(path.join(__dirname, 'brief_player.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
-// A released brief's sources-and-notes page in tree/notes/: made below from Build/tools/brief_sources/<id>.md, or by
-// the engine's checks/build_notes.py.
+// A released brief's sources-and-notes page in tree/notes/: made below from the film's sources text,
+// or by the engine's checks/build_notes.py.
 const notesDir = argAt('--notes') || path.join(rootDir, 'cft-website/tree/notes');
 const notesLinkHtml = movement => fs.existsSync(path.join(notesDir, `${movement.id}.html`))
   ? `<p class="notes-link"><a href="notes/${movement.id}.html">Open the sources and notes for this brief</a></p>` : '';
@@ -999,16 +998,96 @@ ${siteFooter('/')}
 }
 fs.writeFileSync(path.join(outRoot, 'cft-website', 'license.html'), licensePage(), 'utf-8');
 
-// A brief's sources-and-notes page, at /tree/notes/<id>, from Build/tools/brief_sources/<id>.md. Its first line is the title.
+// Each film's sources page, at /video/<slug>, built from Build/tools/video_sources/<slug>.md.
+// The text uses a small part of Markdown: headings, paragraphs, lists, tables, bold, italics,
+// <links> and two spaces at a line's end for a line break. Its first line is the page's title.
+function inlineHtml(text) {
+  return escapeHtml(text)
+    .replace(/&lt;(https?:\/\/[^\s]+?)&gt;/g, (_, url) => `<a href="${url}">${new URL(url.replace(/&amp;/g, '&')).hostname.replace(/^www\./, '')}</a>`)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>');
+}
+export function sourcesHtml(markdown) {
+  const cells = row => row.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+  return markdown.trim().split(/\n{2,}/).map(block => {
+    const lines = block.split('\n');
+    const heading = block.match(/^(#{2,3}) (.+)$/);
+    if (heading) {
+      const id = heading[2].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      return `<h${heading[1].length} id="${id}">${inlineHtml(heading[2])}</h${heading[1].length}>`;
+    }
+    if (lines.every(l => l.startsWith('- '))) return `<ul>\n${lines.map(l => `  <li>${inlineHtml(l.slice(2))}</li>`).join('\n')}\n</ul>`;
+    if (lines[0].startsWith('|')) {
+      const head = cells(lines[0]);
+      const rows = lines.slice(2).map(l => `  <tr>${cells(l).map((c, i) => `<td data-label="${escapeHtml(head[i])}">${inlineHtml(c)}</td>`).join('')}</tr>`);
+      return `<table class="sources-table">\n  <thead><tr>${head.map(h => `<th scope="col">${inlineHtml(h)}</th>`).join('')}</tr></thead>\n  <tbody>\n${rows.join('\n')}\n  </tbody>\n</table>`;
+    }
+    return `<p>${lines.map(l => inlineHtml(l.trimEnd())).join(/ {2}\n/.test(block) ? '<br>\n' : '\n')}</p>`;
+  }).join('\n');
+}
+const SOURCES_STYLE = `<style>
+.sources h2{margin-top:2.6rem}.sources h3{font-size:1.2rem;margin-top:1.8rem}
+.sources-table{width:100%;border-collapse:collapse;font-size:.98rem;line-height:1.5;margin:1rem 0 1.5rem}
+.sources-table th{font-family:var(--sans);text-align:left;color:var(--action);padding:.5rem .8rem .5rem 0}
+.sources-table td{vertical-align:top;width:33%;padding:.7rem .8rem .7rem 0;border-top:1px solid var(--rule)}
+@media(max-width:640px){.sources-table thead{display:none}.sources-table tr{display:block;border-top:1px solid var(--rule);padding:.8rem 0}.sources-table td{display:block;width:auto;border:0;padding:.2rem 0}.sources-table td::before{content:attr(data-label);display:block;font-family:var(--sans);font-size:.85rem;color:var(--muted)}}
+</style>`;
+function videoSourcesPage(slug, markdown) {
+  const [, title, body] = markdown.match(/^# (.+)\n\n([\s\S]+)$/);
+  const parts = [...body.matchAll(/^## (.+)$/gm)].map(m => m[1]);
+  const anchor = h => h.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const intro = body.split('\n\n')[0].replace(/\*/g, '');
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${escapeHtml(title)} — Church Family Tree</title>
+<meta name="description" content="${escapeHtml(intro)}">
+<link rel="canonical" href="https://www.churchfamilytree.com/video/${slug}">
+${siteHead('../')}
+${PAGE_STYLE}
+${SOURCES_STYLE}
+<link rel="stylesheet" href="../assets/feedback.css">
+${FEEDBACK_GOLD}
+${analyticsTag}</head>
+<body>
+${siteHeader('/')}
+<main class="page sources" id="content">
+  <div class="titleblock"><p class="eyebrow">Film sources</p><h1>${escapeHtml(title)}</h1></div>
+  <nav aria-label="On this page"><ul>
+${parts.map(h => `    <li><a href="#${anchor(h)}">${escapeHtml(h)}</a></li>`).join('\n')}
+  </ul></nav>
+${sourcesHtml(body)}
+</main>
+${siteFooter('/')}
+<script src="../assets/feedback.js" defer></script>
+</body>
+</html>`;
+}
+const videoSourcesDir = path.join(rootDir, 'Build/tools/video_sources');
+const filmSlugs = fs.readdirSync(videoSourcesDir).filter(f => f.endsWith('.md')).map(f => f.slice(0, -3)).sort();
+fs.mkdirSync(path.join(outRoot, 'cft-website/video'), { recursive: true });
+for (const slug of filmSlugs) {
+  const markdown = fs.readFileSync(path.join(videoSourcesDir, `${slug}.md`), 'utf-8');
+  fs.writeFileSync(path.join(outRoot, 'cft-website/video', `${slug}.html`), videoSourcesPage(slug, markdown), 'utf-8');
+}
+
+// The sources-and-notes page of a brief that has a film, at /tree/notes/<id>: the history part of the film's sources
+// text. The film's entry in video/manifest.json names that text in its sources field.
 const NOTES_STYLE = `<style>
 .notes-scroll{overflow-x:auto;margin:0 0 1.5rem}
 .notes table{border-collapse:collapse;font-size:.98rem;line-height:1.5;min-width:36rem}
 .notes th,.notes td{border-bottom:1px solid var(--rule);padding:.6rem .8rem .6rem 0;vertical-align:top;text-align:left}
 .notes th{font-family:var(--sans);font-size:.9rem;color:var(--muted)}
 </style>`;
-function briefSourcesPage(movement, markdown) {
-  const [, title, body] = markdown.match(/^# (.+)\n\n([\s\S]+)$/);
-  const html = sourcesHtml(body).replaceAll('<table class="sources-table">', '<div class="notes-scroll"><table>').replaceAll('</table>', '</table></div>');
+function filmNotesPage(movement, slug) {
+  const markdown = fs.readFileSync(path.join(videoSourcesDir, `${slug}.md`), 'utf-8');
+  const history = markdown.split(/^## Part 3\. The history\n/m)[1];
+  if (!movement.briefTitle || !history) throw new Error(`${movement.id}: its notes need a briefTitle and a history part in video_sources/${slug}.md`);
+  const title = movement.briefTitle;
+  const html = sourcesHtml(history.replace(/^### /gm, '## ')).replaceAll('<table class="sources-table">', '<div class="notes-scroll"><table>').replaceAll('</table>', '</table></div>')
+    + `\n<p><a href="../../video/${slug}.html">The film's pictures and maps, with their sources</a></p>`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1037,12 +1116,10 @@ ${siteFooter('../../')}
 </html>
 `;
 }
-const briefSourcesDir = path.join(rootDir, 'Build/tools/brief_sources');
-for (const file of fs.readdirSync(briefSourcesDir).filter(f => f.endsWith('.md')).sort()) {
-  const movement = movementMap.get(file.slice(0, -3));
-  if (!movement) throw new Error(`brief_sources/${file}: no entry has this id`);
+for (const [id, video] of Object.entries(videoManifest)) {
+  if (!video.sources) continue;
   fs.mkdirSync(path.join(outRoot, 'cft-website/tree/notes'), { recursive: true });
-  fs.writeFileSync(path.join(outRoot, 'cft-website/tree/notes', `${movement.id}.html`), briefSourcesPage(movement, fs.readFileSync(path.join(briefSourcesDir, file), 'utf-8')), 'utf-8');
+  fs.writeFileSync(path.join(outRoot, 'cft-website/tree/notes', `${id}.html`), filmNotesPage(movementMap.get(id), video.sources), 'utf-8');
 }
 
 // The page Cloudflare serves for any address that has no file (wrangler.cft.jsonc, not_found_handling).
@@ -1138,6 +1215,7 @@ const treeSitemapUrls = [
   'https://www.churchfamilytree.com/',
   ...SITE_PAGES.map(key => `https://www.churchfamilytree.com/${key}`),
   'https://www.churchfamilytree.com/license',
+  ...filmSlugs.map(slug => `https://www.churchfamilytree.com/video/${slug}`),
   ...census.movements.map(m => `https://www.churchfamilytree.com/tree/${m.id}`)
 ];
 fs.writeFileSync(path.join(outRoot, 'cft-website/sitemap.xml'), sitemapXml(treeSitemapUrls), 'utf-8');

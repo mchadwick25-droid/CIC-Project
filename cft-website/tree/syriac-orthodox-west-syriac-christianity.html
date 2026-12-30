@@ -216,6 +216,16 @@ body.bp-docked{padding-bottom:6.5rem}
 .bp-lm{font-size:.85rem;color:var(--muted)}
 .bp-link:hover .bp-ln{color:var(--action-hover)}
 </style>
+<style>
+.bv{margin:1.5rem 0}
+.bv-play{display:block;position:relative;width:100%;max-width:40rem;aspect-ratio:16/9;padding:0;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#111;cursor:pointer}
+.bv-play img{display:block;width:100%;height:100%;object-fit:cover}
+.bv-icon{position:absolute;left:50%;top:50%;width:4.5rem;height:4.5rem;margin:-2.25rem 0 0 -2.25rem;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center}
+.bv-icon svg{width:2rem;height:2rem;fill:#fff;margin-left:.25rem}
+.bv-play:hover .bv-icon,.bv-play:focus-visible .bv-icon{background:var(--action)}
+.bv iframe{display:block;width:100%;max-width:40rem;aspect-ratio:16/9;border:0;border-radius:16px}
+.bv-note{font-family:var(--sans);font-size:.82rem;color:var(--muted);margin:.5rem 0 0}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -261,6 +271,7 @@ body.bp-docked{padding-bottom:6.5rem}
 
   <section>
     <h2>About This Tradition</h2>
+    <div class="bv"><p class="bp-label">The video · 11:14</p><button type="button" class="bv-play" data-youtube="g6oaY7kbs4k" aria-label="Play the video: Syriac Orthodox (West Syriac) Christianity"><img src="../video/syriac-orthodox-west-syriac-christianity.jpg" alt="" width="1280" height="720" loading="lazy"><span class="bv-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z"/></svg></span></button><p class="bv-note">Plays from YouTube. Nothing loads from YouTube until you press play. <a href="../privacy.html#other-services">Privacy</a></p></div>
     
     <div class="bp" data-brief-id="syriac-orthodox-west-syriac-christianity" data-name="The Potters’ Songs" data-text-sha256="dcf27ad12762cb7c362bfa473796cddb65170306db18fcee986184b63a616f01" data-paragraphs="21" data-duration="665">
       <p class="bp-label">The brief · Syriac Orthodox (West Syriac) Christianity</p>
@@ -659,6 +670,7 @@ body.bp-docked{padding-bottom:6.5rem}
   }).catch(function () {});
 })();
 </script>
+<script>document.querySelectorAll('.bv-play').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('audio').forEach(function(a){a.pause();});var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-youtube')+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label').replace('Play the video: ','');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.parentNode.replaceChild(f,b);});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>
 </body>

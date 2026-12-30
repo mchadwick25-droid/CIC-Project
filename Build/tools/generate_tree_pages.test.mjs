@@ -730,12 +730,15 @@ test('a brief with a title of its own shows it in the player and above the text'
   assert.match(page, /<div class="reading"><h3>A Told Title<\/h3><p>/);
 });
 
-test('every file in brief_sources makes its notes page, without markup left over', () => {
+test('a film with a sources text makes its brief\'s notes page from the history part, without markup left over', () => {
   const read = generate(census);
-  for (const f of fs.readdirSync(path.join(root, 'Build/tools/brief_sources'))) {
-    const page = read(`tree/notes/${f.replace('.md', '.html')}`);
-    assert.equal(page, fs.readFileSync(path.join(root, 'cft-website/tree/notes', f.replace('.md', '.html')), 'utf8'));
-    assert.doesNotMatch(page.slice(page.indexOf('<main')), /\*|\|---|^#/m);
+  const films = Object.entries(JSON.parse(fs.readFileSync(path.join(root, 'cft-website/video/manifest.json'), 'utf8'))).filter(([, v]) => v.sources);
+  assert.ok(films.length > 0);
+  for (const [id] of films) {
+    const page = read(`tree/notes/${id}.html`);
+    assert.equal(page, fs.readFileSync(path.join(root, 'cft-website/tree/notes', `${id}.html`), 'utf8'));
+    assert.match(page, /What the piece claims, and how firmly/);
+    assert.doesNotMatch(page.slice(page.indexOf('<main')), /\*\*|\| |^#/m);
   }
 });
 
@@ -864,4 +867,16 @@ test('a map story shows its player only when its recording exists: a story with 
   for (const s of census.stories) assert.ok(recorded.has(s.id) !== listed.has(s.id), `${s.id}: a story has a recording or is listed without one, never both and never neither`);
   for (const id of listed) assert.ok(census.stories.some(s => s.id === id), `${id}: a listed story is in the census`);
   assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story opens its text on the card');
+});
+
+test('a film\'s sources page shows every picture with its credit, keeps the table, and is in the sitemap', () => {
+  const read = generate(census);
+  const page = read('video/the-potters-songs.html');
+  const source = fs.readFileSync(path.join(root, 'Build/tools/video_sources/the-potters-songs.md'), 'utf8');
+  const pictures = JSON.parse(fs.readFileSync(path.join(root, 'Sandbox/Brief-Videos/episodes/the-potters-songs/pictures.json'), 'utf8'));
+  assert.match(page, /<link rel="canonical" href="https:\/\/www\.churchfamilytree\.com\/video\/the-potters-songs">/);
+  for (const p of Object.values(pictures)) assert.ok(page.includes(`href="${p.source.replace(/&/g, '&amp;')}"`), p.caption);
+  assert.equal((page.match(/<td data-label="Basis">/g) || []).length, (source.match(/^\| .+ \|$/gm) || []).length - 1);
+  assert.ok(!/\*\*|&lt;https|^\|/m.test(page.slice(page.indexOf('<main'), page.indexOf('</main>'))));
+  assert.match(read('sitemap.xml'), /https:\/\/www\.churchfamilytree\.com\/video\/the-potters-songs</);
 });
