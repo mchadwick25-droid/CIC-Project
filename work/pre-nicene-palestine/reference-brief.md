@@ -105,6 +105,24 @@ A confessor was a Christian who had suffered for refusing to deny the faith, and
 
 Our two ancient witnesses differ. Cassius Dio (69.12) says that Hadrian founded Aelia and that this brought on the war of 132–135. Eusebius (HE IV.6) puts the new city after the war. Coins of Aelia found together with coins of the rebels support Dio, and most historians now follow him, dating the foundation to about 130. The narrative does too: city, revolt, exclusion. It does not say that the city caused the revolt. The change in the church, from Jewish to gentile leaders, rests on Eusebius.
 
+## Words behind the narrative
+
+Most of Origen's sermons on Genesis, Exodus, Leviticus, Numbers, Joshua, Ezekiel and Luke reach us only or mainly in Latin, so his own Greek word cannot usually be recovered. The words below stand in surviving Greek.
+
+| Word | In the narrative | What it adds, and its limits |
+|---|---|---|
+| *ōphelēsa*, *ōpheilēsa* (Jeremiah 15:10) | "helped", "owed" | "I helped" and "I owed": one letter apart. Origen, *Jeremiah* hom. 14.3 and 15.5. The narrative explains this without the Greek |
+| *Hexapla*, "sixfold" | "columns" | The name for Origen's comparison, after its six main columns. Used by Eusebius (HE VI.16) and in the prison note |
+| *homologētēs*, "confessor" | "had already suffered for the faith" | Literally one who declares or acknowledges. Among Christians, one who had held to the faith under trial and lived. Prison note |
+| *antebalen*, *diōrthōsa* | "checked it against them"; "corrected" | The two steps of the work: one person compared, another corrected. Prison note |
+| *philotheos*; *trapeza*; *mnēmosynon* | "God-loving"; "table"; "memorial" | Akeptous's inscription. The table was probably for the Eucharist, but the floor does not say so. What the memorial recalled is not stated |
+| *adelphos hēmōn*, "our brother" | "our brother" | Gaianus's inscription: the community's word for one of its own |
+| *synagōgai*, "gatherings" | "in our gatherings" renders a different word, *synodoi* (Eusebius) | Origen can use *synagōgai* of Christian assemblies (*Jeremiah* hom. 4.3), the word also used of Jewish ones. The shared word does not prove shared worship |
+
+"Gentiles" (Greek *ethnē*, "nations") is a biblical and church term for those who were not Jews. It was used of them, and by Christians of themselves, and was not the name of a community.
+
+These entries were made from the sources listed in this Brief. They have not been compared with the studio's interpretive lexicon, which was outside the limits set for this piece.
+
 ## The land
 
 Christians from elsewhere came to see and pray, and local people showed them places. Eusebius, writing probably between 314 and 324, says that believers came from all parts of the world to worship on the Mount of Olives, at the cave shown there (DE VI.18), and hurried to Bethlehem "from the ends of the earth" (DE I.1).
