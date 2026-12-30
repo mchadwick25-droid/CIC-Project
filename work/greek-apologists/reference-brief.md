@@ -18,7 +18,7 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 | Autolycus and Theophilus | Theo I.12; II.1; III.1, 4, 20-21, 29; bishop, HE IV.20, 24 | Strong for Theophilus's words; Autolycus speaks only through him. Book III is after March 180 |
 | *Logos* as word and reason; philosophers' use | 1 Ap 5; 2 Ap 7-8; standard Greek usage | Strong |
 | The Gospel of John | John 1:1, 14; quoted by Theophilus, II.22 | Strong. Whether Justin himself used John is debated; the narrative does not say that he did |
-| The Word sown; Socrates; "belongs to us Christians" | 1 Ap 5, 46; 2 Ap 8, 10, 13 | Strong; Greek checked |
+| The Word sown; Socrates; "belongs to us Christians" | 1 Ap 5, 46; 2 Ap 8, 10, 13 | Strong as Justin's view; Greek checked. The account of Socrates is Justin's. He says that Socrates died "as an atheist and a profane person", accused of "introducing new divinities" (1 Ap 5), and faced "the very same crimes as ourselves" (2 Ap 10). Plato and Xenophon give the charge as not recognizing the city's gods, bringing in new ones, and corrupting the young (general knowledge; not checked here) |
 | To share our sufferings and heal | 2 Ap 13 | Strong; Greek checked |
 | Craftsmen and the unschooled | 2 Ap 10; 1 Ap 60 | Strong as his claim |
 | Judgement and resurrection | 1 Ap 8, 12, 17-19 | Strong. See "What they hoped for" |
@@ -26,7 +26,7 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 | Celsus on wool-workers and cobblers | CC III.55 | Good; hostile caricature |
 | Tatian on girls and old women, free teaching | Tat 32-33 | Strong as his claim |
 | Tatian against the philosophers; the barbarian philosophy, and Moses | Tat 1-3, 25, 42; 29, 31 | Strong |
-| Tatian listened to Justin, left the church, called marriage corruption | Irenaeus, *Against Heresies* I.28.1 | One hostile witness. Tatian's surviving book does not teach this. The narrative names Irenaeus |
+| Tatian listened to Justin | Irenaeus, *Against Heresies* I.28.1; Tat 18-19 | Strong. His later history is left out; see "How they differed" |
 | Athenagoras on God, the Word and the Spirit; workmen and old women | Ath 10, 11 | Strong; Greek checked for 11. About 176-180 |
 | Christians had slaves | Ath 35 | Strong; his own admission |
 | Some did not live as Christ taught; punish them | 1 Ap 16 | Strong |
@@ -42,13 +42,13 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 
 ## Words
 
-The Library copy we use holds no interpretive lexicon, so these entries have not been aligned with one. Justin's Greek is checked in the Library's texts. Theophilus, Eusebius, Tertullian (who wrote in Latin) and Melito were read in translation. The stresses agree with the reconstructed ancient pronunciations given by Wiktionary. The vowels mix older and later Greek usage and should be confirmed before recording.
+The Library copy we use holds no interpretive lexicon, so these entries have not been aligned with one. Justin's Greek is checked in the Library's texts. Theophilus, Eusebius, Tertullian (who wrote in Latin) and Melito were read in translation. Pronunciation sources are at the end.
 
 | Term | How it was used | In the narrative | Say |
 |---|---|---|---|
 | *logos* | Word, speech, reason, account. For Stoics, the reason that orders the world. For Justin, Christ is the whole Logos, and a "seed of the Logos" is planted in every people (2 Ap 8, 10, 13). Those who lived "with logos" were Christians (1 Ap 46) | Introduced with both senses, then reused. No single English word carries both | *LOG-oss* |
 | *chrestos* | Good, useful, kind. The likeness to *Christianos* is a pun, not a derivation. "So far as the name goes ... we are most excellent people"; "to hate what is excellent (Chrestian) is unjust" (1 Ap 4). Tertullian, *Apology* 3, says that Romans mispronounced the name this way. "Christian" comes from *christos*, anointed, and Theophilus makes his own play on being anointed with "the oil of God" (I.12) | Where Justin argues about the name | *khris-TOSS*, so that the likeness to "Christian" can be heard. Classical teaching gives *khray-STOSS* |
-| *apologia* | A speech for the defence, with no sense of saying sorry. Justin uses the related verb of the Roman wife's right to answer the charge against her (2 Ap 2). He calls his own first work an address and petition (1 Ap 1). Eusebius calls such works apologies (HE IV.3). The group name "Apologists" is a later label | Explains the name by which they are now known, and says that it came later | *ah-po-lo-GHEE-ah* |
+| *apologia* | A speech for the defence, with no sense of saying sorry. Justin uses the related verb of the Roman wife's right to answer the charge against her (2 Ap 2). He calls his own first work an address and petition (1 Ap 1). Eusebius calls such works apologies (HE IV.3). The group name "Apologists" is a later label | Explains the name by which they are now known, and says that it came later | As the English word, *ap-uh-LOH-jee-uh*. In Greek the stress falls on the *i*, *ah-po-lo-GHEE-ah* |
 | *eucharistia* | Thanksgiving. Justin uses it both for the prayer and as the name of the food (1 Ap 65-66) | At the Sunday meal. Justin gives the name just after describing the thanksgiving, but does not say that one explains the other | *yoo-kha-ris-TEE-ah* |
 | *photismos*, illumination | Justin's name for baptism, "because they who learn these things are illuminated in their understandings" (1 Ap 61) | In English only; the Greek would add little | - |
 
@@ -105,7 +105,7 @@ Resurrection and judgement run through most of them. Justin expects "to receive 
 
 ## How they differed
 
-- **Philosophy.** Justin finds seeds of the Word in Socrates and Heraclitus. He also says that Plato borrowed from Moses (1 Ap 59-60). Tatian, his hearer, scorns them all. Theophilus mocks even Socrates (III.2). Athenagoras quotes poets and philosophers as witnesses that God is one (5-7).
+- **Philosophy.** Justin finds seeds of the Word in Socrates and Heraclitus. He also says that Plato borrowed from Moses (1 Ap 59-60). Tatian, his hearer, scorns them all. (Irenaeus says that after Justin's death Tatian left the church and called marriage corruption: *Against Heresies* I.28.1. He is one hostile witness, and Tatian's surviving book does not teach this. It belongs in Tatian's own profile.) Theophilus mocks even Socrates (III.2). Athenagoras quotes poets and philosophers as witnesses that God is one (5-7).
 - **How much they say of Christ.** Justin says most. Theophilus never names Jesus, nor does Athenagoras in his *Plea*; they speak of the Word or Son of God.
 - **Language for God.** Justin puts the Son "in the second place" and the Spirit "in the third" (1 Ap 13). Theophilus speaks of a *trias*, a triad, of God, his Word and his Wisdom (II.15), often called the first surviving use. Later councils would judge some of this imprecise. These writers worked before those debates.
 - **Other Christians.** Justin wrote against Marcion, who taught a God above the Creator (1 Ap 26, 58), and refused the name of Christian to others (Dial 35, 80).
@@ -145,7 +145,15 @@ All are put into present-day English from the published translation, with the Gr
 | Lucius's protest, shortened* | "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?" (2 Ap 2) |
 | "I think that you are one of them too." "Certainly I am."* | "You also seem to me to be such an one" ... "Most certainly I am" (2 Ap 2) |
 | "I too expect to be plotted against."* | "I too, therefore, expect to be plotted against and fixed to the stake" (2 Ap 3) |
-| The trial | Our translation from the Greek of the manuscript. "It is our prayer that by being punished we may be saved" renders *di' euches echomen timorethentes sothenai*; J. den Boeft and J. Bremmer argue for "we pray" (*Vigiliae Christianae* 35, 1981, pp. 43-44). The fuller version is in ANF 1, pp. 305-306 |
+| The trial | Our translation from the Greek of the manuscript. See "A disputed line" below. The fuller version is in ANF 1, pp. 305-306 |
+
+**A disputed line.** Justin's last answer is, in the manuscript, δι' εὐχῆς ἔχομεν τιμωρηθέντες σωθῆναι: word for word, "we hold [it] in prayer, having been punished, to be saved." P. Franchi de' Cavalieri prints the same words from this manuscript (*Studi e testi* 33, 1920, p. 15). Three renderings are in circulation:
+
+- "Through prayer we can be saved ... even when we have been punished" (ANF 1, from the fuller text). This takes *di' euches* as "by means of prayer".
+- "We are confident that if we suffer the penalty we shall be saved" (Musurillo, 1972, as quoted by den Boeft and Bremmer). No word in the Greek means "confident".
+- "We pray" to be saved through punishment (J. den Boeft and J. Bremmer, *Vigiliae Christianae* 35, 1981, pp. 43-44, citing Stephanus's Greek dictionary and parallel phrases).
+
+The noun is *euche*, prayer, and the third keeps both it and the verb. We have kept "It is our prayer that by being punished we may be saved." Confidence is what Justin has expressed a moment earlier: "I am certain of it."
 
 Aristides survives whole only in Syriac. His words reach us through two translations.
 
@@ -161,17 +169,19 @@ The anonymous *Epistle to Diognetus*, with its famous passage on Christians as "
 
 - Justin and the others in English: *Ante-Nicene Fathers*, vols. 1, 2, 8, 9. Eusebius: *Nicene and Post-Nicene Fathers*, second series, vol. 1.
 - Melito, *On the Passover*: read in the translation in *Kerux* 4.1 (1989), online.
-- P. Franchi de' Cavalieri, *Studi e testi* 8 (1902), pp. 25-36, and 33 (1920), pp. 6-16.
+- P. Franchi de' Cavalieri, *Note agiografiche*, *Studi e testi* 8 (1902), pp. 25-36 (Greek text with the readings of all the manuscripts), online at archive.org/details/noteagiografiche1v3fran ; and fascicle 6, *Studi e testi* 33 (1920), pp. 5-17 (a study of the short version's readings, not a continuous text), online at archive.org/details/noteagiografiche06fran . Both are public domain in the United States by date.
 - Efthymios Rizos, Cult of Saints in Late Antiquity database, E00358 (2016).
 - Not consulted, and recommended: H. Musurillo, *The Acts of the Christian Martyrs* (1972); R. M. Grant, *Greek Apologists of the Second Century* (1988); H. G. Snyder, "Above the Bath of Myrtinus", *Harvard Theological Review* 100 (2007).
 
-## Still to be confirmed before recording
+## What could still be confirmed
 
-- **The reading of the manuscript.** We read it from photographs at screen size. A specialist in Greek handwriting could confirm it, especially the fainter lines of folio 91. The modern edition, H. Musurillo, *The Acts of the Christian Martyrs* (1972), pp. 42-47, was not consulted.
-- **The pronunciations** in the Words table, and those marked at the end.
+- **The reading of the manuscript.** We read it from photographs at screen size. A specialist in Greek handwriting could confirm it, especially the fainter lines of folio 91. The modern edition, H. Musurillo, *The Acts of the Christian Martyrs* (1972), pp. 42-47, was not consulted. It is not required: the manuscript and Franchi's two public-domain studies are sufficient.
+- **Seven names** have no English dictionary entry that we could find. Their pronunciations are by analogy and are marked at the end.
 
 ## For the reader's voice
 
-From Wiktionary and Wikipedia, respelled (Irenaeus is also said *ih-rih-NAY-us*): Antioch, *AN-tee-ok*; Aristides, *arr-iss-TY-deez*; Athenagoras, *ath-uh-NAG-er-us*; Autolycus, *aw-TOL-ih-kus*; Cappadocia, *kap-uh-DOH-shuh* or *-DOH-kee-uh*; Celsus, *SEL-sus*; Phrygia, *FRIJ-ee-uh*; Sardis, *SAR-dis*; Tatian, *TAY-shun*; Theophilus, *thee-OFF-ih-lus*; Irenaeus, *eye-rih-NEE-us*; Ptolemaeus, *tol-ih-MEE-us*; logos, *LOG-oss*.
+**With a dictionary or encyclopedia source** (Wiktionary, Wikipedia), respelled: Antioch, *AN-tee-ok*; apologia, *ap-uh-LOH-jee-uh*; Aristides, *arr-iss-TY-deez*; Athenagoras, *ath-uh-NAG-er-us*; Autolycus, *aw-TOL-ih-kus*; Cappadocia, *kap-uh-DOH-shuh*; Celsus, *SEL-sus*; logos, *LOG-oss*; Lucius, *LOO-shus*; Phrygia, *FRIJ-ee-uh*; Ptolemaeus, *tol-ih-MEE-us*; Sardis, *SAR-dis*; Tatian, *TAY-shun*; Theophilus, *thee-OFF-ih-lus*.
 
-No dictionary source found; suggested, to be confirmed before recording: Charito, *KAR-ih-toh*; Euelpistus, *yoo-el-PIS-tus*; Hierax, *HY-er-aks*; Melito, *MEL-ih-toh*; Paeon, *PEE-on*; Rusticus, *RUS-tih-kus*; Trypho, *TRY-foh*.
+**Greek words with the stress confirmed** from reconstructed ancient Greek (Wiktionary): chrestos, *khris-TOSS* (*kris-TOSS* is acceptable in English); eucharistia, *yoo-kha-ris-TEE-ah*.
+
+**By analogy; no English dictionary entry found.** Trypho, *TRY-foh* (from Tryphon, *TRY-fon*); Hierax, *HY-er-aks* (Greek *hi-E-raks*); Euelpistus, *yoo-el-PIS-tus*; Rusticus, *RUS-tih-kus* (stress as in Latin); Paeon, *PEE-on* (Latin stress on the first syllable); Charito, *KAR-ih-toh*; Melito, *MEL-ih-toh*. These follow the usual English treatment of Greek and Latin names. Keep them consistent throughout the recording.
