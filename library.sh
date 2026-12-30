@@ -8,6 +8,7 @@ if [ ! -d library/.git ]; then
   git -C library sparse-checkout set --no-cone \
     '/cic/**' '!/cic/texts/*.txt' '/records/**' '!/records/*/voice_craft/**' '/cic-website/data/**' \
     '/Build/worlds/_cross-world/dossiers/**' \
+    '/Build/worlds/*/*Doc*06*exicon*.md' '/Build/worlds/*/Lexicon-Chunks/**' \
     '/Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/**/Research.md'
   git -C library checkout -q
 fi

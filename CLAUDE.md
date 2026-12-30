@@ -23,6 +23,18 @@ These describe the finished work. They are not structures to follow. Lengths are
 
 Each is accompanied by a **Reference Brief**: deeper context, evidence, sources, competing interpretations and relevant uncertainty. A qualification whose absence would mislead belongs in the narrative itself.
 
+## Their own words
+
+Part of meeting people of the past is meeting the language through which they understood God, themselves, their Scriptures, their practices and their world.
+
+While researching and planning, look for words that would open something ordinary English hides: what they called themselves and what they did, familiar Christian words that meant something different to them, and expressions that show belief shaping everyday life. Establish how each was used, its range of meaning, by whom and with what certainty, and keep a community's own language distinct from names given by opponents, later historians or modern scholars.
+
+In the narrative, let a word arrive when understanding it helps the listener discover something: the word, natural English for it, and briefly what it opens, woven into the telling. Let later events and quotations deepen it, and use it again where that is natural. Avoid a vocabulary lesson, an aside or a glossary; the story must be clear on first hearing. There is no quota. Some pieces want several such words, others one or none, and where the original adds little, use clear English.
+
+Etymology or grammar alone does not establish what people meant or believed, and meanings differ between communities, languages and centuries.
+
+The Reference Brief records each significant word: its historical use, sources, qualifications and pronunciation, which is verified before recording. Keep the same words and spelling across the narrative, Brief, audio, captions, video and related resources. Where the Library holds an interpretive lexicon for the tradition (`library/Build/worlds/`), keep consistent with it where the evidence supports it, and note any discrepancy that needs research or correction.
+
 ## How a piece is made
 
 Each piece has a folder, `work/<name>/`.

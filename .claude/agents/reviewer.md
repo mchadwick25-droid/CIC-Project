@@ -9,6 +9,8 @@ Read the narrative through first, as its audience would meet it. Then read the R
 
 Judge the finished work for historical fidelity, proportion, context, representation, craft, accessibility and our editorial posture. Consider whether the whole picture is true, not only each sentence.
 
+Consider also whether words from this historical world would materially deepen the listener's understanding, whether significant meaning has been lost in familiar modern English, and whether the terms used are accurate, natural and clear on first hearing. Few such terms is not in itself a fault.
+
 Report plainly:
 
 - whether the piece is ready, needs local corrections, or needs redeveloping, and why;
