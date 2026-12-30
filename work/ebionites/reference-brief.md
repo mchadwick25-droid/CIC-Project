@@ -80,7 +80,7 @@ Two long religious novels, the *Homilies* and *Recognitions*, tell of Clement an
 
 Epiphanius says the curse named the Nazoraeans because they were Jews who preached Jesus. Jerome mentions it several times (*On Isaiah* 5:18; 49:7; 52:5) and takes it as aimed at all Christians. A form of the prayer naming *notzrim* is known from medieval Cairo. When the name entered the prayer, who was meant, and how widely it was said are debated. Both reports come from Christians hostile to Judaism. Jerome says both that such believers were found "in all the synagogues of the East" and that the Pharisees condemned them, so exclusion was neither simple nor complete.
 
-The Nazoraean comments on Isaiah are themselves severe towards the scribes and Pharisees. They name the schools of Shammai and Hillel (8:14). The answer about the Law, in full, also calls them "the dead" (8:19–22; Latin below). The narrative leaves out that phrase, the harshest of all. They belong to an argument among Jews. Used by others, such words have done great harm.
+The Nazoraean comments on Isaiah are themselves severe towards the scribes and Pharisees. They name the schools of Shammai and Hillel (8:14). The answer about the Law, in full, also calls them "the dead" (8:19–22; Latin below). The narrative leaves out that phrase, and an earlier one saying that the scribes and Pharisees "do everything for the sake of the belly" and mutter like magicians to deceive the people. They belong to an argument among Jews. Used by others, such words have done great harm.
 
 ## What is recorded against them
 

@@ -22,3 +22,6 @@ A listener could say why someone would have belonged. Criticism does not outweig
 
 ## Verification of the revised wording
 Ready once four small wording fixes were made; all were made. The reviewer judged about ten minutes better than cutting to nine, which would cost substance.
+
+## Final check
+Final wording verified. One pronoun and one Brief sentence were then changed as the reviewer asked; no further review was needed.

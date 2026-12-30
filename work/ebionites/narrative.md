@@ -32,7 +32,7 @@ About the year 160 a Christian teacher named Justin, who came from Palestine, wr
 
 "In my opinion," says Justin, he will, so long as he does not tell Gentiles, people who are not Jews, that they cannot be saved unless they do the same.
 
-There are Christians, he admits, who will not talk with such people, or have them in their homes. He does not agree. He thinks they keep the Law out of weakness of mind. But if they are willing to live alongside other Christians, we should share everything with them, he says, "as with our own family, as brothers." But there were others who required Gentile believers to live by the whole Law of Moses, or who would not share their life with them. Those he could not approve.
+There are Christians, he admits, who will not talk with such people, or have them in their homes. He does not agree. He thinks those who keep the Law do so out of weakness of mind. But if they are willing to live alongside other Christians, we should share everything with them, he says, "as with our own family, as brothers." But there were others who required Gentile believers to live by the whole Law of Moses, or who would not share their life with them. Those he could not approve.
 
 The apostle Paul had carried the message of Jesus to the Gentiles and told them they need not be circumcised. The Ebionites, several writers say, rejected his letters and called him a traitor to the Law. Some of them told a story that he was a Greek who had become a Jew only to marry a priest's daughter, and that when he could not have her he turned in anger against the Law.
 
