@@ -32,215 +32,229 @@ At 0:31
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/13671005794/>  
 Not a Christian floor, so far as is known.
 
-**5. Rebecca at the well, Vienna Genesis, folio 7, 6th century. Austrian National Library, Vienna. Print published in 1895**  
-At 0:41, 0:54, 1:11  
-Public domain · <https://archive.org/details/gri_33125001032677>  
-Die Wiener Genesis (1895), plate 13. Cropped to the painting.
+**5. Rebecca at the well, Vienna Genesis, folio 7, 6th century. Austrian National Library, Vienna**  
+At 0:41, 0:54  
+Public domain · <https://commons.wikimedia.org/wiki/File:Meister_der_Wiener_Genesis_002.jpg>  
+Rebecca appears twice: walking to the well with her jar, and giving water to Abraham’s servant. The seated woman stands for the spring.
 
 **6. Ancient well, Lachish (Tel Lachish, Israel)**  
 At 1:05, 5:20, 6:10, 13:01  
 Photo: Ian Scott · CC BY-SA 2.0 · <https://www.flickr.com/photos/ian-w-scott/19039510574/>  
 Older than this story: Lachish was a town of the Old Testament. Cropped to leave out visitors.
 
-**7. Codex Sinaiticus, 4th century: the end of the Gospel of John (John 21). British Library, London**  
+**7. Woman at a well, wall painting from the baptistery of the church at Dura-Europos, Syria, about 240. Yale University Art Gallery**  
+At 1:11  
+Public domain · <https://artgallery.yale.edu/collections/objects/34502>  
+Usually taken as the Samaritan woman of John 4. Michael Peppard has argued that she is Mary. She is not Rebecca. The picture has been made brighter, with more contrast, because the paint is faint.
+
+**8. Codex Sinaiticus, 4th century: the end of the Gospel of John (John 21). British Library, London**  
 At 1:20, 5:28, 9:00, 10:02  
 Photo: Nate Loper · CC BY 4.0 · <https://www.flickr.com/photos/genesisscience/55585751275/>
 
-**8. Aqueduct at Caesarea**  
+**9. Aqueduct at Caesarea**  
 At 1:28  
 Photo: Sonse · CC BY 4.0 · <https://www.flickr.com/photos/sonsespics/54843776126/>
 
-**9. Floor mosaic, Caesarea**  
+**10. Floor mosaic, Caesarea**  
 At 1:39, 11:34  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/26916435264/>  
 Date not given by the photographer.
 
-**10. Floor mosaic near the seaside palace, Caesarea**  
+**11. Floor mosaic near the seaside palace, Caesarea**  
 At 1:49  
 Photo: Dennis Jarvis · CC BY-SA 2.0 · <https://www.flickr.com/photos/archer10/33255140183/>  
 Date not given by the photographer.
 
-**11. Ruins of storerooms, Caesarea**  
+**12. Ruins of storerooms, Caesarea**  
 At 1:54  
 Photo: Dennis Jarvis · CC BY-SA 2.0 · <https://www.flickr.com/photos/archer10/33225036174/>
 
-**12. Loaves and fish, church floor, Tabgha, by the Sea of Galilee, 5th century**  
+**13. Loaves and fish, church floor, Tabgha, by the Sea of Galilee, 5th century**  
 At 2:03  
 Photo: James Emery · CC BY 2.0 · <https://www.flickr.com/photos/emeryjl/507966355/>  
 About two centuries after Origen.
 
-**13. Terracotta oil lamp, 3rd–early 4th century. Metropolitan Museum of Art 74.51.2217**  
+**14. Terracotta oil lamp, 3rd–early 4th century. Metropolitan Museum of Art 74.51.2217**  
 At 2:15  
 Public domain · <https://www.metmuseum.org/art/collection/search/241770>  
 From the Cesnola Collection, formed on Cyprus.
 
-**14. Codex Sinaiticus, 4th century. British Library, London**  
-At 2:18, 6:28, 10:23, 12:40  
+**15. Codex Sinaiticus, 4th century. British Library, London**  
+At 2:18, 6:28, 12:40  
 Photo: Nate Loper · CC BY 4.0 · <https://www.flickr.com/photos/genesisscience/55585526824/>  
 The photographer does not say which pages these are.
 
-**15. Christ and his apostles, catacomb of Marcus and Marcellianus, Rome, first half of the 4th century. Color copy published by Joseph Wilpert in 1903**  
+**16. Christ and his apostles, catacomb of Marcus and Marcellianus, Rome, first half of the 4th century. Color copy published by Joseph Wilpert in 1903**  
 At 2:24, 7:31  
 Public domain · <https://archive.org/details/gri_33125010959860>  
 Wilpert, Die Malereien der Katakomben Roms, plate 177, with his date.
 
-**16. Looking east across the Judean wilderness**  
+**17. Looking east across the Judean wilderness**  
 At 2:37, 11:15  
 Photo: Ian Scott · CC BY-SA 2.0 · <https://www.flickr.com/photos/ian-w-scott/5752137456/>
 
-**17. Seaside (“Promontory”) palace, Caesarea**  
+**18. Seaside (“Promontory”) palace, Caesarea**  
 At 3:03, 10:41  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/26912822764/>
 
-**18. Ruins beside the Temple Mount, Jerusalem**  
+**19. Ruins beside the Temple Mount, Jerusalem**  
 At 3:13  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/15521617189/>  
 The date of each stone shown is not confirmed.
 
-**19. Bronze statue of the emperor Hadrian, 117–138, found at a Roman camp at Tel Shalem. Israel Museum, Jerusalem**  
+**20. Bronze statue of the emperor Hadrian, 117–138, found at a Roman camp at Tel Shalem. Israel Museum, Jerusalem**  
 At 3:20  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/15462814007/>
 
-**20. Ruins beside the Temple Mount, Jerusalem**  
+**21. Ruins beside the Temple Mount, Jerusalem**  
 At 3:30  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/15709049332/>
 
-**21. Carved capital, Jerusalem**  
+**22. Carved capital, Jerusalem**  
 At 3:39  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/15521574379/>
 
-**22. Jerusalem, mosaic map, church of St George, Madaba, Jordan, 6th century**  
+**23. Jerusalem, mosaic map, church of St George, Madaba, Jordan, 6th century**  
 At 4:05, 11:08  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/34477771151/>  
 It shows the later Christian city.
 
-**23. Bethlehem, mosaic map, church of St George, Madaba, Jordan, 6th century**  
+**24. Bethlehem, mosaic map, church of St George, Madaba, Jordan, 6th century**  
 At 4:12  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/33765259084/>
 
-**24. Country near Bethlehem**  
+**25. Country near Bethlehem**  
 At 4:18  
 Photo: Lux Moundi · CC BY-SA 2.0 · <https://www.flickr.com/photos/jonathanjj/8270415893/>
 
-**25. Country seen from Tel Gezer**  
+**26. Country seen from Tel Gezer**  
 At 4:25, 4:57  
 Photo: Ian Scott · CC BY-SA 2.0 · <https://www.flickr.com/photos/ian-w-scott/5752318354/>
 
-**26. High-level aqueduct of Caesarea**  
+**27. High-level aqueduct of Caesarea**  
 At 4:32  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/15589720050/>
 
-**27. The Isaiah Scroll, as displayed in the Shrine of the Book, Jerusalem**  
+**28. The Isaiah Scroll, as displayed in the Shrine of the Book, Jerusalem**  
 At 4:35, 6:36  
 Photo: Dennis Jarvis · CC BY-SA 2.0 · <https://www.flickr.com/photos/archer10/34495813800/>  
 What is on display may be a museum copy. The scroll itself is older than this story.
 
-**28. Seaside (“Promontory”) palace, Caesarea**  
+**29. Seaside (“Promontory”) palace, Caesarea**  
 At 4:53  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/26913723853/>
 
-**29. Cistern, Qumran, near the Dead Sea**  
+**30. Cistern, Qumran, near the Dead Sea**  
 At 5:15  
 Photo: Dennis Jarvis · CC BY-SA 2.0 · <https://www.flickr.com/photos/archer10/34748098871/>  
 Older than this story.
 
-**30. Roman road towards Emmaus, with Nebi Samwil beyond, 1934–39. G. Eric and Edith Matson Photograph Collection**  
+**31. Roman road towards Emmaus, with Nebi Samwil beyond, 1934–39. G. Eric and Edith Matson Photograph Collection**  
 At 5:33  
 Library of Congress · no known restrictions · <https://www.loc.gov/item/2019707339/>  
 Several places have been called Emmaus. Cropped inside the edges of the negative.
 
-**31. Ruins beside the Temple Mount, Jerusalem**  
+**32. Ruins beside the Temple Mount, Jerusalem**  
 At 5:49  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/15683753326/>
 
-**32. Ruins on Mount Gerizim**  
+**33. Ruins on Mount Gerizim**  
 At 6:00  
 Photo: StateofIsrael · CC BY 2.0 · <https://www.flickr.com/photos/86083886@N02/50701963886/>
 
-**33. Ridges in the Judean desert**  
+**34. Ridges in the Judean desert**  
 At 6:05, 12:20  
 Photo: upyernoz · CC BY 2.0 · <https://www.flickr.com/photos/upyernoz/2808540073/>
 
-**34. Jericho, mosaic map, church of St George, Madaba, Jordan, 6th century**  
+**35. Jericho, mosaic map, church of St George, Madaba, Jordan, 6th century**  
 At 6:40  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/34566922216/>
 
-**35. Floor mosaic, seaside (“Promontory”) palace, Caesarea**  
+**36. Floor mosaic, seaside (“Promontory”) palace, Caesarea**  
 At 6:51  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/26913690573/>
 
-**36. Papyrus letter in Greek, early 3rd century. Metropolitan Museum of Art 25.8**  
+**37. Papyrus letter in Greek, early 3rd century. Metropolitan Museum of Art 25.8**  
 At 7:24, 9:20, 11:50  
 Public domain · <https://www.metmuseum.org/art/collection/search/251788>  
 A letter from Egypt, not a book of Scripture.
 
-**37. Ruins of storerooms, Caesarea**  
+**38. Ruins of storerooms, Caesarea**  
 At 7:42  
 Photo: Dennis Jarvis · CC BY-SA 2.0 · <https://www.flickr.com/photos/archer10/34067041375/>
 
-**38. The Jezreel Valley and Mount Tabor, seen from Megiddo**  
+**39. The Jezreel Valley and Mount Tabor, seen from Megiddo**  
 At 7:54  
 Photo: Ian Scott · CC BY-SA 2.0 · <https://www.flickr.com/photos/ian-w-scott/20532682689/>
 
-**39. Julius Terentius and his men at a sacrifice, wall painting, Dura-Europos, Syria, about 239. Yale University Art Gallery**  
+**40. Inscription of Akeptous, floor mosaic of the hall near Megiddo (Kefar ‘Othnay), probably 3rd century**  
+At 8:10  
+Photo: Vesafis Tzferris, cojs.org · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Akeptous_Inscription_2.jpg>  
+The photographer’s name is given as Wikimedia Commons spells it. For the date, see “The hall near Megiddo” in Part 3.
+
+**41. Julius Terentius and his men at a sacrifice, wall painting, Dura-Europos, Syria, about 239. Yale University Art Gallery**  
 At 8:31  
 Photo: Brad Hostetler · CC BY 2.0 · <https://www.flickr.com/photos/bradhostetler/10633988945/>  
 They are soldiers in Syria, not at Caesarea.
 
-**40. Shore by the seaside palace, Caesarea**  
+**42. Shore by the seaside palace, Caesarea**  
 At 8:39, 11:23  
 Photo: Dennis Jarvis · CC BY-SA 2.0 · <https://www.flickr.com/photos/archer10/33537923491/>
 
-**41. Julius Terentius at a sacrifice (detail), wall painting, Dura-Europos, Syria, about 239. Yale University Art Gallery**  
+**43. Julius Terentius at a sacrifice (detail), wall painting, Dura-Europos, Syria, about 239. Yale University Art Gallery**  
 At 8:47  
 Photo: Brad Hostetler · CC BY 2.0 · <https://www.flickr.com/photos/bradhostetler/10634013114/>
 
-**42. Vault at Caesarea, one of the storerooms, used in Roman times as a shrine of Mithras**  
+**44. Vault at Caesarea, one of the storerooms, used in Roman times as a shrine of Mithras**  
 At 8:53, 9:54  
 Photo: Dennis Jarvis · CC BY-SA 2.0 · <https://www.flickr.com/photos/archer10/33255845353/>
 
-**43. The sea at Caesarea**  
+**45. The sea at Caesarea**  
 At 9:11, 11:57  
 Photo: andrew.goldis · CC BY 2.0 · <https://www.flickr.com/photos/32647789@N05/24585265095/>
 
-**44. High-level aqueduct of Caesarea**  
+**46. High-level aqueduct of Caesarea**  
 At 9:15  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/15774534885/>
 
-**45. Floor mosaic, Caesarea**  
+**47. Floor mosaic, Caesarea**  
 At 9:26  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/26916431334/>  
 Date not given by the photographer.
 
-**46. Woman with a scroll, marble, late 4th or early 5th century. Metropolitan Museum of Art 66.25**  
+**48. Woman with a scroll, marble, late 4th or early 5th century. Metropolitan Museum of Art 66.25**  
 At 9:30  
 Public domain · <https://www.metmuseum.org/art/collection/search/468716>  
 We do not know her name or her church.
 
-**47. Gold coin of the emperor Diocletian, 293. Metropolitan Museum of Art 08.170.444**  
+**49. Gold coin of the emperor Diocletian, 293. Metropolitan Museum of Art 08.170.444**  
 At 9:40  
 Public domain · <https://www.metmuseum.org/art/collection/search/248069>
 
-**48. Floor mosaic, Caesarea**  
+**50. Floor mosaic, Caesarea**  
 At 9:51  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/26916447854/>  
 Date not given by the photographer.
 
-**49. Aqueduct at Caesarea at dusk**  
+**51. The note about Pamphilus after the book of Esther, Codex Sinaiticus. The Bible is of the 4th century, the note usually dated to the 6th or 7th. Leipzig University Library**  
+At 10:23  
+CC0 · <https://commons.wikimedia.org/wiki/File:Kolophon_zu_Esther_im_Codex_Sinaiticus.jpg>
+
+**52. Aqueduct at Caesarea at dusk**  
 At 10:54  
 Photo: Institute for the Study of the Ancient World · CC BY 2.0 · <https://www.flickr.com/photos/isawnyu/4745937672/>
 
-**50. Portrait of the boy Eutyches, Egypt, 100–150. Metropolitan Museum of Art 18.9.2**  
+**53. Portrait of the boy Eutyches, Egypt, 100–150. Metropolitan Museum of Art 18.9.2**  
 At 11:38  
 Public domain · <https://www.metmuseum.org/art/collection/search/547951>  
 He is not Porphyry, of whom no picture is known.
 
-**51. A Christian at prayer, catacomb of Peter and Marcellinus, Rome, mid-4th century. Color copy published by Joseph Wilpert in 1903**  
+**54. A Christian at prayer, catacomb of Peter and Marcellinus, Rome, mid-4th century. Color copy published by Joseph Wilpert in 1903**  
 At 12:02  
 Public domain · <https://archive.org/details/gri_33125010959860>  
 Wilpert, Die Malereien der Katakomben Roms, plate 185, with his date.
 
-**52. A Christian at prayer, catacomb of Peter and Marcellinus, Rome, mid-4th century. Color copy published by Joseph Wilpert in 1903**  
+**55. A Christian at prayer, catacomb of Peter and Marcellinus, Rome, mid-4th century. Color copy published by Joseph Wilpert in 1903**  
 At 12:07  
 Public domain · <https://archive.org/details/gri_33125010959860>  
 Wilpert, Die Malereien der Katakomben Roms, plate 185, with his date.

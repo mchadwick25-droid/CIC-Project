@@ -277,9 +277,26 @@
   "note": "He is not Porphyry, of whom no picture is known."
  },
  "genesis.jpg": {
-  "caption": "Rebecca at the well, Vienna Genesis, folio 7, 6th century. Austrian National Library, Vienna. Print published in 1895",
+  "caption": "Rebecca at the well, Vienna Genesis, folio 7, 6th century. Austrian National Library, Vienna",
   "credit": "Public domain",
-  "source": "https://archive.org/details/gri_33125001032677",
-  "note": "Die Wiener Genesis (1895), plate 13. Cropped to the painting."
+  "source": "https://commons.wikimedia.org/wiki/File:Meister_der_Wiener_Genesis_002.jpg",
+  "note": "Rebecca appears twice: walking to the well with her jar, and giving water to Abraham’s servant. The seated woman stands for the spring."
+ },
+ "dura-well.jpg": {
+  "caption": "Woman at a well, wall painting from the baptistery of the church at Dura-Europos, Syria, about 240. Yale University Art Gallery",
+  "credit": "Public domain",
+  "source": "https://artgallery.yale.edu/collections/objects/34502",
+  "note": "Usually taken as the Samaritan woman of John 4. Michael Peppard has argued that she is Mary. She is not Rebecca. The picture has been made brighter, with more contrast, because the paint is faint."
+ },
+ "akeptous.jpg": {
+  "caption": "Inscription of Akeptous, floor mosaic of the hall near Megiddo (Kefar ‘Othnay), probably 3rd century",
+  "credit": "Photo: Vesafis Tzferris, cojs.org · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Akeptous_Inscription_2.jpg",
+  "note": "The photographer’s name is given as Wikimedia Commons spells it. For the date, see “The hall near Megiddo” in Part 3."
+ },
+ "kolophon.jpg": {
+  "caption": "The note about Pamphilus after the book of Esther, Codex Sinaiticus. The Bible is of the 4th century, the note usually dated to the 6th or 7th. Leipzig University Library",
+  "credit": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kolophon_zu_Esther_im_Codex_Sinaiticus.jpg"
  }
 }

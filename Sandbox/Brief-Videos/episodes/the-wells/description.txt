@@ -23,7 +23,7 @@ Sources, notes and every picture’s details: see the reference document linked 
 
 No picture was made by AI. Pictures are cropped and move on screen.
 
-Photographs under Creative Commons licences (photographer, licence, Flickr page, then each photo’s number):
+Photographs under Creative Commons licences (photographer, licence, page, then each picture):
 Mustang Joe · CC0 · flickr.com/photos/mustangjoe
 Bay at Caesarea, with the later citadel on the harbour: 53705560261
 Carole Raddato · CC BY-SA 2.0 · flickr.com/photos/carolemage
@@ -72,13 +72,17 @@ StateofIsrael · CC BY 2.0 · flickr.com/photos/86083886@N02
 Ruins on Mount Gerizim: 50701963886
 upyernoz · CC BY 2.0 · flickr.com/photos/upyernoz
 Ridges in the Judean desert: 2808540073
+Vesafis Tzferris, cojs.org · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki
+Inscription of Akeptous, floor mosaic of the hall near Megiddo (Kefar ‘Othnay), probably 3rd century: File:Akeptous_Inscription_2.jpg
 Brad Hostetler · CC BY 2.0 · flickr.com/photos/bradhostetler
 Julius Terentius and his men at a sacrifice, wall painting, Dura-Europos, Syria, about 239: 10633988945
 Julius Terentius at a sacrifice (detail), wall painting, Dura-Europos, Syria, about 239: 10634013114
 andrew.goldis · CC BY 2.0 · flickr.com/photos/32647789@N05
 The sea at Caesarea: 24585265095
+CC0 · https://commons.wikimedia.org/wiki
+The note about Pamphilus after the book of Esther, Codex Sinaiticus: File:Kolophon_zu_Esther_im_Codex_Sinaiticus.jpg
 Institute for the Study of the Ancient World · CC BY 2.0 · flickr.com/photos/isawnyu
 Aqueduct at Caesarea at dusk: 4745937672
-Licences: creativecommons.org/licenses/by/2.0 · by-sa/2.0 · by/4.0
+Licences: creativecommons.org/licenses/by/2.0 · by-sa/2.0 · by/4.0 · by-sa/4.0
 
-Other pictures, public domain or with no known restrictions: Metropolitan Museum of Art; Library of Congress (Matson collection); J. Wilpert (1903); Die Wiener Genesis (1895). Maps drawn from Natural Earth data.
+Other pictures, public domain or with no known restrictions: Metropolitan Museum of Art; Library of Congress (Matson collection); Yale University Art Gallery; Austrian National Library; J. Wilpert (1903). Maps drawn from Natural Earth data.
