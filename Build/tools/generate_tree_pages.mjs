@@ -351,21 +351,35 @@ export function briefVideo(id, video, rec) {
   if (!fs.existsSync(path.join(videoDir, video.poster))) throw new Error(`${id}: video poster ${video.poster} is missing`);
   return video;
 }
-function videoHtml(movement, video) {
-  const clock = `${Math.floor(video.seconds / 60)}:${String(video.seconds % 60).padStart(2, '0')}`;
-  return `<div class="bv"><p class="bp-label">The video · ${clock}</p><button type="button" class="bv-play" data-youtube="${escapeHtml(video.youtube)}" aria-label="Play the video: ${escapeHtml(movement.name)}"><img src="../video/${escapeHtml(video.poster)}" alt="" width="1280" height="720" loading="lazy"><span class="bv-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z"/></svg></span></button><p class="bv-note">Plays from YouTube. Nothing loads from YouTube until you press play. <a href="../privacy.html#other-services">Privacy</a></p></div>`;
+const clockOf = seconds => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+// Where a brief has a film, the visitor chooses: listen to the recording or watch the film. The map card offers the same.
+function listenWatchHtml(movement, video) {
+  const title = escapeHtml(movement.briefTitle || movement.name);
+  return `<div class="lw" role="group" aria-label="Watch or listen">
+      <button type="button" class="lw-b" data-lw="watch" data-youtube="${escapeHtml(video.youtube)}" data-title="${title}" aria-haspopup="dialog"><span class="lw-pic"><img src="../video/${escapeHtml(video.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clockOf(video.seconds)}</small></span></button>
+      <button type="button" class="lw-b" data-lw="listen" aria-pressed="false"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · ${briefClock(treeAudioManifest[movement.id])}</small></span></button>
+    </div>
+    <p class="lw-note">The film plays from YouTube, which loads only when you press Watch. <a href="../privacy.html#other-services">Privacy</a></p>`;
 }
 const VIDEO_STYLE = `<style>
-.bv{margin:1.5rem 0}
-.bv-play{display:block;position:relative;width:100%;max-width:40rem;aspect-ratio:16/9;padding:0;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#111;cursor:pointer}
-.bv-play img{display:block;width:100%;height:100%;object-fit:cover}
-.bv-icon{position:absolute;left:50%;top:50%;width:4.5rem;height:4.5rem;margin:-2.25rem 0 0 -2.25rem;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center}
-.bv-icon svg{width:2rem;height:2rem;fill:#fff;margin-left:.25rem}
-.bv-play:hover .bv-icon,.bv-play:focus-visible .bv-icon{background:var(--action)}
-.bv iframe{display:block;width:100%;max-width:40rem;aspect-ratio:16/9;border:0;border-radius:16px}
-.bv-note{font-family:var(--sans);font-size:.82rem;color:var(--muted);margin:.5rem 0 0}
+.lw{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:40rem;margin:1rem 0}
+.lw-b{position:relative;display:flex;flex-direction:column;padding:0;border:2px solid var(--rule);border-radius:14px;overflow:hidden;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.lw-b[aria-pressed="true"]{border-color:#CFA55C}
+.lw-b:hover{border-color:#E3C27F}
+.lw-b:focus-visible{outline:2px solid #CFA55C;outline-offset:3px}
+.lw-pic{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#241D16}
+.lw-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lw-ico{position:relative;display:flex;align-items:center;justify-content:center;width:3.2rem;height:3.2rem;border-radius:50%;background:#CFA55C}
+.lw-ico svg{width:1.6rem;height:1.6rem;fill:#17130F}
+.lw-t{padding:.5rem .8rem .6rem;font-family:"Alegreya Sans",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.25}
+.lw-t small{display:block;font-weight:400;font-size:.88rem;opacity:.75}
+.bp[hidden]{display:none}
+.read-along .reading p{scroll-margin-top:1rem}
+.lw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.lw-row [hidden]{display:none}
+.lw-note{margin:-.3rem 0 1.2rem;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
 </style>`;
-const VIDEO_SCRIPT = "document.querySelectorAll('.bv-play').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('audio').forEach(function(a){a.pause();});var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-youtube')+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label').replace('Play the video: ','');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.parentNode.replaceChild(f,b);});});";
+const VIDEO_SCRIPT = fs.readFileSync(path.join(__dirname, 'listen_watch.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
 // Review status (Decision-Log 2026-11-06, ruling 18), in plain words on every page.
 const REVIEW_WORDS = {
@@ -600,7 +614,8 @@ body.bp-docked{padding-bottom:6.5rem}
 </style>`;
 const BRIEF_PLAYER_SCRIPT = fs.readFileSync(path.join(__dirname, 'brief_player.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
-// A released brief's sources-and-notes page, built at release by the engine's checks/build_notes.py into tree/notes/.
+// A released brief's sources-and-notes page in tree/notes/: made below from the film's sources text,
+// or by the engine's checks/build_notes.py.
 const notesDir = argAt('--notes') || path.join(rootDir, 'cft-website/tree/notes');
 const notesLinkHtml = movement => fs.existsSync(path.join(notesDir, `${movement.id}.html`))
   ? `<p class="notes-link"><a href="notes/${movement.id}.html">Open the sources and notes for this brief</a></p>` : '';
@@ -771,13 +786,13 @@ ${siteHeader('../')}
 
   <section>
     <h2>About This ${isCouncil ? 'Council' : isPerson ? 'Person' : 'Tradition'}</h2>
-    ${video ? videoHtml(movement, video) + '\n    ' : ''}${narrated ? `
-    <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
+    ${video ? listenWatchHtml(movement, video) + '\n    ' : ''}${narrated ? `
+    <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.briefTitle || movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
       <p class="bp-label">The brief · ${escapeHtml(movement.name)}</p>
       <audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? partListHtml(briefParts) : ''}${keepListeningHtml(movement, movement.name)}
     </div>
     ` : ''}
-    ${movement.longDescription ? `${narrated ? '<details class="read-along"><summary>Read along</summary>' : ''}<div class="reading">${readingHtml(paras, briefParts)}</div>${quotesHtml(parts.card)}${briefSourcesHtml(parts.card.briefSources)}${notesLinkHtml(movement)}${narrated ? '</details>' : ''}` : (movement.sourcing ? `<p>${escapeHtml(movement.sourcing)}</p>` : '')}
+    ${movement.longDescription ? `${narrated ? '<details class="read-along"><summary>Read along</summary>' : ''}<div class="reading">${movement.briefTitle ? `<h3>${escapeHtml(movement.briefTitle)}</h3>` : ''}${readingHtml(paras, briefParts)}</div>${quotesHtml(parts.card)}${briefSourcesHtml(parts.card.briefSources)}${notesLinkHtml(movement)}${narrated ? '</details>' : ''}` : (movement.sourcing ? `<p>${escapeHtml(movement.sourcing)}</p>` : '')}
   </section>
 
   ${section('Timeline', parts.timelineHead + timelineHtml(parts.card.timeline), 'timeline')}
@@ -792,7 +807,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video ? `<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
+${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video ? `<script src="../assets/film.js"></script>\n<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 
@@ -1070,6 +1085,55 @@ fs.mkdirSync(path.join(outRoot, 'cft-website/video'), { recursive: true });
 for (const slug of filmSlugs) {
   const markdown = fs.readFileSync(path.join(videoSourcesDir, `${slug}.md`), 'utf-8');
   fs.writeFileSync(path.join(outRoot, 'cft-website/video', `${slug}.html`), videoSourcesPage(slug, markdown), 'utf-8');
+}
+
+// The sources-and-notes page of a brief that has a film, at /tree/notes/<id>: the history part of the film's sources
+// text. The film's entry in video/manifest.json names that text in its sources field.
+const NOTES_STYLE = `<style>
+.notes-scroll{overflow-x:auto;margin:0 0 1.5rem}
+.notes table{border-collapse:collapse;font-size:.98rem;line-height:1.5;min-width:36rem}
+.notes th,.notes td{border-bottom:1px solid var(--rule);padding:.6rem .8rem .6rem 0;vertical-align:top;text-align:left}
+.notes th{font-family:var(--sans);font-size:.9rem;color:var(--muted)}
+</style>`;
+function filmNotesPage(movement, slug) {
+  const markdown = fs.readFileSync(path.join(videoSourcesDir, `${slug}.md`), 'utf-8');
+  const history = markdown.split(/^## Part 3\. The history\n/m)[1];
+  if (!movement.briefTitle || !history) throw new Error(`${movement.id}: its notes need a briefTitle and a history part in video_sources/${slug}.md`);
+  const title = movement.briefTitle;
+  const html = sourcesHtml(history.replace(/^### /gm, '## ')).replaceAll('<table class="sources-table">', '<div class="notes-scroll"><table>').replaceAll('</table>', '</table></div>')
+    + `\n<p><a href="../../video/${slug}.html">The film's pictures and maps, with their sources</a></p>`;
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources and notes: ${escapeHtml(title)} — Church Family Tree</title>
+<meta name="description" content="The sources and notes behind ${escapeHtml(title)}, the brief on ${escapeHtml(movement.name)}.">
+<link rel="canonical" href="https://www.churchfamilytree.com/tree/notes/${movement.id}">
+${siteHead('../../')}
+${PAGE_STYLE}
+${NOTES_STYLE}
+<link rel="stylesheet" href="../../assets/feedback.css">
+${FEEDBACK_GOLD}
+${analyticsTag}</head>
+<body>
+${siteHeader('../../')}
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../${movement.id}.html">← ${escapeHtml(movement.name)}</a></p>
+<p class="ident">Sources and notes</p>
+<h1>${escapeHtml(title)}</h1>
+${html}
+</main>
+${siteFooter('../../')}
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>
+`;
+}
+for (const [id, video] of Object.entries(videoManifest)) {
+  if (!video.sources) continue;
+  fs.mkdirSync(path.join(outRoot, 'cft-website/tree/notes'), { recursive: true });
+  fs.writeFileSync(path.join(outRoot, 'cft-website/tree/notes', `${id}.html`), filmNotesPage(movementMap.get(id), video.sources), 'utf-8');
 }
 
 // The page Cloudflare serves for any address that has no file (wrangler.cft.jsonc, not_found_handling).

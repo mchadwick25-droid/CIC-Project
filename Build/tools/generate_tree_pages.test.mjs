@@ -722,6 +722,26 @@ test('the brief splits into paragraphs on a blank line only, as the map card and
   assert.match(fs.readFileSync(path.join(root, 'Build/tools/align_tree_narration.py'), 'utf8'), /return text\.split\("\\n\\n"\)/);
 });
 
+test('a brief with a title of its own shows it in the player and above the text', () => {
+  const c = structuredClone(census), m = c.movements.find(x => x.id === partsEntry.id);
+  m.briefTitle = 'A Told Title';
+  const page = generate(c, recordedAudio(partsEntry))(`tree/${m.id}.html`);
+  assert.match(page, /<div class="bp" data-brief-id="[^"]+" data-name="A Told Title"/);
+  assert.match(page, /<div class="reading"><h3>A Told Title<\/h3><p>/);
+});
+
+test('a film with a sources text makes its brief\'s notes page from the history part, without markup left over', () => {
+  const read = generate(census);
+  const films = Object.entries(JSON.parse(fs.readFileSync(path.join(root, 'cft-website/video/manifest.json'), 'utf8'))).filter(([, v]) => v.sources);
+  assert.ok(films.length > 0);
+  for (const [id] of films) {
+    const page = read(`tree/notes/${id}.html`);
+    assert.equal(page, fs.readFileSync(path.join(root, 'cft-website/tree/notes', `${id}.html`), 'utf8'));
+    assert.match(page, /What the piece claims, and how firmly/);
+    assert.doesNotMatch(page.slice(page.indexOf('<main')), /\*\*|\| |^#/m);
+  }
+});
+
 test('the notes switch shows at the end of the read-along only when the brief has a notes page', () => {
   const notes = tempDir('tree-notes-');
   const page = () => generate(census, recordedAudio(partsEntry), ['--notes', notes])(`tree/${partsEntry.id}.html`);
@@ -816,17 +836,22 @@ const matching = { youtube: 'abcDEF12_-z', poster: 'poster.jpg', seconds: 790, t
 
 test('a brief video shows as a still with a play button, and nothing on the page loads from YouTube before the click', () => {
   const page = generate(census, null, ['--video', videoDir(matching)])(`tree/${videoEntry.id}.html`);
-  assert.match(page, /<div class="bv"><p class="bp-label">The video · 13:10<\/p><button type="button" class="bv-play" data-youtube="abcDEF12_-z"/);
+  assert.match(page, /<button type="button" class="lw-b" data-lw="listen" aria-pressed="false">[\s\S]*?Voice only · \d+:\d\d/);
+  assert.match(page, /<button type="button" class="lw-b" data-lw="watch" data-youtube="abcDEF12_-z"[\s\S]*?Film · 13:10/);
   assert.match(page, /<img src="\.\.\/video\/poster\.jpg" alt=""/);
+  assert.ok(page.indexOf('data-lw="watch"') < page.indexOf('data-lw="listen"'), 'Watch comes first');
   const markup = page.replace(/<script>[\s\S]*?<\/script>/g, '');
   assert.doesNotMatch(markup, /youtube\.com|ytimg|<iframe/);
-  assert.match(page, /youtube-nocookie\.com\/embed\//);
+  assert.match(page, /<script src="\.\.\/assets\/film\.js"><\/script>/);
+  const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
+  assert.match(map, /<script src="assets\/film\.js" defer><\/script>/);
+  assert.match(fs.readFileSync(path.join(root, 'cft-website/assets/film.js'), 'utf8'), /youtube-nocookie\.com\/embed\//);
 });
 
 test('a brief video is left off until it has a YouTube id, and while its recording or text differs from the page', () => {
   for (const entry of [{ ...matching, youtube: '' }, { ...matching, text_sha256: 'x' }, { ...matching, audio_bytes: 1 }]) {
     const page = generate(census, null, ['--video', videoDir(entry)])(`tree/${videoEntry.id}.html`);
-    assert.doesNotMatch(page, /class="bv"|youtube/);
+    assert.doesNotMatch(page, /class="lw"|youtube/);
   }
 });
 
@@ -837,7 +862,7 @@ test('a brief video id that is not a YouTube id stops the build', () => {
 test('the privacy page says what a brief video loads, and when', () => {
   const page = generate(census)('privacy.html');
   assert.match(page, /<section id="other-services">/);
-  assert.match(page, /The page loads nothing from YouTube until you press the video&#0?39;s play button\./);
+  assert.match(page, /The page loads nothing from YouTube until you press Watch\./);
 });
 
 test('a map story shows its player only when its recording exists: a story with no mp3 is listed, opens as text, and a listed story has no mp3', () => {

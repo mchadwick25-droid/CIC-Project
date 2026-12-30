@@ -72,3 +72,12 @@ test("parts need the brief itself", () => {
   m.briefParts = [{ title: "One", paragraphs: 1 }, { title: "Two", paragraphs: 1 }];
   assert.ok(errorsFor(cc).some(e => e.includes(`${m.id}: briefParts needs the brief itself in longDescription`)));
 });
+
+test("a brief's own title is plain text on one line", () => {
+  for (const [title, ok] of [["The Potters’ Songs", true], ["", false], ["*Told*", false], ["Two\nlines", false]]) {
+    const c = structuredClone(census);
+    const m = c.movements.find(x => x.longDescription);
+    m.briefTitle = title;
+    assert.equal(errorsFor(c).some(e => e.includes("briefTitle")), !ok, JSON.stringify(title));
+  }
+});
