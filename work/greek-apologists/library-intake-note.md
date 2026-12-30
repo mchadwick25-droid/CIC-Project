@@ -3,7 +3,7 @@
 For a session permitted to add to the Library. This thread has a read-only copy and may not push to `main`, so nothing has been added. The two facts that `cic/texts/INTAKE.md` asks for are given for each file.
 
 **1. The study of the shorter version (the one Mark identified)**
-- Pio Franchi de' Cavalieri, *Note agiografiche*, fascicle 6, *Studi e testi* 33, Rome, Tipografia Vaticana, 1920. Pages 5-17, within "Di una nuova recensione del martirio dei SS. Carpo, Papilo e Agatonice".
+- Pio Franchi de' Cavalieri, *Note agiografiche*, fascicle 6, *Studi e testi* 33, Rome, Tipografia Poliglotta Vaticana, 1920. Pages 5-17, within "Di una nuova recensione del martirio dei SS. Carpo, Papilo e Agatonice".
 - Scan: https://archive.org/details/noteagiografiche06fran (University of Toronto, PIMS copy). Text: `noteagiografiche06fran_djvu.txt`; Justin at about lines 540-1420.
 - Verified: fascicle number and the year 1920 on the scanned title page. **The host's own record wrongly gives 1902,** the date of the series' first fascicle.
 - It is a discussion of the Paris manuscript's readings, not a continuous edition of recension A.
