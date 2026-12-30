@@ -9381,3 +9381,7 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What changed.** `syriac-orthodox-west-syriac-christianity` carries The Potters' Songs as its brief, with Daniel's recording (11:05). Its teaser is the first sentence of the approved film description. An entry can now hold a `briefTitle`, shown in the player and above the text on the page and the map card. The Reference Brief, without its pronunciation notes, is the brief's sources-and-notes page, made from `Build/tools/brief_sources/`. The people, stories, voices, connections and older source list are unchanged. The census is release 70.
 
 **What left the page.** Jacob Baradaeus finishing a district in a day and a night and moving on thirty or forty miles.
+
+## 2026-12-30 — The Potters' Songs keeps Peter Meditz's English, credited (Mark)
+
+**Mark (2026-12-30):** "Keep and credit Meditz". The lines quoted from the potter's songs are Peter Meditz's English of 1995, made from Sebastian Euringer's German of 1913. The options were to keep his wording with credit, or to make our own English and record those sentences again. No reuse terms were found on the site that holds his text, and Mark was told so. The narration and the recording do not change. The tree's notes page credits him for every line quoted from the songs. The film's sources page needs the same credit.
