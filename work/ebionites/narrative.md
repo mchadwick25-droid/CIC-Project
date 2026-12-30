@@ -50,7 +50,7 @@ There are Christians, he admits, who will not talk with such people, or have the
 
 The apostle Paul had carried the message of Jesus to the Gentiles, and told them they need not be circumcised. The Ebionites, several writers say, rejected his letters and called him a traitor to the Law. Some told a story that he was a Greek who had become a Jew only to marry a priest's daughter, and that when he could not have her he turned in anger against the Law.
 
-Some of their fellow Jews rejected them too. Epiphanius reports that at prayer, in synagogues, God was asked to curse the Nazoraeans. How widely this was done, we cannot tell. Jerome, who says the Nazoraeans had let him copy their Gospel, condemned them as well. "They want to be both Jews and Christians," he wrote in 404, "and they are neither Jews nor Christians."
+The Nazoraeans were rejected by some of their fellow Jews, too. Epiphanius reports that at prayer, in synagogues, God was asked to curse them. How widely this was done, we cannot tell. Jerome, who says the Nazoraeans had let him copy their Gospel, condemned them as well. "They want to be both Jews and Christians," he wrote in 404, "and they are neither Jews nor Christians."
 
 About the year 450 a bishop in Syria wrote that of the Ebionites not even a small remnant was left. Of the Nazoraeans we have no such report. What became of them, we do not know.
 

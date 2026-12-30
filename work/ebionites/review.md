@@ -28,3 +28,6 @@ Final wording verified. One pronoun and one Brief sentence were then changed as 
 
 ## First editorial revision
 Reviewed afresh. Verdict: a few local corrections, then ready; all were made. Chief points: the exchange over the books of Moses begins with meat and is not a direct answer about sacrifice (narration and Brief corrected); the reports of "It is enough for the disciple" may share a lost source (Brief corrected); two quotations brought closer to the Greek and Latin; the last phrase cut because a listener could not follow it. The reviewer checked the main new passages at source and judged that no further full review was needed.
+
+## Finishing pass
+Final wording verified, including the restored report about "the poor", the framing of the exchange over Moses, the synagogue curse and the Greek of "becoming christs". One clarity change was made afterwards, as the reviewer suggested. To settle before recording: the pronunciation of Ebionites, Nazoraeans, Epiphanius and Trypho.
