@@ -97,14 +97,70 @@ There was no single moment. Exclusion began in Asia by the 170s. Tertullian says
 ## Shared and distinctive
 *Shared:* Scripture, creed, Sunday worship, fasting, honour for martyrs. Prophecy itself was shared: the Anonymous says the gift must remain in the church until the end (*HE* 5.17.4). *Disputed:* prophecy in ecstasy, new fasts as a duty, remarriage. *Distinctive:* these prophets as the Paraclete's voice, and Pepouza as Jerusalem.
 
-## Names for the recording
-**Place names.** The printed Greek editions of Eusebius and Epiphanius accent both on the first syllable: Πέπουζα, Τύμιον.
-- **Pepouza:** PEH-poo-zah
-- **Tymion:** TIM-ee-on
+## Pronunciation guide
+Capitals mark the stressed syllable. "uh" is the light sound at the end of "sofa".
 
-No published spoken guide was found, and some modern readers may say peh-POO-zah. The Greek supports the first syllable.
+### Heard in the recording
 
-**Other names,** in customary English: Montanus, mon-TAH-nus. Montanists, MON-tuh-nists. Priscilla, prih-SIL-uh. Maximilla, mak-sih-MIL-uh. Quintilla, kwin-TIL-uh. Phrygia, FRIJ-ee-uh. Phrygian, FRIJ-ee-un. Paraclete, PAIR-uh-kleet. Apollonius, ap-uh-LOH-nee-us. Tertullian, ter-TUL-ee-un. Epiphanius, ep-ih-FAY-nee-us. Carthage, KAR-thij. Justinian, juh-STIN-ee-un. Procopius, pruh-KOH-pee-us. Lyre, LIRE (one syllable). Presbyters, PREZ-bih-terz. These spellings are ours, from ordinary usage.
+| Name or word | Say | What it is |
+|---|---|---|
+| Montanus | mon-TAH-nus | The first of the new prophets |
+| Priscilla | prih-SIL-uh | Prophetess |
+| Maximilla | mak-sih-MIL-uh | Prophetess |
+| Quintilla | kwin-TIL-uh | Prophetess at Pepouza |
+| Montanists | MON-tuh-nists | The later name for the movement |
+| Phrygia | FRIJ-ee-uh | Region, now western Turkey |
+| Phrygian | FRIJ-ee-un | Of Phrygia |
+| Pepouza | PEH-poo-zah | Town named Jerusalem |
+| Tymion | TIM-ee-on | Town named Jerusalem |
+| Carthage | KAR-thij | City in North Africa |
+| Apollonius | ap-uh-LOH-nee-us | Opponent |
+| Epiphanius | ep-ih-FAY-nee-us | Bishop and opponent |
+| Tertullian | ter-TUL-ee-un | Follower, writer in Carthage |
+| Justinian | juh-STIN-ee-un | Emperor |
+| Procopius | pruh-KOH-pee-us | Historian |
+| Paraclete | PAIR-uh-kleet | The Holy Spirit in John's Gospel |
+| lyre | LIRE, rhymes with "fire" | Stringed instrument |
+| presbyters | PREZ-bih-terz | Church elders |
+
+**How sure we are.** The stress on Pepouza and Tymion follows the accents in the printed Greek editions of Eusebius and Epiphanius: Πέπουζα, Τύμιον. We found no published spoken guide, and some modern speakers may say peh-POO-zah. The other respellings are ours, from customary English usage. Some names have a second accepted form, such as mon-TAY-nus for Montanus. Use one form throughout.
+
+### Only in this Brief
+
+| Name | Say |
+|---|---|
+| Ammia | AM-ee-uh |
+| Ammion | AM-ee-on |
+| Ancyra | an-SY-ruh |
+| Apamea | ap-uh-MEE-uh |
+| Ardabau | AR-duh-bow, last part as in "cow" |
+| Athenagoras | ath-uh-NAG-uh-rus |
+| Basil | BAZ-ul |
+| Cyril | SIR-ul |
+| Didymus | DID-ih-mus |
+| Diogas | dy-OH-gus |
+| Eusebius | yoo-SEE-bee-us |
+| Filastrius | fih-LAS-tree-us |
+| Firmilian | fur-MIL-ee-un |
+| Hierapolis | hy-uh-RAP-uh-lis |
+| Hippolytus | hih-POL-ih-tus |
+| Iconium | eye-KOH-nee-um |
+| Karayakuplu | kah-rah-yah-koop-loo, even stress |
+| Labriolle | lah-bree-OL |
+| Mysia | MISH-ee-uh |
+| Nanas | NAH-nas |
+| Origen | OR-ih-jen |
+| Proclus | PROK-lus |
+| Quadratus | kwod-RAY-tus |
+| Serapion | suh-RAY-pee-un |
+| Sozomen | SOZ-uh-men |
+| Tembris | TEM-bris |
+| Theodoret | thee-OD-uh-ret |
+| Theophanes | thee-OF-uh-neez |
+| Uşak | oo-SHAHK |
+| Zuqnin | zook-NEEN |
+
+These are also our respellings. Ardabau, Diogas, Karayakuplu, Nanas and Zuqnin are the least certain; check them before speaking them in public.
 
 ## Limits of the sources
 **Affecting the narration.** None contradicts it. These are places where it depends on thin or one-sided evidence, and says so or is worded for it.
