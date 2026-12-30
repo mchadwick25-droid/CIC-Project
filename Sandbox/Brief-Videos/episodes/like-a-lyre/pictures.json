@@ -50,11 +50,11 @@
   "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/carolemage/31994222460/"
  },
- "aizanoi-ruins.jpg": {
-  "caption": "Ruins at Aizanoi, Phrygia",
-  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/carolemage/24503583077/",
-  "note": "Not Pepouza. No free picture of the remains of Pepouza was found."
+ "canyon.jpg": {
+  "caption": "Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey",
+  "credit": "Photo: Emrahuygun · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulubey_Canyon.jpg",
+  "note": "Pepouza is identified near Karayakuplu, in Karahallı district. This is the same canyon country, not the site itself."
  },
  "laodicea-street.jpg": {
   "caption": "Syria Street, Laodicea, Phrygia",
@@ -77,6 +77,12 @@
   "caption": "Antonine Baths, Carthage, 2nd century",
   "credit": "Photo: Dennis Jarvis · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/archer10/7846402382/"
+ },
+ "phrygia-rock.jpg": {
+  "caption": "Rock in the Phrygian Valley, Turkey",
+  "credit": "Photo: Gökhan Erdoğan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/loftviews/51260768589/",
+  "note": "The photographer gives no place name. We placed it by the pictures taken with it, so the location is probable, not certain."
  },
  "hierapolis-tombs.jpg": {
   "caption": "Road through the cemetery of Hierapolis, Phrygia",
@@ -158,7 +164,8 @@
   "caption": "Tomb mosaic of Victorianus, Tabarka, Tunisia, 5th century. Bardo Museum, Tunis",
   "credit": "Photo: Herbert Frank · CC BY 2.0",
   "source": "https://www.flickr.com/photos/liakadaweb/41808205412/",
-  "note": "About two centuries after Tertullian."
+  "note": "About two centuries after Tertullian.",
+  "changed": "Cropped to the mosaic."
  },
  "daniel.jpg": {
   "caption": "Daniel among the lions, tomb mosaic of Blossius Honoratus, Furnos Minus, Tunisia, 5th century. Bardo Museum, Tunis",
@@ -172,10 +179,16 @@
   "source": "https://www.flickr.com/photos/isawnyu/5691250182/"
  },
  "pudenziana.jpg": {
-  "caption": "Christ enthroned before a city, mosaic, church of Santa Pudenziana, Rome, late 4th or early 5th century",
-  "credit": "Photo: Mad Ball · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/madprime/5240364464/",
+  "caption": "Christ enthroned before a city, mosaic, church of Santa Pudenziana, Rome, about 400",
+  "credit": "Photo: Welleschik · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Apsis_mosaic,_Santa_Pudenziana,_Rome_W2.JPG",
   "note": "Often read as the heavenly Jerusalem. The mosaic has been much restored."
+ },
+ "canyon-river.jpg": {
+  "caption": "River in Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey",
+  "credit": "Photo: Emrahuygun · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:River_in_Ulubey_Canyon.jpg",
+  "note": "Pepouza is identified near Karayakuplu, in Karahallı district. This is the same canyon country, not the site itself."
  },
  "phrygia-tree.jpg": {
   "caption": "A tree in the Phrygian Valley, Turkey, at sunset",
@@ -202,9 +215,10 @@
   "note": "We do not know her name or her church. The scroll marks her as educated, not as clergy."
  },
  "constantine.jpg": {
-  "caption": "Bronze head of Constantine, Rome, 4th century. Capitoline Museums",
-  "credit": "Photo: Richard Mortel · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/prof_richard/48759840421/"
+  "caption": "Marble portrait head of Constantine I, about 325–370. Metropolitan Museum of Art 26.229",
+  "credit": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/252884",
+  "note": "Eusebius gives his edict against several groups, the New Prophecy among them: Life of Constantine 3.64–65."
  },
  "justinian.jpg": {
   "caption": "Justinian with his court, mosaic, church of San Vitale, Ravenna, about 547",
@@ -216,11 +230,5 @@
   "credit": "Photo: Mark Skrobola · CC BY 2.0",
   "source": "https://www.flickr.com/photos/skrobola/395962603/",
   "note": "The chest at Pepouza does not survive and no picture of it is known. This is a different one."
- },
- "phrygia-rock.jpg": {
-  "caption": "Rock in the Phrygian Valley, Turkey",
-  "credit": "Photo: Gökhan Erdoğan · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/loftviews/51260768589/",
-  "note": "The photographer gives no place name. We placed it by the pictures taken with it, so the location is probable, not certain."
  }
 }
