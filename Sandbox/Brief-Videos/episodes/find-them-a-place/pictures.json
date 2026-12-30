@@ -70,12 +70,13 @@
   "caption": "Bronze coin of Judaea in the reign of Tiberius, 29. Yale University Art Gallery 2001.87.13576",
   "credit": "Public domain",
   "source": "https://artgallery.yale.edu/collections/objects/144022",
-  "note": "Struck while Pontius Pilate was governor. His name is not on it."
+  "note": "Struck while Pontius Pilate was governor. His name is not on it. Plain background widened to fill the frame."
  },
  "tetradrachm.jpg": {
   "caption": "Silver tetradrachm of the emperor Philip I and his son, struck at Antioch, 249. Yale University Art Gallery 2001.87.4506",
   "credit": "Public domain",
-  "source": "https://artgallery.yale.edu/collections/objects/121389"
+  "source": "https://artgallery.yale.edu/collections/objects/121389",
+  "note": "Plain background widened to fill the frame."
  },
  "tyche.jpg": {
   "caption": "Tyche of Antioch, bronze, after a Greek original, about 1st–2nd century. Yale University Art Gallery 1986.65.1",
@@ -324,7 +325,8 @@
  "jug.jpg": {
   "caption": "Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957",
   "credit": "Public domain",
-  "source": "https://www.artic.edu/artworks/62088"
+  "source": "https://www.artic.edu/artworks/62088",
+  "note": "Plain background widened to fill the frame."
  },
  "letter.jpg": {
   "caption": "Papyrus letter in Greek, early 3rd century. Metropolitan Museum of Art 25.8",

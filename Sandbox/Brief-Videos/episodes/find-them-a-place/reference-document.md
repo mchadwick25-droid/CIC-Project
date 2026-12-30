@@ -67,7 +67,7 @@ Public domain · <https://artgallery.yale.edu/collections/objects/34177>
 From the baptistery of the house church. Yale dates the painting to about 232; the narrative places the change from house to church by the middle of the century. Part of the painting with the procession of women.
 
 **11. Page of the Didascalia in Latin. Verona, Chapter Library, Cod. LV (53), fol. 99 recto**  
-At 1:14, 4:03  
+At 1:15, 4:03  
 Public domain · <https://archive.org/details/didascaliaeapost0000edmu>  
 Edmund Hauler, “Didascaliae Apostolorum fragmenta Veronensia Latina” (1900), plate II. The Greek original is almost wholly lost; the only complete text is in Syriac.
 
@@ -162,7 +162,8 @@ Public domain · <https://artgallery.yale.edu/collections/objects/5987>
 
 **31. Silver tetradrachm of the emperor Philip I and his son, struck at Antioch, 249. Yale University Art Gallery 2001.87.4506**  
 At 4:41, 5:31  
-Public domain · <https://artgallery.yale.edu/collections/objects/121389>
+Public domain · <https://artgallery.yale.edu/collections/objects/121389>  
+Plain background widened to fill the frame.
 
 **32. Leaf of the Gospel of John (2:11–22), in Greek, from Egypt, 4th century. Metropolitan Museum of Art 09.182.43**  
 At 4:52, 8:30  
@@ -179,7 +180,8 @@ CC0 · <https://www.artic.edu/artworks/23276>
 
 **35. Glass jug, Syria, 6th century. Art Institute of Chicago 1947.957**  
 At 5:17  
-Public domain · <https://www.artic.edu/artworks/62088>
+Public domain · <https://www.artic.edu/artworks/62088>  
+Plain background widened to fill the frame.
 
 **36. Shallow reed basket, Dura-Europos, Syria, about 165–256. Yale University Art Gallery 1933.466**  
 At 5:22  
@@ -202,7 +204,7 @@ Cropped to leave out the photographer’s mark.
 **40. Bronze coin of Judaea in the reign of Tiberius, 29. Yale University Art Gallery 2001.87.13576**  
 At 6:03  
 Public domain · <https://artgallery.yale.edu/collections/objects/144022>  
-Struck while Pontius Pilate was governor. His name is not on it.
+Struck while Pontius Pilate was governor. His name is not on it. Plain background widened to fill the frame.
 
 **41. Mount Silpius, Antioch, with the city wall**  
 At 6:23  
