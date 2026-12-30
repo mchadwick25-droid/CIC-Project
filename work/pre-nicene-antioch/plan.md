@@ -31,7 +31,7 @@ Shared with other churches: Sunday, baptism, almsgiving, penance. More distincti
 - **Jewish neighbours:** some believers kept Sabbath and purity days. The handbook argues hard against this. It blames "the People" for Jesus's death, yet says to call them brethren and pray for their forgiveness. The story needs both.
 - **Recorded against them:** Serapion calls the New Prophecy a "lying band"; heretics are shunned; crowds, apparently of Christians, sacrificed in 303; bishops accused Paul of greed and display.
 - **Paul's fair hearing:** fragments give his own words: the Word is from above, and Jesus Christ "a human being from here," greater than us in every way. His judges chose the quotations, and some scholars doubt them. Their charges about money and women stay charges; they say themselves that they did not judge him on these.
-- **Silent:** numbers, most names, ordinary believers' feelings, any building in Antioch itself.
+- **Silent:** numbers, most names, ordinary believers' feelings, what Antioch's own church building looked like.
 
 ## Certain, disputed, later legend
 
