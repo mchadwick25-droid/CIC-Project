@@ -694,6 +694,24 @@ svg.strip-on #era-labels{display:none}
 #panel .notes-link{margin:.8rem 0 0}
 #panel .notes-link[hidden]{display:none}
 #panel .notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid var(--gold-leaf);border-radius:999px;color:var(--iron-gall);font:600 .9375rem "Alegreya Sans",sans-serif;text-decoration:none}
+#panel .lw{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:40rem;margin:1rem 0}
+#panel .lw-b{position:relative;display:flex;flex-direction:column;padding:0;border:2px solid var(--rule);border-radius:14px;overflow:hidden;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+#panel .lw-b[aria-pressed="true"]{border-color:#CFA55C}
+#panel .lw-b:hover{border-color:#E3C27F}
+#panel .lw-b:focus-visible{outline:2px solid #CFA55C;outline-offset:3px}
+#panel .lw-pic{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#241D16}
+#panel .lw-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#panel .lw-ico{position:relative;display:flex;align-items:center;justify-content:center;width:3.2rem;height:3.2rem;border-radius:50%;background:#CFA55C}
+#panel .lw-ico svg{width:1.6rem;height:1.6rem;fill:#17130F}
+#panel .lw-t{padding:.5rem .8rem .6rem;font-family:"Alegreya Sans",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.25}
+#panel .lw-t small{display:block;font-weight:400;font-size:.88rem;opacity:.75}
+#panel .lw-film{max-width:40rem;margin:0 0 1rem}
+#panel .lw-film iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
+#panel .lw-note{margin:.5rem 0 0;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
+#panel .lw{gap:.6rem;margin:.4rem 0 1rem}
+#panel .lw-note a{color:inherit}
+#panel .lw-ico{width:2.6rem;height:2.6rem}
+#panel .lw-film[hidden],#panel .brief[hidden]{display:none}
 #panel .tree-link{font-size:.875rem;color:var(--ink-faded)}
 #listenBar .lb-row{display:flex;align-items:center;gap:.3rem;min-width:0}
 #listenBar .lb-next{border-top:1px solid var(--rule);padding:.3rem .2rem .1rem;display:flex;flex-direction:column;gap:.3rem}
@@ -173096,6 +173114,28 @@ function wireNotesLink(){
   if(!notesFound.has(id))notesFound.set(id,fetch(`tree/notes/${id}.html`,{method:'HEAD'}).then(r=>r.ok).catch(()=>false));
   notesFound.get(id).then(ok=>{if(ok&&p.isConnected)p.hidden=false;});
 }
+// Where a brief has a film, the card offers the choice the tree page does: listen to the recording or watch the film.
+function listenWatchHTML(m){
+  const f=treeAudioCurrent.has(m.id)&&briefFilms[m.id];
+  if(!f)return '';
+  return `<div class="lw" role="group" aria-label="Listen or watch"><button type="button" class="lw-b" data-lw="listen" aria-pressed="true"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · ${esc(briefLenOf(m.id))}</small></span></button>`
+    +`<button type="button" class="lw-b" data-lw="watch" data-youtube="${esc(f.youtube)}" data-title="${esc(m.briefTitle||m.name)}" aria-pressed="false"><span class="lw-pic"><img src="video/${esc(f.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clock(f.seconds)}</small></span></button></div>`
+    +`<div class="lw-film" hidden><div class="lw-frame"></div><p class="lw-note">Plays from YouTube, which loads only when you press Watch. <a href="privacy.html#other-services">Privacy</a></p></div>`;
+}
+function showFilm(on){
+  const group=panelBody.querySelector('.lw'); if(!group)return;
+  const watch=group.querySelector('[data-lw="watch"]'), film=panelBody.querySelector('.lw-film'), frame=film.querySelector('.lw-frame'), player=panelBody.querySelector('.brief');
+  if(on===(watch.getAttribute('aria-pressed')==='true'))return;
+  watch.setAttribute('aria-pressed',String(on));
+  group.querySelector('[data-lw="listen"]').setAttribute('aria-pressed',String(!on));
+  film.hidden=!on; if(player)player.hidden=on; frame.textContent='';
+  if(!on)return;
+  briefAudio.pause(); panelBody.querySelectorAll('audio').forEach(a=>a.pause());
+  const f=document.createElement('iframe');
+  f.src=`https://www.youtube-nocookie.com/embed/${watch.dataset.youtube}?autoplay=1&rel=0`;
+  f.title=watch.dataset.title; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+  frame.appendChild(f);
+}
 function briefReadHTML(text,quotesFrom,sources,entry){
   let read=briefTextHTML(text,entry&&entry.briefParts);
   if(quotesFrom&&quotesFrom.quotationOriginals&&quotesFrom.quotationOriginals.length)read+=QUOTES_NOTE;
@@ -173808,6 +173848,8 @@ function positionTipAt(x,y){
 function hideTip(){tip.style.display='none';}
 
 const panel=document.getElementById('panel'), panelBody=document.getElementById('panelBody');
+panelBody.addEventListener('click',ev=>{const b=ev.target.closest('.lw-b');if(b)showFilm(b.dataset.lw==='watch');});
+panelBody.addEventListener('play',()=>showFilm(false),true);
 const NARR_KEY='cic.narration.auto';
 function narrAuto(){try{return localStorage.getItem(NARR_KEY)==='1';}catch(e){return false;}}
 function narrSetAuto(on){try{localStorage.setItem(NARR_KEY,on?'1':'0');}catch(e){}}
@@ -174261,7 +174303,7 @@ function narratorWorld(compiled,e){
   if(o.documented_stories)n.documented_stories=o.documented_stories.map(s=>{const d=e['docstory-'+s.story_id];return d&&d.text?{...s,telling:d.text}:s;});
   return {...compiled,orientation:n};
 }
-const treeAudioCurrent=new Set(), treeAudioMeta={};
+const treeAudioCurrent=new Set(), treeAudioMeta={}, briefFilms={};
 const eraAudioId=era=>`era-${era.num}`;
 const audioIdOfCard=key=>key&&key.startsWith('tree/')?key.slice(5):key&&key.startsWith('era/')?`era-${key.slice(4)}`:null;
 async function sha256Hex(text){
@@ -174269,10 +174311,15 @@ async function sha256Hex(text){
   return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
 }
 fetch('audio/tree/manifest.json').then(r=>r.ok?r.json():{}).then(async man=>{
+  const films=await fetch('video/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
   for(const m of DATA.movements.concat(personEntries,councilEntries)){
     const e=man[m.id];
     const hash=m.descHash||(m.longDescription?await sha256Hex(m.longDescription):null);
-    if(e&&e.text_sha256&&hash===e.text_sha256){treeAudioCurrent.add(m.id);treeAudioMeta[m.id]=e;}
+    if(e&&e.text_sha256&&hash===e.text_sha256){
+      const f=films[m.id];
+      if(f&&/^[\w-]{11}$/.test(f.youtube)&&f.text_sha256===e.text_sha256&&f.audio_bytes===e.bytes)briefFilms[m.id]=f;
+      treeAudioCurrent.add(m.id);treeAudioMeta[m.id]=e;
+    }
   }
   for(const era of DATA.eras){
     const key=eraAudioId(era), e=man[key];
@@ -174304,7 +174351,7 @@ panelBody.addEventListener('play',ev=>{
   panelBody.querySelectorAll('audio').forEach(a=>{if(a!==ev.target)a.pause();});
   briefAudio.pause();
 },true);
-briefAudio.addEventListener('play',()=>panelBody.querySelectorAll('audio').forEach(a=>a.pause()));
+briefAudio.addEventListener('play',()=>{showFilm(false);panelBody.querySelectorAll('audio').forEach(a=>a.pause());});
 panelBody.addEventListener('loadedmetadata',ev=>{
   if(ev.target&&ev.target.tagName==='AUDIO')narrApplyRate(ev.target);
 },true);
@@ -174563,6 +174610,7 @@ function openPanelNow(m){
     const readLen=briefLenOf(m.id)||briefLength(m.longDescription.split(/\s+/).length/150*60);
     const recorded=treeAudioCurrent.has(m.id);
     if(!recorded&&isBuiltWorld)h+=worldPlayer();
+    h+=listenWatchHTML(m);
     h+=briefBlockHTML(recorded?'audio/tree/'+m.id+'.mp3':null,readLen,(m.briefTitle?`<h4>${esc(m.briefTitle)}</h4>`:'')+briefReadHTML(m.longDescription,m,m.briefSources,m),m);
   }
   const nLinks=inbound.length+outbound.length+(!isTraditionCard(m)&&m.continuesAs&&byId[m.continuesAs]?1:0);
@@ -174892,6 +174940,7 @@ function showPanel(page){
 }
 function closePanel(){
   pendingCard=null;
+  showFilm(false);
   stopNarration();
   pinMovement(null);
   panel.classList.remove('open');

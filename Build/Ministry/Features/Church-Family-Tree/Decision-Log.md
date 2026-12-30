@@ -9393,3 +9393,9 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What changed.** A Portion for the Absent, Taught by the Logos, Called by One Name and Psalms at the Ninth Hour replace the briefs of `post-apostolic-house-church`, `alexandria-catechetical`, `syriac-edessa-nisibis` and `desert-monasticism`, text and recording unchanged. Each of the five pages plays its film. Its sources-and-notes page is the history part of the film's sources text, so there is one text to keep right.
 
 **What left the pages.** The old briefs, their recordings, chapter titles and lists of sources; the printed originals behind fifteen quotations; and three engine-made notes pages. `desert-monasticism` now plays its own brief on the page and the map card, in place of the world narration there. The timelines, people, stories, open questions and summaries are unchanged. The conversations do not read this text.
+
+## 2026-12-30 — Five traditions offer Listen or Watch (Mark)
+
+**Mark (2026-12-30, relayed by the coordinating thread):** "i want these to replace the current audio brief with a voice only and video option when a tradition is clicked on."
+
+**What changed.** Where a brief has a film, the map card and the tradition's page open with two buttons: Listen, the voice only, and Watch, the film. Listen is showing first. Watch plays the film in place and stops the voice; Listen, any other recording, or closing the card stops the film. Nothing loads from YouTube until Watch is pressed. A tradition with no film keeps its player as it was. The privacy page now says "until you press Watch".

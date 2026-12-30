@@ -351,21 +351,34 @@ export function briefVideo(id, video, rec) {
   if (!fs.existsSync(path.join(videoDir, video.poster))) throw new Error(`${id}: video poster ${video.poster} is missing`);
   return video;
 }
-function videoHtml(movement, video) {
-  const clock = `${Math.floor(video.seconds / 60)}:${String(video.seconds % 60).padStart(2, '0')}`;
-  return `<div class="bv"><p class="bp-label">The video · ${clock}</p><button type="button" class="bv-play" data-youtube="${escapeHtml(video.youtube)}" aria-label="Play the video: ${escapeHtml(movement.name)}"><img src="../video/${escapeHtml(video.poster)}" alt="" width="1280" height="720" loading="lazy"><span class="bv-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z"/></svg></span></button><p class="bv-note">Plays from YouTube. Nothing loads from YouTube until you press play. <a href="../privacy.html#other-services">Privacy</a></p></div>`;
+const clockOf = seconds => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+// Where a brief has a film, the visitor chooses: listen to the recording or watch the film. The map card offers the same.
+function listenWatchHtml(movement, video) {
+  const title = escapeHtml(movement.briefTitle || movement.name);
+  return `<div class="lw" role="group" aria-label="Listen or watch">
+      <button type="button" class="lw-b" data-lw="listen" aria-pressed="true"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · ${briefClock(treeAudioManifest[movement.id])}</small></span></button>
+      <button type="button" class="lw-b" data-lw="watch" data-youtube="${escapeHtml(video.youtube)}" data-title="${title}" aria-pressed="false"><span class="lw-pic"><img src="../video/${escapeHtml(video.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clockOf(video.seconds)}</small></span></button>
+    </div>
+    <div class="lw-film" hidden><div class="lw-frame"></div><p class="lw-note">Plays from YouTube, which loads only when you press Watch. <a href="../privacy.html#other-services">Privacy</a></p></div>`;
 }
 const VIDEO_STYLE = `<style>
-.bv{margin:1.5rem 0}
-.bv-play{display:block;position:relative;width:100%;max-width:40rem;aspect-ratio:16/9;padding:0;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#111;cursor:pointer}
-.bv-play img{display:block;width:100%;height:100%;object-fit:cover}
-.bv-icon{position:absolute;left:50%;top:50%;width:4.5rem;height:4.5rem;margin:-2.25rem 0 0 -2.25rem;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center}
-.bv-icon svg{width:2rem;height:2rem;fill:#fff;margin-left:.25rem}
-.bv-play:hover .bv-icon,.bv-play:focus-visible .bv-icon{background:var(--action)}
-.bv iframe{display:block;width:100%;max-width:40rem;aspect-ratio:16/9;border:0;border-radius:16px}
-.bv-note{font-family:var(--sans);font-size:.82rem;color:var(--muted);margin:.5rem 0 0}
+.lw{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:40rem;margin:1rem 0}
+.lw-b{position:relative;display:flex;flex-direction:column;padding:0;border:2px solid var(--rule);border-radius:14px;overflow:hidden;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.lw-b[aria-pressed="true"]{border-color:#CFA55C}
+.lw-b:hover{border-color:#E3C27F}
+.lw-b:focus-visible{outline:2px solid #CFA55C;outline-offset:3px}
+.lw-pic{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#241D16}
+.lw-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lw-ico{position:relative;display:flex;align-items:center;justify-content:center;width:3.2rem;height:3.2rem;border-radius:50%;background:#CFA55C}
+.lw-ico svg{width:1.6rem;height:1.6rem;fill:#17130F}
+.lw-t{padding:.5rem .8rem .6rem;font-family:"Alegreya Sans",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.25}
+.lw-t small{display:block;font-weight:400;font-size:.88rem;opacity:.75}
+.bp[hidden],.lw-film[hidden]{display:none}
+.lw-film{max-width:40rem;margin:0 0 1rem}
+.lw-film iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
+.lw-note{margin:.5rem 0 0;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
 </style>`;
-const VIDEO_SCRIPT = "document.querySelectorAll('.bv-play').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('audio').forEach(function(a){a.pause();});var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-youtube')+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label').replace('Play the video: ','');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.parentNode.replaceChild(f,b);});});";
+const VIDEO_SCRIPT = fs.readFileSync(path.join(__dirname, 'listen_watch.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
 // Review status (Decision-Log 2026-11-06, ruling 18), in plain words on every page.
 const REVIEW_WORDS = {
@@ -772,7 +785,7 @@ ${siteHeader('../')}
 
   <section>
     <h2>About This ${isCouncil ? 'Council' : isPerson ? 'Person' : 'Tradition'}</h2>
-    ${video ? videoHtml(movement, video) + '\n    ' : ''}${narrated ? `
+    ${video ? listenWatchHtml(movement, video) + '\n    ' : ''}${narrated ? `
     <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.briefTitle || movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
       <p class="bp-label">The brief · ${escapeHtml(movement.name)}</p>
       <audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? partListHtml(briefParts) : ''}${keepListeningHtml(movement, movement.name)}

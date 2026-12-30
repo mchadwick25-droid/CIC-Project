@@ -836,7 +836,8 @@ const matching = { youtube: 'abcDEF12_-z', poster: 'poster.jpg', seconds: 790, t
 
 test('a brief video shows as a still with a play button, and nothing on the page loads from YouTube before the click', () => {
   const page = generate(census, null, ['--video', videoDir(matching)])(`tree/${videoEntry.id}.html`);
-  assert.match(page, /<div class="bv"><p class="bp-label">The video · 13:10<\/p><button type="button" class="bv-play" data-youtube="abcDEF12_-z"/);
+  assert.match(page, /<button type="button" class="lw-b" data-lw="listen" aria-pressed="true">[\s\S]*?Voice only · \d+:\d\d/);
+  assert.match(page, /<button type="button" class="lw-b" data-lw="watch" data-youtube="abcDEF12_-z"[\s\S]*?Film · 13:10/);
   assert.match(page, /<img src="\.\.\/video\/poster\.jpg" alt=""/);
   const markup = page.replace(/<script>[\s\S]*?<\/script>/g, '');
   assert.doesNotMatch(markup, /youtube\.com|ytimg|<iframe/);
@@ -846,7 +847,7 @@ test('a brief video shows as a still with a play button, and nothing on the page
 test('a brief video is left off until it has a YouTube id, and while its recording or text differs from the page', () => {
   for (const entry of [{ ...matching, youtube: '' }, { ...matching, text_sha256: 'x' }, { ...matching, audio_bytes: 1 }]) {
     const page = generate(census, null, ['--video', videoDir(entry)])(`tree/${videoEntry.id}.html`);
-    assert.doesNotMatch(page, /class="bv"|youtube/);
+    assert.doesNotMatch(page, /class="lw"|youtube/);
   }
 });
 
@@ -857,7 +858,7 @@ test('a brief video id that is not a YouTube id stops the build', () => {
 test('the privacy page says what a brief video loads, and when', () => {
   const page = generate(census)('privacy.html');
   assert.match(page, /<section id="other-services">/);
-  assert.match(page, /The page loads nothing from YouTube until you press the video&#0?39;s play button\./);
+  assert.match(page, /The page loads nothing from YouTube until you press Watch\./);
 });
 
 test('a map story shows its player only when its recording exists: a story with no mp3 is listed, opens as text, and a listed story has no mp3', () => {
