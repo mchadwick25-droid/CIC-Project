@@ -848,3 +848,15 @@ test('a map story shows its player only when its recording exists: a story with 
   for (const id of listed) assert.ok(census.stories.some(s => s.id === id), `${id}: a listed story is in the census`);
   assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story opens its text on the card');
 });
+
+test('a film\'s sources page shows every picture with its credit, keeps the table, and is in the sitemap', () => {
+  const read = generate(census);
+  const page = read('video/the-potters-songs.html');
+  const source = fs.readFileSync(path.join(root, 'Build/tools/video_sources/the-potters-songs.md'), 'utf8');
+  const pictures = JSON.parse(fs.readFileSync(path.join(root, 'Sandbox/Brief-Videos/episodes/the-potters-songs/pictures.json'), 'utf8'));
+  assert.match(page, /<link rel="canonical" href="https:\/\/www\.churchfamilytree\.com\/video\/the-potters-songs">/);
+  for (const p of Object.values(pictures)) assert.ok(page.includes(`href="${p.source.replace(/&/g, '&amp;')}"`), p.caption);
+  assert.equal((page.match(/<td data-label="Basis">/g) || []).length, (source.match(/^\| .+ \|$/gm) || []).length - 1);
+  assert.ok(!/\*\*|&lt;https|^\|/m.test(page.slice(page.indexOf('<main'), page.indexOf('</main>'))));
+  assert.match(read('sitemap.xml'), /https:\/\/www\.churchfamilytree\.com\/video\/the-potters-songs</);
+});
