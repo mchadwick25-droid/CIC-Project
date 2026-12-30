@@ -1,0 +1,58 @@
+{
+ "greek-apologists": {
+  "file": "what-life-do-you-lead.mp3",
+  "bytes": 6553853,
+  "chars": 10721,
+  "text_sha256": "2581994f88653bc53b3000b1618d0411f7cc080f66baf237f5216b8aa673bab3",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "yJDM608J0hECWMrWPM2B",
+  "attempts": 1,
+  "credits": 4725,
+  "targetLufs": -23.5,
+  "seconds": 819.2,
+  "narrative": "work/greek-apologists/narrative.md",
+  "narrativeBranch": "claude/narrative-greek-apologists-story",
+  "textCommit": "4ce3afbc",
+  "respellings": {
+   "Melito": "Mellitoe",
+   "chrestos": "kristoss",
+   "eucharistia": "youkaristeea",
+   "Autolycus": "Autollicus",
+   "Tatian": "Tayshun",
+   "Athenagoras": "Athanaggerus",
+   "Ptolemaeus": "Tollimmeeus",
+   "Paeon": "Peeon"
+  },
+  "fileSha256": "545370e388ddec8775c4795cc48793ac97a5550411a4b94ece80a2ca183892a0",
+  "edited": [
+   {
+    "paragraph": "He told the emperor what Christians did…",
+    "reason": "read, past tense",
+    "request": "loeO6KPXbDKxjmvPolQl",
+    "credits": 290,
+    "joinsAtSeconds": [
+     172.2,
+     223.6
+    ]
+   },
+   {
+    "paragraph": "In Rome a woman became a Christian…",
+    "reason": "Ptolemaeus",
+    "request": "yfVhF6hOMCrr1SfLU1Wb",
+    "credits": 319,
+    "joinsAtSeconds": [
+     599.5,
+     652.2
+    ]
+   }
+  ]
+ }
+}
