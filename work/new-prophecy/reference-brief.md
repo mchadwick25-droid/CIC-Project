@@ -10,7 +10,7 @@ The Christians of the New Prophecy, called by others Phrygians, Cataphrygians, P
 
 | In the narrative | Basis | Confidence |
 |---|---|---|
-| Mid-second century; a village on the edge of Phrygia; a recent convert | *HE* 5.16.7: Ardabau, "in that part of Mysia, which borders upon Phrygia"; "a recent convert, Montanus by name" | An opponent's report ("they say"). For the date, see below |
+| Mid-second century; the edge of Phrygia | *HE* 5.16.7: Ardabau, "in that part of Mysia, which borders upon Phrygia"; "a recent convert, Montanus by name" | An opponent's report ("they say"). For the date, see below |
 | The lyre saying | *Pan.* 48.4: "Behold, man is like a lyre, and I fly upon him like a plectrum; man sleeps, and I wake. Behold, it is the Lord who puts the hearts of men in ecstasy and gives hearts to men" | Preserved by an opponent quoting to refute; generally accepted |
 | "I am the Lord God Almighty, dwelling in a human being"; a bishop's objection | *Pan.* 48.11, where Epiphanius says Montanus "says he is the Father almighty" | Preserved only by opponents. What he meant is disputed; see below |
 | "Montanists" | Used from the fourth century; earlier writers say "Phrygians". Theodoret, *Compendium* 3.2, explains the name. Priscilla is Prisca in Tertullian | Strong |
@@ -28,21 +28,19 @@ The Christians of the New Prophecy, called by others Phrygians, Cataphrygians, P
 | The wolf saying | *HE* 5.16.17: "I am driven away from the sheep like a wolf. I am not a wolf. I am word and spirit and power" | Good; the opponent quotes a written collection |
 | Wars foretold; none thirteen years on | *HE* 5.16.18–19 | Good. He also says the Christians had had continued peace |
 | "After me… the end" | *Pan.* 48.2: "After me there will no longer be a prophet, but the end." Some editions print "prophetess" | Two centuries later, hostile |
-| The Sunday service | Tertullian, *The Soul* 9 (ANF 3, p. 188; CSEL 20, pp. 310–311) | First-hand. Whether the whole Carthage church or a circle within it is not stated |
+| The Sunday service, about 210 | Tertullian, *The Soul* 9 (ANF 3, p. 188; CSEL 20, pp. 310–311). The date is the usual one for the book. He adds that she could discern some people's hearts | First-hand. Whether the whole Carthage church or a circle within it is not stated |
 | No woman may teach, baptize or offer | *Veiling of Virgins* 9 (ANF 4, p. 33) | Strong for Tertullian; it does not describe Phrygia |
 | Seed to fruit; goodness growing up | *Veiling of Virgins* 1 (ANF 4, pp. 27–28) | Strong, shortened |
 | Two weeks of dry food | *Fasting* 1 and 15 (ANF 4, pp. 102, 112); Saturdays and Sundays excepted; "abstaining from things which we do not reject, but defer". They also kept weekly fasts later in the day than others | Strong for Carthage. Hippolytus reports new fasts and dry meals in general. Jerome counts three Lents (*Letter* 41.3) |
 | One marriage | *Monogamy* 1 (ANF 4, p. 59): "We admit one marriage, just as we do one God" | Strong. Apollonius says Montanus "taught the dissolution of marriage" and the first prophetesses left their husbands (*HE* 5.18.2–3). Tertullian denies abolishing marriage |
 | "Harsh, and new"; widows may marry | Tertullian reports the complaint: *Monogamy* 2, 15; *Fasting* 1. Jerome, *Letter* 41.3, citing Paul on younger widows (1 Timothy 5:14) | Strong |
 | "Do not hope to die in your beds…" | *Flight in Persecution* 9 (ANF 4, p. 121): "seek not to die on bridal beds, nor in miscarriages, nor in soft fevers, but to die the martyr's death, that He may be glorified who has suffered for you." The Latin has "in little beds" | An adherent quotes it. The speaker is not named |
-| Fasting and prison | *Fasting* 12 (ANF 4, p. 110) | Strong, paraphrased |
-| Patriarchs, companions, bishops | Jerome, *Letter* 41.3, written at Rome in 385 (NPNF 2.6, pp. 55–56). "Companions" renders *koinonoi*, behind Jerome's *cenones*; the printed translation says "stewards" | Hostile, but the title is reported on gravestones |
+| Patriarchs of Pepouza ranked above bishops | Jerome, *Letter* 41.3, written at Rome in 385 (NPNF 2.6, pp. 55–56). "Companions" renders *koinonoi*, behind Jerome's *cenones*; the printed translation says "stewards" | Hostile, but the title of companion is reported on gravestones. The narrative names only the patriarchs |
 | Emperors forbade meetings; many in Phrygia | Constantine's edict, Eusebius, *Life of Constantine* 3.64; Sozomen 2.32, who says the law was not enforced against them there | Strong |
 | Pepouza in ruins; pilgrims | *Pan.* 48.14; 49.1 | One hostile witness, reporting what he had heard |
 | Christ in the form of a woman | *Pan.* 49.1 | He names Quintilla or Priscilla and cannot say which |
 | Seven women in white | *Pan.* 49.2. The Greek can mean lamps or torches | Reported only of the group he calls Quintillians, Pepuzians or Priscillians, who "come from" the Phrygians and "differ in some way", though of one mind with them. The narrative says "one group" |
 | Women presbyters and bishops; Galatians 3:28; his reply | *Pan.* 49.2–3, citing 1 Timothy 2:12. "They say" before the quotation is Holl's correction of the Greek; manuscripts read "he says" | One main witness; Augustine (*Heresies* 27) follows him |
-| Nanas | Greek epitaph, third or fourth century, upper Tembris valley. Text and English: W. Tabbernee, *Montanist Inscriptions and Testimonia* (1997), no. 68, in Oxford *Cult of Saints* E03512 | The stone is certain, her allegiance only possible. It also speaks of angelic visitations and a much-loved husband |
 | Justinian; deaths by fire in Phrygia | Procopius, *Secret History* 11 | One contemporary, bitterly hostile to Justinian. A law of 530 (Lab. no. 190), addressed to heretics generally, forbade them to assemble, baptize or share communion (*Code of Justinian* 1.5.20) |
 | The burning at Pepouza; "Now the world is overthrown" | Michael the Syrian, *Chronicle* 9.33 (Chabot vol. 2, pp. 269–270); English by S. Gero from the Syriac. Shorter in the *Chronicle of Zuqnin*, year 861 (549/550) | Late compilers held to draw on John of Ephesus, the bishop who did it. The mourners' words come through that side. Gero's English (1977) was read as quoted by M. Dell'Isola. The two accounts differ: Zuqnin says the temples were razed; Michael says the building was purified and became a church. Michael also tells of an earlier attempt, under Justin, when the people paid the local bishop five hundred gold pieces, took the bones away and left others to be burned. If so, whose bones were burned later is uncertain |
 
@@ -61,6 +59,9 @@ Epiphanius gives "I am the Lord God Almighty dwelling in a human being" and "Nei
 - **Suicide of Montanus and Maximilla:** a rumour whose reporter says "we do not pretend to know" (*HE* 5.16.15).
 - **Baptism in Montanus's name:** asserted by Basil (*Letter* 188.1), who concedes that Dionysius of Alexandria had accepted their baptism.
 - **One divine person:** Jerome and Didymus charge them all with this. Hippolytus had said it only of some. Filastrius, their opponent, says they confess Father, Son and Spirit.
+
+## Nanas
+A Greek epitaph of the third or fourth century from the upper Tembris valley remembers "the prophetess Nanas": "with hymns… she implored the immortal one; praying all day and night long she possessed the fear of God from the beginning." It also speaks of angelic visitations, in damaged and debated wording, and of a much-loved husband. Text and English: W. Tabbernee, *Montanist Inscriptions and Testimonia* (1997), no. 68, in Oxford *Cult of Saints* E03512. The stone is certain; that she belonged to this movement is only possible, so she is here and not in the narrative.
 
 ## Women in office
 As prophets, certain. As presbyters and bishops, the case rests on Epiphanius. A stone near Uşak, early third century, remembers "Ammion, presbyter", a woman, set up by "Diogas, bishop" (E. Gibson, *Greek, Roman and Byzantine Studies* 16, 1975, pp. 437–438). Gibson called it Montanist chiefly because they alone were thought to have women presbyters. Others doubt that, so the narrative leaves her out.

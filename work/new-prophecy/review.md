@@ -15,3 +15,10 @@
 | 8. Hills; unattributed convert; Rome softened; Ancyra one-sided; Gero at second hand | Fixed, or moved to the Brief |
 
 Not verified by the reviewer: several Brief-only citations (Basil, Cyril, Augustine, Firmilian, *HE* 5.3.4, Sharf, site identification, pronunciations).
+
+## Fresh listeners (second draft, text alone): a seeker, a pastor, a historian
+All three retold it accurately and heard the same answer: God's living voice, given to women as well as men. None found it machine-made or told what to feel. Sympathy at the end came "through events".
+
+**Repaired:** unclear "her", "believers", "one woman among them", "his church"; a date for Tertullian; patriarchs of a ruined town; a plain statement that most evidence comes from opponents; the Pepouza account attributed.
+**Cut on their advice:** Nanas, who only "may have been one of them" (now in the Brief); fasting and prison; the companions.
+**Left:** repeated "he says", because it tells the listener whose word it is. Rome's hesitation stays in the Brief for length.
