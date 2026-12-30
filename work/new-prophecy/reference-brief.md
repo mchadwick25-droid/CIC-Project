@@ -58,6 +58,22 @@ The Christians of the New Prophecy, called by others Phrygians, Cataphrygians, P
 ## How far we can hear them
 Their books are lost. Didymus mentions books by the women; Hippolytus knew "an infinite number"; those found at Pepouza were burned. About fifteen sayings survive. Opponents kept most; Tertullian kept the rest. He joined them from about 207, and speaks for himself and Carthage, not for Phrygia. The narrative keeps his convictions under his own name.
 
+## Words that carry more than their translation
+Four are explained in the narration; the rest are here because explaining them aloud would interrupt it.
+
+| English | Their word | What the English can lose |
+|---|---|---|
+| gifts *(narration)* | *charismata* (*Pan.* 48.1) | Built on *charis*, grace. Paul joins the two at Romans 12:6: "gifts differing according to the grace given to us" |
+| Paraclete *(narration)* | *paraklētos* (John 14–16) | Literally one called to another's side. Origen: "in Greek, Paraclete has both significations, that of intercessor and comforter" (*First Principles* 2.7.4, ANF 4, p. 286). Origen thinks "comforter" the sense for the Spirit; Tertullian uses both (*Fasting* 13; *Monogamy* 3) |
+| the end *(narration)* | *synteleia* (*Pan.* 48.2) | Also completion or consummation; Matthew's word in "the end of the age" (28:20). How Maximilla herself understood it is not recorded |
+| ecstasy *(narration)* | *ekstasis* (*HE* 5.17.1; *Pan.* 48.4–5) | Not pleasure. Epiphanius says it is used of amazement, of madness, "because of standing outside", and of Adam's deep sleep. Tertullian's Latin equivalent is *amentia*, being out of one's mind (*Against Marcion* 4.22) |
+| "I am **word**, and spirit, and power" | *rhēma* (*HE* 5.16.17) | An utterance, a thing spoken. It is not *Logos*, John's name for Christ as the Word |
+| spirit | *pneuma* | Also breath and wind |
+| prophecy | *prophēteia* | Speaking for God, which may include prediction but is not limited to it |
+| martyr | *martys* | First, a witness |
+
+The Greek of the sayings is checked in the texts. General meanings follow Origen and Epiphanius where cited, and otherwise standard Greek lexicons.
+
 ## Jerusalem
 Five witnesses, not one doctrine.
 - **Apollonius**, about 200: Montanus *named* Pepouza and Tymion Jerusalem, to gather people there.
@@ -120,10 +136,13 @@ Capitals mark the stressed syllable. "uh" is the light sound at the end of "sofa
 | Justinian | juh-STIN-ee-un | Emperor |
 | Procopius | pruh-KOH-pee-us | Historian |
 | Paraclete | PAIR-uh-kleet | The Holy Spirit in John's Gospel |
+| charismata | kuh-RIZ-muh-tuh | Gifts of grace |
+| charis | KAH-ris, hard "k" | Grace |
+| synteleia | sin-TEL-ay-uh | The end, completion |
 | lyre | LIRE, rhymes with "fire" | Stringed instrument |
 | presbyters | PREZ-bih-terz | Church elders |
 
-**How sure we are.** The stress on Pepouza and Tymion follows the accents in the printed Greek editions of Eusebius and Epiphanius: Πέπουζα, Τύμιον. We found no published spoken guide, and some modern speakers may say peh-POO-zah. The other respellings are ours, from customary English usage. Some names have a second accepted form, such as mon-TAY-nus for Montanus. Use one form throughout.
+**How sure we are.** The stress on Pepouza and Tymion follows the accents in the printed Greek editions of Eusebius and Epiphanius: Πέπουζα, Τύμιον. We found no published spoken guide, and some modern speakers may say peh-POO-zah. *Synteleia* is stressed on the second syllable in Greek: συντέλεια. The other respellings are ours, from customary English usage. Some names have a second accepted form, such as mon-TAY-nus for Montanus. Use one form throughout.
 
 ### Words the voice could misread
 In the order they are heard. The words in the first table have more than one sound, so **set them line by line. A lexicon entry applies everywhere, and would make "lead" wrong in one place or the other.**
