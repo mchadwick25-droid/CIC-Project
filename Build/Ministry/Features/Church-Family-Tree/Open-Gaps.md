@@ -4491,6 +4491,6 @@ Open:
 
 Open:
 - (a) The lines quoted from the potter's songs are Peter Meditz's published English of 1995 (http://www.voskrese.info/spl/toep.html), word for word. He made it from Euringer's German in *Oriens Christianus*, new series 3 (1913), from p. 221; his page misdates it 1917. **Ruled (Mark, 2026-12-30): "Keep and credit Meditz".** The wording and the recording stay, and the tree's notes page credits him. No reuse terms were found on the site that holds his text. Still open: the Reference Brief and the film's sources page say "Our English"; the film's page needs the credit before it goes public.
-- (b) The narrative gives "washed in the same baptism" and singing "as loudly" as Jacob of Serugh's own words. Susan Harvey says he puts them in Ephrem's mouth (couplets 105-107). The recording says it the same way. Owner: Mark.
+- (b) The narrative gives "washed in the same baptism" and singing "as loudly" as Jacob of Serugh's own words. Susan Harvey says he puts them in Ephrem's mouth (couplets 105-107). The recording says it the same way. **Ruled (Mark, 2026-12-30): "Add the note".** The recording stays, and the tree's notes page says who speaks. The film's sources page does not say it yet.
 - (c) Not opened: the *Gorgias Encyclopedic Dictionary* on Qenneshre, the *Life of Ahudemmeh*, Jacob's homilies except through Harvey, and Brock's *Bride of Light*.
 - (d) `Build/tools/generate_tree_narration.test.mjs` fails on `main` before this work: its Tertullian test expects 811 words and finds 1,578. Not touched here.
