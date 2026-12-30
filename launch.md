@@ -27,7 +27,7 @@ Two exceptions. For quality, you and the reviewer read both narratives in `bench
 - The Church Family Tree is a connected resource. This profile introduces people, stories and councils that have pieces of their own; it does not tell them in full. List those in the plan.
 - When two accounts seem to disagree, test whether they really do before saying so.
 
-**The plan (`plan.md`, one page):** your question; two or three real ways in, with your recommendation; what is core and what shows it; what the sources support or are silent on for ordinary life, worship, teaching, women, care, neighbours and rivals, and what is recorded against them; what is certain, disputed or later legend; whether the dates are right; what belongs in other pieces. **Length:** let it be as long as it needs. Mark hopes for about 8 to 10 minutes, more for a larger tradition; this is a hope, not a limit, and nothing essential is cut to reach it.
+**The plan (`plan.md`, one page):** your question; two or three real ways in, with your recommendation; what is core and what shows it; what the sources support or are silent on for ordinary life, worship, teaching, women, care, neighbours and rivals, and what is recorded against them; what is certain, disputed or later legend; whether the dates are right; what belongs in other pieces. **Length:** a target within the 5 to 8 minute guide, with reasons. It is a target, not a limit: nothing essential is cut to reach it.
 
 **For this subject, points to test, not conclusions:** <a few questions the evidence raises>
 
