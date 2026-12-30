@@ -6,7 +6,7 @@ Content note: this film speaks of torture and executions, and reports hard words
 
 ## Part 1. The pictures
 
-No picture was made by AI. Pictures are cropped, and move slowly on screen. “Modern photograph” means a colour photograph of recent decades, not a claim about how the land looked in ancient times.
+No picture was made by AI. Pictures are cropped, and move slowly on screen. “Modern photograph” means a color photograph of recent decades, not a claim about how the land looked in ancient times.
 
 - **There are no portraits of the Christians named.** No picture of Origen, Pamphilus, Porphyry, Eusebius or John from their own time is known to us. The boy shown at 11:38 is Eutyches, a boy in Egypt. The caption says that he is not Porphyry.
 - **Caesarea and Jerusalem** are shown by their own ruins. Not every wall or floor shown is known to be of Origen’s time; some are earlier or later.
@@ -14,7 +14,7 @@ No picture was made by AI. Pictures are cropped, and move slowly on screen. “M
 - **Things from other places**, such as Rome, Syria and Egypt, are named as such in the captions.
 - **What the film does not show.** The torture and executions are heard over the sea, stones, a map and plain cards. Origen’s words against the Jews are heard over open country, with a card that calls them his claim.
 
-**1. Bay at Caesarea, with the later citadel on the harbour**  
+**1. Bay at Caesarea, with the later citadel on the harbor**  
 At 0:00  
 Photo: Mustang Joe · CC0 · <https://www.flickr.com/photos/mustangjoe/53705560261/>
 
@@ -272,6 +272,8 @@ Coastlines and rivers come from Natural Earth (public domain). They are today’
 
 This is the Reference Brief for the narration. “The narrative” is the text that is read in the film.
 
+The Christians of Roman Palestine, chiefly at Caesarea and Jerusalem, about 190–311. For readers who want the evidence behind the narrative.
+
 ### Short titles
 
 - **HE** Eusebius, *Church History*, tr. A. C. McGiffert (*Nicene and Post-Nicene Fathers*, NPNF, series 2, vol. 1, 1890).
@@ -345,13 +347,13 @@ Quotations from the Latin and Greek are our own English, checked against the ori
 
 ### Christ speaking in the Scriptures
 
-This was the centre of Origen's preaching, stated most directly on Luke 4. The narrative quotes it (*Luke* hom. 32.2). The same sermon ends by wishing that all present, "catechumens and faithful, women and men and infants", would look on Jesus with the eyes of the soul.
+This was the center of Origen's preaching, stated most directly on Luke 4. The narrative quotes it (*Luke* hom. 32.2). The same sermon ends by wishing that all present, "catechumens and faithful, women and men and infants", would look on Jesus with the eyes of the soul.
 
 His method was allegorical: beneath the story lay a meaning about Christ and the soul. He did not usually deny the story, though he thought some passages were never meant literally. Admirers found the Old Testament opened to them. When Deuteronomy was read, some said it was "as though there were no Gospels to read" (Wilken, on a Psalm sermon). The philosopher Porphyry said that he read Greek ideas into Jewish books (HE VI.19). In sermon 13 the "Philistines" who choke the wells include bad teachers, scribes and Pharisees, and hostile powers, so the image carries polemic as well as promise.
 
-Pamphilus's *Defence of Origen*, written in prison, reports that critics accused his admirers of ranking him with the prophets and apostles.
+Pamphilus's *Defense of Origen*, written in prison, reports that critics accused his admirers of ranking him with the prophets and apostles.
 
-**Is this distinctive?** All churches read Scripture and believed that it spoke of Christ. What marks Palestine is the quantity of evidence for textual labour: Origen's six-column Bible (the Hexapla, HE VI.16), the libraries at Jerusalem and Caesarea, and the corrected copies.
+**Is this distinctive?** All churches read Scripture and believed that it spoke of Christ. What marks Palestine is the quantity of evidence for textual labor: Origen's six-column Bible (the Hexapla, HE VI.16), the libraries at Jerusalem and Caesarea, and the corrected copies.
 
 ### The objection to allegory
 
@@ -391,15 +393,17 @@ Most of Origen's sermons on Genesis, Exodus, Leviticus, Numbers, Joshua, Ezekiel
 
 "Gentiles" (Greek *ethnē*, "nations") is a biblical and church term for those who were not Jews. It was used of them, and by Christians of themselves, and was not the name of a community.
 
+These entries were made from the sources listed in this Brief. They have not been compared with the studio's interpretive lexicon, which was outside the limits set for this piece.
+
 ### The land
 
 Christians from elsewhere came to see and pray, and local people showed them places. Eusebius, writing probably between 314 and 324, says that believers came from all parts of the world to worship on the Mount of Olives, at the cave shown there (DE VI.18), and hurried to Bethlehem "from the ends of the earth" (DE I.1).
 
-Scholars disagree about what to call this. Joan Taylor (*Christians and the Holy Places*, 1993) finds no evidence that Christians venerated holy places before the fourth century; others see early pilgrimage. We say only that they came, prayed, enquired and were shown. Origen held both things together: he sought the places, and preached that God is not to be sought in a place.
+Scholars disagree about what to call this. Joan Taylor (*Christians and the Holy Places*, 1993) finds no evidence that Christians venerated holy places before the fourth century; others see early pilgrimage. We say only that they came, prayed, inquired and were shown. Origen held both things together: he sought the places, and preached that God is not to be sought in a place.
 
 Constantine did not rule Palestine until 324. The great churches at Jerusalem and Bethlehem come after this story.
 
-### Jewish neighbours
+### Jewish neighbors
 
 Caesarea had a large and learned Jewish community. Origen depended on Jewish teachers for Hebrew and for interpretations. The Talmud has Rabbi Abbahu, of Caesarea, say that the sages of the land of Israel study the Bible closely because they live among *minim*, "heretics", who dispute with them (Avodah Zarah 4a). These are often taken to be Christians, though the word is wider and the text was edited later.
 
@@ -423,7 +427,7 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 
 - **Emmaus.** One Christian is known there: the scholar Julius Africanus, who went on an embassy to the emperor, after which the town was refounded as Nicopolis (Jerome, *Illustrious Men* 63). No congregation is described. That he was a bishop is a late report. He told a correspondent that no lie should be contrived for the glory of Christ (*Letter to Aristides* 1). Whether his town was Luke's Emmaus is disputed.
 - **Origen's torture** in prison under Decius, 250–251. He survived, and died a few years later (HE VI.39).
-- **Gregory,** a student who stayed for years with Origen, and in his farewell speech said that love had been kindled in him "like some spark", for the Word and for his teacher (*Address* VI).
+- **Gregory,** a student who stayed for years with Origen, and in his farewell speech said that love had been kindled in him "like some spark", for the Word and for his teacher (*Address* VI). He was in the first draft, and gave way to the comparison of the Scriptures.
 - **Seleucus,** dismissed from the army for his faith, who became "a visitor … of lonely orphans, and of destitute widows", and was beheaded on the same day (MP long p. 43).
 - **The prophets' names.** The five Egyptians had been named after idols, and called themselves Elijah, Isaiah and the like (MP short 11.8).
 - **Divisions.** Eusebius admits greed for power, unlawful ordinations and "schisms among the confessors themselves" during the persecution (MP short 12), and attacks of bishop on bishop before it (HE VIII.1.7–8).
@@ -451,6 +455,7 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 **Read in the original or in a published translation for this piece:** every sermon quoted in the narrative (Latin or Greek); Eusebius, with the Greek for John, Porphyry and the man from "Jerusalem"; *Against Celsus*; the *Letter to Africanus*; Jerome; the Greek of the three Megiddo inscriptions, with Leah Di Segni's translations, in the Hebrew University corpus; the Greek of the prison note, as printed in the HAL article; Cassius Dio 69.12, in E. Cary's translation (at livius.org).
 
 **Known only at second hand:**
+
 - the Megiddo excavation report (Tepper and Di Segni, 2006) and the arguments for a later date;
 - the coin evidence on Aelia;
 - Joan Taylor's book;
