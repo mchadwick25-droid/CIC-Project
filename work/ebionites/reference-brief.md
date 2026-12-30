@@ -39,7 +39,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | No meat; honey; end of sacrifice | *Panarion* 30.13.4–5, 30.15.3–4, 30.16.5, 30.22.4 | The Gospel lines are quoted; how widely they were lived is unknown |
 | Forgiveness | Jerome, *Against the Pelagians* III.2, modernized | Strong that Jerome reports it; compare Matthew 18:21–22 and Luke 17:4 |
 | Grieving a brother's spirit | *On Ezekiel* 18:7 | Strong that Jerome reports it |
-| Justin and Trypho | *Dialogue* 47 (ANF 1, checked against Archambault's Greek), shortened | Strong for Justin. He names neither group. He also says they keep the Law from "weak-mindedness", |
+| Justin and Trypho | *Dialogue* 47 (ANF 1, checked against Archambault's Greek), shortened | Strong for Justin. He names neither group. He also says they keep the Law from "weak-mindedness" |
 | Ebionites and Paul | Irenaeus I.26.2; Origen V.65; Eusebius III.27.4 | Strong |
 | The story of the priest's daughter | *Panarion* 30.16.8–9, from their *Ascents of James* | One hostile witness, quoting a book now lost. The story itself is a slander |
 | Nazoraeans on Galilee and Paul | *On Isaiah* 9:1 | Strong that Jerome reports it |
