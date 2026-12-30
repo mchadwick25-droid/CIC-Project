@@ -316,5 +316,33 @@
   "caption": "Marcus Aurelius, emperor at the time · marble head, 2nd century · Archaeological Museum, Heraklion",
   "credit": "Photo: Jebulon · CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Head_Marcus_Aurelius_archmus_Heraklion.jpg"
+ },
+ "well.jpg": {
+  "caption": "A woman at a well, wall painting from the baptistery of the house church, Dura-Europos, Syria, about 240. Yale University Art Gallery",
+  "credit": "Yale University Art Gallery · Public domain",
+  "source": "https://artgallery.yale.edu/collections/objects/34502",
+  "note": "Usually taken as the Samaritan woman of John 4; some scholars see Mary at the Annunciation. About ninety years later than Justin, and from Syria, not Rome. Cropped to the figure, and brightened so that she can be seen."
+ },
+ "school.jpg": {
+  "caption": "A teacher with his pupils, cast of a tomb relief from Neumagen, Germany, about 180–185. Cast in the Pushkin Museum, Moscow; original in Trier",
+  "credit": "Photo: Shakko · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Roman_school.jpg"
+ },
+ "academy.jpg": {
+  "caption": "Philosophers, often called Plato’s Academy, mosaic, Pompeii, 1st century BC. National Archaeological Museum, Naples, 124545",
+  "credit": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:MANNapoli_124545_plato%27s_academy_mosaic.jpg",
+  "note": "The men are not named on the mosaic. Its border is cropped out."
+ },
+ "isaiah.jpg": {
+  "caption": "The Great Isaiah Scroll, Qumran, about 125 BC. Israel Museum, Jerusalem",
+  "credit": "Photographs by Ardon Bar Hama · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg"
+ },
+ "prophets.jpg": {
+  "caption": "Greek scroll of the Minor Prophets, Zechariah 9, Nahal Hever, Judaea, about 50 BC–AD 50",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Nahal_Hever2.jpg",
+  "note": "The name of God is written in old Hebrew letters within the Greek. The file is marked Biblical-data.org; the film shows a part without the mark."
  }
 }
