@@ -61,6 +61,9 @@ So **these Nazoraeans accepted Paul's mission to the nations**, kept the Law, re
 - On Paul (30.16.8–9, from their *Ascents of James*): a Greek who became a convert to marry the priest's daughter, was refused, and in anger wrote against circumcision, Sabbath and Law.
 - A sick person goes down into the water and calls on heaven, earth, salt, water, winds, angels of righteousness, bread and oil: "Help me, and take away my pain" (30.17.4). Epiphanius credits this to Elchasai's influence.
 
+- **The Spirit at the baptism** (Jerome, *On Isaiah* 11.2; Vallarsi lines 12386 ff. and the PL 24 scan lines 9778–9786): "Fili mi, in omnibus prophetis exspectabam te, ut venires, et requiescerem in te. Tu es enim requies mea, tu es filius meus primogenitus, qui regnas in sempiternum." Jerome: from the Gospel "mentioned above", written in Hebrew, "which the Nazoraeans read".
+- Justin 48.4, Greek (Archambault): "of **your** race" (*hymeterou*), an editor's reading; ANF prints "our".
+
 ## 3. The "Clement" books (anf08)
 Fourth-century Syrian (usual view) novels about Clement and Peter, reworking older material. Epiphanius says the Ebionites used a *Circuits of Peter* by Clement and an *Ascents of James*. The books as we have them never call their people Ebionites or Nazoraeans. Safe use: "a book some of them used in an earlier form", with the uncertainty said.
 - *Homilies* 8.5–7: Moses and Jesus are one teaching. "God accepts him who has believed either of these"; whoever recognizes both "has been counted rich in God". The best positive statement of the outlook, but not certainly theirs.
@@ -96,13 +99,14 @@ Fourth-century Syrian (usual view) novels about Clement and Peter, reworking old
 - Jerome sometimes joins them (*On Matthew* 12.13). In Letter 112 he moves from "Ebionites" to "Nazoraeans", and it is argued whether he means one or two.
 - Scholars: Ray Pritz argues for distinct Nazoraeans; Petri Luomanen that Epiphanius's Nazoraeans are his construction (known here only through search summaries; **their books must be consulted or cited as unseen**).
 - Working judgement: a family of related communities with real differences, and names that others did not use consistently. Not two tidy sects.
+- Scholarship actually read (second round): Frédéric Manns, "Le judéo-christianisme nazoréen", *Estudios Bíblicos* 63 (2005) 481–525; Michael Kok, "The Nazarenes", *The Jesus Memoirs* (2021), which sets out three positions; Robert Price's review of Pritz; Karin Hedner Zetterholm, "A Reception of Pauline Ideas", *Religions* 15 (2024) 903. Luomanen, Pritz, Klijn and Reinink, Skarsaune and Gregory are known only through these, publishers' descriptions or search summaries.
 
 ## 7. Origins and end
 - Flight from Jerusalem to Pella before 70: Eusebius III.5.3; Epiphanius links it to both groups. Historicity debated.
 - Fifteen Jerusalem bishops "of the circumcision" until Hadrian; after 135 Jews barred from the city, and the church there Gentile (Eusebius IV.5–6).
 - Bar Kokhba punished Christians who would not deny Christ (Justin, *First Apology* 31; Eusebius IV.8.4).
 - Epiphanius 29.9.2: cursed three times daily in synagogues, "May God curse the Nazoraeans", because though Jews they preach Jesus as Christ. Jerome confirms the cursing (*On Isaiah* 5.18; 49.7; 52.5) but takes it as aimed at all Christians.
-- Theodoret II.11 (PG 83; Library file lines 31782–31792): of the Ebionites and others "not even a small remnant is left … not even their names are known to most people" (ours). **The Nazoraeans are not in his list.**
+- Theodoret II.11 (PG 83; Library file lines 31782–31792): of the Ebionites and others "not even a small remnant is left … not even their names are known to most people" (ours). **The Nazoraeans are not in his list.** He treats them earlier, II.2 (Greek at Library file line 31073): "The Nazoraeans are Jews, honouring Christ as a righteous man, and using the Gospel called according to Peter. Eusebius says these heresies arose under Domitian. Justin the philosopher and martyr, Irenaeus and Origen wrote against them." The list in II.11 is of groups which, he says, attacked the divinity of the Only-begotten. The omission may be deliberate or careless. He cites books, not a meeting. Serapion of Antioch had found the Gospel of Peter at Rhossus in Syria among people he linked with Docetists (Eusebius VI.12), so its use by Nazoraeans is unconfirmed; Manns thinks Theodoret confuses them with Ebionites.
 - Later claims (medieval Arabic and Latin notices) are not secure evidence of continuity. Not researched further.
 
 ## 8. Recorded against them
@@ -113,7 +117,7 @@ Paul slandered (30.16.8–9); refusal of close fellowship or table with others (
 - "Ebion" the founder is a mistake from the name (Hebrew *evyon*, poor); Epiphanius's story of John fleeing him in the baths belongs to legend.
 - Epiphanius's Ebionites who reject meat, sacrifice and prophets sit oddly with Irenaeus's Law-keepers. Either change over time, another community, or his reading of the "Clement" books into them.
 
-## 10. Still to do after approval
-Consult Luomanen, Pritz, Klijn and Reinink (bibliographic check at least); Justin 48 Greek; *Didascalia* on believers from the Jewish people; the rich-man fragment in the Latin Origen on Matthew 19; the date and wording of the Isaiah passages against a clean text; page references; pronunciations.
+## 10. Not done
+Luomanen, Pritz, Klijn and Reinink, Skarsaune and Gregory at first hand; *Didascalia* on believers from the Jewish people; the rich-man fragment in the Latin Origen on Matthew 19; the date and wording of the Isaiah passages against a clean text; page references; pronunciations.
 
 Overviews used only to see what is treated as central: Wikipedia ("Ebionites", "Nazarene (sect)"), *Jewish Encyclopedia* and *Catholic Encyclopedia* articles. Britannica refused access; two scholarly articles could not be opened.
