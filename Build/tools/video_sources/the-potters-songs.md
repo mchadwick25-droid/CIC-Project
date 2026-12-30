@@ -301,7 +301,7 @@ Two short titles recur. *Lives* is the *Lives of the Eastern Saints* by John of 
 | In the narrative | Basis | Confidence |
 |---|---|---|
 | Jacob of Serugh discovered Simeon the Potter | Sebastian Brock, "Shemʿun Quqoyo", *Gorgias Encyclopedic Dictionary*; medieval notices confirm the potter, village and region | Good for the man; the meeting is a brief report |
-| The Christmas songs are his | Manuscript of the 8th or 9th century, British Library Add. 14520 | Probable. Our English was made from a German version |
+| The Christmas songs are his | Manuscript of the 8th or 9th century, British Library Add. 14520 | Probable. The English quoted from the songs, here and below, is by Peter Meditz (1995), from Sebastian Euringer's German (1913) |
 | His trade gives the Adam line its force | Our reading | An interpretation; the songs never mention pottery. That God formed Adam from the ground is Genesis 2:7 |
 | Few could read; preachers chanted long verse homilies | Susan Harvey, "Music as Liturgy", pp. 373–374 | A modern scholar's summary; well established |
 | Women sang the teaching hymns | Church law from the 5th century (canons of Rabbula, 20 and 27); Jacob; Ephrem | Strong |
@@ -405,6 +405,7 @@ The 2011 Gorgias dictionary gives 400,000 to 500,000 members in the Middle East,
 - John of Ephesus, *Lives of the Eastern Saints*, tr. E. W. Brooks (1923–25), and *Ecclesiastical History, Part Three*, tr. R. Payne Smith (1860).
 - Susan Ashbrook Harvey, *Asceticism and Society in Crisis* (1990); "Revisiting the Daughters of the Covenant" (2005); "Music as Liturgy" (*JISOCM* 4.2).
 - *The Hymns of Severus of Antioch and Others*, tr. E. W. Brooks, *Patrologia Orientalis* 6–7 (1909–11).
+- "The Nine Potter Songs", tr. Peter Meditz (1995), St Pachomius Library, from Sebastian Euringer's German edition, *Oriens Christianus*, new series 3 (1913), from p. 221. This is the English quoted in the film. <http://www.voskrese.info/spl/toep.html>
 - Sebastian Brock, *Bride of Light* (1994), with a direct translation of the potter's songs, which we were not able to consult.
 - *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, online edition.
 - Evagrius, *Ecclesiastical History*, tr. E. Walford (1846).
