@@ -6,7 +6,7 @@ Content note: this film describes execution, persecution, famine, and harsh word
 
 ## Part 1. The pictures
 
-No picture was made by AI, and no modern person appears in the film. A picture marked “Later imagining” on screen was made long after the person it shows. “Modern photograph” means a colour photograph of recent years. Pictures are cropped, and move slowly on screen.
+No picture was made by AI. No modern person is shown, apart from a few tiny figures beside the palace in the photograph of 1909. A picture marked “Later imagining” on screen was made long after the person it shows. “Modern photograph” means a colour photograph of recent years. Pictures are cropped, and move slowly on screen.
 
 Very little survives from the churches of Edessa and Nisibis in these years. Where we found nothing, the film borrows from neighbours of the same centuries. Chief among them is Dura-Europos, a town on the Euphrates in Syria. It was destroyed about 256, and its painted church and synagogue were preserved under the earth.
 
@@ -127,7 +127,7 @@ Cropped to leave out modern buildings and a pylon. Habib’s villages were near 
 **25. Outside the town on the site of Edessa, photographed in 1911**  
 At 4:28  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/6242>  
-Edges of the scan cropped.
+Edges of the scan cropped. The gravestones on the slope belong to a later cemetery, not to Habib’s time.
 
 **26. City wall of Nicaea, now İznik, Turkey**  
 At 4:49  
