@@ -28,9 +28,8 @@ Could say why someone would have belonged. Found neither criticism nor persecuti
 
 **Verdict: ready after three small wording fixes,** all made: *eucharistia* no longer said to take its name from the thanksgiving; *apologia* defined as a speech for the defence; "collected" for a repeated "gave". The reviewer judged *logos* and *chrestos* the strongest, *apologia* the weakest, and found no important word missing. Corrections to the Brief's "Words" section were also made. These last edits follow the reviewer's suggested wording and have not been re-read by the reviewer.
 
-**Left for Mark**
+## 5. Mark's decisions
 
-- "Justin, who asked that no one be condemned for a name, laid the death of Jesus upon a whole people": the comparison is the narrator's.
-- "For centuries afterwards Christians would bring that charge against Jews": steps outside their time.
-- "These were educated men, pleading a cause": the narrator's caution.
-- Length.
+The three narrator's sentences stay, two of them refined in his words. His principle for the narrator's voice is recorded in the Reference Brief and in `note-for-coordinating-thread.md`.
+
+**Open:** the trial scene has not been compared with Musurillo's 1972 edition. The Brief lists what to check. Pronunciations need confirming.

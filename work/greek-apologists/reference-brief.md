@@ -37,11 +37,12 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 | "We pray for you"; the parting | Dial 96, 108, 133; 142 | Strong as Justin's account |
 | The wife, Ptolemaeus and Lucius | 2 Ap 2, 3 | Good: one writer, close in time and place. She is unnamed. Justin says she and her husband had both lived loosely; that she tried to persuade him, stayed for a time at her friends' urging, then divorced him; and that when he accused her she petitioned the emperor for time to settle her affairs, which was granted. What became of her we do not know. A third man was condemned too |
 | Rusticus had taught Marcus | Marcus Aurelius, *Meditations* I | Strong |
+| Rusticus as prefect | Named in the trial record; about 160-168 in modern lists | Good. The exact years vary between lists |
 | The trial | See "The trial record" | Good in substance |
 
 ## Words
 
-The Library copy we use holds no interpretive lexicon, so these entries have not been aligned with one. Justin's Greek is checked in the Library's texts. Theophilus, Eusebius, Tertullian (who wrote in Latin) and Melito were read in translation. Pronunciations are suggestions, to be confirmed before recording; they mix older and later Greek usage.
+The Library copy we use holds no interpretive lexicon, so these entries have not been aligned with one. Justin's Greek is checked in the Library's texts. Theophilus, Eusebius, Tertullian (who wrote in Latin) and Melito were read in translation. The stresses agree with the reconstructed ancient pronunciations given by Wiktionary. The vowels mix older and later Greek usage and should be confirmed before recording.
 
 | Term | How it was used | In the narrative | Say |
 |---|---|---|---|
@@ -68,7 +69,7 @@ It survives in three Greek versions. The narrative follows the shortest, which i
 - The short version ends by saying that the seven "completed their witness", or martyrdom; the fuller one says that they were beheaded. Beheading is the penalty Rusticus names to Justin in both.
 - Liberianus and Chariton also confess. They are counted but not named.
 
-None of this is a neutral transcript. It has been copied and edited by Christians. Its shape resembles Roman court records, and it has no miracles. We know the short version through the studies of Pio Franchi de' Cavalieri (1902, 1920), which report its readings, not through the modern edition of H. Musurillo (1972). Rusticus was prefect from about 162 to 168; Justin's death is usually put about 165.
+None of this is a neutral transcript. It has been copied and edited by Christians. Its shape resembles Roman court records, and it has no miracles. We know the short version through the studies of Pio Franchi de' Cavalieri (1902, 1920), which report its readings, not through the modern edition of H. Musurillo (1972), which we have not been able to open. See "Still to be checked". Modern lists make Rusticus prefect from 160 or 162 to 167 or 168, and Urbicus, who condemned Ptolemaeus, from 146 to 160; Justin's death is usually put about 165.
 
 **The bath.** The short version calls it the bath "of Myrtinus", others "of Martinus" or "Timiotinus". All may be corrupt. It has not been found.
 
@@ -78,8 +79,10 @@ None of this is a neutral transcript. It has been copied and edited by Christian
 
 ## Where the narrator speaks
 
+Mark's principle for this piece: the narrator may exercise responsible historical judgment, supply necessary context, identify contradictions the evidence supports, explain consequences, and acknowledge the limits of what survives. The narrator does not direct the listener's moral or theological conclusions. These are the places where that freedom is used:
+
 - **"Their neighbours held it against them that they were new."** A summary of Celsus and Autolycus; compare *Epistle to Diognetus* 1. In that world, age gave a teaching authority.
-- **"These were educated men, pleading a cause."** Our caution to the listener.
+- **"These were educated men, pleading a cause. We have no surviving accounts from the workmen and old women they described."** A judgement about the evidence. It says that no account survives, not that none was written.
 - **"Justin, who asked that no one be condemned for a name, laid the death of Jesus upon a whole people."** The comparison is ours. It sets 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
 - **"For centuries afterwards."** A plain historical fact stated without a single source in the text. In 1965 the Second Vatican Council's declaration *Nostra Aetate* rejected the charge. It had long been used to justify contempt for Jews and violence against them.
 - **"Would later be known as the Apologists. Each wrote on his own account."** The name is a later label. They address different readers, and we know of no common plan.
@@ -160,8 +163,21 @@ The anonymous *Epistle to Diognetus*, with its famous passage on Christians as "
 - Efthymios Rizos, Cult of Saints in Late Antiquity database, E00358 (2016).
 - Not consulted, and recommended: H. Musurillo, *The Acts of the Christian Martyrs* (1972); R. M. Grant, *Greek Apologists of the Second Century* (1988); H. G. Snyder, "Above the Bath of Myrtinus", *Harvard Theological Review* 100 (2007).
 
+## Still to be checked before recording
+
+Compare the trial scene with H. Musurillo, *The Acts of the Christian Martyrs* (Oxford, 1972), pp. 42-47, the shortest version (A), Greek and English:
+
+1. Rusticus's first question, about Justin's life, and the answer (section 2).
+2. The question where they meet; the bath of Myrtinus; "the words of truth" (section 3).
+3. Charito's answer, "by the gift of God" (section 4).
+4. Hierax: a Christian "for a long time"; his parents dead; torn away from Phrygia.
+5. Paeon, "from our parents"; Euelpistus and Cappadocia; that neither "slave of Caesar" nor an order to sacrifice appears in A.
+6. "I do not suppose it; I am certain of it" (section 5), the sentence, and the close (section 6).
+
+It is in copyright; the online library copy is not open to readers, and we did not use unauthorized copies. The Oxford Cult of Saints summary of version A, made from Musurillo's text, agrees with our scene in outline: the bath, Hierax "a Christian of old", Paeon and Euelpistus raised as Christians, Cappadocia and Phrygia, and the sentence. It does not give the wording, and it does not mention the opening question about Justin's life. That question rests on Franchi de' Cavalieri's two reports of the manuscript, which agree.
+
 ## For the reader's voice
 
-From Wiktionary and Wikipedia, respelled: Antioch, *AN-tee-ok*; Aristides, *arr-iss-TY-deez*; Athenagoras, *ath-uh-NAG-er-us*; Autolycus, *aw-TOL-ih-kus*; Cappadocia, *kap-uh-DOH-shuh* or *-DOH-kee-uh*; Celsus, *SEL-sus*; Phrygia, *FRIJ-ee-uh*; Sardis, *SAR-dis*; Tatian, *TAY-shun*; Theophilus, *thee-OFF-ih-lus*.
+From Wiktionary and Wikipedia, respelled (Irenaeus is also said *ih-rih-NAY-us*): Antioch, *AN-tee-ok*; Aristides, *arr-iss-TY-deez*; Athenagoras, *ath-uh-NAG-er-us*; Autolycus, *aw-TOL-ih-kus*; Cappadocia, *kap-uh-DOH-shuh* or *-DOH-kee-uh*; Celsus, *SEL-sus*; Phrygia, *FRIJ-ee-uh*; Sardis, *SAR-dis*; Tatian, *TAY-shun*; Theophilus, *thee-OFF-ih-lus*; Irenaeus, *eye-rih-NEE-us*; Ptolemaeus, *tol-ih-MEE-us*; logos, *LOG-oss*.
 
-No dictionary source found; suggested, to be confirmed before recording: Charito, *KAR-ih-toh*; Euelpistus, *yoo-el-PIS-tus*; Hierax, *HY-er-aks*; Irenaeus, *eye-reh-NEE-us*; logos, *LOG-oss*; Melito, *MEL-ih-toh*; Paeon, *PEE-on*; Ptolemaeus, *tol-eh-MEE-us*; Rusticus, *RUS-tih-kus*; Trypho, *TRY-foh*.
+No dictionary source found; suggested, to be confirmed before recording: Charito, *KAR-ih-toh*; Euelpistus, *yoo-el-PIS-tus*; Hierax, *HY-er-aks*; Melito, *MEL-ih-toh*; Paeon, *PEE-on*; Rusticus, *RUS-tih-kus*; Trypho, *TRY-foh*.
