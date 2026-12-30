@@ -28,3 +28,19 @@ Cutting the exile report had removed Bishop Demetrian, so Paul seemed to follow 
 "The piece is ready to go to Mark."
 
 For information: about 1,950 words, roughly 13 minutes at 150 words a minute. Not verified: Connolly's printed text (an online transcription was used), Chrysostom's Greek (illegible in the scan), and the modern scholarship.
+
+## Trimmed version, compared with the draft (two rounds)
+
+The draft was cut from about 1,970 spoken words to 1,654, just under 12 minutes at 140 words a minute. The reviewer compared the two.
+
+| Finding | Action |
+|---|---|
+| Without Antioch's own priest, Paul's fall looked like the work of outsiders alone (Eusebius 7.29) | Priest and debate restored |
+| Joined sentences dated the rebuilding of the church without evidence (Theodoret 1.2) | Separated again |
+| Theophilus's judgment on false teachings had become the narrator's | "he said" restored |
+| Scripture nearly gone from the common life | "from the prophets and the Gospel" restored at the vigil |
+| Two seams: the bishops before Paul, and the paragraph on trades | Rewritten |
+| Citizens' petition cut (optional) | Restored in brief form |
+| Reference Brief discussed left-out episodes before telling them | Reordered |
+
+On the final wording: "ready to go to Mark." It saw nothing further that could go without losing a component. Not verified: as in Round 3 above. A few passages unchanged from the reviewed draft were not checked again.

@@ -14,7 +14,25 @@ The common life in the narrative (Sunday, baptism, widows, orphans, the Easter f
 
 **Eusebius** wrote as a bishop and an advocate for the church. He quotes documents at length, and he chooses which. He lived through the last persecution and had heard Dorotheus of Antioch preach.
 
-**Theophilus, *To Autolycus*.** Written soon after 180, so about ten years before the narrative's stated period. It is used because it is the only complete work by a leader of this church to survive from the period or the generation before it. (The letters of Ignatius, bishop of Antioch, are earlier, from the first half of the second century.) It is addressed to a pagan and never names Jesus. The narrative's outline of Christian belief comes from the Didascalia.
+**Theophilus, *To Autolycus*.** Written soon after 180, so about ten years before the narrative's stated period. It is used because it is the only complete work by a leader of this church to survive from the period or the generation before it. (The letters of Ignatius, bishop of Antioch, are earlier, from the first half of the second century.) It is addressed to a pagan and never names Jesus. What the narrative says of Christian belief comes mainly from the Didascalia.
+
+## Episodes and detail the narrative leaves out
+
+**More from the handbook.** The people prayed facing east. Whoever stays away from the assembly causes "the body of Christ to be short of a member". The prayer of an angry person is not heard. The bishop is not to listen to those "who are without mercy", who say that the company of sinners defiles them. Christians have no need of pagan books: for history there is the Book of Kings, and for songs the Psalms of David. An orphan boy should be taught a craft, so that he can earn his living. Christians should not be ashamed to visit prisoners for the faith.
+
+**Domninus.** During a persecution a Christian named Domninus left the church for Jewish worship. Serapion wrote to him, but what he wrote is lost (Eusebius 6.12). The uncertainties are given below.
+
+**The bishop after Serapion**, Asclepiades, had himself stood firm under persecution. Another bishop, in prison for his faith, wrote to Antioch that news of the choice had made his chains "light and easy" (6.11).
+
+**The meeting about the lapsed.** Bishops were called to Antioch to settle the question of those who had sacrificed. Fabius died, and Demetrian followed him (6.46). The report that the churches of the East were at peace comes from Dionysius of Alexandria (7.5).
+
+**The actress and the Persians.** Ammianus, a Roman historian of the late fourth century, tells how the people of Antioch were sitting in the theatre when an actress stopped in the middle of the play. "Unless I am dreaming," she said, "here are the Persians." Then arrows came down on the crowd, and the city was burned (23.5.3).
+
+**More of the charges against Paul.** He scolded people who would not wave their handkerchiefs as if at the theatre. He had women sing psalms to himself at Easter. He and his clergy kept women in their households, whom the people of Antioch called *subintroductae*. The priest who brought his teaching into the open, Malchion, was also head of a school of Greek rhetoric (7.29-30).
+
+**Scholars among the priests.** Dorotheus learned Hebrew, and Eusebius remembered hearing him explain the Scriptures in church (7.32). Lucian's work on the text was such that a century later there were copies that went by his name (Jerome, *Illustrious Men* 77).
+
+**The last persecution.** Two young sisters of Antioch were drowned in the sea (8.12).
 
 ## Points of uncertainty
 
@@ -34,7 +52,7 @@ The common life in the narrative (Sunday, baptism, widows, orphans, the Easter f
 
 **Fabius and the lapsed.** That Fabius leaned toward the stricter party is Eusebius's judgment. Nothing by Fabius survives. The strict party followed Novatian of Rome, whom Eusebius calls Novatus. No source tells us how many Christians of Antioch sacrificed under Decius.
 
-**The Persian capture.** Shapur I took Antioch in the 250s, perhaps twice; the dates 253, 256 and 260 are all argued. Ammianus wrote more than a century later. The Chronicle of Seert, some seven centuries later, says that priests from Antioch were among captives settled in Persia, and that Bishop Demetrian fell ill and died of grief in exile. The narrative leaves this out as late and contradicted: Eusebius says he died in Antioch. The Chronicle also has Paul become bishop while Demetrian was still alive, between two exiles.
+**The Persian capture.** Shapur I took Antioch in the 250s, perhaps twice; the dates 253, 256 and 260 are all argued. Ammianus wrote more than a century later. The Chronicle of Seert, some seven centuries later, says that priests from Antioch were among captives settled in Persia, and that Bishop Demetrian fell ill and died of grief in exile. It is left out as late and contradicted: Eusebius says he died in Antioch. The Chronicle also has Paul become bishop while Demetrian was still alive, between two exiles.
 
 **Paul of Samosata.** The charges come from the letter of the bishops who deposed him. Accusations of greed, luxury and improper company with women were common in ancient polemic. They admit that his conduct would not have needed judging, since he was already outside the faith. The letter also shows that he had support: people who applauded him and sang his praises, clergy he had enriched, and neighbouring bishops who preached as he did. Domnus, who replaced him, was the son of Demetrian, the bishop before Paul. Fuller statements of his teaching survive in later collections, and their authenticity is disputed. He is often called an official of Queen Zenobia of Palmyra. The letter says only that he preferred the title *ducenarius*, a Roman official rank, to that of bishop, and the link to Zenobia is doubted. The synod's date is usually given as 268 or 269.
 
@@ -46,9 +64,9 @@ The common life in the narrative (Sunday, baptism, widows, orphans, the Easter f
 
 ## People the narrative does not name
 
-- The bishop after Serapion was Asclepiades. The imprisoned bishop who wrote to Antioch was Alexander, later of Jerusalem, and his letter was carried by "Clement, the blessed presbyter", usually taken to be Clement of Alexandria (Eusebius 6.11).
+- The imprisoned bishop who wrote to Antioch about Asclepiades was Alexander, later of Jerusalem. The narrative leaves his letter out. It was carried by "Clement, the blessed presbyter", usually taken to be Clement of Alexandria (Eusebius 6.11).
 - The bishop of Alexandria who wrote to Fabius was Dionysius. The old man in his story was called Serapion, like the earlier bishop of Antioch (6.44).
-- The priest who exposed Paul was Malchion (7.29). The priest who learned Hebrew was Dorotheus (7.32).
+- The priest who exposed Paul was Malchion (7.29). The man chosen in Paul's place was Demetrian's son, Domnus (7.30).
 - The bishop who began to rebuild the church was Vitalis, and Philogonius finished it (Theodoret, *Church History* 1.2).
 
 ## Whose English
@@ -63,7 +81,7 @@ The common life in the narrative (Sunday, baptism, widows, orphans, the Easter f
 | "a tribunal and lofty throne"; "Jesus Christ is from below" | The bishops' letter, in Eusebius 7.30 | McGiffert |
 | "I am a Christian" (Lucian) | Chrysostom, *On the Holy Martyr Lucian* | Ours, from the Latin translation in PG 50 |
 
-The order of Theophilus's words is kept, and "he said" is inserted. Connolly's text was read in an online transcription, not against the printed book. Everything else is paraphrase.
+Quotations that appear only in this brief are included. The order of Theophilus's words is kept, and "he said" is inserted. Connolly's text was read in an online transcription, not against the printed book. Everything else is paraphrase.
 
 ## Sources
 
