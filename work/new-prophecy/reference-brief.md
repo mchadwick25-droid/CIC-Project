@@ -17,7 +17,7 @@ The Christians of the New Prophecy, called by others Phrygians, Cataphrygians, P
 | "Do not listen to me. Listen to Christ" | *Pan.* 48.12 | As above. Not in the narrative: *Pan.* 48.13, where she says she is sent, willing or unwilling, as "partisan, revealer, interpreter" of "this labour, covenant and promise", compelled "to learn the knowledge of God" |
 | "The New Prophecy" | Tertullian, *Against Marcion* 3.24, 4.22; Serapion, "the new prophecy, so called", *HE* 5.19.2 | Strong |
 | Same Scriptures, God and resurrection hope | *Pan.* 48.1. Compare Hippolytus, *Refutation* 8.12 (ANF 5, pp. 123–124), and Tertullian, *Fasting* 1 | Strong for the main body. Some were accused of making Father and Son one person; see below |
-| "We must receive the gifts" | *Pan.* 48.1: "We must, they say, receive the gifts also" | Their claim in an opponent's report |
+| "We must receive the *charismata*" | *Pan.* 48.1: "We must, they say, receive the gifts also" (Greek *charismata*) | Their claim in an opponent's report |
 | John's Gospel; the Paraclete speaking in the new prophets | John 14–16. Tertullian, *Veiling of Virgins* 1 and *Monogamy* 2; Hippolytus as above; Jerome, *Letter* 41.1 | Strong. Tertullian also insists that the Spirit teaches nothing contrary to the rule of faith |
 | Philip's daughters | Origen on 1 Corinthians 14:34–36, in a medieval chain of extracts (Cramer, p. 279; Lab. no. 56): "Four daughters, they say, had Philip the evangelist, and they prophesied. If they prophesied, what is strange, they say, in our prophetesses prophesying also?" Acts 21:8–9 | Good; third century, reported fairly by a critic. Proclus, a leader in Rome, also spoke of them and their tomb at Hierapolis (*HE* 3.31.4). Origen replied that Philip's daughters did not speak in church |
 | An early opponent: the gift must remain | The Anonymous, *HE* 5.17.3–4. He names Philip's daughters and Ammia of Philadelphia, and Quadratus, as true prophets, and says "the apostle thought it necessary that the prophetic gift should continue in all the Church until the final coming". He turns this against the movement: no prophet, he says, had followed Maximilla | Strong. It shows that neither prophecy nor women prophets were in themselves the dispute |
@@ -59,14 +59,14 @@ The Christians of the New Prophecy, called by others Phrygians, Cataphrygians, P
 Their books are lost. Didymus mentions books by the women; Hippolytus knew "an infinite number"; those found at Pepouza were burned. About fifteen sayings survive. Opponents kept most; Tertullian kept the rest. He joined them from about 207, and speaks for himself and Carthage, not for Phrygia. The narrative keeps his convictions under his own name.
 
 ## Words that carry more than their translation
-Four are explained in the narration; the rest are here because explaining them aloud would interrupt it.
+Four are heard in the narration, with only the meaning their own setting supports. The fuller senses and the rest are here. None of these words belonged to this movement alone: other Christians used them all, and Epiphanius answers that his church receives the *charismata* too (*Pan.* 48.1).
 
 | English | Their word | What the English can lose |
 |---|---|---|
 | gifts *(narration)* | *charismata* (*Pan.* 48.1) | Built on *charis*, grace. Paul joins the two at Romans 12:6: "gifts differing according to the grace given to us" |
-| Paraclete *(narration)* | *paraklētos* (John 14–16) | Literally one called to another's side. Origen: "in Greek, Paraclete has both significations, that of intercessor and comforter" (*First Principles* 2.7.4, ANF 4, p. 286). Origen thinks "comforter" the sense for the Spirit; Tertullian's Latin is *advocatus*, advocate (*Fasting* 13; *Monogamy* 3) |
-| the end *(narration)* | *synteleia* (*Pan.* 48.2) | Also completion or consummation; Matthew's word in "the end of the age" (28:20). How Maximilla herself understood it is not recorded |
-| ecstasy *(narration)* | *ekstasis* (*HE* 5.17.1; *Pan.* 48.4–5) | Not pleasure. Epiphanius says it is used of amazement, of madness, because it departs from what lies before one, and of Adam's deep sleep. Tertullian's Latin equivalent is *amentia*, being out of one's mind (*Against Marcion* 4.22) |
+| Paraclete *(narration)* | *paraklētos* (John 14–16) | Literally one called to another's side. The narration keeps to John: another Paraclete, "to be with you for ever" (14:16). Origen: "in Greek, Paraclete has both significations, that of intercessor and comforter" (*First Principles* 2.7.4, ANF 4, p. 286). Origen thinks "comforter" the sense for the Spirit; Tertullian's Latin is *advocatus*, advocate (*Fasting* 13; *Monogamy* 3) |
+| the end *(narration)* | *synteleia* (*Pan.* 48.2) | Also completion or consummation. Matthew has it in "the end of the age" (13:39; 24:3; 28:20). Her saying has the word alone, without "of the age"; the comparison with Matthew is ours. How Maximilla herself understood it is not recorded |
+| ecstasy *(narration)* | *ekstasis* (*HE* 5.17.1; *Pan.* 48.4–5) | Not pleasure. An early opponent says Montanus "became beside himself", in "frenzy and ecstasy" (*HE* 5.16.7). The Greek there is *parekstasis*, a related and more hostile word; *ekstasis* itself is at 5.17.1. Epiphanius says it is used of amazement, of madness, because it departs from what lies before one, and of Adam's deep sleep. Tertullian's Latin equivalent is *amentia*, being out of one's mind (*Against Marcion* 4.22) |
 | "I am **word**, and spirit, and power" | *rhēma* (*HE* 5.16.17) | An utterance, a thing spoken. It is not *Logos*, John's name for Christ as the Word |
 | spirit | *pneuma* | Also breath and wind |
 | prophecy | *prophēteia* | Speaking for God, which may include prediction but is not limited to it |
@@ -137,7 +137,6 @@ Capitals mark the stressed syllable. "uh" is the light sound at the end of "sofa
 | Procopius | pruh-KOH-pee-us | Historian |
 | Paraclete | PAIR-uh-kleet | The Holy Spirit in John's Gospel |
 | charismata | kuh-RIZ-muh-tuh | Gifts of grace |
-| charis | KAH-ris, hard "k" | Grace |
 | synteleia | sin-TEL-ay-uh | The end, completion |
 | lyre | LIRE, rhymes with "fire" | Stringed instrument |
 | presbyters | PREZ-bih-terz | Church elders |

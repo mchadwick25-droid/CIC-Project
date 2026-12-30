@@ -48,3 +48,6 @@ The reviewer's fixes were applied, with one difference: its placing would have p
 
 ## Four of the tradition's own words (added at Mark's request after approval)
 *Charismata*, Paraclete, *synteleia*, ecstasy. **Reviewer: narration ready**, all four true, sourced and clear on one hearing. Three Brief corrections made.
+
+## The four words woven into the story (Mark's final adjustment)
+**Reviewer: ready to record.** All four hold in their own contexts; nothing else in the narrative changed. Two Brief corrections made.
