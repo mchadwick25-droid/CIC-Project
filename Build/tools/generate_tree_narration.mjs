@@ -465,7 +465,7 @@ export function readManifest(file = manifestPath) {
  * are injected so tests never touch the real, still-growing worlds-data
  * directory.
  */
-export const BRIEF_WORLD_IDS = new Set(['alexandria-catechetical', 'syriac-edessa-nisibis', 'post-apostolic-house-church', 'latin-pastoral-congregational-christianity']);
+export const BRIEF_WORLD_IDS = new Set(['alexandria-catechetical', 'syriac-edessa-nisibis', 'post-apostolic-house-church', 'desert-monasticism', 'latin-pastoral-congregational-christianity']);
 
 export function narrationTextFor(movement, { dataDir = worldsDataDir, existsFn = fs.existsSync, readFn = fs.readFileSync } = {}) {
   if (BRIEF_WORLD_IDS.has(movement.id)) return movement.longDescription;
