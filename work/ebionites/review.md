@@ -31,3 +31,6 @@ Reviewed afresh. Verdict: a few local corrections, then ready; all were made. Ch
 
 ## Finishing pass
 Final wording verified, including the restored report about "the poor", the framing of the exchange over Moses, the synagogue curse and the Greek of "becoming christs". One clarity change was made afterwards, as the reviewer suggested. To settle before recording: the pronunciation of Ebionites, Nazoraeans, Epiphanius and Trypho.
+
+## Hebrew words added at Mark's request
+Torah, evyon, Messiah and ruach in the narrative, and the Brief's word list, were confirmed accurate by the reviewer. One change for the ear and three small Brief corrections were made as suggested.

@@ -12,7 +12,7 @@ Jerome says he found this in a Gospel written in Hebrew letters, and that it was
 
 The people he names believed that Jesus was the Messiah, and they kept the Law of Moses. Its Hebrew name is Torah, which means teaching. They circumcised their sons and rested on the Sabbath. We hear of them in Palestine, in the lands beyond the river Jordan, and as far north as Aleppo, in Syria.
 
-Who exactly they were is harder to say. Ancient writers did not agree on the names. In the book of Acts, "Nazoraeans" are simply the followers of Jesus. Later, some writers call every Jewish believer who kept the Law an Ebionite, from the Hebrew word *evyon*, "poor," and others speak of two groups. We cannot be sure where one community ended and another began, or whether those described in one century were the heirs of those described in another. And nearly everything we know of them was written down by Christians who thought they were wrong.
+Who exactly they were is harder to say. Ancient writers did not agree on the names. In the book of Acts, "Nazoraeans" are simply the followers of Jesus. Later, some writers call every Jewish believer who kept the Law an Ebionite, from the Hebrew word *evyon*, which means poor. Others speak of two groups. We cannot be sure where one community ended and another began, or whether those described in one century were the heirs of those described in another. And nearly everything we know of them was written down by Christians who thought they were wrong.
 
 Even so, some of their own words come through.
 
