@@ -24,15 +24,16 @@ There is also a gap. From Origen's death (about 254) to Pamphilus (active by the
 |---|---|---|
 | The preacher's complaint, and Rebecca at the well | *Genesis* hom. 10.1–3, pp. 93–97. **All of this is from one sermon** | Good. The year is approximate: the homilies are usually placed at Caesarea between about 238 and 250. The complaint is shortened; he also names the forum |
 | "Christ wants to be betrothed to you" | *Genesis* 10.2, p. 95: "vult et te Christus sibi despondere; ad te enim loquitur per prophetas", with Hosea 2:19 | Strong for the text |
-| "Do not allegorize … Keep to the wording"; "as though there were no Gospels" | **Other sermons,** on the Psalms, found in Greek at Munich in 2012. Quoted from R. L. Wilken, "Origen's Ladder", *First Things*, May 2021 | Good, but at second hand: we have not opened the Greek edition (Perrone, GCS, 2015) or Trigg's English |
+| "Do not allegorize … Keep to the wording" | **Other sermons,** on the Psalms, found in Greek at Munich in 2012. Quoted from R. L. Wilken, "Origen's Ladder", *First Things*, May 2021 | Good, but at second hand: we have not opened the Greek edition (Perrone, GCS, 2015) or Trigg's English |
 | People who leave after the reading, or talk in far corners | **Another sermon,** *Exodus* hom. 12.2, pp. 263–264 | Strong |
 | The bread guarded, and the word | *Exodus* hom. 13.3, p. 274 | Strong. "Body of the Lord" is his phrase |
+| "Today also, in this gathering, the Lord speaks" | **Another sermon,** *Luke* hom. 32.2: "sed et hodie in hac congregatione Dominus loquitur" | Strong |
 | Kneeling, facing east, reasons unknown to most | *Numbers* hom. 5.1. He also names the rites of Eucharist and baptism. *On Prayer* 31–32 gives his reasons | Strong |
 | The kiss | *Commentary on the Song of Songs*, on 1:2, in R. B. Tollinton, *Selections* (1929): "the kiss, which at the hour of the Mysteries we give one to another in church" | Strong for the custom, stated generally. Origen wrote the earlier books of this work at Athens and the rest at Caesarea (HE VI.32) |
 | Infants baptized | *Luke* hom. 14.5, Latin and Greek. He says the brethren often ask why | Strong |
 | Wednesday and Friday fasts; fasting to feed the poor | *Leviticus* hom. 10.2, p. 445. He found the saying "in a certain booklet", as spoken by apostles | Strong. The same line mentions forty days of fasting; that may be Rufinus's addition, so it is left out |
 | Two revolts; Aelia; Jews excluded; a gentile church | HE IV.6, citing Aristo of Pella; V.12. The year 70 is standard history | Strong for the new city and the ban. **The order is disputed:** Eusebius puts the new city after the second revolt (132–135); Cassius Dio (69.12) puts its founding before, as the cause, and most historians now follow him, so the narrative states no order. How strictly the ban was kept is also debated |
-| The Easter letter, about 190 | HE V.23 and 25: Theophilus of Caesarea and Narcissus of Jerusalem presided | Strong. The day was Sunday |
+| The meeting about Easter, about 190 | HE V.23 and 25: Theophilus of Caesarea and Narcissus of Jerusalem presided. They kept the feast on a Sunday, and asked that copies of their letter go to every church | Strong. The earliest firm document of these churches |
 | Alexander | HE VI.11; the Greek is "for prayer and investigation of the places". Library: VI.20 | Good. Eusebius says visions guided both sides. He became bishop beside the aged Narcissus, in or near 212 |
 | The Bethlehem cave | Cels. I.51, about 248 | Strong that it was shown. Whether it was the place cannot be known |
 | "The footsteps of Jesus" | *Commentary on John* VI.24 (ANF 9) | Strong |
@@ -51,8 +52,8 @@ There is also a gap. From Origen's death (about 254) to Pamphilus (active by the
 | The edicts; many sacrificed | HE VIII.2; MP long pp. 5–9 | Strong |
 | Greed for power; prisoners divided | MP short 12: "the lust of power on the part of many", unlawful ordinations, "schisms among the confessors themselves" | Strong: their own historian, against his own side. Separately, he says that before 303 bishops had attacked bishops with "jealousy and enmity and hatred" (HE VIII.1.7–8) |
 | "I, Pamphilus, corrected it, in prison" | Note after Esther in Codex Sinaiticus, copied there by a later corrector from an old book. Text and discussion: HAL 04384308; Lake's preface to the 1911 facsimile | Good. Some suspect that the wording was shaped by later reverence |
-| The man from "Jerusalem" | MP short 11.8–13; MP long pp. 40–41 | Good. Eusebius says he meant "the Jerusalem which is above" (Galatians 4:26). Nothing shows that he had Aelia in mind |
-| Porphyry, Seleucus, the twelve | MP short 11.15–25; MP long pp. 36–44. "Trained to write" is stated in the Greek of the long form | Good; one witness, who loved them. The date is 16 February, 309 or 310 |
+| The five Egyptians; the man from "Jerusalem" | MP short 11.6–13; MP long pp. 40–41. They had gone with prisoners sent to the mines of Cilicia | Good. Eusebius says he meant "the Jerusalem which is above" (Galatians 4:26). Nothing shows that he had Aelia in mind |
+| Porphyry, Seleucus, the twelve | MP short 11.15–25; MP long pp. 36–44. The Greek of the long form calls Porphyry Pamphilus's true foster-child and skilled in fine writing; it does not say who taught him | Good; one witness, who loved them. The date is 16 February, 309 or 310 |
 | John | MP short 13.6–8 | Strong for the scene. **Place and date are unknown:** Eusebius says "once", "when I first saw the man", in "a large congregation". He does not place it at the mines |
 
 ## Wording made modern
@@ -71,9 +72,9 @@ Quotations from the Latin and Greek are our own English, checked against the ori
 
 ## Christ speaking in the Scriptures
 
-This was the centre of Origen's preaching, stated most directly on Luke 4. When Scripture says that Jesus taught in the synagogues, he told them, do not think only those hearers blessed: "Today also, in this gathering, the Lord speaks" (*Luke* hom. 32.2).
+This was the centre of Origen's preaching, stated most directly on Luke 4. The narrative quotes it (*Luke* hom. 32.2). The same sermon ends by wishing that all present, "catechumens and faithful, women and men and infants", would look on Jesus with the eyes of the soul.
 
-His method was allegorical: beneath the story lay a meaning about Christ and the soul. He did not usually deny the story, though he thought some passages were never meant literally. Admirers found the Old Testament opened to them. Some in his own congregation objected, and the philosopher Porphyry said that he read Greek ideas into Jewish books (HE VI.19). In sermon 13 the "Philistines" who choke the wells include bad teachers, scribes and Pharisees, and hostile powers, so the image carries polemic as well as promise.
+His method was allegorical: beneath the story lay a meaning about Christ and the soul. He did not usually deny the story, though he thought some passages were never meant literally. Admirers found the Old Testament opened to them. Some in his own congregation objected. When Deuteronomy was read, some said it was "as though there were no Gospels to read" (Wilken, on another Psalm sermon). The philosopher Porphyry said that he read Greek ideas into Jewish books (HE VI.19). In sermon 13 the "Philistines" who choke the wells include bad teachers, scribes and Pharisees, and hostile powers, so the image carries polemic as well as promise.
 
 Pamphilus's *Defence of Origen*, written in prison, reports that critics accused his admirers of ranking him with the prophets and apostles.
 
@@ -110,6 +111,7 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 ## What is left out
 
 - **Emmaus.** One Christian is known there: the scholar Julius Africanus, who went on an embassy to the emperor, after which the town was refounded as Nicopolis (Jerome, *Illustrious Men* 63). No congregation is described. That he was a bishop is a late report. He told a correspondent that no lie should be contrived for the glory of Christ (*Letter to Aristides* 1). Whether his town was Luke's Emmaus is disputed.
+- **The revelations** said to have guided Alexander and those who kept him at Jerusalem (HE VI.11).
 - **Wonders.** Narcissus turning water to lamp oil at Easter (HE VI.9); the sea giving back a martyr's body; pillars that wept (MP long pp. 17, 33).
 - **Most of the deaths,** and those who provoked arrest. Eusebius praises a young man of his own household who seized the governor's hand at the altar (MP long pp. 14–17).
 - **Bishop Alexander's death** in prison at Caesarea under Decius (HE VI.39).
@@ -134,6 +136,7 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 - Tepper and Di Segni's 2006 report itself.
 - Taylor's book, known to us through a publisher's summary.
 - A published English translation for the *Genesis* sermons (R. E. Heine, 1982), for comparison only.
+- Cassius Dio 69.12 and the coin evidence on Aelia, known to us through a summary.
 
 ## For the reader's voice
 
