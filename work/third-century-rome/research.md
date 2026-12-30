@@ -37,7 +37,7 @@ Marucchi = O. Marucchi, *Christian Epigraphy* (Eng. tr. 1912), archive.org `chri
 
 ## 3. The dead: what stone and plaster show
 
-- **Severa, 5 November 269** (Marucchi no. 294, printed p. 294, file lines 13877-13905; De Rossi, ICUR I). Latin written in Greek letters. Leuce to her dearest daughter Severa, "and to your holy spirit"; a postscript says about six years old. Gives the day, Friday, and the moon, 24th. My calculation: 5 November 269 was a Friday, with the moon about 23-24 days old. Exact wording and Christian identification to be checked in a modern edition before use.
+- **Severa, 5 November 269** (De Rossi, ICUR I 11 = ILCV 3391). Latin in Greek letters. "Leuces filiae Severae carissimae posuit et spiritui sancto tuo". Read in O. Marucchi (1912, file lines 13877-13905: "about six years") and J. McCaul, *Christian Epitaphs of the First Six Centuries*, no. 42, pp. 22-23 (archive.org `christianepitaph00mccauoft`: numeral VL, taken as 55; 11 months, 10 days; mother Leuce, or father Leuces; cemetery of Saturninus). M. Leiwo (in *Bilingualism in Ancient Society*, 2002) known only through search summaries (45; father Leuces). My calculation: 5 November 269 was a Friday, moon about 23-24 days old. **Not used: age, parent and Christian identification unsettled.**
 - **Bishops' stones in the Callistus cemetery, in Greek**: Anteros, Fabian, Pontian (Oxford Cult of Saints E05073, E04743, E04740 = ICVR n.s. IV 10558, 10694, 10670). "Martyr" was added to two of them by another hand (for Fabian, "probably"). Cornelius's is in Latin (E04644 = ICVR IV 9367): after 253, or mid fourth century.
 - **Reader's stone**: Favor the reader (Marucchi no. 235), "not later than the beginning of the third century" by lettering.
 - **Prayers**: "Januaria, be refreshed, and pray for us" (Callistus cemetery, Marucchi 103); "Eugenius, may your spirit be in good" (82); "Eucarpia, dearest, may God refresh your spirit" (Priscilla, 95). Not dated there. Need modern dating; Marucchi also reads later doctrine of purgatory into them.
@@ -78,8 +78,18 @@ No Roman sermon, service book or baptismal order found that can safely be placed
 Wikipedia: Pope Callixtus I, Hippolytus of Rome, Apostolic Tradition, Catacomb of Callixtus, Catacombs of San Sebastiano. Baldovin 2003, for the debate over house churches and the single bishop (Lampe, Brent, Simonetti).
 Not reached: Felle's chapter in the open-access Brill volume on Peter (timeout; site rate limit); McKechnie on Christian epitaphs of the imperial household (refused automated reading). Lampe, Brent, Rebillard, Borg, Green: not read directly.
 
-## 10. To do before drafting
+## 10. Added for the draft
 
-1. Modern text and date for Severa's stone and any epitaph used (ICVR / EDB).
-2. A scholarly source for the date and subjects of the Callistus paintings.
-3. Graeme Clarke's notes on Celerinus's letter, if reachable, for the damaged lines.
+- **Paintings.** Pontifical Commission for Sacred Archaeology, catacombeditalia.va, "Catacomb of St. Calixtus": sacrament chambers "first decades of the third century A.D."; omniavaticanrome.org: first half of the third century; Jonah, healing of the paralytic, Lazarus, baptism of Jesus, banquets. Read through the fetch tool.
+- **Exclusion.** Roman clergy, ANF Ep. 29.2 (36.2), ANF5 31476-31500; Latin *ne ... perdendo pacem perdant salutem*, Hartel file line 5121.
+- **Novatian's later position.** Socrates, HE IV.28, `npnf202` 14044-14110.
+- **Novatian, *Trinity***: 2 (60555-60640), 8 (61005-61060), 10 (61235-61310), 29 (63260-63385), all ANF5.
+- **Cyprian to the Roman clergy on Lucian's grants**, ANF Ep. 22.3 (27.3), ANF5 30765-30845.
+- **Cyprian on Rome**, ANF Ep. 54.14 (59.14), ANF5 34975-35025; Latin, Hartel file lines 10098-10114. Limits: same paragraph; Spain, Ep. 67.5, 37568-37580; Arles, Ep. 66 (68), 37236-37330; Peter and Paul, Ep. 70.3 (71.3), 38228-38240.
+- **Stephen's ruling**, ANF Ep. 73.1 (74.1), ANF5 39085-39102; Latin, Hartel file lines 15430-15433.
+- **Firmilian**, ANF Ep. 74.17 and 25 (75), ANF5 39860-39885, 40040-40060; Latin of 17, Hartel file lines 16440-16460.
+- **Carthage, 256**, ANF5 56850-56880.
+- **Victor and Easter**, HE V.24, NPNF201 31320-31560.
+- **Firmilian still bishop under Gallienus and dying about 268**: HE VII.14, VII.30.4-5.
+
+Still open: a modern reading of Severa's stone; Graeme Clarke's notes on Celerinus's letter; most pronunciations.
