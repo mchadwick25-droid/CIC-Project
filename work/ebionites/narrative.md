@@ -10,9 +10,9 @@ Near the end of the fourth century, in Bethlehem, a scholar named Jerome was wri
 
 Jerome says he found this in a Gospel written in Hebrew letters, and that it was used by people called Nazoraeans and Ebionites. The book is lost. A few pieces survive, copied out by others.
 
-The people he names believed that Jesus was the Messiah, and they kept the Law of Moses. They circumcised their sons and rested on the Sabbath. We hear of them in Palestine, in the lands beyond the river Jordan, and as far north as Aleppo, in Syria.
+The people he names believed that Jesus was the Messiah, and they kept the Law of Moses. Its Hebrew name is Torah, which means teaching. They circumcised their sons and rested on the Sabbath. We hear of them in Palestine, in the lands beyond the river Jordan, and as far north as Aleppo, in Syria.
 
-Who exactly they were is harder to say. Ancient writers did not agree on the names. In the book of Acts, "Nazoraeans" are simply the followers of Jesus. Later, some writers call every Jewish believer who kept the Law an Ebionite, from the Hebrew word for "poor," and others speak of two groups. We cannot be sure where one community ended and another began, or whether those described in one century were the heirs of those described in another. And nearly everything we know of them was written down by Christians who thought they were wrong.
+Who exactly they were is harder to say. Ancient writers did not agree on the names. In the book of Acts, "Nazoraeans" are simply the followers of Jesus. Later, some writers call every Jewish believer who kept the Law an Ebionite, from the Hebrew word *evyon*, "poor," and others speak of two groups. We cannot be sure where one community ended and another began, or whether those described in one century were the heirs of those described in another. And nearly everything we know of them was written down by Christians who thought they were wrong.
 
 Even so, some of their own words come through.
 
@@ -20,7 +20,7 @@ Epiphanius, a bishop who wrote against them in the 370s, reports what the Ebioni
 
 Why keep the Law, if the Messiah had come? The Ebionites, one opponent tells us, answered with a saying of Jesus: "No disciple is above his master." Epiphanius reports how they put it to others. "It is enough for the disciple to be like his master," they said. "Christ was circumcised. You be circumcised too."
 
-An earlier writer, in Rome, reports more of their reasoning. Jesus, they said, was a man like everyone else. But no one else had ever kept the whole of the Law, and he had. That was why he was called God's Christ. The word means "anointed," as the kings of Israel had been anointed with oil. And so, they said, if they kept the Law as he had kept it, they could become christs too.
+An earlier writer, in Rome, reports more of their reasoning. Jesus, they said, was a man like everyone else. But no one else had ever kept the whole of the Law, and he had. That was why he was called God's Christ. The word, like the Hebrew "Messiah," means "anointed," as the kings of Israel had been anointed with oil. And so, they said, if they kept the Law as he had kept it, they could become christs too.
 
 To follow him, then, was to live as he had lived, and it might make them what he was.
 
@@ -30,7 +30,7 @@ Many Ebionites held that Jesus was the son of Joseph and Mary. Others believed, 
 
 And in that Gospel Jesus says, "Just now my mother, the Holy Spirit, took me."
 
-Jerome explained that in Hebrew the word for spirit is feminine. In Latin it is masculine, and in Greek it is neither. No one should be scandalized, he said, for in God there is no male or female. That was Jerome's explanation. How the people who read that Gospel understood the words, he does not say.
+Jerome explained that in Hebrew the word for spirit, *ruach*, is feminine. In Latin it is masculine, and in Greek it is neither. No one should be scandalized, he said, for in God there is no male or female. That was Jerome's explanation. How the people who read that Gospel understood the words, he does not say.
 
 The Nazoraeans, we are told, read the Law and the Prophets in Hebrew, as other Jews did. The Ebionites called their church a synagogue. Some of them rested on the Sabbath, and then on Sunday, like other Christians, remembered the resurrection. And in the Gospel that Jerome connects with the Nazoraeans, one of the gravest of all sins was to have grieved the spirit of your brother.
 

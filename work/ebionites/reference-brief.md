@@ -17,6 +17,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | The silent man with the withered hand | Matthew 12:9–13 | The text |
 | The stonemason speaks | Jerome, *On Matthew* 12:13 (about 398): "Caementarius eram, manibus victum quaeritans: precor te, Jesu, ut mihi restituas sanitatem, ne turpiter mendicem cibos" | Strong that Jerome reports it. He says "the Nazoraeans and Ebionites" used this Gospel, that he had recently translated it from Hebrew into Greek, and that "most people call it the authentic Matthew". See "Which Gospel?" |
 | Written in Hebrew letters | Jerome, *Against the Pelagians* III.2 (NPNF II.6): Aramaic in "Hebrew characters" | Jerome's statement, from a different work: *On Matthew* has only "the Hebrew language" |
+| Torah means teaching | Standard Hebrew dictionaries; see "Words that lose something in English" | Secure |
 | Messiah, Law, circumcision, Sabbath | Justin, *Dialogue* 47; Irenaeus, *Against Heresies* I.26.2; Origen, *Against Celsus* II.1, V.61; *Panarion* 29.7.5, 30.2.2; Jerome, Letter 112.13 | Strong; many witnesses |
 | Palestine, beyond the Jordan, Aleppo | *Panarion* 29.7.7 (Nazoraeans: Beroea, that is Aleppo; Pella; Kokaba) and 30.18.1 (Ebionites: Nabataea, Paneas, Moab, Kokaba, and also Cyprus); Jerome, *Illustrious Men* 3 (Beroea). For Palestine: Origen and Eusebius wrote there; Jerome speaks of "all the synagogues of the East" | Fair. The precise places rest mostly on Epiphanius |
 | The names were not used alike | Acts 24:5; Origen, *Against Celsus* II.1 (Jews who accept Jesus "are called Ebionites"); Epiphanius and Jerome | Strong |
@@ -111,6 +112,19 @@ The second statement is a song of triumph as much as a report. The omission of t
 
 **Why it ends with Isaiah.** Jerome's commentary (about 408–410) is earlier than Theodoret, and the narrative says that Jerome "had written" it. The reading of Isaiah 9 answers the charge that they were neither Jews nor Christians in their own terms: the Law is God's gift, Christ's light rises first in Galilee, and through Paul it reaches the nations. It is also the clearest evidence that they thought of Paul quite differently from the Ebionites. Their call to Israel (Isaiah 31, below) is an accusation as well as an appeal, and would raise a large new subject in the last lines. The final words of the Isaiah 9 comment, "and the way of the whole sea", are left out because the listener has not heard Isaiah's phrase "the way of the sea".
 
+## Words that lose something in English
+
+Most of these words were shared with other Jews and Christians. What is distinctive is how these communities used them, or how others used them of these communities. The first four are heard in the narrative.
+
+- **Torah** (Hebrew: "teaching", "instruction"). Greek and Latin writers turned it into words for law, and English follows them. "Law" suggests rules and courts. The Hebrew also carries the sense of being taught by God. Our witnesses wrote in Greek and Latin and say "Law", so the narrative explains the Hebrew word once and keeps "Law" in quotations.
+- **Evyon** (Hebrew: "poor", "needy"). In English "Ebionite" is only a label. In Hebrew it is the word the Psalms use in prayer: "I am poor and needy" (Psalms 70:5 and 86:1). It could be worn with pride or thrown as an insult.
+- **Christ, Messiah** (Greek *christos*, Hebrew *mashiach*: "anointed"). In English "Christ" sounds like a name. "They could become christs" is startling now, but in Greek the ordinary meaning, "anointed ones", could still be heard.
+- **Ruach** (Hebrew: "breath", "wind", "spirit"). Usually a feminine word. English "spirit" has no gender, so "my mother, the Holy Spirit" comes without warning.
+- **Nazoraean.** In English, a group or a town. Jerome (*On Isaiah* 11:1–2) says that learned Hebrews connected Matthew's "he shall be called a Nazoraean" (2:23) with Isaiah's *netser*, the "branch" that grows from Jesse's root. Whether the Nazoraeans explained their own name so is not recorded.
+- **Synagogue** (Greek: "a gathering"). Now a Jewish building. The Ebionites used it where other Christians said *ekklesia*, "church" (*Panarion* 30.18.2).
+- **Pais** (Greek: "child" or "servant"). The Nazoraeans proclaimed one God "and his *pais*, Jesus Christ" (*Panarion* 29.7.3). English must choose, and either choice says less than the Greek.
+- **Enkris** (Greek: "a cake"). In the Ebionites' Gospel John the Baptist's food tastes of manna, "like an *enkris* in oil", where Matthew has *akris*, a locust (*Panarion* 30.13.4–5). One letter's difference turns meat into the bread of the wilderness (compare Numbers 11:8). The play on words disappears in English.
+
 ## Left out of the narrative
 
 - **The choosing of the Twelve** (*Panarion* 30.13.2–3). In the Ebionites' Gospel Jesus is at Simon Peter's house in Capernaum when he names his disciples and says, "I want you to be twelve apostles, as a testimony to Israel." It is a separate scene from the baptism.
@@ -155,8 +169,8 @@ The Isaiah and Ezekiel passages have been checked word for word against the clea
 
 ## For the reader's voice
 
-Checked in dictionaries: Zebulun, *ZEB-yoo-lun*; Naphtali, *NAF-ta-lye* (Dictionary.com; Wiktionary).
+Checked in dictionaries: Torah, *TOR-a*; Zebulun, *ZEB-yoo-lun*; Naphtali, *NAF-ta-lye* (Dictionary.com; Wiktionary).
 
-Usual English pronunciations, not found in the dictionaries we could open and to be confirmed by ear: Ebionites, *EB-ee-oh-nites*; Nazoraeans, *naz-oh-REE-ans*; Epiphanius, *ep-ih-FAY-nee-us*; Trypho, *TRY-foh*.
+Usual English pronunciations, not found in the dictionaries we could open and to be confirmed by ear: Ebionites, *EB-ee-oh-nites*; Nazoraeans, *naz-oh-REE-ans*; Epiphanius, *ep-ih-FAY-nee-us*; Trypho, *TRY-foh*; evyon, *ev-YOHN*; ruach, *ROO-akh*, with the *ch* of Scottish "loch".
 
 In "they could become christs too", *christs* is a common noun, lightly stressed.
