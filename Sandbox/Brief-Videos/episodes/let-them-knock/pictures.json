@@ -83,7 +83,7 @@
   "caption": "Triumph of Shapur I, Naqsh-e Rostam, Iran",
   "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/carolemage/48098710736/",
-  "note": "The standing man held by the wrist is usually identified as Valerian, and the kneeling man as the emperor Philip."
+  "note": "The carving was made after Valerian’s capture in 260. The standing man held by the wrist is usually identified as Valerian, and the kneeling man as the emperor Philip, but some scholars disagree."
  },
  "gallienus.jpg": {
   "caption": "Portrait of the emperor Gallienus. Capitoline Museums, Rome, MC 360",
@@ -128,7 +128,7 @@
   "source": "https://www.metmuseum.org/art/collection/search/465919"
  },
  "slave-epitaph.jpg": {
-  "caption": "Gravestone of Antoninus, set up by Satria Epicharis, early 3rd century. Metropolitan Museum of Art X.248.3",
+  "caption": "Gravestone of Antoninus, a slave aged twelve, set up by his owner Satria Epicharis, early 3rd century. Metropolitan Museum of Art X.248.3",
   "credit": "Metropolitan Museum of Art · Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/256773",
   "note": "The Latin verna means a slave born in the household."
@@ -242,7 +242,7 @@
   "caption": "Noah, with scenes of Jonah and Job, catacomb of Domitilla, Rome. Color copy by Carlo Tabanelli, in J. Wilpert, Die Malereien der Katakomben Roms (1903), plate 56",
   "credit": "Public domain",
   "source": "https://archive.org/details/gri_33125010959860",
-  "note": "Wilpert dated many of these paintings earlier than scholars do now. The date in the film is the usual modern one."
+  "note": "Wilpert dated it to the first half of the 3rd century."
  },
  "praying-woman.jpg": {
   "caption": "A woman praying, catacomb of Domitilla, Rome. Color copy by Carlo Tabanelli, in J. Wilpert, Die Malereien der Katakomben Roms (1903), plate 84",
@@ -285,7 +285,8 @@
  "callistus-glass.jpg": {
   "caption": "Gold glass with the name Callistus. Drawing in Northcote and Brownlow, Roma Sotterranea (1869), p. 332",
   "credit": "Public domain",
-  "source": "https://archive.org/details/romasotterranea00nort"
+  "source": "https://archive.org/details/romasotterranea00nort",
+  "note": "The glass is later than Callistus. We have not confirmed its date."
  },
  "certificate.jpg": {
   "caption": "Certificate of sacrifice, Fayum, Egypt, 250. Photograph in F. Krebs, Ein Libellus eines Libellaticus (1893), plate",
@@ -293,7 +294,7 @@
   "source": "https://archive.org/details/einlibelluseines00unse"
  },
  "road-map.jpg": {
-  "caption": "Rome, its harbour and Carthage on the Peutinger Table, a medieval copy of a Roman road map. Color redrawing by K. Miller",
+  "caption": "Rome, its harbour and Carthage on the Peutinger Table, a medieval copy of a Roman road map. Color redrawing by K. Miller, Weltkarte des Castorius (1888)",
   "credit": "Public domain",
   "source": "https://archive.org/details/WeltkarteDesCastoriusGenanntDiePeutingerscheTafelInDenFarbenDesOriginalsHrsg.Und"
  }
