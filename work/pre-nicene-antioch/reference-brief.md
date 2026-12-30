@@ -35,7 +35,7 @@ Quotations in the narrative are put into present-day English. The published word
 | The cemeteries and the dead | *Didascalia* 252–254. The hand of God: 167, "though we be cast into the depths of the sea, or be scattered by the winds like chaff, we are still within the world; and the whole world itself is inclosed beneath the hand of God" | Strong |
 | Serapion and Rhossus | HE VI.12: "If this is the only thing which occasions dispute among you, let it be read". He later read a borrowed copy: "many things in accordance with the true doctrine of the Saviour, but some things added" (12.6) | His own letter. The year is not recorded; he was bishop from about 190 to about 211 |
 | Bishops from Cappadocia, the Black Sea, Jerusalem, Arabia | HE VII.28.1: Firmilian of Caesarea; Gregory and Athenodorus of Pontus; Hymenaeus of Jerusalem; Maximus of Bostra | Strong. They met more than once, and Paul "promised to change his opinions" (VII.30.4) |
-| The Logos | John 1:1, 14. Theophilus, *To Autolycus* II.10, II.22: the Word "always exists, residing within the heart of God … being His own mind and thought"; Adam's "voice" is "the Word of God, who is also His Son" | Theophilus's own words |
+| The Logos | John 1:1, 14. Theophilus, *To Autolycus* II.10, II.22: the Word "always exists, residing within the heart of God … being His own mind and thought"; the Word of God, "who is also His Son", was the voice Adam heard in the garden | Theophilus's own words |
 | Paul's teaching as quoted | Loofs 331, fragments 4–6 | Disputed; see below |
 | Malchion's argument | *Ante-Nicene Fathers* 6, Malchion III: "the Wisdom dwelt in Him, just as we also dwell in houses, the one in the other, and yet not as if we formed a part of the house, or the house a part of us"; "without having any manner of division"; "this self-evacuation, which it took upon itself in compassion". His post and the shorthand: HE VII.29.2 | Disputed in the same way. HE is firm that the debate was recorded |
 | "Two gods"; the six bishops | The letter of Hymenaeus and five others to Paul, Loofs 324, section 3: whoever contends that the Son of God is not to be believed and confessed as God before the foundation of the world, "saying that two gods are proclaimed, if the Son of God is preached as God, this man we hold to be a stranger to the church's rule" (our translation) | Loofs judges the letter genuine. It does not say in so many words that Paul held this view |
@@ -45,7 +45,7 @@ Quotations in the narrative are put into present-day English. The published word
 | Dorotheus | HE VII.32.2–4: he "devoted himself to the Hebrew language" | Eusebius heard him. Who taught him is not said |
 | Lucian and his pupils | HE IX.6.3; Philostorgius II.13–15; Jerome, *On Illustrious Men* 77 | Strong for his learning |
 | Romanus and the crowds | MP 2 | Contemporary. Eusebius does not say in so many words that the crowds were Christians, though his context suggests it |
-| The right hand in the fire; the two sisters | HE VIII.12.2, 12.5 ("served God in all things") | Contemporary |
+| The two sisters | HE VIII.12.5 ("served God in all things") | Contemporary |
 | Lucian's pupils | Philostorgius, *Church History* II.14, in a later summary, tr. Walford (1855) | One partisan witness, a century later; he gives no place or date |
 | Lucian's death | HE IX.6.3 | Strong. 7 January 312 is the usual date |
 | The church rebuilt | Theodoret, *Church History* I.2: Vitalis "restored the church in the 'Palæa'"; Philogonius "completed all that was wanting" | Written over a century later by a man raised in Antioch |
@@ -110,7 +110,7 @@ Dura lies some 275 miles from Antioch, and nothing shows that its Christians use
 
 Babylas, bishop of Antioch, died in prison under Decius, about 250 (HE VI.39.4). Later writers tell how he turned an emperor away from church. The earliest report names neither the bishop nor the city (HE VI.34), and Chrysostom, over a century later, speaks of his "slaughter".
 
-Eusebius also tells of people roasted over slow fires, of people who threw themselves from high houses, of a mother and her two daughters who drowned themselves rather than be raped by soldiers (HE VIII.12.2–4). In 311 or 312 men of Antioch, led by an official named Theotecnus, asked the emperor Maximinus to let no Christian live in their country; Eusebius says Maximinus arranged it. Afterwards Theotecnus and pagan priests were tortured and killed under Licinius (HE IX.2–4, 11).
+Lucian died at Nicomedia, where the emperor was staying. Eusebius also tells of people at Antioch who put their right hand in the fire rather than touch the sacrifice, of people roasted over slow fires, of people who threw themselves from high houses, of a mother and her two daughters who drowned themselves rather than be raped by soldiers (HE VIII.12.2–4). In 311 or 312 men of Antioch, led by an official named Theotecnus, asked the emperor Maximinus to let no Christian live in their country; Eusebius says Maximinus arranged it. Afterwards Theotecnus and pagan priests were tortured and killed under Licinius (HE IX.2–4, 11).
 
 ## Dates
 
@@ -143,4 +143,4 @@ Ignatius, Theophilus, the New Prophecy (which Serapion condemned as a "lying ban
 
 ## For the reader's voice
 
-Approximate English pronunciations, to be confirmed before recording: Didascalia, *did-ass-KAY-lee-a*; Logos, *LOG-oss*; Pascha, *PASS-ka*; koimeterion, *koy-meh-TEER-ee-on*; Theophilus, *thee-OFF-il-us*; Orontes, *oh-RON-teez*; Dura, *DOO-ra*; Siseos, *sis-AY-oss*; Hera, *HEER-a*; Serapion, *seh-RAY-pee-on*; Rhossus, *ROSS-us*; Samosata, *sam-oh-SAH-ta*; Malchion, *MAL-kee-on*; Aurelian, *aw-REE-lee-an*; Eusebius, *yoo-SEE-bee-us*; Dorotheus, *doh-ROH-thee-us*; Romanus, *roh-MAH-nus*; Nicomedia, *nik-oh-MEE-dee-a*; Vitalis, *vi-TAH-lis*; Philogonius, *fil-oh-GOH-nee-us*; Chrysostom, *KRISS-oss-tom*.
+Approximate English pronunciations, to be confirmed before recording: Didascalia, *did-ass-KAY-lee-a*; Logos, *LOG-oss*; Pascha, *PASS-ka*; koimeterion, *koy-meh-TEER-ee-on*; Theophilus, *thee-OFF-il-us*; Orontes, *oh-RON-teez*; Dura, *DOO-ra*; Siseos, *sis-AY-oss*; Hera, *HEER-a*; Serapion, *seh-RAY-pee-on*; Rhossus, *ROSS-us*; Samosata, *sam-oh-SAH-ta*; Malchion, *MAL-kee-on*; Aurelian, *aw-REE-lee-an*; Eusebius, *yoo-SEE-bee-us*; Dorotheus, *doh-ROH-thee-us*; Romanus, *roh-MAH-nus*; Vitalis, *vi-TAH-lis*; Philogonius, *fil-oh-GOH-nee-us*; Chrysostom, *KRISS-oss-tom*.

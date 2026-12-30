@@ -28,3 +28,5 @@ Substantive revision at Mark's direction: Antioch brought in early through Theop
 **Independent review of the revision.** Verdict: ready after local corrections. All five main points acted on: two places where the narrator seemed to teach the handbook's doctrine; the six bishops' letter, now given as a condemnation of a view and not as reported speakers; instruction marked again as instruction; the bishops' concession about the women restored; the full prayer for the Jewish people restored. Smaller points also corrected. The translations from Greek were checked and found sound. Suggested cuts taken: two. *Koimeterion*, Pascha and the voice in the garden were kept.
 
 **Final wording verified.** "Ready to go to Mark." One optional clarity change ("as both sides also called the Logos") was made afterwards, as the reviewer worded it. The earlier unverified items remain.
+
+**Shortened at Mark's request.** Cut or tightened: Adam's voice in the garden, the hand in the fire, the charge about women living with Paul (in the brief in full, with the bishops' concession), and small tightenings. Not sent back to the reviewer; no new claims were added.
