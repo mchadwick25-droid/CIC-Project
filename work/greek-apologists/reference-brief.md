@@ -56,7 +56,7 @@ The Library copy we use holds no interpretive lexicon, so these entries have not
 
 ## The trial record
 
-It survives in three Greek versions. The narrative follows the shortest, which is probably the earliest, and takes its wording from the manuscript itself: Paris, Bibliothèque nationale de France, Grec 1470, folios 90 verso to 91, copied in 890 and online at https://gallica.bnf.fr/ark:/12148/btv1b8528761f . Photographs of both pages were read against the readings printed by Pio Franchi de' Cavalieri (1902, 1920). The ink is faint in places. A transcription is in `research.md`. Most English translations follow a fuller version. The differences matter here:
+It survives in three Greek versions. The narrative follows the shortest, which is probably the earliest, and takes its wording from the manuscript itself: Paris, Bibliothèque nationale de France, Grec 1470, folios 90 verso to 91, copied in 890 and online at https://gallica.bnf.fr/ark:/12148/btv1b8528761f . Photographs of both pages were read against the readings printed by Pio Franchi de' Cavalieri (1902, 1920). The ink is faint in places. Franchi's notes do not mention that this manuscript lacks "you who are called learned" and, in the sentence, "to the gods". For those two points we rely on the photographs, where the text runs on without a gap. A transcription is in `research.md`. Most English translations follow a fuller version. The differences matter here:
 
 - In the short version Rusticus begins, "What life do you lead?" In the fuller one he begins by ordering Justin to obey the gods.
 - In the short version Hierax says that he has long been a Christian. The famous "I was a Christian, and will be a Christian" is in the fuller one.
@@ -67,6 +67,7 @@ It survives in three Greek versions. The narrative follows the shortest, which i
 - Both have Justin's confession of faith: one God, maker of the world, and Jesus Christ, foretold by the prophets, a herald of salvation and teacher. The narrative shortens it.
 - The short version ends by saying that they "completed their witness", or martyrdom; the fuller one says that they were beheaded. Beheading is the penalty Rusticus names to Justin in both.
 - The secret burial by the faithful is only in later versions, and is left out.
+- Asked where they met, Justin first answered, "Where each one chooses and can," and asked whether Rusticus thought that they could all meet in one place. Asked again, he gave his lodging and said that he knew of no other gathering. The narrative gives only the second answer.
 - Liberianus and Chariton also confess. They are counted but not named.
 - The heading in the manuscript names Chariton, Charito "and their company", not Justin, though he speaks first and most.
 
@@ -144,7 +145,7 @@ All are put into present-day English from the published translation, with the Gr
 | Lucius's protest, shortened* | "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?" (2 Ap 2) |
 | "I think that you are one of them too." "Certainly I am."* | "You also seem to me to be such an one" ... "Most certainly I am" (2 Ap 2) |
 | "I too expect to be plotted against."* | "I too, therefore, expect to be plotted against and fixed to the stake" (2 Ap 3) |
-| The trial | Our translation from the Greek of the manuscript. "It is our prayer, to be punished, and so to be saved" renders *di' euches echomen timorethentes sothenai*; J. den Boeft and J. Bremmer argue for "we pray" (*Vigiliae Christianae* 35, 1981, pp. 43-44). The fuller version is in ANF 1, pp. 305-306 |
+| The trial | Our translation from the Greek of the manuscript. "It is our prayer that by being punished we may be saved" renders *di' euches echomen timorethentes sothenai*; J. den Boeft and J. Bremmer argue for "we pray" (*Vigiliae Christianae* 35, 1981, pp. 43-44). The fuller version is in ANF 1, pp. 305-306 |
 
 Aristides survives whole only in Syriac. His words reach us through two translations.
 
@@ -167,7 +168,7 @@ The anonymous *Epistle to Diognetus*, with its famous passage on Christians as "
 ## Still to be confirmed before recording
 
 - **The reading of the manuscript.** We read it from photographs at screen size. A specialist in Greek handwriting could confirm it, especially the fainter lines of folio 91. The modern edition, H. Musurillo, *The Acts of the Christian Martyrs* (1972), pp. 42-47, was not consulted.
-- **The pronunciations** marked below.
+- **The pronunciations** in the Words table, and those marked at the end.
 
 ## For the reader's voice
 

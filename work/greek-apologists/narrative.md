@@ -72,7 +72,7 @@ Justin said that he hoped for it, if he endured.
 
 "If you do not obey," said Rusticus, "you will be punished."
 
-"It is our prayer," said Justin, "to be punished, and so to be saved."
+"It is our prayer," said Justin, "that by being punished we may be saved."
 
 Then Rusticus gave the sentence. "Those who have refused to sacrifice," he said, "are to be scourged and led away, as the laws require."
 

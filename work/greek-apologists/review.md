@@ -32,4 +32,10 @@ Could say why someone would have belonged. Found neither criticism nor persecuti
 
 The three narrator's sentences stay, two of them refined in his words. His principle for the narrator's voice is recorded in the Reference Brief and in `note-for-coordinating-thread.md`.
 
-**Open:** the trial scene has not been compared with Musurillo's 1972 edition. The Brief lists what to check. Pronunciations need confirming.
+## 6. The trial scene against the manuscript
+
+Mark chose the original source over the modern edition and supplied photographs of Paris grec 1470, folios 90 verso and 91 recto. A second independent reviewer read them before seeing the transcription.
+
+**Verdict: the scene is sound; no change to the narrative required.** Every reading the scene depends on was confirmed as certain or high. Two phrases that came from the fuller version had already been removed ("you who are called learned"; "to the gods"). An optional closer rendering was adopted: "that by being punished we may be saved". Small corrections to the Brief and research were made.
+
+**Open:** both readers worked from screen-size photographs with the printed text as a guide; a specialist in Greek handwriting could confirm the reading. Pronunciations need confirming.
