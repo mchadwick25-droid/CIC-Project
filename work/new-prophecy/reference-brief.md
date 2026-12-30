@@ -64,15 +64,15 @@ Four are explained in the narration; the rest are here because explaining them a
 | English | Their word | What the English can lose |
 |---|---|---|
 | gifts *(narration)* | *charismata* (*Pan.* 48.1) | Built on *charis*, grace. Paul joins the two at Romans 12:6: "gifts differing according to the grace given to us" |
-| Paraclete *(narration)* | *paraklētos* (John 14–16) | Literally one called to another's side. Origen: "in Greek, Paraclete has both significations, that of intercessor and comforter" (*First Principles* 2.7.4, ANF 4, p. 286). Origen thinks "comforter" the sense for the Spirit; Tertullian uses both (*Fasting* 13; *Monogamy* 3) |
+| Paraclete *(narration)* | *paraklētos* (John 14–16) | Literally one called to another's side. Origen: "in Greek, Paraclete has both significations, that of intercessor and comforter" (*First Principles* 2.7.4, ANF 4, p. 286). Origen thinks "comforter" the sense for the Spirit; Tertullian's Latin is *advocatus*, advocate (*Fasting* 13; *Monogamy* 3) |
 | the end *(narration)* | *synteleia* (*Pan.* 48.2) | Also completion or consummation; Matthew's word in "the end of the age" (28:20). How Maximilla herself understood it is not recorded |
-| ecstasy *(narration)* | *ekstasis* (*HE* 5.17.1; *Pan.* 48.4–5) | Not pleasure. Epiphanius says it is used of amazement, of madness, "because of standing outside", and of Adam's deep sleep. Tertullian's Latin equivalent is *amentia*, being out of one's mind (*Against Marcion* 4.22) |
+| ecstasy *(narration)* | *ekstasis* (*HE* 5.17.1; *Pan.* 48.4–5) | Not pleasure. Epiphanius says it is used of amazement, of madness, because it departs from what lies before one, and of Adam's deep sleep. Tertullian's Latin equivalent is *amentia*, being out of one's mind (*Against Marcion* 4.22) |
 | "I am **word**, and spirit, and power" | *rhēma* (*HE* 5.16.17) | An utterance, a thing spoken. It is not *Logos*, John's name for Christ as the Word |
 | spirit | *pneuma* | Also breath and wind |
 | prophecy | *prophēteia* | Speaking for God, which may include prediction but is not limited to it |
 | martyr | *martys* | First, a witness |
 
-The Greek of the sayings is checked in the texts. General meanings follow Origen and Epiphanius where cited, and otherwise standard Greek lexicons.
+The Greek of the sayings is checked in the texts. General meanings follow Origen and Epiphanius where cited, and otherwise the commonly accepted meanings. No lexicon was opened in full; for *synteleia* we saw extracts from Liddell and Scott and from Thayer.
 
 ## Jerusalem
 Five witnesses, not one doctrine.

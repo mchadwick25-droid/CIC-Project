@@ -45,3 +45,6 @@ The reviewer's fixes were applied, with one difference: its placing would have p
 ## Final verification before recording
 **Reviewer: ready to record.** Every quotation and claim in the narration checked; no factual change proposed. This covers the lines the writer alone had checked in the finishing pass, and the Hippolytus correction (*pleion ti*, "something more"). Brief corrections made.
 **Still unverified, Brief only:** Ammion's exact date and the doubts about her church; "companion" on gravestones; Sharf on 721/2; Eusebius's *Chronicle*; the site of Pepouza beyond reviews; a spoken authority for Pepouza and Tymion.
+
+## Four of the tradition's own words (added at Mark's request after approval)
+*Charismata*, Paraclete, *synteleia*, ecstasy. **Reviewer: narration ready**, all four true, sourced and clear on one hearing. Three Brief corrections made.
