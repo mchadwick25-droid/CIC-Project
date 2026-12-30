@@ -17,7 +17,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | The silent man with the withered hand | Matthew 12:9–13 | The text |
 | The stonemason speaks | Jerome, *On Matthew* 12:13 (about 398): "Caementarius eram, manibus victum quaeritans: precor te, Jesu, ut mihi restituas sanitatem, ne turpiter mendicem cibos" | Strong that Jerome reports it. He says "the Nazoraeans and Ebionites" used this Gospel, that he had recently translated it from Hebrew into Greek, and that "most people call it the authentic Matthew". See "Which Gospel?" |
 | Written in Hebrew letters | Jerome, *Against the Pelagians* III.2 (NPNF II.6): Aramaic in "Hebrew characters" | Jerome's statement, from a different work: *On Matthew* has only "the Hebrew language" |
-| Torah means teaching | Standard Hebrew dictionaries; see "Words that lose something in English" | Secure |
+| Torah, the teaching of Moses | The Hebrew word means teaching or instruction. Our witnesses wrote in Greek and Latin and say "law" (*nomos*, *lex*), the word Jews themselves had chosen when they translated the Scriptures into Greek. The narrator uses "Torah"; reported words keep "Law" | Secure |
 | Messiah, Law, circumcision, Sabbath | Justin, *Dialogue* 47; Irenaeus, *Against Heresies* I.26.2; Origen, *Against Celsus* II.1, V.61; *Panarion* 29.7.5, 30.2.2; Jerome, Letter 112.13 | Strong; many witnesses |
 | Palestine, beyond the Jordan, Aleppo | *Panarion* 29.7.7 (Nazoraeans: Beroea, that is Aleppo; Pella; Kokaba) and 30.18.1 (Ebionites: Nabataea, Paneas, Moab, Kokaba, and also Cyprus); Jerome, *Illustrious Men* 3 (Beroea). For Palestine: Origen and Eusebius wrote there; Jerome speaks of "all the synagogues of the East" | Fair. The precise places rest mostly on Epiphanius |
 | The names were not used alike | Acts 24:5; Origen, *Against Celsus* II.1 (Jews who accept Jesus "are called Ebionites"); Epiphanius and Jerome | Strong |
@@ -30,8 +30,8 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | Nazoraean belief in Jesus | Jerome, Letter 112.13 (Letter 75 among Augustine's; Latin, CSEL 34) | One witness, who makes it sound close to his own creed. Epiphanius says he does **not know** their view of the birth (29.7.6) |
 | "My son, in all the prophets…" | Jerome, *On Isaiah* 11:2, from the Hebrew Gospel "which the Nazoraeans read" | Strong that Jerome reports it |
 | "Just now my mother, the Holy Spirit…" and Jerome's explanation | *On Isaiah* 40:9–11: "modo me tulit mater mea, Spiritus sanctus … In divinitate enim nullus est sexus"; also *On Ezekiel* 16:13 | Strong. Origen quotes a fuller form from the "Gospel according to the Hebrews" |
-| Hebrew reading | *Panarion* 29.7.2–4 | One hostile witness, here reporting favourably |
-| Church called a synagogue | *Panarion* 30.18.2 | One witness |
+| Hebrew reading | *Panarion* 29.7.2–4. He adds that they proclaimed one God and his *pais*, his child or servant, Jesus Christ | One hostile witness, here reporting favourably |
+| Church called a synagogue | *Panarion* 30.18.2: *synagoge*, a gathering, where other Christians said *ekklesia* | One witness |
 | Sabbath and Sunday | Eusebius III.27.5, of the Ebionites who accepted the virgin birth | One witness, repeated by Theodoret |
 | Grieving a brother's spirit | *On Ezekiel* 18:7: "inter maxima ponitur crimina, qui fratris sui spiritum contristaverit" | Strong that Jerome reports it |
 | "I have come to put an end to the sacrifices" | *Panarion* 30.16.5 | Good: quoted from their Gospel |
@@ -47,7 +47,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 
 ## One people, or two?
 
-"Ebionites" appears first, in Irenaeus about 180. Origen and Eusebius use that one name for two sorts of believer. Only with Epiphanius, in the 370s, do "Nazoraeans" appear in our sources as a separate group. Earlier it was a general name for followers of Jesus (Acts 24:5).
+"Ebionites" appears first, in Irenaeus about 180. Origen and Eusebius use that one name for two sorts of believer. Only with Epiphanius, in the 370s, do "Nazoraeans" appear in our sources as a separate group. Earlier it was a general name for followers of Jesus (Acts 24:5). Jerome (*On Isaiah* 11:1–2) says that learned Hebrews linked the name with Isaiah's *netser*, the branch that grows from Jesse's root. That was a scholars' suggestion, and it is not recorded whether the Nazoraeans explained it so.
 
 The differences are real in the reports: on Jesus's birth, and above all on Paul. Whether they mark two lasting communities is disputed. Michael Kok sets out three views: the Nazoraeans were a Law-keeping group that had drawn close to the wider church's beliefs by the fourth century; they, and not the Ebionites, were the heirs of the first Jerusalem church; or Epiphanius turned ordinary Syriac- or Aramaic-speaking believers, some of them Jewish by descent, into a sect. Ray Pritz argues for a view of the second kind. Petri Luomanen holds that Epiphanius constructed his Nazoraeans.
 
@@ -61,7 +61,7 @@ A famous scene, in which the risen Jesus breaks bread for his brother James (*Il
 
 ## "The poor"
 
-The meaning of the name is secure: Hebrew *evyon*, poor. Who first used it is not. Irenaeus does not explain it. Origen and Eusebius treat it as fitting mockery. Only Epiphanius (*Panarion* 30.17.2) reports them explaining it with pride: in the time of the apostles they sold what they had and laid it at the apostles' feet, and so everyone called them poor. Even there others give the name. He calls the explanation false. The narrative reports both the claim and his disbelief, and says that the origins are not known. It does not link the story to the stonemason; no source does. It may echo Jesus's blessing on the poor, or Paul's collection for the poor in Jerusalem (Romans 15:26; Galatians 2:10), but no ancient source says so of them. A founder named "Ebion", in Tertullian and later writers, was almost certainly invented from the name.
+The meaning of the name is secure: Hebrew *evyon*, poor or needy, the word a psalm uses in prayer, "I am poor and needy" (Psalms 70:5; 86:1). Who first used it is not. Irenaeus does not explain it. Origen and Eusebius treat it as fitting mockery. Only Epiphanius (*Panarion* 30.17.2) reports them explaining it with pride: in the time of the apostles they sold what they had and laid it at the apostles' feet, and so everyone called them poor. Even there others give the name. He calls the explanation false. The narrative reports both the claim and his disbelief, and says that the origins are not known. It does not link the story to the stonemason; no source does. It may echo Jesus's blessing on the poor, or Paul's collection for the poor in Jerusalem (Romans 15:26; Galatians 2:10), but no ancient source says so of them. A founder named "Ebion", in Tertullian and later writers, was almost certainly invented from the name.
 
 ## Following Jesus by keeping the Law
 
@@ -71,11 +71,11 @@ The sentence "To follow him, then, was to live as he had lived, and it might mak
 
 ## Becoming christs
 
-"Christ" translates the Hebrew "messiah", anointed. Kings, and also priests, were anointed with oil. Hippolytus says these Ebionites held that Jesus was called God's Christ because he fulfilled the Law, and that they could become christs by doing the same. The Greek is direct: "they too, having done likewise, are able to become christs; for he too, they say, was a man like all" (*dynasthai de kai heautous homoiōs poiēsantas Christous genesthai*). "It might make them what he was" means this and no more: anointed ones, as he was. It does not mean divine. Hippolytus may be sharpening the claim to make it offensive. He does not say how they understood it, or whether they thought anyone had done it.
+"Christ" is the Greek *christos*, and "Messiah" the Hebrew *mashiach*. Both mean anointed. Kings, and also priests, were anointed with oil. In English "Christ" sounds like a name; in Greek the plain meaning could still be heard, so *christs* meant anointed ones. Hippolytus says these Ebionites held that Jesus was called God's Christ because he fulfilled the Law, and that they could become christs by doing the same. The Greek is direct: "they too, having done likewise, are able to become christs; for he too, they say, was a man like all" (*dynasthai de kai heautous homoiōs poiēsantas Christous genesthai*). "It might make them what he was" means this and no more: anointed ones, as he was. It does not mean divine. Hippolytus may be sharpening the claim to make it offensive. He does not say how they understood it, or whether they thought anyone had done it.
 
 ## The Spirit as mother
 
-In Hebrew and Aramaic the word for spirit is usually feminine. Jerome quotes the line several times and explains it by grammar. Just before quoting it, he reports that some Hebrew readers took the "mistress" of Psalm 123 as the Holy Spirit and her maidservant as the soul (*On Isaiah* 40:9–11), so for some the image carried more than grammar. He does not say that these were Nazoraeans. Grammar makes the image natural, but it does not show what the image meant to those who used it, and the narrative says that Jerome does not tell us.
+The Hebrew *ruach*, breath, wind or spirit, is usually feminine, and so is the related Aramaic word. Jerome quotes the line several times and explains it by grammar. Just before quoting it, he reports that some Hebrew readers took the "mistress" of Psalm 123 as the Holy Spirit and her maidservant as the soul (*On Isaiah* 40:9–11), so for some the image carried more than grammar. He does not say that these were Nazoraeans. Grammar makes the image natural, but it does not show what the image meant to those who used it, and the narrative says that Jerome does not tell us.
 
 ## The Law and the sacrifices
 
@@ -112,24 +112,11 @@ The second statement is a song of triumph as much as a report. The omission of t
 
 **Why it ends with Isaiah.** Jerome's commentary (about 408–410) is earlier than Theodoret, and the narrative says that Jerome "had written" it. The reading of Isaiah 9 answers the charge that they were neither Jews nor Christians in their own terms: the Law is God's gift, Christ's light rises first in Galilee, and through Paul it reaches the nations. It is also the clearest evidence that they thought of Paul quite differently from the Ebionites. Their call to Israel (Isaiah 31, below) is an accusation as well as an appeal, and would raise a large new subject in the last lines. The final words of the Isaiah 9 comment, "and the way of the whole sea", are left out because the listener has not heard Isaiah's phrase "the way of the sea".
 
-## Words that lose something in English
-
-Most of these words were shared with other Jews and Christians. What is distinctive is how these communities used them, or how others used them of these communities. The first four are heard in the narrative.
-
-- **Torah** (Hebrew: "teaching", "instruction"). Jews who translated the Scriptures into Greek chose *nomos*, "law", and Latin and English followed. "Law" suggests rules and courts. The Hebrew also carries the sense of being taught by God. Our witnesses wrote in Greek and Latin and say "Law", so the narrative explains the Hebrew word once and otherwise says "the Law", as they do.
-- **Evyon** (Hebrew: "poor", "needy"). In English "Ebionite" is only a label. In Hebrew it is the word the Psalms use in prayer: "I am poor and needy" (Psalms 70:5 and 86:1). It could be worn with pride or thrown as an insult.
-- **Christ, Messiah** (Greek *christos*, Hebrew *mashiach*: "anointed"). In English "Christ" sounds like a name. "They could become christs" is startling now, but in Greek the ordinary meaning, "anointed ones", could still be heard.
-- **Ruach** (Hebrew: "breath", "wind", "spirit"). Usually a feminine word. English "spirit" has no gender, so "my mother, the Holy Spirit" comes without warning.
-- **Nazoraean.** In English, a group or a town. Jerome (*On Isaiah* 11:1–2) says that learned Hebrews connected Matthew's "he shall be called a Nazoraean" (2:23) with Isaiah's *netser*, the "branch" that grows from Jesse's root. He adds that *netser* is spelled with a different letter from the word for Nazirites, people set apart by a vow. This was a scholars' suggestion. Whether the Nazoraeans explained their own name so is not recorded.
-- **Synagogue** (Greek: "a gathering"). Now a Jewish building. The Ebionites used it where other Christians said *ekklesia*, "church" (*Panarion* 30.18.2).
-- **Pais** (Greek: "child" or "servant"). The Nazoraeans proclaimed one God "and his *pais*, Jesus Christ" (*Panarion* 29.7.3). English must choose, and either choice says less than the Greek.
-- **Enkris** (Greek: "a cake"). In the Ebionites' Gospel John the Baptist's food tastes of manna, "like an *enkris* in oil", where Matthew has *akris*, a locust (*Panarion* 30.13.4–5). A small change of spelling turns a locust into the bread of the wilderness (compare Numbers 11:8). The play on words disappears in English.
-
 ## Left out of the narrative
 
 - **The choosing of the Twelve** (*Panarion* 30.13.2–3). In the Ebionites' Gospel Jesus is at Simon Peter's house in Capernaum when he names his disciples and says, "I want you to be twelve apostles, as a testimony to Israel." It is a separate scene from the baptism.
 - **Washing, the yearly meal of unleavened bread and water, and the prayer in the water when ill or bitten by a snake** (30.2.4–5; 30.16.1; 30.17.4). Epiphanius credits the prayer to the prophet Elchasai, and how typical any of this was is unknown.
-- **No meat, and John the Baptist without locusts** (30.13.4–5; 30.15.3–4; 30.22.4).
+- **No meat, and John the Baptist without locusts** (30.13.4–5; 30.15.3–4; 30.22.4). Where Matthew has *akris*, a locust, their Gospel says that John's wild honey tasted of manna, like an *enkris*, a cake, in oil (compare Numbers 11:8).
 - **Forgiveness "until seventy times seven"** (Jerome, *Against the Pelagians* III.2), close to Matthew 18:21–22 and Luke 17:4.
 - **Other beliefs about Christ** (30.3; 30.16.4): that he was Adam, or a spirit higher than the angels who came upon Jesus.
 - **Reverence for Jerusalem** "as if it were the house of God" (Irenaeus I.26.2).

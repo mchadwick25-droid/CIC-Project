@@ -10,7 +10,7 @@ Near the end of the fourth century, in Bethlehem, a scholar named Jerome was wri
 
 Jerome says he found this in a Gospel written in Hebrew letters, and that it was used by people called Nazoraeans and Ebionites. The book is lost. A few pieces survive, copied out by others.
 
-The people he names believed that Jesus was the Messiah, and they kept the Law of Moses. Its Hebrew name is Torah, which means teaching. They circumcised their sons and rested on the Sabbath. We hear of them in Palestine, in the lands beyond the river Jordan, and as far north as Aleppo, in Syria.
+The people he names believed that Jesus was the Messiah, and they kept the Torah, the teaching of Moses, which is usually translated as the Law. They circumcised their sons and rested on the Sabbath. We hear of them in Palestine, in the lands beyond the river Jordan, and as far north as Aleppo, in Syria.
 
 Who exactly they were is harder to say. Ancient writers did not agree on the names. In the book of Acts, "Nazoraeans" are simply the followers of Jesus. Later, some writers call every Jewish believer who kept the Law an Ebionite, from the Hebrew word *evyon*, which means poor. Others speak of two groups. We cannot be sure where one community ended and another began, or whether those described in one century were the heirs of those described in another. And nearly everything we know of them was written down by Christians who thought they were wrong.
 
@@ -18,7 +18,7 @@ Even so, some of their own words come through.
 
 Epiphanius, a bishop who wrote against them in the 370s, reports what the Ebionites said about their name. They were proud of it. In the days of the apostles, they said, their people had sold what they owned, laid the money at the apostles' feet, and taken up a life of poverty. That was why everyone called them the poor. Epiphanius did not believe it, and how these communities really began is not known.
 
-Why keep the Law, if the Messiah had come? The Ebionites, one opponent tells us, answered with a saying of Jesus: "No disciple is above his master." Epiphanius reports how they put it to others. "It is enough for the disciple to be like his master," they said. "Christ was circumcised. You be circumcised too."
+Why keep the Torah, if the Messiah had come? The Ebionites, one opponent tells us, answered with a saying of Jesus: "No disciple is above his master." Epiphanius reports how they put it to others. "It is enough for the disciple to be like his master," they said. "Christ was circumcised. You be circumcised too."
 
 An earlier writer, in Rome, reports more of their reasoning. Jesus, they said, was a man like everyone else. But no one else had ever kept the whole of the Law, and he had. That was why he was called God's Christ. The word, like the Hebrew "Messiah," means "anointed," as the kings of Israel had been anointed with oil. And so, they said, if they kept the Law as he had kept it, they could become christs too.
 
@@ -30,17 +30,17 @@ Many Ebionites held that Jesus was the son of Joseph and Mary. Others believed, 
 
 And in that Gospel Jesus says, "Just now my mother, the Holy Spirit, took me."
 
-Jerome explained that in Hebrew the word for spirit, *ruach*, is feminine. In Latin it is masculine, and in Greek it is neither. No one should be scandalized, he said, for in God there is no male or female. That was Jerome's explanation. How the people who read that Gospel understood the words, he does not say.
+Jerome explained that *ruach*, the Hebrew word for spirit, is feminine. In Latin it is masculine, and in Greek it is neither. No one should be scandalized, he said, for in God there is no male or female. That was Jerome's explanation. How the people who read that Gospel understood the words, he does not say.
 
 The Nazoraeans, we are told, read the Law and the Prophets in Hebrew, as other Jews did. The Ebionites called their church a synagogue. Some of them rested on the Sabbath, and then on Sunday, like other Christians, remembered the resurrection. And in the Gospel that Jerome connects with the Nazoraeans, one of the gravest of all sins was to have grieved the spirit of your brother.
 
 Then, in the Gospel that Epiphanius quotes, there is a saying found nowhere in the Gospels most Christians read. "I have come to put an end to the sacrifices," Jesus says, "and if you do not stop sacrificing, the anger will not stop."
 
-Yet the Law of Moses commands sacrifices. How could people who lived by the Law say that Jesus had come to end them?
+Yet the Torah commands sacrifices. How could people who lived by the Torah say that Jesus had come to end them?
 
 Epiphanius gives part of an answer. These Ebionites, he says, did not accept everything in the books of Moses. To show how they would argue, he writes out both sides of an exchange himself. If you say to an Ebionite that Isaac and Jacob offered sacrifice to God, and Moses too, in the desert, he will answer, "Why should I read what is in the Law, now that the gospel has come?" And if you ask him how, in that case, he knows about Moses and Abraham at all, he will say, "Christ revealed it to me."
 
-The older writers describe Ebionites devoted to the Law, and say nothing of this. We do not know whether these were the same people.
+The older writers describe Ebionites devoted to the Torah, and say nothing of this. We do not know whether these were the same people.
 
 What did other Christians make of believers like these? About the year 160 a Christian teacher named Justin, who came from Palestine, wrote out a conversation with a Jew named Trypho. Suppose a man believes in Jesus and obeys him, Trypho asks, and still wishes to keep the Law. Will he be saved?
 
