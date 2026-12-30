@@ -93,3 +93,10 @@ Not reached: Felle's chapter in the open-access Brill volume on Peter (timeout; 
 - **Firmilian still bishop under Gallienus and dying about 268**: HE VII.14, VII.30.4-5.
 
 Still open: a modern reading of Severa's stone; Graeme Clarke's notes on Celerinus's letter; most pronunciations.
+
+## 11. Finishing checks
+
+- **Elections.** The evidence supports two: 236 (HE VI.29.3, all the brethren assembled) and 251 (Ep. 55.8, the people present). No source found states a rule for Rome, so the general statement was removed.
+- **Hymns.** "From the beginning" is the anonymous writer's claim (HE V.28.5) and is now given as his.
+- **Ransom.** Basil, Letter 70: what the fathers answered when asked, and "documents still preserved among us". Not said to be Dionysius's letters; wording changed.
+- **Baptism.** Cyprian's reason: Ep. 71.3 (ANF 70.3), ANF5 38255-38265. "From any heresy whatever" is Stephen's own phrase, Ep. 74.1.

@@ -15,7 +15,7 @@ The Christians of the city of Rome, about 200 to the 260s. Fuller notes, with li
 | The leaders told them to wait for a bishop | *Ep.* 21.3 | Strong |
 | Nearly two hundred years of Christians in Rome | Paul's Letter to the Romans, usually dated to the later 50s | Good |
 | Widows, bankers, slaves, people of rank, servants of the emperor | *Refutation* IX.12; *HE* V.28.9; Valerian's order in *Ep.* 80 (81) | Strong as a range. It says nothing about proportions |
-| Psalms and hymns to Christ as God | An anonymous writer, probably in Rome early in the century, *HE* V.28.5 | Good |
+| Psalms and hymns to Christ as God | An anonymous writer, probably in Rome early in the century, *HE* V.28.5: "how many psalms and hymns, written by the faithful brethren from the beginning, celebrate Christ the Word of God" | Good that such songs were known. That they went back to the beginning is his claim, made in argument against those who called Christ only a man, and the narrative gives it as his |
 | Novatian on God | *Trinity* 2 and 8. The narrative condenses him | Strong for his teaching. Date usually given as the 240s |
 | Christ, the wounds, resurrection; the Spirit | *Trinity* 10, 11 and 29 | Strong for his teaching |
 | Callistus and the cemetery | *Refutation* IX.12.14: Zephyrinus set him over "the cemetery" (*to koimeterion*) | Good. That it was the one on the Appian Way that bears his name is the standard identification, not stated there |
@@ -25,7 +25,7 @@ The Christians of the city of Rome, about 200 to the 260s. Fuller notes, with li
 | Prayer by day and night; the bread, the Amen, "the body and blood" | Novatian, *On the Jewish Meats* 6; Cornelius, *HE* VI.43.18–19 | Good. The words about the bread come in Cornelius's attack on Novatian, but the usage he assumes is the common one |
 | Peter and Paul's monuments | Gaius, in *HE* II.25.7, early third century | Good. His word, "trophies", may mean tombs or memorials |
 | "Your faith is spoken of", and the crime of falling from it | *Ep.* 30.2 (*ANF* 30), quoting Romans 1:8 | Strong |
-| Fabian and the dove | *HE* VI.29 | The gathering is good evidence. The dove is told as a report ("they say") |
+| Fabian and the dove | *HE* VI.29 | Eusebius says "all the brethren had assembled" to choose. Cornelius too was chosen with "the suffrage of the people who were then present" (*Ep.* 55.8). That is evidence for two elections, not for every one, so the narrative speaks only of 236. The dove is told as a report ("they relate") |
 | Fabian's death; over a year without a bishop | *Ep.* 9 (*ANF* 3) and 30.5; the *Liberian Catalogue* of 354; Cornelius was chosen in spring 251 | Strong |
 | The clergy's letters | *Ep.* 8 (*ANF* 2): widows, sick, prisoners, burial, the fallen. *Ep.* 36.2 (*ANF* 29): peace and salvation. *Ep.* 30 (*ANF* 30): the wound, heaven and hell, prayer, the doors. All 250 | Strong. The narrative draws on three letters. In *Ep.* 36 the line about losing peace is what the clergy say the martyrs believed |
 | Novatian wrote the letter about the doors | Cyprian, *Ep.* 55.5 (*ANF* 51) | Good |
@@ -36,11 +36,12 @@ The Christians of the city of Rome, about 200 to the 260s. Fuller notes, with li
 | The martyrs' grant of peace; Cyprian's answer | Lucian, *Ep.* 22.2 (*ANF* 21); Cyprian, *Ep.* 27.3 (*ANF* 22) | Strong. Lucian's grant is conditional: "the case being set forth before the bishop, and confession being made". Cyprian objects to Lucian's practice of granting peace in the name of the martyr Paulus, and sends this letter as an example; he does not name the women |
 | "Chair of Peter", "chief church" | Cyprian, *Ep.* 59.14 (*ANF* 54), 252; Latin checked | Strong for the words. See below for their meaning |
 | Stephen's ruling | In Cyprian, *Ep.* 74.1 (*ANF* 73); Latin checked | Strong: quoted by his opponent. His letter is lost |
+| Why the earlier baptism mattered; "heretics" | Cyprian, *Ep.* 71 and 73–74 (*ANF* 70, 72–73): forgiveness of sins "cannot be given save in the Church" (71.3), so baptism elsewhere was none. Stephen's own ruling speaks of those who come "from any heresy whatever" (74.1) | Strong. "Heretics" is the word both men used. Stephen, as Firmilian reports him, held that the name of Christ gave such baptism its effect (75.18) |
 | Stephen and Peter's chair; the African bishops turned away | Firmilian, *Ep.* 75.17 and 25 (*ANF* 74); 75.17 Latin checked | One angry opponent, writing at the time, for the claim to Peter's chair and the refusal of shelter. The breach with the East has a calmer witness: Dionysius of Alexandria says Stephen would not commune with Firmilian and the churches of Cilicia, Cappadocia and Galatia (*HE* VII.5.4) |
 | "Bishop of bishops" | Council of Carthage, 1 September 256 (*ANF* 5). Traditionally eighty-seven bishops | Strong |
 | Valerian's order; Sixtus | Cyprian, *Ep.* 80 (*ANF* 81), within weeks | Strong |
 | The cemeteries given back | *HE* VII.13 | Good. The decree survives as addressed to other bishops |
-| The captives | Basil of Caesarea, *Letter* 70, about 371 | Good, not contemporary. He cites documents "still preserved" and what the older people said. He does not say who took the captives. Firmilian was bishop there under Gallienus and until about 268 (*HE* VII.14; VII.30.4–5), so through nearly all of Dionysius's years. Basil does not remark on it |
+| The captives | Basil of Caesarea, *Letter* 70, about 371 | Good, not contemporary. He had learned it, he says, "from the answers made by our fathers when asked, and from documents still preserved among us". He does not say that these documents were Dionysius's own letters. He does not say who took the captives. Firmilian was bishop there under Gallienus and until about 268 (*HE* VII.14; VII.30.4–5), so through nearly all of Dionysius's years. Basil does not remark on it |
 
 ## Belonging, in their own terms
 
@@ -107,7 +108,7 @@ Paraphrased closely, without quotation marks: Novatian, "should you call Him Lig
 
 ## Names
 
-Only two pronunciations have a source so far: Callistus, kuh-LIS-tus (biblespeak.org); Zephyrinus, zeff-ur-EYE-nus (a parish guide, projects.flocknote.com). Suggested from ordinary English usage and still to be confirmed before recording: Numeria, noo-MEER-ee-uh; Candida, KAN-did-uh; Celerinus, sell-uh-RYE-nus; Novatian, no-VAY-shun; Cyprian, SIP-ree-un; Firmilian, fur-MILL-ee-un; Fabian, FAY-bee-un; Decius, DEE-shus; Caesarea, sess-uh-REE-uh; Cappadocia, kap-uh-DOH-shuh.
+A full guide with its sources is in `pronunciation.md`. Most names have a published source. Celerinus (sell-uh-RYE-nus) and Zephyrinus (zeff-uh-RYE-nus) follow John Walker's rule for Latin names in *-inus*. No published pronunciation was found for Numeria (noo-MEER-ee-uh) or Firmilian (fur-MILL-ee-un); these follow the usual English treatment.
 
 ## Pieces that carry these stories further
 

@@ -30,3 +30,7 @@ A listener could say why someone would have belonged: the God they worshipped, h
 "Nearly ready", with four small repairs: make Lucian's condition plainly unmet; "several of those", since not all the prisoners came back; restore "written by believers from the beginning"; delete a leftover row in the Brief. All four made as worded. "Once these four repairs are made as worded, no further review is needed from me."
 
 Not opened by the reviewer: the Pontifical Commission page, Baldovin, the *Liberian Catalogue*, the inscription studies, the pronunciation sources.
+
+## Finishing revision
+
+Mark approved the piece for light finishing before audio. The reviewer checked the revised wording and every quotation: "ready to record as history", no factual errors or misquotations. One repair for the ear, made as worded: "In 251 the church in Rome chose a bishop, Cornelius." The reviewer noted that the pronunciation research was then unfinished; it is now in `pronunciation.md`, which the reviewer has not checked.
