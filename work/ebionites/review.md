@@ -25,3 +25,6 @@ Ready once four small wording fixes were made; all were made. The reviewer judge
 
 ## Final check
 Final wording verified. One pronoun and one Brief sentence were then changed as the reviewer asked; no further review was needed.
+
+## First editorial revision
+Reviewed afresh. Verdict: a few local corrections, then ready; all were made. Chief points: the exchange over the books of Moses begins with meat and is not a direct answer about sacrifice (narration and Brief corrected); the reports of "It is enough for the disciple" may share a lost source (Brief corrected); two quotations brought closer to the Greek and Latin; the last phrase cut because a listener could not follow it. The reviewer checked the main new passages at source and judged that no further full review was needed.

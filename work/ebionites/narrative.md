@@ -26,17 +26,17 @@ The Gospel that Epiphanius quotes from the Ebionites had no story of Jesus's bir
 
 Many Ebionites held that Jesus was the son of Joseph and Mary. Others believed, as most Christians did, that he was born of a virgin. The Nazoraeans, says Jerome, believed in him as the Son of God, born of the Virgin Mary. In the Gospel that Jerome tells us they read, it is the Spirit who speaks at the Jordan, resting on Jesus as he comes up from the water. "My son, in all the prophets I was waiting for you, that you might come, and I might rest in you. For you are my rest. You are my firstborn Son, who reigns for ever."
 
-And in that Gospel Jesus says, "Just now my mother, the Holy Spirit, took hold of me."
+And in that Gospel Jesus says, "Just now my mother, the Holy Spirit, took me."
 
-Jerome knew that this would startle his readers. In Hebrew, he explained, the word for spirit is feminine. In Latin it is masculine, and in Greek it is neither. No one should be scandalized, he said, for in God there is no male or female. That was Jerome's explanation. How the people who read that Gospel understood the words, he does not say.
+Jerome explained that in Hebrew the word for spirit is feminine. In Latin it is masculine, and in Greek it is neither. No one should be scandalized, he said, for in God there is no male or female. That was Jerome's explanation. How the people who read that Gospel understood the words, he does not say.
 
-The Nazoraeans, we are told, read the Law and the Prophets in Hebrew, as other Jews did. The Ebionites called their church a synagogue. Some of them rested on the Sabbath, and then on Sunday, like other Christians, remembered the resurrection. And in the Gospel the Nazoraeans read, one of the gravest of all sins was to have grieved the spirit of your brother.
+The Nazoraeans, we are told, read the Law and the Prophets in Hebrew, as other Jews did. The Ebionites called their church a synagogue. Some of them rested on the Sabbath, and then on Sunday, like other Christians, remembered the resurrection. And in the Gospel that Jerome connects with the Nazoraeans, one of the gravest of all sins was to have grieved the spirit of your brother.
 
-Then, in the Gospel that Epiphanius quotes, there is a saying found nowhere in the Gospels most Christians read. "I have come to put an end to the sacrifices," Jesus says, "and if you do not stop sacrificing, the anger will not turn away from you."
+Then, in the Gospel that Epiphanius quotes, there is a saying found nowhere in the Gospels most Christians read. "I have come to put an end to the sacrifices," Jesus says, "and if you do not stop sacrificing, the anger will not stop."
 
 Yet the Law of Moses commands sacrifices. How could people who lived by the Law say that Jesus had come to end them?
 
-Epiphanius pressed the point. These Ebionites, he says, did not accept everything in the books of Moses. Say to one of them that Isaac and Jacob offered sacrifice to God, and Moses too, in the desert, and he will answer, "Why should I read what is in the Law, now that the gospel has come?" Then how, asks Epiphanius, do you know about Moses and Abraham at all? And the man replies, "Christ revealed it to me."
+Epiphanius gives part of an answer. These Ebionites, he says, did not accept everything in the books of Moses. Say to one of them that Isaac and Jacob offered sacrifice to God, and Moses too, in the desert, and he will answer, "Why should I read what is in the Law, now that the gospel has come?" Then how, asks Epiphanius, do you know about Moses and Abraham at all? And the man replies, "Christ revealed it to me."
 
 The older writers describe Ebionites devoted to the Law, and say nothing of this. We do not know whether these were the same people.
 
@@ -54,4 +54,4 @@ About the year 450 a bishop in Syria wrote that of the Ebionites not even a smal
 
 But Jerome had written down how they read the prophet Isaiah, and there some of them can still be heard. To the scribes and Pharisees they answered that God had given them the Law, and the testimony of the Scriptures. And when they came to the place where the people who walked in darkness see a great light, they spoke of Paul, and not as the Ebionites had spoken of him.
 
-Isaiah names the land where the light appears: Zebulun and Naphtali, in Galilee. That, they said, was where Christ came and taught, and Galilee was the first to be set free from the errors of the scribes and Pharisees, and shook from its neck the heavy yoke of Jewish traditions. And afterwards, through the good news preached by Paul, the last of all the apostles, the gospel of Christ shone out to the ends of the nations, and along the way of the whole sea.
+Isaiah names the land where the light appears: Zebulun and Naphtali, in Galilee. That, they said, was where Christ came and taught, and Galilee was the first to be set free from the errors of the scribes and Pharisees, and shook from its neck the heavy yoke of Jewish traditions. And afterwards, through the good news preached by Paul, the last of all the apostles, the gospel of Christ shone out to the ends of the nations.

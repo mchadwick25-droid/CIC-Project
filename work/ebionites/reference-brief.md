@@ -21,7 +21,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | Palestine, beyond the Jordan, Aleppo | *Panarion* 29.7.7 (Nazoraeans: Beroea, that is Aleppo; Pella; Kokaba) and 30.18.1 (Ebionites: Nabataea, Paneas, Moab, Kokaba, and also Cyprus); Jerome, *Illustrious Men* 3 (Beroea). For Palestine: Origen and Eusebius wrote there; Jerome speaks of "all the synagogues of the East" | Fair. The precise places rest mostly on Epiphanius |
 | The names were not used alike | Acts 24:5; Origen, *Against Celsus* II.1 (Jews who accept Jesus "are called Ebionites"); Epiphanius and Jerome | Strong |
 | "No disciple is above his master" | Pseudo-Tertullian, *Against All Heresies* 3 (ANF 3), given as the argument of the supposed founder "Ebion"; Matthew 10:24 | One brief hostile report, supported by the next row |
-| "It is enough for the disciple…" | *Panarion* 30.26.2: "It is enough for the disciple to be as the master. Christ was circumcised, he says; you too be circumcised." Compare Matthew 10:25 | Good: an independent and fuller hostile report. Epiphanius says the followers of Cerinthus argued the same way, and calls it nonsense |
+| "It is enough for the disciple…" | *Panarion* 30.26.2: "It is enough for the disciple to be as the master. Christ was circumcised, he says; you too be circumcised." Compare Matthew 10:25 | Good: a fuller hostile report, though possibly from the same lost source as Pseudo-Tertullian. Epiphanius says the followers of Cerinthus argued the same way, and calls it nonsense |
 | A man like others; kept the whole Law; so called Christ; they could become christs | Hippolytus, *Refutation* VII (ch. 22 in ANF 5; VII.34 in the Greek): Jesus was "justified by fulfilling the law"; "had any other fulfilled the commandments … he would have been that Christ"; they too, fulfilling it, "are able to become Christs" | One hostile report, but the fullest we have of their reasoning. See "Becoming christs" |
 | The Jordan scene; no birth story | *Panarion* 30.13.6–8, 30.14.3 | Good: Epiphanius quotes the Greek. "Today I have become your Father" is literally "Today I have begotten you" (Psalm 2:7). Not used: a third voice, and John kneeling to ask for baptism |
 | Son of Joseph and Mary, or born of a virgin | Irenaeus III.21.1; Eusebius III.27.2–3; Origen V.61 | Strong. Eusebius adds that those who accepted the virgin birth still denied that he had existed before as God |
@@ -33,7 +33,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | Sabbath and Sunday | Eusebius III.27.5, of the Ebionites who accepted the virgin birth | One witness, repeated by Theodoret |
 | Grieving a brother's spirit | *On Ezekiel* 18:7: "inter maxima ponitur crimina, qui fratris sui spiritum contristaverit" | Strong that Jerome reports it |
 | "I have come to put an end to the sacrifices" | *Panarion* 30.16.5 | Good: quoted from their Gospel |
-| The exchange about the books of Moses | *Panarion* 30.18.7–9, shortened | One hostile witness giving a typical argument, not a recorded conversation. See "The Law and the sacrifices" |
+| The exchange about the books of Moses | *Panarion* 30.18.7–9, shortened. It begins as an argument about eating meat (Abraham's calf, Noah told to "sacrifice and eat") and moves to the sacrifices of Isaac, Jacob and Moses. Epiphanius grants that they called Moses and Abraham righteous, and their fathers | One hostile witness giving a typical argument, not a recorded conversation. See "The Law and the sacrifices" |
 | Justin and Trypho | *Dialogue* 47 (ANF 1, checked against Archambault's Greek), shortened | Strong for Justin. He names neither group |
 | Ebionites and Paul | Irenaeus I.26.2; Origen V.65; Eusebius III.27.4 | Strong |
 | The story of the priest's daughter | *Panarion* 30.16.8–9 | One hostile witness, reporting their book, the *Ascents of James*. The story itself is a slander |
@@ -63,7 +63,7 @@ The meaning of the name is secure: Hebrew *evyon*, poor. Who first used it is no
 
 ## Following Jesus by keeping the Law
 
-This is the centre of the piece. Three hostile reports agree that Ebionites argued from Jesus's own example: Pseudo-Tertullian, Hippolytus and Epiphanius. Epiphanius adds that they were proud of circumcision as the seal of the patriarchs and of the righteous who had lived by the Law (30.26.1). A fourth passage points the same way: Faustus, a Manichaean whose words Augustine quotes about 400, imagines a Nazoraean arguing from Jesus's saying that he came not to destroy the Law but to fulfil it (*Against Faustus* XIX.4; Matthew 5:17). It is an outsider's imagined argument, so the narrative does not use it.
+This is the centre of the piece. Three hostile reports agree that Ebionites argued from Jesus's own example: Pseudo-Tertullian, Hippolytus and Epiphanius. They may not be independent of one another: they are often thought to share a lost source. Epiphanius adds that they were proud of circumcision as the seal of the patriarchs and of the righteous who had lived by the Law (30.26.1). A fourth passage points the same way: Faustus, a Manichaean whose words Augustine quotes about 400, imagines a Nazoraean arguing from Jesus's saying that he came not to destroy the Law but to fulfil it (*Against Faustus* XIX.4; Matthew 5:17). It is an outsider's imagined argument, so the narrative does not use it.
 
 The sentence "To follow him, then, was to live as he had lived, and it might make them what he was" is our summary of these reports. No source says it in those words.
 
@@ -73,7 +73,7 @@ The sentence "To follow him, then, was to live as he had lived, and it might mak
 
 ## The Spirit as mother
 
-In Hebrew and Aramaic the word for spirit is usually feminine. Jerome quotes the line several times and explains it by grammar. Early Syriac Christians also sometimes spoke of the Spirit as mother. Grammar makes the image natural, but it does not show what the image meant to those who used it, and the narrative says that Jerome does not tell us.
+In Hebrew and Aramaic the word for spirit is usually feminine. Jerome quotes the line several times and explains it by grammar. Just before quoting it, he reports that some Hebrew readers took the "mistress" of Psalm 123 as the Holy Spirit and her maidservant as the soul (*On Isaiah* 40:9–11), so for some the image carried more than grammar. He does not say that these were Nazoraeans. Grammar makes the image natural, but it does not show what the image meant to those who used it, and the narrative says that Jerome does not tell us.
 
 ## The Law and the sacrifices
 
@@ -108,11 +108,11 @@ The first statement does not by itself contradict Jerome. People who believed Je
 
 The second statement is a song of triumph as much as a report. The omission of the Nazoraeans may mean something or nothing. The narrative says only that we have no such report about them. Losing sight of a group is not the same as its ending. Later notices, some of them medieval, may repeat old books, and we have not traced them.
 
-**Why it ends with Isaiah.** Jerome's commentary (about 408–410) is earlier than Theodoret, and the narrative says that Jerome "had written" it. The reading of Isaiah 9 answers the charge that they were neither Jews nor Christians in their own terms: the Law is God's gift, Christ's light rises first in Galilee, and through Paul it reaches the nations. It is also the clearest evidence that they thought of Paul quite differently from the Ebionites. An earlier draft ended with their call to Israel (Isaiah 31). That call is an accusation as well as an appeal, and it raised a large new subject in the last lines.
+**Why it ends with Isaiah.** Jerome's commentary (about 408–410) is earlier than Theodoret, and the narrative says that Jerome "had written" it. The reading of Isaiah 9 answers the charge that they were neither Jews nor Christians in their own terms: the Law is God's gift, Christ's light rises first in Galilee, and through Paul it reaches the nations. It is also the clearest evidence that they thought of Paul quite differently from the Ebionites. Their call to Israel (Isaiah 31, below) is an accusation as well as an appeal, and would raise a large new subject in the last lines. The final words of the Isaiah 9 comment, "and the way of the whole sea", are left out because the listener has not heard Isaiah's phrase "the way of the sea".
 
 ## Left out of the narrative
 
-- **The choosing of the Twelve** (*Panarion* 30.13.2–3). In the Ebionites' Gospel Jesus is at Simon Peter's house in Capernaum when he names his disciples and says, "I want you to be twelve apostles, as a testimony to Israel." An earlier draft wrongly ran this on from the baptism.
+- **The choosing of the Twelve** (*Panarion* 30.13.2–3). In the Ebionites' Gospel Jesus is at Simon Peter's house in Capernaum when he names his disciples and says, "I want you to be twelve apostles, as a testimony to Israel." It is a separate scene from the baptism.
 - **Washing, the yearly meal of unleavened bread and water, and the prayer in the water when ill or bitten by a snake** (30.2.4–5; 30.16.1; 30.17.4). Epiphanius credits the prayer to the prophet Elchasai, and how typical any of this was is unknown.
 - **No meat, and John the Baptist without locusts** (30.13.4–5; 30.15.3–4; 30.22.4).
 - **Forgiveness "until seventy times seven"** (Jerome, *Against the Pelagians* III.2), close to Matthew 18:21–22 and Luke 17:4.
@@ -154,4 +154,4 @@ The Isaiah and Ezekiel passages have been checked word for word against the clea
 
 ## For the reader's voice
 
-Our approximate pronunciations, not yet checked against a dictionary: Ebionites, *EB-ee-oh-nites*; Nazoraeans, *naz-oh-REE-ans*; Epiphanius, *ep-ih-FAY-nee-us*; Beroea, *beh-REE-a*; Pella, *PELL-a*; Trypho, *TRY-foh*; Zebulun, *ZEB-yoo-lun*; Naphtali, *NAF-ta-lye*; Theodoret, *thee-OD-oh-ret*.
+Our approximate pronunciations, not yet checked against a dictionary: Ebionites, *EB-ee-oh-nites*; Nazoraeans, *naz-oh-REE-ans*; Epiphanius, *ep-ih-FAY-nee-us*; Trypho, *TRY-foh*; Zebulun, *ZEB-yoo-lun*; Naphtali, *NAF-ta-lye*.
