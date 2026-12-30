@@ -14,7 +14,7 @@ The trial of Justin and six others before Junius Rusticus, prefect of Rome, abou
 | Born in Palestine; his teachers; the old man; the fire; the one philosophy | 1 Ap 1; Dial 2-8 | His own account, polished as literature. Many scholars think it partly shaped by convention. A Stoic told him that knowledge of God was unnecessary; the next wanted a fee; the next asked for music, astronomy and geometry first. "Worth having" shortens "safe and profitable". He never saw the old man again |
 | He saw Christians face death without fear | 2 Ap 12 | Strong. The slanders were of immorality and of eating human flesh. Dial 8 and 2 Ap 12 describe parts of one change of mind and do not conflict |
 | His cloak | Dial 1; HE IV.11.8 | Strong |
-| Atheists; no sacrifices | 1 Ap 6, 9, 13; Athenagoras, *Plea* 13 (ANF 2) | Strong. Justin accepts the word for the city's gods and denies it for the true God. Athenagoras, writing about 176-180, makes the link outright: those who bring the charge "measure piety by the rule of sacrifices" |
+| Atheists; no sacrifices | 1 Ap 6, 9, 13; Athenagoras, *Plea* 13 (ANF 2) | Strong. Justin accepts the word for the city's gods and denies it for the true God. Athenagoras, writing about 176-180, makes the link: those who bring the charge "measure piety by the rule of sacrifices" |
 | He wrote to the emperor | 1 Ap 1-2 | Strong for the text, about 150-160. No evidence that an emperor read it |
 | Rusticus had taught Marcus Aurelius | *Meditations* I.7, I.17 | Strong |
 | The arrest and trial | Trial | Good in substance. See below |

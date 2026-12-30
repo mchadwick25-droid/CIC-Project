@@ -4,7 +4,8 @@ The full research, with the transcription of the manuscript, is `work/greek-apol
 
 ## Texts reopened (Library, `library/cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml`)
 
-- *Second Apology* 2, 3, 12; *First Apology* 1, 2, 6, 9; *Dialogue with Trypho* 2, 3, 7, 8; *Martyrdom of Justin* 1-5 (the fuller version, in English).
+- *Second Apology* 2, 3, 12; *First Apology* 1, 2, 6, 9, 13; *Dialogue with Trypho* 2, 3, 7, 8; *Martyrdom of Justin* 1-5 (the fuller version, in English).
+- Athenagoras, *Plea* 13 (`library/cic/texts/anf02*`).
 
 ## The shortest record: lines newly used
 

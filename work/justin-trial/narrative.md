@@ -92,4 +92,4 @@ Then Rusticus gave the sentence. "Those who have refused to sacrifice," he said,
 
 All seven went out, praising God, to the usual place, and there they were put to death. They had completed their witness, the record says.
 
-This is the shortest record of that day, and probably the oldest. In a fuller telling, Rusticus orders them all to sacrifice to the gods, and they refuse. There Euelpistus, a slave of the emperor, tells him that Christ has set him free.
+This is the shortest record of that day, and probably the oldest. In a fuller telling, Rusticus orders them all to sacrifice to the gods, and they refuse. There Euelpistus, a slave of the emperor, tells the prefect that Christ has set him free.

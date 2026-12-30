@@ -16,3 +16,7 @@
 | Over 6 minutes | Biography trimmed first, as advised |
 
 Not verified by the reviewer: the manuscript itself; den Boeft and Bremmer; the prefects' exact years; *Nostra Aetate*; pronunciations.
+
+## 2. Independent reviewer, final wording
+
+**Verdict: ready for Mark once one word is fixed.** In the last sentence "him" could be heard as the emperor; now "the prefect". Two small housekeeping points in the Brief and research were also made. These last edits follow the reviewer's wording and have not been re-read.
