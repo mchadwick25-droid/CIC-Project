@@ -4493,3 +4493,19 @@ Open:
 - (a) The trial (`Engine/steps/trial.md`) has not started. Its first twelve subjects are not yet named, and it starts on Mark's word. Owner: Mark.
 - (b) One evidence store shared by the Church Family Tree and Church in Conversation is parked, as Mark ruled. Owner: Mark, when he takes it up.
 - (c) Discovery, the story editor and the plan seats' stay question are not in any judged sitting, so the trial is their first test.
+563. **The Potters' Songs: what the fresh source check found (2026-12-29).** The check opened the held sources for `syriac-orthodox-west-syriac-christianity`. No quotation is misquoted, and no date or sequence is wrong.
+
+Open:
+- (a) The lines quoted from the potter's songs are Peter Meditz's published English of 1995 (http://www.voskrese.info/spl/toep.html), word for word. He made it from Euringer's German in *Oriens Christianus*, new series 3 (1913), from p. 221; his page misdates it 1917. **Ruled (Mark, 2026-12-30): "Keep and credit Meditz".** The wording and the recording stay, and the tree's notes page credits him. No reuse terms were found on the site that holds his text. The film's sources page credits him too.
+- (b) The narrative gives "washed in the same baptism" and singing "as loudly" as Jacob of Serugh's own words. Susan Harvey says he puts them in Ephrem's mouth (couplets 105-107). The recording says it the same way. **Ruled (Mark, 2026-12-30): "Add the note".** The recording stays, and the tree's notes page says who speaks. Both sources pages now carry it.
+- (c) Not opened: the *Gorgias Encyclopedic Dictionary* on Qenneshre, the *Life of Ahudemmeh*, Jacob's homilies except through Harvey, and Brock's *Bride of Light*.
+- (d) `Build/tools/generate_tree_narration.test.mjs` fails on `main` before this work: its Tertullian test expects 811 words and finds 1,578. Not touched here.
+
+564. **The four other profiles: what the fresh source checks found (2026-12-30).** No wrong speaker and no invented quotation. The recordings and films say all of these. Owner: Mark.
+
+- (a) **A Portion for the Absent.** Melito's "God has been murdered ... by the right hand of Israel" is word for word the English printed in *Kerux* 4:1 (1989), section 96 (https://www.kerux.com/doc/0401A1.asp), and nothing credited it. **Ruled (Mark, 2026-12-30, relayed): the wording stays and *Kerux* is credited**, on the film's sources page and the tree's notes page; Mark added it on YouTube. No reuse terms were found on the page. "Other Christians shunned them" should be some others (Justin, *Dialogue* 47). Ignatius's "of His goodness" is dropped from inside a quotation.
+- (b) **Taught by the Logos.** "They had it from a book by a bishop named Nepos": Dionysius says the belief was already old there, and that they relied on the book. "He believed that Revelation held a deeper meaning": he says he suspects it. Alexander's argument from John comes from a letter to other bishops, not a reply to Arius.
+- (c) **Called by One Name.** "Lived simply" should be "singly", that is, unmarried (Teaching of Addai). The Diatessaron was the Gospel they knew best before the rules just described, which order the separate Gospels to be read. In Eusebius the disciple is sent after the ascension, by Thomas.
+- (d) **Psalms at the Ninth Hour.** Moses's "I was afraid" is one version; the same book also has "troubled". Evagrius went by way of Jerusalem. The list of thoughts is not in his order; the sources text says so.
+- (e) Alison Salvesen and Luke Dysinger, whose English is quoted, are credited on the notes pages. No license was found for Salvesen's page.
+- (f) `desert-monasticism` has no summary line at the top of its page, as before.

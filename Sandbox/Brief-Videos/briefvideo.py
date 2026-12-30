@@ -33,7 +33,7 @@ def lerp(a, b, t):
 FCH = font(SERIF, 58, 500); FCHS = font(SANSM, 24)
 FQ = font(SERIF, 64, 500); FQS = font(SANS, 26); FGR = font(SERIFI, 40, 400)
 FMAP = font(SANSM, 30); FMAPB = font(SERIF, 44, 500)
-FNAME = font(SERIF, 76, 500); FNSUB = font(SANS, 28)
+FTITLE = font(SERIF, 132, 500); FNAME = font(SERIF, 76, 500); FNSUB = font(SANS, 28)
 FCAP = font(SANS, 31); FTAG = font(SANSM, 21)
 FST = font(SANSM, 26); FSUB = font(SANS, 24)
 
@@ -47,7 +47,17 @@ KX = math.cos(math.radians(40))
 MW = 6000
 MH = int(MW * (LAT1 - LAT0) / ((LON1 - LON0) * KX))
 CITY = {}
+RIVERS = False
+RIVER = (84, 120, 136)
 _BASE = None
+
+
+def map_region(lon0, lon1, lat0, lat1, width):
+    """A sharper base map of a smaller area, with rivers and larger lettering."""
+    global LON0, LON1, LAT0, LAT1, MW, MH, RIVERS, _BASE, FMAP, FSUB
+    FMAP, FSUB = font(SANSM, 40), font(SANS, 28)
+    LON0, LON1, LAT0, LAT1, MW, RIVERS, _BASE = lon0, lon1, lat0, lat1, width, True, None
+    MH = int(MW * (LAT1 - LAT0) / ((LON1 - LON0) * KX))
 
 
 def mxy(lon, lat):
@@ -89,6 +99,9 @@ def basemap():
         for h in p[1:]:
             d.polygon([mxy(x, y) for x, y in h], fill=SEA)
         d.line([mxy(x, y) for x, y in outer], fill=COAST, width=3)
+    if RIVERS:
+        for line in json.load(open(os.path.join(ASSETS, 'rivers-10m.json'))):
+            d.line([mxy(x, y) for x, y in line], fill=RIVER, width=5, joint='curve')
     return im
 
 
@@ -258,6 +271,16 @@ def TITLE(fn, title, part):
     return g
 
 
+def OPENING(fn, title, sub):
+    """The episode's title, large, over its first picture."""
+    def g(tl, dur):
+        fr = fn(tl, dur); a = min(ease((tl - 0.2) / 0.8), ease((dur - tl - 0.1) / 0.6))
+        fr = Image.blend(fr, Image.new('RGB', (W, H), (8, 10, 12)), 0.5 * a)
+        return text_layer(fr, [(W / 2, H / 2 - 30, title, FTITLE, (246, 240, 226), 'mm'),
+                               (W / 2, H / 2 + 78, sub, FMAPB, (236, 228, 212), 'mm')], a)
+    return g
+
+
 def NAME(items, sub=None, bg=(24, 22, 20)):
     """items: (text, seconds into the shot when it appears)."""
     def fn(tl, dur):
@@ -315,8 +338,10 @@ def SCATTER(names, view, first=1.5, step=1.7):
     return fn
 
 
-def PLACES(names, view, label_at=None, region=None, below=()):
-    """Pulsing cities; region: (label, (lon, lat), radius) drawn as a soft oval."""
+def PLACES(names, view, label_at=None, region=None, below=(), notes=(), now=None, line=None):
+    """Pulsing cities; region: (label, (lon, lat), radius) drawn as a soft oval;
+    notes: (text, (lon, lat)) lettered on the map, such as a river's name;
+    now: today's name of a place, under its label; line: (from, to, seconds) a dashed journey."""
     label_at = label_at or {}
 
     def fn(tl, dur):
@@ -327,14 +352,21 @@ def PLACES(names, view, label_at=None, region=None, below=()):
             d.ellipse((p[0] - r, p[1] - r * 0.6, p[0] + r, p[1] + r * 0.6), fill=ACC + (int(50 * a),),
                       outline=ACC + (int(160 * a),), width=3)
             lines.append((p[0], p[1], region[0], FMAPB, INK + (int(240 * a),), 'mm'))
+        for txt, at in notes:
+            lines.append((*S(*at), txt, FGR, (170, 196, 206, int(230 * ease((tl - 0.6) / 1.0))), 'mm'))
+        if line:
+            dashed(d, arc_points(S(*CITY[line[0]]), S(*CITY[line[1]]), 110, ease((tl - line[2]) / 2.5)), 5)
         for n in names:
             at = label_at.get(n, 0.4); a = ease((tl - at) / 0.7)
             if a <= 0:
                 continue
             p = S(*CITY[n]); pulse = (math.sin((tl - at) * 3) + 1) / 2
             dot(d, p, 12 + 8 * pulse, ACC + (int(60 * (1 - pulse) * a),)); dot(d, p, 9, ACC + (int(255 * a),))
-            off = (18, 30) if n in below else (18, -12)
+            sub = (now or {}).get(n)
+            off = (18, 44 if now else 30) if n in below else (18, -44 if sub else -12)
             lines.append((p[0] + off[0], p[1] + off[1], n, FMAP, INK + (int(235 * a),), 'ls'))
+            if sub:
+                lines.append((p[0] + off[0], p[1] + off[1] + 34, sub, FSUB, (196, 188, 170, int(225 * a)), 'ls'))
         return text_layer(overlay(fr, lay), lines, 1.0)
     return fn
 
@@ -419,10 +451,13 @@ def STRANDS(*strands):
     return fn
 
 
+END_NOTE = 'Picture credits and full captions are in the description'
+
+
 def END(tl, dur):
     fr = Image.new('RGB', (W, H), (14, 14, 14)); a = ease((tl - 0.3) / 1.0)
     return text_layer(fr, [(W / 2, H / 2 - 40, SERIES, FCH, (240, 234, 222), 'mm'),
-                           (W / 2, H / 2 + 40, 'Picture credits and full captions are in the description',
+                           (W / 2, H / 2 + 40, END_NOTE,
                             FCHS, (200, 194, 180), 'mm')], a)
 
 
@@ -453,11 +488,12 @@ def frame_at(t):
 
 def load_episode(folder):
     """Runs the episode's shots.py; returns its namespace (AUDIO, DURATION, ...)."""
-    global PICTURES, KEYS, SERIES
+    global PICTURES, KEYS, SERIES, END_NOTE
     folder = os.path.abspath(folder)
     PICTURES = os.path.join(folder, 'pictures')
     KEYS = json.load(open(os.path.join(folder, 'framings.json')))
     ns = {'__name__': 'episode'}
     exec(open(os.path.join(folder, 'shots.py')).read(), ns)
     SERIES = ns['SERIES']
+    END_NOTE = ns.get('END_NOTE', END_NOTE)
     return ns
