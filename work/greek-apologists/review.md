@@ -24,3 +24,25 @@ Two reports from the `reviewer` agent, condensed from its own wording, with what
 - Length, about 12 to 13 minutes, is at or slightly over the range. The reviewer would not cut for it.
 
 **Not independently verified by the reviewer:** the Greek of Melito, Marcus Aurelius and *Dialogue* 8 and 142; the Arabic behind Galen; EH IV.18.6; the Diatessaron's use into the fifth century (seen only in extracts); Euthymius as author of the Greek *Barlaam*; the three versions of the *Acts*; the Semo Sancus base; recent doubts about the charge against Tatian.
+
+---
+
+# Review of the shortened version
+
+The `reviewer` agent compared the shortened piece with the draft it started from (commit 1f758a4). Condensed, with what was done.
+
+## Comparison: local corrections, then ready
+
+Nothing crucial lost apart from point 2. The common life, the voices and the record against the Apologists survive.
+
+1. Avoiding the arena, and the teaching on abortion and exposure, read as rules of the unmarried only (Athenagoras 33 and 35 run together). *"Christians would not go..."*
+2. With his plea cut, Melito was no longer shown to be an Apologist. *A clause added, from EH IV.26.1.*
+3. "They" was unclear where the Apologists are introduced. *Named.*
+4. "God had made it" had lost its antecedent. *"The world".*
+5. Three small points in the Brief. *All made.*
+
+It would not cut further: reaching 10 minutes would mean losing a whole component, such as the Roman trial or the *Barlaam* ending.
+
+## Verification of the final wording: ready
+
+**Not verified by the reviewer in this pass:** Galen's wording (the page would not load); Melito's sermon, the *Acts of Justin* and *Barlaam*, compared with the earlier draft only.

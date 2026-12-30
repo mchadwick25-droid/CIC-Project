@@ -11,20 +11,16 @@ The Greek Apologists, about 125 to 180. It accompanies the narrative and says wh
 | In the narrative | Basis | Confidence |
 |---|---|---|
 | Justin and Trypho meet; the cloak | *Dial.* 1 (ANF 1). The place is the *Xystus*, a covered walk. Eusebius says Ephesus (EH IV.18.6) | Good as Justin's own account, written some twenty years after the time it describes. It is a crafted dialogue on the model of Plato, and how much is recollection is debated |
-| Teachers; the wings; the old man; the fire | *Dial.* 2–8, checked in Greek | As above. Justin also says he was moved by seeing Christians fearless before death (*2 Apol.* 12) |
-| Tatian's reading | *Address to the Greeks* 29, 35, 42 (ANF 2) | Good; his own words. "Assyrians" may mean Syria or lands farther east. He also says that he was repelled by rites that honoured Jupiter with human blood |
-| Theophilus's disbelief | *To Autolycus* I.14. Bishop of Antioch: EH IV.24 | Good. He says he had not believed that this, the resurrection, would take place |
+| Teachers; the wings; the old man; the fire | *Dial.* 2–8, checked in Greek | As above. The narrative mentions three of the four teachers: a Stoic, a Peripatetic, who asked for the fee, and the Platonist. Between the last two came a Pythagorean, who sent him away to learn music, astronomy and geometry first. Justin also says he was moved by seeing Christians fearless before death (*2 Apol.* 12) |
+| Tatian's reading | *Address to the Greeks* 29, 35, 42 (ANF 2) | Good; his own words. He had also studied rhetoric. He calls the Scriptures "barbarian" writings, meaning not Greek. "Assyrians" may mean Syria or lands farther east. He also says that he was repelled by rites that honoured Jupiter with human blood |
 | "Apologists" | A later, collective name for them | They were not a school or an organized group. Justin taught Tatian; the others are not known to have met |
 | Aristides on the world | *Apology* 1, from the Syriac (ANF 9) | Good. "Fear God, and not oppress man" is in the Syriac, not in the shorter Greek |
-| The world as an instrument | Athenagoras, *Plea* 16 | Firm |
 | The Word and reason; seed; Socrates; "whatever has been well said" | *1 Apol.* 5, 46; *2 Apol.* 8, 10, 13, the last checked in Greek | Firm for Justin. Not all the Apologists said so. See "Philosophy" |
 | "We worship and love the Word" | *2 Apol.* 13 | Firm |
-| Socrates and those who died for Christ | *2 Apol.* 10: "no one trusted in Socrates so as to die for this doctrine" | Firm as Justin's claim |
 | Crucified, risen, returning; raising bodies; judgment and everlasting fire | *1 Apol.* 8, 12, 13, 18–21, 50–52; *2 Apol.* 9 | Firm. The Roman woman warned her husband of it (*2 Apol.* 2), and Theophilus warns his friend (I.14). Justin replies to the complaint that Christians want people to be good through fear (*2 Apol.* 9) |
-| "The storehouses of a rich master" | Tatian, *Address* 6, checked in Greek; no fear of death, 11. ANF: "a wealthy Lord" | Firm |
-| Theophilus and his friend; the mirror; islands and harbours | *To Autolycus* I.1–2; II.14. The friend is Autolycus | Firm. That he was a real person is likely but not certain. The harbours are for those who seek the truth and wish to escape God's judgment. The same passage likens heresies to barren, rocky islands where ships are wrecked. For the dead he points to seeds and to the moon, which dies and rises again (I.13) |
-| Baptism, "illumination", the kiss, bread and cup | *1 Apol.* 61, 65–66 | Strong for the communities Justin knew. Churches differ over how to understand his words on the flesh and blood |
-| Free teaching; women and girls | Tatian 32–33. The girls at their distaffs "speak" divine things in the Greek; ANF has "sing" | Firm as his claim |
+| Theophilus and his friend; the mirror | *To Autolycus* I.1–2. The friend is Autolycus. Bishop of Antioch: EH IV.24 | Firm. That Autolycus was a real person is likely but not certain. For the dead he points to seeds and to the moon, which dies and rises again (I.13) |
+| Baptism, the kiss, bread and cup | *1 Apol.* 61, 65–66 | Strong for the communities Justin knew. They called baptism "illumination" (61). Churches differ over how to understand his words on the flesh and blood |
+| Free teaching; women and girls | Tatian 32–33. The girls at their distaffs "speak" divine things in the Greek; ANF has "sing". He adds that his readers will not believe that there are wise women among the Christians (33) | Firm as his claim |
 | Teachers who could not read, or were blind | *1 Apol.* 60 | Firm as Justin's claim |
 | Strangers; fasting to feed the poor; birth and death of children | Aristides 15, from the Syriac. He adds that they cared for prisoners, and ransomed them where they could | An advocate's portrait |
 | Men and women who never married | Athenagoras 33; also *1 Apol.* 15, 29. Galen noticed it too | Firm. Both writers say that those who did marry did so only to have children |
@@ -33,20 +29,16 @@ The Greek Apologists, about 125 to 180. It accompanies the narrative and says wh
 | Slaves as witnesses; slaves tortured | Athenagoras 35; *2 Apol.* 12, checked in Greek: "slaves of ours, or children, or weak women" | Firm for both texts, which do not agree. Athenagoras wrote some twenty years later |
 | Rumours; atheism; punished for the name | Athenagoras 1–4, 31; *1 Apol.* 4–6 | Firm. Not every Christian who came to notice was prosecuted; trials were local and occasional |
 | "You can kill us" | *1 Apol.* 2 | Firm |
-| The woman, Ptolemaeus, Lucius | *2 Apol.* 2, checked in Greek. The judge was Urbicus, city prefect | Good. Justin writes soon after the event, for the Roman public, as a partisan. Ptolemaeus was first held in prison for a long time. Justin then says that he expects to be plotted against himself, perhaps by Crescens, a Cynic philosopher whom, by his own account, he had out-argued (*2 Apol.* 3). Tatian says that Crescens tried to have him killed (19); Eusebius says that he succeeded (EH IV.16) |
+| The woman, Ptolemaeus, Lucius | *2 Apol.* 2, checked in Greek. The judge was Urbicus, city prefect | Good. Justin writes soon after the event, for the Roman public, as a partisan. The woman had lived as recklessly as her husband. Her people urged her to stay, in the hope that he might mend, and she forced herself to do it before she divorced him. When he accused her she petitioned the emperor for time to put her affairs in order, and was given it; it was then that he turned on Ptolemaeus. Ptolemaeus was first held in prison for a long time. Justin then says that he expects to be plotted against himself, perhaps by Crescens, a Cynic philosopher whom, by his own account, he had out-argued (*2 Apol.* 3). Tatian says that Crescens tried to have him killed (19); Eusebius says that he succeeded (EH IV.16) |
 | Justin's lodging and trial | *Acts of Justin* 2–5 (ANF 1; Greek, Gebhardt 1902) | Good. It survives in three versions, based, most scholars think, on a court record. The judge, Rusticus, had taught Marcus Aurelius. Two of the others said that they had learned the faith from their parents |
-| Melito's journey and list | EH IV.26.13–14, his own letter | Firm. The list has no Esther |
-| Melito's sermon | *On Pascha* 1, 11, 30–33, 66–71, 103 | Firm. "He" in 103 is the risen Christ |
+| Melito's sermon; his defence to the emperor | *On Pascha* 1, 11, 30–33, 66–71, 103; EH IV.26.1 | Firm. "He" in 103 is the risen Christ, who also promises, "I will show you the eternal Father" |
 | "You killed your Lord"; Pilate | *On Pascha* 79, 92. The washing of hands is from Matthew 27:24 | Firm. See "What is recorded against them" |
 | The burning of the cities just | *Dial.* 16; also 110 | Firm |
 | The parting | *Dial.* 142, checked in Greek | Justin's account of both sides |
 | Tatian and the philosophers | *Address* 2–3, 25–26. Pupil of Justin: Irenaeus, *Against Heresies* I.28.1. He calls Justin "most admirable" (18) | Firm |
 | Tatian leaves the church | Irenaeus, as above | An opponent's report, and marked as one. See "Tatian" |
 | Four Gospels in one story | The Diatessaron. EH IV.29.6; W. L. Petersen, "Tatian", *Gorgias Encyclopedic Dictionary of the Syriac Heritage* | Strong. Standard in Syriac churches until at least the early fifth century |
-| Melito and the emperor | EH IV.26.7–11 | Firm |
-| Marcus Aurelius | *Meditations* XI.3 | Good. A few scholars think the words about Christians a later addition |
 | Galen | From his lost summary of Plato's *Republic*, quoted in Arabic writers | Good, though it comes to us through translation. By "parables" he means tales of rewards and punishments after death |
-| Persecuted every day, and tortured | *To Autolycus* III.30 | Firm. The book mentions Marcus's death, so it is from 180 or just after |
 | Aristides in the tale from India | *Barlaam and Ioasaph* XXVI–XXVIII (tr. G. R. Woodward and H. Mattingly, 1914); the opening words from ANF 9 | Firm. The king himself is converted only much later, by his son (XXXV). See below |
 
 ## Whose English
@@ -88,6 +80,15 @@ Eusebius knew the *Apology* as widely read. It then dropped from sight. In 1889 
 
 ## Left out of the narrative
 
+- **Theophilus's own turning.** He used not to believe that the dead would rise. Then he met with the prophets, and believed (*To Autolycus* I.14).
+- **The world as an instrument**, perfectly in tune. Athenagoras admired it, he said, but he worshipped the one who played it (*Plea* 16).
+- **Socrates and the martyrs.** No one had died for what Socrates taught, says Justin, but philosophers, craftsmen and people with no schooling had faced death for Christ (*2 Apol.* 10). This is his claim, and part of his case that in Christ the whole Word had come.
+- **Tatian on his own death.** Lost in rivers and seas, or torn apart by wild beasts, "I am laid up in the storehouses of a rich master" (*Address* 6, checked in Greek; no fear of death, 11). ANF: "a wealthy Lord".
+- **The churches as islands.** Theophilus likens them to islands with good harbours, in a world tossed by its sins, for those who seek the truth and wish to escape God's judgment. Heresies are barren, rocky islands where ships are wrecked (*To Autolycus* II.14).
+- **Melito's journey.** He travelled to the East, to the place, he says, where these things were proclaimed and done, and brought back an exact list of the books of the Old Testament for a fellow Christian who longed to have it (EH IV.26.13–14, his own letter). The list has no Esther.
+- **Melito's plea** to Marcus Aurelius: our philosophy grew up together with your empire; protect it (EH IV.26.7–11).
+- **Marcus Aurelius on Christians.** In his private notebook he wrote that a soul should be ready for death, but by its own judgment, and not out of mere obstinacy, "like the Christians" (*Meditations* XI.3). A few scholars think the words about Christians a later addition.
+- **Persecution about 180.** Theophilus writes that Christians were persecuted every day, and tortured (*To Autolycus* III.30). The book mentions Marcus's death, so it is from 180 or just after.
 - **Quadratus**, perhaps the earliest, who wrote that some of those healed by Jesus had lived "even to our day" (EH IV.3.2).
 - **The Letter to Diognetus**, by an unknown writer: "Every foreign land is to them as their native country, and every land of their birth as a land of strangers" (5); God sent his Son "as seeking to persuade, not to compel us; for violence has no place in the character of God" (7). Its date is too uncertain to place it firmly in these years; proposals run from the early second century into the third and later.
 - **Demons.** Most of the Apologists believed that evil spirits stood behind the gods, the slanders and the persecutions.
