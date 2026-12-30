@@ -9,7 +9,7 @@ Two short titles recur. *Lives* is the *Lives of the Eastern Saints* by John of 
 | In the narrative | Basis | Confidence |
 |---|---|---|
 | Jacob of Serugh discovered Simeon the Potter | Sebastian Brock, "Shemʿun Quqoyo", *Gorgias Encyclopedic Dictionary*; medieval notices confirm the potter, village and region | Good for the man; the meeting is a brief report |
-| The Christmas songs are his | Manuscript of the 8th or 9th century, British Library Add. 14520 | Probable. Our English was made from a German version |
+| The Christmas songs are his | Manuscript of the 8th or 9th century, British Library Add. 14520 | Probable. English by Peter Meditz (1995), from Sebastian Euringer's German (1917) |
 | His trade gives the Adam line its force | Our reading | An interpretation; the songs never mention pottery. That God formed Adam from the ground is Genesis 2:7 |
 | Few could read; preachers chanted long verse homilies | Susan Harvey, "Music as Liturgy", pp. 373–374 | A modern scholar's summary; well established |
 | Women sang the teaching hymns | Church law from the 5th century (canons of Rabbula, 20 and 27); Jacob; Ephrem | Strong |

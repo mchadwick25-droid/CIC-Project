@@ -4490,7 +4490,7 @@ Open:
 563. **The Potters' Songs: what the fresh source check found (2026-12-29).** The check opened the held sources for `syriac-orthodox-west-syriac-christianity`. No quotation is misquoted, and no date or sequence is wrong.
 
 Open:
-- (a) The two lines from the potter's songs are Peter Meditz's published English of 1995 (from Euringer's German of 1917, http://www.voskrese.info/spl/toep.html), word for word. The Reference Brief, the tree's notes page and the film's sources page call it "Our English". Meditz needs the credit, and whether his words may be used has not been settled. The lines are in the recording and the film too. Owner: Mark.
+- (a) The two lines from the potter's songs are Peter Meditz's published English of 1995 (from Euringer's German of 1917, http://www.voskrese.info/spl/toep.html), word for word. The Reference Brief and the film's sources page call it "Our English". The tree's notes page now credits him (Mark, 2026-12-29: "Credit Peter Meditz"); the Reference Brief and the film's sources page do not yet. Whether his words may be used has not been settled. The lines are in the recording and the film too. Owner: Mark.
 - (b) The narrative gives "washed in the same baptism" and singing "as loudly" as Jacob of Serugh's own words. Susan Harvey says he puts them in Ephrem's mouth (couplets 105-107). The recording says it the same way. Owner: Mark.
 - (c) Not opened: the *Gorgias Encyclopedic Dictionary* on Qenneshre, the *Life of Ahudemmeh*, Jacob's homilies except through Harvey, and Brock's *Bride of Light*.
 - (d) `Build/tools/generate_tree_narration.test.mjs` fails on `main` before this work: its Tertullian test expects 811 words and finds 1,578. Not touched here.
