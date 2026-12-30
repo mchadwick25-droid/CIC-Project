@@ -6,7 +6,7 @@ In Syria, in the third century, Christians met every Sunday to hear the Scriptur
 
 If someone of importance came in while the bishop was speaking, he was to go on speaking, and let others find the visitor a seat. But if a poor man or a poor woman should come, "especially if they are old, and there is no place for them, then you, bishop, with all your heart, make a place for them, even if you have to sit on the ground."
 
-This bishop was to be their father, after God, and their mighty king. They were to honour him as God. And everyone was to come. No one was to "make the church smaller by staying away, and leave the body of Christ short of a limb."
+This bishop, they were taught, was their father, after God, and their mighty king. They were to honour him as God. And everyone should come. Let no one "make the church smaller by staying away, and leave the body of Christ short of a limb."
 
 The handbook is called the Didascalia, the "Teaching." It speaks in the voice of the twelve apostles, and no one can say which Syrian town it came from. It shows us what these people were taught, though not how many of them did as they were told.
 
@@ -16,27 +16,25 @@ People came into these Syrian churches by water and oil. A woman was to be anoin
 
 In Dura, a garrison town far to the east on the Euphrates, Christians had by the middle of the century turned a house into a church, with a room for baptism. On its walls Jesus healed a man who could not walk, and women in white went in procession, carrying torches. Beside the head of the woman who leads them, someone scratched a name: Hera. Another inscription asks, "Christ, remember me, the humble Siseos." Over the font was painted a shepherd with his sheep.
 
-The prophet Ezekiel had spoken against shepherds who fed themselves and not their sheep. The handbook told the bishop that he was now the shepherd. "Bind up what is broken," said the prophet. That meant the man broken by his sins. "Seek out what is lost." That meant the one who had given up hope because his sins were so many. The bishop was to look for him, and let him know that there was hope.
+The prophet Ezekiel had spoken against shepherds who fed themselves and not their sheep. The handbook told the bishop that he was now the shepherd. "Bind up what is broken," said the prophet. That meant the man broken by his sins. "Seek out what is lost." That meant the one who had given up hope because his sins were so many. The bishop must look for him, and let him know that there was hope.
 
-A person who had sinned was to be sent out of the church. Then the others were to come in and plead for him. The sinner was to fast, for as many as seven weeks. When he had repented and wept, the whole people were to pray over him, while the bishop laid a hand on him and brought him back.
+A person who had sinned must be sent out of the church. Then the others should come in and plead for him. The sinner was to fast, for as many as seven weeks. And when he had repented and wept, the whole people should pray over him, while the bishop laid a hand on him and brought him back.
 
 Some objected. "It is not right," they said, "that we should be defiled by these people." But no one, the handbook answers, is harmed by the sins of another. To drive a man out, and refuse to take him in again, was murder. With those who held to heresy, though, the faithful were not to speak, or even pray.
 
-Around the year 200 Serapion, the bishop of Antioch, visited Rhossus, a town on the coast, and found the Christians in dispute over a Gospel that was said to be by the apostle Peter. Serapion had not read it. If that was all the trouble, he said, let it be read. Later, told that there was false teaching behind it, he borrowed a copy and read it through. Much of it, he wrote to them, agreed with the true teaching of the Saviour. But some things had been added.
+Older widows were enrolled by the church, and lived on what others gave. They were called "the altar of God." Their part was to pray, for those who gave and for the sick. When a widow saw another given clothing, she was taught to say, "Blessed be God, who has brought relief to another old woman like me." Some, the handbook complains, lent out the gifts at bitter interest.
 
-In the churches of the handbook, older widows were enrolled, and lived on what others gave. They were called "the altar of God." They were to pray for those who gave, and for the sick. When a widow saw another given clothing, she was to say, "Blessed be God, who has brought relief to another old woman like me." Some, the handbook complains, lent out the gifts at bitter interest.
+A widow might tell people that God is one. But she must not teach about the coming of Christ, and his suffering. Such teaching was for the leaders of the church, and no layman should attempt it either. No woman was to baptize. Yet the woman deacon was to be honoured "in the place of the Holy Spirit." It was for her to go to believing women in pagan houses, where a man could not be sent, and to bathe those who were recovering from sickness.
 
-A widow might tell people that God is one. But she was not to teach about the coming of Christ, and his suffering. Such teaching was for the leaders of the church, and no layman was to attempt it either. No woman was to baptize. Yet the woman deacon was to be honoured "in the place of the Holy Spirit." She was to go to believing women in pagan houses, where a man could not be sent, and to bathe those who were recovering from sickness.
+When a Christian was condemned for the faith, the others were told to send him food. Anyone who had nothing to send should go without food for the day, and give what it would have cost.
 
-When a Christian was condemned for the faith, the others were to send him food. Anyone who had nothing to send was to go without food for the day, and give what it would have cost.
+In the week before Easter, which they called Pascha, they were told to fast. On the Saturday night they were to keep watch together, with prayers and psalms, the prophets and the Gospel, and then to offer the Eucharist, and eat, and be glad, because Christ had risen, the pledge that they would rise too.
 
-In the week before Easter, which they called Pascha, they were to fast. On the Saturday night they were to keep watch together, with prayers and psalms, the prophets and the Gospel, and then to offer the Eucharist, and eat, and be glad, because Christ had risen, the pledge that they would rise too.
+Pascha was the name of the Passover too, and the fast fell when their Jewish neighbours were keeping it. In the Gospels it is a Roman governor who hands Jesus over to be crucified. The handbook lays the guilt on the Jewish people as a whole, and says that Christians fast because of their disobedience. It also says, "Even though they hate you, we ought to call them brothers." And Christians were told to pray that God would not hold this against the Jewish people to the end, but would give them room to turn to him, and forgiveness.
 
-Pascha was the name of the Passover too, and the fast fell when their Jewish neighbours were keeping it. In the Gospels it is a Roman governor who hands Jesus over to be crucified. The handbook lays the guilt on the Jewish people as a whole, and says that Christians fast because of their disobedience. It also says, "Even though they hate you, we ought to call them brothers." The Christians were to pray that God would not hold this against the Jewish people to the end, but would give them room to turn to him, and forgiveness.
+Some in these churches were Jews themselves. There were believers who kept the Sabbath, because God, they said, had made that day holy. There were women who, while they were menstruating, kept away from prayer, and the Scriptures, and the Eucharist. They were told to stop. These rules, the handbook said, were chains, and Christ had taken them off. "If the Holy Spirit is in you," the woman was asked, "why do you keep yourself from the works of the Holy Spirit?" What these believers answered has not survived.
 
-Some in these churches were Jews themselves. There were believers who kept the Sabbath, because God, they said, had made that day holy. There were women who, while they were menstruating, kept away from prayer, and the Scriptures, and the Eucharist. They were told to stop. These rules, the handbook said, were chains, and Christ had taken them off. "If the Holy Spirit is in you," the woman was asked, "why do you keep yourself from the works of the Holy Spirit?" Their own answer has not survived.
-
-These Christians were to gather in the cemeteries, too, and offer the Eucharist for those who had died. The Greek word for a cemetery, *koimeterion*, means a sleeping place. Those who have believed in God, they were taught, "even though they sleep, are not dead." "Though we are thrown into the depths of the sea, or scattered by the winds like chaff, we are still inside the world, and the whole world is held beneath the hand of God. From within his hand he will raise us up."
+These Christians were taught to gather in the cemeteries, too, and offer the Eucharist for those who had died. The Greek word for a cemetery, *koimeterion*, means a sleeping place. Those who have believed in God, they were taught, "even though they sleep, are not dead." And again: "Though we are thrown into the depths of the sea, or scattered by the winds like chaff, we are still inside the world, and the whole world is held beneath the hand of God. From within his hand he will raise us up."
 
 About the year 260 a man named Paul, from Samosata on the Euphrates, became bishop of Antioch, and a disagreement about Jesus brought other bishops to the city, from Cappadocia and the Black Sea, from Jerusalem, and from Arabia.
 
@@ -46,11 +44,9 @@ Both sides said that Jesus was born of Mary, and that the Logos was from God. Bu
 
 Malchion, an elder of Antioch and the head of a school of rhetoric, argued with him while shorthand writers took down what was said. You say, he told Paul, that Wisdom lived in him as we live in houses; and we are no part of the house, nor the house of us. But Jesus Christ was one, God the Logos and a human body, with no division between them.
 
-Six of the bishops wrote to Paul. Anyone who denied that the Son was God before the world was made, saying that this was to preach two gods, was a stranger, they said, to the rule of the church. In the end the bishops put him out, and chose another in his place. He would not confess, they wrote, that the Son of God had come down from heaven.
+In the end the bishops put Paul out, and chose another in his place. He would not confess, they wrote, that the Son of God had come down from heaven.
 
 They accused him of greed. He had set up a high throne for himself, they said, "not like a disciple of Christ." He had stopped the psalms that were sung to Christ, because they were new, and at Pascha he had women sing psalms to himself. Paul's answer has not come down to us. He would not give up the church building, and his opponents appealed to the emperor Aurelian, who was no Christian. Aurelian gave it to those whom the bishops of Italy and Rome recognized.
-
-In the years that followed, an elder of Antioch named Dorotheus learned Hebrew, and read the Scriptures in that language. The historian Eusebius heard him explain them in church.
 
 In 303 the emperors ordered the churches pulled down. In Antioch, Eusebius says, men, women and children went in crowds to sacrifice to the gods. Romanus, a deacon visiting from Palestine, cried out against it. His tongue was cut out, and he was later strangled in prison. Two young sisters, who had given their lives to the service of God, were thrown into the sea.
 

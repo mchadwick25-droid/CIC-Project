@@ -4,7 +4,7 @@ The Christians of Antioch and the Syrian country around it, about 180 to 320. Fu
 
 **Short titles.** *Didascalia*: *Didascalia Apostolorum*, tr. R. H. Connolly (Oxford, 1929), by page. HE: Eusebius, *Church History*, tr. A. C. McGiffert (1890), by book, chapter and section. MP: his *Martyrs of Palestine*, same volume. Loofs: F. Loofs, *Paulus von Samosata* (1924). Peppard: M. Peppard, *The World's Oldest Church* (Yale, 2016).
 
-Quotations in the narrative are put into present-day English. The published wording is given below. Those from Paul of Samosata, the letter of the six bishops and Chrysostom on Philogonius are our own translations from the Greek.
+Quotations in the narrative are put into present-day English. The published wording is given below. Those from Paul of Samosata, the letter of the six bishops (in this brief) and Chrysostom on Philogonius are our own translations from the Greek.
 
 ## What the piece claims, and how firmly
 
@@ -33,16 +33,13 @@ Quotations in the narrative are put into present-day English. The published word
 | Jewish believers; the Sabbath; menstruation | *Didascalia* 186, 216, 233, 242–248. "If the Holy Spirit is in thee, why dost thou keep thyself from approaching to the works of the Holy Spirit?" (244) | Strong that the author opposed this; the believers' side is lost |
 | Rules as chains, removed by Christ | *Didascalia* 14, 98, 226; Matthew 11:28 | Strong |
 | The cemeteries and the dead | *Didascalia* 252–254. The hand of God: 167, "though we be cast into the depths of the sea, or be scattered by the winds like chaff, we are still within the world; and the whole world itself is inclosed beneath the hand of God" | Strong |
-| Serapion and Rhossus | HE VI.12: "If this is the only thing which occasions dispute among you, let it be read". He later read a borrowed copy: "many things in accordance with the true doctrine of the Saviour, but some things added" (12.6) | His own letter. The year is not recorded; he was bishop from about 190 to about 211 |
 | Bishops from Cappadocia, the Black Sea, Jerusalem, Arabia | HE VII.28.1: Firmilian of Caesarea; Gregory and Athenodorus of Pontus; Hymenaeus of Jerusalem; Maximus of Bostra | Strong. They met more than once, and Paul "promised to change his opinions" (VII.30.4) |
 | The Logos | John 1:1, 14. Theophilus, *To Autolycus* II.10, II.22: the Word "always exists, residing within the heart of God … being His own mind and thought"; the Word of God, "who is also His Son", was the voice Adam heard in the garden | Theophilus's own words |
 | Paul's teaching as quoted | Loofs 331, fragments 4–6 | Disputed; see below |
 | Malchion's argument | *Ante-Nicene Fathers* 6, Malchion III: "the Wisdom dwelt in Him, just as we also dwell in houses, the one in the other, and yet not as if we formed a part of the house, or the house a part of us"; "without having any manner of division"; "this self-evacuation, which it took upon itself in compassion". His post and the shorthand: HE VII.29.2 | Disputed in the same way. HE is firm that the debate was recorded |
-| "Two gods"; the six bishops | The letter of Hymenaeus and five others to Paul, Loofs 324, section 3: whoever contends that the Son of God is not to be believed and confessed as God before the foundation of the world, "saying that two gods are proclaimed, if the Son of God is preached as God, this man we hold to be a stranger to the church's rule" (our translation) | Loofs judges the letter genuine. It does not say in so many words that Paul held this view |
 | What the bishops said of his teaching | HE VII.30.11 | Strong for their view |
 | The charges | HE VII.30.7–16 | An accusation by his judges |
 | Aurelian's ruling | HE VII.30.19 | Strong; about 272 |
-| Dorotheus | HE VII.32.2–4: he "devoted himself to the Hebrew language" | Eusebius heard him. Who taught him is not said |
 | Lucian and his pupils | HE IX.6.3; Philostorgius II.13–15; Jerome, *On Illustrious Men* 77 | Strong for his learning |
 | Romanus and the crowds | MP 2 | Contemporary. Eusebius does not say in so many words that the crowds were Christians, though his context suggests it |
 | The two sisters | HE VIII.12.5 ("served God in all things") | Contemporary |
@@ -50,6 +47,14 @@ Quotations in the narrative are put into present-day English. The published word
 | Lucian's death | HE IX.6.3 | Strong. 7 January 312 is the usual date |
 | The church rebuilt | Theodoret, *Church History* I.2: Vitalis "restored the church in the 'Palæa'"; Philogonius "completed all that was wanting" | Written over a century later by a man raised in Antioch |
 | Philogonius | John Chrysostom, *On the Blessed Philogonius* 2, Patrologia Graeca 48, col. 751 (Greek, our translation): "Seized from the middle of the marketplace, he was led to this throne … having a wife and a daughter, and busy in the law court"; "he pleaded for people against those who plotted against them, making the wronged stronger than the wrongdoers" | The only account of his life; a sermon of praise, 386 or a few years later |
+
+## Three stories left for other pieces
+
+**Serapion and the Gospel of Peter.** Around 200 Serapion, bishop of Antioch, visited Rhossus on the coast and found the Christians divided over a Gospel said to be Peter's. He had not read it, and said, "If this is the only thing which occasions dispute among you, let it be read." Told later of false teaching behind it, he borrowed a copy and found "many things in accordance with the true doctrine of the Saviour, but some things added", which he pointed out. "We receive both Peter and the other apostles as Christ," he wrote, but not writings falsely ascribed to them (HE VI.12). The year is not recorded; he was bishop from about 190 to about 211. This deserves a story of its own.
+
+**Dorotheus.** An elder of Antioch in the later third century, who "devoted himself to the Hebrew language" and read the Scriptures in it. Eusebius heard him explain them in church (HE VII.32.2–4). Who taught him is not said. A possible connected piece on Antioch's learning, with Malchion and Lucian.
+
+**The letter of the six bishops.** Hymenaeus of Jerusalem and five others wrote to Paul before he was removed. Whoever contends that the Son of God is not to be believed and confessed as God before the foundation of the world, "saying that two gods are proclaimed, if the Son of God is preached as God, this man we hold to be a stranger to the church's rule" (Loofs 324, section 3; our translation). Loofs judges the letter genuine. It does not say in so many words that Paul held this view. It belongs with a piece on the councils concerning Paul.
 
 ## The handbook
 
@@ -132,7 +137,7 @@ How many Christians there were; what Antioch's church looked like; how women und
 
 ## Connected pieces
 
-Ignatius, Theophilus, the New Prophecy (which Serapion condemned as a "lying band", HE V.19), the Gospel of Peter, Novatian, Paul of Samosata, Babylas, Lucian and Arius, Edessa, Dura-Europos, and the Council of Nicaea.
+Ignatius, Theophilus, the New Prophecy (which Serapion condemned as a "lying band", HE V.19), Serapion and the Gospel of Peter, Novatian, Paul of Samosata and the councils, Dorotheus and Antioch's scholars, Babylas, Lucian and Arius, Edessa, Dura-Europos, and the Council of Nicaea.
 
 ## Further reading
 
@@ -143,4 +148,23 @@ Ignatius, Theophilus, the New Prophecy (which Serapion condemned as a "lying ban
 
 ## For the reader's voice
 
-Approximate English pronunciations, to be confirmed before recording: Didascalia, *did-ass-KAY-lee-a*; Logos, *LOG-oss*; Pascha, *PASS-ka*; koimeterion, *koy-meh-TEER-ee-on*; Theophilus, *thee-OFF-il-us*; Orontes, *oh-RON-teez*; Dura, *DOO-ra*; Siseos, *sis-AY-oss*; Hera, *HEER-a*; Serapion, *seh-RAY-pee-on*; Rhossus, *ROSS-us*; Samosata, *sam-oh-SAH-ta*; Malchion, *MAL-kee-on*; Aurelian, *aw-REE-lee-an*; Eusebius, *yoo-SEE-bee-us*; Dorotheus, *doh-ROH-thee-us*; Romanus, *roh-MAH-nus*; Vitalis, *vi-TAH-lis*; Philogonius, *fil-oh-GOH-nee-us*; Chrysostom, *KRISS-oss-tom*.
+| Name | Say | Basis |
+|---|---|---|
+| Orontes | *or-RON-teez* | Wiktionary, English entry |
+| Samosata | *suh-MOSS-uh-tuh* | Wiktionary, English entry. Corrects the earlier *sam-oh-SAH-ta* |
+| Theophilus | *thee-OFF-il-us* | Wiktionary, English entry |
+| Chrysostom | *KRISS-uss-tum* | Wiktionary, first of two |
+| Eusebius | *yoo-SEE-bee-us* | Wiktionary, English entry |
+| Ezekiel | *ih-ZEE-kee-ul* | Wiktionary, English entry |
+| Cappadocia | *kap-uh-DOH-shuh* | Wiktionary; *-DOH-kee-uh* is also heard |
+| Didascalia | *did-uh-SKAY-lee-uh* | Customary; not found in a dictionary |
+| Pascha | *PASS-kuh* | Customary in English |
+| Logos | *LOG-oss* | Customary; *LOH-goss* is also heard |
+| koimeterion | *koy-meh-TEER-ee-on* | Follows the common scholarly reading of Greek |
+| Malchion | *MAL-kee-un* | Customary form for the Greek name; not found in a dictionary |
+| Philogonius | *fil-oh-GOH-nee-us* | Customary form; not found in a dictionary |
+| Siseos | *sis-AY-oss* | Follows the Greek letters; a rare name |
+| Hera | *HEER-uh* | As the goddess's name |
+| Aurelian | *aw-REE-lee-un* | Customary |
+| Vitalis, Romanus | *vy-TAY-lis*, *roh-MAY-nus* | Traditional English; *vi-TAH-lis* and *roh-MAH-nus* are equally acceptable. Use one style for both |
+| Dura | *DOOR-uh* | Customary |
