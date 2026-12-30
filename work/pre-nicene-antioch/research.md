@@ -5,7 +5,7 @@ Working notes for the profile. No earlier Church Family Tree brief, story, dossi
 ## Abbreviations and editions opened
 
 - **HE**: Eusebius, *Church History*, tr. McGiffert (NPNF II.1, 1890). **MP**: his *Martyrs of Palestine*, same volume. `library/cic/texts/npnf201_…xml`. Eusebius wrote within living memory of 303–312 and says he heard Dorotheus preach.
-- **DA**: *Didascalia Apostolorum*, tr. R. H. Connolly (Oxford, 1929), read in the Internet Archive scan `didascaliaaposto0000unse`. Page numbers are Connolly's. Not in our Library. Rights: published 1929, so believed public domain in the US; confirm before long quotation. Read: chs 1 (opening), 6–7 (to p. 68), 9 (to p. 92), 10 (to p. 104), 11–19, 21–23 (to p. 197), 25–26 (to p. 252), and the introduction on place and date. **Not yet read closely:** chs 2–5, 8, 20, 24, and the end of 26. OCR text: check wording on the page image before final quotation.
+- **DA**: *Didascalia Apostolorum*, tr. R. H. Connolly (Oxford, 1929), read in the Internet Archive scan `didascaliaaposto0000unse`. Page numbers are Connolly's. Not in our Library. Rights: published 1929, so believed public domain in the US; confirm before long quotation. All 26 chapters now read, apart from some long Bible quotations. OCR text: check wording on the page image before final quotation.
 - **Loofs**: F. Loofs, *Paulus von Samosata* (TU 44.5, 1924), pp. 324–336, Greek fragments. `library/cic/texts/paul-samosata_…loofs1924.txt` (Greek OCR is poor).
 - **ANF 6**: Malchion fragments, tr. in `anf06_…xml`.
 - **Jerome**: *On Illustrious Men*; **Theodoret**: *Church History*; both NPNF II.3, `npnf203_…xml`.
@@ -80,7 +80,7 @@ Working notes for the profile. No earlier Church Family Tree brief, story, dossi
 - **His own reported words** (Loofs, pp. 331–332, frags 4–6, 8; our working English from Greek, to be checked by eye against a clean text): "A human being is anointed; the Word is not anointed … for the Word is greater than Christ, for Christ became great through Wisdom." "The Word is from above; Jesus Christ is a human being from here." "Mary did not give birth to the Word … she bore a human being equal to us, but greater in every way, since he is from the Holy Spirit." Wisdom was in prophets, more in Moses, and most in Christ "as in a temple" of God.
 - **Against him, in the debate** (ANF 6, Malchion III–IV): Christ is "one", God the Word and a human body "without … any manner of division"; Paul makes Wisdom dwell in him "just as we also dwell in houses".
 - **Do the two accounts differ?** "A common man" is his opponents' summary; the fragments have him say "greater in every way". That is a real difference and worth keeping.
-- Transmission: fragments come through fifth- and sixth-century controversialists. Loofs accepts a core; later scholars have doubted them (from general knowledge; source to be found). The six bishops' letter to him is printed by Loofs, pp. 324–330, who judges it genuine.
+- Transmission: fragments come through fifth- and sixth-century controversialists. Loofs accepts a core; later scholars have doubted them (M. Richard thought them drawn from an Apollinarian forgery; Bardy and Devreesse doubted; de Riedmatten defended them: Brepols *Clavis* entry, seen in search extract). The six bishops' letter to him is printed by Loofs, pp. 324–330, who judges it genuine.
 - The link with Queen Zenobia is not in Eusebius. F. Millar, *JRS* 61 (1971) 1–17, is the study to consult; we could not open it. Leave Zenobia out unless sourced.
 
 ## 5. Dura-Europos
@@ -106,6 +106,11 @@ Theophilus (about 180, just before our period; "I am a Christian", *To Autolycus
 
 Wikipedia, "Paul of Samosata" and "Didascalia Apostolorum" (they treat Paul's teaching and office, and the handbook's bishops, widows and Jewish law, as central); *GEDSH*, "Didascalia Apostolorum"; K. Hedner Zetterholm, "Jesus-oriented visions of Judaism in antiquity", *Scripta Instituti Donneriani* (parts on the Didascalia). *Antioch on the Orontes* (ed. De Giorgi, Cambridge, 2024), chapter on religion: closed to us.
 
-## 9. Still to do before writing
+## 9. Added before writing
 
-Read the remaining Didascalia chapters; check quotations on page images; find a sound source on the doubts over Paul's fragments; read more of Peppard; confirm conventional dates of bishops; pronunciations.
+- Baptism: the Lord "bore witness to each one of you … Thou art my son" (DA 93); former sins forgiven (178).
+- Resurrection: "the whole world itself is inclosed beneath the hand of God. From within His hand therefore will He raise us up" (167).
+- Scripture: histories, philosophy and songs all found in the Bible (12).
+- Serapion later read the Gospel of Peter: "many things in accordance with the true doctrine of the Saviour, but some things added" (HE VI.12.6).
+- Paul "promised to change his opinions" (HE VII.30.4).
+- Wording checked across three OCR copies of Connolly, not on page images. Still open: conventional dates of bishops; pronunciations.

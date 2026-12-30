@@ -15,29 +15,27 @@ Quotations in the narrative are put into present-day English. The published word
 | Staying away; running to church | *Didascalia* 124: "lest any man diminish the Church by not assembling, and cause the body of Christ to be short of a member"; "leave every thing and run eagerly to your Church" | Strong |
 | Antioch and the name Christian | Acts 11:26 | Strong for the tradition |
 | The handbook's home and voice | See "The handbook" below | Third-century Syria is the usual view; the town is unknown |
-| Trade as second to God's service; theatre and festivals | *Didascalia* 127–128: "the trades of the faithful are called works of superfluity; for their true work is religion" | Strong |
-| Kings, prophets, psalms | *Didascalia* 12: "If thou wouldst read historical narratives, thou hast the Book of Kings; but if wise men and philosophers, thou hast the Prophets … And if thou wish for songs, thou hast the Psalms of David" | Strong |
+| Joining by baptism; "You are my son" | *Didascalia* 93: "the Lord in baptism, by the imposition of hand of the bishop, bore witness to each one of you and uttered His holy voice, saying: Thou art my son: this day have I begotten thee". Oil and teaching: 146–147. Psalm 2:7 | Strong for what was taught |
 | Ezekiel's shepherds | Ezekiel 34; *Didascalia* 56–63, the passage applied line by line at 62–63 | Strong |
 | Sending out, pleading, fasting, restoring | *Didascalia* 52–53, 56, 104. A sinner could come in to hear the Scriptures but left before the prayers (103–104) | Strong for what was taught |
-| "It is not right that we should be defiled" | *Didascalia* 43: "It is not fitting that we should be defiled with these". God's oath: 42. "Everlasting murder": 66 | Strong. The objectors are quoted by their opponent |
+| "It is not right that we should be defiled" | *Didascalia* 43: "It is not fitting that we should be defiled with these"; the reply, 43–44: "a man is not hurt by reason of the sins of others". "Everlasting murder", a separate passage: 66 | Strong. The objectors are quoted by their opponent |
 | Heretics shut out | *Didascalia* 211: "not to communicate with them either in speech or in prayer" | Strong |
 | The deacon's call | *Didascalia* 117: "Is there any man that keepeth aught against his fellow?" Cases were heard on Monday, to be settled by Sunday (111) | Strong |
 | Widows as altar; prayer, wool, the sick | *Didascalia* 88, 130, 133, 136–140. Enrolled at fifty or over | Strong for what was taught |
 | "Blessed be God" | *Didascalia* 142: "Blessed be God, who hath refreshed my fellow aged woman" | Strong; a prayer set for them |
 | Collecting and lending | *Didascalia* 134–136: "we see that there are widows who …"; "they lend out on bitter usury" | A hostile observer's report |
-| Widows not to teach; women not to baptize | *Didascalia* 132–133, 142 | Strong for the rule |
+| What a widow might say; women not to teach or baptize | *Didascalia* 132–133, 142. She may answer against idols and "concerning the unity of God"; on Christ's dispensation "neither a widow nor a layman ought to speak" | Strong for the rule |
 | Women deacons | *Didascalia* 88, 146–148: "the deaconess shall be honoured by you in the place of the Holy Spirit" | Strong for what was taught |
-| Orphans | *Didascalia* 152. Girls were to be given in marriage to believers | Strong |
 | Money refused; slaves and captives freed | *Didascalia* 158, 160 | Strong |
 | Prisoners for the faith | *Didascalia* 161: "if there be a man who has nothing, let him fast, and that which would have been spent by him that day let him give for his brethren" | Strong |
-| Dura | Peppard 16–17, 30, 41–42, 113–117. The town fell about 256 | Strong for the building and names. Peppard gives the text as "Christ, remember me, the humble Siseos" in his introduction |
+| Dura | Peppard 16–17, 30, 41–42, 113–117. The town fell about 256 | Strong for the building and names. |
 | Easter week and night | *Didascalia* 189–190. "Bread and salt and water only" until Thursday; nothing on Friday and Saturday; the watch ended at the third hour of the night | Strong for what was taught |
-| The fast kept for the Jewish people | *Didascalia* 184–185, 187, 189–190: "even though they hate you, yet ought we to call them brethren"; "that the Lord may not remember their guilt against them unto the end" | Strong |
+| The fast kept for the Jewish people | *Didascalia* 184–185, 187, 189–190: "it is on account of the disobedience of our brethren that you are to fast"; "even though they hate you, yet ought we to call them brethren"; "that the Lord may not remember their guilt against them unto the end" | Strong |
 | Jewish believers; the Sabbath; menstruation | *Didascalia* 186, 216, 233, 242–248. "If the Holy Spirit is in thee, why dost thou keep thyself from approaching to the works of the Holy Spirit?" (244) | Strong that the author opposed this; the believers' side is lost |
 | Rules as chains, removed by Christ | *Didascalia* 14, 98, 226; Matthew 11:28 | Strong |
-| The cemeteries and the dead | *Didascalia* 252–254: "even though they should sleep, they are not dead" | Strong |
-| Serapion and Rhossus | HE VI.12: "We receive both Peter and the other apostles as Christ"; "If this is the only thing which occasions dispute among you, let it be read" | His own letter. The year is not recorded; he was bishop from about 190 to about 211 |
-| Paul's meetings; Malchion; shorthand | HE VII.27–29 | Strong |
+| The cemeteries and the dead | *Didascalia* 252–254. The hand of God: 167, "though we be cast into the depths of the sea, or be scattered by the winds like chaff, we are still within the world; and the whole world itself is inclosed beneath the hand of God" | Strong |
+| Serapion and Rhossus | HE VI.12: "If this is the only thing which occasions dispute among you, let it be read". He later read a borrowed copy: "many things in accordance with the true doctrine of the Saviour, but some things added" (12.6) | His own letter. The year is not recorded; he was bishop from about 190 to about 211 |
+| Paul's meetings and promise; Malchion; shorthand | HE VII.27–29; VII.30.4 | Strong |
 | Paul's teaching in his words | Loofs 331, fragments 4 and 5 | Disputed; see below |
 | What the bishops said of his teaching | HE VII.30.11 | Strong for their view |
 | The charges | HE VII.30.7–16 | An accusation by his judges |
@@ -45,8 +43,8 @@ Quotations in the narrative are put into present-day English. The published word
 | Dorotheus | HE VII.32.2–4 | Eusebius heard him |
 | Lucian and Scripture | Jerome, *On Illustrious Men* 77; HE IX.6.3 | Strong |
 | Romanus and the crowds | MP 2 | Contemporary. Eusebius does not say in so many words that the crowds were Christians, though his context suggests it |
-| The right hand in the fire | HE VIII.12.2 | Contemporary |
-| Lucian's pupils | Philostorgius, *Church History* II.14, in a later summary, tr. Walford (1855) | One partisan witness, a century later |
+| The right hand in the fire; the slow fires; the two sisters | HE VIII.12.2, 12.5 ("served God in all things") | Contemporary |
+| Lucian's pupils | Philostorgius, *Church History* II.14, in a later summary, tr. Walford (1855) | One partisan witness, a century later; he gives no place or date |
 | Lucian's death | HE IX.6.3 | Strong. 7 January 312 is the usual date |
 | The church rebuilt | Theodoret, *Church History* I.2: Vitalis "restored the church in the 'Palæa'"; Philogonius "completed all that was wanting" | Written over a century later by a man raised in Antioch |
 
@@ -62,17 +60,25 @@ It gives the bishop very great honour: "your mighty king", to be honoured "as Go
 
 The bishops' letter is preserved by Eusebius and is not in doubt. It was written by the men who removed him.
 
-The sayings we quote come through writers of the fifth and sixth centuries, who took them from what they believed were the letter and the record of the debate. Loofs and Henri de Riedmatten accepted them. Marcel Richard argued that the excerpts came from a forgery made in the circle of Apollinarius, in the fourth century, and Gustave Bardy and Robert Devreesse also had doubts. (We know these last positions from the Brepols *Clavis* entry, not from the works themselves.) That is why the narrative says "this is how Paul's teaching was later handed down."
+The sayings we quote come through writers of the fifth and sixth centuries, who took them from what they believed were the letter and the record of the debate. Loofs and Henri de Riedmatten accepted them. Marcel Richard argued that the excerpts came from a forgery made in the circle of Apollinarius, in the fourth century, and Gustave Bardy and Robert Devreesse also had doubts. (We know these last positions from the Brepols *Clavis* entry, not from the works themselves.) The narrative therefore says that some scholars doubt the words.
 
 Eusebius says that Paul held Christ to be "in his nature … a common man" (HE VII.27.2). In the sayings he is "better in every way". The narrative gives the sayings, not the summary.
 
-The letter also accuses Paul and his clergy of living with women who were not their wives. It grants that no sinful act need be supposed, but calls it a scandal (30.12–14). Many accounts link him with Queen Zenobia of Palmyra; Eusebius does not, and we leave it out.
+The letter also accuses Paul and his clergy of living with women who were not their wives. It grants that no sinful act need be supposed, but calls it a scandal (30.12–14). Athanasius, in the fourth century (*History of the Arians* 71, as cited in the notes to HE), connects him with Queen Zenobia of Palmyra; Eusebius, who is earlier, does not mention her, and we leave it out.
+
+## What else the handbook taught
+
+Worshippers were to work at a trade, but "their true work is religion" (127); to keep from the theatre, the fairs and pagan books, and to find their histories, philosophy and songs in Kings, the prophets and the Psalms (12, 127–128). Orphans were to be adopted, and boys taught a craft (152). The bishop is likened to "a wise and compassionate physician" (64). Quarrels were heard on Monday so that they could be settled by Sunday (111). No one tells us in their own words why they joined.
 
 ## Jewish neighbours
 
-The handbook's charge that the Jewish people killed Jesus did lasting harm in Christian history. It is reported here as the handbook's, not as history: the Gospels place the execution under the Roman governor Pontius Pilate. The handbook also calls Jews "vainly called" by that name (126), and says the Sabbath was laid on them as mourning (190–191).
+The handbook's charge that the Jewish people killed Jesus did lasting harm in Christian history. It is reported here as the handbook's, not as history: the Gospels place the execution under the Roman governor Pontius Pilate. The handbook also calls Jews "vainly called" by that name (126), and says the Sabbath was laid on them as mourning (190–191). It says that Pilate "did not consent" and that Herod gave the order (189–190).
 
 Yet its fast follows the date of the Passover, it knows Jewish customs closely, and it addresses believers "from the People" and "from the Gentiles" together. Eusebius mentions a man named Domninus, to whom Serapion wrote, who in a time of persecution left the church for Judaism (HE VI.12.1). His reasons are not known.
+
+## Lucian
+
+Alexander of Alexandria, writing about 324, says that a Lucian who followed Paul was out of communion under three bishops in turn (Theodoret I.3). Whether he is the martyr is disputed. The martyr's pupils included men who later took Arius's side.
 
 ## Dura-Europos
 
@@ -82,7 +88,7 @@ Dura lies some 275 miles from Antioch, and nothing shows that its Christians use
 
 Babylas, bishop of Antioch, died in prison under Decius, about 250 (HE VI.39.4). Later writers tell how he turned an emperor away from church. The earliest report names neither the bishop nor the city (HE VI.34), and Chrysostom, over a century later, speaks of his "slaughter".
 
-Eusebius also tells of a mother and her two daughters who drowned themselves rather than be raped by soldiers, and of two sisters thrown into the sea (HE VIII.12.3–5). In 311 or 312 men of Antioch, led by an official named Theotecnus, asked the emperor Maximinus to let no Christian live in their country; Eusebius says Maximinus arranged it. Afterwards Theotecnus and pagan priests were tortured and killed under Licinius (HE IX.2–4, 11).
+Eusebius also tells of people who threw themselves from high houses, of a mother and her two daughters who drowned themselves rather than be raped by soldiers (HE VIII.12.2–4). In 311 or 312 men of Antioch, led by an official named Theotecnus, asked the emperor Maximinus to let no Christian live in their country; Eusebius says Maximinus arranged it. Afterwards Theotecnus and pagan priests were tortured and killed under Licinius (HE IX.2–4, 11).
 
 ## Dates
 
