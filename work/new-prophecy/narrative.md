@@ -12,19 +12,19 @@ Their followers called it the New Prophecy. Others later called them Montanists.
 
 They meant the gifts of the Holy Spirit. In the Gospel of John, Jesus tells his disciples that he has more to say than they can yet bear, and that the Spirit of truth will come and guide them. John calls this Spirit the Paraclete, the Advocate. The Paraclete, these Christians said, was speaking now, through Montanus, Priscilla and Maximilla.
 
-The book of Acts tells of Philip's four daughters, who prophesied. The followers of the New Prophecy pointed to these women, and one of their earliest opponents honoured them too. The gift of prophecy, he wrote, must remain in the whole church until the Lord comes. What he denied was that this was the gift.
+The book of Acts tells of Philip's four daughters, who prophesied. The followers of the New Prophecy pointed to these women, and one of their earliest opponents honoured them too. The gift of prophecy, he wrote, must remain in the whole church until the Lord comes. But the new prophets, he said, did not have it.
 
-Even he records that the new prophets called people blessed and held out great promises, and at times rebuked them to their faces. "The righteous will shine a hundred times brighter than the sun," Montanus said, "and the little ones among you who are saved, a hundred times brighter than the moon." Maximilla said, "After me there will be no prophet any more, but the end." And Montanus gave two small Phrygian towns, Pepouza and Tymion, the name Jerusalem. He wanted people to gather there from everywhere, says Apollonius, another opponent.
+He also records that they called people blessed and held out great promises, and at times rebuked them to their faces. "The righteous will shine a hundred times brighter than the sun," Montanus said, "and the little ones among you who are saved, a hundred times brighter than the moon." Maximilla said, "After me there will be no prophet any more, but the end." And Montanus gave two small Phrygian towns, Pepouza and Tymion, the name Jerusalem. He wanted people to gather there from everywhere, says Apollonius, another opponent.
 
-Some who heard Montanus were indignant. A deceiving spirit had hold of him, they said, and they remembered the Lord's warning against false prophets. A true prophet, others said, keeps a clear mind. Tertullian, a writer in North Africa who believed the new prophets, answered that when God speaks through people, his power overshadows them, and they lose their own senses.
+Some who heard Montanus were indignant. A deceiving spirit had hold of him, they said, and they remembered the Lord's warning against false prophets. The followers claimed, one critic wrote, to have learned more from the new prophets than from the Law, the prophets and the Gospels. A true prophet, others said, keeps a clear mind. Tertullian, a writer in North Africa who believed the new prophets, answered that when God speaks through people, his power overshadows them, and they lose their own senses.
 
-Montanus paid his preachers, said Apollonius, and a prophetess accepted gold and silver and costly clothes. The followers claimed, another critic wrote, to have learned more from the new prophets than from the Law, the prophets and the Gospels. And Montanus had said, "I am the Lord God Almighty, dwelling in a human being." A later bishop, Epiphanius, took him to be calling himself God. No explanation from Montanus has come down to us.
+Montanus had also said, "I am the Lord God Almighty, dwelling in a human being." A later bishop, Epiphanius, took him to be calling himself God. Or the words may be meant as God's own, spoken through a man who had said that a human being is like a lyre. No explanation from Montanus survives to settle it.
 
 Bishops came to challenge the spirit that spoke in Maximilla, and her companions would not let them. In many places across the Roman province of Asia, Christians met to examine the new sayings. They judged them profane, and shut the followers out of their communion. The spirit said, through Maximilla, "I am driven from the sheep like a wolf. I am not a wolf. I am word, and spirit, and power."
 
-Maximilla had foretold wars. More than thirteen years after her death, an opponent wrote that the world had been at peace. Nor had the end come.
+Maximilla had foretold wars. More than thirteen years after her death, an opponent wrote that the world had been at peace. Nor had the end come. And forty years after Montanus began to prophesy, Apollonius complained that their preachers were paid, and that a prophetess accepted gifts of gold and silver.
 
-But the judgment was not everyone's. In Carthage, around the year 210, Tertullian described a Sunday service.
+Not everyone shared the judgment of the Christians in Asia. In Carthage, around the year 210, Tertullian described a Sunday service.
 
 A woman in his church received visions, while the Scriptures were read and the psalms were sung, during the sermon and the prayers. She spoke with angels, he says, and sometimes with the Lord, and she gave remedies to those who asked. When the people had gone home, she told what she had seen, and it was gone over with great care, so that it could be tested. Once she had been shown a soul. It was soft and full of light, the colour of the air, and it had a human form.
 
@@ -46,6 +46,6 @@ By then the emperors were Christian, and had forbidden the New Prophecy, among o
 
 In the sixth century the emperor Justinian ordered all those called heretics to give up their beliefs. In Phrygia, says the historian Procopius, Montanists shut themselves in their churches, set them on fire, and died there.
 
-In about 550, on Justinian's order, a bishop named John came to Pepouza and burned the place where they met. The account comes from the side that did it. A great marble chest was found there, sealed with lead and bound with iron. On it was written, "Of Montanus and his women." The bones that lay in it were burned, and the people's books were burned too.
+In about 550, on Justinian's order, a bishop named John came to Pepouza and set fire to the place where they met. We have the story from his side, and the accounts do not agree on what became of the building. In it was a great marble chest, sealed with lead and bound with iron. On it was written, "Of Montanus and his women." The bones that lay in it were burned, and the people's books were burned too.
 
 They wailed and wept. "Now," they said, "the world is overthrown, and will perish."

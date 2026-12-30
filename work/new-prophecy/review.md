@@ -16,7 +16,9 @@
 
 Not verified by the reviewer: several Brief-only citations (Basil, Cyril, Augustine, Firmilian, *HE* 5.3.4, Sharf, site identification, pronunciations).
 
-## Fresh listeners (second draft, text alone): a seeker, a pastor, a historian
+## Fresh listeners (second version of the first draft, text alone): a seeker, a pastor, a historian
+**These were AI readers given those roles, not people.** No human audience has tested the piece.
+
 All three retold it accurately and heard the same answer: God's living voice, given to women as well as men. None found it machine-made or told what to feel. Sympathy at the end came "through events".
 
 **Repaired:** unclear "her", "believers", "one woman among them", "his church"; a date for Tertullian; patriarchs of a ruined town; a plain statement that most evidence comes from opponents; the Pepouza account attributed.
@@ -31,7 +33,11 @@ The reviewer also found that the law of 530 names the Montanists. After reading 
 **Last check: ready** once four small wordings were changed. All four are made. For the province of Asia we dropped the unsourced clause and followed Eusebius: "often in many places throughout Asia".
 
 ## Second draft (after Mark's editorial brief)
-**Three new listeners** (reassessing faith, religion teacher, historian): all could say why someone would belong and why others were troubled; belonging came through more strongly. They were told nothing of the first draft.
+**Three new AI readers, not people** (in the roles of someone reassessing faith, a religion teacher, a historian): all could say why someone would belong and why others were troubled; belonging came through more strongly. They were told nothing of the first draft.
 **Reviewer, first pass: not ready.** The draft had over-corrected. Restored: the fear of a deceiving spirit and the Lord's warning; one sentence on money; Epiphanius's answer from Paul. Tertullian on ecstasy moved beside the "clear mind" objection, because he does not discuss "I am the Lord God".
 **Reviewer, final pass: narrative ready, no wording corrections.** Brief corrections made as worded. Afterwards only words were removed ("There were other charges"; "he was not sure which"), and "In that branch, by his account" became "There, he says".
 **Length:** about 1,300 words, close to nine minutes, over the target. Mark chose to keep it.
+
+## Finishing pass (after Mark's review of the second draft)
+Changed: the alternative reading of "I am the Lord God"; the accusations spread out; the building at Pepouza left open; five small phrases. The reviewer rechecked the four passages Mark named and all hold.
+The reviewer's fixes were applied, with one difference: its placing would have put the money and Scripture charges in one paragraph again, so the money charge now stands after the failed predictions, dated from *HE* 5.18.12. That sentence, and "No explanation from Montanus survives to settle it", were checked by the writer only.
