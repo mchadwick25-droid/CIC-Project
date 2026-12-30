@@ -1,0 +1,45 @@
+{
+ "third-century-rome": {
+  "file": "let-them-knock.mp3",
+  "bytes": 5412197,
+  "chars": 8942,
+  "text_sha256": "e0d49276279d1f95acfc490fad419a94cbcd1cdfdfc06dad3381553c34760d4e",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "lHG0kMuXvFlBhKn5r1Gi",
+  "attempts": 1,
+  "credits": 3967,
+  "targetLufs": -23.5,
+  "seconds": 676.5,
+  "narrative": "work/third-century-rome/narrative.md",
+  "narrativeBranch": "claude/narrative-third-century-rome-story",
+  "textCommit": "82ae6651",
+  "respellings": {
+   "Caesarea": "Sesarea",
+   "Novatian": "Novayshun",
+   "Celerinus": "Cellerynus",
+   "Zephyrinus": "Zefferynus"
+  },
+  "fileSha256": "72c079b83d71e6d14f398e0bd301009edd165ca10680ee61461c436b4d8c75f4",
+  "edited": {
+   "reason": "Candida",
+   "from": "take 1, request M0ogDPAEX0QbepQTuBeq, 3964 credits, where Candida was sent as Candidda",
+   "sentences": [
+    "Numeria and Candida, two women in Rome…",
+    "As for Numeria and Candida…"
+   ],
+   "joinsAtSeconds": [
+    12.42,
+    513.77,
+    524.56
+   ]
+  }
+ }
+}
