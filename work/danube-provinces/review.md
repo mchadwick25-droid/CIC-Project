@@ -26,3 +26,7 @@ Not opened by the reviewer: the *Starinar* article, Gryson, Flower, Eusebius on 
 ## Verification of the final wording
 
 Verdict: ready to go to Mark. Every correction was checked against the sources and found accurate, with no new error in the narrative. The reviewer judged that nothing in it is padding, and that if Mark wants it shorter, the paragraph on Jerome and the war is the easiest to reduce. The authority cited for "first writer" is a translator's introduction, and a scholarly reference would be stronger. No quotation in the narrative depends on the sources the reviewer could not open.
+
+## The cut to 12 minutes
+
+Mark asked for the narrative to be cut to about 12 minutes. The reviewer checked the shortened wording, found it sound, and asked for four small corrections, all made in the words it suggested or close to them: the Bessi sentence again rests on Paulinus's word; the Danube bishops who stood by Athanasius are restored; Latin is claimed for "these provinces" only; and the Brief's row on Palladius now supports "an old bishop". These last corrections were not sent back for a further reading.
