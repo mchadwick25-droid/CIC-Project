@@ -6,7 +6,7 @@ Content note: this film describes execution, persecution, famine, and harsh word
 
 ## Part 1. The pictures
 
-No picture was made by AI. No modern person is shown, apart from a few tiny figures beside the palace in the photograph of 1909. A picture marked “Later imagining” on screen was made long after the person it shows. “Modern photograph” means a colour photograph of recent years. Pictures are cropped, and move slowly on screen.
+No picture was made by AI. No modern person can be made out in the film, except perhaps as a speck on a distant road. A picture marked “Later imagining” on screen was made long after the person it shows. “Modern photograph” means a colour photograph of recent years. Pictures are cropped, and move slowly on screen.
 
 Very little survives from the churches of Edessa and Nisibis in these years. Where we found nothing, the film borrows from neighbours of the same centuries. Chief among them is Dura-Europos, a town on the Euphrates in Syria. It was destroyed about 256, and its painted church and synagogue were preserved under the earth.
 
@@ -210,7 +210,7 @@ Public domain · <https://www.metmuseum.org/art/collection/search/326007>
 **42. The palace called Taq Kasra, near Baghdad, photographed in 1909**  
 At 9:15  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/2891>  
-Edges of the scan cropped. Dates given for it run from the 3rd to the 6th century, so it may not have stood in 410.
+Edges of the scan cropped. Dates given for it run from the 3rd to the 6th century, so it may not have stood in 410. The foot of the building, with visitors, is cropped out.
 
 ## Part 2. The maps
 
