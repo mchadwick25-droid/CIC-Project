@@ -165,7 +165,7 @@ Public domain · <https://www.metmuseum.org/art/collection/search/241601>
 The museum does not say where it was made. It comes from the Cesnola Collection, which was formed on Cyprus.
 
 **33. Sunrise on the Sea of Galilee**  
-At 5:34, 9:38, 10:18  
+At 5:36, 9:38, 10:18  
 Photo: Ksenia Smirnova · CC BY 2.0 · <https://www.flickr.com/photos/52331890@N08/6766426781/>
 
 **34. Torah niche with the Temple, a menorah, and Abraham and Isaac, synagogue at Dura-Europos, Syria, about 245. National Museum, Damascus**  
