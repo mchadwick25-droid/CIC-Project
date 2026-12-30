@@ -15,13 +15,14 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 | His appeal to the emperor and his sons | 1 Ap 1-4, 7. Marcus Aurelius is "Verissimus the philosopher" | Strong for the text. Date about 150-160 (1 Ap 46). No evidence that an emperor read it |
 | Aristides | Arist 15, 16, from the Syriac | Good. Date disputed: Hadrian (117-138) or Antoninus Pius (138-161) |
 | Celsus on custom and novelty | CC V.25, 33 | Good: quoted by an opponent, but at length. About 178 |
-| Autolycus and Theophilus | Theo I.2, 12; II.1; III.1, 4, 20-21, 29; bishop, HE IV.20, 24 | Strong for Theophilus's words; Autolycus speaks only through him. Book III is after March 180 |
+| Autolycus and Theophilus | Theo I.12; II.1; III.1, 4, 20-21, 29; bishop, HE IV.20, 24 | Strong for Theophilus's words; Autolycus speaks only through him. Book III is after March 180 |
 | *Logos* as word and reason; philosophers' use | 1 Ap 5; 2 Ap 7-8; standard Greek usage | Strong |
 | The Gospel of John | John 1:1, 14; quoted by Theophilus, II.22 | Strong. Whether Justin himself used John is debated; the narrative does not say that he did |
 | The Word sown; Socrates; "belongs to us Christians" | 1 Ap 5, 46; 2 Ap 8, 10, 13 | Strong; Greek checked |
 | To share our sufferings and heal | 2 Ap 13 | Strong; Greek checked |
 | Craftsmen and the unschooled | 2 Ap 10; 1 Ap 60 | Strong as his claim |
-| Baptism and Sunday | 1 Ap 61, 67 | Strong; the fullest account so early |
+| Judgement and resurrection | 1 Ap 8, 12, 17-19 | Strong. See "What they hoped for" |
+| Baptism and Sunday; bread and wine | 1 Ap 61, 65-67 | Strong; the fullest account so early. Much is left out: fasting together before baptism, the prayers, the kiss, the president's thanksgiving, the people's Amen, deacons carrying portions to the absent. How the bread and wine are the flesh and blood of Jesus (66) was later understood in different ways |
 | Celsus on wool-workers and cobblers | CC III.55 | Good; hostile caricature |
 | Tatian on girls and old women, free teaching | Tat 32-33 | Strong as his claim |
 | Tatian against the philosophers | Tat 1-3, 25, 42 | Strong |
@@ -34,7 +35,7 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 | Their suffering was just | Dial 16; the ban on Jews entering Jerusalem, also 1 Ap 47 | Strong; Greek checked |
 | Melito's appeal, and his sermon | HE IV.26.5-6; Pascha 72-99, especially 96 | Strong |
 | "We pray for you"; the parting | Dial 96, 108, 133; 142 | Strong as Justin's account |
-| Ptolemaeus and Lucius | 2 Ap 2, 3 | Good: one writer, close in time and place. A third man was condemned too |
+| The wife, Ptolemaeus and Lucius | 2 Ap 2, 3 | Good: one writer, close in time and place. She is unnamed. Justin says she and her husband had both lived loosely; that she tried to persuade him, stayed for a time at her friends' urging, then divorced him; and that when he accused her she petitioned the emperor for time to settle her affairs, which was granted. What became of her we do not know. A third man was condemned too |
 | Rusticus had taught Marcus | Marcus Aurelius, *Meditations* I | Strong |
 | The trial | See "The trial record" | Good in substance |
 
@@ -47,7 +48,10 @@ It survives in three Greek versions. The narrative follows the shortest, which i
 - Only the fuller version calls Euelpistus a slave of Caesar and has him say that Christ had freed him. The narrative therefore says "is remembered as".
 - The secret burial by the faithful is only in later versions, and is left out.
 - The short version has no order to sacrifice, though the sentence presupposes one. Something may have been lost.
-- The seventh, Liberianus, and Chariton also confess. They are counted but not named.
+- The question where Justin gathers "your disciples" is only in the fuller version. The short one asks where they meet.
+- Both have Justin's confession of faith: one God, maker of the world, and Jesus Christ, foretold by the prophets, a herald of salvation and teacher. The narrative shortens it.
+- The short version ends by saying that the seven "completed their witness", or martyrdom; the fuller one says that they were beheaded. Beheading is the penalty Rusticus names to Justin in both.
+- Liberianus and Chariton also confess. They are counted but not named.
 
 None of this is a neutral transcript. It has been copied and edited by Christians. Its shape resembles Roman court records, and it has no miracles. We know the short version through the studies of Pio Franchi de' Cavalieri (1902, 1920), which report its readings, not through the modern edition of H. Musurillo (1972). Rusticus was prefect from about 162 to 168; Justin's death is usually put about 165.
 
@@ -61,8 +65,8 @@ None of this is a neutral transcript. It has been copied and edited by Christian
 
 - **"Their neighbours held it against them that they were new."** A summary of Celsus and Autolycus; compare *Epistle to Diognetus* 1. In that world, age gave a teaching authority.
 - **"These were educated men, pleading a cause."** Our caution to the listener.
-- **"Justin had asked that no one be condemned for a name, and yet he laid the death of Jesus upon a whole people."** Our words. They set 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
-- **"For centuries afterwards."** A plain historical fact stated without a single source in the text. In 1965 the Second Vatican Council's declaration *Nostra Aetate* rejected the charge.
+- **"The Justin who asked that no one be condemned for a name laid the death of Jesus upon a whole people."** The comparison is ours. It sets 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
+- **"For centuries afterwards."** A plain historical fact stated without a single source in the text. In 1965 the Second Vatican Council's declaration *Nostra Aetate* rejected the charge. It had long been used to justify contempt for Jews and violence against them.
 - **"The record names no other offence," "Rusticus had called one of them learned."** Both are observations on the record.
 
 ## Judaism
@@ -75,6 +79,10 @@ Melito's sermon dwells on the same Scriptures. The Exodus has just been read; th
 
 The writers were not of one mind. Aristides says that Jews "approach the truth more than all the nations" and praises their compassion (14), while calling their observance mistaken. The *Epistle to Diognetus* mocks it (3-4).
 
+## What they hoped for
+
+Resurrection and judgement run through all of them. Justin expects "to receive again our own bodies, though they be dead and cast into the earth, for we maintain that with God nothing is impossible" (1 Ap 18). Athenagoras asks who would eat human flesh that believed the dead would rise (36). Theophilus, who once disbelieved it, finds resurrection in seeds, seasons and the moon (I.13-14). Tatian teaches it (6). In Melito's sermon the risen Christ says, "I will raise you up by my right hand" (103). They also speak often and plainly of eternal fire for the wicked, and warn emperors of it (1 Ap 17-18, 68). They insist that each person chooses freely (1 Ap 43; Tat 11; Theo II.27).
+
 ## How they differed
 
 - **Philosophy.** Justin finds seeds of the Word in Socrates and Heraclitus. He also says that Plato borrowed from Moses (1 Ap 59-60). Tatian, his hearer, scorns them all. Theophilus mocks even Socrates (III.2). Athenagoras quotes poets and philosophers as witnesses that God is one (5-7).
@@ -85,6 +93,8 @@ The writers were not of one mind. Aristides says that Jews "approach the truth m
 ## What they contributed
 
 They set out Christian belief in the terms educated Greeks and Romans used: reason, the one source of all things, virtue, free choice. Irenaeus quotes Justin (HE IV.18.9), and Tertullian and Clement of Alexandria took up the same work. Robert M. Grant thought the apologies were read "chiefly within the church" (*Encyclopedia of Philosophy*, "Apologists"). If so, they also helped Christians to explain their faith to themselves.
+
+Theophilus gave a different kind of answer to the demand for proof: "if you say, 'Show me thy God,' I would reply, 'Show me yourself, and I will show you my God'" (I.2). As a face cannot be seen in a rusty mirror, he says, God cannot be seen by a soul stained with wrongdoing. Like Justin, he turns the question to how a person lives.
 
 ## Do they show us ordinary Christians?
 
@@ -106,13 +116,12 @@ All are put into present-day English from the published translation, with the Gr
 | "Truly, this is a new people, and there is something divine mingled with them." | "verily, this is a new people, and there is something divine (lit: a divine admixture) in the midst of them" (Arist 16, ANF 9) |
 | "No one." | "They will reply, No one" (CC V.33, ANF 4) |
 | "are our ancestors too" | "the Hebrews, who also are our ancestors" (Theo III.20, ANF 2) |
-| "Show me your God." "Show me yourself, and I will show you my God." | "Show me thy God" ... "Show me yourself, and I will show you my God" (Theo I.2) |
 | "Whatever has been said well by anyone belongs to us Christians."* | "Whatever things were rightly said among all men, are the property of us Christians" (2 Ap 13) |
 | "of choice and knowledge"* | "the children of choice and knowledge" (1 Ap 61) |
 | "We have said goodbye to your wisdom, though I was once very distinguished in it." | "we have renounced your wisdom, though I was once a great proficient in it" (Tat 1) |
 | "some more, some fewer" | "we have slaves, some more and some fewer" (Ath 35) |
 | "or rather, not yours, but ours"* | "your Scriptures, or rather not yours, but ours" (Dial 29) |
-| "We pray for you." | "we pray for you, that Christ may have mercy upon you" (Dial 96) |
+| "We pray for you, that Christ may have mercy on you." | "we pray for you, that Christ may have mercy upon you" (Dial 96). It follows directly on the charge that Jews curse Christians in their synagogues |
 | Lucius's protest, shortened* | "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?" (2 Ap 2) |
 | "I think that you are one of them too." "Certainly I am."* | "You also seem to me to be such an one" ... "Most certainly I am" (2 Ap 2) |
 | "I too expect to be plotted against."* | "I too, therefore, expect to be plotted against and fixed to the stake" (2 Ap 3) |
