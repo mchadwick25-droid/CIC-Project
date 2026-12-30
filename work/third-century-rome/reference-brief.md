@@ -49,6 +49,20 @@ The Christians of the city of Rome, about 200 to the 260s. Fuller notes, with li
 
 The dispute was therefore not between those who cared about holiness and those who cared about mercy. Both sides asked for repentance and expected God's judgment. In 250 Novatian himself wrote that the dying who repented should be helped. After 251 the question had changed, from when the church might grant peace to whether it could. He left pardon to God. Cornelius and Cyprian held that the church could restore the penitent, subject to God's final judgment (*Ep.* 55.18). His church has a profile of its own.
 
+## Words from their world
+
+Each was checked in the original language. Only terms this community, or people writing to it, used themselves are listed.
+
+| Word | Meaning and use | Source | Care needed |
+|---|---|---|---|
+| *koimeterion* (Greek), in Latin *coemeterium* | "Sleeping place", from the verb "to sleep"; the ancestor of "cemetery". The narrative gives its meaning where Callistus is put in charge | *Refutation* IX.12.14. Cyprian uses the Latin form for the place where Sixtus was killed (*Ep.* 80), and a Roman official in Egypt speaks of "the so-called *koimeteria*" in 257 (*HE* VII.11) | By this time it was an established word for a burial place. That it was used does not by itself prove what each person believed about death. Their hope of resurrection rests on Novatian and Celerinus |
+| *pax*, "peace" (Latin) | Being received in communion. "To receive the bread was to be at peace with the church" | *Ep.* 36.2: *perdendo pacem perdant salutem*, "by losing peace, lose salvation" | A familiar word with a narrower meaning. The narrative carries it in English |
+| *lapsi*, "the fallen" (Latin) | Those who had given way in persecution | *Ep.* 30.6: *oremus pro lapsis ut erigantur*, "let us pray for the fallen, that they may be raised up" | The image of falling and being raised is theirs. The narrative carries it in English |
+| *papa*, "father" (Latin, from Greek) | A respectful title for a bishop. The clergy and prisoners of Rome used it of Cyprian, the bishop of Carthage | Opening addresses of *Ep.* 30, 31 and 36, in Hartel's Latin text | The word later became "pope". In these letters it is not reserved for the bishop of Rome. *ANF* translates it "father". Not in the narrative |
+| *tropaia*, "trophies" (Greek) | Gaius's word for what could be seen of Peter and Paul at Rome. A trophy was a monument of victory | *HE* II.25.7 | Whether he meant graves or memorials is disputed, and he does not explain the word. The narrative says "monuments" |
+
+"Heretics" was the word both sides in the baptism dispute used of others. It is not what those people called themselves.
+
 ## Callistus
 
 Nearly everything comes from Book IX of the *Refutation*. Its author is usually called Hippolytus; that, and whether one or two men lie behind the writings under that name, is disputed. The writer also says that Callistus was put to the mill over the money and then released; that he disturbed a synagogue service, was accused before the city prefect and for that was sent to the mines of Sardinia; that he was freed through Marcia, the emperor Commodus's companion; and that he let clergy marry more than once, and allowed women of rank to live as wives with slaves or freedmen, which he says led some to seek abortions. The narrative leaves these to Callistus's own story.

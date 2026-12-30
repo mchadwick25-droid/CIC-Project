@@ -36,6 +36,8 @@ Capitals mark the stressed syllable. **Basis** says where the pronunciation come
 | Sixtus | SIX-tus | /ˈsɪkstəs/ | Common English | |
 | Dionysius | dy-uh-NISS-ee-us | /ˌdaɪəˈnɪsiəs/ | Wikt, CMU | |
 
+Only if the word is added to the narrative: *koimeterion*, koy-may-TAIR-ee-on, /ˌkɔɪmeɪˈtɛəriɒn/. Rule: the usual English classroom pronunciation of ancient Greek, with the stress where the Greek accent falls (κοιμητήριον). **Unsure.**
+
 ## For the reader
 
 - Years: 250 "two fifty"; 236 "two thirty-six"; 251 "two fifty-one"; about 255 "two fifty-five"; 257 "two fifty-seven". The subtitle is not read.
