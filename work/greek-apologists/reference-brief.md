@@ -165,7 +165,9 @@ The anonymous *Epistle to Diognetus*, with its famous passage on Christians as "
 
 ## Still to be checked before recording
 
-Compare the trial scene with H. Musurillo, *The Acts of the Christian Martyrs* (Oxford, 1972), pp. 42-47, the shortest version (A), Greek and English:
+**The manuscript itself.** Mark prefers the original source to a modern edition. The shortest version is in Paris, Bibliothèque nationale de France, Grec 1470, folios 90 verso to 91 (Pinakes database, notice 51087), copied in 890. The library has it online: https://gallica.bnf.fr/ark:/12148/btv1b8528761f . The site refuses automated readers, so the pages must be opened by a person. The points to compare are the six below.
+
+The same points can be compared with H. Musurillo, *The Acts of the Christian Martyrs* (Oxford, 1972), pp. 42-47, the shortest version (A), Greek and English:
 
 1. Rusticus's first question, about Justin's life, and the answer (section 2).
 2. The question where they meet; the bath of Myrtinus; "the words of truth" (section 3).
