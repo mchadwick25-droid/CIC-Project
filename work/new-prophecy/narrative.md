@@ -18,7 +18,7 @@ Even he records that the new prophets called people blessed and held out great p
 
 Some who heard Montanus were indignant. A deceiving spirit had hold of him, they said, and they remembered the Lord's warning against false prophets. A true prophet, others said, keeps a clear mind. Tertullian, a writer in North Africa who believed the new prophets, answered that when God speaks through people, his power overshadows them, and they lose their own senses.
 
-There were other charges. Montanus paid his preachers, said Apollonius, and a prophetess accepted gold and silver and costly clothes. The followers claimed, another critic wrote, to have learned more from the new prophets than from the Law, the prophets and the Gospels. And Montanus had said, "I am the Lord God Almighty, dwelling in a human being." A later bishop, Epiphanius, took him to be calling himself God. No explanation from Montanus has come down to us.
+Montanus paid his preachers, said Apollonius, and a prophetess accepted gold and silver and costly clothes. The followers claimed, another critic wrote, to have learned more from the new prophets than from the Law, the prophets and the Gospels. And Montanus had said, "I am the Lord God Almighty, dwelling in a human being." A later bishop, Epiphanius, took him to be calling himself God. No explanation from Montanus has come down to us.
 
 Bishops came to challenge the spirit that spoke in Maximilla, and her companions would not let them. In many places across the Roman province of Asia, Christians met to examine the new sayings. They judged them profane, and shut the followers out of their communion. The spirit said, through Maximilla, "I am driven from the sheep like a wolf. I am not a wolf. I am word, and spirit, and power."
 
@@ -38,9 +38,9 @@ So for two weeks in the year, except on Saturdays and Sundays, Tertullian and th
 
 Tertullian looked for a Jerusalem that would come down from heaven, where God would welcome the risen saints, and give them joy for all they had lost. In Phrygia, people looked for it at Pepouza.
 
-By about 375 the town lay in ruins, says Epiphanius, but women and men still went there and waited, hoping to see Christ. A prophetess had once slept in that place, Priscilla or another named Quintilla; he was not sure which. "In the form of a woman, in a shining robe," she said, "Christ came to me. He put wisdom in me, and showed me that this place is holy, and that here Jerusalem comes down from heaven."
+By about 375 the town lay in ruins, says Epiphanius, but women and men still went there and waited, hoping to see Christ. A prophetess had once slept in that place, Priscilla or another named Quintilla. "In the form of a woman, in a shining robe," she said, "Christ came to me. He put wisdom in me, and showed me that this place is holy, and that here Jerusalem comes down from heaven."
 
-In one branch of the movement, says Epiphanius, seven young women often came into the church, dressed in white and carrying lamps, to prophesy to the people. They wept over human life, and moved everyone there to tears, as if to lead them to repentance. In that branch, by his account, women were presbyters, or elders, and even bishops. In Christ Jesus, they said, "there is neither male nor female." Epiphanius answered from Paul: "I do not permit a woman to speak, or to have authority over a man."
+In one branch of the movement, says Epiphanius, seven young women often came into the church, dressed in white and carrying lamps, to prophesy to the people. They wept over human life, and moved everyone there to tears, as if to lead them to repentance. There, he says, women were presbyters, or elders, and even bishops. In Christ Jesus, they said, "there is neither male nor female." Epiphanius answered from Paul: "I do not permit a woman to speak, or to have authority over a man."
 
 By then the emperors were Christian, and had forbidden the New Prophecy, among others, to gather for worship. In Phrygia its people remained, in great numbers, with patriarchs and bishops of their own.
 

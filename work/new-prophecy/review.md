@@ -29,3 +29,9 @@ All three retold it accurately and heard the same answer: God's living voice, gi
 The reviewer also found that the law of 530 names the Montanists. After reading the law we added one sentence on their clergy and shared meals. That sentence, and "which included Phrygia", were then sent back for checking.
 
 **Last check: ready** once four small wordings were changed. All four are made. For the province of Asia we dropped the unsourced clause and followed Eusebius: "often in many places throughout Asia".
+
+## Second draft (after Mark's editorial brief)
+**Three new listeners** (reassessing faith, religion teacher, historian): all could say why someone would belong and why others were troubled; belonging came through more strongly. They were told nothing of the first draft.
+**Reviewer, first pass: not ready.** The draft had over-corrected. Restored: the fear of a deceiving spirit and the Lord's warning; one sentence on money; Epiphanius's answer from Paul. Tertullian on ecstasy moved beside the "clear mind" objection, because he does not discuss "I am the Lord God".
+**Reviewer, final pass: narrative ready, no wording corrections.** Brief corrections made as worded. Afterwards only words were removed ("There were other charges"; "he was not sure which"), and "In that branch, by his account" became "There, he says".
+**Length:** over the target; reported to Mark.
