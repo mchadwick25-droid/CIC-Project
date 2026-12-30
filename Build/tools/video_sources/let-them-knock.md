@@ -275,7 +275,7 @@ Coastlines come from Natural Earth (public domain). They are today’s, and some
 
 | In the narrative | Basis | Confidence |
 |---|---|---|
-| Numeria and Candida, the harbor, the refugees, the payment, the sacrifice | Celerinus to Lucian, *Ep.* 21.2–4 (*ANF* 20); Latin checked | Strong: a letter by someone close to them. The women went "down to the harbour" and brought the refugees "up into the city", and "to this day" looked after sixty-five. It does not say that all came at once, or when |
+| Numeria and Candida, the harbor, the refugees, the payment, the sacrifice | Celerinus to Lucian, *Ep.* 21.2–4 (*ANF* 20); Latin checked | Strong: a letter by someone close to them. The women went "down to the harbor" and brought the refugees "up into the city", and "to this day" looked after sixty-five. It does not say that all came at once, or when |
 | Celerinus's grief at Easter; "the death of his sister" | *Ep.* 21.2: *in morte sororis meae* | Strong. The text is damaged where the women are named, so which was his sister by blood is unclear; so is which one paid. We do not say. The year 250 is the usual inference |
 | The leaders told them to wait for a bishop | *Ep.* 21.3 | Strong |
 | Nearly two hundred years of Christians in Rome | Paul's Letter to the Romans, usually dated to the later 50s | Good |

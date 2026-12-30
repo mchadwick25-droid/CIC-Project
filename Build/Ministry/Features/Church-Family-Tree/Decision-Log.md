@@ -9409,3 +9409,11 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **Mark (2026-12-30):** "Use American spelling". The British spellings in the approved texts (neighbour, honoured, quarrelled, defence, traveller, favoured, theatre) are American on the tree. No word changes and nothing is recorded again. Each recording's fingerprint is taken from the respelled text, so the site text and the text on the writing branches differ in these spellings only.
 
 **The voice player (Mark, 2026-12-30):** "i want to make sure when the audio is chosen the other features of speed, scrolling text, skipping are available on the player." Speed, 15-second skips and the position bar were there. On these five, the open text now scrolls with the voice, and the controls stay in reach while it does. A visitor who scrolls away is left there, with a button back to the voice.
+
+## 2026-12-30 — The Ebionites start at about 150 on the map (Mark)
+
+**Mark (2026-12-30):** "i think the edionites should go after the scattered church on the tree", then "Yes, start at 150" to the recommendation below.
+
+**What changed.** The start year of `ebionite-nazoraean-current` moves from 70 to 150. At 70 it stood on the same spot as Scattered Households, which hid its name on the opening map. The first river now runs Scattered Households, the Apologists, Ebionites, Montanism, Christian Apocrypha. Its dates in words, "mid-2nd c. to after 404", were already right and stay.
+
+**Why 150.** Justin, about 160, is the first writer after the New Testament to describe such believers in the approved profile, *The Stonemason's Prayer*. Whether they go back to Jerusalem before 70 is disputed, and the profile says that their beginnings are not known.
