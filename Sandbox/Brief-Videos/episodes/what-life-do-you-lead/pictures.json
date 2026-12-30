@@ -18,7 +18,7 @@
   "note": "Justin lodged above a bath in Rome that has not been found. These baths are at Ostia, the port of Rome, and were finished in 139 under Antoninus Pius."
  },
  "nablus.jpg": {
-  "caption": "Nablus and Mount Gerizim, color print, about 1890–1900",
+  "caption": "Nablus and Mount Gerizim, colour print, about 1890–1900",
   "credit": "Photo: Snapshots of The Past · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/oldeyankee/5078597732/",
   "note": "Justin says he came from Flavia Neapolis, now Nablus (First Apology 1). Cropped to leave out the border."
@@ -260,19 +260,19 @@
   "caption": "The baptism of Christ, crypt of Lucina, Catacomb of Callixtus, Rome, early 3rd century",
   "credit": "Public domain",
   "source": "https://archive.org/details/gri_33125010959860",
-  "note": "Joseph Wilpert, Die Malereien der Katakomben Roms (1903), in the watercolor copies of Carlo Tabanelli."
+  "note": "Joseph Wilpert, Die Malereien der Katakomben Roms (1903), in the watercolour copies of Carlo Tabanelli."
  },
  "bread-wine.jpg": {
   "caption": "Loaves and fish, crypt of Lucina, Catacomb of Callixtus, Rome, early 3rd century",
   "credit": "Public domain",
   "source": "https://archive.org/details/gri_33125010959860",
-  "note": "Joseph Wilpert, Die Malereien der Katakomben Roms (1903), in the watercolor copies of Carlo Tabanelli. The red patch in the basket is often taken as a glass of red wine."
+  "note": "Joseph Wilpert, Die Malereien der Katakomben Roms (1903), in the watercolour copies of Carlo Tabanelli. The red patch in the basket is often taken as a glass of red wine."
  },
  "bread-wine-2.jpg": {
   "caption": "Loaves and fish, crypt of Lucina, Catacomb of Callixtus, Rome, early 3rd century",
   "credit": "Public domain",
   "source": "https://archive.org/details/gri_33125010959860",
-  "note": "Joseph Wilpert, Die Malereien der Katakomben Roms (1903), in the watercolor copies of Carlo Tabanelli. The red patch in the basket is often taken as a glass of red wine."
+  "note": "Joseph Wilpert, Die Malereien der Katakomben Roms (1903), in the watercolour copies of Carlo Tabanelli. The red patch in the basket is often taken as a glass of red wine."
  },
  "p66.jpg": {
   "caption": "Papyrus 66, John 1:1–14, Egypt, about 200. Bodmer Library, Geneva",
@@ -286,7 +286,7 @@
   "source": "https://www.metmuseum.org/art/collection/search/248048"
  },
  "orant.jpg": {
-  "caption": "A woman praying with open hands. Wall painting, catacomb of Domitilla, Rome, late 3rd century. Color copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
+  "caption": "A woman praying with open hands. Wall painting, catacomb of Domitilla, Rome, late 3rd century. Colour copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
   "credit": "Public domain",
   "source": "https://archive.org/details/gri_33125010959860",
   "note": "Wilpert, Die Malereien der Katakomben Roms, plate 84. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
@@ -344,5 +344,17 @@
   "credit": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Nahal_Hever2.jpg",
   "note": "The name of God is written in old Hebrew letters within the Greek. The file is marked Biblical-data.org; the film shows a part without the mark."
+ },
+ "justin-ms.jpg": {
+  "caption": "First page of the manuscript of Justin’s writings, 1360s. Bibliothèque nationale de France, Paris, Grec 450",
+  "credit": "Source gallica.bnf.fr / BnF",
+  "source": "https://gallica.bnf.fr/ark:/12148/btv1b10722125b",
+  "note": "The page opens with what Photius, a ninth-century scholar, wrote about Justin’s Apology for the Christians. The Apologies themselves are at folios 193–241 and the Dialogue with Trypho at 50–193. Its date is given as 1363 or 1364. The picture is not kept in our public files."
+ },
+ "trial-90v.jpg": {
+  "caption": "The trial of Justin and his companions, in Greek, copied in 890. Bibliothèque nationale de France, Paris, Grec 1470, folio 90 verso",
+  "credit": "Source gallica.bnf.fr / BnF",
+  "source": "https://gallica.bnf.fr/ark:/12148/btv1b8528761f",
+  "note": "The red heading names the holy Chariton, Charito and their company. Rusticus’s first question, “What life do you lead?”, is in the seventh and eighth lines of the left column. The film uses this one page throughout; the record ends on the next page. The picture is not kept in our public files."
  }
 }
