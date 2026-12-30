@@ -26,7 +26,7 @@ Photo: Dosseman · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Urfa
 The names are written in Syriac beside the figures. We found no published date.
 
 **4. Column on the citadel of Edessa, photographed in 1911**  
-At 0:23, 2:07  
+At 0:23  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/6240>  
 Edges of the scan cropped. The Syriac inscription on one of the two columns honours a queen, Shalmath. J. B. Segal (1970) dates it to about 200.
 
@@ -49,7 +49,7 @@ At 1:41, 7:41
 CC0 · <https://clevelandart.org/art/1968.270>
 
 **9. The later town on the site of Edessa, photographed in 1911**  
-At 1:52, 4:07  
+At 1:52  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/6224>  
 Edges of the scan cropped.
 
@@ -57,122 +57,157 @@ Edges of the scan cropped.
 At 1:58  
 Public domain · <https://commons.wikimedia.org/wiki/File:NLR_Codex_Syriac_1.JPG>
 
-**11. Page copied at Edessa in 411. British Library, Add. 12150**  
+**11. Coin of a King Abgar of Edessa, 242–244**  
+At 2:07  
+Photo: Tatelyle · CC BY-SA 3.0 · <https://commons.wikimedia.org/wiki/File:Coin_of_King_Abgar_X_Phraates_of_Edessa.jpg>  
+Not the Abgar of the legend, who was said to have lived in the time of Jesus.
+
+**12. King Abgar receiving the cloth with Christ’s face, icon, Monastery of St Catherine, Sinai, 10th century**  
+At 2:21  
+Photo: Giorgos ab1234 · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:%CE%A4%CF%81%CE%AF%CF%80%CF%84%CF%85%CF%87%CE%BF-%CE%A3%CE%B9%CE%BD%CE%B1-%CE%91%CE%B3._%CE%9C%CE%B1%CE%BD%CE%B4%CE%B7%CE%BB%CE%B9%CE%BF.JPG>  
+A later imagining. The cloth is not in Eusebius’s version, which the film tells; it belongs to later forms of the story. Cropped to one panel.
+
+**13. Page copied at Edessa in 411. British Library, Add. 12150**  
 At 2:30, 3:15, 7:54  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
 From W. Wright, Catalogue of Syriac Manuscripts in the British Museum, part 3 (1872), plate I. The large note in the margin was added in 1087. It is neither the Teaching of Addai nor a page of Ephrem.
 
-**12. Christ walking on the water, church at Dura-Europos, about 232. Yale University Art Gallery**  
+**14. Christ walking on the water, church at Dura-Europos, about 232. Yale University Art Gallery**  
 At 2:42  
 Public domain · <https://artgallery.yale.edu/collections/objects/34499>
 
-**13. Portrait of a woman from a tomb, Palmyra, Syria, about 148. Metropolitan Museum of Art 02.29.3**  
+**15. Portrait of a woman from a tomb, Palmyra, Syria, about 148. Metropolitan Museum of Art 02.29.3**  
 At 2:50  
 Public domain · <https://www.metmuseum.org/art/collection/search/322377>  
 Older than this story, and not a Daughter of the Covenant.
 
-**14. Rock-cut tombs of Edessa, at Kızılkoyun, Şanlıurfa**  
+**16. Rock-cut tombs of Edessa, at Kızılkoyun, Şanlıurfa**  
 At 3:10, 4:21  
 Photo: Dosseman · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Şanlıurfa_Kızılkoyun_Necropolis_View_on_terrain_In_2024_7761.jpg>  
 Parts with modern fittings are cropped out. Not Habib’s burial place.
 
-**15. Silver lamp and stand, perhaps Syria, late 4th century. Cleveland Museum of Art 1954.597**  
+**17. Silver lamp and stand, perhaps Syria, late 4th century. Cleveland Museum of Art 1954.597**  
 At 3:26  
 CC0 · <https://clevelandart.org/art/1954.597>
 
-**16. Silver bowl, perhaps Syria, 4th–5th century. Cleveland Museum of Art 1954.259**  
+**18. Silver bowl, perhaps Syria, 4th–5th century. Cleveland Museum of Art 1954.259**  
 At 3:31, 7:03  
 CC0 · <https://clevelandart.org/art/1954.259>  
 A rich household’s bowl.
 
-**17. Woven wool, Dura-Europos, Syria, 3rd century. Cleveland Museum of Art 1938.412**  
+**19. Woven wool, Dura-Europos, Syria, 3rd century. Cleveland Museum of Art 1938.412**  
 At 3:36  
 CC0 · <https://clevelandart.org/art/1938.412>
 
-**18. Page of the Gospels in Syriac, 4th–5th century, with a later text written over it. Syriac Sinaiticus, folio 21v**  
+**20. Page of the Gospels in Syriac, 4th–5th century, with a later text written over it. Syriac Sinaiticus, folio 21v**  
 At 3:41  
 Photo: Agnes Smith Lewis · Public domain · <https://commons.wikimedia.org/wiki/File:Syriac_Sinaiticus_-_fol._21v_(=24v)_-_Matthew_15.12-27.jpg>  
 The four separate Gospels, not the Diatessaron.
 
-**19. The child Moses, synagogue at Dura-Europos, about 244**  
-At 3:45, 8:35  
-Public domain · <https://commons.wikimedia.org/wiki/File:Dura_Europos_fresco_Moses_from_river.jpg>  
-The lower part, with a bathing figure, is cropped out.
+**21. A man reading from a scroll, synagogue at Dura-Europos, about 244**  
+At 3:45  
+Public domain · <https://commons.wikimedia.org/wiki/File:Ezra_Reads_the_Law_l.jpg>  
+Often taken to be Ezra reading the Law. The only true copy we found is small.
 
-**20. Gold coin of the emperor Diocletian, 293. Metropolitan Museum of Art 08.170.444**  
+**22. Leaf of a Gospel harmony in Greek, Dura-Europos, before 256. Dura Parchment 24, Yale University**  
+At 3:52  
+Public domain · <https://commons.wikimedia.org/wiki/File:Dura_Parchment_24_(facsimile).JPG>  
+A printed facsimile of 1935. It has usually been identified as the Diatessaron, but some scholars dispute this.
+
+**23. Gold coin of the emperor Diocletian, 293. Metropolitan Museum of Art 08.170.444**  
 At 4:00  
 Public domain · <https://www.metmuseum.org/art/collection/search/248069>  
 He had left office by 310.
 
-**21. Outside the town on the site of Edessa, photographed in 1911**  
+**24. Hills near Nusaybin, the site of Nisibis**  
+At 4:07  
+Photo: MikaelF · CC BY-SA 3.0 · <https://commons.wikimedia.org/wiki/File:1_Girevsh_Nis%C3%AAb%C3%AEn_M%C3%AArd%C3%AEn_4054.JPG>  
+Cropped to leave out modern buildings and a pylon. Habib’s villages were near Edessa, further west.
+
+**25. Outside the town on the site of Edessa, photographed in 1911**  
 At 4:28  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/6242>  
 Edges of the scan cropped.
 
-**22. Church of Jacob, Nisibis, south front, photographed in 1911**  
+**26. City wall of Nicaea, now İznik, Turkey**  
+At 4:49  
+Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/38459515486/>  
+Walls of the 3rd century, much rebuilt later. Cropped to leave out the modern road.
+
+**27. Church of Jacob, Nisibis, south front, photographed in 1911**  
 At 4:58, 9:40  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/4609>  
 Edges of the scan cropped. Built as the baptistery of the cathedral in 359, by its Greek inscription; much altered since.
 
-**23. Ephrem, from a Russian book, 16th century**  
+**28. Ephrem, from a Russian book, 16th century**  
 At 5:03  
 Public domain · <https://commons.wikimedia.org/wiki/File:Ephrem_miniature_16c.jpg>  
 A later imagining.
 
-**24. Church of Jacob, Nisibis, carved capital, photographed in 1911**  
+**29. Church of Jacob, Nisibis, carved capital, photographed in 1911**  
 At 5:17  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/4605>  
 Edges of the scan cropped. As the south front.
 
-**25. Gold earring with a pearl, Roman, 3rd century. Metropolitan Museum of Art 74.51.3818**  
+**30. Gold earring with a pearl, Roman, 3rd century. Metropolitan Museum of Art 74.51.3818**  
 At 5:35  
 Public domain · <https://www.metmuseum.org/art/collection/search/243236>  
 From the Cesnola Collection, which was formed on Cyprus.
 
-**26. Head of a Persian king, silver, 4th century. Metropolitan Museum of Art 65.126**  
+**31. Head of a Persian king, silver, 4th century. Metropolitan Museum of Art 65.126**  
 At 5:52  
 Public domain · <https://www.metmuseum.org/art/collection/search/325717>  
 Often thought to be Shapur II, who besieged Nisibis.
 
-**27. Persian kings and the god Mithra, rock carving at Taq-e Bostan, Iran, late 4th century**  
+**32. Persian kings and the god Mithra, rock carving at Taq-e Bostan, Iran, late 4th century**  
 At 5:58  
 Photo: Philippe Chavin · CC BY 2.5 · <https://commons.wikimedia.org/wiki/File:Taq-e_Bostan_-_High-relief_of_Ardeshir_II_investiture.jpg>  
 Below, out of the film’s frame because a modern post stands in front, lies a fallen Roman, usually taken to be Julian. Which kings are shown is debated.
 
-**28. Gold coin of the emperor Jovian, 363–364. Metropolitan Museum of Art 67.265.24**  
+**33. Gold coin of the emperor Jovian, 363–364. Metropolitan Museum of Art 67.265.24**  
 At 6:04  
 Public domain · <https://www.metmuseum.org/art/collection/search/468735>
 
-**29. Church of Jacob, Nisibis, inside, photographed in 1911**  
+**34. Church of Jacob, Nisibis, inside, photographed in 1911**  
 At 6:09  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/4611>  
 Edges of the scan cropped. As the south front.
 
-**30. Columns near the south gate of Nisibis, photographed in 1911**  
+**35. Columns near the south gate of Nisibis, photographed in 1911**  
 At 6:29  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/4616>  
 Edges of the scan cropped.
 
-**31. Edessa, now Şanlıurfa, early 1900s**  
-At 6:45, 7:10  
+**36. Fields of grain near Nusaybin, the site of Nisibis**  
+At 6:45  
+Photo: MikaelF · CC BY-SA 3.0 · <https://commons.wikimedia.org/wiki/File:5_Gir%C3%AA_M%C3%AEra_Nis%C3%AAb%C3%AEn_M%C3%AArd%C3%AEn_4063.jpg>  
+Cropped to leave out the modern village. The famine was at Edessa, further west.
+
+**37. Edessa, now Şanlıurfa, early 1900s**  
+At 7:10  
 Library of Congress, Underwood & Underwood · no known restrictions · <https://www.loc.gov/pictures/item/2022644949/>  
 Part of one half of a stereograph. Contrast raised.
 
-**32. The fish pool at Edessa, photographed in 1911**  
+**38. The fish pool at Edessa, photographed in 1911**  
 At 8:07  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/6235>  
 Edges of the scan cropped.
 
-**33. The crossing of the Red Sea, synagogue at Dura-Europos, about 244**  
+**39. The crossing of the Red Sea, synagogue at Dura-Europos, about 244**  
 At 8:17  
 Photo: Becklectic · Public domain · <https://commons.wikimedia.org/wiki/File:Dura_Europos_fresco_Jews_cross_Red_Sea.jpg>  
 Dura-Europos is on the Euphrates, in Syria. No synagogue painting survives from Edessa or Nisibis that we know of.
 
-**34. The king Yazdgard I, slaying a stag, silver plate, about 399–420. Metropolitan Museum of Art 1970.6**  
+**40. The child Moses, synagogue at Dura-Europos, about 244**  
+At 8:35  
+Public domain · <https://commons.wikimedia.org/wiki/File:Dura_Europos_fresco_Moses_from_river.jpg>  
+The lower part, with a bathing figure, is cropped out.
+
+**41. The king Yazdgard I, slaying a stag, silver plate, about 399–420. Metropolitan Museum of Art 1970.6**  
 At 8:51  
 Public domain · <https://www.metmuseum.org/art/collection/search/326007>
 
-**35. The palace called Taq Kasra, near Baghdad, photographed in 1909**  
+**42. The palace called Taq Kasra, near Baghdad, photographed in 1909**  
 At 9:15  
 Photo: Gertrude Bell · Gertrude Bell Archive, Newcastle University · no known copyright restrictions; archive copy CC BY-SA 4.0 · <https://collectionscaptured.ncl.ac.uk/digital/collection/p21051coll153/id/2891>  
 Edges of the scan cropped. Dates given for it run from the 3rd to the 6th century, so it may not have stood in 410.
