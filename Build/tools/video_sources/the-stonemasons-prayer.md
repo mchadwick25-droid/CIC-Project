@@ -1,6 +1,6 @@
-# The Stonemason’s Prayer: reference document
+# The Stonemason’s Prayer: sources and pictures
 
-Ebionites and Nazoraeans in Palestine and Syria, about 150 to 450. This document goes with the film. Part 1 lists every picture, in order of appearance. Part 2 explains the maps. Part 3 gives the evidence for the history.
+Ebionites and Nazoraeans in Palestine and Syria, about 150 to 450. This page goes with the film *The Stonemason’s Prayer*, by Faithways Studio. Part 1 lists every picture, in order of appearance. Part 2 explains the maps. Part 3 gives the evidence for the history.
 
 Content note: this film reports hard words between Jews and Christians, and between Christians, from the ancient world. It reports them as history. Words like these have been used to do great harm to Jews.
 
