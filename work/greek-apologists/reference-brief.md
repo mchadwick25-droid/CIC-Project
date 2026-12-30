@@ -48,6 +48,7 @@ It survives in three Greek versions. The narrative follows the shortest, which i
 - Only the fuller version calls Euelpistus a slave of Caesar and has him say that Christ had freed him. The narrative therefore says "is remembered as".
 - The secret burial by the faithful is only in later versions, and is left out.
 - The short version has no order to sacrifice, though the sentence presupposes one. Something may have been lost. The narrative takes the order from "a longer copy", and says so.
+- In the short version the sentence names only the refusal to sacrifice. The fuller one adds refusal "to yield to the command of the emperor".
 - The question where Justin gathers "your disciples" is only in the fuller version. The short one asks where they meet.
 - Both have Justin's confession of faith: one God, maker of the world, and Jesus Christ, foretold by the prophets, a herald of salvation and teacher. The narrative shortens it.
 - The short version ends by saying that the seven "completed their witness", or martyrdom; the fuller one says that they were beheaded. Beheading is the penalty Rusticus names to Justin in both.
@@ -65,10 +66,9 @@ None of this is a neutral transcript. It has been copied and edited by Christian
 
 - **"Their neighbours held it against them that they were new."** A summary of Celsus and Autolycus; compare *Epistle to Diognetus* 1. In that world, age gave a teaching authority.
 - **"These were educated men, pleading a cause."** Our caution to the listener.
-- **"The Justin who asked that no one be condemned for a name laid the death of Jesus upon a whole people."** The comparison is ours. It sets 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
+- **"Justin, who asked that no one be condemned for a name, laid the death of Jesus upon a whole people."** The comparison is ours. It sets 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
 - **"For centuries afterwards."** A plain historical fact stated without a single source in the text. In 1965 the Second Vatican Council's declaration *Nostra Aetate* rejected the charge. It had long been used to justify contempt for Jews and violence against them.
-- **"The record names no other offence."** An observation on the record.
-- **"Others wrote too, each for himself."** They address different readers, and we know of no common plan.
+- **"Others wrote too, each on his own account."** They address different readers, and we know of no common plan.
 
 ## Judaism
 
@@ -82,7 +82,7 @@ The writers were not of one mind. Aristides says that Jews "approach the truth m
 
 ## What they hoped for
 
-Resurrection and judgement run through all of them. Justin expects "to receive again our own bodies, though they be dead and cast into the earth, for we maintain that with God nothing is impossible" (1 Ap 18). Athenagoras asks who would eat human flesh that believed the dead would rise (36). Theophilus, who once disbelieved it, finds resurrection in seeds, seasons and the moon (I.13-14). Tatian teaches it (6). In Melito's sermon the risen Christ says, "I will raise you up by my right hand" (103). They also speak often and plainly of eternal fire for the wicked, and warn emperors of it (1 Ap 17-18, 68). They insist that each person chooses freely (1 Ap 43; Tat 11; Theo II.27).
+Resurrection and judgement run through most of them. Justin expects "to receive again our own bodies, though they be dead and cast into the earth, for we maintain that with God nothing is impossible" (1 Ap 18). Athenagoras asks who would eat human flesh that believed the dead would rise (36). Theophilus, who once disbelieved it, finds resurrection in seeds, seasons and the moon (I.13-14). Tatian teaches it (6). In Melito's sermon the risen Christ says, "I will raise you up by my right hand" (103). They also speak often and plainly of eternal fire for the wicked, and warn emperors of it (1 Ap 17-18, 68). They insist that each person chooses freely (1 Ap 43; Tat 11; Theo II.27).
 
 ## How they differed
 
