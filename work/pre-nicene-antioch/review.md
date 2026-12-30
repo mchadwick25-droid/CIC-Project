@@ -44,3 +44,7 @@ The draft was cut from about 1,970 spoken words to 1,654, just under 12 minutes 
 | Reference Brief discussed left-out episodes before telling them | Reordered |
 
 On the final wording: "ready to go to Mark." It saw nothing further that could go without losing a component. Not verified: as in Round 3 above. A few passages unchanged from the reviewed draft were not checked again.
+
+## Ten-minute version (one round)
+
+At Mark's request the narrative was cut again, to 1442 spoken words, about ten and a quarter minutes. The reviewer found it ready once three small wordings were fixed, and did not need to see it again. All three were made: "at peace with one another", so that it does not sound like the end of persecution; "Serapion had not read it", where "he" could be heard as Peter; and "he found" restored to his verdict on the gospel. Two short phrases it offered to save words, and a clarification in the brief on Demetrian's exile, were also taken.
