@@ -46,7 +46,7 @@ The manuscript’s own note dates it to 586, at the monastery of Beth Zagba. Whi
 **8. Page copied at Edessa in 411. British Library, Add. 12150**  
 At 0:58  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
-From the photographic plates in William Wright, Catalogue of Syriac Manuscripts in the British Museum, part 3 (1872), plate I. The large note in the margin was added in 1087.
+From the photographic plates in William Wright, “Catalogue of Syriac Manuscripts in the British Museum”, part 3 (1872), plate I. The large note in the margin was added in 1087.
 
 **9. Church of the Mother of God at Hah, Tur Abdin, photographed by Gertrude Bell in 1909**  
 At 1:04, 10:47  
