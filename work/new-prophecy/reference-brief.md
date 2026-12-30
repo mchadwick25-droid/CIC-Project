@@ -125,6 +125,35 @@ Capitals mark the stressed syllable. "uh" is the light sound at the end of "sofa
 
 **How sure we are.** The stress on Pepouza and Tymion follows the accents in the printed Greek editions of Eusebius and Epiphanius: Πέπουζα, Τύμιον. We found no published spoken guide, and some modern speakers may say peh-POO-zah. The other respellings are ours, from customary English usage. Some names have a second accepted form, such as mon-TAY-nus for Montanus. Use one form throughout.
 
+### Words the voice could misread
+In the order they are heard. The words in the first table have more than one sound, so **set them line by line. A lexicon entry applies everywhere, and would make "lead" wrong in one place or the other.**
+
+| Line | Word | Say |
+|---|---|---|
+| "a man named Montanus began to **prophesy**" (also "forty years after…" and "to prophesy to the people") | prophesy, the verb | PROF-uh-sy, ends like "sigh" |
+| "They **read** the same Scriptures" | read, past | RED |
+| "the gift of **prophecy**"; "the New **Prophecy**" | prophecy, the noun | PROF-uh-see, ends like "see" |
+| "He also **records** that they called people blessed" | records, the verb | rih-KORDZ |
+| "while the Scriptures were **read**" | read, past | RED |
+| "when they **bow** their faces" | bow, bend down | rhymes with "cow" |
+| "moved everyone there to **tears**" | tears, weeping | TEERZ |
+| "as if to **lead** them to repentance" | lead, the verb | LEED |
+| "sealed with **lead** and bound with iron" | lead, the metal | LED |
+
+These have one sound each and are safe as lexicon entries, with the names above:
+
+| Word | Say |
+|---|---|
+| prophesied | PROF-uh-side |
+| prophesying | PROF-uh-sy-ing |
+| prophetess | PROF-ih-tess |
+| profane | pruh-FAYN |
+| eucharist | YOO-kuh-rist |
+| heretics | HAIR-ih-tiks |
+| patriarchs | PAY-tree-arks |
+
+**Years:** 210, "two ten"; 375, "three seventy-five"; 550, "five fifty".
+
 ### Only in this Brief
 
 | Name | Say |
