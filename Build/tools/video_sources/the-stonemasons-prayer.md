@@ -12,7 +12,7 @@ No picture was made by AI, and no modern person appears in the film. Pictures ar
 - **The synagogues, the Hebrew scrolls, the gold glass, the Theodotos inscription and the paintings from Dura-Europos are Jewish.** They show the world of Scripture, Sabbath and synagogue that these believers shared. They do not show these believers. Whether any of the people who used them believed in Jesus is not known.
 - **The Bibles and Gospels, the church floors, the silver dove and the mosaic map come from the wider church.** Several are later than the story, and the captions give their dates.
 - **There are no portraits of the people named.** Mary and the child, David and Samuel, and Abraham and Isaac are shown as ancient artists painted them.
-- **The hard words are not illustrated.** The curse, and Jerome’s judgement of 404, are heard over a synagogue at Capernaum and views of Bethlehem. The story told against Paul has a plain card that calls it a slander.
+- **The hard words are not illustrated.** The curse, and Jerome’s judgment of 404, are heard over a synagogue at Capernaum and views of Bethlehem. The story told against Paul has a plain card that calls it a slander.
 
 **1. Columns of the synagogue at Capernaum, Galilee, 4th–5th century**  
 At 0:00  
@@ -286,7 +286,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | Nazoraean belief in Jesus | Jerome, Letter 112.13 (Letter 75 among Augustine's; Latin, CSEL 34) | One witness, who makes it sound close to his own creed. Epiphanius says he does **not know** their view of the birth (29.7.6) |
 | "My son, in all the prophets…" | Jerome, *On Isaiah* 11:2, from the Hebrew Gospel "which the Nazoraeans read" | Strong that Jerome reports it |
 | "Just now my mother, the Holy Spirit…" and Jerome's explanation | *On Isaiah* 40:9–11: "modo me tulit mater mea, Spiritus sanctus … In divinitate enim nullus est sexus"; also *On Ezekiel* 16:13 | Strong. Origen quotes a fuller form from the "Gospel according to the Hebrews" |
-| Hebrew reading | *Panarion* 29.7.2–4. He adds that they proclaimed one God and his *pais*, his child or servant, Jesus Christ | One hostile witness, here reporting favourably |
+| Hebrew reading | *Panarion* 29.7.2–4. He adds that they proclaimed one God and his *pais*, his child or servant, Jesus Christ | One hostile witness, here reporting favorably |
 | Church called a synagogue | *Panarion* 30.18.2: *synagoge*, a gathering, where other Christians said *ekklesia* | One witness |
 | Sabbath and Sunday | Eusebius III.27.5, of the Ebionites who accepted the virgin birth | One witness, repeated by Theodoret |
 | Grieving a brother's spirit | *On Ezekiel* 18:7: "inter maxima ponitur crimina, qui fratris sui spiritum contristaverit" | Strong that Jerome reports it |
@@ -297,7 +297,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | The story of the priest's daughter | *Panarion* 30.16.8–9 | One hostile witness, reporting their book, the *Ascents of James*. The story itself is a slander |
 | The curse | *Panarion* 29.9.2: at prayer "in the synagogues", three times a day, "May God curse the Nazoraeans" | He writes as if all Jews did this. The narrative does not follow him there and says that the extent is unknown. See "The synagogues" |
 | They let Jerome copy their Gospel | *Illustrious Men* 3: "describendi facultas fuit". NPNF's "described to me" is a mistranslation | Jerome's claim, which some scholars doubt |
-| "Neither Jews nor Christians" | Jerome, Letter 112.13 | His judgement |
+| "Neither Jews nor Christians" | Jerome, Letter 112.13 | His judgment |
 | No remnant of the Ebionites | Theodoret, *Compendium of Heretical Fables* II.11 (Patrologia Graeca 83), about 453 | His claim. See "The end" |
 | The Law and the testimony; Galilee; Paul | Jerome, *On Isaiah* 8:19–22 and 9:1 | Strong that Jerome reports it. Who these Nazoraeans were, and how old their comments are, is debated |
 
@@ -321,7 +321,7 @@ The meaning of the name is secure: Hebrew *evyon*, poor or needy, the word a psa
 
 ### Following Jesus by keeping the Law
 
-This is the centre of the piece. Three hostile reports agree that Ebionites argued from Jesus's own example: Pseudo-Tertullian, Hippolytus and Epiphanius. They may not be independent of one another: they are often thought to share a lost source. Epiphanius adds that they were proud of circumcision as the seal of the patriarchs and of the righteous who had lived by the Law (30.26.1). A fourth passage points the same way: Faustus, a Manichaean whose words Augustine quotes about 400, imagines a Nazoraean arguing from Jesus's saying that he came not to destroy the Law but to fulfil it (*Against Faustus* XIX.4; Matthew 5:17). It is an outsider's imagined argument, so the narrative does not use it.
+This is the center of the piece. Three hostile reports agree that Ebionites argued from Jesus's own example: Pseudo-Tertullian, Hippolytus and Epiphanius. They may not be independent of one another: they are often thought to share a lost source. Epiphanius adds that they were proud of circumcision as the seal of the patriarchs and of the righteous who had lived by the Law (30.26.1). A fourth passage points the same way: Faustus, a Manichaean whose words Augustine quotes about 400, imagines a Nazoraean arguing from Jesus's saying that he came not to destroy the Law but to fulfill it (*Against Faustus* XIX.4; Matthew 5:17). It is an outsider's imagined argument, so the narrative does not use it.
 
 The sentence "To follow him, then, was to live as he had lived, and it might make them what he was" is our summary of these reports. No source says it in those words.
 
@@ -359,10 +359,10 @@ Epiphanius traces both groups to believers who left Jerusalem for Pella before i
 
 **Theodoret** was bishop of Cyrrhus, in the same part of Syria as Beroea. He makes two statements:
 
-- II.2: "The Nazoraeans are Jews, honouring Christ as a righteous man, and using the Gospel called 'according to Peter'." He goes on to cite Eusebius, Justin, Irenaeus and Origen. None of them, in what survives, describes a separate group called Nazoraeans.
+- II.2: "The Nazoraeans are Jews, honoring Christ as a righteous man, and using the Gospel called 'according to Peter'." He goes on to cite Eusebius, Justin, Irenaeus and Origen. None of them, in what survives, describes a separate group called Nazoraeans.
 - II.11: not even a small remnant is left of the Cerinthians, Ebionites and seven other groups, and their very names are unknown to most people. The Nazoraeans are not listed.
 
-The first statement does not by itself contradict Jerome. People who believed Jesus to be the Son of God could also honour him as a righteous man. Theodoret may mean that they thought him *only* a man, and some scholars think he has confused them with Ebionites, but his words do not settle it. No other writer gives them the Gospel of Peter. Because the passage needs this much explanation, the narrative leaves it out.
+The first statement does not by itself contradict Jerome. People who believed Jesus to be the Son of God could also honor him as a righteous man. Theodoret may mean that they thought him *only* a man, and some scholars think he has confused them with Ebionites, but his words do not settle it. No other writer gives them the Gospel of Peter. Because the passage needs this much explanation, the narrative leaves it out.
 
 The second statement is a song of triumph as much as a report. The omission of the Nazoraeans may mean something or nothing. The narrative says only that we have no such report about them. Losing sight of a group is not the same as its ending. Later notices, some of them medieval, may repeat old books, and we have not traced them.
 
