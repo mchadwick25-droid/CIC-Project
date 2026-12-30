@@ -9368,7 +9368,7 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Mark (2026-12-27):** "Prepare a draft PR for the historically supported corrections, holding Hugh of Lincoln for a full rewrite and Sabas until the Greek source has been checked. Identify all affected recordings and propose how to prevent incorrect audio remaining available alongside corrected text." And: "Do not initiate mass story rewriting or recording yet."
 
-The corrections follow `steps/changes.md`, A fix to a live text. They are listed with their sources in `Build/Ministry/Operations/Audits/2026-12-27_story-corrections/`. Census release 70. Status labels are not part of this and still wait for his approval.
+The corrections follow `steps/changes.md`, A fix to a live text. They are listed with their sources in `Build/Ministry/Operations/Audits/2026-12-27_story-corrections/`. Census release 71 (release 70 went out first, with the five new profiles). Status labels are not part of this and still wait for his approval.
 
 ## 2026-12-29 — Four names respelled in the shared pronunciation table (Mark)
 
@@ -9377,3 +9377,41 @@ The corrections follow `steps/changes.md`, A fix to a live text. They are listed
 **Why.** The first take of the Syriac Orthodox profile, "The Potters' Songs" (Daniel, `eleven_multilingual_v2`), said four names differently from its pronunciation guide. The second take used these respellings, and a sound-by-sound transcript showed the change: Serugh "Seroog", Baradaeus "Baradeeus", Qenneshre "Ken Neshray" (two words, for the stress), quqoye "kukoyay".
 
 **What it touches.** `Build/tools/tree-narration-pronunciations.json` gains the four entries, for both voices. Of the four, only Baradaeus stands in the live texts: the West Syriac tradition, John of Ephesus, Theodosius of Alexandria, Jacob Baradaeus and the story "The Bishop in the Horse-Blanket". No live recording is replaced and no fingerprint changes; a new recording of any of these would use the respelling. Alice has not been heard saying it.
+
+## 2026-12-29 — The five new tradition profiles go on the tree without the brief engine; The Potters' Songs is built first (Mark)
+
+**Mark (2026-12-29), asked whether the five pieces run the engine's steps:** "no the old engine is broken and we need to stay clear from it". This covers The Potters' Songs, Called by One Name, Taught by the Logos, Psalms at the Ninth Hour and A Portion for the Absent. Their own reviews stand. The site's build and tests still apply.
+
+**Mark (2026-12-29), on the preview of the Syriac Orthodox page:** "Build it as shown".
+
+**What changed.** `syriac-orthodox-west-syriac-christianity` carries The Potters' Songs as its brief, with Daniel's recording (11:05). Its teaser is the first sentence of the approved film description. An entry can now hold a `briefTitle`, shown in the player and above the text on the page and the map card. The Reference Brief, without its pronunciation notes, is the brief's sources-and-notes page, made from the history part of the film's sources text in `Build/tools/video_sources/`. The people, stories, voices, connections and older source list are unchanged. The census is release 70.
+
+**What left the page.** Jacob Baradaeus finishing a district in a day and a night and moving on thirty or forty miles.
+
+## 2026-12-30 — The Potters' Songs keeps Peter Meditz's English, credited (Mark)
+
+**Mark (2026-12-30):** "Keep and credit Meditz". The lines quoted from the potter's songs are Peter Meditz's English of 1995, made from Sebastian Euringer's German of 1913. The options were to keep his wording with credit, or to make our own English and record those sentences again. No reuse terms were found on the site that holds his text, and Mark was told so. The narration and the recording do not change. The tree's notes page credits him for every line quoted from the songs. The film's sources page needs the same credit.
+
+## 2026-12-30 — The other four profiles are built, and the films go on all five pages (Mark)
+
+**Mark (2026-12-30):** "Prepare the Tree pages", for a preview with the films on. He also said "yes" to a pull request. Nothing is merged; that needs his word.
+
+**What changed.** A Portion for the Absent, Taught by the Logos, Called by One Name and Psalms at the Ninth Hour replace the briefs of `post-apostolic-house-church`, `alexandria-catechetical`, `syriac-edessa-nisibis` and `desert-monasticism`, text and recording unchanged. Each of the five pages plays its film. Its sources-and-notes page is the history part of the film's sources text, so there is one text to keep right.
+
+**What left the pages.** The old briefs, their recordings, chapter titles and lists of sources; the printed originals behind fifteen quotations; and three engine-made notes pages. `desert-monasticism` now plays its own brief on the page and the map card, in place of the world narration there. The timelines, people, stories, open questions and summaries are unchanged. The conversations do not read this text.
+
+## 2026-12-30 — Five traditions offer Listen or Watch (Mark)
+
+**Mark (2026-12-30, relayed by the coordinating thread):** "i want these to replace the current audio brief with a voice only and video option when a tradition is clicked on."
+
+**What changed.** Where a brief has a film, the map card and the tradition's page open with two buttons: Watch, the film, and Listen, the voice only. Watch comes first (Mark, 2026-12-30: "can we switch the listen and watch so the watch comes first"). The buttons stand alone at first, with the text to read; Mark saw the voice offered twice in the first version ("so the card has the audio twice", 2026-12-30). Listen starts the voice and shows its player. Watch stops the voice and opens the film in a large player over the map or the page, with a full-screen button; closing it stops the film (Mark, 2026-12-30: "it still needs to be large with the expand to full screen, not a small player in the card"). Nothing loads from YouTube until Watch is pressed. A tradition with no film keeps its player as it was. The privacy page now says "until you press Watch".
+
+## 2026-12-30 — Melito's line keeps its English, credited to Kerux (Mark)
+
+**Mark (2026-12-30, relayed by the coordinating thread), after the recommendation to keep the line and credit the journal:** "ok the credit is added to youtube". The film's sources page and the tree's notes page for A Portion for the Absent now name *Kerux* 4:1 (1989). The narration and the recording do not change.
+
+## 2026-12-30 — American spelling in the five new profiles (Mark)
+
+**Mark (2026-12-30):** "Use American spelling". The British spellings in the approved texts (neighbour, honoured, quarrelled, defence, traveller, favoured, theatre) are American on the tree. No word changes and nothing is recorded again. Each recording's fingerprint is taken from the respelled text, so the site text and the text on the writing branches differ in these spellings only.
+
+**The voice player (Mark, 2026-12-30):** "i want to make sure when the audio is chosen the other features of speed, scrolling text, skipping are available on the player." Speed, 15-second skips and the position bar were there. On these five, the open text now scrolls with the voice, and the controls stay in reach while it does. A visitor who scrolls away is left there, with a button back to the voice.

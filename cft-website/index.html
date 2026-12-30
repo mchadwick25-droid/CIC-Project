@@ -694,6 +694,28 @@ svg.strip-on #era-labels{display:none}
 #panel .notes-link{margin:.8rem 0 0}
 #panel .notes-link[hidden]{display:none}
 #panel .notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid var(--gold-leaf);border-radius:999px;color:var(--iron-gall);font:600 .9375rem "Alegreya Sans",sans-serif;text-decoration:none}
+#panel .lw{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:40rem;margin:1rem 0}
+#panel .lw-b{position:relative;display:flex;flex-direction:column;padding:0;border:2px solid var(--rule);border-radius:14px;overflow:hidden;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+#panel .lw-b[aria-pressed="true"]{border-color:#CFA55C}
+#panel .lw-b:hover{border-color:#E3C27F}
+#panel .lw-b:focus-visible{outline:2px solid #CFA55C;outline-offset:3px}
+#panel .lw-pic{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;background:#241D16}
+#panel .lw-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#panel .lw-ico{position:relative;display:flex;align-items:center;justify-content:center;width:3.2rem;height:3.2rem;border-radius:50%;background:#CFA55C}
+#panel .lw-ico svg{width:1.6rem;height:1.6rem;fill:#17130F}
+#panel .lw-t{padding:.5rem .8rem .6rem;font-family:"Alegreya Sans",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.25}
+#panel .lw-t small{display:block;font-weight:400;font-size:.88rem;opacity:.75}
+#panel .lw-note{margin:-.5rem 0 1rem;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
+#panel .lw{gap:.6rem;margin:.4rem 0 1rem}
+#panel .lw-note a{color:inherit}
+#panel .lw-bar{position:sticky;top:-1.2rem;z-index:2;display:flex;flex-wrap:wrap;gap:.4rem;margin:0 -.5rem .5rem;padding:.5rem;background:var(--vellum);border-bottom:1px solid var(--rule)}
+#panel .brief-para{scroll-margin-top:4.5rem}
+#panel .lw-bar [data-act="find"]{position:absolute;top:calc(100% + .4rem);left:.5rem;background:var(--vellum);border-color:#CFA55C}
+#panel .lw-ico{width:2.6rem;height:2.6rem}
+#panel .lw-idle>.bp-label,#panel .lw-idle .bp-main,#panel .lw-idle .bp-menu,#panel .lw-idle .brief-opts label{display:none}
+#panel .lw-idle .bp-card{display:block;padding:0;border:0;background:none}
+#panel .lw-idle .brief-read-btn{margin:0}
+#panel .brief.lw-idle{margin-bottom:1rem}
 #panel .tree-link{font-size:.875rem;color:var(--ink-faded)}
 #listenBar .lb-row{display:flex;align-items:center;gap:.3rem;min-width:0}
 #listenBar .lb-next{border-top:1px solid var(--rule);padding:.3rem .2rem .1rem;display:flex;flex-direction:column;gap:.3rem}
@@ -39093,74 +39115,8 @@ const DATA = {
      "person": "polycrates-of-ephesus"
     }
    ],
-   "longDescription": "At Rome, Rusticus, the prefect who governed the city, asked a Christian teacher named Justin where his people met. They did not all meet in one place, Justin said, because the God of the Christians is not bounded by a place. He lived, he said, above a man named Martinus, at the bath of Timotheus, and knew of no meeting but the one there.\n\nJustin's church was one of many gatherings scattered through the Roman Empire's cities in the second century. Their letters called each one God's church living as a stranger in its city. They met on Sunday, the Lord's day, to give thanks over bread and a cup. They shared what they had with every brother and sister in need. Letters and their elders held the churches together, and many would die rather than curse Christ.\n\nAn unknown Christian wrote of them to an outsider named Diognetus: \"They live in their own homelands, but as resident foreigners.\"\n\nRome's church wrote that it knew many of its people who had gone to prison to ransom others, and many who had sold themselves as slaves to feed others with the price. It wrote that letter to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders. The letter is now known as First Clement, after Clement, who then led Rome's church. The apostles, Rome wrote, had foreseen strife over the office and arranged for tested men to succeed them; elders appointed this way, with the whole church's consent, who served without blame, could not rightly be removed. Eusebius of Caesarea, who wrote a history of the church early in the fourth century, said many churches still read it aloud.\n\nUnder the emperor Trajan, Pliny, Roman governor of Bithynia in Asia Minor, found Christians of every age and rank in its towns and countryside. Some said they had left the faith years before, and these cursed Christ. Pliny ordered those who held firm led away to death, for their stubbornness, he wrote, deserved punishment.\n\nBack at Rome, an unknown Christian recorded the answers of Justin's companions at his trial. They are among the few ordinary believers, women and slaves among them, whose own words survive beside their leaders' letters. Euelpistus, a slave of Caesar, said he too was a Christian, set free by Christ. A woman named Charito said she was a Christian by the gift of God.\n\nRusticus sentenced them to death. They went out to the usual place and were beheaded, and some believers secretly took their bodies and laid them in a fitting place.\n\nAn account of the death of Polycarp, overseer of Smyrna, who would not curse Christ, passed from copyist to copyist. Later churches read and used the Shepherd, a book of visions by Hermas of Rome.\n\nWhenever a new believer came up from the water at Rome, the church led the newly baptized to the place where the believers were assembled. They prayed together, and when the prayers ended they greeted one another with a kiss. Justin, who taught the faith in the city, described this to the emperor Antoninus Pius about 150, in his First Apology, a defense of the Christians.\n\nThose who came to believe, he wrote, had first prayed and fasted for the forgiveness of their past sins, and the church had prayed and fasted with them.\n\nThen a loaf and a cup of wine mixed with water were brought to the one presiding. He gave thanks at length, and all the people answered Amen. The helpers, called deacons, gave each a share and carried some to those who were absent. Only the baptized who lived as Christ taught could share it. They had been taught, Justin wrote, that this food was the flesh and blood of the Jesus who was made flesh.\n\nBelievers whose home no one knows prayed over the broken bread in words kept in a manual, the Teaching of the Twelve Apostles: \"As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.\" Its members fasted on Wednesdays and Fridays, not, the manual said, on the days the hypocrites kept, and prayed the Lord's Prayer three times a day.\n\nAt Rome, Justin gave the reason for gathering on Sunday: on that first day God made the world, and on the same day Jesus Christ rose from the dead. Believers from the town and the country came together. The memoirs of the apostles, which they called Gospels, were read aloud, or the writings of the prophets.\n\nThose who had means gave what each chose, and the one presiding used it for orphans and widows, the sick, prisoners and strangers. Once they had valued wealth above everything, Justin wrote; now they put what they had into a common fund for anyone in need, and prayed for their enemies. When Christians had little to spare, Aristides of Athens told an emperor, they would fast two or three days to feed a poor brother.\n\nPolycarp, the overseer, or bishop, of Smyrna, asked the elders at Philippi to visit all the sick, bring back those who strayed, and never neglect the widow, the orphan or the poor. He asked the believers there to pray for kings and rulers, and for those who persecuted and hated them.\n\nIgnatius, the overseer from Antioch, wrote to Smyrna as a prisoner and greeted its households by name: the house of Tavias, and the wife of Epitropus with all her household and children. Masters, Aristides wrote, persuaded their slaves to believe because they loved them, and once they believed called them brothers without distinction.\n\nAt Vienne and Lyon in Gaul, about 177, the Christians were shut out of houses, baths and markets, and forbidden to be seen anywhere at all. Calling themselves Christ's servants in those two cities, they told what followed in a letter to the brothers in Asia and Phrygia. Parts of that letter survive because Eusebius of Caesarea copied them into his history more than a century later.\n\nTheir own pagan slaves, frightened and urged on by soldiers, accused them of eating children and of incest.\n\nElsewhere, in a place and year the sources do not give, Celsus, a pagan philosopher who wrote against the Christians, mocked the wool-workers, leather-workers and fullers, who cleaned new cloth. These workers, he said, drew children away from their fathers to the women's rooms and the workshops. At Rome, Justin, who defended his people in writing, reported that the household slaves of Christians, children or frail women, were tortured until they admitted to what he called fables.\n\nPothinus, who had been entrusted with the oversight of the church at Lyon, was dragged to the judgment seat, though he was over ninety and frail.\n\nThose who stood firm the letter calls witnesses, the word for those who held to Christ to the end. Blandina was a slave, and her mistress, herself one of the witnesses, feared she was too weak in body to confess boldly. She was tortured from morning till evening, and through it all she kept saying that she was a Christian, and that they did nothing wicked.\n\nAbout ten of them fell away at the start and denied Christ. One of those who had denied, a woman named Biblias, was brought back to torture to make her speak against the believers. Under the pain she came to herself, and asked how people could eat children who thought it wrong even to taste the blood of animals. From then on she said she was a Christian, and she was counted among the witnesses.\n\nAlcibiades, one of those in prison, had lived on nothing but bread and water. The letter says it was revealed to Attalus, another of the prisoners, that Alcibiades did wrong to refuse what God had made, and set a stumbling block before others. Alcibiades obeyed, and ate everything freely, giving thanks to God.\n\nThe witnesses, the letter says, defended everyone and accused no one; they released everyone from guilt, and held no one bound. Through their influence, it says, many who had denied were restored and learned to confess. The church, which the letter calls a virgin mother, had great joy in receiving back alive those she had borne as dead.\n\nIn Polycarp's days at Smyrna, Ignatius, head of the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome. Do nothing in the church without the overseer, he told Smyrna. He warned against teachers who denied that Christ truly suffered, and who kept away from the thanksgiving, the meal of bread and cup, and cared nothing for widows or prisoners. He asked Polycarp to call a council and send a messenger to Syria, since he had heard that his own church was at peace. Polycarp and the elders with him later sent Ignatius's letters on to Philippi.\n\nWhen Polycarp died, the church he led at Smyrna wrote of it to the church at Philomelium and asked that the letter be sent on to believers farther away. A note at its end says that Caius copied it from the copy of Irenaeus, Polycarp's disciple; Socrates copied it at Corinth from Caius's copy; and Pionius wrote it out again from the earlier one. Eusebius of Caesarea found a written account of Polycarp's death still surviving and set it down in the history he wrote. Jerome, who put Eusebius's Chronicle into Latin, wrote in it that written accounts of Polycarp's sufferings were in circulation.\n\nOne community, whose place and writer are unknown, kept a handbook called the Teaching of the Twelve Apostles. Every Lord's day, the first day of the week, its members were to break bread and give thanks after confessing their wrongs. The handbook's word for this thanksgiving was sacrifice, and confessing first kept it pure. Anyone at odds with a neighbor had to make peace first. They were to share everything with a brother in need and call nothing their own. If they shared in what does not die, the handbook reasoned, how much more should they share what does.\n\nHermas, a Christian of Rome, set down his visions in a book called the Shepherd. In them he was shown overseers who gladly took God's servants into their homes and sheltered widows and the needy. He was also shown deacons, the church's helpers, who robbed widows and orphans of their living and grew rich from their service. \"Instead of fields, then, buy souls in trouble, each as you are able,\" he wrote, and he meant: visit widows and orphans, and do not overlook them.\n\nIrenaeus, overseer at Lyon, quoted the Shepherd as Scripture. An old list of books, whose writer no one knows, says Hermas wrote it very lately, in the list's own times, and that it ought to be read but not made public to the people in church. Eusebius wrote that it was read aloud in churches and used by some of the oldest writers, yet he counted it among the books set aside. In 367 Athanasius, bishop of Alexandria, listed it with the books for those newly joining the faith.",
+   "longDescription": "Three men set out from Rome for Corinth, in Greece, carrying a letter. Their names were Claudius Ephebus, Valerius Bito and Fortunatus. It was near the end of the first century, and the letter began: \"The church of God living as strangers in Rome, to the church of God living as strangers in Corinth.\"\n\nWho ever stayed with you, it asked, and did not speak of your welcome? You were happier to give than to receive. Day and night you cared for the whole brotherhood.\n\nThe church in Rome had heard that the peace at Corinth was broken. We have the story only from Rome's side. Some of the elders at Corinth, men who had served without blame, had been put out. Rome pleaded from the Scriptures of Israel, from Moses and \"our father Abraham.\" Take up the letter of the blessed apostle Paul, it told them; he too had written to Corinth about its quarrels. And look to the blood of Christ, poured out for our salvation, which brought \"the grace of repentance\" to the whole world.\n\nGod raised Jesus from the dead, says the letter, as the first fruits of a resurrection to come. \"Day and night show us a resurrection. The night falls asleep, and the day rises.\" A sower throws seed on the ground, dry and bare; it breaks apart, and God raises it up, and from one seed come many. And the letter prays: \"Feed the hungry. Set our prisoners free. Lift up the weak. Comfort the faint-hearted.\"\n\nTeachers and prophets were on the road too. A small book, its place and date unknown, told one community what to do when they came to the door. It is called the Teaching of the Twelve Apostles, or in Greek the Didache, \"the teaching.\" Welcome everyone who comes in the name of the Lord, it says, and then test them. An apostle who asks for money is a false prophet. For themselves they were to choose bishops and deacons.\n\nIt begins with what was to be said to people before they were baptized. \"There are two ways, one of life and one of death, and there is a great difference between them.\" The way of life was to love the God who made you, and your neighbor as yourself; to bless those who curse you, and pray for your enemies; and not to kill, or steal, or end a pregnancy, or kill a newborn child. Then, after a day or two of fasting, they were baptized, in the name of the Father, the Son and the Holy Spirit.\n\nOn the Lord's day they gathered to break bread, and anyone who had quarreled with a companion was to make peace first. Over the bread they were to pray: \"As this bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.\" They were to keep watch, for no one knew the hour when the Lord would come. And they were to share what they owned. \"If you share in what is immortal, how much more in things that die?\"\n\nEarly in the second century, soldiers were taking Ignatius, the bishop of Antioch in Syria, to Rome, to be thrown to the beasts. Churches along the way sent people to meet him, and he wrote to them. Some were saying that Christ had only seemed to suffer. If that was only in appearance, Ignatius wrote, \"then I too am in chains only in appearance.\" They stayed away from the Eucharist, the meal of thanksgiving, because they would not say that it was the flesh of Christ, \"which suffered for our sins, and which the Father raised up.\" And they had no care, he said, for the widow or the orphan, the prisoner or the hungry.\n\nDo nothing without your bishop, he told the churches, not even baptize. Afterwards the Christians of Philippi, in northern Greece, asked Polycarp, the bishop of Smyrna, for the letters of Ignatius. Polycarp sent them all he had.\n\nAbout the year 112, a letter about the Christians went to the emperor. A governor named Pliny, near the Black Sea, had questioned people accused of belonging to them. Those who would not give up the name he had executed, or, if they were citizens, marked to be sent to Rome. Others cursed Christ, and said they had left. They used to meet before dawn, they told him, and sing \"to Christ, as to a god,\" and swear never to steal, or commit adultery, or break their word. To find out the truth, Pliny had two enslaved women tortured, who were called ministers. He reported finding nothing but \"a depraved and excessive superstition.\" He did not give the women's names.\n\nIn Rome, around the year 155, a teacher named Justin wrote to the emperor, to ask that Christians not be put to death. On Sunday, he said, the day when Jesus rose, all who live in town or in the country gather in one place. The memoirs of the apostles are read aloud, or the writings of the prophets. The one who presides urges them to live by what they have heard. They stand and pray. Bread is brought, and wine and water. He gives thanks, and the people answer, \"Amen.\" Those who believe, and have been baptized for the forgiveness of sins, and are living as Christ taught, share it, and deacons carry a portion to those who are absent.\n\nThere is a collection too, for orphans and widows, the sick, prisoners, and strangers. \"We who hated and killed one another,\" Justin told the emperor, \"and would not share a hearth with people of another tribe, because their customs were different, now live together, since Christ appeared.\" But a Christian in Rome named Hermas wrote down a vision of deacons who had robbed widows and orphans.\n\nSlaves who became Christians were called brothers \"without distinction,\" says Aristides, who wrote in the Christians' defense. They were still slaves. The Didache told masters not to give orders in bitterness to those \"who hope in the same God,\" and it told slaves to obey as though their masters stood in the place of God. When Justin was put on trial, about the year 165, a slave of the emperor named Euelpistus stood beside him. \"I too am a Christian,\" he told the judge, \"set free by Christ.\" They would not sacrifice to the gods, and were beheaded.\n\nThe prophets they read were the prophets of Israel. A teacher named Marcion said that the God of those prophets, the maker of this world, was not the Father of Jesus. Jesus had come from a higher God, to do away with the law and the prophets. Marcion used Luke's Gospel and the letters of Paul, says an opponent, and cut from them whatever joined Jesus to the Creator. Many had followed him, Justin admitted, and they too were called Christians. But to a Jew named Trypho Justin said that there was one God, who made the world and led Israel out of Egypt, and that Christians trusted in no other.\n\nSome who believed in Jesus still kept the law of Moses. Other Christians shunned them; Justin would live with them as brothers, if they did not press others to do the same. It was a Roman governor, Pontius Pilate, who had put Jesus to death. Yet Justin laid it upon the Jews as a people. They had deserved the ruin of Jerusalem, he told Trypho, \"for you have killed the Just One.\" Melito, the bishop of Sardis, in Asia Minor, laid it upon them too. \"God has been murdered,\" he said. \"The King of Israel has been destroyed by the right hand of Israel.\"\n\nAbout the year 170, Corinth wrote to Rome. Some seventy years or more had passed since the three men came. From the beginning, wrote its bishop, Dionysius, you have sent gifts to many churches, and to believers in the mines. \"Today we have kept the Lord's holy day, and on it we read your letter.\" They would go on reading it, he said, as they still read the first one.\n\nIn Asia Minor women prophesied. One of them, Ammia of Philadelphia, was honored on both sides of a quarrel over two others, who prophesied beside a man named Montanus. Their followers believed that the Holy Spirit spoke through them; other Christians said it was a false spirit, and put them out of the churches. An opponent quotes words that came through one of the women, Maximilla: \"I am driven from the sheep like a wolf. I am not a wolf. I am word, and spirit, and power.\"\n\nIn the year 180, in North Africa, a governor asked some Christians on trial what they had in their box. \"Books,\" said one of them, \"and letters of Paul, a just man.\" They would not give up their faith, and were beheaded.\n\nBy about the year 190, bishops were meeting in one region after another, over the day of Pascha, their word for both Passover and Easter. In Ephesus, and the cities around it, Christians kept it on the day of the Jewish Passover. Most others kept it on a Sunday. Each side said it had its custom from the apostles. Victor, the bishop of Rome, wrote that those who would not change were cut off.\n\nIrenaeus, a bishop in Gaul, kept the Sunday too, but he wrote to Victor to object. Polycarp had once come to Rome, keeping the other custom, and neither he nor Anicetus, who led the church there, could persuade the other to change. Even so, they shared the bread, and Anicetus let Polycarp give the thanks over it, and they parted in peace. The churches did not even fast alike before the feast, wrote Irenaeus, and \"our disagreement about the fast confirms our agreement in the faith.\"\n\nHe had set down that faith some years earlier, in a book against several teachers, Marcion among them. There is one God, the Father, who made heaven and earth. There is one Christ Jesus, the Son of God, made flesh for our salvation, and the Holy Spirit, who spoke through the prophets. Christ was born of a virgin, suffered, and rose from the dead, and he will come from heaven to raise all humanity, and to judge. This, he said, was what the churches believed in Germany and Spain, in Gaul, in Egypt and Libya, and in the East. Some might explain it better than others, but no one was to imagine another God. The church, he wrote, is scattered through the whole world, and yet it guards this faith \"as if it lived in one house.\"",
    "shortDescription": "Scattered Households is the tree's own name for the Christian churches of the second century, spread through the cities of the Roman Empire. They gave thanks over bread and a cup on Sunday, shared what they had with those in need, held together by letters, and many died rather than curse Christ.",
-   "briefSources": [
-    {
-     "title": "Pliny's letter to Trajan, in Latin",
-     "author": "Pliny the Younger",
-     "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt"
-    },
-    {
-     "title": "Church History, Books III to V, in English, with Pliny's letter in an editor's note",
-     "author": "Eusebius of Caesarea",
-     "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
-    },
-    {
-     "title": "The Teaching of the Twelve Apostles (the Didache), in English",
-     "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
-    },
-    {
-     "title": "Rome's letter to Corinth, Ignatius's letters, Polycarp's letter, Smyrna's letter on Polycarp's death, the Letter to Diognetus, Justin's two Apologies, the trial of Justin and his companions, and Irenaeus's Against Heresies, in English",
-     "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
-    },
-    {
-     "title": "First Apology, in Greek",
-     "author": "Justin Martyr",
-     "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt"
-    },
-    {
-     "title": "Rome's letter to Corinth, the closing chapters, in English",
-     "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
-    },
-    {
-     "title": "The Shepherd, in English",
-     "author": "Hermas",
-     "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
-    },
-    {
-     "title": "The trial of Justin and his companions, and Smyrna's letter on Polycarp's death, in Greek",
-     "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
-    },
-    {
-     "title": "The Letter to Diognetus, in Greek",
-     "file": "cic/texts/pseudo-justin_epistle-to-diognetus-grc_lake1917.txt"
-    },
-    {
-     "title": "Apology, in English from the Syriac",
-     "author": "Aristides of Athens",
-     "file": "cic/texts/aristides_apology-syriac-grc-eng_harris-robinson1893.txt"
-    },
-    {
-     "title": "The Muratorian list of books, in Latin",
-     "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt"
-    },
-    {
-     "title": "Festal Letter 39, in English",
-     "author": "Athanasius of Alexandria",
-     "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
-    },
-    {
-     "title": "Chronicle, in Jerome's Latin",
-     "author": "Jerome",
-     "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
-    },
-    {
-     "title": "The True Word, in the words Origen keeps in Against Celsus, in English",
-     "author": "Celsus",
-     "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
-    }
-   ],
    "timeline": [
     {
      "when": "After the fall of Jerusalem in 70",
@@ -41865,55 +41821,7 @@ const DATA = {
     "What the letter holds. It survives only in the parts Eusebius chose to copy, and he says he left out other matters. It names no writer, and nothing survives from the governor's side or from the pagans of Lyon except what the letter reports. That the slaves' charges were false is the letter's word.",
     "What the letter reports and reads. It gives the healing of Sanctus's body as a wonder. It tells, as its writers' own reading, that Satan wanted the slanders from the prisoners' mouths, that Christ suffered in Sanctus, that the others saw in Blandina the one crucified for them, and that the church was a mother receiving her children alive."
    ],
-   "quotationOriginals": [
-    {
-     "modern": "They live in their own homelands, but as resident foreigners.",
-     "printed": "πατρίδας οἰκοῦσιν ἰδίας, ἀλλ’ ὡς πάροικοι",
-     "work": "Letter to Diognetus 5 (Greek, ed. Kirsopp Lake, 1917)",
-     "file": "cic/texts/pseudo-justin_epistle-to-diognetus-grc_lake1917.txt",
-     "lines": "312-316",
-     "englishPrinted": "They dwell in their own countries, but simply as sojourners",
-     "englishFile": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-     "englishLines": "2735-2737",
-     "secondReading": "same"
-    },
-    {
-     "modern": "As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.",
-     "printed": "Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom",
-     "work": "The Didache 9.4 (tr. Hall and Napier, Ante-Nicene Fathers 7, 1886)",
-     "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
-     "lines": "12966-12968",
-     "uncertain": "The Greek of the Didache is not held, so the English stands alone.",
-     "secondReading": "same"
-    },
-    {
-     "modern": "Instead of fields, then, buy souls in trouble, each as you are able.",
-     "printed": "Instead of lands, therefore, buy afflicted souls, according as each one is able",
-     "work": "Hermas, The Shepherd, Similitude 1.8 (tr. Crombie, Ante-Nicene Fathers 2)",
-     "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-     "lines": "2903-2907",
-     "uncertain": "The Greek of Hermas is not held, so the English stands alone.",
-     "secondReading": "same"
-    }
-   ],
-   "briefParts": [
-    {
-     "title": "Above the bath of Timotheus",
-     "paragraphs": 8
-    },
-    {
-     "title": "The newly washed",
-     "paragraphs": 8
-    },
-    {
-     "title": "Shut out at Lyon",
-     "paragraphs": 8
-    },
-    {
-     "title": "Sent on from Smyrna",
-     "paragraphs": 5
-    }
-   ]
+   "briefTitle": "A Portion for the Absent"
   },
   {
    "id": "greek-apologists-second-century",
@@ -46368,64 +46276,8 @@ const DATA = {
      "person": "didymus-the-blind"
     }
    ],
-   "longDescription": "Clement taught the Christian faith in Alexandria under the emperor Severus. He had once gone looking for a teacher himself, and found rest with one hidden away in Egypt. Without naming him, Clement called that teacher a true Sicilian bee, who gathered from the meadow of the prophets and apostles and planted a knowledge that does not die.\n\nClement and the Christians he taught gave themselves to being trained by Christ, whom they called God's Word. In Clement's words, \"The kind Word first urges us on, then trains us, and last of all teaches us.\" That training reached every part of life, from the table and the market to Scripture read for a meaning beneath its plain words, with all good learning put to its service. Clement said the Word heals a sick soul by training it, and teaches it afterwards, since a sick soul learns nothing until it is healed.\n\nClement and the teachers and bishops after him wrote nearly all of the community's own words that survive; ordinary believers appear mostly as people taught or martyred. Eusebius, writing a century later, says that among Clement's pupils was a boy named Origen.\n\nAbout 202, persecution struck the city. Origen records that he was teaching at the time; in Eusebius's telling, no one was left in Alexandria to teach the faith, because the threat of persecution had driven them all away. Pagans still came to the young Origen to hear the word of God, and several of his pupils were put to death: Plutarch, Serenus, Heraclides, Hero and a second Serenus. Among the women was Herais, still preparing for baptism; she died, Eusebius says, receiving baptism by fire, as Origen himself somewhere says.\n\nOrigen left for Caesarea in Palestine about 231. The old accounts differ on why. Eusebius says Demetrius, bishop of Alexandria, turned on him over a deed of his boyhood, when he took Christ's words about eunuchs literally and made himself one. Photius, writing in the ninth century, sums up a defense of Origen by Pamphilus. In it, the bishop of Caesarea, whom Eusebius calls Theoctistus, is said to have ordained him against the Church's rule while he traveled without Demetrius's leave. A synod of bishops then ruled that he must not stay or teach in Alexandria. Epiphanius of Salamis says he agreed, though not willingly, to burn incense on an altar fire, and that the confessors who judged him then put him out of the church. The History of the Patriarchs, a Coptic church history put together centuries later, says Demetrius cut him off for books of magic.\n\nHeraclas, whom Origen left in charge of the teaching, soon became bishop, and Dionysius followed him about 247.\n\nAbout 249, a year before the emperor Decius's decree, a man Dionysius called a prophet of evil stirred up the city's crowds against his people. When the decree ordered sacrifice to the gods, Dionysius wrote, many leading Christians gave way in fear. Afterwards, he says, the martyrs tested some of the fallen and took them back, judging their repentance enough for God.\n\nDionysius was brought before the Roman governor Aemilianus about 257, under the emperors Valerian and Gallienus, and ordered to worship the gods too. He would worship only the one God, so he was exiled to Libya. There, by his own account, a church of followers gathered; at first he and they were persecuted and stoned, and afterwards not a few pagans left their idols.\n\nAfter the persecutions, plague broke out in Alexandria. Most believers, Dionysius wrote, did not spare themselves, out of love for one another. \"They held on to each other, visited the sick without fear, and cared for them without stopping, serving them in Christ.\" Many who cared for the sick died themselves.\n\nPersecution returned in 303. About 306, the bishop Peter of Alexandria set terms for the return of those who had broken under torture: forty more days, from the time they came back in humility. About 311, Peter was beheaded, Eusebius says, because of his strict life and his open care for the churches.\n\nIn the fifth century, the church historian Socrates of Constantinople wrote that Basil of Caesarea in Cappadocia and Gregory of Nazianzus had drawn from Origen's books what he called the right reading of Scripture.\n\nSome people live to eat, like animals, Clement wrote, but believers eat to live. For Clement, food and pleasure are there to serve life, not luxury. Clement was teaching in Alexandria while Severus was emperor. The words come from his book The Instructor, named after the guardian who brought up a child.\n\nClement said a seller should name one price and tell the truth, and if he does not get his price, he still gets the truth. Wealth that helps a neighbor was not to be thrown away. It is a tool, Clement said, made to serve, and it serves justice or wrong as its owner uses it. He told the rich to take a man of God as trainer and guide, and to listen even when his words were harsh and healing at once.\n\nMan and woman have the same virtue, Clement wrote, since they have one God and one master, one church and one modesty. He also held that women should study philosophy as men do, though men are better at everything, unless they have grown soft. Both were to go to church modestly dressed, walking naturally and keeping silent, with real love, pure in body and heart, and ready to pray to God. The woman was to be fully covered outside her home, since such dress, he said, kept her from being stared at, and the Word wished her to pray veiled.\n\nBaptized, Clement taught, believers are given light, become God's children, are made complete, and are made immortal. Prayer, he said, is talking with God, and even silent prayer cries out within. They kept festival all their lives, he wrote, sure that God is present everywhere, farming their fields with praise and sailing the sea with hymns.\n\nThose who could not read still had to listen, for, as he put it, \"Faith is taught without letters. Its handbook, plain and divine at once, is called love, a spiritual book.\"\n\nSome Christians, Clement wrote, refused marriage out of hatred of the Creator, while others lived with no bridle at all. Against the first he said that the world was made, and chastity was made too, and that the apostles Peter and Philip had children. In illness, he wrote, a wife's care outlasts that of every friend. Pierius, a later teacher in the city, read Paul as openly preaching the unmarried life.\n\nAround them the city honored its own god, Serapis, in a temple on a headland. Long after he left Alexandria, Origen compared its church of God, gentle and steady, with the restless public assembly of the city.\n\nHalf a century after Clement, Basilides, a bishop in the Pentapolis, the five cities of Libya, asked Dionysius, bishop of Alexandria, about questions of daily life. Believers kept the fast before Easter in many ways, he replied, some for all six days and some for none. He thought devout women would not come to the holy table for the Lord's body and blood during their monthly period, yet he called prayer in any state wholly blameless. Married couples could judge for themselves when to keep apart for prayer, as Paul taught, and he offered it all as one talking things over.\n\nIn the persecutions of his own time, Dionysius wrote, every place of suffering became a place of festival for them: field, desert, ship, inn and prison.\n\nMost people, Clement wrote, feared Greek philosophy as children fear masks, in case it led them astray. Others asked for faith alone. Writing in Alexandria in the reign of Severus, he answered that before the Lord came, philosophy had taught the Greeks to live rightly. It was a guide that led them to Christ, as the Law led the Hebrews.\n\nOrigen wrote that heretics, teachers the church judged false, came to him with people trained in philosophy, so he studied what they taught. In this, he said, he followed Pantaenus, who had taught there before him. Heraclas had done it too, studying five years with a teacher of philosophy, and he still wore the philosopher's cloak as an elder of the church.\n\nEusebius says learners came to Origen from morning to evening and scarcely let him breathe. Even in his youth, he says, Origen studied divine things with women as well as men. Origen gave the beginners to Heraclas and kept the advanced, taking the ablest through geometry, arithmetic and the philosophers' books. Even the ordinary school subjects, he said, would help learners understand Scripture. Years later he called philosophy the servant of Christianity, to be used as the Hebrews used the gold and silver of Egypt for God's worship.\n\nOrigen wrote that only what agreed with the teaching handed down from the apostles could be accepted as truth. The apostles, he said, spoke plainly on what everyone needed, and left the how and why of other things for lovers of wisdom to work at. He began from the Church's preaching that God judges justly, which moves those who believe it to live well. Clement had taught that the deeper gifts were only for souls made clean.\n\nClement held that all who spoke of divine things, Greeks and others alike, had handed down the truth in riddles and figures. Pantaenus had taught that prophecy often speaks of the future, or the past, as if it were present. For Origen, simple believers are built up by the plain sense, and those further on by deeper senses. He wrote that a person is body, soul and spirit, and so is Scripture, which God gave to save people.\n\nIn Egypt, in the time of Dionysius, who led the church of Alexandria, a bishop named Nepos taught from the Revelation of John. By his opponents' account, he held that Christ would reign on this earth for a thousand years of bodily pleasure. In the villages of the Arsinoe district, Dionysius wrote, whole churches split away over it.\n\nSome teachers there, he wrote, set aside the Law, the Prophets and the Gospels, and led simple believers to hope only for small and mortal things in God's kingdom.\n\nDionysius tells how he called their elders and teachers together, and sat with them from morning till evening for three days. \"If the argument convinced us,\" he wrote, \"we were not ashamed to change our minds and agree with others.\" He still loved Nepos, he wrote, for his faith and his hymns. In the end, he reports, Coracion, who had led the teaching there, gave it up before them all.\n\nLater, the bishop Athanasius wrote that to know the Scriptures, a person needs a pure soul and a life shaped after the saints.",
+   "longDescription": "Around the year 200, in Alexandria, the great seaport of Egypt, a Christian teacher named Clement wrote a book of advice on everyday life. It covers food, sleep, clothes, even the rings people used as seals. Clement suggests what a Christian might have carved on one: a dove, a fish, a ship running before the wind. Not the face of a god, he says, and not a sword or a bow, for \"we follow peace.\"\n\nHe called the book Paidagogos. That was the servant, usually a slave, who walked a boy to school and watched over how he behaved. But the paidagogos of the title is not Clement. It is Christ, whom he calls the Logos, the Word of God.\n\nThe name comes from the Gospel of John. In Greek, logos means \"word\", and it can also mean \"reason\". \"In the beginning was the Word,\" John writes, \"and the Word was with God, and the Word was God.\" Through him all things were made. Clement imagines the Logos as a musician, who tuned the sea and the land, the fire and the air, until the whole world was a harmony. He had spoken through Moses and the prophets. Now he had come himself. \"The Logos of God became human,\" Clement writes, \"so that you may learn from a human being how a human being may become God.\"\n\nHuman beings, he says, were made in the image of the Logos. \"I want to restore you to the pattern you were made from,\" he has Christ say, \"so that you may become like me.\" What Christ offers them is life without death, and the knowledge of God.\n\nBut the soul, Clement says, is sick, and the sick cannot study until they are well. So the Logos comes first as a doctor, to heal the soul of its passions, the impulses that run beyond reason, and only then as a teacher. His commands are gentle medicines. They are for women and men alike, who have one God, one teacher, and the same capacity for goodness. Clement also held that the husband is the head of the wife.\n\nFaith, he says, is the foundation. \"To faith is added knowledge, and to knowledge, love.\" His word for knowledge is gnosis, and by it he meant coming to know God. He describes the life of those who have grown into it. \"We keep our whole life as a festival. We farm our fields giving praise. We sail the sea singing hymns.\"\n\nThere were other Christian teachers. Basilides had taught in Alexandria two generations before, and his followers, Clement says, held that faith comes to people by nature. Another teacher was Valentinus. His followers, by Clement's account, left faith to simple believers, and said that they themselves had gnosis, from a better seed within them. If faith is ours by nature, Clement objected, then no one has chosen it. The Logos persuades those who are willing, he said. He does not compel.\n\nThese Christians read the Scriptures in Greek, in translations that Jews had made long before. The first was the Law of Moses, translated, it was said, in Alexandria itself. In the time of Jesus the Jewish philosopher Philo, who lived there, wrote that every year Jews, and many others with them, crossed to the island of Pharos to thank God for that translation, and to feast on the beach. Philo too had written of God's Logos, and had called it the image of God. Clement read his books. But between Philo's time and Clement's, in the war that began in 115, Jews in Egypt had risen against their Greek neighbors, and Greeks had imprisoned and killed the Jews of Alexandria.\n\nPhilosophy, Clement said, had been a paidagogos for the Greeks, bringing them to Christ, as the Law had been for the Jews. But most believers, he complained, feared that it would lead them astray. They were afraid of it \"as children are afraid of goblin masks.\"\n\nIn those years a Christian named Leonides was teaching his eldest son at home. Every day, before the boy's Greek lessons, he had him learn passages of Scripture and recite them. The boy kept asking what they really meant. His father told him not to ask beyond his years, and privately thanked God for him.\n\nWhen the boy was sixteen, his father was beheaded for his faith. The boy's name was Origen. The threat of persecution had driven the city's Christian teachers away, and at seventeen he was teaching in their place, women as well as men. One of them, Herais, was still preparing for baptism when she was put to death by fire. That fire, Origen said, was her baptism.\n\nPhilosophers say that the highest good is to become like God, Origen wrote, but Moses said it before them. In Genesis God makes humankind in his image. That image, Origen taught, is given at the beginning. The likeness has to be grown into, by our own effort and with the help of Christ, and it is complete only at the end.\n\nThe words of Scripture, he taught, have one meaning that shows at first sight, and another that most people miss. When Israel left Egypt, says the book of Exodus, the people carried away Egyptian gold, and holy things were made from it for the worship of God. Perhaps, Origen wrote, this is a picture of what Christians should do with Greek learning. He learned Hebrew, consulted Jewish scholars, and debated with Jews. But study was not enough. Knock at the door of the Scriptures, he told a former pupil, and above all, pray.\n\nHe left Alexandria after a quarrel with his bishop, but his pupils went on teaching there. The church fasted on Wednesdays and Fridays, on Friday because on that day Christ \"suffered for us.\" Sunday was a day of joy, because on it he rose. By Christ's blood, Clement had written, we are redeemed, and to drink it, in communion, is to share in the Lord's immortality. Women, wrote Dionysius, a pupil of Origen who became bishop, should not come to that table during their monthly bleeding, though they might always pray.\n\nIn the villages of Arsinoe, to the south, many Christians believed that Christ would come to reign on this earth. They had it from a book by a bishop named Nepos, who had died. He argued from the Revelation of John, and taught, says the historian Eusebius, that the reign would last a thousand years. Dionysius loved Nepos, he said, for his faith and his hymns. But he disagreed. People were being taught to hope, in the kingdom of God, for small and passing things, like the things of this life. What they should look for, he wrote, was greater: to see the Lord appear in glory, to be raised from the dead, to be gathered to him, and made like him. And he believed that Revelation held a deeper meaning, beneath its plain words. He sat down with the village teachers and went through Nepos's book for three days, from dawn until evening. If an argument persuaded us, he wrote, \"we were not ashamed to change our minds.\" By his account, their leader said at the end that he was convinced.\n\nIn 250 an order from the emperor reached Alexandria: sacrifice to the gods. Some Christians refused, and were tortured and burned. Many gave way. An old man named Serapion had sacrificed. Again and again he begged to be taken back, and nobody listened. Then he fell ill, and for three days he could not speak. On the fourth day he sent his grandson for a priest. It was night, and the priest was ill himself. But Dionysius had ordered that the dying should be forgiven if they asked. So the priest gave the boy a little of the bread of communion, and told him to soak it and let it drip into the old man's mouth. \"Do quickly what he told you,\" Serapion said, \"and let me go.\" He swallowed a little, and died.\n\nWhen plague came, Dionysius wrote to his people for Easter. They had been driven out and hunted, he reminded them, and had kept the feast even then. \"Every place where we suffered became for us a place of festival: a field, a desert, a ship, an inn, a prison.\" Now, he said, most of them were visiting the sick without a thought for the danger, \"caring for them in Christ,\" and dying with them.\n\nIn 303 persecution returned. Some masters sent their Christian slaves to sacrifice in their place. The bishop of Alexandria, Peter, gave the slaves a year of penance, and the masters three. They and their slaves, he said, have one Master in heaven. In 311 he was beheaded.\n\nWas the Logos always God's Son? Long before, Origen had said yes. The Son is born of the Father as brightness is born of light, and there was never light without brightness. He also held that the Father is greater than the Son. Dionysius, writing against Christians in Libya who made Father and Son one and the same, had called the Son a thing made, as different from the Father as a boat is from its builder. Some of his own people complained of him to the bishop of Rome. He did not hold the Logos to be a thing made, he answered, and the comparison was a poor one. Think of a mind and its word, two, and yet never one without the other. \"There was never a time,\" he wrote, \"when God was not Father.\"\n\nSome sixty years later a priest of the city, Arius, said that before all time the Son had a beginning. God alone has none, he argued, and a son who is born must have one. \"Before he was begotten, he was not.\" This was the faith of our forefathers, Arius wrote to his bishop, Alexander, and we learned it from you. Alexander answered from the Gospel of John. If all things were made through the Logos, how can the Logos be one of the things that were made? In 325 a great council of bishops, at Nicaea, rejected what Arius taught. The Son, its creed declared, was \"begotten, not made.\" It also called him \"light from light,\" words that Dionysius too had used. The dispute went on across the empire.\n\nLate in that century a visitor came four times to see an old man in Alexandria named Didymus. Didymus told him that Antony, the famous monk of the desert, had once come to his room and knelt there to pray. Didymus had been blind since he was four, he said, and had never learned to read. And yet, the visitor says, he explained the Old Testament and the New, word by word.",
    "shortDescription": "In Alexandria, from the late second century, teachers led learners to the faith, read Scripture beneath its letter and put Greek learning to Christ's service. Alexandrian Catechetical is the tree's own name: Eusebius calls the teaching a school, and how formal it was is debated.",
-   "briefSources": [
-    {
-     "title": "Church History, in English",
-     "author": "Eusebius of Caesarea",
-     "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
-    },
-    {
-     "title": "Church History, Books VI to X, in Greek",
-     "author": "Eusebius of Caesarea",
-     "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt"
-    },
-    {
-     "title": "The Instructor, Stromata, Exhortation to the Heathen, Who Is the Rich Man That Shall Be Saved?",
-     "author": "Clement of Alexandria",
-     "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
-    },
-    {
-     "title": "On First Principles, Letter to Gregory, Against Celsus",
-     "author": "Origen",
-     "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
-    },
-    {
-     "title": "Letters, among them the Epistle to Basilides, with the Canonical Epistle of Peter of Alexandria",
-     "author": "Dionysius of Alexandria",
-     "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
-    },
-    {
-     "title": "On the Promises, in Greek",
-     "author": "Dionysius of Alexandria",
-     "file": "cic/texts/dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt"
-    },
-    {
-     "title": "Library 118, on the Defense of Origen by Pamphilus",
-     "author": "Photius",
-     "file": "cic/texts/photius_library-v1_freese1920.txt"
-    },
-    {
-     "title": "Panarion 64, in Greek",
-     "author": "Epiphanius of Salamis",
-     "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
-    },
-    {
-     "title": "History of the Patriarchs of the Coptic Church of Alexandria, part 1",
-     "file": "cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
-    },
-    {
-     "title": "Church History IV.25 and IV.26",
-     "author": "Socrates of Constantinople",
-     "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
-    },
-    {
-     "title": "On the Incarnation 57",
-     "author": "Athanasius",
-     "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
-    }
-   ],
    "timeline": [
     {
      "when": "About 180 to the reign of Severus",
@@ -47413,47 +47265,6 @@ const DATA = {
     "How Basilides came to be tried, and what made him a Christian. Eusebius has his fellow soldiers ask him to swear, and gives his reason only as the vision he is said to have told. The Coptic history has him come forward of his own free will. No source says that his pity on the road made him a Christian.",
     "How she died. Eusebius has burning pitch poured over her from her feet to her head. Palladius has her let down into a cauldron, over one hour in Clarke's English and three in a Latin version. The Syriac says a very short time, and that the pitch grew cold."
    ],
-   "quotationOriginals": [
-    {
-     "modern": "The kind Word first urges us on, then trains us, and last of all teaches us.",
-     "printed": "the all-benignant Word, who first exhorts, then trains, and finally teaches.",
-     "work": "Clement of Alexandria, The Instructor I.1, tr. W. Wilson (Ante-Nicene Fathers 2)",
-     "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-     "lines": "18726-18729",
-     "secondReading": "minor",
-     "uncertain": "Clement's Greek is not held, so the English stands alone. All-benignant is rendered kind; the three verbs follow the English in order."
-    },
-    {
-     "modern": "They held on to each other, visited the sick without fear, and cared for them without stopping, serving them in Christ.",
-     "printed": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
-     "work": "Dionysius of Alexandria, festal letter, in Eusebius, Church History VII.22.7, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
-     "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
-     "lines": "41084-41087",
-     "secondReading": "minor",
-     "uncertain": "Dionysius's Greek is held only in a damaged scan, so the English print stands alone."
-    },
-    {
-     "modern": "Faith is taught without letters. Its handbook, plain and divine at once, is called love, a spiritual book.",
-     "printed": "it is taught without letters; and its handbook, at once rude and divine, is called love—a spiritual book.",
-     "work": "Clement of Alexandria, The Instructor III.11, tr. W. Wilson (Ante-Nicene Fathers 2)",
-     "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-     "lines": "26369-26372",
-     "secondReading": "minor",
-     "uncertain": "Clement's Greek is not held, so the English stands alone. The brief gives the sentence's last two clauses, whose subject is faith. Rude is rendered plain, since its modern sense misleads."
-    },
-    {
-     "modern": "If the argument convinced us, we were not ashamed to change our minds and agree with others.",
-     "printed": "if the reason given satisfied us, we were not ashamed to change our opinions and agree with others",
-     "work": "Dionysius of Alexandria, On the Promises, in Eusebius, Church History VII.24.8, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
-     "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
-     "lines": "41368-41369",
-     "secondReading": "same",
-     "original": "μήτε, εἰ λόγος cíooi, μεταπείϑεσϑαι καὶ συνομολογεῖν αἰδούσμεροι",
-     "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
-     "originalLines": "10734-10735",
-     "uncertain": "The Greek is printed here as Schwartz's scan reads it: cíooi for αἱροίη and αἰδούσμεροι, broken across two lines, for αἰδούμενοι. McGiffert's English confirms the sense. We is Dionysius and the believers together."
-    }
-   ],
    "modernWorks": [
     {
      "title": "Aux origines de l'École d'Alexandrie",
@@ -47462,20 +47273,7 @@ const DATA = {
      "note": "The question whether Alexandria's teaching was one formal school or a line of private teachers."
     }
    ],
-   "briefParts": [
-    {
-     "title": "Teachers and hearers in Alexandria",
-     "paragraphs": 11
-    },
-    {
-     "title": "Festival all life long",
-     "paragraphs": 9
-    },
-    {
-     "title": "Beneath the letter",
-     "paragraphs": 9
-    }
-   ]
+   "briefTitle": "Taught by the Logos"
   },
   {
    "id": "syriac-edessa-nisibis",
@@ -48021,94 +47819,8 @@ const DATA = {
      "person": "ephrem-the-syrian"
     }
    ],
-   "longDescription": "Late in the 300s, the pilgrim Egeria stood at Edessa's gate while its bishop prayed. He read aloud a letter the city believed Jesus had sent its king. Whenever enemies came against the city, the bishop told her, the letter was brought out and read there.\n\nThese were the Syriac-speaking Christians of Edessa and Nisibis, on the Roman border with Persia, from about 201 to about 410. At Edessa they held that Christ had sent them his apostle and his word. Their founding book and their hymns taught them to keep that word and to force no one to believe. They were to care for the poor, and to trust God, and no wall or king, to save their city.\n\nTheir founding book, the Teaching of Addai, says King Abgar wrote to Jesus, and Addai, one of the seventy-two disciples, came to teach the city. \"Neither King Abgar nor the apostle Addai forced anyone to believe in Christ,\" it says. The same book shows the church at Edessa reading the Diatessaron, the four gospels woven into one. Its people kept night prayers, buried their dead in hope of the resurrection, and gave part of their gifts to the poor.\n\nTheir church laws, a Syriac book called the Teaching of the Apostles, chose for the altar only men who did not chase money.\n\nA church stood there about 201, when a flood broke into it, the Chronicle of Edessa records. Philip, a disciple of Bardaisan, a teacher the church later opposed, wrote at Edessa: \"Wherever we are, we all bear Christ's one name: Christians. On one day, the first of the week, we meet together.\" Christians there, he added, left wives or sisters who sinned sexually to God's judgment, and did not kill them.\n\nNisibis held through three Persian sieges under the emperor Constantius, but in 363 Rome gave the city up to Persia.\n\nAt Edessa, Ephrem argued against the followers of Bardaisan, Marcion and Mani: in all their teachings, he said, matter was an evil power, and their scriptures were not the church's. Sozomen, writing later, says Bardaisan's son Harmonius put Greek ideas about the soul, the body's birth and decay, and rebirth into songs. Ephrem took his tunes and gave them the church's teaching, so that the Syrians would not take in those ideas. From then on, Sozomen says, the Syrians sang Ephrem's songs. Theodoret, also writing later, says the songs brightened the martyrs' feasts in his day.\n\nIn his hymns Ephrem turned his people from prying argument: \"Explore the sea, but do not try to probe the Lord of the sea.\" In one hymn for Christ's birth, he asks that the voice of chaste women be sweet to the Lord.\n\nAbout 373 the Arians drove the people of Edessa from their church. They were Christians on the emperor's side in the quarrel over whether the Son is fully God. Sozomen says the emperor Valens found Edessa's people worshipping on the plain outside the walls. About 378 they came back and recovered it.\n\nSeek the lost, visit those who stray, and rejoice over those who are found: so, in Edessa's founding book, the apostle Addai charged the city's first clergy. Never strike the poor in front of the rich, he told them, for the blow of their poverty is enough. He told them to read the Law, the Prophets, the Gospel, Paul's letters and the Acts, and no others. They were to keep away from fate, horoscopes and the signs of the zodiac. No one knows when this book, the Teaching of Addai, was written down.\n\nIn it, Jesus sends King Abgar word that his city will be blessed and that no enemy will ever rule it. Eusebius, a Greek bishop, gives the reply with no such promise, from what he says were Edessa's records.\n\nThe same book has the first clergy vow not to mix with the Jewish people, whom it calls the crucifiers, and has Abgar glad that they had been punished. Yet it says that Jewish traders in silk were persuaded and confessed Christ, and that no one was pressed by force.\n\nThe first church, it says, cared for the poor and visited the sick, and even the priests of Nebo and Bel, the city's old gods, shared their honor with the Christians. When Addai died, the whole city grieved, pagans and Jewish people as well as Christians, and the church kept the day of his death each year. Later, the book says, Palut was ordained at Antioch by its bishop, Serapion.\n\nEdessa's church laws, the Teaching of the Apostles, set worship and Scripture reading for the first day of the week. Only the Old Testament, the Prophets, the Gospel and the Acts were to be read from the pulpit. The leader was not to run the church's affairs without those who served with him. When anyone died having suffered for Christ, the church was to remember them on the day of their death.\n\nHabib, a deacon, was such a one: under the emperor Licinius he went secretly into the village churches round Edessa, read the Scriptures and strengthened the people. Before the governor he said: \"We are Christians. We do not worship what people make: people are nothing, and what they make is nothing too.\" As he was led out to be burned, his mother walked with him, dressed in white. Some Jewish people and pagans helped the Christians wrap and bury him, and he was laid in the grave of the martyrs Guria and Shamuna.\n\nIn the years after Habib, about 313, Bishop Qona laid the foundations of Edessa's church, and his successor Sha'ad finished it. About 370 a great house of baptism rose.\n\nHymns for Epiphany printed under Ephrem's name sing what baptism meant: the holy oil anoints openly while Christ seals in secret, and the newly baptized glisten like snow. Ephrem's hymns on Christ's birth have Mary tell her son that while he lived in her, he lived outside her too.\n\nIn one hymn by Ephrem, Satan complains that Thomas, the apostle he killed in India, is ahead of him in Edessa, in the bones merchants carried there. About 394 they carried the coffin they held to be Thomas's into his great church.\n\nThree times under the emperor Constantius the Persians besieged Nisibis, on the border of Rome and Persia, and it held. Once, as Theodoret, a later Syrian bishop, tells it, they dammed the river upstream, then let it loose against the city wall. Ephrem, who wrote hymns for the church of Nisibis, begged God in one to bend his bow against the flood.\n\nTheir prayer had been enough to save them, he told them, because they repented, though they were not righteous. \"He saved us without a wall,\" he sang, \"and taught us that he is our wall.\" Without a king, too, God had shown he was their king. Yet he counted himself among them: they had all praised God in the evening and rejected him in the morning, and when the danger left, so did their faith.\n\nBecause they had scorned the two Testaments, where they could read their own lives, he said, God had written them three hard books, the three sieges, to read their punishment in.\n\nIn his songs Nisibis speaks: its sons were killed in the plain, and its modest daughters wandered in the fields, shamed. The walls of its daughter towns were thrown down and their holy places trampled. People who fled to the caves were caught in the net, and a temple was set up whose drink-offerings, the city says, choke her.\n\nEphrem sang that God had set three bishops in the three dark seasons of siege, like three lights. Under the second, Babu, the church paid to free its captives. The three died without wills: \"Those blessed men owned nothing. They made us their wealth. The church was their treasure.\"\n\nJacob, the first, was buried inside the city. Ephrem told the towns around it to be wise like Nisibis, which had laid his body within her, and it became a wall around her.\n\nHe praised one of the three who bore with his people in kindness and used no force, and taught that goodness forced on anyone is only borrowed. To Abraham, the fourth bishop, he sang that his fasting should be armor for the country and his prayer a shield for the city. He asked that the church own no wealth, and that its dead not be buried without hope, in fine clothes and with wailing.\n\nWhen Persian armies overran the land around Nisibis, Ephrem gave the city a voice to cry to God: \"My virgins with their fasting, my chaste ones in sackcloth!\" He sang in Syriac for the Christians of Nisibis, a frontier city where the lands of Rome and Persia met. In another hymn the city likens itself to Noah's ark: in place of the married wives the ark carried, it has its unmarried virgins.\n\nEphrem asked Abraham, the city's fourth bishop, to teach purity to the youths and maidens who kept virginity, and to be a wall for the consecrated virgins. He prayed that in Abraham's way of life the covenant, named in the same breath as those virgins, might hold strong.\n\nSozomen, a Greek church historian writing later, names monks near Nisibis, Battheus and Zeno among them, who were called grazers. They had no houses, ate neither bread nor meat, drank no wine, and stayed on the mountains praising God with prayers and hymns. At mealtimes each took a sickle and cut plants on the mountain, like flocks at pasture.\n\nIn Persia, about 337, Aphrahat wrote for those under a vow, among them the sons of the covenant and the virgins. He called them his dear solitaries, who take no wives, and the virgins who do not marry. Women under the vow, he said, should live with women, and men with men.\n\nHis rule asked them to fast and pray eagerly, and never lend for interest. If they had something to give the poor, they should be glad; if not, untroubled. In his day, he wrote, some chose this life for themselves, and the enemy fought to draw them back to the natural life they had freely left. \"And some of us are overcome,\" he wrote.\n\nWhen the Persians threatened, the people of Nisibis asked the emperor Julian for help. Sozomen says he refused because the city was wholly Christian and would not reopen its temples.\n\nJulian fell in his Persian war in 363, and the next emperor, Jovian, forced by need, handed Nisibis to Persia. Ammianus, a Roman eyewitness, says its people heard the news in bitter sorrow. They begged with outstretched hands to stay, saying they could defend their home by themselves, and were ordered out. Theodoret, writing about a century later, says they carried away the body of Jacob, their first bishop and champion, grieving.\n\nNisibis now lay in Persia. About 410 the bishops of the church in Persia met in council and named Hosea, bishop of Nisibis, second of their chief bishops, over the bishops of five lands.",
+   "longDescription": "Early in the third century, in the city of Edessa, some young men were talking at a friend's house when their teacher came in. He asked what they were talking about.\n\nEdessa stood in northern Mesopotamia, between the Roman Empire and the empire to its east. Its people spoke Syriac, a form of Aramaic, the language of Jesus. The teacher was Bardaisan, a Christian, and one of his pupils wrote it all as a conversation.\n\nA young man named Avida had been asking his friends a question. If God is one, and made human beings, why did he not make them unable to do wrong? They had told him, \"Only believe, and then you will be able to know everything.\" \"I cannot believe,\" said Avida, \"unless I am convinced.\"\n\nPeople made like that, Bardaisan answered, would be like a harp that someone else plays. God had made them free. And what God asks, he said, is in everyone's power. Someone poor, or old, or sick can still love, and bless, and speak the truth, and pray for others.\n\nNeither the stars, he said, which some thought ruled their lives, nor a country's customs could make anyone do wrong. In Edessa, he said, a woman was put to death for adultery, or even on suspicion of it. But the Christians there did not kill their wives or their sisters. They \"withdraw from them,\" he said, \"and give them over to the judgment of God.\" On the first day of the week Christians gathered, and on certain days they fasted. \"Wherever we are,\" he said, \"we are all called by the one name of Christ.\"\n\nThe Christians of Edessa told a story about how their faith began. Early in the fourth century the historian Eusebius gave it in Greek, from a Syriac document, he said, in the city's archives. A king of Edessa named Abgar was ill, and he wrote to Jesus, inviting him to come. \"I have a very small yet noble city,\" he said, \"and it is enough for us both.\" Jesus sent a disciple, who healed the king. The story is a legend, not a record from the time of Jesus. A century later it was told again, at greater length, in a Syriac book, the Teaching of Addai, which describes the city's first church as its writer pictured it. No one was forced to believe. Every day crowds came to pray and to hear the Scriptures. Men and women given to God lived simply, cared for the poor and visited the sick, and even the priests of the old gods honored them.\n\nThere were such men and women in and around Edessa. Called Sons and Daughters of the Covenant, they had bound themselves to God and did not marry, and they lived among their neighbors, in their families or with one another. Rules written by a bishop of Edessa, some time after the year 411, tell the Sons to learn the psalms, and the Daughters to learn hymns as well, and the prayers were not to cease by day or night. Every church was to have a house where the poor could rest. And the clergy were not to make the Daughters weave clothes against their will.\n\nThe Scriptures they heard were in their own language. The Old Testament had been translated straight from the Hebrew, the Scriptures of their Jewish neighbors. The Gospel they knew best was the Diatessaron, the four Gospels woven into one story.\n\nAbout the year 310 the Roman emperors were ordering everyone to sacrifice to the gods. A man named Theophilus, who says that he was there, wrote about a deacon named Habib, who went secretly from village to village, reading the Scriptures and telling people not to be afraid. Habib was sentenced to be burned. His mother, dressed in white, walked out with him. Afterwards some Jews and pagans helped the Christians to wrap his body and bury it.\n\nWithin a few years the persecution ended. In 325 Jacob, bishop of Nisibis, a city to the east on the frontier with Persia, went to the great council at Nicaea. Some were teaching that the Son of God had been created. The council declared that he was \"begotten, not made.\"\n\nIn Nisibis lived a deacon named Ephrem, who taught this faith in hymns called madrashe, teaching songs. He sang of the child born at Bethlehem: \"While he lay in his mother's bosom, in his bosom lay all creation.\" The bread that Christ had broken was never used up, Ephrem said, and it was \"the medicine of life.\" On the feast of Christ's birth the women sang. \"To you, Lord,\" he prayed, \"may the voice of chaste women be sweet!\"\n\nIn another hymn Ephrem picks up a pearl. He turns it in his hand, and it has a face on every side. It is a daughter of the sea, the pearl tells him. \"Search out the sea,\" it says, \"but do not search out the Lord of the sea!\"\n\nThree times the Persians besieged Nisibis, and three times it held. Then, in 363, the Roman emperor Julian was killed on campaign in Persia, and the next emperor gave up the city to make peace. Ammianus, a Roman soldier who was there, says that the people were ordered to leave within three days, and clung to their doorposts. But they were not carried off to Persia, as the people of another city had been three years before. Most settled on the Roman side of the new frontier. God had given up Nisibis, Ephrem wrote, because of the pagan sacrifices offered in it, but he had mixed mercy with his anger, and had not scattered his people.\n\nEphrem spent the last ten years of his life in Edessa. When famine came, says Palladius, who wrote some fifty years later, the rich hoarded grain, and told Ephrem that there was no one they could trust to share it out. \"What do you think of me?\" he asked. They answered that he was a man of God. With their money he set up three hundred beds in the streets, and cared for the hungry and the dying.\n\nThe Christians of Edessa did not all belong to one church. One teacher after another, Ephrem wrote, had led a flock away and called it by his own name. Some followed Marcion, who had rejected the Old Testament, or Mani, a prophet from the Persian Empire. Some still followed Bardaisan, who had been dead for more than a century. Ephrem would not have his own people called \"Palutians,\" after an early bishop named Palut. Christians, he said, should be called after no one but Christ.\n\nBardaisan had written songs too, and Ephrem said that they gave simple people poison in sweet food. Bardaisan's followers, he said, spoke of other eternal beings beside God, and denied that the dead would rise. Little is left of the songs but the lines he quoted against them. He told his hearers to pray for Bardaisan, who had died, he said, in idolatry, with our Lord on his lips and a demon in his heart.\n\nJews and Christians lived side by side in both cities, and at Passover some Christians were offered unleavened bread. Ephrem told them to refuse it. \"Don't take that matza, brethren,\" he wrote, \"from the People with blood-spattered hands.\" He was blaming the Jews of his own day for the death of Jesus, and he called their bread a deadly drug.\n\nIn the year 410 the bishops of the Persian Empire met in its capital, on the river Tigris. Earlier kings had destroyed their churches, but this one let them build again, and meet. A letter was read from bishops on the Roman side, among them the bishop of Edessa. The bishops of Persia agreed that all their churches would keep the feast of Christ's birth, the forty days' fast and Easter on the same days. They acknowledged the bishop of the capital as head of the churches of the East. And they set down in Syriac, as their own, the faith declared at Nicaea: one God, and one Lord Jesus Christ, \"light from light, true God from true God,\" who for us and for our salvation came down from heaven.\n\nThen they signed. The third was from the city that Rome had given away. \"I, Hosea, bishop of Nisibis,\" he wrote, \"agree to all that is written above.\"",
    "shortDescription": "Syriac-speaking Christians lived in Edessa and Nisibis, on the border between Rome and Persia, and the tree calls them Syriac Christianity. At Edessa they held that Christ had sent them his apostle; at Nisibis they sang that God, not walls or kings, saved their city.",
-   "briefSources": [
-    {
-     "title": "The Teaching of Addai, in English",
-     "file": "cic/texts/addai_doctrine-of-addai.txt"
-    },
-    {
-     "title": "The Chronicle of Edessa, in English",
-     "file": "cic/texts/chronicle-of-edessa_cowper.txt"
-    },
-    {
-     "title": "The Chronicle of Edessa, in Latin",
-     "file": "cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt"
-    },
-    {
-     "title": "Nisibene Hymns, Hymns on the Nativity and Hymns on the Faith, and the Hymns for the Feast of the Epiphany printed under his name, in English",
-     "author": "Ephrem the Syrian",
-     "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml"
-    },
-    {
-     "title": "Prose Refutations, in English",
-     "author": "Ephrem the Syrian",
-     "file": "cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt"
-    },
-    {
-     "title": "Demonstrations 6 and 7, in English",
-     "author": "Aphrahat",
-     "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml"
-    },
-    {
-     "title": "Demonstration 7, in English",
-     "author": "Aphrahat",
-     "file": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt"
-    },
-    {
-     "title": "Demonstrations, in Latin",
-     "author": "Aphrahat",
-     "file": "cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt"
-    },
-    {
-     "title": "The Book of the Laws of Countries, the Teaching of the Apostles and the Martyrdom of Habib the Deacon, in English",
-     "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
-    },
-    {
-     "title": "Church History, in English",
-     "author": "Eusebius of Caesarea",
-     "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
-    },
-    {
-     "title": "Pilgrimage, in English",
-     "author": "Egeria",
-     "file": "cic/texts/egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt"
-    },
-    {
-     "title": "Church Histories of Socrates and Sozomen, in English",
-     "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
-    },
-    {
-     "title": "Church History, Books V to IX, in Greek, for the monks' name",
-     "author": "Sozomen",
-     "file": "cic/texts/sozomen_historia-ecclesiastica-tomus2-libri-5-9-grc-lat_hussey1860.txt"
-    },
-    {
-     "title": "Church History, in English",
-     "author": "Theodoret",
-     "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
-    },
-    {
-     "title": "Religious History, in Greek",
-     "author": "Theodoret",
-     "file": "cic/texts/theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt"
-    },
-    {
-     "title": "History, in English",
-     "author": "Ammianus Marcellinus",
-     "file": "cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt"
-    },
-    {
-     "title": "Chronicle, in Latin",
-     "author": "Jerome",
-     "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
-    },
-    {
-     "title": "The Synod of Isaac, in the Synodicon orientale, in French",
-     "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt"
-    }
-   ],
    "timeline": [
     {
      "when": "Set in Jesus' lifetime and after",
@@ -49205,80 +48917,6 @@ const DATA = {
     "The covenant. Aphrahat wrote in Persia and names no city. His English prints monks where Parisot's Latin has sons of the covenant, and the Syriac is not readable in the scan. Ephrem's word covenant is held in English only, and the synod of 410's in French only. The editors of these texts read the word differently, and the held texts do not settle whether it names the same order each time.",
     "Ephrem's birthplace. Sozomen says he was a native of Nisibis, or his family was of the neighboring territory."
    ],
-   "quotationOriginals": [
-    {
-     "modern": "Neither King Abgar nor the apostle Addai forced anyone to believe in Christ.",
-     "printed": "But neither Abgar the king, nor Addai the Apostle pressed any man by force to believe in Christ",
-     "work": "The Teaching of Addai, tr. George Phillips (London, 1876)",
-     "file": "cic/texts/addai_doctrine-of-addai.txt",
-     "lines": "63",
-     "uncertain": "Rendered from Phillips's English. The Syriac is not held. The book's next clause, that the force of the signs compelled many to believe, is left out.",
-     "secondReading": "same"
-    },
-    {
-     "modern": "Wherever we are, we all bear Christ's one name: Christians. On one day, the first of the week, we meet together.",
-     "printed": "wherever we are, we are all called after the one name of Christ—Christians. On one day, the first of the week, we assemble ourselves together",
-     "work": "Philip, Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers 8)",
-     "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-     "lines": "68968-68970",
-     "uncertain": "Rendered from Pratten's English, checked against Nau's Latin of the Syriac. The Syriac is held only in an unreadable scan.",
-     "secondReading": "same"
-    },
-    {
-     "modern": "Explore the sea, but do not try to probe the Lord of the sea.",
-     "printed": "Search thou out the sea, but search not out the Lord of the sea!",
-     "work": "Ephrem, Hymns on the Faith (The Pearl), tr. J. B. Morris (Nicene and Post-Nicene Fathers, second series, 13)",
-     "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
-     "lines": "21833-21834",
-     "uncertain": "Rendered from Morris's English. The Syriac is not held. The rendering gives two verbs, explore and probe, for the one repeated verb.",
-     "secondReading": "minor"
-    },
-    {
-     "modern": "We are Christians. We do not worship what people make: people are nothing, and what they make is nothing too.",
-     "printed": "We are Christians; we do not worship the works of men, who are nothing, whose works also are nothing",
-     "work": "Habib, in the Martyrdom of Habib the Deacon, tr. B. P. Pratten (Ante-Nicene Fathers 8)",
-     "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-     "lines": "65014-65016",
-     "uncertain": "Rendered from Pratten's English. The Syriac is not held.",
-     "secondReading": "same"
-    },
-    {
-     "modern": "He saved us without a wall, and taught us that he is our wall.",
-     "printed": "He has saved us without wall, and taught us that He is our wall",
-     "work": "Ephrem, Nisibene Hymns 2, stanza 2, tr. J. T. Sarsfield Stopford (Nicene and Post-Nicene Fathers, second series, 13)",
-     "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
-     "lines": "13854-13855",
-     "uncertain": "Rendered from Stopford's English. The Syriac is not held.",
-     "secondReading": "same"
-    },
-    {
-     "modern": "Those blessed men owned nothing. They made us their wealth. The church was their treasure.",
-     "printed": "They who possessed nothing the blessed ones, made us their possessions; the Church was their treasure.",
-     "work": "Ephrem, Nisibene Hymns 19, stanza 15, tr. J. T. Sarsfield Stopford (Nicene and Post-Nicene Fathers, second series, 13)",
-     "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
-     "lines": "15391-15393",
-     "uncertain": "Rendered from Stopford's English. The Syriac is not held.",
-     "secondReading": "minor"
-    },
-    {
-     "modern": "My virgins with their fasting, my chaste ones in sackcloth!",
-     "printed": "my virgins with their fasts, my chaste ones with their sackcloth!",
-     "work": "Ephrem, Nisibene Hymns 6, stanza 26, tr. J. T. Sarsfield Stopford (Nicene and Post-Nicene Fathers, second series, 13)",
-     "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
-     "lines": "14367-14368",
-     "uncertain": "Rendered from Stopford's English. The Syriac is not held.",
-     "secondReading": "same"
-    },
-    {
-     "modern": "And some of us are overcome,",
-     "printed": "And there are some of us who are vanquished",
-     "work": "Aphrahat, Demonstration 7, tr. Hallock (1932)",
-     "file": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt",
-     "lines": "62",
-     "uncertain": "Rendered from Hallock's English. The Syriac is not readable in the held scan.",
-     "secondReading": "same"
-    }
-   ],
    "modernWorks": [
     {
      "title": "Bardesanes and Bardesanites",
@@ -49301,24 +48939,7 @@ const DATA = {
      "note": "A study of Ephrem and the world his hymns picture."
     }
    ],
-   "briefParts": [
-    {
-     "title": "The letter at the gate",
-     "paragraphs": 9
-    },
-    {
-     "title": "Addai's charge",
-     "paragraphs": 9
-    },
-    {
-     "title": "Three hard books",
-     "paragraphs": 7
-    },
-    {
-     "title": "Sons of the covenant",
-     "paragraphs": 8
-    }
-   ]
+   "briefTitle": "Called by One Name"
   },
   {
    "id": "latin-pastoral-congregational-christianity",
@@ -61660,7 +61281,8 @@ const DATA = {
      "held": "npnf211_sulpitius-severus-vincent-lerins-cassian--on-the-incarnation-of-the-lord-against-nestorius-de"
     }
    ],
-   "longDescription": "By the early fourth century the last empire-wide persecution had ended, and Constantine's toleration closed off a path that had once been open to any Christian: dying for the faith. Antony, a young Egyptian landowner, gave away his family's land after hearing one Gospel reading in church — \"if thou wouldest be perfect, go and sell that thou hast\" — and withdrew by stages: the village's edge, an abandoned fort, then the desert's inner reaches, for the rest of his life. What his biographer Athanasius of Alexandria describes there is not escape but combat: the war once waged against a persecutor from outside, now fought against demons and the thoughts they whispered, from within. Teaching passed mostly in a single exchange — a younger monk asked an elder for \"a word,\" and the elder answered in one sentence, no more. Generations later, those sentences were gathered into what other Christians would call the Sayings of the Desert Fathers and Mothers, arranged by the name of the elder who spoke them, not necessarily as anyone first heard them said.\n\nNot everyone lived Antony's way. Around 320, a man named Pachomius founded the desert's first rule-governed community at Tabennesi in the Thebaid; by his death in 346 it had grown into a federation of nine houses for men and two for women, bound by a written rule and appointed offices rather than one elder's own example. Between the two lay a third pattern: loose settlements at Nitria, Kellia, and Scetis, where ascetics lived mostly alone but gathered weekly for worship and correction. These settlements sat closer to ordinary life than their own rhetoric of total withdrawal suggests: excavation at Kellia has uncovered at least one commercial center operating alongside the ascetic cells, real evidence of trade with the surrounding villages. Which of these actually held authority — a life earned through discipline, or an office conferred by a rule — was never settled. Even Pachomius, the rule's own founder, was remembered afterward less as an officeholder than as a father whose own example, not his rule alone, had formed his community.\n\nWhat kept any of this from tipping into excess was discernment. It was the skill most prized of all: judging how much fasting and how much solitude one person could truly bear. The tradition's most common story shape is an eager newcomer who asks for an extreme practice and is steered toward something milder. Evagrius of Pontus was the most formally educated man the desert produced. He tried to build the struggle into a scheme of his own. He named eight kinds of tempting thought, and he drew a ladder that rises from practice through passionlessness to contemplation. He died at Kellia in January 399, just before a dispute his own learned circle could not survive. A bishop's letter on how literally to picture God split simple monks from learned ones. Soon after, Evagrius's circle was driven out of Egypt. His writings survived anyway, and part of them was handed down for centuries under another name."
+   "longDescription": "About the year 390, a traveler named Palladius crossed the lake south of Alexandria, in Egypt, and came to Nitria, a settlement of monks at the edge of the great desert. Some five thousand men lived there, by his count, alone, in pairs, or in larger groups, and wove linen for a living. They did not marry. They fasted and prayed. At the ninth hour, the middle of the afternoon, he says, \"you can stand and hear the psalms rising from every dwelling, until you believe you are in Paradise, high above the world.\"\n\nBeside the church stood three palm trees, with a whip hanging on each: one for monks who did wrong, one for robbers, and one for any visitor who did wrong.\n\nMore than a hundred years before Palladius came, in an Egyptian village, a young man named Antony, who had lately lost his parents, walked into church and heard Jesus say to a rich man, \"Go, sell what you have and give to the poor, and come, follow me.\" Antony took it as if it had been read for him. He gave his land to the villagers and money to the poor, and placed his young sister in the care of Christian women who lived unmarried. Later he went to live alone in the desert. Athanasius, the bishop of Alexandria, who knew him, wrote his life as a pattern for other monks.\n\nChristians had long prayed, fasted and given to the poor, and some did not marry. But when Antony was young, Athanasius says, there were not yet many monasteries in Egypt. Those who wanted such a life lived it alone, near their own villages.\n\nFarther up the Nile, the followers of Pachomius told how he had been forced into the army as a young man and locked up with other recruits. Strangers brought them food. They were Christians, he was told, and did it for love of God. Later, in a deserted village called Tabennisi, he gathered men into one household, with one rule and everything in common. Other houses followed, and by Palladius's count they came to hold seven thousand men. \"Let us be equal,\" wrote Horsiesius, who led them after Pachomius, \"from the least to the greatest, the rich and the poor alike.\"\n\nThey told, too, how his sister Mary came to see him. He did not come out to her, but sent word that if she wanted this life, the brothers would build her a house. She wept, and she agreed. Other women came to join her, and she was their mother until she died.\n\nSome lived in towns. In Oxyrhynchus, visitors found monks even in the towers beside the city gates. In the city of Antinoë there were twelve houses of women. In one of them sixty young women lived with an old woman named Amma Talis; amma means mother. They loved her so much, says Palladius, who met her, that the gate needed no lock.\n\nDeep in the desert, at Scetis, two friends came to an elder, whose title was abba, or father, and begged him to teach them. One of them, John Cassian, retold the conversation many years later, in a book for other monks. Why, the elder asked, had they left family and country for such a life? For the kingdom of heaven, they said. That was the end of the journey, he told them. But what must they aim at, to reach it? They did not know. A pure heart, he said, and a pure heart is love. Fasting, going without sleep, solitude, even meditating on Scripture, were only tools. \"What you gain by fasting,\" he said, \"is less than what you lose by anger. And the good of reading is not as great as the harm of despising your brother.\"\n\nThey wanted to pray without ceasing. In the houses of Pachomius, a newcomer was given twenty psalms to learn, and if he could not read, he was taught, even against his will. In the communities Cassian knew, the monks gathered in the evening, and again at night, to hear twelve psalms. A few of them took turns standing to sing while the others sat and listened. By day, in their cells, they worked with their hands and went over the psalms by heart, praying as they worked. On Saturday and Sunday, at Nitria and in the houses of Pachomius, they came together for communion. One teacher told those most eager to pray to carry a single line of a psalm with them all day long, \"O God, come to my help,\" until they said it even in their sleep.\n\nEvagrius, a churchman who had left Constantinople for the Egyptian desert, listed the logismoi, the tempting thoughts that troubled them: gluttony, lust, love of money, sadness, anger, vanity, pride, and acedia, a listlessness that made a monk hate his cell and long to be elsewhere. Demons, he said, worked through them. Anger was the sharpest: when you pray, it holds up before you the face of the person who hurt you. The mind is like a mill, said Cassian's elder. The water never stops turning it, but the miller chooses what grain to put in. When the passions no longer disturbed the soul, Evagrius called that calm apatheia. Love, he said, is its child.\n\nA beginner was told to bring his thoughts to an older monk, and hide none of them. One monk used to tell how, as a boy living with an old man, he stole a biscuit every day after supper and ate it in secret. It tormented him, and he could not stop. One day, as the old man talked with visitors about secret thoughts, he burst into tears, pulled the biscuit out of his clothes, and confessed. \"Have faith, my child,\" the old man said. \"Your confession has set you free.\"\n\nThe worst fall, said Evagrius, came through pride, which tells a monk that he has done it all himself, without God's help. It was told of Arsenius, a monk of Scetis, that he was heard crying out in his cell: \"O God, do not leave me. I have never done anything good before you. But by your grace, let me begin.\"\n\nAmong the sayings handed down from Sarah, who lived beside the Nile, is this: \"I pray to God that my heart may be pure with him and with everyone.\"\n\nIt was remembered that once, at Scetis, a monk had done wrong, and the others met to judge him. They sent for Moses, an Ethiopian, who had once led a band of robbers. He refused, and then he came, carrying a basket of sand with a hole in it. \"My sins are running out behind me,\" he said, \"and I do not see them. And I have come today to judge someone else's.\" They let the man go. Another time, some of the fathers said in front of him, \"Why does this Ethiopian come and go among us?\" Asked afterwards whether he had been afraid, he answered, \"I was afraid, but I said nothing.\"\n\nPalladius tells of a quarrel in a women's house, under the rule of Pachomius. A tailor had come there by mistake, looking for work. A young sister met him by chance, and told him they had tailors of their own. Another sister saw them. Later, in anger, she made a false accusation about the meeting before the whole community, and a few others spitefully took her side. The young woman could not bear it, and took her own life. Then her accuser, seeing the evil she had done, took hers. The priest ruled that the Eucharist should not be offered on behalf of either woman. Those among the living who had believed the lie and taken part in it, and had not kept the peace, were barred from communion for seven years.\n\nA monk named Apollo told his guests to bow low before any brother who came to visit. \"When you see your brother,\" he said, \"you see Christ.\" Every year, visitors reported, monks loaded boats with food and clothing for the poor of Alexandria. The houses of Pachomius sent what they could spare to people in prison. A woman named Valeria, who was struggling for breath, wrote to a monk named Paphnutius and asked him to pray for her. \"Though I have not come to your feet in body,\" she told him, \"I have come to your feet in spirit.\"\n\nIn 399 a letter came to the monks from Theophilus, the bishop of Alexandria. God, it said, has no body. Most of the monks, according to writers who thought them wrong, believed otherwise. Scripture speaks of God's eyes, his face and his hands, and says that he made human beings in his image. Others held that such words have a deeper meaning. At Scetis an old monk named Serapion was persuaded that he had been mistaken. But when he tried to pray, he fell to the ground weeping. \"They have taken my God away from me,\" he said, \"and I have no one to hold on to. I do not know whom to worship.\"\n\nSome of the monks, calling the bishop impious, went to Alexandria ready to kill him. He agreed to condemn the books of Origen, an earlier teacher they blamed for the idea that God has no body. Then he turned on leading monks of Nitria with whom he had older quarrels. Some had left his service, one historian says, because they thought him greedy for money. These monks taught what he himself had written, but he armed others against them. They barely escaped with their lives, and left Egypt with about eighty companions.\n\nThe rule of Pachomius was put into Latin. Cassian settled in Gaul, now France, and wrote for the monks there what he had learned in Egypt: the psalms, the pure heart, the thoughts laid open to an elder. A century later in Italy, Benedict, whose rule would guide monks across western Europe, had Cassian's book, or the lives of the desert fathers, read aloud to his monks in the evening.\n\nScetis is now called Wadi Natrun. Monks of the Coptic Church, the ancient church of Egypt, live there in a monastery named for Macarius, who spent sixty years in that desert. They have written about their own life: how they are guided by a spiritual father, and how they rise before dawn to sing.",
+   "briefTitle": "Psalms at the Ninth Hour"
   },
   {
    "id": "palestinian-ascetic-monasticism-early",
@@ -68223,8 +67845,8 @@ const DATA = {
    "streams": [
     "oriental-orthodox"
    ],
-   "longDescription": "After Chalcedon, the Christians of Syria and Mesopotamia who refused the council's formula lived inside the Roman Empire, as the Egyptian Miaphysites did. But they lost the throne of Antioch, and for long stretches under Justinian they had no legal standing at all. Their leader, Severus of Antioch, was driven from his see in 518. Like many of his bishops, he withdrew to Egypt and went on writing from exile. Their churches kept meeting, and their clergy kept being ordained, mostly because of Jacob Baradaeus. He was made a bishop at the request of the Ghassanid Arab king Harith, with the backing of the empress Theodora. For decades he crossed Syria and Mesopotamia, ordaining priests and bishops for a church the empire would not recognize. He would finish his work in a district in a day and a night, then move on thirty or forty miles. The bishops hunting him never caught him. John of Ephesus was himself a Miaphysite bishop and one of Justinian's own missionaries. He wrote down fifty-eight portraits of these people as it all took place. In 636 the Byzantines lost at Yarmouk, and with that the empire lost its power to enforce against them. What stood on its own was a separate church whose bishops and clergy had never stopped working.",
-   "teaser": "Syria and Mesopotamia, 451 to 636 CE — a church built without legal permission to exist, its bishops ordained on the move by a wandering missionary in patched rags.",
+   "longDescription": "Around the year 500, in a village in the country near Antioch, there was a potter named Simeon who made up songs. Jacob of Serugh, one of the most celebrated Syriac poets, came across him at his trade and recognized a gift.\n\nIn one of his Christmas songs the wise men arrive from Persia, go into the cave, and worship the child: \"him, who had shaped Adam with his hands, who had become a suckling after his own will.\"\n\nGenesis tells of God forming Adam from the earth. Simeon worked clay for a living, and he sang that the one who shaped Adam had chosen to become a baby at the breast.\n\nThis was the faith they sang: a God who had come that close. These Christians lived between Antioch and the river Tigris, on the eastern edge of the Roman Empire, and many of them spoke Syriac, a close relative of the language of Jesus. They called themselves simply the orthodox, the believers. They held that theirs was the church of Antioch, where the book of Acts says the followers of Jesus were first called Christians. Today it is known as the Syriac Orthodox Church.\n\nFew of them could read, and much of what they knew of their faith they had heard sung. Preachers chanted the stories of Scripture as long poems, and across the Syriac churches, the hymns that taught what Christians believed were given to choirs of women.\n\nJacob of Serugh told his congregation to listen closely to those women. The apostle Paul had written that women should keep silent in church. Jacob said that women \"were not allowed to speak in church\" until the hymn writer Ephrem founded their choirs. Ephrem, he said, had given the church \"a new sight of women uttering the proclamation; and behold, they are called teachers among the congregations.\" Women were washed in the same baptism as men, he said, and drank from the same cup. They should sing as loudly.\n\nJohn of Ephesus, a bishop and historian of this church, knew a hermit in the mountains. The hermit, he says, told herding families to leave their children with him to be given presents, then shut the doors and shaved the heads of thirty of them, marking them for the service of the church. Two families took their children back. The hermit warned that neither child would live to the next Sunday, and within three days both were dead. He denied that he had cursed them; God, he said, had taken them. After that, no one dared refuse him. He taught the children he kept to write and to know the psalms, until, John says, \"loud choirs were to be heard at the service.\" When they were grown, they taught others.\n\nIn those years the church across the empire was dividing over Christ himself. In 451, at Chalcedon, near Constantinople, a great council of bishops had declared that Christ is one person \"in two natures,\" divine and human. They were answering, they said, those who would divide him into two Sons, and those who would mix his divinity and his humanity together. His humanity was \"not consumed,\" not lost in the greatness of God, said a letter from the bishop of Rome that the council approved. Nor was he \"divided into two persons,\" the council said. He was \"one and the same Son.\"\n\nMany in Syria and Mesopotamia said that the words \"two natures\" did divide him. They spoke instead of \"one nature of the incarnate Word.\" Think of any human being, their bishops said: soul and body, and yet one. So it was with God the Word and the flesh he took. Yet both sides confessed him as fully God and fully human, and both called Mary the Mother of God.\n\nTo the ancient prayer, \"Holy God, holy and mighty, holy and immortal,\" many of their churches added the words, \"who was crucified for us.\" Their opponents objected: the angels sing this hymn to the Trinity, and no one should add to it. A chronicle from the churches that sang the words gives a reply. Christ was not crucified for the angels. He was crucified for us, \"for He became incarnate from us.\" Nor did these churches teach that the divine nature suffers. A bishop who took their side wrote: \"God the Word did not suffer in His own nature, but in flesh of our nature.\"\n\nOne of the potter's songs begs God to take from the church \"the quarrels and the divisions and the evil schisms.\" Each side appealed to the emperors. For a time the emperor favored those who rejected the council, and Severus, one of their leading teachers, became bishop of Antioch.\n\nThe people of that city, says a man who wrote his life, loved songs, the theater's as well as the church's, and so Severus gave them hymns. Once, when the rains failed, some said the drought had come because the council was being condemned. The answer was a hymn. God could save them from this distress, they sang, and even if he did not, they would never \"call the one Christ two natures.\" The one who had suffered in the flesh was \"one of the Trinity,\" and it was he who sent the rain.\n\nMonks loyal to the council wrote to Rome that three hundred and fifty of their companions had been ambushed and killed, and they accused Severus of arming the attackers. Then, in 518, a new emperor sided with the council, and Severus fled.\n\nThe monks around the city of Amida, near the Tigris, were driven from their monasteries. For five years they crowded together into one. John of Ephesus came to live among them as a boy, and he wrote of the sound. In winter it came from every room and doorway. On summer nights men stood out on the stony ground, reciting the service, until the bell called them to sing together. Some forty years later he still wrote of \"the thunder of their admirable voice.\"\n\nIn Amida itself John knew a widow named Euphemia. She and her daughter wove yarn for a living, and gave half of what they earned to the poor, the sick and people in prison. Euphemia walked the streets barefoot, even in snow, looking for anyone in need. When monks were driven out, she hired rooms and took them in, until her house, John says, \"thundered night and day\" with their praises. The rich, he says, dreaded her visits. How could they sit over their wine, she asked them, \"while God is knocked down in the street and swarms with lice and faints from his hunger\"? In the end the city's church leaders, who accepted the council, ordered her to take communion with them. To share that bread was to side with the council. She answered, \"May the Lord Jesus Christ deliver me from communicating with those who divide him.\" She was imprisoned, and then banished.\n\nHer people would not take that communion, and they needed priests and bishops of their own. Jacob Baradaeus, a bishop, spent years on the road, from the Persian frontier to Egypt, ordaining both as he went, with pursuers behind him. Arab tribes belonged to this church too, and so did Christians under the king of Persia. Little by little, those who called themselves simply the orthodox became a separate church.\n\nNor were they at peace with each other. The followers of rival leaders cursed one another, and John, lamenting it, says that monks came to blows, and even to murder.\n\nIn Constantinople there were convents of women who had fled the persecution. In the 570s, John says, clergy came with armed guards, bringing the bread of communion. The women cried out that they could not share it with the council, and it was forced into the mouths of some of them as they screamed. Some gave way, and some never did. A few years later the patriarch of the day, the chief bishop of the city, came in person and told them to stop singing \"who was crucified for us,\" or be punished. Those who had given way and those who had held out now answered him together. Under compulsion, they said, they had already gone far enough; but \"to deny our God, who was crucified and suffered and died for us, is a thing we will never assent to.\"\n\nHe sent them a long treatise. They were only women, they replied, and knew nothing about controversy, but they would keep the tradition of the East as long as they lived. The emperor disapproved of the patriarch's attempt, and the women were left alone. Elsewhere the persecution went on.\n\nEarly in the next century, Persian armies overran Syria, and Paul, the bishop of Edessa, a city in northern Mesopotamia, fled to Cyprus. Following the tradition of Qenneshre, a monastery on the Euphrates whose monks studied Greek, he turned the hymns of Severus from Greek into Syriac, the potter's language.\n\nIn the 630s Arab Muslim armies took Syria, and the Roman emperors lost their power there. The division between the churches was not healed. The potter's songs were kept, and others were made on their pattern, until there was a whole family of hymns named for a trade. They are in the church's books to this day: the quqoye, the potters' songs.",
+   "teaser": "Around the year 500, a potter near Antioch made up songs, and his church still sings a family of hymns named for his trade.",
    "voices": [
     "Severus of Antioch — patriarch of Antioch from 512 to 518 and the movement's foremost theologian, who spent his last two decades writing from exile",
     "Jacob Baradaeus — the bishop who traveled for some thirty years ordaining clergy for an outlawed church, and whose name is the root of the label \"Jacobite\"",
@@ -68275,7 +67897,8 @@ const DATA = {
     {
      "person": "jacob-baradaeus"
     }
-   ]
+   ],
+   "briefTitle": "The Potters’ Songs"
   },
   {
    "id": "the-church-of-the-east-under-persia",
@@ -173495,6 +173118,39 @@ function wireNotesLink(){
   if(!notesFound.has(id))notesFound.set(id,fetch(`tree/notes/${id}.html`,{method:'HEAD'}).then(r=>r.ok).catch(()=>false));
   notesFound.get(id).then(ok=>{if(ok&&p.isConnected)p.hidden=false;});
 }
+// Where a brief has a film, the card offers the choice the tree page does: listen to the recording or watch the film.
+function listenWatchHTML(m){
+  const f=treeAudioCurrent.has(m.id)&&briefFilms[m.id];
+  if(!f)return '';
+  return `<div class="lw" role="group" aria-label="Watch or listen"><button type="button" class="lw-b" data-lw="watch" data-youtube="${esc(f.youtube)}" data-title="${esc(m.briefTitle||m.name)}" aria-haspopup="dialog"><span class="lw-pic"><img src="video/${esc(f.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clock(f.seconds)}</small></span></button>`
+    +`<button type="button" class="lw-b" data-lw="listen" aria-pressed="false"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · ${esc(briefLenOf(m.id))}</small></span></button></div>`
+    +`<p class="lw-note">The film plays from YouTube, which loads only when you press Watch. <a href="privacy.html#other-services">Privacy</a></p>`;
+}
+// The card starts with the two buttons and the text. Watch opens the film in the large player (assets/film.js); Listen
+// starts the voice and shows its player.
+function showVoice(){
+  const listen=panelBody.querySelector('.lw [data-lw="listen"]'), player=panelBody.querySelector('.brief'); if(!listen||!player)return;
+  listen.setAttribute('aria-pressed','true'); player.classList.remove('lw-idle');
+}
+// While the voice plays and the text is open, the text keeps up: each paragraph scrolls into place as it is reached, as
+// long as the last one was still in view. A visitor who scrolls away is left there, with a button back to the voice.
+function readBarHTML(){
+  return '<div class="lw-bar" role="group" aria-label="Voice controls"><button type="button" class="bp-btn" data-act="play"></button><button type="button" class="bp-btn" data-act="back" aria-label="Back 15 seconds">−15s</button><button type="button" class="bp-btn" data-act="rate"></button><button type="button" class="bp-btn" data-act="fwd" aria-label="Forward 15 seconds">+15s</button><button type="button" class="bp-btn" data-act="find" hidden>Back to the voice</button></div>';
+}
+const paraInView=p=>{const r=p.getBoundingClientRect(), b=panel.getBoundingClientRect();return r.bottom>b.top+70&&r.top<b.bottom-60;};
+const goToPara=p=>p.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+let spokenPara=null;
+function followVoice(el,playing){
+  const bar=el.querySelector('.lw-bar'); if(!bar)return;
+  const p=el.querySelector('.brief-para.is-spoken'), open=!el.querySelector('.brief-read').hidden;
+  const set=(b,text,label)=>{if(b.textContent!==text)b.textContent=text;if(label)b.setAttribute('aria-label',label);};
+  set(bar.querySelector('[data-act="play"]'),playing?'Pause':'Play');
+  set(bar.querySelector('[data-act="rate"]'),narrRate()+'×',`Speed, ${narrRate()} times`);
+  bar.querySelector('[data-act="find"]').hidden=!(p&&open&&!paraInView(p));
+  if(p===spokenPara)return;
+  if(p&&open&&playing&&spokenPara&&spokenPara.isConnected&&paraInView(spokenPara))goToPara(p);
+  spokenPara=p;
+}
 function briefReadHTML(text,quotesFrom,sources,entry){
   let read=briefTextHTML(text,entry&&entry.briefParts);
   if(quotesFrom&&quotesFrom.quotationOriginals&&quotesFrom.quotationOriginals.length)read+=QUOTES_NOTE;
@@ -174207,6 +173863,17 @@ function positionTipAt(x,y){
 function hideTip(){tip.style.display='none';}
 
 const panel=document.getElementById('panel'), panelBody=document.getElementById('panelBody');
+panelBody.addEventListener('click',ev=>{const b=ev.target.closest('.lw-b');if(!b)return;
+  if(b.dataset.lw==='watch'){briefAudio.pause();openFilm(b.dataset.youtube,b.dataset.title);return;}
+  showVoice(); if(briefAudio.paused||!briefIsOpenCard())panelBody.querySelector('.brief-play').click();
+});
+panelBody.addEventListener('click',ev=>{
+  const b=ev.target.closest('.lw-bar [data-act]'), el=b&&b.closest('.brief'); if(!b)return;
+  const act=b.dataset.act, p=el.querySelector('.brief-para.is-spoken');
+  if(act==='find'){if(p)goToPara(p);return;}
+  el.querySelector({play:'.brief-play',back:'.bp-back',rate:'.brief-rate',fwd:'.bp-fwd'}[act]).click();
+  syncBrief();
+});
 const NARR_KEY='cic.narration.auto';
 function narrAuto(){try{return localStorage.getItem(NARR_KEY)==='1';}catch(e){return false;}}
 function narrSetAuto(on){try{localStorage.setItem(NARR_KEY,on?'1':'0');}catch(e){}}
@@ -174391,7 +174058,7 @@ function syncBrief(){
     el.querySelector('.bp-label').firstChild.textContent=pw[0];
     el.querySelector('.bp-lname').textContent=shown;
     el.querySelector('.bp-sub').textContent=`${pw[1]}${d>0?' · '+clock(d):''}`;
-    el.querySelector('.bp-title').textContent=shown;
+    el.querySelector('.bp-title').textContent=own&&(entryById(audioIdOfCard(cardKey))||{}).briefTitle||shown;
     el.querySelectorAll('.bp-pick').forEach(b=>{if(b.dataset.key===brief.key&&mine)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
     const ownBtn=el.querySelector('.bp-own'); if(ownBtn){if(own&&mine)ownBtn.setAttribute('aria-current','true');else ownBtn.removeAttribute('aria-current');}
     const pnow=el.querySelector('.bp-pnow');
@@ -174401,6 +174068,7 @@ function syncBrief(){
     panelBody.querySelectorAll('.brief-para').forEach((p,i)=>{
       const on=i===at; if(p.classList.contains('is-spoken')!==on){p.classList.toggle('is-spoken',on);if(on)p.setAttribute('aria-current','true');else p.removeAttribute('aria-current');}
     });
+    followVoice(el,playing);
     const part=mine&&(playing||t>0)?k:-1;
     el.querySelectorAll('.brief-part').forEach((b,i)=>{if(i===part)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
   }
@@ -174494,6 +174162,7 @@ function wireListenMenu(el){
 function wireBrief(){
   const el=panelBody.querySelector('.brief');
   if(!el){syncBrief();return;}
+  if(panelBody.querySelector('.lw')){el.querySelector('.brief-read').insertAdjacentHTML('afterbegin',readBarHTML());if(!briefAudio.paused&&briefIsOpenCard())showVoice();else el.classList.add('lw-idle');}
   const rate=el.querySelector('.brief-rate'), auto=el.querySelector('.brief-auto');
   const showRate=()=>{rate.textContent=narrRate()+'×';rate.setAttribute('aria-label',`Speed, ${narrRate()} times`);};
   showRate(); auto.checked=narrAuto();
@@ -174512,6 +174181,7 @@ function wireBrief(){
   readBtn.addEventListener('click',()=>{
     const open=readBox.hidden;
     readBox.hidden=!open; readBtn.setAttribute('aria-expanded',String(open));
+    const spoken=el.querySelector('.lw-bar')&&readBox.querySelector('.is-spoken'); if(open&&spoken&&!briefAudio.paused)goToPara(spoken);
     readBtn.textContent=open?'Hide the text':'Read along';
   });
   el.querySelector('.brief-play').addEventListener('click',()=>{
@@ -174660,7 +174330,7 @@ function narratorWorld(compiled,e){
   if(o.documented_stories)n.documented_stories=o.documented_stories.map(s=>{const d=e['docstory-'+s.story_id];return d&&d.text?{...s,telling:d.text}:s;});
   return {...compiled,orientation:n};
 }
-const treeAudioCurrent=new Set(), treeAudioMeta={};
+const treeAudioCurrent=new Set(), treeAudioMeta={}, briefFilms={};
 const eraAudioId=era=>`era-${era.num}`;
 const audioIdOfCard=key=>key&&key.startsWith('tree/')?key.slice(5):key&&key.startsWith('era/')?`era-${key.slice(4)}`:null;
 async function sha256Hex(text){
@@ -174668,10 +174338,15 @@ async function sha256Hex(text){
   return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
 }
 fetch('audio/tree/manifest.json').then(r=>r.ok?r.json():{}).then(async man=>{
+  const films=await fetch('video/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
   for(const m of DATA.movements.concat(personEntries,councilEntries)){
     const e=man[m.id];
     const hash=m.descHash||(m.longDescription?await sha256Hex(m.longDescription):null);
-    if(e&&e.text_sha256&&hash===e.text_sha256){treeAudioCurrent.add(m.id);treeAudioMeta[m.id]=e;}
+    if(e&&e.text_sha256&&hash===e.text_sha256){
+      const f=films[m.id];
+      if(f&&/^[\w-]{11}$/.test(f.youtube)&&f.text_sha256===e.text_sha256&&f.audio_bytes===e.bytes)briefFilms[m.id]=f;
+      treeAudioCurrent.add(m.id);treeAudioMeta[m.id]=e;
+    }
   }
   for(const era of DATA.eras){
     const key=eraAudioId(era), e=man[key];
@@ -174703,7 +174378,7 @@ panelBody.addEventListener('play',ev=>{
   panelBody.querySelectorAll('audio').forEach(a=>{if(a!==ev.target)a.pause();});
   briefAudio.pause();
 },true);
-briefAudio.addEventListener('play',()=>panelBody.querySelectorAll('audio').forEach(a=>a.pause()));
+briefAudio.addEventListener('play',()=>{if(briefIsOpenCard())showVoice();panelBody.querySelectorAll('audio').forEach(a=>a.pause());});
 panelBody.addEventListener('loadedmetadata',ev=>{
   if(ev.target&&ev.target.tagName==='AUDIO')narrApplyRate(ev.target);
 },true);
@@ -174729,7 +174404,7 @@ function sectionSources(list){
 const BUILT_WORLD_IDS=new Set(["post-apostolic-house-church","alexandria-catechetical","syriac-edessa-nisibis","desert-monasticism","cappadocian-nicene-pastoral-monastic-tradition","imperial-juridical-christianity","hieronymian-ascetic-literary","gallic-monastic-ascetic-christianity","the-reformed-cities-zurich-and-geneva","donatism","lutheran-wittenberg-and-its-congregations"]);
 // Built worlds whose card plays its brief in place of the world narration. Until a brief's recording exists, the world
 // narration keeps playing and the brief shows open.
-const BRIEF_WORLD_IDS=new Set(["alexandria-catechetical","syriac-edessa-nisibis","post-apostolic-house-church","latin-pastoral-congregational-christianity"]);
+const BRIEF_WORLD_IDS=new Set(["alexandria-catechetical","syriac-edessa-nisibis","post-apostolic-house-church","desert-monasticism","latin-pastoral-congregational-christianity"]);
 const playsWorldNarration=id=>BUILT_WORLD_IDS.has(id)&&!(BRIEF_WORLD_IDS.has(id)&&treeAudioCurrent.has(id));
 window.__orientationRenderPromise=new Promise(resolve=>{window.__orientationRenderResolve=resolve;});
 const __builtWorldCache={};
@@ -174962,7 +174637,8 @@ function openPanelNow(m){
     const readLen=briefLenOf(m.id)||briefLength(m.longDescription.split(/\s+/).length/150*60);
     const recorded=treeAudioCurrent.has(m.id);
     if(!recorded&&isBuiltWorld)h+=worldPlayer();
-    h+=briefBlockHTML(recorded?'audio/tree/'+m.id+'.mp3':null,readLen,briefReadHTML(m.longDescription,m,m.briefSources,m),m);
+    h+=listenWatchHTML(m);
+    h+=briefBlockHTML(recorded?'audio/tree/'+m.id+'.mp3':null,readLen,(m.briefTitle?`<h4>${esc(m.briefTitle)}</h4>`:'')+briefReadHTML(m.longDescription,m,m.briefSources,m),m);
   }
   const nLinks=inbound.length+outbound.length+(!isTraditionCard(m)&&m.continuesAs&&byId[m.continuesAs]?1:0);
   let conns=connButtonHTML(m)?`<div class="card-acts">${connButtonHTML(m)}</div>`:'';
@@ -176860,6 +176536,7 @@ window.OrientationNarrationUrls = narrationUrls;
 if (window.__orientationRenderResolve) window.__orientationRenderResolve(RENDERERS);
 </script>
 <script src="assets/narration-player.js" defer></script>
+<script src="assets/film.js" defer></script>
 <script src="assets/notes-sheet.js" defer></script>
 <script src="assets/feedback.js" defer></script>
 </body>
