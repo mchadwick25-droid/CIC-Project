@@ -1002,7 +1002,7 @@ fs.writeFileSync(path.join(outRoot, 'cft-website', 'license.html'), licensePage(
 // <links> and two spaces at a line's end for a line break. Its first line is the page's title.
 function inlineHtml(text) {
   return escapeHtml(text)
-    .replace(/&lt;(https:\/\/[^\s]+?)&gt;/g, (_, url) => `<a href="${url}">${new URL(url.replace(/&amp;/g, '&')).hostname.replace(/^www\./, '')}</a>`)
+    .replace(/&lt;(https?:\/\/[^\s]+?)&gt;/g, (_, url) => `<a href="${url}">${new URL(url.replace(/&amp;/g, '&')).hostname.replace(/^www\./, '')}</a>`)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*(.+?)\*/g, '<em>$1</em>');
 }
