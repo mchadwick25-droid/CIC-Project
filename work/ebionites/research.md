@@ -121,3 +121,11 @@ Paul slandered (30.16.8–9); refusal of close fellowship or table with others (
 Luomanen, Pritz, Klijn and Reinink, Skarsaune and Gregory at first hand; *Didascalia* on believers from the Jewish people; the rich-man fragment in the Latin Origen on Matthew 19; the date and wording of the Isaiah passages against a clean text; page references; pronunciations.
 
 Overviews used only to see what is treated as central: Wikipedia ("Ebionites", "Nazarene (sect)"), *Jewish Encyclopedia* and *Catholic Encyclopedia* articles. Britannica refused access; two scholarly articles could not be opened.
+
+## 11. Added for the first revision
+- *Panarion* 30.26.1–2 (Library file lines 27690–27700): "It is enough for the disciple to be as the master"; "Christ was circumcised; you too be circumcised"; circumcision as seal of the patriarchs.
+- *Panarion* 30.18.7–9 (lines 26953–27014): the exchange about sacrifice and the books of Moses.
+- *Panarion* 30.13.2–3: the Twelve are chosen at Capernaum in Simon Peter's house, not at the Jordan.
+- Jerome, *On Isaiah* 40:9–11 (Book 11): the Spirit as mother; feminine in Hebrew, masculine in Latin, neuter in Greek; "in divinitate enim nullus est sexus".
+- Latin checked against Latin Wikisource, *Commentaria in Isaiam* books 2, 3, 4, 9, 10, 11, 13, 14 and *Commentaria in Ezechielem* books 4 and 6. "Cadet vobis diabolus" (31.6–9) is confirmed.
+- Correction to section 7 and 5: Theodoret II.2 does not by itself contradict Jerome.
