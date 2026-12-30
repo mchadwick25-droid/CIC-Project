@@ -13,19 +13,17 @@ The Christians of Roman Palestine, about 190 to 311: Caesarea, Jerusalem, Emmaus
 | The body of the Lord and the word of God; people leaving, and gossiping | Origen, *Homilies on Exodus* 13.3; 12.2 | Firm for what he preached. Latin version. The sermons belong to the 240s or a little earlier; "around 240" is approximate. "Crumb", in the title, is ours: the Latin says "any little part". The complaint is a preacher's |
 | The cave at Bethlehem | *Against Celsus* I.51 | Firm that it was shown |
 | Aelia; Jews shut out; the change of bishops; the chair of James | HE IV.5–6; VII.19 | Good. The early bishop list is Eusebius's, and not certain. That the chair was James's is the church's tradition |
-| Easter on Sunday; letters with Alexandria | HE V.23; V.25 | Firm |
-| Narcissus and the oil | HE VI.9 | A local story, told as one |
-| Alexander's arrival; Narcissus at 116 | HE VI.11 | Good. The age is Alexander's own statement. Eusebius adds that visions guided both Alexander and the people |
-| The library; the invitation to Origen; the ordination | HE VI.20; VI.19.16–19; VI.8.4–5; VI.23.4 | Firm. About 216 and 231. On the quarrel see the Brief to "Taught by the Logos" |
-| "Father Alexander" | *Homilies on 1 Samuel* 1.1 | Firm. *Papa* was a title for a bishop. The words suggest that he was preaching in Jerusalem, and that Alexander was present or nearby |
+| Alexander's arrival; two bishops together | HE VI.11 | Good. The date, about 212, is approximate. The older bishop was Narcissus. Eusebius adds that visions guided both Alexander and the people |
+| The library; the invitation to Origen; the ordination | HE VI.20; VI.19.16–19; VI.8.4–5; VI.23.4 | Firm. About 216 and 231. The bishop who protested was Demetrius of Alexandria. Origen was not yet a priest when he was first invited to preach. On the quarrel see the Brief to "Taught by the Logos" |
 | Preparing for baptism; mourning and restoring the fallen | *Against Celsus* III.51; *Homilies on Joshua* 4.1 | Firm as Origen's account of Christian practice, written at Caesarea |
 | Infants baptized | *Homilies on Luke* 14; *Homilies on Leviticus* 8.3 | Firm. How common it was is not known |
-| The faith learned before baptism | Eusebius's letter to his church, 325, quoted by Athanasius and by Theodoret (I.11) | Good. He says he had received it from the bishops before him. The narrative abridges it, leaving out "Son Only-begotten, first-born of every creature, before all the ages, begotten from the Father, by Whom also all things were made", and "in glory to judge the quick and dead". He wrote in the middle of the Nicene dispute, defending himself, and the exact wording may not be old |
+| The faith learned before baptism | Eusebius's letter to his church, 325, quoted by Athanasius and by Theodoret (I.11) | Good. He says he had received it from the bishops before him. The narrative abridges it, leaving out "the Father Almighty", "of all things visible and invisible", "ascended to the Father", "Son Only-begotten, first-born of every creature, before all the ages, begotten from the Father, by Whom also all things were made", and "in glory to judge the quick and dead". He wrote in the middle of the Nicene dispute, defending himself, and the exact wording may not be old |
 | Standing, kneeling, east; two churches | *On Prayer* 31–32; *Homilies on Numbers* 5.1 | Firm |
+| Awake by lamplight before Easter | HE VI.9 | Good, for Jerusalem |
 | Every language | *Against Celsus* VIII.37 | Firm. Of Christians generally |
 | Greek into Aramaic at Scythopolis | MP 1, long version | Good. The man was Procopius, also a reader and exorcist, beheaded in 303 |
 | The hall inland | Inscriptions at Kefar 'Othnay, now Megiddo prison | See below |
-| Africanus on the genealogies | *Letter to Aristides* 1, 4–5 | Good. The section with "praise and glory of Christ" is restored from later extracts. In full: Jacob and Heli were half-brothers, sons of one mother. Heli died childless, and Jacob married his widow; Joseph was Jacob's son by birth and Heli's by law |
+| Africanus: no lie "for the praise and glory of Christ" | *Letter to Aristides* 1 | Good. He was writing about the ancestors of Jesus; see "Left out of the narrative". This section is restored from later extracts |
 | The Susanna letters | Africanus to Origen; Origen to Africanus 4–6 | Firm. Catholic and Orthodox Bibles include Susanna; Protestant Bibles place it in the Apocrypha. Origen had even shown Jews pieces of the trees the pun depends on, to ask their Hebrew names; they could not be certain |
 | Sabbath and unleavened bread | *Homilies on Jeremiah* 12.13 | Firm |
 | The debate over Isaiah 53 | *Against Celsus* I.55 | Firm. We have it only from Origen, who thought he had won. He does not say where it took place |
@@ -34,15 +32,14 @@ The Christians of Roman Palestine, about 190 to 311: Caesarea, Jerusalem, Emmaus
 | Women in the congregation; not to teach | *Homilies on Jeremiah* 12.13; on 1 Corinthians 14:34–35, Greek fragment | Good. We read an extract of the Greek online, not the printed edition. Where he wrote it is not known |
 | Bishops and their relatives; "then the faithful were few" | *Homilies on Numbers* 22.4; *Homilies on Jeremiah* 4.3 | Firm |
 | 250: Alexander and Origen | HE VI.39 | Good |
-| The three men, and the woman | HE VII.12 | Eusebius reports what was said. Both were under Valerian, 257–260 |
+| The woman thrown to the beasts | HE VII.12 | Eusebius reports what was said: that she "endured a similar conflict" to three men thrown to the beasts. Under Valerian, 257–260 |
 | Marinus | HE VII.15 | Good; local memory. The date, about 260, is approximate. Eusebius does not explain the claim about "ancient laws" |
 | Agapius and the poor | HE VII.32.24 | Good: "caring for all the poor with liberal hand" |
 | Pamphilus, his gifts and his books | MP 11; HE VII.32.25; Eusebius's lost *Life*, quoted by Jerome, *Against Rufinus* I.9 | Good; a friend's account |
 | 303; those who gave way; quarrels | HE VIII.1–2; MP 1 (long); MP 12 | Good. An admission against his own side. He speaks of churches generally, and in MP 12 of Palestine |
 | Valentina; the woman from Gaza; Paul | MP 8 | Good. Eusebius does not name the first woman in the short version; the Syriac calls her Hatha, which, as its translator notes, may be only the word for "sister". In the Syriac, Paul prays for "our enemies, the Jews" |
-| Pamphilus's defence of Origen | Its preface, in Rufinus's Latin; Photius, *Library* 118 | Good. Eusebius worked on it with him |
-| Porphyry; the Egyptian and Jerusalem | MP 11 | Good. Commonly dated 16 February 310; some say 309. Eusebius reports their words in court, and had friends among the condemned |
-| The mines; John; the thirty-nine | MP 13 | Good; Eusebius saw John. The prisoners were scattered after the governor reported their houses of prayer to the emperor. The long version counts forty with their bishop, Silvanus |
+| Pamphilus and Porphyry | MP 11 | Good. Commonly dated 16 February 310; some say 309. Eusebius had friends among the condemned |
+| The mines; John; the thirty-nine | MP 13 | Good; Eusebius saw John. The governor reported the houses of prayer to the emperor, and the prisoners were then scattered to Cyprus, Lebanon and other parts of Palestine. The long version counts forty with their bishop, Silvanus |
 | 311 | HE VIII.17; IX.1–2 | Firm. Persecution began again in the East within months, and ended in 313 |
 | The prison note | See below | Uncertain, and marked so |
 
@@ -50,8 +47,8 @@ The Christians of Roman Palestine, about 190 to 311: Caesarea, Jerusalem, Emmaus
 
 | Quotation | Translator |
 |---|---|
-| "with all care and reverence"; "Then how can you think it…"; "Do not look to us…"; "Then the faithful were few…" | Ours, from the Latin (Baehrens) and, for the last, the Greek (Klostermann), somewhat condensed |
-| "for letters are carried…"; "Narcissus salutes you"; "Hold fast then…"; "with words like spears"; "How long will you thus cruelly torture my sister?" | A. C. McGiffert, 1890. |
+| "with all care and reverence"; "Then how can you think it…"; "Then the faithful were few…" | Ours, from the Latin (Baehrens) and, for the last, the Greek (Klostermann), somewhat condensed |
+| "Hold fast then…"; "with words like spears"; "How long will you thus cruelly torture my sister?" | A. C. McGiffert, 1890. |
 | "the Word of God, God from God…"; "for our salvation was made flesh…" | J. H. Newman's translation, revised by A. Robertson, NPNF II.4, 1892 |
 | "for the praise and glory of Christ"; "like some spark"; "there was no forbidden subject of speech" | S. D. F. Salmond, ANF 6 |
 | "I have struck the blow; do you give the echo" | F. Crombie, ANF 4 |
@@ -82,6 +79,16 @@ Inattention, ambition and family interest among clergy (Origen); feuding bishops
 
 ## Left out of the narrative
 
+- **One day for Easter.** About 190, when churches disagreed over the day, the bishops of Caesarea and Jerusalem met with others and agreed on a Sunday. Alexandria kept the same day, they wrote, "for letters are carried from us to them and from them to us" (HE V.23; V.25, McGiffert).
+- **The oil in the lamps.** One year at the Easter vigil in Jerusalem, people said, the oil ran out. Bishop Narcissus had water drawn and prayed over it, and in the lamps it became oil. A hundred years later many there still kept a little of it (HE VI.9). A local story.
+- **Narcissus at 116.** Alexander, who had been in prison for his faith before he came to Jerusalem, gives his colleague's age in a letter to Christians in Egypt: "Narcissus salutes you" (HE VI.11, McGiffert).
+- **"Father Alexander."** "Do not look to us for what you have in Father Alexander," Origen told one congregation. "We admit that he surpasses us all in the grace of gentleness" (*Homilies on 1 Samuel* 1.1; our translation). *Papa* was a title for a bishop. Origen was probably preaching in Jerusalem.
+- **The ancestors of Jesus.** Matthew and Luke differ, and some said this was done on purpose, to show him as king and priest. Africanus would not have it. Relatives of Jesus, he said, had handed down another answer: Jacob and Heli were half-brothers, sons of one mother; Heli died childless, and Jacob, as the Law of Moses asked, married the widow. So Joseph was Jacob's son by birth and Heli's by law. It could not be proved, he admitted, but he knew of nothing better (*Letter to Aristides* 1, 4–5).
+- **Gregory's arrival and farewell.** He was on his way to study law when he heard Origen speak of philosophy, and at first meant to leave. When at last he did, he went weeping, he said, but carrying seeds, and perhaps he would come back one day with what had grown (*Address to Origen* 5–6, 16–17).
+- **Three volunteers.** Under Valerian three men who blamed themselves for holding back came in from the country, went to the judge, and were thrown to the beasts (HE VII.12).
+- **Origen's iron collar.** In 250 he had a collar of iron on his neck as well as his feet in the stocks (HE VI.39.5).
+- **The heavenly Jerusalem.** Some Egyptians were tried with Pamphilus. The governor asked one what city he came from. Jerusalem, he said, meaning the heavenly one. The governor had him tortured to learn where it was. It is the country of the faithful alone, he answered, and lies towards the east and the rising sun (MP 11).
+- **The defence of Origen.** Some Christians condemned to the mines had turned against Origen's teaching. Pamphilus wrote to them from prison in his defence, and Eusebius worked on it with him (its preface, in Rufinus's Latin; Photius, *Library* 118).
 - **Narcissus's accusers.** Three men swore falsely against him. He lived hidden in the desert for years, and returned "as if raised from the dead" (HE VI.9–10).
 - **Origen's travels.** He visited places in Palestine "to enquire as to the footsteps of Jesus and His disciples, and of the prophets" (*Commentary on John* VI, ANF 9).
 - **Preaching by laymen.** When Origen's bishop called it unheard of, the bishops of Jerusalem and Caesarea answered that this was "plainly untrue" and gave examples (HE VI.19.17–18).
@@ -92,8 +99,8 @@ Inattention, ambition and family interest among clergy (Origen); feuding bishops
 
 ## Where the narrator interprets
 
-The title and the thread, love of the Scriptures, are our choice. It rests on Origen, Gregory, Marinus, Pamphilus and John, but most of these are teachers or were chosen by one, Eusebius. The order is partly by subject: Africanus, Gregory and the sermons overlap in time.
+The title and the thread, love of the Scriptures, are our choice. It rests on Origen, Marinus, Pamphilus and John, but most of these are teachers or were chosen by one, Eusebius. The order is partly by subject: Africanus, Gregory and the sermons overlap in time.
 
 ## For the reader's voice
 
-Origen, *OR-i-jen*; Eusebius, *yoo-SEE-bee-us*; Caesarea, *sess-uh-REE-uh*; Aelia, *EE-lee-uh*. Suggested, to be confirmed: Narcissus, *nar-SISS-us*; Akeptous, *a-kep-TOOSS*; Theotecnus, *thee-o-TEK-nus*; Pamphilus, *PAM-fi-lus*; Scythopolis, *sih-THOP-o-lis*; Chreste, *KRESS-tay*.
+Origen, *OR-i-jen*; Eusebius, *yoo-SEE-bee-us*; Caesarea, *sess-uh-REE-uh*; Aelia, *EE-lee-uh*. Suggested, to be confirmed: Akeptous, *a-kep-TOOSS*; Theotecnus, *thee-o-TEK-nus*; Pamphilus, *PAM-fi-lus*; Scythopolis, *sih-THOP-o-lis*; Chreste, *KRESS-tay*.
