@@ -452,7 +452,6 @@ movement:churches-of-christ-twentieth-century
 movement:coptic-christianity-fatimid-to-mamluk
 movement:coptic-revival-under-cyril-iv
 movement:czech-churches-last-century
-movement:desert-monasticism
 movement:disciples-of-christ-and-independent-christian-churches
 movement:dispensational-prophecy-culture
 movement:dutch-further-reformation-and-refuge-culture
