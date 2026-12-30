@@ -9398,8 +9398,12 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Mark (2026-12-30, relayed by the coordinating thread):** "i want these to replace the current audio brief with a voice only and video option when a tradition is clicked on."
 
-**What changed.** Where a brief has a film, the map card and the tradition's page open with two buttons: Listen, the voice only, and Watch, the film. Listen is showing first. Watch plays the film in place and stops the voice; Listen, any other recording, or closing the card stops the film. Nothing loads from YouTube until Watch is pressed. A tradition with no film keeps its player as it was. The privacy page now says "until you press Watch".
+**What changed.** Where a brief has a film, the map card and the tradition's page open with two buttons: Listen, the voice only, and Watch, the film. The buttons stand alone at first, with the text to read; Mark saw the voice offered twice in the first version ("so the card has the audio twice", 2026-12-30). Listen starts the voice and shows its player. Watch plays the film in place and stops the voice; Listen, any other recording, or closing the card stops the film. Nothing loads from YouTube until Watch is pressed. A tradition with no film keeps its player as it was. The privacy page now says "until you press Watch".
 
 ## 2026-12-30 — Melito's line keeps its English, credited to Kerux (Mark)
 
 **Mark (2026-12-30, relayed by the coordinating thread), after the recommendation to keep the line and credit the journal:** "ok the credit is added to youtube". The film's sources page and the tree's notes page for A Portion for the Absent now name *Kerux* 4:1 (1989). The narration and the recording do not change.
+
+## 2026-12-30 — American spelling in the five new profiles (Mark)
+
+**Mark (2026-12-30):** "Use American spelling". The British spellings in the approved texts (neighbour, honoured, quarrelled, defence, traveller, favoured, theatre) are American on the tree. No word changes and nothing is recorded again. Each recording's fingerprint is taken from the respelled text, so the site text and the text on the writing branches differ in these spellings only.

@@ -836,7 +836,7 @@ const matching = { youtube: 'abcDEF12_-z', poster: 'poster.jpg', seconds: 790, t
 
 test('a brief video shows as a still with a play button, and nothing on the page loads from YouTube before the click', () => {
   const page = generate(census, null, ['--video', videoDir(matching)])(`tree/${videoEntry.id}.html`);
-  assert.match(page, /<button type="button" class="lw-b" data-lw="listen" aria-pressed="true">[\s\S]*?Voice only · \d+:\d\d/);
+  assert.match(page, /<button type="button" class="lw-b" data-lw="listen" aria-pressed="false">[\s\S]*?Voice only · \d+:\d\d/);
   assert.match(page, /<button type="button" class="lw-b" data-lw="watch" data-youtube="abcDEF12_-z"[\s\S]*?Film · 13:10/);
   assert.match(page, /<img src="\.\.\/video\/poster\.jpg" alt=""/);
   const markup = page.replace(/<script>[\s\S]*?<\/script>/g, '');
