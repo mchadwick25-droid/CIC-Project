@@ -1,6 +1,6 @@
 # Reference Brief: What Life Do You Lead?
 
-The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Greek *apologia*, a speech in one's own defence. Later readers grouped these writers together. They were not a school or a party, and they did not call themselves by this name. Fuller notes are in `research.md`.
+The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Greek *apologia*, a speech for the defence. Later readers grouped these writers together. They were not a school or a party, and they did not call themselves by this name. Fuller notes are in `research.md`.
 
 **Short titles.** 1 Ap and 2 Ap: Justin's *First* and *Second Apology*. Dial: his *Dialogue with Trypho*. Trial: the *Martyrdom of Justin*. Tat: Tatian, *Address to the Greeks*. Ath: Athenagoras, *Plea for the Christians*. Theo: Theophilus, *To Autolycus*. Arist: Aristides, *Apology*. Pascha: Melito, *On the Passover*. CC: Origen, *Against Celsus*, the only source for Celsus's words. HE: Eusebius, *Church History*. ANF and NPNF: the nineteenth-century English series in which most of these stand.
 
@@ -41,14 +41,14 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 
 ## Words
 
-The Library copy we use holds no interpretive lexicon, so these entries have not been aligned with one. Greek is checked in the Library's texts unless noted.
+The Library copy we use holds no interpretive lexicon, so these entries have not been aligned with one. Justin's Greek is checked in the Library's texts. Theophilus, Eusebius, Tertullian (who wrote in Latin) and Melito were read in translation. Pronunciations are suggestions, to be confirmed before recording; they mix older and later Greek usage.
 
 | Term | How it was used | In the narrative | Say |
 |---|---|---|---|
 | *logos* | Word, speech, reason, account. For Stoics, the reason that orders the world. For Justin, Christ is the whole Logos, and a "seed of the Logos" is planted in every people (2 Ap 8, 10, 13). Those who lived "with logos" were Christians (1 Ap 46) | Introduced with both senses, then reused. No single English word carries both | *LOG-oss* |
-| *chrestos* | Good, useful, kind. The likeness to *Christianos* is a pun, not a derivation. "So far as the name goes ... we are most excellent people"; "to hate what is excellent is unjust" (1 Ap 4). Tertullian, *Apology* 3, says that Romans mispronounced the name this way. "Christian" comes from *christos*, anointed, and Theophilus makes his own play on being anointed with "the oil of God" (I.12) | Where Justin argues about the name | *kray-STOSS*, or in later Greek *khris-TOSS* |
+| *chrestos* | Good, useful, kind. The likeness to *Christianos* is a pun, not a derivation. "So far as the name goes ... we are most excellent people"; "to hate what is excellent (Chrestian) is unjust" (1 Ap 4). Tertullian, *Apology* 3, says that Romans mispronounced the name this way. "Christian" comes from *christos*, anointed, and Theophilus makes his own play on being anointed with "the oil of God" (I.12) | Where Justin argues about the name | *khris-TOSS*, so that the likeness to "Christian" can be heard. Classical teaching gives *khray-STOSS* |
 | *apologia* | A speech for the defence, with no sense of saying sorry. Justin uses the related verb of the Roman wife's right to answer the charge against her (2 Ap 2). He calls his own first work an address and petition (1 Ap 1). Eusebius calls such works apologies (HE IV.3). The group name "Apologists" is a later label | Explains the name by which they are now known, and says that it came later | *ah-po-lo-GHEE-ah* |
-| *eucharistia* | Thanksgiving. Justin uses it both for the prayer and as the name of the food (1 Ap 65-66) | At the Sunday meal | *yoo-kha-ris-TEE-ah* |
+| *eucharistia* | Thanksgiving. Justin uses it both for the prayer and as the name of the food (1 Ap 65-66) | At the Sunday meal. Justin gives the name just after describing the thanksgiving, but does not say that one explains the other | *yoo-kha-ris-TEE-ah* |
 | *photismos*, illumination | Justin's name for baptism, "because they who learn these things are illuminated in their understandings" (1 Ap 61) | In English only; the Greek would add little | - |
 
 **Considered and left out.** *Atheos* meant someone who would not honour the city's gods; Justin accepts it for those gods and denies it for the true one (1 Ap 6). *Barbaros* meant not Greek; the narrative explains it in English. *Philosophia* was a way of life as well as a study; the cloak shows this. *Martyrion*, witness, is the word for the deaths in the trial record. *Logoi*, the plural of *logos*, is what Rusticus asks about ("What teachings do you follow?"), but it is the ordinary word for teachings and should not be pressed. Melito derives *pascha*, Passover, from *paschein*, to suffer (46). That is preaching, not etymology: the word comes from Aramaic and Hebrew.
@@ -82,7 +82,7 @@ None of this is a neutral transcript. It has been copied and edited by Christian
 - **"These were educated men, pleading a cause."** Our caution to the listener.
 - **"Justin, who asked that no one be condemned for a name, laid the death of Jesus upon a whole people."** The comparison is ours. It sets 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
 - **"For centuries afterwards."** A plain historical fact stated without a single source in the text. In 1965 the Second Vatican Council's declaration *Nostra Aetate* rejected the charge. It had long been used to justify contempt for Jews and violence against them.
-- **"They wrote each on his own account."** They address different readers, and we know of no common plan.
+- **"Would later be known as the Apologists. Each wrote on his own account."** The name is a later label. They address different readers, and we know of no common plan.
 
 ## Judaism
 

@@ -24,6 +24,10 @@ Could say why someone would have belonged. Found neither criticism nor persecuti
 
 **Not verified by the reviewer:** Marcus Aurelius on Rusticus and the Grant quotation (both read by the writer's assistant on web pages); the exact years of Rusticus's term; Musurillo's modern edition; the pronunciations.
 
+## 4. Original-language words, focused check
+
+**Verdict: ready after three small wording fixes,** all made: *eucharistia* no longer said to take its name from the thanksgiving; *apologia* defined as a speech for the defence; "collected" for a repeated "gave". The reviewer judged *logos* and *chrestos* the strongest, *apologia* the weakest, and found no important word missing. Corrections to the Brief's "Words" section were also made. These last edits follow the reviewer's suggested wording and have not been re-read by the reviewer.
+
 **Left for Mark**
 
 - "Justin, who asked that no one be condemned for a name, laid the death of Jesus upon a whole people": the comparison is the narrator's.
