@@ -12,17 +12,17 @@ Some families remembered the persecutions. In Pontus, just to the north, a woman
 
 At Caesarea the people came to church while it was still night. They prayed, and then sang the psalms in two halves, one side answering the other. At daybreak they sang together, Basil says, "as with one voice and one heart." On Sundays they prayed standing, because on that day Christ rose. They prayed facing east, though few of them, he said, knew that they were looking toward Paradise, "our own old country." And when the lamps were lit at evening, they gave thanks in words so old that no one could say who wrote them. "We praise Father, Son, and God's Holy Spirit."
 
-Basil took communion four times a week, and more often when there was a martyr to remember. The priest put the bread in each person's hand. To share often in the body and blood of Christ, he said, was to share often in life.
+Basil took communion four times a week, and more often when there was a saint to remember. The priest put the bread in each person's hand. To share often in the body and blood of Christ, he said, was to share often in life.
 
 Craftsmen crowded in to hear him preach on how God made the world. A day's work barely fed them, so he kept it short. Most of his clergy worked at trades too. The Scriptures, he told a friend, were like a dispensary, with a medicine for every complaint. Anyone who needed endurance could go to Job.
 
 Every September the church remembered a martyr named Eupsychius, and bishops came from all around to keep the day and to meet in council. Under the emperor Julian, who worshiped the old gods, the Christians of Caesarea had pulled down the temple of Fortune. They had already destroyed the city's other two. Julian seized the churches' money, and had some of those responsible put to death. Eupsychius, who had just married, was one of them, a later historian believed.
 
-At baptism the water was blessed. The person renounced Satan, and was baptized three times, in the name of the Father, and of the Son, and of the Holy Spirit. Many who believed put it off, sometimes until they were dying. They were afraid of sinning afterward. Nonna's son Gregory, preaching in the capital, Constantinople, told people not to wait. Baptism was given alike, he said, to slaves and masters, to poor and rich, "like the breathing of the air."
+At baptism the water was blessed. The person renounced Satan, and went down into the water three times, in the name of the Father, and of the Son, and of the Holy Spirit. Many who believed put it off, sometimes until they were dying. They were afraid of sinning afterward. Nonna's son Gregory, preaching in the capital, Constantinople, told people not to wait. Baptism was given alike, he said, to slaves and masters, to poor and rich, "like the breathing of the air."
 
 Basil's younger brother became bishop of the little town of Nyssa. On the feast of Christ's own baptism people crowded his church and the yard outside, like bees around a hive. "Paradise, yea, heaven itself may be trodden by man," he told them. And baptism was meant to show. The grasping man should now share what he had, and the liar tell the truth.
 
-Those who did great wrong had a long way back. A man who had killed, and repented, stood outside the church door for four years, weeping, and asking the people going in to pray for him. It was twenty years before he shared the bread of communion. But a bishop who saw deep repentance, Basil wrote, could shorten the time.
+Those who did great wrong had a long way back. A man who had committed murder, and repented, stood outside the church door for four years, weeping, and asking the people going in to pray for him. It was twenty years before he shared the bread of communion. But a bishop who saw deep repentance, Basil wrote, could shorten the time.
 
 A slave woman forced by her master, the same rules say, was free from blame. A wife was to take back an unfaithful husband, but a husband was to send away an unfaithful wife. The reasoning was not easy, Basil admitted, but it was the custom.
 
@@ -48,7 +48,7 @@ Elsewhere, Basil wrote, people prayed under the open sky. And their persecutors 
 
 He could hurt his friends. In a quarrel with another bishop over territory, he pushed Gregory into a post that Gregory never wanted, and Gregory was still sore about it after Basil was dead. Yet to the rival bishop's own city Basil wrote that he needed every one of the brethren. "One foot could not walk securely without the support of the other."
 
-Once a fellow Cappadocian, a bishop far away, sent home to him the body of a martyr who had been killed beyond the Danube. It was, Basil said, as if a grateful gardener had sent his first fruits to those who gave him the seeds.
+Once a fellow Cappadocian, far away, sent home to him the body of a martyr who had been killed beyond the Danube. It was, Basil said, as if a grateful gardener had sent his first fruits to those who gave him the seeds.
 
 Basil died about the beginning of 379. Jews and pagans wept in the crowd with the Christians.
 

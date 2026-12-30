@@ -33,8 +33,8 @@ Two men named Gregory would be hard to follow by ear, so the second is called by
 | Eupsychius | Letters 100, 142, 252; Sozomen, *Church History* V.4 and V.11 | The yearly feast and council are certain. The cause of his death is Sozomen's stated belief, about eighty years later |
 | The rite of baptism | *On the Holy Spirit* 27.66; the three names, 10.24–26 | Strong. Basil lists the blessing of the water, the renunciation of Satan, the anointing and the triple immersion as unwritten tradition |
 | Delay of baptism | *Or.* 40.8, 11, 16 | Strong. Preached in Constantinople, but by a Cappadocian, and Gregory's own father and sister were baptized as adults |
-| Bees around a hive | Gregory of Nyssa, *On the Baptism of Christ*, NPNF 5, pp. 518–524 | Strong. The place is not named; he speaks of his own flock, so probably Nyssa |
-| Twenty years' penance | Letter 217, canons 56, 74, 84 | These are Basil's rules, written for another bishop. How often they were fully applied is not known |
+| Bees around a hive | Gregory of Nyssa, *On the Baptism of Christ*, in NPNF 5 | Strong. The place is not named; he speaks of his own flock, so probably Nyssa |
+| Twenty years' penance | Letter 217, canons 56, 74, 84 | For deliberate killing. Unintentional killing drew ten years (canon 57). These are Basil's rules, written for another bishop. How often they were fully applied is not known |
 | Unfaithful husbands and wives; the slave woman | Letter 199, canons 21, 49 | Strong |
 | Yawning at prayer; schoolchildren | Basil, *In Time of Famine and Drought* 3, PG 31.309 | Our translation. A preacher's complaint, and no doubt sharpened |
 | Relief of the famine | *Or.* 43.34–36 | A friend's praise. The year is usually given as 369 |
@@ -48,13 +48,13 @@ Two men named Gregory would be hard to follow by ear, so the second is called by
 | A farmer's son | Gregory of Nyssa, *Against Eunomius* I | From an enemy, though he speaks well of the father |
 | The priest's family | Philostorgius IX.9 | The historian was the couple's son. His book survives in a hostile summary |
 | Basil's prayer questioned | *On the Holy Spirit* 1.3, 27.67–68, 29.73 | Strong. "How could it be wrong…" is our short form of his argument |
-| "We believe as we are baptized" | Gregory of Nyssa, Letter 2, NPNF 5, p. 529 | His words. The sentence goes on: "and we hold as we believe" |
+| "We believe as we are baptized" | Gregory of Nyssa, Letter 2, to Sebasteia, in NPNF 5 | His words. The sentence goes on: "and we hold as we believe" |
 | No word tells what God is | *On "Not Three Gods"*, NPNF 5, p. 332 | Paraphrase |
 | Valens in the church | *Or.* 43.48–54 | Gregory says that he was there. He wrote it as praise |
 | What opponents did for people | Letter 243.4 | Strong, and the more telling because Basil wrote it as a complaint |
 | Gregory's unwanted post | *Or.* 43.58–59 | Gregory's own complaint. The place was Sasima |
 | "One foot could not walk…" | Letter 97, to the senate of Tyana | Strong. Tyana was the see of Anthimus, Basil's rival |
-| The martyr's body | Letters 164, 165 | Strong. The sender is addressed as Ascholius, bishop of Thessalonica; he is the "gardener", and Cappadocia gave him the seeds. The martyr is usually identified as Sabas, killed among the Goths |
+| The martyr's body | Letters 164, 165 | Strong. The sender is the "gardener", and Cappadocia gave him the seeds. The manuscripts name him as Ascholius, bishop of Thessalonica; the editor Maran argued that Letter 165 was written to Soranus, a military commander on the Danube frontier, whom Basil had asked for relics (Letter 155). Either way he was a Cappadocian. The martyr is usually identified as Sabas, killed among the Goths |
 | Basil's funeral | *Or.* 43.80 | A friend's account. He adds that people died in the crush |
 | Macrina's death | *Macrina* 974C–986B | Her brother was there. He wrote afterward, and he shaped what he remembered. He sets out for her after a synod held in "the ninth month or a little longer" after Basil's death, "before the year was over". Her feast is 19 July, which fits only if Basil died earlier than the usual date |
 | The creed | NPNF 14, p. 163 | The text is first recorded at the Council of Chalcedon in 451 as that of 381. Its exact origin is debated |
@@ -71,7 +71,7 @@ Two men named Gregory would be hard to follow by ear, so the second is called by
 
 They held to the council of Nicaea: the Son is of one being with the Father. By the 370s the argument had moved to the Holy Spirit. The Cappadocians taught one God in three *hypostases*, Father, Son and Holy Spirit, equal and distinct, with one divine nature that no human mind can grasp. Eunomius thought that "unbegotten" states truly what God is; they denied that any word could.
 
-Basil did not say outright in public that "the Spirit is God". Gregory defends this as caution under a hostile emperor (*Or.* 43.68–69). Others at the time criticized it (Letter 71).
+Basil avoided the plain statement that "the Spirit is God", and was criticized for it (Letter 71). Gregory defends this as caution under a hostile emperor, and says that he did preach it when he could (*Or.* 43.68–69).
 
 ## The world beyond Cappadocia
 

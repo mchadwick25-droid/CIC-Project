@@ -42,7 +42,7 @@ Reusable without the narrative. Texts are in `library/cic/texts/` unless a web a
 ## Baptism and penance
 
 - Fear of losing the gift, delay to the deathbed: *Or.* 40.11, 40.16. "Of equal price to slaves, to masters, to poor, to rich … like the breathing of the air": 40.8. Rich and poor, master and slave baptized together: 40.27. No amulets, "Give your child the Trinity": 40.17. Preached in Constantinople, January 381, not in Cappadocia.
-- Gregory of Nyssa, *On the Baptism of Christ*, NPNF 5, pp. 518–524: the crowd like bees; the change of life; "Paradise, yea, heaven itself may be trodden by man".
+- Gregory of Nyssa, *On the Baptism of Christ*, NPNF 5: the crowd like bees; the change of life; "Paradise, yea, heaven itself may be trodden by man".
 - Canons, *Ep.* 188, 199, 217. Intentional homicide, twenty years: can. 56 (4 weeping outside, 5 hearing, 7 kneeling, 4 standing). Length shortened for deep repentance: 74, 84. The unfaithful husband received, the wife expelled, "the argument here is not easy, but the custom has so obtained": 21; cf. 9. Forced slave woman blameless: 49. Slave marriage needs the master's consent: 40, 42. Abortion: 2. Denial of Christ under barbarian torture: 81.
 
 ## Martyrs
@@ -50,7 +50,7 @@ Reusable without the narrative. Texts are in `library/cic/texts/` unless a web a
 - Annual synod in memory of Eupsychius, 7 September: *Ep.* 100. Eupsychius and Damas, bishops of Pontus invited: *Ep.* 252. Country bishops assembled at it: *Ep.* 142. Festival of 5 September, "the Church of the Hospital": *Ep.* 176.
 - Julian and Caesarea: Sozomen V.4 (temples of Zeus and Apollo destroyed earlier; Fortune's after Julian's accession; money seized, clergy enrolled as troops, the people taxed). Eupsychius, newly married: V.11, "I believe that Eupsychius was condemned in consequence of the demolition of the temple of Fortune"; "all the actors in this transaction were condemned, some to death, and others to banishment".
 - Women dancing at the martyrs' shrines outside the city at Easter, denounced by Basil: *Homily 14, Against Drunkards* 1, PG 31.
-- Body of a martyr from beyond the Danube: *Ep.* 164, 165; cf. 155. Cappadocian captives and the Goths, ancestors of Ulfila from Sadagolthina: Philostorgius II.5.
+- Body of a martyr from beyond the Danube: *Ep.* 164, 165; cf. 155. Recipient of 165 disputed: Ascholius (manuscripts) or Soranus (Maran; note in NPNF 8). Cappadocian captives and the Goths, ancestors of Ulfila from Sadagolthina: Philostorgius II.5.
 
 ## Famine, wealth, the sick
 
@@ -69,7 +69,7 @@ Reusable without the narrative. Texts are in `library/cic/texts/` unless a web a
 ## Father, Son and Spirit
 
 - Objection to Basil's doxology: *DSS* 1.3. Baptism, belief and praise agree: *DSS* 27.67–68; cf. 10.24–26.
-- "We are baptized as we were commanded, and we believe as we are baptized, and we hold as we believe … our baptism, our faith, and our ascription of praise": Gregory of Nyssa, Letter 2, to Sebasteia, NPNF 5, pp. 528–529. Curses on any who speak of three Gods: same.
+- "We are baptized as we were commanded, and we believe as we are baptized, and we hold as we believe … our baptism, our faith, and our ascription of praise": Gregory of Nyssa, Letter 2, to Sebasteia, NPNF 5. Curses on any who speak of three Gods: same.
 - God's nature "unnameable and unspeakable": *On "Not Three Gods"*, NPNF 5, p. 332.
 - Eunomius: God unbegotten, VII–IX; the Son a being made, XX, XXII; the Spirit third in nature, XXV; the closing prayer for his followers, XXVII. His origins: Gregory of Nyssa, *Against Eunomius* I, NPNF 5, pp. 39–40, a hostile account.
 - Anysius, Eulampia and Carterius of Borissus: Philostorgius IX.9.
