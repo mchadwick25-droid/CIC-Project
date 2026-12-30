@@ -25,7 +25,7 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 | Baptism and Sunday; bread and wine | 1 Ap 61, 65-67 | Strong; the fullest account so early. Much is left out: fasting together before baptism, the prayers, the kiss, the president's thanksgiving, the people's Amen, deacons carrying portions to the absent. How the bread and wine are the flesh and blood of Jesus (66) was later understood in different ways |
 | Celsus on wool-workers and cobblers | CC III.55 | Good; hostile caricature |
 | Tatian on girls and old women, free teaching | Tat 32-33 | Strong as his claim |
-| Tatian against the philosophers | Tat 1-3, 25, 42 | Strong |
+| Tatian against the philosophers; the barbarian philosophy, and Moses | Tat 1-3, 25, 42; 29, 31 | Strong |
 | Tatian listened to Justin, left the church, called marriage corruption | Irenaeus, *Against Heresies* I.28.1 | One hostile witness. Tatian's surviving book does not teach this. The narrative names Irenaeus |
 | Athenagoras on God, the Word and the Spirit; workmen and old women | Ath 10, 11 | Strong; Greek checked for 11. About 176-180 |
 | Christians had slaves | Ath 35 | Strong; his own admission |
@@ -33,7 +33,7 @@ The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Gr
 | Trypho | Dial 1, 8, 10, 142 | The speeches are Justin's. A real meeting may lie behind them; debated |
 | "Not yours, but ours" | Dial 29 | Strong; Greek checked |
 | Their suffering was just | Dial 16; the ban on Jews entering Jerusalem, also 1 Ap 47 | Strong; Greek checked |
-| Melito's appeal, and his sermon | HE IV.26.5-6; Pascha 72-99, especially 96 | Strong |
+| Melito's appeal, and his sermon | HE IV.26.5-6; Pascha 72-99, especially 96 | Strong. Which came first is not known |
 | "We pray for you"; the parting | Dial 96, 108, 133; 142 | Strong as Justin's account |
 | The wife, Ptolemaeus and Lucius | 2 Ap 2, 3 | Good: one writer, close in time and place. She is unnamed. Justin says she and her husband had both lived loosely; that she tried to persuade him, stayed for a time at her friends' urging, then divorced him; and that when he accused her she petitioned the emperor for time to settle her affairs, which was granted. What became of her we do not know. A third man was condemned too |
 | Rusticus had taught Marcus | Marcus Aurelius, *Meditations* I | Strong |
@@ -47,7 +47,7 @@ It survives in three Greek versions. The narrative follows the shortest, which i
 - In the short version Hierax says that he has long been a Christian. The famous "I was a Christian, and will be a Christian" is in the fuller one.
 - Only the fuller version calls Euelpistus a slave of Caesar and has him say that Christ had freed him. The narrative therefore says "is remembered as".
 - The secret burial by the faithful is only in later versions, and is left out.
-- The short version has no order to sacrifice, though the sentence presupposes one. Something may have been lost.
+- The short version has no order to sacrifice, though the sentence presupposes one. Something may have been lost. The narrative takes the order from "a longer copy", and says so.
 - The question where Justin gathers "your disciples" is only in the fuller version. The short one asks where they meet.
 - Both have Justin's confession of faith: one God, maker of the world, and Jesus Christ, foretold by the prophets, a herald of salvation and teacher. The narrative shortens it.
 - The short version ends by saying that the seven "completed their witness", or martyrdom; the fuller one says that they were beheaded. Beheading is the penalty Rusticus names to Justin in both.
@@ -67,7 +67,8 @@ None of this is a neutral transcript. It has been copied and edited by Christian
 - **"These were educated men, pleading a cause."** Our caution to the listener.
 - **"The Justin who asked that no one be condemned for a name laid the death of Jesus upon a whole people."** The comparison is ours. It sets 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
 - **"For centuries afterwards."** A plain historical fact stated without a single source in the text. In 1965 the Second Vatican Council's declaration *Nostra Aetate* rejected the charge. It had long been used to justify contempt for Jews and violence against them.
-- **"The record names no other offence," "Rusticus had called one of them learned."** Both are observations on the record.
+- **"The record names no other offence."** An observation on the record.
+- **"Others wrote too, each for himself."** They address different readers, and we know of no common plan.
 
 ## Judaism
 
