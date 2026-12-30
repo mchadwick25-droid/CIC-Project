@@ -183,4 +183,4 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 
 **By analogy:** Marinus, *ma-RYE-nus*, like Antoninus, and like Macrinus and Marina in Walker's *Key to Classical Pronunciation*.
 
-**Customary, no source found:** Pamphilus, *PAM-fi-lus*; Gaianus, *guy-AH-nus*; Akeptous, *a-kep-TOOS*; Primilla, *pri-MILL-a*; Cyriaca, *si-RYE-a-ka*; Chreste, *KRES-tee*. A classicist should confirm these six before recording.
+**Customary, no source found:** Pamphilus, *PAM-fi-lus*; Gaianus, *guy-AH-nus*; Akeptous, *a-kep-TOOS*; Primilla, *pri-MILL-a*; Cyriaca, *si-RYE-a-ka*; Chreste, *KRES-tee*. Mark has approved these six forms for the recording.
