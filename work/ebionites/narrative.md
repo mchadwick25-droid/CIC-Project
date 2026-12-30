@@ -16,7 +16,9 @@ Who exactly they were is harder to say. Ancient writers did not agree on the nam
 
 Even so, some of their own words come through.
 
-Why keep the Law, if the Messiah had come? The Ebionites, one opponent tells us, answered with a saying of Jesus: "No disciple is above his master." Epiphanius, a bishop who wrote against them in the 370s, reports how they put it to others. "It is enough for the disciple to be like his master," they said. "Christ was circumcised. You be circumcised too."
+Epiphanius, a bishop who wrote against them in the 370s, reports what the Ebionites said about their name. They were proud of it. In the days of the apostles, they said, their people had sold what they owned, laid the money at the apostles' feet, and taken up a life of poverty. That was why everyone called them the poor. Epiphanius did not believe it, and how these communities really began is not known.
+
+Why keep the Law, if the Messiah had come? The Ebionites, one opponent tells us, answered with a saying of Jesus: "No disciple is above his master." Epiphanius reports how they put it to others. "It is enough for the disciple to be like his master," they said. "Christ was circumcised. You be circumcised too."
 
 An earlier writer, in Rome, reports more of their reasoning. Jesus, they said, was a man like everyone else. But no one else had ever kept the whole of the Law, and he had. That was why he was called God's Christ. The word means "anointed," as the kings of Israel had been anointed with oil. And so, they said, if they kept the Law as he had kept it, they could become christs too.
 
@@ -36,7 +38,7 @@ Then, in the Gospel that Epiphanius quotes, there is a saying found nowhere in t
 
 Yet the Law of Moses commands sacrifices. How could people who lived by the Law say that Jesus had come to end them?
 
-Epiphanius gives part of an answer. These Ebionites, he says, did not accept everything in the books of Moses. Say to one of them that Isaac and Jacob offered sacrifice to God, and Moses too, in the desert, and he will answer, "Why should I read what is in the Law, now that the gospel has come?" Then how, asks Epiphanius, do you know about Moses and Abraham at all? And the man replies, "Christ revealed it to me."
+Epiphanius gives part of an answer. These Ebionites, he says, did not accept everything in the books of Moses. To show how they would argue, he writes out both sides of an exchange himself. If you say to an Ebionite that Isaac and Jacob offered sacrifice to God, and Moses too, in the desert, he will answer, "Why should I read what is in the Law, now that the gospel has come?" And if you ask him how, in that case, he knows about Moses and Abraham at all, he will say, "Christ revealed it to me."
 
 The older writers describe Ebionites devoted to the Law, and say nothing of this. We do not know whether these were the same people.
 
@@ -48,7 +50,7 @@ There are Christians, he admits, who will not talk with such people, or have the
 
 The apostle Paul had carried the message of Jesus to the Gentiles, and told them they need not be circumcised. The Ebionites, several writers say, rejected his letters and called him a traitor to the Law. Some told a story that he was a Greek who had become a Jew only to marry a priest's daughter, and that when he could not have her he turned in anger against the Law.
 
-Epiphanius says that Jews prayed in their synagogues for God to curse the Nazoraeans. Jerome, who says the Nazoraeans had let him copy their Gospel, condemned them too. "They want to be both Jews and Christians," he wrote in 404, "and they are neither Jews nor Christians."
+Some of their fellow Jews rejected them too. Epiphanius reports that at prayer, in synagogues, God was asked to curse the Nazoraeans. How widely this was done, we cannot tell. Jerome, who says the Nazoraeans had let him copy their Gospel, condemned them as well. "They want to be both Jews and Christians," he wrote in 404, "and they are neither Jews nor Christians."
 
 About the year 450 a bishop in Syria wrote that of the Ebionites not even a small remnant was left. Of the Nazoraeans we have no such report. What became of them, we do not know.
 

@@ -20,6 +20,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | Messiah, Law, circumcision, Sabbath | Justin, *Dialogue* 47; Irenaeus, *Against Heresies* I.26.2; Origen, *Against Celsus* II.1, V.61; *Panarion* 29.7.5, 30.2.2; Jerome, Letter 112.13 | Strong; many witnesses |
 | Palestine, beyond the Jordan, Aleppo | *Panarion* 29.7.7 (Nazoraeans: Beroea, that is Aleppo; Pella; Kokaba) and 30.18.1 (Ebionites: Nabataea, Paneas, Moab, Kokaba, and also Cyprus); Jerome, *Illustrious Men* 3 (Beroea). For Palestine: Origen and Eusebius wrote there; Jerome speaks of "all the synagogues of the East" | Fair. The precise places rest mostly on Epiphanius |
 | The names were not used alike | Acts 24:5; Origen, *Against Celsus* II.1 (Jews who accept Jesus "are called Ebionites"); Epiphanius and Jerome | Strong |
+| How the Ebionites explained their name; Epiphanius did not believe it | *Panarion* 30.17.2: "they pride themselves, calling themselves poor because, they say, in the time of the apostles they sold their possessions and laid them at the feet of the apostles, and went over to poverty and renunciation; and for this reason, they say, they are called poor by everyone." He replies, "This is not true either", and derives the name from a founder, Ebion. Compare Acts 4:34–35 | One hostile witness, late. The pride and the explanation are reported; the history is not confirmed |
 | "No disciple is above his master" | Pseudo-Tertullian, *Against All Heresies* 3 (ANF 3), given as the argument of the supposed founder "Ebion"; Matthew 10:24 | One brief hostile report, supported by the next row |
 | "It is enough for the disciple…" | *Panarion* 30.26.2: "It is enough for the disciple to be as the master. Christ was circumcised, he says; you too be circumcised." Compare Matthew 10:25 | Good: a fuller hostile report, though possibly from the same lost source as Pseudo-Tertullian. Epiphanius says the followers of Cerinthus argued the same way, and calls it nonsense |
 | A man like others; kept the whole Law; so called Christ; they could become christs | Hippolytus, *Refutation* VII (ch. 22 in ANF 5; VII.34 in the Greek): Jesus was "justified by fulfilling the law"; "had any other fulfilled the commandments … he would have been that Christ"; they too, fulfilling it, "are able to become Christs" | One hostile report, but the fullest we have of their reasoning. See "Becoming christs" |
@@ -33,11 +34,11 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | Sabbath and Sunday | Eusebius III.27.5, of the Ebionites who accepted the virgin birth | One witness, repeated by Theodoret |
 | Grieving a brother's spirit | *On Ezekiel* 18:7: "inter maxima ponitur crimina, qui fratris sui spiritum contristaverit" | Strong that Jerome reports it |
 | "I have come to put an end to the sacrifices" | *Panarion* 30.16.5 | Good: quoted from their Gospel |
-| The exchange about the books of Moses | *Panarion* 30.18.7–9, shortened. It begins as an argument about eating meat (Abraham's calf, Noah told to "sacrifice and eat") and moves to the sacrifices of Isaac, Jacob and Moses. Epiphanius grants that they called Moses and Abraham righteous, and their fathers | One hostile witness giving a typical argument, not a recorded conversation. See "The Law and the sacrifices" |
+| The exchange about the books of Moses | *Panarion* 30.18.7–9, shortened. It begins as an argument about eating meat (Abraham's calf, Noah told to "sacrifice and eat") and moves to the sacrifices of Isaac, Jacob and Moses. Epiphanius grants that they called Moses and Abraham righteous, and their fathers | Not a recorded conversation. Epiphanius writes "whenever you say to them …" and supplies both sides; the narrative says so. See "The Law and the sacrifices" |
 | Justin and Trypho | *Dialogue* 47 (ANF 1, checked against Archambault's Greek), shortened | Strong for Justin. He names neither group |
 | Ebionites and Paul | Irenaeus I.26.2; Origen V.65; Eusebius III.27.4 | Strong |
 | The story of the priest's daughter | *Panarion* 30.16.8–9 | One hostile witness, reporting their book, the *Ascents of James*. The story itself is a slander |
-| The curse | *Panarion* 29.9.2 | See "The synagogues" |
+| The curse | *Panarion* 29.9.2: at prayer "in the synagogues", three times a day, "May God curse the Nazoraeans" | He writes as if all Jews did this. The narrative does not follow him there and says that the extent is unknown. See "The synagogues" |
 | They let Jerome copy their Gospel | *Illustrious Men* 3: "describendi facultas fuit". NPNF's "described to me" is a mistranslation | Jerome's claim, which some scholars doubt |
 | "Neither Jews nor Christians" | Jerome, Letter 112.13 | His judgement |
 | No remnant of the Ebionites | Theodoret, *Compendium of Heretical Fables* II.11 (Patrologia Graeca 83), about 453 | His claim. See "The end" |
@@ -59,7 +60,7 @@ A famous scene, in which the risen Jesus breaks bread for his brother James (*Il
 
 ## "The poor"
 
-The meaning of the name is secure: Hebrew *evyon*, poor. Who first used it is not. Irenaeus does not explain it. Origen and Eusebius treat it as fitting mockery. Only Epiphanius (*Panarion* 30.17.2) reports them explaining it with pride: in the time of the apostles they sold what they had and laid it at the apostles' feet, and so everyone called them poor. Even there others give the name. He calls the explanation false. The narrative gives only the meaning of the word. It may echo Jesus's blessing on the poor, or Paul's collection for the poor in Jerusalem (Romans 15:26; Galatians 2:10), but no ancient source says so of them. A founder named "Ebion", in Tertullian and later writers, was almost certainly invented from the name.
+The meaning of the name is secure: Hebrew *evyon*, poor. Who first used it is not. Irenaeus does not explain it. Origen and Eusebius treat it as fitting mockery. Only Epiphanius (*Panarion* 30.17.2) reports them explaining it with pride: in the time of the apostles they sold what they had and laid it at the apostles' feet, and so everyone called them poor. Even there others give the name. He calls the explanation false. The narrative reports both the claim and his disbelief, and says that the origins are not known. It does not link the story to the stonemason; no source does. It may echo Jesus's blessing on the poor, or Paul's collection for the poor in Jerusalem (Romans 15:26; Galatians 2:10), but no ancient source says so of them. A founder named "Ebion", in Tertullian and later writers, was almost certainly invented from the name.
 
 ## Following Jesus by keeping the Law
 
@@ -69,7 +70,7 @@ The sentence "To follow him, then, was to live as he had lived, and it might mak
 
 ## Becoming christs
 
-"Christ" translates the Hebrew "messiah", anointed. Kings, and also priests, were anointed with oil. Hippolytus says these Ebionites held that Jesus was called God's Christ because he fulfilled the Law, and that they could become christs by doing the same. He may be sharpening the claim to make it offensive. He does not say how they understood it, or whether they thought anyone had done it.
+"Christ" translates the Hebrew "messiah", anointed. Kings, and also priests, were anointed with oil. Hippolytus says these Ebionites held that Jesus was called God's Christ because he fulfilled the Law, and that they could become christs by doing the same. The Greek is direct: "they too, having done likewise, are able to become christs; for he too, they say, was a man like all" (*dynasthai de kai heautous homoiōs poiēsantas Christous genesthai*). "It might make them what he was" means this and no more: anointed ones, as he was. It does not mean divine. Hippolytus may be sharpening the claim to make it offensive. He does not say how they understood it, or whether they thought anyone had done it.
 
 ## The Spirit as mother
 
@@ -144,7 +145,7 @@ Jerome *On Isaiah* was read in Vallarsi's printing (Venice, 1767), Migne's, and 
 
 - **11:2, the Gospel.** "Factum est autem cum ascendisset Dominus de aqua, descendit fons omnis Spiritus sancti, et requievit super eum, et dixit illi: Fili mi, in omnibus prophetis exspectabam te, ut venires, et requiescerem in te. Tu es enim requies mea, tu es filius meus primogenitus, qui regnas in sempiternum."
 
-The Isaiah and Ezekiel passages have been checked word for word against the clean Latin text on Latin Wikisource, and the Isaiah passages also against the old printings. The stonemason passage was checked in a clear scan of Migne only. The modern critical editions (*Corpus Christianorum*) were not available to us.
+The Isaiah and Ezekiel passages have been checked word for word against the clean Latin text on Latin Wikisource, and the Isaiah passages also against the old printings. The stonemason passage was checked in two printings, Migne and Vallarsi (vol. 7, part 1), which agree. The modern critical editions (*Corpus Christianorum*) were not available to us.
 
 ## Published wording of the modernized quotations
 
@@ -154,4 +155,8 @@ The Isaiah and Ezekiel passages have been checked word for word against the clea
 
 ## For the reader's voice
 
-Our approximate pronunciations, not yet checked against a dictionary: Ebionites, *EB-ee-oh-nites*; Nazoraeans, *naz-oh-REE-ans*; Epiphanius, *ep-ih-FAY-nee-us*; Trypho, *TRY-foh*; Zebulun, *ZEB-yoo-lun*; Naphtali, *NAF-ta-lye*.
+Checked in dictionaries: Zebulun, *ZEB-yoo-lun*; Naphtali, *NAF-ta-lye* (Dictionary.com; Wiktionary).
+
+Usual English pronunciations, not found in the dictionaries we could open and to be confirmed by ear: Ebionites, *EB-ee-oh-nites*; Nazoraeans, *naz-oh-REE-ans*; Epiphanius, *ep-ih-FAY-nee-us*; Trypho, *TRY-foh*.
+
+In "they could become christs too", *christs* is a common noun, lightly stressed.
