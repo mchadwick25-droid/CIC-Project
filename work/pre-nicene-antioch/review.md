@@ -42,5 +42,5 @@ At Mark's direction the Serapion, Dorotheus and six-bishops passages were remove
 - **Printed pages.** Eighteen pages of Connolly (43, 52, 62, 66, 86, 88, 93, 124, 132, 133, 142, 147, 161, 167, 185, 189, 244, 252), Loofs 331 and Patrologia Graeca 48, col. 751, were read as page images. Every quotation the narrative takes from them is confirmed. Didascalia passages the narrative only paraphrases were checked in the scanned text.
 - **One correction, in the brief only.** Paul's fragment 5 says that "the grace upon him is from the Holy Spirit", not that "he is of the Holy Spirit". The narrative does not use the phrase.
 - **Doubt about the debate.** Confirmed in Sample (1979, notes only) and Giulea (2019).
-- **Pronunciations.** Eight names rest on a dictionary. The others are marked "our choice".
+- **Pronunciations.** Ten names rest on a dictionary. The others are marked "our choice".
 - The narrative is unchanged since the reviewer called it ready to record.
