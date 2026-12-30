@@ -705,13 +705,14 @@ svg.strip-on #era-labels{display:none}
 #panel .lw-ico svg{width:1.6rem;height:1.6rem;fill:#17130F}
 #panel .lw-t{padding:.5rem .8rem .6rem;font-family:"Alegreya Sans",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.25}
 #panel .lw-t small{display:block;font-weight:400;font-size:.88rem;opacity:.75}
-#panel .lw-film{max-width:40rem;margin:0 0 1rem}
-#panel .lw-film iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
-#panel .lw-note{margin:.5rem 0 0;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
+#panel .lw-note{margin:-.5rem 0 1rem;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
 #panel .lw{gap:.6rem;margin:.4rem 0 1rem}
 #panel .lw-note a{color:inherit}
+#panel .lw-bar{position:sticky;top:-1.2rem;z-index:2;display:flex;flex-wrap:wrap;gap:.4rem;margin:0 -.5rem .5rem;padding:.5rem;background:var(--vellum);border-bottom:1px solid var(--rule)}
+#panel .brief-para{scroll-margin-top:4.5rem}
+#panel .lw-bar [data-act="find"]{position:absolute;top:calc(100% + .4rem);left:.5rem;background:var(--vellum);border-color:#CFA55C}
 #panel .lw-ico{width:2.6rem;height:2.6rem}
-#panel .lw-film[hidden],#panel .lw-idle>.bp-label,#panel .lw-idle .bp-main,#panel .lw-idle .bp-menu,#panel .lw-idle .brief-opts label{display:none}
+#panel .lw-idle>.bp-label,#panel .lw-idle .bp-main,#panel .lw-idle .bp-menu,#panel .lw-idle .brief-opts label{display:none}
 #panel .lw-idle .bp-card{display:block;padding:0;border:0;background:none}
 #panel .lw-idle .brief-read-btn{margin:0}
 #panel .brief.lw-idle{margin-bottom:1rem}
@@ -173121,28 +173122,35 @@ function wireNotesLink(){
 function listenWatchHTML(m){
   const f=treeAudioCurrent.has(m.id)&&briefFilms[m.id];
   if(!f)return '';
-  return `<div class="lw" role="group" aria-label="Listen or watch"><button type="button" class="lw-b" data-lw="listen" aria-pressed="false"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · ${esc(briefLenOf(m.id))}</small></span></button>`
-    +`<button type="button" class="lw-b" data-lw="watch" data-youtube="${esc(f.youtube)}" data-title="${esc(m.briefTitle||m.name)}" aria-pressed="false"><span class="lw-pic"><img src="video/${esc(f.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clock(f.seconds)}</small></span></button></div>`
-    +`<div class="lw-film" hidden><div class="lw-frame"></div><p class="lw-note">Plays from YouTube, which loads only when you press Watch. <a href="privacy.html#other-services">Privacy</a></p></div>`;
+  return `<div class="lw" role="group" aria-label="Watch or listen"><button type="button" class="lw-b" data-lw="watch" data-youtube="${esc(f.youtube)}" data-title="${esc(m.briefTitle||m.name)}" aria-haspopup="dialog"><span class="lw-pic"><img src="video/${esc(f.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clock(f.seconds)}</small></span></button>`
+    +`<button type="button" class="lw-b" data-lw="listen" aria-pressed="false"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · ${esc(briefLenOf(m.id))}</small></span></button></div>`
+    +`<p class="lw-note">The film plays from YouTube, which loads only when you press Watch. <a href="privacy.html#other-services">Privacy</a></p>`;
 }
-// The card starts with the two buttons and the text. Listen starts the voice and shows its player; Watch plays the film in
-// place. Only one is on at a time.
-function setMedia(mode){
-  const group=panelBody.querySelector('.lw'); if(!group||(group.dataset.mode||'')===mode)return;
-  const watch=group.querySelector('[data-lw="watch"]'), film=panelBody.querySelector('.lw-film'), frame=film.querySelector('.lw-frame'), player=panelBody.querySelector('.brief');
-  group.dataset.mode=mode;
-  group.querySelector('[data-lw="listen"]').setAttribute('aria-pressed',String(mode==='listen'));
-  watch.setAttribute('aria-pressed',String(mode==='watch'));
-  if(player)player.classList.toggle('lw-idle',mode!=='listen');
-  film.hidden=mode!=='watch'; frame.textContent='';
-  if(mode!=='watch')return;
-  briefAudio.pause(); panelBody.querySelectorAll('audio').forEach(a=>a.pause());
-  const f=document.createElement('iframe');
-  f.src=`https://www.youtube-nocookie.com/embed/${watch.dataset.youtube}?autoplay=1&rel=0`;
-  f.title=watch.dataset.title; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
-  frame.appendChild(f);
+// The card starts with the two buttons and the text. Watch opens the film in the large player (assets/film.js); Listen
+// starts the voice and shows its player.
+function showVoice(){
+  const listen=panelBody.querySelector('.lw [data-lw="listen"]'), player=panelBody.querySelector('.brief'); if(!listen||!player)return;
+  listen.setAttribute('aria-pressed','true'); player.classList.remove('lw-idle');
 }
-function stopFilm(){const g=panelBody.querySelector('.lw');if(g&&g.dataset.mode==='watch')setMedia('');}
+// While the voice plays and the text is open, the text keeps up: each paragraph scrolls into place as it is reached, as
+// long as the last one was still in view. A visitor who scrolls away is left there, with a button back to the voice.
+function readBarHTML(){
+  return '<div class="lw-bar" role="group" aria-label="Voice controls"><button type="button" class="bp-btn" data-act="play"></button><button type="button" class="bp-btn" data-act="back" aria-label="Back 15 seconds">−15s</button><button type="button" class="bp-btn" data-act="rate"></button><button type="button" class="bp-btn" data-act="fwd" aria-label="Forward 15 seconds">+15s</button><button type="button" class="bp-btn" data-act="find" hidden>Back to the voice</button></div>';
+}
+const paraInView=p=>{const r=p.getBoundingClientRect(), b=panel.getBoundingClientRect();return r.bottom>b.top+70&&r.top<b.bottom-60;};
+const goToPara=p=>p.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+let spokenPara=null;
+function followVoice(el,playing){
+  const bar=el.querySelector('.lw-bar'); if(!bar)return;
+  const p=el.querySelector('.brief-para.is-spoken'), open=!el.querySelector('.brief-read').hidden;
+  const set=(b,text,label)=>{if(b.textContent!==text)b.textContent=text;if(label)b.setAttribute('aria-label',label);};
+  set(bar.querySelector('[data-act="play"]'),playing?'Pause':'Play');
+  set(bar.querySelector('[data-act="rate"]'),narrRate()+'×',`Speed, ${narrRate()} times`);
+  bar.querySelector('[data-act="find"]').hidden=!(p&&open&&!paraInView(p));
+  if(p===spokenPara)return;
+  if(p&&open&&playing&&spokenPara&&spokenPara.isConnected&&paraInView(spokenPara))goToPara(p);
+  spokenPara=p;
+}
 function briefReadHTML(text,quotesFrom,sources,entry){
   let read=briefTextHTML(text,entry&&entry.briefParts);
   if(quotesFrom&&quotesFrom.quotationOriginals&&quotesFrom.quotationOriginals.length)read+=QUOTES_NOTE;
@@ -173855,8 +173863,17 @@ function positionTipAt(x,y){
 function hideTip(){tip.style.display='none';}
 
 const panel=document.getElementById('panel'), panelBody=document.getElementById('panelBody');
-panelBody.addEventListener('click',ev=>{const b=ev.target.closest('.lw-b');if(!b)return;setMedia(b.dataset.lw);if(b.dataset.lw==='listen'&&briefAudio.paused||b.dataset.lw==='listen'&&!briefIsOpenCard())panelBody.querySelector('.brief-play').click();});
-panelBody.addEventListener('play',stopFilm,true);
+panelBody.addEventListener('click',ev=>{const b=ev.target.closest('.lw-b');if(!b)return;
+  if(b.dataset.lw==='watch'){briefAudio.pause();openFilm(b.dataset.youtube,b.dataset.title);return;}
+  showVoice(); if(briefAudio.paused||!briefIsOpenCard())panelBody.querySelector('.brief-play').click();
+});
+panelBody.addEventListener('click',ev=>{
+  const b=ev.target.closest('.lw-bar [data-act]'), el=b&&b.closest('.brief'); if(!b)return;
+  const act=b.dataset.act, p=el.querySelector('.brief-para.is-spoken');
+  if(act==='find'){if(p)goToPara(p);return;}
+  el.querySelector({play:'.brief-play',back:'.bp-back',rate:'.brief-rate',fwd:'.bp-fwd'}[act]).click();
+  syncBrief();
+});
 const NARR_KEY='cic.narration.auto';
 function narrAuto(){try{return localStorage.getItem(NARR_KEY)==='1';}catch(e){return false;}}
 function narrSetAuto(on){try{localStorage.setItem(NARR_KEY,on?'1':'0');}catch(e){}}
@@ -174051,6 +174068,7 @@ function syncBrief(){
     panelBody.querySelectorAll('.brief-para').forEach((p,i)=>{
       const on=i===at; if(p.classList.contains('is-spoken')!==on){p.classList.toggle('is-spoken',on);if(on)p.setAttribute('aria-current','true');else p.removeAttribute('aria-current');}
     });
+    followVoice(el,playing);
     const part=mine&&(playing||t>0)?k:-1;
     el.querySelectorAll('.brief-part').forEach((b,i)=>{if(i===part)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
   }
@@ -174144,7 +174162,7 @@ function wireListenMenu(el){
 function wireBrief(){
   const el=panelBody.querySelector('.brief');
   if(!el){syncBrief();return;}
-  if(panelBody.querySelector('.lw')){if(!briefAudio.paused&&briefIsOpenCard())setMedia('listen');else el.classList.add('lw-idle');}
+  if(panelBody.querySelector('.lw')){el.querySelector('.brief-read').insertAdjacentHTML('afterbegin',readBarHTML());if(!briefAudio.paused&&briefIsOpenCard())showVoice();else el.classList.add('lw-idle');}
   const rate=el.querySelector('.brief-rate'), auto=el.querySelector('.brief-auto');
   const showRate=()=>{rate.textContent=narrRate()+'×';rate.setAttribute('aria-label',`Speed, ${narrRate()} times`);};
   showRate(); auto.checked=narrAuto();
@@ -174163,6 +174181,7 @@ function wireBrief(){
   readBtn.addEventListener('click',()=>{
     const open=readBox.hidden;
     readBox.hidden=!open; readBtn.setAttribute('aria-expanded',String(open));
+    const spoken=el.querySelector('.lw-bar')&&readBox.querySelector('.is-spoken'); if(open&&spoken&&!briefAudio.paused)goToPara(spoken);
     readBtn.textContent=open?'Hide the text':'Read along';
   });
   el.querySelector('.brief-play').addEventListener('click',()=>{
@@ -174359,7 +174378,7 @@ panelBody.addEventListener('play',ev=>{
   panelBody.querySelectorAll('audio').forEach(a=>{if(a!==ev.target)a.pause();});
   briefAudio.pause();
 },true);
-briefAudio.addEventListener('play',()=>{if(briefIsOpenCard())setMedia('listen');else stopFilm();panelBody.querySelectorAll('audio').forEach(a=>a.pause());});
+briefAudio.addEventListener('play',()=>{if(briefIsOpenCard())showVoice();panelBody.querySelectorAll('audio').forEach(a=>a.pause());});
 panelBody.addEventListener('loadedmetadata',ev=>{
   if(ev.target&&ev.target.tagName==='AUDIO')narrApplyRate(ev.target);
 },true);
@@ -174948,7 +174967,6 @@ function showPanel(page){
 }
 function closePanel(){
   pendingCard=null;
-  stopFilm();
   stopNarration();
   pinMovement(null);
   panel.classList.remove('open');
@@ -176516,6 +176534,7 @@ window.OrientationNarrationUrls = narrationUrls;
 if (window.__orientationRenderResolve) window.__orientationRenderResolve(RENDERERS);
 </script>
 <script src="assets/narration-player.js" defer></script>
+<script src="assets/film.js" defer></script>
 <script src="assets/notes-sheet.js" defer></script>
 <script src="assets/feedback.js" defer></script>
 </body>

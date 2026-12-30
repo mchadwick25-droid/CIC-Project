@@ -228,10 +228,11 @@ body.bp-docked{padding-bottom:6.5rem}
 .lw-ico svg{width:1.6rem;height:1.6rem;fill:#17130F}
 .lw-t{padding:.5rem .8rem .6rem;font-family:"Alegreya Sans",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.25}
 .lw-t small{display:block;font-weight:400;font-size:.88rem;opacity:.75}
-.bp[hidden],.lw-film[hidden]{display:none}
-.lw-film{max-width:40rem;margin:0 0 1rem}
-.lw-film iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
-.lw-note{margin:.5rem 0 0;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
+.bp[hidden]{display:none}
+.read-along .reading p{scroll-margin-top:1rem}
+.lw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.lw-row [hidden]{display:none}
+.lw-note{margin:-.3rem 0 1.2rem;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
 </style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
@@ -278,11 +279,11 @@ body.bp-docked{padding-bottom:6.5rem}
 
   <section>
     <h2>About This Tradition</h2>
-    <div class="lw" role="group" aria-label="Listen or watch">
+    <div class="lw" role="group" aria-label="Watch or listen">
+      <button type="button" class="lw-b" data-lw="watch" data-youtube="NTxhUmzEz3k" data-title="Psalms at the Ninth Hour" aria-haspopup="dialog"><span class="lw-pic"><img src="../video/desert-monasticism.jpg" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · 12:11</small></span></button>
       <button type="button" class="lw-b" data-lw="listen" aria-pressed="false"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · 12:04</small></span></button>
-      <button type="button" class="lw-b" data-lw="watch" data-youtube="NTxhUmzEz3k" data-title="Psalms at the Ninth Hour" aria-pressed="false"><span class="lw-pic"><img src="../video/desert-monasticism.jpg" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · 12:11</small></span></button>
     </div>
-    <div class="lw-film" hidden><div class="lw-frame"></div><p class="lw-note">Plays from YouTube, which loads only when you press Watch. <a href="../privacy.html#other-services">Privacy</a></p></div>
+    <p class="lw-note">The film plays from YouTube, which loads only when you press Watch. <a href="../privacy.html#other-services">Privacy</a></p>
     
     <div class="bp" data-brief-id="desert-monasticism" data-name="Psalms at the Ninth Hour" data-text-sha256="3c45a66f0b81c5b0de0f3dae88564743e155b58b9e4386dd8560a98c23c4c9a7" data-paragraphs="20" data-duration="724">
       <p class="bp-label">The brief · Desert Monasticism</p>
@@ -666,35 +667,55 @@ Centuries later the church of Egypt wrote down its History of the Patriarchs. It
   }).catch(function () {});
 })();
 </script>
+<script src="../assets/film.js"></script>
 <script>(function () {
-  var group = document.querySelector('.lw'), film = document.querySelector('.lw-film'), brief = document.querySelector('.bp');
-  if (!group || !film || !brief) return;
-  var watch = group.querySelector('[data-lw="watch"]'), listen = group.querySelector('[data-lw="listen"]'), frame = film.querySelector('.lw-frame');
-  var voice = brief.querySelector('audio'), mode = '';
+  var group = document.querySelector('.lw'), brief = document.querySelector('.bp');
+  if (!group || !brief) return;
+  var watch = group.querySelector('[data-lw="watch"]'), listen = group.querySelector('[data-lw="listen"]'), voice = brief.querySelector('audio');
   brief.hidden = true;
-  function show(next) {
-    if (next === mode) return;
-    mode = next;
-    listen.setAttribute('aria-pressed', String(mode === 'listen'));
-    watch.setAttribute('aria-pressed', String(mode === 'watch'));
-    brief.hidden = mode !== 'listen';
-    film.hidden = mode !== 'watch';
-    frame.textContent = '';
-    if (mode !== 'watch') return;
-    document.querySelectorAll('audio').forEach(function (a) { a.pause(); });
-    var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + watch.getAttribute('data-youtube') + '?autoplay=1&rel=0';
-    f.title = watch.getAttribute('data-title');
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
-    frame.appendChild(f);
-  }
-  watch.addEventListener('click', function () { show('watch'); });
+  function showVoice() { brief.hidden = false; listen.setAttribute('aria-pressed', 'true'); }
+  watch.addEventListener('click', function () { openFilm(watch.getAttribute('data-youtube'), watch.getAttribute('data-title')); });
   listen.addEventListener('click', function () {
-    show('listen');
+    showVoice();
     if (voice.paused) brief.querySelector('.bp-play').click();
   });
-  document.addEventListener('play', function (e) { show(e.target === voice ? 'listen' : mode === 'watch' ? '' : mode); }, true);
+  voice.addEventListener('play', showVoice);
+
+  // While the voice plays and the text is open, the text keeps up: each paragraph scrolls into place as it is reached, as
+  // long as the last one was still in view. A visitor who scrolls away is left there, with a button back to the voice.
+  var text = document.querySelector('.read-along'), dock = document.querySelector('.bp-dock'), last = null;
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function inView(p) { var r = p.getBoundingClientRect(); return r.bottom > 60 && r.top < innerHeight - 120; }
+  function go(p) { p.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); }
+  function spoken() { return text ? text.querySelector('p.bp-on') : null; }
+  if (dock) {
+    var row = document.createElement('div');
+    row.className = 'lw-row';
+    [['Back 15 seconds', '−15s'], ['speed', ''], ['Forward 15 seconds', '+15s']].forEach(function (d) {
+      var real = brief.querySelector(d[0] === 'speed' ? '.bp-speed' : '[aria-label="' + d[0] + '"]'), b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'bp-btn';
+      function label() { b.textContent = d[1] || real.textContent; b.setAttribute('aria-label', real.getAttribute('aria-label')); }
+      label();
+      b.addEventListener('click', function () { real.click(); label(); });
+      if (!d[1]) new MutationObserver(label).observe(real, { childList: true });
+      row.appendChild(b);
+    });
+    var back = document.createElement('button');
+    back.type = 'button'; back.className = 'bp-btn'; back.textContent = 'Back to the voice'; back.hidden = true;
+    back.addEventListener('click', function () { var p = spoken(); if (p) go(p); });
+    row.appendChild(back);
+    dock.appendChild(row);
+  }
+  function follow() {
+    var p = spoken();
+    if (back) back.hidden = !(p && text.open && !inView(p));
+    if (p === last) return;
+    if (p && text.open && !voice.paused && last && inView(last)) go(p);
+    last = p;
+  }
+  voice.addEventListener('timeupdate', follow);
+  if (text) text.addEventListener('toggle', function () { var p = spoken(); if (text.open && p && !voice.paused) go(p); });
 })();
 </script>
 <script src="../assets/notes-sheet.js" defer></script>

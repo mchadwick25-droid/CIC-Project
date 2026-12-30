@@ -839,9 +839,13 @@ test('a brief video shows as a still with a play button, and nothing on the page
   assert.match(page, /<button type="button" class="lw-b" data-lw="listen" aria-pressed="false">[\s\S]*?Voice only · \d+:\d\d/);
   assert.match(page, /<button type="button" class="lw-b" data-lw="watch" data-youtube="abcDEF12_-z"[\s\S]*?Film · 13:10/);
   assert.match(page, /<img src="\.\.\/video\/poster\.jpg" alt=""/);
+  assert.ok(page.indexOf('data-lw="watch"') < page.indexOf('data-lw="listen"'), 'Watch comes first');
   const markup = page.replace(/<script>[\s\S]*?<\/script>/g, '');
   assert.doesNotMatch(markup, /youtube\.com|ytimg|<iframe/);
-  assert.match(page, /youtube-nocookie\.com\/embed\//);
+  assert.match(page, /<script src="\.\.\/assets\/film\.js"><\/script>/);
+  const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
+  assert.match(map, /<script src="assets\/film\.js" defer><\/script>/);
+  assert.match(fs.readFileSync(path.join(root, 'cft-website/assets/film.js'), 'utf8'), /youtube-nocookie\.com\/embed\//);
 });
 
 test('a brief video is left off until it has a YouTube id, and while its recording or text differs from the page', () => {

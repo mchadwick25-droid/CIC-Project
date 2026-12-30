@@ -9398,7 +9398,7 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Mark (2026-12-30, relayed by the coordinating thread):** "i want these to replace the current audio brief with a voice only and video option when a tradition is clicked on."
 
-**What changed.** Where a brief has a film, the map card and the tradition's page open with two buttons: Listen, the voice only, and Watch, the film. The buttons stand alone at first, with the text to read; Mark saw the voice offered twice in the first version ("so the card has the audio twice", 2026-12-30). Listen starts the voice and shows its player. Watch plays the film in place and stops the voice; Listen, any other recording, or closing the card stops the film. Nothing loads from YouTube until Watch is pressed. A tradition with no film keeps its player as it was. The privacy page now says "until you press Watch".
+**What changed.** Where a brief has a film, the map card and the tradition's page open with two buttons: Watch, the film, and Listen, the voice only. Watch comes first (Mark, 2026-12-30: "can we switch the listen and watch so the watch comes first"). The buttons stand alone at first, with the text to read; Mark saw the voice offered twice in the first version ("so the card has the audio twice", 2026-12-30). Listen starts the voice and shows its player. Watch stops the voice and opens the film in a large player over the map or the page, with a full-screen button; closing it stops the film (Mark, 2026-12-30: "it still needs to be large with the expand to full screen, not a small player in the card"). Nothing loads from YouTube until Watch is pressed. A tradition with no film keeps its player as it was. The privacy page now says "until you press Watch".
 
 ## 2026-12-30 — Melito's line keeps its English, credited to Kerux (Mark)
 
@@ -9407,3 +9407,5 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 ## 2026-12-30 — American spelling in the five new profiles (Mark)
 
 **Mark (2026-12-30):** "Use American spelling". The British spellings in the approved texts (neighbour, honoured, quarrelled, defence, traveller, favoured, theatre) are American on the tree. No word changes and nothing is recorded again. Each recording's fingerprint is taken from the respelled text, so the site text and the text on the writing branches differ in these spellings only.
+
+**The voice player (Mark, 2026-12-30):** "i want to make sure when the audio is chosen the other features of speed, scrolling text, skipping are available on the player." Speed, 15-second skips and the position bar were there. On these five, the open text now scrolls with the voice, and the controls stay in reach while it does. A visitor who scrolls away is left there, with a button back to the voice.

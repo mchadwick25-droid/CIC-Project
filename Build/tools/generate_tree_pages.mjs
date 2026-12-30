@@ -355,11 +355,11 @@ const clockOf = seconds => `${Math.floor(seconds / 60)}:${String(seconds % 60).p
 // Where a brief has a film, the visitor chooses: listen to the recording or watch the film. The map card offers the same.
 function listenWatchHtml(movement, video) {
   const title = escapeHtml(movement.briefTitle || movement.name);
-  return `<div class="lw" role="group" aria-label="Listen or watch">
+  return `<div class="lw" role="group" aria-label="Watch or listen">
+      <button type="button" class="lw-b" data-lw="watch" data-youtube="${escapeHtml(video.youtube)}" data-title="${title}" aria-haspopup="dialog"><span class="lw-pic"><img src="../video/${escapeHtml(video.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clockOf(video.seconds)}</small></span></button>
       <button type="button" class="lw-b" data-lw="listen" aria-pressed="false"><span class="lw-pic"><span class="lw-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 0 0-8 8v6a2 2 0 0 0 2 2h2v-7H6v-1a6 6 0 0 1 12 0v1h-2v7h2a2 2 0 0 0 2-2v-6a8 8 0 0 0-8-8z"/></svg></span></span><span class="lw-t">Listen<small>Voice only · ${briefClock(treeAudioManifest[movement.id])}</small></span></button>
-      <button type="button" class="lw-b" data-lw="watch" data-youtube="${escapeHtml(video.youtube)}" data-title="${title}" aria-pressed="false"><span class="lw-pic"><img src="../video/${escapeHtml(video.poster)}" alt="" width="1280" height="720"><span class="lw-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="lw-t">Watch<small>Film · ${clockOf(video.seconds)}</small></span></button>
     </div>
-    <div class="lw-film" hidden><div class="lw-frame"></div><p class="lw-note">Plays from YouTube, which loads only when you press Watch. <a href="../privacy.html#other-services">Privacy</a></p></div>`;
+    <p class="lw-note">The film plays from YouTube, which loads only when you press Watch. <a href="../privacy.html#other-services">Privacy</a></p>`;
 }
 const VIDEO_STYLE = `<style>
 .lw{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:40rem;margin:1rem 0}
@@ -373,10 +373,11 @@ const VIDEO_STYLE = `<style>
 .lw-ico svg{width:1.6rem;height:1.6rem;fill:#17130F}
 .lw-t{padding:.5rem .8rem .6rem;font-family:"Alegreya Sans",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.25}
 .lw-t small{display:block;font-weight:400;font-size:.88rem;opacity:.75}
-.bp[hidden],.lw-film[hidden]{display:none}
-.lw-film{max-width:40rem;margin:0 0 1rem}
-.lw-film iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
-.lw-note{margin:.5rem 0 0;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
+.bp[hidden]{display:none}
+.read-along .reading p{scroll-margin-top:1rem}
+.lw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.lw-row [hidden]{display:none}
+.lw-note{margin:-.3rem 0 1.2rem;font-family:"Alegreya Sans",sans-serif;font-size:.85rem;opacity:.75}
 </style>`;
 const VIDEO_SCRIPT = fs.readFileSync(path.join(__dirname, 'listen_watch.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
@@ -806,7 +807,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video ? `<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
+${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video ? `<script src="../assets/film.js"></script>\n<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 
