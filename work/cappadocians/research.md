@@ -60,7 +60,7 @@ Reusable without the narrative. Texts are in `library/cic/texts/` unless a web a
 
 ## Macrina and the ascetics
 
-- Mother and slave women on one footing: *Macrina* 966D, 970C. Foundlings of the famine: 988A–B. Peter and the men: 972B–D, 976C. Last day, prayer, lamp: 984B–986B. Nine months after Basil's death: 974C–976A.
+- Mother and slave women on one footing: *Macrina* 966D, 970C. Foundlings of the famine: 988A–B. Peter and the men: 972B–D, 976C. Last day, prayer, lamp: 984B–986B. Synod at Antioch nine months or more after Basil's death, and the visit after it, "before the year was over": 974C–976A. The traditional feast, 19 July, does not fit a death of Basil in January 379.
 - Gangra: synodal letter and canons 1, 3, 4, 13, 14, 17, `npnf214`, pp. 91–99. The date is disputed, about 340 to the 370s; T. D. Barnes, *JTS* 40 (1989), argues for about 355 (reported at https://www.fourthcentury.com/council-of-gangra-ad-355/; the article itself was not seen). Sozomen III.14 says many blamed the disciples, not Eustathius.
 - Basil's admiration for Eustathius's circle: *Ep.* 223.3, 223.5; the breach: 223, 244.
 - Slaves who flee to monasteries: *Longer Rules* 11, pp. 172–173.
