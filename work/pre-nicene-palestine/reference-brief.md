@@ -47,6 +47,7 @@ There is also a gap. From Origen's death (about 254) to Pamphilus (active by the
 | Why he compared: debates with Jews | *Letter to Africanus* 5 (ANF 4): "lest in my controversies with the Jews I should quote to them what is not found in their copies" | Strong |
 | "I have helped no one" and "I have owed no one" (Jeremiah 15:10) | **Two sermons:** *Jeremiah* hom. 14.3–4, on most copies and "the most accurate", which agree with the Hebrew; and hom. 15.5, "a scribal mistake", and "he forgave them all their debts" (vol. 3, pp. 107–109 and 129, Greek) | Strong. The Greek verbs are *ōphelēsa* and *ōpheilēsa* |
 | The Megiddo floor | See below | Text strong; date disputed |
+| Prayer, not weapons; Christians in the ranks | Cels. VIII.73: Christians fight for the king by prayer, as "an army of piety", but not under him. Gaianus and Marinus (HE VII.15) are the soldiers | Strong for Origen's view; it was not everyone's practice |
 | Marinus | HE VII.15 | Good. Eusebius is the only source. The year is inferred from "when the peace of the churches had been everywhere restored", about 260–262 |
 | Pamphilus gave away his goods, and Scriptures to men and women | MP long p. 39; Eusebius, *Life of Pamphilus*, bk 3, quoted by Jerome, *Against Rufinus* I.9 (NPNF 2.3) | Good; a friend's praise |
 | The edicts; many sacrificed | HE VIII.2; MP long pp. 5–9 | Strong |
@@ -139,7 +140,6 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 - **Gregory,** a student who stayed for years with Origen, and in his farewell speech said that love had been kindled in him "like some spark", for the Word and for his teacher (*Address* VI). He was in the first draft, and gave way to the comparison of the Scriptures.
 - **Seleucus,** dismissed from the army for his faith, who became "a visitor … of lonely orphans, and of destitute widows", and was beheaded on the same day (MP long p. 43).
 - **The prophets' names.** The five Egyptians had been named after idols, and called themselves Elijah, Isaiah and the like (MP short 11.8).
-- **Prayer, not weapons.** Origen wrote that Christians fought for the emperor as "an army of piety", by prayer (Cels. VIII.73). Gaianus and Marinus show that some served.
 - **Divisions.** Eusebius admits greed for power, unlawful ordinations and "schisms among the confessors themselves" during the persecution (MP short 12), and attacks of bishop on bishop before it (HE VIII.1.7–8).
 - **The revelations** said to have guided Alexander and those who kept him at Jerusalem (HE VI.11).
 - **Wonders.** Narcissus turning water to lamp oil at Easter (HE VI.9); the sea giving back a martyr's body; pillars that wept (MP long pp. 17, 33).
@@ -171,10 +171,16 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 - Origen's sermons on the Psalms, now cited only in this Brief;
 - Codex Sinaiticus itself.
 
-**Not done:** our English of the *Genesis*, *Jeremiah* and *Ezekiel* sermons has not been compared with the published translations (Heine, Smith, Scheck).
+**Compared with another English translation:** the *Jeremiah* passages (14.3–4 and 15.5), with the one at viapatrum.org. The sense agrees throughout.
+
+**Not done:** our English of the *Genesis* and *Ezekiel* sermons has been checked against the Latin, but not against the published translations (R. E. Heine; T. P. Scheck).
 
 ## For the reader's voice
 
 **From dictionaries or encyclopedias** (Wiktionary, Wikipedia): Origen, *ORR-i-jen*; Caesarea, *sez-a-REE-a*; Eusebius, *yoo-SEE-bee-us*; Cappadocia, *kap-a-DOH-sha*; Gerizim, *GHERR-i-zim*; Megiddo, *me-GID-oh*; Emmaus, *e-MAY-us*; Hadrian, *HAY-dree-an*; Antoninus, *an-ta-NYE-nus*; Porphyry, *POR-fi-ree*.
 
-**Customary, no source found:** Aelia, *EE-lee-a*; Marinus, *ma-REE-nus*; Pamphilus, *PAM-fi-lus*; Gaianus, *guy-AH-nus*; Akeptous, *a-kep-TOOS*; Primilla, *pri-MILL-a*; Cyriaca, *si-RYE-a-ka*; Dorothea, *dor-o-THEE-a*; Chreste, *KRES-tee*. A classicist should confirm these before recording, above all the names on the floor.
+**From older pronouncing dictionaries:** Aelia, *EE-lee-a*, and Dorothea, *dor-o-THEE-a* (*Century Cyclopedia of Names*).
+
+**By analogy:** Marinus, *ma-RYE-nus*, like Antoninus, and like Macrinus and Marina in Walker's *Key to Classical Pronunciation*.
+
+**Customary, no source found:** Pamphilus, *PAM-fi-lus*; Gaianus, *guy-AH-nus*; Akeptous, *a-kep-TOOS*; Primilla, *pri-MILL-a*; Cyriaca, *si-RYE-a-ka*; Chreste, *KRES-tee*. A classicist should confirm these six before recording.

@@ -25,3 +25,6 @@ After this check, the writer also cut the Deuteronomy objection and the clause a
 Reviewed again in full by the independent reviewer: "ready after a few small word changes. I found no serious error." The last third "breathes". Every wording change it proposed was made: the Ezekiel quotation, "the words of Christ", the date of Pamphilus's arrest, the note and the later scribe, and four corrections to the Brief. The crowded paragraph on Pamphilus was divided.
 
 The open points listed above are superseded by "What has been checked, and what has not" in the Reference Brief.
+
+## 5. Mark's second editorial review: approved for recording, with two finishing edits
+Made: the contrast between prayer and weapons restored; "Porphyry wrote a beautiful hand". In checking the *Jeremiah* sermons against another English translation, one tense was corrected ("No one owed him anything … because he had forgiven them"). The Reference Brief was updated to match. Nothing substantive was found.
