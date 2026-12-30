@@ -2,7 +2,7 @@
 
 **The question.** What was it like to be a Christian who believed that the truth the wisest had searched for had become a human being, and could be known and lived by anyone, even someone who could not read?
 
-Justin, Tatian and Athenagoras each return to this. The first half is most fully Justin's; the second is shared by all three.
+The first half is Justin's above all. The second, that people without schooling could know this and live by it, is said by Justin, Tatian and Athenagoras alike.
 
 **Three ways in**
 
