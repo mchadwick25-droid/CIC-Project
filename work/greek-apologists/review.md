@@ -39,3 +39,7 @@ Mark chose the original source over the modern edition and supplied photographs 
 **Verdict: the scene is sound; no change to the narrative required.** Every reading the scene depends on was confirmed as certain or high. Two phrases that came from the fuller version had already been removed ("you who are called learned"; "to the gods"). An optional closer rendering was adopted: "that by being punished we may be saved". Small corrections to the Brief and research were made.
 
 **Open:** both readers worked from screen-size photographs with the printed text as a guide; a specialist in Greek handwriting could confirm the reading. Pronunciations need confirming.
+
+## 7. Final pass and last wording check
+
+After Mark's approval subject to a finishing pass. **Verdict: ready to record once one sentence is repaired.** Repaired as the reviewer worded it: "older than the Greeks, and founded by Moses". "It is our prayer that by being punished we may be saved" was judged the best supported of the three published renderings. The script matches the narrative word for word. Audio not made: this session's settings block the voice service.
