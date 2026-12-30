@@ -66,6 +66,18 @@ Eusebius says that Paul held Christ to be "in his nature … a common man" (HE V
 
 The letter also accuses Paul and his clergy of living with women who were not their wives. It grants that no sinful act need be supposed, but calls it a scandal (30.12–14). Athanasius, in the fourth century (*History of the Arians* 71, as cited in the notes to HE), connects him with Queen Zenobia of Palmyra; Eusebius, who is earlier, does not mention her, and we leave it out.
 
+## Words of their own
+
+| Word | Meaning and use | Support | Qualification |
+|---|---|---|---|
+| **Christian** (Greek *Christianos*, from *Christos*, "anointed") | Theophilus explains the name by anointing: "we are called Christians on this account, because we are anointed with the oil of God" | *To Autolycus* I.12, tr. in *Ante-Nicene Fathers* 2 | Written about 180, a decade before our period. He may mean oil in a rite, or the Spirit. The *Didascalia*, which describes the oil of baptism, does not make this link; the narrative sets the two side by side |
+| ***Pascha*** (Greek, from Aramaic) | One name for the Jewish Passover and the Christian feast. The *Didascalia* uses it for the week of fasting and the night of Easter | *Didascalia* 180, 187–192. Connolly describes a Syriac homily of the next century as "on the Passover or Pascha" | Our English translation uses two words, "Pascha" and "Passover" |
+| ***Koimeterion*** (Greek, "sleeping place"), our "cemetery" | Christians gathered there; the same passage says those who sleep "are not dead" | *Didascalia* 252. The Greek word stands in the *Apostolic Constitutions* VI.30, a later reworking of the passage, and in HE VII.11.10, where a governor in 257 speaks of "so called cemeteries" | The handbook's own Greek is lost here. The word's origin does not prove what every user had in mind. Eric Rebillard argues that it could mean a martyr's tomb; Stephen Mitchell disagrees (both known to us only through summaries) |
+
+Two words are left out of the story. *Deuterosis*, "second legislation", is the handbook's label for the Jewish ceremonial laws; the narrative uses its image of chains. *Syneisaktoi*, "women brought in", is what "the people of Antioch" called the women who lived with clergy (HE VII.30.12). Both are the language of critics.
+
+The handbook likens the woman deacon to the Holy Spirit. Connolly connects this with "spirit" being feminine in Hebrew and Aramaic. The handbook does not say so, and we do not claim it.
+
 ## What else the handbook taught
 
 Worshippers were to work at a trade, but "their true work is religion" (127); to keep from the theatre, the fairs and pagan books, and to find their histories, philosophy and songs in Kings, the prophets and the Psalms (12, 127–128). Orphans were to be adopted, and boys taught a craft (152). The bishop is likened to "a wise and compassionate physician" (64). Quarrels were heard on Monday so that they could be settled by Sunday (111). No one tells us in their own words why they joined.
@@ -120,4 +132,4 @@ Ignatius, Theophilus, the New Prophecy (which Serapion condemned as a "lying ban
 
 ## For the reader's voice
 
-Approximate English pronunciations, to be confirmed before recording: Didascalia, *did-ass-KAY-lee-a*; Orontes, *oh-RON-teez*; Dura, *DOO-ra*; Siseos, *sis-AY-oss*; Hera, *HEER-a*; Serapion, *seh-RAY-pee-on*; Rhossus, *ROSS-us*; Samosata, *sam-oh-SAH-ta*; Malchion, *MAL-kee-on*; Aurelian, *aw-REE-lee-an*; Eusebius, *yoo-SEE-bee-us*; Dorotheus, *doh-ROH-thee-us*; Romanus, *roh-MAH-nus*; Nicomedia, *nik-oh-MEE-dee-a*; Vitalis, *vi-TAH-lis*.
+Approximate English pronunciations, to be confirmed before recording: Didascalia, *did-ass-KAY-lee-a*; Pascha, *PASS-ka*; koimeterion, *koy-meh-TEER-ee-on*; Theophilus, *thee-OFF-il-us*; Orontes, *oh-RON-teez*; Dura, *DOO-ra*; Siseos, *sis-AY-oss*; Hera, *HEER-a*; Serapion, *seh-RAY-pee-on*; Rhossus, *ROSS-us*; Samosata, *sam-oh-SAH-ta*; Malchion, *MAL-kee-on*; Aurelian, *aw-REE-lee-an*; Eusebius, *yoo-SEE-bee-us*; Dorotheus, *doh-ROH-thee-us*; Romanus, *roh-MAH-nus*; Nicomedia, *nik-oh-MEE-dee-a*; Vitalis, *vi-TAH-lis*.

@@ -18,3 +18,5 @@ Smaller points (Siseos, Lucian's death and pupils, pagan books, Zenobia, Pilate 
 **Verification of the revised wording.** Verdict: ready once four small wording fixes were made. All four were made as asked: instructions kept as instructions, a charge attributed to the bishops, the widow's prayer, and "much of it" for Serapion. The reviewer saw no need for another full review; those last edits were not sent back.
 
 **Not verified.** Page images of Connolly (three scan texts agree); the scholars who doubt Paul's sayings, known from a bibliography entry; Stewart-Sykes; conventional dates of bishops; pronunciations.
+
+**Added after review.** Three terms (Christian as "anointed", Pascha, koimeterion) were worked into the narrative and brief at Mark's instruction on vocabulary. These sentences have not yet been independently reviewed.

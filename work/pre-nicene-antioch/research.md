@@ -117,13 +117,13 @@ Wikipedia, "Paul of Samosata" and "Didascalia Apostolorum" (they treat Paul's te
 
 ## 10. Words of their own (interpretive lexicon review)
 
-Candidates for the next revision. The narrative has not been changed.
+The first three are now in the narrative and Reference Brief; the last two are in the brief only.
 
 | Word | Evidence | Use | Caution |
 |---|---|---|---|
 | **Christian**, "anointed" (Greek *Christos*, anointed) | Theophilus, bishop of Antioch about 180, *To Autolycus* I.12 (ANF 2): "we are called Christians on this account, because we are anointed with the oil of God". A bishop of Antioch explaining the name | Strong. Joins the name first given at Antioch to the oil of baptism | A decade before our period. Whether he means oil in a rite or the Spirit is debated. The *Didascalia* does not make the link |
 | ***koimeterion***, "sleeping place" (our "cemetery") | *Didascalia* 252–254: cemeteries, "them that sleep", "even though they should sleep, they are not dead". The Greek word survives in the *Apostolic Constitutions* VI.30, which reworks the passage. A Roman governor in 257 speaks of Christians' "so called cemeteries" (HE VII.11.10) | Strong. The passage itself puts the sleep and the place together | The handbook's own Greek is lost here. E. Rebillard argues for a narrower sense, martyrs' tombs, disputed by S. Mitchell (search summaries only) |
-| ***Pascha***, both Passover and Easter | *Didascalia* 180–192; Greek parallels in Connolly's notes | Good. English hides that the two feasts shared one name | Confirm the Syriac usage |
+| ***Pascha***, both Passover and Easter | *Didascalia* 180–192; Greek parallels in Connolly's notes | Good. English hides that the two feasts shared one name | The Syriac wording itself has not been checked |
 | *deuterosis*, "second legislation" | *Didascalia* 12–14, 216–252; Connolly's introduction | For the brief only. "Chains" is the handbook's own image and is clearer by ear | An opponent's label for laws others kept |
 | *syneisaktoi*, "women brought in" | HE VII.30.12: "as the people of Antioch call them" | For the brief only. A local word, but it would enlarge the charges against Paul | Quoted by his judges |
 
