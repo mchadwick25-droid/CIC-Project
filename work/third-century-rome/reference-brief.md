@@ -15,33 +15,32 @@ The Christians of the city of Rome, about 200 to the 260s. Fuller notes, with li
 | The leaders told them to wait for a bishop | *Ep.* 21.3 | Strong |
 | Nearly two hundred years of Christians in Rome | Paul's Letter to the Romans, usually dated to the later 50s | Good |
 | Widows, bankers, slaves, people of rank, servants of the emperor | *Refutation* IX.12; *HE* V.28.9; Valerian's order in *Ep.* 80 (81) | Strong as a range. It says nothing about proportions |
-| Greek and Latin | The *Refutation* and the bishops' tombstones are in Greek; Novatian and the clergy's letters are in Latin | Strong |
 | Psalms and hymns to Christ as God | An anonymous writer, probably in Rome early in the century, *HE* V.28.5 | Good |
 | Novatian on God | *Trinity* 2 and 8. The narrative condenses him | Strong for his teaching. Date usually given as the 240s |
 | Christ, the wounds, resurrection; the Spirit | *Trinity* 10, 11 and 29 | Strong for his teaching |
 | Callistus and the cemetery | *Refutation* IX.12.14: Zephyrinus set him over "the cemetery" (*to koimeterion*) | Good. That it was the one on the Appian Way that bears his name is the standard identification, not stated there |
 | The paintings | Pontifical Commission for Sacred Archaeology, catacombeditalia.va: chambers "of the Sacraments", first decades of the third century, among the oldest in the catacombs. Subjects (Jonah, Lazarus, the baptism of Jesus, a healing, banquets): Omnia Vatican & Rome, which dates them to the first half of the century | Good for date and subjects. What the meals mean is debated |
 | "We shall embrace" | *Ep.* 21.1; Latin checked | Strong |
-| Callistus as slave, banker, prisoner; his teaching on forgiveness | *Refutation* IX.12 | One bitter opponent. Reported as his. See below |
-| The two accusations about God | *Refutation* IX.11–12 | As above |
+| Callistus as slave and banker; his teaching on forgiveness | *Refutation* IX.12 | One bitter opponent. Reported as his. See below |
+| Prayer by day and night; the bread, the Amen, "the body and blood" | Novatian, *On the Jewish Meats* 6; Cornelius, *HE* VI.43.18–19 | Good. The words about the bread come in Cornelius's attack on Novatian, but the usage he assumes is the common one |
 | Peter and Paul's monuments | Gaius, in *HE* II.25.7, early third century | Good. His word, "trophies", may mean tombs or memorials |
 | "Your faith is spoken of", and the crime of falling from it | *Ep.* 30.2 (*ANF* 30), quoting Romans 1:8 | Strong |
 | Fabian and the dove | *HE* VI.29 | The gathering is good evidence. The dove is told as a report ("they say") |
 | Fabian's death; over a year without a bishop | *Ep.* 9 (*ANF* 3) and 30.5; the *Liberian Catalogue* of 354; Cornelius was chosen in spring 251 | Strong |
 | The clergy's letters | *Ep.* 8 (*ANF* 2): widows, sick, prisoners, burial, the fallen. *Ep.* 36.2 (*ANF* 29): peace and salvation. *Ep.* 30 (*ANF* 30): the wound, heaven and hell, prayer, the doors. All 250 | Strong. The narrative draws on three letters. In *Ep.* 36 the line about losing peace is what the clergy say the martyrs believed |
 | Novatian wrote the letter about the doors | Cyprian, *Ep.* 55.5 (*ANF* 51) | Good |
-| The council's "medicines of repentance" | *HE* VI.43.2. Sixty bishops, 251 | Strong |
+| Novatian made bishop, with prisoners for the faith supporting him; then the council of sixty bishops | *HE* VI.43.1–2, 5–9; *Ep.* 49.1–2 | Strong. The one decree did both things: it declared Novatian and those of his opinion "strangers" to the church, and said the fallen should be healed with "the medicines of repentance". How he was consecrated we know only from Cornelius |
 | Novatian's position after the break | Socrates, *Church History* IV.28 | Written about 440 by a historian who respected Novatian's later followers. The fairest summary we have; his own letters are lost |
 | The oath over the bread; the numbers | Cornelius to Fabius of Antioch, *HE* VI.43.11–12, 18 | The numbers are strong. The oath is an enemy's report |
 | The prisoners' return | Cornelius, *Ep.* 49.2 (*ANF* 45); the men's own note, *Ep.* 53 (*ANF* 49) | Strong |
-| The martyrs' grant of peace; Cyprian's answer | Lucian, *Ep.* 22.2 (*ANF* 21); Cyprian, *Ep.* 27.3 (*ANF* 22) | Strong. Lucian asked that the case also go before the bishop |
+| The martyrs' grant of peace; Cyprian's answer | Lucian, *Ep.* 22.2 (*ANF* 21); Cyprian, *Ep.* 27.3 (*ANF* 22) | Strong. Lucian's grant is conditional: "the case being set forth before the bishop, and confession being made". Cyprian objects to Lucian's practice of granting peace in the name of the martyr Paulus, and sends this letter as an example; he does not name the women |
 | "Chair of Peter", "chief church" | Cyprian, *Ep.* 59.14 (*ANF* 54), 252; Latin checked | Strong for the words. See below for their meaning |
 | Stephen's ruling | In Cyprian, *Ep.* 74.1 (*ANF* 73); Latin checked | Strong: quoted by his opponent. His letter is lost |
-| Stephen and Peter's chair; the African bishops turned away | Firmilian, *Ep.* 75.17 and 25 (*ANF* 74); 75.17 Latin checked | One angry opponent, writing at the time |
+| Stephen and Peter's chair; the African bishops turned away | Firmilian, *Ep.* 75.17 and 25 (*ANF* 74); 75.17 Latin checked | One angry opponent, writing at the time, for the claim to Peter's chair and the refusal of shelter. The breach with the East has a calmer witness: Dionysius of Alexandria says Stephen would not commune with Firmilian and the churches of Cilicia, Cappadocia and Galatia (*HE* VII.5.4) |
 | "Bishop of bishops" | Council of Carthage, 1 September 256 (*ANF* 5). Traditionally eighty-seven bishops | Strong |
 | Valerian's order; Sixtus | Cyprian, *Ep.* 80 (*ANF* 81), within weeks | Strong |
 | The cemeteries given back | *HE* VII.13 | Good. The decree survives as addressed to other bishops |
-| The captives | Basil of Caesarea, *Letter* 70, about 371 | Good, not contemporary. He cites documents "still preserved" and what the older people said. He does not say who took the captives |
+| The captives | Basil of Caesarea, *Letter* 70, about 371 | Good, not contemporary. He cites documents "still preserved" and what the older people said. He does not say who took the captives. Firmilian was bishop there under Gallienus and until about 268 (*HE* VII.14; VII.30.4–5), so through nearly all of Dionysius's years. Basil does not remark on it |
 
 ## Belonging, in their own terms
 
@@ -51,9 +50,9 @@ The dispute was therefore not between those who cared about holiness and those w
 
 ## Callistus
 
-Nearly everything comes from Book IX of the *Refutation*. Its author is usually called Hippolytus; that, and whether one or two men lie behind the writings under that name, is disputed. The writer also says Callistus made trouble in a synagogue and was accused before the city prefect, was freed from the mines through Marcia, the emperor Commodus's companion, let clergy marry more than once, and allowed women of rank to live as wives with slaves or freedmen, which he says led some to seek abortions. The narrative leaves these to Callistus's own story.
+Nearly everything comes from Book IX of the *Refutation*. Its author is usually called Hippolytus; that, and whether one or two men lie behind the writings under that name, is disputed. The writer also says that Callistus was put to the mill over the money and then released; that he disturbed a synagogue service, was accused before the city prefect and for that was sent to the mines of Sardinia; that he was freed through Marcia, the emperor Commodus's companion; and that he let clergy marry more than once, and allowed women of rank to live as wives with slaves or freedmen, which he says led some to seek abortions. The narrative leaves these to Callistus's own story.
 
-The writer thought Callistus erased the difference between Father and Son. Callistus thought the writer's teaching made two gods. Novatian later rejected both errors, and Dionysius of Rome did the same about 260 (in Athanasius, *De decretis* 26).
+They also quarrelled about God. The writer thought Callistus erased the difference between Father and Son. Callistus thought the writer's teaching made two gods. Novatian later rejected both errors, and Dionysius of Rome did the same about 260 (in Athanasius, *De decretis* 26).
 
 ## Rome and the other churches
 
