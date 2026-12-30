@@ -1,0 +1,143 @@
+# Reference Brief: What Life Do You Lead?
+
+The Greek Apologists, about 125 to the early 180s. "Apologist" comes from the Greek *apologia*, a speech in one's own defence. Later readers grouped these writers together. They were not a school or a party, and they did not call themselves by this name. Fuller notes are in `research.md`.
+
+**Short titles.** 1 Ap and 2 Ap: Justin's *First* and *Second Apology*. Dial: his *Dialogue with Trypho*. Trial: the *Martyrdom of Justin*. Tat: Tatian, *Address to the Greeks*. Ath: Athenagoras, *Plea for the Christians*. Theo: Theophilus, *To Autolycus*. Arist: Aristides, *Apology*. Pascha: Melito, *On the Passover*. CC: Origen, *Against Celsus*, the only source for Celsus's words. HE: Eusebius, *Church History*. ANF and NPNF: the nineteenth-century English series in which most of these stand.
+
+## What the piece claims, and how firmly
+
+| In the narrative | Source | Firmness |
+|---|---|---|
+| Justin lived above a bathhouse in Rome; anyone could come and hear "the words of truth" | Trial 3 | Strong. It was his second stay. The record is from the 160s, so we cannot say he lodged there in every earlier year; hence "in the middle years of the second century" |
+| His philosopher's cloak | Dial 1; HE IV.11.8 | Strong |
+| Born in Palestine; his teachers; the old man; the fire | 1 Ap 1; Dial 2-8 | His own account, polished as literature. Many scholars think it partly shaped by convention |
+| The rumours, and his answer to them | Dial 10; 2 Ap 12; 1 Ap 6, 26 | Strong. Dial 8 and 2 Ap 12 describe two parts of one change of mind and do not conflict |
+| His appeal to the emperor and his sons | 1 Ap 1-4, 7. Marcus Aurelius is "Verissimus the philosopher" | Strong for the text. Date about 150-160 (1 Ap 46). No evidence that an emperor read it |
+| Aristides | Arist 15, 16, from the Syriac | Good. Date disputed: Hadrian (117-138) or Antoninus Pius (138-161) |
+| Celsus on custom and novelty | CC V.25, 33 | Good: quoted by an opponent, but at length. About 178 |
+| Autolycus and Theophilus | Theo I.2, 12; II.1; III.1, 4, 20-21, 29; bishop, HE IV.20, 24 | Strong for Theophilus's words; Autolycus speaks only through him. Book III is after March 180 |
+| *Logos* as word and reason; philosophers' use | 1 Ap 5; 2 Ap 7-8; standard Greek usage | Strong |
+| The Gospel of John | John 1:1, 14; quoted by Theophilus, II.22 | Strong. Whether Justin himself used John is debated; the narrative does not say that he did |
+| The Word sown; Socrates; "belongs to us Christians" | 1 Ap 5, 46; 2 Ap 8, 10, 13 | Strong; Greek checked |
+| To share our sufferings and heal | 2 Ap 13 | Strong; Greek checked |
+| Craftsmen and the unschooled | 2 Ap 10; 1 Ap 60 | Strong as his claim |
+| Baptism and Sunday | 1 Ap 61, 67 | Strong; the fullest account so early |
+| Celsus on wool-workers and cobblers | CC III.55 | Good; hostile caricature |
+| Tatian on girls and old women, free teaching | Tat 32-33 | Strong as his claim |
+| Tatian against the philosophers | Tat 1-3, 25, 42 | Strong |
+| Tatian listened to Justin, left the church, called marriage corruption | Irenaeus, *Against Heresies* I.28.1 | One hostile witness. Tatian's surviving book does not teach this. The narrative names Irenaeus |
+| Athenagoras on God, the Word and the Spirit; workmen and old women | Ath 10, 11 | Strong; Greek checked for 11. About 176-180 |
+| Christians had slaves | Ath 35 | Strong; his own admission |
+| Some did not live as Christ taught; punish them | 1 Ap 16 | Strong |
+| Trypho | Dial 1, 8, 10, 142 | The speeches are Justin's. A real meeting may lie behind them; debated |
+| "Not yours, but ours" | Dial 29 | Strong; Greek checked |
+| Their suffering was just | Dial 16; the ban on Jews entering Jerusalem, also 1 Ap 47 | Strong; Greek checked |
+| Melito's appeal, and his sermon | HE IV.26.5-6; Pascha 72-99, especially 96 | Strong |
+| "We pray for you"; the parting | Dial 96, 108, 133; 142 | Strong as Justin's account |
+| Ptolemaeus and Lucius | 2 Ap 2, 3 | Good: one writer, close in time and place. A third man was condemned too |
+| Rusticus had taught Marcus | Marcus Aurelius, *Meditations* I | Strong |
+| The trial | See "The trial record" | Good in substance |
+
+## The trial record
+
+It survives in three Greek versions. The narrative follows the shortest, which is probably the earliest. Its manuscript was copied in 890. Most English translations follow a fuller version. The differences matter here:
+
+- In the short version Rusticus begins, "What life do you lead?" In the fuller one he begins by ordering Justin to obey the gods.
+- In the short version Hierax says that he has long been a Christian. The famous "I was a Christian, and will be a Christian" is in the fuller one.
+- Only the fuller version calls Euelpistus a slave of Caesar and has him say that Christ had freed him. The narrative therefore says "is remembered as".
+- The secret burial by the faithful is only in later versions, and is left out.
+- The short version has no order to sacrifice, though the sentence presupposes one. Something may have been lost.
+- The seventh, Liberianus, and Chariton also confess. They are counted but not named.
+
+None of this is a neutral transcript. It has been copied and edited by Christians. Its shape resembles Roman court records, and it has no miracles. We know the short version through the studies of Pio Franchi de' Cavalieri (1902, 1920), which report its readings, not through the modern edition of H. Musurillo (1972). Rusticus was prefect from about 162 to 168; Justin's death is usually put about 165.
+
+**The bath.** The short version calls it the bath "of Myrtinus", others "of Martinus" or "Timiotinus". All may be corrupt. It has not been found.
+
+**Crescens.** Justin expected a plot from a rival philosopher named Crescens. Tatian says that Crescens tried to bring about his death, and Eusebius that he succeeded. The trial record does not mention him.
+
+**What were they condemned for?** Justin had argued that Christians were punished for the name alone. The sentence as recorded names refusal to sacrifice. The two are close: sacrifice was the usual test of whether someone would give up the name. We have found no evidence that Rusticus knew Justin's appeal.
+
+## Where the narrator speaks
+
+- **"Their neighbours held it against them that they were new."** A summary of Celsus and Autolycus; compare *Epistle to Diognetus* 1. In that world, age gave a teaching authority.
+- **"These were educated men, pleading a cause."** Our caution to the listener.
+- **"Justin had asked that no one be condemned for a name, and yet he laid the death of Jesus upon a whole people."** Our words. They set 1 Ap 4 beside Dial 16 and 17, where Justin says "you" to living Jews.
+- **"For centuries afterwards."** A plain historical fact stated without a single source in the text. In 1965 the Second Vatican Council's declaration *Nostra Aetate* rejected the charge.
+- **"The record names no other offence," "Rusticus had called one of them learned."** Both are observations on the record.
+
+## Judaism
+
+Justin's hope, his reading and his worship rest on Israel's Scriptures. He says that Trypho's God is his own (Dial 11). He calls Christians "the true spiritual Israel" (11) and claims the books as theirs. He holds that Jews suffer justly after two disastrous wars with Rome, because they "have slain the Just One" (16). He says they curse Christians in their synagogues and had killed them when they could (16, 96; 1 Ap 31). How far such cursing took place is debated. Elsewhere he says that Jews who believe in Christ and keep the Law may be saved, and that Christians should live with them as family, though some refused to (47).
+
+Trypho is courteous, well read, and unconvinced. We have no Jewish account.
+
+Melito's sermon dwells on the same Scriptures. The Exodus has just been read; the slain lamb is Christ. It moves from accusation of Israel to forgiveness for "all families of men": "I am your forgiveness, I am the passover of your salvation" (103). It was addressed to Christians, not to Jews.
+
+The writers were not of one mind. Aristides says that Jews "approach the truth more than all the nations" and praises their compassion (14), while calling their observance mistaken. The *Epistle to Diognetus* mocks it (3-4).
+
+## How they differed
+
+- **Philosophy.** Justin finds seeds of the Word in Socrates and Heraclitus. He also says that Plato borrowed from Moses (1 Ap 59-60). Tatian, his hearer, scorns them all. Theophilus mocks even Socrates (III.2). Athenagoras quotes poets and philosophers as witnesses that God is one (5-7).
+- **How much they say of Christ.** Justin says most. Theophilus never names Jesus, nor does Athenagoras in his *Plea*; they speak of the Word or Son of God.
+- **Language for God.** Justin puts the Son "in the second place" and the Spirit "in the third" (1 Ap 13). Theophilus speaks of a *trias*, a triad, of God, his Word and his Wisdom (II.15), often called the first surviving use. Later councils would judge some of this imprecise. These writers worked before those debates.
+- **Other Christians.** Justin wrote against Marcion, who taught a God above the Creator (1 Ap 26, 58), and refused the name of Christian to others (Dial 35, 80).
+
+## What they contributed
+
+They set out Christian belief in the terms educated Greeks and Romans used: reason, the one source of all things, virtue, free choice. Irenaeus quotes Justin (HE IV.18.9), and Tertullian and Clement of Alexandria took up the same work. Robert M. Grant thought the apologies were read "chiefly within the church" (*Encyclopedia of Philosophy*, "Apologists"). If so, they also helped Christians to explain their faith to themselves.
+
+## Do they show us ordinary Christians?
+
+Only partly. They describe an ideal in order to win an argument. Some of it is confirmed from outside: Lucian, who mocks Christians, describes widows and orphans waiting at a prison to help a prisoner (*Peregrinus* 12). At the trial several had their faith from elsewhere, not from Justin. That is a glimpse of a wider church, passed on in families. We have no writing by a woman, a slave or a labourer among these sources, no words of their songs, and little on homes or daily work.
+
+Aristides says that masters who won their slaves to the faith "call them brethren without distinction" (15). No one in these texts calls for slaves to be freed.
+
+*A tension we cannot resolve:* Justin says that slaves, children and women were tortured into confirming the rumours (2 Ap 12). Athenagoras says that no slave had ever been found to do so (35).
+
+## Quotations, modernized
+
+All are put into present-day English from the published translation, with the Greek checked where marked *.
+
+| Narrative | Published wording |
+|---|---|
+| "At once a fire was lit in my soul, and a love took hold of me, for the prophets, and for those who are friends of Christ."* | "straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me" (Dial 8, ANF 1) |
+| "and I am one of them" | "myself being one of them" (1 Ap 1) |
+| "You can kill us, but you cannot harm us."* | "you can kill, but not hurt us" (1 Ap 2) |
+| "Truly, this is a new people, and there is something divine mingled with them." | "verily, this is a new people, and there is something divine (lit: a divine admixture) in the midst of them" (Arist 16, ANF 9) |
+| "No one." | "They will reply, No one" (CC V.33, ANF 4) |
+| "are our ancestors too" | "the Hebrews, who also are our ancestors" (Theo III.20, ANF 2) |
+| "Show me your God." "Show me yourself, and I will show you my God." | "Show me thy God" ... "Show me yourself, and I will show you my God" (Theo I.2) |
+| "Whatever has been said well by anyone belongs to us Christians."* | "Whatever things were rightly said among all men, are the property of us Christians" (2 Ap 13) |
+| "of choice and knowledge"* | "the children of choice and knowledge" (1 Ap 61) |
+| "We have said goodbye to your wisdom, though I was once very distinguished in it." | "we have renounced your wisdom, though I was once a great proficient in it" (Tat 1) |
+| "some more, some fewer" | "we have slaves, some more and some fewer" (Ath 35) |
+| "or rather, not yours, but ours"* | "your Scriptures, or rather not yours, but ours" (Dial 29) |
+| "We pray for you." | "we pray for you, that Christ may have mercy upon you" (Dial 96) |
+| Lucius's protest, shortened* | "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?" (2 Ap 2) |
+| "I think that you are one of them too." "Certainly I am."* | "You also seem to me to be such an one" ... "Most certainly I am" (2 Ap 2) |
+| "I too expect to be plotted against."* | "I too, therefore, expect to be plotted against and fixed to the stake" (2 Ap 3) |
+| The trial | Our translation from the Greek readings reported by Franchi de' Cavalieri. The fuller version is in ANF 1, pp. 305-306 |
+
+Aristides survives whole only in Syriac. His words reach us through two translations.
+
+## Dates
+
+About 125, Quadratus addresses Hadrian; one fragment survives (HE IV.3). 125-140s, Aristides. 132-135, the Jewish war under Bar Kokhba. About 150-160, Justin's *Apologies*. About 165, his death. About 169-177, Melito's appeal. About 176-180, Athenagoras. After March 180, Theophilus's third book.
+
+The anonymous *Epistle to Diognetus*, with its famous passage on Christians as "the soul in the body" of the world, is left out because we cannot say who wrote it, where or when.
+
+**Later legend.** That Justin died by hemlock like Socrates; various claims to his relics; and letters of Antoninus and Marcus Aurelius in the Christians' favour, attached to his works, which are generally doubted or rejected.
+
+## Further reading
+
+- Justin and the others in English: *Ante-Nicene Fathers*, vols. 1, 2, 8, 9. Eusebius: *Nicene and Post-Nicene Fathers*, second series, vol. 1.
+- Melito, *On the Passover*: read in the translation in *Kerux* 4.1 (1989), online.
+- P. Franchi de' Cavalieri, *Studi e testi* 8 (1902), pp. 25-36, and 33 (1920), pp. 6-16.
+- Efthymios Rizos, Cult of Saints in Late Antiquity database, E00358 (2016).
+- Not consulted, and recommended: H. Musurillo, *The Acts of the Christian Martyrs* (1972); R. M. Grant, *Greek Apologists of the Second Century* (1988); H. G. Snyder, "Above the Bath of Myrtinus", *Harvard Theological Review* 100 (2007).
+
+## For the reader's voice
+
+From Wiktionary and Wikipedia, respelled: Antioch, *AN-tee-ok*; Aristides, *arr-iss-TY-deez*; Athenagoras, *ath-uh-NAG-er-us*; Autolycus, *aw-TOL-ih-kus*; Cappadocia, *kap-uh-DOH-shuh* or *-DOH-kee-uh*; Celsus, *SEL-sus*; Phrygia, *FRIJ-ee-uh*; Sardis, *SAR-dis*; Tatian, *TAY-shun*; Theophilus, *thee-OFF-ih-lus*.
+
+No dictionary source found; suggested, to be confirmed before recording: Charito, *KAR-ih-toh*; Euelpistus, *yoo-el-PIS-tus*; Hierax, *HY-er-aks*; Irenaeus, *eye-reh-NEE-us*; logos, *LOG-oss*; Melito, *MEL-ih-toh*; Paeon, *PEE-on*; Ptolemaeus, *tol-eh-MEE-us*; Rusticus, *RUS-tih-kus*; Trypho, *TRY-foh*.

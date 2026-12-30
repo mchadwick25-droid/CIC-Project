@@ -12,7 +12,7 @@ Reusable without the narrative. No earlier Church Family Tree work was opened, e
 - Greek: `justin-martyr_*-grc`, `athenagoras_legatio-grc` (phrases checked where noted); `acta-martyrum-selecta_gebhardt1902.txt`, pp. 18-21 (Greek trial record, noisy scan)
 - Web: Melito, *On the Passover* (kerux.com/doc/0401A1.asp; translator not named); Marcus Aurelius, tr. Long (classics.mit.edu)
 
-**Read only in part:** 1 Ap 56-59; Dial (about 30 of 142 chapters); Tat 7-17, 41-42; Ath 14-28; Theo book II; Melito, *On the Passover* (1-4, 62-68, 100-105 read; 72-99 through a reading assistant's report and the parallel Library fragment, `anf08` Melito V). Read these before drafting anything that rests on them.
+**Read only in part:** Dial (about 35 of 142 chapters, with word searches of the rest); Ath 18-27; Theo II.5-8 and 28-33, III.21-25; Melito, *On the Passover* 5-41 and 48-61. Everything the narrative rests on has been read. (Read after the plan was approved: 1 Ap 56-59; Tat 7-17, 42; Ath 14-17; Theo II.12-28, 34-37, III.16-26; Melito 42-47, 62-105; the shortest trial record, section 1a.)
 
 ## 1. Justin's life
 
@@ -38,11 +38,32 @@ The Library's version is the middle one of three (called B). The short one (A) i
 
 **The teacher Ptolemaeus and the unnamed woman** (2 Ap 2). A Roman wife, once living as loosely as her husband, learned Christ's teaching, tried to persuade him, stayed at her friends' urging, then divorced him. He accused her as a Christian; she petitioned the emperor. He then turned on her teacher, Ptolemaeus, who was asked only whether he was a Christian. A bystander, Lucius, protested to the prefect Urbicus. Both were condemned, and a third. Justin is the only witness, contemporary.
 
+### 1a. The shortest and earliest trial record (Paris manuscript, Bibliothèque nationale grec 1470, dated 890)
+
+Musurillo's 1972 edition of this version (A) is in copyright and was not opened. Its readings are given, word by word, in two older public-domain studies by Pio Franchi de' Cavalieri, opened as scanned text at archive.org: *Studi e testi* 8 (1902), pp. 25-36, with the variants of the manuscript he calls P (`noteagiografiche1v3fran`); and *Studi e testi* 33 (1920), pp. 6-16 (`noteagiografiche06fran`), arguing that P's shorter readings are the older. The Oxford Cult of Saints database (E00358, E. Rizos, 2016) summarizes all three versions and agrees that A is probably earliest. The Greek below is restored from a noisy scan.
+
+| Point | Shortest version (P / A) | Fuller version (B), used by the older English translation |
+|---|---|---|
+| First question | "What life do you lead?" (*Tina bion biois?*) | "Obey the gods at once, and submit to the kings" |
+| First answer | "Blameless and beyond reproach, to all people" | "To obey the commandments of our Saviour ... is worthy neither of blame nor of condemnation" |
+| Meeting place | "Where each one chooses and can. Do you think we could all come together in one place?" | Adds the speech on God not being limited by place |
+| Lodging | "Above the bath of Myrtinus", during his second stay in Rome; he knows no other gathering "but the one there" | "Above one Martinus, at the Timiotinian Bath" |
+| Euelpistus | "I too am a Christian, and share the same hope." Not called a slave here | "A slave of Caesar"; "freed by Christ" |
+| Hierax, asked if Justin made them Christians | "I have long been a Christian" (*ekpalai*) | "I was a Christian, and will be a Christian" |
+| Paeon | "We received it from our parents" | "From our parents we received this good confession" |
+| Hierax on his parents | "They have died; and I was long ago torn away from Phrygia" | "Christ is our true father, and faith in him our mother ... driven from Iconium in Phrygia" |
+| Heaven | "I do not suppose it; I am fully persuaded" | "I do not suppose it, but I know and am fully persuaded" |
+| Order to sacrifice | Not given, though the sentence presupposes it (Franchi thinks something is lost) | Given |
+| Sentence | "Let those who refused to sacrifice to the gods be scourged and led away according to the laws" | Adds "and to yield to the command of the emperor" and "beheaded" |
+| End | They went out praising God to the usual place, and completed their witness | Adds the beheading and the secret burial |
+
+So the burial in section 1 rests on the later version only. The identity of this Justin with the writer is generally accepted; the Oxford database marks it "uncertain".
+
 ## 2. What they returned to, in several writers
 
 1. **They had searched and found.** Justin (Dial 2-8); Tatian, who had been admitted to mysteries and then met "barbaric writings" of plain language and great age (Tat 29, 35); Theophilus, once a disbeliever in resurrection (Theo I.14); Aristides: Christians "went about and made search" and found the truth (Arist 15-16).
 2. **One God, maker of all, needing nothing,** and therefore no sacrifice, incense or images. 1 Ap 9-10, 13; Arist 1; Ath 13; Tat 4; Theo I-II; Diog 2-3; Melito fr. III. Largely shared with Jews, and partly with philosophers, as they say themselves (1 Ap 20; Ath 5-7).
-3. **The Word, or Reason (Logos), through whom God made the world, became a human being.** Justin adds that seeds of the Word are in every people: Socrates and Heraclitus lived with reason and were Christians, though thought atheists (1 Ap 46); "whatever things were rightly said among all men, are the property of us Christians" (2 Ap 13; Greek checked); he became human "that becoming a partaker of our sufferings, He might also bring us healing" (2 Ap 13). Logos also in Tat 5, Ath 10, Theo II.10 and 22, Melito fr. III. Aristides has the incarnation without this philosophy (Arist 2). *The seeds of reason are Justin's own; Tatian, Theophilus and Diognetus 8 are scornful of philosophers. Theophilus mocks even Socrates (III.2).* Theophilus and Athenagoras do not name Jesus in the works we have (read in part only; confirm).
+3. **The Word, or Reason (Logos), through whom God made the world, became a human being.** Justin adds that seeds of the Word are in every people: Socrates and Heraclitus lived with reason and were Christians, though thought atheists (1 Ap 46); "whatever things were rightly said among all men, are the property of us Christians" (2 Ap 13; Greek checked); he became human "that becoming a partaker of our sufferings, He might also bring us healing" (2 Ap 13). Logos also in Tat 5, Ath 10, Theo II.10 and 22, Melito fr. III. Aristides has the incarnation without this philosophy (Arist 2). *The seeds of reason are Justin's own; Tatian, Theophilus and Diognetus 8 are scornful of philosophers. Theophilus mocks even Socrates (III.2).* Theophilus and Athenagoras do not name Jesus in the works we have (searched in full).
 4. **Anyone could know it.** 1 Ap 60: people who "do not even know the forms of the letters", some maimed or blind. 2 Ap 10: "not only philosophers and scholars believed, but also artisans and people entirely uneducated". Tat 32: the poor taught free, "even old women and striplings". Ath 11: "uneducated persons, and artisans, and old women" who cannot argue but show it by deeds (Greek checked).
 5. **The prophets.** Read aloud on Sundays (1 Ap 67); the turning point for Justin, Tatian and Theophilus; Melito went east to learn the exact list of the old books for his brother Onesimus (HE IV.26.13-14).
 6. **A changed life.** 1 Ap 14 (sex, magic, money, hatred between peoples); 1 Ap 16 (people won by neighbours' patience and honest dealing); love of enemies in 1 Ap 14-16, Dial 96, Ath 11, Theo III.14, Arist 15, 17, Diog 5-6.
@@ -105,7 +126,7 @@ Later legend: Justin's death by hemlock (`anf01` introductory note); relic claim
 
 ## 8. Development
 
-From short pleas (Quadratus, Aristides) to a teacher with a circle (Justin), to bishops and a wider literature (Melito, Theophilus). Attitudes to Greek learning part company between Justin and his own pupil Tatian. Irenaeus quotes Justin (HE IV.18.9). Theophilus uses *trias*, "triad", of God (II.15; chapter not yet read in full).
+From short pleas (Quadratus, Aristides) to a teacher with a circle (Justin), to bishops and a wider literature (Melito, Theophilus). Attitudes to Greek learning part company between Justin and his own pupil Tatian. Irenaeus quotes Justin (HE IV.18.9). Theophilus uses *trias*, "triad", for "God, and His Word, and His wisdom" (II.15), often called the earliest surviving Christian use. Antiquity: Autolycus says their writings are "recent and modern" (III.1, 4); Theophilus puts Moses 900 or 1,000 years before the Trojan War (III.21) and calls the Hebrews "our ancestors" (III.20). Celsus on ancestral custom: CC V.25, 33.
 
 ## 9. Overviews used only to see what is treated as central
 

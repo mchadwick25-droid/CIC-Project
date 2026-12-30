@@ -1,5 +1,7 @@
 # Plan: the Greek Apologists
 
+*Approved by Mark, with adjustments: bring out their undertaking to explain and defend the faith; keep the writers distinct; say why antiquity mattered; be selective with worship and care; keep the independent voices at the trial. Source checks after approval changed one detail: in the shortest trial record Hierax says only that he has long been a Christian.*
+
 **The question.** What was it like to be a Christian who believed that the truth the wisest had searched for had become a human being, and could be known and lived by anyone, even someone who could not read?
 
 The first half is Justin's above all. The second, that people without schooling could know this and live by it, is said by Justin, Tatian and Athenagoras alike.
