@@ -2,12 +2,12 @@
 
 **Approved by Mark:** up to two takes, about 8,000 ElevenLabs credits in all. Stop and ask him before going past either.
 
-**Status:** not recorded. This branch's settings block ElevenLabs, so it must be made where recording is allowed.
+**Status:** not recorded. Mark has said the coordinating thread will make the recording. This branch's settings block ElevenLabs.
 
 **Text:** `narrative.md` at commit 82ae665, body only: leave out the title and subtitle, and remove the asterisks around *koimeterion*. 8942 characters. SHA-256 of that text (UTF-8, no final line break):
 `e0d49276279d1f95acfc490fad419a94cbcd1cdfdfc06dad3381553c34760d4e`
 
-**Voice:** Mark to choose. These are the settings in the manifest of the earlier recordings (branch `claude/narratives-recording-ready`):
+**Voice:** not yet chosen; confirm with Mark before recording. These are the settings in the manifest of the earlier recordings (branch `claude/narratives-recording-ready`):
 
 | | Used for | Voice ID | Speed | Output |
 |---|---|---|---|---|
