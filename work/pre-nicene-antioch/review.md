@@ -20,3 +20,9 @@ Smaller points (Siseos, Lucian's death and pupils, pagan books, Zenobia, Pilate 
 **Not verified.** Page images of Connolly (three scan texts agree); the scholars who doubt Paul's sayings, known from a bibliography entry; Stewart-Sykes; conventional dates of bishops; pronunciations.
 
 **Added after review.** Three terms (Christian as "anointed", Pascha, koimeterion) were worked into the narrative and brief at Mark's instruction on vocabulary. These sentences have not yet been independently reviewed.
+
+## Editorial revision
+
+Substantive revision at Mark's direction: Antioch brought in early through Theophilus; the handbook mentioned less; the bishop's authority added; the Logos introduced through Theophilus and the debate over Paul rebuilt around each side's words; catalogues reduced; a new ending from Chrysostom's sermon on Philogonius.
+
+**Independent review of the revision.** Verdict: ready after local corrections. All five main points acted on: two places where the narrator seemed to teach the handbook's doctrine; the six bishops' letter, now given as a condemnation of a view and not as reported speakers; instruction marked again as instruction; the bishops' concession about the women restored; the full prayer for the Jewish people restored. Smaller points also corrected. The translations from Greek were checked and found sound. Suggested cuts taken: two. *Koimeterion*, Pascha and the voice in the garden were kept.

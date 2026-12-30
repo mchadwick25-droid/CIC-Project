@@ -128,3 +128,11 @@ The first three are now in the narrative and Reference Brief; the last two are i
 | *syneisaktoi*, "women brought in" | HE VII.30.12: "as the people of Antioch call them" | For the brief only. A local word, but it would enlarge the charges against Paul | Quoted by his judges |
 
 **Set aside.** The handbook likens the woman deacon to the Holy Spirit. Connolly (88, note) connects this with "spirit" being feminine in Hebrew and Aramaic. The handbook was written in Greek and does not say so; grammar is not evidence of belief.
+
+## 11. Added for the editorial revision
+
+- **Philogonius.** Chrysostom, *On the Blessed Philogonius* 2, PG 48 col. 751, Greek read in the Internet Archive scan `patrologiae_cursus_completus_gr_vol_048`. Title: "who from being an advocate became bishop". Summary checked against Oxford, *Cult of Saints* E00071 (which says "judge"). English translation by Mayer and Allen (2000), not seen.
+- **Logos at Antioch.** Theophilus II.10 and II.22 (ANF 2).
+- **Six bishops' letter** (Hymenaeus and others), Loofs 324, section 3: "two gods".
+- **Widows and mockery.** DA 133. **Woman deacon's teaching.** DA 147.
+- Benchmarks read for quality only, at Mark's direction: *Called by One Name*, *The Potters' Songs*.
