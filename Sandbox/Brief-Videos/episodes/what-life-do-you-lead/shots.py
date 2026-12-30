@@ -122,7 +122,7 @@ timeline([
     (599.46, IMG('rome-woman.jpg', 'A young woman whose name is lost · marble, Roman · 150–175', fit=(1.0, 1.07, 0.5))),
     (608.1, IMG('baths-mosaic.jpg', 'Floor of the Baths of Neptune, Ostia, the port of Rome · about 139', key='baths-mosaic')),
     (615.08, IMG('market.jpg', 'Rome · Trajan’s Market, about 110, with later building above · modern photograph', key='market-2')),
-    (624.5, NAME([('Ptolemaeus', 0)], sub='“He said that he was.”')),
+    (624.5, NAME([('Ptolemaeus', 0)], sub='the man who had taught her')),
     (629.22, NAME([('Lucius', 0.6)])),
     (632.26, CARD('Why have you punished this man? He is not a murderer or a thief. He has not been convicted of any crime. He has only confessed to the name of Christian.', 'Lucius, as Justin reports him', width=1400)),
     (643.4, NAME([('“I think that you are one of them too.”', 1.2), ('“Certainly I am.”', 4.4)])),
