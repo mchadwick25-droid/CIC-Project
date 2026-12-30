@@ -6,7 +6,7 @@ Content note: this film describes children taken from their families, the deaths
 
 ## Part 1. The pictures
 
-No picture was made by AI, and no modern person appears in the film. Pictures marked “Later imagining” on screen were made long after the people or events they show. “Modern photograph” means a colour photograph of recent decades, not a claim about the sixth century. Pictures are cropped, and move slowly on screen.
+No picture was made by AI, and no modern person appears in the film. Pictures marked “Later imagining” on screen were made long after the people or events they show. “Modern photograph” means a color photograph of recent decades, not a claim about the sixth century. Pictures are cropped, and move slowly on screen.
 
 **1. Ruined village at Serjilla, northern Syria**  
 At 0:00  
@@ -71,7 +71,7 @@ Nothing we have read says which side of the quarrel its people took.
 **13. Page of a Syriac Bible copied at Amida in 464. British Library, Add. 14425**  
 At 1:29  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
-Wright’s catalogue, plate II. The Greek vowels and some corrections were added later.
+Wright’s catalog, plate II. The Greek vowels and some corrections were added later.
 
 **14. Women at the cross, Rabbula Gospels, folio 13r. Biblioteca Medicea Laurenziana, Florence, Plut. 1.56**  
 At 1:39, 1:57, 9:36  
@@ -96,7 +96,7 @@ The photographer gave this picture no title. We placed it by its tags and by com
 **18. Page of the Gospels in Syriac, 5th century. British Library, Add. 14451**  
 At 2:59  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
-Wright’s catalogue, plate III. From the Curetonian Gospels, an older Syriac version than the one these churches usually read. It stands here for the writing the children learned.
+Wright’s catalog, plate III. From the Curetonian Gospels, an older Syriac version than the one these churches usually read. It stands here for the writing the children learned.
 
 **19. The Council of Chalcedon, Vasily Surikov, 1876**  
 At 3:23  
@@ -135,7 +135,7 @@ The photographer gave this picture no title. We placed it by its tags and by com
 **26. Another page of the hymns of Severus in Syriac, 7th or early 8th century. British Library, Add. 17134**  
 At 5:55  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
-Wright’s catalogue, plate VI, from the same volume as the page dated 675. Wright thought this part was written some years later. The page shown is not the hymn quoted in the film.
+Wright’s catalog, plate VI, from the same volume as the page dated 675. Wright thought this part was written some years later. The page shown is not the hymn quoted in the film.
 
 **27. Church of St Simeon Stylites, Syria, 5th century**  
 At 6:20  
@@ -258,7 +258,7 @@ Far downstream of Qenneshre. The monastery’s site is debated; the likelier one
 **51. The hymns of Severus in Syriac, copied in 675. British Library, Add. 17134**  
 At 10:34  
 Public domain · <https://archive.org/details/catalogueofsyria03brituoft>  
-Wright’s catalogue, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film.
+Wright’s catalog, plate V. Wright thought the hand might be Jacob of Edessa’s own. The Syriac is Paul of Edessa’s translation as Jacob corrected it. The page shown is not the hymn quoted in the film.
 
 **52. Gold coin of the emperor Heraclius and his son, 613–616. Art Institute of Chicago 1940.13**  
 At 10:44  
@@ -308,7 +308,7 @@ Two short titles recur. *Lives* is the *Lives of the Eastern Saints* by John of 
 | Paul on women's silence; Jacob on women in church | 1 Corinthians 14:34. Jacob's homily on Ephrem, couplets 40–42, tr. J. Amar, quoted by Susan Harvey (2005) | Both are quoted or closely paraphrased. Jacob does not name Paul; Harvey notes the echo. Kathleen McVey thinks Jacob was answering an attack on the choirs; Harvey: "we simply cannot know". The narrative takes no position |
 | Ephrem founded the choirs | Jacob, more than a century later | Jacob's claim, reported as his. Ephrem's own hymns mention women singing |
 | The hermit and the children | John of Ephesus on Simeon the Mountaineer, *Lives* 16, PO 17, pp. 240–247 | One admiring witness, who knew him. Unnamed so that he is not confused with Simeon the Potter. The cause of the two deaths cannot be known. Those who then came to him begged him not to curse them too; he denied having cursed anyone and said God had taken the children to chastise them for their presumption. The fuller story deserves its own telling |
-| Severus became bishop of Antioch when the emperor favoured those who rejected the council | Evagrius, *Ecclesiastical History* III.32–33, pp. 164–166, a historian who supported the council. The year was 512 | Strong; both sides report it |
+| Severus became bishop of Antioch when the emperor favored those who rejected the council | Evagrius, *Ecclesiastical History* III.32–33, pp. 164–166, a historian who supported the council. The year was 512 | Strong; both sides report it |
 | Severus gave the people of Antioch hymns because they loved songs | John of Beth Aphthonia, *Life of Severus*, PO 2, p. 244 | An admirer's account; the hymns survive |
 | The hymn in the drought | *Hymns of Severus*, no. 253, PO 7, pp. 701–702; checked on the printed page | Strong for the text; ascribed to Severus's collection. A later hymn in the same set gives thanks for rain in January 515 (p. 703). The hymns survive in a Syriac translation that marks words the translator added. We quote only words it treats as original |
 | Euphemia | John of Ephesus, who knew her: *Lives* 12, PO 17, pp. 166–186 | One admiring witness. Her speeches are his report. His editor, E. W. Brooks, finds his dates for her confused, so we give none. She shows an ideal, not the average believer |
@@ -386,7 +386,7 @@ Most Christians of the region were unlettered, and Jack Tannous has argued that 
 
 ### The change of rule
 
-Michael the Syrian wrote in the twelfth century that God brought the "sons of Ishmael" to deliver his people from the Romans. This is a later judgement and should not be read as how people felt in the 630s. Michael himself also describes raids for captives and plunder in Muhammad's lifetime and, after the Arab victories, lands "given over to plunder" (*Chronicle* XI.4–5, in J.-B. Chabot's French translation, vol. 2, pp. 413 and 418; our English). He adds that churches already handed to the council's supporters stayed with them.
+Michael the Syrian wrote in the twelfth century that God brought the "sons of Ishmael" to deliver his people from the Romans. This is a later judgment and should not be read as how people felt in the 630s. Michael himself also describes raids for captives and plunder in Muhammad's lifetime and, after the Arab victories, lands "given over to plunder" (*Chronicle* XI.4–5, in J.-B. Chabot's French translation, vol. 2, pp. 413 and 418; our English). He adds that churches already handed to the council's supporters stayed with them.
 
 ### Their Scriptures
 
