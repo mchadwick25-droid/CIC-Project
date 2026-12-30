@@ -22,7 +22,7 @@ They knelt to pray, and turned towards the east, though few of them, he remarked
 
 Caesarea was where the Roman governor sat. Jerusalem lay inland, in the hills, and it was no longer the city that Jesus had known. After a Jewish revolt, Roman armies had destroyed it, and its Temple, in the year 70. The emperor Hadrian put a Roman city in its place, and named it Aelia, after himself. Some sixty years after the first revolt there was a second, and when it was crushed, Jews were forbidden to live there. The first Christians of Jerusalem had been Jews; from then on, its church was made up of gentiles.
 
-About 190 the bishops of the two cities presided together over a meeting on the day of Easter, and wrote of it to other churches. Some twenty years later a bishop named Alexander came from Cappadocia, in what is now Turkey, to pray in Jerusalem and to learn about its places. The Christians there would not let him go home. They made him their bishop, and he gathered a library.
+About 190 the bishops of the two cities presided together over a meeting about when Easter should be kept, and wrote of it to other churches. Some twenty years later a bishop named Alexander came from Cappadocia, in what is now Turkey, to pray in Jerusalem and to learn about its places. The Christians there would not let him go home. They made him their bishop, and he gathered a library.
 
 At Bethlehem people were shown a cave, and the manger where the child had been laid. It was talked of in all the country round, Origen says, even by enemies of the faith. He had travelled the land himself, looking for "the footsteps of Jesus."
 
@@ -30,7 +30,7 @@ Many Jews lived in Caesarea. Origen had learned from a Hebrew scholar, and he he
 
 Another of his sermons was also about wells. Isaac, in Genesis, digs out again the wells of his father Abraham, which enemies had choked with earth. Christ is our Isaac, Origen said. The wells are the old Scriptures, and he has opened them. He opened them for the two disciples who met him on the road from Jerusalem to Emmaus, and who said to each other afterwards, "Was not our heart burning within us, when he opened the Scriptures to us?"
 
-And so, he said, we are not to look for God in some particular place. People now worship neither in Jerusalem nor on Mount Gerizim, the Samaritans' holy mountain, but in spirit and in truth. God does not live in a place, or in a land, but in the heart. Perhaps in the soul of each of us, too, there is a well of living water, stopped up with earth. "The Word of God is here now, and this is his work: to clear the earth from the soul of every one of you, and open your spring."
+And so, he said, we are not to look for God in some particular place. True worshippers now worship neither in Jerusalem nor on Mount Gerizim, the Samaritans' holy mountain, but in spirit and in truth. God does not live in a place, or in a land, but in the heart. Perhaps in the soul of each of us, too, there is a well of living water, stopped up with earth. "The Word of God is here now, and this is his work: to clear the earth from the soul of every one of you, and open your spring."
 
 A young man named Gregory, who had meant to study law, stayed for years in Caesarea as Origen's pupil. When he left, he made a speech of thanks. Love had been kindled in him, he said, like a spark falling into the soul: love for the holy Word, and for the man who was its friend.
 

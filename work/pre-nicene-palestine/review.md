@@ -14,7 +14,7 @@ Verdict: local corrections, not redevelopment. All were made:
 ## 3. Independent reviewer, final wording
 "Ready for Mark after one restoration and a few word changes. No serious factual problem remains." The sentence on the Easter meeting was restored, linking the two cities, and the wording on those who left early and on Porphyry was changed as advised.
 
-After this check, the writer also cut the Deuteronomy objection and the clause about the revelation at Jerusalem, and shortened the sentences on Gerizim, Gregory and the five Egyptians. No claim was added. These last trims have not been read by the reviewer.
+After this check, the writer also cut the Deuteronomy objection and the clause about the revelation at Jerusalem, and shortened the sentences on Gerizim, Gregory and the five Egyptians. No claim was added. The reviewer then checked those trims: "Ready, once two phrases are fixed." Both, on Easter and on Gerizim, now use the reviewer's wording.
 
 ## Still open
 - The Psalm sermons rest on Robert Wilken's article, not the Greek or Joseph Trigg's translation.

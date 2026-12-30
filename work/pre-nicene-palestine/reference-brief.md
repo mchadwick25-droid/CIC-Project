@@ -74,7 +74,7 @@ Quotations from the Latin and Greek are our own English, checked against the ori
 
 This was the centre of Origen's preaching, stated most directly on Luke 4. The narrative quotes it (*Luke* hom. 32.2). The same sermon ends by wishing that all present, "catechumens and faithful, women and men and infants", would look on Jesus with the eyes of the soul.
 
-His method was allegorical: beneath the story lay a meaning about Christ and the soul. He did not usually deny the story, though he thought some passages were never meant literally. Admirers found the Old Testament opened to them. Some in his own congregation objected. When Deuteronomy was read, some said it was "as though there were no Gospels to read" (Wilken, on another Psalm sermon). The philosopher Porphyry said that he read Greek ideas into Jewish books (HE VI.19). In sermon 13 the "Philistines" who choke the wells include bad teachers, scribes and Pharisees, and hostile powers, so the image carries polemic as well as promise.
+His method was allegorical: beneath the story lay a meaning about Christ and the soul. He did not usually deny the story, though he thought some passages were never meant literally. Admirers found the Old Testament opened to them. Some in his own congregation objected. When Deuteronomy was read, some said it was "as though there were no Gospels to read" (Wilken, on a Psalm sermon). The philosopher Porphyry said that he read Greek ideas into Jewish books (HE VI.19). In sermon 13 the "Philistines" who choke the wells include bad teachers, scribes and Pharisees, and hostile powers, so the image carries polemic as well as promise.
 
 Pamphilus's *Defence of Origen*, written in prison, reports that critics accused his admirers of ranking him with the prophets and apostles.
 
