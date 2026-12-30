@@ -30,3 +30,9 @@ Substantive revision at Mark's direction: Antioch brought in early through Theop
 **Final wording verified.** "Ready to go to Mark." One optional clarity change ("as both sides also called the Logos") was made afterwards, as the reviewer worded it. The earlier unverified items remain.
 
 **Shortened at Mark's request.** Cut or tightened: Adam's voice in the garden, the hand in the fire, the charge about women living with Paul (in the brief in full, with the bishops' concession), and small tightenings. Not sent back to the reviewer; no new claims were added.
+
+## Final editorial pass
+
+At Mark's direction the Serapion, Dorotheus and six-bishops passages were removed from the narrative and kept in the brief, and the instructional phrasing was varied. **Final check: "Ready to record. The narrative needs no change."** The reviewer asked for fuller published wording in six rows of the brief; all six were added. Not verified: page images; scholarship marked as second-hand; pronunciations marked "customary".
+
+**Recording.** Not made here: this session's rules block the paid voice service used for the other pieces.
