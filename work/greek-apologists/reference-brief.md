@@ -56,26 +56,27 @@ The Library copy we use holds no interpretive lexicon, so these entries have not
 
 ## The trial record
 
-It survives in three Greek versions. The narrative follows the shortest, which is probably the earliest. Its manuscript was copied in 890. Most English translations follow a fuller version. The differences matter here:
+It survives in three Greek versions. The narrative follows the shortest, which is probably the earliest, and takes its wording from the manuscript itself: Paris, Bibliothèque nationale de France, Grec 1470, folios 90 verso to 91, copied in 890 and online at https://gallica.bnf.fr/ark:/12148/btv1b8528761f . Photographs of both pages were read against the readings printed by Pio Franchi de' Cavalieri (1902, 1920). The ink is faint in places. A transcription is in `research.md`. Most English translations follow a fuller version. The differences matter here:
 
 - In the short version Rusticus begins, "What life do you lead?" In the fuller one he begins by ordering Justin to obey the gods.
 - In the short version Hierax says that he has long been a Christian. The famous "I was a Christian, and will be a Christian" is in the fuller one.
 - Only the fuller version calls Euelpistus a slave of Caesar and has him say that Christ had freed him. The narrative therefore says "is remembered as".
-- The secret burial by the faithful is only in later versions, and is left out.
-- The short version has no order to sacrifice, though the sentence presupposes one. Something may have been lost. The narrative takes the order from "a longer copy", and says so.
-- In the short version the sentence names only the refusal to sacrifice. The fuller one adds refusal "to yield to the command of the emperor".
-- The question where Justin gathers "your disciples" is only in the fuller version. The short one asks where they meet.
+- Only the fuller version has Rusticus say to Justin, "you who are called learned", ask where he gathers "your disciples", and order them all to sacrifice.
+- The short version has the warning, "If you do not obey, you will be punished", and Justin's reply, without saying what must be obeyed. The sentence then names refusal to sacrifice. An order to sacrifice may have been lost.
+- The short sentence says "those who have refused to sacrifice". The fuller one adds "to the gods" and "to yield to the command of the emperor".
 - Both have Justin's confession of faith: one God, maker of the world, and Jesus Christ, foretold by the prophets, a herald of salvation and teacher. The narrative shortens it.
-- The short version ends by saying that the seven "completed their witness", or martyrdom; the fuller one says that they were beheaded. Beheading is the penalty Rusticus names to Justin in both.
+- The short version ends by saying that they "completed their witness", or martyrdom; the fuller one says that they were beheaded. Beheading is the penalty Rusticus names to Justin in both.
+- The secret burial by the faithful is only in later versions, and is left out.
 - Liberianus and Chariton also confess. They are counted but not named.
+- The heading in the manuscript names Chariton, Charito "and their company", not Justin, though he speaks first and most.
 
-None of this is a neutral transcript. It has been copied and edited by Christians. Its shape resembles Roman court records, and it has no miracles. We know the short version through the studies of Pio Franchi de' Cavalieri (1902, 1920), which report its readings, not through the modern edition of H. Musurillo (1972), which we have not been able to open. See "Still to be checked". Modern lists make Rusticus prefect from 160 or 162 to 167 or 168, and Urbicus, who condemned Ptolemaeus, from 146 to 160; Justin's death is usually put about 165.
+None of this is a neutral transcript. It has been copied and edited by Christians. Its shape resembles Roman court records, and it has no miracles. Modern lists make Rusticus prefect from 160 or 162 to 167 or 168, and Urbicus, who condemned Ptolemaeus, from 146 to 160; Justin's death is usually put about 165.
 
 **The bath.** The short version calls it the bath "of Myrtinus", others "of Martinus" or "Timiotinus". All may be corrupt. It has not been found.
 
 **Crescens.** Justin expected a plot from a rival philosopher named Crescens. Tatian says that Crescens tried to bring about his death, and Eusebius that he succeeded. The trial record does not mention him.
 
-**What were they condemned for?** Justin had argued that Christians were punished for the name alone. The sentence as recorded names refusal to sacrifice. The two are close: sacrifice was the usual test of whether someone would give up the name. We have found no evidence that Rusticus knew Justin's appeal.
+**What were they condemned for?** Justin had argued that Christians were punished for the name alone. The sentence as recorded names only refusal to sacrifice. The two are close: sacrifice was the usual test of whether someone would give up the name. We have found no evidence that Rusticus knew Justin's appeal.
 
 ## Where the narrator speaks
 
@@ -143,7 +144,7 @@ All are put into present-day English from the published translation, with the Gr
 | Lucius's protest, shortened* | "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?" (2 Ap 2) |
 | "I think that you are one of them too." "Certainly I am."* | "You also seem to me to be such an one" ... "Most certainly I am" (2 Ap 2) |
 | "I too expect to be plotted against."* | "I too, therefore, expect to be plotted against and fixed to the stake" (2 Ap 3) |
-| The trial | Our translation from the Greek readings reported by Franchi de' Cavalieri. The fuller version is in ANF 1, pp. 305-306 |
+| The trial | Our translation from the Greek of the manuscript. "It is our prayer, to be punished, and so to be saved" renders *di' euches echomen timorethentes sothenai*; J. den Boeft and J. Bremmer argue for "we pray" (*Vigiliae Christianae* 35, 1981, pp. 43-44). The fuller version is in ANF 1, pp. 305-306 |
 
 Aristides survives whole only in Syriac. His words reach us through two translations.
 
@@ -163,20 +164,10 @@ The anonymous *Epistle to Diognetus*, with its famous passage on Christians as "
 - Efthymios Rizos, Cult of Saints in Late Antiquity database, E00358 (2016).
 - Not consulted, and recommended: H. Musurillo, *The Acts of the Christian Martyrs* (1972); R. M. Grant, *Greek Apologists of the Second Century* (1988); H. G. Snyder, "Above the Bath of Myrtinus", *Harvard Theological Review* 100 (2007).
 
-## Still to be checked before recording
+## Still to be confirmed before recording
 
-**The manuscript itself.** Mark prefers the original source to a modern edition. The shortest version is in Paris, Bibliothèque nationale de France, Grec 1470, folios 90 verso to 91 (Pinakes database, notice 51087), copied in 890. The library has it online: https://gallica.bnf.fr/ark:/12148/btv1b8528761f . The site refuses automated readers, so the pages must be opened by a person. The points to compare are the six below.
-
-The same points can be compared with H. Musurillo, *The Acts of the Christian Martyrs* (Oxford, 1972), pp. 42-47, the shortest version (A), Greek and English:
-
-1. Rusticus's first question, about Justin's life, and the answer (section 2).
-2. The question where they meet; the bath of Myrtinus; "the words of truth" (section 3).
-3. Charito's answer, "by the gift of God" (section 4).
-4. Hierax: a Christian "for a long time"; his parents dead; torn away from Phrygia.
-5. Paeon, "from our parents"; Euelpistus and Cappadocia; that neither "slave of Caesar" nor an order to sacrifice appears in A.
-6. "I do not suppose it; I am certain of it" (section 5), the sentence, and the close (section 6).
-
-It is in copyright; the online library copy is not open to readers, and we did not use unauthorized copies. The Oxford Cult of Saints summary of version A, made from Musurillo's text, agrees with our scene in outline: the bath, Hierax "a Christian of old", Paeon and Euelpistus raised as Christians, Cappadocia and Phrygia, and the sentence. It does not give the wording, and it does not mention the opening question about Justin's life. That question rests on Franchi de' Cavalieri's two reports of the manuscript, which agree.
+- **The reading of the manuscript.** We read it from photographs at screen size. A specialist in Greek handwriting could confirm it, especially the fainter lines of folio 91. The modern edition, H. Musurillo, *The Acts of the Christian Martyrs* (1972), pp. 42-47, was not consulted.
+- **The pronunciations** marked below.
 
 ## For the reader's voice
 

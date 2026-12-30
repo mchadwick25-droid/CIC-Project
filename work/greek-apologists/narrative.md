@@ -60,9 +60,9 @@ Then Rusticus questioned the others. "I am a Christian," said Charito, the woman
 
 "I am a Christian too," said Paeon. Who had taught him? "We received it from our parents."
 
-Euelpistus, who is remembered as a slave of the emperor, said that he had listened gladly to Justin's words. But he too had received his faith from his parents. Rusticus asked where their parents were. Those of Euelpistus were in Cappadocia, far to the east. Those of Hierax were dead, and he had been torn from his home in Phrygia.
+Euelpistus, who is remembered as a slave of the emperor, said that he had listened gladly to Justin's words. But he too had received his faith from his parents. Rusticus asked where their parents were. Those of Euelpistus were in Cappadocia, far to the east. Those of Hierax were dead, and he himself had long ago been torn away from Phrygia.
 
-Rusticus turned back to Justin. "Listen," he said, "you who are called a learned man. If you are scourged and beheaded, do you believe that you will go up to heaven?"
+Rusticus turned back to Justin. "If you are scourged and beheaded," he said, "are you convinced that you will go up to heaven?"
 
 Justin said that he hoped for it, if he endured.
 
@@ -70,6 +70,10 @@ Justin said that he hoped for it, if he endured.
 
 "I do not suppose it," said Justin. "I am certain of it."
 
-A longer copy of the record says that Rusticus ordered them all to sacrifice to the gods, and that they would not. Then he gave the sentence. "Those who have refused to sacrifice to the gods," said Rusticus, "are to be scourged and led away, as the laws require."
+"If you do not obey," said Rusticus, "you will be punished."
+
+"It is our prayer," said Justin, "to be punished, and so to be saved."
+
+Then Rusticus gave the sentence. "Those who have refused to sacrifice," he said, "are to be scourged and led away, as the laws require."
 
 All seven went out, praising God, to the usual place, and there they were put to death.
