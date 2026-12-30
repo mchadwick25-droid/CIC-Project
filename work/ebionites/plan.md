@@ -13,9 +13,9 @@
 - *Scripture and worship.* Hebrew reading; Sabbath and, for some, Sunday; baptism; bread and water; reverence for Jerusalem and James.
 - *Common life.* Synagogues with elders; "the poor", who said their forebears laid all they had at the apostles' feet; grieving a brother's spirit as one of the gravest sins.
 - *Paul.* Ebionites called him an apostate. The Nazoraeans whom Jerome quotes honoured his gospel to the nations.
-- *Between two peoples.* Some Christians would not eat with them; Justin would. Synagogues cursed "the Nazoraeans". They still called Israel to return. Kept short.
+- *Between two peoples.* Some Christians refused them company and hospitality; Justin accepted those who did not press the Law on Gentiles. Synagogues cursed "the Nazoraeans". They still called Israel to return. Kept short.
 
-**What the sources give.** Good on belief, Scripture and practice; thin on teaching and care. Silent on women's own voices, named members, prayers and hymns. *Against them:* a slander about Paul's motives, keeping apart at table, pressing the Law on Gentiles, harsh words about the Pharisees.
+**What the sources give.** Good on belief, Scripture and practice; thin on teaching and care. Silent on women's own voices, named members, prayers and hymns. *Against them:* a slander about Paul's motives, refusing close company with other Christians, pressing the Law on Gentiles, harsh words about the Pharisees.
 
 **Certain:** they existed, kept the Law, and used Gospels of their own. **Disputed:** how many groups; what Jerome saw for himself; how far the "Clement" novels speak for them (I would use these sparingly, and say so). **Legend:** a founder named Ebion. **Uncertain:** the flight to Pella.
 

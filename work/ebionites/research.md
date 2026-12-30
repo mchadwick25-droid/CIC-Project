@@ -19,7 +19,7 @@ Not opened: every earlier Church Family Tree brief, dossier, record or narrative
 | Augustine, *Against Faustus* XIX.4, 17; *On Baptism* VII.1 (npnf104) | c. 400 | Second-hand, Africa |
 | Theodoret, *Compendium of Heretical Fables* II.1, 2, 11 (PG 83) | c. 453, Cyrrhus, Syria | Largely repeats; says Ebionites are gone |
 
-No complete book survives that is certainly theirs. What may be their own words: Gospel fragments; four comments on Isaiah; short reported sayings; and, less certainly, parts of the "Clement" books.
+No complete book survives that is certainly theirs. What may be their own words: Gospel fragments; five comments on Isaiah; short reported sayings; and, less certainly, parts of the "Clement" books.
 
 ## 2. Their own words, as preserved by others
 
@@ -35,14 +35,14 @@ Jerome, *On Matthew* 12.13. Latin (PL 26 scan, `sanctieusebiihie07jero`, line 53
 - Zechariah "son of Jehoiada": *On Matthew* 23.35.
 
 ### Nazoraean interpretation of Isaiah (Jerome, *On Isaiah*, c. 408–410; Vallarsi)
-All four are given as what "the Nazoraeans" say, introduced at 8.14: "who accept Christ in such a way that they do not give up the observances of the old Law" (ours).
+All five are given as what "the Nazoraeans" say, introduced at 8.14: "who accept Christ in such a way that they do not give up the observances of the old Law" (ours).
 1. **8.14** (lines 9635 ff.; also PL 23 note). The "two houses" are the families of Shammai and Hillel, from whom came the scribes and Pharisees. They "scattered and defiled the commands of the Law by traditions" and "did not receive the Saviour".
 2. **8.19–22** (lines 9967 ff.). When scribes and Pharisees tell you to listen to them, answer: "It is no wonder if you follow your traditions … God has given us the Law and the testimonies of the Scriptures" (ours; Latin "magis nobis Deus legem dedit, et testimonia Scripturarum").
 3. **9.1** (lines 10173 ff.). At Christ's coming the land of Zebulun and Naphtali (Galilee) was freed from the errors of the scribes and Pharisees and "shook off from its neck the very heavy yoke of Jewish traditions". Then through the gospel of the apostle Paul, "the last of all the apostles", the preaching grew, and Christ's gospel shone to the ends of the nations and the way of the whole sea (last clause from the PL 24 scan, lines 8295 ff.; Vallarsi's OCR breaks here).
 4. **29.20–21** (lines 30692 ff.). Against scribes and Pharisees who "made people sin against the Word of God, so that they denied that Christ was the Son of God".
 5. **31.6–9** (lines 32364 ff.). "O children of Israel, who with a very bad plan denied the Son of God, turn back to him and to his apostles." Then idols will fall, the devil will fall "not by your strength but by the mercy of God" (ours).
 
-(That is five passages; Jerome attaches the name to each.) So **these Nazoraeans accepted Paul's mission to the nations**, kept the Law, rejected rabbinic tradition, and prayed or hoped for Israel's return.
+So **these Nazoraeans accepted Paul's mission to the nations**, kept the Law, rejected rabbinic tradition, and prayed or hoped for Israel's return.
 
 ### Gospel of the Ebionites (Greek; Epiphanius 30.13–16, 22; Holl)
 - Jesus calls twelve apostles "for a testimony to Israel" (13.2–3).
