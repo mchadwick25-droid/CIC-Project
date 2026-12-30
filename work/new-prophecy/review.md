@@ -34,4 +34,4 @@ The reviewer also found that the law of 530 names the Montanists. After reading 
 **Three new listeners** (reassessing faith, religion teacher, historian): all could say why someone would belong and why others were troubled; belonging came through more strongly. They were told nothing of the first draft.
 **Reviewer, first pass: not ready.** The draft had over-corrected. Restored: the fear of a deceiving spirit and the Lord's warning; one sentence on money; Epiphanius's answer from Paul. Tertullian on ecstasy moved beside the "clear mind" objection, because he does not discuss "I am the Lord God".
 **Reviewer, final pass: narrative ready, no wording corrections.** Brief corrections made as worded. Afterwards only words were removed ("There were other charges"; "he was not sure which"), and "In that branch, by his account" became "There, he says".
-**Length:** over the target; reported to Mark.
+**Length:** about 1,300 words, close to nine minutes, over the target. Mark chose to keep it.
