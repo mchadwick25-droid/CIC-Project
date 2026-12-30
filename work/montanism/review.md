@@ -24,3 +24,20 @@ All ten points resolved, no factual error introduced, and the narrative and Brie
 ## Not verified by the reviewer
 
 The Mascula and Nanas inscriptions; Augustine, *On Heresies* 86, in its own text; the child charge in Epiphanius beyond Labriolle's notes; canons other than Laodicea 8 and "canon 7"; the modern debates on the site of Pepouza and on Tertullian and schism; the books of Trevett and Tabbernee.
+
+# Review of the shortened version
+
+The `reviewer` compared the shortened narrative with the draft it started from (commit `fed99e8`). Condensed record.
+
+**Verdict: local corrections, no redevelopment.** The other cuts were judged fair, with common life, the prophets' voices and the record against them in proportion. It found nothing more that could go without loss and accepted about 11 minutes. Findings, all since corrected:
+
+1. **Serious.** Merging the two stories of death by fire credited Theophanes with a comparison he does not make, and nearly lost Procopius's report. Both restored as separate notices.
+2. **Minor.** "He answered" could be heard as the bishop, not Tertullian. Name restored.
+3. **Minor.** "Though... But" muddled the sentence about belief in God. Full stop restored.
+4. **Minor.** "Against them" was unclear after the bishop of Rome. "Against the prophets" restored.
+5. **Minor.** Constantine's order needed its exception in Phrygia. Restored.
+6. **Brief.** Names added to the rumour of the hangings; the set day added to the notice of 722.
+
+Not reopened in this review: the Trophimos stone, the law of 398, Basil's sentence, the canons, the *Panarion* 48 sayings, Jerome and Cyril on the child, Eusebius 5.3.4, 5.16.10 and 5.16.22, and *On Fasting* 12 and 15. Their wording was unchanged or lightly joined.
+
+The reviewer then read the final wording from start to finish and found it sound and ready for Mark.
