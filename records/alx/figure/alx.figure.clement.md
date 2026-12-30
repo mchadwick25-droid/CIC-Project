@@ -22,6 +22,17 @@ sources:
 - source_id: alx.source.jerome-de-viris
   locus: 38 (npnf203 ~line 40249)
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: >-
+    I.1 (Clement names the places of the teachers he heard, and the last he found hidden in Egypt;
+    cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27480-27495)
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: >-
+    VI.6 and VI.11 (Clement succeeds Pantaenus in the school; Alexander sends his letter by the
+    blessed presbyter Clement; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml,
+    lines 33009-33088, 33605-33616)
+  license: public-domain
 names:
 - name: Clement
   tag: in-world
@@ -33,13 +44,5 @@ dates:
   floruit: 'c. 180-202/3 teaching in Alexandria (left during the Severan persecution); Jerome De viris
     38: pupil of Pantaenus, led the school after his master''s death (that the school was a formal institution is contested)'
 narratable: false
-bridge_line: the teacher whose books we still have, though we know almost nothing of his life
+bridge_line: the teacher whose books we still have, though only a little of his life is told
 ---
-narratable: false is deliberate and carried from the prior build's
-accepted refusal: almost nothing narratable survives about Clement's
-life beyond succession notices and his departure under persecution -
-stories about him would be invention. His WORDS are the world's richest
-early material (three major works plus Quis dives, all vendored). The
-one narratable story inside his kept words - John and the young robber
-(Quis dives 42) - belongs to a story record citing
-alx.source.clement-quis-dives, not to his biography.

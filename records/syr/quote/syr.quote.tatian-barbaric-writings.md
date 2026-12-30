@@ -36,8 +36,9 @@ speaker_or_author: syr.figure.tatian
 license: verbatim
 modern_lens_note: >-
   'Unpretending cast of the language' and 'inartificial character of the writers' mean the scriptures'
-  plainness - no rhetorical polish. Tatian is a trained rhetorician saying that what convinced him was
-  the absence of the art he had been taught.
+  plainness - no rhetorical polish. Tatian is a trained rhetorician, as he says himself. Among the
+  things he says won him over was the plainness of these writings, which lacked the polish he had been
+  taught.
 retrieval:
   tier: 2
   retrieve_when:
@@ -53,26 +54,6 @@ use_note:
     - "a text written in our years, since Tatian wrote before 200"
     - "a picture of how ordinary Syriac Christians came to faith"
   years: {from: 160, to: 180}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at anf02 line
-6972. DISCLOSED: the sentence beginning "Retiring by myself" is the
-continuation of a longer sentence whose earlier clauses list the pagan
-cults Tatian is rejecting; the excerpt starts at a clause boundary and
-the em-dash preceding it is dropped. The editors' bracketed note on
-"barbaric" versus "barbarian" follows the passage and is not inside it.
-
-WHY THIS ONE IS CARRIED AND NOT ONLY THE ASSYRIAN SENTENCE. This is a
-professional rhetorician saying that scripture persuaded him by lacking
-rhetoric. The man who wrote that is the man who then wove four Gospels
-into one continuous story for churches that would read it for two
-hundred years - and a world whose normative scripture is that harmony
-has an interest in knowing that its maker came to the text through its
-plainness rather than through argument about it. Carried as
-`corroborating` rather than load-bearing: it illuminates the harmony's
-maker, it does not establish anything about the harmony.
-
-F2-I asks
-"How did you read your scriptures? What did you look for in them?" and this
-is a convert saying what he found in them and why he preferred them to the
-philosophy he was trained in.
+Address to the Greeks, ch. XXIX (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 6962-6978): the quotation begins partway through the edition's sentence, at line 6970, where the edition has a dash and a lower-case "retiring".

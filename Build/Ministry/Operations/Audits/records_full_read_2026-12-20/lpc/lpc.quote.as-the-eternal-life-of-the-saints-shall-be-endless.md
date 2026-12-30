@@ -1,0 +1,2 @@
+Sentences read: 12 | supported+fair: 12 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; no change (text, speaker_or_author, license untouched; body left in place). Text matches cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 44240-44268 (City of God XXI.23). Checked: means, not_for, claim guard, setting and modern_rendering. All supported.

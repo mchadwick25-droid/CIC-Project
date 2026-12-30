@@ -14,7 +14,7 @@ use_note:
     - "a claim that he thought almsgiving counts for nothing"
     - "a claim that the chapters say what the fire is, how long it lasts or who passes through it"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -61,8 +61,9 @@ relations:
 positions:
 - Augustine taught that a person is judged on the life he lived here. He wrote, "it is in this life that
   all the merit or demerit is acquired." No one, he said, need hope to "obtain merit with God" after death
-  which he "neglected to secure here."
-- Almsgiving does not change this. It must be used, he wrote, "to propitiate God for past sins, not to
+  which he "neglected to secure here." He granted that the offering at the altar, and alms given in the
+  church for the dead, do help some of them. But they help only those whose life here earned that help.
+- A person's own almsgiving cannot buy a pass for sin. It must be used, he wrote, "to propitiate God for past sins, not to
   purchase impunity for the commission of such sins in the future." The life, he said, "must be changed
   for the better."
 tensions:
@@ -80,7 +81,9 @@ claim_guards:
   sins that are already committed, if we do not neglect to make proper satisfaction."
 text: Augustine taught that a person is judged on the life he lived here. He wrote, "it is in this life
   that all the merit or demerit is acquired." No one, he said, need hope to "obtain merit with God" after
-  death which he "neglected to secure here." Almsgiving does not change this. It must be used, he wrote,
+  death which he "neglected to secure here." He granted that the offering at the altar, and alms given
+  in the church for the dead, do help some of them. But they help only those whose life here earned
+  that help. A person's own almsgiving cannot buy a pass for sin. It must be used, he wrote,
   "to propitiate God for past sins, not to purchase impunity for the commission of such sins in the future."
   The life, he said, "must be changed for the better." He left one question open. Some believers might
   pass through "a kind of purgatorial fire" after death. He said this "may be inquired into, and either
@@ -88,4 +91,3 @@ text: Augustine taught that a person is judged on the life he lived here. He wro
   of God" unless "after suitable repentance their sins be forgiven them." In these words he left the matter
   open.
 ---
-Grounded directly in Augustine, Enchiridion, chapters 69, 70 and 110 (chapters LXIX, LXX and CX in the Latin) -- verified against the vendored files at the lines above. The quoted phrases are the NPNF English word for word. "Something of the same kind" at the start of chapter 69 looks back to chapter 68, where a believer who loses what he loved is saved "so as by fire." The Latin behind "left doubtful" is latere, to lie hidden. The Latin is OCR text with misreads. No year for the Enchiridion is stated here, and none is stated by the vendored sources for this world. Cyprian's own teaching on almsgiving is at lpc.witness.almsgiving-quenches-sin.

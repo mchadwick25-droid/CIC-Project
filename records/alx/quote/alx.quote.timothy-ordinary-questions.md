@@ -54,7 +54,7 @@ use_note:
     - "practice in Clement's or Origen's day, when Timothy answered in the 380s"
     - "women's own words about their lives, which this world lacks"
   years: {from: 381, to: 385}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Timothy, bishop of Alexandria (died 385), answering questions put to him on clergy practice.
   source_says: A child catechumen who ate the offering is baptized; new mothers and the sick skip the
@@ -64,7 +64,7 @@ reading_card:
     confidence: Documented
   contributes: It shows a bishop settling everyday questions of baptism and fasting.
   whose_view: A bishop's rulings from the 380s, not lay voices.
-  open: The quote skips rulings on women's bodies; women's own words on them do not survive.
+  open: The quote skips rulings on women's bodies, and no woman answers on them in her own words.
   reads_differently_today: '''Illuminated'' meant baptized; ''the oblation'' is the eucharist. A catechumen
     could not take communion, so a child eating it by mistake was a real problem.'
   complicated_by:
@@ -78,38 +78,6 @@ reading_card:
     contributes: alx.gravity.learning-community-tension; alx.term.photismos; alx.term.fasting
     whose_view: alx.quote.timothy-ordinary-questions, use_note.not_for; alx.source.alexandrian-canonical-answers,
       body
-    open: alx.source.alexandrian-canonical-answers, body (what it is not); alx.limit.f5-women-own-words
+    open: alx.source.alexandrian-canonical-answers, Timothy, Questions VI-VII, npnf214 lines 44137-44144; alx.limit.f5-women-own-words
     reads_differently_today: alx.quote.timothy-ordinary-questions, modern_lens_note
 ---
-Verified verbatim against the vendored file at npnf214 line
-44104. DISCLOSED: these are Questions I, VIII, X and XI of a longer
-series, presented in the file's own order with the intervening questions
-omitted; no words are altered inside any retained question or answer,
-and the editor's inline note ("Beveridge's Synodicon gives notes by
-Balsamon only") is excluded.
-
-WHY THESE FOUR AND NOT THE OTHERS. Timothy's series runs to eighteen
-questions and several of the omitted ones rule on women's bodies -
-whether a woman may be baptized when her period has come, whether a
-menstruating woman may communicate. Those are in the source record and
-are not hidden; they are left out of this quote because a quote that led
-with them would present a man's ruling on women as this world's
-contribution to what women's lives were like, and this world already
-carries an honest limit saying it has no women's own words. The four
-kept here are the ones that show the same thing without that distortion:
-a bishop deciding, case by case, about a child, a woman recovering from
-birth, a sick man, and a priest asked to bless a marriage he suspects.
-
-THIS IS THE ONLY PLACE IN THIS WORLD'S CORPUS WHERE ORDINARY LIFE COMES
-TO A BISHOP'S DESK FOR A DECISION. Twenty sources of Clement, Origen, Athanasius and the
-historians - teaching, argument, and the ascent of the soul. The world's
-own registry entry admits it is "thinner on ordinary believers." This is
-the Alexandrian church at a desk, answering what a person should
-actually do.
-
-MODERN RENDERING AUTHORED: spoken form is a modern-English translation, not a summary - original wording stays as text, shown at Level 3.
-
-The text field's rendering of Question I's answer reads "Let him be
-illuminated, i.e. baptized, for he is called by God," matching npnf214
-line 44104 exactly. The sources locus lists Questions I, VIII, X and XI,
-matching the body note and the DISCLOSED paragraph above.

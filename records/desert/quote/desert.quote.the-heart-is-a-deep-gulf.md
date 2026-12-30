@@ -25,7 +25,7 @@ modern_rendering: >-
   you have killed it and cast out all the uncleanness that was in you.
 speaker_or_author: "the Macarian Homilies, transmitted under the name of Macarius the Egyptian; author unknown"
 license: verbatim
-modern_lens_note: "'Heart' here is not feeling as against thinking. It is the whole interior person including the part below what one can inspect - which is why the serpent is under the mind rather than in it. The vendored file had 'cast- out' as a scan artifact a few words later; repaired in the file, recorded in its header, and outside the text quoted here."
+modern_lens_note: "'Heart' here is not feeling as against thinking. It is the whole interior person including the part below what one can inspect - which is why the serpent is under the mind rather than in it."
 retrieval:
   tier: 1
   retrieve_when:
@@ -42,22 +42,7 @@ use_note:
   not_for:
     - "Macarius the Egyptian's own words, an ascription that nothing outside backs"
     - "heart as feeling opposed to thinking rather than the whole interior person"
-    - "the same teaching as Evagrius's observable logismoi, which it sits against"
+    - "the same teaching as Evagrius's thoughts that a monk observes and notes"
   years: {from: 380, to: 430}
-  status: reviewed
+  status: provisional
 ---
-The Macarian answer to a discipline that could become mere abstention, and the sharpest statement in
-either vendored text that the interior life goes below what a person can see of themselves. It sits
-directly against the Evagrian picture where the logismoi are observable arrivals to be caught early
-(desert.quote.the-eight-generic-thoughts): here the trouble is under the thoughts, in a place the
-watching does not reach.
-
-The modern_rendering is a modern-English translation of the text field, not a summary; the original wording stays as the text field, shown at Level 3. This desert pass is quotes-only: the world's dw prose and limits already carry the plain register.
-
-The text field's dash spacing matches the source's own unspaced em dashes ("perfection— only",
-"murders thee — for"), and it carries the sentence's own close rather than a period after "deep
-gulf": the source's own suspended conditional resolves with "— only, I say, if thou hast killed him,
-and cast out all the uncleanness that was in thee," the same condition already stated, restated and
-closed, not a new claim. modern_rendering matches.
-
-The rendering follows the desert register: short sentences, everyday words, with translation fidelity kept; the original stays as the text field for Level 3.

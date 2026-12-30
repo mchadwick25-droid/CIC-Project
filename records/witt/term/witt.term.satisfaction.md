@@ -56,11 +56,9 @@ senses:
     'by His death, has made satisfaction for our sins,' and 'there has been only one propitiatory sacrifice
     in the world, namely, the death of Christ.'
   evidential: >-
-    Both senses attested in the confession itself, side by side -- the same word refusing one claim and
-    resting on another.
+    Our confession uses the word both ways. It refuses our own satisfaction and rests on Christ's.
   personal: >-
-    What we cannot make, Christ has made; keeping the two apart by whose satisfaction it is, not by any
-    other distinction, is the whole of this word for us.
+    What we cannot make, Christ has made. We keep the two apart by asking whose satisfaction it is.
   translational: >-
     Keep the two senses apart. A participant who hears the sense we refuse (our own) inside a sentence
     about the sense we rest on (Christ's) has mixed the two meanings.
@@ -72,8 +70,5 @@ use_note:
     - "the two referents as one doctrine, or satisfaction as mere contentment"
     - "merit generally"
   years: {from: 1517, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 1.4 (satisfaction (two referents), Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][DR]. Author Gravity: cross-voice, one word, two referents (an alias problem, resolved here). Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

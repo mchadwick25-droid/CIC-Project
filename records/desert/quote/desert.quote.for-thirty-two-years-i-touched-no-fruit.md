@@ -16,7 +16,7 @@ confidence:
     Documented as Palladius's own report, gathered on visits he describes making. He names his informants where he has them, and marks what he heard from the man himself.
 sources:
 - source_id: desert.source.palladius-lausiac-history
-  locus: "Lausiac History ch. XLV (Philoromus), in Clarke's translation (cic/texts/palladius_lausiac-history_clarke1918.txt, line 495)"
+  locus: "Lausiac History ch. XLV (Philoromus), in Clarke's translation (cic/texts/palladius_lausiac-history_clarke1918.txt, line 495; the same chapter, sections 2-3, where he says he was initiated and born again)"
   license: public-domain
 text: >-
   He renounced the world in the days of Julian the infamous Emperor, and spoke to him with boldness. Julian ordered him to be shaved and buffeted by boys. He endured the ordeal patiently and expressed his thanks to Julian, as he told us himself. ... He told us this: "For thirty-two years I touched no fruit." Once when timidity attacked him, in order to get rid of it, he shut himself up in a tomb for six years.
@@ -29,7 +29,13 @@ modern_rendering: >-
 speaker_or_author: Palladius, reporting Philoromus of Galatia in his own words
 license: verbatim
 modern_lens_note: >-
-  Asked whether they were born again, this world answers with a date and a discipline rather than an experience: a life renounced in a named emperor's reign, and then counted in years of not touching fruit. 'As he told us himself' and 'He told us this' mark the two places Palladius claims first-hand speech. The ellipsis spans his account of the fight against fornication and gluttony.
+  Asked whether they were born again, this passage answers with a date and a discipline rather
+  than an experience: a life renounced in a named emperor's reign, and then counted in years of
+  not touching fruit. Later in the same chapter Philoromus does speak of being born again, and
+  he joins it to the time he was initiated. 'As he told us himself' and 'He told us this' mark
+  the two places in this passage where Palladius claims first-hand speech. The ellipsis spans
+  his account of the fight against fornication and gluttony and his forty years in one
+  monastery.
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,17 +52,5 @@ use_note:
     - "a sudden inward conversion experience"
     - "his austerities as ordinary monastic practice"
   years: {from: 419, to: 420}
-  status: reviewed
+  status: provisional
 ---
-This record fills canon cell F4-T. desert.dw.born-again alone serves this cell, citing this chapter
-for "the day he took up this life, in his own words".
-
-Chosen over the alternative locus the same cell offered (Vita SS16, on the shortness of life
-against the ages to come) because this one is a participant speaking in the first person about his
-own turning, which is what the cell's question actually asks for.
-
-The text field carries no stray literal backslashes before quote marks (a YAML folded-scalar
-authoring artifact, not real source characters). Verification cannot yet clear past "world" early in
-the first sentence: the source has a page-break marker ("world |146 in the days") that the automated
-verification gate does not strip - a pipe-plus-digits form, distinct from the bare-digit and
-bracketed forms already found elsewhere.

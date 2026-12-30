@@ -23,6 +23,15 @@ sources:
 - source_id: syr.source.sozomen-historia-ecclesiastica
   locus: III.16 (the rival hymnody answered in kind)
   license: public-domain
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: "III.16 (Harmonius, son of Bardaisan, in Osroene, first subdued Syriac to meters and musical laws and gave his verses to the choirs, with his father's opinions in them; Ephrem, fearing the Syrians would take in those opinions with the melody, learned his metres and composed similar poems after the Church's doctrines; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32083-32103)"
+  license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: "IV.26 (Harmonius, son of Bardaisan, beguiled hearers with songs; Ephrem adopted the music of the songs but set them to piety; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 15057-15066)"
+  license: public-domain
+- source_id: syr.source.chronicle-of-edessa
+  locus: "section 47 (Absamia, sister's son of Mar Ephraim, composed madroshe and discourses; cic/texts/chronicle-of-edessa_cowper.txt, line 137)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -37,39 +46,32 @@ relations:
 - type: associated-with
   target: syr.term.memra
 plain_meaning: 'The teaching hymn: a sung poem with stanzas and a refrain, made to be performed. Among
-  us, doctrine was taught by singing it. The melody and the refrain carry the argument into the body,
-  so the congregation learns the faith by keeping the tune.'
+  us, doctrine was taught by singing it. The melody carries the teaching, so the people take in the faith
+  as they sing.'
 world_word: madrasha (pl. madrashe)
 false_friend:
 - hymn (a decorative worship song beside the real teaching)
 - madrasa (the later Islamic school - an unrelated word-echo)
 senses:
-  informational: The stanzaic teaching hymn with refrain - Ephrem's dominant vehicle for theological argument,
-    performed by choirs (later accounts name the daughters of the covenant), often acrostic, meant to be sung rather
-    than read.
-  evidential: 'The genre was not Ephrem''s invention: Bardaisan''s circle had already made sung, stanzaic
-    verse the register of popular theology in Edessa, and the church historians record Ephrem deliberately
-    answering those songs with his own. Genre-level continuity is attested; claims about matching a specific
-    rival''s meter are not made.'
-  personal: 'For someone who learns by heart and not by argument: this world taught its deepest convictions
-    as songs you could keep - the refrain does the remembering for you.'
+  informational: The stanzaic teaching hymn with refrain, which Ephrem used for theological argument,
+    meant to be sung rather than read.
+  evidential: 'The genre was not Ephrem''s invention. Later tellers say Harmonius, the son of Bardaisan,
+    first set Syriac to meters and music and gave his songs, with his own opinions in them, to choirs in
+    Osroene. They say Ephrem learned those meters and that music and set the Church''s teaching to them,
+    so that his songs answered the rival songs. No song of Harmonius is in our hands to set beside Ephrem''s.'
+  personal: 'For someone who learns by heart and not by argument: this world taught its faith as songs
+    you could keep. The refrain does the remembering for you.'
   translational: '''Hymn'' undersells it: the madrasha was itself the argument, not the decoration around
     one.'
 quick_meaning: 'The madrasha is the teaching hymn: a sung poem with a refrain. Among us, doctrine
   was taught by singing it.'
 distortion_risk: low
 use_note:
-  means: "The madrasha is the stanzaic teaching hymn with refrain, Ephrem's chief vehicle for theological argument, sung by choirs rather than read, in which doctrine was taught as song."
+  means: "The madrasha is the stanzaic teaching hymn with refrain, sung rather than read, which Ephrem used to argue the faith and in which doctrine was taught as song."
   not_for:
     - "a claim that the hymn was mere decoration beside the real teaching"
-    - "a claim that Ephrem matched a specific rival's meter"
+    - "a claim in our own voice that Ephrem's hymns can be shown to follow one rival's meter"
     - "a claim that madrasha means a school"
   years: {from: 200, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrlex004 (Tier 1) and Doc_04 C1/C3. The
-Bardaisan-first genre point is carried at genre level only, per the
-legacy chunk's own Author Gravity note; the vendored attestation is
-Sozomen III.16 (Harmonius's songs answered by Ephrem's), cited with
-its 5th-century remove understood. Ephrem's personal leadership of the
-women's choirs stays excluded (see syr.term.qyama).

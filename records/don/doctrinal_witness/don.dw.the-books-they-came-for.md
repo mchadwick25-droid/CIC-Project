@@ -27,7 +27,8 @@ sources:
     over the books
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
-  locus: Books I-II - the founding narrative, told against us
+  locus: Books I-II - the founding narrative, told against us; I.15-19, the schism born after the persecution
+    over Caecilian's consecration (cic/texts/optatus_against-the-donatists.txt, lines 185-229)
   license: public-domain
 - source_id: don.source.cyprian-epistles
   locus: the Carthaginian episcopate and its correspondence, half a century before the persecution that
@@ -37,7 +38,9 @@ sources:
   locus: the eighty-seven African bishops of 256 - the conciliar precedent we claimed as ours
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the dead buried inside the basilica walls where they fell, and the account read aloud each year
+  locus: the dead buried inside the basilica walls where they fell; I, the deeds of the persecutions read at
+    the yearly feast; IX, the day kept each year (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    247-249, 533-535, 541-546)
   license: public-domain
 - source_id: don.source.acta-saturnini-abitinian-martyrs
   locus: the 304 martyr acts - named, and carried as a contested transmission rather than as cleanly ours
@@ -50,7 +53,7 @@ retrieval:
   - participant asks whether anyone among us had known an eyewitness
 text: >-
   What we had about Jesus was books. That is not a figure of speech with
-  us - it is the whole of our history. When the persecution opened, the
+  us. It is where our history begins. When the persecution opened, the
   emperor's edict demanded that the scriptures be handed over and
   burned, along with the vessels of the church. Some of our clergy
   carried the codices out and gave them up. Others refused and paid for
@@ -76,8 +79,8 @@ text: >-
 
   On how we knew the resurrection happened, we will not manufacture an
   answer. We can show no writing of ours arguing that case. What we can show is what we did with it. We buried our dead inside the walls
-  of the basilica where they were killed, kept the day they died, and
-  read the account of each death aloud again every year. That is an
+  of the basilica where they were killed, kept the day they died each
+  year, and read the acts of our martyrs aloud on their yearly day. That is an
   answer of a kind. It is not an argument.
 positions:
 - what we held of Christ was the scriptures as physical books, and the demand that those books be surrendered
@@ -86,12 +89,12 @@ positions:
   Rome, and treated that African line as sufficient
 - "we did not argue from living eyewitness memory. Eyewitnesses stood three centuries behind us. We argued from a line of ordaining hands that never broke."
 tensions:
-- no writing of ours arguing that the resurrection happened survives at all, so what we can show is the
-  practice built on it and not the case for it
-- the earliest African martyr acts describing a gathering under that same edict reach us in a transmission
-  whose confessional provenance is genuinely disputed, and we do not claim them as cleanly ours
-- the two inquiries into who handed over the books survive because an opponent assembled and framed them
-  as a dossier against us
+- we can show no writing of ours that argues the resurrection happened. What we can show is the practice
+  built on it, not the case for it
+- the martyr acts of a gathering seized under that same edict were handed on in a disputed form. We cannot
+  say whose church first told them, and we do not claim them as cleanly ours
+- an opponent gathered the two inquiries into who handed over the books. He framed them as a case against
+  us
 relations: []
 use_note:
   means: "What Donatists had of Christ was the scriptures surrendered or refused under persecution, received through Cyprian's Carthage, with a chain of ordaining hands in place of eyewitnesses and yearly graveside reading in place of a resurrection argument."
@@ -101,23 +104,5 @@ use_note:
     - "a claim that the Abitinian martyr acts are cleanly Donatist"
     - "a claim about Cyprian's council of 256 as the precedent for rebaptism"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes C-E. Answers the cell's three questions in the order asked and
-declines the third rather than filling it: the "how do you know the
-resurrection really happened" variant has no Donatist-authored ground in
-this compilation, and the record says so in its own voice instead of
-importing a generic patristic argument that no `don.source.*` record
-supports.
-
-The transmission answer is deliberately Cyprianic and African rather than
-Roman, because that is what the compiled corpus actually documents
-(`don.term.purity-ministerial`: the position "is a direct sharpening of
-Cyprian's mid-third-century African teaching, not an innovation of
-311/312"). It is a claim this communion made about itself, and the record
-grades it accordingly rather than as an outside finding.
-
-`don.source.acta-saturnini-abitinian-martyrs` is cited in the tensions
-rather than in the body, matching its own source record, which carries
-`evidentiary_weight: contested` because the SOURCE OBJECT's confessional
-provenance is disputed - not a thesis about it.

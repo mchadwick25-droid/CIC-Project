@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: II.2-6
+  locus: "II.2-6 (faith a voluntary preconception, the assent of piety, II.2; faith the first movement towards salvation, II.6; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 32062-32064, 32583-32585)"
   license: public-domain
 - source_id: alx.source.origen-contra-celsum
   locus: I.9-13
@@ -30,7 +30,7 @@ retrieval:
   - asking about the Reformation doctrine of justification by faith alone
   - asking primarily about gnosis as the developed form faith grows into (retrieve alx.term.gnosis)
 relations: []
-plain_meaning: Not agreeing with a list of claims, but the soul's first real turn toward God.
+plain_meaning: Not bare agreement with a list of claims, but the soul's first real turn toward God.
 world_word: pistis
 false_friend:
 - intellectual assent to a list of doctrines
@@ -46,15 +46,13 @@ senses:
     - and someone with only a few words for it can be genuinely turned. Faith is the turning, not the
     words.
   translational: "Isn't faith just believing the right things, maybe even against the evidence? This world put faith elsewhere. It was the soul's own turn toward God, which formation deepens and does not replace."
-quick_meaning: Not agreeing with claims - the soul's first real turn toward God.
+quick_meaning: Not bare agreement with claims - the soul's first real turn toward God.
 distortion_risk: high
 use_note:
   means: "Pistis meant the soul's first real turn toward God, the foundation gnosis builds on, compatible with unresolved questions."
   not_for:
-    - "describing it as assent to a list of doctrines"
+    - "describing it as bare assent to a list of doctrines"
     - "presenting it as certainty with no unresolved questions"
   years: {from: 180, to: 248}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex037, "Faith / Pistis") at Mark's direction, as a
-draft, not a final version.

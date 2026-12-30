@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.socrates-he
-  locus: II (Constantius II's councils); IV (Valens)
+  locus: II (Constantius II's councils); IV (Valens); IV.30 (Auxentius, "ordained bishop of that church by the Arians", cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 14237-14239)
   license: public-domain
 - source_id: ijc.source.sozomen-he
   locus: VII.4 (the Theodosian reversal)
@@ -35,17 +35,10 @@ relations:
 name: Imperial Religious Policy Oscillation [2A - ongoing/external]
 kind: ongoing
 matrix_cell: 2A
-description: "The alliance was never stable for long. Under Constantius II (sole ruler 353-361) and Valens (East, 364-378), the Homoian confession was the empire's own. It was pressed at the twin councils of 359 and Constantinople 360. Bishops who refused were deposed and exiled. Under Theodosius (from 380) the Nicene confession was set up again, by the same means. In the world's own experience, imperial favor is not given once and kept. One emperor could confirm a bishop. The next could exile him. A third could restore him. So in those decades, office alone could not settle who rightly held a see. Its pressure grows sharper with each reversal. It does not fall evenly."
+description: "The alliance was never stable for long. Under Constantius II (sole ruler 353-361) and Valens (East, 364-378), the Homoian confession was the empire's own. It was pressed at the twin councils of 359 and Constantinople 360. Bishops who refused were deposed and exiled. Under Theodosius (from 380) the Nicene confession was set up again, by the same means. In the world's own experience, imperial favor is not given once and kept. One emperor could confirm a bishop. The next could exile him. A third could restore him. So in those decades, office alone could not settle who rightly held a see. Its pressure does not fall evenly."
 manifestations:
 - the Dated Creed of 359 and the twin councils - a confession pressed on West and East at once
-- Milan's own see held by a Homoian appointee for roughly two decades before Ambrose
+- Milan's own see held by a Homoian bishop for roughly two decades before Ambrose
 - exiles under Valens and restorations after - office following the reigning confession
 - the Thessalonica law - the same machinery, direction reversed
 ---
-Rebuilt from the reviewed Doc_08 Force 2A-1 - connected to five of the
-six gravities (the inverted table's own maximum). Cross-cell: sharpens
-2B-1 (each reversal reopens who settles the question) and produces
-3B-1 at delay (the imperial-proximity logic Canon 28 invokes).
-canon_cells: F3-E (did the empire change what you were - the honest
-answer includes being changed BY it, in both directions) and F1-I (what
-did you argue about - the argument's whole institutional weather).

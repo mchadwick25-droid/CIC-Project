@@ -16,13 +16,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.athanasius-de-incarnatione
-  locus: 1-10, 54
+  locus: "1-10, 54; 54.3 (He was made man that we might be made God; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 18743-18744)"
   license: public-domain
 - source_id: alx.source.clement-stromateis
   locus: VII
   license: public-domain
 - source_id: alx.source.athanasius-contra-arianos
-  locus: I.37-38
+  locus: "I.37-38; I.37 (the so called sons from virtue and grace received the Spirit by participation and were not sons by nature; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 43570-43577); I.43 (because of our relationship to His Body we too have become God's temple; lines 43849-43852); II.70 (man had not been deified if joined to a creature; lines 49728-49730)"
   license: public-domain
 retrieval:
   tier: 1
@@ -42,12 +42,7 @@ senses:
   informational: The soul genuinely shares in God's life, placed carefully between two refused errors -
     a soul merely near God across a gap that never closes, and a soul dissolved into God with nothing left
     to share.
-  evidential: 'Athanasius''s formula, verbatim: "For He was made man that we might be made God" (De
-    Incarnatione 54) ties participation directly to the Logos''s full divinity; without it, to
-    participate in Christ would be to participate in a mere creature. The qualifier that we share by grace
-    and not by nature comes not from De Inc. 54 itself but from Contra Arianos I.37-38, where those called
-    sons "from virtue and grace" are said to have "received the Spirit by participation" and not to be
-    "sons by nature".'
+  evidential: "Athanasius wrote, \"For He was made man that we might be made God.\" This ties our sharing to the Word being fully God. If He were a creature, sharing in Him would be sharing in a creature. Athanasius also says that those called sons by grace received the Spirit by participation, and are not sons by nature."
   personal: "Never alone: the soul shared in Christ with the whole community."
   translational: "'Isn't that just closeness to God?' - no; this world meant real sharing in God's life, not mere nearness to it."
 quick_meaning: Real sharing in God's own life, not mere nearness to it.
@@ -59,5 +54,5 @@ use_note:
     - "saying the creature dissolves into the divine"
     - "claiming creatures share God's life by nature rather than by grace"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---

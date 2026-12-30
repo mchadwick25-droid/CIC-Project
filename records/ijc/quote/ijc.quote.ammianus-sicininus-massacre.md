@@ -42,28 +42,10 @@ relations:
 - {type: illustrates, target: ijc.figure.damasus}
 - {type: associated-with, target: ijc.quote.socrates-damasus-election}
 use_note:
-  means: "The pagan historian Ammianus reports that partisans of Damasus and Ursinus fought for Rome's bishopric, and 137 bodies were found one day in a church."
+  means: "The historian Ammianus reports that partisans of Damasus and Ursinus fought for Rome's bishopric, and 137 bodies were found one day in a church."
   not_for:
     - "a claim that the 366 conflict was a dispute over doctrine"
     - "a claim that Damasus gained the see without violence by his partisans"
   years: {from: 378, to: 391}
-  status: reviewed
+  status: provisional
 ---
-Text verified verbatim against the vendored file from a
-raw djvu OCR scan (two mechanical corrections made against the scan's
-own visible artifacts, not the text itself: "1 2." and "1 4."-style
-paragraph-number splits closed to "12."/"14.", and no other correction
-needed in this passage). This is the pagan historian's own fuller
-account this build's record set had, until now, referenced only at
-second hand - the vendored npnf202 file's own editorial endnote to
-Socrates IV.29 quoting Ammianus's casualty figure directly, not
-Ammianus's own prose. Ammianus's own text is now vendored
-(cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt) and this
-record supersedes that second-hand route for the 137-casualty figure,
-which ijc.figure.damasus and ijc.quote.socrates-damasus-election both
-carry - both records' own notes on this point should be read alongside
-this one now that the primary text stands behind it directly. An
-outside, hostile-to-neither-party witness corroborating the same
-event Socrates records from inside the church: the two accounts agree
-on the fact of mass violence over "simply as to who should be bishop,"
-Socrates naming no casualty count and Ammianus supplying one.

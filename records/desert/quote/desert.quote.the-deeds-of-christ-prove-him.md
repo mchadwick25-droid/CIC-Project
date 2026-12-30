@@ -25,7 +25,7 @@ modern_rendering: >-
   Christ prove him to be God, come to earth for the salvation of men.
 speaker_or_author: desert.figure.antony
 license: verbatim
-modern_lens_note: "\"Proof\" here is not evidential in the modern sense - Antony is not offering testimony to be weighed but pointing to deeds he treats as self-evidently divine. The ellipsis marks two omitted sentences of rebuke to the philosophers, not a change of subject."
+modern_lens_note: "\"Proof\" here is not a case weighed in court. Antony tells the philosophers that the same men who wrote of the Cross wrote of the resurrection. He bids them read the Scriptures and see. The ellipsis marks one omitted sentence of rebuke to the philosophers, not a change of subject."
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,10 +46,5 @@ use_note:
     - "proof as facts weighed like a case in court"
     - "a habit of argued apologetics among desert monks, drawn from one disputation"
   years: {from: 313, to: 356}
-  status: reviewed
+  status: provisional
 ---
-The resurrection and the healings named together as the ground of the claim, in a
-desert participant's own reported argument. desert.dw.writings had carried this world's
-answer to "what did you actually have about Jesus" as a statement about Scripture -
-the same books as the wider church, used a verse at a time. This is the other half of
-that answer: what they thought those books showed.

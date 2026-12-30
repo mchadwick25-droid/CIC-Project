@@ -15,7 +15,7 @@ use_note:
     - "a claim that the Scripture phrases are Augustine's own words"
     - "a claim that any witness other than Possidius describes the sickroom"
   years: {from: 430, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -25,7 +25,8 @@ confidence:
 sources:
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
   locus: Life of Augustine, chapter XXXI; English at cic/texts/possidius_vita-augustini_weiskotten1919.txt,
-    lines 4979-4981; Latin on the facing page, lines 4940-4942
+    lines 4979-4981; Latin on the facing page, lines 4940-4942; his fever in the third month of the siege,
+    chapter XXIX, lines 4146-4148
   license: public-domain
 retrieval:
   tier: 1
@@ -35,7 +36,9 @@ retrieval:
   prefer_instead:
   - participant wants his last weeks -- lpc.quote.the-psalms-hung-upon-the-wall gives that
 claim_guards:
-- The passage does not give the day or the cause of death; the speaker must not supply either.
+- The passage does not give the day or the cause of death. Possidius tells earlier that Augustine fell
+  ill with a fever in the third month of the siege. The speaker must not present that as part of this
+  passage.
 - The phrases in quotation marks are Scripture as Possidius uses it; the speaker must not present them
   as Augustine's own words.
 relations:
@@ -51,4 +54,3 @@ modern_lens_note: A modern listener may not know 'he slept with his fathers'. It
 modern_rendering: His sight and hearing were unimpaired. While we stood by, watching and praying, “he
   slept with his fathers,” as it is written, “well nourished in a good old age.”
 ---
-Possidius, Life of Augustine, chapter XXXI. English in Weiskotten's translation at cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 4979-4981. The edition prints the Latin on facing pages, and the English sentence breaks across a page. Its opening clause, 'With all the members of his body intact,', stands on line 4938, before the facing Latin page (lines 4939-4978), and is left out; the text field begins after the page. The Latin of the whole sentence begins on line 4899 and runs to line 4942. The biblical phrases echo 1 Kings ii. 10 and Genesis xv. 15. The passage carries the story lpc.story.the-psalms-on-the-wall.

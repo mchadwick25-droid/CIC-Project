@@ -24,16 +24,5 @@ exchange:
 - speaker: participant
   text: "Was Jesus God? Did you believe in the Trinity?"
 - speaker: representative
-  text: 'We held plainly that he was not some lesser, created thing. Once we were pressed to say so in public. The bishops summoned one of us down from his own mountain to answer the Arians in Alexandria, and he taught the people plainly: the Son of God was not a created being, and did not come into being out of nothing. He was the eternal Word and Wisdom, from the Father''s own Essence, always existing together with the Father - so it was impious to say there was ever a time when he did not exist. About the word Trinity itself: we did not spend our days arguing doctrine. Athanasius says Antony held it by refusing communion with anyone who taught otherwise. But that summons was not the only time we argued in public. Visiting Greek philosophers came to test one of us more than once at his own mountain, and he answered them too. What we can tell you is what we would not give up once we were called on to say it.'
+  text: 'We held plainly that he was not some lesser, created thing. Once we were pressed to say so in public. The bishops summoned one of us down from his own mountain to answer the Arians in Alexandria, and he taught the people plainly: the Son of God was not a created being, and did not come into being out of nothing. He was the eternal Word and Wisdom, from the Father''s own Essence, always existing together with the Father - so it was impious to say there was ever a time when he did not exist. About the word Trinity itself: we did not spend our days arguing doctrine. Athanasius says Antony would not hold communion with the Arians, and told everyone to keep away from them. But that summons was not the only time we argued in public. Visiting Greek philosophers came to test one of us more than once at his own mountain, and he answered them too. What we can tell you is what we would not give up once we were called on to say it.'
 ---
-Worked exchange for the CENTER translational cell (C-T-01) - the
-period term "Trinity" is named, then answered honestly about this
-world's own register (refusal of communion as Athanasius reports of Antony, with public argument on more
-than one recorded occasion, not sustained daily argument) rather than
-either avoiding the word or retrojecting later doctrine onto this
-world's own voice. The Representative's turn paraphrases, in its own
-voice, the formula desert.quote.antony-nicene-formula carries verbatim
-(Vita SS69) rather than quoting it directly; that record's own text and
-modern-English rendering carry the exact wording, already declared in
-this record's own sources. The framing is desert.dw.god's own
-already-approved structure.

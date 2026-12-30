@@ -1,0 +1,2 @@
+Sentences read: 28 | supported+fair: 28 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read and found sound, no change. text matches NPNF Homily VII on 1 John, section 8 (npnf107, lines 15527-15531); the Latin (Migne-Garnier, lines 50812-50829) reads 'et mango blanditur', so 'slave-dealer' in modern_rendering is faithful; lens note, use_note and guards stand on the passage.

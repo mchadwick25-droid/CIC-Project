@@ -17,10 +17,10 @@ sources:
   locus: whole work
   license: public-domain
 - source_id: ijc.source.lactantius-de-mortibus
-  locus: 44-48
+  locus: 24 (on taking power, he restores the Christians to their worship; cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, line 10337); 44-48
   license: public-domain
 - source_id: ijc.source.eusebius-historia-ecclesiastica
-  locus: X.5-7
+  locus: X.5-7 (X.6, the emperor's letter to Caecilianus granting money to the clergy; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 50766-50772)
   license: public-domain
 names:
 - name: Constantine
@@ -33,19 +33,5 @@ dates:
   floruit: 'victor at the Milvian Bridge 312; the Milan agreement 313; convened Nicaea 325; dedicated
     Constantinople 330'
 narratable: true
-bridge_line: "He was the emperor who stopped the hunt for the church and began to fund it. His alliance made a bishop's office a power the state had to reckon with."
+bridge_line: "He was the emperor who gave the Christians in his lands back their worship and began to fund the church. His alliance made a bishop's office a power the state had to reckon with."
 ---
-The world's initiating figure. Both conversion accounts (the dream in
-Lactantius, the vision in Eusebius) are carried at
-ijc.contested.constantine-conversion, never harmonized; his own claimed
-place in the church's order (the "bishop of those outside" remark) at
-ijc.contested.bishop-of-those-outside. Author-gravity caution on every
-every detail drawn from Eusebius of Caesarea's Vita (not to be
-confused with Eusebius of Nicomedia, named two sentences below - two
-different men sharing one name, the exact hazard
-ijc.figure.eusebius-caesarea exists to guard against): the Vita is a
-posthumous panegyric with documented silences (Crispus and Fausta, 326,
-simply omitted - Barnes 1981 is the referenced treatment). His deathbed
-baptism was by Eusebius of Nicomedia, a Homoian-leaning bishop - a fact
-worth having exactly right if raised, and an early instance of the
-establishment's own doctrinal instability.

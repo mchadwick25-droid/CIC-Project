@@ -30,7 +30,7 @@ modern_rendering: >-
 speaker_or_author: Origen of Alexandria, Against Celsus
 license: verbatim
 modern_lens_note: >-
-  The argument is about sincerity, not about evidence in the modern sense: nobody dies for what they know they made up. That is a real argument and it is also a limited one - it establishes that the disciples believed it, which is not the same as establishing that it happened, and Origen does not claim otherwise here.
+  The argument is about sincerity, not about evidence in the modern sense: nobody dies for what they know they made up. That is a real argument and it is also a limited one - it establishes that the disciples believed it, which is not the same as establishing that it happened. Origen himself still calls it a clear and unmistakeable proof of the fact.
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,22 +46,21 @@ use_note:
   means: "Origen, answering Celsus in Contra Celsum II.56, argues that the disciples' dangerous, courageous preaching proves they did not invent the resurrection."
   not_for:
     - "a claim that Origen offers eyewitness or independent testimony to the resurrection rather than an inference from the disciples' conduct"
-    - "a claim that the argument proves the resurrection happened, rather than that the disciples sincerely believed it"
+    - "the argument as proof for everyone, when Origen gives it as his own judgment ('I hold') against a critic"
     - "Athanasius's argument from Christians' fearlessness of death"
   years: {from: 248, to: 248}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Origen, late in life at Caesarea, answers the pagan Celsus, who called the resurrection a conjurer's
     trick.
   source_says: "Jesus died in public, so he could not slip away like legendary heroes. The disciples' dangerous preaching shows they did not invent the rising."
   historians_conclude:
-    text: "Origen wrote Against Celsus at Ambrose's request, replying to Celsus's A True Discourse. He answers one charge from the disciples' conduct."
+    text: "Origen wrote Against Celsus at Ambrose's request, answering Celsus's A True Discourse. He answers one charge from the disciples' conduct."
     confidence: Documented
   contributes: It shows the resurrection defended by public reasoning against an outsider.
-  whose_view: Origen's own case, made outside Alexandria. His writings dominate the record, so it is not
-    automatically the community's.
-  open: "It infers belief from conduct, not eyewitness testimony."
-  reads_differently_today: "Nobody dies for a story they made up. That shows they believed it, not that it happened; Origen claims no more."
+  whose_view: "Origen's case, made outside Alexandria. Much of what we have is his, so it is not automatically the community's."
+  open: "It argues from conduct, not eyewitness testimony."
+  reads_differently_today: "Nobody dies for a made-up story. That shows belief, not that it happened. Origen calls it clear proof of the rising."
   sources:
     setting: alx.source.origen-contra-celsum, record body (written in Caesarea, c. 248); Contra Celsum
       II.55-56, anf04 lines 41560-41593
@@ -73,11 +72,3 @@ reading_card:
     open: alx.quote.a-doctrine-they-would-not-have-taught, use_note.not_for
     reads_differently_today: alx.quote.a-doctrine-they-would-not-have-taught, modern_lens_note
 ---
-alx.dw.resurrection has cited this argument since it was written and could
-not show it: C-E was served by that witness alone, with no quote and no story, which the Program
-Spec's coverage rule forbids ("never only propositional records").
-
-Kept unedited to its full length because the qualification is inside the sentence. Origen says "I
-hold to be" - he is offering a judgment, in a debate, against a named opponent who had just
-accused him of a conjuring trick. Trimming to "a doctrine which they would not have taught" would
-turn an argument into an assertion.

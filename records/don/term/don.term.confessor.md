@@ -27,7 +27,9 @@ sources:
   locus: the same conventions in Macrobius's letter
   license: public-domain
 - source_id: don.source.acta-saturnini-abitinian-martyrs
-  locus: the model of a faithful confessor under interrogation
+  locus: the model of a faithful confessor under interrogation; the faithful answer the proconsul with one voice
+    that they are Christians, and the confessors held in prison (cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt,
+    lines 1722-1726 and 2039-2046)
   license: public-domain
 retrieval:
   tier: 3
@@ -47,12 +49,11 @@ false_friend:
 - someone who confessed a crime or made an admission
 - a lesser rank of martyr, rather than a different outcome of the same test
 senses:
-  informational: One who suffered for the faith and survived. The status matters here because the martyr narratives
-    are built around exactly the moment a confessor is made -- steadfastness under interrogation -- and because
-    a community that defines itself by having suffered has living witnesses as well as dead ones.
-  evidential: Poorly developed in this build. The genre observation is solid (Doc_02 SS4); the specific claim
-    Doc_03 makes, that confessor status sat in tension with martyr commemoration, is asserted in one line and
-    never evidenced. Anyone using this term should say that the interesting part of it is unsupported here.
+  informational: One who suffered for the faith and survived. This matters here. Some of our martyr accounts
+    turn on the very moment a confessor is made, when a person stands firm under questioning. And a people who
+    know themselves by what they suffered have living witnesses as well as dead ones.
+  evidential: We teach it from our martyr accounts. The Acts of the Abitinian martyrs, which we read, call the
+    faithful held in prison confessors, though we cannot be sure their teller was one of us. They show them answering the proconsul with one voice that they are Christians.
   personal: A confessor was a living witness of the suffering we told at the grave.
   translational: '''A confessor is a priest you confess to'' -- a different word. Here it names someone
     who was tested and did not yield, and who then lived on inside the community his steadfastness helped
@@ -66,6 +67,5 @@ use_note:
     - "a claim that a confessor is someone who admitted a crime"
     - "a claim that a confessor is a lesser rank of martyr rather than a different outcome of the same test"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 011 (Tier 3, 'No change'). FLAGGED AS THIN -- the thinnest entry on the roster. Doc_03's one-line claim about a confessor/martyr tension is carried as an unevidenced assertion and named as such in divergence_note and senses.evidential rather than developed.

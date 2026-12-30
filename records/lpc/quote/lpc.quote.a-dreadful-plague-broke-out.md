@@ -14,7 +14,7 @@ use_note:
     - "a claim that Pontius is an outside witness, since he wrote in praise of his bishop"
     - "a claim that 'their own friends' means companions rather than the household and kin the Latin names"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -53,9 +53,7 @@ text: Afterwards there broke out a dreadful plague, and excessive destruction of
   the pity of the passers-by for themselves.
 speaker_or_author: lpc.figure.pontius
 license: verbatim
-modern_lens_note: A modern listener may hear 'their own friends' as companions. The Latin, suos, means
-  their own people, family and household; in the English of the translation, 'friends' still meant kin.
-  Pontius is describing a city where people put out their own sick and left the dead in the streets.
+modern_lens_note: "A modern listener may hear 'their own friends' as companions. The Latin, suos, means their own people, family and household. Pontius is describing a city where people put out their own sick and left the dead in the streets."
 modern_rendering: Afterwards a dreadful plague broke out. The huge destruction of a hateful disease invaded
   the houses of the trembling people, one after another. Day by day, with sudden attack, it carried off
   countless people, each from his own house. Everyone shuddered and fled, and shunned the contagion. They
@@ -64,4 +62,3 @@ modern_rendering: Afterwards a dreadful plague broke out. The huge destruction o
   made the passers-by think of the same fate, which would be theirs in turn. So they begged pity from
   them for themselves.
 ---
-Pontius, Life and Passion of Cyprian, section 9. English in the ANF translation at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27939-27949. Latin in Hartel's edition at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 40782-40791 (OCR text). The section's first sentence, 'Still, if it seem well, let me glance at the rest', is left out. The passage carries the story lpc.story.the-plague-and-the-enemies.

@@ -30,17 +30,11 @@ concedes: The letter is real, early, and genuinely from the Bethlehem circle; as
 divergence_partners:
 - hal.source.jerome-ep46
 use_note:
-  means: "The claim that Epistula 46 is the authentic composition of Paula and Eustochium is contested, since the letter's style and learning are Jerome's own."
+  means: "The claim that Epistula 46 is the authentic composition of Paula and Eustochium is contested, since the letter's style and learning are held to be Jerome's own."
   not_for:
     - "quoting Ep. 46 as the women's own words"
     - "presenting its authorship as settled in either direction"
     - "dismissing it as worthless as showing anything"
   years: {from: 386, to: 404}
-  status: reviewed
+  status: provisional
 ---
-Doc_01 Open Issue 3, formalized at Doc_02 and carried at full strength: the
-one text under the women's names is the one scholarship assigns to Jerome.
-Consequence: no record in this corpus may quote Ep. 46 AS Paula's or
-Eustochium's words; it may be quoted as the community's (Jerome-penned)
-public voice with the attribution contest stated. Pairs with
-hal.search.womens-own-texts and hal.limit.f5-women-own-words.

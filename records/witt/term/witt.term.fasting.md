@@ -25,6 +25,9 @@ sources:
 - source_id: witt.source.luther-small-catechism
   locus: the Small Catechism -- fasting 'excellent disciplines for the body'
   license: public-domain
+- source_id: witt.source.luther-eight-wittenberg-sermons
+  locus: the Eight Wittenberg Sermons, fourth sermon (Of Meats) -- the sick may eat what they like; toward the weak 'we must bear patiently with them'
+  license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
     the Augsburg Confession -- 'we do not condemn fasting in itself, but the traditions which prescribe
@@ -65,10 +68,11 @@ senses:
     justify, but in order to curb the flesh.'' At the table the line is drawn by the neighbor: if it
     would harm you or you are sick, eat what you like, ''and if any one takes offence, let him be offended''
     -- but toward the weak, ''we must bear patiently with them and not use our liberty.'''
-  evidential: Attested at both catechisms, the confession's own defense of the practice, and the Apology,
-    read this pass.
-  personal: Fasting stays with us as a free bodily discipline against complacency, its calendar of required
-    meats refused as a 'must,' and its actual use governed by the weak neighbor.
+  evidential: Both of our catechisms say this. So does our confession, where it defends the practice,
+    and so does the Apology.
+  personal: Fasting stays with us as a free bodily discipline to curb the flesh, so we do not grow secure
+    and careless. Its calendar of required meats is refused as a 'must,' and its actual use is governed
+    by the weak neighbor.
   translational: 'Do not assume we abolished fasting or made eating meat a badge: we mean fasting kept
     as a free bodily discipline, the calendar of required meats refused, and the freedom to eat governed
     by the weak neighbor.'
@@ -80,8 +84,5 @@ use_note:
     - "a claim that Wittenberg abolished fasting, or made eating meat a badge of identity"
     - "Christian liberty broadly"
   years: {from: 1522, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 8.6 (fasting / meats, Tier 2 ↑ from Doc_03's estimate of 3). Register emic. Doc_06 tags: [SC][RT][DR]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

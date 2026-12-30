@@ -19,6 +19,9 @@ sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "Vita Antonii SS68 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32908-32914)"
   license: public-domain
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "Vita Antonii SS69 (Antony goes down to Alexandria and denounces the Arians before the people; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32917-32935)"
+  license: public-domain
 text: >-
   And he was altogether wonderful in faith and religious, for he never held communion with the Meletian schismatics, knowing their wickedness and apostacy from the beginning; nor had he friendly dealings with the Manichæans or any other heretics; or, if he had, only as far as advice that they should change to piety. For he thought and asserted that intercourse with these was harmful and destructive to the soul.
 modern_rendering: >-
@@ -30,7 +33,11 @@ modern_rendering: >-
 speaker_or_author: Athanasius, Life of Antony
 license: verbatim
 modern_lens_note: >-
-  This is what deciding a disputed question looked like here, and it is not what a modern reader expects: not a council, not an argument, but a refusal of table-fellowship. 'Held communion' means sharing the eucharist, so the boundary is drawn at the meal rather than in a document. Note also the qualification Athanasius adds and does not have to - 'or, if he had, only as far as advice'.
+  Here a disputed question is met in who shares fellowship with whom. Antony would not hold
+  communion with the Meletian schismatics. That is where he drew the line. He could also argue. In
+  the next section he goes down to Alexandria and speaks against the Arians before the people.
+  Note also what Athanasius adds for the Manichaeans and other heretics: 'or, if he had, only as
+  far as advice'.
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,18 +53,8 @@ use_note:
   means: "Athanasius states that Antony never held communion with the Melitian schismatics and dealt with Manichaeans and heretics only to urge them toward piety."
   not_for:
     - "a total refusal of all contact, when the text allows advice toward conversion"
-    - "a council or formal ruling rather than refusal of eucharistic fellowship"
+    - "a council or formal ruling, when the text tells of a refusal of communion"
     - "Antony's stance as independent of Athanasius's own anti-Melitian purposes"
   years: {from: 356, to: 362}
-  status: reviewed
+  status: provisional
 ---
-This record fills canon cells F1-E and F3-P together - one passage genuinely answers both.
-desert.dw.councils cites SS68 for Antony's rejection of Melitian and Arian teaching;
-desert.dw.melitian-power cites the same section for never holding communion with the schismatics;
-neither has a quote of its own.
-
-Kept whole because the last clause is what makes it evidence rather than slogan: the refusal is
-total AND it leaves a door open for advice. A voice that quoted only the refusal would be
-reporting this world more harshly than its own source does.
-
-The text field carries "Manichæans" matching the vendored edition's own ligature exactly.

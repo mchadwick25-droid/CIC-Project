@@ -1,0 +1,2 @@
+Sentences read: 19 | supported+fair: 19 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf108, Psalm LI section 5 (lines 9114-9117) once the editor's bracketed note at line 9116 is set aside (the record's divergence_note already marks it as the editor's); rendering faithful; guards true: no rite, no lapsed group, Nathan named but not told.

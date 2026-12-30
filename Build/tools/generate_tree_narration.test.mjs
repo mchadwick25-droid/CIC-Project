@@ -488,7 +488,7 @@ const sevenEntries = SEVEN.map(([written, say]) => ({ written, say, form: 'respe
 
 test('pronunciation list: Eusebius and Caesarea in plain letters; the other five of the first seven are said as written', () => {
   const list = loadPronunciations();
-  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), [['Eusebius', 'Yoosebius'], ['Caesarea', 'Sesarea'], ['Gaul', 'Gaul'], ['Toledo', 'Tolaydo'], ['Melitius', 'Melishius']]);
+  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), [['Eusebius', 'Yoosebius'], ['Caesarea', 'Sesarea'], ['Gaul', 'Gaul'], ['Toledo', 'Tolaydo'], ['Melitius', 'Melishius'], ['Serugh', 'Seroog'], ['Baradaeus', 'Baradeeus'], ['Qenneshre', 'Ken Neshray'], ['quqoye', 'kukoyay']]);
   assert.ok(list.entries.every((e) => e.form === 'respelling' && !/[A-Z]{2,}|-/.test(e.say)), 'plain letters: no capitals, no hyphens');
   for (const n of ['Origen', 'Hexapla', 'Rufinus', 'Decius', 'Nazianzus']) assert.ok(list.asWritten.includes(n), n);
   assert.ok(list.paragraphPause);
@@ -542,7 +542,7 @@ test('the built worlds that play their brief narrate their census brief and are 
   const story = () => JSON.stringify({ orientation: { story: [{ text: 'The world narration.' }] } });
   assert.equal(narrationTextFor(m, { existsFn: () => true, readFn: story }), 'The brief.');
   assert.equal(hasOwnWorldStory(m, { existsFn: () => true, readFn: story }), false);
-  const other = { id: 'desert-monasticism', longDescription: 'Old text.' };
+  const other = { id: 'gallic-monastic-ascetic-christianity', longDescription: 'Old text.' };
   assert.equal(narrationTextFor(other, { existsFn: () => true, readFn: story }), 'The world narration.');
   assert.equal(hasOwnWorldStory(other, { existsFn: () => true, readFn: story }), true);
 });

@@ -13,11 +13,13 @@ confidence:
   formation_confidence: Documented
   divergence_note: "Documented for the doctrine and court-level institutions of the two governments (witt.gravity.two-governments); a COVERAGE divergence, not a confidence one, applies to the gravity's own organizing strength across the whole window, not drawn on in this turn."
 sources:
-  - {source_id: witt.term.we-are-all-priests, locus: "'through baptism all of us are consecrated to the priesthood'; the father a priest in his house; the public office fenced - 'unless he be regularly called'", license: public-domain}
+  - {source_id: witt.term.we-are-all-priests, locus: "'through baptism all of us are consecrated to the priesthood'; the public office fenced - 'unless he be regularly called'", license: public-domain}
   - {source_id: witt.term.pastor, locus: "the catechism 'addressed to all pastors and preachers,' its own rebuke of negligence; pastors owed honour and a living; married, 'to avoid these open scandals'", license: public-domain}
   - {source_id: witt.term.calling, locus: "'no one should publicly teach in the Church or administer the Sacraments unless he be regularly called'; 'I was regularly called by the Council to preach in this place'", license: public-domain}
   - {source_id: witt.gravity.two-governments, locus: "'these people need no secular sword or law... no prince, king, lord, sword, or law would be needed'; 'lawful civil ordinances are good works of God'", license: public-domain}
   - {source_id: witt.term.the-two-governments, locus: "'God has ordained the two governments; the spiritual... and the secular, which restrains the unchristian and wicked'; 'we have the jus verbi, but not the executio'", license: public-domain}
+  - {source_id: witt.source.luther-open-letter-to-the-christian-nobility, locus: "'Through baptism all of us are consecrated to the priesthood'; priests 'neither different from other Christians nor superior to them, except' in office (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 2175-2177, 2245-2256)", license: public-domain}
+  - {source_id: witt.source.melanchthon-augsburg-confession, locus: "Article XXIII: 'our priests were desirous to avoid these open scandals, they married wives' (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 708-715)", license: public-domain}
 canon_question_id: _fleet.canon.f3-i-01
 tags: [authority]
 exchange:
@@ -26,11 +28,11 @@ exchange:
 - speaker: representative
   text: >-
     Two answers held together for us, and neither canceled the other. Through baptism, every one of us
-    was consecrated a priest, and a father was a priest in his own house, so no estate among us stood
+    was consecrated a priest, so no estate among us stood
     higher than another before God. But that claim had a fence. No one was to preach publicly or give
     the sacraments simply because he wished, since that office belonged to whoever was regularly called
-    to it. Our founder said he had been regularly called by the Council to preach there. A pastor, once
-    called, was usually married, and the people owed him honor and a decent living. Our household book
+    to it. Our founder said he had been regularly called by the Council to preach there. Our priests had married
+    wives, to avoid open scandal, and the people owed a pastor honor and a decent living. Our household book
     rebuked him openly, in print, when he was lazy, and it named some pastors negligent through pride
     of learning and others through sheer sloth. We also held a second kind of authority, the sword and
     not the pulpit. God rules in two ways, we said. Through the Word he makes Christians and governs the
@@ -39,4 +41,3 @@ exchange:
     compel, and the sword had the right to compel but not to speak for the conscience. Who held authority
     among us depended on which of these two rules the question was asking about.
 ---
-Authority exchange that holds two claims apart: the priesthood of all the baptized with the fence at the public office, and the sword and the Word as God's two rules. Each claim is drawn from the cited term and gravity records. The turn does not narrate the 1525 or 1555 political history behind the sword's settlement; the 1525 writings sit in the 1525 quote records. We-voice throughout; no self-naming.

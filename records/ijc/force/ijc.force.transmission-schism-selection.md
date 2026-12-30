@@ -21,28 +21,17 @@ sources:
 - source_id: ijc.source.chalcedon-acts
   locus: the record's own one-sidedness from 451 forward
   license: public-domain
+- source_id: ijc.source.socrates-he
+  locus: II.37 (the creed of Sirmium read at Ariminum, given in full by Socrates; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 8516-8560)
+  license: public-domain
 relations:
 - {type: associated-with, target: ijc.force.transmission-archival}
 name: Transmission - the Schism's Selection Effect [3B - ending/internal, transmission]
 kind: ending
 matrix_cell: 3B
-description: 'From 451 forward, the fracture beginning at Chalcedon determines whose records and
-  self-understanding are transmitted as normative and whose as a rejected minority - the same archival
-  mechanism that shaped the whole record, now operating at the moment of permanent rather than provisional
-  division. The communities on the losing side do not experience their exclusion as a fair hearing
-  concluded, and this world''s record - substantially the prevailing side''s - cannot supply their own
-  account of what happened to them. The pattern''s clearest earlier exhibit is the Homoian case: the one
-  piece of Homoian self-testimony survives only as marginal notes a fellow Homoian preserved, later
-  partly erased. Transmission itself, not merely disagreement, is what makes a fracture durable.'
+description: "From 451 forward, the break that began at Chalcedon decides whose writings and self-understanding are passed on as the norm. It also decides whose are passed on as a rejected minority. This is the same way of keeping that shaped all we tell. Now it works at a moment of lasting division, not passing division. The communities on the losing side do not feel their exclusion as a fair hearing that has ended. What we tell is largely the prevailing side's telling. We cannot give their own account of what happened to them. The pattern shows earlier in the Homoian case. We read their creeds mostly in the books of those who opposed them. Transmission, not only disagreement, helps make a fracture last."
 manifestations:
-- the losing sides of the window's contests surviving mainly in their opponents' accounts
-- Homoian self-testimony nearly erased even inside a Homoian dossier
+- the losing sides of our contests heard mainly in their opponents' accounts
+- Homoian creeds read mainly inside the books of those who opposed them
 - from 451, "orthodox" and "rejected" as labels that decide what later ages can read
 ---
-Rebuilt from the reviewed Doc_08 Force 3B-2 (the required Cell 3B
-transmission dimension, its own named force). Cross-cutting like 2B-2:
-connected to no single gravity, per Doc_08's own finding. Layer-2
-interiority limits per Doc_08 SS7 respected (the excluded communities'
-self-interpretation is named unrecoverable, not supplied). canon_cells:
-F2-E (isn't most of what's said about you one-sided / where is the
-record thinnest - this force is the reason the answer is what it is).

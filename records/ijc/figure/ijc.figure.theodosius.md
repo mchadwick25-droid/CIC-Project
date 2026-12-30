@@ -22,6 +22,12 @@ sources:
 - source_id: ijc.source.theodoret-he
   locus: V.17 (the penance, in its later dramatized telling)
   license: public-domain
+- source_id: ijc.source.augustine-city-of-god
+  locus: Book V.26 (Theodosius, laid hold of by the discipline of the church, did penance; npnf102 lines 11211-11217)
+  license: public-domain
+- source_id: ijc.source.paulinus-vita-ambrosii
+  locus: "Life of Ambrose, sec. 24 (the bishop barred him from the church until he did public penance, and he did not scorn it; cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt, lines 4358-4370, Latin at 4296-4315)"
+  license: referenced-only
 names:
 - name: Theodosius
   tag: in-world
@@ -33,13 +39,5 @@ dates:
   floruit: emperor 379-395; baptized at Thessalonica during illness 380; the "Cunctos populos" law 380;
     the massacre at Thessalonica and his public penance 390
 narratable: true
-bridge_line: "The emperor who made the Nicene faith the law of the empire. His soldiers killed a crowd at Thessalonica. Ambrose wrote that he dared not offer the sacrifice with him present. Two church historians, writing decades on, say the emperor did public penance."
+bridge_line: "The emperor who made the Nicene faith the law of the empire. His soldiers killed a crowd at Thessalonica. Ambrose wrote that he dared not offer the sacrifice with him present. Later tellers say the emperor did public penance. Augustine tells it, and so does Ambrose's secretary Paulinus. So do two church historians."
 ---
-The establishment's Nicene consolidator and Strand C's imperial
-counterpart. The penance episode is carried at two source layers,
-never mixed: Ambrose's own contemporary letter (Ep. 51 - the demand,
-with the affair's own words) versus Theodoret V.17 (the famous dramatic
-scene, a generation later, told to edify) - the story record
-(ijc.story.emperor-penance) holds the layers apart. The Thessalonica
-law's text reaches this build through Sozomen's report, not the Code
-itself (ijc.search.theodosian-code-english).

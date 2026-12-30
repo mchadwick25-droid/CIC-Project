@@ -26,11 +26,11 @@ modern_rendering: >-
 speaker_or_author: alx.figure.origen
 license: verbatim
 modern_lens_note: >
-  Real risk: 'first fruits' is an Old Testament offering term (the first and
-  best of a harvest, consecrated to God - Exodus 23:19) - a modern reader is
-  likely to hear it loosely as 'earliest' or 'best example' and miss the
-  consecration sense that makes this a claim about sanctity, not just
-  chronological priority.
+  Real risk: 'first fruits' is an Old Testament offering term. Origen himself
+  says first fruits are not the same as the first growth. They are offered
+  after all the fruits are ripe. A modern reader is likely to hear it loosely
+  as 'earliest' or 'best example' and miss the offering sense. In his image
+  the first fruits come last, and he uses them to rank the books.
 retrieval:
   tier: 2
   retrieve_when:
@@ -39,10 +39,10 @@ retrieval:
 use_note:
   means: "Origen, in his Commentary on John I.6, calls the Gospels the firstfruits of all Scripture and John's Gospel the firstfruits of the Gospels."
   not_for:
-    - "'firstfruits' as earliest written, when it is an offering term of consecration"
+    - "'firstfruits' as earliest written, when it is an offering term"
     - "a formal church ranking of the canon rather than one teacher's judgment"
   years: {from: 203, to: 254}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Origen, at Alexandria, opening his Commentary on John, written for Ambrose.
   source_says: No Gospel declares Christ's Godhead as plainly as John's. To grasp it one must lie on Jesus'
@@ -50,11 +50,11 @@ reading_card:
   historians_conclude:
     text: "Origen says Matthew, Mark and Luke do not declare Christ's Godhead as plainly as John does. So he ranks John first among the Gospels."
     confidence: Documented
-  contributes: It shows John's Word theology ranked first in their reading.
+  contributes: It shows John's Word theology ranked first in Origen's reading of the Gospels.
   whose_view: One teacher's judgment of rank, not a church ruling on the canon.
-  open: Only parts survive; books III and VII to IX are lost.
-  reads_differently_today: '''First fruits'' is an offering word: the best of the harvest given to God.
-    It means most holy, not earliest.'
+  open: Much of it is lost; Eusebius, a later teller, had only twenty-two of its books.
+  reads_differently_today: '''First fruits'' is an offering, given when all the fruit is ripe, unlike the
+    first growth. It does not mean earliest.'
   sources:
     setting: alx.source.origen-comm-john; Commentary on John I.4, anf09 lines 20455-20464; editor's note,
       anf09 line 24426
@@ -62,8 +62,6 @@ reading_card:
     historians_conclude: "anf09 Commentary on John I.4 (lines 20455-20464) and I.6 (lines 20556-20582)"
     contributes: alx.force.johannine-logos; alx.gravity.logos-unity
     whose_view: alx.quote.origen-gospel-firstfruits, use_note.not_for
-    open: alx.source.origen-comm-john, work field
-    reads_differently_today: alx.quote.origen-gospel-firstfruits, modern_lens_note
+    open: alx.source.origen-comm-john, work field; alx.source.eusebius-historia-ecclesiastica, HE VI.24.1, npnf201 lines 36018-36019
+    reads_differently_today: alx.source.origen-comm-john, Commentary on John I.4, anf09 lines 20465-20475; I.5, anf09 lines 20482-20486
 ---
-How the tradition ranked what it read: all Scripture, the Gospels its
-firstfruits, John the firstfruits of the Gospels. Verified verbatim.

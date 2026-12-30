@@ -23,11 +23,15 @@ confidence:
 sources:
 - source_id: don.source.optatus-against-the-donatists
   locus: the disputed consecration of Caecilian by Felix of Aptungi and the rigorist party's rival consecration
-    of Majorinus
+    of Majorinus; Book I.19, the charge against the consecrator pressed so that Caecilian's consecration might
+    be declared void, and those who opposed him refusing the basilica where Carthage gathered with him (optatus_against-the-donatists.txt,
+    lines 213-217); Book I.22, the petition of our bishops asking Constantine for judges (lines 255-265); Book
+    III.3, Donatus's question what the Emperor has to do with the Church (line 1904)
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
-  locus: the petition forwarded to Constantine through the governor Anulinus - this world's earliest institutional
-    act - and the Acta Purgationis Felicis
+  locus: the petition forwarded to Constantine through the governor Anulinus, and the Acta Purgationis
+    Felicis; Appendix XII, Anulinus's report that he sent on the two documents
+    given him by those who opposed Caecilian (optatus_against-the-donatists.txt, line 7338)
   license: public-domain
 - source_id: don.source.lucilla-and-the-second-unnamed-woman
   locus: the founding hostile narrative's own explanation of the rupture, and the sole channel for Lucilla
@@ -49,38 +53,14 @@ matrix_cell: 1B
 description: >-
   Felix of Aptungi consecrated Caecilian as bishop of Carthage. Felix was accused of being a traditor, one who had handed over the scriptures. In 311 or 312 those who held to the strict rule consecrated a rival bishop, Majorinus. From about 313 Donatus succeeded him, and our party takes its name from Donatus. This is the event that broke the church in two.
 
-  Our first act as a church came at the same moment, not decades later. We appealed to Constantine, through the governor Anulinus, who forwarded our petition. Optatus keeps its text.
+  From the very start we also appealed to Constantine. The governor Anulinus sent our papers on to him. Optatus keeps the text of a petition in which our bishops asked him for judges.
 
-  As we saw it, a man consecrated by a hand that had surrendered the scriptures cannot be a true bishop. A communion that accepts him can no longer be trusted on the one question that matters most. So the rival consecration was not a grab for power but the only answer that took the charge seriously.
+  As we saw it, a man consecrated by a hand that had surrendered the scriptures cannot be a true bishop. So we would not share communion with him. To us the rival consecration was not a grab for power. It was our answer to that charge.
 
-  Here our own line of bishops, basilicas and councils begins: a tainted line replaced with a clean one. Here the purity doctrine found its occasion. And here, at the very start, we already turned to the emperor, whose standing over the church we would go on refusing.
+  Here our own line of bishops, basilicas and councils begins: a tainted line replaced with a clean one. Here the purity doctrine found its occasion. And here, at the very start, we already turned to the emperor, whose claim over the church our bishop Donatus came to refuse.
 manifestations:
 - the accusation that Felix of Aptungi, consecrator of Caecilian, was a traditor
 - the rival consecration of Majorinus (311/312), succeeded from c. 313 by Donatus
-- the petition to Constantine forwarded through the governor Anulinus - this world's earliest institutional
-  act, at the founding moment itself
+- the petition to Constantine forwarded through the governor Anulinus, at the founding moment itself
 - a traditor-tainted ordination line replaced with a clean one, where the parallel hierarchy begins
 ---
-Re-derived from the cleared Doc_08 (Cell 1B, Force 1B-2, all three layers). CROSS-CELL CONNECTIONS
-(Doc_08 SS4, two of the eight). Connection 2: '1B-2 -> 2B-1 - the founding rupture produces the
-ongoing enacted rite: rebaptism as a repeated, individually-experienced practice is the
-institutional life of the traditio accusation, sustained across the whole window rather than a
-single founding act.' Connection 3: '1B-2 (313 Anulinus relatio) -> 2A-1 - this world's earliest
-turn to state adjudication arises at the identical founding moment as the schism itself, not decades
-into it, establishing from the very start the pattern of occasional pragmatic recourse to imperial
-power that Force 2A-1 documents across the whole window.' Both carried as precondition-for, with
-reciprocal enabled-by declared on don.force.sustained-purity-and-rebaptism and
-don.force.oscillating-imperial-policy. GRAVITY LINKAGE (Doc_08 SS5, Force Index row 1B-2): G1
-ministerial purity, G4 parallel hierarchy, and T1 principled refusal against pragmatic recourse -
-all three carried as precondition-for, Doc_08's own verbs being 'the specific triggering event that
-gives the doctrine its own founding-rupture occasion', 'the institutional expression of G1's own
-founding logic, from its own origin', and 'the earliest of this tension's own three instances,
-arising at the founding-dispute moment itself'. Reciprocal enabled-by declared on each gravity
-record. NOT CARRIED, PER DOC_08'S OWN DISAMBIGUATION: no link to G2 rebaptism. Doc_08 SS5's G2 entry
-states it explicitly - the Cyprianic inheritance is G2's ground, 'not 1B-2, which grounds G4's own
-institutional form rather than G2's own enacted rite directly'. The temptation to link a founding
-rupture to the rite it produces is exactly what that sentence forecloses, and this record honors
-the foreclosure. TWO CAUTIONS FROM THE WORLD_CORE KEPT IN VIEW: the doubled 311/312 date is carried
-as doubled, not resolved; and the Optatus who was Donatist bishop of Thamugadi is a different person
-from Optatus of Milevis, the Catholic polemicist whose narrative this force largely reaches us
-through. Canon_cells left empty, matching this world's gravity and force records generally.

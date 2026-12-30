@@ -23,7 +23,7 @@ sources:
   locus: Christian Liberty
   license: public-domain
 - source_id: witt.source.luther-earnest-exhortation-for-all-christians-warning
-  locus: Earnest Exhortation
+  locus: Earnest Exhortation -- the light of Christian truth, suppressed for a time by the pope, has again risen (opening)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: the Large Catechism
@@ -65,7 +65,7 @@ senses:
     against the pope's treasury of pardons. It is what our own Church is defined by: 'the congregation
     of saints, in which the Gospel is rightly taught.' We believe we have recovered it: 'the blessed Gospel,
     which by God's grace hath again risen.'
-  evidential: Attested from the founding Theses through the confession's own definition of the Church.
+  evidential: We say this from our founding Theses to our confession's definition of the Church.
   personal: >-
     This is the true treasure of the Church, set against the pope's treasury of pardons. We believed it
     had risen again in our own lifetime.
@@ -81,8 +81,5 @@ use_note:
     - "the Word broadly"
     - "Law and Gospel as a reading grammar"
   years: {from: 1517, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 3.2 (the Gospel, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

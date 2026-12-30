@@ -16,7 +16,20 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: VI.8, VI.23-26 (HIGH-risk screen applied)
+  locus: VI.8, VI.23-26 (HIGH-risk screen applied); VI.8.4-5 (Demetrius accused him bitterly and included
+    those who raised him to the presbyterate; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml,
+    lines 33217-33233); VI.23.4 (ordained in Caesarea on the way through Palestine; the decisions of church
+    leaders left for the Defense; same file, lines 35955-35963); VI.26 (removed to Caesarea, leaving the
+    school to Heraclas; same file, lines 36327-36335)
+  license: public-domain
+- source_id: alx.source.jerome-de-viris
+  locus: De viris illustribus 54 (ordained by Theoctistus and Alexander, he offended Demetrius, who wrote
+    everywhere to injure his reputation; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines
+    40533-40538)
+  license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: Commentary on John VI.1 (the storm in Alexandria; brought out of Egypt;
+    cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 24727-24734)
   license: public-domain
 retrieval:
   tier: 2
@@ -32,37 +45,39 @@ relations:
   target: alx.story.origen-daring-deed
 narrative_tier: 2
 narrative_tier_justification: Tier 2 (collected traditional material) for the structural facts (the departure,
-  the condemnation, the disruption - Widely Accepted); the particulars are Eusebius-mediated at HIGH author-gravity
+  the bitter accusation, the disruption - Widely Accepted); the particulars are Eusebius-mediated at HIGH author-gravity
   risk and are told here at structural level only, per the standing screen.
-tellable_as: the remembered rupture between the city's greatest teacher and its bishop
+tellable_as: the remembered rupture between the city's renowned teacher and its bishop
 text: >-
   For years the teacher and the bishop held together. Demetrius governed the
   church, Origen taught, and the school's fame filled the city. The break came
-  over authority. Traveling through Palestine, Origen was ordained a presbyter
-  by the bishops there - without his own bishop's consent. Demetrius condemned
-  the ordination, and the teacher with it. Origen left Alexandria for
-  Caesarea, around his forty-sixth year, and never taught in the city again.
-  The church kept both memories: the office that had to be honored, and the
-  teacher. What each man said, and with what
-  heart, the record does not let us hear. What remains is the wound itself.
-telling: "For years the teacher and the bishop held together. Demetrius governed our church and Origen taught, and the fame of the school filled the city.\n\nNearly all we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.\n\nThe break came over authority. On a journey through Palestine, Origen was ordained a presbyter by the bishops there. His own bishop had not agreed to it. Demetrius condemned the ordination, and the teacher with it.\n\nAround his forty-sixth year, Origen left Alexandria for Caesarea. He never taught in the city again.\n\nThe church kept both memories, the office that had to be honored and the teacher. What each man said, and with what heart, we cannot hear. We do not have the synods' rulings from the break."
-absent_detail: We have nearly every particular through Eusebius's selection, and he is an interested
-  narrator (an admirer of Origen, hostile to Demetrius's memory). The inner motives of both men are unrecoverable;
-  this telling deliberately refuses them. The synodal documents are lost.
+  into the open with an ordination. Traveling through Palestine, Origen was ordained a
+  presbyter by the bishops there, and this offended Demetrius. Demetrius
+  accused him bitterly, and those who had ordained him too. Origen left
+  Alexandria for Caesarea, around his forty-sixth year, and left the school in
+  the city to Heraclas. The church kept both memories: the office that had to
+  be honored, and the teacher. Origen later wrote of a storm in Alexandria,
+  and of being brought out of Egypt. Demetrius we hear only through others.
+  What remains is the wound itself.
+telling: "For years the teacher and the bishop held together. Demetrius governed our church and Origen taught, and the fame of the school filled the city.\n\nMost of what we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.\n\nThe break came into the open with an ordination. On a journey through Palestine, Origen was ordained a presbyter by the bishops there. This offended his own bishop. Demetrius accused him bitterly, and those who had ordained him too.\n\nAround his forty-sixth year, Origen left Alexandria for Caesarea. He left the school in the city to Heraclas.\n\nThe church kept both memories, the office that had to be honored and the teacher. Origen wrote later of a storm in Alexandria, and of being brought out of Egypt. Demetrius we hear only through others. Eusebius says church leaders gave rulings on the matter, but he wrote of them in another book."
+absent_detail: We have most particulars through Eusebius's selection, and he is an interested
+  narrator (an admirer of Origen, hostile to Demetrius's memory). Eusebius blames Demetrius's human weakness,
+  and Jerome his rage; both take Origen's side, and this telling deliberately does not settle either man's
+  motives. Eusebius wrote of the church leaders' rulings in another book, not in his History.
 modern_contrast: >
   A modern reader may reach for a 'persecuted genius vs. jealous institution'
   frame, or its mirror image, 'rogue teacher rightly reined in by legitimate
-  authority.' This world's own record (see alx.gravity.teacher-bishop-tension)
+  authority.' This world's own telling (see alx.gravity.teacher-bishop-tension)
   holds both authorities as real and the wound as real on both sides - not a
   hero/villain story, a held and unresolved tension the world never settled.
 use_note:
-  means: "After Origen was ordained in Palestine without Demetrius's consent, Demetrius condemned him and Origen left Alexandria for Caesarea, evidencing a rupture inside the household."
+  means: "After Origen was ordained in Palestine by the bishops there, Demetrius accused him bitterly and Origen left Alexandria for Caesarea, evidencing a rupture inside the household."
   not_for:
     - "casting it as persecuted genius against a jealous institution or as a rogue teacher rightly reined in"
-    - "narrating either man's motives, which are unrecoverable"
-    - "citing synodal documents, none of which we have"
+    - "narrating either man's motives as settled fact"
+    - "quoting the church leaders' rulings on Origen as if we had them"
   years: {from: 231, to: 234}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Eusebius, Church History VI, on why Origen left Alexandria.
   source_says: Palestinian bishops ordained Origen presbyter; Demetrius attacked him. About 231 Origen
@@ -71,8 +86,8 @@ reading_card:
     text: "Eusebius names one charge, the boyhood deed. He links the break to Origen's ordination in Palestine. McGiffert, the editor, adds that later writers show a charge of false teaching."
     confidence: Widely Accepted
   contributes: It shows the teacher-bishop tension breaking open.
-  whose_view: Eusebius admired Origen; Demetrius's side is not preserved.
-  open: Both men's motives are unrecoverable, and the synod documents are lost.
+  whose_view: Eusebius admired Origen; Demetrius we hear only through others.
+  open: The tellers who give motives take Origen's side, and Eusebius does not set out the rulings here.
   reads_differently_today: Not a persecuted genius against a jealous institution, nor a rogue teacher
     reined in. Both authorities were real, and the wound was real on both sides.
   complicated_by:
@@ -88,8 +103,3 @@ reading_card:
       §4 construction note
     reads_differently_today: alx.story.origen-demetrius, modern_contrast
 ---
-Serves F6-I (the hardest true thing about your people / what they never
-settled) and F3-I (who held authority - the tension made visible). The
-telling is structural-only by design: the screen is in the tier
-justification and the absent_detail, and any expansion must come from
-the sources, not from filling.

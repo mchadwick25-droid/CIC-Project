@@ -15,7 +15,7 @@ use_note:
     - "a claim that Cyprian's words name Stephen as their target, or answer an accusation that bishops shielded a bishop who did wrong"
     - "a claim that ordinary believers or most clergy were formed by this question"
   years: {from: 256, to: 256}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -29,6 +29,10 @@ sources:
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
   locus: Augustine's own three independent quotations of the identical proposition while arguing against
     it at length; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11292, 11626, 12207
+  license: public-domain
+- source_id: lpc.source.cyprian-de-unitate
+  locus: On the Unity of the Church, section 5 (the episcopate one and undivided, each part held by each
+    one for the whole); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42285-42291
   license: public-domain
 retrieval:
   tier: 1
@@ -67,4 +71,3 @@ modern_rendering: None of us sets himself up as a bishop over other bishops, and
   who has the power both to place us in the government of His Church and to judge how we conduct ourselves
   there.
 ---
-This is the text the term lpc.term.bishop-of-bishops cites; this record gives it a quote record and a modern_rendering. The passage stands at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56871-56884; two translator's endnotes inside the span are not part of the quoted text. Augustine quotes the same proposition back while arguing against it, in cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml at lines 11292, 11626 and 12207.

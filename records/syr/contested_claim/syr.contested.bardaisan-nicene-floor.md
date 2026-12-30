@@ -18,10 +18,10 @@ sources:
   locus: the free-will dialogue (mediated by Philip)
   license: public-domain
 - source_id: syr.source.ephrem-prose-refutations
-  locus: the anti-Bardaisan discourses (hostile mediation)
+  locus: 'the anti-Bardaisan discourses (hostile mediation); the metrical Discourse against Bardaisan, stanza I (the body would turn to its dust even without Adam''s sin; cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt, line 1940) and stanza XCI (Bardaisan supposed it was the Souls our Lord raised up; line 2122); Burkitt''s introduction (God not the Creator and Source of the stuff of the universe but its Arranger, with uncreated Entities; lines 2656-2660; Bardaisan did not believe in the resurrection of the body, read from Ephrem''s unsympathetic refutations; lines 2662-2664)'
   license: public-domain
 - source_id: syr.source.eusebius-historia-ecclesiastica
-  locus: IV.30
+  locus: 'IV.30 (a most skillful disputant, dialogues against Marcion''s followers, a powerful defender of the faith; at first a follower of Valentinus; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26633-26657); McGiffert''s note 2 on that chapter (Hort: classed among the Gnostics without sufficient reason, departing from the ordinary faith only on isolated points; no system of aeons; seems to have leaned toward docetism and denied the proper resurrection of the body; apparently maintained always the supremacy of the one Christian God; lines 26529-26559)'
   license: public-domain
 - source_id: syr.source.possekel-bardaisan
   locus: the reconstruction of the elements and the resurrection question
@@ -37,41 +37,35 @@ relations:
   target: syr.figure.bardaisan
 claim: Bardaisan of Edessa stands within our common faith. He was a churchman, and his theology, followed through, ends inside what the creed holds.
 held_against:
-- 'On bodily resurrection, the best modern non-hostile reconstruction (Possekel) concludes his cosmology
-  of an accidental primordial mixture plausibly entails - and that he argued exegetically for - the soul''s
-  purification apart from bodily resurrection: a genuine, non-trivial divergence on that specific clause'
-- even sympathetic readings treat his primordial elements as pre-existent rather than created from nothing
-  - a real divergence from 'maker of all things' independent of any dualism charge
+- 'On bodily resurrection, Ephrem''s metrical discourse against him says Bardaisan held that the body would
+  turn to its dust even without Adam''s sin, and that our Lord raised souls, not bodies. Burkitt, introducing
+  the edition of those refutations, concludes that Bardaisan did not believe in the resurrection of the
+  body, since he held that our world came from an accident before the world was. McGiffert, annotating
+  Eusebius, judges that he seems to have denied the proper resurrection of the body and to have leaned
+  toward docetism. That is a genuine, non-trivial divergence on that specific clause.'
+- 'Burkitt reads Ephrem, with the later Moses bar Kepha, as showing that for Bardaisan God did not make
+  the stuff of the world. God arranged it, and uncreated Entities stood beside him. That is a real divergence
+  from ''maker of all things'', apart from any charge of dualism.'
 - Eusebius, independent of Ephrem, places him inside the Valentinian orbit at some stage of his life
-- 'everything in his own voice is mediated: the dialogue is his student''s recording; the exegetical fragments
+- 'everything in his own voice is mediated: the dialogue is his pupils'' telling; the exegetical fragments
   survive embedded in Ephrem''s refutation'
-concedes: 'The docetism charge does not stick to him personally (it belongs to Marinus and the later school;
-  his system lacks classical Gnosticism''s hostile Demiurge, and he firmly rejects dualist notions on
-  the better-evidenced reading). His anti-fatalist free-will argument is real and serious - peoples under
-  every horoscope keep their own laws; Christians everywhere keep one. And there is a real, positively-attested
-  Origenian-sourced tradition of his institutional Christian standing (deacon or presbyter, remaining
-  in the church until death; none of those sources calls him a heretic). Ecclesial standing and doctrinal
-  content are separate tests: both truths stand together.'
+concedes: 'McGiffert, annotating Eusebius, finds no reason to think he taught a system of aeons like the Gnostics,
+  and judges that he apparently always held to the supremacy of the one Christian God. He reports Hort''s
+  view that Bardaisan is classed among the Gnostics without sufficient reason, and left the ordinary faith
+  only on isolated points. The anti-fatalist free-will argument in the dialogue his pupils tell is real
+  and serious - peoples under every horoscope keep their own laws; Christians everywhere keep one. Eusebius
+  himself calls him a most skillful disputant who wrote dialogues against Marcion''s followers, and a powerful
+  defender of the faith. Eusebius''s praise of him and the faults in his teaching can both be true.'
 divergence_partners:
 - syr.source.possekel-bardaisan
 - syr.source.ramelli-bardaisan
 - syr.source.drijvers-bardaisan
 use_note:
-  means: "The claim that Bardaisan's theology lands inside the creed's content is contested: his free-will argument and institutional standing are real, but resurrection and pre-existent elements diverge."
+  means: "The claim that Bardaisan's theology lands inside the creed's content is contested: the free-will argument his pupils tell is real and Eusebius calls him a defender of the faith, but on resurrection and uncreated elements he diverges."
   not_for:
     - "a claim that Bardaisan's cosmology is this world's own teaching"
     - "a claim that Bardaisan is simply a heretic or a docetist"
     - "a claim that his own voice comes to us unmediated"
   years: {from: 200, to: 373}
-  status: reviewed
+  status: provisional
 ---
-THE discharged Step 0 Section A task (Doc_01 SS5, three review rounds;
-determination SS5.6): excluded as a founding voice at Contested
-confidence leaning unfavorable on the resurrection clause; included as
-Named Comparandum - the figure Ephrem's own hymnic program is built
-against. The Skjaervo Encyclopaedia Iranica entry (more
-Gnostic-leaning) is the named minority position, carried at reduced
-weight per Doc_02 SS4 (Iranologist, adjacent field). Voice
-consequence: the Representative may present Bardaisan's free-will
-argument and his contested standing honestly, and never adopts his
-cosmology as the world's own teaching.

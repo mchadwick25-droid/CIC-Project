@@ -23,6 +23,12 @@ sources:
 - source_id: syr.source.harvey-voiced-silence
   locus: who is absent and why
   license: in-copyright-consultation
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: III.16 (it is said that he wrote three hundred thousand verses; from that period the Syrians sang the odes of Ephraim; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32070-32071 and 32101-32102)
+  license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: IV.26 (Ephraim's songs still used to enliven the festivals of the martyrs; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 15063-15066)
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.force.transmission-ending
@@ -35,15 +41,9 @@ relations:
 name: 'Transmission: Who Carried the Material, Under What Conditions, With What Selection [2B-2 - ongoing/internal,
   the required transmission force]'
 kind: ongoing
-description: 'What we have was kept by the church itself. Ephrem''s works were carried partly by the singing of his hymns in worship. They outweigh all else. Aphrahat''s Demonstrations are kept too. The same process left everyone else out. Lay believers, the daughters of the covenant, Jewish neighbors and slaves left no words that were kept.'
+description: 'What we have was kept by the church itself. Ephrem''s works were carried partly by the singing of his hymns in worship. Later tellers say his songs still brightened the feasts of the martyrs, and that he wrote three hundred thousand verses. Aphrahat''s Demonstrations are kept too. Far less was kept from others. Lay believers, the daughters of the covenant, Jewish neighbors and slaves left almost no writings of their own. We hear of them mostly through others.'
 manifestations:
-- the sung madrashe as transmission inside worship itself - repetition doing the remembering
-- 'Aphrahat''s thin manuscript thread: two principal witnesses, two Demonstrations missing, translations
-  traveling under other men''s names'
+- the sung madrashe kept in worship, where singing them again and again does the remembering
 - 'the Ephrem dominance effect: one voice at risk of standing in for a whole world'
 matrix_cell: 2B
 ---
-The choir-performance framing is a documented practice reapplied to
-transmission at DMR confidence, and no inhabited Layer-2 content
-exists for Aphrahat's side (stated absence). Grounds the F2-E
-record-thinness answers and the honest_limit records.

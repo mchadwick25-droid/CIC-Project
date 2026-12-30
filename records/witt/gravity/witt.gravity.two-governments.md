@@ -20,13 +20,25 @@ sources:
   locus: 'v3 12130-12199: the two kingdoms; who needs the sword and who does not'
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: 'AC 411-428, 1281-1291: lawful civil ordinances; the two powers distinguished'
+  locus: 'AC 411-428, 1281-1291: lawful civil ordinances; the two powers distinguished; AC 1306-1309: civil
+    rulers restrain men with the sword; AC 66-69: the Elector and Princes called to the Diet at the Imperial
+    mandate; AC 1557-1567: the signers'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: 'v2 14764-14779: ''the aid of the authorities''; the Council''s own call to preach'
+  locus: 'v2 14764-14779: ''the aid of the authorities''; the Council''s own call to preach; v2 14864-14866: the
+    jus verbi but not the executio'
   license: public-domain
 - source_id: witt.source.luther-earnest-exhortation-for-all-christians-warning
   locus: 'v3 10663-10674: the common man''s grievance, and insurrection forbidden'
+  license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: 'LC 1346-1354: obedience to civil government embraced in the estate of fatherhood'
+  license: public-domain
+- source_id: witt.source.luther-admonition-to-peace
+  locus: 'v4 10394-10403, 10669-10680: the 1525 Admonition, to the princes and lords and to the peasants'
+  license: public-domain
+- source_id: witt.source.luther-open-letter-to-the-christian-nobility
+  locus: 'v2 2195-2205, 2260-2300: all baptized Christians priests; the temporal power a member of Christendom'
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: 'TT 3473-3474: ''the Prince Elector well marked the Pope''s unaccustomed humility'' (Contested
@@ -98,41 +110,39 @@ description: 'The temporal sword is ordained by God and is to be obeyed "save on
   lord, sword, or law would be needed'' (v3 12139-12191). ''Lawful civil ordinances are good works of God... Christians
   are necessarily bound to obey their own magistrates and laws save only when commanded to sin'' (AC 411-428).
 
-  The program of the household catechism assumes that territorial rulers support pastors. The public form of promise
-  and sign is settled "with the aid of the authorities." Princes sign the Confession.
+  The program of the household catechism assumes that territorial rulers support pastors. The founder says that if the mass had
+  been abolished with earnest prayer first, and with "the aid of the authorities," one could be sure the change came from God. Princes sign the Confession.
 
-  It shaped the world as taught obedience, but we see this only for Wittenberg''s council and the Saxon court.
+  It shaped the world as taught obedience. The Large Catechism teaches it to the household under the Fourth
+  Commandment, and the princes and cities who sign the Confession profess it.
 
-  It explains why this world keeps addressing princes and why the Confession condemns the Anabaptists by name. It
-  also explains why the settlement is territorial rather than empire-wide.
+  It explains why this world keeps addressing princes and why the Confession condemns the Anabaptists by name.
 
-  It is shown from 1520 to 1531 at the level of Empire and court, but not at parish level. Its two most important
-  moments are 1525 and 1555. For 1525 we give the founder''s own writings, not the war''s own documents. Of the settlement of 1555 we say
-  nothing here.
+  It is shown from 1520 to 1531 at the level of Empire and court, and in the household teaching of the Large
+  Catechism. Two moments bear on it, 1525 and, after this span, 1555. For 1525 we give the founder''s own writings. Of the
+  settlement of 1555 we say nothing here.
 
-  It shapes the institutional side of this world everywhere, but its own texts derive it from justified by faith
-  alone and the Word. Real Christians "need no secular sword" because of justified by faith alone. The sword holds
-  the power to enforce because, as the teaching on the Word holds, the Word holds only the right to be preached.
-  What is told here runs thin exactly where this world''s political history was decided. That is the war of 1525, told here through the founder''s own writings, and the settlement of 1555.
+  It shapes the institutional side of this world, but its own texts derive it from justified by faith alone and
+  the Word. Real Christians "need no secular sword" because of justified by faith alone. The Word holds only the
+  right to be preached, not the power to enforce. The civil rulers restrain men with the sword.
 
-  It grew inside an empire of semi-autonomous princes, the only setting in which "obtain the aid of the authorities"
-  means a territorial ruler. Under the territorial princes it changed direction three times: in 1520 the princes
-  were summoned as priests, in 1523 came the limit of obedience, and in 1530 the princes stood as confessors.
+  It grew inside an empire of electors, princes and estates, called to the Emperor''s Diet at his mandate. Under
+  the territorial princes it took three forms in turn: in 1520 the princes were summoned as priests, in 1523 came
+  the limit of obedience, and in 1530 the princes stood as confessors.
 
-  Popular uprising intensified it in 1521-22. Its climax, in 1525, is told here through the founder''s own writings.
-  In 1530 the movement''s own radicals reshaped it: Article XVI names the
-  Anabaptists as the reason civil office must be affirmed.
+  Popular uprising intensified it in 1521-22. In 1525 the peasants'' rising tested it. In 1530 the radicals
+  pressed on how it was stated: Article XVI affirms civil office and condemns the Anabaptists who forbid it to
+  Christians.
 
   In the confessional and territorial change at the end of the period, its princes-as-confessors side is shown
-  at the Diet. We do not describe its legal settlement of 1555. Its hardest test, in 1525, is told here through
-  the founder''s own writings of that year.'
+  at the Diet.'
 manifestations:
 - '"these people need no secular sword or law. And if all the world were composed of real Christians...
   no prince, king, lord, sword, or law would be needed" (v3 12139-12191)'
 - '"lawful civil ordinances are good works of God... Christians are necessarily bound to obey their own
   magistrates and laws save only when commanded to sin" (AC 411-428)'
-- '"abolishing the mass rightly would have required that you had called upon God in earnest prayer, and
-  had obtained the aid of the authorities" (v2 14764-14765)'
+- '"If, beforehand, you had called upon God in earnest prayer, and had obtained the aid of the authorities,
+  one could be certain that it had come from God" (v2 14763-14766)'
 - '"our teachers, for the comforting of men''s consciences, were constrained to show the difference between
   the power of the Church and the power of the sword" (AC 1281-1285)'
 - the Augsburg Confession itself submitted by "the undersigned Elector and Princes" (AC 66), nine signatories
@@ -145,6 +155,5 @@ use_note:
     - "the course and battles of the 1525 war (we give the founder's writings of that year, not a telling of the fighting)"
     - "the term-level definition"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-The gravity of the two governments (Supporting). Its contested historical scope is held in witt.contested.two-governments-historical-scope, linked by the reciprocal edge above. Interaction links to other gravities and force links are carried as associated-with, except witt.force.imperial-frame (enabled-by).

@@ -14,7 +14,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep39
-  locus: whole letter (the consolation on her death)
+  locus: "whole letter (the consolation on her death); sec. 1, a girl of twenty (cic/texts/npnf206_jerome-principal-works.xml, lines 7781-7783); sec. 3, her vow four months before (cic/texts/npnf206_jerome-principal-works.xml, lines 7919-7921); sec. 6, the whispers in the crowd against the monks (cic/texts/npnf206_jerome-principal-works.xml, lines 8109-8117)"
+  license: public-domain
+- source_id: hal.source.jerome-ep45
+  locus: "sec. 6, Jerome writes as he goes on board to leave Rome (cic/texts/npnf206_jerome-principal-works.xml, lines 8695-8698)"
   license: public-domain
 names:
 - name: Blaesilla
@@ -29,15 +32,6 @@ dates:
 narratable: true
 bridge_line: >-
   Paula's daughter, who died at about twenty, within months of taking up a
-  strict ascetic life. Her death turned Rome against the circle and set
-  Jerome's departure in 385 in motion
+  strict ascetic life. At her funeral, voices in the crowd turned in anger on
+  the monks. Jerome left Rome in 385
 ---
-The human center of the 384-385 crisis (hal.force.clerical-precarity). Her
-death after intense ascetic discipline generated public accusation against
-Jerome specifically ('the detestable tribe of monks', in his own report of
-the funeral muttering - wording to be collated at first quotation); with
-Damasus's death that December, the protection was gone and Jerome left
-within the year. This world's own record carries her death honestly as a
-cost: the discipline could be, and in her case was, taken further than the
-body could sustain. Her grief-stricken mother's collapse at the funeral is
-Jerome's report. Everything is single-sourced to Jerome's letters.

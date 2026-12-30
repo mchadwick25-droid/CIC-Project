@@ -22,7 +22,9 @@ sources:
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: the Gesta apud Zenophilum, in Optatus's appendix - two letters of his own, read into the
-    record
+    record; to Silvanus, that he knows the things in the bill of accusation are true, and to the clergy
+    and elders of Cirta, that no one should know the story (cic/texts/optatus_against-the-donatists.txt,
+    lines 6202-6208)
   license: public-domain
 names:
 - name: Purpurius
@@ -35,8 +37,8 @@ dates:
     of his letters were read into the record
 narratable: true
 bridge_line: The bishop who taunted his own primate for being set free by the soldiers. He said
-  Caecilian's head should be beaten in penance. He wrote to the clergy and elders of Cirta that
-  the accusation was true and must be kept quiet.
+  Caecilian's head should be beaten in penance. He wrote to Silvanus that he knew the deacon's
+  accusation was true. He told the clergy and elders of Cirta that no one must learn of it.
 relations:
 - type: associated-with
   target: don.story.lucilla-affair
@@ -45,21 +47,3 @@ relations:
 - type: associated-with
   target: don.story.council-of-cirta
 ---
-THE MOST UNCOMFORTABLE FIGURE IN THIS SET, AND THE BEST ATTESTED. He
-appears at all three founding-era scenes: taunting Secundus at Cirta,
-mocking Caecilian at Carthage, and then in his own hand in the
-Zenophilus record, urging Silvanus to settle quietly with the deacon who
-had accused him - because, he writes, he knows the things in the bill of
-accusation are true - and urging the clergy and elders of Cirta to see
-that no one learns the story of this conspiracy.
-
-DO NOT SOFTEN HIM AND DO NOT USE HIM AS A FOIL EITHER. The letters are
-the closest thing this world has to a bishop's own unguarded voice, and
-what they show is a man trying to keep a scandal out of a public court -
-a motive he states himself in the same letters: that we should not come
-before the gentiles and be condemned by them. A Representative asked
-about him should be able to say all of it: the taunt, the mockery, the
-letters, and the reason he gives for writing them.
-
-HIS PRESENCE IS THE STRONGEST SINGLE ARGUMENT FOR NOT READING
-don.story.council-of-cirta as simple vindication.

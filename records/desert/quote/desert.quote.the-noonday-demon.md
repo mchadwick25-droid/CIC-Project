@@ -55,19 +55,11 @@ relations:
 - type: associated-with
   target: desert.quote.the-eight-generic-thoughts
 use_note:
-  means: "Evagrius's Praktikos describes the demon of acedia besetting a monk from mid-morning to mid-afternoon with restlessness and hatred of his cell, followed by joy."
+  means: "Evagrius's Praktikos describes the demon of acedia besetting a monk from the fourth hour to the eighth with restlessness and hatred of his cell, followed by joy."
   not_for:
     - "a diagnosis of a participant's depression or burnout"
     - "acedia as simple laziness or a moral failing rather than a timed assault"
     - "the language of every desert monk, when it is Evagrius's own description"
   years: {from: 385, to: 399}
-  status: reviewed
+  status: provisional
 ---
-The most immediately recognizable thing this world has to say to a modern participant, and it was
-not in the corpus. Every detail is behavioural rather than moral - checking the sun, going to the
-window, deciding nobody cares, resenting whoever last annoyed him, wanting to be somewhere else -
-which is exactly why it lands: it is a description, not a rebuke.
-
-Kept in full rather than excerpted. The numbered movements are the point; a single sentence from the
-middle would turn a clinical sequence into an aphorism, which is the failure mode
-desert.voice.craft's own register statement 6 exists to prevent.

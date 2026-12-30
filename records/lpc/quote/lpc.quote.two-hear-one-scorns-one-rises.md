@@ -14,7 +14,7 @@ use_note:
     - "a claim that it explains why one hearer rises and the other scorns, such as a doctrine of election"
     - "a claim that 'rises' means the resurrection"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -43,8 +43,8 @@ retrieval:
 claim_guards:
 - The last sentence quotes John vi. 65 without naming the Gospel; the speaker must not supply more than
   the verse the passage gives.
-- The passage does not name the Pelagians and must not be read as a reply to them; 'Against the Pelagians'
-  is NPNF's own title for the sermon.
+- The passage does not name the Pelagians and must not be read as a reply to them. 'Against the Pelagians'
+  is the sermon's heading in print, in Latin and in English. It is not in the passage.
 - The passage does not say why one hearer rises and the other scorns, and must not be extended into a
   doctrine of election.
 - '''Rises'' (ascendit) is the sermon''s image for coming to faith and does not mean the resurrection.'
@@ -58,7 +58,7 @@ text: But wonderful it is, that when Christ Crucified is preached, two hear, one
 speaker_or_author: lpc.figure.augustine
 license: verbatim
 modern_lens_note: A modern listener may hear 'wonderful' as delightful and 'True Master' as an owner.
-  The Latin, Mirum, is 'strange', and Augustine is puzzled, not pleased; veraci Magistro is the truthful
+  The Latin, Mirum, is 'strange', and Augustine marks it as strange, not as delightful; veraci Magistro is the truthful
   Teacher. When Christ crucified is preached, two hear, one scorns and one rises. The one who rises is
   not to claim it, since no one comes to Christ unless it is given him by the Father.
 modern_rendering: But it is a strange thing. When Christ crucified is preached, two people hear. One scorns
@@ -66,4 +66,3 @@ modern_rendering: But it is a strange thing. When Christ crucified is preached, 
   himself. For he has heard the truthful Teacher say, “No one comes to Me unless it is given to him by
   My Father.”
 ---
-Augustine, Sermon 81 in the NPNF numbering (131 in the Maurist numbering), section 3. English in the NPNF translation at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 19899. Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 51152-51156 (OCR text; the sermon starts at line 51045). The sermon was delivered at the Table of the martyr Cyprian (sermon heading, lines 19865-19867). A page-break tag (NPNF p. 502) falls inside line 19899 and is stripped. Section 3 goes on at lines 19900-19915 with Philippians ii. 12-13; that is cut by notes and is left out. The section's next clause in the Latin, Gaudeat, quia datum est ('let him rejoice that it has been given'), would complete the thought but is outside the passage. The Latin passage follows an editor's chapter heading at PL 38 lines 51151-51152. In the Latin, Mirum est is 'it is strange', arroget sibi is 'claim it for himself' and datum fuerit is 'has been given'. The sermon carries the gravity lpc.gravity.grace-and-human-incapacity.

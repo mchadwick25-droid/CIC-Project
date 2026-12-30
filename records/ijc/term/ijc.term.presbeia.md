@@ -19,10 +19,10 @@ sources:
   locus: Canon 3 (npnf214 line 14400)
   license: public-domain
 - source_id: ijc.source.chalcedon-acts
-  locus: Canon 28 (npnf214 line 22215)
+  locus: Canon 28 (npnf214 lines 22215-22240; equal privileges to New Rome, and its throne to ordain the metropolitans of the Pontic, Asian and Thracian dioceses)
   license: public-domain
 - source_id: ijc.source.leo-letters
-  locus: Ep. CIV-CVI (the claim's contested reception)
+  locus: "Ep. CIV-CVI (the claim's contested reception; Ep. CIV, my fellow-bishops who were there to represent me withstood him, npnf212 lines 9123-9131; Ep. CV.3, by the blessed Apostle Peter's authority we absolutely dis-annul, lines 9258-9265)"
   license: public-domain
 retrieval:
   tier: 1
@@ -44,17 +44,16 @@ world_word: presbeia (tes times)
 distortion_risk: medium
 false_friend:
 - a merely ceremonial honor with no operative claim behind it
-- 'the presbyterate or office of elders (presbyteros) - genuinely cognate, both from the same root
-  meaning "elder," but diverged in sense: this word means rank or precedence, not the pastoral office'
+- 'the presbyterate or office of elders (presbyteros): this word means rank or precedence, not the pastoral
+  office'
 senses:
-  informational: 'The council of 381 gave the bishop of Constantinople the prerogative of honor after
-    the bishop of Rome, "because Constantinople is New Rome"; Chalcedon''s Canon 28 extended the same
-    reasoning to real patriarchal jurisdiction. A see''s rank, on this claim, rightly follows where the
-    empire itself now governs.'
-  evidential: 'Both canons survive in the conciliar record''s own words. So does the rejection: Rome''s
-    legates objected at the council, and Leo refused to ratify Canon 28 in writing - direct evidence the
-    claim was contested at the moment it was made, not only by later historians. Translations of the Greek
-    phrase vary ("prerogative of honour," "primacy of honor"); the variance is disclosed, not smoothed.'
+  informational: 'In 381 the council gave the bishop of the new capital the prerogative of honor after
+    the bishop of Rome, "because Constantinople is New Rome." At Chalcedon, Canon 28 took the same reasoning
+    further. It let that throne ordain the chief bishops of the Pontic, Asian and Thracian lands. On this
+    claim, a see''s rank rightly follows where the empire itself now rules.'
+  evidential: 'Both canons give the claim in their own words. The refusal is told too. Rome''s legates
+    opposed it at the council itself. Leo wrote that by Peter''s authority he set it aside. So the claim
+    was disputed at the moment it was made, not only by later tellers.'
   personal: "For those who held it, the empire's defense of the faith was itself a religious fact. So to stand beside the throne was to stand where that defense was carried out."
   translational: "\"Wasn't that just politics?\" The claim is openly political in its premise. But those who held it did not see political and religious standing as separate. Treating them as separate is the modern assumption, not theirs."
 quick_meaning: "The new capital's claim to rank second of all the churches, since the emperor reigned there."
@@ -64,16 +63,5 @@ use_note:
     - "a claim that presbeia was a merely ceremonial honor with no operative claim behind it"
     - "a claim that presbeia meant the presbyterate or office of elders"
   years: {from: 381, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 1;
-Lexicon-Chunks/ijclex002_presbeia.md). Strand B's rival pole of the
-primacy contest; the strand-voiced "we" of the legacy chunk is not
-carried into compiled fields (same discipline as ijc.term.primatus).
-Evidentiary note carried from the chunk: Constantinople's
-self-understanding survives primarily through conciliar acts, not
-through an individual advocate's extended writing - a thinner kind of
-base than Strand A's, named rather than papered over. CT content
-carried at ijc.contested.canon-28-meaning. canon_cells: F3-I (who held
-authority), F6-I (what did your people never settle - the rank question
-is this world's clearest never-settled thing).

@@ -11,10 +11,19 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: corroborating
   formation_confidence: Contested
-  divergence_note: "Contested, matching desert.force.village-ascetic-culture's own basis - this witness does not claim an unbroken line to the apostles, only that the practice was not invented from nothing by any one person, itself a Contested claim resting on incident-level Vita detail."
+  divergence_note: "Contested, matching desert.force.village-ascetic-culture's own basis - this witness does not itself settle the apostolic-line question: it gives Abbot Piamun's claim (Cassian, Conference XVIII.5) as one telling, and sets beside it the Life of Antony's more modest account, that the practice was not invented from nothing by any one person, itself a Contested claim resting on incident-level Vita detail."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS3-4 - the older ascetic already living near the village before Antony withdrew"
+  locus: "SS3-4 - the older ascetic already living near the village before Antony withdrew; those who wished to keep the discipline kept it alone near their own village (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31274-31281); SS11 - the old man declines to go into the desert, since there was as yet no such custom (lines 31528-31533)"
+  license: public-domain
+- source_id: desert.source.cassian-conferences
+  locus: "Conference XVIII.5 - Abbot Piamun: the common life of monks began with the believers at Jerusalem in the apostles' day and continued unbroken up to the time of Abbot Paul and Antony (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 42480-42540)"
+  license: public-domain
+- source_id: desert.source.cassian-institutes
+  locus: "Institutes II.5 - the first monks, few and the best of men, received their mode of life from the Evangelist Mark, the first bishop of Alexandria (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17140-17146)"
+  license: public-domain
+- source_id: desert.source.jerome-life-of-paulus
+  locus: "prologue - the opinion commonly received makes Antony the originator of the hermit life; Amathas and Macarius name Paul of Thebes (cic/texts/npnf206_jerome-principal-works.xml, lines 29741-29754)"
   license: public-domain
 retrieval:
   tier: 2
@@ -22,40 +31,31 @@ retrieval:
   - "participant asks whether this world traced an unbroken line back to the apostles"
   - "participant asks where this world's own practice actually came from - invented, or inherited"
 text: >-
-  We did not claim an unbroken line back to the apostles for our way of life, the way some claim
-  it for an office or a rite. What we can say is that no one man invented it whole. Before the
-  one we remember as the first among us went out into the desert, there was already an old man
-  living the same solitary discipline near his own village. Our founder saw him and copied him
-  before going further alone. The desert practice we are remembered for was a strengthening of
-  something already there in a smaller, humbler form. It was not a new thing appearing out of
-  nowhere.
+  Our tellings do not agree on where our way of life began. Abbot Piamun, as Cassian tells it,
+  traced the common life of monks back to the believers at Jerusalem in the apostles' day. Those
+  who kept the apostles' strictness left the cities, he said. That life went on unbroken up to the
+  time of Abbot Paul and Antony. Cassian also tells that the first monks took their way of life from
+  Mark the Evangelist, the first bishop of Alexandria. The Life of Antony does not trace such a line. It says that before
+  Antony, those who wished to keep the discipline kept it alone near their own villages. In the
+  next village lived an old man who had been a hermit from his youth. Antony, whom many remember as
+  the first among us, saw him and copied him before going further alone. So no one man invented our
+  way whole. The desert practice we are remembered for was a strengthening of something already
+  there, kept near the villages. It was not a new thing appearing out of nowhere.
 positions:
-- "no claimed unbroken institutional line to the apostles"
+- "the Life of Antony traces no line to the apostles. Abbot Piamun, as Cassian tells it, traces the common life back to the believers at Jerusalem. He says it went on unbroken up to Paul and Antony"
 - "a real predecessor practice existed before this world's own founding figure. It is less told of"
 - "this world's own practice is remembered as an intensification of an inherited substrate, not an invention"
 tensions:
-- "a modest continuity claim (an inherited substrate) against the wider, larger claim the question actually asks (an apostolic line) - we can support the first; on the second we stay silent"
+- "the Life of Antony makes a modest claim: an old hermit near the village came first. Abbot Piamun makes a larger one: a line back to the apostles. Our tellings hold both and do not settle between them"
 relations:
 - type: associated-with
   target: desert.quote.an-old-man-in-the-next-village
 use_note:
-  means: "This witness claims no apostolic line for desert monasticism, only that Antony copied an older hermit already practicing near his village."
+  means: "This witness sets the old hermit Antony copied beside the line to the apostles that Piamun told of."
   not_for:
-    - "an unbroken institutional line from the apostles"
+    - "a line from the apostles as the one claim all our tellings make"
     - "Antony as the inventor of monasticism from nothing"
     - "the village hermit as evidence of a widespread movement, much written of, before Antony"
   years: {from: 268, to: 275}
-  status: reviewed
+  status: provisional
 ---
-Drawn directly from desert.force.village-ascetic-culture and
-desert.gravity.withdrawal's own generating-force framing. Answers the
-apostolic-continuity question honestly by declining the claim it is
-actually asked ("back to the apostles") and offering the more modest,
-better-supported claim this corpus can actually make.
-
-The text matches both the Vita ("imitated him in piety") and
-desert.force.village-ascetic-culture's own wording ("sought out and
-modeled himself on"). The tensions field uses first-person phrasing,
-matching the register used across doctrinal_witness records.
-
-The text follows the desert register: short sentences, everyday words; every claim, name, quote, hedge, and reviewed constraint is kept.

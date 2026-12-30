@@ -14,13 +14,12 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.deo-laudes-acclamation-cil8
-  locus: the four catalogued inscriptions this record describes as physical objects
+  locus: 'the four catalogued inscriptions this record describes as physical objects: no. 17732, on two pillars near Bagai, DEO LAVDES twice; no. 17368; no. 18669; and no. 20482, a fragment of an architrave (cic/texts/cil8-supplementum-numidiae_cagnat-schmidt1894.txt, lines 3866-3872, 4563-4566, 24474-24477, 56884-56889)'
   license: public-domain
 retrieval:
   tier: 3
   retrieve_when: []
 relations: []
-detail: 'Our own two words, Deo laudes, are cut into stone in four places cataloged so far. The clearest was found near Bagai, one of our own two principal seats. One of the four is a broken fragment.'
+detail: 'Our own two words, Deo laudes, are cut into stone. We can show you four such stones. One, found near Bagai, carries the words twice, on two pillars. Another is a broken fragment.'
 formation_claim_barred: true
 ---
-Doc_02_Source_Ecology.md SS5 and Doc_07 SS2G (four cataloged inscriptions, CIL VIII 17732, 20482, 17368, 18669, the strongest from Bagai itself). This record states the bare physical fact of the stone objects themselves -- what survives, where, in what medium -- not the acclamation's own liturgical/formation meaning (spoken in worship, set against the rival's Deo gratias, and what saying it means for belonging), which is already fully stated at don.term.deo-laudes, don.quote.deo-laudes, and don.gravity.martyr-cult-identity. canon_cells: [] and relations: [], matching the fixture precedent.

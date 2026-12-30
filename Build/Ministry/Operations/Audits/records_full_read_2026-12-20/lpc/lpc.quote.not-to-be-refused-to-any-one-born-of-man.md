@@ -1,0 +1,2 @@
+Sentences read: 18 | supported+fair: 18 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read and found sound, no change. text matches Epistle LVIII section 2 (anf05, lines 35891-35898); 'sixty-six' stands on section 1 (line 35872). The guard that the passage does not say why infants are baptized was weighed: the passage gives the council's ground for not delaying (grace not refused to any one born of man), not the reason given later in section 5, so it is left as it is.

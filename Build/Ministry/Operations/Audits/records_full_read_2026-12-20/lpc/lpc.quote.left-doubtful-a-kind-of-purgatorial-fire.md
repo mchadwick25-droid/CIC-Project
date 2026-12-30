@@ -1,0 +1,2 @@
+Sentences read: 18 | supported+fair: 18 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf103, Enchiridion 69 (lines 22301-22310) once the editor's '1 Cor. vi. 10' reference note is set aside; guard checked: chapter 68 has 'so as by fire; because the grief for what he loved and has lost burns him' (lines 22290-22300).

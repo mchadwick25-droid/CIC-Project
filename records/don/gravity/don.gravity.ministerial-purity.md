@@ -31,7 +31,7 @@ sources:
     reconstructs it in order to refute it
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'Petilian''s own quoted arguments for rebaptism: the doctrine argued for in a Donatist voice, not merely described'
+  locus: 'Petilian''s own quoted arguments for rebaptism: the doctrine argued for in a Donatist voice, not merely described (Book I, chapter 1, sections 1-2: his letter to his presbyters, quoted on the giver''s conscience cleansing the receiver; Book II, chapter 1, sections 1-2: the letter to his fellow priests and deacons, answered point by point; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15356-15370 and 15761-15768)'
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: the Acta Purgationis Felicis (314) - the founding traditio accusation against Felix of Aptungi in
@@ -67,7 +67,7 @@ classification: primary
 description: >-
   A sacrament stands or falls on the purity of the hand that gives it, and that conviction stood at the center of our life. A hand that gave up the scriptures under persecution cannot afterwards give what the church gives. The charge that Felix of Aptungi had handed over the scriptures made this the founding question of the split in 311 or 312.
 
-  Petilian, one of our bishops, states the doctrine in his own words. We have his words only inside Augustine's answer to him, and most of the detailed argument for it only the same way, inside Augustine's refutation. Augustine gave seven books, On Baptism, to arguing against it.
+  Petilian, one of our bishops, states the doctrine in his own words. He wrote it in a letter to his clergy, and Augustine answered that letter clause by clause. Augustine gave seven books, On Baptism, to arguing against it.
 
   Much rests on it. Rebaptism is this doctrine put into practice. Our own line of bishops exists because a tainted line had to be replaced with a clean one. It is why we would not reunite, even under the emperor's pressure, since to accept the rival's sacraments as valid would give the whole doctrine away.
 
@@ -81,49 +81,13 @@ manifestations:
 - the persistent refusal to reunite under sustained imperial pressure - recognizing Caecilianist sacraments
   would concede the whole doctrine
 - the Maximianist reception-without-reordination precedent, which tests the doctrine's own internal consistency
-- 'the Tier-1 lexicon this doctrine generates: traditor/traditio, ministerial purity'
+- 'the words this doctrine turns on: traditor/traditio, ministerial purity'
 use_note:
-  means: "The doctrine that a sacrament stands or falls on the giver's unbroken purity, which the traditio charge against Felix of Aptungi made the schism's founding question, was central to our church's life; Petilian's words state it, but the argument for it comes mostly via Augustine."
+  means: "The doctrine that a sacrament stands or falls on the giver's unbroken purity, which the traditio charge against Felix of Aptungi made the schism's founding question, was central to our church's life; Petilian states it in his own words, in a letter that Augustine answered clause by clause."
   not_for:
     - "a claim about the enacted rite of washing those who came over"
     - "a claim about the Maximianist clergy received back without reordination"
     - "a claim that the doctrine's existence depends only on Optatus or Augustine"
-    - "a claim that its detailed argument is told by anyone but Augustine, in his refutation"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (candidate G1, generated at SS1, tested at SS3.1, classified
-Primary at SS4) and the cleared Doc_08 (SS5's gravity-by-gravity connections and the Force Index's
-own G1 row). INTERACTION MATRIX (Doc_04 SS6): reinforcing (R) with G2 rebaptism - named there as the
-organizing spine, this being the doctrinal ground and rebaptism its enacted rite; R with G3 martyr-
-cult (martyrdom offered, and read by the community, as proof the purity claim is sincerely held
-rather than asserted for advantage); R with G4 parallel hierarchy (the hierarchy exists specifically
-to embody an unbroken, traditor-free ordination line); R with G5 refusal of imperial legitimacy
-(Doc_01 SS1's own Core Identity ties the two directly - the state's alliance with the party this
-gravity judges impure is part of why that state's authority to adjudicate is refused); reshaping (X)
-with T2 purity-rigor against institutional reception (the Maximianist reception-without-reordination
-precedent directly reshapes this doctrine's internal consistency, and Augustine turns that exact
-reshaping into his central argument against Donatist rebaptism logic). All five carried as
-associated-with. NOT CARRIED, AND DELIBERATELY SO: Doc_04 SS6's prose summary states no relationship
-between this gravity and T1 (principled refusal against pragmatic recourse) or D-A
-(Circumcellion/agonistici), and none is manufactured here. SS6 claims full pairwise coverage but
-delivers that coverage in the companion Gravity_Index.xlsx grid, which this compilation does not
-hold; the prose names sixteen of the twenty-eight possible pairs. Unnamed pairs are therefore ABSENT
-FROM THE PROSE, not declared absent - a distinction this record keeps, since SS6 declares exactly
-one no-relationship finding explicitly (T1 <-> T2) and that one is recorded on those two records.
-FORCES-CONNECTION (Doc_08 SS5, Force Index row G1: 1B-1, 1B-2, 2B-1, 2B-4): 1B-1 and 1B-2 carried as
-enabled-by (Doc_08's own verbs are 'grounds G1 ... directly' and 'the specific triggering event that
-gives the doctrine its own founding-rupture occasion'), with reciprocal precondition-for on each
-force record; 2B-1 and 2B-4 carried as associated-with (sustaining and testing, not founding). ONE
-FORCE LINK NOT CARRIED, FLAGGED RATHER THAN SILENTLY CONVERTED: Force 1A-1's own Layer 3 (Doc_08
-Cell 1A) calls the Diocletianic persecution 'the deep root of both G1 ... and G3'. Doc_08's own
-Force Index gives 1A-1 a single connected gravity, G3; Doc_08 SS5's own G1 entry does not list 1A-1
-among G1's connected forces; and Doc_04 SS3.1's own forces-connection for this gravity names Cells
-1B and 2B only. Two of the three synthesis statements exclude the link and one Layer-3 sentence
-asserts it. This record follows the two synthesis tables and does not carry a 1A-1 link, and the
-variance is recorded here. The Psalmus contra Partem Donati's own full text (vendored, Registry row
-37) is unread, so whether it contains verbatim further material bearing on this gravity's
-argumentative texture is not known (Doc_04 SS7, from Doc_02 SS9 item 14). The Maximianist-restoration
-rhetorical question is sourced only to row 31's summary. That material could strengthen or complicate
-the Confidence/Gravity Cross-Check above. Canon_cells left empty, matching this world's gravity and
-force records generally.

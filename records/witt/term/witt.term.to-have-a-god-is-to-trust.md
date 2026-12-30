@@ -25,6 +25,11 @@ sources:
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: the Table Talk -- 'as the Faith is, so is also God' (Contested as verbatim)
   license: public-domain
+- source_id: witt.source.melanchthon-augsburg-confession
+  locus: >-
+    the Augsburg Confession XX -- without faith it does not 'expect anything from God'
+    (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 603-607)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -44,8 +49,8 @@ relations:
 - type: associated-with
   target: witt.term.saints
 plain_meaning: Our catechism teaches that a god is whatever we trust for good in hard times. To have a
-  god simply means to trust something completely. Whatever the heart clings to for help, that is its true
-  god.
+  god simply means to trust something completely. Whatever the heart clings to for help, that is really
+  its god.
 world_word: '''to have a god is to trust'' -- the First Commandment''s own definition'
 false_friend:
 - '''god'' heard as a being whose existence is at issue, or ''idol'' heard only as a carved statue'
@@ -55,8 +60,9 @@ senses:
     whole heart''; ''the confidence and faith of the heart alone make both God and an idol.'' Mammon,
     we say, is ''the most common idol on earth.'' We ask: does the heart cleave to God alone, or to something
     else it expects more good from -- ''then you have an idol, another god.'''
-  evidential: Luther-only, cross-register, confirmed -- the confession echoes the same logic once, but
-    not this definition.
+  evidential: Our founder gives this definition in our large catechism, where he explains the first commandment.
+    Our confession follows the same thought when it says that without faith we expect nothing from God
+    and trust in man's help. It does not give the definition itself.
   personal: Every commandment after the first follows from this one being kept -- where the heart trusts
     rightly, the rest follow.
   translational: 'Do not hear ''god'' as a question of existence, or ''idol'' as only a statue: we mean
@@ -70,8 +76,5 @@ use_note:
     - "'god' as a being whose existence is at issue, or 'idol' as only a carved statue"
     - "faith broadly"
   years: {from: 1529, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.4 ('to have a god is to trust', Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [AS][DR][RT]. Author Gravity: Luther-only, cross-register -- confirmed. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

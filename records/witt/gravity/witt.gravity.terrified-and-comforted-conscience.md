@@ -26,13 +26,21 @@ sources:
   locus: 'v2 11786-11826: the despair-then-promise sequence'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: 'v2 15694-15727: the five comforts; ''I cannot doubt I have a gracious God'''
+  locus: 'v2 15694-15727: the five comforts; ''I cannot doubt I have a gracious God''; v2 14796-14800: one
+    led to eat meat on Friday and troubled about it on his deathbed'
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: 'AC 546-553, 1281-1291: the whole doctrine referred to the terrified conscience'
   license: public-domain
+- source_id: witt.source.luther-selections-from-the-table-talk
+  locus: 'TT 2762-2768: the Gospel a comfort in the anguish of the conscience; the terrifying of the conscience
+    from the preaching of the Law'
+  license: public-domain
+- source_id: witt.source.luther-deutsche-geistliche-lieder-the-hymns
+  locus: 'Bacon 1258-1289: hymn I, Nun freut euch (melody Wittenberg 1524), sin and despair before God''s grace'
+  license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
-  locus: 'Ap 566-567, 698-699: ''terrified consciences,'' counted 29 times'
+  locus: 'Ap 566-567, 698-699, 3197, 3387, 5375, 6228: ''terrified consciences,'' spoken of again and again'
   license: public-domain
 relations:
 - type: enabled-by
@@ -80,17 +88,17 @@ description: 'Assurance against despair is what the doctrine is for. ''If you sh
   "free" is preached "only to poor, humble, captive consciences." The two governments, too, draw their line between
   church and state "for the comforting of men''s consciences."
 
-  It explains why the 1517 protest was about penalty and fear rather than abstract doctrine, why private confession
-  was kept, and why liberty is limited for the sake of the weak.
+  It explains why the 1517 theses dwell on penalty, fear and despair. It explains why private confession was
+  kept, and why liberty is limited for the sake of the weak.
 
-  It lasts from 1517 to 1531 in every register and carries on into the 1524 hymn, before thinning out by the 1540s
-  to the Table Talk.
+  It lasts from 1517 to 1531 in theses, treatise, sermon and confession. It carries on into the 1524 hymn, and
+  into the Table Talk, where the Law terrifies the conscience and the Gospel comforts it.
 
   It grew from what the world was responding to: the laity had been taught to rely on indulgences, confession, and
   the sacramental system for assurance. Papal pressure intensified it, as the pope is named "a mere tormentor of
-  the conscience" and monastic life is treated as bondage. It intensified again in 1522, when the reform''s own
-  radicals moved so fast that they terrified the weak on their deathbeds. Under the Emperor''s ongoing pressure,
-  it became the most repeated word in the confessional writings, with "terrified" occurring 29 times in the Apology.
+  the conscience" and monastic life is treated as bondage. It intensified again in 1522. The reform''s own radicals
+  moved so fast that the founder warned of weak consciences troubled on the deathbed. Under the Emperor''s ongoing
+  pressure, it runs through the Confession and the Apology. The Apology speaks of terrified consciences again and again.
   It held, and in what was read it never broke.'
 manifestations:
 - '"if you should ask them whether they are sure that what they do pleases God, they say, ''No''; they
@@ -110,6 +118,5 @@ use_note:
     - "assurance as self-confidence or presumption"
     - "the term definitions"
   years: {from: 1517, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 (§2.1 candidate G5 -> §3 G5 -> §7 row G5; PRIMARY). Interaction Matrix (Doc_04 §5, row/col G5): G1 (R), G2 (R), G3 (R), G4 (R), G6 (S), G7 (R(t)), G8 (R), G9 (R), G11 (R(t)), G12 (R), G13 (C) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: G10. Forces-connection (Doc_08 §5): witt.force.laitys-need-for-assurance (enabled-by), witt.force.friars-conviction (enabled-by), witt.force.papal-force-ongoing (associated-with), witt.force.internal-radical-force (associated-with), witt.force.imperial-force-ongoing (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

@@ -17,7 +17,7 @@ sources:
   locus: whole letter (the education program prescribed for her)
   license: public-domain
 - source_id: hal.source.attack-letters-416
-  locus: Ep. 137 (co-author, with Eustochium, of the lost report to Innocent)
+  locus: "Ep. 137 (with Eustochium, she told Innocent of the attack) (cic/texts/npnf206_jerome-principal-works.xml, lines 28468-28497)"
   license: public-domain
 names:
 - name: Paula the younger
@@ -33,11 +33,5 @@ narratable: true
 bridge_line: >-
   the granddaughter vowed to virginity from the cradle. Jerome planned her
   first alphabet lessons by letter from Bethlehem. Still young, she and her
-  aunt sent the pope a report of the attack
+  aunt told the pope of the attack
 ---
-Third generation of the women's line, kept within-window: her prescribed
-education (Ep. 107) and her co-authorship of the lost 416 report (Ep. 137)
-are the attested facts. Later tradition has her leading the community
-after Eustochium's death - post-horizon and thin, NOT carried as this
-world's own content. Her existence makes the women's pole a
-three-generation institution within the window itself.

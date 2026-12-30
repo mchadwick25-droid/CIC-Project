@@ -18,8 +18,11 @@ confidence:
     came from.'
 sources:
 - source_id: desert.source.cassian-conferences
-  locus: "Conference V (Conference of Abbot Serapion), ch. II (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30132-30137)"
+  locus: "Conference V (Conference of Abbot Serapion), ch. II (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30132-30137); and ch. XVIII, where Serapion says everybody is agreed there are eight principal faults (same file, lines 30914-30916)"
   license: public-domain
+- source_id: desert.source.evagrius-praktikos
+  locus: "Praktikos SS6, the eight generic thoughts in Evagrius's order, in Luke Dysinger's English (cic/texts/evagrius_praktikos_dysinger.txt, lines 187-197)"
+  license: cc-by-4.0
 text: >-
   There are eight principal faults which attack mankind; viz., first gastrimargia, which means
   gluttony, secondly fornication, thirdly philargyria, i.e., avarice or the love of money, fourthly
@@ -34,9 +37,9 @@ modern_rendering: >-
 speaker_or_author: Abbot Serapion of Scetis, as Cassian records him
 license: verbatim
 modern_lens_note: >-
-  These are the logismoi - not sins committed but thoughts that arrive, which the monk's work is to
-  recognize and resist. Acedia has no good English word: the noonday listlessness that makes a monk
-  hate his cell and his work. This list, through Gregory the Great, becomes the seven deadly sins.
+  These are the logismoi - not sins committed but thoughts that arrive, which the monk's work is
+  to recognize and resist. Acedia has no good English word: the noonday listlessness that makes
+  a monk hate his cell and his work.
 retrieval:
   tier: 2
   retrieve_when:
@@ -48,32 +51,9 @@ relations:
 use_note:
   means: "In Cassian, Abbot Serapion of Scetis lists eight principal faults, from gluttony through dejection, acedia and vainglory to pride."
   not_for:
-    - "the scheme as Cassian's or Serapion's invention, when it is Evagrian and Cassian leaves its author unnamed"
+    - "the eight as Cassian's or Serapion's own scheme, when Serapion says all agree on them and Evagrius names the same eight"
     - "the eight faults merged into a shorter list or counted any other way"
     - "the faults as sins committed rather than thoughts that assail"
   years: {from: 385, to: 429}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at npnf211 line
-30132; one continuous sentence, unaltered, with the ANF's transliterated
-Greek retained as it stands in the file.
-
-WHAT THIS MOVES. desert.term.logismoi rested on the Vita Antonii and on
-two unreadable sources - Evagrius, who has no vendored edition, and the
-Apophthegmata, which has none either. The eight-thought scheme is the
-core of this world's psychology and the world could not quote a list of
-it. Now it can, from an abbot of Scetis, named, in a text it has held
-all along.
-
-AND THE DIVERGENCE NOTE IS THE INTERESTING PART. Cassian is transmitting
-Evagrius' scheme and does not say so anywhere. He was writing in the
-years after Origenism had been condemned and Evagrius' name had become
-dangerous, and he took the material west without the attribution. So the
-one readable witness this world has to its own psychology is also a
-witness to how a movement handles a teacher it can no longer name - which
-is a fact about the desert worth being able to show, not a defect in the
-source.
-
-The modern_rendering is a modern-English translation of the text field, not a summary; the original wording stays as the text field, shown at Level 3. This desert pass is quotes-only: the world's dw prose and limits already carry the plain register.
-
-The rendering follows the desert register: short sentences, everyday words, with translation fidelity kept; the original stays as the text field for Level 3.

@@ -18,6 +18,12 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: "Festal Letter XXXIX, sec. 7, of 367 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 68817-68823)"
   license: public-domain
+- source_id: alx.source.athanasius-festal-letters
+  locus: "Festal Letter XXXIX, sec. 3 (he sets out the books included in the Canon, and handed down, and accredited as Divine; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 68763-68773)"
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.14.1 (Clement in the Hypotyposes gave abridged accounts of all canonical Scripture, not omitting the disputed books, Jude and the other Catholic epistles, Barnabas and the so-called Apocalypse of Peter; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 34274-34282)"
+  license: public-domain
 text: >-
   But for greater exactness I add this also, writing of necessity; that there are other books besides these not indeed included in the Canon, but appointed by the Fathers to be read by those who newly join us, and who wish for instruction in the word of godliness. The Wisdom of Solomon, and the Wisdom of Sirach, and Esther, and Judith, and Tobit, and that which is called the Teaching of the Apostles, and the Shepherd.
 modern_rendering: >-
@@ -30,7 +36,7 @@ modern_rendering: >-
 speaker_or_author: Athanasius of Alexandria, Festal Letter XXXIX
 license: verbatim
 modern_lens_note: >-
-  Three categories, not two: books in the canon, books outside it that are still read to newcomers, and books rejected. Esther sits in the middle category here, which surprises most modern readers. This is a bishop drawing a line in 367, not a description of what Alexandria had always held.
+  Three categories, not two: books in the canon, books outside it that are still read to newcomers, and books rejected. Esther sits in the middle category here, which may surprise a reader today. Athanasius says the canon was handed down and the middle books were appointed by the Fathers. He gives no time for that. The line as written here is his own, drawn in 367. Later tellers say Clement wrote short accounts of Barnabas and the Apocalypse of Peter too. Neither book is on this list.
 retrieval:
   tier: 1
   retrieve_when:
@@ -49,7 +55,7 @@ use_note:
     - "the view of Clement's or Origen's community on its own scriptures"
     - "the canon's closing 'fountains of salvation' summation"
   years: {from: 367, to: 367}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Athanasius, bishop of Alexandria, in his Easter letter of 367 to Egypt's churches.
   source_says: After listing the canon, he adds books the Fathers appointed for newcomers. Apocryphal
@@ -59,8 +65,8 @@ reading_card:
     confidence: Documented
   contributes: It shows Scripture as the formative text, with a middle shelf for teaching newcomers.
   whose_view: 'A bishop''s ruling for all Egypt: the line he drew, not what every congregation read.'
-  open: He writes because some read apocryphal books, so practice varied. Only an extract survives here.
-  reads_differently_today: "Three kinds of book: canon, books for newcomers, and rejected books, with Esther in the middle. It is a line drawn in 367, not ancient Alexandrian practice."
+  open: He writes because some read apocryphal books, so practice varied. This is only an extract.
+  reads_differently_today: "Canon, books for newcomers, and rejected books, with Esther in the middle. He says the Fathers set the middle books; this list is his, of 367."
   complicated_by:
   - alx.quote.dionysius-too-high-for-me-to-grasp
   sources:
@@ -72,11 +78,5 @@ reading_card:
       describing itself); alx.force.post-nicene-authority-shift
     open: Letter XXXIX §2, npnf204 lines 68745-68755; alx.source.athanasius-festal-letters, work field
       (an extract, not the whole letter)
-    reads_differently_today: alx.quote.appointed-by-the-fathers-to-be-read, modern_lens_note
+    reads_differently_today: "alx.quote.appointed-by-the-fathers-to-be-read, modern_lens_note; Letter XXXIX sec. 3 (canon handed down) and sec. 7 (appointed by the Fathers), npnf204 lines 68763-68773, 68817-68823"
 ---
-Opened for F4-E, served by alx.dw.apostolic alone, which cites Letter 39 for "the
-received scriptures".
-
-The same passage is already opened in another world as pahc.quote.appointed-to-be-read, with a
-harder bound - for pahc the letter is 167 years past its closing edge. For alx it is late but
-in-tradition, and the divergence notes differ accordingly rather than being copied.

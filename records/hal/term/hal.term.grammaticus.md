@@ -22,6 +22,12 @@ sources:
 - source_id: hal.source.jerome-apology-rufinus
   locus: "Book I, ch. 16 ('my master Donatus' on Virgil)"
   license: public-domain
+- source_id: hal.source.vulgate-prefaces
+  locus: "Job preface, his life 'almost from the cradle' among 'grammarians, rhetoricians, and philosophers' (cic/texts/npnf206_jerome-principal-works.xml, lines 47064-47067); Daniel preface, 'in lily youth, after reading the flowery rhetoric of Quintilian and Tully' (lines 47197-47199)"
+  license: public-domain
+- source_id: hal.source.jerome-ep22
+  locus: "secs. 29-30, Horace, Virgil and Cicero set against the psalter, the gospels and the apostle, and his own reading of Cicero and Plautus (cic/texts/npnf206_jerome-principal-works.xml, lines 6449-6471)"
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -33,18 +39,17 @@ false_friend:
 - equal certainty about the grammar training and the later Hebrew mastery (the grammar training is
   solidly attested; the Hebrew fluency it supposedly enabled is separately and seriously contested)
 senses:
-  informational: Before there was a translator of Hebrew, there was a schoolboy of Latin grammar
-    and literature, trained under a teacher whose name he kept, decades later, calling him simply
-    "my teacher."
-  evidential: The classical training is among the best-attested facts of Jerome's biography; his
-    rhetorical training is attributed by the standard accounts to Rome generally, not to Donatus
-    specifically.
-  personal: The whole later labor - the ear for a word's exact weight, the instinct to defend a rendering
-    letter by letter - was first formed on Virgil and Cicero, not on scripture. That debt became
-    this world's own sharpest inner conflict.
-  translational: 'Roughly: elite secondary education in language and literature - the prerequisite
-    of every scholarly practice this world fused with its asceticism.'
-quick_meaning: Latin school under Donatus, which was the base for all of Jerome's later work.
+  informational: Before there was a translator of Hebrew, there was a schoolboy of Latin grammar and
+    books. He was trained under a teacher whose name he kept. Decades later he still wrote of "my master
+    Donatus" and his notes on Virgil.
+  evidential: Jerome speaks of this classical training himself, in more than one place. The standard
+    accounts place his rhetoric training at Rome in general, not with Donatus himself.
+  personal: His ear for a word's exact weight, and his habit of defending a rendering point by point,
+    were first formed on Virgil and Cicero, not on scripture. That debt became a deep inner conflict
+    for us.
+  translational: 'Roughly: elite schooling in language and books. This world''s scholarly work, joined
+    to its asceticism, was built on it.'
+quick_meaning: Latin school under Donatus, which was the base for Jerome's later work.
 distortion_risk: medium
 use_note:
   means: "The Roman grammar-school stage of Latin training, which Jerome received under Donatus and which we know well."
@@ -53,8 +58,5 @@ use_note:
     - "crediting Donatus with Jerome's rhetorical training"
     - "reading it as no more than a teacher of grammar rules"
   years: {from: 382, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Derived from Doc_06 entry 12 (hal_lex12): grammar training under Donatus is
-what the sources support; rhetoric is not attributed to Donatus. The personal sense points
-toward the Ciceronian-dream story (hal.story.ciceronian-dream).

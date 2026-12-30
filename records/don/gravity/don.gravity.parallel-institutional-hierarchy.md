@@ -25,7 +25,7 @@ sources:
   locus: 'the documents Optatus added to his work on the rival hierarchies'
   license: public-domain
 - source_id: don.source.gesta-collationis-carthaginiensis
-  locus: 'the acts of the 411 Conference and their bishop counts'
+  locus: 'the acts of the 411 Conference and their bishop counts; the tally gives 286 against 279 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364)'
   license: public-domain
 relations:
 - type: associated-with
@@ -54,7 +54,7 @@ name: Parallel Institutional Hierarchy [SUPPORTING -- integrating/institutional 
 description: >-
   We built a complete rival church, with our own bishops, basilicas and councils. Our central practices worked within this structure.
 
-  From the start there were two rival bishoprics, and the contest was repeated town for town. Much depended on it. The Maximianist split inside our communion could happen only because a full hierarchy already stood, with its own councils and ways to discipline. The 411 Conference took its shape from it, with 279 bishops seated against 286. So did the disputes over property and basilicas.
+  From the start there were two rival bishoprics, and the contest was repeated town for town. Much depended on it. The Maximianist split inside our communion could happen only because a full hierarchy already stood, with its own councils and ways to discipline. The 411 Conference took its shape from it, with 279 of our bishops, by one count, against 286. So did the disputes over property and basilicas.
 
   It shaped people only to a moderate degree. It decided which bishop a person answered to and which basilica they attended. The purity doctrine, rebaptism and the memory of the martyrs formed people more deeply. The church structure was the frame around them.
 
@@ -64,8 +64,8 @@ description: >-
 manifestations:
 - the successive Carthage primates Majorinus -> Donatus -> Parmenian -> Primian (don.figure.majorinus,
   don.figure.donatus, don.figure.parmenian, don.figure.primian)
-- 279 Donatist against 286 Catholic bishops seated at the 411 Conference of Carthage (Doc_02 SS1)
-- a rival consecration replicated "town for town" against the Caecilianist hierarchy, sustained 311/312
+- 279 Donatist against 286 Catholic bishops, by one count, at the 411 Conference of Carthage
+- a rival consecration replicated town for town against the Caecilianist hierarchy, sustained 311/312
   through 439
 classification: supporting
 use_note:
@@ -75,6 +75,5 @@ use_note:
     - "a claim that the hierarchy is a central pattern rather than a supporting one"
     - "a claim about the Maximianist reception decision itself"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 SS3.4 (G4), with the Dependency-not-Formation classification ground independently re-verified against Doc_04 SS3.4's own text this session. relations[] carries the gravity<->gravity edges (G1, G2, G3, G5, T2) and gravity<->force edges (1B-2, 2B-4, 3A-1, 3A-2, 3B-1) named above.

@@ -31,11 +31,28 @@ sources:
 - source_id: don.source.codex-theodosianus-book-16
   locus: the edicts naming the practice of washing again specifically
   license: public-domain
+- source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
+  locus: the edicts forbidding the repetition of baptism, three of them issued against the rebaptizers in
+    one year (cic/texts/boyd_ecclesiastical-edicts-theodosian-code_1905.txt, lines 6998-7025)
+  license: public-domain
+- source_id: don.source.optatus-against-the-donatists
+  locus: I.17-18, Mensurius leaving the gold and silver with elders and an inventory said to be given to an
+    old woman, and the elders' avarice (cic/texts/optatus_against-the-donatists.txt, lines 201-207)
+  license: public-domain
+- source_id: don.source.optatus-appendix-of-documents
+  locus: Gesta apud Zenophilum - Lucilla's four hundred pieces of money for Majorinus's consecration and
+    Victor the fuller's twenty to be made a priest (cic/texts/optatus_against-the-donatists.txt, lines 6198,
+    6420-6436, 6552-6576)
+  license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: a boy, a catechumen not yet baptized, dying inside the seized basilica and asking for help
+    (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 612-616); IX, the day kept each year (lines
+    541-546)
   license: public-domain
 - source_id: don.source.tyconius-liber-regularum
-  locus: the one interpretive work produced among us, by the man our own council is reported to have condemned
+  locus: the one interpretive work produced among us, by the man our own council is reported to have condemned;
+    its rules as keys to the secrets of the law (cic/texts/tyconius_liber-regularum_burkitt1894.txt, lines
+    6734-6736)
   license: public-domain
 retrieval:
   tier: 2
@@ -58,48 +75,46 @@ text: >-
   It happened once, on a day you could name, in front of people who
   could see which building you had walked into, and afterwards you were
   in one church and out of another. Whole imperial edicts were written
-  against that single act, which is a strange kind of compliment: the
-  state understood perfectly well that it was our plainest refusal of
-  the peace it wanted.
+  against that single act, which is a strange kind of compliment.
 
 
   Whether babies were washed, or only adults choosing for themselves, we
   cannot tell, and we would rather admit it than round the answer off.
-  What we can hand you is one sentence out of the account we read aloud
-  every year: when the soldiers took the basilica at Carthage, a boy lay
+  What we can hand you is one sentence out of the sermon we preached for
+  a day we kept each year: when the soldiers took the basilica at Carthage, a boy lay
   dying inside it, a catechumen, not yet baptized, and he begged the
-  people around him - help me, a catechumen. That tells you the young
-  were among us unbaptized and waiting. It does not tell you whether
+  people around him - help me, a catechumen. That tells you an unbaptized boy
+  was among us, waiting. It does not tell you whether
   infants were washed. We will not build a practice out of one dying
   boy.
 
 
   Nothing of ours tells of tithing or of how we decided what to give. Money
-  moved among us - a wealthy woman's silver is said to have bought a
-  consecration, a bishop left the church's whole treasury with laymen
-  and an inventory with an old woman, a fuller is said to have paid
-  twenty pieces to be made a priest - but every one of those is told inside an accusation of corruption, and none of it is a rule about
-  giving.
+  moved among us. A noble woman's money is said to have bought a
+  consecration. A bishop left the church's gold and silver with elders,
+  and an inventory, it is said, with an old woman. A fuller is said to
+  have paid twenty pieces of money to be made a priest. But every one of
+  those is told inside an accusation of corruption, and none of it is a
+  rule about giving.
 
 
-  The end of the world we cannot speak to at all. One man among us is
-  reported to have expounded the Apocalypse entire, taking nothing in it
-  in a bodily sense. He is the man our own bishop told to stop
-  preaching, and our council is reported to have condemned him. It would be dishonest to make him our voice on the last things.
+  On the end of the world we can tell you little. One man among us wrote
+  rules for reading the scriptures. He is the man our own bishop wrote to rebuke,
+  and our council is reported to have condemned him. It would be dishonest to make him our voice on the last things.
 positions:
 - we would describe the washing as a first baptism rather than a second, on the ground that a rite from
   a broken line conferred nothing at all
 - the crossing was an enacted, dated, public act rather than an interior change described afterwards,
   and imperial legislation was written specifically against it
-- we cannot say whether infants were baptized among us; what we can show is that unbaptized young catechumens
-  were present in our congregations
-- "no rule of giving among us is in our hands. The money we hear of comes out of corruption proceedings, not out of teaching."
+- we cannot say whether infants were baptized among us. What we can show is that an unbaptized boy, a catechumen,
+  was among us
+- "we can show no rule of giving among us. Most of the money we hear of comes out of charges of corruption, not out of teaching."
 tensions:
-- the one figure among us reported to have expounded the Apocalypse is the interpreter our own council
-  condemned, and his commentary is outside this telling entirely, so this telling gives no voice on the last things
-- the dying catechumen establishes that the unbaptized young were present and establishes nothing about
-  infants; the record refuses to extend it
-- everything we can say about money among us is drawn from inquiries into its misuse
+- the one interpreter among us whose rules for reading we can show is the man our council is reported to
+  have condemned. So we do not make him our voice on the last things
+- the dying catechumen shows that an unbaptized boy was among us. It shows nothing about infants, and
+  we refuse to stretch it
+- most of what we can say about money among us is drawn from charges of its misuse
 relations: []
 use_note:
   means: "Donatists counted the washing of those from the rival communion as a first baptism, not a second, and as a public crossing between churches that imperial edicts were written against."
@@ -109,24 +124,5 @@ use_note:
     - "a claim about Donatist teaching on the end of the world"
     - "a claim about readmission after wrongdoing or the forced-entry charges"
   years: {from: 311, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Closes F4-T. The "born again" variant is answered from
-`don.term.rebaptism`, whose own framing supplies the answer's shape
-("Isn't baptizing someone twice just excessive?" - "the answer from
-inside is that the count is wrong").
-
-The other three variants are refused at three deliberately different
-strengths: infant baptism is refused with the one piece of adjacent
-evidence that exists and an explicit statement of what it does not
-establish; tithing is refused with the money material that DOES exist,
-which is corruption-inquiry material and not teaching; eschatology is
-refused with the Tyconius hedge that `don.figure.tyconius` and
-`don.term.liber-regularum` both require - a condemned individual voice
-with no attested following cannot stand for this communion's own
-position.
-
-The Tyconius Apocalypse notice is deliberately carried in a hedged,
-reported form: it is an ancient biographical notice found during this
-world's own vendored-corpus sweep, not a rowed source, and no claim about
-what the commentary contained is made here.

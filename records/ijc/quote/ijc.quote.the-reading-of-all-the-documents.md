@@ -27,7 +27,7 @@ modern_rendering: >-
 speaker_or_author: the imperial Presidents and Assessors at Chalcedon, Session I
 license: verbatim
 modern_lens_note: >-
-  The ruling is a procedural one and that is the whole point: when the bishops on both sides were shouting - 'Cast out the murderer Dioscorus', 'Cast out the Jew' - the men chairing did not rule on the theology. They ruled that the shouting was not evidence and called for the papers. That is why this world's record survives in a form a library can test: its own decisive procedure was documentary, the shorthand writers took down the abuse along with the argument, and the acclamations that make the church look worst are preserved by the church's own clerks.
+  The ruling is a procedural one and that is the whole point: when the bishops on both sides were shouting - 'Cast out the murderer Dioscorus', 'Cast out the Jew' - the men chairing did not rule on the theology. They ruled that the shouting would help neither side, and they called for the papers. Their way here was to read the documents. The acts of our council set down the abuse along with the argument, even the cries that make the church look bad.
 retrieval:
   tier: 1
   retrieve_when:
@@ -42,13 +42,5 @@ use_note:
   not_for:
     - "a claim that the presiding officials ruled on the theology in dispute"
   years: {from: 451, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Opened for F2-E, served by ijc.dw.record-under-question alone, whose loci read 'the acts
-and canons' and 'the embedded documents versus the narrative frame' - bodies of text, which is why the
-instrument ruled this NEEDS READING.
-
-The second of those loci is exactly right and points at a real thing: the acts sit EMBEDDED inside a
-narrative volume, and the embedded document is the harder evidence. This sentence is one of them.
-
-The spoken form is a modern-English translation, not a summary; the original wording stays as this record's text, shown at Level 3. It is rendered from this record's own text field only - nothing added from the source beyond it.

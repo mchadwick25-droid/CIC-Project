@@ -19,7 +19,7 @@ sources:
 - source_id: witt.source.johann-letter-of-reminiscence-on-luther-as
   locus: Walter's own letter of reminiscence, as quoted in Bacon's Introduction - his three weeks at Wittenberg
     helping set the German Mass's musical tones, and his account of Luther's own instructions on Vespers
-    and the charity-scholars' singing
+    and the charity-scholars' singing (cic/texts/luther_hymns_bacon-allen.txt, lines 738-796)
   license: public-domain
 retrieval:
   tier: 2
@@ -42,23 +42,11 @@ dates:
 narratable: true
 bridge_line: >-
   Johann Walter, Luther's musical collaborator. Luther kept him three weeks at Wittenberg to work out
-  how the Gospel and Epistle should be sung in German. His letter, written in old age, is our only account
-  of that work from someone other than Luther.
+  how the Gospel and Epistle should be sung in German. His letter, written in old age, tells of that work
+  through the eyes of the musician at Luther's side.
 relations:
 - type: associated-with
   target: witt.story.first-german-mass-sung
 - type: associated-with
   target: witt.gravity.german-for-the-people
 ---
-Narratable: true, argued directly. Walter is documented in this library by his own remembered words,
-quoted at length in Bacon's Introduction, describing specific, concrete collaborative work with
-Luther - being summoned to Wittenberg by name, the two of them deciding which chant tone would carry
-the Epistle and which the Gospel, Luther's own explanation for the choice ("Our Lord Christ is a good
-Friend, and his words are full of love"), and Walter's own errand carrying a copy of the finished Mass
-to the Elector. Doc_09 witt-S07 names him "the only non-founder participant testimony to worship
-practice in this library" - a real, if late and singly-sourced, window onto Wittenberg's worship from
-someone other than Luther's own pen. Narratable, but bounded to exactly this testimony: nothing beyond
-what his own letter, as quoted by Bacon, states is attested about his life, his other compositions, or
-his later career.
-
-FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 entry named above is now a real relations[] entry in this file's frontmatter -- associated-with to G11 (German for the people: vernacular teaching and singing, Latin retained for the learned [SUPPORTING]) -- with the reciprocal edge declared on each gravity record itself (witt.gravity.*), exactly as this note said it would when B-5 ran. No longer parked.

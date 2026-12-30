@@ -20,7 +20,7 @@ sources:
   locus: closing self-entry
   license: public-domain
 - source_id: hal.source.sulpitius-dialogues
-  locus: Dialogue I.8-9 (independent contemporary sketch)
+  locus: "Dialogue I.8-9 (independent contemporary sketch); I.8, the presbyter Jerome rules the church of Bethlehem (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 2889-2891)"
   license: public-domain
 - source_id: hal.source.palladius-lausiac
   locus: chs. 36, 41 (independent hostile sketch)
@@ -41,18 +41,6 @@ narratable: true
 bridge_line: >-
   the scholar at the center of it all: translator, letter-writer, and fierce
   arguer. His authority rested on learning and patronage, never on a bishop's
-  seat. Nearly everything we can tell you of the circle comes from his hand
+  seat. A visitor said that as a priest he ruled the church at Bethlehem.
+  Nearly everything we can tell you of the circle comes from his hand
 ---
-SYSTEMIC AUTHOR-GRAVITY FLAG (operative through every later step, the hal
-counterpart of Alexandria's Origen flag): Jerome authored, or is the
-mediating hand behind, nearly the entire surviving record - including every
-account of the women's agency. He also curated his own letter collection in
-later life. The screening question - is this the ecology's pattern or
-Jerome's framing? - stays active wherever he is the main witness, which is
-almost everywhere. His self-presentation is embellished at known points
-(Hebrew formation, per Williams - hal.contested.hebrew-fluency); his
-polemical portraits (Rufinus, John of Jerusalem) require adversarial
-discounting; his obituaries idealize by genre. Independent witnesses:
-Sulpitius (admiring), Palladius (hostile), Augustine (disputing), Rufinus
-(accusing) - triangulation, not arbiters. Birth-year contest carried in
-dates rather than resolved.

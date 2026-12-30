@@ -17,7 +17,7 @@ confidence:
     is first-hand is that he lived at Scetis and knew these men; what is edited is how they sound.'
 sources:
 - source_id: desert.source.cassian-conferences
-  locus: "Conference II (the Second Conference of Abbot Moses), ch. I-II (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 27180-27187)"
+  locus: "Conference II (the Second Conference of Abbot Moses), ch. I-II (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 27180-27187; Paul's list of the gifts of the Spirit, ending with the discerning of spirits, just before, lines 27173-27180; the three origins of thoughts, from God, the devil and ourselves, Conference I, ch. XIX, lines 26805-26808)"
   license: public-domain
 text: You see then that the gift of discretion is no earthly thing and no slight matter, but the greatest
   prize of divine grace. And unless a monk has pursued it with all zeal, and secured a power of discerning
@@ -25,19 +25,20 @@ text: You see then that the gift of discretion is no earthly thing and no slight
   of night and dense blackness, and not merely to fall down dangerous pits and precipices, but also
   to make frequent mistakes in matters that are plain and straightforward.
 modern_rendering: >-
-  So you see that the gift of discretion, the power to discern, is no earthly thing and no small
-  matter. It is the greatest prize of divine grace. Suppose a monk has not pursued it with all zeal.
-  Suppose he has not gained the power to discern, with judgment that never errs, the spirits that
-  rise up in him. Then he is sure to go wrong. It will be as if he were in the darkness of night and
-  in thick blackness. He will not only fall into dangerous pits and over cliffs. He will also make
+  So you see that the gift of discretion is no earthly thing and no small matter. It is the
+  greatest prize of divine grace. Suppose a monk has not pursued it with all zeal. Suppose he
+  has not gained the power to discern, with judgment that never errs, the spirits that rise up
+  in him. Then he is sure to go wrong. It will be as if he were in the darkness of night and in
+  thick blackness. He will not only fall into dangerous pits and over cliffs. He will also make
   frequent mistakes in matters that are plain and straightforward.
 speaker_or_author: Abbot Moses of Scetis, as Cassian records him
 license: verbatim
 modern_lens_note: >-
-  'Discretion' here is diakrisis - the power to tell what a thought is and where it comes from, not
-  tact or reticence. 'The spirits that rise up in him' means the thoughts themselves: this world did
-  not draw a clean line between a thought, a temptation and a demon, and the skill being described is
-  reading which is which.
+  'Discretion' here is the gift Paul names among the gifts of the Spirit, the discerning of
+  spirits: the power to tell what a thought is and where it comes from, not tact or reticence.
+  'The spirits that rise up in him' means the thoughts themselves. Our elders teach that
+  thoughts come from three places: from God, from the devil, and from ourselves. The skill being
+  described is reading which is which.
 retrieval:
   tier: 2
   retrieve_when:
@@ -52,22 +53,5 @@ use_note:
     - "discretion as tact or reticence"
     - "Moses's exact speech rather than Cassian's literary Latin composed in Gaul"
   years: {from: 385, to: 429}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at npnf211 line
-27181; one continuous passage, unaltered, ending at the chapter break.
-
-THIS RE-GROUNDS A GRAVITY FROM UNREADABLE TO VERBATIM.
-desert.gravity.diakrisis rested on desert.source.apophthegmata-patrum,
-which has no vendored edition, so nothing under it could be quoted at
-all. Abbot Moses on discretion is the same teaching, from a man Cassian
-sat with at Scetis, and it is in the corpus and always was.
-
-AND THE CHAPTER THAT FOLLOWS IS AN APOPHTHEGM IN EVERYTHING BUT NAME.
-Cassian goes straight on: "while I was still a boy, in the region of
-Thebaid, where the blessed Antony lived, the elders came to him to
-inquire about perfection" - a gathering of elders putting a question to
-Antony and arguing it out. That is the form of the Sayings, recorded by
-a Latin writer whose text this world can read. The Apophthegmata remains
-the richer and more various corpus and the fetch list still wants it;
-what changes is that this world is no longer mute until it arrives.

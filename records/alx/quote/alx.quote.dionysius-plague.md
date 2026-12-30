@@ -58,12 +58,12 @@ use_note:
     - "a theodicy explaining why God allowed the plague"
     - "an outsider's report, when this is the bishop praising his own flock"
   years: {from: 262, to: 263}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Dionysius, bishop of Alexandria, writing to his churches before Easter during a plague; Eusebius
     quotes it.
   source_says: For Christians the plague was a test. Most nursed the sick and died with them, a death
-    'lacking nothing of martyrdom'.
+    that 'seemed to lack nothing of martyrdom'.
   historians_conclude:
     text: "Eusebius quotes the letter in the bishop's own words. The editor dates it just before Easter 263."
     confidence: Documented
@@ -74,17 +74,10 @@ reading_card:
     period word, not a sign only men nursed.'
   sources:
     setting: alx.source.eusebius-historia-ecclesiastica, HE VII.22.1, npnf201 lines 41017-41030
-    source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.22.6-10, npnf201 lines 41058-41110
+    source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.22.6-8, npnf201 lines 41072-41110
     historians_conclude: "npnf201 HE VII.22, editor's note (lines 41020-41036); letter (lines 41084-41090)"
     contributes: alx.term.martys; alx.term.agape
     whose_view: alx.quote.dionysius-plague, use_note.not_for; alx.story.plague-nursing, absent_detail
     open: McGiffert's note to HE VII.22.1, npnf201 lines 41020-41030; alx.story.plague-nursing, absent_detail
     reads_differently_today: alx.quote.dionysius-plague, modern_lens_note
 ---
-Dionysius's own words on the plague described in his letter of about 263 - what the community DID
-when death filled the city. This is Eusebius's strong mode (verbatim
-document quotation), so the HIGH-risk institutional screen does not
-apply; the double transmission (his letter, Eusebius's quotation) is
-carried on the sources. Serves F5-I (what did you do when someone was
-sick/dying) and F6-P (where was God in suffering - answered by witness,
-not theodicy). Verified verbatim.

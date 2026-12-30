@@ -23,11 +23,13 @@ confidence:
     asserted.
 sources:
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: the third day of the 411 conference - Emeritus answering the wheat and the tares verse against
-    verse
+  locus: the third day of the 411 conference, acts 265-266 - Emeritus answering the wheat and the tares
+    verse against verse (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 130240-130311)
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the account read aloud on the twelfth of March to a congregation that was not there
+  locus: ch. I and IX - the accounts of persecution read at the yearly feast in honor of the martyrs, and
+    the anniversary kept with devotion (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 233-249
+    and 541-543)
   license: public-domain
 - source_id: don.source.tyconius-liber-regularum
   locus: the seven rules - the one substantial interpretive work produced among us
@@ -48,17 +50,17 @@ retrieval:
   - participant asks which writings we treated as scripture
   - participant asks how someone who could not read received the scriptures
 text: >-
-  Our scriptures were objects. Heavy ones. A magistrate could demand
+  Our scriptures were objects. A magistrate could demand
   that a bishop carry them out of a building and hand them over, and
   some bishops did, and the whole of us exists because of that.
 
 
-  We read them combatively, and about one subject. On the third day at
+  At Carthage we read them combatively. On the third day at
   Carthage the bishop of Hippo argued from the wheat and the tares that
   a church holds good and bad together, and that what is to be saved is
   the world. Our own bishop of Caesarea answered him out of the same
-  books, verse against verse - the world did not know him; every mouth
-  stopped and all guilty before God; if you were of the world, the world
+  books, verse against verse - the world did not know him; the whole
+  world guilty before God; if you were of the world, the world
   would love its own, but because you are not of it, therefore it hates
   you; if any man love the world, the love of the Father is not in him.
   That is our reading in one exchange. We went to the text for a test of
@@ -69,10 +71,10 @@ text: >-
 
   We will not pretend that was a method. It was not. One man among us
   built an actual system for reading - seven rules, worked out and
-  written down - and our own leadership told him to stop preaching what
-  they led to, and are reported to have cut him off. We have his book; we can show you no one who followed him. So our method of reading
+  written down - and our own leadership told him to stop preaching that
+  the church spans the earth, and are reported to have condemned him. We have his book; we can show you no one who followed him. So our method of reading
   comes down to this: the one system we can show you was his, and we
-  told him to stop.
+  told him to stop preaching where his reading led him.
 
 
   We cannot give you a list of the books we treated as scripture.
@@ -80,49 +82,32 @@ text: >-
   than hand you the canon of some other church and put our name on it.
 
 
-  Someone who could not read received any of it by standing still and
-  listening, on a fixed day, in a particular place. Every year, on the
-  day one of our own died, we gathered at the grave and the account of
-  that death was read out loud again. That is how the words came to most
-  of us: aloud, at a graveside, on an anniversary, to people who could
-  not check a single detail and came anyway.
+  Someone who could not read received it by standing still and
+  listening. Every year, on the day our own had died, we kept the feast,
+  and the account of those deaths was read out loud again. That is one
+  way the words came to us: aloud, on an anniversary, to people who came
+  to hear it.
 positions:
 - scripture reached us first as a physical object a persecutor could demand, and the surrender of the
   codices is the founding fact of our division rather than a background detail
-- "our reading, as far as we can show it, was combative and single-subject. We searched the text for a test of which of two visible churches was true. We read the church as the party the world hates, not the party it favors."
+- "in the argument with the other side, our reading was combative. We searched the text for a test of which of two visible churches was true. We read the church as the party the world hates, not the party it favors."
 - one systematic reader is known among us. His seven rules are in our hands. Leaders told him to stop
   preaching that the church spans the earth. No school of reading is known
-- for most of us the scriptures and the martyr accounts arrived aloud, at a graveside, on a fixed anniversary,
-  rather than by private reading
+- the martyr accounts were read aloud to us on a yearly feast, and that is one way the words reached those
+  who could not read
 tensions:
-- we cannot state which books we treated as scripture; nothing surviving from us settles it, and no canon
-  list of ours is asserted here
-- the one exchange that shows our bishops handling a text at length reaches this telling in the corpus's
-  worst-damaged copy, so the sequence of verses is carried as reported and not as quotable wording
-- the annual reading is attested through a seventeenth-century editor's note and a modern literary historian
-  rather than directly, and the sermon's own full Latin has not been read here beyond checked passages
+- we cannot state which books we treated as scripture. Nothing of ours that we can show settles it, and no
+  canon list of ours is asserted here
+- the verses our bishop gave at Carthage are given as a sequence, not as quotable wording
+- the yearly reading is told in the sermon's own words
 relations: []
 use_note:
-  means: "Scripture was first a surrendered object, then read combatively with the one systematic interpreter we know of, Tyconius, told to stop preaching that the church spans the earth, its canon unknown, and heard aloud at martyrs' graves by most believers."
+  means: "Scripture was first a surrendered object, then read combatively with the one systematic interpreter we know of, Tyconius, told to stop preaching that the church spans the earth, its canon unknown, and heard aloud at martyrs' feasts."
   not_for:
     - "a claim about which books the Donatists counted as scripture"
     - "a claim that the Donatists had a school or method of interpretation"
     - "a claim resting on the exact wording of the verses exchanged at the 411 conference"
     - "a claim about reading the text for a visible mark of the true church"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F2-I. All three variants are engaged and the middle one (which
-books counted as scripture) is refused outright, because no record in
-`records/don/` establishes an African canon list and importing one from a
-neighboring world would be a fabrication in exactly the field a reader
-trusts.
-
-The exegetical content is drawn entirely from
-`don.story.conference-of-carthage-411`'s own reconstruction of the third
-day, and the carrier-of-the-text answer from
-`don.term.anniversaria-commemoratio`. The Tyconius answer is the honest
-one this world's own `world_core` insists on: his atypicality "is exactly
-why he cannot stand for the communion's ordinary reading practice"
-(`don.term.liber-regularum`), so he is named as the exception that proves
-the absence rather than presented as our method.

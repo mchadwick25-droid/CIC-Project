@@ -16,10 +16,13 @@ confidence:
 sources:
 - source_id: don.source.optatus-against-donatists
   locus: Book III, the 313 petition's own quoted 'of the party of Donatus' language, and Optatus's own
-    turn of it into an accusation
+    turn of it into an accusation; Book I, ch. XIX, the charges laid against Caecilian so that his
+    consecration might be declared void
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the preacher's own turn of 'catholic' into a sarcastic pun on impunity, per Mabillon's annotation
+  locus: the preacher's own turn of 'catholic' into a sarcastic pun on impunity, in the sermon's own
+    words, not an editor's note; the persecution named for Caecilian
+    (Caecilianensis) in chapter VIII
   license: public-domain
 retrieval:
   tier: 2
@@ -45,13 +48,13 @@ positions:
 tensions:
 - The boundary we draw against our rival is not a boundary we have kept perfectly settled even among ourselves.
   The same purity logic that tells us who is outside the true church did not, in practice, hold against
-  our own returning Maximianist clergy, received back without repeating the washing or the ordination
-  it otherwise requires. We name this rather than pretend the line has never wavered on our own side of
+  our own returning Maximianist clergy. They were received back with their rank, and those they had
+  baptized outside were not washed again. We name this rather than pretend the line has never wavered on our own side of
   it.
 text: >-
   You called yourselves Catholic, and we would not grant it to you. You
-  were Caecilianists to us, named for the tainted hand your own line ran
-  back to, because a name that conceded you were simply 'the church'
+  were Caecilianists to us, named for the man whose tainted consecration
+  your own line ran back to, because a name that conceded you were simply 'the church'
   conceded the very question in dispute. It was not a quarrel over words
   for their own sake. Refusing your name went with refusing your
   sacraments: the boundary we drew and the doctrine we held were one
@@ -69,6 +72,5 @@ use_note:
     - "a claim that the pun on catholicus comes from more than a single report"
     - "a claim about how imperial law and the 411 judge assigned the name catholic"
   years: {from: 313, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Grounded in Doc_07_Integrated_Ecology_Analysis.md SS2H (Boundary Structures): 'the boundary and the center are the same line, viewed from two directions'; 'Optatus's own quoted petition language shows Donatist clergy naming themselves "of the party of Donatus"... which Optatus turns into an accusation... while this world's own preacher... turns the word "catholic" itself back on the rival as a sarcastic pun on impunity.' Restated at don_World_Profile.md lines 225, 227 in near-identical language ('the boundary-work in this world is not a separate activity from its central doctrine -- it IS the doctrine, applied outward'). don.term.caecilianist already states the WORD's own plain/quick meaning (a term record's own job, Tier-3-minimum per that record's own confidence note); this record states the BOUNDARY-LOGIC claim itself, with its own internal tension (T2, the Maximianist reception, the one place the boundary this record states did not, in practice, hold) -- genuinely different content, not a restatement of the term entry. canon_cells=['F3-T'] ('Was your church "Catholic"? Is there a church today I could visit that's yours?') is a direct, strong fit: the fleet's own canon question asks exactly the naming question this record answers. relations[] links to don.term.caecilianist (the naming term itself) and don.gravity.refusal-of-imperial-legitimacy (Doc_07 SS2H's own forces-line: 'the Caecilianist/imperial alliance's own consistent legal recognition of the rival as "the" Catholic church is what this world's own naming strategy answers') -- reciprocal edges added directly to both files after this script runs.

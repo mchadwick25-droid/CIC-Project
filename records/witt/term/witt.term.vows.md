@@ -82,8 +82,8 @@ senses:
     what makes a vow unlawful: the opinion that ''he who vows thinks that he merits the remission of sins
     before God'' -- lawful vows, by contrast, we hold ought to be observed, and the exercises themselves
     (obedience, poverty, celibacy) are, as exercises, ''adiaphora'' saints have used ''without impiety.'''
-  evidential: Attested at the confession and the Apology XXVII, read entire this pass; the book Melanchthon
-    reiterates on this subject is itself not in our library.
+  evidential: Our confession and its Apology teach it. The Apology says our founder treated the whole
+    matter fully in his book on monastic vows. He writes of vows in other books too, such as his letter to the Teutonic Knights.
   personal: We refuse vows made to merit, made equal to baptism, or extorted from the unwilling or the
     too-young; the exercises themselves we count indifferent.
   translational: Do not assume we condemned all vows or all monastic life; we mean lawful vows kept, and
@@ -97,8 +97,5 @@ use_note:
     - "a claim that Wittenberg condemned all vows or all monks"
     - "chastity specifically"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 8.1 (vow / monastic vows, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none; the Apology XXVII read entire this pass. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

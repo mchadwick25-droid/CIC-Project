@@ -23,6 +23,9 @@ sources:
 - source_id: desert.source.cassian-institutes
   locus: "Institutes II.10 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17397-17409) - the source's own naming and glossing of 'synaxes' (Greek synaxis, 'a general name for the course of the ecclesiastical offices,' per the vendored file's own endnote 697)"
   license: public-domain
+- source_id: desert.source.cassian-institutes
+  locus: "Institutes II.4, the twelve psalms fixed at Vespers and in the office of Nocturns (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17105-17114)"
+  license: public-domain
 text: "When, then, they meet together to celebrate the aforementioned rites, which they term synaxes,
   they are all so perfectly silent that, though so large a number of the brethren is assembled
   together, you would not think a single person was present except the one who stands up and chants
@@ -40,8 +43,8 @@ modern_rendering: >-
 speaker_or_author: John Cassian, describing Egyptian monastic prayer gatherings
 license: verbatim
 modern_lens_note: >-
-  Cassian uses and explains the very word this term record is built on - synaxis - though his own
-  usage is broader (any of the regular communal offices) than the specific weekly Saturday-to-Sunday
+  Cassian uses and names the very word this term record is built on - synaxis - though he uses it
+  for the evening and night offices of psalms and prayer, not the specific weekly Saturday-to-Sunday
   gathering Palladius attests for Nitria. Read together, Palladius supplies the who-and-when (a weekly
   gathering at a fixed church), and Cassian supplies texture for what the gathered silence and
   attention actually felt like - two different grains of the same word, not two witnesses to the
@@ -57,16 +60,11 @@ use_note:
   means: "Cassian's Institutes describe Egyptian monks at the synaxes keeping such silence that only the psalm-chanter seemed present, with no coughing, yawning or sighing."
   not_for:
     - "Cassian's whole-Egypt generalization as uniform practice backed by any other teller"
-    - "the weekly Nitrian gathering Palladius tells of, when Cassian uses synaxis more broadly"
+    - "the weekly Nitrian gathering Palladius tells of, when Cassian uses synaxis for the evening and night offices"
     - "an eyewitness report from one named settlement"
   years: {from: 385, to: 429}
-  status: reviewed
+  status: provisional
 ---
-Institutes II.10 is Cassian's own naming and glossing of "synaxes."
 Verified directly against
 cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml at line
-17396. The quoted text stops at "distract those standing near"; the
-chapter continues with a second paragraph on involuntary groaning
-during fervent prayer and the double fault of audible distraction.
-That material is not needed to carry this term's own point, so the
-quote keeps to one self-contained idea: the silence itself.
+17396.

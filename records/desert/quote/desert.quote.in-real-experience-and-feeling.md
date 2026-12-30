@@ -16,6 +16,9 @@ sources:
 - source_id: desert.source.macarian-homilies
   locus: "Homily IV, in Mason's English (cic/texts/macarius_fifty-spiritual-homilies_mason1921.txt, lines 2336-2343)"
   license: public-domain
+- source_id: desert.source.macarian-homilies
+  locus: "Homily XXVII.12 and Homily XIV.2, in Mason's English (truly knowing grace in full experience, not only by head-knowledge; cic/texts/macarius_fifty-spiritual-homilies_mason1921.txt, lines 8130-8140 and 4738-4742)"
+  license: public-domain
 text: "Only let a man strive to be a friend of His and well pleasing to Him, and in real experience and feeling he shall truly see the good things of heaven, and the inexpressible delights and infinite riches of Godhead... even the Spirit of the Lord, making Himself for worthy souls their rest, their rejoicing, their delight, and their eternal life."
 modern_rendering: >-
   Only let a person strive to be God's friend, and pleasing to him. Then, in real experience and
@@ -25,7 +28,7 @@ modern_rendering: >-
   eternal life.
 speaker_or_author: "the Macarian Homilies, transmitted under the name of Macarius the Egyptian; author unknown"
 license: verbatim
-modern_lens_note: "'In real experience and feeling' is the phrase the Messalian charge fastened on: it claims grace is consciously perceived, not merely believed or inferred from sacraments. Whether that is devotion or error was the fourth-century argument, and this record does not settle it. The ellipsis drops a scriptural allusion (1 Cor. 2:9)."
+modern_lens_note: "'In real experience and feeling' says that the good things of God are truly known by experience, and not only in words. These homilies come back to this often. The ellipsis drops a scriptural allusion (1 Cor. 2:9)."
 retrieval:
   tier: 1
   retrieve_when:
@@ -42,9 +45,5 @@ use_note:
     - "the words of Macarius the Egyptian or any securely identified desert elder"
     - "consciously felt grace as uncontested teaching"
   years: {from: 375, to: 430}
-  status: reviewed
+  status: provisional
 ---
-The claim that made the corpus suspect, kept because a world that holds it should be shown holding
-it. desert.dw.god has this world knowing God by 'a long stilling of the passions' - an emptying. This
-is the other half of the tradition: a filling, consciously felt. Both are in the corpus now and they
-are not the same claim.

@@ -20,8 +20,24 @@ sources:
   locus: 'v2 14727-14728, 14932-14935: the Edict felt as absence; Worms declined as ''a fool''s play'''
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: 'AC 50-58, 81-83, 116-161, 787-799: the Diet''s summons, the Confession''s own voice, the Mass
-    retained'
+  locus: 'AC 50-58, 81-83, 116-161, 631-633, 787-799, 1557-1567: the Diet''s summons, the Confession''s own voice,
+    no variance ''from the Church of Rome,'' the Mass retained, the nine signatories'
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 6171-6230 (from the Wartburg, dated by Currie May 12, 1521: his "enforced seclusion"; "a terrible
+    Edict" issued against us); 6243-6273 (to Amsdorf, the same day: "a terrible Edict has been issued against
+    us"); 7681-7706 (dated by Currie March 28, 1522: he will not travel to Erfurt, "being
+    attacked through the Papal and Imperial Edict")'
+  license: public-domain
+- source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
+  locus: 'Ap 4141-4148: "now, in this assembly, the authors of the Confutation have in clear words condemned" our
+    article on repentance; Ap 5866-5868: "the Confutation which they had the presumption to obtrude upon His
+    Imperial Majesty"; Ap 8506-8514: Latin retained for those who understand Latin, with German hymns'
+  license: public-domain
+- source_id: witt.source.luther-open-letter-to-the-christian-nobility
+  locus: 'v2 2507-2536, 4253-4254, 4295: the pope as "Antichrist" in the 1520 treatise ("to prove the pope the
+    true Antichrist"; "if he is not Antichrist, then let some one else tell who he can be"); v2 3846-3856, 4179: anniversary and
+    endowed masses to be abolished'
   license: public-domain
 relations:
 - type: precondition-for
@@ -52,10 +68,11 @@ name: 'The imperial force: Worms and the Edict (1521), the Diets, Augsburg and t
   1521-31'
 kind: ongoing
 matrix_cell: 2A
-description: 'The Edict of Worms and the Council of Regency''s edict of January 1522 are widely accepted. Then
-  came the Wartburg absence, from 4 May 1521 to 6 March 1522. The Diets of Speyer and the appeal to "a general,
+description: 'After Worms came the Wartburg absence, from 4 May 1521 to 6 March 1522. From there our founder wrote
+  that "a terrible Edict" had been issued against us. The Diets of Speyer and the appeal to "a general,
   free Christian Council" are told in our own texts (AC 116-161). The Diet of Augsburg met in 1530, where nine signatories
-  submitted the Confession in German and Latin and the Confutation was read before the Emperor; our own texts tell these Augsburg events too.
+  submitted the Confession in German and Latin. Our Apology says our opponents pressed the Confutation on
+  the Emperor, and that its authors condemned our teaching "in this assembly." Our own texts tell these Augsburg events too.
 
   One piece is not told here: this force''s legal settlement of 1555.
 
@@ -70,12 +87,13 @@ description: 'The Edict of Worms and the Council of Regency''s edict of January 
 
   This is the force that stated the gravities. At the Diet, it sharpened two of them into confessional definition:
   justification by faith alone, and the terrified and comforted conscience. It moved the teaching on promise and
-  sign from the 1520 logic of abolition to the 1530 defense of a retained Mass, stated the teaching on the Word in
-  its additive form, and reworded "calling," part of the teaching on estate, office, and calling.
+  sign from the 1520 logic of abolition to the 1530 defense of a retained Mass, stated the teaching on the Word,
+  and reworded "calling," part of the teaching on estate, office, and calling.
 
   It settled the teaching on "must" and "free" as the Confession''s doctrine of adiaphora, and it moved "German
-  for the people" into the Apology''s two-tier rule. It also changed the name embattled Christendom gave its
-  enemy, from "Antichrist" to "the Church of Rome."
+  for the people" into the Apology''s two-tier rule. In the Confession, embattled Christendom spoke in a milder voice.
+  The fighting writings had said "Antichrist." The Confession says our doctrine does not vary "from the Church of
+  Rome."
 
   In the form of the Edict of 1521, this force is the occasion that gave rise to the teaching on "must" and
   "free." Its transforming side is told under the confessional-territorial transformation, which traces where the world''s form changed from protest literature to settled confession.'
@@ -90,4 +108,3 @@ manifestations:
   (AC 81-83)
 - the Mass "retained among us, and celebrated with the highest reverence" (AC 787-788)
 ---
-The imperial force of the world's ongoing cell (2A, Force 2A-2 of Doc_08). Relations follow Doc_08 §4 for cross-cell connections and §5 for gravity linkage: precondition-for where Doc_08 §5 says the force generated the gravity, associated-with for every other verb. Canon_cells is empty, the fleet convention for gravity and force records.

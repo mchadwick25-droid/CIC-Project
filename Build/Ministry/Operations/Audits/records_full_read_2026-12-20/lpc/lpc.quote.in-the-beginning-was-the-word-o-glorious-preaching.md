@@ -1,0 +1,2 @@
+Sentences read: 10 | supported+fair: 10 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf106, Sermon LXIX section 2 (lines 18441-18462) once the editor's 'John i. 1' reference note inside the line is set aside; setting checked: section 1 says 'the Gospel lesson has just now taught us' and 'ye remember'.

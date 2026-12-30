@@ -28,30 +28,21 @@ modern_rendering: >-
 speaker_or_author: Jerome, Lives of Illustrious Men
 license: verbatim
 modern_lens_note: >-
-  This is easy to read as a hobby and it was not one. Damasus's verses were cut into stone and set over the tombs of the martyrs in the Roman catacombs - the poems ARE the monuments, and this one-sentence notice is the nearest contemporary witness to a program that physically reshaped the city's holy places. What survives of that world for an archaeologist to find is largely this man's poetry in marble.
+  This is easy to read as a hobby. In Jerome's short notice of Damasus, these verses are the only works he speaks of.
 retrieval:
   tier: 1
   retrieve_when:
-  - "participant asks what physically survives of this world, or what a dig would find"
   - "participant asks whether this world's church is the same as any church today"
-  - "participant asks how the martyrs were remembered or marked"
 relations:
 - type: associated-with
   target: ijc.term.primatus
 - type: associated-with
   target: ijc.term.martyrium
 use_note:
-  means: "Jerome, once Damasus's secretary, records that the Roman bishop was known for publishing many short works in verse and died under Theodosius near eighty."
+  means: "Jerome records that Damasus, bishop of Rome, had a fine talent for verse and published many short works in it, and that he died under Theodosius near eighty."
   not_for:
-    - "a claim that this notice itself describes the verse inscriptions over the martyrs' tombs"
-    - "a claim that Jerome writes as a disinterested witness rather than an admiring former secretary of Damasus"
+    - "a claim that this notice names any shrine, tomb or inscription"
+    - "a claim that Jerome writes as a disinterested witness rather than as one who praises Damasus"
   years: {from: 392, to: 393}
-  status: reviewed
+  status: provisional
 ---
-Opened for F3-T and F5-E together - both cells were served by a term record citing
-this same chapter, and one sentence honestly answers both. ijc.term.primatus cites it for "the
-epigraphic program's contemporary witness"; ijc.term.martyrium for "the verse program's".
-
-The sentence is slight and the lens note carries the weight, which is the honest arrangement: what
-Jerome wrote is a line about a talent, and what it points at is a city rebuilt around its
-martyrs.

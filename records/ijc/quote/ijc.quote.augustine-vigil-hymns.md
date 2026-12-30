@@ -32,9 +32,9 @@ modern_rendering: >-
 speaker_or_author: "Augustine of Hippo, Confessions 9.7"
 license: verbatim
 modern_lens_note: >-
-  'Thy'/'Thy handmaid'/'Thy servant' are the translation's own devotional register for direct
-  address to God (this passage is prayer, addressed to God, not narration addressed to a reader) -
-  an artifact of the English rendering, not this world's own chancery idiom.
+  'Thy' is the old English form of 'your', used here because the passage is a prayer to God. Calling
+  Ambrose God's servant and his mother God's handmaid is how Augustine speaks to God. It is not a
+  court title of this world.
 retrieval:
   tier: 2
   retrieve_when:
@@ -47,21 +47,7 @@ use_note:
   not_for:
     - "a claim that this passage describes the first Latin hymns ever written"
     - "a claim that the singing described was antiphonal in form"
-    - "a claim that the 'Thy servant' wording is this world's own chancery idiom rather than the translation's register for prayer to God"
+    - "a claim that calling Ambrose 'Thy servant' is a court title of this world rather than Augustine's way of speaking to God"
   years: {from: 397, to: 400}
-  status: reviewed
+  status: provisional
 ---
-Text verified verbatim against the vendored file. The
-ellipsis marks one omitted sentence ("We, still unmelted by the heat of
-Thy Spirit, were yet moved by the astonished and disturbed city") -
-Augustine's own interior state, left out with the omission MARKED
-because his own formation belongs to another world's corpus; editorial
-notes stripped per the edition's conventions. The one
-independent eyewitness to any Ambrose confrontation, and the record's
-one direct glimpse of an ordinary congregation's interior - fear given
-singing to stand inside.
-
-The speaker line names Augustine and the locus only. NARROW LICENSE:
-this quote is licensed for use in this world (ijc) specifically, as
-Augustine's own eyewitness testimony to events at Milan in 386 - not
-for reuse as general testimony in any other world's corpus.

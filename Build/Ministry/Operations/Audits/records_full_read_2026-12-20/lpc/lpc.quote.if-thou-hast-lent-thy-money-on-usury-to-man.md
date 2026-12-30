@@ -1,0 +1,2 @@
+Sentences read: 17 | supported+fair: 17 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf108, Psalm XXXVII Part 3 section 5 (lines 5102-5109); setting checked: the section expounds ver. 26 'lendeth' and says 'I would not have you be lenders of money on usury'; guard (no rule or penalty) true of the passage.

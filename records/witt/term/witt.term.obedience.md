@@ -27,6 +27,11 @@ sources:
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: the Table Talk -- 'all that govern are called Fathers' (Contested as verbatim)
   license: public-domain
+- source_id: witt.source.luther-secular-authority-to-what-extent-it
+  locus: >-
+    Secular Authority -- a ruler who commands what we believe overreaches his power and is not obeyed
+    (cic/texts/luther_works-v3-selected_various1930.txt, lines 13500-13510)
+  license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
     the Augsburg Confession -- 'bound to obey their own magistrates and laws save only when commanded
@@ -50,9 +55,9 @@ relations:
   target: witt.term.pastor
 - type: associated-with
   target: witt.term.conscience
-plain_meaning: 'We owe obedience to parents and rulers as though to God himself. This obedience has one
-  limit: we never obey when we are told to sin.'
-world_word: obedience -- owed to parents and magistrates as to God, save only when commanded to sin
+plain_meaning: We owe obedience to parents and rulers as though to God himself. This obedience has limits.
+  We never obey when we are told to sin, and no ruler may command what we believe.
+world_word: obedience -- owed to parents and magistrates as to God, but never to a command to sin or a command over faith
 false_friend:
 - obedience heard as servility, or the limit-clause heard as a general right of resistance
 senses:
@@ -60,23 +65,21 @@ senses:
     to ''all that govern''; parents are to be regarded ''as in God''s stead... however lowly, poor, frail,
     and queer they may be.'' Our confession: ''Christians are necessarily bound to obey their own magistrates
     and laws save only when commanded to sin; for then they ought to obey God rather than men.'''
-  evidential: Attested at both catechisms and the confession's own limit-clause.
+  evidential: We say it in both catechisms, and our confession says when we may not obey.
   personal: A majesty hidden in parents and rulers, honored even where they are 'lowly, poor, frail,
-    and queer' -- limited at the one point where obeying them would be sin.
-  translational: 'Do not hear obedience as servility, and do not hear the limit-clause as a general right
-    of resistance: we mean honor of a majesty hidden in ordinary people, limited only where obedience
-    would mean sin.'
-quick_meaning: 'We owe honor to parents and rulers. One limit: we never obey an order to sin.'
+    and queer.' It is limited where obeying them would be sin, or where a ruler reaches past his power
+    into faith.
+  translational: Do not hear obedience as servility, and do not hear the limit-clause as a general right
+    of resistance. We mean honor of a majesty hidden in ordinary people. It stops where obedience would
+    mean sin, or where a ruler commands our faith.
+quick_meaning: We owe honor to parents and rulers. We never obey an order to sin.
 distortion_risk: high
 use_note:
-  means: "Obedience meant what is owed to parents and rulers as to God, with the single limit that no one obeys a command to sin."
+  means: "Obedience meant what is owed to parents and rulers as to God, limited where a command would be sin or would reach into faith."
   not_for:
     - "obedience as servility"
     - "the limit clause as a general right of resistance"
     - "the civil ruler's institutional power"
   years: {from: 1520, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 7.3 (obedience, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

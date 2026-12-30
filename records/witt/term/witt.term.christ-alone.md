@@ -19,7 +19,10 @@ sources:
   locus: Christian Liberty
   license: public-domain
 - source_id: witt.source.luther-that-doctrines-of-men-are
-  locus: That Doctrines of Men Are to Be Rejected -- 'Hear ye Him, Him, Him'
+  locus: >-
+    That Doctrines of Men Are to Be Rejected -- 'Hear ye Him, Him, Him'
+    (luther_works-v2-selected_jacobs-spaeth1916.txt, lines 16022-16028); 'all the Scriptures point to
+    Christ alone' (lines 15938-15941)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
@@ -51,7 +54,8 @@ senses:
     Christ 'alone has been made our Teacher by the Father... He did not say, Hear ye St. Bernard, St.
     Gregory, etc., but, Hear ye Him, Him, Him'; 'all the Scriptures point to Christ alone.' Our confession
     names 'the one Christ as the Mediator, Propitiation, High Priest, and Intercessor.'
-  evidential: Attested at a founder's sermon and the confession's own list of Christ's offices.
+  evidential: We say it in our founder's treatise against the doctrines of men and in our confession's
+    own list of Christ's offices.
   personal: >-
     We heard Christ first, and we put no saint in his place. He did not say, Hear St. Bernard or St. Gregory.
     He said, Hear Him.
@@ -66,8 +70,5 @@ use_note:
     - "'solus Christus' as a bare slogan rather than a rule of hearing and a tone"
     - "the saints' own status and remembrance"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 3.6 (Christ alone, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

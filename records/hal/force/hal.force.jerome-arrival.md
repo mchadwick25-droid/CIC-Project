@@ -14,10 +14,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: the Gospels-revision preface (the Damasus commission)
+  locus: "the Gospels-revision preface (the Damasus commission: revise the old Latin against the Greek, at the command of the supreme bishop) (cic/texts/npnf206_jerome-principal-works.xml, lines 46631-46652); Preface to Origen's homilies on the Song (Jerome to the most holy Pope Damasus) (line 46343)"
   license: public-domain
 - source_id: hal.source.jerome-ep127
-  locus: sec. 7 (his introduction to Marcella's circle)
+  locus: "sec. 7 (his introduction to Marcella's circle: he comes to Rome with Paulinus and Epiphanius, his name as a student of the scriptures, her pleading and her questions) (cic/texts/npnf206_jerome-principal-works.xml, lines 26157-26168); sec. 5 (her profession long before, Paula her friend, Eustochium trained in her cell) (lines 26084-26110)"
   license: public-domain
 relations:
 - type: precondition-for
@@ -30,17 +30,9 @@ relations:
   target: hal.force.clerical-precarity
 name: Jerome's arrival in Rome with scholarly credentials [1A - initiating/external]
 kind: initiating
-description: "A trained scholar came with the skill in languages and texts that the Aventine circle lacked. Jerome came to Rome as secretary to Pope Damasus and his adviser on scripture. He met Marcella's household, which was already a circle. Without this meeting, there would be no translation from the Hebrew and no authority built on patronage. It was the outside half of how the circle began."
+description: "A trained scholar came to Rome with a name for learning in the scriptures. Jerome came on the business of the church, with two bishops, Paulinus and Epiphanius. In Rome, Pope Damasus urged him to revise the old Latin Gospels against the Greek. He met Marcella's household, which was already a circle. This meeting began his bond with Marcella. Paula was her friend, and Eustochium was trained in her cell. He came from outside the circle, which had begun before him."
 manifestations:
 - the Damasus commission to revise the Latin Gospels
-- the scriptural question-and-answer relationship with the Aventine circle, begun almost
-  at once
+- the questions on scripture Marcella brought him. They began once her pleading wore down his reluctance.
 matrix_cell: 1A
 ---
-Re-derived from cleared Doc_08 cell 1A-2. The 382 beginning is the
-convergence point of two already-moving streams (Doc_01's deliberate
-choice against 385) - this record is the external stream;
-hal.force.marcella-household is the internal one. Cross-connections: sets
-up the Augustine dispute (the credentials and the project it produced) and
-the precarity of papal-adjacent standing (2A-4). Canon_cells empty on the
-same ground as 1A-1.

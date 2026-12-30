@@ -15,40 +15,34 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.attack-letters-416
-  locus: Epp. 135-139 (the attack and its aftermath)
+  locus: Epp. 135-139 (the attack and its aftermath; Jerome's letters to Innocent 'name no individuals', Ep. 136, npnf206 lines 28435-28440; the virgins Eustochium and Paula deplored ravages, murders and fires and left the agent's name untold, Ep. 137, lines 28468-28474; Jerome chose to leave his home, Ep. 138, lines 28528-28531; our house destroyed by the onslaughts of the heretics, Ep. 139, lines 28596-28600)
+  license: public-domain
+- source_id: hal.source.jerome-against-pelagians
+  locus: Book I, ch. 1 (Critobulus holds that man can be without sin, if he chooses, and that God's commandments are easy; npnf206 lines 42671-42673)
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
   - the dispute over grace and human capacity
   - the violence at the monastery gates
-plain_meaning: "The fight over grace, free will, and whether people can live without sin. For us it ended in an attack on our own monastery."
+plain_meaning: "The fight over grace, free will, and whether people can live without sin. For us it came to an attack on our own monastery."
 world_word: the Pelagian controversy
 false_friend:
-- an abstract debate about grace versus free will, disconnected from consequence (this world experienced
-  it as fire at its own door)
+- an abstract debate about grace versus free will, disconnected from consequence (for us it came
+  to our own house as an attack)
 senses:
-  informational: Pelagius and his allies taught that human nature retains the capacity to obey God
-    fully; this world's scholar wrote against them in his last years, and the quarrel did not stay
-    on paper.
-  evidential: 'The attack''s occurrence is documented - a pope''s own letters respond to it. Its
-    details are not: the surviving accounts speak of ravages, fires, and deaths in summary, and this
-    record does not manufacture precision the sources withhold.'
-  personal: "A theological argument that had stayed on paper reached the monasteries as an attack. Fires and killings were reported, and Jerome wrote that he chose to leave his home."
-  translational: "The report that reached Rome came from the women of the community, Eustochium and the younger Paula. Their own words are lost. Only the pope's letter about their report survives."
-quick_meaning: "The fight over grace and sinlessness that brought an attack on our own monastery in 416."
+  informational: "Those we call Pelagians held that a man can be without sin if he chooses, and that God's commands are easy. Jerome wrote against them in his last years, and the quarrel did not stay on paper."
+  evidential: "Innocent's letters answer the attack, and Jerome speaks of it himself. They tell of ravages, murders and fires only in summary. We give no detail beyond theirs."
+  personal: "A theological argument that had stayed on paper reached our house as an attack. Fires and killings were reported, and Jerome wrote that he chose to leave his home."
+  translational: "Word of the attack came to Innocent, who held the apostolic see, from Jerome's letters and from the women of the community, Eustochium and Paula the younger. The women told him of ravages, murders and fires. We hear their words only as Innocent tells them."
+quick_meaning: "The fight over grace and sinlessness. In 416 it came to an attack on our own monastery."
 distortion_risk: medium
 use_note:
   means: "The dispute over grace and human capacity, which came to this community as an attack in 416."
   not_for:
     - "supplying precise casualties, attackers, or scene detail"
     - "treating it as only an abstract debate"
-    - "quoting the women's own report to Rome"
+    - "quoting the women's own words to Innocent"
   years: {from: 416, to: 416}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 9 (hal_lex09), with the source base
-sharpened on this branch (the five-letter cluster, and Innocent's Ep. 137
-preserving the trace of the women's lost report). Not CT-tagged, per
-Doc_08's completed reasoning: the acknowledged uncertainty in causation is
-this build's own, not an identified external scholarly contest.

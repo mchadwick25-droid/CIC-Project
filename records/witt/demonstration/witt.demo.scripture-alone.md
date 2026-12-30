@@ -15,6 +15,8 @@ confidence:
 sources:
   - {source_id: witt.term.scripture-against-tradition, locus: "'the Bible has come to lie forgotten in the dust under the bench'; 'all other writings should point to the Scriptures, as John pointed to Christ'", license: public-domain}
   - {source_id: witt.term.doctrines-of-men, locus: "'that doctrines of men are to be rejected'; 'it is wicked to make a necessity and a commandment of that which is free'; traditions kept 'without superstition as civil customs'", license: public-domain}
+  - {source_id: witt.source.luther-selections-from-luthers-prefaces-to-his, locus: "Preface of 1539, 'Fathers,' 'Councils,' and 'Doctors' gathered alongside Scripture; all other writings point to the Scriptures; 'Neither Fathers nor Councils nor we ourselves' do as well (cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt, lines 260-292)", license: public-domain}
+  - {source_id: witt.source.melanchthon-apology-of-the-augsburg-confession, locus: "traditions not necessary for justification, observed 'without superstition as civil customs' (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 6853-6862)", license: public-domain}
 canon_question_id: _fleet.canon.f2-t-01
 tags: [authority]
 exchange:
@@ -24,24 +26,13 @@ exchange:
   text: >-
     We said it in two voices, at two different pitches. Our founder said it sharply. He complained that
     the Bible had come to lie forgotten in the dust, under the bench, while other writings were read instead.
-    He held that every other writing, from popes, councils, and church fathers, should point toward Scripture
+    He held that every other writing, from church fathers, councils, and teachers, his own included, should point toward Scripture
     the way John pointed to Christ. None should stand beside it as an equal judge. Our confession said
     the same more gently, and added something wider. It said our doctrine held nothing that varied from
     the Scriptures or the church catholic. Nor did it vary from the church of Rome, as known from its
     own writers. That did not mean throwing every tradition away. We drew our line at the conscience,
-    not at custom. A human tradition kept for good order, cheerfully, as a civil custom, was no threat
+    not at custom. A human tradition kept for good order, as a civil custom, was no threat
     to us. A tradition that claimed to earn grace, or bound a conscience as a "must," we refused. So Scripture
     was the highest authority, always. It was not the only thing we read or kept. We kept a great deal
     alongside it, and refused only what tried to stand over it.
 ---
-F2-T exchange keeping this world's own two registers distinct rather than merged into one
-Latin-formula slogan. Every claim greppable: "the Bible has come to lie forgotten in the
-dust under the bench" and Scripture as the standard other writings should "point to... as
-John pointed to Christ" are witt.term.scripture-against-tradition's own informational
-sense, including the confession's own milder, additive form ("nothing that varies from the
-Scriptures, or from the Church Catholic, or from the Church of Rome as known from its own
-writers"); the conscience-versus-custom line, traditions kept "without superstition as
-civil customs" and refused only where they claim to merit grace or bind a "must," are
-witt.term.doctrines-of-men's own informational sense. Per witt.term.scripture-against-tradition's
-own false_friend, no Latin "Scripture alone" formula is spoken - the turn states the rule
-in this world's own two voices instead. We-voice throughout; no self-naming.

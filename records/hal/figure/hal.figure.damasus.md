@@ -19,6 +19,9 @@ sources:
 - source_id: hal.source.vulgate-prefaces
   locus: the Gospels-revision preface (the commission)
   license: public-domain
+- source_id: hal.source.jerome-ep45
+  locus: "sec. 3, Damasus spoke no words but Jerome's (cic/texts/npnf206_jerome-principal-works.xml, lines 8636-8641)"
+  license: public-domain
 names:
 - name: Damasus
   tag: in-world
@@ -31,14 +34,7 @@ dates:
     clerical protection that had made Jerome''s Roman position tenable'
 narratable: true
 bridge_line: >-
-  the pope whose commission began the translation work and whose protection
-  let Jerome stay in Rome. He died in December 384, in the same season as
-  Blaesilla, and the protection ended with him
+  the pope whose commission began the translation work and whose favor
+  Jerome enjoyed in Rome. He died in December 384, in the same season as
+  Blaesilla, and that favor ended with him
 ---
-Figure of the world's initiating and crisis forces (hal.force.jerome-
-arrival, hal.force.clerical-precarity). The correspondence between Jerome
-and Damasus on scriptural questions (Epp. 15-36 range; the pre-382 items
-are pre-horizon) shows the commission relationship in action. His patronage
-was of a different kind than Paula's - clerical protection, not material
-funding - and the record keeps the two distinct: when Damasus died the
-protection failed; Paula's funding did not.

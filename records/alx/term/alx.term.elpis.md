@@ -21,6 +21,15 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 20-32
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "II.9 (hope is the expectation of absent good and leads on to love; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 32825-32831); VII.10 (from heathenism to faith, from faith to knowledge, ending in love, yet always changing to the better; lines 51355-51364)"
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.6 (he has not yet received the perfect gift, but he is in the light; the end is reserved till the resurrection; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19352-19357)"
+  license: public-domain
+- source_id: alx.source.athanasius-de-incarnatione
+  locus: "10.5 (by the sacrifice of his body he made a new beginning of life for us, by the hope of resurrection he has given us; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16534-16537)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -39,13 +48,11 @@ false_friend:
 - optimism, expecting things to turn out well
 - a mood that rises and falls with circumstances
 senses:
-  informational: No stage of formation is the destination - each stage is genuinely further along and
-    genuinely short of where it is going. Hope is what keeps the soul moving toward that horizon instead
-    of settling for a partial stage or giving up because the whole has not arrived.
+  informational: "No stage of formation is the destination. Each stage is truly further along and truly short of where it is going. Hope is the expectation of good not yet present, and Clement says it leads on to love. It keeps the soul turned toward that end."
   evidential: Clement treats hope alongside faith as one of the sustaining orientations of the whole
     formation journey; Athanasius grounds hope not in a feeling but in an already-accomplished
     resurrection.
-  personal: "A person who felt let down that formation was still unfinished was not seeing failure. We expected that feeling at every stage but the last."
+  personal: "A person who felt let down that formation was still unfinished was not seeing failure. Clement granted that the believer has not yet received the full gift. Yet he said such a one is already in the light."
   translational: "Isn't hope just optimism, a belief that things will get better? This world grounded hope in something already done, not in a feeling about the future. The destination was real, and not yet reached."
 quick_meaning: Not optimism. It is staying turned toward a life not yet fully reached.
 distortion_risk: high
@@ -55,7 +62,5 @@ use_note:
     - "describing it as optimism that things will turn out well"
     - "treating it as a mood that rises and falls with circumstances"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex045, "Hope / Elpis") at Mark's direction, as a
-draft, not a final version.

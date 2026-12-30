@@ -24,6 +24,18 @@ sources:
 - source_id: alx.source.athanasius-contra-arianos
   locus: I (post-325)
   license: public-domain
+- source_id: alx.source.clement-protrepticus
+  locus: "I (the new song made men out of stones; the Word tuned the universe and man and makes melody to God on him, a harp, pipe and temple; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15210-15236)"
+  license: public-domain
+- source_id: alx.source.origen-philocalia
+  locus: "V.5 (the account of Christ is in all the Scriptures, which bear witness of him; cic/texts/origen_philocalia_lewis1911.txt, line 120)"
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.1 (the Word first exhorts, then trains, and finally teaches; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18726-18729)"
+  license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: "I.4-5 (the Gospel is the first fruits of all Scripture; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 20460-20486)"
+  license: public-domain
 relations:
 - type: associated-with
   target: alx.gravity.scripture-formative
@@ -46,29 +58,19 @@ relations:
 name: Logos-Centered Unity [SUPPORTING - integrating center]
 description: >-
   The Logos is the Word through whom everything was made, and who became flesh. He is the one
-  center of our life. Through him, Scripture, learning, worship and the remaking of a person
-  become one movement toward one God, not four separate tasks. He creates no practices of his
-  own. He is the center that all our practices gather around.
+  center of our life. Through him we read Scripture, learn and worship, and through him a person
+  is remade. He is the center that all our practices gather around.
 manifestations:
-- the New Song opening of the Protrepticus - the Logos composing the universe and re-making people (anf02
-  line 15213, verified)
-- the Johannine architecture of the Commentary on John ('the Gospel as first fruits')
+- the New Song opening of the Protrepticus - the Logos composing the universe and re-making people
+- the Johannine architecture of the Commentary on John (the Gospel as the first fruits of all Scripture)
 - the homoousian defense as the late-horizon form of the same center (De Decretis; Contra Arianos)
 classification: supporting
 use_note:
-  means: "The Logos is the single center that makes Scripture, learning, worship, and transformation one movement, with no set of practices of its own."
+  means: "The Logos, the Word through whom all was made, is the one center through whom we read Scripture, learn, worship, and are remade."
   not_for:
     - "presenting it as a practice of its own"
     - "treating Origen's Logos cosmology as settled"
     - "projecting the Nicene wording back before 325"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 SS3.4. Integrating-center function Widely
-Accepted across all three major figures; Origen's specific Logos
-COSMOLOGY is DMR. Forces: produced by the Philonic + Johannine
-inheritances converging (neither alone sufficient); sharpened against
-the Neoplatonic rival (the descending, incarnate Logos against the
-impersonal One); secured by the homoousian settlement - the same event
-that crystallizes the speculative-doctrinal tension's boundary pole
-(associated-with relation records that link).

@@ -18,6 +18,9 @@ sources:
 - source_id: ijc.source.athanasius-apologia-contra-arianos
   locus: Apol. c. Ar. 21-35 (npnf204 from line 23000s; the custom sentence at 23550)
   license: public-domain
+- source_id: ijc.source.sozomen-he
+  locus: III.8 (npnf202 lines 31225-31300; the Eastern bishops' reply to Julius, in Sozomen's summary)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -33,9 +36,9 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative): a named
   bishop, quoted directly and at length by a named contemporary. The doubled mediation - Julius''s words
   surviving only through Athanasius''s interested quotation of them - limits precision about exact
   original wording and is stated in the telling; the letter''s existence and core content are Documented.'
-tellable_as: Julius's letter of 341, the earliest voice we hold of Rome's claim to lead, kept by the man it helped
+tellable_as: Julius's letter of 341, the earliest voice from our own years of Rome's claim to lead, kept by the man it helped
 text: >-
-  Long before Damasus built in stone, and before Leo wrote his Tome, the claim
+  Long before Damasus, and before Leo wrote his Tome, the claim
   had already been made once - in a letter. A council in the East had
   condemned and deposed Athanasius of Alexandria. Julius, bishop of Rome, was
   expected to accept the decision. Instead he wrote back questioning the
@@ -43,31 +46,24 @@ text: >-
   ignorant, he wrote, that the custom has been for word to be written first to
   us, and then for a just decision to be passed from this place? He had not
   attended their council. He wrote as though his absence were their defect.
-  And the letter survives only because Athanasius himself quoted it at length,
-  years later, while defending his own restored standing. It is our
-  earliest surviving example of the claim. (Rome had asserted its standing
+  And we know the letter because Athanasius himself quoted it at length,
+  years later, while defending his own restored standing. It is the
+  earliest such claim from our own years. (Rome had asserted its standing
   before this - Victor around 190, Stephen in 256 - but outside our
-  own years.) Rome did not keep it. Athanasius did, the man it had helped.
+  own years.) Athanasius kept it, the man it had helped.
 telling: "A council in the East had condemned Athanasius of Alexandria and removed him from office. Julius, bishop of Rome, was expected to accept that decision. Instead he wrote back, questioning the council's right to settle the matter before Rome had heard it.\n\nHe put it to them as a question. \"Are you unaware that the custom has been to write to us first, and then for a just decision to be passed from this place?\" Julius had not attended their council. Those he wrote to disputed how old and settled that custom was."
-absent_detail: "The Eusebian party's own letter to Julius (the anti-Nicene faction named for Eusebius of Nicomedia, not Eusebius of Caesarea the historian) - the one he was answering - we cannot give you apart from his answer; their side of the argument is told here only in their opponents' words. And whether the \"custom\" Julius appeals to was as ancient or as settled as he implies is exactly what his correspondents disputed; all we have is the claim, not its acceptance."
+absent_detail: "The Eusebian party's own letter to Julius is the one he was answering. That party is named for Eusebius of Nicomedia, not Eusebius of Caesarea the historian. We cannot give you their letter in its own words. Julius answers it, and a later teller, Sozomen, gives its gist. Their letter granted Rome honor as the school of the apostles. It said the East should not take second place. It said Julius had insulted their synod. Whether the \"custom\" Julius appeals to was as old or as settled as he implies is just what they disputed. All we have is the claim, not its acceptance."
 modern_contrast: >-
   A modern reader may take this letter as evidence Rome already held a settled, universally
-  recognized supreme authority - reading a fully developed later papacy back into 341. What the
-  record actually shows is the claim's own earliest surviving assertion, made unilaterally and
+  recognized supreme authority - reading a fully developed later papacy back into 341. What this
+  world tells is the claim's earliest assertion within its own years, made unilaterally and
   disputed by the very people Julius wrote against; the letter needing to be written, and needing to
   invoke a 'custom,' is itself evidence the claim was not yet settled, not proof that it already
   was.
 use_note:
-  means: "Julius's letter of 341 is the earliest voice we hold of Rome's primacy claim, kept by Athanasius and disputed by those it addressed."
+  means: "Julius's letter of 341 is the earliest voice from our own years of Rome's primacy claim, kept by Athanasius and disputed by those it addressed."
   not_for:
     - "a claim that Rome already held a settled, universally recognized supreme authority in 341"
   years: {from: 341, to: 341}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy Doc_09 story 5
-(Story-Chunks/ijcstory005); the custom sentence verified verbatim
-(ijc.quote.julius-custom). The narrow Athanasius license (legacy
-Registry rows 4/24) holds: this story is about the letter, never a
-door into the Athanasian corpus.
-
-The text is written at the register bar: short sentences, everyday words; every claim, name, quote, and reviewed constraint holds.

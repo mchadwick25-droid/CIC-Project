@@ -23,10 +23,13 @@ confidence:
     independent corroboration.
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: 'the Bagai and Cebarsussi sentences quoted directly'
+  locus: 'Book I ch. 5: the language of the Bagai council quoted, those baptized in schism received, and the case said to settle the whole question (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10896-10916)'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'the Bagai decree quoted again, turned into the central argument against Donatist rebaptism logic'
+  locus: 'the Bagai decree quoted again, turned into the central argument against Donatist rebaptism logic; Book I ch. 12: a bishop ordained against Primianus, and his followers taken back without rebaptism (lines 15527-15531)'
+  license: public-domain
+- source_id: don.source.augustine-letter-51-to-crispinus
+  locus: 'Letter 51.4: baptism said not to be found beyond our communion, yet the Maximianist bishops restored with their standing and those they baptized not baptized again (cic/texts/npnf101_augustine-confessions-letters.xml, lines 29553-29585)'
   license: public-domain
 - source_id: don.source.augustine-contra-cresconium
   locus: 'the affair pressed again in a further work'
@@ -49,57 +52,26 @@ classification: tensional
 description: >-
   This is an unresolved tension in our own life. It lies between a stated rule and what our party did.
 
-  The rule is absolute. Clergy who were schismatic or invalidly ordained must be rebaptized and reordained. It comes from the purity doctrine and from rebaptism, the rite that marks our boundary.
+  The rule is absolute. Outside our communion, the baptism of Christ is not found. So one baptized outside must be truly baptized with us. It comes from the purity doctrine and from rebaptism, the rite that marks our boundary.
 
-  What our main party did was different. When the Maximianist clergy came back, it took them back into office and communion. It did not repeat their ordination or their baptism.
+  What our main party did was different. When the Maximianist bishops came back, it took them back into office and communion. It did not ordain them again. Nor did it baptize again those they had baptized in the split.
 
-  Augustine quotes this fact directly and often, from material close to us. He makes it his main argument against our rebaptism.
+  Augustine quotes this fact directly and often, from material close to us. He says it settles the whole question of our rebaptism.
 
-  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own documents are the sentences of Bagai and Cebarsussi. The strain came from inside our councils. No outside force caused it.
+  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own documents include the sentence of the Bagai council, which Augustine quotes. The strain came from inside our councils. No outside force caused it.
 manifestations:
-- the deacon Maximian's break from Primian of Carthage in 393 and the Cebarsussi council that elected him
-  a rival primate
+- the deacon Maximian's break from Primian of Carthage in 393, and the council at Cebarsussi that set him up as bishop against Primian
 - the Bagai council of 394 and its condemnation of the Maximianists
-- the Maximianist clergy received back into office and communion without repeated ordination or baptism
-- the Bagai and Cebarsussi sentences, quoted directly rather than paraphrased in Augustine's own text
-- the same texts stating the doctrine at its most absolute also stating the exception plainly, without treating
-  the two as canceling each other
+- the Maximianist bishops received back into office and communion without being ordained again, and those they baptized without being baptized again
+- the Bagai sentence, quoted directly rather than paraphrased in Augustine's own text
+- Augustine's texts setting our rule beside the exception and pressing each against the other
 use_note:
-  means: "In one dated episode of 393 to 398, the stated rule that schismatic clergy be rebaptized and reordained stood against the mainstream's reception of returning Maximianist clergy without either, a tension internal to the movement."
+  means: "In one dated episode of 393 to 398, the stated rule that baptism is not found outside our communion stood against the mainstream's reception of returning Maximianist bishops without reordination, and of those they baptized without rebaptism, a tension internal to the movement."
   not_for:
     - "a claim about the purity doctrine or the rebaptism rite as standing patterns"
     - "a claim about the appeal to imperial anti-heretical law against the Maximianists"
     - "a claim that the tension is an abstract inconsistency rather than a specific dated episode"
     - "a claim that the tension was driven by an outside imperial force"
   years: {from: 393, to: 398}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (candidate T2, surfaced while testing G1's own internal
-consistency at SS3.1, entered into generation at SS1 per Framework discipline, tested at SS3.6,
-classified Tensional at SS4) and the cleared Doc_08 (SS5 and the Force Index's own T2 row).
-INTERACTION MATRIX (Doc_04 SS6): reshaping (X) with G1 ministerial purity (the reception-without-
-reordination precedent directly reshapes that doctrine's internal consistency, and Augustine turns
-the exact reshaping into his central argument against Donatist rebaptism logic); X with G2 rebaptism
-(as with G1, directly tested and complicated by the reception precedent); X with G4 parallel
-hierarchy (the fracture is an event INTERNAL TO that hierarchy's own conciliar machinery - SS6's own
-reasoning is that the tension could not exist without the hierarchy's institutional complexity to
-fracture within); reinforcing (R, narrow) with D-A Circumcellion/agonistici (the suppression's own
-reported Circumcellion involvement, which SS6 immediately qualifies as itself hostile-mediated and
-not treated as independently confirming that candidate's character). All four carried as associated-
-with. AN EXPLICIT NO-RELATIONSHIP FINDING, CARRIED BECAUSE IT IS A FINDING (Doc_04 SS6's own final
-matrix entry): T1 <-> T2 is '-', no demonstrated relationship. SS6's own reasoning, carried rather
-than merely declared: the two tensions operate on different axes - external state relations versus
-internal disciplinary consistency - and no evidence in this world's record connects them directly;
-naming the absence explicitly is itself a finding, not an oversight, since not every pair need
-interact so long as no candidate's entire row is empty, which is the Framework's own stated red flag
-and is not the case for either. No relation to don.gravity.refusal-against-recourse is declared
-here, deliberately. NOT CARRIED, AND DISTINCT FROM THE ABOVE: Doc_04 SS6's prose names no
-relationship between this tension and G3 or G5. Those pairs are absent from the prose summary rather
-than declared absent, and this record keeps that distinction rather than treating silence as a
-finding. FORCES-CONNECTION (Doc_08 SS5, Force Index row T2: 2B-4 alone): carried as enabled-by,
-because Doc_08's own verb is 'the direct engine of T2' and Doc_08 states that this
-tension's entire evidentiary base IS the Maximianist affair - a founding relation, not a shaping
-one. Reciprocal precondition-for declared on don.force.maximianist-fracture. A HOMONYM HAZARD KEPT
-IN VIEW (world_core caution 7): the Maximian of this schism, a deposed deacon of 393, is a different
-person from the martyr Maximian of the Passio Isaac et Maximiani. Canon_cells left empty, matching
-this world's gravity and force records generally.

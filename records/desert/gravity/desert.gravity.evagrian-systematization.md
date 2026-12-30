@@ -14,9 +14,19 @@ confidence:
   divergence_note: "Widely Accepted for authorship and general content of Evagrius's ascetic-practical corpus - a confidence level that meets, not fails, the Primary floor. What disqualifies this candidate from Primary is the Persistence test (no comparable systematization in Strand A or B), not evidential confidence; this record does not conflate the two axes. Concentrated in one author (flagged at generation, per the Framework's own Author Gravity requirement) - a representativeness concern distinct from, and in addition to, the Persistence-test failure."
 sources:
 - source_id: desert.source.evagrius-praktikos
-  locus: "the praktike-apatheia-theoria scheme (consult-only; no vendored witness for the scheme itself); the eight-logismoi taxonomy (consult-only, obliquely corroborated by Socrates IV.23's own 'eight parts' description of the Antirrhetikos)"
+  locus: "Praktikos, Dysinger's English: prologue, apatheia born of patient endurance and hope, bringing love, the door to knowledge of nature and theology; ch. 1, practice, contemplation of nature, theology; ch. 6, the eight generic tempting-thoughts (cic/texts/evagrius_praktikos_dysinger.txt, lines 160-161, 170-171, 185-196); also obliquely Socrates IV.23's own 'eight parts' description of the Antirrhetikos"
+  license: cc-by-4.0
 - source_id: desert.source.socrates-historia-ecclesiastica
-  locus: "IV.23 - Evagrius's works named and described, in Zenos's English (quotable with the double caveat: Socrates's excerpting, Zenos's translation)"
+  locus: "IV.23 - Evagrius's works named and described, in Zenos's English (quotable with the double caveat: Socrates's excerpting, Zenos's translation); the Antirrheticus as selections from Scripture against tempting spirits in eight parts (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13540-13545); VI.7, Theophilus against the Tall Monks (lines 17563-17690); VI.9, his letter to the bishops condemning Origen's books (lines 17836-17843)"
+  license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. XXXVIII - Evagrius fourteen years in Cellia; three books called Antirrhetica (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 459-461); Evagrius and his companions, Palladius of Evagrius' society, and Heron's taunt that those who obey Evagrius's teaching are dupes (chs. XXIV, XXVI, XXXV; lines 365, 375, 423)"
+  license: public-domain
+- source_id: desert.source.cassian-conferences
+  locus: "Conf. preface, the ten Conferences of the anchorites of Scete (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 25890-25895); Conf. V.2 and V.18, Abbot Serapion's eight principal faults, 'Everybody is perfectly agreed' (lines 30125-30135, 30915-30917); Conf. XIV.1-2, Abbot Nesteros on practical and theoretical knowledge (lines 38631-38700)"
+  license: public-domain
+- source_id: desert.source.apophthegmata-patrum
+  locus: "Budge's Syriac recension, Book I, ch. I, sayings 58-59 - Evagrius who has read many books; at a gathering in the Cells told he sits as a stranger (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 170-172)"
   license: public-domain
 relations:
 - type: enabled-by
@@ -36,55 +46,23 @@ relations:
 - type: associated-with
   target: desert.quote.god-is-not-a-body
 name: "Evagrian systematized interior psychology [SUPPORTING]"
-description: "Evagrius gave the general theme of spiritual combat a systematic form. Spiritual combat is a person's struggle against tempting or destructive thoughts. Evagrius sorted those thoughts into eight logismoi, or kinds of tempting thought. He laid out a path from praktike (ascetic practice) to apatheia (freedom from passion) to theoria (contemplation). He applied it through antirrhesis, the technique of 'talking back' to the thoughts. This system belongs to one author's writings and his learned circle at Kellia. It was not the vocabulary of the wider movement.
+description: "Evagrius gave the general theme of spiritual combat a systematic form. Spiritual combat is a person's struggle against tempting or destructive thoughts. Evagrius sorted those thoughts into eight logismoi, or kinds of tempting thought. He laid out a path from praktike (ascetic practice) to apatheia (freedom from passion) to theoria (contemplation). He applied it through antirrhesis, the technique of 'talking back' to the thoughts with words of Scripture. This worked system belongs to one author's writings. He lived fourteen years at Kellia. Palladius tells of Evagrius and his companions, and he owns that he was one of Evagrius's society. He also tells of a monk who mocked those who obeyed Evagrius's teaching. Yet in Cassian's telling its main lines were common ground. His Abbot Serapion says everybody agrees there are eight principal faults. His Abbot Nesteros sets out a climb from practical knowledge to the contemplation of things divine.
 
 
-  It directly formed a narrower group. These were the better educated ascetics in the settlements of Nitria, Kellia and Scetis. It explains a great deal about how they were formed. It does not explain how the solitary hermits or the Pachomian monks were formed. Within its own reach, diakrisis, or discernment, held it back from excess. Neither the hermits nor the federation had anything like it.
+  In the sayings Evagrius is the man who has read many books. When he spoke at a gathering in the Cells, an elder reminded him that he sat there as a stranger. The sayings and the Pachomian rules do not set out his worked system. In Cassian it reaches elders of the desert, Serapion of Scetis among them, but as their own teaching.
 
 
-  As we read it, it ties to two further matters. One is the growing intellectual push at Kellia. The other is the Origenist controversy, when bishops stepped in. That step fell on the same narrowness. A system held by one circle made a clear target that could be singled out."
+  As we read it, it ties to two further matters. One is the learned push at Kellia. The other is the Origenist controversy, when bishops stepped in. Socrates tells how Theophilus, bishop of Alexandria, turned against the Tall Monks, who were known for their learning. Hiding his real motive, he wrote to the bishops and condemned the books of Origen."
 classification: supporting
 manifestations:
 - "the eight-logismoi taxonomy as a named, systematic scheme, distinct from the general combat theme's looser attestation"
-- "the praktike-apatheia-theoria ladder, this world's only systematic account of contemplative ascent"
-- "Socrates's own naming and description of Evagrius's works, in Zenos's English, as the sole in-corpus English witness to their existence and shape"
+- "the praktike-apatheia-theoria ladder set out in the Praktikos, beside the like climb from practical to contemplative knowledge that Cassian gives to Abbot Nesteros"
+- "Socrates's own naming and description of Evagrius's works, in Zenos's English, beside Palladius's notice of his three books of Antirrhetica and the Praktikos itself"
 use_note:
-  means: "Evagrius's system of eight logismoi and a ladder from practice to contemplation shaped Kellia's learned circle but did not organize the wider movement."
+  means: "Evagrius gave the eight logismoi and the climb from practice to contemplation a systematic written form, and Cassian later puts a like teaching in the mouths of desert elders."
   not_for:
-    - "Presenting the eight-thought list or the ladder as the movement's shared teaching"
-    - "Applying it to the formation of solitary hermits or Pachomian monks"
+    - "Presenting Evagrius's own worked system as taught in the sayings"
+    - "Presenting the Pachomian rules as teaching the eight thoughts"
   years: {from: 385, to: 399}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the prior build's cleared Doc_04 SS1 candidate 9, SS2
-row 9, SS3, SS4, SS5 row 9, SS6 (gravity 9). Its later transmission
-history (the 399-400 Origenist controversy; the 553 pseudonymous-survival
-pattern) is Doc_04's own flagged lead for Doc_08 (this build's forces
-step), not grounds for this record's own classification.
-
-This gravity shows no demonstrated relationship to any of Doc_01 SS7's
-four named forces; its later transmission history is reserved for
-Doc_08 (see below) rather than treated as deciding this record's own
-classification.
-
-This gravity's own transmission-history note above names only a
-reception history (the 399-400 controversy; the 553 pseudonymous-survival
-pattern) and makes no claim about where Evagrius's own scheme came from.
-The attribution - Greek philosophical training, not an Alexandrian
-channel - is stated at Doc_07 SS2 (the causal claim, "a
-Greek-philosophically-trained participant... organized it using
-intellectual tools this world did not otherwise generate internally")
-and desert.source.evagrius-praktikos's own author field ("formed under
-the Cappadocians"); Doc_01 SS4/SS2.3 also name the Cappadocian
-connection. This record carries no relation to
-desert.contested.alexandria-continuity, whose own concession is built
-on this corpus's actual Origenist-adjacent thread (Rubenson's contested
-reading of the Letters of Antony, desert.contested.antony-literacy).
-desert.figure.evagrius is added: this gravity's own generating evidence
-is that record's own biography.
-
-Doc_08: desert.force.evagrian-intensification (generating) and
-desert.force.origenist-controversy (the later episcopal intervention
-exploiting this gravity's own structural narrowness) both added as
-reciprocal relations. The description above states that connection,
-marked as this build's own reading rather than a Doc_04 finding.

@@ -17,11 +17,14 @@ sources:
 - source_id: ijc.source.eusebius-historia-ecclesiastica
   locus: X.5-7
   license: public-domain
+- source_id: ijc.source.leo-sermons
+  locus: "Sermon X (\"On the Collections, V\"), I-II (npnf212 lines 13730-13760), wealth committed to our stewardship, and rich men who help no poor folk are needier than all the needy; IV (lines 13845-13852), each to give according to his ability"
+  license: public-domain
 statement: >-
   You ask what marriage meant among us, and how we looked at money and the poor. Marriage was not simply left out of what we wrote. Our own teachers did write about it: real and licit, but ranked below
   chosen continence. What we still cannot give you is a wedding, or a family's daily life from inside.
-  We did not write those pages. Money we did write about, but from above. We tell of an empire's wealth flowing into church buildings and church hands. We also tell of men fighting,
-  sometimes to the death, over our offices. Our preachers also demanded a fair share of that wealth for the poor. What a poor believer's purse looked like from inside, or a married couple's life, we still
+  Money we did write about, but from above. We tell of an empire's wealth flowing into church buildings and church hands. We also tell of men fighting,
+  sometimes to the death, over our offices. Our bishop Leo also preached that the rich must use their wealth for the poor, each giving by his own means. What a poor believer's purse looked like from inside, or a married couple's life, we still
   cannot tell you. We will not pretend.
 why_sources_cannot_answer: 'Household-scale marriage and money - a wedding, a family''s daily economy, an
   ordinary purse - are absent from a corpus of canons, court letters, conciliar acts, and teachers''
@@ -41,10 +44,5 @@ use_note:
     - "a claim about a wedding or a family's daily life from inside"
     - "a claim about what a poor believer's purse looked like from inside"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-F5-T held as an honest limit, narrowed: both halves of the cell have real
-material (a teacher's ranking of
-marriage; a preached giving-discipline). What genuinely remains absent, and is this
-record's actual claim, is household-scale detail: marriage and money
-from an ordinary believer's own vantage, not a teacher's.

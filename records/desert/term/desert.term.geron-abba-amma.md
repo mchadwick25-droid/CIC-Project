@@ -14,9 +14,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the collection's entire organizing structure; the named ammas (Syncletica, Theodora, Sarah)"
+  locus: "the address throughout the sayings; in the vendored Syriac, fourteen chapters set by theme, each saying naming its elder or 'an old man' (chapter headings from line 52); Mother Sarah's sayings (nos. 268, 276, 428, 566, 75, 525; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 604, 620, 926, 1210, 1524, 2438)"
+  license: public-domain
 - source_id: desert.source.palladius-lausiac-history
-  locus: "elder authority in practice across the settlements (e.g. Pambo, ch. X)"
+  locus: "elder authority in practice across the settlements (e.g. Pambo, ch. X); ch. LIX (Amma Talis at Antinoe; cic/texts/palladius_lausiac-history_clarke1918.txt, line 571); ch. VII.5 (at Nitria the senior priest alone gives decisions; line 225)"
   license: public-domain
 retrieval:
   tier: 1
@@ -39,17 +40,17 @@ relations:
   target: desert.figure.sarah
 - type: associated-with
   target: desert.quote.talida-key-never-taken
-plain_meaning: "Elder, father, mother. The honored address for a proven elder: abba for a man, amma for a woman. Their word carried teaching weight, though they held no office."
+plain_meaning: "Elder, father, mother. The honored address for a proven elder: abba for a man, amma for a woman. Their word carried teaching weight from a proven life, not from any office."
 world_word: geron / abba / amma
 false_friend:
 - a life coach or therapist
 - a formal office in a hierarchy
 senses:
-  informational: "The whole authority structure of the solitary and semi-solitary strands lives in this address: authority earned through recognized discernment, not conferred by office, and passed through direct personal relationship. The Pachomian communities ran on a different model - a written Rule and appointed offices - and the two coexisted unresolved for this world's whole span."
-  evidential: "The sayings collection is organized by elder names - the structure itself is evidence, though that structure is also the later compilers' own arrangement, not a transcript of how the sayings first circulated. Named ammas (Syncletica, Theodora, Sarah) are genuinely attested within it; their surviving material is thin relative to the male bulk, a real asymmetry this world's record carries rather than hides."
+  informational: "Much of the authority among the solitaries lives in this address. It was earned by proven discernment, not given by office, and it passed from person to person. The Pachomian houses ran another way, with a written Rule and appointed offices. The two ways stood side by side."
+  evidential: "Our sayings are told under the names of the elders who spoke them, or as the word of an old man. The order they now stand in is the later tellers' arrangement, not how they were first passed on. Ammas are named too: Mother Sarah's sayings are told among them, and Palladius met Amma Talis at Antinoe. Far fewer of the ammas' words are told than of the abbas' words, and we do not hide that."
   personal: "Telling your thoughts to an elder was held to be necessary, not merely helpful; the elder's word was not one opinion among many but the counsel you had asked to be bound by. That weight - freely sought, then real - is what the address honored."
-  translational: Not a mentor, coach, or counselor in the modern sense, and not an office anyone appointed. A modern hearer may ask about women's authority. Amma was the tradition's own word for a woman whose counsel carried the same weight. Ammas were named and attested, but few survive in the record.
-quick_meaning: "The elder - father or mother - whose word carried real weight, though they held no office."
+  translational: "Not a mentor, coach, or counselor in the modern sense, and not an office anyone appointed. A hearer today may ask about women's authority. Amma was the tradition's own word for a woman whose counsel carried the same weight. Ammas are named among us, but we tell few of their words."
+quick_meaning: "The elder - father or mother - whose word carried real weight that no office gave."
 distortion_risk: high
 use_note:
   means: "Geron, abba, and amma were honored addresses for a proven elder, whose word carried teaching weight through recognized discernment and not through any office."
@@ -58,15 +59,5 @@ use_note:
     - "Presenting it as an appointed office, or as the authority model of the Pachomian communities"
     - "Suggesting much is told of the ammas, when little is"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS1.6 (Tier 1; anchors gravity 3; tags SC RT
-PV). The amma thinness bound (Doc_02 SS1.6: Widely Accepted presence;
-Inferential-Thin beyond the sayings) is carried in the evidential
-sense and governs the F6-P cell service (the woman-authority
-identity-collision question) - the honest answer names both the
-reality and the thinness.
-
-desert.figure.sarah gives concrete grounding to the amma thinness this
-record's own evidential sense names, for the one amma this corpus can
-currently trace to a specific, individually verified saying.

@@ -23,10 +23,14 @@ confidence:
     this text most plausibly documents the practice''s invention rather than a deeper root.'
 sources:
 - source_id: don.source.passio-donati-sermon
-  locus: 'Mabillon''s admonitio: ''in solemni et anniversaria commemoratione'''
+  locus: 'Mabillon''s admonitio: ''in solemni et anniversaria commemoratione'', and its word that the sermon tells of the soldiers'' action at Carthage; and the sermon''s own
+    words: the deeds of open persecutions read each year at a solemn feast to honor the martyrs and build
+    up believers (ch. I), the dead buried in the basilica with their names, and the yearly day kept (chs.
+    VIII-IX); cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 103-135, 233-249, 532-544'
   license: public-domain
 - source_id: don.source.monceaux-histoire-litteraire-tome5
-  locus: the exordium analysis confirming the liturgical occasion, and the 'novelty' finding
+  locus: 'the exordium analysis confirming the liturgical occasion, and the ''novelty'' finding (cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt,
+    lines 3094-3104)'
   license: public-domain
 - source_id: don.source.passio-marculi
   locus: a later commemorative text for the same kind of occasion
@@ -47,21 +51,21 @@ plain_meaning: Each year, on the day a martyr died, we gathered at the grave. Th
 world_word: anniversaria commemoratio (the phrase is Mabillon's editorial note, not the sermon's own words)
 false_friend:
 - a later saint's feast day in an established liturgical calendar
-- a memorial service in the modern sense, held to comfort the bereaved
-- an ancient and settled custom -- Monceaux judges it a novelty at the time of the earliest text
+- a memorial service in the later sense, held to comfort the bereaved
+- a feast for our own dead that was already long settled when the sermon for the Carthage dead was preached
 senses:
-  informational: The annual observance at a martyr's grave on the day of the death, with the account read or preached.
-    The commemorative sermon on the bishop of Advocata is the earliest attested instance and, on Monceaux's dating,
-    the earliest Donatist-authored text in the vendored corpus. Its title and date are contested between Mabillon
-    and Monceaux and neither reading is adopted.
-  evidential: 'Documented as a practice through two independent routes -- Mabillon''s admonitio and Monceaux''s
-    reading of the sermon''s exordium. Mediated twice over: by a seventeenth-century editor and by a 1920 literary
-    historian, with the sermon''s full Latin unread beyond the checked passages.'
+  informational: The annual observance at a martyr's grave on the day of the death, with the account read
+    or preached. The sermon for the dead of Carthage is one such sermon, preached on the yearly day itself.
+    Mabillon and Monceaux disagree on its title and its date.
+  evidential: Taught in that sermon itself. It says the deeds of open persecutions are read each year at a
+    solemn feast, to honor the martyrs and to build up those who believe. It says our dead were killed and
+    buried inside the basilica, with their names set up there, and that their yearly day is rightly kept.
+    The Latin name used here comes from the note Mabillon set before the sermon.
   personal: This is where the martyr cult stops being a memory and becomes a practice. The reading is the formation,
     repeated on a date, in a place, over a body.
-  translational: '''A saint''s day, then?'' -- close, but earlier and rawer. On Monceaux''s account this was a
-    new thing when it started, and the dead being honored were killed within living memory by Christians, not
-    by pagans.'
+  translational: '''A saint''s day, then?'' -- close, but earlier and rawer. The yearly reading of martyrs''
+    deeds was already kept, and what was new was keeping it for dead who were killed within living memory
+    by Christians, not by pagans.'
 quick_meaning: The yearly gathering at a martyr's grave, on the day, to hear the death read again.
 distortion_risk: low
 use_note:
@@ -69,8 +73,7 @@ use_note:
   not_for:
     - "a claim that it was a saint's feast day in an established liturgical calendar"
     - "a claim that it was a memorial service meant to comfort the bereaved"
-    - "a claim that it was an ancient and settled custom"
+    - "a claim that the feast for our own dead was already long settled when the sermon for the Carthage dead was preached"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 014 (Tier 3, 'No change'). register is emic-unavailable because the naming phrase is Mabillon's editorial apparatus; Doc_03 SS6 names modern editorial mediation as a distinct risk class, and Doc_06 did not act on it; this record holds that risk.

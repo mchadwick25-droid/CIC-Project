@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.athanasius-de-incarnatione
-  locus: 3-20
+  locus: 3-20; 14 (a portrait effaced by stains is renewed on the same wood, and the Son came to renew man by the remission of sins; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16717-16726)
   license: public-domain
 - source_id: alx.source.clement-stromateis
-  locus: IV, VII
+  locus: IV, VII; II.22 (some of our writers have understood that man received what is according to the image on his creation, and the likeness afterwards on his perfection; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 34672-34675); VI.12 (Adam not perfect in his creation, but adapted to the reception of virtue; lines 47631-47636)
   license: public-domain
 retrieval:
   tier: 1
@@ -36,7 +36,7 @@ plain_meaning: God's work is restorative. What sin damaged is being repaired - a
 world_word: restoration
 false_friend:
 - a return to a lost golden-age condition
-- a legal reinstatement, like a record wiped clean
+- a legal reinstatement only, like a record wiped clean
 senses:
   informational: The image of God in a person is damaged by sin, not destroyed. Restoration is God's
     work healing that damage - and it goes past the starting point, toward a likeness the person was
@@ -44,18 +44,14 @@ senses:
   evidential: Athanasius reads the Logos's entry as the beginning of this restorative reversal; Clement
     reads formation as the image being progressively conformed to the likeness it is aimed at.
   personal: "A person being formed was not returned to who they were before they went wrong. They were carried further, into something their earlier self had not yet become."
-  translational: "Isn't restoration just putting something back as it was, like a cleaned painting? This world meant something that moved forward. It was completion, not a reset."
+  translational: "Isn't restoration just putting something back as it was? Athanasius does picture a stained portrait painted again on the same wood. But Clement says the first man was made fit to grow in virtue. He also agrees with some of our writers, who say the likeness comes later, when a person is made perfect. So this world meant something that moved forward. It was completion, not a reset."
 quick_meaning: God's work repairing what sin damaged - and carrying it further, not just back to before.
 distortion_risk: high
 use_note:
   means: "Restoration meant God's repair of what sin damaged, carried further than the starting point, not a reset or a return to a golden age."
   not_for:
     - "describing it as a return to a lost golden age"
-    - "equating it with Origen's universalist apokatastasis"
+    - "equating it with Origen's hope of apokatastasis, the restoration of all"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex020, "Restoration") at Mark's direction, as a
-draft, not a final version. The old record explicitly separates this broadly-held restorative conviction
-from Origen's more speculative universalist apokatastasis, which is carried at its own governing record,
-alx.term.apokatastasis, and is not repeated here.

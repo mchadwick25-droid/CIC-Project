@@ -22,7 +22,7 @@ confidence:
     force and the 411 verdict IN COMBINATION, not to either alone.
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: the Roman-imperial, Catholic-aligned adjudicating power whose removal in 439 closes this window
+  locus: the Roman-imperial, Catholic-aligned adjudicating power, whose judgments and our appeals to it Optatus tells (its removal in 439, which closes this window, is not told by Optatus)
   license: public-domain
 - source_id: don.source.turchi-gregorii-magni-epistolae-selectae
   locus: 'Gregory''s letters of the 590s, showing the contest still alive well after 439'

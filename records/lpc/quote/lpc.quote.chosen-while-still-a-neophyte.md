@@ -14,7 +14,7 @@ use_note:
     - "a claim that Pontius judges Cyprian as an outside witness"
     - "a claim that any second witness confirms that Cyprian was a neophyte"
   years: {from: 248, to: 249}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -61,8 +61,7 @@ speaker_or_author: lpc.figure.pontius
 license: verbatim
 modern_lens_note: 'A modern listener may hear ''priesthood'' as the office of a parish priest. Pontius''s
   word, sacerdotium, here names the bishop''s own office, which is why the rendering says ''the sacred
-  office''. A neophyte is someone newly baptized. Pontius presses the point: Cyprian was chosen before
-  he had any training, on the strength of what people could already see in him.'
+  office''. A neophyte is someone newly baptized. Pontius presses the point: Cyprian was chosen while still new to the faith, on the strength of what people could already see in him.'
 modern_rendering: I think this one fact is enough to prove his good works. By the judgment of God and
   the favor of the people, he was chosen for the sacred office and the rank of bishop. He was still newly
   baptized and, as people thought, a beginner. He was still in the first days of his faith, in the untaught
@@ -70,4 +69,3 @@ modern_rendering: I think this one fact is enough to prove his good works. By th
   of office, only with the glow of hope. Even so, he gave every promise that he could be trusted with
   the sacred office coming to him.
 ---
-Pontius, Life and Passion of Cyprian, section 5. English in the ANF translation at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27817-27825. Latin in Hartel's edition at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 40550-40562 (OCR text). The section's opening sentence, that it would be tedious to list all his deeds, is left out. The passage carries the story lpc.story.election-of-cyprian and the force lpc.force.congregational-acclamation-overriding-preference.

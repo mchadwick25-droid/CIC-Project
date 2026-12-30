@@ -16,41 +16,42 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.augustine-confessions
-  locus: IX.7 (the one attested congregational interior - the exception that proves the shape)
+  locus: IX.7 (the people kept guard in the church, prepared to die with their bishop; npnf101 lines
+    13764-13772)
   license: public-domain
 - source_id: ijc.source.sozomen-he
   locus: VII.4 (law addressed to whole populations, experienced how - unrecorded)
   license: public-domain
+- source_id: ijc.source.ambrose-epistles
+  locus: Ep. XX.3-5 (the people clamour against giving up the Portian basilica and seize Castulus;
+    npnf210 lines 41466-41500)
+  license: public-domain
+- source_id: ijc.source.ambrose-sermo-contra-auxentium
+  locus: 24 (Ambrose attacks the law written to order a faith; npnf210 lines 42450-42468)
+  license: public-domain
+- source_id: ijc.source.paulinus-vita-ambrosii
+  locus: Vita Ambrosii 13 (the people in the guarded basilica; antiphons, hymns and vigils begin; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3610-3625)
+  license: referenced-only
 claim: "What we wrote down is a Christianity of office and law. Ordinary Christians in Rome, Milan, and Constantinople lived that same faith. The shape of what we wrote matches the shape of the church."
 held_against:
 - Every Native voice in the record is a bishop, an emperor, a court, or their circle; no ordinary
   believer's own testimony to ANY event in this window survives in this world's base
-- The one direct congregational glimpse (the 386 vigil, through Augustine's eyes) shows ordinary people
-  as participants in an office-holders' contest - it cannot carry the weight of their whole religious
-  lives
+- The most direct congregational glimpses (the 386 standoff in Milan, told by Ambrose himself, by
+  Augustine, who saw it, and later by Paulinus) show ordinary people as participants in an office-holders'
+  contest - they cannot carry the weight of their whole religious lives
 - The laws and canons address whole populations, but how those populations received them - devotion,
-  indifference, resistance - is precisely what an office-holding record does not preserve
+  indifference, resistance - is largely what an office-holding record does not preserve; where it does
+  show it, as in the Milan people's resistance of 386, a bishop or a bishop's own circle tells it
 concedes: 'Confirmed for the office-holding, literate, urban actors the record attests: for THEM,
   formation really was juridical and institutional (the world_core''s own formation logic). Ordinary
-  believers certainly worshiped, prayed, and died in these same cities - the record''s silence about
+  believers certainly worshiped, prayed, and died in these same cities - the record''s near-silence about
   their interior lives is a fact about transmission, not about them. Held open, never filled by
   invention.'
 divergence_partners: []
 use_note:
-  means: "On one reading, the juridical, office-centered Christianity we wrote down was also what ordinary Christians lived; we wrote nothing of their lives, so this stays open."
+  means: "On one reading, the juridical, office-centered Christianity we wrote down was also what ordinary Christians lived; we wrote little of their own lives, so this stays open."
   not_for:
     - "a claim about how ordinary believers received the laws and canons addressed to them"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-The world's central honest limit made a first-class record - the ijc
-counterpart of Alexandria's ecology-wide-primacy claim, and the guard
-against the exact institution-misattribution failure mode the
-verification discipline names: a real, sourced fact about office-holders
-silently widened to the whole community. Grounded in Step 0 SS4.2's
-binding skew disclosure, Doc_02 SS6, and Doc_05 SS1-2's honestly-thin
-finding. Every F5 record and honest_limit in this world points here.
-canon_cells: F5-I (walk me through an ordinary day among your people -
-the answer must carry this limit or it is not honest) and F5-E (how do historians even
-know about daily life like yours) - this record answers
-both questions.

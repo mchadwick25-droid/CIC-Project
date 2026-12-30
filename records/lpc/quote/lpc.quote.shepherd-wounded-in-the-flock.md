@@ -14,7 +14,7 @@ use_note:
     - "a claim that it describes how readmission of the lapsed worked"
     - "a claim that the lapsed give their own account of their fall"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -23,7 +23,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: lpc.source.cyprian-de-lapsis
-  locus: De Lapsis SS4; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43724-43730
+  locus: De Lapsis SS4; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43724-43733 (lines 43730-43733 tell how the enemy's darts strike his own limbs)
   license: public-domain
 retrieval:
   tier: 2
@@ -47,12 +47,10 @@ text: I grieve, brethren, I grieve with you; nor does my own integrity and my pe
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
 modern_lens_note: 'A modern listener may hear a bishop''s grief for his flock as pastoral sentiment, a
-  manner of speaking. Cyprian states it as a claim about his own office''s own nature: a shepherd''s own
-  wound is not sympathy offered from outside the flock''s own suffering, but the same wound, felt at its
-  own worst point.'
+  manner of speaking. Cyprian says it of the shepherd as such. The shepherd is wounded most when his flock
+  is wounded. He says the enemy''s darts struck his own limbs too.'
 modern_rendering: I grieve, brothers, I grieve with you. My own integrity and my personal soundness do
   not lure me into soothing my griefs. That is because it is the shepherd who is wounded most deeply
   when his flock is wounded. I hold each one of you close to my heart, and I share the heavy burden of sorrow and
   mourning. I wail with those who wail, I weep with those who weep...
 ---
-The passage is De Lapsis SS4, at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43724-43730, the locus lpc.term.the-flock also cites. The trailing ellipsis marks a real elision: the source's sentence runs on, without a period, into 'I regard myself as prostrated with those that are prostrate,' which this quote does not carry.

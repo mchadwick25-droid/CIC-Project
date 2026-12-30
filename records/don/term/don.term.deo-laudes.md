@@ -27,6 +27,11 @@ sources:
 - source_id: don.source.cil-viii-supplementum-numidiae
   locus: the Numidian epigraphic corpus these readings come from
   license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: Book II, ch. 85 (186) and ch. 65 (146) (ch. 65 on the Benedictine reading), where Augustine names 'Praise
+    to God' as the cry of Petilian's side (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines
+    17467-17474 and 17124)
+  license: public-domain
 - source_id: don.source.duval-loca-sanctorum-africae
   locus: the African martyr-site epigraphy
   license: in-copyright-consultation
@@ -42,36 +47,31 @@ relations:
   target: don.term.martyr-martyrdom
 - type: associated-with
   target: don.term.church-of-the-martyrs
-plain_meaning: '''Praise to God'': what we cried out where our rival said ''Deo gratias'', thanks to God.
+plain_meaning: '''Praise to God'': our own cry. Our rival''s bishop Augustine knew it as ours.
   It was not just a phrase in worship. It named who you were when you said it. It is cut in stone at Bagai
   and elsewhere, in our own words, with no enemy holding the pen.'
 world_word: Deo laudes
 false_friend:
 - an ordinary liturgical response with no party meaning attached
-- a doctrinal formula, when the difference from 'Deo gratias' is a badge rather than a teaching
+- a doctrinal formula, when it marked a side rather than a teaching
 - a private devotional phrase, rather than a public act of identification
 senses:
-  informational: The acclamation set against the Caecilianist 'Deo gratias'. Two words that say nothing doctrinally
-    distinctive and everything about allegiance -- which is exactly why they were cut into stone at Bagai and
-    elsewhere, where the party's own strength was concentrated.
-  evidential: 'Documented and, uniquely in this build, non-mediated: no hostile author stands between this record
-    and the words. Doc_03 SS2 names it as the one clearly non-Augustine-mediated anchor in the whole lexicon.
-    The limits are narrow but real -- the epigraphic readings come via the Registry''s citation of CIL rather
-    than a directly opened edition, and the stones say the words without saying how they were used.'
-  personal: This term carries a particular weight, because opponents wrote everything else in the record.
-    Here the community speaks in its own voice, briefly, in two words, for good.
-  translational: '''Isn''t that just the same as saying thanks be to God?'' -- semantically, nearly. In practice
-    it was the audible line between two churches: say one, and you have declared which side of a century-long
-    dispute you stand on.'
-quick_meaning: Praise to God -- our cry, where our rival says thanks to God.
+  informational: Our acclamation. Two words that say nothing new in doctrine and everything about allegiance.
+    Augustine, writing against us, calls it our cry. We cut it into stone at Bagai and in other places.
+  evidential: We cut these two words in stone at Bagai and in other places, in our own words. Augustine, our
+    rival's bishop, also names 'Praise to God' as our cry. The stones say the words, but not how we used them.
+  personal: This word carries a particular weight. Here, on stone, we speak in our own voice, briefly, in
+    two words, with no rival's pen between.
+  translational: '''Isn''t that just a way of praising God?'' In its words, yes. In practice it was our
+    cry, and our rival heard it as the cry of our side.'
+quick_meaning: Praise to God -- our cry, cut in stone in our own words.
 distortion_risk: medium
 use_note:
-  means: "Deo laudes, 'praise to God', was the Donatist cry set against 'Deo gratias', a badge of identity cut in stone at Bagai and elsewhere."
+  means: "Deo laudes, 'praise to God', was the Donatist cry, a badge of identity cut in stone at Bagai and elsewhere."
   not_for:
     - "a claim that it was an ordinary liturgical response with no party meaning"
     - "a claim that it was a doctrinal formula rather than a badge"
     - "a claim that it was a private devotional phrase rather than a public act of identification"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 013 (Tier 2; carried inside the Martyr/Martyrdom entry's Worship Ecology content, not separately promoted). No deployment chunk built this cycle. Doc_03 SS2's 'one clearly non-Augustine-mediated anchor' finding is carried into senses.evidential.

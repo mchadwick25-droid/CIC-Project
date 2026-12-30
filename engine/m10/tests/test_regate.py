@@ -325,9 +325,9 @@ def test_an_m1_waiver_with_an_owner_and_the_project_leads_approval_is_allowed_fo
 def test_an_m9_waiver_on_a_new_world_needs_an_owner_and_the_project_leads_approval(monkeypatch):
     from engine.m9.enforce import Waiver
 
-    monkeypatch.setattr(regate, "M9_ACCEPTED_OPEN", {"m9:shelf-row/zzz": Waiver(1, "2027-01-01", "owner finding"), "m9:shelf-row/yyy": Waiver(1, "2027-01-01", "")})
+    monkeypatch.setattr(regate, "M9_ACCEPTED_OPEN", {"m9:shelf-row/zzz": Waiver(1, "owner finding"), "m9:shelf-row/yyy": Waiver(1, "")})
     assert len(regate.new_world_waiver_findings("zzz")) == 1
-    monkeypatch.setattr(regate, "M9_ACCEPTED_OPEN", {"m9:shelf-row/zzz": Waiver(1, "2027-01-01", "owner finding", "project lead")})
+    monkeypatch.setattr(regate, "M9_ACCEPTED_OPEN", {"m9:shelf-row/zzz": Waiver(1, "owner finding", "project lead")})
     assert regate.new_world_waiver_findings("zzz") == []
 
 

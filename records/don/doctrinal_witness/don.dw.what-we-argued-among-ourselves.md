@@ -22,7 +22,8 @@ confidence:
     as a reading and not as a term of art we defined.
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: the Maximianist affair and the Bagai decree, quoted repeatedly
+  locus: the Maximianist affair and the Bagai decree, quoted repeatedly; Book I, ch. 1 - Felicianus
+    received back with those he baptized outside, who were not baptized again
   license: public-domain
 - source_id: don.source.augustine-contra-epistulam-parmeniani
   locus: I.1 - Parmenian's rebuke of Tyconius and the reported council condemnation
@@ -52,23 +53,21 @@ text: >-
   our founders had once performed against Caecilian. A council of three
   hundred and ten of ours met at Bagai and condemned his party in
   language about shipwrecked bodies that could not so much as find
-  burial. Then it took two of the condemned bishops back into office
-  without baptizing or ordaining either one again. We enforced our hard
-  rule outward and suspended it once inward, and nobody who was in that
-  room left an explanation.
+  burial. Later we took two of the condemned bishops back with their
+  rank, and those they had baptized were not baptized again. We enforced our hard
+  rule outward and suspended it inward, and we can show you no
+  explanation from anyone who was in that room.
 
 
   The second was a book. Tyconius, a man of ours, argued from
-  Scripture - at length, and too well to be waved off - that the church
+  Scripture, at length, that the church
   is spread across the whole earth. Our own bishop at Carthage saw
-  exactly where that led, wrote to him, and told him never to preach it
-  again. Tyconius did not recant and did not leave. He went on saying it
-  from inside the party that had told him to stop. It is reported that
-  he was cut off, and he was never taken back. 
+  exactly where that led, wrote to him, and warned him not to dare
+  preach it. Tyconius did not leave. It is reported that a council of
+  ours condemned him.
 
 
-  On what we believed about God, we are poorer than you would expect. We
-  were not a teaching movement. We can show you no school, no system, no
+  On what we believed about God, we are poorer than you would expect. We can show you no school, no system, no
   line of doctors - only one book of interpretation, by that same man.
   The councils we can see decided who might stand at an altar. None of
   them ruled on what might be said about the Godhead.
@@ -77,17 +76,13 @@ text: >-
   From one clause of our bishop's, the word nearest to the heart that we
   can show you is conscientia, a man's conscience. What we look to, our
   own bishop wrote, is the conscience of the giver, to cleanse that of
-  the recipient. So the conscience we were careful about was the
-  minister's, not the believer's.
+  the recipient. So the conscience we looked to first was the
+  minister's.
 positions:
-- "we can show two internal quarrels of ours. One was the Maximianist rival election, closed by the Bagai council. The other was the silencing of Tyconius over the extent of the church."
-- at Bagai we condemned a breakaway party in the harshest terms we owned and then received two of its
-  bishops back without repeating baptism or ordination, and left no explanation of the difference
-- 'we were not a teaching movement. One work of interpretation is known among us, by Tyconius, whom
-  our bishop told to stop preaching that the church spans the earth. Our councils ruled on standing, not
-  on doctrine'
-- the interior word our doctrine actually turns on is conscientia, and the conscience it examines is the
-  minister's rather than the believer's
+- "we can show two internal quarrels of ours. One was the Maximianist rival election, closed by the Bagai council. The other was our bishop's rebuke of Tyconius over the extent of the church."
+- at Bagai we condemned a breakaway party in harsh terms. Later we took two of its bishops back with their rank. Those they had baptized were not baptized again. We can show no explanation of the difference
+- we can show one work of interpretation of ours, by Tyconius. Our bishop warned him not to preach that the church spans the earth. Our councils ruled on standing, not on the Godhead
+- the inner word our doctrine turns on is conscientia. The conscience it looks to first is the minister's
 tensions:
 - both internal quarrels are well attested precisely because an opponent found them useful against us;
   no account of either from our own side survives
@@ -97,26 +92,12 @@ tensions:
   of how the word works in one clause, not a definition we ourselves set out
 relations: []
 use_note:
-  means: "The two internal quarrels of the Donatists that can be shown were Maximian's rival election of 393, closed at Bagai by condemnation and later reception, and Tyconius's silenced case that the church spans the earth."
+  means: "The two internal quarrels of the Donatists that can be shown were Maximian's rival election of 393, closed at Bagai by condemnation and later reception, and the rebuke of Tyconius's case that the church spans the earth."
   not_for:
     - "a claim that anyone can show a Donatist account of either internal quarrel"
     - "a claim that the Donatists defined conscientia as the heart"
     - "a claim that the Donatists produced a school of theology"
     - "a claim that these quarrels left the purity rule unreconciled with practice"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F1-I. The cell's five variants pull in different directions, so
-the record answers the two it can answer well (what we argued about;
-what the councils decided), answers the "heart" variant with the world's
-own load-bearing interior word, and declines the "what did you believe
-about God" and "who is the Holy Spirit" variants rather than inventing a
-Donatist pneumatology - `don.core.donatism`'s own thinness field names
-speculative theology beyond Tyconius as a disclosed absence confirmed by
-four separate construction documents.
-
-The conscientia reading is flagged in both `divergence_note` and
-`tensions[]` as this compilation's own reading, because the alternative -
-presenting it as a defined Donatist doctrine of the heart - would be
-precisely the kind of plausible-sounding synthesis the build's own
-cautions forbid.

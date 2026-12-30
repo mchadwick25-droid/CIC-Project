@@ -1,0 +1,2 @@
+Sentences read: 22 | supported+fair: 22 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; no change (text, speaker_or_author, license untouched; body left in place). Text matches cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23550-23564 (Enchiridion 110). Checked: means, not_for, claim guards, modern_lens_note (its three quoted spans match) and modern_rendering (follows the Latin as the divergence note says). All supported.

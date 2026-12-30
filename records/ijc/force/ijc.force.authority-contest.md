@@ -18,7 +18,7 @@ sources:
   locus: creed and canons
   license: public-domain
 - source_id: ijc.source.chalcedon-acts
-  locus: session extracts; Canon 28 and its contest
+  locus: "session extracts (Session II, the Tome acclaimed as Peter speaking through Leo; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 19996-20002); Canon 28 and its contest"
   license: public-domain
 - source_id: ijc.source.athanasius-apologia-contra-arianos
   locus: Apol. c. Ar. 21-35 (Julius on where review belongs)
@@ -38,13 +38,6 @@ description: 'The question that never permanently closes: where does final autho
 manifestations:
 - Julius (341) asserting that judgment on a see belongs to Rome's review, against a council's claim
 - the emperor convening and pressing councils whose authority is then argued over
-- Chalcedon settling doctrine in Session II while its own Canon 28, three weeks later in the same
+- Chalcedon receiving Leo's Tome in Session II while its own Canon 28, three weeks later in the same
   council, reopens the authority question
 ---
-Rebuilt from the reviewed Doc_08 Force 2B-1. Gravity connection per the
-inverted table: ijc.gravity.precision-seeking (each council's precision
-work is inseparable from the contest over who may bind). Cross-cell:
-intensified by 2A-1 (each imperial reversal reopens the question).
-canon_cells: F1-E (when belief was disputed, who had the right to
-decide - and how do we know how that worked: this force IS that
-question's content).

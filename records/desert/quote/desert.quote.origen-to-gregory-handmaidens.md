@@ -23,6 +23,15 @@ sources:
   locus: >-
     Philocalia ch. XIII, the Letter to Gregory (cic/texts/origen_philocalia_lewis1911.txt, line 149)
   license: public-domain
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "Vita Antonii SS72-73 (Antony had not learned letters; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32983-33000); SS93 (he was heard of in Spain, Gaul, Rome and Africa; lines 33570-33574)"
+  license: public-domain
+- source_id: desert.source.pachomian-corpus
+  locus: "Ethiopic recension, Part I, p. 683, in Schodde's English (they all repeat the Gospel books from memory; cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 182)"
+  license: public-domain
+- source_id: desert.source.socrates-historia-ecclesiastica
+  locus: "VI.7 - most monks quite illiterate, while those of cultivated mind still adhere to Dioscorus and Origen (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 17670-17682)"
+  license: public-domain
 text: >-
   I am therefore very desirous that you should accept such parts even of Greek philosophy as may
   serve for the ordinary elementary instruction of our schools, and be a kind of preparation for
@@ -40,14 +49,14 @@ modern_rendering: >-
 speaker_or_author: Origen, in the Letter to Gregory
 license: verbatim
 modern_lens_note: >-
-  "Handmaidens" is a technical arrangement, not a courtesy: the liberal arts serve philosophy,
-  philosophy serves Christianity, and each is worth having in its place. A modern reader may hear
-  either a defense of a broad education or an anxiety about pagan learning. Neither is quite it.
-  Origen is saying that reading scripture WELL requires equipment - geometry and astronomy among
-  it - which is exactly the proposition the desert tradition, on this world's own account, did not
-  work from. Its ascetics read scripture by memorizing it and living against it, and several of
-  its best-remembered figures were unlettered. Both are ways of taking the text seriously; they are
-  not the same way.
+  "Handmaidens" names an order, not a courtesy. The liberal arts serve philosophy, philosophy
+  serves Christianity, and each is worth having in its place. A modern reader may hear either a
+  defense of a broad education or a fear of pagan learning. Neither is quite it. Origen is saying
+  that reading scripture WELL can use tools, geometry and astronomy among them. On this world's
+  own account, most of the desert did not work from that idea. The more learned monks did hold
+  to Origen, but on whether God has a body. Its ascetics read scripture by learning it by heart and living by it. Antony, whose
+  name was known far beyond Egypt, had not learned letters. Both are
+  ways of taking the text seriously; they are not the same way.
 retrieval:
   tier: 2
   retrieve_when:
@@ -63,12 +72,5 @@ use_note:
     - "a claim that the desert rejected learning outright, drawn from this contrast"
     - "a date inside our years, when the letter comes from the century before"
   years: {from: 201, to: 253}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at line 149.
-
-The same letter is printed in ANF vol. 4 as well, so this world holds it
-twice; cited here from the Philocalia because that is the compiler's own
-choice of it - somebody selecting the safe and useful Origen picked this
-letter, which is itself a small piece of evidence about what was thought
-worth keeping.

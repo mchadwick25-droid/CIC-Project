@@ -44,37 +44,9 @@ use_note:
   means: "In Cassian, Abbot Sarapion of Scete cries that they have taken away his God, after losing the bodily image of God he prayed before."
   not_for:
     - "a transcript, when it is Cassian's literary reconstruction"
-    - "the Abbot Serapion of Conference V, a different elder"
+    - "the same man as the Abbot Serapion of Conference V, which Cassian does not say"
     - "grief as mere sentimental attachment to a picture"
     - "the surrounding episode"
   years: {from: 399, to: 399}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file
-cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, line
-36051 ("Alas! wretched man that I am! they have taken away my God from
-me, and I have now none to lay hold of; and whom to worship and address
-I know not."), inside Conference X ch. III (file lines 36005-36058,
-within the Conferences I-X division desert.source.cassian-conferences
-registers at line 25863).
-
-This is not the same Abbot Serapion whose teaching on the eight
-principal faults desert.quote.eight-principal-faults already carries
-(Conference V, file line 30091 onward). The vendored translation marks
-the two with different spellings - "Serapion" for the Conference V
-elder, "Sarapion" for this one - and its own editorial footnote at
-Conference V ch. I (line 30105) raises, without resolving, a separate
-identity question about a third possible Serapion (of Arsinöe, per
-Rufinus and Palladius ch. LXXVI). This record does not conflate any of
-the three.
-
-This quote record supplies the verbatim line that
-desert.story.sarapion-anthropomorphite's own `text` field paraphrases
-rather than quotes directly, per the standing rule that a story record
-embedding verbatim quotation must point at a real quote record instead.
-
-The modern_rendering is a modern-English translation of the text
-field, not a summary; the original wording stays as the text field,
-shown at Level 3, matching this record set's register-bar convention
-(desert.quote.sarah-man-among-you, desert.quote.eight-principal-faults):
-short sentences, everyday words, translation fidelity kept.

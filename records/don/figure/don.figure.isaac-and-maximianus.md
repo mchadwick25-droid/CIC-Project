@@ -13,12 +13,13 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
   divergence_note: Widely Accepted for the bare narrative (torture, death, the sea, recovery); Isaac's
-    own cry to his tormentors is preserved in don.story.macrobius-letter-isaac-maximianus as reported
+    own cry to the traditores is preserved in don.story.macrobius-letter-isaac-maximianus as reported
     speech rather than verbatim quotation, since no established published English translation of the letter
     exists.
 sources:
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: the whole letter
+  locus: the whole letter (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1380-1932;
+    Maximianus's crown in the cup, lines 1462-1472; Isaac's name read as a victim's, lines 1586-1587)
   license: public-domain
 names:
 - name: Isaac and Maximianus
@@ -29,12 +30,12 @@ dates:
   floruit: 347/348, tortured and killed under the Macarian persecution, their bodies thrown into the sea
     and recovered after six days
 narratable: true
-bridge_line: Two of our own dead, remembered together as Macrobius's letter names them. Isaac has a
-  name given like a sign, and Maximianus is the soldier who saw the fight before he fought it.
+bridge_line: Two of our own dead, remembered together as Macrobius's letter names them. Macrobius
+  reads Isaac's name as a victim's name. Maximianus saw a crown fall into his cup at a meal before his
+  trial.
 relations:
 - type: associated-with
   target: don.story.macrobius-letter-isaac-maximianus
 - type: associated-with
   target: don.figure.macrobius
 ---
-Paired figure, following this project's own precedent for two people the vendored source itself always names and treats together (compare cappadocian.figure.forty-of-sebaste): Macrobius's letter narrates Isaac and Maximianus as one martyrdom account, not two independently developed lives, and this record follows that attested shape rather than inventing two separate figure records the evidence does not differentiate beyond their two distinct deaths (Isaac killed by the flogging itself; Maximianus surviving to be thrown into the sea).

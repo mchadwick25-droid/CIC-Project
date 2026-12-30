@@ -46,7 +46,7 @@ tellable_as: Leo's Tome at Chalcedon, and the canon he would not receive - our c
   left open
 text: >-
   Leo did not go to Chalcedon. His legates went in his place, and his letter was read. When the Tome was
-  read to the assembled bishops, the session record has them crying out: This
+  read to the assembled bishops, the acts of the session have them crying out: This
   is the faith of the fathers - Peter has spoken thus through Leo. A letter
   received, by those who received it rightly, as the see of Peter speaking.
   But before it broke up, the same council did something else. It granted
@@ -58,7 +58,7 @@ text: >-
   council itself. Leo, when word reached him, refused to accept it. He wrote to the emperor, the empress and the bishop. To the emperor he gave his reason: things secular stand on a different basis from things divine. Constantinople was a royal city, he said, but it could never be an apostolic see. So
   the council that defined who Christ is left open the question it
   could not settle: where, on earth, the church's own final authority sits.
-  Our record ends with both claims still held, unreconciled.
+  We end with both claims still held, unreconciled.
 telling: "Leo did not go to Chalcedon. His legates went in his place, and his letter, the Tome, was read to the assembled bishops. The acts of the session have them crying out, \"This is the faith of the fathers,\" and then, \"Peter has spoken thus through Leo.\"\n\nNot every bishop was satisfied. The Tome was questioned in session and compared with the teaching of Cyril.\n\nThree weeks later, the same council did something else. It gave Constantinople equal privileges with old Rome and a rank just after her. It also gave Constantinople the right to ordain the chief bishops of three regions.\n\nNo apostle had taught there, and the canon gave a different reason. Earlier bishops had rightly granted privileges to old Rome as the royal city, and the new royal city should be honored the same way.\n\nLeo's legates objected in the council itself. When word reached Leo, he refused to accept the canon and wrote to the emperor, the empress and the bishop of Constantinople. To the emperor he wrote that \"things secular stand on a different basis from things divine.\" Constantinople was a royal city, he said, but it could never be an apostolic see."
 absent_detail: "The Tome's reception was not unanimous joy - it was questioned in session and examined against Cyril, with explanations asked by the Illyrian bishops after the acclamation, and this telling draws only extracts from the Council's acts; the fuller debates, and the Egyptian bishops' resistance, are in the acts themselves, which it does not quote. Canon 28's passage and the Tome's reception happened in different sessions, three weeks apart (Session II, 10 October 451; Canon 28, 31 October 451) - the drama is real, the compression is the teller's."
 modern_contrast: >-
@@ -74,18 +74,5 @@ use_note:
     - "a claim that the council closed in tidy, universally received agreement"
     - "a claim that the Tome and Canon 28 were passed in the same session"
   years: {from: 451, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy Doc_09 story 6
-(Story-Chunks/ijcstory006), with one factual correction to the legacy
-chunk carried openly: the chunk's "the same council, in the same
-session" is wrong - the Tome was received in Session II (10 October 451)
-and Canon 28 passed near the council's end (31 October 451), three weeks
-later; this record says "before it dispersed" and states the separation
-in absent_detail. The acclamation,
-Canon 28's reasoning, and the rejection sentence are all
-verbatim-verified in the linked quote records.
-
-The text is written at the register bar: short sentences, everyday words; every claim, name, quote, and reviewed constraint holds.
-
-C-T: "Was Jesus God? Did you believe in the Trinity?" - Leo's Tome at Chalcedon is this world's own closing argument on how the answer was said and received.

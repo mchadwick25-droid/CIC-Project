@@ -19,7 +19,9 @@ sources:
   license: public-domain
 - source_id: don.source.augustine-answer-to-letters-of-petilian
   locus: Book II, chapters 3-4 (sections 6 and 8), the same proposition in shorter form, without the bracketed
-    words
+    words; chapter 6 (section 12), the one "guilty through his own sins", and chapter 8 (sections 17-18), the
+    traditor and the sin of delivering up the sacred books (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 15788-15796, 15831, 15883-15901)
   license: public-domain
 retrieval:
   tier: 1
@@ -47,9 +49,10 @@ text: '"Conscientia namque (sancte) dantis attenditur, quæ (qui) abluat accipie
 speaker_or_author: don.figure.petilian
 license: verbatim
 modern_lens_note: 'A modern reader may hear "the conscience of the giver" as a claim about the minister''s
-  own private, subjective sincerity -- whether he personally feels holy. Petilian''s own argument is narrower
-  and more structural than that: it is about whether the minister''s own hand was tainted by a specific,
-  checkable act (surrendering scripture under persecution), not about an unknowable inner feeling.'
+  own private, subjective sincerity -- whether he personally feels holy. Petilian''s own letter points
+  elsewhere. Close by, he asks how one "guilty through his own sins" can free another from guilt. He then
+  turns to the traditor, the one who handed over the sacred books. His concern is a giver stained by guilt
+  like that, not an inner feeling.'
 modern_rendering: What we look for is the conscience of the giver, the one who gives in holiness, to
   cleanse the conscience of the one who receives. For whoever knowingly takes faith from the faithless
   does not receive faith, but guilt.
@@ -61,6 +64,5 @@ use_note:
     - "a claim about Augustine's counter-argument"
     - "a claim about the doctrine as a central pattern"
   years: {from: 395, to: 401}
-  status: reviewed
+  status: provisional
 ---
-This proposition is named directly in the Permanent Prompt's own Approved Source paragraph ('What Petilian argued: that what is sought is the conscience of the giver, to cleanse that of the recipient'). Independently re-checked this session at its point of direct textual attribution within Augustine's own translated Answer (Book II, Chapter 3), not only at the Prolegomena's earlier summary of the same words (line 10280) -- the same proposition recurs at least a dozen further times across Books II-III as Augustine returns to it, confirming this is the argument's own settled, repeated form, not a one-off paraphrase. The Latin's own parenthetical variants ('sancte', 'sciens') are the NPNF edition's own bracketed textual-variant markers, reproduced here as found rather than silently resolved. modern_rendering is a light modernization of the NPNF's own published translation, not a fresh rendering from this session's own reading of the Latin. The record's Latin matches the vendored edition's own "quæ" ligature exactly; no wording changed.

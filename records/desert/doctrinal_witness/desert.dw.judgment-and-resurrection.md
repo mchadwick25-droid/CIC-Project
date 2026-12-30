@@ -16,6 +16,9 @@ sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "SS16 - the shortness of this life measured against the ages to come and the promise of eternal life; SS19 - living as though dying daily, looking forward to the day of judgment; SS33 - being called to judgment for having kept the faith and the commandments; SS81 - Antony's own letter to the emperor Constantine and his co-emperor sons Constantius and Constans, counseling them to remember the coming judgment; SS91 - Antony's own deathbed words, expecting to receive his body back incorruptible at the resurrection of the dead"
   license: public-domain
+- source_id: desert.source.macarian-homilies
+  locus: "Homily XV.10 - in the resurrection all the members are raised, not a hair perishes, and all become light-like (cic/texts/macarius_fifty-spiritual-homilies_mason1921.txt, lines 4987-5000); Homily XXXVI.1 - the resurrection of dead souls is even now, that of bodies in that day (lines 9372-9376)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -23,13 +26,13 @@ retrieval:
   - "participant asks how the certainty of judgment shaped how they lived day to day"
   prefer_instead:
   - "participant asks the born-again question - retrieve desert.dw.born-again"
-text: 'We taught the certainty of judgment and resurrection. We did not leave behind a developed system for how the world ends. This life is short against the ages to come. Every day should be lived as though it might be the last one given to you, because a judgment is coming. Each of us will be asked whether we kept the faith and did what was commanded. Even a letter one of us wrote to the emperors said the same thing: do not think too much of the present, remember the judgment that is coming. And the greatest of us, dying, said he expected to receive his own body back, whole and undecaying, at the resurrection of the dead. We did not leave behind a developed sequence or shape for how the end unfolds.'
+text: 'We taught the certainty of judgment and resurrection. This life is short against the ages to come. Every day should be lived as though it might be the last one given to you, because a judgment is coming. Each of us will be asked whether we kept the faith and did what was commanded. Even a letter one of us wrote to the emperors said the same thing: do not think too much of the present, remember the judgment that is coming. And Antony, dying, said he expected to receive his own body back, whole and undecaying, at the resurrection of the dead. Antony''s teaching sets no timetable for the end. The homilies that go under the name of Macarius say more of what the rising will be like. Every member is raised, not a hair is lost, and all become full of light.'
 positions:
-- "judgment - each person answering for whether they kept the faith and the commandments - was taught as the reason to treat every day as possibly the last"
+- "each person will answer for whether they kept the faith and the commandments. That judgment was taught as a reason to live each day as if it were the last"
 - "resurrection of the body, whole and undecaying, was affirmed directly, including in a dying man's own words"
-- "we hold no developed teaching about the sequence or shape of the end itself. We hold only its certainty"
+- "Antony's teaching stresses the end's certainty and sets no timetable for it. The homilies under Macarius's name tell more of its shape: souls rise now, and bodies rise in that day, every member raised and full of light"
 tensions:
-- "constant urgency about judgment's certainty against total silence on its timing or shape - this world taught that it was coming, not when or how"
+- "Antony urges that judgment is sure and sets no date for the end. The homilies under Macarius's name tell at length what the risen body will be like"
 relations:
 - type: associated-with
   target: desert.quote.the-deeds-of-christ-prove-him
@@ -38,22 +41,11 @@ relations:
 - type: associated-with
   target: desert.quote.antony-nicene-formula
 use_note:
-  means: "Drawing on the Life of Antony, this witness affirms certain judgment and bodily resurrection as reasons to live daily as if dying, with no end-times scheme."
+  means: "From the Life of Antony, this witness holds judgment and the body's rising as sure, and as reasons to live as if dying daily."
   not_for:
     - "a desert timetable or sequence for the end"
     - "an answer to the born-again question"
     - "Antony's deathbed words as what Antony truly said, rather than Athanasius's narrative"
   years: {from: 356, to: 362}
-  status: reviewed
+  status: provisional
 ---
-Vita SS16, 19, 33, 81 and 91, verified directly against the vendored
-file: this record narrows the claim to what is actually absent (a
-developed sequence or shape of the end) rather than denying what is
-present (teaching on judgment's certainty). The ages-to-come passage is
-S16; the "called to judgment" sentence is the last sentence of S33.
-S69 (see desert.quote.antony-nicene-formula) has Antony publicly
-teaching that Arianism was "the last of all and a forerunner of
-Antichrist," itself a claim about what precedes the end, so the closing
-sentence carries the same hedge positions[2] already states ("no
-developed sequence or shape") rather than an absolute. The record's own
-basis is the four cited passages, not a claim to exhaustiveness.

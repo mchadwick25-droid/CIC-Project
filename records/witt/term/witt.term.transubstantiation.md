@@ -38,7 +38,8 @@ false_friend:
 senses:
   informational: We call it 'a monstrous word for a monstrous idea,' and hold instead 'the simple faith...
     that Christ's body and blood are truly contained in whatever is there.'
-  evidential: A single work, single register -- the weakest evidentiary base of any term in our lexicon.
+  evidential: Our founder calls it 'a monstrous word for a monstrous idea.' He says so in his book on the
+    captivity of the Church.
   personal: We tolerate this as another's opinion; we do not press our own account of the how as its replacement.
   translational: Do not hear our own presence-doctrine as a rival theory to transubstantiation; we bind no one
     to a theory of the how, though our founder offered a picture, heated iron.
@@ -50,8 +51,5 @@ use_note:
     - "the world's own presence doctrine as a rival theory of the same kind"
     - "the presence doctrine generally"
   years: {from: 1520, to: 1520}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.7 (transubstantiation, Tier 3, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC]. Author Gravity: Luther-only, single-register (Babylonian Captivity). Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

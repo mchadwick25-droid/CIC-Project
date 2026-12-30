@@ -17,7 +17,7 @@ sources:
   locus: Ep. CIV (Leo's rejection addressed to him); the surrounding correspondence
   license: public-domain
 - source_id: ijc.source.chalcedon-acts
-  locus: the imperial convening and presence in the session record
+  locus: the imperial convening and presence in the session record; the Definition's opening, the synod assembled by the emperors' command (npnf214 lines 20190-20193); Anatolius's letter to Leo, the emperor assembled the synod so that all should agree in the right faith (npnf214 lines 20323-20327)
   license: public-domain
 names:
 - name: Marcian
@@ -29,9 +29,5 @@ dates:
   died: '457 - beyond this world''s own close'
   floruit: Eastern emperor from 450; with Pulcheria convened Chalcedon 451
 narratable: true
-bridge_line: "The emperor who called the council meant to settle everything. At Chalcedon, he was the alliance at work: he had the power to call bishops together."
+bridge_line: "The emperor who called the council meant all to agree in the right faith. At Chalcedon, he was the alliance at work: he had the power to call bishops together."
 ---
-Chalcedon's imperial convener. His reign past 451's immediate aftermath
-is outside the window. His role carries the world's standing pattern to
-its close: the emperor as the church's assembler and enforcer, present
-at the world's final attempt at universal settlement.

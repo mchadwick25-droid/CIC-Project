@@ -8,47 +8,72 @@ register: emic
 canon_cells:
 - F1-T
 confidence:
-  citation_specificity: B
-  verification_state: verified-via-authority
+  citation_specificity: A
+  verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: null
+  divergence_note: "The teachers do not agree on a newborn's sin, and the record says so. Origen's Commentary on Romans and On First Principles are read in Rufinus's Latin, which is Origen as Rufinus gave him; the newborn passages of Romans V and Stromateis III are in Latin only in the vendored editions, and the English renderings behind this record are the reviser's own."
 sources:
+- source_id: alx.source.origen-comm-romans
+  locus: "V.1, on Romans 5:12 (all people were in Adam's loins in paradise and were driven out with him; the death that came to him from his transgression passed to those in his loins; Rufinus's Latin; cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 19690-19698)"
+  license: public-domain
+- source_id: alx.source.origen-comm-romans
+  locus: "V.9, on Romans 6:6 (the law's offering for a newborn shows that even a child of one day has sin; for this the church received from the apostles the tradition of giving baptism even to little children, because of inborn stains of sin washed away by water and Spirit; Rufinus's Latin; cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 24209-24226)"
+  license: public-domain
+- source_id: alx.source.origen-contra-celsum
+  locus: "VII.50 (the prophets say a sacrifice for sin was offered even for new-born infants, as not being free from sin; man came to this earthly region after Adam was driven out of paradise for sin; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 59665-59672, 59696-59698)"
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "III.16 (against those who call birth evil: where has a newborn committed fornication, or how has one who has done nothing fallen under Adam's curse; one conceived in sins is not himself in sin; Latin only in this edition; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 36874-36882)"
+  license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: I-III (Rufinus-mediated)
+  locus: "Preface 5 and I.3.6 (every rational soul has free will; a person becomes liable to sin from the time reason shows the difference between good and evil; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22516-22524, 23704-23710)"
+  license: public-domain
+- source_id: alx.source.origen-de-principiis
+  locus: "II.8.3-4 (whether the soul is named from growing cold out of a better state, the mind falling away and becoming soul; offered not as dogma but as opinions for investigation and discussion; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 26694-26700, 26729-26732, 26760-26764)"
   license: public-domain
 - source_id: alx.source.clement-paidagogos
-  locus: I (the physician frame)
+  locus: "I.2 (the Word alone is judge because he alone is sinless; the Word is the only physician of human infirmities and heals both body and soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18744-18745, 18788-18789, 18795-18798)"
+  license: public-domain
+- source_id: alx.source.clement-protrepticus
+  locus: "XI (the first man in Paradise was free; seduced by pleasure, he was found fettered to sins; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18243-18251)"
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  We did not speak of guilt at birth, but we believed something real
-  went wrong at the root of humanity. Adam's fall cast its shadow over
-  every soul. Death and disorder came down to all of us, and no one
-  reached God unwounded. Our teachers spoke of inherited death and
-  weakness. They also spoke of a fall that each soul signs onto in its
-  own living. Origen wondered about the soul's own descent, but as open
-  inquiry, not doctrine. What stayed constant was the direction. The
-  wound was real, universal, and inherited in its effects. The doctor's
-  imagery outweighed the courtroom's.
+  Our teachers believed something real went wrong at the root of humanity.
+  Origen said all of us were in Adam's loins in paradise. We were driven
+  out with him, and the death that came from his sin passed on to us. But
+  our teachers did not all say how far this reached a newborn child.
+  Origen pointed to the law's offering for a newborn. Even a child one day
+  old, he said, is not clean of sin. For this reason the church received a
+  tradition from the apostles, to baptize even little children. Clement
+  argued against those who called birth itself evil. How, he asked, has a
+  newborn who has done nothing fallen under Adam's curse? In another book
+  Origen wrote that a person becomes liable to sin once reason shows the
+  difference between good and evil. From then on each of us sins by our
+  own free choice. Origen also wondered whether the soul itself had cooled
+  and fallen from a better state. He offered this for discussion, not as
+  fixed teaching. Clement called the Word the physician who heals both
+  body and soul. He also called the Word the one judge, because he alone
+  is without sin.
 positions:
-- 'a real, universal fall: inherited mortality and disorder'
-- Each soul's own consent is involved. The fall is ratified, not just suffered.
-- healing framed medicinally (the Word as physician) more than juridically
+- Something real went wrong at humanity's root. Origen read Paul to say that death passed from Adam to all who were in him.
+- Our teachers did not agree about a newborn. Origen said even a one-day-old child is not clean of sin. Clement asked how a newborn who has done nothing could fall under Adam's curse. One conceived in sins, he said, is not himself in sin.
+- Each person also sins by free choice, once reason can tell good from evil.
+- 'Healing is pictured as medicine: the Word is the physician of soul and body. He is also the one judge, because he alone is sinless.'
 tensions:
-- Origen's soul-speculations (transmission-filtered) vs the rule of faith's plain ground
-- '''original sin'' is not a phrase this world used; the question is answered from what its teachers said about the fall'
+- Origen's own search into how the soul fell, which he put up for talk, vs the plain ground the apostles left
+- Origen's two answers on infants. In one book a person is liable to sin only once reason wakes. In others a newborn already has sin.
+- The phrase original sin is not found in our writings. The question is answered from what our teachers said about Adam, newborns and baptism.
 use_note:
-  means: "This witness says Alexandria's teachers held a real, universal fall, inherited as death and weakness and ratified by each soul, without speaking of guilt at birth."
+  means: "This witness says our teachers held that something went wrong at humanity's root, that Origen said death passed from Adam to all, and that they differed on how far it touched a newborn child."
   not_for:
-    - "a claim that this world taught original sin as inherited guilt, a phrase it did not use"
-    - "Origen's speculation on the soul's descent as doctrine"
-    - "a defined theology of infant baptism, which they received as custom"
+    - "a claim that this world used the phrase original sin, which its writings do not use"
+    - "a claim that all our teachers agreed about a newborn's sin"
+    - "Origen's speculation on the soul's fall as doctrine"
+    - "a defined theology of infant baptism"
   years: {from: 180, to: 254}
-  status: reviewed
+  status: provisional
 ---
-The F1-T cell (original sin / bread-and-cup / faith-alone questions
-share the cell; eucharistia's senses carry the second, and the
-faith-works question is answered inside the faith-to-gnosis material).

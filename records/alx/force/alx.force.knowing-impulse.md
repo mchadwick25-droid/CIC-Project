@@ -17,7 +17,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: II, V-VII
+  locus: "II, V-VII; VII.10 (the first saving change from heathenism to faith, the second from faith to knowledge, the latter ending in love; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51347-51358)"
   license: public-domain
 - source_id: alx.source.gregory-address-to-origen
   locus: VI
@@ -35,12 +35,8 @@ name: The Impulse Toward Genuine Knowledge of God [1B - initiating/internal]
 kind: initiating
 description: 'This is the conviction that Christian life means genuinely KNOWING God, and being changed by that knowing. It is not merely holding right beliefs. To believe was only the beginning. The soul was made to know God and to go on being drawn deeper. The One it sought could not be exhausted. We can show this for the school tradition. For the broader community we can only infer it.'
 manifestations:
-- Clement's faith-to-knowledge-to-wisdom progression
+- Clement's progression from faith to knowledge, ending in love
 - Gregory's account of the love of the Word kindled by teaching
 - the speculative-freedom pole of the speculative-doctrinal tension (its initiating ground)
 matrix_cell: "1B"
 ---
-Cell 1B. School-tradition attestation Widely Accepted; broader-community
-presence DMR (the stratum discipline). Precondition-for
-soul-transformation, learning-formation, divine-pedagogy; associated
-with the speculative-doctrinal tension's freedom pole.

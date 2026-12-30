@@ -43,23 +43,20 @@ held_against:
   states both, joined by "and... also," and closes by attributing the double statement to Scripture itself,
   not to careless variation.
 - >-
-  Whether one wording governs the other is exactly the specialist question a live, rowed contemporary
-  debate argues both ways, and this library does not settle it. Doc_06's own drafting names, as leads only
-  and not as cited sources, the historical study that would trace the doctrine's meaning across readings
-  (McGrath's Iustitia Dei), the position that reads "made righteous" as Christ's own real presence in faith
-  rather than a secondary paraphrase of the forensic sense (Mannermaa's Christ Present in Faith), and the
-  point at which present-day Lutheran and Catholic bodies addressed the same two wordings together (the
-  1999 Joint Declaration on the Doctrine of Justification) - none cited as a Key Source, all named to make
-  what this library lacks visible rather than silently assumed away (Doc_06 SS2.1). This library cannot show which reading, if either, the
-  confession's own text means to prioritize; it can only show that the sixteenth-century text states both.
+  Whether one wording governs the other is a specialist question this library does not settle. Doc_06's own
+  drafting names three leads only, not cited sources: McGrath's Iustitia Dei, Mannermaa's Christ Present in
+  Faith, and the 1999 Joint Declaration on the Doctrine of Justification (Doc_06 SS2.1). None is vendored or
+  read here, so what each argues is not set out in this record. This library cannot show which reading, if
+  either, the confession's own text means to prioritize; it can only show that the sixteenth-century text
+  states both.
 - >-
   The confession's own argument has a structural lean the double statement does not resolve. Its case for
   certainty is built on a promise received by faith - "Remission of sins is something promised for Christ's
   sake. Therefore it cannot be received except by faith alone. For a promise cannot be received except by
   faith alone" (Ap 1186-1188), "the chief reasoning... in Paul" (Ap 1202) - and that promise-logic answers
   most directly to the accounted/imputed sense: a status one is given, not a change one undergoes. The
-  whole point of the doctrine, in the confession's own words, is that "a conscience can be sure" (Ap
-  1206-1209; "how will such persons sustain themselves in death," 1438-1441) - and a status conferred by
+  whole point of the doctrine, in the confession's own words, is "sure and firm consolation" against the
+  terrors of sin (Ap 1206-1209; "how will such persons sustain themselves in death," 1438-1441) - and a status conferred by
   promise is easier to be certain of than a change one must locate in oneself. This is a real asymmetry in
   the text's own emphasis, not an argument this record resolves in either direction; it is named because a
   reading that took "accounted" as controlling would not be inventing the lean from nothing, even though
@@ -91,30 +88,5 @@ use_note:
     - "the two wordings as an unrelated pair of claims, when the text states them together in one paragraph"
     - "the word's general meaning"
   years: {from: 1530, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Unparked from Doc_06 SS2.1's own [CT] tagging of lexicon entry 2.2 (justification), contest types "Meaning
-within its historical context" and "Relationship to present-day traditions," carried forward provisional
-at witt.term.justification's own birth (B-4) with the note that "no secondary source is rowed in the
-Source Registry for either contest... carried forward here as still provisional, not resolved by this
-authoring pass." Per the process document's B-6 row ("Primary-gravity minimum; CT parkings absorbed"),
-this record is that absorption: it sits on G1 (Justified by faith alone), classified PRIMARY without
-qualification (Doc_04 SS3 G1) - the clean floor case, needing no argued extension the way the companion
-record on G6 does.
-
-Doc_06's two contest types are treated here as one record, not two, a judgment call stated plainly rather
-than left implicit. Gallic's own precedent split "Meaning" and "Application" into two claims on one gravity
-because each had its own distinct textual ground and its own held_against evidence to weigh. Here, contest
-type 2 ("relationship to present-day traditions") has no textual ground of its own to weigh at all - Doc_06
-states outright that this build characterizes no present-day tradition's reading, which is a stated
-boundary, not a claim with two sides this record could examine. It is carried inside this record's own
-held_against and concedes as the limit it is, rather than built out as a second record with nothing to
-hold against anything.
-
-Sourcing honesty. Every Apology and Confession locus is carried from Doc_06's own script-verified base
-(SS10) and from witt.term.justification's own authoring pass, not independently re-opened against the
-vendored files by this record. McGrath, Mannermaa, and the Joint Declaration are named exactly as Doc_06
-names them - proposed leads for the Source Registry's owner, never cited as sources, because none has been
-rowed - and are therefore absent from this record's own sources[] list rather than cited without a Registry
-row. canon_cells left empty, matching this world's gravity and force records and the fleet's own precedent
-for this record type.

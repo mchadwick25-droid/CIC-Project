@@ -20,7 +20,7 @@ text: "The habit, then is like a symbol which summarizes [these] things. And the
 modern_rendering: >-
   The habit, then, is like a symbol that sums up these things. These are the words the fathers
   always say to them [when they give it]: "Faith, my child, is steadied by the fear of God.
-  This fear, in turn, is steadied by self-control. Self-control is made unshakable by patient
+  This fear, in turn, is strengthened by self-control. Self-control is made unshakable by patient
   endurance and hope. From these is born apatheia, dispassion, which brings love into being.
   Love is the door to the knowledge of nature, which leads to theology and the highest
   blessedness."
@@ -47,13 +47,5 @@ use_note:
     - "apatheia or love as the summit, when love is the door to knowledge and theology"
     - "Evagrius's scheme as the teaching of all desert monks"
   years: {from: 385, to: 399}
-  status: reviewed
+  status: provisional
 ---
-The whole architecture in one sentence: faith, fear of God, continence, patience and hope, apatheia,
-love, knowledge of nature, theology. desert.term.apatheia and desert.term.theoria both carried this
-scheme with a "(consult-only)" locus and could not show it. This is the showing.
-
-Two things are worth noticing against the modern expectation. Love is not the summit - it is the door
-to what comes after. And apatheia is not the goal either; it is what love is born from. A reading
-that stops at apatheia, which is how the word usually reaches a participant, has stopped one step
-before the thing the step was for.

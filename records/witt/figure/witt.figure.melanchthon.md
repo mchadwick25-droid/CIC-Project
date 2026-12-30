@@ -12,13 +12,20 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: Documented as the Augsburg Confession's own drafter, directly attested by the document's
-    own title page and preface as read in this library's vendored edition. No vendored source in this
-    library supplies any biographical detail about Melanchthon beyond this role - no birth or death date,
-    no personal history, no direct quotation of his own outside the Confession's own institutional voice.
+    own title page and preface as read in this library's vendored edition. This library also holds his
+    own Apology of the Confession, with his greeting to the reader, and Luther's many letters to and
+    about him (Currie) and Table Talk sayings that name him; it gives no full personal history.
 sources:
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: Title page ("Melanchthon (drafter)") and Preface, addressed to the Emperor at the 1530 Diet of
-    Augsburg
+    Augsburg; the signers' list at the close (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines
+    1556-1567)
+  license: public-domain
+- source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
+  locus: 'Ap 97-100: "Philip Melanchthon Presents His Greeting to the Reader" - his own preface to the Apology'
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 6319, 13335, 13516, 13648, 13769 (letters headed "To Philip Melanchthon")'
   license: public-domain
 retrieval:
   tier: 1
@@ -26,7 +33,7 @@ retrieval:
   - a participant asks who drafted the Augsburg Confession, or who Melanchthon was
   - a participant asks how the movement's teaching was put into a single institutional document
 claim_guards:
-- a participant wants a personal biography, a quotation in Melanchthon's own private voice, or any detail we must not supply - only the Confession's own institutional role is held
+- a participant wants a full personal biography of Melanchthon, which we must not supply - we hold the Confession he drafted, his own Apology of it, and Luther's letters to and about him, not a telling of his whole life
 names:
 - name: Melanchthon
   tag: in-world
@@ -47,16 +54,3 @@ relations:
 - type: associated-with
   target: witt.gravity.two-governments
 ---
-Narratable: true, but narrowly, and the boundary is stated directly rather than left implicit. This
-library attests exactly one thing about Melanchthon directly: that he drafted the Augsburg Confession,
-the strongest single evidentiary document this world holds. Doc_09 witt-S09's own usage guidance
-instructs that this story be told "as an institutional act... not as a personal drama centered on any
-one figure" - and that instruction bears directly on how this figure record should be used. Melanchthon
-is narratable as the confession's own named drafter, standing behind an institutional, corporate act;
-he is not narratable, from this library, as a person with a private biography, a personal conversation,
-or any documented relationship to Luther beyond what the shared confessional project itself implies.
-No Table Talk entry, letter, or personal reminiscence involving Melanchthon is vendored in this world's
-library. A Representative drawing on this figure should introduce him as the Confession's drafter and
-go no further than that role without inventing.
-
-FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 entry named above is now a real relations[] entry in this file's frontmatter -- associated-with to G1 (Justified by faith alone [PRIMARY]), G6 (The two governments: the temporal sword, obedience, and the prince as addressee [SUPPORTING]) -- with the reciprocal edge declared on each gravity record itself (witt.gravity.*), exactly as this note said it would when B-5 ran. No longer parked.

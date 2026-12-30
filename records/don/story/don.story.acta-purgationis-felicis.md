@@ -24,6 +24,10 @@ sources:
   locus: Acta Purgationis Felicis (314/315), Appendix I of Optatus's Against the
     Donatists
   license: public-domain
+- source_id: don.source.optatus-against-the-donatists
+  locus: Optatus, Against the Donatists I.19 and I.27 - nothing could be raised against Caecilian but
+    the charge that his consecrator was a traditor; Constantine orders the inquiry into Felix
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -52,14 +56,14 @@ narrative_tier_justification: Tier 1 of the strongest kind available in this cor
   is satisfied at full strength. The caveat Tier 1 asks for the author's perspective and genre applies
   in a specific and unusual direction here, and is stated rather than smoothed - the proceeding survives
   because Optatus included it in his own appendix, and its outcome tells against our founding accusation.
-  That placement does not make the record less credible as a judicial document; a forged-letter confession
-  under threat of torture is not the sort of detail a hostile compiler would need to invent, and its presence
+  That placement does not make the record less credible as a judicial document; a confession, under threat
+  of torture, to adding false lines to a genuine letter is not the sort of detail a hostile compiler would need to invent, and its presence
   in the opponent's own dossier argues for its reliability rather than against it. What it does mean is
   that this is a documented setback, and a Representative carrying it should say so.
 tellable_as: The emperor orders an inquiry. Felix, who made Caecilian a bishop,
   is said to have given up the scriptures. A town councilor admits, under threat of torture, that he added false lines to a letter against him. The inquiry clears Felix.
 text: >-
-  The whole schism turns, at its root, on a single accusation: that Felix,
+  At the root of our case against Caecilian lay an accusation: that Felix,
   the bishop of Aptungi who consecrated Caecilian as bishop of Carthage,
   had himself been a traditor - that he had handed over the scriptures
   during the persecution, and so had no standing to consecrate anyone,
@@ -81,24 +85,19 @@ text: >-
   against Felix collapsed. The proconsul ruled that nothing had been
   proved against Felix, and cleared him.
 telling: "At the center of the case lay a letter to Felix, the bishop of Aptungi who had made Caecilian bishop of Carthage. Our side said Felix had handed over the scriptures in the persecution. If that was true, he had no right to make anyone a bishop, and Caecilian's office was void from its first day. The letter's closing lines seemed to prove it.\n\nThe emperor Constantine ordered the charge looked into, and the proconsul Aelianus heard named witnesses and had their words taken down. Optatus kept those words in his own dossier of documents. The letter came from a magistrate, Caecilianus. He told the court he had never dictated its closing lines.\n\nThen a town official named Ingentius was questioned. Under the threat of torture, he broke. He admitted that he had added to the letter himself, out of grief over Maurus, his guest. A counsel named Apronianus charged that he had traveled through Numidia and Mauritania as our party's agent. Ingentius denied that he had been to Numidia.\n\nThe proconsul ruled that nothing had been proved against Felix, and he cleared him."
-absent_detail: Nothing tells us what Felix himself said, or what Ingentius said before the threat
-  was made. No account of this inquiry from our own side exists at all - not a defense of the accusation,
-  not a challenge to the proceeding, not an explanation of who sent Ingentius or on whose authority.
+absent_detail: Felix himself does not speak in this inquiry. Ingentius said that no one sent him,
+  and we are not told what his later questioning found. We tell little of how our own side answered
+  the inquiry.
 modern_contrast: >-
   A modern reader will reach immediately for the fact that the confession
   came under threat of torture, and should. That is a real reason to hold
-  the finding loosely, and it is not the reason our own tradition
-  eventually gave for holding it loosely - which was, rather, that the
-  wider traditio dispute involved far more people and incidents across
-  that founding decade than this one proceeding settles, and that the
-  principle at stake did not stand or fall on one man's case. Both things
-  can be said at once. What cannot honestly be said is that the inquiry
+  the finding loosely. What cannot honestly be said is that the inquiry
   found in our favor.
 use_note:
   means: "The inquiry into whether Felix of Aptungi was a traditor ended with a town councilor admitting, under threatened torture, that he added false lines to the letter."
   not_for:
     - "a claim that the inquiry settled the wider traditio dispute"
-    - "a claim that anyone can show an account of the inquiry from the Donatist side"
+    - "a claim about how our own side answered the inquiry"
   years: {from: 314, to: 315}
-  status: reviewed
+  status: provisional
 ---

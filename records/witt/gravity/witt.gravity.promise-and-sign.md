@@ -24,13 +24,17 @@ sources:
   locus: 'v1 2269-2274: baptism as sign, its meaning and faith'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: 'v2 15694-15727: ''many absolutions,'' the Sermons'' own confessional practice'
+  locus: 'v2 15694-15727: ''many absolutions,'' the Sermons'' own confessional practice; v2 14760-14765: the
+    mass abolished ''in wantonness,'' and certainty that it came from God had there been prayer and ''the aid of the authorities'' (v2 14763-14766)'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: 'LC 3861-3864, 4075-4154, 4250-4256: the Word joined to the element; ''for you''; examination'
+  locus: 'LC 3861-3864, 4075-4154, 4250-4256: the Word joined to the element; ''for you''; none to be coerced to the Sacrament; LC
+    4240-4248: some go one, two, three years without the Sacrament; LC 3760-4033: Baptism and the Sacrament
+    of the Altar as the fourth and fifth parts'
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: 'AC 787-799: the Mass retained, examined, defended before the Emperor'
+  locus: 'AC 787-799: the Mass retained; AC 796-797: ''none are admitted except they be first examined''; defended
+    before the Emperor'
   license: public-domain
 relations:
 - type: enabled-by
@@ -83,26 +87,27 @@ description: 'The sacrament is God''s own promise joined to an element and recei
   is ''for you.'' And there are ''many absolutions, so that we may strengthen our timid consciences'' (v2 15694-15724).
   The seven sacraments are cut to three, and then to two (v2 6695-6701; 10362-10364).
 
-  Much else rests on it. These are the five parts of the household catechism and the examination required before
-  the Supper. They also include the world''s public defense at Augsburg, in Article XXIV of the Augsburg Confession.
+  Much else rests on it. The household catechism gives its last two parts to Baptism and the Supper. The Confession
+  says that none come to the Supper unless they are first examined. The world''s public defense at Augsburg, in Article XXIV of the
+  Augsburg Confession, rests on it too.
 
   It shaped practice, at least as the movement itself described that practice: Sunday Mass, examination, absolution,
-  and communion "together." How it worked in real parishes, we cannot say.
+  and communion "together." Of how it worked in the parishes we tell little.
+  The Large Catechism does complain that some go years without the Sacrament.
 
   A great deal of this world makes sense through it. It explains why the sacraments were cut back in 1520, and the
   1522 crisis, fought over the mass and over giving both bread and wine. It also accounts for the defense made in
   Article XXIV. It accounts too for the world''s boundary against those who read the Supper differently, which is
   carried by the bodily presence in the Supper.
 
-  It lasts from 1519 to 1531, with a shift inside the world that our own texts show. In 1520 the logic was to abolish. In 1522
-  the question was pace. By 1530 the Mass is "retained." Luther''s German Mass of 1526 sets out the service order.
+  It lasts from 1519 to 1531, with a shift inside the world that our own texts show. In 1520 the mass as a sacrifice was refused.
+  In 1522 the question was pace. By 1530 the Mass is "retained." Luther''s German Mass of 1526 sets out the service order.
 
   It grew from the refusal of the inherited system of seven sacraments and of the mass as a sacrifice. Papal pressure
   intensified it once the Babylonian Captivity was written, in the year of the bull. The movement''s own radicals
   fractured it in 1522, when the mass was abolished "in wantonness, with no regard to proper order." The founder
-  re-set it by calling on "the aid of the authorities," meaning the territorial princes. Under the Emperor''s ongoing
-  pressure, it moved away from the 1520 logic of abolition. By 1530 it had become a defense of a retained Mass,
-  with examination and German hymns. Those who read the Supper differently pressed on it from outside.'
+  said that with earnest prayer first, and "the aid of the authorities," one could be sure it came from God. Under the Emperor''s
+  ongoing pressure, by 1530 it had become a defense of a retained Mass, with examination and German hymns. Those who read the Supper differently pressed on it from outside.'
 manifestations:
 - '"a testament... is a promise made by one about to die... If the mass is a promise... it is to be approached,
   not with any work or strength or merit, but with faith alone" (v2 7305-7344)'
@@ -119,6 +124,5 @@ use_note:
     - "the presence doctrine at the Supper"
     - "confession's mechanics"
   years: {from: 1519, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 (§2.1 candidate G3 -> §3 G3 -> §7 row G3; PRIMARY). Interaction Matrix (Doc_04 §5, row/col G3): G1 (R), G2 (R), G4 (R), G5 (R), G6 (S), G7 (S), G8 (C), G9 (R(t)), G10 (R), G11 (R), G12 (R), G13 (C) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: none -- every other candidate shows a demonstrated relationship. Forces-connection (Doc_08 §5): witt.force.inheritance-refused (enabled-by), witt.force.papal-force-ongoing (associated-with), witt.force.internal-radical-force (associated-with), witt.force.territorial-princely-force (associated-with), witt.force.imperial-force-ongoing (associated-with), witt.force.reformed-rival-by-absence (associated-with), witt.force.transmission-at-the-windows-edge (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

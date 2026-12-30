@@ -1,0 +1,2 @@
+Sentences read: 12 | supported+fair: 12 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; text matches ANF lines 30728-30732 and Hartel lines 3338-3342 (Ep. XXI.2); 'open confession before the church' stands on Ep. IX (ANF lines 29769-29771, 'come to public confession', note 'Exomologesis') and Ep. LIV.14 (line 34980, 'make confession of their crimes in the Church'). No change.
