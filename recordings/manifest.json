@@ -1,0 +1,32 @@
+{
+ "new-prophecy": {
+  "file": "like-a-lyre.mp3",
+  "bytes": 4873239,
+  "chars": 7892,
+  "text_sha256": "6506592f7cbe0c3373015d5e92f8d139b24a75d98cca351f2aab9a535e0c64c9",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "cBnZGnKYacrt6GYJGvEi",
+  "attempts": 1,
+  "credits": 3493,
+  "targetLufs": -23.5,
+  "seconds": 609.1,
+  "narrative": "work/new-prophecy/narrative.md",
+  "narrativeBranch": "claude/narrative-new-prophecy",
+  "textCommit": "41ba474d",
+  "respellings": {
+   "Montanus": "Montaynus",
+   "Pepouza": "Peppu zah",
+   "charismata": "charisma ta",
+   "synteleia": "sin tellayer"
+  },
+  "fileSha256": "2567d885aa6f72c31f75efcdf22087f6d947c1002d24033fde7c7fddaaf0a7be"
+ }
+}
