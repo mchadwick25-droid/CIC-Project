@@ -41,3 +41,7 @@ The reviewer also found that the law of 530 names the Montanists. After reading 
 ## Finishing pass (after Mark's review of the second draft)
 Changed: the alternative reading of "I am the Lord God"; the accusations spread out; the building at Pepouza left open; five small phrases. The reviewer rechecked the four passages Mark named and all hold.
 The reviewer's fixes were applied, with one difference: its placing would have put the money and Scripture charges in one paragraph again, so the money charge now stands after the failed predictions, dated from *HE* 5.18.12. That sentence, and "No explanation from Montanus survives to settle it", were checked by the writer only.
+
+## Final verification before recording
+**Reviewer: ready to record.** Every quotation and claim in the narration checked; no factual change proposed. This covers the lines the writer alone had checked in the finishing pass, and the Hippolytus correction (*pleion ti*, "something more"). Brief corrections made.
+**Still unverified, Brief only:** Ammion's exact date and the doubts about her church; "companion" on gravestones; Sharf on 721/2; Eusebius's *Chronicle*; the site of Pepouza beyond reviews; a spoken authority for Pepouza and Tymion.
