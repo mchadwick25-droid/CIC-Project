@@ -46,3 +46,18 @@ It would not cut further: reaching 10 minutes would mean losing a whole componen
 ## Verification of the final wording: ready
 
 **Not verified by the reviewer in this pass:** Galen's wording (the page would not load); Melito's sermon, the *Acts of Justin* and *Barlaam*, compared with the earlier draft only.
+
+---
+
+# Review of the 10-minute version
+
+Mark then asked for 10 minutes. The Roman trial scene and Theophilus and his friend moved to the Brief, and the closing tale was shortened. The `reviewer` compared this with the version above.
+
+**Ready once two pronouns are corrected.** Nothing crucial lost, and no historical error found in the changed wording. The heaviest loss is the woman at Rome, Ptolemaeus and Lucius, who showed killing "for a name" happening to ordinary believers; the point still stands through the appeal to the emperors and Justin's death.
+
+1. "He told Trypho" could be taken for the old man. *Changed to "Justin told Trypho", the reviewer's wording.*
+2. "It survives" in the Brief had lost its antecedent. *"The Acts survive".*
+3. "For that name" reached back too far. *"Justin himself expected to die for being a Christian."*
+4. Names no longer spoken remained in the pronunciation table. *Removed.*
+
+These last corrections were not sent back to the reviewer. **Not verified in this pass:** Melito's sermon, Galen, *Barlaam*, and *1 Apol.* 46.

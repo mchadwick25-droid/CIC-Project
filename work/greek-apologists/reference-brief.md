@@ -18,7 +18,6 @@ The Greek Apologists, about 125 to 180. It accompanies the narrative and says wh
 | The Word and reason; seed; Socrates; "whatever has been well said" | *1 Apol.* 5, 46; *2 Apol.* 8, 10, 13, the last checked in Greek | Firm for Justin. Not all the Apologists said so. See "Philosophy" |
 | "We worship and love the Word" | *2 Apol.* 13 | Firm |
 | Crucified, risen, returning; raising bodies; judgment and everlasting fire | *1 Apol.* 8, 12, 13, 18–21, 50–52; *2 Apol.* 9 | Firm. The Roman woman warned her husband of it (*2 Apol.* 2), and Theophilus warns his friend (I.14). Justin replies to the complaint that Christians want people to be good through fear (*2 Apol.* 9) |
-| Theophilus and his friend; the mirror | *To Autolycus* I.1–2. The friend is Autolycus. Bishop of Antioch: EH IV.24 | Firm. That Autolycus was a real person is likely but not certain. For the dead he points to seeds and to the moon, which dies and rises again (I.13) |
 | Baptism, the kiss, bread and cup | *1 Apol.* 61, 65–66 | Strong for the communities Justin knew. They called baptism "illumination" (61). Churches differ over how to understand his words on the flesh and blood |
 | Free teaching; women and girls | Tatian 32–33. The girls at their distaffs "speak" divine things in the Greek; ANF has "sing". He adds that his readers will not believe that there are wise women among the Christians (33) | Firm as his claim |
 | Teachers who could not read, or were blind | *1 Apol.* 60 | Firm as Justin's claim |
@@ -29,8 +28,7 @@ The Greek Apologists, about 125 to 180. It accompanies the narrative and says wh
 | Slaves as witnesses; slaves tortured | Athenagoras 35; *2 Apol.* 12, checked in Greek: "slaves of ours, or children, or weak women" | Firm for both texts, which do not agree. Athenagoras wrote some twenty years later |
 | Rumours; atheism; punished for the name | Athenagoras 1–4, 31; *1 Apol.* 4–6 | Firm. Not every Christian who came to notice was prosecuted; trials were local and occasional |
 | "You can kill us" | *1 Apol.* 2 | Firm |
-| The woman, Ptolemaeus, Lucius | *2 Apol.* 2, checked in Greek. The judge was Urbicus, city prefect | Good. Justin writes soon after the event, for the Roman public, as a partisan. The woman had lived as recklessly as her husband. Her people urged her to stay, in the hope that he might mend, and she forced herself to do it before she divorced him. When he accused her she petitioned the emperor for time to put her affairs in order, and was given it; it was then that he turned on Ptolemaeus. Ptolemaeus was first held in prison for a long time. Justin then says that he expects to be plotted against himself, perhaps by Crescens, a Cynic philosopher whom, by his own account, he had out-argued (*2 Apol.* 3). Tatian says that Crescens tried to have him killed (19); Eusebius says that he succeeded (EH IV.16) |
-| Justin's lodging and trial | *Acts of Justin* 2–5 (ANF 1; Greek, Gebhardt 1902) | Good. It survives in three versions, based, most scholars think, on a court record. The judge, Rusticus, had taught Marcus Aurelius. Two of the others said that they had learned the faith from their parents |
+| Justin expects to die; his lodging and trial | *2 Apol.* 3; *Acts of Justin* 2–5 (ANF 1; Greek, Gebhardt 1902) | Good. Justin says that he expects to be plotted against, perhaps by Crescens, a Cynic philosopher whom, by his own account, he had out-argued. Tatian says that Crescens tried to have him killed (19); Eusebius says that he succeeded (EH IV.16). The *Acts* survive in three versions, based, most scholars think, on a court record. The judge, Rusticus, had taught Marcus Aurelius. Two of the others said that they had learned the faith from their parents |
 | Melito's sermon; his defence to the emperor | *On Pascha* 1, 11, 30–33, 66–71, 103; EH IV.26.1 | Firm. "He" in 103 is the risen Christ, who also promises, "I will show you the eternal Father" |
 | "You killed your Lord"; Pilate | *On Pascha* 79, 92. The washing of hands is from Matthew 27:24 | Firm. See "What is recorded against them" |
 | The burning of the cities just | *Dial.* 16; also 110 | Firm |
@@ -39,7 +37,7 @@ The Greek Apologists, about 125 to 180. It accompanies the narrative and says wh
 | Tatian leaves the church | Irenaeus, as above | An opponent's report, and marked as one. See "Tatian" |
 | Four Gospels in one story | The Diatessaron. EH IV.29.6; W. L. Petersen, "Tatian", *Gorgias Encyclopedic Dictionary of the Syriac Heritage* | Strong. Standard in Syriac churches until at least the early fifth century |
 | Galen | From his lost summary of Plato's *Republic*, quoted in Arabic writers | Good, though it comes to us through translation. By "parables" he means tales of rewards and punishments after death |
-| Aristides in the tale from India | *Barlaam and Ioasaph* XXVI–XXVIII (tr. G. R. Woodward and H. Mattingly, 1914); the opening words from ANF 9 | Firm. The king himself is converted only much later, by his son (XXXV). See below |
+| Aristides in the tale of the king's debate | *Barlaam and Ioasaph* XXVI–XXVIII (tr. G. R. Woodward and H. Mattingly, 1914); the opening words from ANF 9 | Firm. The king himself is converted only much later, by his son (XXXV). See "Aristides, lost and found" |
 
 ## Whose English
 
@@ -76,10 +74,12 @@ Irenaeus says that after Justin's death Tatian left the church, puffed up as a t
 
 ## Aristides, lost and found
 
-Eusebius knew the *Apology* as widely read. It then dropped from sight. In 1889 J. Rendel Harris found a Syriac translation at the monastery of Saint Catherine, on Mount Sinai. Reading it, J. Armitage Robinson recognized the speech from *Barlaam and Josaphat*, where a sage named Nachor, set up to lose the debate, speaks for the Christians. The tale descends, through Arabic and Georgian, from stories of the Buddha. The Greek version was long credited to John of Damascus; it is now usually given to Euthymius, a Georgian monk who died in 1028. The speech in the tale is somewhat adapted.
+Eusebius knew the *Apology* as widely read. It then dropped from sight. In 1889 J. Rendel Harris found a Syriac translation at the monastery of Saint Catherine, on Mount Sinai. Reading it, J. Armitage Robinson recognized the speech from *Barlaam and Josaphat*, where a sage named Nachor, set up to lose the debate, speaks for the Christians. The king, in India, has a son who has become a Christian, and means the debate to win him back. When Nachor speaks the king is furious and his orators have no answer, and Nachor himself goes away and is baptized. The tale descends, through Arabic and Georgian, from stories of the Buddha. The Greek version was long credited to John of Damascus; it is now usually given to Euthymius, a Georgian monk who died in 1028. The speech in the tale is somewhat adapted.
 
 ## Left out of the narrative
 
+- **A woman at Rome, and her teacher** (*2 Apol.* 2, checked in Greek). She had lived as recklessly as her husband, until she learned the teachings of Christ. She changed, and tried in vain to change him. Her people urged her to stay, in the hope that he might mend, and she forced herself to do it. In the end she divorced him, and he accused her of being a Christian. She petitioned the emperor for time to put her affairs in order, and was given it, so he turned on her teacher, Ptolemaeus, who was held in prison for a long time. Urbicus, the city prefect, asked him only whether he was a Christian. He said that he was, and was led away to die. A bystander named Lucius protested, was told, "You seem to be one of them yourself", said, "I certainly am", and was condemned too, and a third man after him. Justin does not say what became of the woman. He writes soon after the event, for the Roman public, as a partisan.
+- **Theophilus and his friend.** Theophilus was bishop of Antioch, in Syria (EH IV.24). Show me your God, said his friend Autolycus. "Show me yourself," he answered, "and I will show you my God." The soul must be clean, like a polished mirror, before it can see God (*To Autolycus* I.1–2). That Autolycus was a real person is likely but not certain. For the dead Theophilus points to seeds and to the moon, which dies and rises again (I.13).
 - **Theophilus's own turning.** He used not to believe that the dead would rise. Then he met with the prophets, and believed (*To Autolycus* I.14).
 - **The world as an instrument**, perfectly in tune. Athenagoras admired it, he said, but he worshipped the one who played it (*Plea* 16).
 - **Socrates and the martyrs.** No one had died for what Socrates taught, says Justin, but philosophers, craftsmen and people with no schooling had faced death for Christ (*2 Apol.* 10). This is his claim, and part of his case that in Christ the whole Word had come.
@@ -115,12 +115,9 @@ Eusebius knew the *Apology* as widely read. It then dropped from sight. In 1889 
 | Galen | GAY-len |
 | Irenaeus | eye-ruh-NEE-us |
 | Logos | LOG-oss |
-| Lucius | LOO-shus |
 | Melito | MEL-ih-toh |
-| Ptolemaeus | tol-uh-MEE-us |
 | Sardis | SAR-diss |
 | Tatian | TAY-shun |
-| Theophilus | thee-OFF-ih-lus |
 | Trypho | TRY-foh |
 
 These follow customary English usage and have not been checked against a dictionary.
