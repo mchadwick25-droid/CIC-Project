@@ -23,6 +23,16 @@ These describe the finished work. They are not structures to follow. Lengths are
 
 Each is accompanied by a **Reference Brief**: deeper context, evidence, sources, competing interpretations and relevant uncertainty. A qualification whose absence would mislead belongs in the narrative itself.
 
+## The standard
+
+Begin each narrative by reading our benchmarks themselves, *The Potters' Songs* and *Called by One Name*, in `benchmarks/`. They show the quality to reach, not a shape, opening or theme to copy. Newer narratives do not replace them; Mark adds a benchmark deliberately.
+
+In our strongest work, listeners meet people through their own words, questions, convictions, disagreements, relationships and practices, and context, theology and vocabulary emerge through that meeting wherever the evidence permits. The narrator gives orientation, connection and essential qualification, and leaves that world room to speak. A summary of research, a tour of a document, a succession of leaders and events, a theological lecture, a modern assessment or a catalogue of facts may each have a place, but should not become the form of the piece.
+
+Research should be much richer than the narrative. Interesting, well-supported material is not included for that reason alone: every addition costs attention, proportion and movement. When something seems to be missing, find the concern beneath it, and first try better selection, placement or development of what is there. The Reference Brief and connected pieces keep the rest.
+
+Before presenting a draft, step back from the research, instructions and revisions, and take it in straight through as a first-time listener. Are you meeting these people and their world, or listening to someone explain what they have learned about them? Where does it come alive, and where does it become an account of information? What would you remember tomorrow? Does it belong beside the benchmarks? Use judgment; this is not a checklist.
+
 ## Their own words
 
 Part of meeting people of the past is meeting the language through which they understood God, themselves, their Scriptures, their practices and their world.
@@ -60,5 +70,5 @@ Earlier research is a starting point to check, not an authority. Take facts and 
 - Quote exactly from a source you have opened. Do not reproduce in-copyright text beyond brief, credited quotation. Respect the rights stated in each file.
 - Publish nothing, and change no live product or anything outside this branch's own files. Never push to `main` or `live`.
 - Use no paid service, including audio, without Mark's approval of its purpose, cost and limit.
-- Feedback on one piece applies to that piece. Only Mark changes this file.
+- Feedback on one piece applies to that piece, and what succeeds in one is not a rule for the next. Only Mark changes this file.
 - Account preferences and saved memories guide how you talk with Mark. They do not govern how a narrative is researched, written or reviewed.
