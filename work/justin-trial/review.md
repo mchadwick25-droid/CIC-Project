@@ -1,0 +1,18 @@
+# Review
+
+## 1. Independent reviewer, first reading
+
+**Verdict: local corrections, not redevelopment.** One event holds the center (61% of the words); it is a story, not a profile in short form; it belongs beside the benchmarks. No invented speech found.
+
+| Point | Done |
+|---|---|
+| Refusal to sacrifice appears only in the sentence | The order and refusal are now reported at the end, as part of the fuller telling |
+| The confession leaves out who Jesus is | "the child of God, the herald of salvation" added; the Greek word is explained in the Brief |
+| "Because they would not offer sacrifice" needs a better source | Athenagoras, *Plea* 13, checked and cited |
+| "Kept a record" sounds like a transcript | "Handed down a record" |
+| Brief: Musurillo quoted at second hand; two abridgements unlisted | Both stated |
+| `research.md` undercounts what rests on Franchi's silence | Corrected |
+| Suggested: use the record's own closing words | "They had completed their witness, the record says" |
+| Over 6 minutes | Biography trimmed first, as advised |
+
+Not verified by the reviewer: the manuscript itself; den Boeft and Bremmer; the prefects' exact years; *Nostra Aetate*; pronunciations.

@@ -11,10 +11,10 @@ The trial of Justin and six others before Junius Rusticus, prefect of Rome, abou
 | Ptolemaeus, the woman and her husband | 2 Ap 2 | Good: one writer, close in time and place, and on the Christians' side. Ptolemaeus had already spent a long time in prison. The husband first accused his wife, who asked the emperor for time to settle her affairs; what became of her is not known |
 | Lucius | 2 Ap 2 | Same. He also thanked the prefect, Justin says, since he was going "to the Father and King of the heavens". A third man was condemned after him |
 | Justin "wrote this down for the Romans to read" and expected a plot | 2 Ap 1-3 | Strong. He names a rival philosopher, Crescens, as a possible enemy. Tatian says that Crescens tried to bring about his death, and Eusebius that he succeeded. The trial record does not mention him, so the story does not |
-| Born in Palestine; his teachers; the old man; the fire; the one philosophy | 1 Ap 1; Dial 2-8 | His own account, polished as literature. Many scholars think it partly shaped by convention. The first teacher was a Stoic. Two others, who wanted a fee or asked for music, astronomy and geometry first, are left out |
+| Born in Palestine; his teachers; the old man; the fire; the one philosophy | 1 Ap 1; Dial 2-8 | His own account, polished as literature. Many scholars think it partly shaped by convention. A Stoic told him that knowledge of God was unnecessary; the next wanted a fee; the next asked for music, astronomy and geometry first. "Worth having" shortens "safe and profitable". He never saw the old man again |
 | He saw Christians face death without fear | 2 Ap 12 | Strong. The slanders were of immorality and of eating human flesh. Dial 8 and 2 Ap 12 describe parts of one change of mind and do not conflict |
 | His cloak | Dial 1; HE IV.11.8 | Strong |
-| Atheists; no sacrifices | 1 Ap 6, 9 | Strong. He accepts the word for the city's gods and denies it for the true God. The two chapters are joined by us; "because" is a fair summary of both |
+| Atheists; no sacrifices | 1 Ap 6, 9, 13; Athenagoras, *Plea* 13 (ANF 2) | Strong. Justin accepts the word for the city's gods and denies it for the true God. Athenagoras, writing about 176-180, makes the link outright: those who bring the charge "measure piety by the rule of sacrifices" |
 | He wrote to the emperor | 1 Ap 1-2 | Strong for the text, about 150-160. No evidence that an emperor read it |
 | Rusticus had taught Marcus Aurelius | *Meditations* I.7, I.17 | Strong |
 | The arrest and trial | Trial | Good in substance. See below |
@@ -29,13 +29,15 @@ It survives in three Greek versions. **The story follows the shortest,** probabl
 | Euelpistus | "I too am a Christian, and I share the same hope" | He is "a slave of Caesar", and says, "I too am a Christian, having been freed by Christ" |
 | Hierax | "I have been a Christian for a long time" | "I was a Christian, and will be a Christian" |
 | Hierax's parents | They have died | "Christ is our true father, and faith in Him is our mother", and his earthly parents have died |
-| Order to sacrifice | Missing, perhaps lost; the sentence presupposes it | Given, and refused by all |
+| Order to sacrifice | Missing, probably lost; the sentence looks back to it. The story therefore reports it at the end, as part of the fuller telling | Given, and refused by all |
 | Sentence | For refusing to sacrifice | Also for not yielding "to the command of the emperor" |
-| Deaths | They "completed their witness" | They are beheaded, and some of the faithful secretly bury them |
+| Deaths | They "completed their witness in the confession of our Saviour Jesus Christ" | They are beheaded, and some of the faithful secretly bury them |
 
 **Agreement with *A Portion for the Absent*.** That narrative quotes Euelpistus from the fuller version: "I too am a Christian, set free by Christ." This story gives his words from the shortest, and closes with the fuller. A listener who hears both will know why they differ. *A Portion* says that they were beheaded, which only the fuller version states of the execution; here Rusticus names the penalty to Justin, and the story says only that they were put to death. Both date the trial about 165.
 
-**What is shortened.** Justin's confession of faith also calls Jesus the child, or servant, of God, "herald of salvation and teacher". After "I hope for it" he adds that he knows that a reward remains for all who have lived rightly, until the end of the world. Hierax, before he is asked about Justin, says that he is a Christian and worships the same God. Chariton is first asked whether he is a Christian too.
+**"The child of God."** The Greek word, *pais*, means both child and servant, and early Christians used it of Jesus from the language of Isaiah and Acts. The record does not say which was meant. The fuller version, in ANF, has "the Son of God".
+
+**What is shortened.** Justin's confession of faith also calls Jesus a teacher of good things. When Rusticus calls him a wretched man he answers, "Yes, since I follow them with" conviction, or doctrine. Liberianus says, "I too am a Christian; I am devout." After "I hope for it" he adds that he knows that a reward remains for all who have lived rightly, until the end of the world. Hierax, before he is asked about Justin, says that he is a Christian and worships the same God. Chariton is first asked whether he is a Christian too.
 
 **How far to trust it.** It is not a neutral transcript. Christians copied and edited it. Its shape resembles Roman court records, and it has no miracles. The manuscript's heading names Chariton and Charito "and their company", not Justin, though he speaks first and most. That this Justin is the writer is generally accepted.
 
@@ -43,7 +45,7 @@ It survives in three Greek versions. **The story follows the shortest,** probabl
 
 **What were they condemned for?** Justin had argued that Christians were punished for the name alone. The sentence names only refusal to sacrifice. The two are close: sacrifice was the usual test of whether someone would give up the name.
 
-**"It is our prayer."** The Greek is δι' εὐχῆς ἔχομεν τιμωρηθέντες σωθῆναι: "we hold [it] in prayer, having been punished, to be saved." ANF, from the fuller text, has "Through prayer we can be saved". H. Musurillo (1972) has "We are confident that if we suffer the penalty we shall be saved", but no word means "confident". J. den Boeft and J. Bremmer defend "we pray" (*Vigiliae Christianae* 35, 1981, pp. 43-44).
+**"It is our prayer."** The Greek is δι' εὐχῆς ἔχομεν τιμωρηθέντες σωθῆναι: "we hold [it] in prayer, having been punished, to be saved." ANF, from the fuller text, has "Through prayer we can be saved". H. Musurillo (1972), as quoted by den Boeft and Bremmer, has "We are confident that if we suffer the penalty we shall be saved", but no word means "confident". J. den Boeft and J. Bremmer defend "we pray" (*Vigiliae Christianae* 35, 1981, pp. 43-44).
 
 ## What the story leaves out about Justin
 
@@ -55,7 +57,7 @@ It survives in three Greek versions. **The story follows the shortest,** probabl
 
 - **The name.** *Christianos*, Christian, is what each of the seven answers to. In the earlier court it is the only question.
 - ***Logoi*,** the word for "teachings" in Rusticus's second question and in Justin's "words of truth", is the plural of *logos*. It is the ordinary word and should not be pressed.
-- ***Martyrion*,** witness or testimony, is the record's word for the deaths: they "completed their witness". Left in the Brief because the story does not need it.
+- ***Martyrion*,** witness or testimony, is the record's word for the deaths. It is the ordinary Greek for testimony, and was becoming the Christian word for a death like this, our "martyrdom". The narrative keeps the older sense in English: "They had completed their witness."
 
 ## Quotations, modernized
 
@@ -93,5 +95,5 @@ Chariton and Charito sit close together, and the reader must keep the endings di
 
 - The lines that rest on Franchi's silence (see `research.md`), and the faint lines of folio 91, which a specialist could confirm.
 - The exact year. Lists of prefects put Rusticus from 160 or 162 to 167 or 168.
-- Musurillo's modern edition was not consulted.
+- Musurillo's modern edition (*The Acts of the Christian Martyrs*, 1972) was not consulted; we know its wording of one line at second hand.
 - Names marked "by analogy" should be confirmed before recording.

@@ -12,15 +12,15 @@ A man named Lucius spoke up. "Why have you punished this man?" he asked. "He is 
 
 "Certainly I am," said Lucius, and he was led away as well.
 
-Another Christian in the city wrote this down for the Romans to read. His name was Justin. "I too," he wrote, "expect to be plotted against."
+Another Christian in the city, named Justin, wrote this down for the Romans to read. "I too," he wrote, "expect to be plotted against."
 
-He had been born in Palestine, and he had gone from one teacher to another, looking for God. One told him, he says, that knowledge of God was unnecessary. He was a follower of Plato when he heard people say that Christians lived in wickedness. But he saw them face death without fear, and he could not believe it.
+He had been born in Palestine, and had gone from one teacher to another, looking for God. He was a follower of Plato when he heard people say that Christians lived in wickedness. But he saw them face death without fear, and he could not believe it.
 
-One day, walking alone near the sea, he met an old man, who told him to read the prophets of Israel, and to pray that the gates of light would be opened to him. Justin never saw him again. "At once a fire was lit in my soul," he says, "and a love took hold of me, for the prophets, and for those who are friends of Christ." This, he decided, was the one philosophy that was safe and worth having, and he went on wearing a philosopher's cloak.
+One day, walking alone near the sea, he met an old man, who told him to read the prophets of Israel, and to pray that the gates of light would be opened to him. "At once a fire was lit in my soul," he says, "and a love took hold of me, for the prophets, and for those who are friends of Christ." This, he decided, was the one philosophy worth having, and he kept his philosopher's cloak.
 
-Christians were called atheists, because they would not offer sacrifice to the gods. Justin wrote to the emperor on their behalf. "You can kill us," he told him, "but you cannot harm us."
+Christians were called atheists, because they would not offer sacrifice to the gods. "You can kill us," Justin wrote to the emperor, "but you cannot harm us."
 
-Some years after Ptolemaeus died, Justin was arrested, and six others with him. Marcus Aurelius was emperor now, and the prefect was Junius Rusticus, who had been his teacher in philosophy. The seven were brought before him, and Christians kept a record of what was said.
+Some years later Justin was arrested, and six others with him. Marcus Aurelius was emperor now, and the prefect was Junius Rusticus, who had been his teacher in philosophy. The seven were brought before him, and Christians handed down a record of what was said.
 
 "What life do you lead?" Rusticus asked Justin.
 
@@ -34,7 +34,7 @@ Some years after Ptolemaeus died, Justin was arrested, and six others with him. 
 
 "Yes," said Justin.
 
-And what did they teach? They worshipped one God, he said, the maker of the whole world, and Jesus Christ, whom the prophets had foretold.
+And what did they teach? They worshipped one God, he said, the maker of the whole world, and Jesus Christ, the child of God, the herald of salvation, whom the prophets had foretold.
 
 "Where do you meet?" asked Rusticus.
 
@@ -56,7 +56,7 @@ Rusticus turned to the others. Chariton said that he was a Christian by the comm
 
 "I have been a Christian for a long time," said Hierax.
 
-Paeon was standing there. "I am a Christian too," he said.
+"I am a Christian too," said Paeon.
 
 "Who taught you?"
 
@@ -90,6 +90,6 @@ Justin said that he hoped for it, if he endured.
 
 Then Rusticus gave the sentence. "Those who have refused to sacrifice," he said, "are to be scourged and led away, as the laws require."
 
-All seven went out, praising God, to the usual place, and there they were put to death.
+All seven went out, praising God, to the usual place, and there they were put to death. They had completed their witness, the record says.
 
-This is the shortest record of that day, and probably the oldest. In a fuller telling Euelpistus is a slave of the emperor, and he tells the prefect that Christ has set him free.
+This is the shortest record of that day, and probably the oldest. In a fuller telling, Rusticus orders them all to sacrifice to the gods, and they refuse. There Euelpistus, a slave of the emperor, tells him that Christ has set him free.
