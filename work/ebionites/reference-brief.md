@@ -19,10 +19,9 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | Written in Hebrew letters | Jerome, *Against the Pelagians* III.2 (NPNF II.6): Aramaic in "Hebrew characters", used by the Nazoraeans "to this day" | Jerome's statement, but from a different work: the narrative joins it to what he says in *On Matthew*, which has only "the Hebrew language" |
 | Messiah, Law, circumcision, Sabbath | Justin, *Dialogue* 47; Irenaeus, *Against Heresies* I.26.2; Origen, *Against Celsus* II.1, V.61; *Panarion* 29.7.5, 30.2.2; Jerome, Letter 112.13 | Strong; many witnesses |
 | Nazoraeans at Pella and Beroea | *Panarion* 29.7.7, which adds Kokaba in Bashan; Jerome, *Illustrious Men* 3 (Beroea) | Fair |
-| Ebionites east of the Jordan and on Cyprus | *Panarion* 30.18.1: chiefly Nabataea, Paneas, Moab and Kokaba, and also Cyprus. He says too that "Ebion" preached in Asia and Rome | One witness, who lived on Cyprus. Paneas lies at the Jordan's source |
-| The older writers speak only of Ebionites, who did not all believe alike | Irenaeus, Hippolytus; Origen V.61 ("twofold"); Eusebius III.27 | Strong |
-| "Poor in understanding" | Origen, *First Principles* IV.1.22; Eusebius, *Church History* III.27.6 | Strong for the joke |
-| Some explained the name with pride | *Panarion* 30.17.2 | One hostile witness, late. See "The poor" |
+| Many Ebionites east of the Jordan | *Panarion* 30.18.1: chiefly Nabataea, Paneas, Moab and Kokaba, and also Cyprus. He says too that "Ebion" preached in Asia and Rome | One witness, who lived on Cyprus. Paneas lies at the Jordan's source |
+| "Poor in understanding" | Origen, *First Principles* IV.1.22; Eusebius, *Church History* III.27.6 | Strong that they said it |
+| The Ebionites explained the name with pride | *Panarion* 30.17.2 | One hostile witness, late. See "The poor" |
 | "No disciple is above his master" | Pseudo-Tertullian, *Against All Heresies* 3 (ANF 3), given as the argument of the supposed founder "Ebion"; Matthew 10:24 | One brief hostile report; it fits the next row |
 | Jesus was called Christ because he alone kept the whole Law | Hippolytus, *Refutation* VII (ch. 22 in ANF 5, VII.34 in the Greek) | One hostile report, but the fullest we have of their own reasoning: Jesus was "justified by fulfilling the law", they are justified in the same way, and by fulfilling it they "are able to become Christs" |
 | Son of Joseph and Mary, chosen for goodness | Irenaeus III.21.1; Hippolytus; Eusebius III.27.2; *Panarion* 30.2.2, 30.16.3 | Strong for many Ebionites. Epiphanius says they disagreed (30.3; 30.16.4): some said Christ was Adam; others that he was a spirit created before all things, higher than the angels, who came upon Jesus |
@@ -40,7 +39,7 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 | No meat; honey; end of sacrifice | *Panarion* 30.13.4–5, 30.15.3–4, 30.16.5, 30.22.4 | The Gospel lines are quoted; how widely they were lived is unknown |
 | Forgiveness | Jerome, *Against the Pelagians* III.2, modernized | Strong that Jerome reports it; compare Matthew 18:21–22 and Luke 17:4 |
 | Grieving a brother's spirit | *On Ezekiel* 18:7 | Strong that Jerome reports it |
-| Justin and Trypho | *Dialogue* 47 (ANF 1, checked against Archambault's Greek), shortened | Strong for Justin. He names neither group. He also says they keep the Law from "weak-mindedness", which the narrative leaves out |
+| Justin and Trypho | *Dialogue* 47 (ANF 1, checked against Archambault's Greek), shortened | Strong for Justin. He names neither group. He also says they keep the Law from "weak-mindedness", |
 | Ebionites and Paul | Irenaeus I.26.2; Origen V.65; Eusebius III.27.4 | Strong |
 | The story of the priest's daughter | *Panarion* 30.16.8–9, from their *Ascents of James* | One hostile witness, quoting a book now lost. The story itself is a slander |
 | Nazoraeans on Galilee and Paul | *On Isaiah* 9:1 | Strong that Jerome reports it |
@@ -53,11 +52,11 @@ It does not offer one portrait. Beliefs and practices are attached to the group,
 
 ## One people, or two?
 
-"Ebionites" appears first, in Irenaeus about 180. Origen and Eusebius use that one name for two sorts of believer. Only with Epiphanius, in the 370s, do "Nazoraeans" appear in our sources as a separate group. Earlier it was a general name for followers of Jesus.
+"Ebionites" appears first, in Irenaeus about 180. Origen and Eusebius use that one name for two sorts of believer. Only with Epiphanius, in the 370s, do "Nazoraeans" appear in our sources as a separate group. Earlier it was a general name for followers of Jesus (Acts 24:5).
 
 The differences are real in the reports: on Jesus's birth, and above all on Paul. Whether they mark two lasting communities is disputed. Michael Kok sets out three views: the Nazoraeans were a Law-keeping group that had drawn close to the wider church's beliefs by the fourth century; they, and not the Ebionites, were the heirs of the first Jerusalem church; or Epiphanius turned ordinary Syriac- or Aramaic-speaking believers, some of them Jewish by descent, into a sect. Ray Pritz argues for a view of the second kind. Petri Luomanen holds that Epiphanius constructed his Nazoraeans.
 
-The narrative keeps the names as each source uses them and reports that the older writers found different beliefs under one name. It cannot tell the listener how many groups there were.
+The narrative keeps the names as each source uses them and reports the different beliefs that Origen, Eusebius and Epiphanius found under the name Ebionites. It cannot tell the listener how many groups there were.
 
 ## Which Gospel?
 
@@ -81,7 +80,7 @@ Two long religious novels, the *Homilies* and *Recognitions*, tell of Clement an
 
 Epiphanius says the curse named the Nazoraeans because they were Jews who preached Jesus. Jerome mentions it several times (*On Isaiah* 5:18; 49:7; 52:5) and takes it as aimed at all Christians. A form of the prayer naming *notzrim* is known from medieval Cairo. When the name entered the prayer, who was meant, and how widely it was said are debated. Both reports come from Christians hostile to Judaism. Jerome says both that such believers were found "in all the synagogues of the East" and that the Pharisees condemned them, so exclusion was neither simple nor complete.
 
-The Nazoraean comments on Isaiah are themselves severe towards the scribes and Pharisees. They name the schools of Shammai and Hillel (8:14). The answer quoted in the narrative goes on, in Latin, "magis nobis Deus legem dedit"; just before it comes "each nation consults its idols; so we ought not to consult you, the dead, about the living." They belong to an argument among Jews. Used by others, such words have done great harm.
+The Nazoraean comments on Isaiah are themselves severe towards the scribes and Pharisees. They name the schools of Shammai and Hillel (8:14). The answer about the Law, in full, also calls them "the dead" (8:19–22; Latin below). The narrative leaves out that phrase, the harshest of all. They belong to an argument among Jews. Used by others, such words have done great harm.
 
 ## What is recorded against them
 
@@ -121,7 +120,7 @@ Jerome *On Isaiah* was read in scans of two old printings, Vallarsi (Venice, 176
 ## The Nazoraeans on Isaiah: the Latin
 
 - **8:14.** They name the "two houses" as those of Shammai and Hillel, who "scattered and defiled the commands of the Law" by traditions.
-- **8:19–22.** "Non mirum si vos vestras traditiones sequamini, quum unaquaeque gens sua consulat idola. Ergo et nos a vobis mortuis de viventibus consulere non debemus: magis nobis Deus legem dedit, et testimonia Scripturarum." The narrative quotes the first and last parts and paraphrases the words about idols.
+- **8:19–22.** "Non mirum si vos vestras traditiones sequamini, quum unaquaeque gens sua consulat idola. Ergo et nos a vobis mortuis de viventibus consulere non debemus: magis nobis Deus legem dedit, et testimonia Scripturarum." The narrative omits the middle words: "So we ought not to consult you, the dead, about the living."
 - **9:1.** "Scribarum et Pharisaeorum est erroribus liberata, et gravissimum traditionum Judaicarum jugum excussit de cervicibus suis. Postea autem per Evangelium Apostoli Pauli, qui novissimus Apostolorum omnium fuit … in terminos gentium et viam universi maris Christi Evangelium splenduit."
 - **31:6–9.** "O filii Israel, qui consilio pessimo Dei Filium denegastis, revertimini ad eum et ad Apostolos ejus. Si enim hoc feceritis, omnia abjicietis idola quae vobis prius fuerant in peccatum, et cadet vobis diabolus, non vestris viribus, sed misericordia Dei." It goes on: the young men who once fought for the devil "will be tributary to the Church", and philosophers and every false teaching will turn and flee at the sign of the cross. It is a call to conversion. The narrative stops before this.
 
