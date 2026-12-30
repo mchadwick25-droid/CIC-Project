@@ -272,8 +272,6 @@ Coastlines and rivers come from Natural Earth (public domain). They are today’
 
 This is the Reference Brief for the narration. “The narrative” is the text that is read in the film.
 
-The Christians of Roman Palestine, chiefly at Caesarea and Jerusalem, about 190–311. For readers who want the evidence behind the narrative, and for review.
-
 ### Short titles
 
 - **HE** Eusebius, *Church History*, tr. A. C. McGiffert (*Nicene and Post-Nicene Fathers*, NPNF, series 2, vol. 1, 1890).
@@ -393,8 +391,6 @@ Most of Origen's sermons on Genesis, Exodus, Leviticus, Numbers, Joshua, Ezekiel
 
 "Gentiles" (Greek *ethnē*, "nations") is a biblical and church term for those who were not Jews. It was used of them, and by Christians of themselves, and was not the name of a community.
 
-These entries were made from the sources listed in this Brief. They have not been compared with the studio's interpretive lexicon, which was outside the limits set for this piece.
-
 ### The land
 
 Christians from elsewhere came to see and pray, and local people showed them places. Eusebius, writing probably between 314 and 324, says that believers came from all parts of the world to worship on the Mount of Olives, at the cave shown there (DE VI.18), and hurried to Bethlehem "from the ends of the earth" (DE I.1).
@@ -427,7 +423,7 @@ Bishop Agapius of Caesarea cared for the poor "with liberal hand" (HE VII.32.24)
 
 - **Emmaus.** One Christian is known there: the scholar Julius Africanus, who went on an embassy to the emperor, after which the town was refounded as Nicopolis (Jerome, *Illustrious Men* 63). No congregation is described. That he was a bishop is a late report. He told a correspondent that no lie should be contrived for the glory of Christ (*Letter to Aristides* 1). Whether his town was Luke's Emmaus is disputed.
 - **Origen's torture** in prison under Decius, 250–251. He survived, and died a few years later (HE VI.39).
-- **Gregory,** a student who stayed for years with Origen, and in his farewell speech said that love had been kindled in him "like some spark", for the Word and for his teacher (*Address* VI). He was in the first draft, and gave way to the comparison of the Scriptures.
+- **Gregory,** a student who stayed for years with Origen, and in his farewell speech said that love had been kindled in him "like some spark", for the Word and for his teacher (*Address* VI).
 - **Seleucus,** dismissed from the army for his faith, who became "a visitor … of lonely orphans, and of destitute widows", and was beheaded on the same day (MP long p. 43).
 - **The prophets' names.** The five Egyptians had been named after idols, and called themselves Elijah, Isaiah and the like (MP short 11.8).
 - **Divisions.** Eusebius admits greed for power, unlawful ordinations and "schisms among the confessors themselves" during the persecution (MP short 12), and attacks of bishop on bishop before it (HE VIII.1.7–8).
