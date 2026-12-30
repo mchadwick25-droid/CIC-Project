@@ -16,7 +16,7 @@ Not opened: every earlier Church Family Tree brief, dossier, record or narrative
 | Eusebius, *Church History* I.7.14; III.5.3; III.27; IV.5–6; IV.22; VI.17 (npnf201) | c. 311–325, Caesarea | Repeats, adds Sunday observance |
 | Epiphanius, *Panarion* 29 and 30 (Holl 1915, Greek) | c. 374–377; born in Palestine | Fullest and most hostile. Quotes their Gospel |
 | Jerome, *Illustrious Men* 2–3 (npnf203; Latin PL 23); Letter 112.13 to Augustine, 404 (npnf101, Letter 75; Latin CSEL 34); *Against the Pelagians* III.2 (npnf206); *On Matthew* 12.13; 23.35; *On Ezekiel* 16.13; 18.7; *On Isaiah* | 392–c. 410 | Claims personal contact; quotes them. How much contact is disputed |
-| Augustine, *Against Faustus* XIX.4, 17; *On Baptism* VII.1 (npnf104) | c. 400 | Second-hand, Africa |
+| Augustine, *Against Faustus* XIX.4 (Faustus speaking), 17; *On Baptism* VII.1 (npnf104) | c. 400 | Second-hand, Africa |
 | Theodoret, *Compendium of Heretical Fables* II.1, 2, 11 (PG 83) | c. 453, Cyrrhus, Syria | Largely repeats; says Ebionites are gone |
 
 No complete book survives that is certainly theirs. What may be their own words: Gospel fragments; five comments on Isaiah; short reported sayings; and, less certainly, parts of the "Clement" books.
