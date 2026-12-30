@@ -36,3 +36,11 @@ Substantive revision at Mark's direction: Antioch brought in early through Theop
 At Mark's direction the Serapion, Dorotheus and six-bishops passages were removed from the narrative and kept in the brief, and the instructional phrasing was varied. **Final check: "Ready to record. The narrative needs no change."** The reviewer asked for fuller published wording in six rows of the brief; all six were added. Not verified: page images; scholarship marked as second-hand; pronunciations marked "customary".
 
 **Recording.** Not made here: this session's rules block the paid voice service used for the other pieces.
+
+## Source and pronunciation checks before recording
+
+- **Printed pages.** Eighteen pages of Connolly (43, 52, 62, 66, 86, 88, 93, 124, 132, 133, 142, 147, 161, 167, 185, 189, 244, 252), Loofs 331 and Patrologia Graeca 48, col. 751, were read as page images. Every quotation the narrative takes from them is confirmed. Didascalia passages the narrative only paraphrases were checked in the scanned text.
+- **One correction, in the brief only.** Paul's fragment 5 says that "the grace upon him is from the Holy Spirit", not that "he is of the Holy Spirit". The narrative does not use the phrase.
+- **Doubt about the debate.** Confirmed in Sample (1979, notes only) and Giulea (2019).
+- **Pronunciations.** Eight names rest on a dictionary. The others are marked "our choice".
+- The narrative is unchanged since the reviewer called it ready to record.

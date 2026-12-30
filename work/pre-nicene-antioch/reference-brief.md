@@ -35,7 +35,7 @@ Quotations in the narrative are put into present-day English. The published word
 | The cemeteries and the dead | *Didascalia* 252–254: "even though they should sleep, they are not dead". The hand of God: 167, "though we be cast into the depths of the sea, or be scattered by the winds like chaff, we are still within the world; and the whole world itself is inclosed beneath the hand of God. From within His hand therefore will He raise us up" | Strong |
 | Bishops from Cappadocia, the Black Sea, Jerusalem, Arabia | HE VII.28.1: Firmilian of Caesarea; Gregory and Athenodorus of Pontus; Hymenaeus of Jerusalem; Maximus of Bostra | Strong. They met more than once, and Paul "promised to change his opinions" (VII.30.4) |
 | The Logos | John 1:1, 14. Theophilus, *To Autolycus* II.10, II.22: the Word "always exists, residing within the heart of God … being His own mind and thought"; the Word of God, "who is also His Son", was the voice Adam heard in the garden | Theophilus's own words |
-| Paul's teaching as quoted | Loofs 331, fragments 4–6 (our translation): "the Logos is from above, but Jesus Christ is a human being from here"; "Mary did not give birth to the Logos … she bore a human being equal to us, but better in every way, since he is of the Holy Spirit"; Wisdom was "in the prophets, more in Moses … and more in Christ, as in a temple" | Disputed; see below |
+| Paul's teaching as quoted | Loofs 331, fragments 4–6 (our translation): "the Logos is from above, but Jesus Christ is a human being from here"; "Mary did not give birth to the Logos … she bore a human being equal to us, but better in every way, since the grace upon him is from the Holy Spirit, and from promises, and from what is written"; Wisdom was "in the prophets, more in Moses … and more in Christ, as in a temple" | Disputed; see below |
 | Malchion's argument | *Ante-Nicene Fathers* 6, Malchion III: "the Wisdom dwelt in Him, just as we also dwell in houses, the one in the other, and yet not as if we formed a part of the house, or the house a part of us"; "without having any manner of division"; "this self-evacuation, which it took upon itself in compassion". His post and the shorthand: HE VII.29.2 | Disputed in the same way. HE is firm that the debate was recorded |
 | What the bishops said of his teaching | HE VII.30.11 | Strong for their view |
 | The charges | HE VII.30.7–16. The throne, "not like a disciple of Christ": 30.9. The psalms, "the modern productions of modern men": 30.10 | An accusation by his judges |
@@ -54,7 +54,7 @@ Quotations in the narrative are put into present-day English. The published word
 
 **Dorotheus.** An elder of Antioch in the later third century, who "devoted himself to the Hebrew language" and read the Scriptures in it. Eusebius heard him explain them in church (HE VII.32.2–4). Who taught him is not said. A possible connected piece on Antioch's learning, with Malchion and Lucian.
 
-**The letter of the six bishops.** Hymenaeus of Jerusalem and five others wrote to Paul before he was removed. Whoever contends that the Son of God is not to be believed and confessed as God before the foundation of the world, "saying that two gods are proclaimed, if the Son of God is preached as God, this man we hold to be a stranger to the church's rule" (Loofs 324, section 3; our translation). Loofs judges the letter genuine. It does not say in so many words that Paul held this view. It belongs with a piece on the councils concerning Paul.
+**The letter of the six bishops.** Hymenaeus of Jerusalem and five others wrote to Paul before he was removed. Whoever contends that the Son of God is not to be believed and confessed as God before the foundation of the world, "saying that two gods are proclaimed, if the Son of God is preached as God, this man we hold to be a stranger to the church's rule" (Loofs 324, section 3; our translation). Loofs, Bardy and de Riedmatten judge the letter genuine (Giulea, note 3). It does not say in so many words that Paul held this view. It belongs with a piece on the councils concerning Paul.
 
 ## The handbook
 
@@ -72,7 +72,7 @@ The handbook gives the woman deacon one kind of teaching: to instruct a newly ba
 
 The bishops' letter is preserved by Eusebius and is not in doubt. It was written by the men who removed him.
 
-The sayings we quote come through writers of the fifth and sixth centuries, who took them from what they believed were the letter and the record of the debate. Loofs and Henri de Riedmatten accepted them. Marcel Richard argued that the excerpts came from a forgery made in the circle of Apollinarius, in the fourth century, and Gustave Bardy and Robert Devreesse also had doubts. (We know these last positions from the Brepols *Clavis* entry, not from the works themselves.) The speeches given to Malchion come by the same route. In them he adds that Wisdom "evacuated itself" in compassion for us. The narrative therefore says that some scholars doubt them.
+The sayings we quote come through writers of the fifth and sixth centuries, who took them from what they believed were the letter and the record of the debate. Loofs and Henri de Riedmatten accepted them. Marcel Richard questioned them in 1959. Robert Sample wrote in 1979 of "a growing investigation into, and scepticism about, the authenticity of the Acta, though no definite verdict has been reached" (*Church History* 48, p. 18 ff., note 3; we could read only the notes). Dragoș Giulea, in 2019, called their authenticity "a topic abundantly discussed in the twentieth century" and left them aside in his own study (*Ephemerides Theologicae Lovanienses* 95/1, pp. 63–64). A bibliography entry adds that Richard thought them drawn from a forgery made in the circle of Apollinarius, in the fourth century, and that Bardy and Devreesse had doubts; we have not read those works. The speeches given to Malchion come by the same route. In them he adds that Wisdom "evacuated itself" in compassion for us. The narrative therefore says that some scholars doubt them.
 
 What was at stake can be put from the sources. Paul's judges said that he would not confess that the Son of God came down from heaven (HE VII.30.11). In the fragments he separates the Logos, who is from above, from Jesus, who is from Mary, while refusing to speak of two Sons (Loofs 333, fragment 10). Malchion answers that Jesus Christ is one, God the Logos and a human body. Neither side used the terms of the later councils, and we have not supplied them. "Logos" and "Wisdom" are used in the fragments for the same divine reality.
 
@@ -157,14 +157,14 @@ Ignatius, Theophilus, the New Prophecy (which Serapion condemned as a "lying ban
 | Eusebius | *yoo-SEE-bee-us* | Wiktionary, English entry |
 | Ezekiel | *ih-ZEE-kee-ul* | Wiktionary, English entry |
 | Cappadocia | *kap-uh-DOH-shuh* | Wiktionary; *-DOH-kee-uh* is also heard |
-| Didascalia | *did-uh-SKAY-lee-uh* | Customary; not found in a dictionary |
-| Pascha | *PASS-kuh* | Customary in English |
-| Logos | *LOG-oss* | Customary; *LOH-goss* is also heard |
-| koimeterion | *koy-meh-TEER-ee-on* | Follows the common scholarly reading of Greek |
-| Malchion | *MAL-kee-un* | Customary form for the Greek name; not found in a dictionary |
-| Philogonius | *fil-oh-GOH-nee-us* | Customary form; not found in a dictionary |
-| Siseos | *sis-AY-oss* | Follows the Greek letters; a rare name |
-| Hera | *HEER-uh* | As the goddess's name |
-| Aurelian | *aw-REE-lee-un* | Customary |
-| Vitalis, Romanus | *vy-TAY-lis*, *roh-MAY-nus* | Traditional English; *vi-TAH-lis* and *roh-MAH-nus* are equally acceptable. Use one style for both |
-| Dura | *DOOR-uh* | Customary |
+| Didascalia | *did-uh-SKAY-lee-uh* | Our choice; no English dictionary entry found |
+| Pascha | *PASS-kuh* | Our choice; Merriam-Webster gives the English form Pasch as *pask* |
+| Logos | *LOG-oss* | Wiktionary, British. Merriam-Webster, American: *LOH-gahss*. Use one throughout |
+| koimeterion | *koy-meh-TEER-ee-on* | Our choice; no dictionary entry found |
+| Malchion | *MAL-kee-un* | Our choice, following the Greek; no dictionary entry found |
+| Philogonius | *fil-oh-GOH-nee-us* | Our choice, following the Latin form; no dictionary entry found |
+| Siseos | *sis-AY-oss* | Our choice, following the Greek letters; a rare name |
+| Hera | *HEER-uh* | Wiktionary, English entry |
+| Aurelian | *aw-REEL-yun* | Merriam-Webster; *aw-REE-lee-un* is also heard |
+| Vitalis, Romanus | *vi-TAH-lis*, *roh-MAH-nus* | Our choice, close to the Latin; the traditional English *vy-TAY-lis*, *roh-MAY-nus* is also correct. No dictionary entry found |
+| Dura | *DOOR-uh* | Our choice; no dictionary entry found |
