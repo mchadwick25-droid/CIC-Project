@@ -22,3 +22,10 @@ All three retold it accurately and heard the same answer: God's living voice, gi
 **Repaired:** unclear "her", "believers", "one woman among them", "his church"; a date for Tertullian; patriarchs of a ruined town; a plain statement that most evidence comes from opponents; the Pepouza account attributed.
 **Cut on their advice:** Nanas, who only "may have been one of them" (now in the Brief); fasting and prison; the companions.
 **Left:** repeated "he says", because it tells the listener whose word it is. Rome's hesitation stays in the Brief for length.
+
+## Verification of final wording (reviewer agent)
+**Nearly ready; no further listening round needed.** Three phrases corrected: the date 210 belongs to the service, not to Tertullian's joining; the prophetess is unnamed; those who met in Asia were not yet "opponents". Brief rows corrected.
+
+The reviewer also found that the law of 530 names the Montanists. After reading the law we added one sentence on their clergy and shared meals. That sentence, and "which included Phrygia", were then sent back for checking.
+
+**Last check: ready** once four small wordings were changed. All four are made. For the province of Asia we dropped the unsourced clause and followed Eusebius: "often in many places throughout Asia".

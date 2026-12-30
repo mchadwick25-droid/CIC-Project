@@ -2,7 +2,7 @@
 
 *The Christians of the New Prophecy, from the second century to the sixth*
 
-In the middle of the second century, on the edge of Phrygia, in what is now western Turkey, a man named Montanus began to prophesy. Most of what he and his followers said comes to us from Christians who wrote against them.
+In the middle of the second century, on the edge of Phrygia, in what is now western Turkey, a man named Montanus began to prophesy. Most of what he and his fellow prophets said comes to us from Christians who wrote against them.
 
 "Look," Montanus said, "a human being is like a lyre, and I fly over him like the pick that plays the strings. The human being sleeps, and I am awake. Look, it is the Lord who takes people's hearts out of themselves, and gives them hearts." He also said, "I am the Lord God Almighty, dwelling in a human being."
 
@@ -14,15 +14,15 @@ They meant the gifts of the Holy Spirit. In the Gospel of John, Jesus tells his 
 
 When others objected to women prophets, the followers pointed to Philip, in the book of Acts. "Philip had four daughters," they said, "and they prophesied. If they prophesied, what is strange in our prophetesses prophesying too?"
 
-Montanus gave two small Phrygian towns, Pepouza and Tymion, the name Jerusalem. He wanted people to gather there from everywhere, says an opponent named Apollonius. He paid those who preached his message, and one of the prophetesses, Apollonius says, accepted gold and silver and costly clothes. "Does not all Scripture forbid a prophet to take gifts and money?"
+Montanus gave two small Phrygian towns, Pepouza and Tymion, the name Jerusalem. He wanted people to gather there from everywhere, says an opponent named Apollonius. He paid those who preached his message, and a prophetess, Apollonius says, accepted gold and silver and costly clothes. "Does not all Scripture," he asked, "forbid a prophet to take gifts and money?"
 
-Other Christians in the region said that Montanus had fallen into a frenzy, and that he prophesied against the custom handed down in the church from the beginning. A true prophet, they said, does not lose his senses. Bishops came to challenge the spirit that spoke in Maximilla, and her followers would not let them. The opponents met many times to examine the new sayings. They judged them profane, and put the followers out of the church. A later bishop said that Montanus had called himself God the Father.
+Other Christians in the region said that Montanus had fallen into a frenzy, and that he prophesied against the custom handed down in the church from the beginning. A true prophet, they said, does not lose his senses. Bishops came to challenge the spirit that spoke in Maximilla, and her followers would not let them. Christians in many places across the Roman province of Asia met often to examine the new sayings. They judged them profane, and put the followers out of the church. A later bishop said that Montanus had called himself God the Father.
 
 The followers answered that Jesus had promised to send prophets, and they called their opponents killers of the prophets. The spirit said, through Maximilla, "I am driven from the sheep like a wolf. I am not a wolf. I am word, and spirit, and power."
 
 Maximilla had foretold wars and upheaval. More than thirteen years after her death, an opponent wrote that there had been no such war. "After me," she had also said, "there will be no prophet any more, but the end." The end did not come.
 
-The New Prophecy spread across the sea to Carthage, in North Africa. Around the year 210 a Christian writer there, Tertullian, took the prophets' side, and he describes a Sunday service.
+The New Prophecy spread across the sea to Carthage, in North Africa. A Christian writer there, Tertullian, had taken the prophets' side. Around the year 210 he described a Sunday service.
 
 A woman in his church received visions, while the Scriptures were read and the psalms were sung, during the sermon and the prayers. She spoke with angels, he says, and sometimes with the Lord. She gave remedies to those who asked. When the people had gone home, she told what she had seen, and it was gone over with care, so that it could be tested. Once she had been shown a soul. It was soft and full of light, the colour of the air, and it had a human form.
 
@@ -40,7 +40,7 @@ The town itself lay in ruins, says Epiphanius, the bishop who recorded the sayin
 
 In one branch of the movement, Epiphanius says, seven young women often came into the church, dressed in white and carrying lamps, to prophesy to the people. They wept over human life, and moved everyone there to tears, as if to lead them to repentance. In that branch, he says, women were presbyters, or elders, and even bishops. In Christ Jesus, they said, "there is neither male nor female." Epiphanius answered from the letters of Paul: "I do not permit a woman to speak, or to have authority over a man."
 
-In the sixth century the emperor Justinian ordered Christians who did not belong to the empire's official church to give up their beliefs. In Phrygia, writes the historian Procopius, Montanists shut themselves in their churches, set them on fire, and died there.
+In 530 a law of the emperor Justinian expelled their clergy from Constantinople, his capital, and forbade the meals they ate together. He also ordered all Christians who did not belong to the empire's official church to give up their beliefs. In Phrygia, writes the historian Procopius, Montanists shut themselves in their churches, set them on fire, and died there.
 
 In about 550, says a chronicle from the Syriac churches, a bishop named John came to Pepouza and, on the emperor's order, set fire to the place where they met. A great marble chest was found there, sealed with lead and bound with iron. On it was written, "Of Montanus and his women." In it were the bones of Montanus, Maximilla and Priscilla. The bones were burned, and so were the books that were found.
 
