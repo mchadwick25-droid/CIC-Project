@@ -64,7 +64,7 @@ Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/co
 At 1:23, 5:48  
 Public domain · <https://archive.org/details/romasotterranea00nort>
 
-**13. Rome, its harbour and Carthage on the Peutinger Table, a medieval copy of a Roman road map. Color redrawing by K. Miller, Weltkarte des Castorius (1888)**  
+**13. Rome, its harbor and Carthage on the Peutinger Table, a medieval copy of a Roman road map. Color redrawing by K. Miller, Weltkarte des Castorius (1888)**  
 At 1:26, 5:05  
 Public domain · <https://archive.org/details/WeltkarteDesCastoriusGenanntDiePeutingerscheTafelInDenFarbenDesOriginalsHrsg.Und>
 
@@ -275,7 +275,7 @@ Coastlines come from Natural Earth (public domain). They are today’s, and some
 
 | In the narrative | Basis | Confidence |
 |---|---|---|
-| Numeria and Candida, the harbour, the refugees, the payment, the sacrifice | Celerinus to Lucian, *Ep.* 21.2–4 (*ANF* 20); Latin checked | Strong: a letter by someone close to them. The women went "down to the harbour" and brought the refugees "up into the city", and "to this day" looked after sixty-five. It does not say that all came at once, or when |
+| Numeria and Candida, the harbor, the refugees, the payment, the sacrifice | Celerinus to Lucian, *Ep.* 21.2–4 (*ANF* 20); Latin checked | Strong: a letter by someone close to them. The women went "down to the harbor" and brought the refugees "up into the city", and "to this day" looked after sixty-five. It does not say that all came at once, or when |
 | Celerinus's grief at Easter; "the death of his sister" | *Ep.* 21.2: *in morte sororis meae* | Strong. The text is damaged where the women are named, so which was his sister by blood is unclear; so is which one paid. We do not say. The year 250 is the usual inference |
 | The leaders told them to wait for a bishop | *Ep.* 21.3 | Strong |
 | Nearly two hundred years of Christians in Rome | Paul's Letter to the Romans, usually dated to the later 50s | Good |
@@ -332,7 +332,7 @@ Each was checked in the original language. Only terms this community, or people 
 
 Nearly everything comes from Book IX of the *Refutation*. Its author is usually called Hippolytus; that, and whether one or two men lie behind the writings under that name, is disputed. The writer also says that Callistus was put to the mill over the money and then released; that he disturbed a synagogue service, was accused before the city prefect and for that was sent to the mines of Sardinia; that he was freed through Marcia, the emperor Commodus's companion; and that he let clergy marry more than once, and allowed women of rank to live as wives with slaves or freedmen, which he says led some to seek abortions. The narrative leaves these to Callistus's own story.
 
-They also quarrelled about God. The writer thought Callistus erased the difference between Father and Son. Callistus thought the writer's teaching made two gods. Novatian later rejected both errors, and Dionysius of Rome did the same about 260 (in Athanasius, *De decretis* 26).
+They also quarreled about God. The writer thought Callistus erased the difference between Father and Son. Callistus thought the writer's teaching made two gods. Novatian later rejected both errors, and Dionysius of Rome did the same about 260 (in Athanasius, *De decretis* 26).
 
 ### Rome and the other churches
 
@@ -342,11 +342,11 @@ What Cyprian meant by "chief" (*principalis*) is debated: first in rank, or firs
 
 How early Rome had a single bishop is also debated. Peter Lampe argues for the late second century, Allen Brent for the mid third; John Baldovin finds Brent's case far from certain (*Theological Studies* 64, 2003).
 
-Money and help also travelled. Dionysius of Alexandria mentions Rome's aid to Syria and Arabia (*HE* VII.5.2).
+Money and help also traveled. Dionysius of Alexandria mentions Rome's aid to Syria and Arabia (*HE* VII.5.2).
 
 ### What is recorded against them
 
-Lost deposits; insults between bishops; stories told to destroy an opponent; travellers refused a roof; many who sacrificed, including "persons of eminence" (*Ep.* 8.2). Novatian's *On the Jewish Meats* is contemptuous of Jews. The *Refutation* reports a clash in which Jews told the prefect that Callistus had broken up their worship.
+Lost deposits; insults between bishops; stories told to destroy an opponent; travelers refused a roof; many who sacrificed, including "persons of eminence" (*Ep.* 8.2). Novatian's *On the Jewish Meats* is contemptuous of Jews. The *Refutation* reports a clash in which Jews told the prefect that Callistus had broken up their worship.
 
 ### Left out, and why
 
@@ -354,7 +354,7 @@ Lost deposits; insults between bishops; stories told to destroy an opponent; tra
 - **Prayers to Peter and Paul on the wall at San Sebastiano**, such as "Paul and Peter, pray for Victor". Oxford's Cult of Saints database (E05087) dates them from the mid third to the early fourth century. None can be placed firmly within our years.
 - **Undated epitaphs.** Prayers such as "may God refresh your spirit" are moving, but we found no secure third-century date for the ones we could read.
 - **The *Apostolic Tradition*.** Once treated as Rome's service book. Baldovin concludes that in its present form it "does not represent the state of affairs in the Church at Rome in the early-third century".
-- **Lawrence**, one of those honoured from 258. The story that he presented the poor as the church's treasures comes through Ambrose, over a century later.
+- **Lawrence**, one of those honored from 258. The story that he presented the poor as the church's treasures comes through Ambrose, over a century later.
 - **The *Octavius* of Minucius Felix**, set at Ostia. Its date is disputed and its speakers have African ties.
 
 ### What the sources do not give us
