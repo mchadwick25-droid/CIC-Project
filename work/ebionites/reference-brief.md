@@ -123,7 +123,7 @@ Most of these words were shared with other Jews and Christians. What is distinct
 - **Nazoraean.** In English, a group or a town. Jerome (*On Isaiah* 11:1–2) says that learned Hebrews connected Matthew's "he shall be called a Nazoraean" (2:23) with Isaiah's *netser*, the "branch" that grows from Jesse's root. Whether the Nazoraeans explained their own name so is not recorded.
 - **Synagogue** (Greek: "a gathering"). Now a Jewish building. The Ebionites used it where other Christians said *ekklesia*, "church" (*Panarion* 30.18.2).
 - **Pais** (Greek: "child" or "servant"). The Nazoraeans proclaimed one God "and his *pais*, Jesus Christ" (*Panarion* 29.7.3). English must choose, and either choice says less than the Greek.
-- **Enkris** (Greek: "a cake"). In the Ebionites' Gospel John the Baptist's food tastes of manna, "like an *enkris* in oil", where Matthew has *akris*, a locust (*Panarion* 30.13.4–5). One letter's difference turns meat into the bread of the wilderness (compare Numbers 11:8). The play on words disappears in English.
+- **Enkris** (Greek: "a cake"). In the Ebionites' Gospel John the Baptist's food tastes of manna, "like an *enkris* in oil", where Matthew has *akris*, a locust (*Panarion* 30.13.4–5). A small change of spelling turns a locust into the bread of the wilderness (compare Numbers 11:8). The play on words disappears in English.
 
 ## Left out of the narrative
 
