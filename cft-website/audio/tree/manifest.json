@@ -1825,12 +1825,24 @@
  },
  "syriac-orthodox-west-syriac-christianity": {
   "file": "syriac-orthodox-west-syriac-christianity.mp3",
-  "bytes": 757803,
-  "chars": 1248,
-  "text_sha256": "c44efb1bb8293c72de71bd982ba06719dc5ff6d7698da68cd622c8eda72cf858",
+  "bytes": 5323172,
+  "chars": 8678,
+  "text_sha256": "b3dff8d9ed303f3198d3f1c1d834da8a7aab3d0a8513ad6b9cf1c9144d35a06d",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64"
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "pxpVyAf0yvcCpNdUhlmC",
+  "attempts": 1,
+  "credits": 3841,
+  "gainDb": 0.3,
+  "targetLufs": -23.5
  },
  "syriac-renaissance": {
   "file": "syriac-renaissance.mp3",
@@ -4799,9 +4811,9 @@
  },
  "post-apostolic-house-church": {
   "file": "post-apostolic-house-church.mp3",
-  "bytes": 6266297,
-  "chars": 10661,
-  "text_sha256": "a62d634cb09547fd173940e9379498939ff4cf192c779f01ed50ccf1e34e3663",
+  "bytes": 5995250,
+  "chars": 9754,
+  "text_sha256": "e15fc2f65a778915bc45d88a7ac416459cb92ed1bc7de04cd4dff62fc43e2fb0",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4811,18 +4823,18 @@
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "6dtfJUTjMTf0w03qHL0B",
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "vxwJABKKFt4BNFdGuc6e",
   "attempts": 1,
-  "credits": 5186,
-  "gainDb": -0.1,
+  "credits": 4319,
+  "gainDb": 0.3,
   "targetLufs": -23.5
  },
  "alexandria-catechetical": {
   "file": "alexandria-catechetical.mp3",
-  "bytes": 6318541,
-  "chars": 10440,
-  "text_sha256": "16f0b52e16d0a5407e8a279518dafa05bbf24513672ad0aec1dc23e1609ef286",
+  "bytes": 6203394,
+  "chars": 9809,
+  "text_sha256": "0da52242928c572f52605d77545affe0a046aaac6b3a0c82af2595e024f87a68",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4832,18 +4844,18 @@
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "CIfArQwtxslg5e7MBSGp",
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "dQReP7iNQJrfIJHK3vCL",
   "attempts": 1,
-  "credits": 5104,
-  "gainDb": -0.2,
+  "credits": 4191,
+  "gainDb": 0.5,
   "targetLufs": -23.5
  },
  "syriac-edessa-nisibis": {
   "file": "syriac-edessa-nisibis.mp3",
-  "bytes": 6343410,
-  "chars": 10358,
-  "text_sha256": "17cb3417a2ceaec433ac86d3a03dc08afa6a4a4a8a7ebcce5ab4af0caca72b4c",
+  "bytes": 4739074,
+  "chars": 7634,
+  "text_sha256": "38be5cfb664236caff7e00844168d0c214063c7c9d243726d199ba71fa462d21",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4853,11 +4865,11 @@
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "rmhjvLCM0JwvgO8AC2zV",
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "kjxW8VWTwCNtQGSuT3yo",
   "attempts": 1,
-  "credits": 5092,
-  "gainDb": -0.1,
+  "credits": 3388,
+  "gainDb": 0.3,
   "targetLufs": -23.5
  },
  "priscillian": {
@@ -4904,6 +4916,27 @@
   "attempts": 1,
   "credits": 1175,
   "gainDb": -0.2,
+  "targetLufs": -23.5
+ },
+ "desert-monasticism": {
+  "file": "desert-monasticism.mp3",
+  "bytes": 5793376,
+  "chars": 9352,
+  "text_sha256": "3c45a66f0b81c5b0de0f3dae88564743e155b58b9e4386dd8560a98c23c4c9a7",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "mp3_44100_192",
+  "requestId": "Kb3xppY6ZlXoT7E1HX8d",
+  "attempts": 1,
+  "credits": 4124,
+  "gainDb": 0.3,
   "targetLufs": -23.5
  }
 }

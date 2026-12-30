@@ -26,8 +26,8 @@ carries directly for them: their sources, their brief and the reason they are
 on the tree (the card prints it).
 
 CARD_LAYOUT_FIELDS (short description, the brief's old sources, timeline,
-open questions, quotation originals, modern works) and BRIEF_FIELDS (the
-named parts of a brief told in more than one part) sync for every movement,
+open questions, quotation originals, modern works) and BRIEF_FIELDS (a
+brief's own title and its named parts) sync for every movement,
 built or not, and leave the Atlas when the census no longer holds them.
 
 Deliberately excluded from every list above: `legacySources`,
@@ -119,7 +119,7 @@ CARD_LAYOUT_FIELDS = (
 
 # A brief told in more than one part: its parts' titles and paragraph counts, on every kind of entry, beside its
 # longDescription. The card shows each part's heading and plays from each part.
-BRIEF_FIELDS = ("briefParts",)
+BRIEF_FIELDS = ("briefTitle", "briefParts")
 
 # Census fields the Atlas never carries: the dated evidence behind the living
 # mark stays in the census record only.
