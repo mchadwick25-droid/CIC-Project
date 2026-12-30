@@ -19,6 +19,7 @@ Capitals mark the stressed syllable. **Basis** says where the pronunciation come
 | Novatian | noh-VAY-shun | /noʊˈveɪʃən/ | MW | |
 | Zephyrinus | zeff-uh-RYE-nus | /ˌzɛfəˈraɪnəs/ | Walker's rule; a parish guide agrees on the stress | |
 | Callistus | kuh-LISS-tus | /kəˈlɪstəs/ | biblespeak.org | |
+| koimeterion | koy-may-TAIR-ee-on | /ˌkɔɪmeɪˈtɛəriɒn/ | Rule: the usual English classroom pronunciation of ancient Greek, stressed where the Greek accent falls (κοιμητήριον) | **Unsure** |
 | Appian | AP-ee-un | /ˈæpiən/ | Wikt, CMU, WP | |
 | Jonah | JOH-nuh | /ˈdʒoʊnə/ | Wikt, CMU | |
 | Lazarus | LAZ-uh-rus | /ˈlæzərəs/ | Wikt, CMU | |
@@ -35,8 +36,6 @@ Capitals mark the stressed syllable. **Basis** says where the pronunciation come
 | Valerian | vuh-LEER-ee-un | /vəˈlɪəriən/ | CMU | |
 | Sixtus | SIX-tus | /ˈsɪkstəs/ | Common English | |
 | Dionysius | dy-uh-NISS-ee-us | /ˌdaɪəˈnɪsiəs/ | Wikt, CMU | |
-
-Only if the word is added to the narrative: *koimeterion*, koy-may-TAIR-ee-on, /ˌkɔɪmeɪˈtɛəriɒn/. Rule: the usual English classroom pronunciation of ancient Greek, with the stress where the Greek accent falls (κοιμητήριον). **Unsure.**
 
 ## For the reader
 

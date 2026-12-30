@@ -34,3 +34,5 @@ Not opened by the reviewer: the Pontifical Commission page, Baldovin, the *Liber
 ## Finishing revision
 
 Mark approved the piece for light finishing before audio. The reviewer checked the revised wording and every quotation: "ready to record as history", no factual errors or misquotations. One repair for the ear, made as worded: "In 251 the church in Rome chose a bishop, Cornelius." The reviewer noted that the pronunciation research was then unfinished; it is now in `pronunciation.md`, which the reviewer has not checked.
+
+Afterwards, with Mark's approval, the Greek word was added to the cemetery passage: "They called it, in Greek, a *koimeterion*, a sleeping place." It was checked against the Greek of *Refutation* IX.12.14 by the writer, not by the reviewer.
