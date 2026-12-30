@@ -1,0 +1,34 @@
+{
+ "pre-nicene-palestine": {
+  "file": "the-wells.mp3",
+  "bytes": 6337768,
+  "chars": 10322,
+  "text_sha256": "8e101fc7c44bd6db5dab8f1ebfe7b86923af4a46c9d4e87e94162406045c0ec0",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "pKbxiNSNBVnb2w5sDFw2",
+  "attempts": 1,
+  "credits": 4562,
+  "targetLufs": -23.5,
+  "seconds": 792.189388,
+  "narrative": "work/pre-nicene-palestine/narrative.md",
+  "narrativeBranch": "claude/narrative-pre-nicene-palestine-story",
+  "textCommit": "925a3834",
+  "respellings": {
+   "Eusebius": "Yoosebius",
+   "Caesarea": "Sesarea",
+   "Aelia": "Eelia",
+   "Akeptous": "Akepptoose",
+   "Cyriaca": "Sir Ryaka",
+   "Chreste": "Kresty"
+  },
+  "fileSha256": "8e25ddff71b29de965def4ea4def0d6e6dc2e4a7228bfa41c05d8f9b278eb265"
+ }
+}
