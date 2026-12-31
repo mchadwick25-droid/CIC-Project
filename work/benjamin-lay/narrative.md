@@ -26,7 +26,7 @@ He put it in a book against slavery. Quakers would not fight in a war, says the 
 
 In September 1738, Quakers from all around came to the town of Burlington, in New Jersey, for their great meeting of the year. By then Benjamin's own meeting had expelled him. He had quarrelled with Quakers for years, in England too, and not about slavery alone. But he came.
 
-The story has been told in more than one way. The fullest old account goes like this. Benjamin came in wearing a plain coat, as Quakers did, and he spoke against slavery. Then he let the coat fall. Underneath, he was dressed as a soldier, with a sword at his side. In the sight of God, he told the slave owners, they might as well thrust a sword through the hearts of the people they held. He was holding a large book, and he drove the sword through it. Hidden inside was a bladder full of something red as blood, and it splashed over the people sitting near him.
+The story has been told in more than one way. One old account goes like this. Benjamin came in wearing a plain coat, as Quakers did, and he spoke against slavery. Then he let the coat fall. Underneath, he was dressed as a soldier, with a sword at his side. In the sight of God, he told the slave owners, they might as well thrust a sword through the hearts of the people they held. He was holding a large book, and he drove the sword through it. Hidden inside was a bladder full of something red as blood, and it splashed over the people sitting near him.
 
 That year the Quakers also ordered a notice for the newspapers. They had not approved Benjamin's book, and he was not one with them.
 

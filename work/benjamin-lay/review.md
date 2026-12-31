@@ -68,3 +68,5 @@ Mark: "its a good story but it is hard to follow and there are things left hanin
 
 ## Mark's approval of this version, 31 December 2026
 Approach, title, structure and ending approved, with small refinements, all made: "About the year 1718"; "sweet communion"; the fainting removed; "Twenty years after the meeting at Burlington"; "The Quakers of that region"; "He tried to live without anything made by enslaved people". The breakfast moved after Burlington, with the other undated stories. Next test: Mark listens to the recording. No video or publication before he passes the audio.
+
+**Reviewer, final check before audio:** ready, with "One old account goes like this" and two corrections to the Reference Brief, all made. No consequential source question beyond Herrold's unread article.

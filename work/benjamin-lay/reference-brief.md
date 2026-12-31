@@ -73,12 +73,12 @@ The story says that it has been told in more than one way, then follows Vaux, th
 # Material for a connected story: how the Quakers gave up slavery
 Kept here in outline and in full in `previous-approved/reference-brief.md`. None of it is in this story.
 
-- **The 1754 letter** from the yearly meeting at Burlington. It asks how people who preach "universal love and peace" can buy "prisoners of war", and warns that "a familiarity with evil of any kind" can "deprave the mind". Very close to Benjamin's argument and Sarah's fear. No link is shown. The draft is credited to Anthony Benezet.
+- **The 1754 letter** from the yearly meeting at Burlington. It asks how people who preach "universal love and peace" can buy "prisoners of war", and warns that "a familiarity with evil of any kind" can "deprave the mind". Very close to Benjamin's argument and Sarah's fear. No link is shown. The draft is thought to be Anthony Benezet's.
 - **John Woolman in 1758.** The cries of the slaves "have reached the ears of the Most High"; "it is not a time for delay". He and others were sent to visit slaveholders.
 - **1758 and 1776.** Buyers and sellers lost their part in the meeting's affairs; eighteen years later, those who would not free people were to be put out.
 - **Esther of Burlington.** A paper of 27 April 1777 promised her freedom at eighteen, on 21 September 1783. What became of her is not known to us.
 - **The eight people** still enslaved among the Burlington Quakers in August 1777, "three of age, and five minors". They have not been identified.
-- **The Burlington Book of Manumissions**, 37 deeds, 1771 to 1781, digitized at records.njslavery.org. We have read 22.
+- **The Burlington Book of Manumissions**, 37 deeds, 1771 to 1781, digitized at records.njslavery.org. We have read 22 of its pages.
 - **Earlier voices:** the Germantown protest of 1688, George Keith, John Farmer, William Burling, Ralph Sandiford, Elihu Coleman.
 - **The enslaved cooper** whom Lay knew in Barbados (45).
 
