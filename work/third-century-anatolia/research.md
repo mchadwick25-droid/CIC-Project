@@ -79,6 +79,15 @@ Gregory became bishop about 240 (Eusebius 6.30 says while still young; the year 
 - ***Koimētērion***, "sleeping place", on three Eumeneian tombs reported by Doherty from Ramsay nos. 375, 376, 379; stones not yet read.
 - ***Pleonexia***, grasping for more: Gregory's last words in the *Life* §95 disown it. Canon II condemns "covetousness"; its Greek is still to be checked. The Cappadocian lexicon has an entry for the next century's use.
 
-## 8. Still to do before drafting
+## 8. Source checks completed after the plan was approved
 
-Greek of the canons; the Arycanda petition; the unread stretch of the *Life* and its Greek for anything quoted; the tombs with *koimētērion*; a check of the reading and date of each stone used.
+- **Greek of Gregory's letter**: Routh, *Reliquiae Sacrae* 3 (archive.org, reliquiaesacrae08routgoog), pp. 256-264. Canons I (second half) to X read in Greek. The text ends at Canon X; Canon XI is not in it. Canon II opens Δεινὴ δὲ ἡ πλεονεξία. Canon VIII sends those who confess and restore to bow down ἐν τῇ τῶν ὑποστρεφόντων τάξει, "in the rank of those turning back".
+- **The petition**: OGIS 569 (Dittenberger, vol. 2, pp. 252-255). From Arycanda in Lycia, sent by the Lycians and Pamphylians, 311 or 312. The left side is broken; much is restored. On the stone: "the same sickness", τῶν ἀθέων, ἀπεχθοῦς ἐπιτηδεύσεως.
+- ***Koimeterion***: Ramsay no. 375 (p. 530, page scan read): "Year 345. Aur. Sy[m]phoros made the *koimeterion* for himself and my wife and my son; if anyone else attempts it, he will reckon with God." = 260/1. Also no. 376 (Tatianos) and no. 379.
+- **Eugenius**: Calder, *JRS* 10 (1920) 42-59 corrects his 1908 text. Last line: εἰς κόσμον τῆς τε ἐκκλησίας καὶ τοῦ γένους μου.
+- **Eugenius as Novatian**: McKechnie's published chapter summary asserts it and dates the rebuilding about 315. CSLA E01112 judges the supporting identifications hypothetical. Not established. Full chapter not read.
+- **Life of Gregory**: unread stretch now read in English (river, Comana). CSLA E01878 summarizes all 100 sections and notes that the *Life* never mentions Gregory's own writings.
+- **Novatian and Phrygia**: Socrates 4.28 (NPNF 2.2). **New prophets and Iconium**: Firmilian 7 and 19 (ANF 5).
+- **Methodius on baptism**: *Banquet* VIII.5-8. **On marriage**: II.1 (moon and stars; God "like a painter").
+
+Refused automated reading, and left alone: judaism-and-rome.org, academia.edu, Heidelberg digital library, Packard inscriptions site.
