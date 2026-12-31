@@ -58,3 +58,10 @@ No false claim; every new quotation exact. Fixed as advised: the book unfinished
 
 - **Pronunciations:** checked against Merriam-Webster; Woolman and Lay have no published guide and are read as spelled.
 - **Herrold:** page 1 only. The full article was not obtained. The sword scene was assessed on the evidence available and needs no change.
+
+# Simpler version (after Mark heard the recording)
+Mark: "its a good story but it is hard to follow and there are things left haning"; keep to Benjamin and his impact, in time order, moving from place to place; limit "he said" and "the author wrote". Draft: `narrative-simpler.md`. The approved `narrative.md` is unchanged.
+
+- **Fresh readers (two):** easy to follow; ending clear at once; would send it to a friend. The book he pierced and one or two phrases clarified.
+- **Reviewer:** facts sound; its corrections made. Two light attributions it asked for (the breakfast and the snow) are left to the Reference Brief, following Mark. Rush is named at the end because the claim is his.
+- **Set aside:** the 1754 letter, Woolman, Esther and the eight people of 1777. The Reference Brief still describes the approved text and needs new entries if this version is chosen.
