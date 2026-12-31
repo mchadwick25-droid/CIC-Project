@@ -30,4 +30,6 @@ Verified by the reviewer against Bede's Latin: every step and speech in the narr
 
 ## Verification of final wording
 
-Pending.
+The reviewer re-read the final narrative and checked each change against Bede's Latin, O'Donnell and Miller: **ready for Mark**, no errors. Two last corrections to the Brief were asked for and made: O'Donnell's own view that the English came first, and "saving words" for *salutaria uerba*.
+
+Still open before recording: the pronunciation and voice test of *heben til hrofe*. Not independently opened: the Strensall chapter, and Fulk, Biggs, Kiernan and Isaac, which are cited through O'Donnell.

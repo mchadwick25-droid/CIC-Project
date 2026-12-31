@@ -46,7 +46,7 @@ Almost everything known of Cædmon comes from one chapter of Bede's *Ecclesiasti
 
 **What did the songs do?** Bede says that many people were stirred by them to think little of the world and long for heaven, and that others in England later tried to make religious poems, but none could equal him.
 
-**How does Bede end the chapter?** With a reflection the narrative leaves out: Cædmon seems to have known beforehand that he would die, and the tongue that had made so many songs in the Creator's praise spoke its last words in his praise too.
+**How does Bede end the chapter?** With a reflection the narrative leaves out: Cædmon seems to have known beforehand that he would die, and the tongue that had composed so many saving words in the Creator's praise spoke its last words in his praise too.
 
 **Was he a cowherd?** Bede says only that working animals (*iumenta*) were in his keeping that night. The Old English version, made in the late ninth or early tenth century, puts him in a cattle-shed. The familiar title comes from there. Modern scholars often say "herdsman".
 
@@ -86,7 +86,7 @@ The narrative's English is ours, made for listening. It gives the whole poem.
 
 - **"We must praise".** The two earliest copies have no word for "we". Bede's Latin does (*debemus*). Another reading is that the works of the Father must praise him.
 - **"Children of men".** Another early form, the one in the Rome copy, has "children of earth".
-- **English and Latin.** Bede gives only a Latin sense of the poem and says so. The English was added at the end of one early copy and in the margin of another. O'Donnell (Note B) finds that neither main argument against the English coming first gives firm support, notes replies by Fulk (1992) and Biggs (1997), and reports no solid consensus. Kiernan (1990) and Isaac (1997) are among those who have questioned it or argued that the English was made from Bede's Latin. The question is not closed. So the narrative does not say that the English preserves the exact words of the dream.
+- **English and Latin.** Bede gives only a Latin sense of the poem and says so. The English was added at the end of one early copy and in the margin of another. O'Donnell argues that the English came first (Note B). He finds that neither main argument against the English coming first gives firm support, notes replies by Fulk (1992) and Biggs (1997), and reports no solid consensus. Kiernan (1990) and Isaac (1997) are among those who have questioned it or argued that the English was made from Bede's Latin. The question is not closed. So the narrative does not say that the English preserves the exact words of the dream.
 - **"Among the oldest".** If Bede is right, the poem is earlier than 680. Verses carved on the Ruthwell Cross and the Franks Casket are also very early, and are hard to date.
 - **The Rome copy.** In 2026 Elisabetta Magnanti and Mark Faulkner published a copy written at Nonantola in north Italy in the first third of the ninth century. It is the third oldest, and the earliest with the English inside Bede's Latin text.
 - **His other songs.** None survives that can be shown to be his.
