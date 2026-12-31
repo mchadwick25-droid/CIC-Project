@@ -14,7 +14,7 @@ Made fresh on 2026-12-31 from sources opened for this piece. The draft of 30 Dec
 | Eccl. 4 | Gregory of Nyssa, *On Ecclesiastes*, homily 4, PG 44.664-668 | `gregory-nyssa_opera-omnia-pg44...` lines 49610-49830 | Public domain |
 | Or. 40, 43; letters | Gregory of Nazianzus, NPNF II.7 (Browne and Swallow, 1894) | `npnf207_...xml` | Public domain |
 | Or. 14 | Gregory of Nazianzus, *On the Love of the Poor*, PG 35 | `...pg35...` from line 63160 (sections 1-7 read) | Public domain |
-| Will | Gregory of Nazianzus, his will (dated 31 December 381), PG 37.389-396 | `...pg37...` from line 30842 | Public domain |
+| Will | Gregory of Nazianzus, his will (381), PG 37.389-396 | `...pg37...` from line 30842 | Public domain |
 | Basil, letters; *On the Holy Spirit* (DSS); *Hexaemeron* | NPNF II.8 (Blomfield Jackson, 1895) | `npnf208_...xml` | Public domain |
 | Longer Rules (LR) | Basil, tr. W. K. L. Clarke, 1925 | `basil_ascetic-works...clarke1925.txt` | Public domain |
 | Apology | Eunomius, *First Apology* (about 360), tr. Whiston 1711 | `eunomius_first-apology_whiston1711.txt` | Public domain |
@@ -43,10 +43,12 @@ Made fresh on 2026-12-31 from sources opened for this piece. The draft of 30 Dec
 
 **Hom. 8, preached while it lasted.** [tr.] throughout.
 - Section 2 (lines from 22600): the sky is "shut, bare and cloudless"; springs have failed; great rivers are so low that small children walk across. Farmers sit on their fields with hands clasped round their knees, the posture of mourners, looking at their little children and weeping.
-- Section 2-3, the cause (about 309): "We receive, and do not give to others. We praise kindness, and deprive those who need it of it... Our storehouses are cramped by all that is laid up in them, and we have no pity on the person in cramped straits... This is why God does not open his hand: because we have shut out love of brother and sister. This is why the fields are dry: because love has gone cold."
+- Section 2-3, the cause (about 309): "We receive, and do not give to others. We praise kindness, and deprive those who need it of it. Slaves ourselves, we are set free, and we do not pity our fellow slaves. Hungry, we are fed, and we pass by the needy... Our storehouses are cramped by all that is laid up in them, and we have no pity on the person in cramped straits... This is why God does not open his hand: because we have shut out love of brother and sister. This is why the fields are dry: because love has gone cold."
 - Section 3, who came to pray (about 309-312): "You men, all but a few, are busy with trade. You women serve them in the work of Mammon. Few are left with me and with prayer, and these are dizzy, yawning, turning round all the time, watching for when the psalm-singer will finish the verses, when they will be let out of church, and out of the duty of prayer, as if out of prison." The smallest children "put down their writing tablets in the schools and cry out with us, but do it rather as a rest and a delight, making a holiday of our grief", freed for a while from the teacher. Meanwhile the grown men, who carry the cause, walk about town at ease.
 - Section 4: "Tear up the unjust contract, so that sin may be loosed." 
-- Section 6: even one loaf is to be shared with the person at the door.
+- Section 6, to the poor themselves (lines 23729-23740): "Are you poor? There is someone poorer. You have food for ten days, he for one." If only one loaf is left and someone stands at the door asking, bring it out, hold it up to heaven and say: "One loaf, Lord, which you see, and the danger is plain. But I put your command before myself, and from the little I have I give to my hungry brother. Now give, you too, to your servant in danger."
+- Section 7 (23999-24003): as Adam, by eating wrongly, passed on sin, "so we wipe out that treacherous food if we relieve a brother's need and hunger".
+- Section 4 (23160-65): cancel the heavy interest, "so that the earth may bear"; *tokos* is both interest and offspring.
 - Section 7: a close description of starvation. Whoever can help and puts it off for gain may rightly be judged with murderers.
 - Section 8: "We hide away what is common; we alone hold what belongs to the many. Let us be ashamed before the kindly stories told of the Greeks", some of whom have one table and food in common; then imitate the three thousand of Acts.
 - **Against them:** section 7 says the Jews of Jerusalem suffered famine as a just penalty for their impiety toward the Lord (Josephus's story of a mother who ate her child).
@@ -76,8 +78,8 @@ Made fresh on 2026-12-31 from sources opened for this piece. The draft of 30 Dec
 
 - Eldest of ten (four sons, five daughters living; one father, dead at Peter's birth). At twelve betrothed; he died; she would not marry another: he was "absent only, not dead" (964D). Learned the Psalter; cooked for her mother; the family paid taxes "to three different governors" (966A).
 - Basil came home from his studies "puffed up beyond measure with the pride of oratory". "Macrina took him in hand" (966C). **Basil tells it differently.** Ep. 223.2: he woke "like a man roused from deep sleep", read the Gospel, sought ascetics in Egypt, Palestine, Syria and Mesopotamia, then joined men at home (Eustathius's circle). He does not mention her. In the letters and works in NPNF II.8 the only Macrina he names is his grandmother (text searched).
-- The household, 966C-D. Clarke: Macrina persuaded her mother "to share the life of the maids, treating all her slave girls and menials as if they were sisters and belonged to the same rank as herself." Greek (lines 70383-70395) [tr.]: "making sisters and equals in honour (*homotimous*) of the slave women and servants she had with her". 970C: "the same food, the same kind of bed, and in all the necessaries of life, without any regard to differences of rank."
-- It does not say that they were legally freed. Men still served there (a manservant in 976B). Scholars differ; some infer manumission.
+- The household, 966C-D. Clarke: Macrina persuaded her mother "to share the life of the maids, treating all her slave girls and menials as if they were sisters and belonged to the same rank as herself." Greek (lines 70383-70389, then 70415) [tr.]: "making all those she had with her sisters and equals in honour (*homotimous*), from being slaves and servants". The Greek (*ek doulidon*) can also be read "of the slave women". The movement is first the mother's: she becomes *homotimos* "with the many" (70387) and with the whole company of virgins (70668). 970C: "the same food, the same kind of bed, and in all the necessaries of life, without any regard to differences of rank."
+- It does not say that they were legally freed, though the first rendering above, a change from being slaves, is why some infer it. Men still served there (a manservant in 976B). Scholars differ; some infer manumission.
 - Naucratius, a brother, hunted and fished for poor old people he looked after, with Chrysapius, once a servant, sharing the life. Both died suddenly on such a trip (968A-D).
 - Foundlings: "Saddest of all in their grief were those who called on her as mother and nurse. These were they whom she picked up, exposed by the roadside in the time of famine. She had nursed and reared them" (988A-B).
 - Her possessions at death, spoken by Lampadia, a deaconess and leader of the sisters: "There is the cloak, there is the head-covering, there the well-worn shoes on the feet. This is all her wealth" (990A).
@@ -86,6 +88,9 @@ Made fresh on 2026-12-31 from sources opened for this piece. The draft of 30 Dec
 - **How much is she, and how much Gregory?** Gregory is the only narrator; he was present for the last two days. The death scene follows models: philosopher, martyr, bride of Christ. The prayer is woven from Scripture and cannot be a transcript; he says that she whispered and that they could "just hear" (984B). The things (sack, board, shoes, lamp) and the names (Lampadia, Vestiana) are the sort of detail that reads as memory, but this is judgement, not proof. Independent notice of her: Nazianzen's epitaph (reported in scholarship, not opened). She left no writing.
 - He opens by wondering whether "woman" is even the right word for one "who so surpassed her sex" (960B).
 
+- ***On the Soul and the Resurrection*** (NPNF II.5, library lines 38083-40800). Gregory's dialogue at the same deathbed, modelled on Plato's *Phaedo*. He calls her "the Teacher" throughout. He comes wanting to weep with her; she lets him "for a little while, like a skilful driver", then argues. He puts the case that the soul may simply end, like the flame of a lamp gone out, which "neither remains upon the wick nor passes to some other place". "Away, she cried, with that pagan nonsense!" She asks him to argue the other side in full. The hope at the end: evil brought to nothing, and "God will be 'all in all'". For Gregory this reaches towards the healing of all, a belief that was disputed then and later. It is composed, not a transcript; but he chose to give his fullest teaching on death to his sister.
+- The *Life* is also a saint's life with wonders: a tumour healed, a child's eye healed, an iron cross and a ring with a fragment of the Cross (990-998).
+
 ## 6. Slavery
 
 **Eccl. 4, on "I bought slaves and slave girls" (Eccles. 2:7).** Probably preached around 380 (date uncertain). [tr.], lines 49636-49820:
@@ -93,14 +98,14 @@ Made fresh on 2026-12-31 from sources opened for this piece. The draft of 30 Dec
 - "'I bought slaves and slave girls.' For what price, tell me? What did you find in the world worth as much as this nature? At what sum did you value reason? For how many coins did you weigh out the image of God?" (*Posois obolois ten eikona tou Theou antestathmesas*, 49678)
 - "God himself would not enslave" human nature, since he called us back to freedom when we had enslaved ourselves to sin. "If God does not enslave what is free, who sets his own power above God's?"
 - "The little scrap of writing, the contract, the counting out of coins, has deceived you into thinking that you are master of the image of God. What folly!"
-- "Do they not draw in the same air? Do they not see the sun alike?... Are not the two one dust after death? Is there not one judgement? A common kingdom?"
+- "Do they not draw in the same air? Do they not see the sun alike?... Are not the two one dust after death? Is there not one judgement? A common kingdom, and a common Gehenna?"
 - He does not tell his hearers to free their slaves, nor ask for a change in law. Slavery stands first in a list with gold, usury, music and wine (Huffmaster stresses this).
 
 **What the others thought and did**
-- Basil, DSS 20.51: "among men no one is a slave by nature"; people are enslaved by war or poverty, or because "it is more profitable that the man who, through lack of intelligence, has no natural principle of rule within himself, should become the chattel of another". Yet "we are all fellow slaves" of our Creator. Ep. 262: "by nature every man is of equal honour with the rest".
+- Basil, DSS 20.51: "among men no one is a slave by nature"; people are enslaved by war or poverty, or because "it is more profitable that the man who, through lack of intelligence, has no natural principle of rule within himself, should become the chattel of another"; for such people it is "not a sentence of condemnation but a benefit". Yet "we are all fellow slaves" of our Creator. Ep. 262: "by nature every man is of equal honour with the rest".
 - Basil, LR 11: slaves who flee to the communities "should be admonished and made better, and then restored to their masters", unless a master gives "unlawful commands", against Christ's.
 - Basil, Ep. 37: his parents gave slaves to his nurse's household for his keep; if his foster brother died they could come back to him.
-- Nazianzen's will of 381: confirms the freedom of slaves he had freed, frees Theophilus, and gives his kinswoman Russiana two girls of her choice to stay with her for life; she may free them, and otherwise they pass to the church at Nazianzus (lines 30960-31095).
+- Nazianzen's will of 381. Its heir is Gregory, a deacon and monk, "whom I freed long ago" (30904-06), charged with handing the whole estate to the church at Nazianzus "for the service of the poor" (30909-25). It confirms the freedom of those already freed, Theophilus among them, and frees his brother Eupraxius and the secretary Theodosius (31082-89). It also gives a kinswoman, Russiana, two girls of her choice to stay with her for life; she may free them, and otherwise they pass to the church (31077-82). The day in the text is disputed; say "381".
 - Gangra (mid fourth century, near by), canon 3: a curse on anyone who teaches a slave, "under pretext of piety, to despise his master and to run away". Aimed at followers of Eustathius. So some Christians near by had gone further in practice.
 
 ## 7. Who God is
@@ -113,6 +118,17 @@ Made fresh on 2026-12-31 from sources opened for this piece. The draft of 30 Dec
 - What they would not say themselves: later summary "one being, three persons". Fair as a summary of their teaching.
 - Friendship: Naz. to Basil, Ep. 6, on Pontus: "O for the gatherings of wood, and the cutting of stone"; "I would rather breathe you than the air". Ep. 5 mocks the food: his teeth "slipped on your hunks of bread". The two worked out rules and studied Scripture together there.
 
+- **What else they believed.** Human beings are made in the image of God, which is why no price can be put on one. Baptism joins a person to the death and rising of Christ (DSS 15). Salvation is healing and growth into likeness to God; for Gregory of Nyssa that growth never ends. In 381 the council at Constantinople confirmed the faith of Nicaea and spoke of the Spirit as worshipped and glorified together with the Father and the Son (told elsewhere).
+- **The Spirit.** Basil was attacked for giving glory to the Father "with" the Son "together with" the Holy Spirit (DSS 1.3). Others, on his own side, complained that he "slurred over the Spirit" and would not plainly say "God" (Naz., Ep. 58).
+
+## 7a. Where they came from, and who else lived there
+
+- **Memory of an older church.** Basil appeals to Gregory "the Great", who in the third century brought the people of Neocaesarea to faith, "only seventeen Christians" when he began (DSS 29.74), and to "our own Firmilian" of Caesarea. His grandmother taught him Gregory's words.
+- **Eustathius of Sebasteia** (died about 380) led an ascetic movement in the region before Basil. The bishops at Gangra condemned his followers for despising marriage and encouraging slaves to leave. Basil admired and copied him, then broke with him over the Spirit and over trust (Ep. 223, 244).
+- **Others.** Nazianzen's father had belonged to a group who worshipped one Most High God (Or. 18). Basil says the Magusaeans, a people of Persian religion, lived "scattered all over the country" (Ep. 258). There were Jews, pagans and several kinds of Christian.
+- **Discipline.** Basil's letters of rules (188, 199, 217) show ordinary lives: marriages, violence, long penance. Canon 52: a mother who exposes a child she could have kept is judged as a murderer; one who could not feed it "is to be pardoned".
+- **Politics.** About 371 or 372 Valens divided Cappadocia into two provinces. The bishop of the new capital, Tyana, claimed half of Basil's churches. Hence new bishops, and Sasima.
+
 ## 8. What is recorded against them, and who bore the cost
 
 - Basil made his friend bishop of Sasima, a posting-station, to strengthen his own side in a quarrel over territory. Ep. 48: "I shall learn not to trust in friends." Even at the funeral: "the change and faithlessness of his treatment of myself, a cause of pain which even time has not obliterated" (Or. 43.59).
@@ -123,10 +139,12 @@ Made fresh on 2026-12-31 from sources opened for this piece. The draft of 30 Dec
 - The remark on the Jews in Hom. 8.7.
 - Critics called Basil proud (Naz., Or. 43.64).
 
+- **Whose voices.** Nearly all are educated men of landowning families. The enslaved, the hungry, the sick and the sisters are seen through them.
+
 ## 9. Vocabulary
 
 - *philosophia*: their own word for the life at Annesi. Not a school subject: a way of living in love of wisdom.
-- *homotimos*: equal in honour. See section 7.
+- *homotimos*: equal in honour. See section 7. Nazianzen also calls Theosebia "consort of a priest, and of equal honour" (*homotimon*, Ep. 197). It is ordinary Greek; no writer here remarks on using it both of God and of people.
 - *philoptochia*: love of the poor. Title and theme of Nazianzen's sermon.
 - *epilychnios eucharistia*: thanksgiving at the lighting of the lamps.
 - Lexicon (`library/Build/worlds/cappadocian/`) agrees on *philoptochia* and philosophy; it has no entry for *homotimos*. It calls the Basileias an "institutional astonishment"; the earlier house of Eustathius should be noted beside that.
