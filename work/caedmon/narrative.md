@@ -30,7 +30,7 @@ When Cædmon woke, he remembered everything he had sung in his sleep, and soon h
 
 In the morning he went to the man he worked under, and told him about the gift, and he was taken to the abbess.
 
-Her name was Hild, and she governed the whole monastery, the men as well as the women. She had them give much of their time to reading the Scriptures, and five of the men would later become bishops. Kings asked her advice, and everyone who knew her called her Mother.
+Her name was Hild, and she governed the whole monastery, the men as well as the women. No one there was rich, Bede says, and no one was in need, for everything belonged to them all. She had them give much of their time to reading the Scriptures, in Latin, and five of the men would later become bishops. Kings asked her advice, and everyone who knew her called her Mother.
 
 With many learned men present, she had Cædmon tell his dream and recite his poem, so that all of them could judge what this was, and where it had come from. They all thought the same: the Lord had given him a gift from heaven.
 
@@ -38,19 +38,19 @@ Then they explained to him a passage of sacred history or teaching, and asked hi
 
 He went away. The next morning he came back with it done, and done beautifully.
 
-Hild welcomed the grace of God in the man. She told him to leave his old life and become a monk, and took him in among the brothers, in a house where, Bede says, no one was rich and no one was in need, for everything belonged to them all. And she ordered that he be taught the whole course of sacred history.
+Hild welcomed the grace of God in the man. She told him to leave his old life and become a monk, took him in among the brothers, and ordered that he be taught the whole course of sacred history.
 
-He learned it by listening. The Scriptures were in Latin, and others explained them to him. Whatever he heard, he went over in his mind, Bede says, like one of the clean animals of Scripture, chewing the cud. And he turned it into the sweetest song, in English, his own language.
+He learned it by listening, as others explained the Scriptures to him. Whatever he heard, he went over in his mind, Bede says, like one of the clean animals of Scripture, chewing the cud. And he turned it into the sweetest song, in English, his own language.
 
 Then his teachers, in their turn, became his listeners.
 
 He sang of the making of the world, and of Israel coming out of Egypt; of Christ's birth, his suffering and his rising; of the coming of the Holy Spirit; of the terror of the judgement to come, and the sweetness of heaven. He could never make an idle song, Bede says, only songs of faith, and with them he tried to turn people from the love of wrongdoing to the love of doing good.
 
-And many who heard his songs, by Bede's account, were stirred to think little of this world, and to long for the life of heaven. Others among the English tried to make sacred songs after him, but Bede thought that none could equal him.
+And many who heard his songs, by Bede's account, were stirred to scorn this world, and to long for the life of heaven. After him, others among the English tried to make sacred songs, but Bede thought that none could equal him.
 
 Of all the songs Cædmon made, only one has come down to us that we can call his with any confidence: the song of the beginning of created things.
 
-He kept the rule of the monastery humbly, and he burned with zeal against those who would not.
+He kept the rule of the monastery humbly, and he burned with zeal against those who would not keep it.
 
 When his death was near, he was ill for two weeks, though he could still talk and walk about. Close by was a house for the sick and the dying. One evening he asked the man who looked after him to make a place ready for him there. The man wondered why, for Cædmon did not seem to be dying, but he made the place ready.
 
