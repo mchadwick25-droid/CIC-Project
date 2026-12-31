@@ -44,6 +44,20 @@ Of royal kin; baptised with King Edwin; a nun from thirty-three; taught by Aidan
 
 Monks and nuns lived there. The learned who heard Cædmon are masculine in the Latin (*multis doctioribus viris*).
 
+**Added in revision, omitted from the first summary** (Plummer p. 254; Giles pp. 270–71):
+- She had those under her give so much time to reading the divine Scriptures, and to works of justice, that many there were found fit for the service of the altar.
+- "We afterwards saw five bishops from the same monastery": Bosa (York), Ætla (Dorchester), Oftfor (the Hwicce), John (Hexham) and Wilfrid (York; not the famous Wilfrid, his elder namesake). Oftfor studied Scripture in both of Hild's monasteries. No link with Cædmon is stated.
+- The common life is said to follow "the example of the primitive church" (Acts 4:32–35).
+
+## Language, teaching and effect (added in revision)
+
+- **HE I.1** (Giles pp. 6–7): five peoples in Britain, each studying divine truth in its own language; Latin common to all through the study of the Scriptures.
+- **HE IV.24 opening** (Plummer pp. 258–59): *per interpretes*; *in sua, id est Anglorum, lingua*; the songs' effect, *multorum saepe animi... accensi*; others *post illum*, none equal.
+- **Two different statements:** the effect (opening) and the aim (*homines ab amore scelerum abstrahere... curabat*, Plummer p. 261).
+- **Letter to Egbert §5** (Plummer pp. 408–9; dated 5 November 734 by the Nones of November, third indiction, p. 423): those who know only their own language, *idiotae*, should learn and chant the Creed and Lord's Prayer in it; this includes *clericis siue monachis, qui Latinae sunt linguae expertes*; Bede has often given both in English to such priests. Later than Whitby under Hild; general, not about particular people there.
+- **O'Donnell §1.12:** the effect is credited to the skill of the verse, not to knowledge of the dream. **Ch. 3, esp. §§3.2, 3.11–12, 3.23–27, 3.36:** traditional metre, alliteration and epithets; no evidence that he was the innovator.
+- **Other poems:** the Junius 11 attribution is abandoned. Checked in reference works and summaries, not in a specialist edition.
+
 ## Leads tested
 
 | Lead | Result |
