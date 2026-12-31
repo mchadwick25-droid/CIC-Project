@@ -4,9 +4,9 @@
 
 **The center: the day the stone was set up, Sunday 4 February 781.** The arrival in 635 is a fine scene, but we know it mainly from the stone, and little is known of the monk. The finding in the 1620s is about other people. The day itself has named people, their own words, and a man worth meeting. The arrival comes in as the story they told; the finding gives us the end.
 
-**The people.** Jingjing, also called Adam, who wrote the text. Yazdbuzid, a priest whose father was a priest from Balkh, in today's Afghanistan, and who paid for the stone. He is almost certainly the "Yisi" it praises, who served a great general in a civil war, gave away his pay, and each year fed the hungry, clothed the cold, cared for the sick and buried the dead.
+**The people.** Jingjing, also called Adam, who wrote the text. Yazdbuzid, a priest whose father was a priest from Balkh, in today's Afghanistan, and who set up the stone. He is probably the "Yisi" it praises, who served a great general in a civil war, gave away his pay, and each year fed the hungry, clothed the cold, cared for the sick and buried the dead.
 
-**The moment it turns on.** For most of its length the stone honors emperors and their favors. Then it turns to one man at a door with food: "The hungry came and were fed." That, it says, is what the teaching looks like: "now we see this man."
+**The moment it turns on.** For most of its length the stone honors emperors and their favors. Then it turns to one man, Yisi: "The hungry came and were fed." That, it says, is what the teaching looks like: "now we see this man."
 
 **Ways in**
 1. *Recommended.* The stone going up that Sunday: Chinese down its face, Syriac at its foot, and the name of a patriarch, far to the west, who had already died. The news had not reached them.
@@ -24,3 +24,5 @@
 **For the Reference Brief or other pieces.** The name "Nestorian"; the patriarch Timothy; the Christian writings from Dunhuang; the Luoyang pillar; Jingjing helping a Buddhist monk translate a sutra; the forgery debate; Christians under the Mongols.
 
 **Length.** About 6 minutes, some 850 words: one day, one man, and a short afterlife.
+
+**Mark's changes, 31 December 2026 (these govern the draft).** Keep 781, but meet Jingjing and the faith first. No doorway; keep the four monasteries, the fifty days and the military service. Say "probably" of Yisi and Yazdbuzid. Give more of what they believed about the Messiah. Keep names few. The 987 report, the hundred cities and the patriarch's death go to the Reference Brief. Leave the burial open. Keep the Indian ending, as Semedo's own report. Jingjing and the Buddhist translator may be used if the source holds: it was checked in Chinese, and it is in. Up to 950 words.
