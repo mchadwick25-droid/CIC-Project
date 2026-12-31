@@ -60,8 +60,11 @@ No false claim; every new quotation exact. Fixed as advised: the book unfinished
 - **Herrold:** page 1 only. The full article was not obtained. The sword scene was assessed on the evidence available and needs no change.
 
 # Simpler version (after Mark heard the recording)
-Mark: "its a good story but it is hard to follow and there are things left haning"; keep to Benjamin and his impact, in time order, moving from place to place; limit "he said" and "the author wrote". Draft: `narrative-simpler.md`. The approved `narrative.md` is unchanged.
+Mark: "its a good story but it is hard to follow and there are things left haning"; keep to Benjamin and his impact, in time order, moving from place to place; limit "he said" and "the author wrote". Now `narrative.md`; the earlier approved text is `previous-approved/narrative.md`.
 
 - **Fresh readers (two):** easy to follow; ending clear at once; would send it to a friend. The book he pierced and one or two phrases clarified.
 - **Reviewer:** facts sound; its corrections made. Two light attributions it asked for (the breakfast and the snow) are left to the Reference Brief, following Mark. Rush is named at the end because the claim is his.
 - **Set aside:** the 1754 letter, Woolman, Esther and the eight people of 1777. The Reference Brief still describes the approved text and needs new entries if this version is chosen.
+
+## Mark's approval of this version, 31 December 2026
+Approach, title, structure and ending approved, with small refinements, all made: "About the year 1718"; "sweet communion"; the fainting removed; "Twenty years after the meeting at Burlington"; "The Quakers of that region"; "He tried to live without anything made by enslaved people". The breakfast moved after Burlington, with the other undated stories. Next test: Mark listens to the recording. No video or publication before he passes the audio.

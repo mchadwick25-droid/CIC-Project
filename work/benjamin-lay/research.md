@@ -101,3 +101,6 @@ No Library text by or about Lay beyond passing mentions; `source_usage.py` gives
 - **Burlington Book of Manumissions:** see the Reference Brief. Esther, p. 26.
 - **Manuscript sought by Herrold:** no catalogue entry or image found online. A search result says a Moravian finding aid lists 1738 Spangenberg items among the Zinzendorf papers; content unknown.
 - **UNESCO 5942:** page would not open to us.
+
+## This version (*Shall I Ever Forget Them?*)
+Added from sources already opened: breakfast (Rush 297; Vaux 36-37); fruit trees and schools (Rush 299-300; Vaux 41-42); cottage and clothing (Vaux 23-24); churches, walking, giving his book (Vaux 30-31, 34-36); Rush's assessment and the print (296, 299-300). Research for the earlier version, and for a connected story on Quaker emancipation, stays above and in `previous-approved/`.
