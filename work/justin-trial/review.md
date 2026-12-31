@@ -33,3 +33,7 @@ Mark authorized audio after these checks. Quotations in the Brief were checked a
 ## 4. Independent reviewer, before recording
 
 **Verdict: ready to record; no real problem found.** Removing the insult is right, the new paragraph is accurate and keeps the two accounts distinct, and the script matches the narrative word for word. The reviewer did not check the Walker entries, which the writer checked in a scanned copy.
+
+## 5. Final approval
+
+**Approved by Mark, 31 December 2026,** as committed in afcc396. Not yet recorded.
