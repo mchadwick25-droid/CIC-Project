@@ -94,12 +94,6 @@
   "source": "https://www.flickr.com/photos/carolemage/26227923644/",
   "note": "Laid under Bishop Theodore. The building above it is mostly medieval."
  },
- "aq-bird.jpg": {
-  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: bird and flowers",
-  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/carolemage/26227961474/",
-  "note": "Laid under Bishop Theodore. The building above it is mostly medieval."
- },
  "aq-partridge.jpg": {
   "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: bird in a leafy branch",
   "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
@@ -183,12 +177,6 @@
   "source": "https://www.flickr.com/photos/gregerravik/52604638294/",
   "note": "The Gothic translation goes back to Wulfila, a bishop of the 4th century who worked on the lower Danube. This copy was made in Italy later."
  },
- "pecs-2.jpg": {
-  "caption": "Wall of an early Christian burial building, Pécs, Hungary, the ancient Sopianae",
-  "credit": "Photo: Dr Korom · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/korom/2971576006/",
-  "note": "A different town, in the same region. 4th century or a little later."
- },
  "tools-2.jpg": {
   "caption": "Greek or Roman iron tools. British Museum, London",
   "credit": "Photo: Gary Todd · CC0",
@@ -258,12 +246,6 @@
   "source": "https://www.metmuseum.org/art/collection/search/241592",
   "note": "A little later than the story."
  },
- "pitcher.jpg": {
-  "caption": "Glass pitcher, eastern Mediterranean, 300s. Cleveland Museum of Art 1915.551",
-  "credit": "Cleveland Museum of Art · CC0",
-  "source": "https://clevelandart.org/art/1915.551",
-  "note": "Not from the Danube."
- },
  "page-bread.jpg": {
   "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 5",
   "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
@@ -299,5 +281,35 @@
   "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
   "source": "https://archive.org/details/victoriniepiscop49victuoft",
   "note": "The end of Jerome’s revision: “ergo audiendi non sunt”, “so they are not to be listened to”. The scan was darkened and toned so that it reads on screen."
+ },
+ "pecs-peter-paul.jpg": {
+  "caption": "Painted burial chamber no. 1, Pécs, Hungary, the ancient Sopianae, 4th century",
+  "credit": "Photo: PintérAttila44 · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pécs_római_kori_(IV._század)_I._számú_ókeresztény_sírkamra.jpg",
+  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium. The sign of Christ is in a wreath; the worn figures beside it are usually taken as Peter and Paul. The file says the paintings were restored in 2003."
+ },
+ "pecs-woman.jpg": {
+  "caption": "Painted face of a veiled woman, Christian burial chamber, Pécs, Hungary, the ancient Sopianae, 4th century",
+  "credit": "Photo: Breznay András · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Szűz_Mária_ábrázolása_(pécsi_ókeresztény_sírkamrák).jpg",
+  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium. The photographer describes the figure as the Virgin Mary. It is not a portrait of anyone in the story."
+ },
+ "pecs-mausoleum.jpg": {
+  "caption": "Painted burial chamber with a carved stone coffin, Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae, 4th century",
+  "credit": "Photo: Lestat (Jan Mehlich) · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pécs_-_Early_Christian_Mausoleum_02.JPG",
+  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium."
+ },
+ "pecs-mausoleum-outside.jpg": {
+  "caption": "Foundations of the Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae",
+  "credit": "Photo: Lestat (Jan Mehlich) · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pécs_-_Early_Christian_Mausoleum_01.JPG",
+  "note": "Not used in the film: modern paving and buildings show."
+ },
+ "pecs-mausoleum-outside-2.jpg": {
+  "caption": "Foundations of the Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae",
+  "credit": "Photo: Pudelek (Marcin Szala) · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Early_Christian_Necropolis_of_Pécs.jpg",
+  "note": "Not used in the film: modern paving and buildings show."
  }
 }

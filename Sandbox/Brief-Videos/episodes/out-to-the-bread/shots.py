@@ -27,6 +27,7 @@ NOW = {'Poetovio': 'now Ptuj, Slovenia', 'Cibalae': 'now Vinkovci, Croatia', 'Si
 DANUBE, DRAVA, SAVA = ('Danube', (19.55, 46.75)), ('Drava', (17.35, 46.3)), ('Sava', (17.3, 44.85))
 WIDE = ((17.6, 45.4), 21)
 DARK = (26, 24, 22)
+PECS = 'Sopianae, another town of the region, now Pécs, Hungary · 4th century'
 AQ = 'church floor, Aquileia, Italy · early 4th century'
 PALACE = 'Sirmium · remains of the Roman palace area · modern photograph'
 VPAGE = 'Victorinus’s Latin · printed in 1916'
@@ -94,7 +95,7 @@ timeline([
     (207.2, IMG('altars.jpg', 'Altars to the Roman gods · Sirmium', key='altars')),
     (210.3, NAME([('Pollio', 0)], sub='a Christian of Cibalae')),
     (212.9, IMG('inkwell-blue.jpg', 'Glass inkwell · Roman, 1st century', fit=(1.04, 1.1, 0.5))),
-    (216.8, IMG('pecs-2.jpg', 'Christian burial building · Sopianae, another town of the region, now Pécs, Hungary', key='pecs')),
+    (216.8, IMG('pecs-mausoleum.jpg', f'Stone coffin in a Christian tomb · {PECS}', key='mausoleum')),
     (222.7, COURT(NAME([('“What is your office?”', 0), ('“Chief of the lectors.”', 2.4), ('“Which lectors?”', 6.0)], sub='the governor, and Pollio'))),
     (230.2, COURT(CARD('Those who read the divine words to the people.', 'Pollio, as the story tells it', width=1000), 'wall-2')),
     (233.7, IMG('law.jpg', 'Christ giving the law · marble tomb relief · late 300s', key='law-3')),
@@ -106,11 +107,11 @@ timeline([
     (274.7, IMG('muses-face.jpg', 'A painted wall · Sirmium · 4th century', key='muses')),
     (280.4, IMG('danube-bend-2.jpg', 'The Danube, in Hungary · modern photograph', key='bend-2')),
     (285.0, IMG('danube-gate.jpg', 'The Danube, farther down, at the Iron Gates · modern photograph', key='gate')),
-    (288.9, IMG('pitcher.jpg', 'Glass pitcher · eastern Mediterranean, 300s', fit=(1.0, 1.07, 0.5))),
+    (288.9, IMG('pecs-woman.jpg', f'A painted woman, perhaps Mary · tomb at {PECS}', key='woman')),
     (293.0, IMG('bread.jpg', 'Roman loaf, burned black · Herculaneum, Italy · 79', key='bread')),
     (297.2, NAME([('the chains fell', 0.4)], sub='so the story says')),
     (302.2, IMG('danube-bend.jpg', 'The Danube, in Hungary · modern photograph', key='bend')),
-    (307.0, IMG('aq-theodore.jpg', f'The sign of Christ · {AQ}', key='theodore-2')),
+    (307.0, IMG('pecs-peter-paul.jpg', f'The sign of Christ, on a tomb wall · {PECS}', key='chirho')),
     (311.1, IMG('constantius.jpg', 'The emperor Constantius · gold coin, 353–361', fit=(1.0, 1.08, 0.5))),
     (318.0, IMG('danube-frozen-2.jpg', 'The Danube in winter, far downstream in Bulgaria · modern photograph', key='frozen')),
     (321.3, AREA(['Sirmium'], ((19.3, 45.1), 6.5), start=((18.8, 45.4), 10), label_at={'Sirmium': 0.2}, notes=[('Danube', (19.7, 45.6)), ('Sava', (18.2, 44.72))])),
@@ -143,12 +144,12 @@ timeline([
     (484.0, AREA(['Aquileia', 'Sirmium'], ((16.6, 45.5), 12), start=((17.0, 45.4), 14), label_at={'Aquileia': 0.8, 'Sirmium': 0}, notes=[('Danube', (19.6, 46.5)), ('Italy', (12.3, 45.0))])),
     (490.3, IMG('aq-inside-2.jpg', 'Aquileia, where the council met in 381 · church floor of the early 4th century', key='inside')),
     (495.4, IMG('aq-octagons.jpg', f'Patterns · {AQ}', key='octagons')),
-    (499.7, IMG('pecs-2.jpg', 'Christian burial building · Sopianae, another town of the region, now Pécs, Hungary', key='pecs-b')),
+    (499.7, IMG('pecs-peter-paul.jpg', f'Painted Christian tomb · {PECS}', key='tomb')),
     (504.7, NAME([('Syneros', 0.8)], sub='a martyr of Sirmium')),
     (510.0, IMG('aq-partridge.jpg', f'A bird among leaves · {AQ}', key='partridge')),
     (513.4, IMG('tools-2.jpg', 'Iron tools · Greek or Roman · British Museum, London', key='tools')),
     (516.2, CARD('I was like a stone thrown aside from the building. Now the Lord requires me for his building.', 'Syneros, in his story')),
-    (525.1, IMG('aq-bird.jpg', f'A bird and flowers · {AQ}', key='bird')),
+    (525.1, IMG('pecs-peter-paul.jpg', f'Painted flowers, on a tomb vault · {PECS}', key='flowers')),
     (529.6, NAME([('Petrus', 0), ('Victorinianus', 0.8)])),
     (532.4, CARD('Here rest two innocents…', 'Their gravestone, Sirmium', width=1300)),
     (537.2, NAME([('one year, one month and eight days', 0), ('four years, seven months and fifteen days', 4.0)])),
