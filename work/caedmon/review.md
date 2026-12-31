@@ -37,3 +37,42 @@ Still open before recording: the pronunciation and voice test of *heben til hrof
 ## Mark's decision
 
 Approved as final, with one change, now made: "The song survives in Old English in early copies of Bede's book. Here it is in the English of our own time." The length and the whole hymn are accepted. Audio may proceed once the pronunciation of *heben til hrofe* is resolved.
+
+# Contextual revision
+
+Reopened by Mark before recording, to add a fifth standard, historical context and significance. The approval above applies to the earlier text, not to this one.
+
+## What was added
+
+Hild's community: common life, reading of Scripture, five later bishops. Scripture explained to Cædmon, and song made in English, his own language. The effect of the songs. The later poets. The coming of the Holy Spirit. The one surviving song.
+
+## Declined, or kept to the Reference Brief
+
+- **Traditional poetic language.** O'Donnell finds little evidence that Cædmon's hearers would have felt his words for God as new; explaining it would need a lecture.
+- **The Letter to Egbert.** Later than the story and general in scope.
+- **The apostles' teaching.** One addition to the list of songs was enough.
+- **English as his listeners' language.** Suggested by the fresh reader. Bede says only that it was Cædmon's own.
+
+## Independent reviewer, revised draft: ready after local corrections
+
+| Point | What was done |
+|---|---|
+| "The Scriptures were in Latin", beside "by listening", implied he knew no Latin | Latin moved to Hild's community; sentence rewritten |
+| "Think little of this world" too mild for *contemtum saeculi* | "Scorn this world" |
+| Brief: order of events, "little evidence", source for the lost songs, note on *contemtum* | Corrected |
+
+## Fresh reader, revised draft
+
+| Point | What was done |
+|---|---|
+| Common life beside "leave his old life" suggested he was poor | Moved to Hild's introduction, where Bede has it |
+| "Those who would not"; "songs after him" unclear | Reworded |
+| "Clean animals of Scripture" may puzzle | Left: a protected passage |
+
+## Final source verification
+
+After the last edit to the narrative, the reviewer checked every new or changed assertion against Plummer, Giles and O'Donnell: **all verified; narrative ready; no forbidden implication found.** One Brief sentence on the order of events was then corrected as the reviewer proposed.
+
+Limits: that the Junius poems are not Cædmon's rests on general reference pages. The Strensall chapter has not been opened. The pronunciation and voice test of *heben til hrofe* remain open.
+
+**Awaiting Mark's decision on the revised text.**

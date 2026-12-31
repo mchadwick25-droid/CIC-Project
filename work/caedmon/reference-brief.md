@@ -2,7 +2,7 @@
 
 ## In short
 
-Almost everything known of Cædmon comes from one chapter of Bede's *Ecclesiastical History of the English People*, finished in 731. The narrative follows it closely, and its main events are in Bede's order. Two things are moved: what the songs did for their hearers, and the later poets, open Bede's chapter but here follow the list of songs. Hild and her community come from the chapter before. Quoted speech in the narrative is our own present-day English from Bede's Latin.
+Almost everything known of Cædmon comes from one chapter of Bede's *Ecclesiastical History of the English People*, finished in 731. The narrative follows it closely, and its main events are in Bede's order. Some of what opens Bede's chapter is moved: that Cædmon could make only sacred songs, what the songs did for their hearers, and the later poets here follow the list of songs. Hild and her community come from the chapter before. Quoted speech in the narrative is our own present-day English from Bede's Latin.
 
 **Four kinds of statement**
 
