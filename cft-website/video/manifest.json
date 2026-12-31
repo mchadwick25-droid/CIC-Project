@@ -38,5 +38,45 @@
     "text_sha256": "3c45a66f0b81c5b0de0f3dae88564743e155b58b9e4386dd8560a98c23c4c9a7",
     "audio_bytes": 5793376,
     "sources": "psalms-at-the-ninth-hour"
+  },
+  "montanism-the-new-prophecy": {
+    "youtube": "-UwJ9OMbDao",
+    "poster": "montanism-the-new-prophecy.jpg",
+    "seconds": 618,
+    "text_sha256": "5887783bfb4c509847b879dbfe461638fff5652be53544896c386539534e637b",
+    "audio_bytes": 4873239,
+    "sources": "like-a-lyre"
+  },
+  "ebionite-nazoraean-current": {
+    "youtube": "0BRynMZaJQ4",
+    "poster": "ebionite-nazoraean-current.jpg",
+    "seconds": 632,
+    "text_sha256": "482c99c0d030b2a9d86679fa239f394282bc06585d33331835fb1bd44d50da02",
+    "audio_bytes": 4987341,
+    "sources": "the-stonemasons-prayer"
+  },
+  "antiochene-church-third-century": {
+    "youtube": "QIkeIBm6LLM",
+    "poster": "antiochene-church-third-century.jpg",
+    "seconds": 723,
+    "text_sha256": "d85d54cbb9be73ef5716940b85fc9112d507820cbbde2b3663bdbcd9d30fd91c",
+    "audio_bytes": 5732772,
+    "sources": "find-them-a-place"
+  },
+  "palestinian-church-pre-constantinian": {
+    "youtube": "Q7m8F-EWSm0",
+    "poster": "palestinian-church-pre-constantinian.jpg",
+    "seconds": 799,
+    "text_sha256": "aec1f7a98d15f0bff2329dde6afd72b13e9df5bcf1e86203fc1249c1e2062f0c",
+    "audio_bytes": 6337768,
+    "sources": "the-wells"
+  },
+  "roman-church-third-century": {
+    "youtube": "MxrySA22M_4",
+    "poster": "roman-church-third-century.jpg",
+    "seconds": 684,
+    "text_sha256": "6adea84cfa901ef73cbb4397c16497ebf99cdf27abc1cdcfe621391d8b5905dd",
+    "audio_bytes": 5412197,
+    "sources": "let-them-knock"
   }
 }
