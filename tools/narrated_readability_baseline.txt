@@ -130,7 +130,6 @@ docstory:german-pietism-spener-francke-halle/The Missionary in the Commandant’
 docstory:global-south-pentecostal-christianity/Two Swedes Sail for Pará
 docstory:gothic-and-vandal-homoian-christianity/The Confessors of Tipasa Speak Without Tongues
 docstory:gothic-and-vandal-homoian-christianity/‘We Cannot Command Religion’
-docstory:greek-apologists-second-century/The Woman Who Left Her Husband, and What It Cost Ptolemaeus
 docstory:haitian-church-rupture-to-concordat/The Coronation of Faustin I
 docstory:hebrew-roots-and-torah-observance-movements/One Law, Reconsidered
 docstory:hebrew-roots-and-torah-observance-movements/The Faith, 1937

@@ -823,27 +823,6 @@
   "md5": "5bd460c99e76f5f96472e7b72f9f2bd4",
   "text_sha256": "d8c83704e1d2941acda46e7f9171093751b28f87deadfef92e838d4790dd5751"
  },
- "greek-apologists-second-century": {
-  "file": "greek-apologists-second-century.mp3",
-  "bytes": 5190261,
-  "chars": 8961,
-  "text_sha256": "04431167cc8eb43d032f43ba92214157605feced1c0a18a466fabb5a9d99de2a",
-  "voiceId": "onwK4e9ZLuTAKqWW03F9",
-  "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64",
-  "voiceSettings": {
-   "stability": 0.95,
-   "similarity_boost": 0.68,
-   "style": 0,
-   "use_speaker_boost": true
-  },
-  "segmentFormat": "pcm_44100",
-  "requestId": "C4QJfGfqWOtyDTs8ePCp",
-  "attempts": 1,
-  "credits": 4350,
-  "gainDb": -0.1,
-  "targetLufs": -23.5
- },
  "haitian-church-rupture-to-concordat": {
   "file": "haitian-church-rupture-to-concordat.mp3",
   "bytes": 574528,

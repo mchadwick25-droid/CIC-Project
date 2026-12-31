@@ -15,6 +15,7 @@
  * - Faithways Studio attribution
  */
 
+import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -632,6 +633,20 @@ function quotesHtml(card) {
   return html + '</details>';
 }
 
+// A story's film sits in video/manifest.json under the story's recording key, <entry id>-<its place in the list>.
+// It shows only while the page tells the text the film was made from.
+function storyFilm(movement, i) {
+  const key = `${movement.id}-${i}`, film = videoManifest[key];
+  if (!film) return null;
+  const text_sha256 = crypto.createHash('sha256').update(movement.documentedStories[i].text).digest('hex');
+  const file = path.join(rootDir, 'cft-website/audio/docstories', `${key}.mp3`);
+  return briefVideo(key, film, fs.existsSync(file) ? { text_sha256, bytes: fs.statSync(file).size } : null);
+}
+function storyFilmHtml(st, film) {
+  return `<button type="button" class="story-film" data-youtube="${escapeHtml(film.youtube)}" data-title="${escapeHtml(st.title)}" aria-haspopup="dialog"><span class="story-film-pic"><img src="../video/${escapeHtml(film.poster)}" alt="" width="1280" height="720" loading="lazy"><span class="story-film-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="story-film-t">Watch<small>Film \u00b7 ${clockOf(film.seconds)}</small></span></button>
+<p class="story-film-note">The film plays from YouTube, which loads only when you press Watch.${film.page ? ` <a href="../video/${escapeHtml(film.page)}.html">Sources and pictures</a>` : ''}</p>`;
+}
+
 // An entry's documented stories, each told in full with the printed wording of its quotations, and its recording
 // when the docstory manifest holds one made from this text.
 function storiesHtml(movement) {
@@ -641,8 +656,9 @@ function storiesHtml(movement) {
     const rec = docStoryManifest[key];
     const audio = rec && rec.hash === docStoryFingerprint(st.text)
       ? `<div class="narration"><audio controls preload="none" src="../audio/docstories/${key}.mp3"></audio></div>` : '';
+    const film = storyFilm(movement, i);
     const text = st.text.split('\n').map(p => p.trim()).filter(p => p).map(p => `<p>${escapeHtml(p)}</p>`).join('');
-    return `<h3 id="story-${i + 1}">${escapeHtml(st.title)}</h3>${audio}<div class="reading">${text}</div>${quotesHtml(st)}`;
+    return `<h3 id="story-${i + 1}">${escapeHtml(st.title)}</h3>${film ? storyFilmHtml(st, film) : ''}${audio}<div class="reading">${text}</div>${quotesHtml(st)}`;
   }).join('');
 }
 
@@ -807,7 +823,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video ? `<script src="../assets/film.js"></script>\n<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
+${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video || parts.people.includes('class="story-film"') ? '<script src="../assets/film.js"></script>\n' : ''}${video ? `<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 

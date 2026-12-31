@@ -855,6 +855,16 @@ test('a brief video is left off until it has a YouTube id, and while its recordi
   }
 });
 
+test('a story\'s film shows on its story while the page tells the text it was made from, and not after a change', () => {
+  const key = Object.keys(JSON.parse(fs.readFileSync(path.join(root, 'cft-website/video/manifest.json'), 'utf8'))).find(k => !census.movements.some(m => m.id === k));
+  const id = key.replace(/-\d+$/, ''), at = Number(key.slice(id.length + 1));
+  const page = generate(census)(`tree/${id}.html`), story = page.slice(page.indexOf(`<h3 id="story-${at + 1}">`));
+  assert.match(story, /^<h3 id="story-\d+">[^<]+<\/h3><button type="button" class="story-film" data-youtube="[\w-]{11}"/);
+  const c = structuredClone(census);
+  c.movements.find(m => m.id === id).documentedStories[at].text += ' More.';
+  assert.doesNotMatch(generate(c)(`tree/${id}.html`), /class="story-film"/);
+});
+
 test('a brief video id that is not a YouTube id stops the build', () => {
   assert.throws(() => generate(census, null, ['--video', videoDir({ ...matching, youtube: 'https://youtu.be/abc' })]));
 });

@@ -78,5 +78,13 @@
     "text_sha256": "6adea84cfa901ef73cbb4397c16497ebf99cdf27abc1cdcfe621391d8b5905dd",
     "audio_bytes": 5412197,
     "sources": "let-them-knock"
+  },
+  "post-apostolic-house-church-5": {
+    "youtube": "J3tZ8phhnAI",
+    "poster": "post-apostolic-house-church-5.jpg",
+    "seconds": 360,
+    "text_sha256": "2e03983c11d8c5724291971ddf4612c84a98f734702ba9375e48dc58336687e8",
+    "audio_bytes": 2819805,
+    "page": "what-life-do-you-lead"
   }
 }

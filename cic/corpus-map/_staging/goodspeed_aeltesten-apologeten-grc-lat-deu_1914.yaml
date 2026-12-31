@@ -11,7 +11,6 @@ assignments:
     author: aristides
     locus: "file line 1402 (first readable Latin of the Aristides Apology in this file ('Graeci vero, O Rex, quod turpia faciunt ...'); the German introduction to Aristides is at line 389)"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned

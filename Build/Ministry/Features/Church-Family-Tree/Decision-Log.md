@@ -9439,3 +9439,20 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What left the pages.** The old briefs, their recordings, chapter titles and lists of sources, the printed originals behind their quotations, and the notes pages of Montanism and Pre-Nicene Palestine. The timelines, people, stories, open questions, summaries and dates are unchanged. The Ebionites stay at 150 on the map.
 
 **Also here.** The working files of the film *Find Them a Place*. All 62 pictures are credited in `pictures.json`: public domain, CC0, no known restrictions, or a CC BY or CC BY-SA license.
+
+## 2026-12-31 — The Greek apologists stop being a tradition; Justin's trial is a story of the Scattered Households (Mark)
+
+**Mark's rulings (2026-12-31), one at a time, each on a recommendation:**
+1. The writers: "Yes, split them that way". Quadratus, Aristides, Melito and Athenagoras go to `post-apostolic-house-church`; Theophilus goes to `antiochene-church-third-century`, which now starts at 180, as in *Find Them a Place*.
+2. The links: "Move the links". Justin's evidence joins the household churches' links to Marcion and the Valentinians. The links to Alexandria and the Latin apologists now start from the household churches.
+3. The river card of The First Churches: "Fold them in".
+4. The planned conversation world: "Close and keep papers".
+
+**What changed.**
+- `greek-apologists-second-century` is in `retiredMovements`, and its address leads to the household churches' page. Its four link ids are in `retiredLinks`, each with its replacement. The census is release 73.
+- *What Life Do You Lead?* is the sixth story of `post-apostolic-house-church`, with its approved text and recording, unchanged, and its film. It takes the place of the two stories the retired entry told, Justin's trial and Ptolemaeus.
+- A story can now have a film. The film's entry in `cft-website/video/manifest.json` stands under the story's recording key, and shows only while the page tells the text it was made from.
+- The map card of a built world now carries the stories told on its tree page. Before, they stood on the page only. This also puts five finished stories on the Scattered Households card, and Potamiaena's on Alexandria's.
+- `justin-martyr` is told within the household churches.
+
+**What left the site.** The retired entry's brief and its three recordings, its timeline, open questions, sources and notes page. All of it is in the repository's history before this change.
