@@ -9,40 +9,43 @@ YT = {'find-them-a-place': 'QIkeIBm6LLM', 'the-stonemasons-prayer': '0BRynMZaJQ4
       'the-church-and-my-family': 'cGl6NlbZ75g', 'out-to-the-bread': 'fUMyaXXN8N4', 'taught-by-the-logos': '1uR-LBTrEJg',
       'the-wells': 'Q7m8F-EWSm0', 'a-portion-for-the-absent': 'dYfB1FXtx-g', 'called-by-one-name': 'Yb_bynat8SM',
       'psalms-at-the-ninth-hour': 'NTxhUmzEz3k', 'the-potters-songs': 'g6oaY7kbs4k', 'the-philosophers-cloak': 'ZvYspdV0THw'}
-SAY = [
-    'What a bishop in third-century Syria was told to do when a poor person came in and there was no seat.',
-    'In Matthew the man with the withered hand says nothing. In a lost Gospel quoted by Jerome, he speaks.',
-    'Rome, in the middle of the second century: Lucius objects to a sentence of death, and is asked if he is a Christian too.',
-    'Rome, probably in 250: Numeria and Candida had given way under persecution. Could the church take them back?',
-    'Priscilla and Maximilla prophesied in second-century Phrygia. Most of what they said, we know from Christians who wrote it down to refute it.',
-    'About 253, raiders carried off Christians in Numidia. The church at Carthage collected money to buy them back, and sent every giver’s name.',
-    'What a third-century Syrian handbook, the Didascalia, asked women deacons to do, and what it would not let women do.',
-    'Family gravestones from third-century Phrygia, in what is now western Turkey, and the words Christians had cut on them.',
-    'The bishop Victorinus, in what is now Slovenia, explains the Wednesday fast by the number four.',
-    'Clement of Alexandria, about 200, on what a Christian might have carved on a ring.',
-    'About 260, at Caesarea in Palestine, a soldier named Marinus is given three hours to decide.',
-    'Polycarp and Anicetus kept Easter on different days, and neither could persuade the other.',
-    'Famine at Edessa in the fourth century, and what Ephrem did with the money of the rich, as Palladius tells it.',
-    'The monks of the Egyptian desert met to judge a man. Moses the Ethiopian came with a basket of sand.',
-    'Simeon the potter made up songs in a Syrian village around the year 500. Hymns on his pattern are still in the Syriac Orthodox Church’s books.',
-    'Justin tried one philosopher after another. Then, he says, he met an old man by the sea.',
-]
-EXTRA = {'the-church-and-my-family': 'Three of the gravestones are from W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), in the public domain in the United States.',
-         'the-potters-songs': 'The words of the potter’s song are in Peter Meditz’s English (1995), from Sebastian Euringer’s German (1913): www.voskrese.info/spl/toep.html'}
+SAY = {  # in release order
+    'when-a-bishop-was-told-to-sit-on-the-floor': 'What a handbook in third-century Syria told a bishop to do when someone old and poor came in and there was no seat.',
+    'the-man-who-speaks-in-a-lost-gospel': 'In Matthew, the man with the withered hand says nothing. In a lost Gospel quoted by Jerome, he speaks.',
+    'the-former-robber-who-would-not-judge': 'The monks of the Egyptian desert met to judge a man. Moses the Ethiopian came with a basket of sand.',
+    'were-there-women-deacons-in-the-early-church': 'What the Didascalia, a handbook from third-century Syria, asked women deacons to do, and the reason it gave.',
+    'three-hundred-beds-for-the-hungry': 'Famine at Edessa in the fourth century, and what Ephrem, a deacon who wrote hymns, did with the money of the rich.',
+    'he-had-three-hours-to-choose': 'Caesarea in Palestine, about 260. A soldier named Marinus, a sword and a book.',
+    'they-disagreed-about-easter-and-shared-the-bread': 'Polycarp and Anicetus, two leaders of the second-century church, could not agree about the day of Easter.',
+    'the-potter-who-wrote-hymns': 'Simeon worked clay in a Syrian village around the year 500, and made up songs that a church still has in its books.',
+    'why-did-christians-fast-on-wednesday': 'Victorinus, a third-century bishop in what is now Slovenia, explains it with the number four.',
+    'the-women-who-went-down-to-the-harbor': 'Rome, probably in the year 250. Numeria and Candida cared for refugees, and hoped to be forgiven.',
+    'what-would-a-christian-carve-on-a-ring': 'Clement of Alexandria, around the year 200, on a dove, a fish, a ship and a fisherman.',
+    'he-spoke-up-and-was-sentenced-to-death': 'Rome, in the middle of the second century. Lucius objects to a sentence, and is asked if he is a Christian too.',
+    'what-did-early-christians-put-on-their-gravestones': 'Family tombs from third-century Phrygia, now in western Turkey, and the words cut on them.',
+    'a-human-being-is-like-a-lyre': 'Montanus, Priscilla and Maximilla prophesied in the second century, in what is now western Turkey. These are some of their words.',
+    'a-church-raised-money-to-bring-captives-home': 'About 253, raiders carried off Christians in Roman North Africa. The church at Carthage answered with money and a list of names.',
+    'the-philosopher-and-the-old-man-by-the-sea': 'Justin went looking for God among the philosophers. Then, he tells us, he met an old man by the sea.',
+}
+EXTRA = {'the-church-and-my-family': 'Two of the gravestones are from W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), in the public domain in the United States.',
+         'the-potters-songs': 'The quoted words of the potter’s song are in Peter Meditz’s English (1995), from Sebastian Euringer’s German (1913): www.voskrese.info/spl/toep.html'}
 
 
 def main(root, out):
-    rows = []
-    for x, say in zip(scripts.SHORTS, SAY, strict=True):
+    rows, shorts = [], {x['slug']: x for x in scripts.SHORTS}
+    assert set(shorts) == set(SAY)
+    for key, say in SAY.items():
+        x = shorts[key]
         slug, film, _ = scripts.F[x['film']]; free, seen = [], set()
         for s in x['shots']:
             e, n = s[1].split('/')
-            if s[1] in seen:
+            if s[1] in seen or e == 'word':
                 continue
             seen.add(s[1]); p = json.load(open(f'{root}/{e}/pictures.json'))[n + '.jpg']; c = p['credit']
             if re.search(r'CC BY', c):
                 free.append(f"{p['caption'].rstrip('.')}. {c.replace('Photo: ', '')}. {re.sub(r'^https?://(www[.])?', '', p['source'])}")
         d = [say, f'The whole story is in our film “{film}”: https://youtu.be/{YT[slug]}',
+             'Explore the Church Family Tree: https://www.churchfamilytree.com',
              f'Sources and picture details: https://www.churchfamilytree.com/video/{slug}']
         if slug in EXTRA:
             d.append(EXTRA[slug])
@@ -51,7 +54,7 @@ def main(root, out):
             d.append('Photographs under Creative Commons licenses:\n' + '\n'.join(free) + '\nLicenses: creativecommons.org/licenses')
         d.append('Other pictures are in the public domain, CC0, or without known restrictions.')
         d.append('#Shorts #ChurchHistory #EarlyChristianity')
-        rows.append(dict(slug=x['slug'], title=x['title'], film=film, film_url='https://youtu.be/' + YT[slug], description='\n\n'.join(d)))
+        rows.append(dict(slug=x['slug'], title=x['title'].strip('“”'), film=film, film_url='https://youtu.be/' + YT[slug], description='\n\n'.join(d)))
         assert len(x['title']) <= 100 and len(rows[-1]['description']) < 5000 and '<' not in rows[-1]['description']
     json.dump(rows, open(out, 'w'), ensure_ascii=False, indent=1)
 
