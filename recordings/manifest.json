@@ -1,0 +1,31 @@
+{
+ "justin-person": {
+  "file": "the-philosophers-cloak.mp3",
+  "bytes": 4496448,
+  "chars": 7201,
+  "text_sha256": "6592bbe039b44fd7905b9b768d6ba8e32b5551131b280dc176bde90cdbb1b1a3",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "vS94AzhFzU8TKiUdbRgE",
+  "attempts": 1,
+  "credits": 3178,
+  "targetLufs": -23.5,
+  "seconds": 562.0,
+  "narrative": "work/justin-person/narrative.md",
+  "narrativeBranch": "claude/narrative-justin-person-story",
+  "textCommit": "ae08be681c8c9ff750c42d72e62e1776607ecb64",
+  "respellings": {
+   "Crescens": "Kressenz",
+   "logos": "loggoss",
+   "Tatian": "Tayshun"
+  },
+  "fileSha256": "1c810571ccf7e0bb285455fa435b71c20bb33f78c3d1f600b977b3ab27b13891"
+ }
+}
