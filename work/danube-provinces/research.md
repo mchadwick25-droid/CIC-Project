@@ -80,7 +80,7 @@ Overviews used only to organize: Wikipedia (Sirmium, Victorinus, Germinius, Pall
 
 **Test of a disagreement.** In the debate Germinius says that the Son is not like the Father in all things; in the letter he says that he is, except in being unbegotten. The letter to Rufianus answers the dispute that Valens raised in December 366. He may have changed his mind, or his opponents may have reported him unfairly. The sources do not decide it.
 
-**Aquileia, 381.** Palladius says that he came for a full council with the bishops of the East and will not answer without one (§§10, 23–28); his defender says that Ambrose's party was twelve, and that lay hearers were refused (§§92, 122). He and Secundianus of Singidunum were condemned. Ratiaria is in modern Bulgaria, down-river from our towns; Secundianus belongs fully to the region.
+**Aquileia, 381.** Palladius says that he came for a full council with the bishops of the East and will not answer without one (§§10, 23–28); his defender says that Ambrose's party was twelve, and that lay hearers were refused (§§92, 122). He and Secundianus of Singidunum were condemned. Ratiaria is in modern Bulgaria, down-river from our towns. Secundianus is placed at Singidunum by modern writers (so Tamas), but Kauffmann (line 1835) calls his see unknown.
 
 **Also recorded.** Ursacius and Valens withdrew their charges against Athanasius (npnf204 21742ff). Young Martin, born in Pannonia, was publicly scourged for opposing the clergy in Illyricum (Sulpicius, *Martin* 6; the town is not named). When Ambrose came to Sirmium to install Anemius, a crowd tried to drive him out; one of the "virgins of the Arians" seized his robe; she died, and he walked with her to the grave (Paulinus 11). Told by Ambrose's admirer, but it shows dedicated women in the other church too. Photinus, bishop of Sirmium, was deposed in 351; his writings are lost.
 
@@ -111,8 +111,11 @@ Warm on psalms and vigils: many voices as one, no one straining to be heard; a p
 
 *Lector*, "those who read the divine words"; *superpositio* and *statio*; *domnus* ("lord") for a martyr; *homousion*, thrown at Heraclian as a taunt; *plebs*, the people. The comparison with the lexicons in `library/Build/worlds/` is not yet done.
 
-## 8. To settle before writing
+## 8. Checks made before writing
 
-1. Page images for each quotation from Victorinus and the Hilary fragments.
-2. Dulaey on date and place; Migotti on finds.
-3. A second edition of the Altercatio, if reachable.
+- Page images read: Haussleiter pp. 4, 5, 8, 15, 28, 30, 32, 42, 96, 138, 140, 152–154 (archive.org leaf = page + 75); Caspari pp. 133–136, 146–147 (leaf = page + 37). A second transcription of the Altercatio is at tertullian.org/articles/caspari_altercatio.htm.
+- New from those pages: "just as they are called sacrilegious" (Vict. 154); the nations at Christ's coming (Vict. 138); the debate fell on a Friday (Alt. 133).
+- *Statio*: Tertullian, *On Prayer* 19 (anf03, 58652ff) and *On Fasting* 10 (anf04_tertullian4, 10334ff).
+- F. F. Bruce, "The Earliest Latin Commentary on the Apocalypse" (1938), read in part; D. Budzanowska-Weglenda, article on Victorinus in *Vox Patrum*, read in part.
+- The Hilary fragments are not quoted in the narrative; their page images were not checked.
+- Still not obtained: Dulaey (1993, 1997), Gryson (2017), Migotti.
