@@ -1,0 +1,48 @@
+{
+ "danube-provinces": {
+  "file": "out-to-the-bread.mp3",
+  "bytes": 4501464,
+  "chars": 7356,
+  "text_sha256": "5243da7b7aa4cb73d455e76e7272e74d11b4ce2872c11b7dd235ef9dd25a50f3",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "uBocgQmAY1YzNuoLrKW9",
+  "attempts": 1,
+  "credits": 3252,
+  "targetLufs": -23.5,
+  "seconds": 562.6,
+  "narrative": "work/danube-provinces/narrative.md",
+  "narrativeBranch": "claude/narrative-danube-provinces-story",
+  "textCommit": "c2fb068092014107d5a5e86e15ab703e65fde100",
+  "respellings": {
+   "Poetovio": "Poitohvio",
+   "Victorinus": "Victoreenus",
+   "Ptuj": "Puh tooey",
+   "Cibalae": "Kibbaligh; Kibbaleye in the repaired paragraph",
+   "Quirinus": "Quih rynus",
+   "Syneros": "Sinneross",
+   "Petrus": "Pettrus",
+   "homoousios": "hohmo oosioss"
+  },
+  "fileSha256": "6e3d6ab46efe34c501dceb94b86c54907b9d0339bb43b877bde6da456cad588d",
+  "repairs": [
+   {
+    "paragraph": "The bishop was Victorinus",
+    "credits": 180,
+    "request": "RnmO4bGEv6obq6AkxkmV"
+   },
+   {
+    "paragraph": "Farther down the rivers",
+    "credits": 154,
+    "request": "WlhDvAtA3LoRUo6GtbcE"
+   }
+  ]
+ }
+}
