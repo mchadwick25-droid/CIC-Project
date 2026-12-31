@@ -737,7 +737,7 @@ test('a film with a sources text makes its brief\'s notes page from the history 
   for (const [id] of films) {
     const page = read(`tree/notes/${id}.html`);
     assert.equal(page, fs.readFileSync(path.join(root, 'cft-website/tree/notes', `${id}.html`), 'utf8'));
-    assert.match(page, /What the piece claims, and how firmly/);
+    assert.match(page, /What the (piece|narrative) claims, and how firmly/);
     assert.doesNotMatch(page.slice(page.indexOf('<main')), /\*\*|\| |^#/m);
   }
 });

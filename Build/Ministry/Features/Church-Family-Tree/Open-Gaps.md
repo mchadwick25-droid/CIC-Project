@@ -4503,3 +4503,15 @@ Open:
 - (d) **Psalms at the Ninth Hour.** Moses's "I was afraid" is one version; the same book also has "troubled". Evagrius went by way of Jerusalem. The list of thoughts is not in his order; the sources text says so.
 - (e) Alison Salvesen and Luke Dysinger, whose English is quoted, are credited on the notes pages. No license was found for Salvesen's page.
 - (f) `desert-monasticism` has no summary line at the top of its page, as before.
+
+565. **Kept text that disagrees with the new profiles on five pages (2026-12-31).** The stories, summaries and open questions were kept as they were. These lines plainly contradict the profile now above them. Owner: Mark.
+
+- (a) **`antiochene-church-third-century`, open questions:** "Why the Didascalia is not used ... it cannot be told as Antioch's." *Find Them a Place* is built largely on the Didascalia, and says that no one can say which Syrian town it came from.
+- (b) **`palestinian-church-pre-constantinian`, the story "Pamphilus and the Boy Who Asked for the Bodies":** the Egyptians "gave the names of Old Testament towns". In *The Wells*, and in Eusebius (*Martyrs of Palestine* 11.8-9, NPNF 2/1), they had taken the names of prophets, and the one asked for his city said Jerusalem. The story also makes Porphyry eighteen; *The Wells* says not yet eighteen. The story is recorded, so a change needs a new recording.
+- (c) **`ebionite-nazoraean-current`, the "why" text:** it says that these communities regarded Paul as someone who had abandoned the Law. *The Stonemason's Prayer* says so of the Ebionites only, and ends with the Nazoraeans praising Paul.
+- (d) **`montanism-the-new-prophecy`, the story "Zoticus Tries to Silence Maximilla's Spirit":** the New Prophecy survived "by two centuries". *Like a Lyre* follows it to about 550, and the entry's own dates run to 741. The story is recorded.
+- (e) **`antiochene-church-third-century`, dates:** the entry starts about 190. *Find Them a Place* starts about 180, with Theophilus, and ends about 320.
+
+566. **The five new profiles had no fresh source check in this pass (2026-12-31).** The first five had one (563, 564). These five rest on the reviews made on their writing branches. Owner: Mark.
+
+567. **Four films' working files are not in `main` (2026-12-31).** *Like a Lyre*, *Taught by the Logos*, *Called by One Name* and *Psalms at the Ninth Hour* have theirs only on their `claude/video-<name>` branches. Owner: the coordinating thread.

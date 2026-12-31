@@ -9417,3 +9417,25 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What changed.** The start year of `ebionite-nazoraean-current` moves from 70 to 150. At 70 it stood on the same spot as Scattered Households, which hid its name on the opening map. The first river now runs Scattered Households, the Apologists, Ebionites, Montanism, Christian Apocrypha. Its dates in words, "mid-2nd c. to after 404", were already right and stay.
 
 **Why 150.** Justin, about 160, is the first writer after the New Testament to describe such believers in the approved profile, *The Stonemason's Prayer*. Whether they go back to Jerusalem before 70 is disputed, and the profile says that their beginnings are not known.
+
+## 2026-12-31 — Five more traditions are built with their new profiles, recordings and films (Mark)
+
+**Mark (2026-12-31, relayed by the coordinating thread):** "Start the Tree pages". They are built the way the first five were (2026-12-30, above).
+
+**Mark (2026-12-31), on the preview:** "Approve the five pages". Nothing is merged; that needs his word.
+
+**What changed.** Each page and map card opens with Watch, then Listen, and has a sources-and-notes page made from the history part of the film's sources text. The census is release 72.
+
+| Entry | New profile |
+|---|---|
+| `montanism-the-new-prophecy` | Like a Lyre |
+| `ebionite-nazoraean-current` | The Stonemason's Prayer |
+| `antiochene-church-third-century` | Find Them a Place |
+| `palestinian-church-pre-constantinian` | The Wells |
+| `roman-church-third-century` | Let Them Knock |
+
+**Text and recording.** Each recording matches its approved text by fingerprint. The site's text differs only in American spelling (honored, color, neighbors, defense, harbor, traveled), as Mark ruled for the first five (2026-12-30), and its fingerprint is taken from the respelled text.
+
+**What left the pages.** The old briefs, their recordings, chapter titles and lists of sources, the printed originals behind their quotations, and the notes pages of Montanism and Pre-Nicene Palestine. The timelines, people, stories, open questions, summaries and dates are unchanged. The Ebionites stay at 150 on the map.
+
+**Also here.** The working files of the film *Find Them a Place*. All 62 pictures are credited in `pictures.json`: public domain, CC0, no known restrictions, or a CC BY or CC BY-SA license.
