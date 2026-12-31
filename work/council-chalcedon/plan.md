@@ -24,9 +24,10 @@
 
 **Uncertain.** Fate of the thirteen; who killed Proterius; how Flavian died; whether the four moved at that moment.
 
-**Length.** 6 to 7 minutes, about 900 to 1,000 words.
+**Length.** Planned at 6 to 7 minutes. The draft is about 1,280 words, about 8½ minutes at 150 words a minute, slightly over the guide. The reviews asked for context (the old monk, Dioscorus's own argument, Leo's envoys), and the thirteen's scene was not cut to make room.
 
 **For Mark to decide**
+- Length: accept about 8½ minutes, or shorten the violence in Alexandria.
 - The thirteen as the thread, rather than Leo or Dioscorus.
 - Palestine only in the Brief, to keep one place and one thread.
 - The quotations are our own English from the 1901 Mansi. Before recording, compare them with Price and Gaddis (2005), which the Library does not hold.

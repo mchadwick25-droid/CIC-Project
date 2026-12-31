@@ -29,8 +29,9 @@ Texts are in the Library (`library/cic/texts/`) unless a web address is given.
 | Leo: hunger, five loaves, "one and the same", not swallowed up | Letter 28 (the Tome), ch. 4, modernized. NPNF: "To be hungry and thirsty, to be weary, and to sleep, is clearly human: but to satisfy 5,000 men with five loaves ... is, without any doubt, Divine"; "man is not swallowed up by the dignity" | Firm |
 | Dioscorus: "like us, for us, and with us" | To Secundinus, from exile, Zachariah III.1, pp. 45-46: "He was like us, for us, and with us" | Preserved by his own side |
 | A bishop condemned twenty years before | Nestorius, Ephesus 431. He denied dividing Christ | Firm as worded |
-| The shout at Ephesus: whoever says "two natures" is his follower | "Whoever says two natures is a Nestorian"†, M6 col. 635-638, reported at Chalcedon | Firm that it was reported |
-| Dioscorus condemned Flavian for saying "two natures" | His own words, M6 col. 683-684, and as quoted by the officials, M7 col. 103-104 | Firm as his stated reason |
+| The shout at Ephesus: whoever says "two natures" is his follower | "Whoever says two natures is a Nestorian"†, M6 col. 635-638, reported at Chalcedon | Reported by Basil of Seleucia, who was excusing his own signature and names the Egyptians and the monks |
+| Dioscorus took the old monk back | Hefele 248, 327-328 | Firm |
+| He said he condemned Flavian for "two natures" | His own words, M6 col. 683-684, and as quoted by the officials, M7 col. 103-104 | Firm as his stated reason |
 | Dioscorus: the teachers of the church; not two natures but one, "God the Word, made flesh" | M6 col. 683-684: he cites Athanasius, Gregory and Cyril for "one incarnate nature of God the Word" | Firm; reported in plain English |
 | "We do not speak of confusion, or of division, or of change"† | M6 col. 676-678, same day. He adds an anathema on those who do | Firm |
 | Jerusalem's bishop (Juvenal) crosses; "Welcome ... God has brought you"† | M6 col. 682 | Firm |
@@ -38,12 +39,12 @@ Texts are in the Library (`library/cic/texts/`) unless a web address is given.
 | "I am cast out with the fathers"† | M6 col. 683-684 | Firm |
 | Summoned three times, removed for not coming | 13 October; Hefele 320-329. He said first that his guards prevented him, then that he was ill, then that he would come if the officials were present. The sentence cites disobedience and "other offences"; heresy is not named | Firm |
 | The thirteen's plea† | M7 col. 50-62, shortened. They say "ten men" though thirteen are named; we give "Spare us". "At the emperor's hands and yours": literally "by the master of the world, by your magnificence, and by this holy council" | Firm |
-| Called a trick; they curse the old monk's teaching | M7 col. 51-56 | Firm. "Lying" was also shouted, at their appeal to Nicaea |
+| Called a trick; they curse the old monk | M7 col. 51-56 | Firm. "Lying" was also shouted, at their appeal to Nicaea |
 | "They are heretics!"† | All the bishops, M7 col. 59-60 | Firm |
 | Officials: reasonable and kind to wait | M7 col. 59-62; canon 30, NPNF14. Rome's envoy asked for sureties, and the officials confirmed it: sureties, or an oath | Firm |
 | Bishops did not want a new statement | 10 October, M6 col. 953; Hefele 316 | Firm |
 | Draft said "out of two natures"; officials object; "Leo or Dioscorus?"† | M7 col. 101-106. The draft's text is lost. The Romans and some Easterners objected first (col. 101-102). The bishops' "Either it stands or we go" answers the emperor's order (col. 105) | Firm |
-| "'Out of two' I accept"† | M6 col. 691. "Out of two ... he is one" in the narrative is our explanation, from his words on one incarnate nature | Quotation firm |
+| "'Out of two' I accept"† | M6 col. 691. Said on the first day | Firm |
 | Definition | M7 col. 115-116. The printed Greek reads "out of two"; Latin and other evidence show "in two" (Hefele 348) | "In": agreed by scholars |
 | The four install Proterius; citizens reluctant | Liberatus 14, col. 1016-1017 | Liberatus. Evagrius II.5 credits the synod; Zachariah calls Proterius a Judas |
 | Soldiers burned; women abused | Priscus in Evagrius II.5 | One eyewitness, reported later |
