@@ -122,3 +122,4 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 - **Names in Alice's voice.** Three of the spellings that suit Daniel, or no respelling, were wrong in hers: Anicetus, Ebionites and Victorinus. The ones that work are in `production-tools/respellings-alice.json`.
 - The sound is raised to about −16 LUFS for phones. The words are unhurried: nothing was sped up or cut, so two Shorts run a little past a minute.
 - **The Easter Short, corrected.** Mark: "it never is clear what the roman tradition was". It now says that in Rome Easter was always kept on a Sunday, and was recorded again (290 credits, within the 8,000).
+- **He Spoke Up, corrected.** Mark: "it is not clear the end of the two or justine, it doesn't have to be graphic, but saying your a christian had consequenses". It now says that the teacher, Lucius and Justin were each put to death (375 credits, within the 8,000).
