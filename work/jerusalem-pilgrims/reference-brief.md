@@ -27,7 +27,7 @@ Quotations marked † are our own modern renderings, checked against the source;
 | Palm Sunday | Egeria 31 (pp. 65-7). The branches are in the children's hands; the Armenian book gives them to the people | Firm |
 | "Fitting to the day and to the place"† | *apta diei et loco*; summed up at 47.5 (p. 94) | Firm |
 | Thursday night | Egeria 35-36 (pp. 70-3) | Firm |
-| The wood | Egeria 37.1-3 (pp. 74-6); found under Constantine: Cyril, *Letter to Constantius*, read in modern English versions online, not in a critical edition | Firm that it was honoured by about 350. That it was the cross of Jesus cannot be shown |
+| The wood | Egeria 37.1-3 (pp. 74-6); found under Constantine: Cyril, *Letter to Constantius*, read in one modern English version online (Jerusalem Patriarchate), not in a critical edition | Firm that it was honoured by about 350. That it was the cross of Jesus cannot be shown |
 | Friday, noon to three | Egeria 37.4-7 (pp. 76-7) | Firm |
 | "The daring and wicked deeds of the Jews" | Cyril, *Lectures* 14.1; also 13.15 (NPNF translation) | Firm |
 | Yearly mourning; clothes torn | Bordeaux pilgrim, 333 (PPTS vol. I, pp. 21-2). He reports the custom; he does not say he saw it | Firm |
@@ -37,7 +37,7 @@ Quotations marked † are our own modern renderings, checked against the source;
 | "Your grave and your mother"† | *Mystagogic Lectures* 2.4 | Words firm; preacher disputed (Cyril, or John his successor) |
 | The September feast; "a very great sin" | Egeria 48-49 (pp. 95-6) | Firm |
 | Gregory's visit and objections† | Gregory of Nyssa, Letter 2, *On Pilgrimages* | Firm |
-| Melania: wealth given away, list of the poor, ninety women (some brought from brothels, ch. 41), snow | Gerontius, *Life of Melania* 19, 35, 41, 46, 56 | Probable: an admiring life by a companion. The winter is 436-7 |
+| Melania: wealth given away, list of the poor, ninety women (some brought from brothels, ch. 41), snow | Gerontius, *Life of Melania* 19, 35, 41, 46, 56 | Probable: an admiring life by a companion. In Jerusalem from about 417; the winter journey is 436-7; died 439 |
 | Order of readings translated for Armenia | Old Armenian Lectionary, in Conybeare, *Rituale Armenorum*, pp. 507-27; palms, p. 520 | Firm. The Jerusalem original is dated 417-39 |
 | Egeria's farewell† | Egeria 23.10 (p. 44) | Firm. It comes before the description of Jerusalem's worship in the letter |
 

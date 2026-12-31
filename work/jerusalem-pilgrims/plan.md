@@ -1,6 +1,8 @@
 # Plan: the Christians of Jerusalem and their pilgrims, about 325 to 450
 
-**Working title:** *Remember Me, My Light* (alternatives: *Fitting to the Day and the Place*; *At the Hour Before Dawn*)
+**Title, after the plan review:** *Fitting to the Day and the Place* (alternatives: *Remember Me, My Light*; *At the Hour Before Dawn*)
+
+*The plan as first proposed follows. The changes made after review are in `review.md`.*
 
 **The question (not said aloud).** What was it like to belong to a church that prayed the story of Jesus in the places where it had happened, and why did people cross the world, or stay for life, to pray it there?
 
