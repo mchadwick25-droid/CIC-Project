@@ -35,14 +35,15 @@ All but Nickel are in the public domain. We have not seen the manuscript journal
 | Britain long one of the greatest slave-trading nations; trade outlawed 1807 | Standard history | Secure |
 | Read, baptized Samuel Crowther (11 December 1825) | Letter 1837, p. 384 | Firm |
 | "To meet no more in this world of misery" | Letter 1837, p. 376, of his mother and baby sister | Exact |
-| The saying about the slave and his mother | *Vocabulary*, under *ẹrú*, p. 97; preface, p. iv, on how the sayings were collected | Exact in the quoted part. A common Yoruba saying; nobody applies it to Afala |
+| The saying about the slave and his mother | *Vocabulary*, under *ẹrú*, p. 97; preface, p. iv, on how the sayings were collected | Exact in the quoted part. Collected after his return to Yoruba country, not in Sierra Leone. Nobody at the time applies it to Afala |
 | Freed by a half-brother; the search; kidnapped; unsold; household slave; seized a third time; bought back by her daughters (18 heads of cowries, about £4 10s.) | Tucker, pp. 119–120 | One account, from Crowther's own letters or journals |
 | Abeokuta a refuge founded in the wars | Tucker, pp. 40–42 | Firm |
 | An uncle's news | Tucker, p. 117. He had himself been enslaved on the way to find Crowther | One account |
 | Reached Abeokuta 3 August 1846; the message not believed; she set out at once, with the half-brother | Report 1847; Tucker, p. 118 | Firm for the date; one account for the rest |
-| The meeting | Report 1847, p. 40 | Exact, from the first printing |
+| The meeting | Report 1847, p. 40 | Exact, from the first printing. The narrative paraphrases "We could not say much; but sat still, and cast now and then an affectionate look at one another" |
 | She credited his dead father | Tucker, p. 133: "the influence of his deceased father in the unseen world". It pained her son | One account |
-| "You are no longer my son…" | Crowther's letter of 6 February 1884, Page 1908, p. 350 | Remembered 38 years later. The full sentence: "You are no longer my son, but the servant of God, whose work you must attend unto without any anxiety for me; it is enough that I am permitted to see you once more in this world" |
+| "You are no longer my son…" | Crowther's letter of 6 February 1884, Page 1908, p. 350 | Exact. Written about four months after her death, 38 years after she said it. The sentence: "You are no longer my son, but the servant of God, whose work you must attend unto without any anxiety for me; it is enough that I am permitted to see you once more in this world" |
+| Abeokuta's fighters take the daughters' town, early 1847; he ransoms his sisters | Tucker, pp. 121–122 (with their brother and children, for 150 dollars); the siege of Abaka also in Report 1848, pp. lxvii–lxviii. Allies from Porto-Novo joined the attack | Firm for the siege; one account for the ransom |
 | Her words when ill | Tucker, p. 133: "Had I been left alone I should have attributed my sickness to this or that deity, and should have made sacrifices accordingly, but now I have seen the folly of so doing; all my hopes are in the Lord Jesus Christ, whom now I serve" | One account; the narrative shortens it |
 | Baptized February 1848, in white, among the first five adults; by another missionary; her son chose Hannah | Report 1849, pp. lxxii–lxxiv | Firm; see below |
 | Lagos; the stall; no European dress | *Gleaner* 1884, p. 11 | A missionary magazine on the word of people who knew her |
@@ -62,7 +63,8 @@ All but Nickel are in the public domain. We have not seen the manuscript journal
 - **After the capture at sea.** Terrified, the boys took hanging pork for human flesh and cannonballs for heads. A ship carrying 102 of the captives sank, and they drowned (pp. 382–383).
 - **"Unhappy" and "blessed."** He called the day of his capture both, since it led him to "a place where His Gospel is preached" (pp. 372, 384).
 - **The verse for the day of the meeting:** "Thou art the helper of the fatherless" (Psalm 10:14). He had "never felt the force of this text more".
-- **Abaka.** The town where his family lived was besieged by Abeokutans and their allies and its people enslaved, early in 1847. He ransomed his brother, sisters and their children (Tucker, pp. 121–122; Report 1848, pp. lxvii–lxviii).
+- **Made to testify.** Soon after landing, the rescued boys were sent for to give evidence against their Portuguese owner. They feared being handed back to him, refused to go, and were whipped until they went (Letter 1837, pp. 383–384).
+- **The Yoruba Bible.** He began translating in 1843 (Page 1908, pp. 75–76) and was revising St Luke and Acts at Abeokuta in 1846 (Report 1847, p. 40). The whole Yoruba Bible, for which he was the leading translator, is usually dated to 1884; we have not checked that date in a source of the time.
 - **Others who were reunited.** William Marsh found both parents at Abeokuta in June 1845; his father cried "Mo di ri o", "Do I see you again?" (*Church Missionary Record*, October 1846). His mother and Afala were seen "sitting together, talking over past sorrows and captivities, and present joys" (Tucker, p. 121).
 - **His later life.** Bishop from 1864. In 1890 younger European missionaries publicly discredited his mission on the Niger and pushed him aside; he died on 31 December 1891. That needs its own piece.
 

@@ -26,10 +26,13 @@
 
 **Uncertain.** His age (about twelve or thirteen). Everything about Afala comes through her son and mission writers. Her answer to him is remembered thirty-eight years later. Whether Afala was a name or a title.
 
-**Length.** About 950 words, a little under seven minutes.
+**Length.** Planned at about 950 words. The draft is about 1,110, a little under eight minutes at 142 words a minute; both draft reviewers judged the length earned.
+
+**Changed after review.** The proverb leads into Afala's years. The father, the baby and the uncle's news were restored. The four nieces, and the verse for the day, went to the Brief. The enslaving of her daughters' town, months after the reunion, came into the story.
 
 **For Mark to decide**
 1. The usual story says that he baptized his own mother. The Society's report of the time says another missionary did. We follow the report.
 2. The often-quoted journal line, "an affection which twenty-five years had not extinguished", is a later form. The first printing says it "has nearly been extinguished". We use the first.
 3. Whether to include his attempts to take his own life. Left to the Brief.
-4. The title, "Ajayi and Afala".
+4. The length: a little under eight minutes, where the guide is three to seven.
+5. The title, "Ajayi and Afala".
