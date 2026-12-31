@@ -19,3 +19,7 @@
 **Not verified by the reviewer:** pronunciations, modern place names, the Wikimedia pictures, and sources listed as not consulted.
 
 **After approval, 31 December 2026.** Mark approved the story for audio with three edits: the children's ages moved to the opening, as a statement about the wider movement and not Hirschberg; the attribution of "no one had" to one account; and the wording on *Gnadenkirchen*. The writer checked each against its source (Fortsetzung pp. 3 and 8, London pp. 2 and 27, Metasch p. 5). The final paragraph is unchanged. No further narrative review was asked for. 1,002 words.
+
+## Rebuilt after Mark listened
+
+Mark: the flow was confusing; the underground, persecuted church and the awakening were not clear. The story was reordered and new sources added. **Fresh review: the rebuild works and should be kept; easy to follow; nearly ready, with small corrections.** All wording corrections were made: churches that remained legal, worshippers who came armed, a letter introduced before it is cited, spruce for fir, "people" for "grown-ups", "the emperors", and the awakening named. Brief corrected as asked, except the distance to Jauer, not confirmed. The reviewer suggested dropping the Friedeberg paragraph or the short prayers for length; both were kept because Mark had asked for them. The final paragraph is unchanged.

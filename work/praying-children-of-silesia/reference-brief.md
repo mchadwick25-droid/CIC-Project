@@ -23,15 +23,17 @@ A companion to the narrative. It records where each claim comes from, how firm i
 
 | In the narrative | Source | Firmness |
 |---|---|---|
-| The lantern in the fir tree | Arnsdorf pp. 40–41: the *Pörschelstein* near Seidorf. By day the lookout signalled with cloths | Oral tradition, written down in 1804 by a priest with no wish to glorify it. Told in the narrative as what old people said |
-| More than six hundred churches taken in the emperor's own principalities; pastors driven out | Museum p. 16 (over 650); Arnsdorf p. 45 dates the taking to 1654; Zapke pp. 8, 86 | Firm; totals differ between accounts |
+| The lantern in the spruce | Arnsdorf pp. 40–41 (*Fichte*): the *Pörschelstein* near Seidorf. By day the lookout signalled with cloths | Oral tradition, written down in 1804 by a priest with no wish to glorify it. Told in the narrative as what old people said |
+| More than six hundred churches taken in the emperor's own principalities; pastors driven out | Museum p. 16 (over 650); Arnsdorf p. 46 dates the taking to 1654; Zapke pp. 8, 86 | Firm; totals differ between accounts |
 | Long walks to churches over the border; secret worship in woods and among rocks; "bush preachers" | Museum p. 16; Fuchs p. 15; Arnsdorf pp. 16–19, 67 | Firm |
 | The governor's order to hunt them | Christoph Wenzel von Nostitz, 20 October 1698, printed in Arnsdorf pp. 20, 66–67: on pain of life and limb. It lists nine meeting places round Hirschberg | Firm |
 | The raid of 1699 | 27 September 1699, near Boberröhrsdorf: Arnsdorf pp. 19–20, 190; Fuchs pp. 15–16. The preacher was Gottfried Neumann, the priest Friedrich Scheckel | Raid, arrest and stone firm. The long imprisonment is reported ("are said to"): Sommer says at Neisse, others at Jauer |
-| Swedish army marching through in autumn 1707 | Arnsdorf pp. 74–75: a cavalry regiment at Hirschberg in September; Scharff p. 12 | Firm |
+| The Swedish army marching through in autumn 1707 | Arnsdorf pp. 74–75: a cavalry regiment at Hirschberg in September; Scharff p. 12 | Firm |
 | Grown-ups watching, a thousand on the wall, weeping; alehouses little visited | London pp. 12–13, the same town as the lanterns and benches | One letter, by a supporter |
 | Wild children weeping over their past; some of the worst now leaders | London p. 15; Fortsetzung p. 8 | Reported by supporters |
 | Many believed it the work of God | Fortsetzung p. 2 ("this work of God"), pp. 5–8; Arnsdorf p. 123 | Firm |
+| Historians have called it an awakening | Swensson's paper, pp. 5–6 ("awakening", "revival"), citing Ward | Firm that they do |
+| Most people Lutheran | Metasch p. 2: nearly nine-tenths by 1600. Schmid pp. 17–18, citing Swensson, gives nine-tenths for 1707 | Firm as "most" |
 | 13 January 1708, the bleaching ground by the river Bober, morning and evening, many older people present | Zeller S. 19 | Firm for Hirschberg |
 | Moved upstairs in the bleaching house because of wet, cold weather | Zeller S. 19–20. He adds "perhaps also" the persuasion of sensible friends | Firm |
 | Order of prayer; a boy chosen by the children; Psalm 5:2–4; Lord's Prayer; catechism; "Verleih uns Frieden" | Zeller S. 20–21 gives opening words. Psalm wording from Luther's Bible; peace prayer from Luther's hymn (Project Gutenberg 417) | Firm that these were listed; Zeller describes them after the move indoors. His list also has "deal not with us according to our sins", a penitential psalm, the litany and a dozen hymns and prayers |
@@ -73,13 +75,13 @@ All are modernized or translated for the ear.
 
 **Did their prayers win the churches?** No source we opened claims to know. The treaty came before the meetings at Hirschberg. Two writers who lived through those years come near the question. Zeller opens (S. 3) by saying God had guided the emperor's heart, at Sweden's pleading; he does not credit the children. Günther wondered whether their daily crying to heaven had "perhaps" turned away some of the country's troubles. Those are their beliefs. The extra six churches came through bargaining between the emperor's side and the Swedish envoy Stralenheim; Metasch, citing Norbert Conrads, credits Hirschberg's especially to him. Zeller sets hoping, petitioning and praying side by side. What God did is left to the listener.
 
-**Hidden church, or free one?** Both, by place. In the emperor's own principalities, Hirschberg's among them, public Lutheran worship was forbidden apart from three "peace churches". Breslau kept its churches throughout. The treaty of 1707 allowed worship at home in the forbidden districts. Those who met in the woods sometimes came armed, and there were wounded on both sides (Arnsdorf p. 24).
+**Hidden church, or free one?** Both, by place. In the emperor's own principalities, Hirschberg's among them, public Lutheran worship was forbidden apart from three "peace churches". Breslau kept its churches throughout. The treaty of 1707 allowed worship at home in the forbidden districts. Those who met in the woods sometimes came armed, so that the preacher could escape (Arnsdorf p. 18), and there were wounded on both sides (Arnsdorf p. 24).
 
 **An awakening?** Its supporters in 1708 called it a work of God, and modern historians place it among the revivals of persecuted Protestants in Bohemia, Moravia and Silesia (Ward, as cited by Schmid and Swensson). Its critics called it imitation and disorder. The narrative shows what was reported and who believed what.
 
 **The Swedes, or the forest?** Günther, Scharff and others credit the Swedish soldiers. Schmid, following G. Eberlein (1899), thinks the first mountain meetings drew on secret worship the children had seen or heard of, and says the army never reached the mountains. The Arnsdorf chronicle puts a Swedish regiment at Hirschberg in September 1707. The narrative sets the two side by side and draws no conclusion.
 
-**The Moravians.** There is a real connection. Cranz (p. 279) writes that Moravian emigrants, passing through Silesia on their way to Herrnhut in the 1720s, came to know many sincere people, and that "a new life had taken place among the so-called Praying Children of 1706, now grown up"; brethren from Herrnhut later visited such people quietly. (He is a year or so early.) Schmid says the children of Herrnhut, who had an awakening of their own in August 1727, had heard of the praying children of Silesia. We have not seen a Herrnhut document of 1727 that says so, and Cranz's account of that awakening (pp. 119–120) does not mention Silesia. So: contact is well attested; that one awakening caused the other is not. It belongs to a connected piece on Herrnhut.
+**The Moravians.** There is a real connection. Cranz (p. 279) writes that Moravian emigrants, passing through Silesia on their way to Herrnhut in the 1720s, came to know many sincere people, and that "a new life had taken place among the so-called Praying Children of 1706, now grown up"; brethren from Herrnhut later visited such people quietly. (He is a year or so early.) Schmid says the children of Herrnhut, who had an awakening of their own in August 1727, had heard of the praying children of Silesia. We have not seen a Herrnhut document of 1727 that says so, and Cranz's account of that awakening (pp. 119–120) does not mention Silesia. So: contact is well attested; that one awakening caused the other is not. Swensson (2011) says adults who had lived through the Silesian meetings told the Herrnhut children about them; the pages we read cite no Herrnhut document for it. It belongs to a connected piece on Herrnhut.
 
 **Where did it begin?** Sprottau, says the *Fama*. The mountains, says a letter from Breslau. Villages in October 1707, after the Swedish army passed, say other reports (Zeller S. 21–22). Supporters made much of its spreading through five principalities in five days. Scharff thought it passed naturally from place to place.
 
@@ -91,7 +93,7 @@ All are modernized or translated for the ear.
 
 **How it ended.** Our sources thin out after March 1708. The German Wikipedia article, citing Pia Schmid (2016), says many ended in April 1708, some ran on to 1710, and others revived in the 1730s.
 
-**The opposition.** It came from Lutheran ministers, town authorities, some parents and some Catholic clergy. Almost everything about the Catholics is told by Lutherans. One report says that Catholic children came to join the prayers at Breslau (London p. 18), another that priests who had opposed the children let them alone (p. 23). Scharff's concern was for peace with neighbours of another faith; he does not name them. He also feared the meetings would help ill-wishers accuse Silesian Lutherans of Schwenkfeldian fanaticism (p. 37). The commissioners who marked out the Hirschberg church served a Catholic emperor.
+**The opposition.** It came from Lutheran ministers, town authorities, some parents and some Catholic clergy. Almost everything about the Catholics is told by Lutherans. One report says that Catholic children came to join the prayers at Breslau (London p. 18), another that priests who had opposed the children let them alone (p. 23). Barsch, in 1804, also says that Catholic and a few Jewish children took part (Arnsdorf p. 123), from an older printed chronicle. Scharff's concern was for peace with neighbours of another faith; he does not name them. He also feared the meetings would help ill-wishers accuse Silesian Lutherans of Schwenkfeldian fanaticism (p. 37). The commissioners who marked out the Hirschberg church served a Catholic emperor.
 
 **The weather.** Letters speak of frost, snow and rain. Scharff calls the winter unusually warm.
 
@@ -132,7 +134,7 @@ Checked 31 December 2026 against the phonetic entries in German and English Wikt
 
 ## Not consulted
 
-The *Gründliche Nachricht* (1708) and Neumann's opinion in German could not be opened. Eric Swensson's *Kinderbeten* (2010), the modern study, is in copyright and was not seen; only his short paper of 2011 was. None of our sources was found in the Library.
+The *Gründliche Nachricht* (1708) and Neumann's opinion in German could not be opened. Eric Swensson's *Kinderbeten* (2010), the modern study, is in copyright and was not seen; only his short paper of 2011 was. Of our sources, only Cranz was found in the Library.
 
 ## Pictures
 
