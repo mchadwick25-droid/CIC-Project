@@ -102,4 +102,14 @@ The narrative's English is ours, made for listening. It gives the whole poem.
 
 **Names.** Cædmon: KAD-mon. Hild: rhymes with "build", with the *d* sounded. Bede: BEED. Eucharist: YOO-kuh-rist.
 
-**Before recording.** Old English pronunciation is reconstructed and approximate. The guide of the Society for Name Studies (https://www.snsbi.org.uk/exploring-names/old-english-pronunciation/) supports *f* as "v" between vowels, *c* as "k" before *æ*, and *æ* as in "hat". The phrase has not been tested in the synthetic voice, nor compared with a scholar's reading aloud. Both should be done first.
+**Before recording.** Old English pronunciation is reconstructed and approximate. What the sources opened support:
+
+- *b* and *f* as "v" here: O'Donnell §6.11; Society for Name Studies (https://www.snsbi.org.uk/exploring-names/old-english-pronunciation/), *f* between vowels "as in oven".
+- Long *o*: a CSUN course grammar (https://www.csun.edu/~sk36711/WWW/KAG/ch3.html), "as in go".
+- *hr*: a breathy, voiceless *r* (Wikipedia, Help:IPA/Old English; Wiktionary, *hrof*). These are general reference pages, not scholarship.
+- *Cædmon*: *c* as "k" and *æ* as in "hat" (Society for Name Studies, by its general rules).
+- The final *-e* of *hrofe* as a light separate syllable is our reading. No source opened states it.
+
+**Two steps remain:** compare the phrase with a scholar's recording (R. D. Fulk and Michael Drout have each recorded the hymn; links are on the Wikipedia page "Cædmon's Hymn"; both appear to be West Saxon versions, so the spelling of this line differs), then test it in the synthetic voice, with Mark's approval of any cost.
+
+**Mark's direction for the reading.** Give room to "Heaven for a roof", to "Then his teachers, in their turn, became his listeners", and to "Good... Then let us wait for that hour." Keep the last sentence quiet and unhurried, with a little silence after it.

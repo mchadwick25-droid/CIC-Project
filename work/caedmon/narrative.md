@@ -20,7 +20,7 @@ One night Cædmon left the feast and went out to the animals, which were in his 
 
 And at once Cædmon began to sing, in praise of God the Creator, verses he had never heard.
 
-This is the song as it stands, in English, in early copies of Bede's book.
+The song survives in Old English in early copies of Bede's book. Here it is in the English of our own time.
 
 "Now we must praise the guardian of heaven's kingdom, the Maker's might and the thought of his mind, the work of the Father of glory; how he, the eternal Lord, began every wonder. First, for the children of men, the holy Shaper made heaven for a roof. Then the guardian of humankind, the eternal Lord, the Almighty, made the world, a land for people."
 

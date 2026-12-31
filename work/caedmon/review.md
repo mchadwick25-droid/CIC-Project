@@ -33,3 +33,7 @@ Verified by the reviewer against Bede's Latin: every step and speech in the narr
 The reviewer re-read the final narrative and checked each change against Bede's Latin, O'Donnell and Miller: **ready for Mark**, no errors. Two last corrections to the Brief were asked for and made: O'Donnell's own view that the English came first, and "saving words" for *salutaria uerba*.
 
 Still open before recording: the pronunciation and voice test of *heben til hrofe*. Not independently opened: the Strensall chapter, and Fulk, Biggs, Kiernan and Isaac, which are cited through O'Donnell.
+
+## Mark's decision
+
+Approved as final, with one change, now made: "The song survives in Old English in early copies of Bede's book. Here it is in the English of our own time." The length and the whole hymn are accepted. Audio may proceed once the pronunciation of *heben til hrofe* is resolved.
