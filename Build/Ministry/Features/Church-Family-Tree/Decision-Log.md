@@ -9422,7 +9422,7 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Mark (2026-12-31, relayed by the coordinating thread):** "Start the Tree pages". They are built the way the first five were (2026-12-30, above), for a preview. Nothing is merged; that needs his word.
 
-**What changed.** Each page and map card opens with Watch, then Listen, and has a sources-and-notes page made from the history part of the film's sources text. The census is release 71.
+**What changed.** Each page and map card opens with Watch, then Listen, and has a sources-and-notes page made from the history part of the film's sources text. The census is release 72.
 
 | Entry | New profile |
 |---|---|
