@@ -21,7 +21,7 @@ Opened 31 December 2026. "M1" and "M2" are the two volumes of Marnas; the number
 
 - Christianity came in 1549. The general ban was issued in 1614. Every family had to be registered with a Buddhist temple; a priest of the temple attended every funeral (Parish, kinkyoujidai1 §8; M2 493, l. 21480–88). Notice boards forbade the religion and offered rewards to informers (the 1868 board still says "reward will be given": hukugohaku1 §2).
 - **Treading on an image** (*ebumi*). Imposed yearly on everyone in the Nagasaki district; in Urakami in the first month of the year. Infants and the sick were not excused (Parish §7). In Urakami it was done at the house of the village headman, the Takaya (Marnas: Takadani) family: "c'est dans cette maison que chaque année les habitants étaient contraints de fouler la croix aux pieds" (M2 430, l. 18775). Last done in Nagasaki in 1857. So everyone over about eight in March 1865 had lived under it.
-- **They trod.** The Parish account says so, and that they prayed the *Konchirisan* for pardon. In 1856 the magistrates accepted that the villagers trod as one reason not to treat them as Christians (ja.wikipedia, citing Yasutaka). A tale that they burned their sandals and drank the ashes has only late, popular sources: not used.
+- **They generally trod.** (But M2 430: many could testify that they had been tortured for refusing.) The Parish account says so, and that they prayed the *Konchirisan* for pardon. In 1856 the magistrates accepted that the villagers trod as one reason not to treat them as Christians (ja.wikipedia, citing Yasutaka). A tale that they burned their sandals and drank the ashes has only late, popular sources: not used.
 - **Earlier discoveries in Urakami:** 1790, 1842 (or 1839), 1856. In 1856 the calendar keeper Kichizō and other leaders were arrested; Kichizō and most of them died in prison. Only one baptizer, Domingo Mataichi, was left in 1865. The villagers said that theirs was only "a different teaching" (*ishū*) handed down from their ancestors, and the office let that stand. M1 514 has 28 imprisoned and most of their books and images burned or taken.
 - Paolo, aged fourteen, in 1865: "C'est la prison, la mort qui nous attend, si on nous découvre!" (M1 502, l. ~21850).
 
@@ -36,7 +36,7 @@ Opened 31 December 2026. "M1" and "M2" are the two volumes of Marnas; the number
 - *Tenchi hajimari no koto*, "Of the beginning of heaven and earth," a retelling of Scripture (M1 507). Belongs to the Brief.
 - **Changed or lost:** confession, Mass, marriage as a sacrament; some forms of baptism elsewhere were unrecognizable to the priests (M1 531–534). The priests judged by Rome's standard; the villagers were pleased or anxious to be corrected. We report it, and do not use it as a measure.
 - **Expectation of priests' return.** A prophecy ascribed to Bastian, a catechist of the 1650s, in the Sotome villages: after seven generations confessors will come in great black ships. The Urakami parish account speaks of seven generations' waiting. Written evidence is late. M1 491 says that they prayed for missionaries.
-- **The three signs.** The usual version (sent by Rome, honours Mary, unmarried) is a pattern drawn *afterwards* by the *Annales* (vol. 40, p. 122), as Marnas says (M1 525). The questions are real but separate: "Where is Santa Maria?" (17 March); "Have you no children?" (Peter of Kaminoshima, 15 May: "Ils sont vierges! Merci!" M1 511–512); "Is it the great chief of the kingdom of Rome who sends you?" (Shittsu, September, M1 524). No evidence opened shows a pre-existing list of three tests.
+- **The three signs.** The usual version (sent by Rome, honours Mary, unmarried) is a pattern drawn by the *Annales* (vol. 40, p. 122) and endorsed by Marnas (M1 525); that it was drawn afterwards is our inference. The questions are real but separate: "Where is Santa Maria?" (17 March); "Have you no children?" (Peter of Kaminoshima, 15 May: "Ils sont vierges! Merci!" M1 511–512); "Is it the great chief of the kingdom of Rome who sends you?" (Shittsu, September, M1 524). No evidence opened shows a pre-existing list of three tests.
 
 ## 3. 17 March 1865
 
@@ -79,14 +79,14 @@ The church, dedicated to the 26 martyrs, was blessed 19 February 1865, for forei
 
 ## 6. Those who did not join the Catholics
 
-- Marnas, hostile: "les séparés"; some said, "If we saw them, we should have to declare ourselves Christians" (M2, l. 19025).
+- Marnas, hostile: "les séparés"; some said, "We refuse to see them, for if we had dealings with them we should be obliged to declare ourselves Christians" (Ikitsuki, about 1883; M2, l. 19025).
 - Names: *kakure kirishitan* and *hanare* ("the separated") are outsiders' words. Their own: *furu-girishitan*, old Christians (Ikitsuki, Sotome); *mukashi kirishitan*, Christians of long ago (Amakusa). They date from after the ban, against the "new" Catholics.
-- Under 30,000 about 1950; a few hundred at most now (Nakazono, AP).
-- Tanimoto Masatsugu, farmer, 2025: "I'm not a Christian." "Our responsibility is to faithfully carry on the way our ancestors had practiced." Prayers partly in Latin he does not understand: "we just memorize the whole thing."
+- Just under 30,000 about 1950 (Tagita); about 400 in 2017 (Nakazono); fewer now (AP).
+- Tanimoto Masatsugu, farmer, 2025: "I'm not a Christian." "We are not doing this to worship Jesus or Mary. … Our responsibility is to faithfully carry on the way our ancestors had practiced." Prayers partly in Latin he does not understand: "we just memorize the whole thing."
 
 ## 7. 9 August 1945
 
-The bomb burst about 500 metres from the cathedral on the headman's ground. Two priests, one in the confessional, and some dozens of parishioners in the church were killed. The number of Catholics killed is given as 8,000 to 10,000, of 12,000 to 15,000.
+The bomb burst 500 metres above Matsuyama, close to the cathedral on the headman's ground (the Atomic Bomb Museum also puts the cathedral 500 metres from the hypocentre). Two priests, one in the confessional, and some dozens of parishioners in the church were killed. Museum: "according to one theory," more than 10,000 of about 15,000 Christians there were killed; Catholic accounts commonly say about 8,500 of 12,000 (seen in a search, not opened).
 
 ## 8. Uncertain, or not opened
 
@@ -98,3 +98,20 @@ The bomb burst about 500 metres from the cathedral on the headman's ground. Two 
 ## Words
 
 *kokoro / mune* (heart, breast); *orasho* (prayer, Latin *oratio*); *konchirisan* (contrition); *mizukata* (baptizer); *kanashimi no setsu* (Lent); *ebumi* (the act), *fumie* (the image); *anima* (soul); *tabi* (the exile). Pronunciation is in the Brief.
+
+## Corrections after review
+
+- **Deaths:** 660 (Petitjean 1873), 613 (Parish), 662 (ja.wikipedia). Use "more than six hundred." 1,981 is those counted home in 1873, not all survivors.
+- **Jinzaburō** went to the headman after three days, saying he returned "by the power of God and Santa Maria"; the 38 who went to the governor the first evening are a separate report.
+- **The pond:** Zen'emon has himself alone, praying aloud; Jinzaburō has them together, 26 November by the old calendar; Marnas says Zen'emon soon could not speak. Follow one named witness.
+- **The day of Lent:** Yūki and Marnas, Petitjean supplies "the seventeenth day"; Launay, the visitors ask it.
+- **1856:** that the villagers did not know their teaching was the forbidden one was the office's convenient finding.
+- **1873:** the order said only that the boards' content was already well known; the ban was not repealed in words (Burkman 204–205).
+- **1867:** on 28 April the governor for the moment allowed burials without Buddhist priests. About 700 families had signed; some thirty had not (M1 616).
+- **Santa Maria in Urakami:** the magistrates listed, among the calendar keeper Kichizō's things in 1856, a standing white-glazed Buddhist figure he called *Hanta Maruya*, Santa Maria (Parish, kinkyoujidai1 §§5–6). Chinese porcelain figures of Kannon with a child served elsewhere too.
+- **Why the state feared them:** the teaching was held to be an evil sect that would bring in foreign power; the rising of 1637–38 at Shimabara, largely Christian, was the standing proof. The new government of 1868 was building the state round the emperor and Shinto (hukugohaku1 §§2–3). An official at Tsuwano: the emperor is your parent; what is it for a child to leave its parent and follow a stranger from abroad? (Zen'emon).
+- **Why a church:** the treaty of 1858 let the French worship in their own quarter. "We had often seen you … but we knew that you were our priests only when your church was built" (Paolo, M1 496).
+- **The white cloth** given at baptism, "the covering of the *anima*," was worn by women leaving for exile and laid over the dead (hukugohaku1; Sada).
+- **Zen'emon and the governor:** offered leave for his own household, he answered that he had family and neighbours and could not so believe alone unless all had leave.
+- **Three mothers,** Marina, Iwana with a baby, Catharina on watch, waited all night in the town and dictated their daily prayers (M1 501).
+- **Elsewhere:** some 430 arrested in the Gotō islands, seventeen dead (Petitjean's figures, Burkman 186).

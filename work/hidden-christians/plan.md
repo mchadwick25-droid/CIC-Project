@@ -15,11 +15,11 @@
 ## Movement (chronological)
 
 1. **The door.** A new church for foreigners; Christianity forbidden to Japanese. The whisper; Santa Maria; footsteps, and laughter.
-2. **What they had kept.** Their village a few miles off. No priest for over two hundred years: a calendar keeper, a baptizer, prayers in worn Latin. What they had to do each year: tread on the image, then go home and pray for pardon.
+2. **What they had kept.** Their village a few miles off. Christianity taught as an evil, foreign thing, and why (a rising in the 1630s). A white Buddhist figure they called Santa Maria. No priest for over two hundred years: a calendar keeper, a baptizer, prayers in worn Latin. What they had to do each year: tread on the image, then go home and pray for pardon.
 3. **Coming out.** They crowd to the church. In 1867 they stop calling the Buddhist priest to their burials. Arrest and torture; all give way but one, Zen'emon. A young man who gave way weeps three days in the hills, and goes back to say so.
 4. **The turn.** The governor, kindly, alone at night: believe it in your heart. "I cannot believe only inside my heart."
-5. **The journey.** The whole village exiled, over three thousand; a mother's account; more than six hundred dead; many gave way. 1873: the notice boards come down.
-6. **After.** Many hidden Christians elsewhere kept their own way; one of them speaks today.
+5. **The journey.** The whole village exiled, over three thousand; one mother, Sada, tells it: the white cloth of baptism, the dark stable, the children asking for water; what an official argued (the emperor is your parent); more than six hundred dead; many gave way. 1873: the notice boards come down.
+6. **After.** Many hidden Christians elsewhere kept their own way; one of them speaks today, with his own reason: to join would have meant rejecting the ways their ancestors had kept.
 7. **Ending.** In 1880 the headman's house, where they had been made to tread on the image, is for sale. They buy it and make it their church.
 
 ## Must be in it
