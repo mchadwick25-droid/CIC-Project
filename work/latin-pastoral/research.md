@@ -122,3 +122,13 @@ Compared with the Library's lexicon for this world (entries *flock*, *communion*
 ## 8. Still to do after approval
 
 Open Clarke on Ep. 62 and Burns and Jensen if obtainable; check Ep. 10\* against a published English version; read Ep. 262 and Ep. 125 in full; read Sermon 227; verify the canon of 418 on infants; source pronunciations.
+
+## 9. Added for the draft
+
+- **Scillitan martyrs, 180** (Robinson 1891): "Libri et epistulae Pauli viri iusti"; *Deo gratias*.
+- **Tertullian**: *Apology* 39; *On Baptism* 1; *To the Martyrs* 3; *Against Praxeas* 2 (*trinitas*, *unius substantiae*).
+- **Donatists**: Petilian in Augustine, *Answer to Petilian* 2.3.6, 2.19.42, 2.25.58, 2.38.90, 2.72.159; Optatus 1.13-19, 1.27, 3.1-4.
+- **Punic**: Ep. 209.3. Ep. 84.2 reads "Latin" in the manuscripts. Donatists too used Latin and Punic (*On 1 John* 2.3).
+- **Baptism, valid but without benefit in separation**: *On Baptism* 1.12.18, 4.17.24.
+- **Ep. 10*.3**: the girl belonged to a group whom Augustine met; he was absent when the 120 were freed. Do not join them.
+- **Council of Carthage, 418**, on infants: Bruns 1839, *Codex*, canon 110.
