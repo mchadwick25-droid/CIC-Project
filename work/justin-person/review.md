@@ -25,3 +25,7 @@
 **Length.** The reviewer listed cuts. Taken: the angels and the stone seats. Kept: Crescens, the request to the rulers, and Plato, because they carry things Mark asked for. The reviewer's view is that 900 words is not a matter of trimming, but of giving up something he asked for.
 
 These last small changes were checked by the writer, not sent for a third review.
+
+## Approval
+
+Mark approved the narrative at this length (about 1,340 words). Not yet recorded. Still to do before recording: confirm the pronunciations marked as unverified in the Reference Brief.
