@@ -92,3 +92,12 @@ Opened 31 December 2026. "Opened" means I read the passage itself. Everything ma
 
 ## Library
 No Library text by or about Lay beyond passing mentions; `source_usage.py` gives no entry for him. All the Lay sources above come from the open web.
+
+## Added in the supplementary revision
+- **Lay 78-81:** "sweet Communion together in our solemn Meetings"; "the many Heavenly Showers that have dropped as the Dew, and distilled as the small Rain, in our tender Souls"; "turn to worship for covetous ends, the worst Idol"; "my afflicted mind, which has been tossed as with a Tempest at times, above 17 Years" (80); he hopes "some Thousands" of Friends will not bow to it (80-81).
+- **Lay 35-37:** market goods; the scramble before meeting.
+- **1754 Epistle:** Brief Statement 16-21.
+- **Woolman 216:** the cries of the slaves; God cannot be partial.
+- **Burlington Book of Manumissions:** see the Reference Brief. Esther, p. 26.
+- **Manuscript sought by Herrold:** no catalogue entry or image found online. A search result says a Moravian finding aid lists 1738 Spangenberg items among the Zinzendorf papers; content unknown.
+- **UNESCO 5942:** page would not open to us.
