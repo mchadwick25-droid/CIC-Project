@@ -9364,12 +9364,6 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 `README.md` and `PM-Status.md` say the same. No brief, card, model or bar changed. The judged set was not run: neither order touches what a check reads. The Brief Kit is locked and unchanged; its `Launch_Template.md` still says a pull request is merged when CI is green, and `CLAUDE.md` holds over it on that point.
 
-## 2026-12-27 — Forty-two corrections to live texts; Hugh of Lincoln and Sabas held (Mark)
-
-**Mark (2026-12-27):** "Prepare a draft PR for the historically supported corrections, holding Hugh of Lincoln for a full rewrite and Sabas until the Greek source has been checked. Identify all affected recordings and propose how to prevent incorrect audio remaining available alongside corrected text." And: "Do not initiate mass story rewriting or recording yet."
-
-The corrections follow `steps/changes.md`, A fix to a live text. They are listed with their sources in `Build/Ministry/Operations/Audits/2026-12-27_story-corrections/`. Census release 73 (main took the earlier numbers first). Status labels are not part of this and still wait for his approval.
-
 ## 2026-12-29 — Four names respelled in the shared pronunciation table (Mark)
 
 **Mark (2026-12-29):** "add the four names to the pronunciation file".

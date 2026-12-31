@@ -4,7 +4,7 @@ Mark, 2026-12-27: "Prepare a draft PR for the historically supported corrections
 
 42 texts: 38 stories, two tradition briefs, one map story and the Imperial Church page on Church in Conversation. Each fault was read at its source, and a fresh source checker then read every changed sentence at its source. "Brought into line" marks words changed only because the correction, or that second reading, left them saying something the source does not.
 
-Line numbers are lines of the text files in `cic/texts/`.
+Line numbers are lines of the text files in `cic/texts/`. What the corrections leave open is in `Open.md`.
 
 ## 1. Dirk Willems Turns Back on the Ice (`the-anabaptist-movements#0`)
 
