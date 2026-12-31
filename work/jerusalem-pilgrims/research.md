@@ -52,7 +52,8 @@ There is no single technical noun. Egeria's repeated phrase is ***apta diei et l
 - *eadem die... in eodem loco*, "on the same day, in the same place" (39.5; Latin 13508).
 - The bishop is led down the Mount of Olives *in eo typo*, "in the same likeness", as the Lord was led then (31.3; Latin near 13216).
 - In the *Mystagogic Lectures* the matching idea is imitation: "our imitation was in a figure, our salvation in reality" (Myst. 2.5).
-- AL's rubric: "in the same hour of night".
+- AL's "in the same hour" is only a formula for the next move in the service. It is not evidence for this idea.
+- *In eo typo* may mean no more than "in the same manner". Not a technical term.
 
 Other significant words: *Anastasis*; *mysterion*; "those being enlightened", for baptismal candidates; *Martyrium*, which Cyril explains as "Testimony" from Zephaniah 3.8 (Cat. 14.6) and Egeria because the Lord suffered there (p. 65); *eortae*, "feasts", the local name for the Lenten **fast** (p. 57).
 
@@ -64,7 +65,9 @@ Other significant words: *Anastasis*; *mysterion*; "those being enlightened", fo
 
 **Friday (E 36-37, pp. 73-7).** At dawn the trial before Pilate; the bishop comforts them and sends them home to sit a while. The wood of the cross lies on a linen-covered table; the bishop holds the ends; deacons stand guard because someone "is said" to have bitten a piece off; each person bows, touches it with forehead and eyes, kisses it, and does not touch it with the hand. Faithful **and catechumens**. Then noon to three in the open court, "rain or heat": psalms, apostles, gospels, prophets. Great and small weep.
 
-AL confirms the pattern independently, with the exact readings.
+**What Friday taught (pp. 76-7):** the three hours of reading show the people "that nothing was done which had not been foretold, and that nothing was foretold which was not wholly fulfilled".
+
+AL broadly confirms the pattern, a generation or more later, with the readings named and some differences: on Thursday it adds the room of the disciples and the judge's palace; on Friday the wood is venerated from dawn to the ninth hour.
 
 ## Baptism and the secret
 
@@ -82,7 +85,7 @@ AL confirms the pattern independently, with the exact readings.
 
 - Cyril, about 350: the wood is "seen among us to this day", and pieces already fill the world (Cat. 4.10; 10.19). The letter to Constantius puts the finding in Constantine's reign and names no finder.
 - Eusebius describes Helena's journey, her churches at Bethlehem and on Olivet, and her alms (LC III.42-45), and says nothing of the wood. Constantine's own letter (LC III.30) speaks of the "monument of his most holy Passion"; some see the cross there: D.
-- Helena as finder: first in Ambrose, 395; then in others, including Socrates (I.17) and Theodoret (I.17). The versions differ in detail. Egeria says only that the cross was found on the day kept as the feast (p. 95).
+- Helena as finder: first surviving in Ambrose, 395, and perhaps earlier in the lost history of Gelasius of Caesarea (reported by scholars, not opened); then in others, including Socrates (I.17) and Theodoret (I.17). The versions differ in detail. Egeria says only that the cross was found on the day kept as the feast (p. 95).
 - So: a relic honoured there by about 350. Helena's part: later. That it was the cross of Jesus cannot be shown.
 
 ## The Jews
@@ -95,10 +98,28 @@ AL confirms the pattern independently, with the exact readings.
 - **The preaching.** Cyril arms candidates "against heresies, against Jews, and Samaritans, and Gentiles" (Procat. 10); speaks of "the daring and wicked deeds of the Jews" (14.1); reproaches them at length (13.15). The Holy Week readings include Judas going to the Jews (p. 69).
 - We found no Jewish voice describing these visits. Rabbinic rules on mourning at the ruins fit the rites described (Attali).
 
+**Jerome sets the two peoples side by side.** The Jews lament the ruins of their Temple while the Lord's Resurrection (probably the Anastasis church) shines and the banner of the cross gleams from the Mount of Olives.
+
+## The people who lived there, and the guests
+
+- **The September dedication feast (E 48-49, pp. 95-6).** Eight days, linked with Solomon's dedication of the Temple. Monks from Mesopotamia, Syria, Egypt and the Thebaid; lay men and women from every province; forty or fifty bishops at the least. Whoever misses it without necessity "thinks that he has committed a very great sin".
+- **Melania the Elder** (Palladius 46): fifty virgins; for twenty-seven years she and Rufinus received visitors at their own expense.
+- **Adolius** (Palladius 43): sang on the Mount of Olives all night in snow and rain, then woke the monks with a knocker.
+- **Melania the Younger**, granddaughter of the Elder. Source: her *Life*, by Gerontius, a priest of her monastery (about 450), read in the German translation in the Bibliothek der Kirchenväter, https://bkv.unifr.ch/en/works/cpl-2211 (chapters 35, 36, 40, 41, 46, 48, 56). A great Roman heiress who had given her wealth away. In Jerusalem, from about 417, she lodged at the hospice by the Anastasis, gave the last of her money to those who cared for the poor, and "we decided to have our names put on the list of the poor and to live on alms like the beggars" (35). In the evening, when the church was shut, she stayed by the Cross until the psalm-singers went in (36). She built a house on the Mount of Olives for about ninety women, some of them from brothels (41); refused to be its head; woke them for the night prayers (46). When she wished to spare them, they told her they must leave out nothing of the service (48). In the winter of 437 she travelled home from Constantinople through snow, with one wish: to keep the Lord's Passion in Jerusalem (56). Died 439. P: an admiring life, but by someone who was there.
+
+## Changes and quarrels
+
+- 7 May, about 351: Cyril wrote to the emperor that a cross of light stood over Golgotha to the Mount of Olives, and that everyone ran to the church, "young and old, men and women, even the maidens from their rooms, local people and strangers, Christians and pagans". The city kept the day every year, and the letter was read (AL, Conybeare p. 525).
+- Cyril was deposed more than once. His quarrel with Acacius of Caesarea was over rank and over doctrine, each accusing the other (Sozomen IV.25).
+- Gregory was asked to confer with the heads of the Jerusalem churches because their affairs "were in confusion, and needed an arbiter".
+- In the 390s Jerome was in open quarrel with Bishop John over Origen. Letter 58 comes from those years and should be read with that in view.
+- The empress Eudocia came in 438 and enriched the churches (Socrates VII.47).
+- Juvenal's rise to patriarch and the revolt after Chalcedon (451) belong to other pieces.
+
 ## For and against pilgrimage
 
 - Gregory of Nyssa went on church business, about 381. "Before we saw Bethlehem we knew his being made man..., before we saw his grave we believed in his resurrection." "Change of place does not effect any drawing nearer unto God." He also argues that the journey endangers women's modesty and that Jerusalem was violent.
-- Jerome, writing for Paula and Eustochium (Letter 46), invites Marcella: Gauls, Britons, Armenians, Persians, people of India and Arabia, Egypt and more; "differing in speech, they are one in religion, and almost every nation has a choir of its own." Letter 58, to Paulinus: "What is praiseworthy is not to have been at Jerusalem but to have lived a good life while there"; the courts of heaven are as easy to reach from Britain as from Jerusalem.
+- Jerome, writing for Paula and Eustochium (Letter 46), invites Marcella: Gauls, Britons, Armenians, Persians, people of India and Arabia, Egypt and more; "differing in speech, they are one in religion, and almost every nation has a choir of its own." This is a letter of persuasion, not a census. Letter 58, to Paulinus: "What is praiseworthy is not to have been at Jerusalem but to have lived a good life while there"; the courts of heaven are as easy to reach from Britain as from Jerusalem.
 - Paula at the cross and the tomb (Letter 108.9).
 
 ## What was carried elsewhere
@@ -109,4 +130,6 @@ AL confirms the pattern independently, with the exact readings.
 
 ## Limits
 
-Most of the story is seen through one admiring visitor, one or two bishops and learned newcomers. The city's poor, its Syriac speakers and its nuns are visible, but we did not find their own words. The Jews are described here by Christians only.
+Most of the story is seen through one admiring visitor, one or two bishops and learned newcomers. **Quotations.** Wording in quotation marks above is often our own modern rendering, checked against the Latin or the published English. The Reference Brief gives the published wording.
+
+The city's poor, its Syriac speakers and its nuns are visible, but we did not find their own words. The Jews are described here by Christians only.
