@@ -2,7 +2,7 @@
 
 The Christians of Anatolia, about 240 to 315. This document goes with the film. Part 1 lists every picture, in order of appearance. Part 2 explains the maps. Part 3 gives the evidence for the history.
 
-Content note: this film speaks of war and captivity, and of Christians tortured and killed under persecution. None of it is shown. Part 3 of this document also discusses rape in war.
+Content note: this film speaks of war and captivity, and of Christians tortured and killed under persecution. None of it is shown.
 
 ## Part 1. The pictures
 
@@ -322,15 +322,6 @@ Coastlines and rivers come from Natural Earth (public domain). They are today’
 
 ## Part 3. The history
 
-### What the film leaves out of Gregory’s letter
-
-Gregory’s letter also speaks of the women whom the raiders had raped. The film does not. The passage is short and hard, and the film had no room to discuss it with the care it needs. It is in the full narrative from which the film was made, and this is what the letter says:
-
-- If a woman had been known before for loose living, she was to be suspected in captivity too, and people should not be quick to share their prayers with her.
-- If she had lived chastely, and above suspicion, Gregory cites the law in Deuteronomy 22 about a young woman attacked in the open country: “There is no sin in her that deserves death… and there was no one to help her.”
-
-Nothing that the women themselves said is in the letter. The table and notes below cover this passage along with the rest of the letter.
-
 ### Scope and dates
 
 These were several neighboring regional churches, not one movement with a founder. What the sources show them sharing: baptism in the name of Father, Son and Holy Spirit; the Scriptures of Israel read as their own; bishops who met across provinces; repentance as an ordered way back; and hope for the dead. What they do not show: any direct tie between Gregory of Pontus and the Phrygian villagers, or between Gregory and Methodius.
@@ -368,22 +359,21 @@ These were several neighboring regional churches, not one movement with a founde
 | 11 | The declaration of faith | CSLA E01879, Greek of the *Life of Gregory* §§28–33 | Later. Authorship doubtful (see “Questions the evidence leaves open”). |
 | 12 | The raids | Gregory, *Canonical Letter* I, V, VII | Contemporary. "In the 250s" is the usual dating; some put the letter in the early 260s. |
 | 13 | Food; no sacrifice to idols | *Letter* I | Contemporary |
-| 14 | The raped women (not in the film) | *Letter* I (Routh pp. 257–8) | Contemporary. Suspicion first, acquittal second, as in the letter. |
-| 15 | *Pleonexia*; Achan; put out of the church | *Letter* II–III; Joshua 7 | Contemporary. In the letter the expulsion comes before Achan. |
-| 16 | Finding and returning; "Boradoi and Goths to others" | *Letter* IV–V; Deuteronomy 22; Exodus 23 | Contemporary |
-| 17 | Escaped captives held; captives who joined the raiders | *Letter* VI–VII | Contemporary; reported to Gregory |
-| 18 | Euphrosynus; who is shut out and who is received | *Letter* V, VII–IX | Contemporary, and **prescribed**: the letter says what should be done, not what was done (see “How Gregory’s church judged”) |
-| 19 | Decius's order; Novatian; Phrygia | Socrates 4.28 (NPNF 2.2) | Fifth-century historian, notably fair to Novatians |
-| 20 | The yearly meeting in Cappadocia | Firmilian to Cyprian (256), ANF 5, Epistle 74 (= 75) §4 | Contemporary, in Latin. He gives two purposes: "to arrange those matters which are committed to our care", and to seek a remedy, through repentance, for "lapsed brethren" and those "wounded by the devil" after baptism. He does not link the meetings to Decius. He adds that the lapsed did not receive forgiveness "from us". |
-| 21 | The new prophets; no true baptism | Firmilian §§7, 19 | Contemporary but **hostile** to them. The ruling, made with many other bishops at Iconium, rejected all baptism outside their church. |
-| 22 | Origen on the risen body; wheat | Origen, *Against Celsus* 5.18–23; *On First Principles* 3.6.4 (ANF 4) | His own words (see “Questions the evidence leaves open”) |
-| 23 | Methodius: the same flesh must rise | *On the Resurrection*, ANF 6: Part I.2; Part III.12 | Contemporary, about 270–310 |
-| 23a | Why it will rise: Christ's flesh, death and resurrection | *On the Resurrection*, ANF 6 Part I.13; Greek ed. Bonwetsch 1917 | Contemporary. Greek checked (see “Questions the evidence leaves open”). |
-| 24 | The fig tree and the temple | Greek in Epiphanius, *Panarion* 64 (ed. Holl); ANF 6, Part I.5 | Contemporary. Greek checked. |
-| 25 | Thekla on baptism; "born a christ" | *Banquet* VIII.8, Greek ed. Bonwetsch 1917; ANF 6 | Contemporary. A literary scene; the speeches are his. |
-| 26 | "Death has been taken away" | *Banquet* XI.2, stanza 21, Greek checked | Contemporary |
-| 27 | The Phrygian town; the congregation | Eusebius 8.11.1 (Greek ed. Schwartz); Lactantius, *Divine Institutes* 5.11 (Latin ed. Brandt) | Two contemporary reports that differ (see “Questions the evidence leaves open”) |
-| 28 | Eugenius | W. M. Calder, *Journal of Roman Studies* 10 (1920), 42–59 | His own words, about 340. The governor was Diogenes, of Pisidia. Calder supposes he was an officer; the stone gives no rank. The last line follows Wilhelm's restoration, which Calder confirmed on the stone. |
+| 14 | *Pleonexia*; Achan; put out of the church | *Letter* II–III; Joshua 7 | Contemporary. In the letter the expulsion comes before Achan. |
+| 15 | Finding and returning; "Boradoi and Goths to others" | *Letter* IV–V; Deuteronomy 22; Exodus 23 | Contemporary |
+| 16 | Escaped captives held; captives who joined the raiders | *Letter* VI–VII | Contemporary; reported to Gregory |
+| 17 | Euphrosynus; who is shut out and who is received | *Letter* V, VII–IX | Contemporary, and **prescribed**: the letter says what should be done, not what was done (see “How Gregory’s church judged”) |
+| 18 | Decius's order; Novatian; Phrygia | Socrates 4.28 (NPNF 2.2) | Fifth-century historian, notably fair to Novatians |
+| 19 | The yearly meeting in Cappadocia | Firmilian to Cyprian (256), ANF 5, Epistle 74 (= 75) §4 | Contemporary, in Latin. He gives two purposes: "to arrange those matters which are committed to our care", and to seek a remedy, through repentance, for "lapsed brethren" and those "wounded by the devil" after baptism. He does not link the meetings to Decius. He adds that the lapsed did not receive forgiveness "from us". |
+| 20 | The new prophets; no true baptism | Firmilian §§7, 19 | Contemporary but **hostile** to them. The ruling, made with many other bishops at Iconium, rejected all baptism outside their church. |
+| 21 | Origen on the risen body; wheat | Origen, *Against Celsus* 5.18–23; *On First Principles* 3.6.4 (ANF 4) | His own words (see “Questions the evidence leaves open”) |
+| 22 | Methodius: the same flesh must rise | *On the Resurrection*, ANF 6: Part I.2; Part III.12 | Contemporary, about 270–310 |
+| 22a | Why it will rise: Christ's flesh, death and resurrection | *On the Resurrection*, ANF 6 Part I.13; Greek ed. Bonwetsch 1917 | Contemporary. Greek checked (see “Questions the evidence leaves open”). |
+| 23 | The fig tree and the temple | Greek in Epiphanius, *Panarion* 64 (ed. Holl); ANF 6, Part I.5 | Contemporary. Greek checked. |
+| 24 | Thekla on baptism; "born a christ" | *Banquet* VIII.8, Greek ed. Bonwetsch 1917; ANF 6 | Contemporary. A literary scene; the speeches are his. |
+| 25 | "Death has been taken away" | *Banquet* XI.2, stanza 21, Greek checked | Contemporary |
+| 26 | The Phrygian town; the congregation | Eusebius 8.11.1 (Greek ed. Schwartz); Lactantius, *Divine Institutes* 5.11 (Latin ed. Brandt) | Two contemporary reports that differ (see “Questions the evidence leaves open”) |
+| 27 | Eugenius | W. M. Calder, *Journal of Roman Studies* 10 (1920), 42–59 | His own words, about 340. The governor was Diogenes, of Pisidia. Calder supposes he was an officer; the stone gives no rank. The last line follows Wilhelm's restoration, which Calder confirmed on the stone. |
 
 ### Questions the evidence leaves open
 
@@ -437,7 +427,6 @@ See B. Doherty, "Under the Judgement of the Living God", *Religions* 15 (2024) 7
 - **Exclusion** has degrees: from the prayers, from listening too, or from the church altogether.
 - **Restoration to communion** is not described. An eleventh canon that lists every stage is missing from Routh's text and is widely judged a later addition. We do not use it.
 - **Euphrosynus** is called ἀδελφὸν καὶ συγγέροντα (V). The second word means "fellow old man" or "fellow elder". Routh's note leaves open whether it speaks of age or of office, and observes that Gregory was hardly yet old. The narrative says only "a brother".
-- Gregory's suspicion of some of the raped women rests on their earlier reputation. The Greek speaks of a settled habit of sexual immorality.
 
 ### Words from their world
 
@@ -462,7 +451,6 @@ Wording marked *modernized* is our own rewording of the published translation, c
 | "undying and unharmed" | ANF: "uninjured and immortal"; ἀθάνατος καὶ ἀπήμων | Our translation from the Greek |
 | "Death has been taken away" | ANF: "death has been taken away"; θάνατος ἡρέθη | Exact |
 | "a hammer, a spindle and a comb" | MAMA XI 85: "hammer and bill-hook; … spindle, distaff and comb" | Selection |
-| (not in the film) "There is no sin in her that deserves death… and there was no one to help her" | ANF: "there is in the damsel no sin worthy of death… and there was none to help her" | Modernized; Greek checked |
 | "Boradoi and Goths to others" | ANF: "Boradi and Goths to others" | Greek spelling of the name |
 | "forgetting that they were people of Pontus, and Christians" | ANF: "forgetting that they were from Pontus, and Christians" | Modernized; Greek checked |
 | "those who are turning back" | ANF: "the repentant" | Our translation from the Greek |
@@ -471,6 +459,7 @@ Wording marked *modernized* is our own rewording of the published translation, c
 
 ### Left out, and why
 
+- **The women raped in the raids.** Gregory’s letter also discusses them (canon 1). The film leaves this out, because it could not treat it with the care it needs.
 - **Virginity, marriage and the bridal refrain.** Virginity matters in Methodius, whose *Banquet* ranks it above marriage.
 - **The petition of the Lycians and Pamphylians** (OGIS 569, from Arycanda, 311 or 312): it asks three emperors, Maximinus first, with Constantine and Licinius, to forbid "the hateful practice of the atheists" (τῆς τῶν ἀθέων ἀπεχθοῦς ἐπιτηδεύσεως). Partly restored. Eusebius (9.4) says governors encouraged such requests. Omitted for proportion.
 - **Gregory's burial in a borrowed grave** (*Life* §95): later memory, and CSLA prints the speech between daggers, marking the Greek as doubtful.
