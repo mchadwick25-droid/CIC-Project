@@ -9,7 +9,7 @@
 **The story in brief.** In 1722 a linen dealer, Friedrich Kühnel, rides past some refugees building a house and likes what he hears. He builds beside them, at Herrnhut. In 1727 his wife dies in great joy, and his daughter Susanna, eleven, prays for three nights to know what her mother knew. The children of the village are awakened after her. Then her father turns against the place. He keeps her from the meetings, sells his house, and takes her away. In 1733 he comes back, dying, with Susanna beside him.
 
 **Ways in**
-1. **The man on the road, 1722 (recommended).** "What are you building?" "A house in which the glory of God is to be revealed." "Have you anything to build it with?" "No." "Then it will go. I should like to build there myself." It is short, true to the sources and slightly funny, and he will be carried back into that village at the end.
+1. **The man on the road, 1722 (recommended).** "What are you building?" "A house in which the glory of God is to be revealed." "Have you anything to build it with?" "No." "Then it will go. I should like to build there myself." It is short, true to the sources and slightly funny, and he will be brought back into that village at the end.
 2. **The boys under the roof, 1727.** Hearing Susanna pray in the garden. It stays, in the middle.
 3. **The window.** A girl climbs out at night because a friend is singing outside. Irresistible, but it needs explaining first.
 
