@@ -53,7 +53,7 @@ A companion to the narrative. It records where each claim comes from, how firm i
 | Breslau: crowds, the church, marbles and balls, the minister. London says only "the Rector"; that he was Lutheran is inferred from the children's having been baptized in his church. The narrative leaves out a chorister tried first, who "shewed but little Devotion" | London pp. 15–17. The letter is headed 24 February but runs on to 6 March, so more than one letter may be joined | One report. London pp. 18–19 gives a second, shorter account |
 | Scharff's arguments and closing words | Scharff pp. 11, 23, 24–26, 31–37, 40 | Firm |
 | Six new churches, Hirschberg among them, settled 8 February 1709 | Zeller S. 32–36; Metasch pp. 5, 9: five were conceded in October 1708, then Hirschberg's as a sixth | Firm |
-| The Lutherans' gift and loan: 12,600 and 100,000 gulden | Zapke pp. 13–14, 63–64, itemized from the church's own chronicle. Gifts to officials too, including 1,680 gulden to each of the two commissioners of 22 April | Good; one source, read in Polish translation. The loan ran four years, at interest |
+| The Lutherans' gift and loan: 12,600 and 100,000 gulden | Zapke pp. 13–14, 63–64, itemized from the church's own chronicle; a second account gives 13,500 for the gift. Gifts to officials too, including 1,680 gulden to each of the two commissioners of 22 April | Good; one source, read in Polish translation. The loan ran four years, at interest |
 | 22 April 1709: eagle, crowd singing, tent, Scharff invited, his text, eight baptisms | Zeller S. 40–46 | Firm; Zeller was there |
 
 ## Quotations: published wording and ours
@@ -137,3 +137,11 @@ The *Gründliche Nachricht* (1708) and Neumann's opinion in German could not be 
 ## Pictures
 
 Wikimedia Commons lists as free to use an engraving of the children in a circle ("1708. Betende Kinder Schlesien.jpg") and a square medal of 1707 ("Betende Kinderseite Klippe 1707.jpg"). Neither image has yet been seen. The Hirschberg church, built 1709 to 1718, still stands in Jelenia Góra and is now Catholic.
+
+## Plaques and places to see
+
+Mark knows of church plaques in the area that tell parts of this story. An online search found these; an inscription is a later memory, to be checked against the older sources.
+
+- **The preaching stone above Karpacz** (the Arnsdorf *Predigerstein*, on the old path from Brückenberg towards Arnsdorf, near the Wang church). In 1917 a railing and a plaque were put up, giving the dates of the main edicts against the bush preachers (Arnsdorf p. 209, from *Der Wanderer im Riesengebirge*, 1 January 1918). Whether the plaque survives is not known. The *Pfarrstein* near Voigtsdorf once had an inscription saying the Protestants of the valley worshipped there in hiding (Arnsdorf p. 17).
+- **Holy Cross church, Jelenia Góra.** An account of the 1718 dedication, reprinted by Junker, says the eagle set up on 22 April 1709 was still kept above the altar when it was written (jbc.jelenia-gora.pl, Content/43707). It also confirms the hymn, the tent, Scharff and the eight baptisms, and gives the town's gift as 13,500 gulden, against 12,600 in Zapke. Whether the eagle is there today is not known. The outer wall has a memorial to Pastor Gottlob Adolph, killed in the pulpit by lightning in 1745.
+- **The praying children.** No plaque to them was found online, in Szprotawa, Jelenia Góra or elsewhere. That does not mean there is none.
