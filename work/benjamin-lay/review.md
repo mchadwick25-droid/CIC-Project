@@ -22,3 +22,5 @@ Verified by the reviewer: Lay, Hunt, Rush, Vaux, Woolman and the 1843 Statement 
 
 ## Fresh first-time reader
 **Sound; belongs beside the benchmarks.** Would remember the beating and the worse thieves, "But we, alas, are parted!", and "three of age, and five minors". Four repairs, all made: "labour" in the last lines could be heard as the work of the enslaved; the friend's news clashed with the rule just described; 1758 was undated; "others" was unclear. The 1777 report was added to research.md.
+
+**Reviewer, final wording:** ready. All four changes hold against the sources.
