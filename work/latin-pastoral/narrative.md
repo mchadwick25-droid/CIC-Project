@@ -10,9 +10,9 @@ The church in Carthage gave a hundred thousand sesterces, clergy and people toge
 
 These were Africans under Rome. Some spoke Greek and some spoke Punic, but they wrote mostly in Latin. In 180 a group of them, women and men, had stood before the governor in Carthage. He asked what they had in their box. "Books," said one of them, "and letters of Paul, a just man." Sentenced to death, they answered, "*Deo gratias*," thanks be to God.
 
-Some twenty years later Tertullian of Carthage was writing about God in Latin words that Christians would use for centuries. God was a *trinitas*: Father, Son and Holy Spirit, three, yet "of one substance," because there is one God. Baptism was a *sacramentum*. To a Roman, that could be the oath a soldier swore. Christians were sworn to worship one God and no other. "Serving under this oath," he wrote, "I am challenged by the enemy."
+Some thirty years later Tertullian of Carthage was writing about God in Latin words that Christians would use for centuries. God was a *trinitas*: Father, Son and Holy Spirit, three, yet "of one substance," because there is one God. Baptism was a *sacramentum*. To a Roman, that could be the oath a soldier swore. Christians were sworn to worship one God and no other. "Serving under this oath," he wrote, "I am challenged by the enemy."
 
-Half a century later this church chose Cyprian. He was not long baptized when a crowd besieged his house, wanting him for their bishop. He taught them to notice how Jesus had told them to pray. No one says, "*My* Father." "We pray not for one, but for the whole people," he said, "because we, the whole people, are one." The bread on the altar showed it. Many grains are gathered, and ground, and mixed together, and they become one loaf.
+A generation after him, this church chose Cyprian. He was not long baptized when a crowd besieged his house, wanting him for their bishop. He taught them to notice how Jesus had told them to pray. No one says, "*My* Father." "We pray not for one, but for the whole people," he said, "because we, the whole people, are one." The bread on the altar showed it. Many grains are gathered, and ground, and mixed together, and they become one loaf.
 
 One bishop thought that a baby should not be baptized before the eighth day. People shrank, he said, from kissing a child so new. Cyprian and the bishops meeting with him, sixty-six of them, disagreed. God's grace must not be refused to anyone who is born. The child had done no wrong; what was forgiven it was the sin of another, of Adam. And in kissing a newborn, they said, we should think of the hands of God, still fresh upon it.
 
@@ -20,7 +20,7 @@ Baptism was a new birth, Cyprian taught, and the Church was the mother. "You can
 
 In 258 the Roman governor had him arrested. The people stayed all night in the street outside the house where he was held. When he was sentenced to death they said, "Let us be beheaded with him!" That night they carried his body to its grave with candles and torches.
 
-Nearly fifty years later the emperors ordered the Scriptures to be given up and burned. In Carthage a man named Emeritus, who had let Christians meet in his house, was asked under torture whether he had any there. "I have them," he said, "but in my heart."
+Nearly fifty years later the emperors ordered the Scriptures to be given up and burned. An account handed down by one side in the quarrel that followed tells of a man named Emeritus, who had let Christians meet in his house. In Carthage he was asked under torture whether he had any Scriptures at home. "I have them," he said, "but in my heart."
 
 Others, clergy among them, handed the books over. They were called *traditores*: those who hand over, the betrayers.
 
@@ -34,7 +34,7 @@ Both sides claimed Cyprian. He had allowed no baptism outside the Church, said t
 
 At Hippo, a port to the west, each side had its church. In 391 the people opposed to the Donatists, who called themselves Catholics, laid hands on a newcomer, a teacher named Augustine, and brought him in tears to be made a priest. Later he was their bishop.
 
-They did not always agree with him. Every year they feasted in the church, eating and drinking, in memory of a bishop of long ago. They called it *Laetitia*, "joy." In 395 Augustine, still a priest, preached against it until he and they were weeping. Next morning some were still complaining. "Why now?" they asked. "Were they not Christians, who allowed it before?" He talked with them and won them over. That evening, when the clergy had gone, a crowd of men and women stayed on in the church, singing, until the light failed.
+They did not always agree with him. Every year they feasted in the church, eating and drinking, in memory of a bishop of long ago. They called it *Laetitia*, "joy." Augustine, still a priest, said that they ate and drank to excess, and in 395 he preached against it until he and they were weeping. Next morning some were still complaining. "Why now?" they asked. "Were they not Christians, who allowed it before?" He talked with them and, by his own account, won them over. That evening, when the clergy had gone, a crowd of men and women stayed on in the church, singing, until the light failed.
 
 Many in the country around spoke Punic, the old language of Carthage. Augustine admired the names that Punic Christians gave the sacraments. Baptism they called simply "salvation." The bread of the altar they called "life."
 

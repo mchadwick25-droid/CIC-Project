@@ -41,3 +41,9 @@ A new reviewer, given Mark's revision requests but not the earlier review, repor
 | Petilian's complaint about omitted words | Section numbers confirmed: *Answer to Petilian* 3.15.18, 3.18.21, 3.20.23 |
 
 Final verification: "Five one-line repairs, then ready ... If you use the wordings below exactly, I don't need to see it again." All five were made in those words. One further cut was made afterwards for length and has not been seen by the reviewer: Tertullian's sentence on the monthly gift.
+
+# Check of the finishing refinements
+
+"Ready for recording once two linked phrases of dating are repaired." The dating phrases ("some thirty years later", "a generation after him"), the optional "ate and drank to excess", and three corrections to the Brief were made in the reviewer's wording. One Latin pronunciation system was chosen.
+
+Not verified by the reviewer: pronunciations against dictionaries, Tilley's dating of the *Acts*, and the Orange, Calvin and Trent references. The writer opened the three last in the Library (NPNF 5 introductory essay; Beveridge 1845, vol. 3; Waterworth 1848).
