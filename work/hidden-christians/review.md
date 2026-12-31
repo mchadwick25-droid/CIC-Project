@@ -103,3 +103,71 @@ I read the research and settled my own view before opening plan.md. I have not o
 - *Structural:* all five accepted. 1945 stays out. The white cloth and the pond are cut (Brief only).
 - *Essential context:* AP's two reasons added to the research, checked against the article, which the writer had read in full.
 
+## Stage 3. First-draft reviews
+
+Both reviewed the draft of 1,111 words (commit e25b34bf).
+
+### Reviewer A. First-time reader and documentary editor
+
+**Given:** the narrative alone; then, after recording a first impression, the standard, the benchmarks, `research.md` and `reference-brief.md`. **Withheld:** the plan, the earlier reviews, the writer's reasoning.
+
+**Verdict:** It works. I followed one story, was moved by it, and would share it. It needs local repairs, not a rewrite.
+
+**First impression (before opening anything else).** *Story:* Villagers who kept Christianity secretly for two centuries reveal themselves to a priest, stop hiding, are broken and exiled, return, and buy the house where they were made to trample Christ. *Following:* the village of Urakami, through the woman at the altar, then Zen'emon, then Sada. *At stake:* whether faith can stay inside the heart, and whether one person can have it alone. *Why they acted:* the priest's arrival made hiding feel wrong; the rulers feared a foreign loyalty. *What changed:* secrecy ended at great cost, the ban notices came down, and the community divided. *Why it mattered:* outwardly denying what you believe had been survivable for generations, then became unbearable. *Remember most:* "The same heart as you"; the laughing return; "only inside my heart"; listening for breath in the dark; the house. *Confused:* where Zen'emon had gone; where the exiles were sent; whether he and Sada lived. *Attention weakened:* the burial paragraph, and the "Around Nagasaki" paragraph just before the end. *Tell a friend:* "They bought the house where they'd been forced to step on Christ, took out the walls, and held Mass in it." *Share it?* Yes. The ending is earned, and nobody tells me what to feel.
+
+**Where comprehension or attention slips**
+
+1. "Now there was a priest… They were no longer hiding." The hardest stretch. Crowds, police, night visits, burial law, an old custom and a mass sign-up arrive together. "Its priest" and "him" mean the Buddhist priest, just after "a priest" meant the French one. Say "the Buddhist priest" each time. "Put down their names" needs its object: names to what?
+2. "Zen'emon had already gone." By ear this could mean released, fled or dead. Say that he and other leaders had been sent into exile earlier.
+3. "They would be sent away, all of them." We never hear where. A phrase would do: "to some twenty domains across Japan."
+4. "In the end all of them gave up their faith except one… The others were let go." Clear enough, but the speaker of the next quotation is only "one young man," so Zen'emon's return a paragraph later takes a moment to place.
+5. "Within months that government had fallen." "That government" has been only a governor until now. "Within months the Shogun's government had fallen" is clearer.
+6. "Around Nagasaki, many of the hidden Christians now joined…" This jumps from 1873 to "not long ago" and then back to 1880. It is the one real break in time, and it falls just before the ending.
+
+*Aloud:* The short sentences suit the voice, but runs of "They…" and "He…" become monotonous in the hiding and burial paragraphs. I found no habitual AI phrasing. Attribution is light and well placed.
+
+**After the supporting materials.** The treading reads as current in 1865; the Brief says it ended in Nagasaki in 1857; add "until eight years before." "They had a white china figure" generalizes one figure recorded among the calendar keeper's belongings; "one of them had" is safer. Sada's children: research.md gives her four daughters; the narrative shows three; check this. The farmer's position is softened: he also said, "We are not doing this to worship Jesus or Mary"; "I'm not a Christian" carries most of that, so this is optional. A lost word: they called the exile *tabi*, the journey; "They called it the journey" would also help with item 3. Rightly left out: the three signs, the prophecy, the frozen pond, and 1945.
+
+*Beside the benchmarks?* Yes, once items 1, 2 and the treading date are fixed. It meets people through their own words as fully as the benchmarks do, and is easier to follow on first hearing. It has less of the benchmarks' inner theological world, though *konchirisan* does real work there.
+
+**Length.** The extra 110 words are mostly justified: the hiding, Zen'emon's exchange, Sada and the house are all essential. I would still trim about 50 words, which roughly pays for the clarifications: tighten "Then its rulers had come to fear them… driven them out"; cut "They came to him in crowds, and then, when the police watched the church, by night" to "They came to him by night"; cut "He recites the old prayers, with the Latin that he does not understand," as the Latin has already been mentioned; keep "Many found other people farming their fields." Do not cut further to reach 1,000. Protect the opening scene, the governor's exchange, Sada's speech and the last paragraph as they stand.
+
+### Reviewer B. Historical and editorial integrity (this branch's `reviewer`)
+
+**Given:** the assignment, the standard, the benchmarks, the narrative, Brief, research and sources. **Withheld:** the plan, the earlier reviews, the writer's reasoning.
+
+**Verdict:** needs local corrections, not redevelopment. The structure and storyline hold. The voices are real, the translations are sound, and it belongs near the benchmarks. I found no invention. Several places would mislead a listener.
+
+**Corrections needed**
+
+1. *The treading is left running into 1865 (most serious).* "And once a year every one of them… had to tread" is followed directly by "Now there was a priest." Parish §7 says the last treading in Nagasaki was in 1857, eight years earlier. The Brief states this, but the narrative does not. A listener will think these people trod that very year. One clause fixes it, such as "until eight years before."
+2. *"The others were let go" implies that Zen'emon stayed in prison.* "The governor of Nagasaki sent for him" then sounds like a summons from a cell. M2 55–62: he had been released. He was at home, ill and covered in sores, when officers fetched him by night, and he was taken home before dawn. The hatenadiary page says he was freed after 80 days and summoned about a month later. Suggest: "Zen'emon too was sent home at last", then the summons.
+3. *"He wrote, as if she were afraid that the walls would hear" is not shown to be Petitjean's.* The phrase is in Marnas's own narration (M1 488), outside the quotation marks. Marnas says he drew on both letters. It is not in Launay's printing of the 22 March letter (457) or in the Japanese extract of the 18 March letter. The Brief itself credits "Marnas's telling." Remove "he wrote", or attribute only the low voice, which Launay has. The Brief also says the narrative "follows the letter written the next day." In fact the kneeling and low voice come from the other letter or Marnas. Call it a composite.
+4. *"The emperor is your parent, its officials told the Christians" is generalised and misplaced.* The source is one official at Tsuwano, speaking to Zen'emon's group already in exile. Placed before the January 1870 summons, it sounds like something said to the village at home. Suggest: "an official told Zen'emon, in exile", which also makes "Zen'emon had already gone" clearer.
+5. *The priests' terms are softened.* "The priests wanted them to be baptized again" is weaker than AP, which says priests "refused to recognize them as real Christians unless" they were rebaptized and gave up the altars. The refusal explains why people stayed apart. Without it, their choice looks like mere reluctance.
+
+**Smaller points**
+
+6. *Those who kept their own way are thinly drawn.* They are represented only by what the farmer is not and does not understand. In the same AP passage Tanimoto says the prayers are also meant to "ask our ancestors to protect us, to protect our daily lives." That says what the practice is for, in his own terms, and should go in. AP also says he mostly understands the Japanese; only the Latin is opaque. The narrative is accurate here. He lives on Ikitsuki, an island in Hirado, not near Urakami. "On an island to the north" would help.
+7. *Sada's stable.* "Walked out through the snow… She was locked in a stable" joins January to June 1870. In between she was held in temples. Add "that summer" or "later."
+8. *Jinzaburō's reason is cut.* His next sentence says that "by the power of God and Santa Maria" he returned to God, and that he then went about urging others. The Brief has the first half. A few words would restore his own account of the turn and echo the first scene.
+9. *"Where is Santa Maria?"* Both sources ask for her image (*gozō*; "l'image de Sainte Marie"). The shortening is natural, but note it in the Brief.
+10. *"He had brothers, and neighbours."* The Japanese has "parents, brothers." Optional.
+
+**Translations checked against the originals.** Jinzaburō: accurate, including "nowhere to put this one body of mine." Zen'emon: 心の内ばかりで信ずることかないません is rightly "I cannot believe only inside my heart." The refusal of leave for his household alone is also right. Sada: accurate and suitably plain. French of 17 March: accurate, including the laughter and "the same heart as we do."
+
+**Verified.** 17 March: date, number of people, shut door, order of events (M1 487–490; Launay 457–458; pauline.or.jp). Hidden life: calendar keeper, baptizers, the white figure, treading by infants, *konchirisan* and its link with treading, the counter-prayer at funerals (Parish §§5–8); the 1603 contrition treatise (M1 513–514). 1867: the burial dispute and about 700 families (M1 609–616); 68 arrested, later 83 held; beam torture and general recantation (M2 52–55; Tsuwano page). Exile and return: the headman's yard; 3,404 exiled and 660 dead (M2 270); lost fields (M2 271). 1880: sale, dead headman, poor widow, partitions removed, 1,500 at Mass (M2 429–431). AP: both quotations are exact (KSAT copy).
+
+**Not verified.** I did not open Petitjean's original letters, the full memoir editions, the 1856 record, Burkman, or sources for the 1945 and 1950/2017 figures. The governor's private talk with Zen'emon I saw only in secondary quotations of the memoir (hatenadiary; ja.wikipedia).
+
+**Whole picture, words and length.** *Fairness:* the officials get a fair hearing, those who gave way are not shamed, and nobody is measured against Rome apart from the softening in point 5. The final scene is Catholic, which suits Urakami, so point 6 matters for balance. *Uncertainty:* the ban was not formally repealed in 1873; the narrative's wording is properly careful. *Words:* "the same heart," "the time of sorrow" and *konchirisan* are well placed and clear on first hearing. No more are needed. *Interpretation:* almost none by the narrator. "They were no longer hiding" is fairly supported: M1's chapter summary (609) says they went openly to the church. *Length:* about 1,110 words is justified. Arrest, return, exile and those who stayed apart are all essential, and I found no paragraph to cut. The corrections add perhaps 40–60 words, which is acceptable. *Sharing test:* likely passes. The laughter, Jinzaburō in the hills, Zen'emon's answer, the dark stable and the headman's house all stay in the mind. This is a judgment from reading, not a listening test. After revision, recheck points 1–5 against the final wording, and update the Brief for 3, 4 and 9.
+
+### What was done
+
+- *Historical corrections, accepted:* B1 (and A), B2, B3, B4, B5, B7, B9; the white figure is now one keeper's.
+- *Essential context, accepted:* B6, the farmer's own purpose, and that he lives on one of the islands; B8, the young man's reason.
+- *Accessibility, accepted:* A1, A2, A3, A5; "the journey."
+- *Sada's daughters:* her introduction gives four; her own words put three on the road. The narrative says "two of her daughters … and another."
+- *Declined:* A6, moving the time jump. The plan reviewer placed it there, the return is marked "In Urakami, in 1880," and moving it later would end the story elsewhere. B10, "parents": his parents' situation is not otherwise known to us; the Brief gives the full words.
+- *Structure:* unchanged, so no new first-time reader was asked.
+

@@ -16,12 +16,12 @@ Firm: more than one good source, or a source close to the event. Single: one sou
 |---|---|---|
 | Friday 17 March, about 12:30, 12 to 15 people, shut door | Petitjean, both letters (M1 487–488; Launay, *Histoire générale*, vol. 3, 457; Yūki, *Nihon to Bachikan*, extract at pauline.or.jp) | Firm |
 | Church blessed 19 February 1865, for foreigners; treaty of 1858 | Launay 457; Parish, kirisitanhuku | Firm |
-| "The same heart as you"; hand on breast; low voice; "as if she feared the walls" | Same letters | Firm for the sentence. Accounts differ on who spoke: see below |
+| "The same heart as you"; hand on breast; low voice | Same letters; the low voice from the second | Firm for the sentence. Accounts differ on who spoke: see below |
 | Santa Maria; footsteps; laughter | M1 488–490; footsteps also Launay 458 | Firm |
 | The ban, and rulers' fear of a foreign power | Parish, kinkyoujidai1; standard history | Firm |
 | Calendar keeper, baptizer | M1 503–507, 513; Parish §5 | Firm. The founding story is late |
 | "The time of sorrow" (*kanashimi no setsu*) | M1 489 | Firm |
-| White figure called Santa Maria | Magistrates' record of what the calendar keeper Kichizō owned, 1856, cited in Parish §§5–6 | Good; record not opened |
+| One calendar keeper's white figure, called Santa Maria | Magistrates' record of what Kichizō, the last keeper, owned, 1856, cited in Parish §§5–6 | Good; record not opened |
 | Yearly treading, babies included, at the headman's house | Parish §7; M2 430 | Firm. Ended in Nagasaki in 1857, eight years before the story opens |
 | Some refused and were tortured; most trod | M2 430; Parish §7 | Firm in general; no figures |
 | *Konchirisan* after treading | Parish §7; booklet, M1 513–514 | Booklet firm; the link with treading is Parish tradition |
@@ -31,13 +31,16 @@ Firm: more than one good source, or a source close to the event. Single: one sou
 | Hung from a beam and beaten | Jinzaburō: six, whom he names, suffered it, and fear of it broke the rest | Good |
 | The young man in the hills | Jinzaburō's memoir | His own words |
 | "I cannot believe only inside my heart"; leave for his household | Zen'emon's memoir | Single and later. An account he dictated soon after has the official's proposal (M2 61), but not this reply. Marnas dates the meeting 18 November 1867 and calls the official the Shogun's envoy; the memoir names the governor, Kawazu |
-| "The emperor is your parent" | Zen'emon's memoir, at Tsuwano, 1868–1869 | Single |
+| "The emperor is your parent" | Zen'emon's memoir: an official at Tsuwano, to the first exiles, 1868–1869. Abridged | Single |
 | Headman's yard; all to be sent away | M2 430; Parish, hukugohaku1. On 5 January the heads of households had been called to the government office; the families followed | Firm |
 | Over 3,000 exiled; over 600 dead | Petitjean's survey 3,404 and 660 (M2 268–270); Parish 3,394 and 613 | Firm as rounded |
-| Sada's account | Her own, Parish, hukugohaku1. Exiled to Wakayama | Her own words |
+| Sada's account | Her own, Parish, hukugohaku1. Exiled to Wakayama, first held in temples, in the stable from the sixth month of 1870 to the next January. The introduction gives her four daughters; she mentions three on the road | Her own words |
 | Notices down, 24 February 1873; foreign protest | M2 255; Burkman, *Japanese Journal of Religious Studies* 1 (1974), 204–205 | Firm |
 | Fields lost | M2 271 | Firm |
-| Priests' conditions; the farmer's words | Associated Press, 4 June 2025 (Tanimoto Masatsugu, Ikitsuki) | Firm for his words |
+| Young man's return "by the power of God and Santa Maria" | Jinzaburō's memoir | His own words |
+| Zen'emon sent home, then fetched by night | M2 55–62; memoir | Firm |
+| "The journey" (*tabi*) | Parish, hukugohaku1 | Firm |
+| Priests' conditions; the farmer's words | Associated Press, 4 June 2025 (Tanimoto Masatsugu, Ikitsuki, an island north of Nagasaki) | Firm for his words |
 | House sold; Christians buy it, 4 June 1880; first Mass 15 August, 1,500 present | M2 429–431 | Single, near in time |
 
 ## Where the accounts of 17 March differ
@@ -46,7 +49,7 @@ Firm: more than one good source, or a source close to the event. Single: one sou
 - **22 March, to Paris** (as printed in the *Annales* and Launay): three women of 50 to 60 kneel, and all three "say to me": *Notre cœur à tous qui sommes ici ne diffère point du vôtre*.
 - **Marnas** joins them: three kneel, one speaks: *Notre cœur à nous tous, qui sommes ici, est le même que le vôtre*.
 
-The narrative follows the letter written the next day, and takes "afraid that the walls would hear" from Marnas's telling. The much-quoted *Watashi no mune, anata no mune to onaji* is a later Japanese form; Petitjean gives the sentence in French. The name often given to the woman, Isabelina Yuri, comes from Japanese parish tradition.
+The narrative is a composite. One woman, who both speaks and asks for Santa Maria, is from the letter of 18 March; the kneeling and the low voice are from that of 22 March; the scattering and laughter from Marnas and Launay. The sources ask for the *image* of Santa Maria (*gozō*); we shorten the question. "As if she feared that the walls would hear," often repeated, is in Marnas's own narration and is not used. The much-quoted *Watashi no mune, anata no mune to onaji* is a later Japanese form; Petitjean gives the sentence in French. The name often given to the woman, Isabelina Yuri, comes from Japanese parish tradition.
 
 "The same heart" was a phrase these people used of one another (M1 490, 493, 509).
 
@@ -94,4 +97,4 @@ No interpretive lexicon for this tradition is held in the Library.
 
 ## Rights
 
-Marnas, Launay: public domain. Memoirs: words out of copyright, printed editions not; short quotation in our own translation. AP: in copyright, two sentences quoted with credit.
+Marnas, Launay: public domain. Memoirs: words out of copyright, printed editions not; short quotation in our own translation. AP: in copyright, three short passages quoted with credit.
