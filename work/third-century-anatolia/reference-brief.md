@@ -1,6 +1,6 @@
 # Reference Brief: The Church and My Family
 
-*The Christians of Anatolia, about 240 to 315. Companion to `narrative.md`, first draft.*
+*The Christians of Anatolia, about 240 to 315. Companion to the final text of `narrative.md`.*
 
 ## 1. Scope and dates
 
@@ -28,8 +28,8 @@ These were several neighbouring regional churches, not one movement with a found
 |---|---|---|---|
 | 1 | Aurelia Julia's stone; "Christians" | MAMA XI 122, territory of Akmoneia. Year 338 of the Sullan era = 253/4 | Contemporary. Her father Aurelius Julius, mother Beroneikiane, child Severus, daughter-in-law Moundane. The father's name and the word "mother" are partly restored. The first editor read the year differently; Rigsby's reading is followed. The stone says "my sweetest child"; Severus is a man's name, hence "her son". |
 | 2 | Shared graveyards | Anderson p. 197 (Ai-Kuruk, upper Tembris valley) | Christian and pagan stones dug up together. This is one graveyard; Anderson adds that he saw no reason to think these stones stood in private cemeteries. |
-| 3 | Paithos and the carved tools | MAMA XI 85, Sebaste | Contemporary, third century. He alone is called Christian. |
-| 4 | Symphoros and his "sleeping place" | Ramsay no. 375, p. 530, checked against a scan. Year 345 = 260/1 | Contemporary. Found at Aidan, in the district of Eumeneia. |
+| 3 | Paithos and the carved tools | MAMA XI 85, Sebaste | Contemporary, third century. He alone is called Christian. The stone also shows a billhook and a distaff. |
+| 4 | Symphoros and his "sleeping place" | Ramsay no. 375, p. 530, checked against a scan. Year 345 = 260/1 | Contemporary. Found at Aidan, in the district of Eumeneia. Ramsay (p. 517 and no. 445) takes *koimeterion* as a strictly Christian term that came into use during the third century: hence "as Christians there had begun to do". |
 | 5 | "with the living God, both now and on the day of judgment" | Ramsay nos. 353–4 | Contemporary, third century (section 5) |
 | 6 | Gregory's boyhood; "the word of salvation and truth"; the true sun | *Address to Origen* V.50 and VI.78, Greek ed. Koetschau 1894; ANF 6 | Contemporary, his own words. He adds that it was "by force rather than of my own will". |
 | 7 | Christ in the speech of thanks | *Address* IV.35–36, Greek checked | Contemporary. "Healer of our weakness": he heals it "in this too", that is, in giving thanks. The speech names him Word, Only-begotten and Saviour; it does not use the name Christ. |
@@ -45,14 +45,15 @@ These were several neighbouring regional churches, not one movement with a found
 | 17 | Escaped captives held; captives who joined the raiders | *Letter* VI–VII | Contemporary; reported to Gregory |
 | 18 | Euphrosynus; who is shut out and who is received | *Letter* V, VII–IX | Contemporary, and **prescribed**: the letter says what should be done, not what was done (section 6) |
 | 19 | Decius's order; Novatian; Phrygia | Socrates 4.28 (NPNF 2.2) | Fifth-century historian, notably fair to Novatians |
-| 20 | The yearly meeting in Cappadocia | Firmilian to Cyprian (256), ANF 5, Epistle 74 (= 75) §4 | Contemporary, in Latin. He adds that the lapsed did not receive forgiveness "from us". |
+| 20 | The yearly meeting in Cappadocia | Firmilian to Cyprian (256), ANF 5, Epistle 74 (= 75) §4 | Contemporary, in Latin. He gives two purposes: "to arrange those matters which are committed to our care", and to seek a remedy, through repentance, for "lapsed brethren" and those "wounded by the devil" after baptism. He does not link the meetings to Decius. He adds that the lapsed did not receive forgiveness "from us". |
 | 21 | The new prophets; no true baptism | Firmilian §§7, 19 | Contemporary but **hostile** to them. The ruling, made with many other bishops at Iconium, rejected all baptism outside their church. |
 | 22 | Origen on the risen body; wheat | Origen, *Against Celsus* 5.18–23; *On First Principles* 3.6.4 (ANF 4) | His own words (section 4) |
-| 23 | Methodius: the same flesh; soul and body | *On the Resurrection*, ANF 6: Part I.2, I.11; Part III.4, 12 | Contemporary, about 270–310 |
+| 23 | Methodius: the same flesh must rise | *On the Resurrection*, ANF 6: Part I.2; Part III.12 | Contemporary, about 270–310 |
+| 23a | Why it will rise: Christ's flesh, death and resurrection | *On the Resurrection*, ANF 6 Part I.13; Greek ed. Bonwetsch 1917 | Contemporary. Greek checked (section 4). |
 | 24 | The fig tree and the temple | Greek in Epiphanius, *Panarion* 64 (ed. Holl, Library copy); ANF 6, Part I.5 | Contemporary. Greek checked. |
 | 25 | Thekla on baptism; "born a christ" | *Banquet* VIII.8, Greek ed. Bonwetsch 1917; ANF 6 | Contemporary. A literary scene; the speeches are his. |
 | 26 | "Death has been taken away" | *Banquet* XI.2, stanza 21, Greek checked | Contemporary |
-| 27 | The Phrygian town | Eusebius 8.11.1 | Contemporary report; unnamed. He says the magistrates too were Christians. |
+| 27 | The Phrygian town; the congregation | Eusebius 8.11.1 (Greek ed. Schwartz); Lactantius, *Divine Institutes* 5.11 (Latin ed. Brandt) | Two contemporary reports that differ (section 4) |
 | 28 | Eugenius | W. M. Calder, *Journal of Roman Studies* 10 (1920), 42–59 | His own words, about 340. The governor was Diogenes, of Pisidia. Calder supposes he was an officer; the stone gives no rank. The last line follows Wilhelm's restoration, which Calder confirmed on the stone. |
 
 ## 4. Questions the evidence leaves open
@@ -73,11 +74,21 @@ Methodius reports him as teaching that the same flesh is not restored, but that 
 
 **Did the churches grow from seventeen to everyone?** Basil (*On the Holy Spirit* 74) and Gregory of Nyssa say that Gregory began with seventeen Christians. Only Gregory of Nyssa (*Life* §95) adds that he left seventeen pagans. The narrative omits both figures. The Christian town in Phrygia is another place, two generations later.
 
+**What was burned in Phrygia?** Eusebius says soldiers surrounded and burned "a whole small town of Christians", people and all, when the citizens, with their magistrates, refused to sacrifice (8.11.1). Lactantius says that one man in Phrygia "burned a whole congregation together with its meeting place" (*universum populum cum ipso pariter conventiculo*). They may describe one event. Some scholars think that Eusebius's town grew out of a church and its congregation. Neither names the place; Eumeneia is a modern guess. Neither gives a date. Eusebius sets it among the sufferings that followed the edicts of 303, and before Maximinus's own measures of 311–312. The narrative therefore says "in the years that followed", gives both reports, and says only that they may be the same event.
+
+**Why did Methodius expect the flesh to rise?** Because of Christ. If Christ took flesh for any reason but "setting the flesh free, and raising it up, why did he bear flesh superfluously"? "But the Son of God does nothing superfluously." He truly became human and died, "that he might truly be shown to be the first begotten from the dead, changing the earthy into the heavenly, and the mortal into the immortal" (I.13). The sentence in the first draft ("Christ, by rising, had conquered death for the body too") was a looser summary of the same chapter; the final wording follows it closely.
+
 **Which church did the gravestones belong to?** We cannot tell for Aurelia Julia, Paithos or Symphoros. Phrygia had followers of the bishops, of the new prophets and of Novatian.
 
-## 5. "He will have to reckon with God"
+## 5. Are the Eumeneian tombs Christian?
 
-About a hundred tombs, mostly near Eumeneia, use this warning. It adapts a common local habit of cursing tomb-robbers. Most scholars take it as chiefly Christian there, though a few examples may be Jewish. Symphoros's tomb also uses *koimeterion*, which Ramsay took as proof of its faith. See B. Doherty, "Under the Judgement of the Living God", *Religions* 15 (2024) 764, open access.
+About a hundred tombs, mostly near Eumeneia and mostly between about 250 and the early 300s, warn that a violator "will have to reckon with God".
+- **For:** the warning appears suddenly in two cities known to have churches. One tomb with it names a bishop. Others use *koimeterion*. Pagan tombs there do not appeal to God in this way. Ramsay, Calder and most since have accepted that it is chiefly Christian.
+- **Against certainty:** a few examples, mainly in neighbouring Apamea and Akmoneia, may be Jewish. The form of words adapts a common local custom of cursing tomb-robbers. The first editors of the tomb with "the day of judgment" doubted that it was Christian; belief in a day of judgment was shared by Jews and Christians.
+- **What we rest on:** Symphoros's tomb has both the warning and *koimeterion*, so its case is strong. The second tomb is *probably* Christian. The narrative calls it only "another family's tomb".
+- **Aurelia Julia and Paithos** need no inference: the stones say "Christians" and "a Christian".
+
+See B. Doherty, "Under the Judgement of the Living God", *Religions* 15 (2024) 764, open access.
 
 ## 6. How Gregory's church judged
 
@@ -108,10 +119,36 @@ About a hundred tombs, mostly near Eumeneia, use this warning. It adapts a commo
 | ***Pleonexia*** (πλεονεξία) | Wanting and grasping more than one's share. In Gregory's letter (II). A century later the *Life* (§95) says that the one possession he valued was free of every trace of it. Our Cappadocian lexicon has the same word for Basil's preaching on wealth; the use agrees. | pleh-on-ex-EE-ah |
 | **"Those who are turning back"** (οἱ ὑποστρέφοντες) | Gregory's name for the penitents (VIII). ANF's "the repentant" hides the movement in it. | Given in English only |
 
-## 8. Names
+## 8. Pronunciation
 
-These follow common English scholarly practice and are **not yet verified** against a pronunciation source; that must be done before recording.
-Aurelia (aw-REE-lee-a); Eugenius (yoo-JEE-nee-us); Maximinus (max-i-MY-nus); Thekla (THEK-la); Macrina (ma-CRY-na); Paithos (PIE-thos); Symphoros (SIM-for-os); Neocaesarea (nee-o-sez-a-REE-a); Boradoi (BOR-a-doy); Euphrosynus (yoo-FROSS-in-us); Methodius (meh-THO-dee-us); Novatian (no-VAY-shun); Laodicea (lay-od-i-SEE-a).
+**Confirmed in a dictionary or encyclopedia** (Wiktionary, Wikipedia, Merriam-Webster; December 2026):
+
+| Name | Say | Source |
+|---|---|---|
+| Anatolia | an-uh-TOH-lee-uh | Wiktionary |
+| Phrygia | FRIJ-ee-uh | Wikipedia, Wiktionary |
+| Pontus | PON-tus | Wiktionary |
+| Cappadocia | kap-uh-DOH-shuh (also -kee-uh) | Wiktionary |
+| Laodicea | lay-od-i-SEE-uh | Merriam-Webster |
+| Aurelia | uh-REE-lee-uh | Wiktionary |
+| Severus | suh-VEER-us | Wiktionary |
+| Origen | OR-ih-jun | Wikipedia |
+| Eusebius | yoo-SEE-bee-us | Wikipedia |
+| Achan | AY-kan | Wikipedia |
+| Thekla | THEK-luh | Wiktionary (as Thecla) |
+
+**Set by the Greek accent.** The stress is certain; the English vowels are our choice.
+
+| Word | Greek | Say |
+|---|---|---|
+| Koimeterion | κοιμητήριον | koy-may-TAY-ree-on |
+| Pleonexia | πλεονεξία | pleh-on-ex-EE-uh. English dictionaries stress NEX; we keep the Greek. |
+| Christos | χριστός | khris-TOSS |
+| Boradoi | Βοράδοι | bo-RAH-doy. Corrected: the earlier Brief stressed the first syllable. |
+| Symphoros | Σύμφορος | SIM-for-os |
+| Euphrosynus | Εὐφρόσυνος | yoo-FROSS-in-us |
+
+**Usual English forms, not found in a source we could open.** To be confirmed by ear at media review: Neocaesarea (nee-oh-sez-uh-REE-uh); Methodius (muh-THOH-dee-us); Novatian (no-VAY-shun); Decius (DEE-shus); Maximinus (mak-sih-MY-nus); Eugenius (yoo-JEE-nee-us); Macrina (muh-CRY-nuh); Paithos (PIE-thos; the accent is not recorded).
 
 ## 9. Quotations: published wording
 
@@ -126,6 +163,7 @@ Wording marked *modernized* is ours, checked against the Greek or Latin where we
 | "life, the cause of all who live" | CSLA Greek: ζωὴ ζώντων αἰτία | Our translation |
 | "undying and unharmed" | ANF: "uninjured and immortal"; ἀθάνατος καὶ ἀπήμων | Our translation from the Greek |
 | "Death has been taken away" | ANF: "death has been taken away"; θάνατος ἡρέθη | Exact |
+| "a hammer, a spindle and a comb" | MAMA XI 85: "hammer and bill-hook; … spindle, distaff and comb" | Selection |
 | "There is no sin in her that deserves death… and there was no one to help her" | ANF: "there is in the damsel no sin worthy of death… and there was none to help her" | Modernized; Greek checked |
 | "Boradoi and Goths to others" | ANF: "Boradi and Goths to others" | Greek spelling of the name |
 | "forgetting that they were people of Pontus, and Christians" | ANF: "forgetting that they were from Pontus, and Christians" | Modernized; Greek checked |
@@ -135,7 +173,7 @@ Wording marked *modernized* is ours, checked against the Greek or Latin where we
 
 ## 10. Left out, and why
 
-- **From the first draft:** "Christians, for Christians" and the tomb of Damas; Firmilian by name and the meeting at Iconium; most of the declaration of faith; the angels; virginity, marriage and the bridal refrain. Virginity matters in Methodius, whose *Banquet* ranks it above marriage. It belongs in his own profile.
+- **From the first draft:** "Christians, for Christians" and the tomb of Damas; Firmilian by name and the meeting at Iconium; most of the declaration of faith; the angels; the billhook and distaff; virginity, marriage and the bridal refrain. Virginity matters in Methodius, whose *Banquet* ranks it above marriage. It belongs in his own profile.
 - **The petition of the Lycians and Pamphylians** (OGIS 569, from Arycanda, 311 or 312): it asks three emperors, Maximinus first, with Constantine and Licinius, to forbid "the hateful practice of the atheists" (τῆς τῶν ἀθέων ἀπεχθοῦς ἐπιτηδεύσεως). Partly restored. Eusebius (9.4) says governors encouraged such requests. Omitted for proportion; it belongs with the Great Persecution.
 - **Gregory's burial in a borrowed grave** (*Life* §95): later memory, and CSLA prints the speech between daggers, marking the Greek as doubtful.
 - **Gregory's miracles, the charcoal-burner bishop and the seventeen Christians**: later tradition, not needed here.
@@ -146,5 +184,7 @@ Wording marked *modernized* is ours, checked against the Greek or Latin where we
 - **Slavery**: the *Life* says that Gregory taught slaves to obey their masters.
 
 ## 11. Not consulted
+
+**Alignment with the Interpretive Lexicon.** The Cappadocian lexicon (`library/Build/worlds/`) covers the next century. Its *pleonexia* agrees with our use. It has no entry for *koimeterion* or for "those who are turning back", which could be added.
 
 M. Slusser's translation of Gregory's works; S. Mitchell, *Anatolia* and *The Christians of Phrygia*; the full text of McKechnie's book; a critical edition of the *Life* beyond the sections in CSLA; the Latin of Firmilian. A specialist check of these is advisable before recording.
