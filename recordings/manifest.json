@@ -1,0 +1,68 @@
+{
+ "praying-children-of-silesia": {
+  "file": "the-praying-children-of-silesia.mp3",
+  "bytes": 7553820,
+  "chars": 6988,
+  "text_sha256": "69a52c296a33a8a62cf2f1f8396e970e9a478f19c0f490fdbb5e13352cbc52d8",
+  "voice": "Alice",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "requestId": "AAr1lqZN4bn7d8D4iGwE",
+  "attempts": 1,
+  "credits": 2821,
+  "targetLufs": -23.5,
+  "seconds": 472.1,
+  "narrative": "work/praying-children-of-silesia/narrative.md",
+  "narrativeBranch": "claude/narrative-praying-children-of-silesia-story",
+  "textCommit": "b9949bbfc534b22de17dbd651c70fe3d9e8269bd",
+  "firstTakeTextCommit": "b098db9e",
+  "respellings": {},
+  "revisedParagraphs": [
+   {
+    "paragraph": "Most of Silesia is now",
+    "credits": 462,
+    "request": "jGsFmXW5Ql0HJJVpnyrx"
+   },
+   {
+    "paragraph": "Then, in 1707",
+    "credits": 181,
+    "request": "B0dqEODMgI59YiioSif3"
+   },
+   {
+    "paragraph": "On the thirteenth of January",
+    "credits": 286,
+    "request": "AlGoYrssXTmx1IumAJEb"
+   },
+   {
+    "paragraph": "Across much of Silesia",
+    "credits": 214,
+    "request": "abLzhFesSQD08frHgHmS"
+   },
+   {
+    "paragraph": "In the city of Breslau",
+    "credits": 252,
+    "request": "GshN6ZDS7hvKBilYPxvh"
+   },
+   {
+    "paragraph": "A Lutheran pastor named",
+    "credits": 332,
+    "request": "hqugj4Qf9iyjVkgmDFNp"
+   }
+  ],
+  "pausesAdded": [
+   [
+    "prayers in the open",
+    0.6
+   ]
+  ],
+  "fileSha256": "e9acdee6a6fb0edc78774cefb7131e4afe653a029fd436e5f4ca858dfc493565"
+ }
+}
