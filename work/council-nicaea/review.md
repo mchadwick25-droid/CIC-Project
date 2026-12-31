@@ -383,4 +383,6 @@ Once 1 and 2 are made, nothing misleads. Both sides now have their reasons and t
 
 No new first-time reader was asked for: the structure did not change apart from the closing paragraph. **Not independently read as a listener would meet it:** that paragraph.
 
-**Length:** 1451 words, about nine and a half minutes at 150 words a minute, above the 4 to 8 minute guide. The two benchmarks are 1,423 and 1,573 words.
+The first mention of the historian was then reworded so that he is not taken for the philosopher.
+
+**Length:** 1,456 words, about nine and a half minutes at 150 words a minute, above the 4 to 8 minute guide. The two benchmarks are 1,423 and 1,573 words.
