@@ -22,7 +22,8 @@
  "djemila-font.jpg": {
   "caption": "Inside the baptistery, Djemila (ancient Cuicul), Algeria",
   "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/carolemage/52663784662/"
+  "source": "https://www.flickr.com/photos/carolemage/52663784662/",
+  "note": "Usually dated to the late 4th or early 5th century, so later than Cyprian."
  },
  "djemila-niches.jpg": {
   "caption": "Niches inside the baptistery, Djemila (ancient Cuicul), Algeria",
@@ -40,12 +41,12 @@
   "source": "https://www.flickr.com/photos/davidstanleytravel/54310813235/"
  },
  "virgil.jpg": {
-  "caption": "The poet Virgil between two Muses, mosaic from Sousse (ancient Hadrumetum), early 3rd century. Bardo Museum, Tunis",
+  "caption": "The poet Virgil between two Muses, mosaic from Sousse (ancient Hadrumetum), usually dated to the 3rd century. Bardo Museum, Tunis",
   "credit": "Photo: Larry Koester · CC BY 2.0",
   "source": "https://www.flickr.com/photos/larrywkoester/33234543075/"
  },
  "virgil-page.jpg": {
-  "caption": "The scroll in Virgil’s hand, mosaic from Sousse (ancient Hadrumetum), early 3rd century. Bardo Museum, Tunis",
+  "caption": "The scroll in Virgil’s hand, mosaic from Sousse (ancient Hadrumetum), usually dated to the 3rd century. Bardo Museum, Tunis",
   "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/carolemage/54066539555/"
  },
@@ -78,7 +79,8 @@
  "victorianus.jpg": {
   "caption": "Tomb mosaic of Victorianus, Tabarka. Bardo Museum, Tunis",
   "credit": "Photo: Herbert Frank · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/liakadaweb/41808205412/"
+  "source": "https://www.flickr.com/photos/liakadaweb/41808205412/",
+  "note": "4th or 5th century, so later than Cyprian’s burial. A lighted candle stands on each side of him."
  },
  "mater.jpg": {
   "caption": "Tomb mosaic of Valentia, showing a church, with the words Ecclesia Mater, Tabarka. Bardo Museum, Tunis",
@@ -90,7 +92,7 @@
   "caption": "Font from a church near Kelibia (Demna), Tunisia. Bardo Museum, Tunis",
   "credit": "Photo: Dennis Jarvis · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/archer10/7864556622/",
-  "note": "Later than the years of this story: 6th century."
+  "note": "Later than the years of this story: 6th century. Its inscription honors a holy bishop Cyprian and speaks of a “church of unity.” Whether he is Cyprian of Carthage is disputed. The donors, Aquinius and Juliana, name their children Villa and Deogratias."
  },
  "sbeitla-church.jpg": {
   "caption": "Church of Vitalis, Sbeitla (ancient Sufetula), Tunisia",
@@ -175,10 +177,10 @@
   "source": "https://www.flickr.com/photos/carolemage/52574230574/"
  },
  "hippo-harbor.jpg": {
-  "caption": "Seaside town, probably Hippo’s own harbor, mosaic from Hippo, 2nd century. Museum of Hippo, Annaba",
+  "caption": "Seaside town, thought to show Hippo itself, mosaic from Hippo, 2nd or 3rd century. Museum of Hippo, Annaba",
   "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
   "source": "https://www.livius.org/pictures/algeria/annaba-hippo-regius/hippo-regius-seaward-villas-mosaic-of-the-northern-harbor-of-hippo",
-  "note": "Livius.org names it as the northern harbor of Hippo."
+  "note": "That it shows Hippo is argued from the buildings and the coast. It is not proven."
  },
  "hippo-basilica.jpg": {
   "caption": "Great church at Hippo (Hippo Regius), Annaba, Algeria",
@@ -229,7 +231,7 @@
   "source": "https://commons.wikimedia.org/wiki/File:Dominus_Julius_mosaic_in_the_Bardo_National_Museum(12240864473)_(cropped).jpg"
  },
  "farmhouse.jpg": {
-  "caption": "Country house, mosaic from Tabarka. Bardo Museum, Tunis",
+  "caption": "Country house, mosaic from Tabarka, about the end of the 4th century. Bardo Museum, Tunis",
   "credit": "Photo: Youssefbensaad · CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Mosaïque_trilobée_représentant_une_exploitation_rurale_-_détail_de_la_maison_du_maître.jpg"
  },
@@ -288,10 +290,10 @@
   "note": "He is often called a Vandal, from his dress. That is an inference."
  },
  "augustine.jpg": {
-  "caption": "Fresco thought to show Augustine, Lateran, Rome, 6th century",
+  "caption": "Fresco thought to show Augustine, Lateran, Rome, usually dated to the 6th century",
   "credit": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Rome,_Lateran,_Capella_Sancta_Sanctorum,_Fresco_of_Augustine.jpg",
-  "note": "Painted more than a century after his death. It is not a likeness from life."
+  "note": "The figure is not named in a way that settles who he is, and other dates and names have been proposed. It is not a likeness from life."
  },
  "sestertius.jpg": {
   "caption": "Bronze sestertius of the emperor Trebonianus Gallus, 251–253. Metropolitan Museum of Art 05.47",
@@ -314,7 +316,7 @@
   "source": "https://www.metmuseum.org/art/collection/search/248699"
  },
  "lamp.jpg": {
-  "caption": "Clay lamp with Christ trampling the beasts, Tunisia, 5th century. Metropolitan Museum of Art 27.94.30",
+  "caption": "Clay lamp with Christ trampling the beasts, probably Tunisia, 5th century. Metropolitan Museum of Art 27.94.30",
   "credit": "Metropolitan Museum of Art · Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/447998"
  },
@@ -322,6 +324,12 @@
   "caption": "Constantine, Algeria (ancient Cirta), photographed about 1899",
   "credit": "Photochrom print, Library of Congress · no known restrictions",
   "source": "https://www.loc.gov/item/2001697860/"
+ },
+ "latin-gospel.jpg": {
+  "caption": "End of the Gospel of Mark in Latin (Mark 16), Codex Bobiensis, folio 41 recto, 4th or 5th century. National University Library, Turin",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:CodexBobbiensis.jpg",
+  "note": "Probably copied in North Africa. An old printed facsimile. The film does not claim that this book was in Africa during the persecution."
  },
  "mother.jpg": {
   "caption": "Mother and child, catacomb of Priscilla, Rome. Color copy by Carlo Tabanelli, in J. Wilpert, Die Malereien der Katakomben Roms (1903), plate 81",
@@ -333,7 +341,7 @@
   "caption": "Tomb mosaic of a man at his desk and a woman named Victoria, Tabarka. Bardo Museum, Tunis",
   "credit": "Photo: Herbert Frank · CC BY 2.0",
   "source": "https://www.flickr.com/photos/liakadaweb/27982315048/",
-  "note": "Cropped to the woman. The man at his desk is in the panel above her."
+  "note": "Later 4th or 5th century. Cropped to the woman. A man writing at a desk is in the panel above her. How the two were related is not certain."
  },
  "cyprian.jpg": {
   "caption": "Cornelius and Cyprian, painted at the tomb of Cornelius, 6th century, Rome. Color copy by Carlo Tabanelli, in J. Wilpert, Die Malereien der Katakomben Roms (1903), plate 256",
