@@ -9580,3 +9580,24 @@ These bind any text on the tree. A new narrative is still researched afresh from
 **Mark:** "what i really need is to clean up all the huge crap that we made a mess of in the old engine", and "Prepare the cleanup". On the old texts: "everything on the tree will be replaced with this new process". Two days before, on whether new pieces run the engine: "no the old engine is broken and we need to stay clear from it".
 
 **What changed.** The Brief Kit, the Engine and their working files moved to the Archive, the two checks that enforced them are gone, and this file and `Open-Gaps.md` replace the full logs. No live page, recording or data changed.
+
+**Mark (2026-12-31, relayed by the coordinating thread), on the preview:** "i approved the justin preview, update the four pages".
+
+## 2026-12-31 — Four more pages carry their new profiles, recordings and films (Mark)
+
+**Mark's words** are the ones just above. The pages are built the way the earlier ones were, for a preview. Nothing is merged; that needs his word.
+
+| Entry | New profile |
+|---|---|
+| `latin-pastoral-congregational-christianity` | Many Grains |
+| `danubian-latin-christianity` | Out to the Bread |
+| `anatolian-church-third-century` | The Church and My Family |
+| `justin-martyr` | The Philosopher's Cloak |
+
+**The Church and My Family leaves out one paragraph,** on the women the raiders had raped, as the film does. **Mark (2026-12-31, relayed):** "leave it out on the website too". Its recording is the film's sound, which has the same cut. A speech-to-text reading of it matches the text.
+
+**A person's page can now have a film.** `justin-martyr` is the first. Its page and map card offer Watch, then Listen, as a tradition's do.
+
+**Text and recording.** Each of the other three recordings matches its approved text by fingerprint. The site's text differs only in American spelling. The quotations on Justin's page were read a second time from the Greek (`Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md`).
+
+**What left the pages.** The old briefs, their recordings, lists of sources and the printed originals behind their quotations. Timelines, people, stories, open questions, summaries and dates are unchanged.

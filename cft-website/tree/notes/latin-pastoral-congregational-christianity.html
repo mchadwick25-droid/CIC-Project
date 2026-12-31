@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources and notes: Many Grains — Church Family Tree</title>
+<meta name="description" content="The sources and notes behind Many Grains, the brief on Latin Pastoral-Congregational Christianity.">
+<link rel="canonical" href="https://www.churchfamilytree.com/tree/notes/latin-pastoral-congregational-christianity">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+</style>
+<style>
+.notes-scroll{overflow-x:auto;margin:0 0 1.5rem}
+.notes table{border-collapse:collapse;font-size:.98rem;line-height:1.5;min-width:36rem}
+.notes th,.notes td{border-bottom:1px solid var(--rule);padding:.6rem .8rem .6rem 0;vertical-align:top;text-align:left}
+.notes th{font-family:var(--sans);font-size:.9rem;color:var(--muted)}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../latin-pastoral-congregational-christianity.html">← Latin Pastoral-Congregational Christianity</a></p>
+<p class="ident">Sources and notes</p>
+<h1>Many Grains</h1>
+<p><strong>Abbreviations.</strong> ANF, <em>Ante-Nicene Fathers</em>. NPNF, <em>Nicene and Post-Nicene Fathers</em>, first series. CSEL, the Vienna corpus of Latin texts. PL, Migne&#039;s <em>Patrologia Latina</em>. Ep., letter. Cyprian&#039;s letters are numbered as in modern scholarship, with the different ANF number after them. “The narrative” is the text spoken in the film.</p>
+<p><strong>Firmness.</strong> <em>Firm</em>: a contemporary says it of himself or his own church, or it is a public record. <em>Reported</em>: it rests on one partisan, admiring or later witness. <em>Inferred</em>: reasoned from sources.</p>
+<p><strong>&quot;Modernized&quot;</strong> marks our present-day English, made from an older translation and checked against it, or against the Latin where that is named.</p>
+<h2 id="the-central-belief">The central belief</h2>
+<p>For these Christians, belonging was not an addition to faith. Cyprian presents prayer, bread, bishop, baptism and Church as one reality: a person is reborn from the Church as from a mother, eats one bread with the others, and suffers when they suffer. The same belief paid for captives and shut the door on those outside. The film tries to show both.</p>
+<h2 id="claims-and-sources">Claims and sources</h2>
+<div class="notes-scroll"><table>
+  <thead><tr><th scope="col">In the narrative</th><th scope="col">Source</th><th scope="col">Firmness</th></tr></thead>
+  <tbody>
+  <tr><td data-label="In the narrative">Letter from Numidia; captives, men and women; Cyprian&#039;s tears; &quot;one body&quot;; Christ in the captives</td><td data-label="Source">Cyprian, Ep. 62.1–2 (ANF 59). To eight named bishops</td><td data-label="Firmness">Firm. The date, about 253, is a modern estimate. The raiders are only &quot;barbarians&quot;</td></tr>
+  <tr><td data-label="In the narrative">100,000 sesterces from clergy and people</td><td data-label="Source">Ep. 62.3; Latin, CSEL 3.2, p. 700</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Names sent, to be remembered in prayers and at the offering</td><td data-label="Source">Ep. 62.4, <em>subdidi nomina singulorum</em>, &quot;in your sacrifices and prayers&quot;; p. 701. Bishops then visiting Carthage added gifts for themselves and their people</td><td data-label="Firmness">Firm. No list survives with the letter</td></tr>
+  <tr><td data-label="In the narrative">Christians before the governor at Carthage, 17 July 180; box (<em>capsa</em>); &quot;Books, and letters of Paul, a just man&quot;; <em>Deo gratias</em></td><td data-label="Source"><em>Acts of the Scillitan Martyrs</em>, Latin in Robinson, 1891. Speratus speaks for the books. Donata, Vestia and Secunda are among the women</td><td data-label="Firmness">Firm in substance; a short record in the form of a court report. They were from Scilli, a place not securely located</td></tr>
+  <tr><td data-label="In the narrative">(Background) The monthly gift for the poor, orphans and housebound old</td><td data-label="Source">Tertullian, <em>Apology</em> 39, about 197. Left out of the narrative for length</td><td data-label="Firmness">Firm, in a defense of Christians written for outsiders</td></tr>
+  <tr><td data-label="In the narrative">Baptism as <em>sacramentum</em>, and the soldier&#039;s oath</td><td data-label="Source"><em>On Baptism</em> 1, &quot;Happy is our sacrament of water&quot;; <em>To the Martyrs</em> 3; and <em>Scorpiace</em> 4: <em>huic sacramento militans ab hostibus provocor. par sum illis, nisi illis manus dedero</em> (CSEL 20). In the last passage the oath is allegiance to the one God, whom alone a Christian may worship</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative"><em>Trinitas</em>, &quot;of one substance&quot;</td><td data-label="Source"><em>Against Praxeas</em> 2, <em>unitatem in trinitatem ... unius substantiae</em>; CSEL 47, pp. 229–230</td><td data-label="Firmness">Firm. See Words</td></tr>
+  <tr><td data-label="In the narrative">Cyprian&#039;s recent baptism; baptism as new birth from the Church</td><td data-label="Source">Cyprian, <em>To Donatus</em> 3–4 (ANF Ep. 1); <em>Unity</em> 5; Pontius, <em>Life</em> 2–5</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">The crowd at his house</td><td data-label="Source">Pontius, <em>Life</em> 5, who adds that some opposed the choice</td><td data-label="Firmness">Reported by an admiring deacon. Cyprian confirms the people&#039;s part and the opposition, Ep. 43.1 (ANF 39)</td></tr>
+  <tr><td data-label="In the narrative">(Background) Cyprian&#039;s rule: nothing without the clergy&#039;s advice and the people&#039;s consent</td><td data-label="Source">Ep. 14.4 (ANF 5). Left out of the narrative</td><td data-label="Firmness">Firm as his stated rule. He sometimes acted first, as in Ep. 38 (ANF 32)</td></tr>
+  <tr><td data-label="In the narrative">&quot;Our&quot;, not &quot;my&quot;</td><td data-label="Source"><em>On the Lord&#039;s Prayer</em> 8</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Many grains, one loaf</td><td data-label="Source">Ep. 63.13 (ANF 62)</td><td data-label="Firmness">Firm. The image rests on 1 Corinthians 10:17</td></tr>
+  <tr><td data-label="In the narrative">The newborn; sixty-six bishops; God&#039;s hands</td><td data-label="Source">Ep. 64 (ANF 58), to Fidus, about 253</td><td data-label="Firmness">Firm. &quot;Of Adam&quot;: the letter says the child, &quot;born after the flesh according to Adam&quot;, is forgiven &quot;the sins of another&quot;</td></tr>
+  <tr><td data-label="In the narrative">The Church as mother</td><td data-label="Source"><em>On the Unity of the Church</em> 6; also 5</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Baptism outside is none; no salvation outside</td><td data-label="Source">Ep. 73, especially 73.21 (ANF 72)</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">The night watch; &quot;Let us be beheaded with him&quot;; the burial by candles and torches</td><td data-label="Source"><em>Acta Proconsularia</em> 2, 5; Latin, CSEL 3.3, pp. cxi–cxiii. Trial 14 September 258</td><td data-label="Firmness">Firm in substance; early, and with variant versions</td></tr>
+  <tr><td data-label="In the narrative">The order to burn the Scriptures</td><td data-label="Source">Edict of 303; Optatus 1.13; the <em>Acts</em> of the martyrs</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Emeritus; &quot;in my heart&quot;</td><td data-label="Source"><em>Acts of Saturninus, Dativus and companions</em>, called the martyrs of Abitina, dated by its own text to February 304. Latin in Migne PL 8 and Ruinart: <em>Habeo, sed in corde meo</em>. He was on the rack when he was asked</td><td data-label="Firmness">Reported in a Donatist text. See &quot;The account of Emeritus&quot;, below</td></tr>
+  <tr><td data-label="In the narrative"><em>Traditores</em></td><td data-label="Source">Petilian sets the <em>traditor</em> beside Judas (<em>Answer to Petilian</em> 2.8.17); the Latin verb <em>tradere</em> serves for both</td><td data-label="Firmness">Firm. The comparison is not in the narrative</td></tr>
+  <tr><td data-label="In the narrative">Taking a letter from Scripture; giving it to the fire; the Church one and undividable</td><td data-label="Source">The <em>Acts</em> of the martyrs of 304, closing section, from Revelation 22: &quot;if one stroke added, or one letter taken from the holy book&quot; cuts a person off (Revelation 22:19 itself speaks of words; &quot;one letter&quot; is the <em>Acts</em>&#039; own wording), how much more those who gave &quot;the divine testaments&quot; to the fire. &quot;Such is the Lord&#039;s Church, always one and single, which cannot be divided into two parts&quot;</td><td data-label="Firmness">Firm as Donatist teaching</td></tr>
+  <tr><td data-label="In the narrative">The warning: no share with the martyrs for those who share communion with betrayers</td><td data-label="Source">The same <em>Acts</em>, closing section: <em>Si quis traditoribus communicaverit, nobiscum partem in regnis caelestibus non habebit</em></td><td data-label="Firmness">Firm as Donatist teaching; its date is disputed, and whether the prisoners themselves said it is doubted</td></tr>
+  <tr><td data-label="In the narrative">The disputed election</td><td data-label="Source">Optatus 1.13–19, 1.27. The bishop was Caecilian; the consecrator accused, Felix of Abthugni; the rival, Majorinus, whom Donatus followed. An inquiry ordered by Constantine cleared Felix after the rival had been chosen</td><td data-label="Firmness">Reported by a Catholic opponent. The narrative says only that the charge was made and denied</td></tr>
+  <tr><td data-label="In the narrative">&quot;No one should tear the Church apart because there were sinners in it&quot;</td><td data-label="Source">Augustine, <em>Answer to Petilian</em> 2.108.245, and <em>On Baptism</em> 3.1–2; Optatus 1.15</td><td data-label="Firmness">Firm; a summary, not a quotation</td></tr>
+  <tr><td data-label="In the narrative">Petilian: origin and root; good seed; not baptizing twice; butchers</td><td data-label="Source"><em>Answer to Petilian</em> 2.5.10, 2.25.58, 2.19.42; see The Donatists, below</td><td data-label="Firmness">Firm, as quoted by his opponent about 401–405</td></tr>
+  <tr><td data-label="In the narrative">Donatists honored their dead as martyrs</td><td data-label="Source"><em>Answer to Petilian</em> 2.72.159; the <em>Passion of Marculus</em>, PL 8</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">His church baptized those who came to it</td><td data-label="Source"><em>Answer to Petilian</em> 2.2.4 and 2.25.58: &quot;I do not celebrate baptism twice, which you have never celebrated once.&quot; Cyprian had said the same of his own practice: they &quot;are not re-baptized among us, but are baptized&quot; (Ep. 71, ANF 70)</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Both sides claim Cyprian</td><td data-label="Source">Augustine, <em>On Baptism</em> 3.1.1 to 3.2, reports the Donatists&#039; claim and makes his own from Cyprian&#039;s refusal to exclude bishops who differed. Cyprian&#039;s words: <em>Council of 256</em>, opening speech, &quot;judging no man, nor rejecting any one from the right of communion&quot;</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Some spoke Greek, some Punic; they wrote mostly in Latin</td><td data-label="Source">Greek: Perpetua is heard speaking it at Carthage (<em>Passion of Perpetua</em> 13); Tertullian says that he wrote on the shows, baptism and veiling in Greek too (<em>The Chaplet</em> 6; <em>On Baptism</em> 15; <em>Veiling of Virgins</em> 1). Punic: see below. Latin: the <em>Acts</em> of 180, Tertullian, Cyprian and the councils</td><td data-label="Firmness">Firm for the surviving record. What was spoken in worship at each place and time is less certain</td></tr>
+  <tr><td data-label="In the narrative">&quot;What has the emperor to do with the Church?&quot; and the gifts for the poor</td><td data-label="Source">Optatus 3.3: <em>quid est imperatori cum ecclesia</em>. The emperor was Constans; the officials, Paul and Macarius; the date usually given, 347</td><td data-label="Firmness">Reported by an opponent, who also calls the officials &quot;makers of unity&quot;</td></tr>
+  <tr><td data-label="In the narrative">Armed men; soldiers sent</td><td data-label="Source">Optatus 3.1 and 3.4: Donatus, bishop of Bagai, gathered armed men, and the officials asked for soldiers. He admits &quot;much severity&quot;</td><td data-label="Firmness">The sending is firm; the cause is reported by an opponent</td></tr>
+  <tr><td data-label="In the narrative">Augustine seized at Hippo</td><td data-label="Source">Possidius, <em>Life</em> 4</td><td data-label="Firmness">Firm; from a friend, who had it from him</td></tr>
+  <tr><td data-label="In the narrative">Punic in the country around</td><td data-label="Source">Augustine, Ep. 209.3 (Fussala), and Ep. 66.2, words to be translated into Punic for country people</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Two bishops at Hippo</td><td data-label="Source">Ep. 33, to Proculeianus, the Donatist bishop</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">&quot;Salvation&quot; and &quot;life&quot;</td><td data-label="Source"><em>On the Merits and Forgiveness of Sins</em> 1.24.34</td><td data-label="Firmness">See Words</td></tr>
+  <tr><td data-label="In the narrative">&quot;The body of Christ ... Amen ... Be what you see&quot;</td><td data-label="Source">Sermon 272; Latin, PL 38, 1247–48</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">The feast at Hippo, 395</td><td data-label="Source">Augustine, Ep. 29.2–11, to Alypius. The heading, not his, names the day as that of Leontius, a former bishop. &quot;Joy&quot; is his report of the people&#039;s name. The words quoted are in 29.8; the fuller afternoon, the noise of the Donatists&#039; own feast (left out of the narrative), and the singing &quot;till daylight failed&quot; in 29.11. The Latin says that the crowd was of both sexes, <em>utriusque sexus</em>, which the older translation omits</td><td data-label="Firmness">Reported by Augustine alone, writing to a friend about his own success; the narrative says &quot;by his own account&quot;. What he opposed was excess: he calls the feast drunkenness under a fair name (29.2), and the people defended it as an old custom (29.8). Eating as well as drinking: 29.8 speaks of throats and bellies, <em>fauces ventresque</em>. He says that he spoke while still a priest</td></tr>
+  <tr><td data-label="In the narrative">Baptism valid outside but of no benefit until unity</td><td data-label="Source"><em>On Baptism</em> 1.12.18; 4.17.24</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">&quot;Everything except salvation&quot;</td><td data-label="Source"><em>Sermon to the People of the Church of Caesarea</em> 6; CSEL 53, pp. 174–175. Spoken in 418 of Emeritus, the Donatist bishop of that city, who was present in the town and whom Augustine hoped to win back. Fuller text: &quot;Outside the Catholic Church he can have everything except salvation. He can have honor, he can have the sacraments, he can sing Alleluia, he can answer Amen, he can hold the Gospel, he can have faith in the name of the Father and of the Son and of the Holy Spirit, and preach it; but nowhere except in the Catholic Church can he find salvation.&quot;</td><td data-label="Firmness">Firm. This is not the Emeritus of 304</td></tr>
+  <tr><td data-label="In the narrative">His change of mind on force; his own town; fines and exile</td><td data-label="Source">Ep. 93.5, 10, 16–17</td><td data-label="Firmness">Firm, as his own account</td></tr>
+  <tr><td data-label="In the narrative">&quot;It is better ...&quot;</td><td data-label="Source">Ep. 185.21</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Augustine&#039;s appeal to the letter about newborns</td><td data-label="Source"><em>Against Two Letters of the Pelagians</em> 4, on Cyprian (NPNF 5, chapter 23, quoting the letter to Fidus)</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Babies who died unbaptized</td><td data-label="Source"><em>Merits</em> 1.16.21</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Abandoned babies</td><td data-label="Source">Ep. 98.6</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Slave dealers; the girl and her brother; the 120; the threatened households</td><td data-label="Source">Ep. 10\*.2–8, to Alypius, about 422–428. Latin read in full at augustinus.it</td><td data-label="Firmness">Firm, as Augustine&#039;s report</td></tr>
+  <tr><td data-label="In the narrative">Slavery, sin and service</td><td data-label="Source"><em>City of God</em> 19.15</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">His death, the siege, the books</td><td data-label="Source">Possidius 28–31</td><td data-label="Firmness">Firm</td></tr>
+  <tr><td data-label="In the narrative">Read, and argued from, for centuries in the Latin West, on grace, baptism and the Church</td><td data-label="Source">The one sentence that looks beyond the period. <em>Grace:</em> the Synod of Orange, 529, affirmed what the editor of NPNF 5 calls &quot;an anxiously guarded Augustinianism&quot; (introductory essay). <em>The Church:</em> Calvin, <em>Institutes</em>, Book 4, quotes Cyprian&#039;s <em>Unity</em> repeatedly, on the one Church and against the Pope&#039;s claims (Beveridge 1845, vol. 3). <em>Baptism:</em> Calvin also argues from Augustine against the Donatists (same volume, chapter on baptism); the Council of Trent, session 7, canon 4 on baptism, upholds baptism given by heretics, the position Augustine had defended; the canon does not name him</td><td data-label="Firmness">Firm that both were read and used; the examples are illustrations</td></tr>
+  </tbody>
+</table></div>
+<h2 id="the-captives-of-the-420s">The captives of the 420s</h2>
+<ul>
+  <li><strong>The girl&#039;s words are not a transcript.</strong> They reach us in Augustine&#039;s Latin summary, part of a memorandum asking his friend to seek the emperors&#039; help. We don&#039;t know her name, her language, or what became of her.</li>
+  <li><strong>She must not be placed among the 120.</strong> She was one of a group freed &quot;through our church&quot;. Augustine questioned that group himself; he was away when the 120 were freed. The letter does not say whether they were connected.</li>
+  <li><strong>&quot;Freed&quot;, not &quot;ransomed&quot;.</strong> For Hippo, Augustine speaks of freeing, and says the dealers lost the price they had paid. At Carthage the money was a ransom.</li>
+  <li><strong>&quot;Augustine&#039;s people&quot;</strong> renders <em>a nostris</em>, &quot;by our people&quot;. It does not show whether they were laypeople or clergy. The informant was a <em>fidelis</em>, a baptized member.</li>
+  <li><strong>Not against slavery.</strong> The protest is against stealing and selling free people. Only five or six of the 120 had been sold by their parents.</li>
+  <li>He asked that the dealers not suffer the law&#039;s flogging with lead, of which people died (10\*.4).</li>
+  <li><strong>Guilt close to home.</strong> A tenant of the church had sold his own wife (10\*.6).</li>
+</ul>
+<h2 id="the-donatists">The Donatists</h2>
+<p>They were African Christians with their own bishops, martyrs and churches across the region. In some places, such as Fussala near Hippo, almost the whole population was theirs (Ep. 209.2). They saw themselves as the Catholic Church, not as a party: the others, said Petilian, were &quot;not in the whole, because you have gone aside into the part&quot; (<em>Answer to Petilian</em> 2.38.90). Nearly all we have of them comes through opponents. Their story has its own entry on the Church Family Tree.</p>
+<p><strong>What they feared.</strong> The concern was communion, not only one man&#039;s private morals. To hand over the Scriptures was to betray Christ&#039;s word under a persecutor. Those who stayed in communion with betrayers shared in the act. A church that had broken faith had lost the Spirit and could not give what it did not have. Behind this stands Cyprian&#039;s own teaching that the Spirit and baptism are found only in the one Church.</p>
+<p><strong>Petilian&#039;s words, and a dispute about them.</strong> One sentence of his is often quoted: &quot;we look to the conscience of the one who gives, to cleanse the one who receives&quot; (<em>Answer</em> 2.3.6). The film does not use it. Quoted alone it makes him say that baptism depends on a minister&#039;s inner purity, and he protested at that reading. In a second letter he said that Augustine had left out words, and gave the sentences as: &quot;we look to the conscience of the one who gives <strong>in holiness</strong>&quot; (<em>sancte dantis</em>), and &quot;whoever <strong>knowingly</strong> (<em>sciens</em>) receives the faith from the faithless receives not faith but guilt&quot;. Augustine says that he had answered what was before him, and that the added words did not help Petilian: how is someone cleansed who does not know that the giver is false? (<em>Answer to Petilian</em> 3.15.18, 3.18.21, 3.20.23; CSEL 52.) The narrative uses instead his sentence on origin, root and good seed, which Augustine quotes and Petilian did not dispute in the passages read.</p>
+<p><strong>The account of Emeritus.</strong> The martyrs&#039; <em>Acts</em> survive through a Donatist version; some later editions leave out its closing attack on the bishop of Carthage and his deacon. It joins a court narrative to a preface and a closing argument against the <em>traditores</em>, and scholars disagree about when the parts were written. Maureen Tilley placed the work close to the events, between 304 and about 312. Alan Dearn argues that the text as we have it was probably written after the conference of Carthage in 411, perhaps in answer to it, and that the martyrs were little known before the Donatists took them up (<em>Journal of Ecclesiastical History</em> 55, 2004, pp. 1–18). The exchange about the Scriptures may preserve an early record, or may be literary. The narrative therefore calls it &quot;an account handed down by one side in the quarrel that followed&quot;. (Dearn and Tilley are known here from abstracts and search summaries, not read in full.)</p>
+<p>The same caution covers the reasons the narrative gives for the Donatist position: the warning about taking a letter from Scripture, the one Church, and the loss of a share with the martyrs. They come from the closing argument of these <em>Acts</em>. They are Donatist teaching in Donatist words, but may have been written down long after the division began.</p>
+<p><strong>Time.</strong> Persecution, 303–305. Division, about 311–312. Donatus and the emperor&#039;s officials, 347. Petilian, bishop of Constantine (the older Cirta), wrote about 400; Augustine&#039;s answers date from about 401 to 405. So the later quotation is not a comment from the time of the soldiers, and the narrative gives the interval.</p>
+<p><strong>Violence.</strong> Optatus says that Donatus, bishop of Bagai, gathered armed men, and that the officials then asked for soldiers (3.1, 3.4). He admits &quot;much severity&quot;. Donatist accounts speak of massacre. Possidius (10–12) describes later Donatist bands who attacked Catholic clergy.</p>
+<h2 id="how-the-teaching-developed">How the teaching developed</h2>
+<ul>
+  <li><strong>Baptism.</strong> Cyprian: outside the Church there is no baptism. Augustine: Christ&#039;s baptism can be given and received outside, and is never repeated, but it does not save while a person remains apart. Both held that salvation is not outside the Church. The Donatists stood nearer to Cyprian on the first point; Augustine claimed Cyprian for refusing to break communion with bishops who disagreed.</li>
+  <li><strong>Infants.</strong> Cyprian&#039;s council argued from the generosity of God and forgiveness of &quot;the sins of another&quot;. Augustine cited that letter as proof that the Church had always believed in inherited sin, and taught that unbaptized infants are condemned, &quot;in the mildest condemnation of all&quot;. Cyprian&#039;s letter speaks of striving &quot;that, if possible, no soul be lost&quot;, but does not state that fate. A council at Carthage in 418 condemned those who denied that infants draw original sin from Adam.</li>
+  <li><strong>Force.</strong> Cyprian&#039;s church met the state as its persecutor. Augustine first opposed compulsion, then defended it from its results. His reasons are given in Ep. 93 and Ep. 185.</li>
+</ul>
+<h2 id="words">Words</h2>
+<div class="notes-scroll"><table>
+  <thead><tr><th scope="col">Word</th><th scope="col">Use and qualification</th><th scope="col">Said as</th></tr></thead>
+  <tbody>
+  <tr><td data-label="Word"><em>traditores</em></td><td data-label="Use and qualification">&quot;Those who hand over&quot;, from <em>tradere</em>, which also gives &quot;traitor&quot; and &quot;tradition&quot;. In the persecution it named those who surrendered the Scriptures</td><td data-label="Said as">trah-dih-TOH-rays</td></tr>
+  <tr><td data-label="Word"><em>Laetitia</em></td><td data-label="Use and qualification">&quot;Joy&quot;, &quot;gladness&quot;. The people&#039;s name for their feast; Augustine says that it was a fair name covering drunkenness (Ep. 29.2)</td><td data-label="Said as"><strong>lay-TEET-see-ah</strong></td></tr>
+  <tr><td data-label="Word"><em>Deo gratias</em></td><td data-label="Use and qualification">&quot;Thanks be to God.&quot; In 180, and still shouted and used in greeting in Augustine&#039;s day (Ep. 213; on Psalm 132)</td><td data-label="Said as"><strong>DEH-oh GRAHT-see-ahs</strong></td></tr>
+  <tr><td data-label="Word"><em>sacramentum</em></td><td data-label="Use and qualification">In Roman use a sacred pledge, a deposit in a lawsuit, and the soldier&#039;s oath. In Christian Latin it also translated the Greek <em>mysterion</em>, and came to name the Church&#039;s rites. The oath is one meaning, and one that Tertullian himself draws on for Christian allegiance; it does not explain every use</td><td data-label="Said as">sah-krah-MEN-toom</td></tr>
+  <tr><td data-label="Word"><em>trinitas</em>, &quot;of one substance&quot;</td><td data-label="Use and qualification">&quot;Threeness.&quot; <em>Unius substantiae et unius status et unius potestatis, quia unus deus</em>: &quot;of one substance, one condition and one power, because there is one God&quot;. By <em>substantia</em> he means what the three are in common, not a material. The narrative says that Christians used these Latin words for centuries, not that he coined every one. Tertullian is the earliest known Latin writer to use it of God. A Greek word, <em>trias</em>, was already in use, so &quot;first in Latin&quot; is safe and &quot;invented the doctrine&quot; is not. <em>Against Praxeas</em> belongs to his years in the New Prophecy, and is usually dated to the early 210s, though the chronology of his works is uncertain; hence &quot;some thirty years&quot; after 180</td><td data-label="Said as">TREE-nee-tahs</td></tr>
+  <tr><td data-label="Word">&quot;salvation&quot;, &quot;life&quot;</td><td data-label="Use and qualification">Augustine gives Latin equivalents, <em>salus</em> and <em>vita</em>, for what <em>Punici christiani</em> say. He does not give the Punic. The older translation has &quot;Christians of Carthage&quot;; Punic-speaking Christians is the more likely sense. He uses the names to argue that infants need both sacraments</td><td data-label="Said as">not spoken</td></tr>
+  <tr><td data-label="Word"><em>Corpus Christi</em>, &quot;the body of Christ&quot;</td><td data-label="Use and qualification">In Sermon 272 both the bread and the people. Kept in English, since the double meaning is plain there</td><td data-label="Said as">not spoken</td></tr>
+  <tr><td data-label="Word"><em>ecclesia mater</em>, &quot;mother church&quot;</td><td data-label="Use and qualification">Cyprian and Augustine</td><td data-label="Said as">not spoken</td></tr>
+  </tbody>
+</table></div>
+<h2 id="names">Names</h2>
+<p>The first form given is the one spoken in the film. Latin words follow church pronunciation throughout, as listed under Words.</p>
+<p>Carthage KAR-thij (Merriam-Webster). Cyprian SIP-ree-un (Merriam-Webster). Numidia noo-MID-ee-uh; Tertullian ter-TUL-ee-un; Donatist DON-uh-tist (also DOH-nuh-tist); Punic PYOO-nik; Augustine uh-GUS-tin (also AW-guh-steen); sesterces SES-ter-seez, from &quot;sesterce&quot;, SES-terss (Wiktionary). Hippo HIP-oh (Wiktionary, for the English word). Donatus doh-NAY-tus (/doʊˈneɪtəs/, Wikipedia, &quot;Aelius Donatus&quot;, the same name). Petilian puh-TIL-ee-un, on the model of Tertullian: no dictionary entry was found, so this one rests on analogy. Emeritus ih-MER-ih-tus, as the English word.</p>
+<h2 id="modernized-quotations-published-wording">Modernized quotations: published wording</h2>
+<ul>
+  <li><strong>&quot;Teaching was better ...&quot;</strong> is a paraphrase. NPNF 4, Ep. 185.21: &quot;It is indeed better ... that men should be led to worship God by teaching, than that they should be driven to it by fear of punishment or pain ... For many have found advantage ... in being first compelled by fear or pain.&quot;</li>
+  <li><strong>&quot;We must count ...&quot;</strong> ANF 59.1: &quot;the captivity of our brethren must be reckoned as our captivity ... since indeed there is one body of our union.&quot;</li>
+  <li><strong>&quot;We pray not for one ...&quot;</strong> <em>Lord&#039;s Prayer</em> 8: &quot;when we pray, we pray not for one, but for the whole people, because we the whole people are one.&quot;</li>
+  <li><strong>&quot;You cannot have God ...&quot;</strong> <em>Unity</em> 6: &quot;He can no longer have God for his Father, who has not the Church for his mother.&quot;</li>
+  <li><strong>&quot;Books, and letters ...&quot;</strong> <em>Libri et epistulae Pauli viri iusti.</em> Our translation.</li>
+  <li><strong>&quot;Let us be beheaded with him&quot;</strong> <em>Et nos cum ipso decollemur.</em> Our translation.</li>
+  <li><strong>&quot;Everything has an origin and a root ...&quot;</strong> NPNF 4: &quot;everything consists of an origin and root ... nor does anything well receive second birth, unless it be born again of good seed.&quot; Paraphrased.</li>
+  <li><strong>&quot;I have them, but in my heart&quot;</strong> <em>Habeo, sed in corde meo.</em> Our translation.</li>
+  <li><strong>&quot;Serving under this oath, I am challenged by the enemy&quot;</strong> <em>Huic sacramento militans ab hostibus provocor.</em> Our translation, close to ANF 3. <strong>Variant:</strong> the next words in the critical text are <em>par sum illis, nisi illis manus dedero</em>, &quot;I am a match for them, unless I surrender to them.&quot; ANF follows an older reading and has nearly the opposite: &quot;If I surrender to them, I am as they are.&quot; The narrative stops before the disputed words.</li>
+  <li><strong>&quot;Why now? Were they not Christians ...&quot;</strong> NPNF 1: &quot;Wherefore is this now prohibited? Were they not Christians who in former times did not interfere with this practice?&quot;</li>
+  <li><strong>&quot;God does not have butchers ...&quot;</strong> NPNF 4: &quot;For God does not have butchers for His priests.&quot;</li>
+  <li><strong>&quot;What has the emperor ...&quot;</strong> Vassall-Phillips: &quot;What has the Emperor to do with the Church?&quot;</li>
+  <li><strong>&quot;You are the body of Christ&quot;; &quot;Be what you see, and receive what you are&quot;</strong> <em>Vos autem estis corpus Christi ... Estote quod videtis, et accipite quod estis.</em> Our translation.</li>
+  <li><strong>&quot;Everything except salvation&quot;</strong> <em>Extra catholicam ecclesiam totum potest praeter salutem.</em> Our translation.</li>
+</ul>
+<h2 id="women-and-the-enslaved">Women and the enslaved</h2>
+<p>Women appear as martyrs, givers, consecrated virgins, rescuers of infants and captives, and among the crowd whom Cyprian ordered to be protected on the night before his death. Apart from Perpetua, whose story is told elsewhere, no writing by a woman of this church was found. Enslaved Christians are spoken about and do not speak for themselves.</p>
+<h2 id="what-was-left-out-and-why">What was left out, and why</h2>
+<ul>
+  <li>The plague and care for enemies, Cyprian&#039;s feast at Carthage, where people once danced all night at his tomb (Sermon 311.5), the Easter healing, and the attempt to seize Pinianus: strong, but each would need room.</li>
+  <li>Augustine&#039;s statements about Jews, as those who carry the Christians&#039; books (on Psalms 41 and 57): they belong with his biography, where they can be explained properly.</li>
+  <li>The quarrel over the lapsed and with Rome: told in our film <em>Let Them Knock</em>.</li>
+  <li>Between 258 and about 391, ordinary congregations are thinly documented on the Catholic side.</li>
+</ul>
+<h2 id="dates">Dates</h2>
+<p>Christians are recorded at Carthage in 180, and Tertullian writes from about 197, so &quot;about 200&quot; is a fair beginning for a church we can describe. 430 is the year of Augustine&#039;s death. The church continued: the Vandals took Carthage in 439.</p>
+<h2 id="still-open">Still open</h2>
+<ul>
+  <li>Ep. 10\<em> has not been compared with a published English version (R. Eno, </em>Fathers of the Church* 81); our English is from the Latin.</li>
+  <li>G. W. Clarke&#039;s commentary on Cyprian&#039;s letters, and Burns and Jensen, <em>Christianity in Roman Africa</em> (2014), were not available to open.</li>
+</ul>
+<p><a href="../../video/many-grains.html">The film's pictures and maps, with their sources</a></p>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>

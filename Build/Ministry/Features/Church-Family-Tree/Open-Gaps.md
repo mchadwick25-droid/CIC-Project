@@ -4609,3 +4609,12 @@ What was still open on 2026-12-31, drawn from the full list of 567 entries, now 
 625. **Some approved old profiles never reached the tree,** among them Angelo Clareno and others of era 6. They are in the Archive under `Who-Profiles/` and `Council-Profiles/`. Whether any is wanted is Mark's.
 626. **618 live texts are past the reading limits,** listed in `tools/narrated_readability_baseline.txt`. They wait to be replaced.
 627. **The support page's description says "a gift",** against the ruling for "contributions" (`cft-website/support.html`).
+
+570. **Kept text that disagrees with the new profiles on three pages (2026-12-31).** Owner: Mark.
+
+- (a) **`anatolian-church-third-century`, the story "After the Raid":** it still tells what Gregory wrote about the women who were raped, which Mark had left out of the film and the page's text. The story is recorded.
+- (b) **The same story** says that Gregory prescribed four grades of penance. Its own note says that this canon is widely thought a later addition, and *The Church and My Family* gives only what the earlier canons say.
+- (c) **`latin-pastoral-congregational-christianity`, open questions:** "The rival church speaks only through its enemies." *Many Grains* tells of Emeritus from an account that the Donatist side handed down.
+- (d) **The same entry's dates** start about 248. *Many Grains* starts about 200, with Tertullian.
+
+571. **The four profiles had no fresh source check in this pass (2026-12-31).** They rest on the reviews made on their writing branches, apart from Justin's quotations. Owner: Mark.
