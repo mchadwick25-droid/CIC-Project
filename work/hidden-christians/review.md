@@ -171,3 +171,10 @@ Both reviewed the draft of 1,111 words (commit e25b34bf).
 - *Declined:* A6, moving the time jump. The plan reviewer placed it there, the return is marked "In Urakami, in 1880," and moving it later would end the story elsewhere. B10, "parents": his parents' situation is not otherwise known to us; the Brief gives the full words.
 - *Structure:* unchanged, so no new first-time reader was asked.
 
+### Final verification by Reviewer B
+
+**Given:** the revised narrative and Brief, and the changes.
+
+"Ready once two short phrases are corrected." (1) AP says the prayers are *also* meant to ask the ancestors' protection; "in part" was needed. (2) "In secret, by night" had dropped the daytime crowds; suggested "in crowds, and then in secret, by night." Optional: "behind the Christians" for "behind them." Points 1 to 9 all settled; the other additions hold; the Brief's changes are accurate. Length, about 1,150 words, justified: "Nothing needs cutting." "If the two phrases are changed as suggested, no further review is needed."
+
+**Done:** all three changes made in the words suggested. No serious objection remains.

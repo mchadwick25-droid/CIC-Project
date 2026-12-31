@@ -40,6 +40,8 @@ Who spoke, one woman or three; the original Japanese words; the date of the gove
 
 ## For Mark to decide
 
-1. The title.
-2. Whether 1945 stays out of the narrative.
-3. The ending: the headman's house, or the people who kept their own way.
+1. **The title.** The draft is called "The Same Heart."
+2. **9 August 1945.** Both the plan reviewer and the writer would keep it out, as a second story. It is in the Reference Brief.
+3. **The ending.** It ends with the headman's house, bought in 1880 and used for Mass. The other possibility is to end with the farmer who keeps the old way today.
+4. **Length.** The draft is about 1,160 words, a little over eight minutes; the target was 1,000. Both draft reviewers thought the length justified.
+5. **Before recording:** a Japanese speaker should check the pronunciations, and the full editions of the two memoirs should be consulted for the exact wording of the quotations.
