@@ -27,17 +27,19 @@ English in quotation marks is modernized from older translations, or made from t
 | Prison after war with Perugia | 2 Cel 4 | Good for the fact. The usual date, 1202, and the place, Collestrada, are modern reconstruction |
 | Long illness; no pleasure in fields and vineyards | 1 Cel 3 | One source |
 | A failed attempt to go to war in Apulia | 1 Cel 4–7 | Omitted from the narrative |
-| Cloth, horse, priest, bishop, clothes | 1 Cel 8–15 | Good in outline. That the cloth was his father's business stock is an inference; the text does not say. The money was given back. Celano also reports that the father shut him up and beat him, and that his mother let him go |
-| The father "cruel" | 1 Cel 12: "malign and cruel countenance" | Celano's judgement. The father has no voice of his own in the record |
+| Cloth, horse, priest, bishop, clothes | 1 Cel 8–15 | Good in outline. That the cloth was his father's business stock is an inference; the text does not say. The money was given back. The confinement, the blows and the mother's help are 1 Cel 12–13 |
+| The father | 1 Cel 10–15, 2 Cel 12 | Celano, a hostile witness, calls his face "malign and cruel". No account gives the father's side |
 | How he was to live; tunic; begging | Testament; Rob. p. 83 | Firm |
-| Coins no more than stones | Rule of 1221, ch. 8; Rob. p. 41 | Firm. Exception for the needs of the sick |
+| Papal approval; preaching in the towns | Testament ("the Lord Pope confirmed it for me"); 1 Cel 32–37; Vitry, letter of 1216 | Firm. Innocent III, 1209 or 1210, by word of mouth. The Rule of 1221 also forbade coins, which were to be valued no more than stones, except for the sick |
 | No house, place or thing; "made himself poor" | Rule of 1223, ch. 6; Rob. pp. 68–69 | Firm |
 | Name of the brothers | 1 Cel 38; "subject to all", Testament | Firm |
 | Clare | Life of St Clare, chs. 5–8 (trans. Robinson, 1910); her own Rule, ch. 6 | Firm; 1211 or 1212 |
 | Brothers in lepers' hospitals | 1 Cel 39; Mir. 44, 58 | Good |
 | "Christian brothers"; the shared dish | Mir. 58; Latin, *fratres christianos* | Companions' memory: "he that saw this did write the same". Compiled much later; undated |
 | Egypt; "accomplished little"; the sultan's request | Vitry, letter of early 1220, B. pp. 101–102 | Firm that he went and preached. The request is Vitry's report |
-| Vicars' new rules; journey home; the cardinal | Jordan 11–14 | Good; written forty years later by a friar of the time |
+| Beaten on the way, received with honour, taken back | 1 Cel 57; Jordan 10 | Good: two friars' accounts. Vitry says only that he was seized and sent back safely |
+| Thousands of brothers, many countries | Jordan 16: about three thousand at the chapter of 1221; Vitry, 1220: "through the whole world" | Good |
+| Deputies' stricter fasting rules; journey home; the cardinal | Jordan 11–14 | Good; dictated forty years later by a friar of the time. Meat was on the table when the news came, and Francis said: "Let us eat, then, according to the Gospel, what is set before us" |
 | Priests | Testament; Rob. p. 82 | Firm |
 | Gives up the leadership; "I am dead to you" | 2 Cel 143, 1220 | Firm for the act; the words are from 1246–47 |
 | "Executioner" | Mir. 71 | Companions' memory, partisan |
@@ -45,7 +47,7 @@ English in quotation marks is modernized from older translations, or made from t
 | "Humility… patience… beauty" | *Praises of God*, Rob. pp. 148–149 | Firm. That side of the parchment is worn; the text is completed from early copies |
 | Hut, sixty days, night of self-pity, song | Mir. 100; 2 Cel 213 | Good in outline |
 | "Welcome, my sister death"; the added verse | 2 Cel 217; Mir. 122–123 | Greeting, two sources; the late addition of the verse, companions' memory |
-| Lent tunic; death | 2 Cel 214–217; 1 Cel 109–110 | Good |
+| Lent tunic; death | 2 Cel 214–217; 1 Cel 109–110 | Good. He died after sunset on 3 October, which contemporaries counted as the 4th |
 | The brothers not bound | Gregory IX, *Quo elongati*, 28 September 1230; Sabatier, *Speculum*, appendix | Firm |
 
 ## Published wording
@@ -61,7 +63,7 @@ English in quotation marks is modernized from older translations, or made from t
 
 ## Points that need care
 
-**The sultan.** Francis went to convert him; Celano adds that he longed for martyrdom. Vitry's later account says that the sultan listened gladly for some days, then sent him back for fear that some of his army would be converted. The chronicle of Ernoul, by another outsider, has the sultan refuse his scholars' demand to behead two unnamed clerics, because they had risked death for his soul. No contemporary Muslim account is known to name Francis. John Tolan writes that "we in fact know very little about this event". The trial by fire comes from Bonaventure, forty years later. Afterwards the Rule of 1221, ch. 16, gave brothers two ways to live among Muslims: not to argue, but to be "subject to every human creature for God's sake" and confess that they were Christians; or, when they saw that it pleased God, to preach and baptize.
+**The sultan.** Francis went to convert him; Vitry says he was "burning with zeal for the faith" (*zelo fidei accensus*); Celano and Jordan add that he longed for martyrdom. Vitry's later account says that the sultan listened gladly for some days, then sent him back for fear that some of his army would be converted. The chronicle of Ernoul, by another outsider, has the sultan refuse his scholars' demand to behead two unnamed clerics, because they had risked death for his soul. No contemporary Muslim account is known to name Francis. John Tolan writes that "we in fact know very little about this event". The trial by fire comes from Bonaventure, forty years later. Afterwards the Rule of 1221, ch. 16, gave brothers two ways to live among Muslims: not to argue, but to be "subject to every human creature for God's sake" and confess that they were Christians; or, when they saw that it pleased God, to preach and baptize.
 
 **Giving up the brothers.** His motives are reported differently: illness (2 Cel 143), and that many no longer followed him (Mir. 71). Bitter sayings, such as "Who are they that have snatched my Order out of my hands?" (2 Cel 188), were written down in the middle of a later quarrel. What is firm is the act, and the Testament. He himself asked for a cardinal's oversight; this was not simply a Church taking his movement from him. Some scholars point out that the title "general minister" did not yet exist in 1220 (J.-F. Godet-Calogeras, *The Medieval Review* 12.10.29).
 
@@ -69,7 +71,7 @@ English in quotation marks is modernized from older translations, or made from t
 
 **A hard clause in the Testament.** Brothers who changed the daily office, or were "not Catholics", were to be guarded "day and night like a prisoner" and handed on to the cardinal (Rob. p. 85). Lay movements of poverty before his, such as the Waldensians, had been condemned as heretical, and in 1220 the pope had to defend the friars in France against the same suspicion.
 
-**The pope's ruling.** Gregory gave two reasons: Francis could not bind the brothers without their consent, above all the ministers'; and he could not bind his successor, his equal in office. He credited Francis with a "pious intention". He had himself helped in making the Rule. What poverty required divided the order for the next century.
+**The pope's ruling.** Gregory gave two reasons: Francis could not bind the brothers without their consent, above all the ministers'; and he could not bind his successor, his equal in office. He credited Francis with a "pious intention" (*piam intentionem*), which the narrative gives as "holy". The ruling concerned the Testament; the Rule of 1223 still bound them. He had himself helped in making the Rule. What poverty required divided the order for the next century.
 
 **The word "for" in the Canticle.** *Per* can mean "for", "by" or "through". We follow the usual "for".
 
