@@ -75,4 +75,10 @@ After the last edit to the narrative, the reviewer checked every new or changed 
 
 Limits: that the Junius poems are not Cædmon's rests on general reference pages. The Strensall chapter has not been opened. The pronunciation and voice test of *heben til hrofe* remain open.
 
-**Awaiting Mark's decision on the revised text.**
+## Mark's final decision
+
+Approved: the revised story, its length, the whole hymn, the added context and the complete death scene. The decisions to decline were accepted.
+
+One wording was proposed and **adopted**: "stirred to scorn the things of this world and to long for the life of heaven". It keeps the force of *contemtum* and is closer to *saeculum*, which in this chapter means lay and present life, while creation is *mundus*. This was checked by the writer against Plummer pp. 259–62. Nothing else in the narrative changed.
+
+Audio preparation is approved. The recording returns to Mark for media review before publication.

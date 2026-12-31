@@ -46,7 +46,7 @@ Then his teachers, in their turn, became his listeners.
 
 He sang of the making of the world, and of Israel coming out of Egypt; of Christ's birth, his suffering and his rising; of the coming of the Holy Spirit; of the terror of the judgement to come, and the sweetness of heaven. He could never make an idle song, Bede says, only songs of faith, and with them he tried to turn people from the love of wrongdoing to the love of doing good.
 
-And many who heard his songs, by Bede's account, were stirred to scorn this world, and to long for the life of heaven. After him, others among the English tried to make sacred songs, but Bede thought that none could equal him.
+And many who heard his songs, Bede says, were stirred to scorn the things of this world and to long for the life of heaven. After him, others among the English tried to make sacred songs, but Bede thought that none could equal him.
 
 Of all the songs Cædmon made, only one has come down to us that we can call his with any confidence: the song of the beginning of created things.
 
