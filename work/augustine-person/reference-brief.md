@@ -40,7 +40,7 @@
 | Unbaptized babies | *On the Merits and Forgiveness of Sins* 1.16.21: "the mildest condemnation of all" | Firm |
 | Why one and not another | *On the Gift of Perseverance* 9.21: "the judgments of God are unsearchable" | Firm |
 | Julian's words | Augustine, *Unfinished Work against Julian* 1.48, *Deus, ais, ipse qui commendat suam caritatem in nobis, qui dilexit nos, et Filio suo non pepercit, sed pro nobis illum tradidit, ipse sic iudicat, ipse est nascentium persecutor, ipse pro mala voluntate aeternis ignibus parvulos tradit, quos nec bonam, nec malam voluntatem scit habere potuisse*. *Ours*; partly quoted, partly reported. Julian says "you say" (*ais*): it is his account of what Augustine's teaching comes to | Firm |
-| His teaching on grace taken up in the West | Introduction to NPNF I.5: the Synod of Orange, 529, affirmed a moderated form, ratified by Boniface II | Firm |
+| His teaching on grace taken up in the West | Introduction to NPNF I.5: the Synod of Orange, 529, affirmed a moderated form, ratified by Boniface II. It did not take up everything he taught | Firm |
 | Aged seventy-five | Reckoned from his birth in November 354. Possidius 31 says he lived seventy-six years | Inferred |
 | The siege, the psalms, the closed door | Possidius 28–29, 31. "He wept freely and constantly" | Firm; an eyewitness |
 
@@ -75,5 +75,5 @@
 
 - Augustine: aw-GUS-tin (Merriam-Webster gives this and AW-guh-steen; the first is usual for this Augustine). Use one throughout.
 - Pelagius: puh-LAY-jee-us (Dictionary.com).
-- Not yet confirmed in a dictionary, to be checked before recording: Manichees (MAN-ih-keez), Hippo, Monica, Vandals.
+- Not yet confirmed in a dictionary, to be checked before recording: Manichees (MAN-ih-keez), Adeodatus (two forms are heard; choose one), Hippo, Monica, Vandals.
 

@@ -28,11 +28,11 @@
 
 **Left to the Brief or to other pieces:** the pears, Cicero, the Manichees' teaching, Ambrose's preaching, Platonist books, Ostia vision, *City of God*, the Trinity, the Donatists and the conference of 411 (*Many Grains*; the Carthage draft), daily work as judge, the table verse, *On the Good of Marriage* 5.5, the philosophers and his later influence.
 
-**A word of his own:** *pondus*, weight. One is enough.
+**A word of his own:** *pondus*, weight, given in English only.
 
 **Uncertain:** exact dates; how far hindsight shaped the garden; whether the passage in *On the Good of Marriage* is about himself; whether Pelagius's anger was as Augustine reports it.
 
-**Length:** about 1,000 words, seven minutes.
+**Length:** planned at about 1,000 words, seven minutes. The reviewed draft is about 1,200, eight and a half minutes; reviewer B judged that justified, reviewer A would have aimed at 1,050 to 1,080.
 
 ## For Mark to decide
 
@@ -40,3 +40,4 @@
 2. The hard teaching is given through those who objected, not weighed by the narrator.
 3. The passage in *On the Good of Marriage* where he judges a man who puts away such a woman is in the Brief only: whether he means himself is an inference, and his words on the woman are harsher than they first look.
 4. His defence of force against the Donatists is not in the narrative, because *Many Grains* tells it. A listener who hears only this piece will not learn of it. One sentence would add it.
+5. Length: about 1,200 words against a limit of 1,000 for a person. If you want it shorter, the first cuts would be the sentence on the churches of the West, the shared house and table at Hippo, and "So he had all that time to pray."
