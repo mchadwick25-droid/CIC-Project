@@ -86,3 +86,80 @@ All support the research except as noted above.
 - *Essential context:* Melitian schism, canons 11 and 20, and the remaining condemnations added. The first is for the Brief; canon 20 is considered for the narrative.
 - *Accepted for the plan:* confessor; Potamon; no suggestion that the creed was recited by the people.
 - *Not done:* the modern monographs remain unopened; we do not hold them.
+
+## Stage 2. Plan review
+
+**Given:** the standard, the assignment, `CLAUDE.md`, `launch.md`, both benchmarks, `research.md`, then `plan.md`. It wrote its own view before opening the plan. **Withheld:** the writer's reasoning, and `review.md` until after its judgment.
+
+### Report in full
+
+**Stage 2 review: Nicaea, 325**
+
+I formed my own view from the research before opening `plan.md`, then checked key passages in the NPNF texts.
+
+**1. My independent judgment, before the plan**
+- **Central experience:** survivors of persecution, now the emperor's guests, must say in what sense the Christ they all worship is God. They settle on a word that is not in Scripture and that some signers distrust.
+- **Question:** why accept such a word, and what did signing it mean?
+- **People:** Arius, Alexander, Eusebius of Caesarea and Constantine, with Potamon as witness to the persecution.
+- **Opening:** Alexandria, in the two men's own words, then chronologically to the hall.
+- **Turn:** scriptural phrases fail to separate the sides, and *homoousios* is adopted.
+- **Ending:** Eusebius explains his signature to his church, then a brief, concrete aftermath.
+
+**2. The plan's central choice**
+
+Sound, and better than my opening. Eusebius's letter gives the listener one person to follow, a contemporary witness and a practical problem. The story in a sentence: a bishop must explain to his own church why he signed a creed containing a word that is not in the Bible. The plan's own sentence has two subjects; let this one govern. I see no stronger alternative. Structural changes are needed at the turn and the ending.
+
+**3. Corrections before drafting**
+- **"Held out to the last hour, signs" misreads the letter.** Eusebius says he resisted "even to the last hour, when doctrines improperly expressed offended us", and "at another time" accepted "without contention" what proved unobjectionable once examined (Theodoret 1.11). He does not say he resisted *homoousios* to the last hour. Build the turn on what he does say: questions were asked, the word was explained, and he accepted it "from the love of peace, and lest we should fall from the true belief".
+- **"Hurries" is not in the source.** He says fame outruns accurate accounts, and he thinks it necessary to write in case false rumours arrive.
+- **"No minutes were kept" claims too much.** Say that none survive.
+- **"Each fears" is a guessed feeling.** Say what each objected to.
+- **The songs are not evidence for Caesarea.** The passage is probably Roman. It can be used honestly because Eusebius himself copied it into his history. Baptism in the threefold name is in his letter.
+- **Movement 1 announces the question.** Let it emerge from Arius's and Alexander's words.
+
+**4. Context to restore**
+- **Who asked for the word.** The plan leaves this to the Brief, but a listener will wonder. One attributed sentence is enough: Eusebius says the emperor himself asked for it. The dispute over that stays in the Brief.
+- **Eusebius's position.** He had favoured Arius's side and had just been censured at Antioch. Half a sentence, without the synod's story, shows why he had explaining to do.
+- **What the creed condemned**, especially "there was a time when the Son of God was not". This ties the decision back to Arius.
+- **Fairness to Arius.** He called the Son God, and a creature "but not as one of the creatures". Without this he sounds as if he thought Jesus merely human.
+- **How recent the persecution was.** Place it with Potamon in the hall, in one or two sentences.
+
+**5. Remove or move**
+- **Rimini:** to the Brief, or to *Constantinople 381*.
+- **The books of the Bible:** to the Brief. It answers a modern myth no one in the story raises.
+- **Athanasius:** introduce him once, as a deacon who was there and wrote about 25 years later. Give him only the account of the scriptural phrases, not his later worship argument.
+
+**6. Where a first-time listener may get lost**
+1. **From the letter back to Alexandria.** Mark the step back in time plainly, and do it only once.
+2. **Alexander, Alexandria, Arius, Athanasius.** Use "the bishop" and "the presbyter" (explained as a priest with his own congregation) as handles.
+3. **"Begotten", "essence", "without beginning".** Give plain meaning at first hearing. Explain *homoousios* once ("of the same being"), then give no more than two objections: it is not in Scripture, and it could sound as if God were divided.
+4. **The scriptural phrases.** Use one worked example. When the bishops said the Son was "like" the Father, the others answered that Scripture calls man, too, the image of God (*De Decretis* 20).
+5. **Easter.** It will seem to come from nowhere unless the hall scene says the bishops had two matters to settle.
+6. **The second Eusebius.** Leave him out entirely.
+
+**7. Movement**
+
+Letter; Alexandria; Constantine's failed letter; the hall, Potamon and the two matters; the word; Eusebius's explanation, the signing and the banishments; Easter; aftermath. Constantine's letter takes up Easter after the faith, so this order is supported.
+
+**8. Decisions for Mark, with my recommendations**
+- **Opening: Eusebius's letter.** Keep it to one short paragraph. Say that there is a troubling word, but hold the word itself until the hall.
+- **Ending: Potamon, not Rimini.** Rimini brings in a new place, new people, a new emperor and a 34-year jump at the moment the listener should be settling. It rests on one partisan writing about forty years later. It also needs its own context, and its line sets the word against Christ, which works as a verdict on Nicaea. Potamon is already known. Give Arius's recall first: about two years later, on a creed without the word. Then, under Constantine's son, soldiers install another bishop in Alexandria; Potamon is beaten and later dies. Attribute this to Athanasius, whose phrase is "a second martyrdom". Say "in the struggle that followed" rather than "in the same dispute", since the immediate cause was who should be bishop. Stop there, without a closing reflection.
+- **Easter: keep it, in about 80 to 100 words.** Say what was decided, give Constantine's words about the Jews as his, and note that Eusebius published the letter with approval. That keeps it attached to the man we are following. Avoid "half the council's business"; Athanasius says only that it was one of two causes.
+- **Length:** 1,000 to 1,150 words is right. Cutting Rimini makes room for the meaning of the word.
+
+**9. Protect in drafting**
+- Arius and Alexander in their own words, at equal strength, including the light and its brightness.
+- Constantine's "truly insignificant" and "untroubled nights".
+- Potamon's missing eye in the emperor's hall.
+- Eusebius's own explanation of what he signed. This is the heart of the piece.
+- The plain statement that worship is shown in Alexander's letter, not in any record of the debate.
+
+**Sharing test:** likely to pass. What people will retell is that a bishop had to write home and explain one word. The plan is ready to draft once the turn and ending are changed.
+
+### What was done
+
+- *Structural, accepted:* the letter governs the story; the turn is Eusebius's explanation, not a "last hour" surrender; Rimini moved to the Brief; the story ends with Potamon, without a closing reflection.
+- *Historical corrections, accepted:* no "hurries", no "each fears", no "no minutes were kept"; the songs are presented as words Eusebius copied out.
+- *Context, accepted:* who asked for the word; his censure at Antioch; the condemnation; Arius's "not like one of the creatures"; the date of the persecution.
+- *Accessibility, accepted:* one step back in time; the second Eusebius left out; one worked example of the scriptural phrases; two matters named before the hall.
+- *Accepted:* the books of the Bible go to the Brief. Named for Mark, since the assignment raised it.

@@ -36,3 +36,8 @@
 - Opening from Eusebius's letter rather than in Alexandria.
 - Ending at Rimini, thirty-four years on, or at Potamon's death.
 - Whether Easter stays. Recommended: it was half the council's business, and the words about the Jews should not be passed over.
+
+---
+
+## Changed after the plan review
+The turn is now Eusebius's own explanation of the word. The story ends with Potamon; Rimini and the books of the Bible are in the Brief. The question is not announced. Easter stays, in one paragraph, with Eusebius's part in publishing the letter. Decisions still open for Mark: the opening, the ending, Easter, and whether the narrative should say that the council did not choose the books of the Bible.
