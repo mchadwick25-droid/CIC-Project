@@ -359,7 +359,7 @@ Epiphanius traces both groups to believers who left Jerusalem for Pella before i
 
 **Theodoret** was bishop of Cyrrhus, in the same part of Syria as Beroea. He makes two statements:
 
-- II.2: "The Nazoraeans are Jews, honouring Christ as a righteous man, and using the Gospel called 'according to Peter'." He goes on to cite Eusebius, Justin, Irenaeus and Origen. None of them, in what survives, describes a separate group called Nazoraeans.
+- II.2: "The Nazoraeans are Jews, honoring Christ as a righteous man, and using the Gospel called 'according to Peter'." He goes on to cite Eusebius, Justin, Irenaeus and Origen. None of them, in what survives, describes a separate group called Nazoraeans.
 - II.11: not even a small remnant is left of the Cerinthians, Ebionites and seven other groups, and their very names are unknown to most people. The Nazoraeans are not listed.
 
 The first statement does not by itself contradict Jerome. People who believed Jesus to be the Son of God could also honor him as a righteous man. Theodoret may mean that they thought him *only* a man, and some scholars think he has confused them with Ebionites, but his words do not settle it. No other writer gives them the Gospel of Peter. Because the passage needs this much explanation, the narrative leaves it out.
