@@ -17,3 +17,5 @@
 **Final wording, second report: ready, once two short phrases were corrected.** "In those days its ruler" and "The Lutherans of the town" adopted as suggested, with two small corrections to the Brief.
 
 **Not verified by the reviewer:** pronunciations, modern place names, the Wikimedia pictures, and sources listed as not consulted.
+
+**After approval, 31 December 2026.** Mark approved the story for audio with three edits: the children's ages moved to the opening, as a statement about the wider movement and not Hirschberg; the attribution of "no one had" to one account; and the wording on *Gnadenkirchen*. The writer checked each against its source (Fortsetzung pp. 3 and 8, London pp. 2 and 27, Metasch p. 5). The final paragraph is unchanged. No further narrative review was asked for. 1,002 words.

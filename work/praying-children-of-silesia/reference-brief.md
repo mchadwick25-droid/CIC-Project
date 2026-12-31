@@ -27,7 +27,7 @@ A companion to the narrative. It records where each claim comes from, how firm i
 | Sweden's king, the treaty, churches elsewhere returned, none promised to Hirschberg | Text of the treaty in Zeller S. 11–17, §§1, 3, 10; Metasch pp. 4–5. Signed 1 September 1707. Where public Lutheran worship was forbidden, §3 did protect worship at home, teaching, and going to services elsewhere, and forbade forced conversion | Firm |
 | The Swedish soldiers prayed in the open | Zeller S. 22 (children's prayer hours in the fields "almost like" the Swedes'); Scharff pp. 12–13; Silesian Museum booklet p. 21 (field services). schlesisches-museum.de | Firm |
 | Günther, aged twelve, the Swedes' example, kneeling in crowds | Günther, stanzas 6–7; born April 1695 at Striegau. The poem names no year or place | Firm as his memory |
-| The oldest about fourteen | Fortsetzung p. 3: "about 13 to 14". London p. 2: not past 14 | Firm in outline |
+| The oldest about fourteen | Fortsetzung p. 3: "about 13 to 14". London p. 2: not past 14 | Firm in outline, for the meetings generally. No source gives the ages of the children at Hirschberg |
 | No one had put them up to it | Fortsetzung p. 8; London p. 27 | Reported as the usual answer everywhere, by a supporter. Scharff (p. 12) agrees that no parent or teacher first ordered it, but thinks adults prompted it unawares |
 | Children meeting across much of Silesia that winter | Zeller S. 19 ("the greatest part"), S. 22 (over a third, by one report); London p. 2 | Firm in outline |
 | Scharff and the two listening boys | Scharff p. 14 | Firm as his account. He was being told of the meetings, not describing them |
@@ -81,7 +81,18 @@ All are modernized or translated for the ear.
 
 ## Pronunciation
 
-Working guide, to be checked by a German speaker before recording: Hirschberg, HEERSH-bairk. Silesia, sy-LEE-zha. Breslau, BRESS-low (*low* as in *cow*). Friedeberg, FREE-duh-bairk. Günther, GUEN-ter. Scharff, SHARF. Gnadenkirchen, guh-NAH-den-keer-khen.
+Checked 31 December 2026 against the phonetic entries in German and English Wiktionary. Friedeberg has no entry there; it is built from *Friede* and *Berg*. Not checked by ear with a German speaker.
+
+| Word | IPA | Say |
+|---|---|---|
+| Hirschberg | ˈhɪʁʃˌbɛʁk | HIRSH-bairk (short *i*, as in *hit*; final *k*) |
+| Silesia (English) | saɪˈliʒə | sy-LEE-zhuh |
+| Breslau | ˈbʁɛslaʊ̯ | BRESS-low (*low* rhymes with *cow*) |
+| Friedeberg | ˈfʁiːdəˌbɛʁk | FREE-duh-bairk |
+| Johann Christian Günther | ˈjoːhan ˈkʁɪsti̯an ˈɡʏntɐ | YOH-hahn KRIST-yahn GÜN-ter (rounded *ü*; the *th* is a plain *t*) |
+| Gottfried Scharff | ˈɡɔtˌfʁiːt ʃaʁf | GOT-freet SHARF |
+| Gnadenkirchen | ˈɡnaːdn̩ˌkɪʁçn̩ | G'NAH-den-keer-khen (the *g* is sounded; soft *ch*, as in *ich*) |
+| gulden | ˈɡʊldən | GUUL-den (*u* as in *put*) |
 
 **Places today:** Hirschberg is Jelenia Góra; Breslau is Wrocław; Friedeberg is probably Mirsk; Striegau is Strzegom.
 
