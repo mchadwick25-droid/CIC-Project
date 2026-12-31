@@ -87,7 +87,7 @@ timeline([
     (249.72, IMG('family.jpg', 'A family whose names are lost · marble tomb relief, Roman · 2nd–3rd century', key='family')),
     (258.1, COURT(ASK('Where are your parents?'))),
     (261.4, IMG('erciyes.jpg', 'Cappadocia, now in Turkey · Mount Erciyes · modern photograph', key='erciyes')),
-    (266.24, AREA(['Rome', 'Cappadocia', 'Phrygia'], ((23.5, 38.9), 31), start=((25.5, 38.8), 35), label_at={'Rome': 0, 'Cappadocia': 0, 'Phrygia': 5.4}, below=('Cappadocia',), notes=[MIDDLE])),
+    (266.24, AREA(['Rome', 'Cappadocia', 'Phrygia'], ((25.5, 38.9), 33), start=((25.5, 38.8), 36), label_at={'Rome': 0, 'Cappadocia': 0, 'Phrygia': 5.4}, below=('Cappadocia',), notes=[MIDDLE])),
     (272.7, IMG('phrygia-hills.jpg', 'Phrygia, now in Turkey · modern photograph', key='phrygia')),
     (276.6, COURT(NAME([('“Surely you are not a Christian too?”', 0.4), ('“I am.”', 4.2)], sub='Rusticus, and Liberianus'))),
     (283.9, IMG('hadrian-temple.jpg', HADRIAN, key='temple-3')),
