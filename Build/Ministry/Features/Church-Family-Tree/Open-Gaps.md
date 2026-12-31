@@ -4487,6 +4487,12 @@ Open:
 - (f) E-59 rests on a mirror of the Murphy report. The US reports of 2002, the Ryan report and the Ferns report are not opened. Its map year, 2009, rests on the mirror's file path, as its note says.
 - (g) The E-30 contested_claim record holds four sides, all from the one REMHI report.
 
+561. **Brief engine change order M38 is in; the trial and the shared evidence store wait (2026-12-18).** Mark ruled on the eight decisions of "Story engine at scale" (Decision-Log, "Brief engine change order M38", 2026-12-18).
+
+Open:
+- (a) The trial (`Engine/steps/trial.md`) has not started. Its first twelve subjects are not yet named, and it starts on Mark's word. Owner: Mark.
+- (b) One evidence store shared by the Church Family Tree and Church in Conversation is parked, as Mark ruled. Owner: Mark, when he takes it up.
+- (c) Discovery, the story editor and the plan seats' stay question are not in any judged sitting, so the trial is their first test.
 563. **The Potters' Songs: what the fresh source check found (2026-12-29).** The check opened the held sources for `syriac-orthodox-west-syriac-christianity`. No quotation is misquoted, and no date or sequence is wrong.
 
 Open:
