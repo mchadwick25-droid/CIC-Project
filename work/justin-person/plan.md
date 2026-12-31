@@ -31,3 +31,7 @@
 The courtroom, the other six, Ptolemaeus and Lucius (*What Life Do You Lead?*); Sunday and the collection (*A Portion for the Absent*); the other Apologists. Tatian, Marcion and the Jewish war have stories of their own.
 
 **Length:** about 900 words, six and a half minutes. Trypho and the search need room, and his ideas need to be clear in one hearing.
+
+---
+
+**Approved by Mark,** opening with the cloak, with these directions: keep to the man; include both the *Dialogue* search and 2 Ap 12 without forcing a chronology; his continuing identity as a philosopher, and the Logos growing out of it; make the literary nature of the *Dialogue* clear early; give Trypho real substance; keep the hard words with context and attribution, and do not resolve the tension; no string of names in Rome; Marcion optional; say what later Christians received; mark the setting of 2 Ap 15; no uplifting ending. About 900 words, at its natural length.
